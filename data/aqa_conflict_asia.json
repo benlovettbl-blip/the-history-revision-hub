@@ -546,7 +546,7 @@
               }
             ],
             "placement": "stage",
-            "prose_hash": "2780d84524"
+            "prose_hash": "2780d84524d0"
           }
         },
         {
@@ -610,7 +610,7 @@
             ],
             "outcome": "Seoul fell in three days, forcing President Truman to commit US air, sea and land forces.",
             "discussion_prompt": "Did local Korean nationalism or superpower Cold War rivalry play the bigger role in starting the war?",
-            "prose_hash": "7f7be5dc1b"
+            "prose_hash": "1e681c488678"
           }
         }
       ],
@@ -2059,7 +2059,7 @@
             "outcome": "Truman approved pushing north, turning containment into risky rollback.",
             "discussion_prompt": "Why did Inchon’s success tempt Washington to abandon pure containment for rollback?",
             "placement": "stage",
-            "prose_hash": "bfb8302687"
+            "prose_hash": "bfb8302687ab"
           }
         },
         {
@@ -2123,7 +2123,7 @@
               }
             ],
             "discussion_prompt": "Was crossing the 38th parallel in October 1950 an avoidable blunder or an understandable gamble?",
-            "prose_hash": "5d1794eb43"
+            "prose_hash": "374b923db06c"
           }
         }
       ],
@@ -3564,7 +3564,7 @@
             "outcome": "Public defiance forced Truman to dismiss MacArthur on 11 April 1951.",
             "discussion_prompt": "Did Truman’s defence of limited war save the world from a wider nuclear conflict?",
             "placement": "stage",
-            "prose_hash": "caaf4f1e17"
+            "prose_hash": "caaf4f1e17e0"
           },
           "pair_bridge": "Five-star US prestige vs stealthy PVA ambush"
         },
@@ -3629,7 +3629,7 @@
               }
             ],
             "discussion_prompt": "Why is Truman’s dismissal of MacArthur judged much more favourably today than in April 1951?",
-            "prose_hash": "c4e7f08fae"
+            "prose_hash": "1beec893e833"
           }
         }
       ],
@@ -5099,7 +5099,7 @@
               }
             ],
             "discussion_prompt": "Did the 1953 Armistice represent a victory for containment or a costly stalemate for all sides?",
-            "prose_hash": "22520e356b"
+            "prose_hash": "e123f210a750"
           },
           "pair_bridge": "Divided family trauma vs Truman rearmament triumph"
         }
@@ -6515,7 +6515,7 @@
             "right_flow": "Peasant Anger & Rebels",
             "discussion_prompt": "Why did US financial support fail to make Ngo Dinh Diem popular with ordinary peasants?",
             "placement": "stage",
-            "prose_hash": "21bf888013"
+            "prose_hash": "21bf888013e3"
           }
         },
         {
@@ -6599,7 +6599,7 @@
               }
             ],
             "discussion_prompt": "Was the birth of the Vietcong mainly directed from North Vietnam or caused by Diem’s own misrule?",
-            "prose_hash": "4fab13205a"
+            "prose_hash": "a70639576ed8"
           }
         }
       ],
@@ -8048,7 +8048,7 @@
             ],
             "discussion_prompt": "Did Washington slide into Vietnam step by step, or did LBJ deliberately cross the line in 1964–1965?",
             "placement": "stage",
-            "prose_hash": "840db68b6c"
+            "prose_hash": "840db68b6cdc"
           }
         },
         {
@@ -8120,7 +8120,7 @@
               }
             ],
             "discussion_prompt": "Why did raising US troop numbers from 900 to 536,000 still fail to defeat the Vietcong by 1968?",
-            "prose_hash": "4d78f7d27b"
+            "prose_hash": "50cf8593cc23"
           }
         }
       ],
@@ -9596,7 +9596,7 @@
             ],
             "discussion_prompt": "Why did superior American choppers, bombs and chemicals fail to win the war in Vietnam’s villages?",
             "placement": "stage",
-            "prose_hash": "11be735c6b"
+            "prose_hash": "11be735c6bf5"
           },
           "pair_bridge": "Wounded patrol soldier vs Westmoreland attrition boast"
         },
@@ -9656,7 +9656,7 @@
               }
             ],
             "discussion_prompt": "What could Dr Đặng Thùy Trâm’s wartime diary teach Westmoreland that body-count charts missed?",
-            "prose_hash": "698fc289e7"
+            "prose_hash": "e19f105bc924"
           }
         }
       ],
@@ -11087,7 +11087,7 @@
             ],
             "discussion_prompt": "Did television lose the Vietnam War for Washington, or did it simply reveal realities officials tried to hide?",
             "placement": "stage",
-            "prose_hash": "164f28b5f5"
+            "prose_hash": "164f28b5f528"
           }
         },
         {
@@ -11152,7 +11152,7 @@
               }
             ],
             "discussion_prompt": "Why did My Lai shock Americans more deeply than bombing cities from 30,000 feet?",
-            "prose_hash": "d789a650a5"
+            "prose_hash": "9d0b2ec9ec27"
           },
           "pair_bridge": "Hugh Thompson rescue vs Peers Inquiry aerial proof"
         }
@@ -12593,7 +12593,7 @@
             "continuity_anchor": "Even as ground troops went home, US bombs across Indochina grew fiercer until 1972.",
             "discussion_prompt": "Did Vietnamisation truly move towards peace, or merely shift casualties onto Vietnamese and Cambodians?",
             "placement": "stage",
-            "prose_hash": "6d1380238f"
+            "prose_hash": "6d1380238f85"
           }
         },
         {
@@ -12691,7 +12691,7 @@
               }
             ],
             "discussion_prompt": "Did Linebacker bombing or Beijing/Moscow diplomacy do more to bring North Vietnam back to the Paris table?",
-            "prose_hash": "5737191926"
+            "prose_hash": "6bf54ca89701"
           }
         }
       ],
@@ -14150,7 +14150,7 @@
               }
             ],
             "discussion_prompt": "Did Kent State and the Pentagon Papers force Nixon out of Vietnam, or did protests take years to stop the war?",
-            "prose_hash": "bc4deb60c4"
+            "prose_hash": "bc4deb60c4d6"
           }
         },
         {
@@ -14195,7 +14195,7 @@
             ],
             "outcome": "Divided US politics forced steady troop drawdown while barring a total walkout until 1973.",
             "discussion_prompt": "Why could anti-war protesters lose the 1972 election yet still help win the battle to end US fighting?",
-            "prose_hash": "465a4e936e"
+            "prose_hash": "463358620e83"
           },
           "pair_bridge": "Kent State inquiry map vs Silent Majority telegrams"
         }
@@ -15650,7 +15650,7 @@
               }
             ],
             "discussion_prompt": "Did the 1973 Paris Peace Accords seek real peace, or simply buy Nixon a decent interval before Saigon fell?",
-            "prose_hash": "5c66c8bd0b"
+            "prose_hash": "0628dc2af6bd"
           }
         }
       ],
@@ -17138,7 +17138,7 @@
             ],
             "discussion_prompt": "If Washington had allowed the 1956 votes or avoided Search and Destroy, could America have succeeded?",
             "placement": "stage",
-            "prose_hash": "187ecd8a07"
+            "prose_hash": "187ecd8a07cd"
           }
         },
         {
@@ -17191,7 +17191,7 @@
               }
             ],
             "discussion_prompt": "Comparing Korea (1950–53) and Vietnam (1954–75), why did containment “hold” in Korea yet fail in Vietnam?",
-            "prose_hash": "c9386578c3"
+            "prose_hash": "1162315c39e3"
           }
         }
       ],

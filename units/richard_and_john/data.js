@@ -15623,8 +15623,8 @@ export default {
             "<span class=\"para-ref\">[5.1]</span> Marshal’s Bristol charter acted like poison inside Prince Louis’s French camp. Disillusioned English nobles distrusted French knights taking English castles and quietly rejoined Henry III during winter 1216. Papal Legate Guala turned the war into an official papal crusade, pinning white crusader crosses onto loyalists.",
             "<span class=\"para-ref\">[5.2]</span> When rebels besieged Lincoln Castle, brave sheriff <strong>Nicola de la Haye</strong> held its walls against French assault. Seventy-year-old <strong>William Marshal</strong> then smashed the besiegers at Lincoln in May 1217, before Hubert de Burgh sank Louis’s supply fleet off Sandwich—securing Magna Carta and peace."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Marshal’s November 1216 Bristol charter acted like poison inside Prince Louis’s French camp. Disillusioned English nobles distrusted French knights holding English castles and quietly rejoined Henry III during winter 1216. Papal Legate Guala turned the struggle into a papal crusade, pinning white crusader crosses onto royalist troops.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Royalist castellan <strong>Nicola de la Haye</strong> stubbornly defended strategic Lincoln Castle throughout the winter crisis, preserving loyal eastern communications for Protector <strong>William Marshal</strong>. *(Beyond the 1216 exam cut-off, Marshal’s relief of Lincoln in May 1217 and Hubert de Burgh’s victory off Sandwich ended Louis’s claim entirely.)*</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Marshal’s November 1216 Bristol charter acted like poison inside Prince Louis’s French camp. Disillusioned English nobles distrusted French knights holding English castles and quietly rejoined Henry III during winter 1216. Papal Legate Guala turned the struggle into a papal crusade, pinning white crusader crosses onto royalist troops.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Royalist castellan <strong>Nicola de la Haye</strong> stubbornly defended strategic Lincoln Castle throughout the winter crisis, preserving loyal eastern communications for Protector <strong>William Marshal</strong>. *(Beyond the 1216 exam cut-off, Marshal’s relief of Lincoln in May 1217 and Hubert de Burgh’s victory off Sandwich ended Louis’s claim entirely.)*</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Marshal’s November 1216 Bristol charter acted like poison inside Prince Louis’s French camp. Disillusioned English nobles distrusted French knights holding English castles and quietly rejoined Henry III during winter 1216. Papal Legate Guala turned the struggle into a papal crusade, pinning white crusader crosses onto royalist troops.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Royalist castellan <strong>Nicola de la Haye</strong> stubbornly defended strategic Lincoln Castle throughout the winter crisis, preserving loyal eastern communications for Protector <strong>William Marshal</strong>. Holding Lincoln bought Henry III’s loyalists vital time through that winter. In May 1217 Marshal relieved the castle, before Hubert de Burgh’s naval victory off Sandwich ended Louis’s claim and secured England’s crown.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Marshal’s November 1216 Bristol charter acted like poison inside Prince Louis’s French camp. Disillusioned English nobles distrusted French knights holding English castles and quietly rejoined Henry III during winter 1216. Papal Legate Guala turned the struggle into a papal crusade, pinning white crusader crosses onto royalist troops.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Royalist castellan <strong>Nicola de la Haye</strong> stubbornly defended strategic Lincoln Castle throughout the winter crisis, preserving loyal eastern communications for Protector <strong>William Marshal</strong>. Holding Lincoln bought Henry III’s loyalists vital time through that winter. In May 1217 Marshal relieved the castle, before Hubert de Burgh’s naval victory off Sandwich ended Louis’s claim and secured England’s crown.</p>",
           "level_4": "Marshal’s 1216 Magna Carta reissue sparked rebel desertions back to Henry III; after heroic sheriff Nicola de la Haye held Lincoln Castle, Marshal’s royalists crushed rebels at Lincoln (May 1217) and sank French reinforcements off Sandwich, forcing Louis home.",
           "isReversed": false,
           "image": "/images/richard_and_john/l12_b5_lincoln_castle_west_gate.jpg",
@@ -15711,7 +15711,7 @@ export default {
           "trigger": "English rebels deserting Louis after Marshal’s Bristol charter and royalist relief marches.",
           "desc": "invasion defeated • William Marshal • Nicola de la Haye • Lincoln",
           "connective": "Turned near-certain French conquest into triumphant recovery for Henry III and the Magna Carta settlement.",
-          "prose_hash": "eee0b9dccd"
+          "prose_hash": "27d5688631"
         }
       ],
       "causal_domino_spine": {
@@ -15781,7 +15781,7 @@ export default {
             "desc": "invasion defeated • William Marshal • Nicola de la Haye • Lincoln",
             "connective": "Turned near-certain French conquest into triumphant recovery for Henry III and the Magna Carta settlement.",
             "question": "How did William Marshal and Nicola de la Haye defeat Prince Louis’s invasion?",
-            "prose_hash": "eee0b9dccd"
+            "prose_hash": "27d5688631"
           }
         ]
       },

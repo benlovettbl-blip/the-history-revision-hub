@@ -1,5 +1,4 @@
-// Auto-generated unit module for warfare_british_society (Paper 1 Option 12: 1HI0/12)
-export default {
+window.UNIT_DATA = {
   "id": "warfare_british_society",
   "title": "Warfare and British society, c1250–present & London and the Second World War, 1939–45",
   "subtitle": "Pearson Edexcel GCSE (9–1) Paper 1 • Thematic Study & Historic Environment Option 12 (1HI0/12)",
@@ -8431,8 +8430,8 @@ export default {
             "<span class=\"para-ref\">[1.1]</span> Under Tudor monarchs Henry VIII and Elizabeth, foreign fighting took place overseas, sparing English farms direct pillage. After 1642, however, English Civil War armies marched directly across home shires. Roughly one in four adult men served between 1642 and 1651.",
             "<span class=\"para-ref\">[1.2]</span> Losing fit men hit villages instantly. Harvests failed when ploughmen were pressed, while camp typhus and dysentery swept cottages. Around 200,000 deaths (~3.7% of England’s population) marked a heavier mortality share than Britain suffered in WWI."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Under Tudor monarchs Henry VIII and Elizabeth, foreign fighting took place overseas, sparing English farms direct pillage. After 1642, however, English Civil War armies marched directly across home shires. Roughly one in four adult men served between 1642 and 1651.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Losing fit men hit villages instantly. Harvests failed when ploughmen were pressed, while camp typhus and dysentery swept cottages. Around 200,000 deaths (~3.7% of England’s population) marked a heavier mortality share than Britain suffered in WWI.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Under Tudor monarchs Henry VIII and Elizabeth, foreign fighting took place overseas, sparing English farms direct pillage. After 1642, however, English Civil War armies marched directly across home shires. Roughly one in four adult men served between 1642 and 1651.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Losing fit men hit villages instantly. Harvests failed when ploughmen were pressed, while camp typhus and dysentery swept cottages. Around 200,000 deaths (~3.7% of England’s population) marked a heavier mortality share than Britain suffered in WWI.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Under Tudor monarchs Henry VIII and Elizabeth, foreign fighting took place overseas, sparing English farms direct pillage. After 1642, however, English Civil War armies marched directly across home shires. Roughly one in four adult men served between 1642 and 1651.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Losing fit men hit villages instantly. Harvests failed when ploughmen were pressed, while camp typhus and dysentery swept cottages. Around 200,000 deaths (roughly 3.7 per cent of England’s population) marked a heavier mortality share than Britain suffered in the First World War.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Under Tudor monarchs Henry VIII and Elizabeth, foreign fighting took place overseas, sparing English farms direct pillage. After 1642, however, English Civil War armies marched directly across home shires. Roughly one in four adult men served between 1642 and 1651.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Losing fit men hit villages instantly. Harvests failed when ploughmen were pressed, while camp typhus and dysentery swept cottages. Around 200,000 deaths (roughly 3.7 per cent of England’s population) marked a heavier mortality share than Britain suffered in the First World War.</p>",
           "level_4": "Unlike Tudor battles abroad, the Civil Wars raged inside England itself, pressing roughly a quarter of all adult men into competing forces and costing ~200,000 lives—proportionately worse than WWI.",
           "isReversed": false,
           "image": "/images/warfare_british_society/l07_b1_london_fortifications_1643.jpg",
@@ -8585,7 +8584,7 @@ export default {
           "trigger": "Fighting Across English Shires (1642–48), taking 1 in 4 adult men into uniform.",
           "desc": "impact of war on civilians • recruitment • Civil War losses",
           "connective": "Put armies directly into English market towns, stripping villages of farmhands and sons.",
-          "prose_hash": "088cfa817d"
+          "prose_hash": "0bed978ced"
         },
         {
           "stage": 2,
@@ -8667,7 +8666,7 @@ export default {
             "desc": "impact of war on civilians • recruitment • Civil War losses",
             "connective": "Put armies directly into English market towns, stripping villages of farmhands and sons.",
             "question": "Why did Civil War recruitment hit English families harder than Tudor wars?",
-            "prose_hash": "088cfa817d"
+            "prose_hash": "0bed978ced"
           },
           {
             "step": 2,
@@ -11315,8 +11314,8 @@ export default {
             "<span class=\"para-ref\">[5.1]</span> Tracking <strong>continuity & change</strong> in <strong>composition of the army</strong> from 1700 to 1900 shows foot infantry still filling three-quarters of British forces. Back at Waterloo in 1815, heavy cavalry could still shatter broken units when smoothbore volleys missed.",
             "<span class=\"para-ref\">[5.2]</span> By 1900, however, the steady <strong>decline of the cavalry</strong> had arrived. Tall targets on horses were cut down from 1,000+ yards by rifles, Maxim guns firing 500 rounds a minute, and artillery shells. In the 1899–1902 Boer War, riders swapped scarlet uniforms for khaki and fought largely as mobile mounted infantry scouts."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Tracking <strong>continuity & change</strong> in <strong>composition of the army</strong> from 1700 to 1900 shows foot infantry still filling three-quarters of British forces. Back at Waterloo in 1815, heavy cavalry could still shatter broken units when smoothbore volleys missed.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By 1900, however, the steady <strong>decline of the cavalry</strong> had arrived. Tall targets on horses were cut down from 1,000+ yards by rifles, Maxim guns firing 500 rounds a minute, and artillery shells. In the 1899–1902 Boer War, riders swapped scarlet uniforms for khaki and fought largely as mobile mounted infantry scouts.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Tracking <strong>continuity & change</strong> in <strong>composition of the army</strong> from 1700 to 1900 shows foot infantry still filling three-quarters of British forces. Back at Waterloo in 1815, heavy cavalry could still shatter broken units when smoothbore volleys missed.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By 1900, however, the steady <strong>decline of the cavalry</strong> had arrived. Tall targets on horses were cut down from 1,000+ yards by rifles, Maxim guns firing 500 rounds a minute, and artillery shells. In the 1899–1902 Boer War, riders swapped scarlet uniforms for khaki and fought largely as mobile mounted infantry scouts.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Between 1700 and 1900, the <strong>composition of the army</strong> showed both <strong>continuity and change</strong>, with foot infantry still filling three-quarters of British forces. Back at Waterloo in 1815, heavy cavalry could still shatter broken units when smoothbore volleys missed.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By 1900, however, the steady <strong>decline of the cavalry</strong> had arrived. Tall targets on horses were cut down from over 1,000 yards by rifles, Maxim guns firing 500 rounds a minute, and artillery shells. In the 1899–1902 Boer War, riders swapped scarlet uniforms for khaki and fought largely as mobile mounted infantry scouts.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Between 1700 and 1900, the <strong>composition of the army</strong> showed both <strong>continuity and change</strong>, with foot infantry still filling three-quarters of British forces. Back at Waterloo in 1815, heavy cavalry could still shatter broken units when smoothbore volleys missed.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By 1900, however, the steady <strong>decline of the cavalry</strong> had arrived. Tall targets on horses were cut down from over 1,000 yards by rifles, Maxim guns firing 500 rounds a minute, and artillery shells. In the 1899–1902 Boer War, riders swapped scarlet uniforms for khaki and fought largely as mobile mounted infantry scouts.</p>",
           "level_4": "Although cavalry lasted in small numbers for reconnaissance and colonial charges, longer-range Minié rifles, breech-loaders, heavy artillery, and Maxim machine guns caused the decline of the cavalry as battle winners.",
           "isReversed": false,
           "concept_widget": {
@@ -11343,7 +11342,7 @@ export default {
             "title": "Why Did Cavalry Decline While Infantry Stayed Dominant?",
             "placement": "stage",
             "continuity_anchor": "From 1700 to 1900, foot infantry consistently remained the army’s backbone, filling three-quarters of all British forces.",
-            "prose_hash": "97a7aa29e586"
+            "prose_hash": "5c04ff5e4590"
           },
           "pair_bridge": "Automatic Maxim mechanism vs Boer War cavalry report"
         }
@@ -11427,7 +11426,7 @@ export default {
           "trigger": "Rifled Firepower & Maxim Guns, making mounted horse charges suicidal.",
           "desc": "continuity & change • composition of the army • decline of the cavalry",
           "connective": "Shrunk horsemen from decisive battle winners into vulnerable scouts dismounting to fight.",
-          "prose_hash": "97a7aa29e5"
+          "prose_hash": "5c04ff5e45"
         }
       ],
       "causal_domino_spine": {
@@ -11497,7 +11496,7 @@ export default {
             "desc": "continuity & change • composition of the army • decline of the cavalry",
             "connective": "Shrunk horsemen from decisive battle winners into vulnerable scouts dismounting to fight.",
             "question": "Why did the cavalry steadily decline between 1700 and 1900?",
-            "prose_hash": "97a7aa29e5"
+            "prose_hash": "5c04ff5e45"
           }
         ]
       },
@@ -12601,8 +12600,8 @@ export default {
             "<span class=\"para-ref\">[5.1]</span> By the Crimean and Boer Wars (1899–1902), impact on popular attitudes ran wider still. Exemplified in cheap penny papers like the <em>Daily Mail</em>, early Boer reporting pumped up loud street jingoism as crowds cheered Mafeking’s relief wildly.",
             "<span class=\"para-ref\">[5.2]</span> Yet popular attitudes swung back toward shock. Britain crushed guerrillas by burning farms and locking ~115,000 Boer civilians inside cramped camps where ~28,000 died of disease, as Emily Hobhouse exposed. Worse, over half of eager working-class volunteers failed basic height and teeth fitness tests."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By the Crimean and Boer Wars (1899–1902), impact on popular attitudes ran wider still. Exemplified in cheap penny papers like the <em>Daily Mail</em>, early Boer reporting pumped up loud street jingoism as crowds cheered Mafeking’s relief wildly.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Yet popular attitudes swung back toward shock. Britain crushed guerrillas by burning farms and locking ~115,000 Boer civilians inside cramped camps where ~28,000 died of disease, as Emily Hobhouse exposed. Worse, over half of eager working-class volunteers failed basic height and teeth fitness tests.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By the Crimean and Boer Wars (1899–1902), impact on popular attitudes ran wider still. Exemplified in cheap penny papers like the <em>Daily Mail</em>, early Boer reporting pumped up loud street jingoism as crowds cheered Mafeking’s relief wildly.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Yet popular attitudes swung back toward shock. Britain crushed guerrillas by burning farms and locking ~115,000 Boer civilians inside cramped camps where ~28,000 died of disease, as Emily Hobhouse exposed. Worse, over half of eager working-class volunteers failed basic height and teeth fitness tests.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By the Crimean and Boer Wars (1899–1902), impact on popular attitudes ran wider still. Exemplified in cheap penny papers like the <em>Daily Mail</em>, early Boer reporting pumped up loud street jingoism as crowds cheered Mafeking’s relief wildly.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Yet popular attitudes swung back toward shock. Britain crushed guerrillas by burning farms and locking around 115,000 Boer civilians inside cramped camps where roughly 28,000 died of disease, as Emily Hobhouse exposed. Worse, over half of eager working-class volunteers failed basic height and teeth fitness tests.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> By the Crimean and Boer Wars (1899–1902), impact on popular attitudes ran wider still. Exemplified in cheap penny papers like the <em>Daily Mail</em>, early Boer reporting pumped up loud street jingoism as crowds cheered Mafeking’s relief wildly.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Yet popular attitudes swung back toward shock. Britain crushed guerrillas by burning farms and locking around 115,000 Boer civilians inside cramped camps where roughly 28,000 died of disease, as Emily Hobhouse exposed. Worse, over half of eager working-class volunteers failed basic height and teeth fitness tests.</p>",
           "level_4": "Mass-market penny papers like the Daily Mail first stoked loud pro-war jingoism over Mafeking’s relief (1900), yet Emily Hobhouse’s stark camp testimonies and photos horrified voters over 28,000 dead Boer civilians.",
           "isReversed": false,
           "image": "/images/warfare_british_society/l10_b3_fenton_valley_shadow_death.jpg",
@@ -12690,7 +12689,7 @@ export default {
           "trigger": "Mass Penny Newspapers & Kodak Cameras (1899), shifting patriotism into moral shame.",
           "desc": "Boer War • popular attitudes • Emily Hobhouse • jingoism",
           "connective": "Whipped up street jingoism at outbreak before exposing British concentration camp deaths.",
-          "prose_hash": "b909f37edf"
+          "prose_hash": "b09132125d"
         }
       ],
       "causal_domino_spine": {
@@ -12760,7 +12759,7 @@ export default {
             "desc": "Boer War • popular attitudes • Emily Hobhouse • jingoism",
             "connective": "Whipped up street jingoism at outbreak before exposing British concentration camp deaths.",
             "question": "How did Boer War press coverage turn celebration into moral outrage?",
-            "prose_hash": "b909f37edf"
+            "prose_hash": "b09132125d"
           }
         ]
       },
@@ -15078,8 +15077,8 @@ export default {
             "<span class=\"para-ref\">[2.1]</span> Morning fighting began badly when Russians overran Turkish redoubts atop Causeway Heights and began hauling away British naval guns. Charging toward Balaclava supply port came Russian horse, blocked by Campbell’s 93rd Highlanders in two lines—the \"Thin Red Line\". Their new Minié rifles killed enemy riders accurately at three times Waterloo musket range.",
             "<span class=\"para-ref\">[2.2]</span> Minutes later came Britain’s Heavy Cavalry triumph. General Scarlett’s Heavy Brigade charged uphill with 800 riders to scatter ~2,000 surprised Russian horsemen in eight minutes while Raglan cheered from his ridge."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Morning fighting began badly when Russians overran Turkish redoubts atop Causeway Heights and began hauling away British naval guns. Charging toward Balaclava supply port came Russian horse, blocked by Campbell’s 93rd Highlanders in two lines—the \"Thin Red Line\". Their new Minié rifles killed enemy riders accurately at three times Waterloo musket range.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Minutes later came Britain’s Heavy Cavalry triumph. General Scarlett’s Heavy Brigade charged uphill with 800 riders to scatter ~2,000 surprised Russian horsemen in eight minutes while Raglan cheered from his ridge.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Morning fighting began badly when Russians overran Turkish redoubts atop Causeway Heights and began hauling away British naval guns. Charging toward Balaclava supply port came Russian horse, blocked by Campbell’s 93rd Highlanders in two lines—the \"Thin Red Line\". Their new Minié rifles killed enemy riders accurately at three times Waterloo musket range.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Minutes later came Britain’s Heavy Cavalry triumph. General Scarlett’s Heavy Brigade charged uphill with 800 riders to scatter ~2,000 surprised Russian horsemen in eight minutes while Raglan cheered from his ridge.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Morning fighting began badly when Russians overran Turkish redoubts atop Causeway Heights and began hauling away British naval guns. Charging toward Balaclava supply port came Russian horse, blocked by Campbell’s 93rd Highlanders in two lines—the \"Thin Red Line\". Their new Minié rifles killed enemy riders accurately at three times Waterloo musket range.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Minutes later came Britain’s Heavy Cavalry triumph. General Scarlett’s Heavy Brigade charged uphill with 800 riders to scatter around 2,000 surprised Russian horsemen in eight minutes while Raglan cheered from his ridge.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Morning fighting began badly when Russians overran Turkish redoubts atop Causeway Heights and began hauling away British naval guns. Charging toward Balaclava supply port came Russian horse, blocked by Campbell’s 93rd Highlanders in two lines—the \"Thin Red Line\". Their new Minié rifles killed enemy riders accurately at three times Waterloo musket range.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Minutes later came Britain’s Heavy Cavalry triumph. General Scarlett’s Heavy Brigade charged uphill with 800 riders to scatter around 2,000 surprised Russian horsemen in eight minutes while Raglan cheered from his ridge.</p>",
           "level_4": "Armed with new long-range Minié rifles, 500 93rd Highlanders in two ranks (\"the Thin Red Line\") halted Russian cavalry, while Scarlett’s 800 Heavy Brigade riders routed 2,000 Russians uphill.",
           "isReversed": true,
           "image": "/images/warfare_british_society/l12_b1_thin_red_line.jpg",
@@ -15116,8 +15115,8 @@ export default {
             "<span class=\"para-ref\">[4.1]</span> Leading the Charge of the Light Brigade down North Valley, Lord Cardigan guided ~670 riders into a 1.25-mile crossfire gauntlet. Russian artillery and riflemen fired directly from both left and right ridges plus the far end at point-blank range.",
             "<span class=\"para-ref\">[4.2]</span> Captain Nolan spurred across trying to turn them before shrapnel killed him. Despite ~245 casualties and over 360 horses down, courageous riders reached the enemy batteries before French Chasseurs d’Afrique covered survivors back."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Leading the Charge of the Light Brigade down North Valley, Lord Cardigan guided ~670 riders into a 1.25-mile crossfire gauntlet. Russian artillery and riflemen fired directly from both left and right ridges plus the far end at point-blank range.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Captain Nolan spurred across trying to turn them before shrapnel killed him. Despite ~245 casualties and over 360 horses down, courageous riders reached the enemy batteries before French Chasseurs d’Afrique covered survivors back.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Leading the Charge of the Light Brigade down North Valley, Lord Cardigan guided ~670 riders into a 1.25-mile crossfire gauntlet. Russian artillery and riflemen fired directly from both left and right ridges plus the far end at point-blank range.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Captain Nolan spurred across trying to turn them before shrapnel killed him. Despite ~245 casualties and over 360 horses down, courageous riders reached the enemy batteries before French Chasseurs d’Afrique covered survivors back.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Leading the Charge of the Light Brigade down North Valley, Lord Cardigan guided around 670 riders into a 1.25-mile crossfire gauntlet. Russian artillery and riflemen fired directly from both left and right ridges plus the far end at point-blank range.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Captain Nolan spurred across trying to turn them before shrapnel killed him. Despite roughly 245 casualties and over 360 horses down, courageous riders reached the enemy batteries before French Chasseurs d’Afrique covered survivors back.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Leading the Charge of the Light Brigade down North Valley, Lord Cardigan guided around 670 riders into a 1.25-mile crossfire gauntlet. Russian artillery and riflemen fired directly from both left and right ridges plus the far end at point-blank range.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Captain Nolan spurred across trying to turn them before shrapnel killed him. Despite roughly 245 casualties and over 360 horses down, courageous riders reached the enemy batteries before French Chasseurs d’Afrique covered survivors back.</p>",
           "level_4": "Lord Cardigan led ~670 Light Brigade riders over a mile down flat North Valley under heavy Russian cannon and rifle fire from three sides, reaching the far guns before fighting bravely back.",
           "isReversed": true,
           "concept_widget": {
@@ -15151,7 +15150,7 @@ export default {
             "eyebrow": "Command Failure",
             "title": "Four Links in the Balaclava Blunder (1854)",
             "placement": "stage",
-            "prose_hash": "795d534d7981"
+            "prose_hash": "4c9dbea5a0ba"
           }
         },
         {
@@ -15228,7 +15227,7 @@ export default {
           "trigger": "Minié Rifle Volleys & Heavy Charge, smashing Russia’s morning attack.",
           "desc": "Thin Red Line • Minié rifle • Heavy Brigade • Lord Raglan",
           "connective": "Hurled back Russian horsemen in triumph before Raglan ordered cavalry to finish recovery.",
-          "prose_hash": "edf7fd168e"
+          "prose_hash": "2ca30b1847"
         },
         {
           "stage": 3,
@@ -15260,7 +15259,7 @@ export default {
           "trigger": "1.25-Mile Crossfire Gauntlet, tearing riders apart on three sides.",
           "desc": "Charge of the Light Brigade • North Valley • crossfire • Russian artillery",
           "connective": "Cut down courageous riders at point-blank range despite reaching enemy batteries at valley’s end.",
-          "prose_hash": "795d534d79"
+          "prose_hash": "4c9dbea5a0"
         },
         {
           "stage": 5,
@@ -15307,7 +15306,7 @@ export default {
             "desc": "Thin Red Line • Minié rifle • Heavy Brigade • Lord Raglan",
             "connective": "Hurled back Russian horsemen in triumph before Raglan ordered cavalry to finish recovery.",
             "question": "Why did British foot and Heavy Cavalry stop Russia’s morning attacks?",
-            "prose_hash": "edf7fd168e"
+            "prose_hash": "2ca30b1847"
           },
           {
             "step": 3,
@@ -15333,7 +15332,7 @@ export default {
             "desc": "Charge of the Light Brigade • North Valley • crossfire • Russian artillery",
             "connective": "Cut down courageous riders at point-blank range despite reaching enemy batteries at valley’s end.",
             "question": "What happened during the Charge of the Light Brigade down North Valley?",
-            "prose_hash": "795d534d79"
+            "prose_hash": "4c9dbea5a0"
           },
           {
             "step": 5,
@@ -16538,8 +16537,8 @@ export default {
             "<span class=\"para-ref\">[1.1]</span> By 1914, modern weapons turned open battlefields deadly. A single Vickers <strong>machine gun</strong> fired ~500 bullets a minute, scything upright footmen across no-man’s-land. From 1915, <strong>chemical weapons</strong>—chlorine and mustard gas—choked soldiers until shifting wind blew gas back onto attackers while effective respirators spread rapidly.",
             "<span class=\"para-ref\">[1.2]</span> Britain unveiled caterpillar-tracked <strong>tanks</strong> in 1916 for crushing deep barbed-wire belts and shielding soldiers across shell-holed trenches. Overhead, military <strong>aircraft</strong> evolved fast from unarmed reconnaissance scouts into fighters, bombers, and close ground <strong>aerial support</strong>."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> By 1914, modern weapons turned open battlefields deadly. A single Vickers <strong>machine gun</strong> fired ~500 bullets a minute, scything upright footmen across no-man’s-land. From 1915, <strong>chemical weapons</strong>—chlorine and mustard gas—choked soldiers until shifting wind blew gas back onto attackers while effective respirators spread rapidly.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Britain unveiled caterpillar-tracked <strong>tanks</strong> in 1916 for crushing deep barbed-wire belts and shielding soldiers across shell-holed trenches. Overhead, military <strong>aircraft</strong> evolved fast from unarmed reconnaissance scouts into fighters, bombers, and close ground <strong>aerial support</strong>.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> By 1914, modern weapons turned open battlefields deadly. A single Vickers <strong>machine gun</strong> fired ~500 bullets a minute, scything upright footmen across no-man’s-land. From 1915, <strong>chemical weapons</strong>—chlorine and mustard gas—choked soldiers until shifting wind blew gas back onto attackers while effective respirators spread rapidly.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Britain unveiled caterpillar-tracked <strong>tanks</strong> in 1916 for crushing deep barbed-wire belts and shielding soldiers across shell-holed trenches. Overhead, military <strong>aircraft</strong> evolved fast from unarmed reconnaissance scouts into fighters, bombers, and close ground <strong>aerial support</strong>.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> By 1914, modern weapons turned open battlefields deadly. A single Vickers <strong>machine gun</strong> fired around 500 bullets a minute, scything upright footmen across no-man’s-land. From 1915, <strong>chemical weapons</strong>—chlorine and mustard gas—choked soldiers until shifting wind blew gas back onto attackers while effective respirators spread rapidly.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Britain unveiled caterpillar-tracked <strong>tanks</strong> in 1916 for crushing deep barbed-wire belts and shielding soldiers across shell-holed trenches. Overhead, military <strong>aircraft</strong> evolved fast from unarmed reconnaissance scouts into fighters, bombers, and close ground <strong>aerial support</strong>.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> By 1914, modern weapons turned open battlefields deadly. A single Vickers <strong>machine gun</strong> fired around 500 bullets a minute, scything upright footmen across no-man’s-land. From 1915, <strong>chemical weapons</strong>—chlorine and mustard gas—choked soldiers until shifting wind blew gas back onto attackers while effective respirators spread rapidly.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Britain unveiled caterpillar-tracked <strong>tanks</strong> in 1916 for crushing deep barbed-wire belts and shielding soldiers across shell-holed trenches. Overhead, military <strong>aircraft</strong> evolved fast from unarmed reconnaissance scouts into fighters, bombers, and close ground <strong>aerial support</strong>.</p>",
           "level_4": "Vickers machine guns caused stalemate in 1914; armies responded with deadly chemical weapons (chlorine and mustard gas), caterpillar-tracked tanks crushing wire, and aircraft spotting artillery before bombing.",
           "isReversed": false,
           "image": "/images/warfare_british_society/l13_b1_vickers_gas_masks_1916.jpg",
@@ -16666,7 +16665,7 @@ export default {
           "trigger": "1914–18 Industrial Deadlock, turning to gas, tanks, and warplanes.",
           "desc": "machine guns • tanks • chemical weapons • aircraft • aerial support",
           "connective": "Replaced slow trench stalemate with combined armoured tanks, aircraft reconnaissance, and lethal chemistry.",
-          "prose_hash": "f47efd11e7"
+          "prose_hash": "4fb315cc84"
         },
         {
           "stage": 2,
@@ -16748,7 +16747,7 @@ export default {
             "desc": "machine guns • tanks • chemical weapons • aircraft • aerial support",
             "connective": "Replaced slow trench stalemate with combined armoured tanks, aircraft reconnaissance, and lethal chemistry.",
             "question": "How did machine guns, tanks, gas, and aircraft reshape modern battles?",
-            "prose_hash": "f47efd11e7"
+            "prose_hash": "4fb315cc84"
           },
           {
             "step": 2,
@@ -17819,8 +17818,8 @@ export default {
             "<span class=\"para-ref\">[2.1]</span> From 1914 onward, male frontline shortages transformed the <strong>recruitment of women</strong> cleanly across non-combat corps and munitions factories. Over 900,000 \"munitionettes\" filled artillery shells in dangerous TNT factories, while ~100,000 joined auxiliary WWI drivers and clerks (WAAC, WRNS, WRAF).",
             "<span class=\"para-ref\">[2.2]</span> In December 1941, Parliament introduced conscription for unmarried British women into forces or war work, putting ~640,000 into ATS, WAAF, and WRNS radar and gun duties. Finally, full 2018 equality opened front-line pilots, infantry, and tanks to women."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> From 1914 onward, male frontline shortages transformed the <strong>recruitment of women</strong> cleanly across non-combat corps and munitions factories. Over 900,000 \"munitionettes\" filled artillery shells in dangerous TNT factories, while ~100,000 joined auxiliary WWI drivers and clerks (WAAC, WRNS, WRAF).</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In December 1941, Parliament introduced conscription for unmarried British women into forces or war work, putting ~640,000 into ATS, WAAF, and WRNS radar and gun duties. Finally, full 2018 equality opened front-line pilots, infantry, and tanks to women.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> From 1914 onward, male frontline shortages transformed the <strong>recruitment of women</strong> cleanly across non-combat corps and munitions factories. Over 900,000 \"munitionettes\" filled artillery shells in dangerous TNT factories, while ~100,000 joined auxiliary WWI drivers and clerks (WAAC, WRNS, WRAF).</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In December 1941, Parliament introduced conscription for unmarried British women into forces or war work, putting ~640,000 into ATS, WAAF, and WRNS radar and gun duties. Finally, full 2018 equality opened front-line pilots, infantry, and tanks to women.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> From 1914 onward, male frontline shortages transformed the <strong>recruitment of women</strong> cleanly across non-combat corps and munitions factories. Over 900,000 \"munitionettes\" filled artillery shells in dangerous TNT factories, while around 100,000 joined auxiliary First World War drivers and clerks (WAAC, WRNS, WRAF).</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In December 1941, Parliament introduced conscription for unmarried British women into forces or war work, putting around 640,000 into ATS, WAAF, and WRNS radar and gun duties. Finally, full 2018 equality opened front-line pilots, infantry, and tanks to women.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> From 1914 onward, male frontline shortages transformed the <strong>recruitment of women</strong> cleanly across non-combat corps and munitions factories. Over 900,000 \"munitionettes\" filled artillery shells in dangerous TNT factories, while around 100,000 joined auxiliary First World War drivers and clerks (WAAC, WRNS, WRAF).</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> In December 1941, Parliament introduced conscription for unmarried British women into forces or war work, putting around 640,000 into ATS, WAAF, and WRNS radar and gun duties. Finally, full 2018 equality opened front-line pilots, infantry, and tanks to women.</p>",
           "level_4": "In WWI women worked munitions and WAAC logistics behind lines; in WWII ~640,000 women joined uniformed services (ATS/WAAF/WRNS), before Britain lifted bans on women serving in front-line combat in 2016–18.",
           "isReversed": true,
           "image": "/images/warfare_british_society/l14_cameo_women_ats_gun.jpg",
@@ -17838,8 +17837,8 @@ export default {
             "<span class=\"para-ref\">[3.1]</span> <strong>Attitudes to Conscientious Objectors</strong> shifted sharply between world wars. In 1916, ~16,500 \"conchies\" received white feathers in streets and faced hostile military tribunals. Unyielding \"absolutists\" were sent to brutal hard-labour prisons like Dartmoor and stripped of voting rights until 1926.",
             "<span class=\"para-ref\">[3.2]</span> By 1939, memories of 1916 cruelty sparked calmer respect, and Churchill insisted on tolerating sincere faith. WWII tribunals were led by calm civilian judges offering ambulance, farming, or hospital alternatives rather than army officers bullying them—placing most of ~60,000 COs peacefully."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> <strong>Attitudes to Conscientious Objectors</strong> shifted sharply between world wars. In 1916, ~16,500 \"conchies\" received white feathers in streets and faced hostile military tribunals. Unyielding \"absolutists\" were sent to brutal hard-labour prisons like Dartmoor and stripped of voting rights until 1926.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> By 1939, memories of 1916 cruelty sparked calmer respect, and Churchill insisted on tolerating sincere faith. WWII tribunals were led by calm civilian judges offering ambulance, farming, or hospital alternatives rather than army officers bullying them—placing most of ~60,000 COs peacefully.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> <strong>Attitudes to Conscientious Objectors</strong> shifted sharply between world wars. In 1916, ~16,500 \"conchies\" received white feathers in streets and faced hostile military tribunals. Unyielding \"absolutists\" were sent to brutal hard-labour prisons like Dartmoor and stripped of voting rights until 1926.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> By 1939, memories of 1916 cruelty sparked calmer respect, and Churchill insisted on tolerating sincere faith. WWII tribunals were led by calm civilian judges offering ambulance, farming, or hospital alternatives rather than army officers bullying them—placing most of ~60,000 COs peacefully.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> <strong>Attitudes to Conscientious Objectors</strong> shifted sharply between world wars. In 1916, around 16,500 \"conchies\" received white feathers in streets and faced hostile military tribunals. Unyielding \"absolutists\" were sent to brutal hard-labour prisons like Dartmoor and stripped of voting rights until 1926.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> By 1939, memories of 1916 cruelty sparked calmer respect, and Churchill insisted on tolerating sincere faith. Second World War tribunals were led by calm civilian judges instead of bullying army officers. Offering ambulance, farming, or hospital work placed most of the roughly 60,000 conscientious objectors peacefully.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> <strong>Attitudes to Conscientious Objectors</strong> shifted sharply between world wars. In 1916, around 16,500 \"conchies\" received white feathers in streets and faced hostile military tribunals. Unyielding \"absolutists\" were sent to brutal hard-labour prisons like Dartmoor and stripped of voting rights until 1926.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> By 1939, memories of 1916 cruelty sparked calmer respect, and Churchill insisted on tolerating sincere faith. Second World War tribunals were led by calm civilian judges instead of bullying army officers. Offering ambulance, farming, or hospital work placed most of the roughly 60,000 conscientious objectors peacefully.</p>",
           "level_4": "In WWI ~16,500 Conscientious Objectors faced harsh tribunal mocking, white feathers of cowardice, and Dartmoor/prison torture; by WWII ~60,000 were treated more calmly and given vital farm, ambulance, or hospital work.",
           "isReversed": false,
           "concept_widget": {
@@ -17870,7 +17869,7 @@ export default {
             "outcome": "Even while fighting total war, Britain shifted from punitive shame to practical civilian alternatives.",
             "title": "How Treatment of Conscientious Objectors Shifted (1916 vs 1939)",
             "placement": "stage",
-            "prose_hash": "e714365d4ef2"
+            "prose_hash": "b87ddbb8638e"
           }
         },
         {
@@ -17884,8 +17883,8 @@ export default {
             "<span class=\"para-ref\">[4.1]</span> Total War blurred lines between troops and civilians. The organisation of a Home Front during the First & Second World Wars began with the 1914 Defence of the Realm Act (DORA). Food rationing arrived because German U-boat submarines sank Atlantic supply ships carrying vital imported wheat and sugar, while long-range airships and bombers brought combat skies directly over London and ports.",
             "<span class=\"para-ref\">[4.2]</span> Peace after 1945 brought acute <strong>fear of nuclear war post-1945</strong> as Cold War superpowers built hydrogen bombs. Leaflets like <em>Protect and Survive</em> advised families to shelter under kitchen tables, pushing thousands onto CND marches at Aldermaston and Greenham Common."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Total War blurred lines between troops and civilians. The organisation of a Home Front during the First & Second World Wars began with the 1914 Defence of the Realm Act (DORA). Food rationing arrived because German U-boat submarines sank Atlantic supply ships carrying vital imported wheat and sugar, while long-range airships and bombers brought combat skies directly over London and ports.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Peace after 1945 brought acute <strong>fear of nuclear war post-1945</strong> as Cold War superpowers built hydrogen bombs. Thousands joined CND marches at Aldermaston from 1958, while later Cold War pamphlets like <em>Protect and Survive</em> (1980) sparked Greenham Common protests.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Total War blurred lines between troops and civilians. The organisation of a Home Front during the First & Second World Wars began with the 1914 Defence of the Realm Act (DORA). Food rationing arrived because German U-boat submarines sank Atlantic supply ships carrying vital imported wheat and sugar, while long-range airships and bombers brought combat skies directly over London and ports.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Peace after 1945 brought acute <strong>fear of nuclear war post-1945</strong> as Cold War superpowers built hydrogen bombs. Thousands joined CND marches at Aldermaston from 1958, while later Cold War pamphlets like <em>Protect and Survive</em> (1980) sparked Greenham Common protests.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Total War blurred lines between troops and civilians. The organisation of a Home Front during the First and Second World Wars began with the 1914 Defence of the Realm Act (DORA). Food rationing arrived because German U-boat submarines sank Atlantic supply ships carrying vital imported wheat and sugar, while long-range airships and bombers brought combat skies directly over London and ports.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Peace after 1945 brought acute <strong>fear of nuclear war post-1945</strong> as Cold War superpowers built hydrogen bombs. Thousands joined CND marches at Aldermaston from 1958, while later Cold War pamphlets like <em>Protect and Survive</em> (1980) sparked Greenham Common protests.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Total War blurred lines between troops and civilians. The organisation of a Home Front during the First and Second World Wars began with the 1914 Defence of the Realm Act (DORA). Food rationing arrived because German U-boat submarines sank Atlantic supply ships carrying vital imported wheat and sugar, while long-range airships and bombers brought combat skies directly over London and ports.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Peace after 1945 brought acute <strong>fear of nuclear war post-1945</strong> as Cold War superpowers built hydrogen bombs. Thousands joined CND marches at Aldermaston from 1958, while later Cold War pamphlets like <em>Protect and Survive</em> (1980) sparked Greenham Common protests.</p>",
           "level_4": "During the First and Second World Wars, DORA and total mobilisation brought rationing, blackout, evacuation, and city bombings on the Home Front, followed post-1945 by deep fear of nuclear war and CND protests.",
           "isReversed": true,
           "image": "/images/warfare_british_society/l14_b4_cnd_nuclear_fear.jpg",
@@ -17903,8 +17902,8 @@ export default {
             "<span class=\"para-ref\">[5.1]</span> From 1914 to 1945, survival hardened the government use of censorship & propaganda in wartime. Officials withheld gloomy casualty totals and staged upbeat films/posters to stop panic and keep recruits flowing, masking WWI losses and WWII shelter crashes.",
             "<span class=\"para-ref\">[5.2]</span> Over time, Total War Home Fronts and nuclear dread yielded to pro forces under TV scrutiny as the modern <strong>influence of war reporting</strong> broke state spin. Uncensored casualty footage from Vietnam, Baghdad, and Afghanistan fuelled sharp <strong>increased concern for casualties</strong>—pushing over one million demonstrators to march in London against the 2003 Iraq War."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> From 1914 to 1945, survival hardened the government use of censorship & propaganda in wartime. Officials withheld gloomy casualty totals and staged upbeat films/posters to stop panic and keep recruits flowing, masking WWI losses and WWII shelter crashes.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Over time, Total War Home Fronts and nuclear dread yielded to pro forces under TV scrutiny as the modern <strong>influence of war reporting</strong> broke state spin. Uncensored casualty footage from the Falklands, Baghdad, and Afghanistan fuelled sharp <strong>increased concern for casualties</strong>—pushing over one million demonstrators to march in London against the 2003 Iraq War.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> From 1914 to 1945, survival hardened the government use of censorship & propaganda in wartime. Officials withheld gloomy casualty totals and staged upbeat films/posters to stop panic and keep recruits flowing, masking WWI losses and WWII shelter crashes.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Over time, Total War Home Fronts and nuclear dread yielded to pro forces under TV scrutiny as the modern <strong>influence of war reporting</strong> broke state spin. Uncensored casualty footage from the Falklands, Baghdad, and Afghanistan fuelled sharp <strong>increased concern for casualties</strong>—pushing over one million demonstrators to march in London against the 2003 Iraq War.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> From 1914 to 1945, survival hardened the government use of censorship and propaganda in wartime. Officials withheld gloomy casualty totals and staged upbeat films and posters to stop panic and keep recruits flowing, masking First World War losses and Second World War shelter crashes.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Over time, Total War Home Fronts and nuclear dread yielded to professional forces under television scrutiny as the modern <strong>influence of war reporting</strong> broke state spin. Uncensored casualty footage from the Falklands, Baghdad, and Afghanistan fuelled sharp <strong>increased concern for casualties</strong>—pushing over one million demonstrators to march in London against the 2003 Iraq War.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> From 1914 to 1945, survival hardened the government use of censorship and propaganda in wartime. Officials withheld gloomy casualty totals and staged upbeat films and posters to stop panic and keep recruits flowing, masking First World War losses and Second World War shelter crashes.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Over time, Total War Home Fronts and nuclear dread yielded to professional forces under television scrutiny as the modern <strong>influence of war reporting</strong> broke state spin. Uncensored casualty footage from the Falklands, Baghdad, and Afghanistan fuelled sharp <strong>increased concern for casualties</strong>—pushing over one million demonstrators to march in London against the 2003 Iraq War.</p>",
           "level_4": "In WWI and WWII heavy censorship and Ministry of Information propaganda kept morale firm; since 1960s television and live digital reporting, instant casualty images sparked increased concern for casualties and massive protests like 2003 Iraq.",
           "isReversed": false,
           "concept_widget": {
@@ -17936,7 +17935,7 @@ export default {
             "title": "From Wartime Censorship to Uncensored War Reporting (1914–2003)",
             "placement": "stage",
             "continuity_anchor": "Across every era, public support for British wars depended heavily on how casualties were shown at home.",
-            "prose_hash": "1b340b66cde3"
+            "prose_hash": "bce97a19664b"
           },
           "pair_bridge": "1914 DORA press gag vs 2003 live satellite footage"
         }
@@ -17972,7 +17971,7 @@ export default {
           "trigger": "Male Frontline Shortages, opening non-combat corps before full 2018 equality.",
           "desc": "recruitment of women • ATS/WAAF/WRNS • munitions • 2018 combat",
           "connective": "Grew from factory shell-makers and auxiliary drivers into front-line pilots and infantry.",
-          "prose_hash": "f447ce01f3"
+          "prose_hash": "8d83f43042"
         },
         {
           "stage": 3,
@@ -17988,7 +17987,7 @@ export default {
           "trigger": "White Feathers & 1916 Prison Brutality vs Fairer WWII Tribunals.",
           "desc": "Attitudes to Conscientious Objectors • white feathers • absolutists • tribunals",
           "connective": "Shifted from vicious WWI street scorn and brutal jailings to respectful WWII civilian work options.",
-          "prose_hash": "e714365d4e"
+          "prose_hash": "b87ddbb863"
         },
         {
           "stage": 4,
@@ -18004,7 +18003,7 @@ export default {
           "trigger": "Zeppelins, Blitz Rationing & 1950s H-Bombs, turning whole kitchens into front lines.",
           "desc": "Home Front • First & Second World Wars • fear of nuclear war • post-1945",
           "connective": "Subjected civilian menus, windows, and factories to state law before hanging nuclear extinction over cities.",
-          "prose_hash": "c0d353bc3b"
+          "prose_hash": "de0d9a074e"
         },
         {
           "stage": 5,
@@ -18020,7 +18019,7 @@ export default {
           "trigger": "Satellite Television & Iraq Protests, curbing state secrecy.",
           "desc": "war reporting • increased concern for casualties • censorship & propaganda",
           "connective": "Moved from tight WWI/WWII state censorship toward instant live television showing body-bags and protests.",
-          "prose_hash": "1b340b66cd"
+          "prose_hash": "bce97a1966"
         }
       ],
       "causal_domino_spine": {
@@ -18051,7 +18050,7 @@ export default {
             "desc": "recruitment of women • ATS/WAAF/WRNS • munitions • 2018 combat",
             "connective": "Grew from factory shell-makers and auxiliary drivers into front-line pilots and infantry.",
             "question": "How did the recruitment of women change British warfare between 1914 and today?",
-            "prose_hash": "f447ce01f3"
+            "prose_hash": "8d83f43042"
           },
           {
             "step": 3,
@@ -18064,7 +18063,7 @@ export default {
             "desc": "Attitudes to Conscientious Objectors • white feathers • absolutists • tribunals",
             "connective": "Shifted from vicious WWI street scorn and brutal jailings to respectful WWII civilian work options.",
             "question": "How and why did attitudes to Conscientious Objectors change between WWI and WWII?",
-            "prose_hash": "e714365d4e"
+            "prose_hash": "b87ddbb863"
           },
           {
             "step": 4,
@@ -18077,7 +18076,7 @@ export default {
             "desc": "Home Front • First & Second World Wars • fear of nuclear war • post-1945",
             "connective": "Subjected civilian menus, windows, and factories to state law before hanging nuclear extinction over cities.",
             "question": "How did Home Front rule and nuclear fear alter British life after 1914?",
-            "prose_hash": "c0d353bc3b"
+            "prose_hash": "de0d9a074e"
           },
           {
             "step": 5,
@@ -18090,7 +18089,7 @@ export default {
             "desc": "war reporting • increased concern for casualties • censorship & propaganda",
             "connective": "Moved from tight WWI/WWII state censorship toward instant live television showing body-bags and protests.",
             "question": "How have war reporting, propaganda, and censorship shaped attitudes?",
-            "prose_hash": "1b340b66cd"
+            "prose_hash": "bce97a1966"
           }
         ]
       },
@@ -20377,8 +20376,8 @@ export default {
             "<span class=\"para-ref\">[1.1]</span> In March 2003, US President Bush and PM Tony Blair invaded Iraq without a new UN vote. Claiming Saddam Hussein hid Weapons of Mass Destruction (WMD), allies deployed ~250,000 US troops and 46,000 British soldiers under Operation Telic. All 2003 British troops were full-time trained career professionals rather than wartime conscripts or Pals.",
             "<span class=\"para-ref\">[1.2]</span> On paper, Saddam commanded ~350,000 soldiers. However, years of UN sanctions left outdated 1970s Soviet gear, poor morale, and broken supply. British troops advanced on southern Basra while US forces drove rapidly north toward Baghdad."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In March 2003, US President Bush and PM Tony Blair invaded Iraq without a new UN vote. Claiming Saddam Hussein hid Weapons of Mass Destruction (WMD), allies deployed ~250,000 US troops and 46,000 British soldiers under Operation Telic. All 2003 British troops were full-time trained career professionals rather than wartime conscripts or Pals.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> On paper, Saddam commanded ~350,000 soldiers. However, years of UN sanctions left outdated 1970s Soviet gear, poor morale, and broken supply. British troops advanced on southern Basra while US forces drove rapidly north toward Baghdad.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In March 2003, US President Bush and PM Tony Blair invaded Iraq without a new UN vote. Claiming Saddam Hussein hid Weapons of Mass Destruction (WMD), allies deployed ~250,000 US troops and 46,000 British soldiers under Operation Telic. All 2003 British troops were full-time trained career professionals rather than wartime conscripts or Pals.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> On paper, Saddam commanded ~350,000 soldiers. However, years of UN sanctions left outdated 1970s Soviet gear, poor morale, and broken supply. British troops advanced on southern Basra while US forces drove rapidly north toward Baghdad.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In March 2003, US President Bush and Prime Minister Tony Blair invaded Iraq without a new UN vote. Claiming Saddam Hussein hid Weapons of Mass Destruction (WMD), allies deployed around 250,000 US troops and 46,000 British soldiers under Operation Telic. All 2003 British troops were full-time trained career professionals rather than wartime conscripts or Pals.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> On paper, Saddam commanded around 350,000 soldiers. However, years of UN sanctions left outdated 1970s Soviet gear, poor morale, and broken supply. British troops advanced on southern Basra while US forces drove rapidly north toward Baghdad.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In March 2003, US President Bush and Prime Minister Tony Blair invaded Iraq without a new UN vote. Claiming Saddam Hussein hid Weapons of Mass Destruction (WMD), allies deployed around 250,000 US troops and 46,000 British soldiers under Operation Telic. All 2003 British troops were full-time trained career professionals rather than wartime conscripts or Pals.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> On paper, Saddam commanded around 350,000 soldiers. However, years of UN sanctions left outdated 1970s Soviet gear, poor morale, and broken supply. British troops advanced on southern Basra while US forces drove rapidly north toward Baghdad.</p>",
           "level_4": "Claiming Saddam Hussein hid Weapons of Mass Destruction, PM Tony Blair sent ~46,000 professional British troops (Operation Telic) to seize southern Basra while US divisions raced to Baghdad.",
           "isReversed": false,
           "image": "/images/warfare_british_society/l16_cameo_f117_stealth.jpg",
@@ -20513,7 +20512,7 @@ export default {
             "eyebrow": "Two-Act Iraq Verdict",
             "title": "21-Day Conventional Win vs Six-Year Insurgency & Political Fallout",
             "placement": "post_stage_5",
-            "prose_hash": "769247ddac78"
+            "prose_hash": "a0f423fcdbdf"
           }
         }
       ],
@@ -20532,7 +20531,7 @@ export default {
           "trigger": "WMD Claims & UN Split, sending 46,000 British troops into Iraq.",
           "desc": "Iraq War (2003) • Tony Blair • Operation Telic • Basra",
           "connective": "Put 46,000 British professionals alongside 250,000 US troops facing Saddam’s larger yet outdated forces.",
-          "prose_hash": "3f32d01e52"
+          "prose_hash": "3356848eb1"
         },
         {
           "stage": 2,
@@ -20614,7 +20613,7 @@ export default {
             "desc": "Iraq War (2003) • Tony Blair • Operation Telic • Basra",
             "connective": "Put 46,000 British professionals alongside 250,000 US troops facing Saddam’s larger yet outdated forces.",
             "question": "Why did Britain invade Iraq in 2003, and what role did British forces take?",
-            "prose_hash": "3f32d01e52"
+            "prose_hash": "3356848eb1"
           },
           {
             "step": 2,
@@ -21894,8 +21893,8 @@ export default {
             "<span class=\"para-ref\">[3.1]</span> Officials launched the <strong>implementation of plans for evacuation</strong> (Operation Pied Piper) on 1 September 1939 as ongoing measures to safeguard the population. Around 600,000+ Londoners (out of ~1.5 million nationwide) carried tags safely onto trains bound for Devon, Norfolk, and Wales.",
             "<span class=\"para-ref\">[3.2]</span> Logistics ran cleanly, yet social cracks opened. Country hosts felt shocked at severe inner-city child poverty, poor clothes, and skin/lice health gaps. Homesickness, rural clashes, and zero German bombing during the quiet Phoney War lured half home by 1940."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Officials launched the <strong>implementation of plans for evacuation</strong> (Operation Pied Piper) on 1 September 1939 as ongoing measures to safeguard the population. Around 600,000+ Londoners (out of ~1.5 million nationwide) carried tags safely onto trains bound for Devon, Norfolk, and Wales.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Logistics ran cleanly, yet social cracks opened. Country hosts felt shocked at severe inner-city child poverty, poor clothes, and skin/lice health gaps. Homesickness, rural clashes, and zero German bombing during the quiet Phoney War lured half home by 1940.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Officials launched the <strong>implementation of plans for evacuation</strong> (Operation Pied Piper) on 1 September 1939 as ongoing measures to safeguard the population. Around 600,000+ Londoners (out of ~1.5 million nationwide) carried tags safely onto trains bound for Devon, Norfolk, and Wales.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Logistics ran cleanly, yet social cracks opened. Country hosts felt shocked at severe inner-city child poverty, poor clothes, and skin/lice health gaps. Homesickness, rural clashes, and zero German bombing during the quiet Phoney War lured half home by 1940.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Officials launched the <strong>implementation of plans for evacuation</strong> (Operation Pied Piper) on 1 September 1939 as ongoing measures to safeguard the population. More than 600,000 Londoners (out of around 1.5 million nationwide) carried tags safely onto trains bound for Devon, Norfolk, and Wales.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Logistics ran cleanly, yet social cracks opened. Country hosts felt shocked at severe inner-city child poverty, poor clothes, and skin and lice health gaps. Homesickness, rural clashes, and zero German bombing during the quiet Phoney War lured half home by 1940.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Officials launched the <strong>implementation of plans for evacuation</strong> (Operation Pied Piper) on 1 September 1939 as ongoing measures to safeguard the population. More than 600,000 Londoners (out of around 1.5 million nationwide) carried tags safely onto trains bound for Devon, Norfolk, and Wales.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Logistics ran cleanly, yet social cracks opened. Country hosts felt shocked at severe inner-city child poverty, poor clothes, and skin and lice health gaps. Homesickness, rural clashes, and zero German bombing during the quiet Phoney War lured half home by 1940.</p>",
           "level_4": "Government implementation of plans for evacuation (Operation Pied Piper) moved ~600,000 London children safely away from 1 Sept 1939, though homesickness and the quiet Phoney War brought half back before bombs fell.",
           "isReversed": false,
           "concept_widget": {
@@ -21923,7 +21922,7 @@ export default {
             "eyebrow": "Safeguarding Londoners (1939–40)",
             "title": "How Evacuation Unfolded and Unravelled",
             "placement": "stage",
-            "prose_hash": "ccf479b8ec25"
+            "prose_hash": "7e55c48f5b35"
           }
         },
         {
@@ -22014,7 +22013,7 @@ export default {
           "trigger": "1 September 1939 Evacuation Start, moving city children safely to rural hosts.",
           "desc": "evacuation • Operation Pied Piper • Phoney War returnees",
           "connective": "Shifted hundreds of thousands out safely before boring quiet months tempted half home again.",
-          "prose_hash": "ccf479b8ec"
+          "prose_hash": "7e55c48f5b"
         },
         {
           "stage": 4,
@@ -22090,7 +22089,7 @@ export default {
             "desc": "evacuation • Operation Pied Piper • Phoney War returnees",
             "connective": "Shifted hundreds of thousands out safely before boring quiet months tempted half home again.",
             "question": "How well did Britain’s 1939 evacuation plans safeguard London’s children?",
-            "prose_hash": "ccf479b8ec"
+            "prose_hash": "7e55c48f5b"
           },
           {
             "step": 4,
@@ -23328,8 +23327,8 @@ export default {
             "<span class=\"para-ref\">[1.1]</span> Saturday 7 September 1940 dawned warm before changing London forever. Hermann Göring sent 348 German bombers and over 600 fighters straight onto the docks & industries of the East End, igniting blazing Stepney and Silvertown.",
             "<span class=\"para-ref\">[1.2]</span> On <strong>Black Saturday (7 September 1940)</strong>, packed timber wharves, rum barrels, sugar, and paint drums fed towering infernos visible miles out, killing ~436 civilians. Next came fifty-seven consecutive nights (apart from one stormy gap) dropping ~18,000 tonnes onto the capital."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Saturday 7 September 1940 dawned warm before changing London forever. Hermann Göring sent 348 German bombers and over 600 fighters straight onto the docks & industries of the East End, igniting blazing Stepney and Silvertown.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> On <strong>Black Saturday (7 September 1940)</strong>, packed timber wharves, rum barrels, sugar, and paint drums fed towering infernos visible miles out, killing ~436 civilians. Next came fifty-seven consecutive nights (apart from one stormy gap) dropping ~18,000 tonnes onto the capital.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Saturday 7 September 1940 dawned warm before changing London forever. Hermann Göring sent 348 German bombers and over 600 fighters straight onto the docks & industries of the East End, igniting blazing Stepney and Silvertown.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> On <strong>Black Saturday (7 September 1940)</strong>, packed timber wharves, rum barrels, sugar, and paint drums fed towering infernos visible miles out, killing ~436 civilians. Next came fifty-seven consecutive nights (apart from one stormy gap) dropping ~18,000 tonnes onto the capital.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Saturday 7 September 1940 dawned warm before changing London forever. Hermann Göring sent 348 German bombers and over 600 fighters straight onto the docks and industries of the East End, igniting blazing Stepney and Silvertown.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> On <strong>Black Saturday (7 September 1940)</strong>, packed timber wharves, rum barrels, sugar, and paint drums fed towering infernos visible miles out, killing around 436 civilians. Next came fifty-seven consecutive nights (apart from one stormy gap) dropping roughly 18,000 tonnes onto the capital.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Saturday 7 September 1940 dawned warm before changing London forever. Hermann Göring sent 348 German bombers and over 600 fighters straight onto the docks and industries of the East End, igniting blazing Stepney and Silvertown.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> On <strong>Black Saturday (7 September 1940)</strong>, packed timber wharves, rum barrels, sugar, and paint drums fed towering infernos visible miles out, killing around 436 civilians. Next came fifty-seven consecutive nights (apart from one stormy gap) dropping roughly 18,000 tonnes onto the capital.</p>",
           "level_4": "On Black Saturday (7 September 1940), nearly 1,000 German planes hit the East End docks and gasworks in daylight and firelit dark, killing ~436 Londoners and launching 57 straight bombing nights.",
           "isReversed": false,
           "image": "/images/warfare_british_society/l18_b1_east_end_docks_ruins.jpg",
@@ -23428,8 +23427,8 @@ export default {
             "<span class=\"para-ref\">[5.1]</span> Measuring total scale of attack & extent of devastation across 1940–45 reveals over 30,000 London deaths (~50,000+ injured) and over one million homes damaged (~116,000 demolished beyond repair). Press censorship stopped German intelligence correcting rocket aim AND prevented panic—claiming \"gas mains burst.\"",
             "<span class=\"para-ref\">[5.2]</span> By May 1945, over a million ruined houses permanently transformed East London’s housing maps and docks for decades. City offices round St Paul’s burned flat, and Stepney and West Ham lost two-fifths of their homes."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Measuring total scale of attack & extent of devastation across 1940–45 reveals over 30,000 London deaths (~50,000+ injured) and over one million homes damaged (~116,000 demolished beyond repair). Press censorship stopped German intelligence correcting rocket aim AND prevented panic—claiming \"gas mains burst.\"</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By May 1945, over a million ruined houses permanently transformed East London’s housing maps and docks for decades. City offices round St Paul’s burned flat, and Stepney and West Ham lost two-fifths of their homes.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Measuring total scale of attack & extent of devastation across 1940–45 reveals over 30,000 London deaths (~50,000+ injured) and over one million homes damaged (~116,000 demolished beyond repair). Press censorship stopped German intelligence correcting rocket aim AND prevented panic—claiming \"gas mains burst.\"</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By May 1945, over a million ruined houses permanently transformed East London’s housing maps and docks for decades. City offices round St Paul’s burned flat, and Stepney and West Ham lost two-fifths of their homes.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across five years of raids from 1940 to 1945, the scale of attack and extent of devastation left over 30,000 Londoners dead and more than 50,000 injured. Bombs damaged over one million homes, demolishing around 116,000 beyond repair. Press censorship stopped German intelligence from correcting rocket aim and prevented panic by claiming that \"gas mains burst.\"</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By May 1945, over a million ruined houses permanently transformed East London’s housing maps and docks for decades. City offices round St Paul’s burned flat, and Stepney and West Ham lost two-fifths of their homes.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across five years of raids from 1940 to 1945, the scale of attack and extent of devastation left over 30,000 Londoners dead and more than 50,000 injured. Bombs damaged over one million homes, demolishing around 116,000 beyond repair. Press censorship stopped German intelligence from correcting rocket aim and prevented panic by claiming that \"gas mains burst.\"</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> By May 1945, over a million ruined houses permanently transformed East London’s housing maps and docks for decades. City offices round St Paul’s burned flat, and Stepney and West Ham lost two-fifths of their homes.</p>",
           "level_4": "Between Sept 1940 and March 1945, attacks killed ~30,000 Londoners, badly wounded 50,000+, destroyed or damaged over a million Greater London buildings—especially in Stepney, Poplar, Bermondsey, and the City.",
           "isReversed": false,
           "concept_widget": {
@@ -23468,7 +23467,7 @@ export default {
                 "value_label": "30,000+ dead"
               }
             ],
-            "prose_hash": "7eebf0400663"
+            "prose_hash": "54f31622b21e"
           }
         }
       ],
@@ -23487,7 +23486,7 @@ export default {
           "trigger": "Black Saturday (7 September 1940), shifting German focus from RAF airfields onto London.",
           "desc": "Black Saturday (7 September 1940) • docks & industries of the East End",
           "connective": "Ignited fifty-seven consecutive nights of heavy raids, killing over 430 on day one.",
-          "prose_hash": "37340f802e"
+          "prose_hash": "46b5972870"
         },
         {
           "stage": 2,
@@ -23551,7 +23550,7 @@ export default {
           "trigger": "Over 30,000 London Deaths, reshaping East End and City streets for decades.",
           "desc": "scale of attack • extent of devastation • 30,000 dead • homelessness",
           "connective": "Left a million houses ruined and transformed East London’s docks and housing maps permanently.",
-          "prose_hash": "7eebf04006"
+          "prose_hash": "54f31622b2"
         }
       ],
       "causal_domino_spine": {
@@ -23569,7 +23568,7 @@ export default {
             "desc": "Black Saturday (7 September 1940) • docks & industries of the East End",
             "connective": "Ignited fifty-seven consecutive nights of heavy raids, killing over 430 on day one.",
             "question": "Why was Black Saturday (7 September 1940) such a turning point for East London?",
-            "prose_hash": "37340f802e"
+            "prose_hash": "46b5972870"
           },
           {
             "step": 2,
@@ -23621,7 +23620,7 @@ export default {
             "desc": "scale of attack • extent of devastation • 30,000 dead • homelessness",
             "connective": "Left a million houses ruined and transformed East London’s docks and housing maps permanently.",
             "question": "What was the total scale of physical devastation inflicted on London by 1945?",
-            "prose_hash": "7eebf04006"
+            "prose_hash": "54f31622b2"
           }
         ]
       },
@@ -24836,8 +24835,8 @@ export default {
             "<span class=\"para-ref\">[1.1]</span> Days after Black Saturday blasted homes, Londoners forced open <strong>underground stations</strong>. Citizens bought cheap 1½d platform tickets calmly and stayed packed on platforms overnight inside Aldwych Underground station (Piccadilly branch), Elephant and Castle, and Swiss Cottage. Peak numbers hit ~177,000 peak sleepers (still under 5% of London’s population).",
             "<span class=\"para-ref\">[1.2]</span> Facing popular pressure, Churchill’s Cabinet updated <strong>air-raid precautions</strong> with bunks, toilets, and WVS canteens. Inside terrace houses lacking gardens, Home Secretary Herbert Morrison also distributed steel-plate Morrison table cages bolted in living rooms in 1941."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Days after Black Saturday blasted homes, Londoners forced open <strong>underground stations</strong>. Citizens bought cheap 1½d platform tickets calmly and stayed packed on platforms overnight inside Aldwych Underground station (Piccadilly branch), Elephant and Castle, and Swiss Cottage. Peak numbers hit ~177,000 peak sleepers (still under 5% of London’s population).</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Facing popular pressure, Churchill’s Cabinet updated <strong>air-raid precautions</strong> with bunks, toilets, and WVS canteens. Inside terrace houses lacking gardens, Home Secretary Herbert Morrison also distributed steel-plate Morrison table cages bolted in living rooms in 1941.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Days after Black Saturday blasted homes, Londoners forced open <strong>underground stations</strong>. Citizens bought cheap 1½d platform tickets calmly and stayed packed on platforms overnight inside Aldwych Underground station (Piccadilly branch), Elephant and Castle, and Swiss Cottage. Peak numbers hit ~177,000 peak sleepers (still under 5% of London’s population).</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Facing popular pressure, Churchill’s Cabinet updated <strong>air-raid precautions</strong> with bunks, toilets, and WVS canteens. Inside terrace houses lacking gardens, Home Secretary Herbert Morrison also distributed steel-plate Morrison table cages bolted in living rooms in 1941.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Days after Black Saturday blasted homes, Londoners forced open <strong>underground stations</strong>. Citizens bought cheap 1½d platform tickets calmly and stayed packed on platforms overnight inside Aldwych Underground station (Piccadilly branch), Elephant and Castle, and Swiss Cottage. Numbers peaked at around 177,000 sleepers, still under 5 per cent of London’s population.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Facing popular pressure, Churchill’s Cabinet updated <strong>air-raid precautions</strong> with bunks, toilets, and WVS canteens. Inside terrace houses lacking gardens, Home Secretary Herbert Morrison also distributed steel-plate Morrison table cages bolted in living rooms in 1941.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Days after Black Saturday blasted homes, Londoners forced open <strong>underground stations</strong>. Citizens bought cheap 1½d platform tickets calmly and stayed packed on platforms overnight inside Aldwych Underground station (Piccadilly branch), Elephant and Castle, and Swiss Cottage. Numbers peaked at around 177,000 sleepers, still under 5 per cent of London’s population.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Facing popular pressure, Churchill’s Cabinet updated <strong>air-raid precautions</strong> with bunks, toilets, and WVS canteens. Inside terrace houses lacking gardens, Home Secretary Herbert Morrison also distributed steel-plate Morrison table cages bolted in living rooms in 1941.</p>",
           "level_4": "Distrusting leaky brick surface shelters, thousands bought penny platform tickets and refused to leave underground stations like Aldwych, forcing the government to install three-tier bunks, toilets, medical posts, and ticketing—plus indoor steel Morrison shelters in 1941.",
           "isReversed": false,
           "image": "/images/warfare_british_society/l19_cameo_henry_moore_shelter.jpg",
@@ -24988,7 +24987,7 @@ export default {
           "trigger": "Black Saturday Panic & Closed Tubes, sparking mass platform sit-ins.",
           "desc": "air-raid precautions • underground stations • Aldwych • Morrison shelters",
           "connective": "Forced Whitehall ministers to install bunks, chemical toilets, and WVS tea canteens below ground.",
-          "prose_hash": "ac00ddc9f4"
+          "prose_hash": "ae586d1865"
         },
         {
           "stage": 2,
@@ -25070,7 +25069,7 @@ export default {
             "desc": "air-raid precautions • underground stations • Aldwych • Morrison shelters",
             "connective": "Forced Whitehall ministers to install bunks, chemical toilets, and WVS tea canteens below ground.",
             "question": "Why did Londoners open Underground stations, and how did policy react?",
-            "prose_hash": "ac00ddc9f4"
+            "prose_hash": "ae586d1865"
           },
           {
             "step": 2,
@@ -26335,8 +26334,8 @@ export default {
             "<span class=\"para-ref\">[1.1]</span> The scale of Blitz disruption to daily life and work transformed routines overnight. To protect Britain’s financial heart and gold reserves from threatened London destruction, the Bank of England moved staff to Hampshire. Shops closed early so workers and shoppers could walk or catch buses home before dusk sirens.",
             "<span class=\"para-ref\">[1.2]</span> Morning travel was hazardous: on 14 October 1940, a bomb burst water mains into Balham Tube station, drowning ~66 shelterers beneath a cratered No. 88 bus. Firms kept printing upbeat reminder adverts so loyal shoppers would return cleanly once peace arrived."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> The scale of Blitz disruption to daily life and work transformed routines overnight. To protect Britain’s financial heart and gold reserves from threatened London destruction, the Bank of England moved staff to Hampshire. Shops closed early so workers and shoppers could walk or catch buses home before dusk sirens.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Morning travel was hazardous: on 14 October 1940, a bomb burst water mains into Balham Tube station, drowning ~66 shelterers beneath a cratered No. 88 bus. Firms kept printing upbeat reminder adverts so loyal shoppers would return cleanly once peace arrived.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> The scale of Blitz disruption to daily life and work transformed routines overnight. To protect Britain’s financial heart and gold reserves from threatened London destruction, the Bank of England moved staff to Hampshire. Shops closed early so workers and shoppers could walk or catch buses home before dusk sirens.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Morning travel was hazardous: on 14 October 1940, a bomb burst water mains into Balham Tube station, drowning ~66 shelterers beneath a cratered No. 88 bus. Firms kept printing upbeat reminder adverts so loyal shoppers would return cleanly once peace arrived.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> The scale of Blitz disruption to daily life and work transformed routines overnight. To protect Britain’s financial heart and gold reserves from threatened London destruction, the Bank of England moved staff to Hampshire. Shops closed early so workers and shoppers could walk or catch buses home before dusk sirens.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Morning travel was hazardous: on 14 October 1940, a bomb burst water mains into Balham Tube station, drowning around 66 shelterers beneath a cratered No. 88 bus. Firms kept printing upbeat reminder adverts so loyal shoppers would return cleanly once peace arrived.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> The scale of Blitz disruption to daily life and work transformed routines overnight. To protect Britain’s financial heart and gold reserves from threatened London destruction, the Bank of England moved staff to Hampshire. Shops closed early so workers and shoppers could walk or catch buses home before dusk sirens.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Morning travel was hazardous: on 14 October 1940, a bomb burst water mains into Balham Tube station, drowning around 66 shelterers beneath a cratered No. 88 bus. Firms kept printing upbeat reminder adverts so loyal shoppers would return cleanly once peace arrived.</p>",
           "level_4": "Bombs flooded Balham Tube, closed bridges, smashed power and gas mains, and forced early-evening business closing; Bank of England branches evacuated to Hampshire, while remaining commuters walked and hitchhiked over glass.",
           "isReversed": false,
           "image": "/images/warfare_british_society/l20_b1_commuters_blitz_rubble.jpg",
@@ -26491,7 +26490,7 @@ export default {
           "trigger": "Shattered Rails, Gas Mains & Balham Crater, turning daily work into obstacle runs.",
           "desc": "disruption to daily life & work • Balham crater • early closing • Bank evacuation",
           "connective": "Forced firms to relocate vital banks outside London while clerks hitchhiked past flaming gas mains.",
-          "prose_hash": "9f3115c2c4"
+          "prose_hash": "7dc50e09d1"
         },
         {
           "stage": 2,
@@ -26573,7 +26572,7 @@ export default {
             "desc": "disruption to daily life & work • Balham crater • early closing • Bank evacuation",
             "connective": "Forced firms to relocate vital banks outside London while clerks hitchhiked past flaming gas mains.",
             "question": "How severely did the Blitz disrupt everyday travel, offices, and shops in London?",
-            "prose_hash": "9f3115c2c4"
+            "prose_hash": "7dc50e09d1"
           },
           {
             "step": 2,
@@ -29350,8 +29349,8 @@ export default {
             "<span class=\"para-ref\">[1.1]</span> After the September 1940 Battle of Britain stalemate, Hitler replaced daylight RAF dogfights with city terror to force a British surrender. Hitler targeted London to wreck key docks and shatter civilian morale before invasion, turning the nature & purpose of the Blitz directly onto Operation Sealion—Germany’s cancelled sea landing.",
             "<span class=\"para-ref\">[1.2]</span> Switching off Kent gave battered RAF Kent airfields and Fighter Command vital recovery weeks to defeat invasion cleanly. Later in 1944–45, Hitler’s V1 and V2 strikes served merely as retaliation for Allied bombing and desperate attempts to disrupt D-Day morale late in war."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After the September 1940 Battle of Britain stalemate, Hitler replaced daylight RAF dogfights with city terror to force a British surrender. Hitler targeted London to wreck key docks and shatter civilian morale before invasion, turning the nature & purpose of the Blitz directly onto Operation Sealion—Germany’s cancelled sea landing.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Switching off Kent gave battered RAF Kent airfields and Fighter Command vital recovery weeks to defeat invasion cleanly. Later in 1944–45, Hitler’s V1 and V2 strikes served merely as retaliation for Allied bombing and desperate attempts to disrupt D-Day morale late in war.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After the September 1940 Battle of Britain stalemate, Hitler replaced daylight RAF dogfights with city terror to force a British surrender. Hitler targeted London to wreck key docks and shatter civilian morale before invasion, turning the nature & purpose of the Blitz directly onto Operation Sealion—Germany’s cancelled sea landing.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Switching off Kent gave battered RAF Kent airfields and Fighter Command vital recovery weeks to defeat invasion cleanly. Later in 1944–45, Hitler’s V1 and V2 strikes served merely as retaliation for Allied bombing and desperate attempts to disrupt D-Day morale late in war.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After the September 1940 Battle of Britain stalemate, Hitler replaced daylight RAF dogfights with city terror to force a British surrender. Hitler targeted London to wreck key docks and shatter civilian morale before invasion, turning the nature and purpose of the Blitz directly onto Operation Sealion—Germany’s cancelled sea landing.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Switching off Kent gave battered RAF Kent airfields and Fighter Command vital recovery weeks to defeat invasion cleanly. Later in 1944–45, Hitler’s V1 and V2 strikes served merely as retaliation for Allied bombing and desperate attempts to disrupt D-Day morale late in war.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> After the September 1940 Battle of Britain stalemate, Hitler replaced daylight RAF dogfights with city terror to force a British surrender. Hitler targeted London to wreck key docks and shatter civilian morale before invasion, turning the nature and purpose of the Blitz directly onto Operation Sealion—Germany’s cancelled sea landing.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Switching off Kent gave battered RAF Kent airfields and Fighter Command vital recovery weeks to defeat invasion cleanly. Later in 1944–45, Hitler’s V1 and V2 strikes served merely as retaliation for Allied bombing and desperate attempts to disrupt D-Day morale late in war.</p>",
           "level_4": "Unable to smash RAF Fighter Command ahead of Operation Sealion invasion, Germany launched the 1940–41 Blitz to wreck East End ports and terrify Londoners into begging for peace—and returned with V1/V2 vengeance bombs in 1944 to punish Britain.",
           "isReversed": false,
           "image": "/images/warfare_british_society/l22_b3_lcc_bomb_damage_map.jpg",
@@ -29407,8 +29406,8 @@ export default {
             "<span class=\"para-ref\">[4.1]</span> Paper 1 Section A tests investigating London 1939–45 through real archives. Four <strong>local source types</strong> uncover street experiences: personal accounts, local photographs, local newspapers (like the <em>East London Advertiser</em>), and local council records. Notably, LCC Bomb Damage Maps were drawn systematically by professional borough surveyors purely to guide real repairs rather than spin public morale.",
             "<span class=\"para-ref\">[4.2]</span> Five <strong>national source types</strong> frame wider policy and morale: government records (Whitehall files), national newspapers, Mass Observation reports gathered secretly by civilian volunteer diarists, cinema newsreels, and post-war memoirs."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Paper 1 Section A tests investigating London 1939–45 through real archives. Four <strong>local source types</strong> uncover street experiences: personal accounts, local photographs, local newspapers (like the <em>East London Advertiser</em>), and local council records. Notably, LCC Bomb Damage Maps were drawn systematically by professional borough surveyors purely to guide real repairs rather than spin public morale.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Five <strong>national source types</strong> frame wider policy and morale: government records (Whitehall files), national newspapers, Mass Observation reports gathered secretly by civilian volunteer diarists, cinema newsreels, and post-war memoirs.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Paper 1 Section A tests investigating London 1939–45 through real archives. Four <strong>local source types</strong> uncover street experiences: personal accounts, local photographs, local newspapers (like the <em>East London Advertiser</em>), and local council records. Notably, LCC Bomb Damage Maps were drawn systematically by professional borough surveyors purely to guide real repairs rather than spin public morale.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Five <strong>national source types</strong> frame wider policy and morale: government records (Whitehall files), national newspapers, Mass Observation reports gathered secretly by civilian volunteer diarists, cinema newsreels, and post-war memoirs.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Investigating wartime London between 1939 and 1945 relies on cross-checking street records against national archives. Four <strong>local source types</strong> uncover street experiences: personal accounts, local photographs, local newspapers (like the <em>East London Advertiser</em>), and local council records. Notably, LCC Bomb Damage Maps were drawn systematically by professional borough surveyors purely to guide real repairs rather than spin public morale.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Five <strong>national source types</strong> frame wider policy and morale: government records (Whitehall files), national newspapers, Mass Observation reports gathered secretly by civilian volunteer diarists, cinema newsreels, and post-war memoirs.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Investigating wartime London between 1939 and 1945 relies on cross-checking street records against national archives. Four <strong>local source types</strong> uncover street experiences: personal accounts, local photographs, local newspapers (like the <em>East London Advertiser</em>), and local council records. Notably, LCC Bomb Damage Maps were drawn systematically by professional borough surveyors purely to guide real repairs rather than spin public morale.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Five <strong>national source types</strong> frame wider policy and morale: government records (Whitehall files), national newspapers, Mass Observation reports gathered secretly by civilian volunteer diarists, cinema newsreels, and post-war memoirs.</p>",
           "level_4": "Edexcel KT5.2 local sources include personal accounts, photographs, local newspapers, and local council records (LCC damage maps, ARP logs); national sources include government records, national newspapers, Mass Observation reports, newsreels, and memoirs.",
           "isReversed": true,
           "concept_widget": {
@@ -29439,7 +29438,7 @@ export default {
             "outcome": "Combining local street accuracy with national records prevents one-sided historical enquiries.",
             "title": "Local Street Archives vs National Wartime Records",
             "placement": "stage",
-            "prose_hash": "b1d4f7adf18d"
+            "prose_hash": "f4c39cc1fd0b"
           }
         },
         {
@@ -29453,8 +29452,8 @@ export default {
             "<span class=\"para-ref\">[5.1]</span> Locking 16/16 marks in Section A pairs dual-source utility (Q2a) with airtight follow-ups (Q2b). Every Q2a paragraph weaves Source Content + accurate London historical context + Provenance (NOP) strengths and limits linked to the enquiry. Even staged propaganda stays useful because when investigating official morale aims, bias itself provides direct primary evidence.",
             "<span class=\"para-ref\">[5.2]</span> On Q2(b), build a crisp four-step follow-up chain. Copy one exact short quote/detail and ask a question testing that detail. Then pick a concrete KT5.2 primary archive—avoid vague answers naming history books, textbooks, or the internet—and state exact evidence expected."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Locking 16/16 marks in Section A pairs dual-source utility (Q2a) with airtight follow-ups (Q2b). Every Q2a paragraph weaves Source Content + accurate London historical context + Provenance (NOP) strengths and limits linked to the enquiry. Even staged propaganda stays useful because when investigating official morale aims, bias itself provides direct primary evidence.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On Q2(b), build a crisp four-step follow-up chain. Copy one exact short quote/detail and ask a question testing that detail. Then pick a concrete Section A primary archive—avoid vague answers naming history books, textbooks, or the internet—and state exact evidence expected.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Locking 16/16 marks in Section A pairs dual-source utility (Q2a) with airtight follow-ups (Q2b). Every Q2a paragraph weaves Source Content + accurate London historical context + Provenance (NOP) strengths and limits linked to the enquiry. Even staged propaganda stays useful because when investigating official morale aims, bias itself provides direct primary evidence.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On Q2(b), build a crisp four-step follow-up chain. Copy one exact short quote/detail and ask a question testing that detail. Then pick a concrete Section A primary archive—avoid vague answers naming history books, textbooks, or the internet—and state exact evidence expected.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To investigate wartime London thoroughly, historians test each source’s <strong>utility</strong> and build careful <strong>follow-ups</strong>. Weighing what a record states alongside Blitz context and its origin, audience, and purpose exposes its strengths and limits. Even staged Ministry of Information photographs still prove official morale aims.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> When a clue raises doubts, historians choose one detail, ask a focused question, and consult 1940s archives such as bomb-damage maps, Whitehall files, or Mass Observation diaries. Together, those battered London records close eight centuries of British warfare—showing how modern Total War bound every civilian street into the front line.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> To investigate wartime London thoroughly, historians test each source’s <strong>utility</strong> and build careful <strong>follow-ups</strong>. Weighing what a record states alongside Blitz context and its origin, audience, and purpose exposes its strengths and limits. Even staged Ministry of Information photographs still prove official morale aims.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> When a clue raises doubts, historians choose one detail, ask a focused question, and consult 1940s archives such as bomb-damage maps, Whitehall files, or Mass Observation diaries. Together, those battered London records close eight centuries of British warfare—showing how modern Total War bound every civilian street into the front line.</p>",
           "level_4": "For Q2(a), judge both Source A and B separately on Content, London context, and Provenance strengths/limitations against the exact enquiry; for Q2(b), link a specific source detail -> targeted question -> named local/national archive -> concrete evidence expected.",
           "isReversed": false,
           "concept_widget": {
@@ -29485,7 +29484,7 @@ export default {
             "eyebrow": "Paper 1 Section A Mastery",
             "title": "Scoring 16/16 on Q2(a) and Q2(b)",
             "placement": "stage",
-            "prose_hash": "825ba3fd2c8c"
+            "prose_hash": "67c0f900e86b"
           }
         }
       ],
@@ -29504,7 +29503,7 @@ export default {
           "trigger": "Battle of Britain Stalemate (Sept 1940), shifting bombs onto cities to break will.",
           "desc": "nature & purpose of the Blitz • Operation Sealion • morale target • 1944 V-revenge",
           "connective": "Replaced failing daylight RAF dogfights with city terror designed to force a British surrender.",
-          "prose_hash": "94495a41ae"
+          "prose_hash": "8cee08b219"
         },
         {
           "stage": 2,
@@ -29552,7 +29551,7 @@ export default {
           "trigger": "Choosing Authentic Local & National Archives cleanly for Q2(b) Follow-Up.",
           "desc": "local source types • national source types • personal accounts • council records • Mass Observation",
           "connective": "Matched specific local council or street details directly to precise archival files.",
-          "prose_hash": "b1d4f7adf1"
+          "prose_hash": "f4c39cc1fd"
         },
         {
           "stage": 5,
@@ -29565,10 +29564,10 @@ export default {
           "questionHeading": "How do historians test utility (Q2a) and build follow-ups (Q2b)?",
           "actor": "GCSE Exam Candidates (Paper 1 Section A)",
           "tag": "🎯 1HI0/12 SECTION A GOLD",
-          "trigger": "Four-Step Q2(b) Chain & Dual-Source Utility, locking 16/16 marks cleanly.",
+          "trigger": "Source Utility & Archival Follow-Ups across 1940s London records.",
           "desc": "evaluating strengths & limitations • targeted follow-up questions • selecting archival sources",
-          "connective": "Turns archival knowledge into crystal-clear Content-Context-Provenance paragraphs and airtight 4-row follow-ups.",
-          "prose_hash": "825ba3fd2c"
+          "connective": "Weighs Blitz context, origin, audience, and purpose alongside Whitehall files, bomb-damage maps, and Mass Observation diaries.",
+          "prose_hash": "67c0f900e8"
         }
       ],
       "causal_domino_spine": {
@@ -29586,7 +29585,7 @@ export default {
             "desc": "nature & purpose of the Blitz • Operation Sealion • morale target • 1944 V-revenge",
             "connective": "Replaced failing daylight RAF dogfights with city terror designed to force a British surrender.",
             "question": "What was the strategic purpose behind Germany’s Blitz on London (1940–45)?",
-            "prose_hash": "94495a41ae"
+            "prose_hash": "8cee08b219"
           },
           {
             "step": 2,
@@ -29625,7 +29624,7 @@ export default {
             "desc": "local source types • national source types • personal accounts • council records • Mass Observation",
             "connective": "Matched specific local council or street details directly to precise archival files.",
             "question": "Which specific local and national source types help investigate London in 1939–45?",
-            "prose_hash": "b1d4f7adf1"
+            "prose_hash": "f4c39cc1fd"
           },
           {
             "step": 5,
@@ -29634,11 +29633,11 @@ export default {
             "title": "Mastering Section A Exam Technique: Q1, Q2(a) & Q2(b)",
             "actor": "GCSE Exam Candidates (Paper 1 Section A)",
             "tag": "🎯 1HI0/12 SECTION A GOLD",
-            "trigger": "Four-Step Q2(b) Chain & Dual-Source Utility, locking 16/16 marks cleanly.",
+            "trigger": "Source Utility & Archival Follow-Ups across 1940s London records.",
             "desc": "evaluating strengths & limitations • targeted follow-up questions • selecting archival sources",
-            "connective": "Turns archival knowledge into crystal-clear Content-Context-Provenance paragraphs and airtight 4-row follow-ups.",
+            "connective": "Weighs Blitz context, origin, audience, and purpose alongside Whitehall files, bomb-damage maps, and Mass Observation diaries.",
             "question": "How do historians test utility (Q2a) and build follow-ups (Q2b)?",
-            "prose_hash": "825ba3fd2c"
+            "prose_hash": "67c0f900e8"
           }
         ]
       },
@@ -30807,4 +30806,4 @@ export default {
       "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ]
-}
+};

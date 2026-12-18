@@ -472,7 +472,7 @@ export default {
             ],
             "title": "Anglo-Saxon Government: Crown to Hundred (c1060)",
             "placement": "stage",
-            "prose_hash": "3be84df35c2c"
+            "prose_hash": "53460725b41b"
           }
         },
         {
@@ -1844,7 +1844,7 @@ export default {
             "eyebrow": "Causal Chain of Crisis",
             "title": "The Rising Against Tostig (October–November 1065)",
             "placement": "stage",
-            "prose_hash": "6fde8a0bfaf5"
+            "prose_hash": "a199a60c1386"
           }
         },
         {
@@ -1890,7 +1890,7 @@ export default {
             "outcome": "With war clouds gathering across two seas, no peaceful compromise remained possible.",
             "title": "Succession Claims on 5 January 1066: English Custom vs Norman Claim",
             "placement": "post_stage_5",
-            "prose_hash": "f75ab7f974b3"
+            "prose_hash": "e6d344869691"
           },
           "pair_bridge": "English deathbed biography vs Norman funeral tapestry"
         }
@@ -3272,7 +3272,7 @@ export default {
                 "value_label": "700 ships"
               }
             ],
-            "prose_hash": "086f4f8481fc"
+            "prose_hash": "2256a80270a2"
           }
         }
       ],
@@ -15883,7 +15883,7 @@ export default {
             "outcome": "William’s 1087 obituary balances admiration for his firm peace against anger at his harshness.",
             "title": "Judging William I’s Character and Personality",
             "placement": "stage",
-            "prose_hash": "a0af51bf2ce5"
+            "prose_hash": "ad1b297af2ac"
           }
         },
         {

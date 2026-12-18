@@ -23687,11 +23687,11 @@ window.UNIT_DATA = {
         {
           "act": 5,
           "title": "Ethnic Operations & Mass Borderland Deportations",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[16.9]</span> Between 1935 and 1941, Stalin widened terror to entire ethnic border communities. Fearing Japanese spies in autumn 1937, NKVD trains deported <strong>172,000 Soviet Koreans</strong> wholesale from the Far East into Kazakhstan and Uzbekistan. Thousands perished during their first freezing steppe winter.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[16.10]</span> Simultaneously, 1937–38 NKVD \"National Operations\" hunted Poles, Germans, Finns, Latvians and Estonians—shooting over 110,000 ethnic Poles simply by heritage. After 1939 Nazi–Soviet borderland annexations, Moscow deported 400,000 Polish and Baltic families east right up to June 1941.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[16.9]</span> Between 1935 and 1941, Stalin widened terror to entire ethnic border communities. Fearing Japanese spies in autumn 1937, NKVD trains deported <strong>172,000 Soviet Koreans</strong> wholesale from the Far East into Kazakhstan and Uzbekistan. Thousands perished during their first freezing steppe winter.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[16.10]</span> Simultaneously, 1937–38 NKVD \"National Operations\" hunted Poles, Germans, Finns, Latvians and Estonians—shooting over 110,000 ethnic Poles simply by heritage. After 1939 Nazi–Soviet borderland annexations, Moscow deported 400,000 Polish and Baltic families east right up to June 1941. From the collapse of tsardom in 1917 to Hitler’s 1941 invasion, revolution, collectivisation, and Stalinist terror had forged a single-party industrial dictatorship.</p>",
           "image": "/images/russia_soviet_union/l16_b3_soviet_ethnic_deportation_1937.jpg",
           "image_alt": "Archival 1930s photograph of the town of Aulie-Ata (Taraz) in southern Kazakhstan where deported Soviet minorities and Koreans were resettled by rail",
           "caption": "Aulie-Ata (Dzhambul), Kazakhstan, 1930s—a rail hub in Soviet Central Asia where deported Koreans and borderland minorities were unloaded onto barren steppe in 1937–41 (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[16.9]</span> Between 1935 and 1941, Stalin widened terror to entire ethnic border communities. Fearing Japanese spies in autumn 1937, NKVD trains deported <strong>172,000 Soviet Koreans</strong> wholesale from the Far East into Kazakhstan and Uzbekistan. Thousands perished during their first freezing steppe winter.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[16.10]</span> Simultaneously, 1937–38 NKVD \"National Operations\" hunted Poles, Germans, Finns, Latvians and Estonians—shooting over 110,000 ethnic Poles simply by heritage. After 1939 Nazi–Soviet borderland annexations, Moscow deported 400,000 Polish and Baltic families east right up to June 1941.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[16.9]</span> Between 1935 and 1941, Stalin widened terror to entire ethnic border communities. Fearing Japanese spies in autumn 1937, NKVD trains deported <strong>172,000 Soviet Koreans</strong> wholesale from the Far East into Kazakhstan and Uzbekistan. Thousands perished during their first freezing steppe winter.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[16.10]</span> Simultaneously, 1937–38 NKVD \"National Operations\" hunted Poles, Germans, Finns, Latvians and Estonians—shooting over 110,000 ethnic Poles simply by heritage. After 1939 Nazi–Soviet borderland annexations, Moscow deported 400,000 Polish and Baltic families east right up to June 1941. From the collapse of tsardom in 1917 to Hitler’s 1941 invasion, revolution, collectivisation, and Stalinist terror had forged a single-party industrial dictatorship.</p>"
         }
       ],
       "workbook_stages": [
@@ -23863,7 +23863,7 @@ window.UNIT_DATA = {
           ],
           "model_sentence": "Suspecting borderland communities of spying for Japan or Germany, Stalin deported 172,000 Soviet Koreans to Kazakhstan in 1937, launched NKVD national executions killing over 110,000 ethnic Poles, and deported Baltic elites after 1939.",
           "level_4": "Suspecting borderland communities of spying for Japan or Germany, Stalin deported 172,000 Soviet Koreans to Kazakhstan in 1937, launched NKVD national executions killing over 110,000 ethnic Poles, and deported Baltic elites after 1939.",
-          "prose_hash": "92e1025a6b"
+          "prose_hash": "97ae7c31ba"
         }
       ],
       "causal_domino_spine": {
@@ -23932,7 +23932,7 @@ window.UNIT_DATA = {
             "connective": "Expanding terror from class to ethnicity before war",
             "question": "How did NKVD operations target ethnic minorities between 1935 and 1941?",
             "step": 5,
-            "prose_hash": "92e1025a6b"
+            "prose_hash": "97ae7c31ba"
           }
         ]
       },
@@ -25245,7 +25245,7 @@ window.UNIT_DATA = {
             "spoken": "By 1941, persecution of ethnic minorities deported 172,000 Soviet Koreans, shot 110,000 ethnic Poles in NKVD operations and exiled Baltic borderlanders.",
             "img": "/images/russia_soviet_union/l16_b1_soviet_women_factory_1930s.jpg",
             "mode": "landscape",
-            "paired_prose_hash": "92e1025a6b"
+            "paired_prose_hash": "97ae7c31ba"
           },
           {
             "card": 6,

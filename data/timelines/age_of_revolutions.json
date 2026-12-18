@@ -1,0 +1,727 @@
+{
+  "unitId": "age_of_revolutions",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Age of Revolutions & Votes for Women (1789–1928)",
+  "eyebrow": "KEY STAGE 3 HISTORY • YEARS 8 & 9 ENQUIRY CHRONOLOGY • 20 MILESTONES",
+  "beatLabels": {
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Leads To →"
+  },
+  "streamFilters": [],
+  "eras": [
+    {
+      "id": "part_1",
+      "code": "Part 1",
+      "badge": "PART 1 • 1789–1794",
+      "pillLabel": "Part 1: 1789 & The Terror",
+      "title": "Part 1: Fall of the Old Regime, Terror & 1794 Abolition (1789–1794)",
+      "color": "#1e3a8a",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "part_2",
+      "code": "Part 2",
+      "badge": "PART 2 • 1799–1848",
+      "pillLabel": "Part 2: Napoleon & Reform",
+      "title": "Part 2: Napoleon’s Empire, European Barricades & British Reform (1799–1848)",
+      "color": "#991b1b",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "part_3",
+      "code": "Part 3",
+      "badge": "PART 3 • 1866–1910",
+      "pillLabel": "Part 3: Suffragists & WSPU",
+      "title": "Part 3: Petitions, NUWSS Suffragists & WSPU “Deeds, Not Words” (1866–1910)",
+      "color": "#0f766e",
+      "accent": "#0d9488",
+      "softBg": "#f0fdfa",
+      "softBorder": "#99f6e4"
+    },
+    {
+      "id": "part_4",
+      "code": "Part 4",
+      "badge": "PART 4 • 1909–1928",
+      "pillLabel": "Part 4: Militancy & Equal Vote",
+      "title": "Part 4: Hunger Strikes, Derby Martyrdom, 1918 Act & 1928 Equal Franchise",
+      "color": "#b45309",
+      "accent": "#d97706",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "aor_ms_1",
+      "era": "part_1",
+      "date": "June 1789",
+      "shortDate": "Jun 1789",
+      "shortTitle": "Tennis Court Oath",
+      "title": "Third Estate Deputies Swear the Tennis Court Oath",
+      "specTag": "Enquiry 1 • End of Absolutism",
+      "lessonIndex": 0,
+      "stageNum": 3,
+      "imageUrl": "/images/age_of_revolutions/l01_b3_tennis_court_oath_1789.jpg",
+      "imageCaption": "Jacques-Louis David’s sketch of Third Estate deputies swearing never to separate on 20 June 1789.",
+      "mapUrl": "/images/age_of_revolutions/maps/aor_map_l1_fall_of_old_regime_1789.svg",
+      "mapCaption": "Reference Map: France’s 1789 Estates-General crisis, Paris uprising, and Versailles.",
+      "catalyst": "Royal bankruptcy and 1788 hailstorms left commoners paying heavy taxes while clergy and nobles outvoted them two-to-one.",
+      "turningPoint": "Locked out on **20 June 1789**, National Assembly deputies swore the **Tennis Court Oath** to write a constitution.",
+      "impact": "Defying **Louis XVI** shifted sovereignty from one absolute king to elected national lawmakers.",
+      "bridgeToNext": "As royal troops ringed Paris, hungry crowds struck back at the king’s fortress.",
+      "keyAgents": [
+        "King Louis XVI"
+      ],
+      "keyTerms": [
+        {
+          "term": "Third Estate",
+          "definition": "Ninety-eight percent of French people—from peasants to lawyers—outside the clergy and nobility."
+        },
+        {
+          "term": "National Assembly",
+          "definition": "Breakaway parliament declared by Third Estate deputies in June 1789."
+        }
+      ],
+      "num": 1,
+      "enquiryQuestion": "Why did France explode into revolution in 1789?"
+    },
+    {
+      "id": "aor_ms_2",
+      "era": "part_1",
+      "date": "14 July 1789",
+      "shortDate": "14 Jul 1789",
+      "shortTitle": "Storming of the Bastille",
+      "title": "Paris Crowds Storm the Bastille & End Feudal Dues",
+      "specTag": "Enquiry 1 • Popular Uprising",
+      "lessonIndex": 0,
+      "stageNum": 4,
+      "imageUrl": "/images/age_of_revolutions/l01_banner_bastille_1789.jpg",
+      "imageCaption": "Jean-Pierre Houël’s 1789 painting of armed Paris citizens assaulting the Bastille fortress.",
+      "catalyst": "Rumours spread across Paris in July 1789 that royal regiments were about to crush the new Assembly.",
+      "turningPoint": "On **14 July 1789**, armed crowds stormed the medieval **Bastille** fortress for gunpowder while rural peasants burned feudal tax rolls.",
+      "impact": "Deputies abolished feudal privileges in August and passed the **Declaration of the Rights of Man**.",
+      "bridgeToNext": "Yet bread stayed scarce in Paris, driving ordinary women onto the road to Versailles.",
+      "keyAgents": [
+        "King Louis XVI",
+        "Paris Market Women (Poissardes)"
+      ],
+      "keyTerms": [
+        {
+          "term": "The Bastille",
+          "definition": "Medieval Paris fortress and prison stormed on 14 July 1789."
+        },
+        {
+          "term": "Great Fear",
+          "definition": "Summer 1789 rural wave of rumours and peasant attacks on noble tax records."
+        }
+      ],
+      "num": 2,
+      "enquiryQuestion": "Why did France explode into revolution in 1789?"
+    },
+    {
+      "id": "aor_ms_3",
+      "era": "part_1",
+      "date": "5–6 October 1789",
+      "shortDate": "Oct 1789",
+      "shortTitle": "Women’s March on Versailles",
+      "title": "Seven Thousand Paris Market Women Bring the King to Paris",
+      "specTag": "Enquiry 1 • Popular Agency",
+      "lessonIndex": 0,
+      "stageNum": 5,
+      "imageUrl": "/images/age_of_revolutions/l01_b5_womens_march_versailles_1789.jpg",
+      "imageCaption": "Contemporary etching of Paris market women dragging cannon toward Versailles on 5 October 1789.",
+      "catalyst": "Autumn bread queues lengthened in Paris while whispers claimed royal guards had insulted the revolution’s tricolour badge.",
+      "turningPoint": "On **5 October 1789**, **7,000 Paris market women** marched twelve miles in rain with pikes and cannon to **Versailles**.",
+      "impact": "They forced **Louis XVI** to sign grain orders and escort the royal family back inside Paris.",
+      "bridgeToNext": "Living under watch in Paris, Louis XVI plotted a fateful secret escape.",
+      "keyAgents": [
+        "Paris Market Women (Poissardes)",
+        "King Louis XVI"
+      ],
+      "keyTerms": [
+        {
+          "term": "Versailles",
+          "definition": "Gilded royal palace twelve miles outside Paris where the king held court."
+        },
+        {
+          "term": "Tricolour",
+          "definition": "Red, white, and blue revolutionary badge adopted in Paris in 1789."
+        }
+      ],
+      "num": 3,
+      "enquiryQuestion": "Why did France explode into revolution in 1789?"
+    },
+    {
+      "id": "aor_ms_4",
+      "era": "part_1",
+      "date": "1791 – 1793",
+      "shortDate": "1791–1793",
+      "shortTitle": "Varennes, Gouges & Republic",
+      "title": "Flight to Varennes, Rights of Woman & Fall of the Monarchy",
+      "specTag": "Enquiry 2 • Republic & Rights",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/age_of_revolutions/l02_banner_execution_louis_xvi_1793.jpg",
+      "imageCaption": "Execution of Louis XVI in January 1793 after his failed escape shattered constitutional trust.",
+      "catalyst": "In June 1791, **Louis XVI** fled toward Austrian borders in disguise, destroying faith in shared royal rule.",
+      "turningPoint": "Writer **Olympe de Gouges** demanded women’s citizenship (1791) before armed **sans-culottes** toppled the monarchy in August 1792.",
+      "impact": "France declared a Republic and executed the king in **January 1793**, uniting foreign kings in war.",
+      "bridgeToNext": "Foreign invasion and civil war soon pushed Jacobin leaders toward emergency terror.",
+      "keyAgents": [
+        "Olympe de Gouges",
+        "King Louis XVI"
+      ],
+      "keyTerms": [
+        {
+          "term": "Sans-culottes",
+          "definition": "Working-class Paris militants wearing long trousers rather than noble breeches."
+        },
+        {
+          "term": "Varennes",
+          "definition": "Border town where guards caught Louis XVI’s fleeing royal coach in June 1791."
+        }
+      ],
+      "num": 4,
+      "enquiryQuestion": "Why did the French Revolution turn radical and violent?"
+    },
+    {
+      "id": "aor_ms_5",
+      "era": "part_1",
+      "date": "1793 – July 1794",
+      "shortDate": "1793–1794",
+      "shortTitle": "The Reign of Terror",
+      "title": "Robespierre’s Law of Suspects & Thermidor Fall",
+      "specTag": "Enquiry 2 • Radical Crisis",
+      "lessonIndex": 1,
+      "stageNum": 3,
+      "imageUrl": "/images/age_of_revolutions/l02_b4_death_of_marat_1793.jpg",
+      "imageCaption": "Jacques-Louis David’s 1793 painting of assassinated journalist Jean-Paul Marat.",
+      "mapUrl": "/images/age_of_revolutions/maps/aor_map_l2_terror_and_haiti_1791_1794.svg",
+      "mapCaption": "Reference Map: French civil war fronts alongside Saint-Domingue’s 1791–1794 uprising.",
+      "catalyst": "In mid-1793, foreign armies attacked France while civil war in the **Vendée** and Marat’s murder fuelled panic.",
+      "turningPoint": "**Maximilien Robespierre** passed the **Law of Suspects**, sending tens of thousands—including **Olympe de Gouges**—to guillotine trials.",
+      "impact": "Fearful deputies arrested and guillotined **Robespierre** in **July 1794**, ending the Reign of Terror.",
+      "bridgeToNext": "Meanwhile, enslaved revolutionaries across the Atlantic won a landmark emancipation decree.",
+      "keyAgents": [
+        "Maximilien Robespierre",
+        "Olympe de Gouges"
+      ],
+      "keyTerms": [
+        {
+          "term": "Law of Suspects",
+          "definition": "1793 emergency decree letting courts arrest anyone suspected of opposing the Republic."
+        },
+        {
+          "term": "Guillotine",
+          "definition": "Mechanical execution blade adopted for swift equal capital punishment."
+        }
+      ],
+      "num": 5,
+      "enquiryQuestion": "Why did the French Revolution turn radical and violent?"
+    },
+    {
+      "id": "aor_ms_6",
+      "era": "part_1",
+      "date": "4 February 1794",
+      "shortDate": "Feb 1794",
+      "shortTitle": "Paris Abolishes Slavery",
+      "title": "Saint-Domingue’s Revolt Forces France to Abolish Slavery",
+      "specTag": "Enquiry 2 • Atlantic Abolition",
+      "lessonIndex": 1,
+      "stageNum": 5,
+      "imageUrl": "/images/age_of_revolutions/l02_b5_abolition_decree_1794.jpg",
+      "imageCaption": "Commemorative engraving celebrating the National Convention’s 4 February 1794 abolition decree.",
+      "catalyst": "Refusing to wait for Paris speeches, enslaved families in **Saint-Domingue** launched a huge uprising in 1791.",
+      "turningPoint": "Black troops under **Toussaint Louverture** defeated rival colonial armies and sent multiracial delegates to Paris.",
+      "impact": "On **4 February 1794**, France’s Convention voted to abolish slavery across all French colonies.",
+      "bridgeToNext": "Years later, a victorious French general would seize power—and betray Caribbean freedom.",
+      "keyAgents": [
+        "Toussaint Louverture"
+      ],
+      "keyTerms": [
+        {
+          "term": "Saint-Domingue",
+          "definition": "France’s richest Caribbean sugar colony, renamed independent Haiti in 1804."
+        },
+        {
+          "term": "Emancipation",
+          "definition": "Formal legal freeing of enslaved people from bondage."
+        }
+      ],
+      "num": 6,
+      "enquiryQuestion": "Why did the French Revolution turn radical and violent?"
+    },
+    {
+      "id": "aor_ms_7",
+      "era": "part_2",
+      "date": "1799 – 1804",
+      "shortDate": "1799–1804",
+      "shortTitle": "Napoleon & Code Civil",
+      "title": "Napoleon’s Self-Coronation & the 1804 Code Civil",
+      "specTag": "Enquiry 3 • Empire & Law",
+      "lessonIndex": 2,
+      "stageNum": 2,
+      "imageUrl": "/images/age_of_revolutions/l03_b1_coronation_napoleon_david.jpg",
+      "imageCaption": "Jacques-Louis David’s monumental painting of Napoleon crowning Josephine at Notre-Dame (1804).",
+      "mapUrl": "/images/age_of_revolutions/maps/aor_map_l3_napoleon_europe_1799_1815.svg",
+      "mapCaption": "Reference Map: Napoleon’s European empire from Trafalgar to Moscow (1799–1815).",
+      "catalyst": "Corrupt **Directory** rule left French citizens longing for stability after the chaos of the Terror.",
+      "turningPoint": "After seizing power in 1799, **Napoleon Bonaparte** crowned himself Emperor and issued the **1804 Code Civil**.",
+      "impact": "The Code guaranteed equal male courts and talent-based careers while restricting women and restoring colonial slavery (1802).",
+      "bridgeToNext": "Napoleon’s continental ambitions soon triggered brutal resistance from Madrid to Moscow.",
+      "keyAgents": [
+        "Napoleon Bonaparte"
+      ],
+      "keyTerms": [
+        {
+          "term": "Code Civil",
+          "definition": "Napoleon’s 1804 unified law code protecting male legal equality and property rights."
+        },
+        {
+          "term": "Directory",
+          "definition": "Weak five-man French government toppled by Napoleon in November 1799."
+        }
+      ],
+      "num": 7,
+      "enquiryQuestion": "Was Napoleon the heir to the French Revolution or a new European tyrant?"
+    },
+    {
+      "id": "aor_ms_8",
+      "era": "part_2",
+      "date": "1808 – 1815",
+      "shortDate": "1808–1815",
+      "shortTitle": "Spain, Moscow & Waterloo",
+      "title": "Goya’s Witness, Moscow Retreat & Defeat at Waterloo",
+      "specTag": "Enquiry 3 • Collapse of Empire",
+      "lessonIndex": 2,
+      "stageNum": 5,
+      "imageUrl": "/images/age_of_revolutions/l03_b3_goya_third_of_may_1808.jpg",
+      "imageCaption": "Francisco de Goya’s The Third of May 1808 depicting French firing squads executing Madrid civilians.",
+      "catalyst": "Britain’s 1805 **Trafalgar** naval victory pushed Napoleon into a costly European trade ban and occupation of Spain.",
+      "turningPoint": "**Francisco de Goya** painted Madrid’s 1808 slaughter before the **1812 Russian winter** shattered Napoleon’s 600,000-man army.",
+      "impact": "Returning for one Hundred Days in 1815, Napoleon lost at **Waterloo**, leaving Europe’s kings cautious yet scared.",
+      "bridgeToNext": "After Waterloo, European rulers cracked down—provoking fierce debate in Britain over reform.",
+      "keyAgents": [
+        "Napoleon Bonaparte",
+        "Francisco de Goya"
+      ],
+      "keyTerms": [
+        {
+          "term": "Guerrilla War",
+          "definition": "Small-unit hit-and-run ambushes waged by Spanish fighters against French occupation."
+        },
+        {
+          "term": "Waterloo",
+          "definition": "1815 Belgian battle where Wellington and Blücher finally defeated Napoleon."
+        }
+      ],
+      "num": 8,
+      "enquiryQuestion": "Was Napoleon the heir to the French Revolution or a new European tyrant?"
+    },
+    {
+      "id": "aor_ms_9",
+      "era": "part_2",
+      "date": "1819 – 1832",
+      "shortDate": "1819–1832",
+      "shortTitle": "Peterloo & 1832 Reform Act",
+      "title": "Manchester Cavalry Charge & Britain’s Great Reform Act",
+      "specTag": "Enquiry 4 • Gradual Reform",
+      "lessonIndex": 3,
+      "stageNum": 2,
+      "imageUrl": "/images/age_of_revolutions/l04_b3_peterloo_cruikshank_1819.jpg",
+      "imageCaption": "George Cruikshank’s 1819 etching showing armed cavalry charging peaceful reform crowds at Peterloo.",
+      "catalyst": "Inspired by **Mary Wollstonecraft** (1792) and starved of MPs, **60,000** families gathered at Manchester’s St Peter’s Field.",
+      "turningPoint": "Cavalry slashed **Peterloo** crowds in **1819**, yet Paris’s **1830** uprising pushed British MPs to pass the **1832 Reform Act**.",
+      "impact": "Middle-class men gained votes and rotten boroughs ended, though working families and all women remained shut out.",
+      "bridgeToNext": "Excluded workers organised the million-strong Chartist campaign for fair votes.",
+      "keyAgents": [
+        "Mary Wollstonecraft",
+        "Female Reformers & Chartist Women"
+      ],
+      "keyTerms": [
+        {
+          "term": "Peterloo",
+          "definition": "August 1819 cavalry attack on peaceful Manchester reform protesters killing eighteen."
+        },
+        {
+          "term": "Rotten Borough",
+          "definition": "Tiny depopulated parliamentary seat still sending two MPs while new mill cities had none."
+        }
+      ],
+      "num": 9,
+      "enquiryQuestion": "Why did revolutions shake Europe (1830 & 1848) while Britain chose gradual reform?"
+    },
+    {
+      "id": "aor_ms_10",
+      "era": "part_2",
+      "date": "1838 – 1848",
+      "shortDate": "1838–1848",
+      "shortTitle": "Chartism & 1848 Revolutions",
+      "title": "Chartist Petitions & Europe’s Springtime of Peoples",
+      "specTag": "Enquiry 4 • Reform vs Barricades",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/age_of_revolutions/l04_b4_paris_barricade_1848.jpg",
+      "imageCaption": "Horace Vernet’s painting of Paris street barricades during the 1848 revolutions.",
+      "mapUrl": "/images/age_of_revolutions/maps/aor_map_l4_reform_and_1848_europe.svg",
+      "mapCaption": "Reference Map: 1830 and 1848 European revolutionary barricades contrasted with British reform.",
+      "catalyst": "Excluded from 1832 votes, northern mill hands and **Female Political Unions** rallied around the **1838 People’s Charter**.",
+      "turningPoint": "In **1848**, revolutions shook Paris, Vienna, and Berlin while British Chartists met calmly on **Kennington Common**.",
+      "impact": "MPs scrapped the **Corn Laws** (1846) and later widened male votes (1867, 1884), preventing barricades through gradual reform.",
+      "bridgeToNext": "With men gradually winning votes, Victorian women launched their own formal petition to Parliament.",
+      "keyAgents": [
+        "Female Reformers & Chartist Women"
+      ],
+      "keyTerms": [
+        {
+          "term": "Chartism",
+          "definition": "Working-class movement demanding universal male suffrage, secret ballots, and paid MPs."
+        },
+        {
+          "term": "Corn Laws",
+          "definition": "Import taxes keeping British bread expensive until their repeal in 1846."
+        }
+      ],
+      "num": 10,
+      "enquiryQuestion": "Why did revolutions shake Europe (1830 & 1848) while Britain chose gradual reform?"
+    },
+    {
+      "id": "aor_ms_11",
+      "era": "part_3",
+      "date": "1866 – 1869",
+      "shortDate": "1866–1869",
+      "shortTitle": "1866 Petition & Becker",
+      "title": "Mill’s 1,499-Signature Petition & Local Council Votes",
+      "specTag": "Enquiry 5 • Early Suffrage",
+      "lessonIndex": 4,
+      "stageNum": 1,
+      "imageUrl": "/images/age_of_revolutions/l05_b1_john_stuart_mill.jpg",
+      "imageCaption": "MP John Stuart Mill, who presented the 1,499-signature women’s suffrage petition in 1866.",
+      "catalyst": "While Parliament prepared to widen male votes in 1867, Victorian women remained completely barred from Westminster ballots.",
+      "turningPoint": "MP **John Stuart Mill** presented **1,499 signatures** in 1866, and **Lydia Becker** enrolled Manchester ratepayer Lily Maxwell.",
+      "impact": "Although MPs rejected parliamentary votes, unmarried women ratepayers won local municipal votes in **1869**.",
+      "bridgeToNext": "Three decades of scattered town clubs finally merged into one national constitutional union.",
+      "keyAgents": [
+        "Lydia Becker"
+      ],
+      "keyTerms": [
+        {
+          "term": "Petition",
+          "definition": "Signed formal appeal asking Parliament to change the law."
+        },
+        {
+          "term": "Municipal Vote",
+          "definition": "Right to vote in local town council elections, won by women ratepayers in 1869."
+        }
+      ],
+      "num": 11,
+      "enquiryQuestion": "Why did the Votes for Women movement split into Suffragists and Suffragettes?"
+    },
+    {
+      "id": "aor_ms_12",
+      "era": "part_3",
+      "date": "1897",
+      "shortDate": "1897",
+      "shortTitle": "Fawcett Founds the NUWSS",
+      "title": "Seventeen Societies Unite Under Millicent Fawcett",
+      "specTag": "Enquiry 5 • Constitutional Suffragists",
+      "lessonIndex": 4,
+      "stageNum": 2,
+      "imageUrl": "/images/age_of_revolutions/ki_millicent_fawcett.jpg",
+      "imageCaption": "Millicent Fawcett, calm leader of the constitutional National Union of Women’s Suffrage Societies.",
+      "catalyst": "Thirty years of separate regional clubs had left suffrage bills easy for hostile MPs to talk out.",
+      "turningPoint": "In **1897**, **Millicent Fawcett** united seventeen groups into the **NUWSS** using lawful speeches, pamphlets, and lobbying.",
+      "impact": "Peaceful **Suffragists** built cross-party respect and grew beyond 50,000 members by 1914.",
+      "bridgeToNext": "Yet zero bills passed—convincing impatient Manchester campaigners that polite words were failing.",
+      "keyAgents": [
+        "Millicent Fawcett"
+      ],
+      "keyTerms": [
+        {
+          "term": "NUWSS",
+          "definition": "National Union of Women’s Suffrage Societies, founded in 1897 for peaceful campaigning."
+        },
+        {
+          "term": "Suffragist",
+          "definition": "Campaigner seeking women’s votes strictly through lawful, peaceful persuasion."
+        }
+      ],
+      "num": 12,
+      "enquiryQuestion": "Why did the Votes for Women movement split into Suffragists and Suffragettes?"
+    },
+    {
+      "id": "aor_ms_13",
+      "era": "part_3",
+      "date": "10 October 1903",
+      "shortDate": "Oct 1903",
+      "shortTitle": "Pankhursts Launch the WSPU",
+      "title": "“Deeds, Not Words”: Birth of the Militant WSPU",
+      "specTag": "Enquiry 5 • Militant Split",
+      "lessonIndex": 4,
+      "stageNum": 3,
+      "imageUrl": "/images/age_of_revolutions/l05_b3_kenney_pankhurst_1906.jpg",
+      "imageCaption": "Mill worker Annie Kenney and Christabel Pankhurst holding a Votes for Women banner.",
+      "catalyst": "Forty years of polite petitions had failed to pass a single Westminster women’s suffrage law.",
+      "turningPoint": "On **10 October 1903**, **Emmeline Pankhurst** founded the women-only **WSPU** in Manchester crying **“Deeds, not words.”**",
+      "impact": "When **Annie Kenney** and Christabel Pankhurst were jailed in 1905, newspapers branded them **Suffragettes**.",
+      "bridgeToNext": "Before turning to arson, the WSPU filled London’s streets with giant public pageants.",
+      "keyAgents": [
+        "Emmeline Pankhurst"
+      ],
+      "keyTerms": [
+        {
+          "term": "WSPU",
+          "definition": "Women’s Social and Political Union, founded by the Pankhursts in October 1903."
+        },
+        {
+          "term": "Suffragette",
+          "definition": "Press nickname adopted by militant WSPU campaigners demanding rapid action."
+        }
+      ],
+      "num": 13,
+      "enquiryQuestion": "Why did the Votes for Women movement split into Suffragists and Suffragettes?"
+    },
+    {
+      "id": "aor_ms_14",
+      "era": "part_3",
+      "date": "1908 – Nov 1910",
+      "shortDate": "1908–1910",
+      "shortTitle": "Women’s Sunday & Black Friday",
+      "title": "Hyde Park Banners, Princess Sophia & Black Friday",
+      "specTag": "Enquiry 5 • Pageantry & Betrayal",
+      "lessonIndex": 4,
+      "stageNum": 5,
+      "imageUrl": "/images/age_of_revolutions/l05_b5_black_friday_1910.jpg",
+      "imageCaption": "Police scuffling with Suffragette marchers outside Parliament on Black Friday, 18 November 1910.",
+      "mapUrl": "/images/age_of_revolutions/maps/aor_map_l5_suffrage_campaigns_britain_1866_1910.svg",
+      "mapCaption": "Reference Map: British suffrage strongholds from Manchester to London (1866–1910).",
+      "catalyst": "In June 1908, **Women’s Sunday** drew half a million to Hyde Park alongside **Princess Sophia Duleep Singh**.",
+      "turningPoint": "When PM **Asquith** dropped the 1910 Conciliation Bill, police battered marchers on **Black Friday** (18 Nov 1910).",
+      "impact": "Betrayed by ministers, WSPU leaders abandoned peaceful truces and escalated direct militancy.",
+      "bridgeToNext": "From 1911, protests shifted toward census boycotts, window-smashing, and prison hunger strikes.",
+      "keyAgents": [
+        "Princess Sophia Duleep Singh",
+        "Emmeline Pankhurst"
+      ],
+      "keyTerms": [
+        {
+          "term": "Black Friday",
+          "definition": "18 November 1910 protest at Westminster where police assaulted women demonstrators."
+        },
+        {
+          "term": "Conciliation Bill",
+          "definition": "1910 cross-party compromise bill that Prime Minister Asquith blocked."
+        }
+      ],
+      "num": 14,
+      "enquiryQuestion": "Why did the Votes for Women movement split into Suffragists and Suffragettes?"
+    },
+    {
+      "id": "aor_ms_15",
+      "era": "part_4",
+      "date": "1909 – April 1911",
+      "shortDate": "1909–1911",
+      "shortTitle": "Hunger Strikes & Census Boycott",
+      "title": "Holloway Hunger Strikes & the 1911 Census Boycott",
+      "specTag": "Enquiry 6 • Civil Disobedience",
+      "lessonIndex": 5,
+      "stageNum": 1,
+      "imageUrl": "/images/age_of_revolutions/l06_b1_census_boycott_1911.jpg",
+      "imageCaption": "Suffragettes refusing to be counted during the 2 April 1911 Census Boycott.",
+      "catalyst": "Denied political-prisoner status in Holloway Jail, **Marion Wallace Dunlop** refused food in July 1909.",
+      "turningPoint": "On **2 April 1911**, thousands staged the **Census Boycott**—“No vote, no census!”—while prisons began **force-feeding** hunger strikers.",
+      "impact": "Horrific rubber feeding-tube stories shocked many British families and turned jailed Suffragettes into living symbols.",
+      "bridgeToNext": "Fearing deaths inside prison walls, Parliament passed a harsh new licensing law.",
+      "keyAgents": [
+        "Emmeline Pankhurst",
+        "Edith Garrud"
+      ],
+      "keyTerms": [
+        {
+          "term": "Hunger Strike",
+          "definition": "Refusal to eat in jail to demand political-prisoner rights."
+        },
+        {
+          "term": "Census Boycott",
+          "definition": "April 1911 protest in which women evaded the national population count."
+        }
+      ],
+      "num": 15,
+      "enquiryQuestion": "Did Suffragette militancy help or harm the fight for the vote?"
+    },
+    {
+      "id": "aor_ms_16",
+      "era": "part_4",
+      "date": "April 1913",
+      "shortDate": "Apr 1913",
+      "shortTitle": "The Cat and Mouse Act",
+      "title": "Temporary Licences & Edith Garrud’s “Bodyguard”",
+      "specTag": "Enquiry 6 • State Crackdown",
+      "lessonIndex": 5,
+      "stageNum": 3,
+      "imageUrl": "/images/age_of_revolutions/l06_b3_cat_and_mouse_poster_1914.jpg",
+      "imageCaption": "1914 WSPU poster condemning the Cat and Mouse Act.",
+      "mapUrl": "/images/age_of_revolutions/maps/aor_map_l6_militancy_1909_1914.svg",
+      "mapCaption": "Reference Map: Suffragette militancy, prisons, and Epsom Derby across Britain (1909–1914).",
+      "catalyst": "Forced feeding triggered intense public disgust and threatened to create fatal prison martyrs.",
+      "turningPoint": "MPs passed the **April 1913 Cat and Mouse Act**, freeing starving prisoners until healthy enough for rearrest.",
+      "impact": "**Edith Garrud** trained a jiu-jitsu **Bodyguard** to shield hunted leaders as WSPU arson attacks deepened public backlash.",
+      "bridgeToNext": "Two months later, a dramatic tragedy at Epsom Downs stunned the nation.",
+      "keyAgents": [
+        "Edith Garrud",
+        "Emmeline Pankhurst"
+      ],
+      "keyTerms": [
+        {
+          "term": "Cat and Mouse Act",
+          "definition": "1913 law releasing weakened hunger strikers temporarily only to rearrest them later."
+        },
+        {
+          "term": "Bodyguard",
+          "definition": "Thirty-woman WSPU protection squad trained in martial arts by Edith Garrud."
+        }
+      ],
+      "num": 16,
+      "enquiryQuestion": "Did Suffragette militancy help or harm the fight for the vote?"
+    },
+    {
+      "id": "aor_ms_17",
+      "era": "part_4",
+      "date": "4 June 1913",
+      "shortDate": "4 Jun 1913",
+      "shortTitle": "Emily Davison at the Derby",
+      "title": "Emily Wilding Davison Struck at the Epsom Derby",
+      "specTag": "Enquiry 6 • Martyrdom & Debate",
+      "lessonIndex": 5,
+      "stageNum": 4,
+      "imageUrl": "/images/age_of_revolutions/l06_b4_davison_funeral_1913.jpg",
+      "imageCaption": "Thousands of white-clad suffragettes marching through London for Emily Wilding Davison’s funeral (June 1913).",
+      "catalyst": "Enduring nine arrests and repeated force-feeding, veteran campaigner **Emily Wilding Davison** resolved to act publicly.",
+      "turningPoint": "On **4 June 1913**, Davison stepped beneath the rail at Epsom Derby into the path of King George V’s horse **Anmer**.",
+      "impact": "She died four days later; her vast London funeral won sympathy, though 1913–14 arson split public opinion.",
+      "bridgeToNext": "Within fourteen months, the outbreak of world war paused militant protests overnight.",
+      "keyAgents": [
+        "Emily Wilding Davison"
+      ],
+      "keyTerms": [
+        {
+          "term": "Epsom Derby",
+          "definition": "Famous royal horse race where Emily Wilding Davison suffered fatal injuries in June 1913."
+        },
+        {
+          "term": "Martyr",
+          "definition": "Person whose death or suffering inspires loyalty and attention for a cause."
+        }
+      ],
+      "num": 17,
+      "enquiryQuestion": "Did Suffragette militancy help or harm the fight for the vote?"
+    },
+    {
+      "id": "aor_ms_18",
+      "era": "part_4",
+      "date": "1914 – 1917",
+      "shortDate": "1914–1917",
+      "shortTitle": "War Truce & Canary Girls",
+      "title": "Wartime Factories, East London & the Soldiers’ Vote Crisis",
+      "specTag": "Enquiry 7 • War & Democracy",
+      "lessonIndex": 6,
+      "stageNum": 1,
+      "imageUrl": "/images/age_of_revolutions/l07_b1_canary_girls_1917.jpg",
+      "imageCaption": "British women munitions workers filling artillery shells during the First World War (IWM).",
+      "catalyst": "When war broke out in **August 1914**, NUWSS and WSPU leaders halted protests while millions of men left for the front.",
+      "turningPoint": "**Canary Girls** filled dangerous shells and **Sylvia Pankhurst** organised East London nurseries while soldiers’ war absences broke old voter rolls.",
+      "impact": "Needing a new **Soldier Bill** for returning troops, ministers could no longer exclude women from electoral reform.",
+      "bridgeToNext": "In February 1918, Parliament finally passed a landmark—yet unequal—franchise Act.",
+      "keyAgents": [
+        "Sylvia Pankhurst",
+        "Millicent Fawcett"
+      ],
+      "keyTerms": [
+        {
+          "term": "Canary Girls",
+          "definition": "Nickname for women munitions workers whose skin turned yellow handling toxic TNT."
+        },
+        {
+          "term": "Truce",
+          "definition": "August 1914 agreement pausing suffrage protests while Britain fought World War I."
+        }
+      ],
+      "num": 18,
+      "enquiryQuestion": "Why did women win partial votes in 1918 before gaining equal votes in 1928?"
+    },
+    {
+      "id": "aor_ms_19",
+      "era": "part_4",
+      "date": "6 Feb 1918 – Dec 1919",
+      "shortDate": "1918–1919",
+      "shortTitle": "1918 Act & Nancy Astor MP",
+      "title": "Votes at Thirty & the First Woman Sitting in Parliament",
+      "specTag": "Enquiry 7 • Partial Victory",
+      "lessonIndex": 6,
+      "stageNum": 3,
+      "imageUrl": "/images/age_of_revolutions/l07_b3_act_1918_document.jpg",
+      "imageCaption": "Official parchment of the 1918 Representation of the People Act.",
+      "catalyst": "Old 1884 laws left millions of returning soldiers and working women shut off the parliamentary register.",
+      "turningPoint": "The **6 February 1918 Act** enfranchised **8.4 million women aged 30+**, and **Nancy Astor** took her Commons seat in December 1919.",
+      "impact": "Women under thirty—especially young munitions workers—still remained excluded so male voters kept a majority.",
+      "bridgeToNext": "Campaigners spent ten calm post-war years pushing Westminster to close the age gap.",
+      "keyAgents": [
+        "Nancy Astor",
+        "Sylvia Pankhurst"
+      ],
+      "keyTerms": [
+        {
+          "term": "Representation of the People Act",
+          "definition": "February 1918 law granting parliamentary votes to men at 21 and qualifying women at 30."
+        },
+        {
+          "term": "Property Qualification",
+          "definition": "Rule requiring women to own or occupy property (or marry a property-holder) to vote in 1918."
+        }
+      ],
+      "num": 19,
+      "enquiryQuestion": "Why did women win partial votes in 1918 before gaining equal votes in 1928?"
+    },
+    {
+      "id": "aor_ms_20",
+      "era": "part_4",
+      "date": "2 July 1928",
+      "shortDate": "2 Jul 1928",
+      "shortTitle": "1928 Equal Franchise Act",
+      "title": "Every Woman Aged 21+ Wins Equal Parliamentary Votes",
+      "specTag": "Enquiry 7 • Equal Democracy",
+      "lessonIndex": 6,
+      "stageNum": 5,
+      "imageUrl": "/images/age_of_revolutions/l07_banner_equal_franchise_1928.jpg",
+      "imageCaption": "Celebrating equal voting rights for women aged 21 and over under the 1928 Equal Franchise Act.",
+      "mapUrl": "/images/age_of_revolutions/maps/aor_map_l7_war_1918_equal_vote_1928.svg",
+      "mapCaption": "Reference Map: Britain’s 1918–1928 road to equal adult franchise.",
+      "catalyst": "Ten years of calm voting by women after 1918 refuted old claims that female ballots would wreck politics.",
+      "turningPoint": "On **2 July 1928**, Parliament passed the **Equal Franchise Act**, weeks after **Emmeline Pankhurst** died.",
+      "impact": "Every woman aged **21 and over** gained identical voting rights to men, completing a 139-year struggle.",
+      "keyAgents": [
+        "Millicent Fawcett",
+        "Emmeline Pankhurst",
+        "Nancy Astor"
+      ],
+      "keyTerms": [
+        {
+          "term": "Equal Franchise Act (1928)",
+          "definition": "Law giving all British women aged 21 and over equal voting rights to men."
+        },
+        {
+          "term": "Adult Suffrage",
+          "definition": "Voting rights shared equally by all adult citizens regardless of wealth or sex."
+        }
+      ],
+      "num": 20,
+      "enquiryQuestion": "Why did women win partial votes in 1918 before gaining equal votes in 1928?"
+    }
+  ]
+}

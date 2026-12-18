@@ -18,17 +18,21 @@ const DATA_DIR = path.join(ROOT, 'data', 'timelines');
 const PUB_DIR = path.join(ROOT, 'public', 'data', 'timelines');
 
 const KS3_IDS = new Set([
+  'age_of_revolutions',
   'australia',
   'cold_war',
   'first_british_empire',
   'great_war',
   'great_war_part2',
   'industrialisation_and_empire',
+  'interwar_ww2',
   'medieval_england',
+  'medieval_world_connected',
   'monarchy_religion_power',
   'post_war_britain',
   'second_british_empire',
   'the_shoah',
+  'us_civil_rights',
   'water_and_sanitation',
 ]);
 

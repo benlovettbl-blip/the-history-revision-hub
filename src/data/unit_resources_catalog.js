@@ -2007,6 +2007,17 @@ export const UNIT_RESOURCES_CATALOG = {
       markSchemeHtmlUrl: '/units/interwar_ww2/retrieval_answers.html',
       markSchemePdfUrl: '/pdfs/interwar_ww2_retrieval_answer_key.pdf',
     },
+    literaryAnthology: {
+      title: 'Interwar Europe & World War II Literary Companion Anthology',
+      label: 'Literary Companion Anthology',
+      optionalBadge: 'OPTIONAL ANTHOLOGY',
+      pages: '8 Pages',
+      desc: 'Optional home reading & tutor-time anthology across all 6 voices (Rome 1922, Haile Selassie, Blitz Tube Shelters, Henry V & D-Day, Burma & Ulric Cross, Hiroshima) with UK audio QR codes, 18-Q Quiz & Guide.',
+      htmlUrl: '/units/interwar_ww2/literary_companion.html',
+      pdfUrl: '/pdfs/interwar_ww2_literary_companion.pdf',
+      downloadName: 'KS3_Interwar_and_WWII_Literary_Companion_Anthology.pdf',
+      printSpec: PRINT_SPEC_A3,
+    },
     eraAtlases: [
       {
         id: 'iww2_map_l1',
@@ -2104,6 +2115,17 @@ export const UNIT_RESOURCES_CATALOG = {
       printSpec: PRINT_SPEC_A3,
       markSchemeHtmlUrl: '/units/medieval_world_connected/retrieval_answers.html',
       markSchemePdfUrl: '/pdfs/medieval_world_connected_retrieval_answer_key.pdf',
+    },
+    literaryAnthology: {
+      title: 'The Medieval World Connected Literary Companion Anthology',
+      label: 'Literary Companion Anthology',
+      optionalBadge: 'OPTIONAL ANTHOLOGY',
+      pages: '8 Pages',
+      desc: 'Optional home reading & tutor-time anthology across all 6 voices (Lubna of Córdoba, Sindbad, Anna Komnene, Usama in Outremer, Mansa Musa, Ibn Battuta at Kilwa) with UK audio QR codes, 18-Q Quiz & Guide.',
+      htmlUrl: '/units/medieval_world_connected/literary_companion.html',
+      pdfUrl: '/pdfs/medieval_world_connected_literary_companion.pdf',
+      downloadName: 'KS3_Medieval_World_Connected_Literary_Companion_Anthology.pdf',
+      printSpec: PRINT_SPEC_A3,
     },
     eraAtlases: [
       {

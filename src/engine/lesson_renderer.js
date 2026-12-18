@@ -518,6 +518,9 @@ export function renderLesson(lesson) {
     if (Array.isArray(srcObj.model_answer) && srcObj.model_answer.length > 0) {
       return srcObj.model_answer.slice(0, 2).join(' ').trim();
     }
+    if (typeof srcObj.model === 'string' && srcObj.model.trim()) {
+      return srcObj.model.trim();
+    }
     const uObj = srcObj.utility_enquiry || srcObj.utilityEnquiry;
     if (uObj) {
       if (typeof uObj.answer === 'string' && uObj.answer.trim()) return uObj.answer.trim();
@@ -712,6 +715,12 @@ export function renderLesson(lesson) {
         ? lesson.cover_image
         : lesson.cover_image.image ||
         (Array.isArray(lesson.cover_image) ? lesson.cover_image[0] : '');
+  }
+  if (!heroImage && lesson.card_image) {
+    heroImage =
+      typeof lesson.card_image === 'string'
+        ? lesson.card_image
+        : lesson.card_image.image || lesson.card_image.url || '';
   }
 
   const isTrip =
@@ -1204,7 +1213,8 @@ export function renderLesson(lesson) {
         <span>Listen to Lesson</span>
       </button>`
     : '';
-  const stepIntoLink = !isKs2 && !isTrip ? getStepIntoForLesson(window.currentUnitId || unitId, lesson?.id) : null;
+  const rawStepIntoLink = !isTrip ? getStepIntoForLesson(window.currentUnitId || unitId, lesson?.id) : null;
+  const stepIntoLink = rawStepIntoLink && (!isKs2 || rawStepIntoLink.place?.ks2Safe === true) ? rawStepIntoLink : null;
   const heroStepIntoPillHtml = stepIntoLink
     ? `<button type="button" class="lesson-hero-inline-pill hh-hero-stepinto-pill no-print" onclick="event.stopPropagation(); window.hhOpenStepInto && window.hhOpenStepInto('${stepIntoLink.place.id}', { standIdx: ${stepIntoLink.standIdx}, backLabel: 'Back to Lesson' });" title="Launch interactive spatial location tour for this enquiry" style="border-color: rgba(245, 158, 11, 0.55); background: rgba(15, 23, 42, 0.88); color: #fef3c7;">
         <i class="fa-solid fa-location-dot" aria-hidden="true" style="color: #f59e0b;"></i>

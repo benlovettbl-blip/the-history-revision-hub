@@ -1,5 +1,4 @@
-// Auto-generated from data/interwar_ww2.json — DO NOT EDIT MANUALLY
-const unitData = {
+export default {
   "id": "interwar_ww2",
   "title": "Interwar Dictatorships & The Second World War (1919–1945)",
   "short_title": "Interwar Dictatorships & WWII",
@@ -25,7 +24,571 @@ const unitData = {
   "yearGroup": "Year 9",
   "year_group": "Year 9",
   "category": "Key Stage 3",
-  "guided_reading": true,
+  "guided_reading": [
+    {
+      "lesson_index": 0,
+      "lesson_id": "l1_collapse_of_democracy",
+      "lesson_label": "Enquiry 1",
+      "short_tab_title": "1. March on Rome",
+      "literary_mode": "storied_micro_history",
+      "provenance_tier": "storied_micro_history",
+      "source_type": "storied_micro_history",
+      "source_type_label": "True Historical Story · Rome (October 1922)",
+      "is_primary": false,
+      "is_adapted": false,
+      "book_title": "Ten Hours at the Palace: How Mussolini Took Rome Without a Battle (1922)",
+      "author": "HistoryStep · Grounded in October 1922 Italian Parliamentary & Press Records",
+      "provenance_note": "Original historical narrative grounded in October 1922 Italian cabinet minutes, railway dispatches at Civitavecchia, and contemporary accounts of the March on Rome.",
+      "author_context": "After the Great War, fragile democracies across Europe struggled with inflation, strikes, and bitter street violence. In October 1922, Benito Mussolini sent his armed Blackshirts toward Rome, gambling that nervous leaders would surrender rather than fight.",
+      "cover_image": "/images/interwar_ww2/l01_banner_march_on_rome_1922.jpg",
+      "cover_caption": "Armed Fascist Blackshirts parading through Rome after the October 1922 March on Rome forced King Victor Emmanuel III to hand power to Benito Mussolini.",
+      "vocabVault": [
+        {
+          "term": "Blackshirts",
+          "def": "Armed street militias of Benito Mussolini’s Fascist Party who attacked trade unions, newspapers, and rival politicians across Italy."
+        },
+        {
+          "term": "Civitavecchia",
+          "pronunciation": "chee-vee-tah-VEK-yah",
+          "def": "Coastal town north-west of Rome where heavy autumn rain stalled thousands of poorly armed Blackshirts in October 1922."
+        },
+        {
+          "term": "Martial Law",
+          "def": "Emergency military rule allowing soldiers to clear armed crowds and arrest rebels in place of ordinary civilian government."
+        },
+        {
+          "term": "Benito Mussolini",
+          "def": "Fascist leader who demanded power in 1922 and built Italy’s one-party dictatorship while Adolf Hitler watched closely from Germany."
+        }
+      ],
+      "extract": "Rain lashed the coast at Civitavecchia on the morning of 28 October 1922. Around twenty thousand soaked Blackshirts huddled beside stalled trains, short of food, blankets, and rifles. Loyal Italian soldiers held every bridge into Rome. At five that morning, Prime Minister Luigi Facta hurried into the royal palace with an urgent sheet of paper declaring martial law.\n\nAt first, King Victor Emmanuel III seemed ready to sign. Orders to defend the capital sped to police stations, and barbed wire coiled across Rome’s railway lines. Meanwhile, Benito Mussolini stayed safely three hundred miles north in Milan. He kept a suitcase packed beside the Swiss border in case his gamble collapsed.\n\nThen, within ten hesitant hours, the king changed his mind. Fearing civil war, royal advisers whispered that the army might disobey or tear Italy apart. At nine o’clock, Victor Emmanuel refused to sign the emergency decree. Facta’s elected government collapsed on the spot.\n\nBy the next afternoon, Mussolini stepped calmly off an overnight sleeping car in Rome, invited by the king himself to form a government. Five days later, smiling Blackshirts paraded past cheering elites who believed they could tame fascism inside Parliament. Across Europe, Adolf Hitler studied that bloodless takeover carefully. Democracies rarely fell to armies alone; frightened elites often opened the gates from within.",
+      "parent_discussion": [
+        {
+          "question": "Why were the Blackshirts outside Rome in deep trouble on the morning of 28 October 1922?",
+          "answer": "Heavy rain stalled their trains near Civitavecchia without proper food or rifles while loyal Italian troops guarded every road and bridge into Rome."
+        },
+        {
+          "question": "Why did Benito Mussolini stay in Milan with a suitcase near the Swiss border during the march?",
+          "answer": "He knew the army could easily crush his militias if King Victor Emmanuel III signed the martial law order, so he kept an escape route ready."
+        },
+        {
+          "question": "What crucial lesson did Adolf Hitler draw from King Victor Emmanuel III’s decision on 28 October 1922?",
+          "answer": "He saw that dictators could destroy democracy more easily when frightened royal advisers and politicians handed over power legally rather than fighting."
+        }
+      ],
+      "story_check": [
+        {
+          "question": "What emergency paper did Prime Minister Luigi Facta bring to King Victor Emmanuel III at five in the morning on 28 October 1922?",
+          "options": [
+            "A treaty dividing Ethiopia with Britain",
+            "A decree declaring martial law so the army could defend Rome",
+            "A trade deal for extra grain shipments from Milan",
+            "A peace offer signed by Adolf Hitler"
+          ],
+          "correctIndex": 1,
+          "feedback": "Correct — Facta urged the king to declare martial law and use loyal soldiers to stop the Blackshirts."
+        },
+        {
+          "question": "How did Benito Mussolini arrive in Rome once the king refused to sign the martial law decree?",
+          "options": [
+            "He led twenty thousand tanks through heavy gunfire",
+            "He sailed down the Tiber River disguised as a sailor",
+            "He stepped calmly off an overnight sleeping car after being invited to form a government",
+            "He escaped across the Swiss border before nightfall"
+          ],
+          "correctIndex": 2,
+          "feedback": "Exact match — once Victor Emmanuel III gave way, Mussolini travelled north-to-south in comfort by overnight train."
+        },
+        {
+          "question": "Why did European fascists study the 1922 March on Rome so closely afterwards?",
+          "options": [
+            "It showed how fragile democracies could fall when conservative elites invited dictators inside Parliament",
+            "It proved rural railway workers could defeat modern armies alone",
+            "It ended street violence across Europe for twenty years",
+            "It forced every Italian monarch out of Rome immediately"
+          ],
+          "correctIndex": 0,
+          "feedback": "Spot on — frightened elites opened the political gates from inside, giving Hitler a blueprint for 1933."
+        }
+      ],
+      "monday_cold_call": {
+        "question": "Why could the Italian army have stopped Mussolini on 28 October 1922, and what stopped them?",
+        "answer": "Loyal soldiers guarded Rome while soaked Blackshirts sat stalled without rifles at Civitavecchia, yet King Victor Emmanuel III feared civil war and refused to sign the martial law order."
+      },
+      "studio_audio": "/audio/reading/interwar_ww2/r0.mp3",
+      "studio_voice_label": "Studio Female Historian · Storied History",
+      "audio_file": "/audio/reading/interwar_ww2/r0.mp3"
+    },
+    {
+      "lesson_index": 1,
+      "lesson_id": "l2_appeasement_road_to_war",
+      "lesson_label": "Enquiry 2",
+      "short_tab_title": "2. Geneva Warning (1936)",
+      "literary_mode": "intimate_eyewitness",
+      "provenance_tier": "adapted_primary",
+      "source_type": "eyewitness_speech",
+      "source_type_label": "Archival Assembly Address · Geneva (30 June 1936)",
+      "is_primary": true,
+      "is_adapted": true,
+      "book_title": "“It Is Us Today”: Emperor Haile Selassie’s Warning at Geneva (June 1936)",
+      "author": "Emperor Haile Selassie I (1892–1975) · League of Nations Speech (Adapted)",
+      "provenance_note": "Key passages adapted cleanly for Year 9 readers from Emperor Haile Selassie I’s official 30 June 1936 address to the League of Nations Assembly in Geneva.",
+      "author_context": "In October 1935, Fascist Italy invaded Ethiopia using modern bombers and banned mustard gas. Standing alone before fifty nations in Geneva on 30 June 1936, Emperor Haile Selassie warned democracies that abandoning small nations to save peace would fail.",
+      "cover_image": "/images/interwar_ww2/l02_src_a_haile_selassie_geneva_1936.jpg",
+      "cover_caption": "Emperor Haile Selassie I addressing the League of Nations Assembly in Geneva, 30 June 1936, appealing against Fascist Italy’s chemical-warfare invasion of Ethiopia.",
+      "vocabVault": [
+        {
+          "term": "League of Nations",
+          "def": "International body created in 1919 in Geneva to keep peace by uniting member states against military aggression."
+        },
+        {
+          "term": "Collective Security",
+          "def": "Promise that if one country attacked a peaceful neighbour, all League members would stand together to stop the aggressor."
+        },
+        {
+          "term": "Geneva",
+          "def": "Swiss city hosting the League of Nations Assembly hall where delegates debated crises from Manchuria to Ethiopia."
+        },
+        {
+          "term": "Appeasement",
+          "def": "Policy of giving way to a dictator’s demands in hopes of avoiding a wider European war."
+        }
+      ],
+      "extract": "Silence fell across the great hall in Geneva on 30 June 1936 as a small, dignified figure climbed the steps to the speaker’s desk. Italian journalists in the balcony shouted jeers and blew whistles until Swiss police dragged them away. Emperor Haile Selassie I waited calmly in his dark cloak. He adjusted his notes and began to speak for a nation left to fight alone since Italy’s 1935 invasion.\n\n“I, Haile Selassie I, Emperor of Ethiopia, am here today to claim that justice which is due to my people,” he told fifty watching governments. He described Italian bombers circling open villages. Pilots sprayed burning mustard gas across streams, pastures, and huts where families fetched water. For months, his troops fought modern tanks with outdated rifles, trusting the League of Nations to keep its word.\n\nYet Britain and France imposed only weak trade bans. Vital oil still flowed freely to Mussolini’s warships and planes. Now the emperor asked one question nobody could ignore: what remained of collective security if powerful states hid behind cautious excuses?\n\nHis closing warning echoed far beyond Switzerland. “God and history will remember your judgement,” Haile Selassie declared. “It is us today. It will be you tomorrow.” Within three years, Hitler swallowed Austria, carved up Czechoslovakia through appeasement, and dragged those hesitant powers into world war.",
+      "parent_discussion": [
+        {
+          "question": "Why did Italian journalists jeer and blow whistles before Haile Selassie even began speaking on 30 June 1936?",
+          "answer": "Fascist reporters tried to drown out Ethiopia’s emperor so delegates would ignore proof of Italy’s illegal invasion and use of mustard gas."
+        },
+        {
+          "question": "How did Britain and France’s weak response hurt Ethiopia in 1935 and 1936?",
+          "answer": "They kept oil flowing to Mussolini’s planes and warships under weak sanctions rather than enforcing full collective security."
+        },
+        {
+          "question": "What did Haile Selassie mean by telling the Assembly, “It is us today. It will be you tomorrow”?",
+          "answer": "He warned that appeasing one dictator’s aggression only encourages dictators to target bigger European nations next."
+        }
+      ],
+      "story_check": [
+        {
+          "question": "What banned weapon did Haile Selassie tell Geneva delegates Italian planes had sprayed over Ethiopian streams and villages?",
+          "options": [
+            "Nuclear fallout",
+            "Mustard gas",
+            "Sea mines",
+            "V-2 rockets"
+          ],
+          "correctIndex": 1,
+          "feedback": "Correct — he gave direct evidence of Italian bombers spraying poison mustard gas on civilians and livestock."
+        },
+        {
+          "question": "Why did the League of Nations trade ban fail to stop Mussolini’s bombers and warships in 1935–1936?",
+          "options": [
+            "Britain and France left vital oil supplies flowing freely",
+            "Ethiopia refused to sign any League papers",
+            "Geneva’s Assembly was closed for two years",
+            "Mussolini bought fuel only from South America"
+          ],
+          "correctIndex": 0,
+          "feedback": "Exact match — without an oil ban, Mussolini’s air force and navy carried on the invasion unchecked."
+        },
+        {
+          "question": "Within three years of Haile Selassie’s 1936 warning, which chain of events proved him right?",
+          "options": [
+            "Italy returned Ethiopia and dissolved its army",
+            "The League banned every European air force",
+            "Hitler seized Austria, broke up Czechoslovakia through appeasement, and triggered world war",
+            "Britain signed a permanent military alliance with Mussolini"
+          ],
+          "correctIndex": 2,
+          "feedback": "Spot on — failing to stop Mussolini convinced Hitler that Britain and France would back down again over Austria and Czechoslovakia."
+        }
+      ],
+      "monday_cold_call": {
+        "question": "Why does Haile Selassie’s 1936 speech “It is us today. It will be you tomorrow” mark a turning point before 1939?",
+        "answer": "When Britain and France failed to stop Mussolini’s gas invasion in Ethiopia, Hitler saw that collective security had collapsed and appeasement could be pushed further."
+      },
+      "studio_audio": "/audio/reading/interwar_ww2/r1.mp3",
+      "studio_voice_label": "Studio Male Historian · Archival Reading",
+      "audio_file": "/audio/reading/interwar_ww2/r1.mp3"
+    },
+    {
+      "lesson_index": 2,
+      "lesson_id": "l3_1940_survival_and_blitz",
+      "lesson_label": "Enquiry 3",
+      "short_tab_title": "3. Voices Underground (1940)",
+      "literary_mode": "storied_micro_history",
+      "provenance_tier": "storied_micro_history",
+      "source_type": "storied_micro_history",
+      "source_type_label": "True Historical Story · London Blitz (Autumn 1940)",
+      "is_primary": false,
+      "is_adapted": false,
+      "book_title": "“This Is London”: Edward R. Murrow on the Underground Platforms (1940)",
+      "author": "HistoryStep · Grounded in 1940 CBS Broadcast Scripts & Mass Observation Logs",
+      "provenance_note": "Original historical narrative grounded in American broadcaster Edward R. Murrow’s 1940 London scripts and Mass Observation civilian diaries from Tube shelters.",
+      "author_context": "In September 1940, German bombers switched to night raids against British cities during the Blitz. American broadcaster Edward R. Murrow walked London’s streets and Underground stations with a handheld microphone so millions across the Atlantic could hear ordinary Londoners endure.",
+      "cover_image": "/images/interwar_ww2/l03_banner_tube_shelter_1940.jpg",
+      "cover_caption": "Londoners sleeping side by side along an Underground station platform in late 1940 while Luftwaffe night bombers roared above the streets.",
+      "vocabVault": [
+        {
+          "term": "Edward R. Murrow",
+          "def": "American radio journalist in London whose live 1940 broadcasts brought the sounds of sirens and Tube shelters into US homes."
+        },
+        {
+          "term": "The Blitz",
+          "def": "Sustained German night bombing campaign against London, Coventry, and British ports between September 1940 and May 1941."
+        },
+        {
+          "term": "Aldwych",
+          "pronunciation": "AWLD-wich",
+          "def": "Deep central London Underground station closed to trains in 1940 and used nightly by thousands of shelterers."
+        },
+        {
+          "term": "Mass Observation",
+          "def": "Wartime project collecting candid diaries from ordinary British citizens recording fear, humour, and morale."
+        }
+      ],
+      "extract": "Red evening light hung over London’s docks as air-raid sirens began their long rising wail. Above darkened rooftops, bright searchlight beams swept across low autumn cloud. American reporter Edward R. Murrow knelt on cold pavement stones with a silver microphone close to the ground. Listeners across New York could hear hurrying footsteps and roaring engines before the first bombs fell.\n\nDown the steep escalators of stations like Aldwych, whole families staked out narrow strips of concrete with rolled woollen blankets and tin flasks of tea. At first, officials tried locking station gates against shelterers. Determined Londoners simply bought penny platform tickets every afternoon and quietly stayed put until dawn.\n\nWalking between rows of sleeping children, Murrow recorded what glowing propaganda posters left out. Nobody cheered; many looked hollow-eyed and grey with tiredness. Yet beside dim platform lights, neighbours shared boiled sweets and knitted warm socks. By seven each morning, tired shopkeepers were sweeping shattered glass cleanly from bombed doorways.\n\nIn Mass Observation diaries, mothers admitted their knees shook whenever heavy German bombers droned overhead. Still, as Murrow told millions of American listeners that autumn, Londoners steadily proved Nazi planners wrong. Night bombing spread terrible grief and ruined whole streets, yet it never broke Britain’s quiet resolve to endure.",
+      "parent_discussion": [
+        {
+          "question": "How did ordinary Londoners get past officials who first tried to bar families from sleeping in Tube stations in 1940?",
+          "answer": "People simply bought cheap penny platform tickets every afternoon and stayed underground beside the rails until morning."
+        },
+        {
+          "question": "What difference does Edward R. Murrow’s reporting and Mass Observation show between official propaganda posters and real life?",
+          "answer": "Posters showed only cheerful smiles, whereas real Londoners felt tired and frightened yet still swept glass and opened shops each morning."
+        },
+        {
+          "question": "Why did Murrow’s live broadcasts from bombed streets matter so much outside Britain in 1940?",
+          "answer": "Hearing real sirens and footsteps in London helped convince millions of Americans that Britain was still fighting hard rather than surrendering."
+        }
+      ],
+      "story_check": [
+        {
+          "question": "Why did Edward R. Murrow hold his silver microphone close to London’s pavement stones before speaking?",
+          "options": [
+            "So New York radio listeners could hear hurrying footsteps as air-raid sirens started",
+            "To test whether Underground trains were still running upstairs",
+            "Because Bletchley Park coded all reporters’ scripts in Morse",
+            "To measure bomb craters for Churchill’s Dowding System"
+          ],
+          "correctIndex": 0,
+          "feedback": "Correct — Murrow used real street sounds so listeners across the Atlantic felt London’s blackout firsthand."
+        },
+        {
+          "question": "How did London families first enter closed Tube shelters such as Aldwych before bunks were installed?",
+          "options": [
+            "They waited for Mass Observation officers to unlock doors",
+            "They bought penny platform tickets every afternoon and stayed put",
+            "They used special BBC press passes",
+            "They travelled only after midnight bombs stopped"
+          ],
+          "correctIndex": 1,
+          "feedback": "Exact match — buying penny tickets turned public transport into makeshift community shelters."
+        },
+        {
+          "question": "What do Mass Observation diaries reveal alongside Murrow’s 1940 broadcasts?",
+          "options": [
+            "Londoners felt zero fear throughout the eight-month Blitz",
+            "German night raids forced Parliament out of Britain",
+            "Ordinary families admitted fear and exhaustion yet refused to collapse",
+            "Every London shop stayed bolted until 1945"
+          ],
+          "correctIndex": 2,
+          "feedback": "Spot on — real morale meant carrying on despite genuine fear and grief, not pretending bombs were harmless."
+        }
+      ],
+      "monday_cold_call": {
+        "question": "Why was the “Blitz Spirit” real resilience rather than fearless cheerfulness, according to Murrow and Mass Observation?",
+        "answer": "Londoners admitted shaking with fear and exhaustion on Aldwych platforms yet carried on working and sweeping shattered glass every morning."
+      },
+      "studio_audio": "/audio/reading/interwar_ww2/r2.mp3",
+      "studio_voice_label": "Studio Female Historian · Storied History",
+      "audio_file": "/audio/reading/interwar_ww2/r2.mp3"
+    },
+    {
+      "lesson_index": 3,
+      "lesson_id": "l4_global_turning_points",
+      "lesson_label": "Enquiry 4",
+      "short_tab_title": "4. Henry V & D-Day (1944)",
+      "literary_mode": "verbatim_literature",
+      "provenance_tier": "verbatim_literature",
+      "source_type": "verbatim_literature",
+      "source_type_label": "Classic Historical Drama · Public Domain (1599)",
+      "is_primary": true,
+      "is_adapted": false,
+      "book_title": "“Once More Unto the Breach”: Shakespeare’s Henry V in 1944 Britain",
+      "author": "William Shakespeare (1564–1616) · Henry V, Act III, Scene 1 (1599)",
+      "provenance_note": "Verbatim public-domain excerpt from William Shakespeare’s Henry V (1599), set at the siege of Harfleur in Normandy—filmed by Laurence Olivier in 1944 as Allied forces crossed to the same French coast on D-Day.",
+      "author_context": "During the Second World War, Britain’s Ministry of Information funded Laurence Olivier’s film of Shakespeare’s Henry V, released in 1944 as Allied armies prepared for Operation Overlord in Normandy—the very French coast where Shakespeare set his famous 1599 speech.",
+      "cover_image": "/images/interwar_ww2/l04_b4_dday_normandy_1944.jpg",
+      "cover_caption": "Allied landing craft troops wading ashore under German fire on Normandy’s beaches on D-Day, 6 June 1944 (Imperial War Museum / US National Archives).",
+      "vocabVault": [
+        {
+          "term": "Operation Overlord",
+          "def": "Allied invasion of Nazi-occupied northern France launched across Normandy beaches on 6 June 1944 (D-Day)."
+        },
+        {
+          "term": "Normandy",
+          "def": "Coastal region of northern France, setting of both medieval Harfleur in Shakespeare’s play and the 1944 D-Day landings."
+        },
+        {
+          "term": "Breach",
+          "def": "Gap smashed open in a stone fortress wall or coastal defence line for attacking soldiers to charge through."
+        },
+        {
+          "term": "Sinews",
+          "def": "Tough cords joining muscle to bone—used by Shakespeare to urge soldiers to summon every ounce of nerve and strength."
+        }
+      ],
+      "extract": "In early June 1944, Allied landing craft churned through rough grey waves toward five guarded beaches along Normandy. Across Britain, radio crews and wartime cinemas turned back over three centuries to William Shakespeare. Set on that exact same northern French coast at the siege of Harfleur in 1599, Henry V urged outnumbered English troops to steady their nerves before charging straight into danger.\n\n<div class=\"reading-stanza\">Once more unto the breach, dear friends, once more;<br>Or close the wall up with our English dead.<br>In peace there’s nothing so becomes a man<br>As modest stillness and humility.<br>But when the blast of war blows in our ears,<br>Then imitate the action of the tiger.<br>Stiffen the sinews, summon up the blood,<br>Disguise fair nature with hard-favour’d rage.<br>Then lend the eye a terrible aspect.</div>\n\nWhen General Eisenhower launched Operation Overlord on 6 June 1944, Allied troops waded past concrete bunkers and steel mines rather than medieval stone walls. Meanwhile, Soviet and North African victories had stretched German armies to breaking point. British audiences watching the new film heard a sharp truth inside Shakespeare’s famous words. Quiet everyday citizens rarely wished for battle. Only extreme danger forced ordinary families across Britain to gather fierce courage together until Nazi rule in Western Europe finally collapsed.",
+      "parent_discussion": [
+        {
+          "question": "Why did Britain’s wartime government back a film of Shakespeare’s 1599 play Henry V in 1944?",
+          "answer": "Its Normandy setting and call to stand together during invasion matched Operation Overlord and boosted home-front morale in 1944."
+        },
+        {
+          "question": "How does Shakespeare contrast peacetime behaviour with wartime duty inside these lines?",
+          "answer": "He says peace calls for modest stillness and humility, whereas war forces ordinary people to stiffen their nerve and act like tigers."
+        },
+        {
+          "question": "What changed between the wooden ships of Harfleur in 1599 and the Normandy beaches of 6 June 1944?",
+          "answer": "Soldiers in 1944 waded off motorised landing craft under machine-gun and artillery fire to liberate Nazi-occupied Europe alongside Soviet and American allies."
+        }
+      ],
+      "story_check": [
+        {
+          "question": "Which French coastal region links Shakespeare’s Harfleur scene from 1599 with General Eisenhower’s D-Day landings on 6 June 1944?",
+          "options": [
+            "The Alps",
+            "Normandy",
+            "Dunkirk’s Belgian frontier",
+            "North Africa’s desert road"
+          ],
+          "correctIndex": 1,
+          "feedback": "Correct — Harfleur sits along the Normandy coastline where Allied armies opened Western Europe’s second front in June 1944."
+        },
+        {
+          "question": "According to Henry V’s opening contrast, what quality suits ordinary people best during peacetime?",
+          "options": [
+            "Hard-favoured rage and fierceness",
+            "Modest stillness and humility",
+            "Charging every stone breach",
+            "Building coastal barriers"
+          ],
+          "correctIndex": 1,
+          "feedback": "Exact match — Shakespeare treats war as an unwelcome emergency that interrupts quiet everyday decency."
+        },
+        {
+          "question": "Why did Allied victory in Europe require D-Day in June 1944 alongside Stalingrad and El Alamein?",
+          "options": [
+            "Normandy reopened a full Western Front to split German armies fighting Soviet forces in the east",
+            "Hitler signed peace before troops reached the beach",
+            "D-Day happened without American or Canadian units",
+            "It ended the Pacific War within three weeks"
+          ],
+          "correctIndex": 0,
+          "feedback": "Spot on — combined pressure across Russia, North Africa, the Atlantic, and Normandy broke German military power."
+        }
+      ],
+      "monday_cold_call": {
+        "question": "Why did lines written in 1599 resonate so sharply in Britain during Operation Overlord in June 1944?",
+        "answer": "Shakespeare’s Normandy speech captured the tension of ordinary quiet citizens forced to cross rough Channel waters into enemy fire to defeat Nazi tyranny."
+      },
+      "studio_audio": "/audio/reading/interwar_ww2/r3.mp3",
+      "studio_voice_label": "Studio Male Historian · Classic Literature",
+      "audio_file": "/audio/reading/interwar_ww2/r3.mp3"
+    },
+    {
+      "lesson_index": 4,
+      "lesson_id": "l5_empire_commonwealth_victory",
+      "lesson_label": "Enquiry 5",
+      "short_tab_title": "5. Forgotten Army & Skies (1944)",
+      "literary_mode": "storied_micro_history",
+      "provenance_tier": "storied_micro_history",
+      "source_type": "storied_micro_history",
+      "source_type_label": "True Historical Story · Burma & RAF Skies (1944)",
+      "is_primary": false,
+      "is_adapted": false,
+      "book_title": "Monsoon Ridge & Night Wings: India’s Fourteenth Army & Ulric Cross (1944)",
+      "author": "HistoryStep · Grounded in Fourteenth Army War Diaries & RAF Records",
+      "provenance_note": "Original narrative grounded in Fourteenth Army war diaries from Kohima and Imphal (1944) alongside RAF Pathfinder logbooks of Trinidadian navigator Ulric Cross.",
+      "author_context": "British history books long called the diverse soldiers fighting in Burma’s jungles the “Forgotten Army,” yet over two million Indian troops, West and East African brigades, and Caribbean airmen like Trinidad’s Ulric Cross helped save Britain and win the war.",
+      "cover_image": "/images/interwar_ww2/l05_banner_indian_army_burma_1944.jpg",
+      "cover_caption": "Soldiers of the Indian Army advancing along flooded tracks in Burma during the 1944 monsoon offensive that turned the tide against Imperial Japan.",
+      "vocabVault": [
+        {
+          "term": "Fourteenth Army",
+          "def": "Allied land force in Burma combining Indian, African, British, and Gurkha soldiers, famously nicknamed the “Forgotten Army.”"
+        },
+        {
+          "term": "Kohima and Imphal",
+          "def": "Mountain towns on India’s eastern border where Indian and British troops broke Japan’s 1944 advance in brutal monsoon mud."
+        },
+        {
+          "term": "Ulric Cross",
+          "def": "Black Trinidadian lawyer and RAF Pathfinder navigator who flew eighty hazardous night missions over Germany and won the Distinguished Flying Cross."
+        },
+        {
+          "term": "Decolonisation",
+          "def": "Post-1945 movement across Asia, Africa, and the Caribbean winning independence from European colonial empires."
+        }
+      ],
+      "extract": "Thick grey monsoon rain turned rugged mountain tracks around Kohima and Imphal into deep slippery mud in 1944. Soldiers of the Fourteenth Army hauled heavy ammunition boxes up steep jungle ridges. Wet leeches dropped from bamboo leaves, and malaria shook strong men with fierce shivering fever. More than seven in ten soldiers holding that frontline came from India. Brave West and East African brigades marched beside them across oceans and continents.\n\nTwelve thousand miles away above blackened German railways, Trinidadian navigator Ulric Cross watched glowing brass compasses inside an RAF Mosquito bomber. Every night flight risked bursting anti-aircraft fire and frozen oxygen hoses. Cross completed eighty dangerous Pathfinder missions guiding Allied bombers through pitch darkness. His steady courage earned him the Distinguished Flying Cross.\n\nMeanwhile on British airbases, Barbadian-born radar mechanic Lilian Bader kept sensitive instruments working around the clock. Together, colonial volunteers proved Britain’s wartime survival depended on every corner of its Empire.\n\nWhen Japanese armies finally retreated from Burma, veterans knew they had shielded India from invasion. Yet inside Bengal, terrible 1943 famine shortages had shaken faith in London’s rule. Having risked their lives for Allied victory against fascism, soldiers returning to India, Trinidad, and West Africa after 1945 demanded freedom and decolonisation for themselves.",
+      "parent_discussion": [
+        {
+          "question": "Why is the name “Forgotten Army” misleading when we look closely at who actually fought at Kohima and Imphal in 1944?",
+          "answer": "Over seventy percent of the Fourteenth Army defending India’s border were Indian volunteers supported by African brigades, not just British regiments."
+        },
+        {
+          "question": "What dangers did Trinidadian RAF navigator Ulric Cross face during his eighty night missions over Germany?",
+          "answer": "He guided Pathfinder Mosquito bombers in total darkness through German anti-aircraft flak and freezing high-altitude air."
+        },
+        {
+          "question": "How did war service and tragedies like the 1943 Bengal Famine push colonies toward decolonisation after 1945?",
+          "answer": "Colonial soldiers proved they could defeat major armies for freedom while seeing British wartime failures up close, strengthening demands for independence."
+        }
+      ],
+      "story_check": [
+        {
+          "question": "Roughly what share of the Fourteenth Army holding Kohima and Imphal against Japan in 1944 came from India?",
+          "options": [
+            "Less than one in ten",
+            "More than seven in ten soldiers",
+            "Only coastal naval officers",
+            "None until 1945"
+          ],
+          "correctIndex": 1,
+          "feedback": "Correct — around two and a half million Indian volunteers formed the largest volunteer army in world history."
+        },
+        {
+          "question": "Which Caribbean-born RAF officer flew eighty Pathfinder missions over Germany and won the Distinguished Flying Cross?",
+          "options": [
+            "Lilian Bader",
+            "Ulric Cross",
+            "Haile Selassie I",
+            "Edward R. Murrow"
+          ],
+          "correctIndex": 1,
+          "feedback": "Exact match — Ulric Cross from Trinidad became one of the most decorated West Indian flyers in the Royal Air Force."
+        },
+        {
+          "question": "Why did war victory in Burma and Europe speed up demands for decolonisation after 1945?",
+          "options": [
+            "Britain banned Commonwealth troops from returning home",
+            "Millions who had risked their lives fighting fascism insisted on governing their own nations",
+            "African brigades were barred from serving overseas",
+            "The Fourteenth Army stayed in Germany until 1960"
+          ],
+          "correctIndex": 1,
+          "feedback": "Spot on — having helped win global freedom, colonised peoples refused to go back to second-class rule."
+        }
+      ],
+      "monday_cold_call": {
+        "question": "Why can Britain’s Second World War victory only be understood as a global Commonwealth effort rather than an island story alone?",
+        "answer": "Indian soldiers formed over seventy percent of the Fourteenth Army at Kohima and Imphal while Caribbean volunteers like Ulric Cross and Lilian Bader kept vital RAF wings flying."
+      },
+      "studio_audio": "/audio/reading/interwar_ww2/r4.mp3",
+      "studio_voice_label": "Studio Male Historian · Storied History",
+      "audio_file": "/audio/reading/interwar_ww2/r4.mp3"
+    },
+    {
+      "lesson_index": 5,
+      "lesson_id": "l6_pacific_atomic_aftermath",
+      "lesson_label": "Enquiry 6",
+      "short_tab_title": "6. Hiroshima Morning (1945)",
+      "literary_mode": "storied_micro_history",
+      "provenance_tier": "storied_micro_history",
+      "source_type": "storied_micro_history",
+      "source_type_label": "True Historical Story · Hiroshima (6 August 1945)",
+      "is_primary": false,
+      "is_adapted": false,
+      "book_title": "A Flash Over the Rooftops: Thirteen-Year-Old Setsuko in Hiroshima (1945)",
+      "author": "HistoryStep · Grounded in Setsuko Thurlow’s Hibakusha Witness Accounts",
+      "provenance_note": "Original narrative grounded in the lifelong public witness of Setsuko Nakamura (later Setsuko Thurlow), a thirteen-year-old schoolgirl inside Hiroshima on 6 August 1945.",
+      "author_context": "At 8:15 on the warm Monday morning of 6 August 1945, the United States dropped the world’s first atomic bomb on Hiroshima. Thirteen-year-old Setsuko Nakamura was less than two kilometres from the blast, surviving to speak for hibakusha survivors worldwide.",
+      "cover_image": "/images/interwar_ww2/l06_b3_hiroshima_aftermath_1945.jpg",
+      "cover_caption": "Shattered concrete walls and charred rubble stretching across Hiroshima after the 6 August 1945 atomic blast.",
+      "vocabVault": [
+        {
+          "term": "Hiroshima",
+          "pronunciation": "hih-roh-SHEE-mah",
+          "def": "Japanese city struck by the first atomic bomb on 6 August 1945, killing tens of thousands instantly and tens of thousands later from radiation."
+        },
+        {
+          "term": "Hibakusha",
+          "pronunciation": "hee-bah-KOO-shah",
+          "def": "Japanese word meaning “explosion-affected people,” used for survivors of the Hiroshima and Nagasaki atomic bombs."
+        },
+        {
+          "term": "Setsuko Thurlow",
+          "pronunciation": "SET-soo-koh THUR-loh",
+          "def": "Hiroshima schoolgirl (née Nakamura) who survived the 1945 blast aged thirteen and spent decades campaigning against nuclear weapons."
+        },
+        {
+          "term": "Radiation",
+          "def": "Invisible deadly energy released by nuclear explosions that burned skin and caused fatal sickness weeks or years later."
+        }
+      ],
+      "extract": "Sunlight shimmered across Hiroshima’s seven rivers as thirteen-year-old Setsuko Nakamura stood neatly in line inside a wooden army headquarters less than two kilometres from the city centre. Like thousands of Japanese schoolchildren in August 1945, she had been drafted away from ordinary classrooms to help decode army messages. Through open windows, one lone American bomber buzzed high in the morning sky.\n\nAt 8:15, a blinding blue-white flash swallowed the room. Setsuko felt her body lifted straight off the wooden floor before heavy roof beams crashed down into total darkness. Trapped beneath splintered timber, she heard classmates crying faintly beside her. Someone pushed her shoulder from behind, whispering that sunlight still flickered through a narrow gap toward the street.\n\nCrawling out into smoke that tasted of ash, Setsuko thought night had fallen in the middle of morning. Ghostlike figures stumbled down shattered lanes, their burned skin hanging loose as fires roared across wooden houses.\n\nUsing torn curtains dipped in cold water, Setsuko helped wet the dry lips of wounded neighbours until dusk turned the riverbanks bright orange. More than a hundred thousand residents died in Hiroshima from the blast and lingering radiation. Survivors called hibakusha carried hidden scars for life, yet Setsuko dedicated her survival to warning the world against nuclear weapons.",
+      "parent_discussion": [
+        {
+          "question": "Why was thirteen-year-old Setsuko inside an army building instead of an ordinary school on 6 August 1945?",
+          "answer": "Japanese wartime leaders had drafted schoolchildren to support war work, including decoding military messages."
+        },
+        {
+          "question": "What immediate horror did Setsuko see once she crawled out of the collapsed timber at 8:15 that morning?",
+          "answer": "Thick smoke blocked the morning sun while badly burned survivors stumbled silently past burning wooden houses."
+        },
+        {
+          "question": "Why did hibakusha survivors like Setsuko Thurlow keep suffering long after August 1945, and what vow did she make?",
+          "answer": "Deadly radiation caused fatal illness for years afterwards, spurring her lifelong campaign to warn the world against nuclear weapons."
+        }
+      ],
+      "story_check": [
+        {
+          "question": "At what exact morning time on 6 August 1945 did the blinding blue-white flash strike Hiroshima?",
+          "options": [
+            "6:00 am",
+            "8:15 am",
+            "12:30 pm",
+            "9:45 pm"
+          ],
+          "correctIndex": 1,
+          "feedback": "Correct — the atomic bomb detonated over Hiroshima at 8:15 on the morning of 6 August 1945."
+        },
+        {
+          "question": "What Japanese term honours survivors who lived through the atomic blasts of Hiroshima and Nagasaki?",
+          "options": [
+            "Blackshirts",
+            "Pathfinders",
+            "Hibakusha",
+            "Appeasers"
+          ],
+          "correctIndex": 2,
+          "feedback": "Exact match — hibakusha means “explosion-affected people.”"
+        },
+        {
+          "question": "Why did atomic weapons transform world history after 1945 even more deeply than conventional bombing?",
+          "options": [
+            "A single bomb wiped out an entire city in seconds and left deadly radiation for years",
+            "Atomic bombs could only be dropped from ships",
+            "They ended war without injuring civilians",
+            "Every country destroyed all nuclear plans in September 1945"
+          ],
+          "correctIndex": 0,
+          "feedback": "Spot on — humanity entered the nuclear age, turning superpower rivalry into a struggle for global survival."
+        }
+      ],
+      "monday_cold_call": {
+        "question": "Why does Setsuko Thurlow’s eyewitness account of 6 August 1945 help historians judge the human cost of ending the Pacific War?",
+        "answer": "Her story places real children and hibakusha civilians alongside military plans, showing how one 8:15 am flash unleashed instant destruction and years of radiation sickness."
+      },
+      "studio_audio": "/audio/reading/interwar_ww2/r5.mp3",
+      "studio_voice_label": "Studio Female Historian · Storied History",
+      "audio_file": "/audio/reading/interwar_ww2/r5.mp3"
+    }
+  ],
   "lesson_reflection": {
     "prompt": "You have reached the end of this unit! Complete your Home Read-Aloud Passport, anchor dates, and target reflection on the outside back cover of your workbook.",
     "instructions": [
@@ -556,7 +1119,32 @@ const unitData = {
           "image_alt": "Adolf Hitler standing among conservative German cabinet ministers on 30 January 1933",
           "caption": "Hitler’s first cabinet on 30 January 1933: Conservative elites thought they had boxed Hitler into three Nazi seats, yet within eight weeks the Enabling Act ended democracy.",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Hitler never won a clear majority in a free vote. Yet right-wing leaders urged ageing President Hindenburg to name Hitler <strong>Chancellor</strong> on 30 January 1933. They boasted they could box him in, but misjudged his ruthlessness.</p><p class=\"prose-p\">Four weeks later, fire gutted the Reichstag hall. Hitler blamed communists and used crisis rules to jail rivals and close free papers. In March 1933, armed SA guards watched frightened members pass the <strong>Enabling Act</strong>, handing Hitler total rule.</p><p class=\"prose-p\">From Rome to Moscow and Berlin, dictators triumphed by turning slump, fear, and street force into one-party control.</p>",
-          "pair_bridge": "Elite miscalculation vs legal terror"
+          "pair_bridge": "Elite miscalculation vs legal terror",
+          "concept_widget": {
+            "layout": "matrix",
+            "placement": "post_stage_5",
+            "eyebrow": "Authoritarian Rule • 1919–1938",
+            "title": "Comparing Europe’s Three Interwar Dictatorships",
+            "cards": [
+              {
+                "badge": "Italy • 1922–25",
+                "title": "Benito Mussolini (Fascism)",
+                "summary": "Used Blackshirt street violence and the 1922 March on Rome to crush rivals and build one-party rule."
+              },
+              {
+                "badge": "USSR • 1928–38",
+                "title": "Joseph Stalin (Communism)",
+                "summary": "Drove rapid Five-Year Plans, forced collective farms, and ruled through Gulag camps and the Great Terror."
+              },
+              {
+                "badge": "Germany • 1929–33",
+                "title": "Adolf Hitler (Nazism)",
+                "summary": "Exploited the 1929 Slump and Versailles anger to seize total power via the March 1933 Enabling Act."
+              }
+            ],
+            "discussion_prompt": "How did the 1929 Wall Street Crash help dictators persuade ordinary voters to abandon fragile democracies?",
+            "prose_hash": "32beb2918b02"
+          }
         }
       ],
       "sources": [
@@ -1970,7 +2558,40 @@ const unitData = {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> At dawn on 1 September 1939, German tanks and bombers stormed into <strong>Poland</strong>. Chamberlain waited two tense days hoping Mussolini might still broker talks, while MPs in Westminster demanded action. On Sunday 3 September, Chamberlain’s quiet radio broadcast told families that Britain was at war.</p><p class=\"prose-p\">Historians still debate those years. Early critics branded appeasers “Guilty Men” who abandoned allies and fed Hitler’s nerve. Later writers point to Britain’s empty factories, slow Dominions, and finished <strong>radar chain</strong> by 1940, keeping the judgement finely poised.</p>",
           "isReversed": false,
           "sources": [],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> At dawn on 1 September 1939, German tanks and bombers stormed into <strong>Poland</strong>. Chamberlain waited two tense days hoping Mussolini might still broker talks, while MPs in Westminster demanded action. On Sunday 3 September, Chamberlain’s quiet radio broadcast told families that Britain was at war.</p><p class=\"prose-p\">Historians still debate those years. Early critics branded appeasers “Guilty Men” who abandoned allies and fed Hitler’s nerve. Later writers point to Britain’s empty factories, slow Dominions, and finished <strong>radar chain</strong> by 1940, keeping the judgement finely poised.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> At dawn on 1 September 1939, German tanks and bombers stormed into <strong>Poland</strong>. Chamberlain waited two tense days hoping Mussolini might still broker talks, while MPs in Westminster demanded action. On Sunday 3 September, Chamberlain’s quiet radio broadcast told families that Britain was at war.</p><p class=\"prose-p\">Historians still debate those years. Early critics branded appeasers “Guilty Men” who abandoned allies and fed Hitler’s nerve. Later writers point to Britain’s empty factories, slow Dominions, and finished <strong>radar chain</strong> by 1940, keeping the judgement finely poised.</p>",
+          "concept_widget": {
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Road to War • 1935–1939",
+            "title": "How Appeasement Unravelled Step by Step Into World War",
+            "nodes": [
+              {
+                "date": "1935–1936",
+                "title": "Abyssinia & Rhineland",
+                "detail": "Britain and France failed to halt Mussolini in Ethiopia or Hitler’s troops entering the Rhineland.",
+                "hinge": "Dictators concluded democracies would not fight."
+              },
+              {
+                "date": "1937–Mar 1938",
+                "title": "Guernica & Anschluss",
+                "detail": "Bombing Guernica terrified British voters; Hitler absorbed Austria unopposed.",
+                "hinge": "Fear of air raids fuelled appeasement at Munich."
+              },
+              {
+                "date": "Sept 1938–Mar 1939",
+                "title": "Munich & Prague",
+                "detail": "Chamberlain ceded the Sudetenland; six months later Hitler seized all of Czechoslovakia.",
+                "hinge": "Proved Hitler sought conquest, not fair borders."
+              },
+              {
+                "date": "Aug–Sept 1939",
+                "title": "Nazi–Soviet Pact & Poland",
+                "detail": "Stalin and Hitler agreed to carve up Poland; Germany’s 1 Sept invasion brought war on 3 Sept."
+              }
+            ],
+            "discussion_prompt": "Was Chamberlain right to buy rearmament time at Munich in 1938, or did handing over Czech defences make 1939 worse?",
+            "prose_hash": "b845eaea062e"
+          }
         }
       ],
       "sources": [
@@ -3393,7 +4014,37 @@ const unitData = {
           "image": "/images/interwar_ww2/l03_b5_bletchley_park_bombe.jpg",
           "image_alt": "Women of the WRNS (Wrens) operating the Colossus electronic codebreaking machine at Bletchley Park",
           "caption": "Wrens operating Colossus at Bletchley Park: Alongside Alan Turing and Joan Clarke, thousands of women decoded German ciphers in strict secrecy.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Inside quiet wooden huts at <strong>Bletchley Park</strong>, a hidden battle ran day and night. Mathematicians <strong>Alan Turing</strong> and <strong>Joan Clarke</strong> led teams racing to crack German <strong>Enigma</strong> codes that reset every dawn. Skilled Wrens ran clattering Bombe and Colossus machines around the clock.</p><p class=\"prose-p\">Their secret “Ultra” intelligence warned Atlantic convoys and exposed enemy plans. Bletchley kept its work hidden for thirty years. Alongside radar, allied pilots, and Home Front grit, those secret huts helped carry Britain past 1940.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Inside quiet wooden huts at <strong>Bletchley Park</strong>, a hidden battle ran day and night. Mathematicians <strong>Alan Turing</strong> and <strong>Joan Clarke</strong> led teams racing to crack German <strong>Enigma</strong> codes that reset every dawn. Skilled Wrens ran clattering Bombe and Colossus machines around the clock.</p><p class=\"prose-p\">Their secret “Ultra” intelligence warned Atlantic convoys and exposed enemy plans. Bletchley kept its work hidden for thirty years. Alongside radar, allied pilots, and Home Front grit, those secret huts helped carry Britain past 1940.</p>",
+          "concept_widget": {
+            "layout": "clash",
+            "placement": "post_stage_5",
+            "eyebrow": "Home Front Reality • 1940–1941",
+            "title": "Did the “Blitz Spirit” Really Unite All of Britain in 1940–41?",
+            "sides": {
+              "a": "Shared Courage & Resilience",
+              "b": "Class Divides & Hidden Strain"
+            },
+            "rows": [
+              {
+                "criterion": "Dunkirk & Air War",
+                "a": "338,000 troops rescued at Dunkirk; Dowding’s radar and RAF pilots held the skies.",
+                "b": "Over 40,000 civilians died across London, Coventry, Belfast, and Clydebank."
+              },
+              {
+                "criterion": "Shelters & Daily Life",
+                "a": "Neighbours dug survivors out; wardens, WVS, and women workers ran civil defence.",
+                "b": "Deep Tube stations contrasted with wealthy hotels; East Enders demanded equal shelter safety."
+              },
+              {
+                "criterion": "Rationing & Secrets",
+                "a": "Fair rationing and Bletchley Park’s Turing and Clarke kept Britain fed and warned.",
+                "b": "Black-market trade and looting existed alongside censored official morale posters."
+              }
+            ],
+            "outcome": "Ordinary grit was genuine, even though wartime burdens fell unevenly across classes and districts.",
+            "discussion_prompt": "Why did wartime posters stress cheerful unity while East End Londoners protested for safer Tube shelters?",
+            "prose_hash": "8efa597f4034"
+          }
         }
       ],
       "sources": [
@@ -4815,7 +5466,32 @@ const unitData = {
           "image_alt": "Allied soldiers wading ashore from a landing craft onto Normandy beach on D-Day, 6 June 1944",
           "caption": "Normandy beach, 6 June 1944: British, American, and Canadian troops landed under heavy fire, locking Nazi Germany inside an unstoppable two-front vice.",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Stalin urged Western allies to open a second front in France. On <strong>6 June 1944, D-Day</strong>, seven thousand ships carried 156,000 British, US, and Canadian troops onto Normandy beaches. Through the night, French Resistance teams cut railways. Fierce fighting at Omaha Beach and Caen cost thousands of lives, yet floating Mulberry ports drove supplies inland.</p><p class=\"prose-p\">As Western armies crossed the Rhine, Red Army troops stormed Berlin in April 1945. Hitler died, and Germany surrendered on <strong>8 May 1945, VE Day</strong>. Together, Atlantic lifelines, Volga endurance, and Normandy closed the vice on Nazi rule.</p>",
-          "pair_bridge": "D-Day sabotage vs Berlin in ruins"
+          "pair_bridge": "D-Day sabotage vs Berlin in ruins",
+          "concept_widget": {
+            "layout": "ripple",
+            "placement": "post_stage_5",
+            "eyebrow": "Turning the Tide • 1941–1945",
+            "title": "How Global Turning Points Closed the Vice Around Nazi Germany",
+            "bands": [
+              {
+                "horizon": "1941–1942 • Overstretch & Defence",
+                "title": "Barbarossa & Atlantic Lifeline",
+                "detail": "Three million Axis troops invaded the USSR while Allied merchant convoys and Ultra intelligence kept Atlantic supply lines open."
+              },
+              {
+                "horizon": "Oct 1942–Feb 1943 • Twin Crushes",
+                "title": "El Alamein & Stalingrad",
+                "detail": "Montgomery’s Eighth Army saved Suez in Egypt while Soviet forces encircled and destroyed Germany’s Sixth Army at Stalingrad."
+              },
+              {
+                "horizon": "June 1944–May 1945 • Two-Front Collapse",
+                "title": "Normandy D-Day & Berlin",
+                "detail": "156,000 Allied troops landed in Normandy on 6 June 1944, squeezing Germany between advancing Soviet and Western armies."
+              }
+            ],
+            "discussion_prompt": "Could the Normandy D-Day landings in 1944 have succeeded without the Red Army tying down most German divisions in the East?",
+            "prose_hash": "0ef460cda20d"
+          }
         }
       ],
       "sources": [
@@ -6213,7 +6889,38 @@ const unitData = {
           "image": "/images/interwar_ww2/l05_b5_windrush_commonwealth_1948.jpg",
           "image_alt": "The passenger liner HMT Empire Windrush arriving in Britain in June 1948 carrying Caribbean citizens and RAF veterans",
           "caption": "HMT Empire Windrush (June 1948): Many Caribbean passengers were returning wartime RAF veterans arriving to help rebuild post-war Britain.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Victory in 1945 left Britain deep in debt and its empire changed forever. Back home, Indian, Nigerian, and Kenyan veterans asked a sharp question. Why had they risked death to free Europe while denied votes themselves?</p><p class=\"prose-p\"><strong>Decolonisation</strong> moved fast. India and Pakistan won freedom in August 1947, followed soon after by Burma, Ghana, and Caribbean states. In June 1948, Caribbean RAF veterans like <strong>Sam King</strong> sailed to Tilbury aboard <strong>HMT Empire Windrush</strong>. Colonial service had helped win the war and remake post-war Britain.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Victory in 1945 left Britain deep in debt and its empire changed forever. Back home, Indian, Nigerian, and Kenyan veterans asked a sharp question. Why had they risked death to free Europe while denied votes themselves?</p><p class=\"prose-p\"><strong>Decolonisation</strong> moved fast. India and Pakistan won freedom in August 1947, followed soon after by Burma, Ghana, and Caribbean states. In June 1948, Caribbean RAF veterans like <strong>Sam King</strong> sailed to Tilbury aboard <strong>HMT Empire Windrush</strong>. Colonial service had helped win the war and remake post-war Britain.</p>",
+          "concept_widget": {
+            "layout": "scale",
+            "placement": "post_stage_5",
+            "eyebrow": "Global Mobilisation • 1939–1945",
+            "title": "How Empire & Commonwealth Forces Powered Britain’s War Effort",
+            "bars": [
+              {
+                "label": "Indian Volunteer Army",
+                "value_label": "2.5 million troops",
+                "percent": 100,
+                "color": "#0f766e",
+                "detail": "World’s largest volunteer army; fought across North Africa, Italy, and Burma against Japan."
+              },
+              {
+                "label": "West & East African Forces",
+                "value_label": "500,000+ troops",
+                "percent": 32,
+                "color": "#1d4ed8",
+                "detail": "Nigerian, Ghanaian, Kenyan, and Ugandan soldiers defeated Italy in East Africa and fought in Burma."
+              },
+              {
+                "label": "Caribbean RAF & Home Volunteers",
+                "value_label": "10,000+ volunteers",
+                "percent": 12,
+                "color": "#b45309",
+                "detail": "Fliers like Ulric Cross and trailblazers like Lilian Bader served while Bengal suffered tragic 1943 famine."
+              }
+            ],
+            "discussion_prompt": "Why did returning Indian, African, and Caribbean veterans challenge colonial rule immediately after 1945?",
+            "prose_hash": "7b02e4fae37f"
+          }
         }
       ],
       "sources": [
@@ -7621,7 +8328,37 @@ const unitData = {
           "image": "/images/interwar_ww2/l06_b5_yalta_big_three_1945.jpg",
           "image_alt": "Churchill, Roosevelt, and Stalin seated together at the Yalta Conference in Crimea, February 1945",
           "caption": "Yalta Conference, February 1945: Once common enemies fell, fierce disputes over Poland and Truman’s atomic bomb opened the Cold War.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Once Nazi Germany fell, trust between Britain, the USA, and the USSR broke down. At <strong>Yalta</strong> in February 1945, leaders agreed to split Germany and hold “free votes” across Eastern Europe, a pledge Stalin soon broke in Poland. By the <strong>Potsdam Conference</strong> in July 1945, Truman replaced Roosevelt and Clement Attlee replaced Churchill midway.</p><p class=\"prose-p\">There, Truman told Stalin America held a “new weapon of unusual force.” As Hiroshima’s ash settled, atomic fear and Stalin’s grip on Europe ended one global war only to launch the <strong>Cold War</strong>.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> Once Nazi Germany fell, trust between Britain, the USA, and the USSR broke down. At <strong>Yalta</strong> in February 1945, leaders agreed to split Germany and hold “free votes” across Eastern Europe, a pledge Stalin soon broke in Poland. By the <strong>Potsdam Conference</strong> in July 1945, Truman replaced Roosevelt and Clement Attlee replaced Churchill midway.</p><p class=\"prose-p\">There, Truman told Stalin America held a “new weapon of unusual force.” As Hiroshima’s ash settled, atomic fear and Stalin’s grip on Europe ended one global war only to launch the <strong>Cold War</strong>.</p>",
+          "concept_widget": {
+            "layout": "clash",
+            "placement": "post_stage_5",
+            "eyebrow": "1945 Verdict • Pacific & Europe",
+            "title": "Did the Atomic Bomb End WWII—or Trigger the Cold War?",
+            "sides": {
+              "a": "Military Necessity to End WWII",
+              "b": "Atomic Diplomacy & Cold War Spark"
+            },
+            "rows": [
+              {
+                "criterion": "Japan’s Defeat",
+                "a": "Truman’s defenders argued bombs spared Allied and Japanese lives from a 1946 invasion.",
+                "b": "Soviet entry into Manchuria on 8 August already shattered Japan’s hopes of survival."
+              },
+              {
+                "criterion": "Human Cost",
+                "a": "Hirohito announced surrender on 15 August 1945, saving Allied prisoners and island troops.",
+                "b": "Over 200,000 civilians perished at Hiroshima and Nagasaki from blast heat and radiation."
+              },
+              {
+                "criterion": "Superpower Trust",
+                "a": "Allied victory aboard USS Missouri ended six years of global slaughter.",
+                "b": "Secret US nuclear monopoly at Potsdam deepened Stalin’s distrust over Eastern Europe."
+              }
+            ],
+            "outcome": "The bombs ended Pacific fighting rapidly while ushering in a tense nuclear superpower standoff.",
+            "discussion_prompt": "Which weighed more heavily in Hiroshima and Nagasaki’s timing: ending war before an invasion or warning Stalin at Potsdam?",
+            "prose_hash": "3be7148bcad7"
+          }
         }
       ],
       "sources": [
@@ -9035,7 +9772,3 @@ const unitData = {
   ],
   "cover_image_position": "center 14%"
 };
-if (typeof window !== 'undefined') {
-  window.UNIT_DATA = unitData;
-}
-export default unitData;

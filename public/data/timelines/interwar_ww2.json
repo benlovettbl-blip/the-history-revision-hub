@@ -1,0 +1,665 @@
+{
+  "unitId": "interwar_ww2",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "Interwar Dictatorships & The Second World War (1919–1945)",
+  "eyebrow": "KEY STAGE 3 HISTORY • YEAR 9 ENQUIRY CHRONOLOGY • 18 MILESTONES",
+  "beatLabels": {
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Leads To →"
+  },
+  "streamFilters": [],
+  "eras": [
+    {
+      "id": "part_1",
+      "code": "Part 1",
+      "badge": "PART 1 • 1919–1933",
+      "pillLabel": "Part 1: Rise of Dictators",
+      "title": "Part 1: Fragile Democracies, 1929 Crash & Dictatorships (1919–1933)",
+      "color": "#1e3a8a",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "part_2",
+      "code": "Part 2",
+      "badge": "PART 2 • 1935–1939",
+      "pillLabel": "Part 2: Appeasement & War",
+      "title": "Part 2: Abyssinia, Guernica, Munich & Outbreak of War (1935–1939)",
+      "color": "#991b1b",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "part_3",
+      "code": "Part 3",
+      "badge": "PART 3 • 1940–1943",
+      "pillLabel": "Part 3: Survival & Turning Points",
+      "title": "Part 3: Dunkirk, Blitz, Bletchley Park, El Alamein & Stalingrad (1940–1943)",
+      "color": "#0f766e",
+      "accent": "#0d9488",
+      "softBg": "#f0fdfa",
+      "softBorder": "#99f6e4"
+    },
+    {
+      "id": "part_4",
+      "code": "Part 4",
+      "badge": "PART 4 • 1941–1945",
+      "pillLabel": "Part 4: Empire, D-Day & 1945",
+      "title": "Part 4: D-Day, Empire & Commonwealth Forces, Pacific & Atomic Dawn (1941–1945)",
+      "color": "#b45309",
+      "accent": "#d97706",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "iww2_ms_1",
+      "era": "part_1",
+      "date": "October 1922",
+      "shortDate": "Oct 1922",
+      "shortTitle": "Mussolini’s March on Rome",
+      "title": "Fascist Blackshirts Seize Power in Italy",
+      "specTag": "Enquiry 1 • Fascist Italy",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/interwar_ww2/l01_banner_march_on_rome_1922.jpg",
+      "imageCaption": "Armed Italian Fascist Blackshirts marching on Rome in October 1922.",
+      "mapUrl": "/images/interwar_ww2/maps/iww2_map_l1_interwar_dictatorships_1919_1933.svg",
+      "mapCaption": "Reference Map: Democracies vs Dictatorships in Interwar Europe (1919–1933).",
+      "catalyst": "Post-1919 war debts, strikes, and bitter border anger split Italy’s fragile young democracy.",
+      "turningPoint": "In **October 1922**, **Benito Mussolini’s** Blackshirts marched on Rome; King Victor Emmanuel made him Prime Minister.",
+      "impact": "By 1925 Mussolini crushed rival parties, setting Europe’s first **Fascist dictatorship**.",
+      "bridgeToNext": "Economic shock in 1929 soon toppled moderate democracies across Central Europe too.",
+      "keyAgents": [
+        "Benito Mussolini"
+      ],
+      "keyTerms": [
+        {
+          "term": "Fascism",
+          "definition": "Far-right authoritarian rule glorifying violence, nationalism, and one supreme leader."
+        },
+        {
+          "term": "Blackshirts",
+          "definition": "Mussolini’s armed Fascist street squads who beat up political rivals."
+        }
+      ],
+      "num": 1,
+      "enquiryQuestion": "Why did dictatorships triumph—and tighten their grip—across interwar Europe?"
+    },
+    {
+      "id": "iww2_ms_2",
+      "era": "part_1",
+      "date": "1928 – 1938",
+      "shortDate": "1928–1938",
+      "shortTitle": "Stalin’s Plans & Great Terror",
+      "title": "Five-Year Plans, Gulag Camps & Totalitarian Control",
+      "specTag": "Enquiry 1 • Soviet Dictatorship",
+      "lessonIndex": 0,
+      "stageNum": 3,
+      "imageUrl": "/images/interwar_ww2/l01_b3_cult_of_stalin_parade.jpg",
+      "imageCaption": "Mass state parade glorifying Joseph Stalin’s leadership in the Soviet Union.",
+      "catalyst": "After winning the Soviet power struggle, **Joseph Stalin** vowed to industrialise the USSR at breakneck speed.",
+      "turningPoint": "From **1928**, Stalin’s **Five-Year Plans** built steelworks and forced peasants onto collective farms using **Gulag** terror.",
+      "impact": "Millions suffered famine or arrest during the **Great Terror**, while Soviet tank plants grew huge.",
+      "bridgeToNext": "Meanwhile, Wall Street’s 1929 collapse gave Adolf Hitler his opening in Weimar Germany.",
+      "keyAgents": [
+        "Joseph Stalin"
+      ],
+      "keyTerms": [
+        {
+          "term": "Five-Year Plans",
+          "definition": "Stalin’s state production targets forcing rapid Soviet heavy industry."
+        },
+        {
+          "term": "Gulag",
+          "definition": "Network of brutal Soviet forced-labour prison camps."
+        }
+      ],
+      "num": 2,
+      "enquiryQuestion": "Why did dictatorships triumph—and tighten their grip—across interwar Europe?"
+    },
+    {
+      "id": "iww2_ms_3",
+      "era": "part_1",
+      "date": "Jan – Mar 1933",
+      "shortDate": "Mar 1933",
+      "shortTitle": "Enabling Act Kills Democracy",
+      "title": "Hitler Appointed Chancellor & Passes the Enabling Act",
+      "specTag": "Enquiry 1 • Nazi Dictatorship",
+      "lessonIndex": 0,
+      "stageNum": 5,
+      "imageUrl": "/images/interwar_ww2/l01_b5_first_hitler_cabinet_1933.jpg",
+      "imageCaption": "Adolf Hitler with conservative ministers in his first German cabinet, 30 January 1933.",
+      "catalyst": "After the **1929 Wall Street Crash** wrecked German jobs, **Adolf Hitler** blamed Versailles and Jewish citizens.",
+      "turningPoint": "Named Chancellor on **30 January 1933**, Hitler used the Reichstag Fire and **March 1933 Enabling Act** to seize dictatorial rule.",
+      "impact": "Hitler banned opposition parties, silenced presses, and built concentration camps inside months.",
+      "bridgeToNext": "With dictators entrenched, European peace quickly unravelled from Ethiopia to Spain.",
+      "keyAgents": [
+        "Adolf Hitler"
+      ],
+      "keyTerms": [
+        {
+          "term": "Enabling Act",
+          "definition": "March 1933 law letting Hitler’s cabinet pass laws without Parliament."
+        },
+        {
+          "term": "Wall Street Crash",
+          "definition": "October 1929 US stock collapse that triggered global depression."
+        }
+      ],
+      "num": 3,
+      "enquiryQuestion": "Why did dictatorships triumph—and tighten their grip—across interwar Europe?"
+    },
+    {
+      "id": "iww2_ms_4",
+      "era": "part_2",
+      "date": "1935 – 1937",
+      "shortDate": "1935–1937",
+      "shortTitle": "Abyssinia, Rhineland & Guernica",
+      "title": "League Failure in Ethiopia & Bombers Over Guernica",
+      "specTag": "Enquiry 2 • Collapse of Collective Security",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/interwar_ww2/l02_src_a_haile_selassie_geneva_1936.jpg",
+      "imageCaption": "Emperor Haile Selassie I addressing the League of Nations in Geneva in June 1936.",
+      "catalyst": "In 1935, **Mussolini** invaded **Abyssinia** (Ethiopia) with tanks and mustard gas.",
+      "turningPoint": "Emperor **Haile Selassie I** warned Geneva in 1936, yet Britain and France appeased dictators through the **Rhineland** and **Guernica** bombing (1937).",
+      "impact": "Dictators learned democratic powers feared another trench war and would not enforce treaties.",
+      "bridgeToNext": "Emboldened, Hitler seized Austria and demanded Czechoslovakia’s borderlands.",
+      "keyAgents": [
+        "Emperor Haile Selassie I",
+        "Benito Mussolini",
+        "Adolf Hitler"
+      ],
+      "keyTerms": [
+        {
+          "term": "Appeasement",
+          "definition": "1930s British and French policy of granting concessions to dictators to avoid war."
+        },
+        {
+          "term": "Guernica",
+          "definition": "Spanish market town flattened by German and Italian bombers in April 1937."
+        }
+      ],
+      "num": 4,
+      "enquiryQuestion": "Was appeasement a fatal mistake or a desperate gamble for time?"
+    },
+    {
+      "id": "iww2_ms_5",
+      "era": "part_2",
+      "date": "September 1938",
+      "shortDate": "Sep 1938",
+      "shortTitle": "Munich & “Peace for Our Time”",
+      "title": "Chamberlain Signs the Munich Agreement Over Czechoslovakia",
+      "specTag": "Enquiry 2 • Munich Crisis",
+      "lessonIndex": 1,
+      "stageNum": 3,
+      "imageUrl": "/images/interwar_ww2/l02_b3_munich_conference_1938.jpg",
+      "imageCaption": "Chamberlain, Daladier, Hitler, and Mussolini meeting at the September 1938 Munich Conference.",
+      "mapUrl": "/images/interwar_ww2/maps/iww2_map_l2_appeasement_road_to_war_1935_1939.svg",
+      "mapCaption": "Reference Map: Axis expansion from the Rhineland and Austria to Munich and Poland.",
+      "catalyst": "Fresh from absorbing Austria in March 1938, **Hitler** demanded Czechoslovakia’s fortified **Sudetenland**.",
+      "turningPoint": "At **Munich** on **29–30 September 1938**, **Neville Chamberlain** handed over the Sudetenland without Czech consent.",
+      "impact": "Britain gained rearmament time, yet Czechoslovakia lost its border forts while Hitler saw weakness.",
+      "bridgeToNext": "Six months later, German troops marched into Prague—shattering Munich’s promises.",
+      "keyAgents": [
+        "Neville Chamberlain",
+        "Adolf Hitler",
+        "Benito Mussolini"
+      ],
+      "keyTerms": [
+        {
+          "term": "Sudetenland",
+          "definition": "German-speaking border region of Czechoslovakia housing key mountain fortresses."
+        },
+        {
+          "term": "Anschluss",
+          "definition": "Germany’s March 1938 annexation of Austria."
+        }
+      ],
+      "num": 5,
+      "enquiryQuestion": "Was appeasement a fatal mistake or a desperate gamble for time?"
+    },
+    {
+      "id": "iww2_ms_6",
+      "era": "part_2",
+      "date": "Aug – 3 Sept 1939",
+      "shortDate": "Sep 1939",
+      "shortTitle": "Nazi–Soviet Pact & Poland",
+      "title": "Stalin–Hitler Pact & Britain’s Declaration of War",
+      "specTag": "Enquiry 2 • Outbreak of WWII",
+      "lessonIndex": 1,
+      "stageNum": 5,
+      "imageUrl": "/images/interwar_ww2/l02_b5_invasion_of_poland_1939.jpg",
+      "imageCaption": "German troops tearing down a Polish border barrier on 1 September 1939.",
+      "catalyst": "After Hitler seized Prague in March 1939, Britain pledged to defend Poland.",
+      "turningPoint": "Shocking Europe with the **August 1939 Nazi–Soviet Pact**, Hitler invaded Poland on **1 September**; Britain declared war on **3 September**.",
+      "impact": "Appeasement ended as Europe plunged into a second global war within twenty-one years.",
+      "bridgeToNext": "By June 1940, German Blitzkrieg left Britain fighting across Europe nearly isolated.",
+      "keyAgents": [
+        "Adolf Hitler",
+        "Joseph Stalin",
+        "Neville Chamberlain"
+      ],
+      "keyTerms": [
+        {
+          "term": "Nazi–Soviet Pact",
+          "definition": "August 1939 non-aggression deal secretly dividing Poland between Germany and the USSR."
+        },
+        {
+          "term": "Blitzkrieg",
+          "definition": "Fast coordinated tank and air attacks designed to shatter enemy lines rapidly."
+        }
+      ],
+      "num": 6,
+      "enquiryQuestion": "Was appeasement a fatal mistake or a desperate gamble for time?"
+    },
+    {
+      "id": "iww2_ms_7",
+      "era": "part_3",
+      "date": "May – Oct 1940",
+      "shortDate": "May–Oct 1940",
+      "shortTitle": "Dunkirk & Battle of Britain",
+      "title": "Dunkirk Evacuation, Radar & Fighter Command Victory",
+      "specTag": "Enquiry 3 • 1940 Survival",
+      "lessonIndex": 2,
+      "stageNum": 2,
+      "imageUrl": "/images/interwar_ww2/l03_b3_spitfire_raf.jpg",
+      "imageCaption": "Royal Air Force Spitfire pilots scrambling during the summer 1940 Battle of Britain.",
+      "mapUrl": "/images/interwar_ww2/maps/iww2_map_l3_1940_survival_blitz.svg",
+      "mapCaption": "Reference Map: Dunkirk beaches, Fighter Command airfields, and Blitz cities (1940–1941).",
+      "catalyst": "France collapsed in June 1940 after **338,000** Allied soldiers escaped **Dunkirk** beaches.",
+      "turningPoint": "Under **Winston Churchill**, Britain’s **Dowding System**, Chain Home radar, and international RAF pilots defeated the **Luftwaffe** by October.",
+      "impact": "Denying Germany air mastery forced Hitler to cancel his **Operation Sealion** invasion of Britain.",
+      "bridgeToNext": "Blocked in daylight skies, German bombers switched to night raids against British cities.",
+      "keyAgents": [
+        "Winston Churchill"
+      ],
+      "keyTerms": [
+        {
+          "term": "Dowding System",
+          "definition": "Integrated radar, control room, and squadron command network guiding RAF interceptors."
+        },
+        {
+          "term": "Operation Sealion",
+          "definition": "Hitler’s cancelled 1940 plan to invade southern England."
+        }
+      ],
+      "num": 7,
+      "enquiryQuestion": "How did Britain survive 1940—and did the \"Blitz Spirit\" really unite the nation?"
+    },
+    {
+      "id": "iww2_ms_8",
+      "era": "part_3",
+      "date": "Sept 1940 – May 1941",
+      "shortDate": "1940–1941",
+      "shortTitle": "The Blitz & Home Front",
+      "title": "Night Raids, Rationing & Shelters Across British Cities",
+      "specTag": "Enquiry 3 • Home Front",
+      "lessonIndex": 2,
+      "stageNum": 3,
+      "imageUrl": "/images/interwar_ww2/l03_banner_tube_shelter_1940.jpg",
+      "imageCaption": "Londoners sheltering overnight along Aldwych Underground platform during the 1940 Blitz.",
+      "catalyst": "From September 1940 to May 1941, night bombers struck London, Coventry, Belfast, and Clydebank.",
+      "turningPoint": "Over **40,000 civilians** died as families dug neighbours from rubble, queued on **rationing**, and campaigned for Tube shelters.",
+      "impact": "Women’s war work and shared civil defence held Britain steady despite class divides in shelter safety.",
+      "bridgeToNext": "Behind closed doors in Buckinghamshire, codebreakers fought an equally decisive secret battle.",
+      "keyAgents": [
+        "Winston Churchill"
+      ],
+      "keyTerms": [
+        {
+          "term": "The Blitz",
+          "definition": "Sustained German night bombing campaign against British cities from 1940 to 1941."
+        },
+        {
+          "term": "Rationing",
+          "definition": "Government food and goods quotas ensuring fair wartime shares."
+        }
+      ],
+      "num": 8,
+      "enquiryQuestion": "How did Britain survive 1940—and did the \"Blitz Spirit\" really unite the nation?"
+    },
+    {
+      "id": "iww2_ms_9",
+      "era": "part_3",
+      "date": "1940 – 1943",
+      "shortDate": "1940–1943",
+      "shortTitle": "Bletchley Park Cracks Enigma",
+      "title": "Alan Turing, Joan Clarke & Ultra Intelligence",
+      "specTag": "Enquiry 3 • Codebreaking",
+      "lessonIndex": 2,
+      "stageNum": 5,
+      "imageUrl": "/images/interwar_ww2/l03_b5_bletchley_park_bombe.jpg",
+      "imageCaption": "Reconstructed Turing–Welchman Bombe machine at Bletchley Park used to break German Enigma ciphers.",
+      "catalyst": "German U-boats, air fleets, and armies coordinated attacks using **Enigma** cipher machines reset every dawn.",
+      "turningPoint": "At **Bletchley Park**, **Alan Turing**, **Joan Clarke**, and Wrens cracked daily Enigma keys using **Bombe** machines.",
+      "impact": "**Ultra** intelligence saved Atlantic convoys and guided desert and European victories—shortening the war.",
+      "bridgeToNext": "In June 1941, Hitler’s invasion of the USSR turned the conflict into a vast global struggle.",
+      "keyAgents": [
+        "Alan Turing",
+        "Joan Clarke",
+        "Noor Inayat Khan"
+      ],
+      "keyTerms": [
+        {
+          "term": "Enigma",
+          "definition": "German rotor cipher machine believed unbreakable until cracked at Bletchley Park."
+        },
+        {
+          "term": "Ultra",
+          "definition": "Top-secret Allied intelligence derived from decrypted German Enigma radio traffic."
+        }
+      ],
+      "num": 9,
+      "enquiryQuestion": "How did Britain survive 1940—and did the \"Blitz Spirit\" really unite the nation?"
+    },
+    {
+      "id": "iww2_ms_10",
+      "era": "part_3",
+      "date": "June – Dec 1941",
+      "shortDate": "Jun 1941",
+      "shortTitle": "Barbarossa & Pearl Harbor",
+      "title": "Operation Barbarossa & Global Escalation in 1941",
+      "specTag": "Enquiry 4 & 6 • Global War",
+      "lessonIndex": 3,
+      "stageNum": 1,
+      "imageUrl": "/images/interwar_ww2/l06_banner_pearl_harbor_1941.jpg",
+      "imageCaption": "US battleships burning at Pearl Harbor after Japan’s surprise attack on 7 December 1941.",
+      "catalyst": "Seeking Soviet land and Pacific resources blocked by US trade bans, Axis powers struck on two fronts.",
+      "turningPoint": "Hitler launched **Barbarossa** into the USSR (**22 June 1941**); Japan bombed **Pearl Harbor** (**7 Dec 1941**).",
+      "impact": "Both the Soviet Union and the United States joined Britain in a global **Grand Alliance**.",
+      "bridgeToNext": "Within a year, bloody battles in Egypt and on the Volga halted Axis advances.",
+      "keyAgents": [
+        "Joseph Stalin",
+        "Winston Churchill",
+        "Adolf Hitler"
+      ],
+      "keyTerms": [
+        {
+          "term": "Operation Barbarossa",
+          "definition": "June 1941 Nazi invasion of the Soviet Union using three million Axis troops."
+        },
+        {
+          "term": "Pearl Harbor",
+          "definition": "US naval base in Hawaii attacked by Japanese carrier planes on 7 December 1941."
+        }
+      ],
+      "num": 10,
+      "enquiryQuestion": "Why was the war decided at Stalingrad, El Alamein, and Normandy?"
+    },
+    {
+      "id": "iww2_ms_11",
+      "era": "part_3",
+      "date": "Oct – Nov 1942",
+      "shortDate": "Oct 1942",
+      "shortTitle": "El Alamein Saves Suez",
+      "title": "Commonwealth & Eighth Army Victory at El Alamein",
+      "specTag": "Enquiry 4 • Desert Turning Point",
+      "lessonIndex": 3,
+      "stageNum": 2,
+      "imageUrl": "/images/interwar_ww2/l04_b2_el_alamein_1942.jpg",
+      "imageCaption": "Allied infantry advancing through desert smoke at the Second Battle of El Alamein (1942).",
+      "catalyst": "General Rommel’s tanks drove east toward Egypt’s **Suez Canal**, threatening Britain’s lifeline to India and oil.",
+      "turningPoint": "In **October–November 1942**, Montgomery’s **Eighth Army**—including Indian, Australian, and Kiwi divisions—broke Rommel at **El Alamein**.",
+      "impact": "Axis forces retreated across North Africa, securing Suez and opening paths toward southern Europe.",
+      "bridgeToNext": "Meanwhile, fierce winter street combat along the Volga shattered Germany’s eastern armies.",
+      "keyAgents": [
+        "Winston Churchill"
+      ],
+      "keyTerms": [
+        {
+          "term": "El Alamein",
+          "definition": "Egyptian coastal bottleneck where Allied troops halted Rommel’s advance in autumn 1942."
+        },
+        {
+          "term": "Suez Canal",
+          "definition": "Vital Egyptian waterway linking the Mediterranean to India, Australia, and Gulf oil."
+        }
+      ],
+      "num": 11,
+      "enquiryQuestion": "Why was the war decided at Stalingrad, El Alamein, and Normandy?"
+    },
+    {
+      "id": "iww2_ms_12",
+      "era": "part_3",
+      "date": "Nov 1942 – Feb 1943",
+      "shortDate": "Feb 1943",
+      "shortTitle": "Stalingrad Shatters Axis East",
+      "title": "Soviet Encirclement & Surrender at Stalingrad",
+      "specTag": "Enquiry 4 • Eastern Front Turning Point",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/interwar_ww2/l04_banner_stalingrad_ruins_1942.jpg",
+      "imageCaption": "Soviet soldiers advancing through snow-covered factory ruins in Stalingrad (1942–1943).",
+      "mapUrl": "/images/interwar_ww2/maps/iww2_map_l4_global_turning_points_1941_1944.svg",
+      "mapCaption": "Reference Map: Atlantic convoys, El Alamein, Stalingrad, and Normandy D-Day (1941–1944).",
+      "catalyst": "German armies pushed deep to **Stalingrad** on the Volga River, smashing the city into burning rubble.",
+      "turningPoint": "Soviet troops fought house by house until **Operation Uranus** trapped Germany’s Sixth Army, forcing surrender in **February 1943**.",
+      "impact": "Germany never regained strategic initiative on the **Eastern Front**, where most Wehrmacht divisions bled.",
+      "bridgeToNext": "Across oceans and jungles, millions of Empire and Commonwealth soldiers fuelled Allied survival.",
+      "keyAgents": [
+        "Joseph Stalin"
+      ],
+      "keyTerms": [
+        {
+          "term": "Stalingrad",
+          "definition": "Volga industrial city where Soviet victory (1942–43) turned the Eastern Front."
+        },
+        {
+          "term": "Eastern Front",
+          "definition": "Vast European theatre between Germany and the Soviet Union, 1941–1945."
+        }
+      ],
+      "num": 12,
+      "enquiryQuestion": "Why was the war decided at Stalingrad, El Alamein, and Normandy?"
+    },
+    {
+      "id": "iww2_ms_13",
+      "era": "part_4",
+      "date": "1939 – 1945",
+      "shortDate": "1939–1945",
+      "shortTitle": "2.5 Million Indian Army",
+      "title": "Indian, African & Caribbean Forces Across Global Fronts",
+      "specTag": "Enquiry 5 • Empire & Commonwealth",
+      "lessonIndex": 4,
+      "stageNum": 1,
+      "imageUrl": "/images/interwar_ww2/l05_banner_indian_army_burma_1944.jpg",
+      "imageCaption": "Indian Army soldiers on the Burma front during 1944.",
+      "mapUrl": "/images/interwar_ww2/maps/iww2_map_l5_empire_commonwealth_1939_1945.svg",
+      "mapCaption": "Reference Map: Indian, African, Caribbean, and Dominion contributions across global theatres.",
+      "catalyst": "Britain never stood alone—requiring manpower, ships, and grain from every continent of its empire.",
+      "turningPoint": "**2.5 million Indian volunteers**, **500,000+ African troops**, and Caribbean RAF fliers like **Ulric Cross** and **Lilian Bader** served worldwide.",
+      "impact": "Victory in Africa, Italy, and Burma depended on imperial troops—even as **Bengal’s 1943 famine** and **Quit India** protests exposed imperial strain.",
+      "bridgeToNext": "As Atlantic convoys beat U-boats in 1943, Western Allies prepared the liberation of France.",
+      "keyAgents": [
+        "Ulric Cross",
+        "Lilian Bader"
+      ],
+      "keyTerms": [
+        {
+          "term": "Quit India",
+          "definition": "1942 Indian mass protest led by Gandhi demanding independence during WWII."
+        },
+        {
+          "term": "Commonwealth",
+          "definition": "Network of Dominions and colonies whose troops fought alongside Britain."
+        }
+      ],
+      "num": 13,
+      "enquiryQuestion": "Why could Britain not have won without the Empire and Commonwealth?"
+    },
+    {
+      "id": "iww2_ms_14",
+      "era": "part_4",
+      "date": "6 June 1944",
+      "shortDate": "6 Jun 1944",
+      "shortTitle": "D-Day Normandy Landings",
+      "title": "156,000 Allied Troops Storm Normandy Beaches",
+      "specTag": "Enquiry 4 • Western Front",
+      "lessonIndex": 3,
+      "stageNum": 5,
+      "imageUrl": "/images/interwar_ww2/l04_b4_dday_normandy_1944.jpg",
+      "imageCaption": "Allied landing craft lowering ramps into surf off Normandy on D-Day, 6 June 1944.",
+      "catalyst": "After winning the **Battle of the Atlantic** in 1943, Western Allies stockpiled tanks and troops across Britain.",
+      "turningPoint": "On **6 June 1944**, **156,000 British, US, and Canadian** soldiers stormed Normandy beaches supported by **French Resistance** spies like **Noor Inayat Khan**.",
+      "impact": "Opening a Western Front caught Germany in a deadly two-front vice with advancing Soviet armies.",
+      "bridgeToNext": "As Allied troops converged on Berlin in 1945, heavy fighting still raged across the Pacific.",
+      "keyAgents": [
+        "Winston Churchill",
+        "Noor Inayat Khan"
+      ],
+      "keyTerms": [
+        {
+          "term": "D-Day",
+          "definition": "6 June 1944 Allied amphibious invasion of German-occupied Normandy, France."
+        },
+        {
+          "term": "Atlantic Convoys",
+          "definition": "Escorted merchant fleets hauling vital food, fuel, and arms from North America."
+        }
+      ],
+      "num": 14,
+      "enquiryQuestion": "Why was the war decided at Stalingrad, El Alamein, and Normandy?"
+    },
+    {
+      "id": "iww2_ms_15",
+      "era": "part_4",
+      "date": "Feb – May 1945",
+      "shortDate": "May 1945",
+      "shortTitle": "Yalta & Fall of Berlin",
+      "title": "Yalta Talks & Unconditional Surrender in Europe",
+      "specTag": "Enquiry 4 & 6 • End in Europe",
+      "lessonIndex": 3,
+      "stageNum": 5,
+      "imageUrl": "/images/interwar_ww2/l04_b5_reichstag_ruins_1945.jpg",
+      "imageCaption": "Ruins of Berlin’s Reichstag in 1945 as Soviet and Allied armies ended the Third Reich.",
+      "catalyst": "Allied armies closed on Germany from east and west as **Churchill, Roosevelt, and Stalin** met at **Yalta** (Feb 1945).",
+      "turningPoint": "Soviet forces stormed Berlin; Hitler died on 30 April, and Nazi Germany surrendered unconditionally on **8 May 1945 (VE Day)**.",
+      "impact": "Peace returned to shattered European cities while hidden tensions over Poland and Germany simmered.",
+      "bridgeToNext": "With Europe freed, Allied leaders focused on ending brutal island fighting in the Pacific.",
+      "keyAgents": [
+        "Winston Churchill",
+        "Joseph Stalin",
+        "Adolf Hitler"
+      ],
+      "keyTerms": [
+        {
+          "term": "Yalta Conference",
+          "definition": "February 1945 Allied summit agreeing to divide Germany and hold post-war elections."
+        },
+        {
+          "term": "VE Day",
+          "definition": "8 May 1945 Victory in Europe marking Germany’s formal surrender."
+        }
+      ],
+      "num": 15,
+      "enquiryQuestion": "Why was the war decided at Stalingrad, El Alamein, and Normandy?"
+    },
+    {
+      "id": "iww2_ms_16",
+      "era": "part_4",
+      "date": "1942 – July 1945",
+      "shortDate": "1942–1945",
+      "shortTitle": "Midway & Island-Hopping",
+      "title": "Singapore’s Fall, Midway & Pacific Island-Hopping",
+      "specTag": "Enquiry 6 • Pacific Theatre",
+      "lessonIndex": 5,
+      "stageNum": 2,
+      "imageUrl": "/images/interwar_ww2/l06_b2_singapore_surrender_1942.jpg",
+      "imageCaption": "British commanders walking to surrender Singapore to Japanese forces in February 1942.",
+      "mapUrl": "/images/interwar_ww2/maps/iww2_map_l6_pacific_atomic_1941_1945.svg",
+      "mapCaption": "Reference Map: Pearl Harbor, Singapore, Midway, Hiroshima, and Nagasaki (1941–1945).",
+      "catalyst": "Japan captured Britain’s fortress at **Singapore** (Feb 1942), sweeping across Malaya and Burma.",
+      "turningPoint": "US carriers sank four Japanese carriers at **Midway** (June 1942), launching costly **island-hopping** raids toward Japan.",
+      "impact": "Fierce battles on islands like Iwo Jima and Okinawa convinced planners a mainland invasion would cost huge lives.",
+      "bridgeToNext": "Meanwhile, scientists on the secret Manhattan Project completed history’s first nuclear weapon.",
+      "keyAgents": [
+        "Winston Churchill"
+      ],
+      "keyTerms": [
+        {
+          "term": "Island-Hopping",
+          "definition": "US strategy of bypassing strong Japanese bases to seize key airfields closer to Japan."
+        },
+        {
+          "term": "Manhattan Project",
+          "definition": "Secret wartime US, British, and Canadian programme building atomic bombs."
+        }
+      ],
+      "num": 16,
+      "enquiryQuestion": "Did the atomic bomb end the Second World War—or trigger the Cold War?"
+    },
+    {
+      "id": "iww2_ms_17",
+      "era": "part_4",
+      "date": "6–9 August 1945",
+      "shortDate": "Aug 1945",
+      "shortTitle": "Hiroshima & Nagasaki",
+      "title": "Atomic Bombings of Hiroshima & Nagasaki",
+      "specTag": "Enquiry 6 • Nuclear Dawn",
+      "lessonIndex": 5,
+      "stageNum": 3,
+      "imageUrl": "/images/interwar_ww2/l06_b3_hiroshima_aftermath_1945.jpg",
+      "imageCaption": "Shattered concrete shells standing across Hiroshima after the 6 August 1945 atomic blast.",
+      "catalyst": "Rejecting a harmless demonstration test, President Truman authorised nuclear strikes against Japanese cities.",
+      "turningPoint": "Atomic bombs hit **Hiroshima** (**6 August**) and **Nagasaki** (**9 August 1945**), witnessed by thirteen-year-old **Setsuko Thurlow**.",
+      "impact": "Over **200,000** civilians perished from blast heat and radiation as Japan surrendered on **15 August 1945**.",
+      "bridgeToNext": "Even before Tokyo Bay’s signing ceremony, superpower unity had fractured at Potsdam.",
+      "keyAgents": [
+        "Setsuko Thurlow"
+      ],
+      "keyTerms": [
+        {
+          "term": "Atomic Bomb",
+          "definition": "Nuclear weapon releasing devastating heat, blast, and lingering radiation."
+        },
+        {
+          "term": "Hibakusha",
+          "definition": "Japanese survivors of the 1945 atomic bombings."
+        }
+      ],
+      "num": 17,
+      "enquiryQuestion": "Did the atomic bomb end the Second World War—or trigger the Cold War?"
+    },
+    {
+      "id": "iww2_ms_18",
+      "era": "part_4",
+      "date": "1945 – 1948",
+      "shortDate": "1945–1948",
+      "shortTitle": "Potsdam & Post-War Shift",
+      "title": "Potsdam Rivalry, Cold War Dawn & Empire Winds of Change",
+      "specTag": "Enquiry 5 & 6 • New World Order",
+      "lessonIndex": 5,
+      "stageNum": 5,
+      "imageUrl": "/images/interwar_ww2/l05_b5_windrush_commonwealth_1948.jpg",
+      "imageCaption": "Commonwealth passengers arriving at Tilbury aboard Empire Windrush in June 1948 after WWII.",
+      "catalyst": "Once Nazi Germany and Japan surrendered, the wartime bond holding Britain, the USA, and the USSR evaporated.",
+      "turningPoint": "At **Potsdam** (July 1945), **Truman** hinted at US atomic power to **Stalin**, while veterans like **Ulric Cross** demanded colonial freedom.",
+      "impact": "WWII ended fascism yet sparked the **Cold War**, nuclear deterrence, Indian independence (1947), and the **Windrush** era.",
+      "keyAgents": [
+        "Joseph Stalin",
+        "Winston Churchill",
+        "Ulric Cross",
+        "Lilian Bader"
+      ],
+      "keyTerms": [
+        {
+          "term": "Potsdam Conference",
+          "definition": "July–August 1945 summit where US atomic power sharpened Cold War mistrust."
+        },
+        {
+          "term": "Decolonisation",
+          "definition": "Post-1945 dismantling of European empires as colonised nations won independence."
+        }
+      ],
+      "num": 18,
+      "enquiryQuestion": "Did the atomic bomb end the Second World War—or trigger the Cold War?"
+    }
+  ]
+}

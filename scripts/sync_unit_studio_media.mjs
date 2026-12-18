@@ -1187,7 +1187,7 @@ function saveHashManifest(manifestPath, data) {
   }
 }
 
-async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, skipTts = false, realtime = false } = {}) {
+async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, skipTts = false, realtime = false, lessonsOnly = false } = {}) {
   const unitJsonPath = path.join(ROOT, 'data', `${unitId}.json`);
   if (!fs.existsSync(unitJsonPath)) {
     console.log(`⏭️  [Studio Media Engine] No data/${unitId}.json found — skipping.`);
@@ -1209,7 +1209,7 @@ async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, s
     .filter((l) => l && l.visual_story_sheet && Array.isArray(l.visual_story_sheet.cards))
     .map((l) => ({ lesson: l, sheet: l.visual_story_sheet }));
 
-  if (sheetsWithLessons.length > 0) {
+  if (!lessonsOnly && sheetsWithLessons.length > 0) {
     const rightsRaw = loadRightsRawText();
     const pubSheetDir = path.join(ROOT, 'public', 'units', unitId, 'visual_sheets');
     const srcSheetDir = path.join(ROOT, 'units', unitId, 'visual_sheets');
@@ -1455,19 +1455,21 @@ async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, s
       const alignedCount = buildUnitLessonTimingsJson(ROOT, unitId);
       console.log(`⏱️  [Acoustic Timings · ${unitId}] Generated exact sentence timestamps for ${alignedCount} blocks.`);
     }
-    if (WW1_LIVING_VOICE_UNITS.has(unitId)) {
-      await syncWw1UnitLivingVoices(unitId, { forceAudio, skipTts });
-    } else {
-      if (SHOAH_KS2_LIVING_VOICE_UNITS.has(unitId)) {
-        await syncShoahKs2LivingVoices(unitId, { forceAudio, skipTts });
+    if (!lessonsOnly) {
+      if (WW1_LIVING_VOICE_UNITS.has(unitId)) {
+        await syncWw1UnitLivingVoices(unitId, { forceAudio, skipTts });
       } else {
-        await syncProloguesAndSourcesForUnits([unitId], { forceAudio, skipTts, skipDbBuild: true });
-      }
-      if (PAPER3_INTERPRETATION_UNITS.has(unitId)) {
-        await syncPaper3InterpretationAudio([unitId], { forceAudio, skipTts, skipDbBuild: true });
-      }
-      if (KS2_KS3_GUIDED_READING_UNITS.includes(unitId)) {
-        await syncGuidedReadingUnits([unitId], { forceAudio, skipTts, skipDbBuild: true });
+        if (SHOAH_KS2_LIVING_VOICE_UNITS.has(unitId)) {
+          await syncShoahKs2LivingVoices(unitId, { forceAudio, skipTts });
+        } else {
+          await syncProloguesAndSourcesForUnits([unitId], { forceAudio, skipTts, skipDbBuild: true });
+        }
+        if (PAPER3_INTERPRETATION_UNITS.has(unitId)) {
+          await syncPaper3InterpretationAudio([unitId], { forceAudio, skipTts, skipDbBuild: true });
+        }
+        if (KS2_KS3_GUIDED_READING_UNITS.includes(unitId)) {
+          await syncGuidedReadingUnits([unitId], { forceAudio, skipTts, skipDbBuild: true });
+        }
       }
     }
     console.log(`✅ [Studio Media Engine · ${unitId}] 100% up-to-date (0 stale audio hashes, $0.00 API cost).`);
@@ -1494,20 +1496,22 @@ async function syncSingleUnit(unitId, { initAudio = false, forceAudio = false, s
     const alignedCount = buildUnitLessonTimingsJson(ROOT, unitId);
     console.log(`⏱️  [Acoustic Timings · ${unitId}] Synchronized exact sentence timestamps across ${alignedCount} blocks.`);
   }
-  if (WW1_LIVING_VOICE_UNITS.has(unitId)) {
-    await syncWw1UnitLivingVoices(unitId, { forceAudio, skipTts });
-    await syncProloguesAndSourcesForUnits([unitId], { forceAudio, skipTts, skipDbBuild: true });
-  } else {
-    if (SHOAH_KS2_LIVING_VOICE_UNITS.has(unitId)) {
-      await syncShoahKs2LivingVoices(unitId, { forceAudio, skipTts });
-    } else {
+  if (!lessonsOnly) {
+    if (WW1_LIVING_VOICE_UNITS.has(unitId)) {
+      await syncWw1UnitLivingVoices(unitId, { forceAudio, skipTts });
       await syncProloguesAndSourcesForUnits([unitId], { forceAudio, skipTts, skipDbBuild: true });
-    }
-    if (PAPER3_INTERPRETATION_UNITS.has(unitId)) {
-      await syncPaper3InterpretationAudio([unitId], { forceAudio, skipTts, skipDbBuild: true });
-    }
-    if (KS2_KS3_GUIDED_READING_UNITS.includes(unitId)) {
-      await syncGuidedReadingUnits([unitId], { forceAudio, skipTts, skipDbBuild: true });
+    } else {
+      if (SHOAH_KS2_LIVING_VOICE_UNITS.has(unitId)) {
+        await syncShoahKs2LivingVoices(unitId, { forceAudio, skipTts });
+      } else {
+        await syncProloguesAndSourcesForUnits([unitId], { forceAudio, skipTts, skipDbBuild: true });
+      }
+      if (PAPER3_INTERPRETATION_UNITS.has(unitId)) {
+        await syncPaper3InterpretationAudio([unitId], { forceAudio, skipTts, skipDbBuild: true });
+      }
+      if (KS2_KS3_GUIDED_READING_UNITS.includes(unitId)) {
+        await syncGuidedReadingUnits([unitId], { forceAudio, skipTts, skipDbBuild: true });
+      }
     }
   }
   console.log(`🎉 [Studio Media Engine · ${unitId}] Synthesized ${ttsJobs.length} clip(s) & locked SHA-256 hashes!`);
@@ -1537,6 +1541,7 @@ async function main() {
     forceAudio: args.includes('--force-audio'),
     skipTts: args.includes('--skip-tts'),
     realtime: args.includes('--realtime'),
+    lessonsOnly: args.includes('--lessons-only'),
   };
   const skipR2 = args.includes('--skip-r2') || opts.skipTts;
 

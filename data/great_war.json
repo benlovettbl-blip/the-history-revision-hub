@@ -7962,7 +7962,7 @@
             "trigger": "Europe split into opposing armed blocs (Triple Alliance vs Triple Entente); Gavrilo Princip shot Franz Ferdinand, triggering Germany’s \"Blank Cheque\" and domino mobilisations.",
             "connective": "Interlocking alliance obligations turned a local Balkan murder into an unstoppable world war within six weeks.",
             "question": "How did rival alliances turn the 1914 Sarajevo shooting into world war?",
-            "prose_hash": "ba19358c94",
+            "prose_hash": "2732d53285",
             "theme": "Alliances & Sarajevo"
           }
         ]
@@ -8312,7 +8312,7 @@
               }
             ],
             "discussion_prompt": "Which of the four M-A-I-N causes made a local Balkan murder turn into a world war?",
-            "prose_hash": "830d97a8999f"
+            "prose_hash": "cd8bce70281a"
           },
           "pair_bridge": "Fischer’s German war-guilt thesis vs Clark’s sleepwalkers"
         },
@@ -8403,7 +8403,7 @@
           "act": 5,
           "title": "Reason 4: Rival Alliances & The Sarajevo Assassination (1879–1914)",
           "theme_heading": "Reason 4: Rival Alliances & The Sarajevo Assassination (1879–1914)",
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> By summer 1914, armed camps split Europe between the <strong>Triple Alliance</strong> of Germany, Austria, and Italy and the <strong>Triple Entente</strong> of Britain, France, and Russia. When Bosnian Serb gunman Gavrilo Princip shot Franz Ferdinand in Sarajevo on 28 June 1914, old rivalries turned lethal.</p><p class=\"prose-p\">Backed by Berlin’s <strong>\"blank cheque\"</strong>, Vienna struck Serbia, pulling Russia’s railway call-up into motion. Within five weeks, Germany’s Schlieffen Plan attack across neutral Belgium pulled Britain into war on 4 August 1914. Explain clearly how long-term rivalries and July choices collided.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> By summer 1914, armed camps split Europe between the <strong>Triple Alliance</strong> of Germany, Austria, and Italy and the <strong>Triple Entente</strong> of Britain, France, and Russia. When Bosnian Serb gunman Gavrilo Princip shot Franz Ferdinand in Sarajevo on 28 June 1914, old rivalries turned lethal.</p><p class=\"prose-p\">Backed by Berlin’s <strong>\"blank cheque\"</strong>, Vienna struck Serbia, pulling Russia’s railway call-up into motion. Within five weeks, Germany’s Schlieffen Plan attack across neutral Belgium pulled Britain into war on 4 August 1914. Forty years of rival alliances and five reckless weeks in July had plunged Europe into world war.</p>",
           "sources": [
             {
               "letter": "E",
@@ -8428,7 +8428,7 @@
               "story_bridge": "Bringing together the rival alliances and July decisions of Stage 5, this flowchart maps how each step from Sarajevo to Belgium locked Europe into general war."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> By summer 1914, armed camps split Europe between the <strong>Triple Alliance</strong> of Germany, Austria, and Italy and the <strong>Triple Entente</strong> of Britain, France, and Russia. When Bosnian Serb gunman Gavrilo Princip shot Franz Ferdinand in Sarajevo on 28 June 1914, old rivalries turned lethal.</p><p class=\"prose-p\">Backed by Berlin’s <strong>\"blank cheque\"</strong>, Vienna struck Serbia, pulling Russia’s railway call-up into motion. Within five weeks, Germany’s Schlieffen Plan attack across neutral Belgium pulled Britain into war on 4 August 1914. Explain clearly how long-term rivalries and July choices collided.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> By summer 1914, armed camps split Europe between the <strong>Triple Alliance</strong> of Germany, Austria, and Italy and the <strong>Triple Entente</strong> of Britain, France, and Russia. When Bosnian Serb gunman Gavrilo Princip shot Franz Ferdinand in Sarajevo on 28 June 1914, old rivalries turned lethal.</p><p class=\"prose-p\">Backed by Berlin’s <strong>\"blank cheque\"</strong>, Vienna struck Serbia, pulling Russia’s railway call-up into motion. Within five weeks, Germany’s Schlieffen Plan attack across neutral Belgium pulled Britain into war on 4 August 1914. Forty years of rival alliances and five reckless weeks in July had plunged Europe into world war.</p>",
           "image": "/images/great_war/gw1_l6_b4_chain_of_friendship_1914.jpg",
           "image_alt": "July 1914 political cartoon A THREATENING SITUATION by Nelson Harding (Brooklyn Daily Eagle) showing Austria grabbing Servia while Russia grabs Austria, Germany grabs Russia, and France and England rush in behind with raised fists",
           "caption": "Reason 4: Rival Alliances & Sarajevo — \"A Threatening Situation\" (\"The Chain of Friendship\", Nelson Harding, Brooklyn Daily Eagle, July 1914): Illustrating how interlocking alliances turned Austria’s attack on Serbia into a continental domino collapse."
@@ -9266,7 +9266,7 @@
           "focusClue": "How did rival alliances turn the 1914 Sarajevo shooting into world war?",
           "para_ref": "[6.5]",
           "paraRef": "[6.5]",
-          "prose_hash": "ba19358c94",
+          "prose_hash": "2732d53285",
           "theme": "Alliances & Sarajevo"
         }
       ],
@@ -9402,7 +9402,7 @@
             "html": "Split between the <strong>Triple Alliance</strong> and <strong>Triple Entente</strong>, Europe exploded after <strong>Princip shot Franz Ferdinand</strong> on 28 June 1914, pulling five powers into war.",
             "spoken": "Finally, rival alliances turned one assassination into global war. <short pause> Split between the Triple Alliance and Triple Entente , Europe exploded after Princip shot Franz Ferdinand on the twenty-eighth of June 1914, pulling five powers into war.",
             "badge": "Stage 5",
-            "paired_prose_hash": "ba19358c94",
+            "paired_prose_hash": "2732d53285",
             "connective": "Finally, rival alliances turned one assassination into global war.",
             "prose_hash": "5b7f08cdfd"
           },

@@ -153,8 +153,8 @@ function extractKs3WorkbookEnquiryPrompts(unitId) {
       .map((em) => decodeHtmlText(em[1]).join(' ').trim())
       .filter(Boolean);
 
-    // Great War Part 2 uses structured headers ('FEATURE DRILL', 'STRUCTURED WRITING', 'PART A • NARRATIVE', 'PART B • IMPORTANCE', 'HISTORIOGRAPHICAL ANALYSIS', 'Extended Writing Practice')
-    if (prompts.length === 0 && unitId === 'great_war_part2' && slice.slice(0, 120).includes('recto-page') && !joinedUpper.includes('CENTREFOLD SPREAD') && !joinedUpper.includes('SCHOLAR EXERCISE')) {
+    // Great War Part 2 & Medieval England use structured PART B / PART C headers on interpretation Rectos
+    if (prompts.length === 0 && (unitId === 'great_war_part2' || unitId === 'medieval_england') && (slice.slice(0, 120).includes('recto-page') || joinedUpper.includes('HISTORIOGRAPHICAL ANALYSIS')) && !joinedUpper.includes('CENTREFOLD SPREAD') && !joinedUpper.includes('SCHOLAR EXERCISE')) {
       for (let li = 0; li < lines.length; li++) {
         if (/^(?:FEATURE DRILL|STRUCTURED WRITING|Extended Writing Practice|PART [AB]\s*•\s*(?:NARRATIVE|IMPORTANCE))$/i.test(lines[li]) && lines[li + 1]) {
           prompts.push(lines[li + 1]);

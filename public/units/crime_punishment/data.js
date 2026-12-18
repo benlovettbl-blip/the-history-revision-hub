@@ -28111,8 +28111,8 @@ const crimePunishmentData = {
             "<span class=\"para-ref\">[5.1]</span> Complementing local East End archives are four key **national source types** used in enquiries. These comprise national newspapers, central **records of crimes** and police investigations (National Archives **MEPO 3** and HO 144 files), **Old Bailey records** of trials, and satirical Punch cartoons. Old Bailey transcripts record serious felony trials verbatim, yet petty offences went to Thames Police Court and unsolved Ripper murders never reached trial!",
             "<span class=\"para-ref\">[5.2]</span> In Question 2(b), historians succeed by formulating targeted **follow-up questions** for historical enquiries tied to a concrete source detail. Next, they focus on selecting relevant **archival sources** for follow-up investigations, such as testing press claims against MEPO 3 **CID files** or Leman Street books. Cross-referencing local and national archives turns Victorian clues into rigorous history."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Complementing local East End archives are four key **national source types** used in enquiries. These comprise national newspapers, central **records of crimes** and police investigations (National Archives MEPO 3 and HO 144 files), **Old Bailey records** of trials, and satirical Punch cartoons. Old Bailey transcripts record serious felony trials verbatim, yet petty offences went to Thames Police Court and unsolved Ripper murders never reached trial!</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In Question 2(b), historians succeed by formulating targeted **follow-up questions** for historical enquiries tied to a concrete source detail. Next, they focus on selecting relevant **archival sources** for follow-up investigations, such as testing press claims against MEPO 3 **CID files** or Leman Street books. Cross-referencing local and national archives turns Victorian clues into rigorous history.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Complementing local East End archives are four key **national source types** used in enquiries. These comprise national newspapers, central **records of crimes** and police investigations (National Archives MEPO 3 and HO 144 files), **Old Bailey records** of trials, and satirical Punch cartoons. Old Bailey transcripts record serious felony trials verbatim, yet petty offences went to Thames Police Court and unsolved Ripper murders never reached trial!</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> In Question 2(b), historians succeed by formulating targeted **follow-up questions** for historical enquiries tied to a concrete source detail. Next, they focus on selecting relevant **archival sources** for follow-up investigations, such as testing press claims against MEPO 3 **CID files** or Leman Street books. Cross-referencing local and national archives turns Victorian clues into rigorous history.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Complementing local East End archives are four key **national source types** used in enquiries. These comprise national newspapers, central **records of crimes** and police investigations (National Archives MEPO 3 and HO 144 files), **Old Bailey records** of trials, and satirical Punch cartoons. Old Bailey transcripts record serious felony trials verbatim, yet petty offences went to Thames Police Court and unsolved Ripper murders never reached trial!</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Testing sensational rumours starts by **formulating targeted follow-up questions** from a single clue, then **selecting relevant archival sources** such as **MEPO 3 CID files** or Leman Street station books. Cross-referencing East End and national records reveals how Victorian poverty, press panic, and stretched beat policing reshaped modern British justice.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Complementing local East End archives are four key **national source types** used in enquiries. These comprise national newspapers, central **records of crimes** and police investigations (National Archives MEPO 3 and HO 144 files), **Old Bailey records** of trials, and satirical Punch cartoons. Old Bailey transcripts record serious felony trials verbatim, yet petty offences went to Thames Police Court and unsolved Ripper murders never reached trial!</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Testing sensational rumours starts by **formulating targeted follow-up questions** from a single clue, then **selecting relevant archival sources** such as **MEPO 3 CID files** or Leman Street station books. Cross-referencing East End and national records reveals how Victorian poverty, press panic, and stretched beat policing reshaped modern British justice.</p>",
           "isReversed": false,
           "concept_widget": {
             "discussion_prompt": "Why would choosing Old Bailey trial records fail a follow-up question about unsolved 1888 murders?",
@@ -28145,7 +28145,7 @@ const crimePunishmentData = {
             "eyebrow": "Paper 1 Q2(b) National Toolkit",
             "title": "National Archives & Follow-Up Enquiries",
             "placement": "stage",
-            "prose_hash": "bfc979b74525"
+            "prose_hash": "0773c742dacf"
           }
         }
       ],
@@ -28278,7 +28278,7 @@ const crimePunishmentData = {
             }
           ],
           "model_sentence": "Historians pair confidential <strong>MEPO 3</strong> police files with <strong>Old Bailey records of trials</strong> and <strong>Punch cartoons</strong> in follow-up investigations.",
-          "prose_hash": "7d9aff20d1"
+          "prose_hash": "81fd73f94a"
         }
       ],
       "causal_domino_spine": {
@@ -28352,7 +28352,7 @@ const crimePunishmentData = {
             "connective": "Together across KT1 to KT5, Whitechapel crystallises how environment, policing, media, and forensics interact in British justice.",
             "exam_link": "Verbatim Spec Clauses: \"National source types: national newspapers, records of crimes and police investigations, Old Bailey records of trials and Punch cartoons\" + \"formulating targeted follow-up questions\" + \"selecting relevant archival sources for follow-up investigations\".",
             "question": "In what ways do historians cross-reference national archives in follow-ups?",
-            "prose_hash": "7d9aff20d1"
+            "prose_hash": "81fd73f94a"
           }
         ]
       },
@@ -29647,5 +29647,4 @@ const crimePunishmentData = {
   ],
   "cover_image_position": "center 32%"
 };
-
 export default crimePunishmentData;

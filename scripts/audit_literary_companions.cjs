@@ -67,6 +67,7 @@ const COHORT_SPECS = {
       'monarchy_religion_power',
       'first_british_empire',
       'age_of_revolutions',
+      'medieval_world_connected',
       'industrialisation_and_empire',
       'second_british_empire',
       'australia',
@@ -80,7 +81,7 @@ const COHORT_SPECS = {
     maxSingleSent: 35,
     maxFk: 11.5,
     requirePronunciation: false,
-    units: ['great_war', 'great_war_part2', 'the_shoah', 'cold_war', 'post_war_britain', 'us_civil_rights'],
+    units: ['interwar_ww2', 'great_war', 'great_war_part2', 'the_shoah', 'cold_war', 'post_war_britain', 'us_civil_rights'],
   },
 };
 

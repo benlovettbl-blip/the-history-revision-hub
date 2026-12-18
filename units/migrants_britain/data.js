@@ -1,5 +1,4 @@
-// Auto-generated unit module for migrants_britain (Paper 1 Option 13: 1HI0/13)
-export default {
+window.UNIT_DATA = {
   "id": "migrants_britain",
   "title": "Migrants in Britain, c800–present & Notting Hill, c1948–c1970",
   "subtitle": "Pearson Edexcel GCSE (9–1) Paper 1 • Thematic Study & Historic Environment Option 13 (1HI0/13)",
@@ -28630,8 +28629,8 @@ export default {
             "<span class=\"para-ref\">[5.1]</span> Uncovering Notting Hill’s story requires rich <strong>local source types</strong> such as <strong>local newspapers</strong> like the <em>Kensington News</em>. Historians also read publications written for the Caribbean community, above all the <em>West Indian Gazette</em>. They cross-check <strong>local council and police records</strong> alongside housing and employment records from the Housing Trust and bus garages. Finally, oral and written memoirs of local residents and street photographs capture everyday life.",
             "<span class=\"para-ref\">[5.2]</span> Those local voices sit alongside <strong>national source types</strong>, including national newspapers and Home Office <strong>government records</strong>. Researchers also test 1951–71 <strong>census data</strong>, Gallup opinion polls, and BBC or ITN television reports. Good historians focus on evaluating source strengths and limitations, such as police defensive bias or census undercounting. That guides formulating targeted follow-up questions for historical enquiries and selecting relevant archival sources for follow-up investigations."
           ],
-          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Uncovering Notting Hill’s story requires rich <strong>local source types</strong> such as <strong>local newspapers</strong> like the <em>Kensington News</em>. Historians also read publications written for the Caribbean community, above all the <em>West Indian Gazette</em>. They cross-check <strong>local council and police records</strong> alongside housing and employment records from the Housing Trust and bus garages. Finally, oral and written memoirs of local residents and street photographs capture everyday life.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Those local voices sit alongside <strong>national source types</strong>, including national newspapers and Home Office <strong>government records</strong>. Researchers also test 1951–71 <strong>census data</strong>, Gallup opinion polls, and BBC or ITN television reports. Good historians focus on evaluating source strengths and limitations, such as police defensive bias or census undercounting. That guides formulating targeted follow-up questions for historical enquiries and selecting relevant archival sources for follow-up investigations.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Uncovering Notting Hill’s story requires rich <strong>local source types</strong> such as <strong>local newspapers</strong> like the <em>Kensington News</em>. Historians also read publications written for the Caribbean community, above all the <em>West Indian Gazette</em>. They cross-check <strong>local council and police records</strong> alongside housing and employment records from the Housing Trust and bus garages. Finally, oral and written memoirs of local residents and street photographs capture everyday life.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Those local voices sit alongside <strong>national source types</strong>, including national newspapers and Home Office <strong>government records</strong>. Researchers also test 1951–71 <strong>census data</strong>, Gallup opinion polls, and BBC or ITN television reports. Good historians focus on evaluating source strengths and limitations, such as police defensive bias or census undercounting. That guides formulating targeted follow-up questions for historical enquiries and selecting relevant archival sources for follow-up investigations.</p>",
+          "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Uncovering Notting Hill’s story requires rich <strong>local source types</strong> such as <strong>local newspapers</strong> like the <em>Kensington News</em>. Historians also read publications written for the Caribbean community, above all the <em>West Indian Gazette</em>. They cross-check <strong>local council and police records</strong> alongside housing and employment records from the Housing Trust and bus garages. Finally, oral and written memoirs of local residents and street photographs capture everyday life.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Those local voices sit alongside <strong>national source types</strong>: national newspapers, Home Office <strong>government records</strong>, 1951–71 <strong>census data</strong>, Gallup polls, and BBC or ITN television reports. Weighing police bias or census undercounting against resident testimony uncovers Notting Hill’s story, closing twelve centuries in which migrants reshaped British life.</p>",
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Uncovering Notting Hill’s story requires rich <strong>local source types</strong> such as <strong>local newspapers</strong> like the <em>Kensington News</em>. Historians also read publications written for the Caribbean community, above all the <em>West Indian Gazette</em>. They cross-check <strong>local council and police records</strong> alongside housing and employment records from the Housing Trust and bus garages. Finally, oral and written memoirs of local residents and street photographs capture everyday life.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Those local voices sit alongside <strong>national source types</strong>: national newspapers, Home Office <strong>government records</strong>, 1951–71 <strong>census data</strong>, Gallup polls, and BBC or ITN television reports. Weighing police bias or census undercounting against resident testimony uncovers Notting Hill’s story, closing twelve centuries in which migrants reshaped British life.</p>",
           "level_4": "Historians investigate Notting Hill by cross-checking local source types (local newspapers, Caribbean community publications, council/police/housing records, resident memoirs, and photographs) against national source types (national newspapers, government records, census data, opinion polls, and television reports), evaluating strengths and limitations and selecting targeted archives for follow-up.",
           "isReversed": false,
           "concept_widget": {
@@ -28662,7 +28661,7 @@ export default {
             "outcome": "Combining both levels lets historians frame targeted follow-up questions and pick exact archival records.",
             "title": "Local vs National Sources for Notting Hill Enquiries",
             "placement": "stage",
-            "prose_hash": "8d859f895427"
+            "prose_hash": "605586f35493"
           }
         }
       ],
@@ -28745,7 +28744,7 @@ export default {
           "trigger": "Evaluating Source Strengths, Limitations & Targeted Follow-Up Investigations.",
           "desc": "local source types • national source types • strengths and limitations • follow-up",
           "connective": "Equips historians to weigh police and press bias against Caribbean memoirs, council registers, and census data.",
-          "prose_hash": "8d859f8954"
+          "prose_hash": "605586f354"
         }
       ],
       "causal_domino_spine": {
@@ -28815,7 +28814,7 @@ export default {
             "desc": "local source types • national source types • strengths and limitations • follow-up",
             "connective": "Equips historians to weigh police and press bias against Caribbean memoirs, council registers, and census data.",
             "question": "How do historians combine local and national sources to investigate Notting Hill?",
-            "prose_hash": "8d859f8954"
+            "prose_hash": "605586f354"
           }
         ]
       },
@@ -30114,4 +30113,4 @@ export default {
       "prologue_voice_label": "Studio Cold-Open · Historian"
     }
   ]
-}
+};

@@ -388,7 +388,37 @@ export default {
           "image": "/images/age_of_revolutions/l01_b5_womens_march_versailles_1789.jpg",
           "image_alt": "1789 colour print of armed Parisian women marching with pikes and dragging a cannon toward Versailles",
           "caption": "Contemporary 1789 French etching showing Parisian market women armed with pikes and hauling artillery along the road to Versailles on 5 October 1789 (BnF / Wikimedia, Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Autumn brought empty ovens again to Paris, while angry whispers claimed royal guards had trampled the new national badge at Versailles. Market mothers stood in soaking bread queues shouting that the king must feed the city.</p><p class=\"prose-p\">On <strong>5 October 1789</strong>, seven thousand <strong>Paris market women</strong> marched twelve miles through rain clutching pikes and dragging brass cannons. Bursting past palace gates, they forced Louis XVI and his family back to Paris under crowd watch.</p><p class=\"prose-p\">In five fierce months, royal debt, failed harvests, defiant deputies, and street courage had toppled absolute rule. France’s king now lived inside his capital, answering to citizens rather than gilded courtiers.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.5]</span> Autumn brought empty ovens again to Paris, while angry whispers claimed royal guards had trampled the new national badge at Versailles. Market mothers stood in soaking bread queues shouting that the king must feed the city.</p><p class=\"prose-p\">On <strong>5 October 1789</strong>, seven thousand <strong>Paris market women</strong> marched twelve miles through rain clutching pikes and dragging brass cannons. Bursting past palace gates, they forced Louis XVI and his family back to Paris under crowd watch.</p><p class=\"prose-p\">In five fierce months, royal debt, failed harvests, defiant deputies, and street courage had toppled absolute rule. France’s king now lived inside his capital, answering to citizens rather than gilded courtiers.</p>",
+          "concept_widget": {
+            "layout": "pyramid",
+            "placement": "post_stage_5",
+            "eyebrow": "Ancien Régime Crisis • 1789",
+            "title": "Why Did France’s Three Estates Break Apart in 1789?",
+            "left_flow": "Tax Burden Pushed Down",
+            "right_flow": "Reform Blocked at Top",
+            "tiers": [
+              {
+                "rank": "1st Estate",
+                "title": "Clergy (Church Leaders)",
+                "badge": "Tax Exempt",
+                "role": "Owned vast land and voted together with nobles to outvote commoners two-to-one."
+              },
+              {
+                "rank": "2nd Estate",
+                "title": "Nobility (Aristocrats)",
+                "badge": "Privileged",
+                "role": "Held top royal offices and guarded tax exemptions while royal debts climbed."
+              },
+              {
+                "rank": "3rd Estate",
+                "title": "Townsfolk, Workers & Peasants (98%)",
+                "badge": "80% Pay on Bread",
+                "role": "Paid royal taxes after 1788 hailstorms until deputies declared the National Assembly."
+              }
+            ],
+            "discussion_prompt": "Was 1789 driven more by empty bread ovens in Paris or by the unfair two-to-one voting system?",
+            "prose_hash": "7c616baa87bf"
+          }
         }
       ],
       "sources": [
@@ -1783,7 +1813,40 @@ export default {
           "image": "/images/age_of_revolutions/l02_b5_abolition_decree_1794.jpg",
           "image_alt": "Print of the 4 February 1794 Abolition Decree in Paris with Black delegates cheered by the National Convention",
           "caption": "Engraving commemorating the National Convention’s Abolition Decree of 16 Pluviôse Year II (4 February 1794), Musée Carnavalet / Wikimedia Commons (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Across Caribbean sugar plains, enslaved families in <strong>Saint-Domingue</strong> refused to wait for speeches in Paris. Rising from 1791 in a huge revolt, Black troops led by <strong>Toussaint Louverture</strong> beat colonial armies and forced France to act.</p><p class=\"prose-p\">On <strong>4 February 1794</strong>, three colonial envoys entered the hall, including freed soldier <strong>Jean-Baptiste Belley</strong>. Deputies leaped up cheering as they voted to end slavery across every French land, making all Black people equal citizens.</p><p class=\"prose-p\">Foreign invasion and panic had pushed the revolution far past 1789’s mild dreams, breeding both bloody Terror and daring freedom across the sea. Yet with Robespierre dead and wars still raging, bruised citizens wondered who could hold liberty and order together.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> Across Caribbean sugar plains, enslaved families in <strong>Saint-Domingue</strong> refused to wait for speeches in Paris. Rising from 1791 in a huge revolt, Black troops led by <strong>Toussaint Louverture</strong> beat colonial armies and forced France to act.</p><p class=\"prose-p\">On <strong>4 February 1794</strong>, three colonial envoys entered the hall, including freed soldier <strong>Jean-Baptiste Belley</strong>. Deputies leaped up cheering as they voted to end slavery across every French land, making all Black people equal citizens.</p><p class=\"prose-p\">Foreign invasion and panic had pushed the revolution far past 1789’s mild dreams, breeding both bloody Terror and daring freedom across the sea. Yet with Robespierre dead and wars still raging, bruised citizens wondered who could hold liberty and order together.</p>",
+          "concept_widget": {
+            "layout": "domino",
+            "placement": "post_stage_5",
+            "eyebrow": "Radical Escalation • 1791–1794",
+            "title": "How Did the Revolution Slide Into the Terror—and Abolition?",
+            "nodes": [
+              {
+                "date": "June 1791",
+                "title": "Flight to Varennes",
+                "detail": "Louis XVI fled toward Austria in disguise, shattering trust in constitutional monarchy.",
+                "hinge": "Paris crowds viewed the king as a traitor."
+              },
+              {
+                "date": "Aug 1792–Jan 1793",
+                "title": "Tuileries Stormed & Republic",
+                "detail": "Sans-culottes toppled the monarchy; deputies voted to execute Louis XVI.",
+                "hinge": "Foreign kings united against revolutionary France."
+              },
+              {
+                "date": "1793–July 1794",
+                "title": "War Crisis & Reign of Terror",
+                "detail": "Robespierre’s Law of Suspects executed rivals until Thermidor deputies guillotined him.",
+                "hinge": "Meanwhile, Caribbean revolt forced Paris to act."
+              },
+              {
+                "date": "Feb 1794",
+                "title": "Abolition of Slavery",
+                "detail": "Toussaint Louverture’s revolt in Saint-Domingue pushed France to abolish slavery across colonies."
+              }
+            ],
+            "discussion_prompt": "Could the French Republic have survived foreign invasion in 1793 without turning to the Terror?",
+            "prose_hash": "bd381bbb46da"
+          }
         }
       ],
       "sources": [
@@ -3174,7 +3237,37 @@ export default {
           "image": "/images/age_of_revolutions/l03_b5_battle_of_waterloo_1815.jpg",
           "image_alt": "William Sadler 1815 painting of dense squares of infantry and smoke at the Battle of Waterloo",
           "caption": "William Sadler II, The Battle of Waterloo, 18 June 1815 (oil on canvas, Wikimedia Commons, Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Exiled to tiny Elba island after allied armies took Paris in 1814, Napoleon slipped past British ships in March 1815. Cheering veterans soon rallied to his eagle banners for one last Hundred Days gamble.</p><p class=\"prose-p\">Muddy fields near <strong>Waterloo</strong> ended that dream on <strong>18 June 1815</strong>. There, the <strong>Duke of Wellington</strong> held firm until <strong>Blücher’s Prussians</strong> crushed the French flank, banishing Napoleon to remote Saint Helena until 1821.</p><p class=\"prose-p\">Even on that lonely rock, Napoleon claimed he had saved 1789’s equal courts and merit schools through his <em>Code Civil</em>. Yet millions across Europe and Haiti saw a tyrant who ended free votes, restored slavery, and bled Europe dry.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> Exiled to tiny Elba island after allied armies took Paris in 1814, Napoleon slipped past British ships in March 1815. Cheering veterans soon rallied to his eagle banners for one last Hundred Days gamble.</p><p class=\"prose-p\">Muddy fields near <strong>Waterloo</strong> ended that dream on <strong>18 June 1815</strong>. There, the <strong>Duke of Wellington</strong> held firm until <strong>Blücher’s Prussians</strong> crushed the French flank, banishing Napoleon to remote Saint Helena until 1821.</p><p class=\"prose-p\">Even on that lonely rock, Napoleon claimed he had saved 1789’s equal courts and merit schools through his <em>Code Civil</em>. Yet millions across Europe and Haiti saw a tyrant who ended free votes, restored slavery, and bled Europe dry.</p>",
+          "concept_widget": {
+            "layout": "clash",
+            "placement": "post_stage_5",
+            "eyebrow": "Historical Judgement • 1799–1815",
+            "title": "Napoleon Bonaparte: Heir to the Revolution or European Tyrant?",
+            "sides": {
+              "a": "Heir to 1789 Reform",
+              "b": "Autocratic Conqueror"
+            },
+            "rows": [
+              {
+                "criterion": "Law & Merit",
+                "a": "1804 Code Civil protected equal male courts, property, and career promotion by talent.",
+                "b": "Crowned himself Emperor in 1804, censored newspapers, and jailed political critics."
+              },
+              {
+                "criterion": "Women & Slavery",
+                "a": "Guaranteed religious toleration and ended feudal dues across French-ruled lands.",
+                "b": "Code Civil stripped wives’ property rights; restored Caribbean slavery in 1802."
+              },
+              {
+                "criterion": "Europe & War",
+                "a": "Spread modern legal codes and metric weights across conquered European states.",
+                "b": "Cost millions of lives across Spain, 1812 Moscow snows, and 1815 Waterloo."
+              }
+            ],
+            "outcome": "Napoleon preserved male legal equality while replacing royal absolutism with military dictatorship.",
+            "discussion_prompt": "Which mattered more to ordinary French families in 1815: Napoleon’s Code Civil or his endless wars?",
+            "prose_hash": "1e4b1a668672"
+          }
         }
       ],
       "sources": [
@@ -4552,7 +4645,33 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Watching Paris burn in 1830 and 1848 taught cautious British MPs one clear lesson: not to block every change. In 1846, Parliament cooled street anger by scrapping the Corn Laws so bread prices fell.</p><p class=\"prose-p\">Step by step, the <strong>1867</strong> and <strong>1884 Reform Acts</strong> gave votes to town workers and farm hands without bloodshed. Yet every single new British voter remained male. All women stayed completely shut out.</p><p class=\"prose-p\">Where rigid European kings answered demands with silence and troops, British MPs bent just enough to stop barricades from rising. Yet over fifty years after Wollstonecraft’s 1792 book, Westminster’s careful compromise still left every woman waiting outside.</p>",
           "isReversed": false,
           "sources": [],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Watching Paris burn in 1830 and 1848 taught cautious British MPs one clear lesson: not to block every change. In 1846, Parliament cooled street anger by scrapping the Corn Laws so bread prices fell.</p><p class=\"prose-p\">Step by step, the <strong>1867</strong> and <strong>1884 Reform Acts</strong> gave votes to town workers and farm hands without bloodshed. Yet every single new British voter remained male. All women stayed completely shut out.</p><p class=\"prose-p\">Where rigid European kings answered demands with silence and troops, British MPs bent just enough to stop barricades from rising. Yet over fifty years after Wollstonecraft’s 1792 book, Westminster’s careful compromise still left every woman waiting outside.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.5]</span> Watching Paris burn in 1830 and 1848 taught cautious British MPs one clear lesson: not to block every change. In 1846, Parliament cooled street anger by scrapping the Corn Laws so bread prices fell.</p><p class=\"prose-p\">Step by step, the <strong>1867</strong> and <strong>1884 Reform Acts</strong> gave votes to town workers and farm hands without bloodshed. Yet every single new British voter remained male. All women stayed completely shut out.</p><p class=\"prose-p\">Where rigid European kings answered demands with silence and troops, British MPs bent just enough to stop barricades from rising. Yet over fifty years after Wollstonecraft’s 1792 book, Westminster’s careful compromise still left every woman waiting outside.</p>",
+          "concept_widget": {
+            "layout": "continuity",
+            "placement": "post_stage_5",
+            "eyebrow": "Reform vs Barricades • 1792–1848",
+            "title": "Why Did Europe Erupt on Barricades While Britain Reformed Gradually?",
+            "shift_nodes": [
+              {
+                "date": "1792–1819",
+                "title": "Wollstonecraft & Peterloo",
+                "detail": "Mary Wollstonecraft urged female rights (1792); cavalry charged 60,000 peaceful marchers in Manchester (1819)."
+              },
+              {
+                "date": "1830 & 1832",
+                "title": "Paris Barricades vs Great Reform Act",
+                "detail": "Paris toppled Charles X in July 1830; British MPs widened middle-class votes in 1832 to prevent revolt."
+              },
+              {
+                "date": "1838–1848",
+                "title": "Chartism & Springtime of Peoples",
+                "detail": "Millions signed Chartist petitions while 1848 revolutions shook Paris, Vienna, and Berlin after Corn Law repeal (1846)."
+              }
+            ],
+            "continuity_anchor": "Working-class men and all women remained shut out of parliamentary votes until later nineteenth-century reforms.",
+            "discussion_prompt": "Did Parliament pass gradual reforms in 1832 and 1846 out of fairness, or fear of Paris-style barricades?",
+            "prose_hash": "b2044f4a94f8"
+          }
         }
       ],
       "sources": [
@@ -5923,7 +6042,37 @@ export default {
           "image": "/images/age_of_revolutions/l05_b5_black_friday_1910.jpg",
           "image_alt": "Newspaper photograph from 18 November 1910 showing policemen grabbing suffragette Ada Wright on the ground outside Parliament",
           "caption": "Police officers overpowering suffragette Ada Wright outside Parliament on Black Friday, 18 November 1910 (Daily Mirror / Wikimedia Commons, Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Suffragettes paused protests through 1910, hoping cross-party MPs would pass a compromise <strong>Conciliation Bill</strong>. Instead, Prime Minister <strong>Herbert Asquith</strong> dropped the bill and called an election, crushing hopes in one afternoon.</p><p class=\"prose-p\">On <strong>18 November 1910</strong>, three hundred angry women marched to Parliament on <strong>Black Friday</strong>. Police and hostile men battered marchers for six brutal hours. Trust snapped that night, driving militants to attack property next.</p><p class=\"prose-p\">Forty years of unanswered petitions had already split lawful Suffragists from impatient Suffragettes. Now, after Asquith’s broken promise and Black Friday’s police blows, militants turned toward smashed windows, prison fasts, and fiercer clashes ahead.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.5]</span> Suffragettes paused protests through 1910, hoping cross-party MPs would pass a compromise <strong>Conciliation Bill</strong>. Instead, Prime Minister <strong>Herbert Asquith</strong> dropped the bill and called an election, crushing hopes in one afternoon.</p><p class=\"prose-p\">On <strong>18 November 1910</strong>, three hundred angry women marched to Parliament on <strong>Black Friday</strong>. Police and hostile men battered marchers for six brutal hours. Trust snapped that night, driving militants to attack property next.</p><p class=\"prose-p\">Forty years of unanswered petitions had already split lawful Suffragists from impatient Suffragettes. Now, after Asquith’s broken promise and Black Friday’s police blows, militants turned toward smashed windows, prison fasts, and fiercer clashes ahead.</p>",
+          "concept_widget": {
+            "layout": "clash",
+            "placement": "post_stage_5",
+            "eyebrow": "Campaign Split • 1866–1910",
+            "title": "Suffragists (NUWSS) vs Suffragettes (WSPU): Two Paths to the Vote",
+            "sides": {
+              "a": "NUWSS Suffragists (1897)",
+              "b": "WSPU Suffragettes (1903)"
+            },
+            "rows": [
+              {
+                "criterion": "Leadership",
+                "a": "Millicent Fawcett united seventeen lawful societies after Lydia Becker’s groundwork.",
+                "b": "Emmeline and Christabel Pankhurst launched the women-only WSPU in Manchester."
+              },
+              {
+                "criterion": "Tactics",
+                "a": "Petitions, town-hall speeches, pamphlets, and lobbying sympathetic MPs.",
+                "b": "Heckling ministers, 1908 Hyde Park pageants, tax refusal, and breaking glass."
+              },
+              {
+                "criterion": "1910 Turning Point",
+                "a": "Built broad respectable public support and cross-party parliamentary bills.",
+                "b": "Asquith’s dropped Conciliation Bill and Black Friday violence hardened militancy."
+              }
+            ],
+            "outcome": "Both wings put Votes for Women on front pages while deeply dividing public opinion.",
+            "discussion_prompt": "After forty years of peaceful petitions, why did Emmeline Pankhurst conclude that “deeds, not words” were necessary?",
+            "prose_hash": "90a02a5e2cc8"
+          }
         }
       ],
       "sources": [
@@ -7335,7 +7484,32 @@ export default {
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.5]</span> By hot July 1914, militancy left Britain torn down the middle. Many voters felt disgust at police blows on Black Friday, force-feeding tubes, and frail women hunted day and night under Cat and Mouse chases.</p><p class=\"prose-p\">Yet arson and slashed museum paintings angered swing MPs into voting down bills in 1912 and 1913. Loud <strong>Anti-Suffrage</strong> posters smeared militants as wild wreckers. When world war began in August 1914, women still held zero national votes.</p><p class=\"prose-p\">Militancy had kept votes for women on every British front page, forcing uneasy respect for women’s grit. Yet it had also handed MPs a ready excuse to vote No, leaving Britain locked in stalemate on the eve of war.</p>",
-          "pair_bridge": "Anti-suffrage home poster vs Commons backlash"
+          "pair_bridge": "Anti-suffrage home poster vs Commons backlash",
+          "concept_widget": {
+            "layout": "ripple",
+            "placement": "post_stage_5",
+            "eyebrow": "Escalation & Cost • 1909–1914",
+            "title": "How Did Militancy, Hunger Strikes & Martyrdom Reshape the Campaign?",
+            "bands": [
+              {
+                "horizon": "1909–1911 • Protest Escalates",
+                "title": "Census Boycott & Jiu-Jitsu",
+                "detail": "Thousands boycotted the 1911 census (“No vote, no census!”) while Edith Garrud taught self-defence and Marion Wallace Dunlop began hunger strikes."
+              },
+              {
+                "horizon": "1912–1913 • State Crackdown",
+                "title": "Force-Feeding & Cat and Mouse Act",
+                "detail": "Warders force-fed jailed women; MPs passed the 1913 Cat and Mouse Act to release starving prisoners and rearrest them once recovered."
+              },
+              {
+                "horizon": "1913–1914 • Martyrdom & Backlash",
+                "title": "Emily Davison & Divided Public",
+                "detail": "Davison’s fatal collision at the 1913 Epsom Derby drew global crowds, yet arson attacks alienated moderate voters and MPs before August 1914."
+              }
+            ],
+            "discussion_prompt": "Did Suffragette militancy bring votes closer by forcing Westminster to listen, or delay reform by angering voters?",
+            "prose_hash": "a232130862c1"
+          }
         }
       ],
       "sources": [
@@ -8722,7 +8896,38 @@ export default {
           "image": "/images/age_of_revolutions/l07_b5_equal_franchise_postcard_1928.jpg",
           "image_alt": "Suffrage illustration showing a woman reaching the summit inscribed Votes for Women and 1928 Victory",
           "caption": "Equal Franchise victory postcard celebrating Votes for Women achieved on equal terms with men in 1928 (LSE Women’s Library / Wikimedia Commons, Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.5]</span> Ten calm years of female ballots silenced old claims that young women would ruin British politics. On <strong>2 July 1928</strong>, Prime Minister <strong>Stanley Baldwin</strong> finally signed the <strong>Equal Franchise Act</strong> into law.</p><p class=\"prose-p\">Every woman aged twenty-one gained equal voting rights with men, adding <strong>5.2 million new voters</strong> at last. Emmeline Pankhurst had died eighteen days earlier. Aged eighty-one, <strong>Millicent Fawcett</strong> sat in the Lords gallery watching final victory pass.</p><p class=\"prose-p\">War needs and fear of unrest unlocked partial votes in 1918, yet ten steady years finally broke the age-thirty bar. Almost a century after 1832 shut women out, every adult citizen could now vote on equal terms.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.5]</span> Ten calm years of female ballots silenced old claims that young women would ruin British politics. On <strong>2 July 1928</strong>, Prime Minister <strong>Stanley Baldwin</strong> finally signed the <strong>Equal Franchise Act</strong> into law.</p><p class=\"prose-p\">Every woman aged twenty-one gained equal voting rights with men, adding <strong>5.2 million new voters</strong> at last. Emmeline Pankhurst had died eighteen days earlier. Aged eighty-one, <strong>Millicent Fawcett</strong> sat in the Lords gallery watching final victory pass.</p><p class=\"prose-p\">War needs and fear of unrest unlocked partial votes in 1918, yet ten steady years finally broke the age-thirty bar. Almost a century after 1832 shut women out, every adult citizen could now vote on equal terms.</p>",
+          "concept_widget": {
+            "layout": "scale",
+            "placement": "post_stage_5",
+            "eyebrow": "Franchise Milestones • 1914–1928",
+            "title": "From Partial Victory (1918) to Equal Parliamentary Votes (1928)",
+            "bars": [
+              {
+                "label": "Pre-1914 Women Parliamentary Voters",
+                "value_label": "0%",
+                "percent": 4,
+                "color": "#dc2626",
+                "detail": "Women could vote in some local council elections but remained barred from Westminster."
+              },
+              {
+                "label": "1918 Representation of the People Act",
+                "value_label": "8.4m women (30+)",
+                "percent": 62,
+                "color": "#d97706",
+                "detail": "Granted votes to women aged 30+ meeting property rules alongside returning soldiers aged 21+."
+              },
+              {
+                "label": "1928 Equal Franchise Act",
+                "value_label": "100% Equal (21+)",
+                "percent": 100,
+                "color": "#059669",
+                "detail": "Removed the age and property gap so every woman aged 21+ voted on identical terms to men."
+              }
+            ],
+            "discussion_prompt": "Why did Parliament stop at age 30 with property limits in 1918 instead of granting equal votes straight away?",
+            "prose_hash": "b73dd7747739"
+          }
         }
       ],
       "sources": [
@@ -10440,6 +10645,315 @@ export default {
       "audio_file": "/audio/reading/age_of_revolutions/r6.mp3",
       "studio_audio": "/audio/reading/age_of_revolutions/r6.mp3",
       "studio_voice_label": "Studio Female Historian · Storied History"
+    }
+  ],
+  "key_individuals": [
+    {
+      "entity_type": "person",
+      "name": "King Louis XVI",
+      "aliases": [
+        "Louis XVI"
+      ],
+      "lifespan": "1754 – 1793 (r. 1774–1792)",
+      "role": "Last Absolute King of France",
+      "origins": "Inherited enormous royal debts after backing the American Revolution while noble tax exemptions kept the treasury nearly bankrupt.",
+      "actions": "Summoned the Estates-General in May 1789, resisted the National Assembly, attempted the June 1791 Flight to Varennes, and was deposed after the August 1792 Tuileries uprising.",
+      "achievements": [
+        "Agreed to summon the Estates-General for the first time since 1614.",
+        "Accepted grain orders inside Versailles during the October 1789 Women’s March."
+      ],
+      "significance": "His refusal to share genuine power—followed by his failed 1791 escape to Austria—convinced revolutionaries that France could only survive as a republic.",
+      "key_distinction": "Louis XVI was tried and executed in January 1793 as Citizen Capet after the monarchy fell—before Robespierre’s Reign of Terror peaked."
+    },
+    {
+      "entity_type": "organisation",
+      "name": "Paris Market Women (Poissardes)",
+      "aliases": [
+        "Paris Market Women",
+        "market women",
+        "Poissardes"
+      ],
+      "lifespan": "October 1789",
+      "role": "Working-Class Women Who Brought the King to Paris",
+      "origins": "Fruit-sellers, fishwives, and laundresses from Paris’s central Les Halles market who endured sky-high 1789 bread prices absorbing up to four-fifths of a worker’s daily pay.",
+      "actions": "Armed themselves with pikes and hauled brass cannon twelve miles through pouring rain to Versailles on 5 October 1789, compelling the royal family to return to Paris.",
+      "achievements": [
+        "Forced Louis XVI to sign grain decrees inside the palace.",
+        "Brought the royal family under close citizen watch inside Paris."
+      ],
+      "significance": "Demonstrated that ordinary working women—even without legal votes—could alter the course of national revolution.",
+      "key_distinction": "Do not confuse the October 1789 Women’s March on Versailles with the earlier July 1789 storming of the Bastille."
+    },
+    {
+      "entity_type": "person",
+      "name": "Olympe de Gouges",
+      "aliases": [
+        "de Gouges"
+      ],
+      "phonetic": "oh-LAMP duh GOOZH",
+      "lifespan": "1748 – 1793",
+      "role": "Playwright & Author of the Rights of Woman (1791)",
+      "image": "/images/age_of_revolutions/ki_olympe_de_gouges.jpg",
+      "origins": "Self-educated French playwright who campaigned against slavery, for women’s education, and for equal civic standing during the French Revolution.",
+      "actions": "Published the Declaration of the Rights of Woman and of the Female Citizen in 1791, rewriting the male-only 1789 rights charter word for word.",
+      "achievements": [
+        "Demanded equal property, legal, and political citizenship for women.",
+        "Opposed the Reign of Terror and spoke up for colonial abolition."
+      ],
+      "significance": "Exposed the contradiction between revolutionary promises of universal liberty and the exclusion of half the population.",
+      "key_distinction": "Executed by the Jacobin revolutionary tribunal in November 1793, one year after Mary Wollstonecraft wrote her Vindication in London."
+    },
+    {
+      "entity_type": "person",
+      "name": "Toussaint Louverture",
+      "aliases": [
+        "Louverture",
+        "Toussaint"
+      ],
+      "phonetic": "too-SAN loo-vair-TOOR",
+      "lifespan": "c. 1743 – 1803",
+      "role": "Leader of the Haitian Revolution & General of Saint-Domingue",
+      "image": "/images/age_of_revolutions/ki_toussaint_louverture.jpg",
+      "origins": "Born enslaved on a Saint-Domingue sugar plantation, he learned literacy, herbal medicine, and military organisation before the 1791 uprising.",
+      "actions": "Forged formerly enslaved fighters into disciplined armies that defeated Spanish, British, and colonial forces across Saint-Domingue.",
+      "achievements": [
+        "Helped force France’s National Convention to abolish slavery across all French colonies in February 1794.",
+        "Defended emancipation against European empires before Napoleon’s 1802 expedition captured him."
+      ],
+      "significance": "Proved that enslaved people seized their own freedom from below rather than waiting passively for European lawmakers.",
+      "key_distinction": "Though captured and sent to die in a French mountain fortress in 1803, his successors won independent Haiti in 1804."
+    },
+    {
+      "entity_type": "person",
+      "name": "Maximilien Robespierre",
+      "aliases": [
+        "Robespierre"
+      ],
+      "phonetic": "mak-see-mee-LYEN rohbz-PYAIR",
+      "lifespan": "1758 – 1794",
+      "role": "Jacobin Leader & Architect of the Reign of Terror",
+      "image": "/images/age_of_revolutions/ki_maximilien_robespierre.jpg",
+      "origins": "Provincial lawyer known as “the Incorruptible” who championed universal male suffrage and abolition of slavery before civil war gripped France.",
+      "actions": "Led the Committee of Public Safety in 1793–1794, backing price caps on bread alongside the Law of Suspects and mass guillotine trials.",
+      "achievements": [
+        "Mobilised France’s citizen armies to push back invading European monarchies in 1793–94.",
+        "Backed the 1794 decree abolishing colonial slavery."
+      ],
+      "significance": "Embodied the tragedy of revolutionary ideals turning into fear-driven state terror—ending when fearful deputies guillotined him in July 1794.",
+      "key_distinction": "His fall in Thermidor (July 1794) ended the Reign of Terror and opened the way to the weak Directory."
+    },
+    {
+      "entity_type": "person",
+      "name": "Napoleon Bonaparte",
+      "aliases": [
+        "Napoleon",
+        "Bonaparte"
+      ],
+      "lifespan": "1769 – 1821 (Emperor 1804–1814, 1815)",
+      "role": "French General, First Consul & Emperor",
+      "image": "/images/age_of_revolutions/l03_banner_napoleon_alps_david.jpg",
+      "origins": "Corsican artillery officer who rose through merit after 1789 and seized power in the November 1799 coup against the corrupt Directory.",
+      "actions": "Crowned himself Emperor in 1804, issued the Code Civil, invaded Spain (1808) and Russia (1812), and fought his final battle at Waterloo (1815).",
+      "achievements": [
+        "Codified male legal equality, property rights, and merit promotion in the 1804 Code Civil.",
+        "Rebuilt French schools, administration, and legal systems across Europe."
+      ],
+      "significance": "Consolidated male revolutionary gains while curbing press freedom, stripping married women’s legal autonomy, and restoring Caribbean slavery in 1802.",
+      "key_distinction": "Undefeated by land until the brutal 1812 Russian winter destroyed most of his 600,000-strong Grande Armée."
+    },
+    {
+      "entity_type": "person",
+      "name": "Francisco de Goya",
+      "aliases": [
+        "Goya"
+      ],
+      "lifespan": "1746 – 1828",
+      "role": "Spanish Court Painter & Eyewitness Chronicler of War",
+      "origins": "Leading Spanish artist who watched French occupation troops crush Madrid’s resistance in May 1808.",
+      "actions": "Painted The Third of May 1808 and etched The Disasters of War, stripping away heroic battlefield glamour.",
+      "achievements": [
+        "Created raw eyewitness art exposing the human terror of Napoleonic occupation and guerrilla war."
+      ],
+      "significance": "Challenged glorifying imperial paintings like David’s Napoleon by placing nameless Spanish victims in the spotlight.",
+      "key_distinction": "Goya’s 1814 canvas of 1808 executions marks a turning point from heroic war art to honest witness."
+    },
+    {
+      "entity_type": "person",
+      "name": "Mary Wollstonecraft",
+      "aliases": [
+        "Wollstonecraft"
+      ],
+      "lifespan": "1759 – 1797",
+      "role": "Author of A Vindication of the Rights of Woman (1792)",
+      "image": "/images/age_of_revolutions/ki_mary_wollstonecraft.jpg",
+      "origins": "London writer and educator who supported early French revolutionary ideals while challenging male thinkers who denied girls equal education.",
+      "actions": "Wrote A Vindication of the Rights of Woman in six fierce weeks in 1792, arguing women were rational citizens, not ornamental toys.",
+      "achievements": [
+        "Laid foundational philosophical arguments for girls’ schooling and women’s citizenship across Britain and Europe."
+      ],
+      "significance": "Inspired nineteenth-century suffragists and suffragettes a century before British women won the parliamentary vote.",
+      "key_distinction": "Published in London in 1792—the year after Olympe de Gouges wrote her Rights of Woman in Paris."
+    },
+    {
+      "entity_type": "organisation",
+      "name": "Female Reformers & Chartist Women",
+      "aliases": [
+        "Chartists",
+        "Female Political Unions",
+        "Chartist Women"
+      ],
+      "lifespan": "1819 – 1848",
+      "role": "Working-Class Women in Peterloo & Chartist Campaigns",
+      "origins": "Lancashire cotton workers, weavers, and housewives barred from voting under the 1832 Reform Act despite facing industrial hardship.",
+      "actions": "Marched in white to St Peter’s Field (Peterloo, 1819), founded Female Political Unions, and collected thousands of signatures for the 1838 People’s Charter.",
+      "achievements": [
+        "Built mass working-class democratic organisation across northern industrial towns.",
+        "Pressured Parliament toward gradual reforms like the 1846 Corn Law repeal and later 1867/1884 male franchise expansions."
+      ],
+      "significance": "Showed Britain’s reform tradition grew out of fierce working-class organisation, not solely polite generosity from MPs.",
+      "key_distinction": "Even the 1848 Chartist petition focused on male suffrage—leaving women’s votes for later campaigns."
+    },
+    {
+      "entity_type": "person",
+      "name": "Millicent Fawcett",
+      "aliases": [
+        "Fawcett"
+      ],
+      "lifespan": "1847 – 1929",
+      "role": "President of the NUWSS (Suffragists)",
+      "image": "/images/age_of_revolutions/ki_millicent_fawcett.jpg",
+      "origins": "Inspired at age nineteen by hearing John Stuart Mill speak on women’s suffrage in 1866 and shaped by her husband Henry Fawcett’s parliamentary work.",
+      "actions": "United seventeen regional societies into the National Union of Women’s Suffrage Societies (NUWSS) in 1897, leading calm, lawful persuasion.",
+      "achievements": [
+        "Built the NUWSS past 50,000 members across Britain by 1914.",
+        "Won broad public and Labour/Liberal respect, living to see equal votes in 1928."
+      ],
+      "significance": "Demonstrated that sustained, constitutional lobbying built vital cross-party parliamentary allies.",
+      "key_distinction": "Leader of the peaceful Suffragists (NUWSS)—always keep distinct from Emmeline Pankhurst’s militant Suffragettes (WSPU)."
+    },
+    {
+      "entity_type": "person",
+      "name": "Emmeline Pankhurst",
+      "aliases": [
+        "Pankhurst",
+        "Mrs Pankhurst"
+      ],
+      "lifespan": "1858 – 1928",
+      "role": "Founder of the Militant WSPU (Suffragettes)",
+      "image": "/images/age_of_revolutions/ki_emmeline_pankhurst.jpg",
+      "origins": "Manchester Poor Law guardian who grew disillusioned after forty years of peaceful suffrage bills being talked out in Parliament.",
+      "actions": "Founded the women-only Women’s Social and Political Union (WSPU) in October 1903 under the motto “Deeds, not words.”",
+      "achievements": [
+        "Turned Votes for Women into headline national news through marches, window-smashing, and hunger strikes.",
+        "Called a wartime truce in August 1914 and lived until weeks before the 1928 Equal Franchise Act."
+      ],
+      "significance": "Forced stubborn governments and newspapers to take women’s demands seriously rather than ignoring polite petitions.",
+      "key_distinction": "Founded the militant WSPU in 1903; later disagreed with her daughter Sylvia over socialism and World War I."
+    },
+    {
+      "entity_type": "person",
+      "name": "Lydia Becker",
+      "aliases": [
+        "Becker"
+      ],
+      "lifespan": "1827 – 1890",
+      "role": "Early Manchester Suffrage Pioneer & Editor",
+      "image": "/images/age_of_revolutions/ki_lydia_becker.jpg",
+      "origins": "Manchester botanist and organiser who founded the Manchester Women’s Suffrage Committee in 1867 and edited the Women’s Suffrage Journal.",
+      "actions": "Used a forgotten legal quirk to put Lily Maxwell onto the Manchester voters’ roll in 1867 and campaigned for the 1869 municipal vote.",
+      "achievements": [
+        "Helped secure unmarried women ratepayers’ right to vote in local council elections in 1869.",
+        "Trained a whole generation of northern women speakers long before 1903."
+      ],
+      "significance": "Proved that sustained suffrage campaigning in Britain began in the 1860s—nearly forty years before the WSPU.",
+      "key_distinction": "Pioneer of Victorian constitutional suffrage and local council voting victories (1869)."
+    },
+    {
+      "entity_type": "person",
+      "name": "Princess Sophia Duleep Singh",
+      "aliases": [
+        "Sophia Duleep Singh",
+        "Princess Sophia"
+      ],
+      "phonetic": "so-FEE-uh doo-LEEP SING",
+      "lifespan": "1876 – 1948",
+      "role": "WSPU Tax-Resistance Campaigner & Royal God-Daughter",
+      "image": "/images/age_of_revolutions/ki_sophia_duleep_singh.jpg",
+      "origins": "Daughter of exiled Sikh Maharaja Duleep Singh and god-daughter of Queen Victoria, raised at Hampton Court Palace.",
+      "actions": "Sold The Suffragette newspaper outside Hampton Court gates, joined Black Friday (1910), and refused to pay dog and carriage taxes (“No vote, no tax”).",
+      "achievements": [
+        "Used her royal prominence to embarrass ministers while bailiffs auctioned her pearl necklace and diamond ring."
+      ],
+      "significance": "Highlights the vital global and Indian heritage inside Britain’s suffrage movement.",
+      "key_distinction": "Practised peaceful public tax resistance and paper-selling right outside a royal palace rather than secret arson."
+    },
+    {
+      "entity_type": "person",
+      "name": "Emily Wilding Davison",
+      "aliases": [
+        "Emily Davison",
+        "Davison"
+      ],
+      "lifespan": "1872 – 1913",
+      "role": "WSPU Suffragette Killed at the 1913 Epsom Derby",
+      "origins": "Oxford-educated teacher who left teaching to work full-time for the WSPU, enduring nine arrests and repeated prison force-feeding.",
+      "actions": "Stepped beneath the crowd rail at the Epsom Derby on 4 June 1913 holding WSPU colours in front of King George V’s horse, Anmer.",
+      "achievements": [
+        "Her vast London funeral procession turned global attention onto Suffragette sacrifices."
+      ],
+      "significance": "Historians still debate whether she meant to pin a scarf to the horse or give her life—either way, she became the movement’s most famous martyr.",
+      "key_distinction": "Died four days after the 4 June 1913 Derby collision; her return train ticket suggests she may have planned to survive."
+    },
+    {
+      "entity_type": "person",
+      "name": "Edith Garrud",
+      "aliases": [
+        "Garrud"
+      ],
+      "lifespan": "1872 – 1971",
+      "role": "Martial Arts Instructor & Trainer of the WSPU “Bodyguard”",
+      "origins": "Small, agile London jiu-jitsu instructor who opened one of Britain’s first women’s martial arts schools.",
+      "actions": "Trained Emmeline Pankhurst’s thirty-woman “Bodyguard” in throws and hidden Indian clubs to defend speakers against rearrest under the 1913 Cat and Mouse Act.",
+      "achievements": [
+        "Protected hunted Suffragette leaders at crowded rallies, earning press nicknames like “Suffrajitsu”."
+      ],
+      "significance": "Overturned Edwardian stereotypes of fragile women while illustrating how intense street clashes grew in 1913–14.",
+      "key_distinction": "Used defensive martial arts specifically to block police rearrests after the 1913 Cat and Mouse Act."
+    },
+    {
+      "entity_type": "person",
+      "name": "Sylvia Pankhurst",
+      "aliases": [
+        "Sylvia"
+      ],
+      "lifespan": "1882 – 1960",
+      "role": "East London Suffragette & Working-Class Organiser",
+      "image": "/images/age_of_revolutions/ki_sylvia_pankhurst.jpg",
+      "origins": "Artist and daughter of Emmeline Pankhurst who broke with the wealthy WSPU elite to campaign alongside East London factory and dockland women.",
+      "actions": "Founded the East London Federation of Suffragettes, opened cost-price wartime nurseries and Toy Factory workshops, and demanded votes for all working-class adults.",
+      "achievements": [
+        "Pressured ministers to include working-class women rather than only wealthy taxpayers in the 1918 Act."
+      ],
+      "significance": "Ensured East End working mothers remained central to Britain’s fight for democratic rights.",
+      "key_distinction": "Split from Emmeline and Christabel in 1914 because she opposed World War I and insisted on adult suffrage for poor women."
+    },
+    {
+      "entity_type": "person",
+      "name": "Nancy Astor",
+      "aliases": [
+        "Lady Astor",
+        "Astor"
+      ],
+      "lifespan": "1879 – 1964",
+      "role": "First Woman MP to Take Her Seat at Westminster (1919)",
+      "image": "/images/age_of_revolutions/l07_b4_nancy_astor_mp.jpg",
+      "origins": "American-born Conservative campaigner elected for Plymouth Sutton in a November 1919 by-election after the 1918 Act opened Parliament to women.",
+      "actions": "Took her seat in December 1919 despite hostile silence and jeers from male MPs, campaigning for women’s welfare, nursery schools, and equal franchise.",
+      "achievements": [
+        "Became the first woman to sit and speak inside the House of Commons (1919–1945)."
+      ],
+      "significance": "Symbolised women crossing Westminster’s threshold after 1918—even though women under thirty waited until 1928 for equal votes.",
+      "key_distinction": "Constance Markievicz was elected first (December 1918) but boycotted Westminster for Irish independence; Nancy Astor was first to take her seat."
     }
   ]
 };

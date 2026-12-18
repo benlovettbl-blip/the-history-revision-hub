@@ -1,0 +1,656 @@
+{
+  "unitId": "medieval_world_connected",
+  "schemaVersion": "v1-curated-living-timeline",
+  "courseTitle": "The Medieval World Connected: Baghdad, Silk Roads, Crusades & Mali (c. 900–1500)",
+  "eyebrow": "KEY STAGE 3 HISTORY • YEARS 7 & 8 ENQUIRY CHRONOLOGY • 18 MILESTONES",
+  "beatLabels": {
+    "catalyst": "Context",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Leads To →"
+  },
+  "streamFilters": [],
+  "eras": [
+    {
+      "id": "part_1",
+      "code": "Part 1",
+      "badge": "PART 1 • c. 900–1100",
+      "pillLabel": "Part 1: Baghdad, Cairo & Córdoba",
+      "title": "Part 1: Fractured Caliphates, Shared Scholarship & Cairo Genizah (c. 900–1100)",
+      "color": "#1e3a8a",
+      "accent": "#2563eb",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "part_2",
+      "code": "Part 2",
+      "badge": "PART 2 • c. 900–1350",
+      "pillLabel": "Part 2: Silk Roads & Mongols",
+      "title": "Part 2: Relay Caravans, Monsoon Seas, 1258 Baghdad & Pax Mongolica (c. 900–1350)",
+      "color": "#0f766e",
+      "accent": "#0d9488",
+      "softBg": "#f0fdfa",
+      "softBorder": "#99f6e4"
+    },
+    {
+      "id": "part_3",
+      "code": "Part 3",
+      "badge": "PART 3 • 1095–1291",
+      "pillLabel": "Part 3: Crusades & Outremer",
+      "title": "Part 3: First Crusade, Rhineland Pogroms, Outremer, Saladin & Shajar al-Durr (1095–1291)",
+      "color": "#991b1b",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "part_4",
+      "code": "Part 4",
+      "badge": "PART 4 • c. 1235–1500",
+      "pillLabel": "Part 4: Mali & Africa Pre-1500",
+      "title": "Part 4: Mali, Timbuktu, Great Zimbabwe, Kilwa, Songhai, Benin & 1500 (c. 1235–1500)",
+      "color": "#b45309",
+      "accent": "#d97706",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "mwc_ms_1",
+      "era": "part_1",
+      "date": "c. 929 – 984 CE",
+      "shortDate": "c. 929–984",
+      "shortTitle": "Umayyad Córdoba’s Libraries",
+      "title": "Lubna of Córdoba & the Book Capital of Al-Andalus",
+      "specTag": "Enquiry 1 • Al-Andalus Learning",
+      "lessonIndex": 0,
+      "stageNum": 3,
+      "imageUrl": "/images/medieval_world_connected/l01_banner_mezquita_cordoba.jpg",
+      "imageCaption": "Double-tiered striped arches inside the Great Mosque of Córdoba in Umayyad Al-Andalus.",
+      "mapUrl": "/images/medieval_world_connected/maps/mwc_map_l1_baghdad_cairo_cordoba.svg",
+      "mapCaption": "Reference Map: Abbasid Baghdad, Fatimid Cairo, and Umayyad Córdoba (c. 900–1100).",
+      "catalyst": "As Abbasid Baghdad fractured politically after 900, rival capitals arose across the Islamic world.",
+      "turningPoint": "From **929**, Umayyad **Córdoba** lit paved streets and built vast libraries directed by scholar **Lubna of Córdoba**.",
+      "impact": "Shared **Arabic** and cheap linen **rag paper** kept scholars linked from Spain to Central Asia.",
+      "bridgeToNext": "Thirty years later, Fatimid rulers raised a rival scholarly capital beside the Nile.",
+      "keyAgents": [
+        "Lubna of Córdoba"
+      ],
+      "keyTerms": [
+        {
+          "term": "Caliphate",
+          "definition": "Islamic state claiming political and religious leadership of the Muslim community."
+        },
+        {
+          "term": "Rag Paper",
+          "definition": "Affordable writing paper pressed from linen scraps rather than costly sheepskin."
+        }
+      ],
+      "num": 1,
+      "enquiryQuestion": "Why did ideas and trade flourish across Baghdad, Cairo and Córdoba even as political power fractured?"
+    },
+    {
+      "id": "mwc_ms_2",
+      "era": "part_1",
+      "date": "969 – 1050 CE",
+      "shortDate": "969–1050",
+      "shortTitle": "Fatimid Cairo & Al-Biruni",
+      "title": "Cairo’s Al-Azhar Founded & Shared Arabic Science",
+      "specTag": "Enquiry 1 • Cairo & Science",
+      "lessonIndex": 0,
+      "stageNum": 2,
+      "imageUrl": "/images/medieval_world_connected/l01_b2_al_azhar_cairo.jpg",
+      "imageCaption": "Courtyard arcades of Cairo’s Al-Azhar Mosque and university founded by the Fatimids in 969.",
+      "catalyst": "Competing dynasties wanted prestige to outshine Abbasid Baghdad’s book markets.",
+      "turningPoint": "Fatimid conquerors founded **Cairo** and **Al-Azhar** in **969**, while **al-Biruni** calculated Earth’s radius in Central Asia.",
+      "impact": "Scientific ideas, astrolabes, and medical texts crossed rival borders freely in Arabic.",
+      "bridgeToNext": "Inside Cairo’s synagogues, ordinary merchants left priceless evidence of daily multi-faith trust.",
+      "keyAgents": [
+        "Al-Biruni"
+      ],
+      "keyTerms": [
+        {
+          "term": "Al-Azhar",
+          "definition": "Historic Cairo mosque and centre of higher scholarship founded in 969."
+        },
+        {
+          "term": "Astrolabe",
+          "definition": "Brass sky-measuring instrument used for astronomy, prayer times, and navigation."
+        }
+      ],
+      "num": 2,
+      "enquiryQuestion": "Why did ideas and trade flourish across Baghdad, Cairo and Córdoba even as political power fractured?"
+    },
+    {
+      "id": "mwc_ms_3",
+      "era": "part_1",
+      "date": "c. 1000 – 1100 CE",
+      "shortDate": "c. 1000–1100",
+      "shortTitle": "Letters of the Cairo Genizah",
+      "title": "Nahray ibn Nissim & Multi-Faith Merchant Trust",
+      "specTag": "Enquiry 1 • Trade Networks",
+      "lessonIndex": 0,
+      "stageNum": 5,
+      "imageUrl": "/images/medieval_world_connected/l01_src_c_cairo_genizah.jpg",
+      "imageCaption": "Medieval Hebrew-script Arabic business manuscript preserved in the Cairo Genizah.",
+      "catalyst": "Shipping silk, flax, and pepper across winter seas required partners merchants could trust afar.",
+      "turningPoint": "Jewish traders like **Nahray ibn Nissim** wrote contracts stored inside Cairo’s **Genizah** chamber across Jewish, Muslim, and Christian ports.",
+      "impact": "Written letters, credit notes, and shared courts held Mediterranean trade together despite wars.",
+      "bridgeToNext": "Farther east, caravan relays and monsoon ships linked Cairo to China.",
+      "keyAgents": [
+        "Nahray ibn Nissim"
+      ],
+      "keyTerms": [
+        {
+          "term": "Cairo Genizah",
+          "definition": "Sealed synagogue storeroom preserving over 300,000 medieval letters and records."
+        },
+        {
+          "term": "Credit",
+          "definition": "Promise to pay for goods at a later port or date based on written trust."
+        }
+      ],
+      "num": 3,
+      "enquiryQuestion": "Why did ideas and trade flourish across Baghdad, Cairo and Córdoba even as political power fractured?"
+    },
+    {
+      "id": "mwc_ms_4",
+      "era": "part_2",
+      "date": "1154 – 1225 CE",
+      "shortDate": "1154–1225",
+      "shortTitle": "Al-Idrisi & Monsoon Seas",
+      "title": "Tabula Rogeriana & Song Maritime Trade Highways",
+      "specTag": "Enquiry 2 • Sea & Land Relays",
+      "lessonIndex": 1,
+      "stageNum": 2,
+      "imageUrl": "/images/medieval_world_connected/l02_banner_maqamat_dhow_ship.jpg",
+      "imageCaption": "Arabian Sea dhow crewed by international sailors in al-Hariri’s 1237 Maqamat.",
+      "mapUrl": "/images/medieval_world_connected/maps/mwc_map_l2_silk_roads_monsoon_seas.svg",
+      "mapCaption": "Reference Map: Overland caravanserai relays, Pax Mongolica, and Indian Ocean monsoon routes.",
+      "catalyst": "Few merchants ever walked straight from China to Europe; goods hopped between oasis **caravanserais** and coastal ports.",
+      "turningPoint": "**Al-Idrisi** drew his **1154** Sicily world map while Song official **Zhao Rugua** recorded Arab **dhows** bringing African ivory to Quanzhou.",
+      "impact": "Seasonal **monsoon winds** carried heavy porcelain and spices faster and cheaper than desert camels.",
+      "bridgeToNext": "In 1258, fierce Mongol conquests violently shattered Baghdad—yet opened new Eurasian highways.",
+      "keyAgents": [
+        "Muhammad al-Idrisi",
+        "Zhao Rugua"
+      ],
+      "keyTerms": [
+        {
+          "term": "Monsoon Winds",
+          "definition": "Predictable seasonal winds reversing direction across the Indian Ocean each half-year."
+        },
+        {
+          "term": "Caravanserai",
+          "definition": "Walled roadside inn protecting Silk Road merchants, goods, and pack animals."
+        }
+      ],
+      "num": 4,
+      "enquiryQuestion": "Does the medieval Eurasian and Indian Ocean network deserve the name “The Silk Road”?"
+    },
+    {
+      "id": "mwc_ms_5",
+      "era": "part_2",
+      "date": "1258 – 1294 CE",
+      "shortDate": "1258–1294",
+      "shortTitle": "Baghdad Sacked & Pax Mongolica",
+      "title": "Hulagu’s 1258 Siege & Rabban Bar Sauma’s Journey West",
+      "specTag": "Enquiry 2 • The Mongol Paradox",
+      "lessonIndex": 1,
+      "stageNum": 3,
+      "imageUrl": "/images/medieval_world_connected/l02_b3_hulagu_baghdad_1258.jpg",
+      "imageCaption": "Fourteenth-century Persian miniature depicting Hulagu Khan’s 1258 siege of Baghdad.",
+      "catalyst": "In **1258**, Mongol armies under **Hulagu Khan** stormed Baghdad, killing tens of thousands and wrecking canals.",
+      "turningPoint": "Yet under **Pax Mongolica**, **Rabban Bar Sauma** travelled from Beijing to Paris and Gascony (1287) carrying a golden **paiza** passport.",
+      "impact": "Safe caravan roads carried diplomats alongside unintended cargo: **gunpowder**, compasses, and **Black Death** plague.",
+      "bridgeToNext": "Earlier, religious and political fractures in the Levant had sparked the violent First Crusade.",
+      "keyAgents": [
+        "Rabban Bar Sauma"
+      ],
+      "keyTerms": [
+        {
+          "term": "Pax Mongolica",
+          "definition": "Period of unified Mongol rule easing long-distance travel across Eurasia."
+        },
+        {
+          "term": "Paiza",
+          "definition": "Inscribed metal passport tablet granting Mongol imperial protection and fresh horses."
+        }
+      ],
+      "num": 5,
+      "enquiryQuestion": "Does the medieval Eurasian and Indian Ocean network deserve the name “The Silk Road”?"
+    },
+    {
+      "id": "mwc_ms_6",
+      "era": "part_3",
+      "date": "November 1095",
+      "shortDate": "Nov 1095",
+      "shortTitle": "Clermont & Alexios’s Appeal",
+      "title": "Byzantine Pleas & Pope Urban II’s First Crusade",
+      "specTag": "Enquiry 3 • Clermont 1095",
+      "lessonIndex": 2,
+      "stageNum": 2,
+      "imageUrl": "/images/medieval_world_connected/l03_banner_clermont_1095.jpg",
+      "imageCaption": "Medieval illumination of Pope Urban II preaching the First Crusade at Clermont (1095).",
+      "mapUrl": "/images/medieval_world_connected/maps/mwc_map_l3_first_crusade_1095_1099.svg",
+      "mapCaption": "Reference Map: Routes of the First Crusade from Clermont and the Rhineland to Jerusalem.",
+      "catalyst": "Seljuk Turks fought Fatimid Cairo while Byzantine Emperor **Alexios I** begged the West for mercenaries.",
+      "turningPoint": "At **Clermont** in **November 1095**, **Pope Urban II** turned a military appeal into an armed pilgrimage promising forgiveness of sins.",
+      "impact": "Thousands of knights and peasants took the cross, sparking wildly different hopes and fears.",
+      "bridgeToNext": "Before knightly armies even reached Constantinople, mobs unleashed terror along the Rhine.",
+      "keyAgents": [
+        "Anna Komnene"
+      ],
+      "keyTerms": [
+        {
+          "term": "Clermont",
+          "definition": "French council in November 1095 where Pope Urban II launched the First Crusade."
+        },
+        {
+          "term": "Seljuk Turks",
+          "definition": "Sunni Muslim dynasty controlling Anatolia and Jerusalem before 1099."
+        }
+      ],
+      "num": 6,
+      "enquiryQuestion": "Why did the First Crusade mean salvation to some and catastrophe to others?"
+    },
+    {
+      "id": "mwc_ms_7",
+      "era": "part_3",
+      "date": "May 1096",
+      "shortDate": "May 1096",
+      "shortTitle": "1096 Rhineland Pogroms",
+      "title": "Crusading Mobs Massacre Jewish Communities Along the Rhine",
+      "specTag": "Enquiry 3 • Rhineland Catastrophe",
+      "lessonIndex": 2,
+      "stageNum": 3,
+      "imageUrl": "/images/medieval_world_connected/l03_b3_worms_medieval_synagogue.jpg",
+      "imageCaption": "Historic stone interior of Worms Synagogue in the German Rhineland, devastated in 1096.",
+      "catalyst": "Before noble armies departed, fiery preachers stirred disorderly bands marching down the Rhine river.",
+      "turningPoint": "In **May 1096**, Count Emicho’s mobs murdered Jewish families in **Worms** and **Mainz** despite **Kalonymos ben Meshullam’s** pleas.",
+      "impact": "Left deep trauma preserved in Hebrew chronicles before crusaders even sighted Muslim territory.",
+      "bridgeToNext": "Months later, huge Western armies shocked Constantinople’s court as they marched into Anatolia.",
+      "keyAgents": [
+        "Kalonymos ben Meshullam"
+      ],
+      "keyTerms": [
+        {
+          "term": "Pogrom",
+          "definition": "Organised violent attack and massacre aimed at a Jewish community."
+        },
+        {
+          "term": "Rhineland",
+          "definition": "Rich river valley in western Germany home to medieval Worms and Mainz."
+        }
+      ],
+      "num": 7,
+      "enquiryQuestion": "Why did the First Crusade mean salvation to some and catastrophe to others?"
+    },
+    {
+      "id": "mwc_ms_8",
+      "era": "part_3",
+      "date": "1097 – 15 July 1099",
+      "shortDate": "Jul 1099",
+      "shortTitle": "Sack of Jerusalem (1099)",
+      "title": "Anna Komnene’s Shock & the July 1099 Capture of Jerusalem",
+      "specTag": "Enquiry 3 • Capture of Jerusalem",
+      "lessonIndex": 2,
+      "stageNum": 5,
+      "imageUrl": "/images/medieval_world_connected/l03_b4_crusaders_embarking.jpg",
+      "imageCaption": "Medieval illumination showing armed Western knights crossing the sea toward the Levant.",
+      "catalyst": "Princess **Anna Komnene** watched Western **al-Ifranj** hosts distrustfully at Constantinople before they besieged Antioch.",
+      "turningPoint": "On **15 July 1099**, crusaders stormed **Jerusalem**, slaughtering Muslim and Jewish residents while divided Syrian lords failed to unite.",
+      "impact": "Damascus jurist **al-Sulami** (1105) warned Muslim disunity had invited invasion; Franks built four coastal states called **Outremer**.",
+      "bridgeToNext": "Too few knights stayed east to rule alone, forcing decades of everyday compromise.",
+      "keyAgents": [
+        "Anna Komnene",
+        "Ali ibn Tahir al-Sulami"
+      ],
+      "keyTerms": [
+        {
+          "term": "Al-Ifranj",
+          "definition": "Arabic term meaning “the Franks,” used for Western European crusaders."
+        },
+        {
+          "term": "Outremer",
+          "definition": "Old French name (“overseas”) for the four Crusader States in the Levant."
+        }
+      ],
+      "num": 8,
+      "enquiryQuestion": "Why did the First Crusade mean salvation to some and catastrophe to others?"
+    },
+    {
+      "id": "mwc_ms_9",
+      "era": "part_3",
+      "date": "1131 – 1184 CE",
+      "shortDate": "1131–1184",
+      "shortTitle": "Melisende & Usama’s Borderlands",
+      "title": "Blended Courts & Everyday Coexistence in Outremer",
+      "specTag": "Enquiry 4 • Coexistence",
+      "lessonIndex": 3,
+      "stageNum": 1,
+      "imageUrl": "/images/medieval_world_connected/l04_b1_melisende_psalter_bl.jpg",
+      "imageCaption": "Illuminated folio from Queen Melisende’s Psalter blending Latin, Byzantine, and Middle Eastern art.",
+      "mapUrl": "/images/medieval_world_connected/maps/mwc_map_l4_outremer_levant_1099_1291.svg",
+      "mapCaption": "Reference Map: Four Crusader States of Outremer alongside Damascus and Cairo.",
+      "catalyst": "With few European settlers remaining after 1099, Frankish rulers depended on local Muslim, Jewish, and Eastern Christian residents.",
+      "turningPoint": "**Queen Melisende** governed a multicultural court while Syrian lord **Usama ibn Munqidh** hunted beside Frankish neighbours.",
+      "impact": "Coastal ports blended laws, medicine, and architecture even between recurring border raids.",
+      "bridgeToNext": "Yet political unity under a Kurdish general in Egypt soon broke Outremer’s fragile balance.",
+      "keyAgents": [
+        "Queen Melisende of Jerusalem",
+        "Usama ibn Munqidh"
+      ],
+      "keyTerms": [
+        {
+          "term": "Melisende Psalter",
+          "definition": "1130s royal prayer book crafted with Latin, Byzantine, and Islamic artistic skills."
+        },
+        {
+          "term": "Coexistence",
+          "definition": "Living, trading, and sharing practical daily life across religious divides."
+        }
+      ],
+      "num": 9,
+      "enquiryQuestion": "Was Outremer defined more by eternal holy war or by pragmatic coexistence and exchange?"
+    },
+    {
+      "id": "mwc_ms_10",
+      "era": "part_3",
+      "date": "1187 – 1192 CE",
+      "shortDate": "1187–1192",
+      "shortTitle": "Hattin, Richard I & Saladin",
+      "title": "Saladin Reclaims Jerusalem & the 1192 Jaffa Truce",
+      "specTag": "Enquiry 4 • Saladin & Richard I",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/medieval_world_connected/l04_b3_saladin_hattin.jpg",
+      "imageCaption": "Medieval illustration depicting Saladin’s decisive victory at Hattin (1187).",
+      "catalyst": "Taking Cairo in 1169, **Saladin** spent fifteen years uniting Muslim Syria and Iraq before marching west.",
+      "turningPoint": "Saladin crushed Outremer’s field army at **Hattin** (July 1187); **King Richard I** retook Acre (1191) before signing the **1192 Jaffa truce**.",
+      "impact": "Richard killed ~2,700 prisoners at Acre, yet never met Saladin—leaving Jerusalem under Muslim rule with pilgrim access.",
+      "bridgeToNext": "Sixty years later, a formerly enslaved queen in Cairo routed a new French crusade.",
+      "keyAgents": [
+        "Saladin (Salah al-Din)",
+        "King Richard I"
+      ],
+      "keyTerms": [
+        {
+          "term": "Battle of Hattin",
+          "definition": "July 1187 defeat of Crusader knights that opened Jerusalem to Saladin."
+        },
+        {
+          "term": "Treaty of Jaffa",
+          "definition": "1192 three-year truce between Saladin and Richard I granting unarmed pilgrim entry."
+        }
+      ],
+      "num": 10,
+      "enquiryQuestion": "Was Outremer defined more by eternal holy war or by pragmatic coexistence and exchange?"
+    },
+    {
+      "id": "mwc_ms_11",
+      "era": "part_3",
+      "date": "1250 – 1291 CE",
+      "shortDate": "1250–1291",
+      "shortTitle": "Shajar al-Durr & Mamluks",
+      "title": "Shajar al-Durr Defeats Louis IX & End of Outremer",
+      "specTag": "Enquiry 4 • Mamluk Victory",
+      "lessonIndex": 3,
+      "stageNum": 5,
+      "imageUrl": "/images/medieval_world_connected/l04_src_e_shajar_al_durr_dinar.jpg",
+      "imageCaption": "1250 gold dinar minted in Cairo bearing the sovereign titles of Sultan Shajar al-Durr.",
+      "catalyst": "French King Louis IX invaded Egypt in **1250** just as Cairo’s Ayyubid Sultan lay dying.",
+      "turningPoint": "His formerly enslaved widow **Shajar al-Durr** hid his death, rallied **Mamluk** cavalry to capture Louis IX, and minted sovereign coins.",
+      "impact": "Egypt’s Mamluk Sultanate systematically recaptured coastal crusader strongholds until **Acre fell in 1291**.",
+      "bridgeToNext": "Far across the Sahara in West Africa, powerful gold-rich empires were already rising.",
+      "keyAgents": [
+        "Shajar al-Durr"
+      ],
+      "keyTerms": [
+        {
+          "term": "Mamluks",
+          "definition": "Elite freed soldier-administrators who took power in Egypt in 1250."
+        },
+        {
+          "term": "Acre",
+          "definition": "Last major mainland port of Outremer, captured by Mamluk forces in 1291."
+        }
+      ],
+      "num": 11,
+      "enquiryQuestion": "Was Outremer defined more by eternal holy war or by pragmatic coexistence and exchange?"
+    },
+    {
+      "id": "mwc_ms_12",
+      "era": "part_4",
+      "date": "c. 1235 – 1255 CE",
+      "shortDate": "c. 1235",
+      "shortTitle": "Sundiata Founds Mali",
+      "title": "Sundiata Keita Unites Manden Clans on the Niger",
+      "specTag": "Enquiry 5 • Birth of Mali",
+      "lessonIndex": 4,
+      "stageNum": 1,
+      "imageUrl": "/images/medieval_world_connected/l05_b2_djenne_equestrian_met.jpg",
+      "imageCaption": "Medieval terracotta equestrian warrior figure from Djenné along Mali’s Niger River (Met Museum).",
+      "catalyst": "Gold, salt, and copper routes along the upper Niger drew rival warlords seeking control.",
+      "turningPoint": "Around **1235**, Manden prince **Sundiata Keita** united clans to overthrow Susu lords and establish the **Mali Empire**.",
+      "impact": "Remembered in oral **griot** epics, Sundiata forged a stable trade federation claiming royal nuggets while leaving gold dust to miners.",
+      "bridgeToNext": "A century later, Sundiata’s successor rode across the Sahara to dazzle Cairo.",
+      "keyAgents": [
+        "Sundiata Keita"
+      ],
+      "keyTerms": [
+        {
+          "term": "Griot",
+          "definition": "West African oral historian, praise-singer, and keeper of royal memory."
+        },
+        {
+          "term": "Manden",
+          "definition": "Heartland region of the Mali Empire along the upper Niger River."
+        }
+      ],
+      "num": 12,
+      "enquiryQuestion": "What does Mansa Musa’s Mali reveal about power, faith and connection in West Africa?"
+    },
+    {
+      "id": "mwc_ms_13",
+      "era": "part_4",
+      "date": "1324 – 1325 CE",
+      "shortDate": "1324–1325",
+      "shortTitle": "Mansa Musa’s Cairo Hajj",
+      "title": "Mansa Musa’s Hajj Diplomacy & the Catalan Atlas",
+      "specTag": "Enquiry 5 • Mansa Musa’s Mali",
+      "lessonIndex": 4,
+      "stageNum": 3,
+      "imageUrl": "/images/medieval_world_connected/l05_banner_catalan_atlas_mansa_musa.jpg",
+      "imageCaption": "Detail from Abraham Cresques’s 1375 Catalan Atlas depicting Mansa Musa enthroned holding gold.",
+      "mapUrl": "/images/medieval_world_connected/maps/mwc_map_l5_mali_timbuktu_sahara.svg",
+      "mapCaption": "Reference Map: Niani, Djenné, Timbuktu, Taghaza salt mines, and Mansa Musa’s Hajj route.",
+      "catalyst": "Governing salt and gold corridors from Niani, **Mansa Musa** set out on pilgrimage to Mecca.",
+      "turningPoint": "Arriving in Cairo in **1324–1325**, Musa’s royal diplomacy and gold spending lowered gold prices across Egypt, recorded by **al-Umari**.",
+      "impact": "Mali claimed global renown—Europe’s **1375 Catalan Atlas** pictured Musa enthroned while European gold coins relied on West African gold.",
+      "bridgeToNext": "Returning west, Mali invested heavily in Timbuktu’s mosques and manuscript libraries.",
+      "keyAgents": [
+        "Mansa Musa"
+      ],
+      "keyTerms": [
+        {
+          "term": "Hajj",
+          "definition": "Sacred Islamic pilgrimage to Mecca required once of able Muslims."
+        },
+        {
+          "term": "Catalan Atlas",
+          "definition": "Famous 1375 world map placing Mansa Musa at the centre of West Africa."
+        }
+      ],
+      "num": 13,
+      "enquiryQuestion": "What does Mansa Musa’s Mali reveal about power, faith and connection in West Africa?"
+    },
+    {
+      "id": "mwc_ms_14",
+      "era": "part_4",
+      "date": "c. 1325 – 1450 CE",
+      "shortDate": "1325–1450",
+      "shortTitle": "Timbuktu & Ibn Battuta",
+      "title": "Banco Architecture, Manuscripts & Ibn Battuta’s Visit (1352)",
+      "specTag": "Enquiry 5 • Timbuktu Scholarship",
+      "lessonIndex": 4,
+      "stageNum": 4,
+      "imageUrl": "/images/medieval_world_connected/l05_b4_djinguereber_mosque.jpg",
+      "imageCaption": "Earthen banco walls and timber toron poles of Timbuktu’s Djinguereber Mosque.",
+      "catalyst": "Outside myths once credited a Spanish poet with inventing Timbuktu’s mud-brick buildings.",
+      "turningPoint": "Archaeology proves local West African masons raised **banco** clay mosques, while **Ibn Battuta** toured safe Mali roads in **1352–1353**.",
+      "impact": "Scholars copied thousands of astronomy, law, and medical manuscripts across **Timbuktu** alongside resilient local faiths.",
+      "bridgeToNext": "Across southern and eastern Africa, stone citadels and monsoon ports flourished independently too.",
+      "keyAgents": [
+        "Mansa Musa",
+        "Ibn Battuta"
+      ],
+      "keyTerms": [
+        {
+          "term": "Banco",
+          "definition": "Sun-dried West African mud-brick and clay plaster architecture."
+        },
+        {
+          "term": "Timbuktu",
+          "definition": "Saharan river-port hub famous for mosques and manuscript libraries."
+        }
+      ],
+      "num": 14,
+      "enquiryQuestion": "What does Mansa Musa’s Mali reveal about power, faith and connection in West Africa?"
+    },
+    {
+      "id": "mwc_ms_15",
+      "era": "part_4",
+      "date": "c. 1250 – 1450 CE",
+      "shortDate": "c. 1250–1450",
+      "shortTitle": "Great Zimbabwe & Kilwa",
+      "title": "Granite Towers of Great Zimbabwe & Kilwa’s Monsoon Coins",
+      "specTag": "Enquiry 6 • Southern & East Africa",
+      "lessonIndex": 5,
+      "stageNum": 1,
+      "imageUrl": "/images/medieval_world_connected/l06_banner_great_zimbabwe_enclosure.jpg",
+      "imageCaption": "Mortarless granite stone enclosure walls of Great Zimbabwe on southern Africa’s plateau.",
+      "catalyst": "Shona masons on southern Africa’s green plateau shaped nearly a million granite blocks without mortar.",
+      "turningPoint": "Gold mined around **Great Zimbabwe** travelled east to **Kilwa Kisiwani**, where **Sultan al-Hasan** (1310–1333) minted copper coins.",
+      "impact": "Hosting **Ibn Battuta** in 1331, Kilwa’s coral-stone palaces linked southern African gold directly to Chinese porcelain.",
+      "bridgeToNext": "Along West Africa’s Niger River, a rising Songhai state soon overshadowed Mali.",
+      "keyAgents": [
+        "Sultan al-Hasan ibn Sulaiman",
+        "Ibn Battuta"
+      ],
+      "keyTerms": [
+        {
+          "term": "Great Zimbabwe",
+          "definition": "Shona stone capital (“houses of stone”) thriving on cattle and gold trade."
+        },
+        {
+          "term": "Kilwa Kisiwani",
+          "definition": "Wealthy Swahili island port connecting East Africa to monsoon ocean trade."
+        }
+      ],
+      "num": 15,
+      "enquiryQuestion": "How connected was the world before 1500—and was Western Europe really at its centre?"
+    },
+    {
+      "id": "mwc_ms_16",
+      "era": "part_4",
+      "date": "1464 – 1500 CE",
+      "shortDate": "1464–1500",
+      "shortTitle": "Songhai River Navy & Askia",
+      "title": "Sonni Ali’s Canoes & Askia Muhammad’s Songhai Empire",
+      "specTag": "Enquiry 6 • Songhai Empire",
+      "lessonIndex": 5,
+      "stageNum": 3,
+      "imageUrl": "/images/medieval_world_connected/l06_b2_tarikh_al_fattash_ms.jpg",
+      "imageCaption": "West African Arabic chronicle folio from Timbuktu’s scholarly tradition.",
+      "catalyst": "As Mali shrank in the fifteenth century, **Sonni Ali** turned Niger dugout canoes into a swift river navy (1464).",
+      "turningPoint": "Taking Timbuktu (1468) and Djenné, Songhai peaked under **Askia Muhammad I** (r. from **1493**), reforming weights and scholarly patronage.",
+      "impact": "Songhai became West Africa’s largest medieval empire, thriving at the exact dawn of 1500.",
+      "bridgeToNext": "South in Nigeria’s rainforests, Benin’s kings dealt with arriving Portuguese envoys as sovereign equals.",
+      "keyAgents": [
+        "Askia Muhammad I"
+      ],
+      "keyTerms": [
+        {
+          "term": "Songhai Empire",
+          "definition": "Niger River empire rising after 1464 to surpass Mali across Timbuktu and Gao."
+        },
+        {
+          "term": "Sankore",
+          "definition": "Renowned Timbuktu mosque and scholarly community supported by Askia Muhammad."
+        }
+      ],
+      "num": 16,
+      "enquiryQuestion": "How connected was the world before 1500—and was Western Europe really at its centre?"
+    },
+    {
+      "id": "mwc_ms_17",
+      "era": "part_4",
+      "date": "1440 – 1486 CE",
+      "shortDate": "1440–1486",
+      "shortTitle": "Benin Brass & Lisbon Embassy",
+      "title": "Oba Ewuare’s Earthworks & Benin’s 1485 Embassy to Lisbon",
+      "specTag": "Enquiry 6 • Kingdom of Benin",
+      "lessonIndex": 5,
+      "stageNum": 4,
+      "imageUrl": "/images/medieval_world_connected/l06_b3_benin_oba_head_met.jpg",
+      "imageCaption": "Cast brass commemorative head of a Benin Oba crafted by Edo royal guild casters (Met Museum).",
+      "catalyst": "Between 1440 and 1473, **Oba Ewuare** expanded vast earthen ramparts around Benin City while guild casters perfected brass heads.",
+      "turningPoint": "In **1485–1486**, **Oba Ozolua** sent ambassador Ohen Okun to Lisbon to arrange equal trade with Portugal’s king.",
+      "impact": "Benin controlled pepper and ivory sales strictly on sovereign terms—before any European gunboat dominated Africa.",
+      "bridgeToNext": "Together, these kingdoms prove Europe sat near the edge—not the centre—of pre-1500 Afro-Eurasia.",
+      "keyAgents": [
+        "Oba Ozolua & Oba Ewuare"
+      ],
+      "keyTerms": [
+        {
+          "term": "Oba",
+          "definition": "Sacred royal title of the sovereign ruler of the Kingdom of Benin."
+        },
+        {
+          "term": "Lost-Wax Casting",
+          "definition": "Sophisticated Benin bronze/brass sculpting method using wax moulds."
+        }
+      ],
+      "num": 17,
+      "enquiryQuestion": "How connected was the world before 1500—and was Western Europe really at its centre?"
+    },
+    {
+      "id": "mwc_ms_18",
+      "era": "part_4",
+      "date": "1450s – 1500 CE",
+      "shortDate": "1450s–1500",
+      "shortTitle": "Fra Mauro’s South-Up Map",
+      "title": "Fra Mauro’s World Map & the Edge of 1500",
+      "specTag": "Enquiry 6 • Global Balance Before 1500",
+      "lessonIndex": 5,
+      "stageNum": 5,
+      "imageUrl": "/images/medieval_world_connected/l06_src_f_fra_mauro_map.jpg",
+      "imageCaption": "Venetian monk Fra Mauro’s 1450s South-up world map showing open sea routes around Africa.",
+      "mapUrl": "/images/medieval_world_connected/maps/mwc_map_l6_songhai_benin_great_zimbabwe.svg",
+      "mapCaption": "Reference Map: Songhai, Benin, Kilwa, Great Zimbabwe, and pre-1500 global sea lanes.",
+      "catalyst": "Inside a Venetian monastery in the **1450s**, monk **Fra Mauro** interviewed Ethiopian envoys and Indian Ocean sailors.",
+      "turningPoint": "His vast **South-up world map** placed Cairo, Kilwa, Baghdad, and China ahead of tiny northern Europe.",
+      "impact": "Decades before Vasco da Gama sailed in 1498, Afro-Eurasia already thrived as a multipolar connected world.",
+      "keyAgents": [
+        "Askia Muhammad I",
+        "Oba Ozolua & Oba Ewuare",
+        "Sultan al-Hasan ibn Sulaiman"
+      ],
+      "keyTerms": [
+        {
+          "term": "Fra Mauro Map",
+          "definition": "1450s Venetian South-up world map built from African and Asian travellers’ reports."
+        },
+        {
+          "term": "Eurocentrism",
+          "definition": "Mistaken habit of placing Europe at the centre of all world history."
+        }
+      ],
+      "num": 18,
+      "enquiryQuestion": "How connected was the world before 1500—and was Western Europe really at its centre?"
+    }
+  ]
+}

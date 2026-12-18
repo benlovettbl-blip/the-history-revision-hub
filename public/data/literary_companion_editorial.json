@@ -1372,12 +1372,13 @@
   },
   "second_british_empire": {
     "tone": "ks3",
-    "eraSceneSetter": "Inside Portsmouth Dockyard, forty-four steam machines carve pulley blocks for Nelson’s fleet—powering an industrial empire stretching from Bengal to the Congo. Follow Clive’s Bengal scroll, the 1857 Indian Uprising, Kipling’s clash with an angry London MP, and a young clerk decoding Antwerp shipping manifests.",
+    "eraSceneSetter": "Inside Portsmouth Dockyard, forty-four steam machines carve pulley blocks for Nelson’s fleet—before mass resistance from Delhi to Accra dismantled the world’s largest empire. Follow Clive’s Bengal scroll, 1857, Kipling’s clash with Labouchère, Antwerp shipping manifests, and midnight independence in New Delhi and Accra.",
     "coverHighlights": [
       "Steam block mills in Portsmouth power a new kind of global sea empire",
       "Indian handloom cities collapse as one-way tariffs flood markets with cloth",
       "An angry London MP answers Rudyard Kipling’s imperial poem stanza by stanza",
-      "A 24-year-old shipping clerk notices ships returning to Africa empty of pay"
+      "A 24-year-old shipping clerk notices ships returning to Africa empty of pay",
+      "Midnight speeches in New Delhi (1947) and Accra (1957) lower the Union flag"
     ],
     "stories": [
       {
@@ -1419,6 +1420,14 @@
         "sparkSummary": "Official manifests and Indian tax figures proved imperial wealth depended on forced rubber labour and draining local taxes.",
         "coverQuote": "“I had stumbled upon a **secret society**—ships returned with rubber, paying zero wages.”",
         "coverSpeaker": "E. D. Morel · Antwerp Docks"
+      },
+      {
+        "teaser": "Ten years apart at midnight, crowds in New Delhi and Accra cheer the end of British rule—while Punjab burns.",
+        "printCredit": "Jawaharlal Nehru (1947) & Kwame Nkrumah (1957)",
+        "sceneLead": "Hear two historic midnight speeches that ended colonial rule in India and Ghana alongside the tragedy of rushed Partition.",
+        "sparkSummary": "Anti-colonial resistance, WWII exhaustion, and the 1956 Suez Crisis drove rapid decolonisation into the modern Commonwealth.",
+        "coverQuote": "“At the stroke of the **midnight hour**, India will awake to life and freedom.”",
+        "coverSpeaker": "Nehru & Nkrumah · 1947–1957"
       }
     ],
     "coverStyle": "poster_crimson",
@@ -1649,5 +1658,147 @@
     "coverPullQuote": "“Filthy river, filthy river, Foul from London to the Nore—What art thou but one vast gutter!”",
     "coverPullAttribution": "River Thames Satire & Michael Faraday · 1855",
     "coverHook": "Nine Roman stone aqueducts, medieval midnight gong-fermors, cholera pumps, and London’s sewers."
+  },
+  "interwar_ww2": {
+    "tone": "ks3",
+    "eraSceneSetter": "Stand in soaked autumn rain outside Rome in 1922 as one royal signature collapses democracy—and trace the global storm that followed. From Geneva’s hushed Assembly hall and London’s crowded Underground platforms during the Blitz to Shakespeare echoed off Normandy’s shore, muddy Burma jungle ridges, and a sunlit schoolyard in Hiroshima, these six accounts capture courage and crisis across a shattered world.",
+    "coverHighlights": [
+      "Soaked Blackshirts stall outside Rome while King Victor Emmanuel hesitates",
+      "Emperor Haile Selassie warns Geneva of chemical bombs and weak sanctions",
+      "Edward R. Murrow records Londoners bedding down on Aldwych Tube stone",
+      "Indian Fourteenth Army troops and Caribbean crews turn the global tide"
+    ],
+    "stories": [
+      {
+        "teaser": "Twenty thousand stalled Blackshirts wait outside Rome while Mussolini packs a suitcase near Switzerland.",
+        "printCredit": "Rome Parliamentary Records · Oct 1922",
+        "sceneLead": "Loyal troops guarded every bridge into Rome, yet frightened advisers urged King Victor Emmanuel III to refuse martial law.",
+        "sparkSummary": "Ten hours of royal hesitation handed power to Mussolini in 1922, showing Hitler how conservative elites could break democracy.",
+        "coverQuote": "Across Europe, **frightened elites** opened the political gates from within.",
+        "coverSpeaker": "Rome · October 1922"
+      },
+      {
+        "teaser": "Standing before fifty silent nations in Geneva, Ethiopia’s emperor holds up proof of mustard gas attacks.",
+        "printCredit": "Emperor Haile Selassie I · Geneva (June 1936)",
+        "sceneLead": "Jeered by fascist reporters in the balcony, Haile Selassie exposed weak League bans that left oil flowing to Italian planes.",
+        "sparkSummary": "Leaving Ethiopia to stand alone proved collective security had failed, encouraging Hitler’s later appeasement gambles.",
+        "coverQuote": "“It is **us today**. It will be you tomorrow.”",
+        "coverSpeaker": "Emperor Haile Selassie I · 1936"
+      },
+      {
+        "teaser": "An American reporter presses his silver microphone onto blacked-out London stones before bombers roar overhead.",
+        "printCredit": "Edward R. Murrow & Mass Observation · 1940",
+        "sceneLead": "When officials locked Tube stations, ordinary Londoners simply bought penny tickets and rolled out blankets on Aldwych concrete.",
+        "sparkSummary": "Murrow’s broadcasts and Mass Observation diaries proved Londoners felt real fear yet swept broken glass open each dawn.",
+        "coverQuote": "Whole families carried rolled blankets and flasks onto **Aldwych concrete**.",
+        "coverSpeaker": "London Blitz · Autumn 1940"
+      },
+      {
+        "teaser": "On the eve of D-Day across the Channel, Britain turns back 345 years to Shakespeare’s speech on Normandy’s coast.",
+        "printCredit": "William Shakespeare · Henry V (1599 / 1944)",
+        "sceneLead": "Filmed by Laurence Olivier as landing craft gathered for Operation Overlord, Henry V’s Harfleur lines spoke straight to 1944 crowds.",
+        "sparkSummary": "Shakespeare’s contrast between quiet peace and fierce battle morale anchored home-front resolve alongside D-Day’s Western Front.",
+        "coverQuote": "“**Once more** unto the breach, dear friends, once more!”",
+        "coverSpeaker": "Henry V · 1599 / June 1944"
+      },
+      {
+        "teaser": "Climbing slick Burma ridges in monsoon rain, India’s volunteers hold the line while Ulric Cross guides night bombers.",
+        "printCredit": "Fourteenth Army & Ulric Cross · 1944",
+        "sceneLead": "Over seven in ten soldiers defending Kohima and Imphal came from India, backed by African brigades and Caribbean aircrew.",
+        "sparkSummary": "Global Commonwealth service in Burma and RAF Bomber Command saved victory while sparking unstoppable calls for decolonisation.",
+        "coverQuote": "Seven in ten defenders at **Kohima and Imphal** came from across India.",
+        "coverSpeaker": "Fourteenth Army · 1944"
+      },
+      {
+        "teaser": "At 8:15 on a bright August morning, a blinding flash lifts thirteen-year-old Setsuko off a Hiroshima classroom floor.",
+        "printCredit": "Setsuko Nakamura (Thurlow) · Aug 1945",
+        "sceneLead": "Crawling out of splintered timber beneath drifting ash clouds, a schoolgirl tended dying classmates by Hiroshima’s rivers.",
+        "sparkSummary": "Hibakusha eyewitness accounts reveal both instant atomic destruction and lifelong campaigning against nuclear weapons.",
+        "coverQuote": "Survivors called **hibakusha** vowed no city would ever endure nuclear fire again.",
+        "coverSpeaker": "Setsuko Thurlow · Hiroshima, 1945"
+      }
+    ],
+    "coverStyle": "poster_crimson",
+    "coverFocalPos": "50% 35%",
+    "coverHighlightPages": [
+      3,
+      4,
+      5,
+      7
+    ],
+    "coverPullQuote": "“It is us today. It will be you tomorrow.”",
+    "coverPullAttribution": "Emperor Haile Selassie I at Geneva · June 1936",
+    "coverHook": "Stalled trains outside Rome, Tube station blankets, Burma monsoon ridges, and Hiroshima morning."
+  },
+  "medieval_world_connected": {
+    "tone": "ks3",
+    "eraSceneSetter": "Step inside Córdoba’s sunlit library in 970 where Lubna inspects fresh paper shipped from Baghdad—and sail outward across a richly connected medieval globe. Ride seasonal monsoon winds beside Sindbad’s dhows, watch Crusaders gather beneath Constantinople’s domes, follow truces in Outremer, march across the Sahara with Mansa Musa, and land on Kilwa’s glistening coral shore.",
+    "coverHighlights": [
+      "Former enslaved scholar Lubna oversees 400,000 books in Córdoba’s palace",
+      "Wooden dhows stitched with coconut fibre ride two-way monsoon winds",
+      "Princess Anna Komnene watches Crusader armies gather outside Constantinople",
+      "Mansa Musa’s camel train floods Cairo with gold dust on the road to Mecca"
+    ],
+    "stories": [
+      {
+        "teaser": "Once enslaved inside Córdoba’s palace, mathematician Lubna manages crates of crisp Arabic paper sent from Baghdad.",
+        "printCredit": "Ibn Bashkuwal & Al-Andalus Chronicles · c. 970",
+        "sceneLead": "While northern monks still scraped calfskins, Córdoba scholars copied Indian star charts and Greek medicine onto light linen paper.",
+        "sparkSummary": "Lubna of Córdoba preserved ancient geometry and science in Al-Andalus libraries that later trained northern European thinkers.",
+        "coverQuote": "Tall cedar shelves held **hundreds of thousands** of crisp Arabic paper books.",
+        "coverSpeaker": "Lubna of Córdoba · c. 970"
+      },
+      {
+        "teaser": "Waiting at Basra’s crowded quays for winter wind, stitched-plank dhows carry Sindbad’s folklore across spice oceans.",
+        "printCredit": "Sindbad the Sailor · 1885 Translation",
+        "sceneLead": "Real Indian Ocean captains swapped silver, pepper, and Chinese celadon in coastal ports timed to predictable seasonal monsoons.",
+        "sparkSummary": "Famous Arabian tales grew out of genuine maritime relay trade linking Iraq, India, China, and East Africa.",
+        "coverQuote": "“We passed from **island to island** and traded, and sold, and bartered goods.”",
+        "coverSpeaker": "Sindbad the Sailor · Basra"
+      },
+      {
+        "teaser": "Fourteen-year-old Princess Anna Komnene looks down from Constantinople’s walls as iron-clad knights fill the horizon.",
+        "printCredit": "Princess Anna Komnene · The Alexiad (1097)",
+        "sceneLead": "Expecting small help against the Seljuk Turks, Byzantines watched tens of thousands of Crusaders approach with suspicion.",
+        "sparkSummary": "Anna’s Byzantine chronicle exposes deep mistrust between Eastern and Western Christians before Jerusalem ever fell.",
+        "coverQuote": "“They arrived as countless as the **stars of heaven** or grains of sand.”",
+        "coverSpeaker": "Anna Komnene · 1097"
+      },
+      {
+        "teaser": "Between famous battles, a Syrian knight shares falcons, stone bathhouses, and dinner inside Jerusalem’s quiet streets.",
+        "printCredit": "Usama ibn Munqidh · Outremer Memoir (c. 1185)",
+        "sceneLead": "Long truces—called hudnas—let Muslim and settled Frankish nobles hunt together, share doctors, and trade safely across borders.",
+        "sparkSummary": "Usama’s lively memoir proves cultural exchange and truces shaped Outremer life right beside castles and war.",
+        "coverQuote": "“Anyone who settles among us soon grows **wiser** than fresh arrivals.”",
+        "coverSpeaker": "Usama ibn Munqidh · 1185"
+      },
+      {
+        "teaser": "Eighty camels packed with shining gold dust march across the Sahara and turn Cairo’s markets upside down.",
+        "printCredit": "Al-Umari & Mali Accounts · Cairo 1324",
+        "sceneLead": "Paying generously in pure gold dust, Mansa Musa depressed Egypt’s gold price for a decade while recruiting builders for Timbuktu.",
+        "sparkSummary": "Mansa Musa’s 1324 pilgrimage fuelled Timbuktu’s banco universities and earned Mali a golden crown on the 1375 Catalan Atlas.",
+        "coverQuote": "So much **Malian gold** entered Cairo that its price dropped for over ten years.",
+        "coverSpeaker": "Al-Umari on Mansa Musa · 1324"
+      },
+      {
+        "teaser": "Stepping ashore on Kilwa Island in 1331, Moroccan traveller Ibn Battuta marvels at palaces cut from glowing white sea coral.",
+        "printCredit": "Ibn Battuta · Rihla / Travels (1331)",
+        "sceneLead": "Coastal Kilwa linked inland granite goldfields at Great Zimbabwe directly to monsoon dhows carrying ivory and Chinese porcelain.",
+        "sparkSummary": "Kilwa, Great Zimbabwe, Benin, and Songhai stood as wealthy connected African equals centuries before 1498.",
+        "coverQuote": "“Kilwa is one of the **finest and best-built** cities in the world.”",
+        "coverSpeaker": "Ibn Battuta · Swahili Coast, 1331"
+      }
+    ],
+    "coverStyle": "museum_gold",
+    "coverFocalPos": "50% 42%",
+    "coverHighlightPages": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "coverPullQuote": "“Kilwa is one of the finest and best-built cities in the world.”",
+    "coverPullAttribution": "Ibn Battuta on the Swahili Coast · 1331",
+    "coverHook": "Four hundred thousand Córdoba books, monsoon dhows, Mansa Musa’s gold, and Kilwa coral palaces."
   }
 }

@@ -345,4 +345,46 @@ export const LITERARY_FURTHER_READING = {
       pitch: 'Four intertwined voices—from RAF pilots to London landladies—capture post-war Britain in 1948.',
     },
   ],
+  age_of_revolutions: [
+    {
+      title: 'A Tale of Two Cities',
+      author: 'Charles Dickens',
+      kind: 'Classic Historical Novel',
+      pitch: 'Vivid Victorian drama moving between London and Revolutionary Paris during the Reign of Terror.',
+    },
+    {
+      title: 'Things a Bright Girl Can Do',
+      author: 'Sally Nicholls',
+      kind: 'Historical Fiction',
+      pitch: 'Three teenagers from wildly different backgrounds throw themselves into Britain’s dramatic Votes for Women campaign.',
+    },
+  ],
+  interwar_ww2: [
+    {
+      title: 'When Hitler Stole Pink Rabbit',
+      author: 'Judith Kerr',
+      kind: 'Autobiographical Classic',
+      pitch: 'Young Anna flees 1933 Berlin with her family just weeks before Nazi stormtroopers seize power.',
+    },
+    {
+      title: 'The Machine Gunners',
+      author: 'Robert Westall',
+      kind: 'Classic Wartime Fiction',
+      pitch: 'Children growing up along the Tyneside coast cope with air raids, blackouts, and danger during 1940.',
+    },
+  ],
+  medieval_world_connected: [
+    {
+      title: 'The Silk Roads (Illustrated Edition)',
+      author: 'Peter Frankopan',
+      kind: 'Illustrated Non-Fiction',
+      pitch: 'Sweeping journey across caravans, ocean ports, and scholarly cities connecting medieval Asia, Africa, and Europe.',
+    },
+    {
+      title: 'Travels of Ibn Battuta (Retold for Young Readers)',
+      author: 'James Rumford (Travelling Man)',
+      kind: 'Picture & Narrative Biography',
+      pitch: 'Follows the fourteen-century Tangier traveller across Cairo, Mali, Kilwa, India, and China.',
+    },
+  ],
 };

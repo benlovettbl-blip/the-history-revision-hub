@@ -11,10 +11,10 @@ async function scanGhostPrompts() {
   let totalGhosts = 0;
 
   for (const u of units) {
-    const dataPath = path.resolve(__dirname, '..', 'units', u, 'data.js');
-    if (!fs.existsSync(dataPath)) continue;
-    const raw = await import('file:///' + dataPath.replace(/\\/g, '/'));
-    const d = raw.default || raw.unitData || raw[u] || raw.lessons;
+    const jsonPath = path.resolve(__dirname, '..', 'data', `${u}.json`);
+    if (!fs.existsSync(jsonPath)) continue;
+    const raw = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
+    const d = raw.data || raw;
     const lessons = Array.isArray(d) ? d : d.lessons || [];
 
     console.log(`\n▶ Unit: [${u}] (${lessons.length} lessons)`);

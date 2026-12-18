@@ -1,0 +1,53 @@
+{
+  "unitId": "medieval_world_connected",
+  "clips": {
+    "r4": {
+      "hash": "3cd2ff4667e5ef901e6b9f6d",
+      "bytes": 372332,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Storied History",
+      "words": 193,
+      "updatedAt": "2026-12-18T15:14:46.206Z"
+    },
+    "r5": {
+      "hash": "4f3d3e5bea86f722f9e13c7f",
+      "bytes": 373580,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Archival Reading",
+      "words": 193,
+      "updatedAt": "2026-12-18T15:14:49.547Z"
+    },
+    "r1": {
+      "hash": "6da4334694d93a6a13c8e2d1",
+      "bytes": 320012,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Classic Literature",
+      "words": 191,
+      "updatedAt": "2026-12-18T15:14:50.443Z"
+    },
+    "r3": {
+      "hash": "d8e33966f94fee86496c6c7c",
+      "bytes": 375788,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Archival Reading",
+      "words": 191,
+      "updatedAt": "2026-12-18T15:14:51.210Z"
+    },
+    "r0": {
+      "hash": "c372a486a9abc80e43168fa8",
+      "bytes": 381068,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Storied History",
+      "words": 198,
+      "updatedAt": "2026-12-18T15:15:02.074Z"
+    },
+    "r2": {
+      "hash": "55b621c0e9054643edda8cc3",
+      "bytes": 375116,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Archival Reading",
+      "words": 199,
+      "updatedAt": "2026-12-18T15:15:02.892Z"
+    }
+  }
+}

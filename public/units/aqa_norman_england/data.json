@@ -16997,11 +16997,11 @@
             "<span class=\"para-ref\">[5.1]</span> <strong>Paper 2B Question 4</strong> always gives one comparative challenge: testing how far studying your site supports a stated factor. Merely listing stones, rooms, or battle moves—the \"tour-guide trap\"—caps marks in Level 1 or 2. Always tie <strong>site-specific physical evidence</strong> directly to wider Norman power, society, or faith.",
             "<span class=\"para-ref\">[5.2]</span> Across these 16-mark <strong>historical statements</strong> (with zero SPaG marks), analyse the stated factor first using sharp site facts. Then compare two alternative factors fairly and end with a reasoned judgement. Launch the <strong>Historic Environment Studio</strong> below for 2027, 2028, and 2029 interactive practice without writing source provenance."
           ],
-          "text": "<p><span class=\"para-ref\">[5.1]</span> <strong>Paper 2B Question 4</strong> always gives one comparative challenge: testing how far studying your site supports a stated factor. Merely listing stones, rooms, or battle moves—the \"tour-guide trap\"—caps marks in Level 1 or 2. Always tie <strong>site-specific physical evidence</strong> directly to wider Norman power, society, or faith.</p>\n<p><span class=\"para-ref\">[5.2]</span> Across these 16-mark <strong>historical statements</strong> (with zero SPaG marks), analyse the stated factor first using sharp site facts. Then compare two alternative factors fairly and end with a reasoned judgement. Launch the <strong>Historic Environment Studio</strong> below for 2027, 2028, and 2029 interactive practice without writing source provenance.</p>",
+          "text": "<p><span class=\"para-ref\">[5.1]</span> <strong>Paper 2B Question 4</strong> asks how far a specified site supports one stated historical factor. Merely listing stones, rooms, or battle moves is the \"tour-guide trap\". Convincing arguments tie <strong>site-specific physical evidence</strong> directly to wider Norman power, society, or faith.</p>\n<p><span class=\"para-ref\">[5.2]</span> On these 16-mark <strong>historical statements</strong>, strong explanations examine the stated factor with sharp site details first, then weigh two alternative factors toward a reasoned judgement. Across Senlac Ridge, the White Tower, and Castle Acre Priory, earthworks and limestone still record how William’s Normans conquered and reshaped England.</p>",
           "image": "/images/aqa_norman_england/hastings_phase3_feigned_retreat_victory.svg",
           "image_alt": "Natural Earth tactical map tracing Hastings feigned retreats, coastal Dover route, Berkhamsted surrender, and Westminster coronation",
           "caption": "Natural Earth aftermath map from Hastings to Berkhamsted and Westminster—demonstrating how physical site events fed national political outcomes in Q4 essays (Hub Cartography).",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> <strong>Paper 2B Question 4</strong> always gives one comparative challenge: testing how far studying your site supports a stated factor. Merely listing stones, rooms, or battle moves—the \"tour-guide trap\"—caps marks in Level 1 or 2. Always tie <strong>site-specific physical evidence</strong> directly to wider Norman power, society, or faith.</p>\n<p><span class=\"para-ref\">[5.2]</span> Across these 16-mark <strong>historical statements</strong> (with zero SPaG marks), analyse the stated factor first using sharp site facts. Then compare two alternative factors fairly and end with a reasoned judgement. Launch the <strong>Historic Environment Studio</strong> below for 2027, 2028, and 2029 interactive practice without writing source provenance.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> <strong>Paper 2B Question 4</strong> asks how far a specified site supports one stated historical factor. Merely listing stones, rooms, or battle moves is the \"tour-guide trap\". Convincing arguments tie <strong>site-specific physical evidence</strong> directly to wider Norman power, society, or faith.</p>\n<p><span class=\"para-ref\">[5.2]</span> On these 16-mark <strong>historical statements</strong>, strong explanations examine the stated factor with sharp site details first, then weigh two alternative factors toward a reasoned judgement. Across Senlac Ridge, the White Tower, and Castle Acre Priory, earthworks and limestone still record how William’s Normans conquered and reshaped England.</p>"
         }
       ],
       "workbook_stages": [
@@ -17083,7 +17083,7 @@
           "level_4": "To hit Level 4 on 16-mark Paper 2B Question 4, test the stated factor first using concrete site-specific physical evidence tied to wider Norman context, evaluate two alternative factors equally well, and end with a comparative judgement.",
           "step": 5,
           "heading": "How do you avoid the tour-guide trap on Paper 2B Question 4?",
-          "prose_hash": "3959c4857d"
+          "prose_hash": "465d1a369e"
         }
       ],
       "causal_domino_spine": {
@@ -17154,7 +17154,7 @@
             "connective": "Unlocks full interactive tours, 3-phase battle maps, Feature Linkers, and 16-mark essay sandboxes below.",
             "question": "How do you avoid the tour-guide trap on Paper 2B Question 4?",
             "step": 5,
-            "prose_hash": "3959c4857d"
+            "prose_hash": "465d1a369e"
           }
         ]
       },

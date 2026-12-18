@@ -1,0 +1,672 @@
+[
+  {
+    "term": "God's Punishment",
+    "pronunciation": "godz PUN-ish-munt",
+    "definition": "The widespread medieval belief that epidemic disease was a divine retribution sent by God to punish humanity for its sins and test Christian faith."
+  },
+  {
+    "term": "Flagellation",
+    "pronunciation": "flaj-uh-LAY-shun",
+    "definition": "A ritual of public self-scourging with knotted ropes and iron tips undertaken by religious penitents to appease divine wrath during plague outbreaks."
+  },
+  {
+    "term": "Astrology",
+    "pronunciation": "uh-STROL-uh-jee",
+    "definition": "The medical belief that celestial movements, planetary conjunctions, and eclipses directly influenced bodily humours and precipitated epidemics."
+  },
+  {
+    "term": "Miasma",
+    "pronunciation": "my-AZ-muh",
+    "definition": "A harmful, invisible vapour or bad air emanating from rotting organic matter, stagnant water, and cesspools, believed to cause disease when inhaled."
+  },
+  {
+    "term": "The Medieval Church",
+    "pronunciation": "thuh med-ee-EE-vul church",
+    "definition": "The supreme institutional authority that controlled education, medical training, libraries, and hospitals, enforcing strict adherence to Christian and Galenic orthodoxy."
+  },
+  {
+    "term": "Four Humours",
+    "pronunciation": "for HYOO-murz",
+    "definition": "The foundational ancient medical doctrine asserting that human health depended on an equilibrium among four bodily fluids: blood, phlegm, yellow bile, and black bile."
+  },
+  {
+    "term": "Theory of Opposites",
+    "pronunciation": "THEER-ee ov OP-uh-zits",
+    "definition": "Galen’s therapeutic principle prescribing remedies possessing qualities contrary to the disease (e.g. treating cold, wet phlegm with hot, dry pepper)."
+  },
+  {
+    "term": "Urine Charts",
+    "pronunciation": "YOOR-in charts",
+    "definition": "Twenty-shade parchment wheels used alongside glass urine flasks by medieval physicians to judge which internal humour was imbalanced."
+  },
+  {
+    "term": "Galenic Dogma",
+    "pronunciation": "guh-LEN-ik DOG-muh",
+    "definition": "The unchallengeable medical authority attributed to Claudius Galen, whose anatomical writings were preserved and dogmatically enforced by the Catholic Church."
+  },
+  {
+    "term": "Bloodletting",
+    "pronunciation": "BLUD-let-ing",
+    "definition": "Draining excess blood by cutting a vein, applying leeches, or using heated cups to rebalance the Four Humours."
+  },
+  {
+    "term": "Purging",
+    "pronunciation": "PUR-jing",
+    "definition": "Emptying the stomach or bowels using emetics (to cause vomiting) or laxatives to clear excess humours."
+  },
+  {
+    "term": "Regimen Sanitatis",
+    "pronunciation": "REJ-ih-men san-ih-TAH-tis",
+    "definition": "Preventative health rules on diet, exercise, bathing, sleep, and clean air prescribed by physicians to stay healthy."
+  },
+  {
+    "term": "Theriaca",
+    "pronunciation": "theer-ee-AH-kuh",
+    "definition": "A costly spice-and-herb mixture containing up to 70 ingredients, widely trusted as a cure-all remedy."
+  },
+  {
+    "term": "Herbal Remedies",
+    "pronunciation": "HUR-bul REM-uh-deez",
+    "definition": "Everyday medicines mixed from plants, herbs, and honey—such as aloe vera, mint, and camomile—by apothecaries and wise women."
+  },
+  {
+    "term": "Monastic Infirmary",
+    "pronunciation": "muh-NAS-tik in-FUR-muh-ree",
+    "definition": "Hospital wards established inside medieval monasteries and abbeys offering hospitality, shelter, and palliative care to travellers, pilgrims, and the infirm."
+  },
+  {
+    "term": "Barber-Surgeon",
+    "pronunciation": "BAR-bur SUR-jun",
+    "definition": "Practical craftsmen who performed minor surgery, bloodletting, bone-setting, and tooth extraction using blades without university medical degrees."
+  },
+  {
+    "term": "Apothecary",
+    "pronunciation": "uh-POTH-uh-kuh-ree",
+    "definition": "Tradespeople who prepared, mixed, and sold botanical tinctures, herbal remedies, and ointments in urban shops."
+  },
+  {
+    "term": "University-Trained Physician",
+    "pronunciation": "yoo-nih-VUR-sih-tee traynd fih-ZISH-un",
+    "definition": "Elite practitioners who studied Latin texts, astrological charts, and humoral theory at universities, rarely performing physical surgery."
+  },
+  {
+    "term": "Wise Woman",
+    "pronunciation": "WYZ woom-un",
+    "definition": "Respected female community healers who provided folk remedies, botanical brews, and midwifery services to poor rural villagers."
+  },
+  {
+    "term": "Black Death",
+    "pronunciation": "BLAK deth",
+    "definition": "The catastrophic bubonic and pneumonic plague pandemic that swept England in 1348–49, killing between 30% and 50% of the population."
+  },
+  {
+    "term": "Buboes",
+    "pronunciation": "BYOO-bohz",
+    "definition": "Excruciating, dark inflammatory swellings of the lymph nodes in the groin, armpits, and neck characteristic of bubonic plague."
+  },
+  {
+    "term": "Quarantine",
+    "pronunciation": "KWOR-un-teen",
+    "definition": "The enforced isolation of infected households, travellers, or ships to halt the transmission of contagious disease."
+  },
+  {
+    "term": "Pomander",
+    "pronunciation": "puh-MAN-dur",
+    "definition": "A perforated metal or ceramic container filled with aromatic herbs and spices carried to neutralise foul, pestilential miasma."
+  },
+  {
+    "term": "Winchester Cemetery Order",
+    "pronunciation": "WIN-chuh-stur SEM-uh-tree OR-dur",
+    "definition": "The urgent public health measure by authorities to establish mass burial grounds outside town walls to prevent contamination from plague pits."
+  },
+  {
+    "term": "Church Monasteries",
+    "pronunciation": "church MON-uh-streez",
+    "definition": "Medieval abbey libraries where monks copied Latin medical manuscripts by hand under strict Church control."
+  },
+  {
+    "term": "Printing Press",
+    "pronunciation": "PRIN-ting pres",
+    "definition": "Gutenberg’s mechanical press (c1440) using metal type to mass-produce identical medical books and anatomical drawings across Europe."
+  },
+  {
+    "term": "The Royal Society",
+    "pronunciation": "thuh ROY-ul suh-SY-uh-tee",
+    "definition": "An elite scientific institution founded in London in 1660 and granted a Royal Charter by Charles II in 1662 to advance laboratory experimentation."
+  },
+  {
+    "term": "Nullius in Verba",
+    "pronunciation": "NUL-ee-us in VUR-buh",
+    "definition": "The Latin motto of the Royal Society meaning \"Take nobody's word for it\", demanding physical experimental demonstration over ancient authority."
+  },
+  {
+    "term": "Philosophical Transactions",
+    "pronunciation": "fil-uh-SOF-ih-kul tranz-AK-shunz",
+    "definition": "The world's first peer-reviewed scientific journal, launched by the Royal Society in 1665 to publish and debate experimental findings."
+  },
+  {
+    "term": "Renaissance Paradox",
+    "pronunciation": "rih-NAY-suns PAR-uh-doks",
+    "definition": "The historical reality that revolutionary advances in anatomy, scientific method, and communication occurred alongside complete stagnation in medical cures."
+  },
+  {
+    "term": "Clinical Case Notes",
+    "pronunciation": "KLIN-ih-kul KAYS nohts",
+    "definition": "Systematic written bedside records kept by Thomas Sydenham detailing how a patient’s pulse, fever, and rashes evolved day by day."
+  },
+  {
+    "term": "Observationes Medicae (1676)",
+    "pronunciation": "ob-zur-vay-see-OH-neez MED-ih-kee",
+    "definition": "Sydenham’s landmark medical textbook classifying diseases into separate species based on detailed symptom clusters."
+  },
+  {
+    "term": "Disease Classification",
+    "pronunciation": "dih-ZEEZ klas-ih-fih-KAY-shun",
+    "definition": "The revolutionary idea that diseases are distinct external entities that affect different people identically, rather than unique personal imbalances."
+  },
+  {
+    "term": "Cinchona Bark",
+    "pronunciation": "sin-KOH-nuh bark",
+    "definition": "Peruvian tree bark containing natural quinine, imported from South America and prescribed by Sydenham to cure malarial fevers."
+  },
+  {
+    "term": "Cooling Regime",
+    "pronunciation": "KOO-ling ray-ZHEEM",
+    "definition": "Sydenham’s common-sense smallpox treatment replacing suffocating heating blankets with open windows, fresh air, and cool fluids."
+  },
+  {
+    "term": "Humoural Persistence",
+    "pronunciation": "HYOO-muh-rul pur-SIS-tuns",
+    "definition": "The enduring reliance of physicians (including Sydenham) on bleeding and purging due to the lack of knowledge about germs."
+  },
+  {
+    "term": "De Fabrica (1543)",
+    "pronunciation": "day FAB-rih-kuh",
+    "definition": "De Humani Corporis Fabrica (\"On the Fabric of the Human Body\"), Vesalius’s masterwork featuring 200+ accurate anatomical woodcuts."
+  },
+  {
+    "term": "Padua Anatomical Theatre",
+    "pronunciation": "PAD-yoo-uh an-uh-TOM-ih-kul THEE-uh-tur",
+    "definition": "The famous tiered lecture theatre at Padua University where Vesalius performed direct human dissections before crowds of students."
+  },
+  {
+    "term": "Cathedra",
+    "pronunciation": "kuh-THEE-druh",
+    "definition": "The elevated professor’s pulpit in medieval universities from which professors chanted Galen without touching the cadaver."
+  },
+  {
+    "term": "Galenic Errors",
+    "pronunciation": "guh-LEN-ik ER-urz",
+    "definition": "Over 300 anatomical mistakes made by Galen (such as the 2-part jawbone and liver lobes) caused by dissecting animals instead of humans."
+  },
+  {
+    "term": "Heart Septum",
+    "pronunciation": "hart SEP-tum",
+    "definition": "The solid central muscular wall dividing the heart ventricles, which Vesalius proved had no invisible pores, challenging Galen’s circulation theory."
+  },
+  {
+    "term": "Empirical Anatomy",
+    "pronunciation": "im-PIR-ih-kul uh-NAT-uh-mee",
+    "definition": "The scientific method of studying human anatomy based purely on physical, visible evidence observed through personal dissection."
+  },
+  {
+    "term": "De Motu Cordis (1628)",
+    "pronunciation": "day MOH-too KOR-dis",
+    "definition": "Harvey’s revolutionary book proving that blood circulates continuously in a closed loop pumped by the heart."
+  },
+  {
+    "term": "Mechanical Pump",
+    "pronunciation": "muh-KAN-ih-kul pump",
+    "definition": "Harvey’s model of the heart as a muscle that contracts to push blood under pressure into arteries, inspired by water pumps."
+  },
+  {
+    "term": "Vein Valves",
+    "pronunciation": "VAYN valvz",
+    "definition": "One-way internal flaps in veins discovered by Fabricius that Harvey proved only permit blood to flow toward the heart."
+  },
+  {
+    "term": "Circulator",
+    "pronunciation": "SUR-kyoo-lay-tur",
+    "definition": "A derogatory 17th-century insult used by conservative physicians to mock Harvey as an irrational charlatan or quack."
+  },
+  {
+    "term": "Capillaries",
+    "pronunciation": "kuh-PIL-uh-reez",
+    "definition": "Microscopic blood vessels connecting arteries and veins, invisible to Harvey and discovered by Marcello Malpighi in 1661."
+  },
+  {
+    "term": "Blood Volume Calculation",
+    "pronunciation": "blud VOL-yoom kal-kyoo-LAY-shun",
+    "definition": "Harvey’s mathematical proof showing the heart pumps 540 pints an hour, disproving Galen’s liver theory."
+  },
+  {
+    "term": "Bills of Mortality",
+    "pronunciation": "bilz ov mor-TAL-ih-tee",
+    "definition": "Weekly published casualty lists in London recording deaths parish by parish, an early form of epidemiological tracking."
+  },
+  {
+    "term": "Municipal Quarantine",
+    "pronunciation": "myoo-NIS-ih-pul KWOR-un-teen",
+    "definition": "The compulsory 28-day boarding up of infected houses with red crosses and watchmen enforced by the Mayor of London."
+  },
+  {
+    "term": "Searchers of the Dead",
+    "pronunciation": "SUR-churz ov thuh ded",
+    "definition": "Women appointed by London parishes to inspect corpses, identify plague symptoms, and report causes of death."
+  },
+  {
+    "term": "Plague Doctor Beak",
+    "pronunciation": "PLAYG dok-tur beek",
+    "definition": "Bird-like leather mask stuffed with sweet herbs and spices to filter out poisonous miasmas while treating victims."
+  },
+  {
+    "term": "Miasmatic Pomander",
+    "pronunciation": "my-az-MAT-ik puh-MAN-dur",
+    "definition": "A hollow ball or orange studded with cloves and herbs carried to ward off bad smells believed to cause the plague."
+  },
+  {
+    "term": "Mass Lime Pits",
+    "pronunciation": "mas LYM pits",
+    "definition": "Deep communal trenches dug outside London city walls where corpses collected by dead-carts were buried in quicklime."
+  },
+  {
+    "term": "Spontaneous Generation",
+    "pronunciation": "spon-TAY-nee-us jen-uh-RAY-shun",
+    "definition": "The ancient, incorrect belief that living microscopic organisms, maggots, and fleas naturally generated out of rotting, decaying organic matter."
+  },
+  {
+    "term": "Germ Theory (1861)",
+    "pronunciation": "JURM theer-ee",
+    "definition": "Louis Pasteur’s revolutionary discovery that microscopic airborne microorganisms (bacteria) cause fermentation, decay, and human infectious disease."
+  },
+  {
+    "term": "Agar Jelly",
+    "pronunciation": "AY-gar JEL-ee",
+    "definition": "A nutrient-rich seaweed gelatin used in flat glass Petri dishes by Robert Koch to grow pure, unmixed colonies of individual bacteria."
+  },
+  {
+    "term": "Aniline Dyes",
+    "pronunciation": "AN-ih-leen dyz",
+    "definition": "Synthetic industrial chemical dyes (such as methyl violet) used by Robert Koch to stain transparent bacteria so they stood out sharply under microscopes."
+  },
+  {
+    "term": "Koch’s Postulates (1882)",
+    "pronunciation": "KOKS POS-tyoo-luts",
+    "definition": "A strict four-step scientific method established by Robert Koch to conclusively prove that a specific microbe causes a specific disease."
+  },
+  {
+    "term": "Inoculation",
+    "pronunciation": "ih-nok-yoo-LAY-shun",
+    "definition": "The risky 18th-century practice of scratching live smallpox pus into a healthy person’s skin to try to build immunity."
+  },
+  {
+    "term": "Vaccination",
+    "pronunciation": "vak-sih-NAY-shun",
+    "definition": "Edward Jenner’s revolutionary 1796 method of preventing smallpox by injecting benign cowpox matter (from Latin vacca for cow)."
+  },
+  {
+    "term": "Cowpox",
+    "pronunciation": "KOW-poks",
+    "definition": "A mild blistering disease caught by dairy milkmaids from cows that protected people against deadly smallpox."
+  },
+  {
+    "term": "1853 Compulsory Act",
+    "pronunciation": "ay-TEEN fif-tee-THREE kum-PUL-suh-ree akt",
+    "definition": "A landmark parliamentary law making infant smallpox vaccination legally mandatory (often cited in Pearson indicative dates as 1852/1872 enforced), marking a major retreat from laissez-faire."
+  },
+  {
+    "term": "Anti-Vaccination League",
+    "pronunciation": "AN-tee vak-sih-NAY-shun leeg",
+    "definition": "A protest organisation formed in the 1860s by British citizens who campaigned against mandatory vaccination on religious and civil liberty grounds."
+  },
+  {
+    "term": "Hospitalism",
+    "pronunciation": "HOS-pih-tul-iz-um",
+    "definition": "A 19th-century medical term describing the deadly infections (gangrene, septicaemia) caught by patients inside filthy, overcrowded hospital wards."
+  },
+  {
+    "term": "Scutari Barrack Hospital",
+    "pronunciation": "skoo-TAH-ree BAR-uk HOS-pih-tul",
+    "definition": "The British military hospital near Constantinople during the Crimean War where Florence Nightingale introduced military-grade sanitary reforms."
+  },
+  {
+    "term": "Coxcomb (Polar Area Chart)",
+    "pronunciation": "KOKS-kohm (POH-lur AIR-ee-uh chart)",
+    "definition": "A revolutionary statistical circular chart invented by Florence Nightingale in 1858 to visually prove that preventable disease killed more soldiers than combat."
+  },
+  {
+    "term": "Pavilion Hospital Plan",
+    "pronunciation": "puh-VIL-yun HOS-pih-tul plan",
+    "definition": "An architectural design championed by Nightingale featuring separate detached wards with large facing windows for cross-ventilation and glazed wipeable walls."
+  },
+  {
+    "term": "Nightingale Training School (1860)",
+    "pronunciation": "NY-ting-gayl TRAY-ning skool",
+    "definition": "The world’s first professional nursing academy, founded at St Thomas’ Hospital in London, establishing nursing as a respected scientific career."
+  },
+  {
+    "term": "Chloroform (1847)",
+    "pronunciation": "KLOR-uh-form",
+    "definition": "A potent, non-flammable liquid chemical vapour discovered by James Simpson that produced painless surgical anaesthesia and unconsciousness."
+  },
+  {
+    "term": "The \"Black Period\" of Surgery",
+    "pronunciation": "thuh BLAK PEER-ee-ud ov SUR-juh-ree",
+    "definition": "The era between 1847 and 1865 when surgical infection deaths rose because anaesthetics led doctors to perform longer operations with unwashed hands."
+  },
+  {
+    "term": "Antiseptic Surgery",
+    "pronunciation": "an-tee-SEP-tik SUR-juh-ree",
+    "definition": "Joseph Lister’s technique of using chemical carbolic acid wash and spray to actively kill bacteria already present in wounds and on instruments."
+  },
+  {
+    "term": "Aseptic Surgery",
+    "pronunciation": "ay-SEP-tik SUR-juh-ree",
+    "definition": "The modern surgical method of sterilising the entire operating environment (instruments, gowns, gloves, air) to keep all germs out completely."
+  },
+  {
+    "term": "steam steriliser (1881)",
+    "pronunciation": "AW-toh-klayv",
+    "definition": "A sealed pressurised steam chamber invented by Charles Chamberland to sterilise surgical instruments at temperatures far above boiling water."
+  },
+  {
+    "term": "Cholera",
+    "pronunciation": "KOL-uh-ruh",
+    "definition": "A deadly water-borne bacterial disease that caused fatal dehydration through violent diarrhoea and vomiting, killing thousands in 19th-century Britain."
+  },
+  {
+    "term": "Laissez-faire",
+    "pronunciation": "les-ay-FAIR",
+    "definition": "The British government policy of non-interference in local affairs, believing taxpayers should not pay for public sanitation or sewer networks."
+  },
+  {
+    "term": "Broad Street Pump (1854)",
+    "pronunciation": "BRAWD street pump",
+    "definition": "The public water pump in Soho, London, identified by Dr John Snow as the source of a lethal cholera epidemic due to a leaking nearby cesspool."
+  },
+  {
+    "term": "The Great Stink (1858)",
+    "pronunciation": "thuh GRAYT stink",
+    "definition": "A summer heatwave that caused London’s sewage-filled River Thames to ferment, forcing Parliament to fund Bazalgette’s massive sewer network."
+  },
+  {
+    "term": "1875 Public Health Act",
+    "pronunciation": "ay-TEEN sev-un-tee-FYV PUB-lik helth akt",
+    "definition": "A landmark compulsory parliamentary act legally forcing all British town councils to provide clean water, sewers, refuse collection, and medical officers."
+  },
+  {
+    "term": "DNA (Deoxyribonucleic Acid)",
+    "pronunciation": "dee-en-AY (dee-ok-see-ry-boh-nyoo-KLAY-ik AS-id)",
+    "definition": "The double-stranded helical molecule inside cell nuclei that carries genetic instructions for living organisms."
+  },
+  {
+    "term": "X-ray Crystallography",
+    "pronunciation": "EKS-ray kris-tuh-LOG-ruh-fee",
+    "definition": "A laboratory imaging technique that passes X-rays through crystallised molecules to produce diffraction patterns revealing molecular structure."
+  },
+  {
+    "term": "Human Genome Project",
+    "pronunciation": "HYOO-mun JEE-nohm PROJ-ekt",
+    "definition": "An international 13-year scientific research project (1990–2003) that mapped all 3 billion base pairs in human DNA."
+  },
+  {
+    "term": "Hereditary Disease",
+    "pronunciation": "huh-RED-ih-tuh-ree dih-ZEEZ",
+    "definition": "An illness caused by faulty gene mutations passed directly from biological parents to their offspring."
+  },
+  {
+    "term": "Base Pairing",
+    "pronunciation": "BAYS pair-ing",
+    "definition": "The strict chemical rule where Adenine pairs with Thymine, and Cytosine pairs with Guanine across the DNA ladder."
+  },
+  {
+    "term": "X-ray",
+    "pronunciation": "EKS-ray",
+    "definition": "Electromagnetic radiation discovered by Wilhelm Röntgen in 1895 that penetrates soft tissue to reveal dense bones."
+  },
+  {
+    "term": "CT Scanner (Computed Tomography)",
+    "pronunciation": "see-TEE SKAN-ur (kum-PYOO-tid tuh-MOG-ruh-fee)",
+    "definition": "A diagnostic machine invented by Godfrey Hounsfield in 1971 combining rotating X-rays and computers to produce 3D cross-sectional slices."
+  },
+  {
+    "term": "MRI (Magnetic Resonance Imaging)",
+    "pronunciation": "em-ar-EYE (mag-NET-ik REZ-uh-nuns IM-ij-ing)",
+    "definition": "A non-invasive diagnostic scan using powerful magnetic fields and radio waves to render detailed soft-tissue images without radiation."
+  },
+  {
+    "term": "Endoscope",
+    "pronunciation": "EN-duh-skohp",
+    "definition": "A flexible thin tube with a camera and light source used to examine the interior of organs such as the stomach or colon."
+  },
+  {
+    "term": "Epidemiological Transition",
+    "pronunciation": "ep-ih-dee-mee-uh-LOJ-ih-kul tran-ZISH-un",
+    "definition": "The historical shift where the leading cause of death changed from infectious diseases to chronic lifestyle conditions."
+  },
+  {
+    "term": "Magic Bullet",
+    "pronunciation": "MAJ-ik BOOL-it",
+    "definition": "A chemical compound that targets and destroys specific disease-causing microbes without poisoning human body cells."
+  },
+  {
+    "term": "Salvarsan 606",
+    "pronunciation": "SAL-vur-san siks-oh-SIKS",
+    "definition": "An arsenic-based chemical drug discovered in 1909 that cured syphilis, the first synthetic antibacterial magic bullet."
+  },
+  {
+    "term": "Prontosil",
+    "pronunciation": "PRON-toh-sil",
+    "definition": "A red industrial dye derivative discovered by Gerhard Domagk in 1932 that cured fatal streptococcal blood poisoning."
+  },
+  {
+    "term": "National Health Service (NHS)",
+    "pronunciation": "NASH-nul helth SUR-vis (en-aych-ES)",
+    "definition": "The UK state healthcare system established on 5 July 1948, providing comprehensive medical care free at the point of delivery."
+  },
+  {
+    "term": "Emergency Medical Service",
+    "pronunciation": "ih-MUR-jun-see MED-ih-kul SUR-vis",
+    "definition": "The state-run wartime hospital network created during WWII (1939–1945) that proved coordinated tax-funded healthcare could serve civilians free of charge."
+  },
+  {
+    "term": "Penicillin",
+    "pronunciation": "pen-ih-SIL-in",
+    "definition": "The world’s first true antibiotic, derived from the fungus green Penicillium mould, which destroys bacterial cell walls."
+  },
+  {
+    "term": "Antibiotic",
+    "pronunciation": "an-tee-by-OT-ik",
+    "definition": "A chemical substance produced by microorganisms that kills or inhibits the growth of bacteria inside a living body."
+  },
+  {
+    "term": "Freeze-Drying",
+    "pronunciation": "FREEZ-dry-ing",
+    "definition": "A low-temperature dehydration process using a vacuum to purify and stabilise heat-sensitive chemical compounds."
+  },
+  {
+    "term": "Deep-Tank Fermentation",
+    "pronunciation": "DEEP-tank fur-men-TAY-shun",
+    "definition": "An industrial manufacturing method using 10,000-gallon sterilised steel vats pumped with oxygen to mass-produce mould."
+  },
+  {
+    "term": "Antibiotic Resistance",
+    "pronunciation": "an-tee-by-OT-ik rih-ZIS-tuns",
+    "definition": "The evolutionary process where bacteria mutate to survive exposure to antibiotic drugs, creating superbugs like MRSA."
+  },
+  {
+    "term": "Carcinoma",
+    "pronunciation": "kar-sih-NOH-muh",
+    "definition": "A type of cancer that starts in cells that make up the skin or the tissue lining organs, such as the lungs."
+  },
+  {
+    "term": "Epidemiology",
+    "pronunciation": "ep-ih-dee-mee-OL-uh-jee",
+    "definition": "The scientific study of how often diseases occur in different groups of people and why, tracking statistical patterns."
+  },
+  {
+    "term": "Bronchoscopy",
+    "pronunciation": "bron-KOS-kuh-pee",
+    "definition": "A procedure where a thin, lighted tube is passed through the nose or mouth into the lungs to examine airways and take biopsies."
+  },
+  {
+    "term": "Immunotherapy",
+    "pronunciation": "im-yoo-noh-THER-uh-pee",
+    "definition": "A modern medical treatment that uses substances to stimulate or reprogram the patient’s own immune system to recognise and attack cancer cells."
+  },
+  {
+    "term": "Plain Packaging",
+    "pronunciation": "PLAYN PAK-ij-ing",
+    "definition": "Standardised olive-green packaging for cigarettes stripped of brand logos and covered with mandatory graphic health warnings."
+  },
+  {
+    "term": "Frontline Trench",
+    "pronunciation": "FRUNT-lyn trench",
+    "definition": "The foremost British defensive line facing No Man’s Land, where infantry stood duty and wounded men required initial stretcher evacuation."
+  },
+  {
+    "term": "Communication Trench",
+    "pronunciation": "kuh-myoo-nih-KAY-shun trench",
+    "definition": "Deep, connecting trenches dug at right angles to parallel lines, allowing fresh troops, ammunition, food, and stretcher-borne casualties to move under cover."
+  },
+  {
+    "term": "Reserve Trench",
+    "pronunciation": "rih-ZURV trench",
+    "definition": "The third parallel line further behind the front where spare troops gathered and wounded soldiers awaited medical transport."
+  },
+  {
+    "term": "Ypres Salient",
+    "pronunciation": "EE-pruh SAY-lee-unt",
+    "definition": "A highly vulnerable, low-lying British military bulge around the medieval town of Ypres, surrounded on three sides by German forces holding higher commanding ridges."
+  },
+  {
+    "term": "Thompson’s Cave",
+    "pronunciation": "TOMP-sunz kayv",
+    "definition": "A bombproof 700-bed British underground military hospital beneath Arras, equipped with electric lighting, running water, and operating theatres."
+  },
+  {
+    "term": "Trench Foot",
+    "pronunciation": "TRENCH-fut",
+    "definition": "A painful, necrotic condition of the lower feet caused by prolonged exposure to cold, wet mud and poor circulation, which could degenerate into gangrene requiring amputation."
+  },
+  {
+    "term": "Whale Oil",
+    "pronunciation": "WAYL oyl",
+    "definition": "A thick, pungent animal grease supplied in large barrels to frontline British troops, rubbed into bare feet daily to create a water-resistant protective barrier."
+  },
+  {
+    "term": "Trench Fever",
+    "pronunciation": "TRENCH fee-vur",
+    "definition": "A feverish illness spread by body lice droppings that caused high temperatures, headaches, and sharp shin pains."
+  },
+  {
+    "term": "Body Lice",
+    "pronunciation": "BOD-ee lys",
+    "definition": "Small wingless parasitic insects that nested in the warm seams of woollen service uniforms, biting human skin and spreading trench fever across the Western Front."
+  },
+  {
+    "term": "Chloride of Lime",
+    "pronunciation": "KLOR-yd ov lym",
+    "definition": "A chemical bleaching powder (calcium hypochlorite) added systematically to water-cart tanks and latrine pits to disinfect drinking water and suppress waterborne dysentery."
+  },
+  {
+    "term": "High-Explosive Shell",
+    "pronunciation": "HY-ik-sploh-siv shel",
+    "definition": "Heavy artillery ammunition filled with TNT that detonated on impact, shattering its steel casing into thousands of jagged, high-velocity shrapnel fragments."
+  },
+  {
+    "term": "Gas Gangrene",
+    "pronunciation": "GAS GANG-green",
+    "definition": "A deadly wound infection caused by soil bacteria that produced gas bubbles and rotted living muscle."
+  },
+  {
+    "term": "Tetanus",
+    "pronunciation": "TET-uh-nus",
+    "definition": "A deadly infection from farmland soil bacteria causing stiff muscles and lockjaw, prevented by injections."
+  },
+  {
+    "term": "Brodie Helmet",
+    "pronunciation": "BROH-dee HEL-mit",
+    "definition": "A pressed-steel combat helmet patented in 1915 by John Brodie, featuring a wide brim to protect soldiers’ heads from downward-falling artillery shrapnel."
+  },
+  {
+    "term": "Mustard Gas",
+    "pronunciation": "MUS-turd gas",
+    "definition": "An oily, blister-producing chemical agent (vesicant) introduced in 1917 that burned through clothing, causing internal and external blisters and blinding troops."
+  },
+  {
+    "term": "Chain of Evacuation",
+    "pronunciation": "CHAYN ov ih-vak-yoo-AY-shun",
+    "definition": "The organised, multi-stage medical evacuation network designed to transport wounded soldiers from the frontline trench back to specialist hospitals in Britain."
+  },
+  {
+    "term": "Regimental Aid Post (RAP)",
+    "pronunciation": "rej-ih-MEN-tul AYD pohst (ar-ay-PEE)",
+    "definition": "The foremost medical dugout located within 200–300 yards of the frontline, where the medical officer administered field dressings, morphine, and tetanus antitoxin."
+  },
+  {
+    "term": "Casualty Clearing Station (CCS)",
+    "pronunciation": "KAZH-yoo-ul-tee KLEER-ing STAY-shun (see-see-ES)",
+    "definition": "The critical surgical field hospital situated 7–12 miles behind the front line beside rail networks, equipped with sterile operating theatres, X-rays, and female nurses."
+  },
+  {
+    "term": "Triage",
+    "pronunciation": "TREE-ahzh",
+    "definition": "The systematic sorting of casualties into three categories upon arrival at a CCS (walking wounded, immediate surgery, and moribund) to prioritise life-saving operations."
+  },
+  {
+    "term": "QAIMNS & VAD Nurses",
+    "pronunciation": "kaymz and vee-ay-dee NUR-siz",
+    "definition": "Trained military nursing sisters (Queen Alexandra’s Imperial Military Nursing Service) and Voluntary Aid Detachment nurses serving in CCSs, Base Hospitals, and hospital trains."
+  },
+  {
+    "term": "Compound Fracture",
+    "pronunciation": "KOM-pownd FRAK-chur",
+    "definition": "A severe bone fracture where jagged broken bone ends pierce through muscle and skin, creating an open wound highly vulnerable to lethal bacterial infection."
+  },
+  {
+    "term": "Thomas Splint",
+    "pronunciation": "TOM-us splint",
+    "definition": "A rigid metal frame designed by Hugh Owen Thomas and championed by Robert Jones, applying traction to broken thigh bones and reducing femur mortality from 80% to 20%."
+  },
+  {
+    "term": "Traction",
+    "pronunciation": "TRAK-shun",
+    "definition": "The steady mechanical pulling force applied to a fractured limb to counteract violent muscle spasms, pull bone ends into alignment, and prevent internal bleeding."
+  },
+  {
+    "term": "Wound Debridement",
+    "pronunciation": "woond DEE-bride-munt",
+    "definition": "The surgical cutting away (excision) of all dead, devitalised tissue and foreign matter around a wound to starve soil bacteria of the material they need to cause gangrene."
+  },
+  {
+    "term": "Carrel-Dakin Method",
+    "pronunciation": "KAH-rel DAY-kin METH-ud",
+    "definition": "The continuous irrigation of open wound cavities with dilute sodium hypochlorite (buffered bleach) through perforated rubber tubes to disinfect deep tissue safely."
+  },
+  {
+    "term": "Sodium Citrate",
+    "pronunciation": "SOH-dee-um SIT-rayt",
+    "definition": "A chemical anticoagulant added to fresh blood in 1914 by Hustin and Agote that stopped blood from clotting outside the body by binding calcium ions."
+  },
+  {
+    "term": "Blood Depot",
+    "pronunciation": "BLUD DEP-oh",
+    "definition": "The world’s first blood bank established by Captain Oswald Robertson at the Battle of Cambrai (1917), storing citrated blood in ice chests for up to 28 days."
+  },
+  {
+    "term": "Harvey Cushing",
+    "pronunciation": "HAR-vee KOOSH-ing",
+    "definition": "Pioneering American neurosurgeon who operated under local anaesthetic and used electromagnets to extract shrapnel from brain tissue, reducing head wound mortality to 29%."
+  },
+  {
+    "term": "Harold Gillies",
+    "pronunciation": "HAR-uld GIL-eez",
+    "definition": "New Zealand-born surgeon who founded Queen’s Hospital, Sidcup, pioneering modern plastic surgery and the tubed pedicle skin flap for disfigured soldiers."
+  },
+  {
+    "term": "Tubed Pedicle",
+    "pronunciation": "TYOOBD PED-ih-kul",
+    "definition": "A revolutionary surgical technique where a living flap of skin was rolled into a tube to maintain blood supply while grafting new skin onto facial wounds."
+  }
+]

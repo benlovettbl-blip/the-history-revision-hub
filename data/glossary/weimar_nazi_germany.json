@@ -1,0 +1,562 @@
+[
+  {
+    "term": "Reichstag",
+    "pronunciation": "RYKES-tahg",
+    "definition": "The main house of the German state parliament where elected politicians met to pass laws."
+  },
+  {
+    "term": "Reichsrat",
+    "pronunciation": "RYKES-raht",
+    "definition": "The second (upper) house of parliament, made up of representatives from Germany's 18 local regions (Länder)."
+  },
+  {
+    "term": "Armistice",
+    "pronunciation": "AH-mih-stis",
+    "definition": "A formal agreement to end hostilities in a war (Signed 11 November 1918)."
+  },
+  {
+    "term": "Constitution",
+    "pronunciation": "kon-stih-TYOO-shun",
+    "definition": "A set of written rules and laws that sets out exactly how a country is governed."
+  },
+  {
+    "term": "Dolchstoßlegende",
+    "pronunciation": "DOLKH-shtohss-leh-gen-duh",
+    "definition": "The toxic right-wing myth that the German army was not defeated on the battlefield but betrayed by politicians at home."
+  },
+  {
+    "term": "November Criminals",
+    "pronunciation": "noh-VEM-buh KRIM-ih-nulz",
+    "definition": "The insulting nickname given by right-wing nationalists to the democratic politicians who accepted the Armistice."
+  },
+  {
+    "term": "Proportional Representation (PR)",
+    "pronunciation": "pruh-PAW-shuh-nul rep-rih-zen-TAY-shun (pee-AHR)",
+    "definition": "An electoral method where the proportion of seats a party gains is exactly equal to its share of the vote."
+  },
+  {
+    "term": "Coalition Government",
+    "pronunciation": "koh-uh-LISH-un GUV-un-munt",
+    "definition": "A government formed of two or more political parties joining together when no single party wins a majority."
+  },
+  {
+    "term": "Article 48",
+    "pronunciation": "AH-tih-kul FAW-tee-AYT",
+    "definition": "The emergency decree clause in the constitution, heavily overused by President Hindenburg after 1930, bypassing the democratic Reichstag."
+  },
+  {
+    "term": "Diktat",
+    "pronunciation": "DIK-tat",
+    "definition": "A dictated peace; the bitter German view of the Treaty of Versailles because they were not allowed to negotiate its terms."
+  },
+  {
+    "term": "Reparations",
+    "pronunciation": "rep-uh-RAY-shunz",
+    "definition": "Massive compensation payments demanded by the victorious Allies to pay for war damage."
+  },
+  {
+    "term": "Spartacist League",
+    "pronunciation": "SPAH-tuh-sist LEEG",
+    "definition": "An extreme left-wing (communist) group led by Rosa Luxemburg and Karl Liebknecht."
+  },
+  {
+    "term": "Freikorps",
+    "pronunciation": "FRY-kaw",
+    "definition": "Right-wing, anti-communist private armies made up of fiercely nationalistic, demobilised ex-soldiers."
+  },
+  {
+    "term": "Putsch",
+    "pronunciation": "PUUCH",
+    "definition": "A violent, armed attempt to overthrow the government."
+  },
+  {
+    "term": "Passive Resistance",
+    "pronunciation": "PAS-iv rih-ZIS-tuns",
+    "definition": "Low-level, non-violent opposition, such as refusing to give the Nazi salute or circulating anti-Nazi jokes."
+  },
+  {
+    "term": "Hyperinflation",
+    "pronunciation": "hy-puh-in-FLAY-shun",
+    "definition": "A catastrophic economic crisis where the value of money plummets uncontrollably, leading to massive, rapid price rises."
+  },
+  {
+    "term": "Rentenmark",
+    "pronunciation": "REN-tun-mahk",
+    "definition": "The temporary currency introduced by Stresemann in November 1923 to end hyperinflation, based on property and land values."
+  },
+  {
+    "term": "Reichsmark",
+    "pronunciation": "RYKES-mahk",
+    "definition": "The permanent, stable new German currency introduced in 1924, backed by gold reserves."
+  },
+  {
+    "term": "Dawes Plan (1924)",
+    "pronunciation": "DAWZ PLAN (nine-teen twen-tee-FAWR)",
+    "definition": "An economic agreement where the USA lent Germany 800 million gold marks to rebuild its industry and restructured reparation payments."
+  },
+  {
+    "term": "Young Plan (1929)",
+    "pronunciation": "YUNG PLAN (nine-teen twen-tee-NYNE)",
+    "definition": "A renegotiation of the Treaty of Versailles that reduced total reparations from £6.6 billion to £2 billion and gave Germany 59 extra years to pay."
+  },
+  {
+    "term": "Locarno Pact (1925)",
+    "pronunciation": "loh-KAH-noh PAKT (nine-teen twen-tee-FYVE)",
+    "definition": "A diplomatic treaty between Germany, Britain, France, Italy, and Belgium where Germany agreed to accept its western borders."
+  },
+  {
+    "term": "League of Nations",
+    "pronunciation": "LEEG uv NAY-shunz",
+    "definition": "The international peacekeeping organisation; Germany was admitted in 1926, restoring its status as a trusted 'great power'."
+  },
+  {
+    "term": "Kellogg-Briand Pact (1928)",
+    "pronunciation": "KEL-og bree-OND PAKT (nine-teen twen-tee-AYT)",
+    "definition": "An international agreement signed by 65 countries, including Germany, promising to resolve conflicts peacefully rather than using war."
+  },
+  {
+    "term": "Standard of Living",
+    "pronunciation": "STAN-duhd uv LIV-ing",
+    "definition": "The level of wealth, comfort, and material goods available to a certain socioeconomic class."
+  },
+  {
+    "term": "Unemployment Insurance Act (1927)",
+    "pronunciation": "un-im-PLOY-munt in-SHOOR-uns AKT (nine-teen twen-tee-SEV-un)",
+    "definition": "A national scheme requiring workers and employers to contribute to a central fund, which provided benefits to the unemployed and sick."
+  },
+  {
+    "term": "New Woman (Neue Frau)",
+    "pronunciation": "NYOO WUUM-un (NOY-uh FROW)",
+    "definition": "The media's term for the liberated, independent, and fashion-conscious young women of 1920s city life."
+  },
+  {
+    "term": "Article 109",
+    "pronunciation": "AH-tih-kul wun-oh-NYNE",
+    "definition": "The clause in the Weimar Constitution that legally guaranteed women equal rights with men."
+  },
+  {
+    "term": "Avant-garde",
+    "pronunciation": "av-ont-GAHD",
+    "definition": "New, experimental, and radical ideas in art and culture."
+  },
+  {
+    "term": "New Objectivity (Neue Sachlichkeit)",
+    "pronunciation": "NYOO ob-jek-TIV-ih-tee (NOY-uh ZAKH-likh-kyte)",
+    "definition": "An artistic movement that rejected romanticism and instead painted the harsh, gritty, and often ugly reality of everyday German society."
+  },
+  {
+    "term": "Bauhaus",
+    "pronunciation": "BOW-hows",
+    "definition": "A revolutionary school of architecture and design, founded by Walter Gropius, that focused on simplicity, modern materials, and functionality."
+  },
+  {
+    "term": "DAP (German Workers' Party)",
+    "pronunciation": "dee-ay-PEE (JUR-mun WUR-kuhz PAH-tee)",
+    "definition": "The original, tiny political party founded by Anton Drexler in 1919."
+  },
+  {
+    "term": "NSDAP (National Socialist German Workers' Party)",
+    "pronunciation": "en-ess-dee-ay-PEE (NASH-uh-nul SOH-shuh-list JUR-mun WUR-kuhz PAH-tee)",
+    "definition": "The new name given to the DAP by Hitler in 1920 (abbreviated to 'Nazi')."
+  },
+  {
+    "term": "25-Point Programme",
+    "pronunciation": "twen-tee-FYVE POYNT PROH-gram",
+    "definition": "The foundational manifesto of the Nazi Party, written in 1920, containing their core political demands."
+  },
+  {
+    "term": "Nationalism",
+    "pronunciation": "NASH-uh-nuh-liz-um",
+    "definition": "A fierce, devoted love of one's country, often coupled with the belief that it is superior to others and must be kept militarily strong."
+  },
+  {
+    "term": "Socialism",
+    "pronunciation": "SOH-shuh-liz-um",
+    "definition": "A political idea where wealth and property are shared more equally among the working people, and large corporations are controlled by the state."
+  },
+  {
+    "term": "SA (Sturmabteilung)",
+    "pronunciation": "ess-AY (SHTOORM-ab-ty-luung)",
+    "definition": "The private army of the Nazi Party, also known as the 'Brownshirts', set up in 1921 and commanded by Ernst Röhm."
+  },
+  {
+    "term": "Stosstrupp (Shock Troop)",
+    "pronunciation": "SHTOHSS-truup (SHOK TROOP)",
+    "definition": "An elite, highly trusted unit selected from the SA to act as Hitler's personal bodyguard."
+  },
+  {
+    "term": "Völkischer Beobachter",
+    "pronunciation": "FERL-kish-uh bay-OH-bakh-tuh",
+    "definition": "The official newspaper of the Nazi Party, purchased in 1920 to spread their propaganda."
+  },
+  {
+    "term": "The Bavarian Triumvirate",
+    "pronunciation": "thuh buh-VAIR-ee-un try-UM-vih-rut",
+    "definition": "The three men who ruled the region of Bavaria in 1923: Gustav von Kahr, Otto von Lossow, and Hans von Seisser."
+  },
+  {
+    "term": "Treason",
+    "pronunciation": "TREE-zun",
+    "definition": "The crime of betraying one's country or attempting to overthrow the government."
+  },
+  {
+    "term": "Landsberg Prison",
+    "pronunciation": "LANDZ-burg PRIZ-un",
+    "definition": "The castle fortress where Hitler was imprisoned after the Munich Putsch."
+  },
+  {
+    "term": "Mein Kampf ('My Struggle')",
+    "pronunciation": "MYNE KAMPF (MY STRUG-ul)",
+    "definition": "Hitler's autobiography and political manifesto, dictated while he was in prison."
+  },
+  {
+    "term": "Führerprinzip (The Leadership Principle)",
+    "pronunciation": "FYOOR-uh-prin-tseep (thuh LEE-duh-ship PRIN-sih-pul)",
+    "definition": "The core Nazi belief that the party (and later Germany) must be run by one dictator with absolute, unquestionable power."
+  },
+  {
+    "term": "Gauleiter",
+    "pronunciation": "GOW-ly-tuh",
+    "definition": "A regional leader of the Nazi Party, appointed by Hitler to run a specific local area (a Gau) of Germany."
+  },
+  {
+    "term": "SS (Schutzstaffel)",
+    "pronunciation": "ess-ESS (SHUUTS-shtaf-ul)",
+    "definition": "Originally Hitler’s private bodyguards, they became the most powerful armed force in Germany, running the police state and concentration camps under Heinrich Himmler."
+  },
+  {
+    "term": "Aryan",
+    "pronunciation": "AIR-ee-un",
+    "definition": "The Nazi term for what they considered the 'master race' of Germanic/Nordic peoples."
+  },
+  {
+    "term": "The Wall Street Crash",
+    "pronunciation": "thuh WAWL STREET KRASH",
+    "definition": "The catastrophic collapse of the US stock market in October 1929 that triggered a global economic depression."
+  },
+  {
+    "term": "KPD (Communist Party of Germany)",
+    "pronunciation": "kay-pee-DEE (KOM-yoo-nist PAH-tee uv JUR-muh-nee)",
+    "definition": "The extreme left-wing party that wanted a Russian-style revolution; their support surged among unemployed workers."
+  },
+  {
+    "term": "Hermann Müller",
+    "pronunciation": "HAIR-man MYOO-luh",
+    "definition": "The Weimar Chancellor whose 'Grand Coalition' collapsed in 1930 because politicians could not agree on how to handle the economic crisis."
+  },
+  {
+    "term": "Heinrich Brüning",
+    "pronunciation": "HYNE-rikh BROO-ning",
+    "definition": "The Weimar Chancellor (1930–1932) whose harsh economic policies earned him the nickname the 'Hunger Chancellor'."
+  },
+  {
+    "term": "Negative Cohesion",
+    "pronunciation": "NEG-uh-tiv koh-HEE-zhun",
+    "definition": "The idea that people supported the Nazis not because they shared Nazi beliefs, but because they shared the same fears and hatreds (e.g., a shared terror of communism)."
+  },
+  {
+    "term": "Rotfrontkämpferbund (Red Front Fighters' League)",
+    "pronunciation": "ROHT-front-kemp-fuh-buund (RED FRUNT FY-tuhz LEEG)",
+    "definition": "The violent paramilitary wing of the Communist Party."
+  },
+  {
+    "term": "Paul von Hindenburg",
+    "pronunciation": "POWL fon HIN-dun-burg",
+    "definition": "The 84-year-old conservative President of the Weimar Republic and former WW1 military hero."
+  },
+  {
+    "term": "The Camarilla",
+    "pronunciation": "thuh kam-uh-RIL-uh",
+    "definition": "The small, powerful inner circle of advisors who heavily influenced President Hindenburg (including his son, Oskar, and Otto von Meissner)."
+  },
+  {
+    "term": "Franz von Papen",
+    "pronunciation": "FRANTS fon PAH-pun",
+    "definition": "A wealthy, conservative nobleman and Chancellor (1932) who plotted to put Hitler in power so he could control him."
+  },
+  {
+    "term": "Kurt von Schleicher",
+    "pronunciation": "KUURT fon SHLY-khuh",
+    "definition": "An influential army general and Chancellor (1932–1933) who warned against a Nazi government but was ultimately betrayed by Papen."
+  },
+  {
+    "term": "Backstairs Intrigue",
+    "pronunciation": "BAK-stairz IN-treeg",
+    "definition": "Secret political deal-making done behind closed doors by a small group of elites, ignoring the democratic process."
+  },
+  {
+    "term": "Cabinet",
+    "pronunciation": "KAB-ih-nit",
+    "definition": "The committee of senior government ministers who help the Chancellor run the country."
+  },
+  {
+    "term": "The Reichstag Fire",
+    "pronunciation": "thuh RYKES-tahg FY-uh",
+    "definition": "The arson attack on the German parliament building in February 1933, blamed on communists and used to suspend civil liberties."
+  },
+  {
+    "term": "The Enabling Act (1933)",
+    "pronunciation": "thuh in-AY-bling AKT (nine-teen thur-tee-THREE)",
+    "definition": "Emergency legislation passed in March 1933 that granted Hitler dictatorial power to enact laws without the Reichstag."
+  },
+  {
+    "term": "Gleichschaltung",
+    "pronunciation": "GLYKE-shal-tuung",
+    "definition": "The Nazi policy of 'coordination'—bringing every aspect of German society, institutions, and government under total Nazi control."
+  },
+  {
+    "term": "Trade Unions",
+    "pronunciation": "TRAYD YOON-yunz",
+    "definition": "Workers' organisations banned and destroyed by the Nazis in May 1933 to prevent strikes and control industrial labour."
+  },
+  {
+    "term": "The Night of the Long Knives (1934)",
+    "pronunciation": "thuh NYTE uv thuh LONG NYVZ (nine-teen thur-tee-FAWR)",
+    "definition": "Hitler's bloody purge in June 1934 where the SS murdered Ernst Röhm and senior SA leaders to secure army loyalty."
+  },
+  {
+    "term": "Führer",
+    "pronunciation": "FYOOR-uh",
+    "definition": "The supreme title ('Leader') assumed by Adolf Hitler in August 1934 when he merged the roles of Chancellor and President."
+  },
+  {
+    "term": "SD (Sicherheitsdienst)",
+    "pronunciation": "ess-DEE (ZIKH-uh-hytes-deenst)",
+    "definition": "The intelligence and security agency of the Nazi Party, commanded by Reinhard Heydrich. They spied on opponents."
+  },
+  {
+    "term": "Gestapo",
+    "pronunciation": "guh-STAH-poh",
+    "definition": "The official non-uniformed Secret State Police. Their primary job was to identify, arrest, and interrogate political opponents."
+  },
+  {
+    "term": "Schutzhaft (Protective Custody)",
+    "pronunciation": "SHUUTS-haft (pruh-TEK-tiv KUS-tuh-dee)",
+    "definition": "A Nazi legal loophole that allowed the Gestapo to arrest and imprison anyone indefinitely without a trial or judge's permission."
+  },
+  {
+    "term": "The Concordat (1933)",
+    "pronunciation": "thuh kon-KAW-dat (nine-teen thur-tee-THREE)",
+    "definition": "A formal treaty signed between the Nazi government and the Catholic Pope."
+  },
+  {
+    "term": "Reich Church",
+    "pronunciation": "RYKE CHURCH",
+    "definition": "A Nazified version of the Protestant Church, which merged traditional Christianity with Nazi racial ideas."
+  },
+  {
+    "term": "Confessional Church",
+    "pronunciation": "kun-FESH-uh-nul CHURCH",
+    "definition": "An illegal, breakaway Protestant church set up in direct opposition to the Nazis' interference in religion."
+  },
+  {
+    "term": "Censorship",
+    "pronunciation": "SEN-suh-ship",
+    "definition": "The government banning or hiding information, preventing the public from seeing anything critical of the regime."
+  },
+  {
+    "term": "Propaganda",
+    "pronunciation": "prop-uh-GAN-duh",
+    "definition": "Spreading highly biased, one-sided information to manipulate how people think and behave."
+  },
+  {
+    "term": "Ministry of Public Enlightenment and Propaganda",
+    "pronunciation": "MIN-ih-stree uv PUB-lik in-LY-tun-munt und prop-uh-GAN-duh",
+    "definition": "The government department created in 1933, led by Dr Joseph Goebbels, to control the media."
+  },
+  {
+    "term": "Volksempfänger (People’s Receiver)",
+    "pronunciation": "FOLKS-emp-feng-uh (PEE-pulz rih-SEE-vuh)",
+    "definition": "A cheap, mass-produced radio designed so that ordinary Germans could afford to listen to Hitler's speeches."
+  },
+  {
+    "term": "Reich Chamber of Culture",
+    "pronunciation": "RYKE CHAYM-buh uv KUL-chuh",
+    "definition": "A state-run organisation that controlled all the arts; you could not work as an artist or musician unless you were a member."
+  },
+  {
+    "term": "Entartete Kunst (Degenerate Art)",
+    "pronunciation": "ent-AH-tuh-tuh KUUNST (dih-JEN-uh-rut AHT)",
+    "definition": "The Nazi term for modern, abstract, or expressionist art, which they banned for being 'un-German'."
+  },
+  {
+    "term": "Conformity",
+    "pronunciation": "kun-FAW-mih-tee",
+    "definition": "Obeying Nazi rules and blending into the crowd in public to avoid drawing the attention of the Gestapo."
+  },
+  {
+    "term": "Active Resistance",
+    "pronunciation": "AK-tiv rih-ZIS-tuns",
+    "definition": "Dangerous, direct actions aimed at overthrowing the regime, including sabotage, assassinations, and anti-Nazi leaflets."
+  },
+  {
+    "term": "Pastor Niemöller",
+    "pronunciation": "PAH-stuh NEE-mer-luh",
+    "definition": "Protestant pastor who co-founded the Confessional Church to oppose Nazi interference and was jailed in Sachsenhausen and Dachau."
+  },
+  {
+    "term": "Edelweiss Pirates",
+    "pronunciation": "AY-dul-vyss PY-ruts",
+    "definition": "A working-class youth opposition movement that rejected the regimentation of the Hitler Youth and ambushed Nazi patrols."
+  },
+  {
+    "term": "Swing Youth",
+    "pronunciation": "SWING YOOTH",
+    "definition": "Middle-class teenagers who defied Nazi cultural controls by listening to banned American jazz music and wearing Western clothes."
+  },
+  {
+    "term": "Kinder, Küche, Kirche",
+    "pronunciation": "KIN-duh, KYOO-khuh, KEER-khuh",
+    "definition": "\"Children, Kitchen, Church\" – the traditional slogan that summarised the Nazi ideal for women."
+  },
+  {
+    "term": "Law for the Encouragement of Marriage (1933)",
+    "pronunciation": "LAW faw thuh in-KUR-ij-munt uv MA-rij (nine-teen thur-tee-THREE)",
+    "definition": "A law providing government loans to young couples, provided the wife left her job."
+  },
+  {
+    "term": "The Mother’s Cross (Mutterkreuz)",
+    "pronunciation": "thuh MUTH-uhz KROS (MUU-tuh-kroyts)",
+    "definition": "An award given to women who had large numbers of children, treated like a military medal."
+  },
+  {
+    "term": "Lebensborn (Spring of Life)",
+    "pronunciation": "LAY-bunz-bawn (SPRING uv LYFE)",
+    "definition": "A programme started by Heinrich Himmler in 1935 to breed 'racially pure' Aryan children."
+  },
+  {
+    "term": "NS-Frauenschaft (NSF)",
+    "pronunciation": "en-ess FROW-un-shaft (en-ess-EF)",
+    "definition": "The elite National Socialist Women's League."
+  },
+  {
+    "term": "Deutsches Frauenwerk (DFW)",
+    "pronunciation": "DOY-chus FROW-un-vairk (dee-ef-DUB-ul-yoo)",
+    "definition": "The massive German Women's Enterprise, overseen by the NSF, designed to educate women on domestic duties."
+  },
+  {
+    "term": "Gertrud Scholtz-Klink",
+    "pronunciation": "GAIR-truud SHOLTS-klink",
+    "definition": "The Reich Women's Leader, appointed by Hitler to oversee all women's organisations."
+  },
+  {
+    "term": "Indoctrination",
+    "pronunciation": "in-dok-trih-NAY-shun",
+    "definition": "Brainwashing people to accept a set of beliefs without question."
+  },
+  {
+    "term": "National Socialist Teachers' League (NSLB)",
+    "pronunciation": "NASH-uh-nul SOH-shuh-list TEE-chuhz LEEG (en-ess-el-BEE)",
+    "definition": "The compulsory Nazi union for all teachers."
+  },
+  {
+    "term": "Bernhard Rust",
+    "pronunciation": "BAIRN-hahd RUUST",
+    "definition": "The Nazi Minister of Science, Education and National Culture."
+  },
+  {
+    "term": "Eugenics (Race Studies)",
+    "pronunciation": "yoo-JEN-iks (RAYS STUD-eez)",
+    "definition": "The pseudo-science of selective breeding to improve the 'Aryan' race, taught as a compulsory subject."
+  },
+  {
+    "term": "Hitlerjugend (HJ)",
+    "pronunciation": "HIT-luh-yoo-gund (aych-JAY)",
+    "definition": "The Hitler Youth (for boys aged 14–18)."
+  },
+  {
+    "term": "Bund Deutscher Mädel (BDM)",
+    "pronunciation": "BUUND DOY-chuh MAY-dul (bee-dee-EM)",
+    "definition": "The League of German Maidens (for girls aged 14–18)."
+  },
+  {
+    "term": "Faith and Beauty Society",
+    "pronunciation": "FAYTH und BYOO-tee suh-SY-uh-tee",
+    "definition": "A Nazi organisation for women aged 17–21, designed to bridge the gap between the BDM and adult life."
+  },
+  {
+    "term": "Invisible Unemployment",
+    "pronunciation": "in-VIZ-ih-bul un-im-PLOY-munt",
+    "definition": "The Nazi practice of manipulating statistics to hide the true number of people out of work."
+  },
+  {
+    "term": "Autarky",
+    "pronunciation": "AW-tah-kee",
+    "definition": "The economic policy of self-sufficiency; trying to produce everything Germany needed so it would not rely on imports during a war."
+  },
+  {
+    "term": "Ersatz",
+    "pronunciation": "AIR-zats",
+    "definition": "Artificial substitute goods developed to help achieve Autarky (e.g., making rubber from coal)."
+  },
+  {
+    "term": "Hermann Goering",
+    "pronunciation": "HAIR-man GUR-ing",
+    "definition": "The Nazi minister put in charge of the 'Four Year Plan' in 1936 to prepare the economy for war."
+  },
+  {
+    "term": "National Labour Service (RAD)",
+    "pronunciation": "NASH-uh-nul LAY-buh SUR-vis (ahr-ay-DEE)",
+    "definition": "A scheme providing manual work for the unemployed, made compulsory for young men in 1935."
+  },
+  {
+    "term": "German Labour Front (DAF)",
+    "pronunciation": "JUR-mun LAY-buh FRUNT (dee-ay-EF)",
+    "definition": "The Nazi organisation that replaced trade unions, led by Robert Ley."
+  },
+  {
+    "term": "Strength Through Joy (KdF)",
+    "pronunciation": "STRENGTH throo JOY (kah-day-EF)",
+    "definition": "A subdivision of the DAF that provided cheap leisure activities to bribe workers into compliance."
+  },
+  {
+    "term": "Beauty of Labour (SdA)",
+    "pronunciation": "BYOO-tee uv LAY-buh (ess-day-AH)",
+    "definition": "A subdivision of the DAF aimed at improving workplace conditions (like canteens and lighting)."
+  },
+  {
+    "term": "Volksgemeinschaft",
+    "pronunciation": "FOLKS-guh-myne-shaft",
+    "definition": "The 'People's Community'—the Nazi ideal of a pure, strong, and united Aryan society."
+  },
+  {
+    "term": "Social Darwinism",
+    "pronunciation": "SOH-shul DAH-win-iz-um",
+    "definition": "The twisted Nazi belief that human races evolve like animals, and the 'strong' (Aryans) must destroy the 'weak' to survive."
+  },
+  {
+    "term": "Untermenschen",
+    "pronunciation": "UUN-tuh-men-shun",
+    "definition": "'Sub-humans'—groups the Nazis believed were biologically inferior (Jews, Roma/Sinti, Slavs)."
+  },
+  {
+    "term": "Asocials",
+    "pronunciation": "ay-SOH-shulz",
+    "definition": "People who did not fit the Nazi social ideal of the Volksgemeinschaft (e.g., homosexuals, vagrants, alcoholics)."
+  },
+  {
+    "term": "Anti-Semitism",
+    "pronunciation": "an-tee-SEM-ih-tiz-um",
+    "definition": "Hatred or discrimination against Jewish people."
+  },
+  {
+    "term": "Eugenics",
+    "pronunciation": "yoo-JEN-iks",
+    "definition": "The pseudo-science of selective breeding to 'purify' the human race."
+  },
+  {
+    "term": "Aryanisation",
+    "pronunciation": "air-ee-uh-ny-ZAY-shun",
+    "definition": "The forced transfer of Jewish-owned businesses and property to Aryans at a fraction of their value."
+  },
+  {
+    "term": "Sopade Reports",
+    "pronunciation": "Sopade Reports",
+    "definition": "Secret reports smuggled out of Germany by the banned Social Democratic Party (SPD) to track the true mood of the German public."
+  },
+  {
+    "term": "Sabotage",
+    "pronunciation": "Sabotage",
+    "definition": "Deliberately destroying, damaging, or obstructing something, often used by workers in Nazi factories."
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "unitId": "interwar_ww2",
+  "clips": {
+    "r4": {
+      "hash": "a0fb36545f2195dedc70942d",
+      "bytes": 389036,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Storied History",
+      "words": 209,
+      "updatedAt": "2026-12-18T15:12:12.871Z"
+    },
+    "r5": {
+      "hash": "a6d7e2008e4885cea724890b",
+      "bytes": 375020,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Storied History",
+      "words": 211,
+      "updatedAt": "2026-12-18T15:12:15.855Z"
+    },
+    "r0": {
+      "hash": "8a441a47ab06e95104f3bd49",
+      "bytes": 390668,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Storied History",
+      "words": 218,
+      "updatedAt": "2026-12-18T15:12:24.451Z"
+    },
+    "r2": {
+      "hash": "e56d747ee0f32de924c81c6a",
+      "bytes": 388940,
+      "voiceKey": "female_historian",
+      "badge": "Studio Female Historian · Storied History",
+      "words": 208,
+      "updatedAt": "2026-12-18T15:12:25.187Z"
+    },
+    "r1": {
+      "hash": "169948ee34d32e746e875c53",
+      "bytes": 386444,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Archival Reading",
+      "words": 221,
+      "updatedAt": "2026-12-18T15:12:26.838Z"
+    },
+    "r3": {
+      "hash": "473b2a31be015bafbbe14d2a",
+      "bytes": 379052,
+      "voiceKey": "male_historian",
+      "badge": "Studio Male Historian · Classic Literature",
+      "words": 212,
+      "updatedAt": "2026-12-18T15:12:27.630Z"
+    }
+  }
+}
