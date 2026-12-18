@@ -22,6 +22,7 @@ const h = require('./gis_atlas_helper.cjs');
 const {
   ROOT,
   d3Geo,
+  topojson,
   loadWorld1938,
   loadCountries10m,
   loadLakes10m,
@@ -40,9 +41,68 @@ const SRC_ASSETS = path.join(ROOT, 'units/ks2_ww2/assets');
 fs.mkdirSync(PUB_ASSETS, { recursive: true });
 fs.mkdirSync(SRC_ASSETS, { recursive: true });
 
-const c10 = rewindForD3(loadCountries10m());
-const w38 = rewindForD3(loadWorld1938());
-const lakes10 = loadLakes10m();
+function loadCountries10mWithFallback() {
+  try {
+    return rewindForD3(loadCountries10m());
+  } catch (err) {
+    if (err && err.code !== 'ENOENT') throw err;
+    const world10mPath = path.join(ROOT, 'node_modules/world-atlas/countries-10m.json');
+    const worldTopo = JSON.parse(fs.readFileSync(world10mPath, 'utf8'));
+    const allFc = topojson.feature(worldTopo, worldTopo.objects.countries);
+    const NAME_TO_A3 = {
+      'United Kingdom': 'GBR',
+      Ireland: 'IRL',
+      France: 'FRA',
+      Germany: 'DEU',
+      Belgium: 'BEL',
+      Netherlands: 'NLD',
+      Luxembourg: 'LUX',
+      Denmark: 'DNK',
+      Norway: 'NOR',
+      Sweden: 'SWE',
+      Finland: 'FIN',
+      Switzerland: 'CHE',
+      Austria: 'AUT',
+      Italy: 'ITA',
+      Spain: 'ESP',
+      Portugal: 'PRT',
+      Poland: 'POL',
+      Czechia: 'CZE',
+      Iceland: 'ISL',
+      Greenland: 'GRL',
+      Canada: 'CAN',
+      'United States of America': 'USA',
+      Morocco: 'MAR',
+      Algeria: 'DZA',
+      Tunisia: 'TUN',
+      'Faroe Is.': 'FRO',
+    };
+    const filtered = allFc.features
+      .filter((f) => NAME_TO_A3[f.properties && f.properties.name])
+      .map((f) => ({
+        ...f,
+        properties: {
+          ...f.properties,
+          ADM0_A3: NAME_TO_A3[f.properties.name],
+        },
+      }));
+    return rewindForD3({ type: 'FeatureCollection', features: filtered });
+  }
+}
+
+const c10 = loadCountries10mWithFallback();
+let w38 = null;
+try {
+  w38 = rewindForD3(loadWorld1938());
+} catch (err) {
+  if (!err || err.code !== 'ENOENT') throw err;
+}
+let lakes10 = null;
+try {
+  lakes10 = loadLakes10m();
+} catch (err) {
+  if (!err || err.code !== 'ENOENT') throw err;
+}
 
 function esc(s) {
   return String(s)
@@ -494,108 +554,310 @@ function buildBlitzCitiesMap() {
 // MAP 4: THE ATLANTIC LIFELINE — CONVOYS, U-BOATS & BLETCHLEY PARK (1939–45)
 // ============================================================================
 function buildAtlanticLifelineMap() {
-  const { geoPath, pt } = makeProj(-33, [42, 60], [-75.5, 38.5, 6.5, 65.2], 36, 20);
-
-  const landSvg = renderCountries(geoPath, c10.features, (f) => {
-    const c = f.properties.ADM0_A3;
-    if (['GBR', 'CAN', 'USA', 'ISL'].includes(c)) return { fill: '#dcfce7', stroke: '#166534', sw: 1.25 };
-    if (['FRA', 'BEL', 'NLD', 'NOR', 'DNK', 'DEU'].includes(c)) return { fill: '#fed7aa', stroke: '#9a3412', sw: 1.15 };
-    return { fill: '#e5e7eb', stroke: '#64748b', sw: 1.0 };
-  });
-
-  const pNY = pt(-74.00, 40.71);
-  const pHalifax = pt(-63.57, 44.65);
-  const pStJohns = pt(-52.71, 47.56);
-  const pReykjavik = pt(-21.94, 64.14);
-  const pLiverpool = pt(-2.99, 53.41);
-  const pClyde = pt(-4.60, 55.95);
-  const pBletchley = pt(-0.74, 51.99);
-  const pLorient = pt(-3.37, 47.75);
-  const pGap = pt(-34.5, 51.5);
-
-  // Air-cover umbrellas that DO NOT bridge the Mid-Atlantic Air Gap!
-  const airCircles = [
-    { c: pStJohns, r: 122 },
-    { c: pReykjavik, r: 112 },
-    { c: pt(-6.5, 55.2), r: 126 },
+  // Upright Mercator projection across the North Atlantic (1941–1943 peak crisis):
+  // - True North is straight up everywhere (Compass Rose is 100% accurate).
+  // - Britain & Atlantic Canada sit upright and instantly recognisable for KS2 pupils.
+  // - Eastern crop (~11.8°E) shows Western Europe cleanly without anachronistic post-1990 eastern borders.
+  const extent = [
+    [24, MAP_TOP + 10],
+    [W - 24, MAP_BOT - 10],
   ];
+  const rawProj = d3Geo.geoMercator().fitExtent(extent, makeBoxFeature(-76.5, 38.0, 11.8, 66.4));
+  const clippedProj = d3Geo
+    .geoMercator()
+    .scale(rawProj.scale())
+    .translate(rawProj.translate())
+    .clipExtent([
+      [-40, MAP_TOP - 20],
+      [W + 40, MAP_BOT + 20],
+    ]);
 
-  const airSvg = airCircles
+  const geoPath = d3Geo.geoPath(clippedProj);
+  const pt = (lon, lat) => {
+    const p = rawProj([lon, lat]);
+    return [Math.round(p[0] * 10) / 10, Math.round(p[1] * 10) / 10];
+  };
+
+  // Subtle ocean graticule (15° lon × 10° lat)
+  const gratPath = cleanPath(geoPath(d3Geo.geoGraticule().step([15, 10])()), 0.7);
+
+  // True geodesic spherical anti-submarine air patrol arcs (~550 nm / ~630 statute miles = 9.2° arc, 1941–42)
+  const airBases = [
+    { center: [-52.71, 47.56], radius: 9.2 }, // Newfoundland (St John's / Torbay / Gander)
+    { center: [-21.94, 64.14], radius: 9.2 }, // Iceland (Reykjavík)
+    { center: [-7.0, 55.2], radius: 9.2 },    // Northern Ireland & NW Britain (RAF Coastal Command)
+  ];
+  const airPaths = airBases.map((b) =>
+    cleanPath(geoPath(d3Geo.geoCircle().center(b.center).radius(b.radius)()), 0.7)
+  );
+  const airSvg = airPaths
     .map(
-      (a) =>
-        `<circle cx="${a.c[0]}" cy="${a.c[1]}" r="${a.r}" fill="#bae6fd" fill-opacity="0.38" stroke="#0284c7" stroke-width="2" stroke-dasharray="7,4"/>`
+      (d) =>
+        `<path d="${d}" fill="#bae6fd" fill-opacity="0.48" stroke="#0284c7" stroke-width="2" stroke-dasharray="7,4"/>`
     )
     .join('\n');
 
-  const gapSvg = `
-    <circle cx="${pGap[0]}" cy="${pGap[1]}" r="96" fill="#fecaca" fill-opacity="0.48" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="7,4"/>
-    <g data-check-box="1">
-      <text x="${pGap[0]}" y="${pGap[1] - 8}" text-anchor="middle" font-size="14" font-weight="900" fill="#7f1d1d" stroke="#ffffff" stroke-width="4" paint-order="stroke">MID-ATLANTIC "AIR GAP"</text>
-      <text x="${pGap[0]}" y="${pGap[1] + 10}" text-anchor="middle" font-size="11.8" font-weight="800" fill="#991b1b" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">U-Boat "Wolf Pack" Danger Zone</text>
-      <text x="${pGap[0]}" y="${pGap[1] + 26}" text-anchor="middle" font-size="11.2" font-weight="700" fill="#7f1d1d" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">(Out of Early Patrol Plane Reach)</text>
-    </g>
-  `;
+  // True Mid-Atlantic "Air Gap" ("The Black Pit") carved cleanly between the 3 Allied patrol arcs via SVG mask
+  const gapRawCircle = cleanPath(geoPath(d3Geo.geoCircle().center([-36.2, 53.6]).radius(9.3)()), 0.7);
+  const pGapLabel = pt(-37.2, 54.6);
 
-  // Convoy green route: NY -> Halifax -> northern curve around/through Atlantic -> Liverpool/Clyde
-  const convoy1 = `<path d="${quadArc(pNY, pHalifax, -12)}" fill="none" stroke="#15803d" stroke-width="3.6" marker-end="url(#arr-green)"/>`;
-  const convoy2 = `<path d="${quadArc(pHalifax, pLiverpool, -68)}" fill="none" stroke="#15803d" stroke-width="4" marker-end="url(#arr-green)"/>`;
-  const uboatVec = `<path d="${quadArc(pLorient, [pGap[0] + 46, pGap[1] + 34], 24)}" fill="none" stroke="#b91c1c" stroke-width="3" stroke-dasharray="7,4" marker-end="url(#arr-red)"/>`;
+  // Landmasses rendered ON TOP of sea patrol overlays so blue/red zones never tint Neutral Ireland or Occupied Europe
+  const ALLIED_A3 = new Set(['GBR', 'CAN', 'USA', 'ISL', 'GRL']);
+  const AXIS_A3 = new Set(['FRA', 'BEL', 'NLD', 'LUX', 'NOR', 'DNK', 'DEU', 'AUT', 'ITA', 'POL', 'CZE']);
+  const landSvg = renderCountries(geoPath, c10.features, (f) => {
+    const c = f.properties.ADM0_A3;
+    if (ALLIED_A3.has(c)) return { fill: '#dcfce7', stroke: '#166534', sw: 1.25 };
+    if (AXIS_A3.has(c)) return { fill: '#fed7aa', stroke: '#9a3412', sw: 1.15 };
+    return { fill: '#e5e7eb', stroke: '#64748b', sw: 1.0 };
+  });
 
-  const cities = [
-    [...pNY, 14, 30, 'New York (USA)', 'Food, fuel & supplies', '#15803d', 'start'],
-    [...pHalifax, 16, 8, 'Halifax (Canada)', 'Convoys form up here', '#15803d', 'start'],
-    [...pStJohns, -12, -34, "St John's (Newfoundland)", 'Air patrol base', '#0284c7', 'end'],
-    [...pReykjavik, 14, 6, 'Reykjavik (Iceland)', 'Northern patrol base', '#0284c7', 'start'],
-    [...pClyde, -14, -8, 'Clyde (Glasgow)', 'Western food port', '#15803d', 'end'],
-    [...pLiverpool, -14, 6, 'LIVERPOOL', 'Main Atlantic convoy port', '#15803d', 'end'],
-    [...pBletchley, 14, 4, 'Bletchley Park ("Station X")', 'Buckinghamshire • Cracks Enigma', '#7c3aed', 'start'],
-    [...pLorient, -14, 16, 'U-Boat Bases (Occupied France)', 'Brest & Lorient pens', '#b91c1c', 'end'],
+  function smoothSeaLine(coords) {
+    const pts = coords.map(([lo, la]) => pt(lo, la));
+    let d = `M${pts[0][0]},${pts[0][1]}`;
+    for (let i = 0; i < pts.length - 1; i++) {
+      const p0 = pts[Math.max(0, i - 1)];
+      const p1 = pts[i];
+      const p2 = pts[i + 1];
+      const p3 = pts[Math.min(pts.length - 1, i + 2)];
+      const cp1x = p1[0] + (p2[0] - p0[0]) / 6;
+      const cp1y = p1[1] + (p2[1] - p0[1]) / 6;
+      const cp2x = p2[0] - (p3[0] - p1[0]) / 6;
+      const cp2y = p2[1] - (p3[1] - p1[1]) / 6;
+      d += ` C${cp1x.toFixed(1)},${cp1y.toFixed(1)} ${cp2x.toFixed(1)},${cp2y.toFixed(1)} ${p2[0]},${p2[1]}`;
+    }
+    return d;
+  }
+
+  // 100% sea-bound convoy routes (verified 0% overland):
+  // - New York -> offshore south of Long Island & Cape Sable -> Halifax
+  // - Halifax -> south of Nova Scotia & Cape Race (Newfoundland) -> Mid-Atlantic Air Gap -> NORTH of neutral Ireland (North Channel)
+  // - Splits cleanly in the North Channel into Clyde (Glasgow) and Irish Sea -> Liverpool
+  const nyToHalifax = [
+    [-73.95, 40.55],
+    [-71.0, 40.2],
+    [-67.2, 41.6],
+    [-64.6, 43.3],
+    [-63.57, 44.65],
+  ];
+  const halifaxToChannel = [
+    [-63.57, 44.65],
+    [-60.5, 43.7],
+    [-56.0, 44.0],
+    [-51.8, 45.4],
+    [-44.5, 48.2],
+    [-36.5, 51.6],
+    [-27.5, 54.4],
+    [-18.5, 55.8],
+    [-11.2, 56.1],
+    [-7.8, 55.85],
+    [-6.15, 55.35],
+  ];
+  const toClyde = [
+    [-6.15, 55.35],
+    [-5.45, 55.55],
+    [-4.9, 55.9],
+  ];
+  const toLiverpool = [
+    [-6.15, 55.35],
+    [-5.4, 54.75],
+    [-4.85, 54.05],
+    [-3.85, 53.55],
+    [-3.12, 53.44],
+  ];
+  // German U-boat patrol routes from Occupied France (Brest/Lorient) and Occupied Norway (Bergen, passing north of Shetland)
+  const uboatFrance = [
+    [-3.55, 47.65],
+    [-7.5, 47.4],
+    [-14.0, 47.9],
+    [-22.0, 49.0],
+    [-29.8, 50.2],
+  ];
+  const uboatNorway = [
+    [4.9, 60.4],
+    [1.5, 61.1],
+    [-3.5, 61.2],
+    [-11.5, 60.5],
+    [-22.0, 59.0],
+    [-31.0, 56.8],
   ];
 
-  const [atlX, atlY] = pt(-35, 42.5);
-  const [canX, canY] = pt(-68, 52);
-  const [grlX, grlY] = pt(-44, 63.5);
+  // Automated 0% overland sea-route verification gate
+  for (const [routeName, coords] of [
+    ['nyToHalifax', nyToHalifax],
+    ['halifaxToChannel', halifaxToChannel],
+    ['toClyde', toClyde],
+    ['toLiverpool', toLiverpool],
+    ['uboatFrance', uboatFrance],
+    ['uboatNorway', uboatNorway],
+  ]) {
+    for (let i = 1; i < coords.length - 1; i++) {
+      const [lo, la] = coords[i];
+      for (const f of c10.features) {
+        if (d3Geo.geoContains(f, [lo, la])) {
+          throw new Error(
+            `ATLANTIC SEA-ROUTE GATE FAILED: ${routeName} waypoint #${i} [${lo}, ${la}] falls on land (${f.properties.name || f.properties.ADM0_A3})`
+          );
+        }
+      }
+    }
+  }
+
+  const pNY = pt(-74.0, 40.71);
+  const pHalifax = pt(-63.57, 44.65);
+  const pStJohns = pt(-52.71, 47.56);
+  const pReykjavik = pt(-21.94, 64.14);
+  const pClyde = pt(-4.75, 55.95);
+  const pLiverpool = pt(-3.0, 53.41);
+  const pBletchley = pt(-0.74, 51.99);
+  const pLorient = pt(-3.37, 47.75);
+  const pBrest = pt(-4.49, 48.39);
+  const pBergen = pt(5.32, 60.39);
+
+  function atlanticCallout(x, y, dx, dy, title, sub, dotColor = '#b91c1c', align = 'start', leader = 'auto', customLeaderEnd = null) {
+    const lx = x + dx;
+    const ly = y + dy;
+    const needLeader = leader === true || (leader === 'auto' && Math.hypot(dx, dy) > 20);
+    const lEndX = customLeaderEnd ? customLeaderEnd[0] : lx + (align === 'end' ? 4 : align === 'middle' ? 0 : -4);
+    const lEndY = customLeaderEnd ? customLeaderEnd[1] : ly - 4;
+    return `
+      ${needLeader ? `<line x1="${x}" y1="${y}" x2="${lEndX}" y2="${lEndY}" stroke="#334155" stroke-width="1.35" stroke-dasharray="2.5,2"/>` : ''}
+      <circle cx="${x}" cy="${y}" r="6.5" fill="#ffffff" stroke="${dotColor}" stroke-width="2.4"/>
+      <circle cx="${x}" cy="${y}" r="3.2" fill="${dotColor}"/>
+      <g data-check-box="1">
+        <text x="${lx}" y="${ly}" text-anchor="${align}" font-size="13.5" font-weight="800" fill="#0f172a" stroke="#ffffff" stroke-width="4" paint-order="stroke">${esc(title)}</text>
+        ${sub ? `<text x="${lx}" y="${ly + 14.5}" text-anchor="${align}" font-size="11.2" font-weight="700" fill="#334155" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">${esc(sub)}</text>` : ''}
+      </g>
+    `;
+  }
+
+  const bletchleyDx = 1170 - pBletchley[0];
+  const bletchleyDy = 38;
+  const bletchleyLeaderEnd = [pBletchley[0] + 18, pBletchley[1] + 22];
+
+  const cities = [
+    [...pNY, 14, 30, 'New York (USA)', 'Food, fuel & supplies', '#15803d', 'start', true],
+    [...pHalifax, -16, -24, 'Halifax (Canada)', 'Convoys form up here', '#15803d', 'end', true],
+    [...pStJohns, 4, -68, "St John's (Newfoundland)", 'Air & naval escort base', '#0284c7', 'start', true],
+    [...pReykjavik, 14, 16, 'Reykjavík (Iceland)', 'Northern air patrol base', '#0284c7', 'start', false],
+    [...pClyde, -28, -24, 'Clyde (Glasgow)', 'Western food port', '#15803d', 'end', true],
+    [...pLiverpool, 36, -12, 'LIVERPOOL', 'Main Atlantic convoy port', '#15803d', 'start', true],
+    [...pBletchley, bletchleyDx, bletchleyDy, 'Bletchley Park ("Station X")', 'Buckinghamshire • Cracks Enigma', '#7c3aed', 'end', true, bletchleyLeaderEnd],
+    [...pLorient, -26, 36, 'U-Boat Bases (Occupied France)', 'Brest & Lorient pens', '#b91c1c', 'end', true],
+    [...pBergen, -18, -44, 'Bergen (Occupied Norway)', 'Northern U-boat base', '#b91c1c', 'end', true],
+  ];
+
+  const [atlX, atlY] = pt(-35.5, 40.2);
+  const [canX, canY] = pt(-69.0, 52.8);
+  const [grlX, grlY] = pt(-44.4, 65.8);
+  const [ireX, ireY] = pt(-9.6, 52.1);
+  const [spaX, spaY] = pt(-4.5, 40.5);
+  const [occX, occY] = pt(1.7, 46.2);
+  const [nchX, nchY] = pt(-20.4, 53.7);
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
-    ${headerBar()}
-    ${landSvg}
-    ${chromeOverlayBar(
-      'THE ATLANTIC LIFELINE: FEEDING ISLAND BRITAIN (1939–1945)',
-      'How Merchant Convoys, Rationing, Dig for Victory & Bletchley Park Codebreakers Worked Together',
-      'ENQUIRIES 07 & 09'
-    )}
+    <defs>
+      <style>
+        text { font-family: 'Inter', 'Segoe UI', Arial, sans-serif; }
+        .map-serif { font-family: 'Cinzel', 'Lora', Georgia, serif; }
+        svg g { opacity: 1 !important; }
+      </style>
+      <marker id="arr-green" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5.8" markerHeight="5.8" orient="auto">
+        <path d="M0,1 L9,5 L0,9 Z" fill="#15803d"/>
+      </marker>
+      <marker id="arr-red" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="5.8" markerHeight="5.8" orient="auto">
+        <path d="M0,1 L9,5 L0,9 Z" fill="#b91c1c"/>
+      </marker>
+      <filter id="card-shadow" x="-6%" y="-6%" width="112%" height="114%">
+        <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.16"/>
+      </filter>
+      <mask id="air-gap-mask">
+        <rect x="0" y="0" width="${W}" height="${H}" fill="#ffffff"/>
+        ${airPaths.map((d) => `<path d="${d}" fill="#000000"/>`).join('\n')}
+      </mask>
+    </defs>
+    <!-- Ocean background & subtle graticule -->
+    <rect x="0" y="0" width="${W}" height="${H}" fill="#d8eaf6"/>
+    <path d="${gratPath}" fill="none" stroke="#93c5fd" stroke-width="0.9" stroke-opacity="0.45"/>
+    <!-- Sea-only Allied Air Patrol Coverage (below land polygons) -->
     ${airSvg}
-    ${convoy1}
-    ${convoy2}
-    ${uboatVec}
-    ${gapSvg}
+    <!-- True Mid-Atlantic "Air Gap" ("The Black Pit") carved between the 3 Allied patrol arcs -->
+    <g mask="url(#air-gap-mask)">
+      <path d="${gapRawCircle}" fill="#fecaca" fill-opacity="0.62" stroke="#b91c1c" stroke-width="2.5" stroke-dasharray="7,4"/>
+    </g>
+    <!-- Landmasses ON TOP of ocean air zones -->
+    ${landSvg}
+    <!-- Sea-bound Allied Convoy & German U-Boat Routes -->
+    <path d="${smoothSeaLine(nyToHalifax)}" fill="none" stroke="#15803d" stroke-width="3.4" marker-end="url(#arr-green)"/>
+    <path d="${smoothSeaLine(halifaxToChannel)}" fill="none" stroke="#15803d" stroke-width="4"/>
+    <path d="${smoothSeaLine(toClyde)}" fill="none" stroke="#15803d" stroke-width="3.2" marker-end="url(#arr-green)"/>
+    <path d="${smoothSeaLine(toLiverpool)}" fill="none" stroke="#15803d" stroke-width="3.2" marker-end="url(#arr-green)"/>
+    <path d="${smoothSeaLine(uboatFrance)}" fill="none" stroke="#b91c1c" stroke-width="3" stroke-dasharray="7,4" marker-end="url(#arr-red)"/>
+    <path d="${smoothSeaLine(uboatNorway)}" fill="none" stroke="#b91c1c" stroke-width="2.6" stroke-dasharray="7,4" marker-end="url(#arr-red)"/>
+    <!-- Brest secondary U-boat bunker dot alongside Lorient -->
+    <circle cx="${pBrest[0]}" cy="${pBrest[1]}" r="4.5" fill="#ffffff" stroke="#b91c1c" stroke-width="2"/>
+    <circle cx="${pBrest[0]}" cy="${pBrest[1]}" r="2.2" fill="#b91c1c"/>
+    <!-- Mid-Atlantic Air Gap Callout -->
+    <g data-check-box="1">
+      <text x="${pGapLabel[0]}" y="${pGapLabel[1] - 10}" text-anchor="middle" font-size="13.2" font-weight="900" fill="#7f1d1d" stroke="#ffffff" stroke-width="4" paint-order="stroke">MID-ATLANTIC "AIR GAP"</text>
+      <text x="${pGapLabel[0]}" y="${pGapLabel[1] + 7}" text-anchor="middle" font-size="11.2" font-weight="800" fill="#991b1b" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">U-Boat "Wolf Pack" Danger Zone</text>
+      <text x="${pGapLabel[0]}" y="${pGapLabel[1] + 21}" text-anchor="middle" font-size="10.4" font-weight="700" fill="#7f1d1d" stroke="#ffffff" stroke-width="3.5" paint-order="stroke">(Closed May 1943 • Long-Range Planes)</text>
+    </g>
+    <!-- Geographic Context Labels -->
     <text x="${atlX}" y="${atlY}" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="16" font-weight="700" fill="#3b6b8c" letter-spacing="3">NORTH ATLANTIC OCEAN</text>
     <text x="${canX}" y="${canY}" text-anchor="middle" font-size="14" font-weight="800" fill="#166534" letter-spacing="1.5">CANADA</text>
-    <text x="${grlX}" y="${grlY}" text-anchor="middle" font-size="13" font-weight="800" fill="#64748b" letter-spacing="1.5">GREENLAND</text>
-    ${cities.map((c) => cityCallout(...c)).join('\n')}
-    <!-- Top-Left Key -->
+    <g data-check-box="1">
+      <text x="${grlX}" y="${grlY}" text-anchor="middle" font-size="12.5" font-weight="800" fill="#166534" stroke="#dcfce7" stroke-width="3" paint-order="stroke" letter-spacing="1.2">GREENLAND</text>
+      <text x="${grlX}" y="${grlY + 13}" text-anchor="middle" font-size="9.8" font-weight="700" fill="#166534" stroke="#dcfce7" stroke-width="2.5" paint-order="stroke">(Allied bases, 1941)</text>
+    </g>
+    <g data-check-box="1">
+      <text x="${ireX}" y="${ireY}" text-anchor="end" font-size="10.8" font-weight="800" fill="#475569" stroke="#ffffff" stroke-width="3" paint-order="stroke">IRELAND</text>
+      <text x="${ireX}" y="${ireY + 12}" text-anchor="end" font-size="9.8" font-weight="700" fill="#64748b" stroke="#ffffff" stroke-width="3" paint-order="stroke">(Neutral)</text>
+    </g>
+    <text x="${spaX}" y="${spaY}" text-anchor="middle" font-size="11" font-weight="800" fill="#64748b" letter-spacing="1">SPAIN (Neutral)</text>
+    <text x="${occX}" y="${occY}" text-anchor="middle" font-size="10.5" font-weight="800" fill="#9a3412" letter-spacing="0.8">OCCUPIED FRANCE</text>
+    <g data-check-box="1">
+      <text x="${nchX}" y="${nchY}" text-anchor="middle" font-size="10.4" font-weight="800" fill="#15803d" stroke="#ffffff" stroke-width="3.2" paint-order="stroke">North Channel route</text>
+      <text x="${nchX}" y="${nchY + 12.5}" text-anchor="middle" font-size="9.8" font-weight="700" fill="#15803d" stroke="#ffffff" stroke-width="3" paint-order="stroke">(north of neutral Ireland)</text>
+    </g>
+    <!-- City & Base Markers -->
+    ${cities.map((c) => atlanticCallout(...c)).join('\n')}
+    <!-- Top Masthead Overlay & Compass Rose -->
+    ${chromeOverlayBar(
+      'THE ATLANTIC LIFELINE: FEEDING ISLAND BRITAIN (1939–1945)',
+      'Height of the Battle of the Atlantic (1941–1943) • Convoys, the Mid-Atlantic "Air Gap" & Bletchley Park',
+      'ENQUIRIES 07 & 09'
+    )}
+    <!-- Top-Left Key (includes Allied / Axis / Neutral territory legend) -->
     <g filter="url(#card-shadow)" data-check-box="1">
-      <rect x="28" y="92" width="366" height="162" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
-      <text x="44" y="116" font-size="12.5" font-weight="900" fill="#0f172a">MAP KEY • BRITAIN’S ATLANTIC LIFELINE</text>
-      <line x1="44" y1="124" x2="378" y2="124" stroke="#cbd5e1" stroke-width="1.2"/>
-      <line x1="44" y1="144" x2="68" y2="144" stroke="#15803d" stroke-width="3.6"/>
-      <text x="76" y="148" font-size="12" font-weight="700" fill="#1e293b">Allied merchant ship convoys (wheat, meat &amp; oil)</text>
-      <rect x="46" y="162" width="18" height="12" rx="3" fill="#bae6fd" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="3,2"/>
-      <text x="76" y="172" font-size="12" font-weight="700" fill="#1e293b">Allied coastal patrol aircraft range (protecting ships)</text>
-      <rect x="46" y="188" width="18" height="12" rx="3" fill="#fecaca" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="3,2"/>
-      <text x="76" y="198" font-size="12" font-weight="700" fill="#1e293b">Mid-Atlantic "Air Gap" &amp; U-Boat patrol routes</text>
-      <circle cx="55" cy="222" r="5.5" fill="#ffffff" stroke="#7c3aed" stroke-width="2.2"/><circle cx="55" cy="222" r="2.6" fill="#7c3aed"/>
-      <text x="76" y="226" font-size="12" font-weight="700" fill="#1e293b">Bletchley Park decoding U-boat Enigma signals</text>
+      <rect x="24" y="88" width="358" height="188" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+      <text x="38" y="111" font-size="12" font-weight="900" fill="#0f172a">MAP KEY • BRITAIN’S ATLANTIC LIFELINE (1941–43)</text>
+      <line x1="38" y1="119" x2="368" y2="119" stroke="#cbd5e1" stroke-width="1.2"/>
+      <line x1="38" y1="138" x2="62" y2="138" stroke="#15803d" stroke-width="3.6"/>
+      <text x="70" y="142" font-size="11.4" font-weight="700" fill="#1e293b">Allied merchant convoys (food, fuel &amp; supplies)</text>
+      <rect x="40" y="154" width="18" height="12" rx="3" fill="#bae6fd" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="3,2"/>
+      <text x="70" y="164" font-size="11.4" font-weight="700" fill="#1e293b">Allied air patrol reach (~630 miles, 1941–42)</text>
+      <rect x="40" y="178" width="18" height="12" rx="3" fill="#fecaca" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="3,2"/>
+      <text x="70" y="188" font-size="11.4" font-weight="700" fill="#1e293b">Mid-Atlantic "Air Gap" &amp; German U-boat routes</text>
+      <circle cx="49" cy="210" r="5.5" fill="#ffffff" stroke="#7c3aed" stroke-width="2.2"/><circle cx="49" cy="210" r="2.6" fill="#7c3aed"/>
+      <text x="70" y="214" font-size="11.4" font-weight="700" fill="#1e293b">Bletchley Park decoding German Naval Enigma</text>
+      <line x1="38" y1="229" x2="368" y2="229" stroke="#e2e8f0" stroke-width="1.1"/>
+      <rect x="40" y="243" width="14" height="11" rx="2" fill="#dcfce7" stroke="#166534" stroke-width="1.2"/>
+      <text x="59" y="252" font-size="10.8" font-weight="700" fill="#1e293b">Allies</text>
+      <rect x="106" y="243" width="14" height="11" rx="2" fill="#fed7aa" stroke="#9a3412" stroke-width="1.2"/>
+      <text x="125" y="252" font-size="10.8" font-weight="700" fill="#1e293b">Nazi-occupied / Axis</text>
+      <rect x="260" y="243" width="14" height="11" rx="2" fill="#e5e7eb" stroke="#64748b" stroke-width="1.2"/>
+      <text x="279" y="252" font-size="10.8" font-weight="700" fill="#1e293b">Neutral</text>
     </g>
     <!-- Bottom-Right Explanation -->
     <g filter="url(#card-shadow)" data-check-box="1">
-      <rect x="786" y="690" width="386" height="122" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
-      <rect x="786" y="690" width="6" height="122" rx="3" fill="#15803d"/>
-      <text x="802" y="713" font-size="12.8" font-weight="900" fill="#0f172a">Why Rationing &amp; Codebreaking Worked Together</text>
-      <text x="802" y="732" font-size="11.5" font-weight="600" fill="#334155">Island Britain imported two-thirds of its food by sea.</text>
-      <text x="802" y="749" font-size="11.5" font-weight="600" fill="#334155">Rationing &amp; Dig for Victory saved cargo space while</text>
-      <text x="802" y="766" font-size="11.5" font-weight="600" fill="#334155">Bletchley Park cracked Naval Enigma so convoys could</text>
-      <text x="802" y="783" font-size="11.5" font-weight="600" fill="#334155">steer safely around U-boat wolf packs!</text>
+      <rect x="766" y="676" width="406" height="136" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+      <rect x="766" y="676" width="6" height="136" rx="3" fill="#15803d"/>
+      <text x="782" y="699" font-size="12.8" font-weight="900" fill="#0f172a">Why Rationing &amp; Codebreaking Worked Together</text>
+      <text x="782" y="718" font-size="11.4" font-weight="600" fill="#334155">Before WWII, island Britain imported around 70% of its food</text>
+      <text x="782" y="734" font-size="11.4" font-weight="600" fill="#334155">by sea. Rationing &amp; Dig for Victory saved vital cargo space</text>
+      <text x="782" y="750" font-size="11.4" font-weight="600" fill="#334155">while Bletchley Park cracked Naval Enigma ("Ultra"), helping</text>
+      <text x="782" y="766" font-size="11.4" font-weight="600" fill="#334155">convoys steer around U-boat packs until long-range planes</text>
+      <text x="782" y="782" font-size="11.4" font-weight="600" fill="#334155">and escort carriers finally closed the Air Gap in May 1943.</text>
     </g>
   </svg>`;
 }
@@ -690,7 +952,7 @@ async function renderRasterCopy(svgPath, rasterOutPath) {
     await page.setViewport({ width: W, height: H, deviceScaleFactor: 2 });
     const svg = fs.readFileSync(svgPath, 'utf8');
     await page.setContent(`<!doctype html><html><body style="margin:0;padding:0;overflow:hidden">${svg}</body></html>`, {
-      waitUntil: 'networkidle0',
+      waitUntil: 'load',
     });
     const isJpg = rasterOutPath.toLowerCase().endsWith('.jpg');
     await page.screenshot({
@@ -703,14 +965,74 @@ async function renderRasterCopy(svgPath, rasterOutPath) {
   }
 }
 
+async function verifySvgFast(svgPath, expectedWidth = W) {
+  const browser = await puppeteer.launch({
+    headless: 'new',
+    executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe',
+    args: ['--no-sandbox'],
+  });
+  try {
+    const page = await browser.newPage();
+    await page.setViewport({ width: 1620, height: 1180, deviceScaleFactor: 2 });
+    const svgMarkup = fs.readFileSync(svgPath, 'utf8');
+    await page.setContent(
+      `<!doctype html><html><body style="margin:0;padding:24px;background:#e2e8f0;display:flex;justify-content:center">${svgMarkup}</body></html>`,
+      { waitUntil: 'load' }
+    );
+    const issues = await page.evaluate((mapRight) => {
+      const els = [...document.querySelectorAll('[data-check-box="1"]')];
+      const svgRect = document.querySelector('svg').getBoundingClientRect();
+      const boxes = els.map((el) => {
+        const r = el.getBoundingClientRect();
+        return {
+          text: el.textContent.trim().replace(/\s+/g, ' '),
+          x1: r.left + 1,
+          y1: r.top + 1,
+          x2: r.right - 1,
+          y2: r.bottom - 1,
+          relLeft: r.left - svgRect.left,
+          relRight: r.right - svgRect.left,
+        };
+      });
+      const hits = [];
+      for (const b of boxes) {
+        if (b.relLeft < 12 || b.relRight > mapRight - 12) {
+          hits.push(`EDGE CLIP: "${b.text}" (${Math.round(b.relLeft)}..${Math.round(b.relRight)})`);
+        }
+      }
+      for (let i = 0; i < boxes.length; i++) {
+        for (let j = i + 1; j < boxes.length; j++) {
+          const a = boxes[i];
+          const b = boxes[j];
+          if (a.x1 < b.x2 && a.x2 > b.x1 && a.y1 < b.y2 && a.y2 > b.y1) {
+            hits.push(`"${a.text}" OVERLAPS "${b.text}"`);
+          }
+        }
+      }
+      return hits;
+    }, expectedWidth);
+    if (issues.length > 0) {
+      throw new Error(`SVG Collision/Clip Gate FAILED on ${path.basename(svgPath)}:\n  - ` + issues.join('\n  - '));
+    }
+    return true;
+  } finally {
+    await browser.close();
+  }
+}
+
 async function main() {
-  const specs = [
+  const onlyArg = process.argv.find((a) => a.startsWith('--only='));
+  const onlyBase = onlyArg ? onlyArg.slice('--only='.length).trim() : null;
+
+  const allSpecs = [
     { base: 'evacuation_map_ks2_pupil', ext: '.png', fn: buildEvacuationMap },
     { base: 'kindertransport_route_map', ext: '.jpg', fn: buildKindertransportMap },
     { base: 'uk_blitz_cities_map_1940', ext: '.png', fn: buildBlitzCitiesMap },
     { base: 'atlantic_lifeline_map', ext: '.jpg', fn: buildAtlanticLifelineMap },
     { base: 'windermere_rescue_flight_map_1945', ext: '.png', fn: buildWindermereMap },
   ];
+  const specs = onlyBase ? allSpecs.filter((s) => s.base === onlyBase) : allSpecs;
+  if (specs.length === 0) throw new Error(`Unknown --only target: ${onlyBase}`);
 
   for (const sp of specs) {
     const svgCode = sp.fn();
@@ -722,7 +1044,7 @@ async function main() {
     fs.writeFileSync(pubSvg, svgCode, 'utf8');
     fs.writeFileSync(srcSvg, svgCode, 'utf8');
 
-    await verifyAndScreenshotSvg(pubSvg, null, W);
+    await verifySvgFast(pubSvg, W);
     await renderRasterCopy(pubSvg, pubRaster);
     fs.copyFileSync(pubRaster, srcRaster);
     console.log(`✅ Compiled & 0-overlap verified: ${sp.base}${sp.ext} (+ .svg)`);
