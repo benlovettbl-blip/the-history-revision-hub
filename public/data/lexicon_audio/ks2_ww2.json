@@ -1,7 +1,7 @@
 {
   "unitId": "ks2_ww2",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 44,
+  "generatedCount": 33,
   "terms": {
     "air raid siren": {
       "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/air_raid_siren_word.mp3",
@@ -266,6 +266,102 @@
       "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/45_aid_society_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/45_aid_society_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/45_aid_society_def.mp3"
+    },
+    "warden": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/warden_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/warden_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/warden_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/warden_def.mp3"
+    },
+    "billeting": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/billeting_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/billeting_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/billeting_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/billeting_def.mp3"
+    },
+    "family": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/family_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/family_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/family_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/family_def.mp3"
+    },
+    "pogrom": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/pogrom_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/pogrom_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/pogrom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/pogrom_def.mp3"
+    },
+    "rescue": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/rescue_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/rescue_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/rescue_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/rescue_def.mp3"
+    },
+    "blitz": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/blitz_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/blitz_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/blitz_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/blitz_def.mp3"
+    },
+    "anderson": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/anderson_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/anderson_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/anderson_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/anderson_def.mp3"
+    },
+    "morrison": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/morrison_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/morrison_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/morrison_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/morrison_def.mp3"
+    },
+    "incendiary": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/incendiary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/incendiary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/incendiary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/incendiary_def.mp3"
+    },
+    "ration": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/ration_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/ration_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/ration_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/ration_def.mp3"
+    },
+    "machine": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/machine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/machine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/machine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/machine_def.mp3"
+    },
+    "bletchley": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/bletchley_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/bletchley_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/bletchley_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/bletchley_def.mp3"
+    },
+    "cenotaph": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/cenotaph_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/cenotaph_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/cenotaph_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/cenotaph_def.mp3"
+    },
+    "windermere": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/windermere_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/windermere_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/windermere_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/windermere_def.mp3"
+    },
+    "calgarth": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/calgarth_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/calgarth_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/calgarth_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/calgarth_def.mp3"
+    },
+    "history": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ww2/history_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ww2/history_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ww2/history_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ww2/history_def.mp3"
     }
   }
 }

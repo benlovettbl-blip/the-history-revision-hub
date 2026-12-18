@@ -1,0 +1,211 @@
+{
+  "unitId": "medieval_world_connected",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 34,
+  "terms": {
+    "caliphate": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/caliphate_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/caliphate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/caliphate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/caliphate_def.mp3"
+    },
+    "al-islam": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/al_islam_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/al_islam_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/al_islam_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/al_islam_def.mp3"
+    },
+    "al-andalus": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/al_andalus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/al_andalus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/al_andalus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/al_andalus_def.mp3"
+    },
+    "astrolabe": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/astrolabe_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/astrolabe_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/astrolabe_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/astrolabe_def.mp3"
+    },
+    "genizah": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/genizah_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/genizah_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/genizah_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/genizah_def.mp3"
+    },
+    "arabic": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/arabic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/arabic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/arabic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/arabic_def.mp3"
+    },
+    "caravanserai": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/caravanserai_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/caravanserai_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/caravanserai_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/caravanserai_def.mp3"
+    },
+    "monsoon": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/monsoon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/monsoon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/monsoon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/monsoon_def.mp3"
+    },
+    "mongolica": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/mongolica_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/mongolica_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/mongolica_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/mongolica_def.mp3"
+    },
+    "paiza": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/paiza_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/paiza_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/paiza_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/paiza_def.mp3"
+    },
+    "celadon": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/celadon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/celadon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/celadon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/celadon_def.mp3"
+    },
+    "crusade": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/crusade_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/crusade_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/crusade_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/crusade_def.mp3"
+    },
+    "al-ifranj": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/al_ifranj_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/al_ifranj_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/al_ifranj_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/al_ifranj_def.mp3"
+    },
+    "byzantine": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/byzantine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/byzantine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/byzantine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/byzantine_def.mp3"
+    },
+    "seljuk": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/seljuk_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/seljuk_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/seljuk_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/seljuk_def.mp3"
+    },
+    "pogrom": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/pogrom_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/pogrom_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/pogrom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/pogrom_def.mp3"
+    },
+    "jihad": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/jihad_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/jihad_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/jihad_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/jihad_def.mp3"
+    },
+    "outremer": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/outremer_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/outremer_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/outremer_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/outremer_def.mp3"
+    },
+    "hudna": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/hudna_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/hudna_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/hudna_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/hudna_def.mp3"
+    },
+    "mamluk": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/mamluk_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/mamluk_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/mamluk_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/mamluk_def.mp3"
+    },
+    "chivalry": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/chivalry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/chivalry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/chivalry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/chivalry_def.mp3"
+    },
+    "customs": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/customs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/customs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/customs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/customs_def.mp3"
+    },
+    "coexistence": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/coexistence_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/coexistence_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/coexistence_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/coexistence_def.mp3"
+    },
+    "mansa": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/mansa_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/mansa_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/mansa_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/mansa_def.mp3"
+    },
+    "griot": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/griot_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/griot_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/griot_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/griot_def.mp3"
+    },
+    "al-sudan": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/al_sudan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/al_sudan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/al_sudan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/al_sudan_def.mp3"
+    },
+    "banco": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/banco_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/banco_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/banco_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/banco_def.mp3"
+    },
+    "trans-saharan": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/trans_saharan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/trans_saharan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/trans_saharan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/trans_saharan_def.mp3"
+    },
+    "catalan": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/catalan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/catalan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/catalan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/catalan_def.mp3"
+    },
+    "zimbabwe": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/zimbabwe_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/zimbabwe_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/zimbabwe_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/zimbabwe_def.mp3"
+    },
+    "swahili": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/swahili_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/swahili_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/swahili_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/swahili_def.mp3"
+    },
+    "songhai": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/songhai_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/songhai_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/songhai_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/songhai_def.mp3"
+    },
+    "eurocentrism": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/eurocentrism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/eurocentrism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/eurocentrism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/eurocentrism_def.mp3"
+    },
+    "orientalism": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_world_connected/orientalism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_world_connected/orientalism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_world_connected/orientalism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_world_connected/orientalism_def.mp3"
+    }
+  }
+}

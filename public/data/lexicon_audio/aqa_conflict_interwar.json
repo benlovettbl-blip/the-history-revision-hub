@@ -1,7 +1,7 @@
 {
   "unitId": "aqa_conflict_interwar",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 96,
+  "generatedCount": 70,
   "terms": {
     "armistice": {
       "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/armistice_word.mp3",
@@ -578,6 +578,222 @@
       "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/red_army_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/red_army_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/red_army_def.mp3"
+    },
+    "fourteen": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/fourteen_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/fourteen_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/fourteen_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/fourteen_def.mp3"
+    },
+    "corridor": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/corridor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/corridor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/corridor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/corridor_def.mp3"
+    },
+    "weimar": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/weimar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/weimar_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/weimar_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/weimar_def.mp3"
+    },
+    "putsch": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/putsch_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/putsch_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/putsch_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/putsch_def.mp3"
+    },
+    "carthaginian": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/carthaginian_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/carthaginian_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/carthaginian_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/carthaginian_def.mp3"
+    },
+    "workable": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/workable_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/workable_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/workable_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/workable_def.mp3"
+    },
+    "collective": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/collective_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/collective_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/collective_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/collective_def.mp3"
+    },
+    "condemnation": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/condemnation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/condemnation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/condemnation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/condemnation_def.mp3"
+    },
+    "economic": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/economic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/economic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/economic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/economic_def.mp3"
+    },
+    "unanimity": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/unanimity_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/unanimity_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/unanimity_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/unanimity_def.mp3"
+    },
+    "aaland": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/aaland_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/aaland_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/aaland_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/aaland_def.mp3"
+    },
+    "silesia": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/silesia_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/silesia_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/silesia_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/silesia_def.mp3"
+    },
+    "incident": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/incident_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/incident_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/incident_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/incident_def.mp3"
+    },
+    "bulgarian": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/bulgarian_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/bulgarian_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/bulgarian_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/bulgarian_def.mp3"
+    },
+    "passport": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/passport_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/passport_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/passport_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/passport_def.mp3"
+    },
+    "treaties": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/treaties_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/treaties_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/treaties_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/treaties_def.mp3"
+    },
+    "kellogg-briand": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/kellogg_briand_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/kellogg_briand_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/kellogg_briand_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/kellogg_briand_def.mp3"
+    },
+    "depression": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/depression_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/depression_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/depression_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/depression_def.mp3"
+    },
+    "nationalism": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/nationalism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/nationalism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/nationalism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/nationalism_def.mp3"
+    },
+    "lytton": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/lytton_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/lytton_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/lytton_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/lytton_def.mp3"
+    },
+    "selassie": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/selassie_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/selassie_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/selassie_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/selassie_def.mp3"
+    },
+    "hoare-laval": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/hoare_laval_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/hoare_laval_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/hoare_laval_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/hoare_laval_def.mp3"
+    },
+    "rome-berlin": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/rome_berlin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/rome_berlin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/rome_berlin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/rome_berlin_def.mp3"
+    },
+    "dollfuss": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/dollfuss_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/dollfuss_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/dollfuss_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/dollfuss_def.mp3"
+    },
+    "stresa": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/stresa_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/stresa_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/stresa_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/stresa_def.mp3"
+    },
+    "anti-comintern": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/anti_comintern_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/anti_comintern_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/anti_comintern_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/anti_comintern_def.mp3"
+    },
+    "schuschnigg": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/schuschnigg_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/schuschnigg_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/schuschnigg_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/schuschnigg_def.mp3"
+    },
+    "condor": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/condor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/condor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/condor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/condor_def.mp3"
+    },
+    "neville": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/neville_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/neville_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/neville_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/neville_def.mp3"
+    },
+    "conference": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/conference_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/conference_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/conference_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/conference_def.mp3"
+    },
+    "churchill": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/churchill_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/churchill_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/churchill_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/churchill_def.mp3"
+    },
+    "rathbone": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/rathbone_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/rathbone_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/rathbone_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/rathbone_def.mp3"
+    },
+    "guarantee": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/guarantee_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/guarantee_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/guarantee_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/guarantee_def.mp3"
+    },
+    "nazi-soviet": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/nazi_soviet_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/nazi_soviet_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/nazi_soviet_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/nazi_soviet_def.mp3"
+    },
+    "secret": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/secret_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/secret_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/secret_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/secret_def.mp3"
+    },
+    "two-front": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/two_front_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/two_front_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/two_front_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_interwar/two_front_def.mp3"
     }
   }
 }

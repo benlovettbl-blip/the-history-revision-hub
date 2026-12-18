@@ -1,7 +1,7 @@
 {
   "unitId": "cme_new",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 73,
+  "generatedCount": 25,
   "terms": {
     "sykes-picot agreement": {
       "word_url": "/audio/arcade/lexicon_forge/cme_new/sykes_picot_agreement_word.mp3",
@@ -482,6 +482,84 @@
       "slow_url": "/audio/arcade/lexicon_forge/cme_new/yigal_amir_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/cme_new/yigal_amir_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/cme_new/yigal_amir_def.mp3"
+    },
+    "jewish": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/jewish_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/jewish_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/jewish_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/jewish_def.mp3"
+    },
+    "conference": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/conference_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/conference_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/conference_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/conference_def.mp3"
+    },
+    "pre-emptive": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/pre_emptive_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/pre_emptive_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/pre_emptive_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/pre_emptive_def.mp3"
+    },
+    "supremacy": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/supremacy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/supremacy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/supremacy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/supremacy_def.mp3"
+    },
+    "western": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/western_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/western_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/western_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/western_def.mp3"
+    },
+    "territories": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/territories_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/territories_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/territories_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/territories_def.mp3"
+    },
+    "settlements": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/settlements_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/settlements_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/settlements_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/settlements_def.mp3"
+    },
+    "olympics": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/olympics_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/olympics_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/olympics_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/olympics_def.mp3"
+    },
+    "bar-lev": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/bar_lev_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/bar_lev_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/bar_lev_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/bar_lev_def.mp3"
+    },
+    "kippur": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/kippur_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/kippur_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/kippur_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/kippur_def.mp3"
+    },
+    "shuttle": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/shuttle_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/shuttle_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/shuttle_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/shuttle_def.mp3"
+    },
+    "operation": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/operation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/operation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/operation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/operation_def.mp3"
+    },
+    "two-state": {
+      "word_url": "/audio/arcade/lexicon_forge/cme_new/two_state_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/cme_new/two_state_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/cme_new/two_state_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/cme_new/two_state_def.mp3"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "unitId": "usa",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 90,
+  "generatedCount": 30,
   "terms": {
     "jim crow laws": {
       "word_url": "/audio/arcade/lexicon_forge/usa/jim_crow_laws_word.mp3",
@@ -542,6 +542,156 @@
       "slow_url": "/audio/arcade/lexicon_forge/usa/war_powers_act_of_1973_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/usa/war_powers_act_of_1973_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/usa/war_powers_act_of_1973_def.mp3"
+    },
+    "warren": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/warren_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/warren_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/warren_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/warren_def.mp3"
+    },
+    "faubus": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/faubus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/faubus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/faubus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/faubus_def.mp3"
+    },
+    "manifesto": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/manifesto_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/manifesto_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/manifesto_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/manifesto_def.mp3"
+    },
+    "greensboro": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/greensboro_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/greensboro_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/greensboro_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/greensboro_def.mp3"
+    },
+    "meredith": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/meredith_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/meredith_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/meredith_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/meredith_def.mp3"
+    },
+    "carmichael": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/carmichael_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/carmichael_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/carmichael_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/carmichael_def.mp3"
+    },
+    "commission": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/commission_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/commission_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/commission_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/commission_def.mp3"
+    },
+    "backlash": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/backlash_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/backlash_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/backlash_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/backlash_def.mp3"
+    },
+    "accords": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/accords_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/accords_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/accords_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/accords_def.mp3"
+    },
+    "domino": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/domino_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/domino_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/domino_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/domino_def.mp3"
+    },
+    "strategic": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/strategic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/strategic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/strategic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/strategic_def.mp3"
+    },
+    "buddhist": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/buddhist_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/buddhist_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/buddhist_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/buddhist_def.mp3"
+    },
+    "guerrilla": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/guerrilla_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/guerrilla_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/guerrilla_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/guerrilla_def.mp3"
+    },
+    "orange": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/orange_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/orange_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/orange_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/orange_def.mp3"
+    },
+    "offensive": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/offensive_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/offensive_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/offensive_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/offensive_def.mp3"
+    },
+    "credibility": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/credibility_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/credibility_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/credibility_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/credibility_def.mp3"
+    },
+    "cronkite": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/cronkite_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/cronkite_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/cronkite_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/cronkite_def.mp3"
+    },
+    "doctrine": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/doctrine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/doctrine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/doctrine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/doctrine_def.mp3"
+    },
+    "incursion": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/incursion_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/incursion_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/incursion_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/incursion_def.mp3"
+    },
+    "military": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/military_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/military_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/military_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/military_def.mp3"
+    },
+    "pentagon": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/pentagon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/pentagon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/pentagon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/pentagon_def.mp3"
+    },
+    "majority": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/majority_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/majority_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/majority_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/majority_def.mp3"
+    },
+    "congressional": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/congressional_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/congressional_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/congressional_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/congressional_def.mp3"
+    },
+    "kissinger": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/kissinger_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/kissinger_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/kissinger_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/kissinger_def.mp3"
+    },
+    "case-church": {
+      "word_url": "/audio/arcade/lexicon_forge/usa/case_church_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/usa/case_church_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/usa/case_church_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/usa/case_church_def.mp3"
     }
   }
 }

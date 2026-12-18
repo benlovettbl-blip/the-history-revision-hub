@@ -1,7 +1,7 @@
 {
   "unitId": "great_war",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 29,
+  "generatedCount": 23,
   "terms": {
     "realpolitik": {
       "word_url": "/audio/arcade/lexicon_forge/great_war/realpolitik_word.mp3",
@@ -188,6 +188,84 @@
       "slow_url": "/audio/arcade/lexicon_forge/great_war/hms_dreadnought_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/great_war/hms_dreadnought_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/great_war/hms_dreadnought_def.mp3"
+    },
+    "treaty": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/treaty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/treaty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/treaty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/treaty_def.mp3"
+    },
+    "diplomacy": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/diplomacy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/diplomacy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/diplomacy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/diplomacy_def.mp3"
+    },
+    "cordiale": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/cordiale_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/cordiale_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/cordiale_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/cordiale_def.mp3"
+    },
+    "conference": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/conference_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/conference_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/conference_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/conference_def.mp3"
+    },
+    "two-power": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/two_power_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/two_power_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/two_power_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/two_power_def.mp3"
+    },
+    "theory": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/theory_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/theory_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/theory_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/theory_def.mp3"
+    },
+    "mission": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/mission_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/mission_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/mission_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/mission_def.mp3"
+    },
+    "alliance": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/alliance_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/alliance_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/alliance_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/alliance_def.mp3"
+    },
+    "entente": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/entente_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/entente_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/entente_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/entente_def.mp3"
+    },
+    "cheque": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/cheque_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/cheque_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/cheque_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/cheque_def.mp3"
+    },
+    "schlieffen": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/schlieffen_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/schlieffen_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/schlieffen_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/schlieffen_def.mp3"
+    },
+    "technique": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/technique_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/technique_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/technique_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/technique_def.mp3"
+    },
+    "m-a-i-n": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war/m_a_i_n_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war/m_a_i_n_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war/m_a_i_n_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war/m_a_i_n_def.mp3"
     }
   }
 }

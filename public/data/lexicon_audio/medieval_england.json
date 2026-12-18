@@ -1,7 +1,7 @@
 {
   "unitId": "medieval_england",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 25,
+  "generatedCount": 18,
   "terms": {
     "succession": {
       "word_url": "/audio/arcade/lexicon_forge/medieval_england/succession_word.mp3",
@@ -152,6 +152,36 @@
       "slow_url": "/audio/arcade/lexicon_forge/medieval_england/uprising_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/uprising_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/medieval_england/uprising_def.mp3"
+    },
+    "feigned": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/feigned_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/feigned_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/feigned_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/feigned_def.mp3"
+    },
+    "domesday": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/domesday_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/domesday_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/domesday_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/domesday_def.mp3"
+    },
+    "criminous": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/criminous_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/criminous_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/criminous_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/criminous_def.mp3"
+    },
+    "magna": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/magna_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/magna_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/magna_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/magna_def.mp3"
+    },
+    "habeas": {
+      "word_url": "/audio/arcade/lexicon_forge/medieval_england/habeas_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/medieval_england/habeas_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/medieval_england/habeas_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/medieval_england/habeas_def.mp3"
     }
   }
 }

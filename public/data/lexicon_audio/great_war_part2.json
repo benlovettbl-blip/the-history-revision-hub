@@ -1,7 +1,7 @@
 {
   "unitId": "great_war_part2",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 38,
+  "generatedCount": 24,
   "terms": {
     "british expeditionary force": {
       "word_url": "/audio/arcade/lexicon_forge/great_war_part2/british_expeditionary_force_word.mp3",
@@ -230,6 +230,84 @@
       "slow_url": "/audio/arcade/lexicon_forge/great_war_part2/league_of_nations_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/great_war_part2/league_of_nations_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/great_war_part2/league_of_nations_def.mp3"
+    },
+    "kitchener": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war_part2/kitchener_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war_part2/kitchener_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war_part2/kitchener_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war_part2/kitchener_def.mp3"
+    },
+    "battalions": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war_part2/battalions_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war_part2/battalions_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war_part2/battalions_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war_part2/battalions_def.mp3"
+    },
+    "feather": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war_part2/feather_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war_part2/feather_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war_part2/feather_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war_part2/feather_def.mp3"
+    },
+    "trench": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war_part2/trench_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war_part2/trench_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war_part2/trench_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war_part2/trench_def.mp3"
+    },
+    "creeping": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war_part2/creeping_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war_part2/creeping_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war_part2/creeping_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war_part2/creeping_def.mp3"
+    },
+    "empire": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war_part2/empire_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war_part2/empire_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war_part2/empire_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war_part2/empire_def.mp3"
+    },
+    "victoria": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war_part2/victoria_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war_part2/victoria_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war_part2/victoria_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war_part2/victoria_def.mp3"
+    },
+    "censorship": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war_part2/censorship_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war_part2/censorship_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war_part2/censorship_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war_part2/censorship_def.mp3"
+    },
+    "conscientious": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war_part2/conscientious_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war_part2/conscientious_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war_part2/conscientious_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war_part2/conscientious_def.mp3"
+    },
+    "rationing": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war_part2/rationing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war_part2/rationing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war_part2/rationing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war_part2/rationing_def.mp3"
+    },
+    "clemenceau": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war_part2/clemenceau_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war_part2/clemenceau_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war_part2/clemenceau_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war_part2/clemenceau_def.mp3"
+    },
+    "woodrow": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war_part2/woodrow_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war_part2/woodrow_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war_part2/woodrow_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war_part2/woodrow_def.mp3"
+    },
+    "demilitarised": {
+      "word_url": "/audio/arcade/lexicon_forge/great_war_part2/demilitarised_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/great_war_part2/demilitarised_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/great_war_part2/demilitarised_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/great_war_part2/demilitarised_def.mp3"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "unitId": "ks2_crime_and_punishment",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 30,
+  "generatedCount": 23,
   "terms": {
     "twelve tables": {
       "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/twelve_tables_word.mp3",
@@ -182,6 +182,60 @@
       "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/dna_profiling_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/dna_profiling_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/dna_profiling_def.mp3"
+    },
+    "twelve": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/twelve_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/twelve_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/twelve_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/twelve_def.mp3"
+    },
+    "tablet": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/tablet_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/tablet_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/tablet_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/tablet_def.mp3"
+    },
+    "hundred": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/hundred_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/hundred_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/hundred_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/hundred_def.mp3"
+    },
+    "forest": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/forest_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/forest_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/forest_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/forest_def.mp3"
+    },
+    "magna": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/magna_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/magna_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/magna_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/magna_def.mp3"
+    },
+    "treason": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/treason_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/treason_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/treason_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/treason_def.mp3"
+    },
+    "ducking": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/ducking_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/ducking_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/ducking_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/ducking_def.mp3"
+    },
+    "separate": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/separate_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/separate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/separate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/separate_def.mp3"
+    },
+    "profiling": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/profiling_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/profiling_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/profiling_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_crime_and_punishment/profiling_def.mp3"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "unitId": "industrialisation_and_empire",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 30,
+  "generatedCount": 23,
   "terms": {
     "industrial revolution": {
       "word_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/industrial_revolution_word.mp3",
@@ -182,6 +182,108 @@
       "slow_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/franchise_expansion_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/franchise_expansion_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/franchise_expansion_def.mp3"
+    },
+    "revolution": {
+      "word_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/revolution_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/revolution_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/revolution_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/revolution_def.mp3"
+    },
+    "wrought": {
+      "word_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/wrought_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/wrought_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/wrought_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/wrought_def.mp3"
+    },
+    "puddling": {
+      "word_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/puddling_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/puddling_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/puddling_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/puddling_def.mp3"
+    },
+    "textile": {
+      "word_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/textile_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/textile_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/textile_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/textile_def.mp3"
+    },
+    "spinning": {
+      "word_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/spinning_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/spinning_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/spinning_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/spinning_def.mp3"
+    },
+    "apprentice": {
+      "word_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/apprentice_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/apprentice_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/apprentice_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/apprentice_def.mp3"
+    },
+    "overlooker": {
+      "word_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/overlooker_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/overlooker_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/overlooker_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/overlooker_def.mp3"
+    },
+    "factory": {
+      "word_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/factory_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/factory_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/factory_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/factory_def.mp3"
+    },
+    "miasma": {
+      "word_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/miasma_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/miasma_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/miasma_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/miasma_def.mp3"
+    },
+    "health": {
+      "word_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/health_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/health_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/health_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/health_def.mp3"
+    },
+    "luddites": {
+      "word_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/luddites_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/luddites_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/luddites_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/luddites_def.mp3"
+    },
+    "peterloo": {
+      "word_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/peterloo_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/peterloo_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/peterloo_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/peterloo_def.mp3"
+    },
+    "assizes": {
+      "word_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/assizes_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/assizes_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/assizes_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/assizes_def.mp3"
+    },
+    "transportation": {
+      "word_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/transportation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/transportation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/transportation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/transportation_def.mp3"
+    },
+    "tolpuddle": {
+      "word_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/tolpuddle_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/tolpuddle_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/tolpuddle_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/tolpuddle_def.mp3"
+    },
+    "borough": {
+      "word_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/borough_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/borough_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/borough_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/borough_def.mp3"
+    },
+    "expansion": {
+      "word_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/expansion_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/expansion_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/expansion_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/industrialisation_and_empire/expansion_def.mp3"
     }
   }
 }

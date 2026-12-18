@@ -1,0 +1,337 @@
+{
+  "unitId": "maos_china",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 55,
+  "terms": {
+    "guomindang": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/guomindang_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/guomindang_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/guomindang_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/guomindang_def.mp3"
+    },
+    "huaihai": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/huaihai_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/huaihai_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/huaihai_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/huaihai_def.mp3"
+    },
+    "hyperinflation": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/hyperinflation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/hyperinflation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/hyperinflation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/hyperinflation_def.mp3"
+    },
+    "taiwan": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/taiwan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/taiwan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/taiwan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/taiwan_def.mp3"
+    },
+    "politburo": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/politburo_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/politburo_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/politburo_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/politburo_def.mp3"
+    },
+    "danwei": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/danwei_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/danwei_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/danwei_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/danwei_def.mp3"
+    },
+    "centralism": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/centralism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/centralism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/centralism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/centralism_def.mp3"
+    },
+    "counter-revolutionaries": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/counter_revolutionaries_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/counter_revolutionaries_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/counter_revolutionaries_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/counter_revolutionaries_def.mp3"
+    },
+    "qingshan": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/qingshan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/qingshan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/qingshan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/qingshan_def.mp3"
+    },
+    "hukou": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/hukou_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/hukou_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/hukou_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/hukou_def.mp3"
+    },
+    "uprising": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/uprising_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/uprising_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/uprising_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/uprising_def.mp3"
+    },
+    "dazibao": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/dazibao_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/dazibao_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/dazibao_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/dazibao_def.mp3"
+    },
+    "anti-rightist": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/anti_rightist_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/anti_rightist_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/anti_rightist_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/anti_rightist_def.mp3"
+    },
+    "landlordism": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/landlordism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/landlordism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/landlordism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/landlordism_def.mp3"
+    },
+    "bitterness": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/bitterness_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/bitterness_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/bitterness_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/bitterness_def.mp3"
+    },
+    "treaty": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/treaty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/treaty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/treaty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/treaty_def.mp3"
+    },
+    "anshan": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/anshan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/anshan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/anshan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/anshan_def.mp3"
+    },
+    "industry": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/industry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/industry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/industry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/industry_def.mp3"
+    },
+    "command": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/command_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/command_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/command_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/command_def.mp3"
+    },
+    "lysenkoism": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/lysenkoism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/lysenkoism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/lysenkoism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/lysenkoism_def.mp3"
+    },
+    "backyard": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/backyard_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/backyard_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/backyard_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/backyard_def.mp3"
+    },
+    "conference": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/conference_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/conference_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/conference_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/conference_def.mp3"
+    },
+    "famine": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/famine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/famine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/famine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/famine_def.mp3"
+    },
+    "shaoqi": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/shaoqi_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/shaoqi_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/shaoqi_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/shaoqi_def.mp3"
+    },
+    "xiaoping": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/xiaoping_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/xiaoping_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/xiaoping_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/xiaoping_def.mp3"
+    },
+    "production": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/production_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/production_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/production_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/production_def.mp3"
+    },
+    "private": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/private_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/private_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/private_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/private_def.mp3"
+    },
+    "oilfield": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/oilfield_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/oilfield_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/oilfield_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/oilfield_def.mp3"
+    },
+    "guards": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/guards_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/guards_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/guards_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/guards_def.mp3"
+    },
+    "binbin": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/binbin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/binbin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/binbin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/binbin_def.mp3"
+    },
+    "sessions": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/sessions_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/sessions_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/sessions_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/sessions_def.mp3"
+    },
+    "revolutionary": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/revolutionary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/revolutionary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/revolutionary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/revolutionary_def.mp3"
+    },
+    "generation": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/generation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/generation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/generation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/generation_def.mp3"
+    },
+    "economism": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/economism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/economism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/economism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/economism_def.mp3"
+    },
+    "zhiqing": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/zhiqing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/zhiqing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/zhiqing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/zhiqing_def.mp3"
+    },
+    "richard": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/richard_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/richard_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/richard_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/richard_def.mp3"
+    },
+    "modernisations": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/modernisations_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/modernisations_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/modernisations_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/modernisations_def.mp3"
+    },
+    "guofeng": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/guofeng_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/guofeng_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/guofeng_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/guofeng_def.mp3"
+    },
+    "censorship": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/censorship_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/censorship_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/censorship_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/censorship_def.mp3"
+    },
+    "thought": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/thought_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/thought_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/thought_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/thought_def.mp3"
+    },
+    "laogai": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/laogai_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/laogai_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/laogai_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/laogai_def.mp3"
+    },
+    "zhixin": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/zhixin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/zhixin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/zhixin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/zhixin_def.mp3"
+    },
+    "marriage": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/marriage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/marriage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/marriage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/marriage_def.mp3"
+    },
+    "binding": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/binding_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/binding_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/binding_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/binding_def.mp3"
+    },
+    "work-points": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/work_points_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/work_points_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/work_points_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/work_points_def.mp3"
+    },
+    "double": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/double_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/double_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/double_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/double_def.mp3"
+    },
+    "pinyin": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/pinyin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/pinyin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/pinyin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/pinyin_def.mp3"
+    },
+    "simplified": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/simplified_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/simplified_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/simplified_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/simplified_def.mp3"
+    },
+    "patriotic": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/patriotic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/patriotic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/patriotic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/patriotic_def.mp3"
+    },
+    "barefoot": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/barefoot_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/barefoot_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/barefoot_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/barefoot_def.mp3"
+    },
+    "schistosomiasis": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/schistosomiasis_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/schistosomiasis_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/schistosomiasis_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/schistosomiasis_def.mp3"
+    },
+    "three-self": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/three_self_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/three_self_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/three_self_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/three_self_def.mp3"
+    },
+    "ancestor": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/ancestor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/ancestor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/ancestor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/ancestor_def.mp3"
+    },
+    "confucianism": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/confucianism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/confucianism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/confucianism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/confucianism_def.mp3"
+    },
+    "qufu": {
+      "word_url": "/audio/arcade/lexicon_forge/maos_china/qufu_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/maos_china/qufu_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/maos_china/qufu_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/maos_china/qufu_def.mp3"
+    }
+  }
+}

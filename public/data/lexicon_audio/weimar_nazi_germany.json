@@ -1,7 +1,7 @@
 {
   "unitId": "weimar_nazi_germany",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 110,
+  "generatedCount": 63,
   "terms": {
     "reichstag": {
       "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/reichstag_word.mp3",
@@ -292,10 +292,10 @@
       "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/stosstrupp_shock_troop_def.mp3"
     },
     "stosstrupp": {
-      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/stosstrupp_shock_troop_word.mp3",
-      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/stosstrupp_shock_troop_slow.mp3",
-      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/stosstrupp_shock_troop_sent.mp3",
-      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/stosstrupp_shock_troop_def.mp3"
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/stosstrupp_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/stosstrupp_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/stosstrupp_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/stosstrupp_def.mp3"
     },
     "völkischer beobachter": {
       "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/v_lkischer_beobachter_word.mp3",
@@ -526,10 +526,10 @@
       "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/schutzhaft_protective_custody_def.mp3"
     },
     "schutzhaft": {
-      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/schutzhaft_protective_custody_word.mp3",
-      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/schutzhaft_protective_custody_slow.mp3",
-      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/schutzhaft_protective_custody_sent.mp3",
-      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/schutzhaft_protective_custody_def.mp3"
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/schutzhaft_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/schutzhaft_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/schutzhaft_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/schutzhaft_def.mp3"
     },
     "the concordat (1933)": {
       "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/the_concordat_1933_word.mp3",
@@ -670,10 +670,10 @@
       "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/lebensborn_spring_of_life_def.mp3"
     },
     "lebensborn": {
-      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/lebensborn_spring_of_life_word.mp3",
-      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/lebensborn_spring_of_life_slow.mp3",
-      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/lebensborn_spring_of_life_sent.mp3",
-      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/lebensborn_spring_of_life_def.mp3"
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/lebensborn_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/lebensborn_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/lebensborn_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/lebensborn_def.mp3"
     },
     "ns-frauenschaft (nsf)": {
       "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/ns_frauenschaft_nsf_word.mp3",
@@ -682,10 +682,10 @@
       "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/ns_frauenschaft_nsf_def.mp3"
     },
     "ns-frauenschaft": {
-      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/ns_frauenschaft_nsf_word.mp3",
-      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/ns_frauenschaft_nsf_slow.mp3",
-      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/ns_frauenschaft_nsf_sent.mp3",
-      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/ns_frauenschaft_nsf_def.mp3"
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/ns_frauenschaft_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/ns_frauenschaft_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/ns_frauenschaft_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/ns_frauenschaft_def.mp3"
     },
     "deutsches frauenwerk (dfw)": {
       "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/deutsches_frauenwerk_dfw_word.mp3",
@@ -748,10 +748,10 @@
       "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/hitlerjugend_hj_def.mp3"
     },
     "hitlerjugend": {
-      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/hitlerjugend_hj_word.mp3",
-      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/hitlerjugend_hj_slow.mp3",
-      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/hitlerjugend_hj_sent.mp3",
-      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/hitlerjugend_hj_def.mp3"
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/hitlerjugend_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/hitlerjugend_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/hitlerjugend_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/hitlerjugend_def.mp3"
     },
     "bund deutscher mädel (bdm)": {
       "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/bund_deutscher_m_del_bdm_word.mp3",
@@ -878,6 +878,156 @@
       "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/aryanisation_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/aryanisation_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/aryanisation_def.mp3"
+    },
+    "criminals": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/criminals_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/criminals_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/criminals_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/criminals_def.mp3"
+    },
+    "coalition": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/coalition_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/coalition_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/coalition_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/coalition_def.mp3"
+    },
+    "spartacist": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/spartacist_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/spartacist_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/spartacist_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/spartacist_def.mp3"
+    },
+    "passive": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/passive_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/passive_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/passive_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/passive_def.mp3"
+    },
+    "locarno": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/locarno_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/locarno_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/locarno_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/locarno_def.mp3"
+    },
+    "kellogg-briand": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/kellogg_briand_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/kellogg_briand_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/kellogg_briand_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/kellogg_briand_def.mp3"
+    },
+    "objectivity": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/objectivity_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/objectivity_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/objectivity_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/objectivity_def.mp3"
+    },
+    "triumvirate": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/triumvirate_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/triumvirate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/triumvirate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/triumvirate_def.mp3"
+    },
+    "landsberg": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/landsberg_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/landsberg_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/landsberg_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/landsberg_def.mp3"
+    },
+    "cohesion": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/cohesion_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/cohesion_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/cohesion_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/cohesion_def.mp3"
+    },
+    "camarilla": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/camarilla_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/camarilla_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/camarilla_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/camarilla_def.mp3"
+    },
+    "backstairs": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/backstairs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/backstairs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/backstairs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/backstairs_def.mp3"
+    },
+    "enabling": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/enabling_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/enabling_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/enabling_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/enabling_def.mp3"
+    },
+    "unions": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/unions_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/unions_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/unions_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/unions_def.mp3"
+    },
+    "concordat": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/concordat_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/concordat_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/concordat_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/concordat_def.mp3"
+    },
+    "confessional": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/confessional_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/confessional_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/confessional_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/confessional_def.mp3"
+    },
+    "entartete": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/entartete_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/entartete_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/entartete_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/entartete_def.mp3"
+    },
+    "resistance": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/resistance_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/resistance_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/resistance_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/resistance_def.mp3"
+    },
+    "edelweiss": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/edelweiss_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/edelweiss_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/edelweiss_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/edelweiss_def.mp3"
+    },
+    "deutsches": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/deutsches_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/deutsches_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/deutsches_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/deutsches_def.mp3"
+    },
+    "scholtz-klink": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/scholtz_klink_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/scholtz_klink_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/scholtz_klink_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/scholtz_klink_def.mp3"
+    },
+    "bernhard": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/bernhard_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/bernhard_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/bernhard_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/bernhard_def.mp3"
+    },
+    "unemployment": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/unemployment_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/unemployment_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/unemployment_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/unemployment_def.mp3"
+    },
+    "hermann": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/hermann_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/hermann_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/hermann_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/hermann_def.mp3"
+    },
+    "darwinism": {
+      "word_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/darwinism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/darwinism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/darwinism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/weimar_nazi_germany/darwinism_def.mp3"
     }
   }
 }

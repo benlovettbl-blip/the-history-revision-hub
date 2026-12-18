@@ -1,0 +1,187 @@
+{
+  "unitId": "interwar_ww2",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 30,
+  "terms": {
+    "democracy": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/democracy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/democracy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/democracy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/democracy_def.mp3"
+    },
+    "dictatorship": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/dictatorship_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/dictatorship_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/dictatorship_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/dictatorship_def.mp3"
+    },
+    "fascism": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/fascism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/fascism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/fascism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/fascism_def.mp3"
+    },
+    "communism": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/communism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/communism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/communism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/communism_def.mp3"
+    },
+    "depression": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/depression_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/depression_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/depression_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/depression_def.mp3"
+    },
+    "propaganda": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/propaganda_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/propaganda_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/propaganda_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/propaganda_def.mp3"
+    },
+    "enabling": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/enabling_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/enabling_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/enabling_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/enabling_def.mp3"
+    },
+    "appeasement": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/appeasement_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/appeasement_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/appeasement_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/appeasement_def.mp3"
+    },
+    "remilitarisation": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/remilitarisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/remilitarisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/remilitarisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/remilitarisation_def.mp3"
+    },
+    "anschluss": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/anschluss_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/anschluss_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/anschluss_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/anschluss_def.mp3"
+    },
+    "sudetenland": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/sudetenland_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/sudetenland_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/sudetenland_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/sudetenland_def.mp3"
+    },
+    "munich": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/munich_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/munich_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/munich_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/munich_def.mp3"
+    },
+    "blitzkrieg": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/blitzkrieg_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/blitzkrieg_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/blitzkrieg_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/blitzkrieg_def.mp3"
+    },
+    "evacuation": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/evacuation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/evacuation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/evacuation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/evacuation_def.mp3"
+    },
+    "dowding": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/dowding_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/dowding_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/dowding_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/dowding_def.mp3"
+    },
+    "observation": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/observation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/observation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/observation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/observation_def.mp3"
+    },
+    "censorship": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/censorship_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/censorship_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/censorship_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/censorship_def.mp3"
+    },
+    "bletchley": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/bletchley_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/bletchley_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/bletchley_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/bletchley_def.mp3"
+    },
+    "barbarossa": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/barbarossa_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/barbarossa_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/barbarossa_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/barbarossa_def.mp3"
+    },
+    "d-day": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/d_day_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/d_day_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/d_day_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/d_day_def.mp3"
+    },
+    "eastern": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/eastern_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/eastern_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/eastern_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/eastern_def.mp3"
+    },
+    "commonwealth": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/commonwealth_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/commonwealth_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/commonwealth_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/commonwealth_def.mp3"
+    },
+    "fourteenth": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/fourteenth_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/fourteenth_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/fourteenth_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/fourteenth_def.mp3"
+    },
+    "bengal": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/bengal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/bengal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/bengal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/bengal_def.mp3"
+    },
+    "decolonisation": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/decolonisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/decolonisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/decolonisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/decolonisation_def.mp3"
+    },
+    "harbor": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/harbor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/harbor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/harbor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/harbor_def.mp3"
+    },
+    "island-hopping": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/island_hopping_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/island_hopping_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/island_hopping_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/island_hopping_def.mp3"
+    },
+    "manhattan": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/manhattan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/manhattan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/manhattan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/manhattan_def.mp3"
+    },
+    "hibakusha": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/hibakusha_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/hibakusha_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/hibakusha_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/hibakusha_def.mp3"
+    },
+    "conference": {
+      "word_url": "/audio/arcade/lexicon_forge/interwar_ww2/conference_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/interwar_ww2/conference_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/interwar_ww2/conference_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/interwar_ww2/conference_def.mp3"
+    }
+  }
+}

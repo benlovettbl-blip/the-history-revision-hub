@@ -1,7 +1,7 @@
 {
   "unitId": "eee",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 70,
+  "generatedCount": 51,
   "terms": {
     "great chain of being": {
       "word_url": "/audio/arcade/lexicon_forge/eee/great_chain_of_being_word.mp3",
@@ -422,6 +422,144 @@
       "slow_url": "/audio/arcade/lexicon_forge/eee/lost_colony_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/eee/lost_colony_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/eee/lost_colony_def.mp3"
+    },
+    "council": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/council_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/council_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/council_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/council_def.mp3"
+    },
+    "regnant": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/regnant_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/regnant_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/regnant_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/regnant_def.mp3"
+    },
+    "injunctions": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/injunctions_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/injunctions_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/injunctions_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/injunctions_def.mp3"
+    },
+    "controversy": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/controversy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/controversy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/controversy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/controversy_def.mp3"
+    },
+    "genoese": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/genoese_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/genoese_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/genoese_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/genoese_def.mp3"
+    },
+    "arrest": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/arrest_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/arrest_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/arrest_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/arrest_def.mp3"
+    },
+    "letters": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/letters_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/letters_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/letters_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/letters_def.mp3"
+    },
+    "presumptive": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/presumptive_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/presumptive_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/presumptive_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/presumptive_def.mp3"
+    },
+    "darnley": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/darnley_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/darnley_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/darnley_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/darnley_def.mp3"
+    },
+    "ridolfi": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/ridolfi_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/ridolfi_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/ridolfi_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/ridolfi_def.mp3"
+    },
+    "throckmorton": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/throckmorton_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/throckmorton_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/throckmorton_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/throckmorton_def.mp3"
+    },
+    "babington": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/babington_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/babington_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/babington_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/babington_def.mp3"
+    },
+    "netherlands": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/netherlands_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/netherlands_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/netherlands_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/netherlands_def.mp3"
+    },
+    "beggars": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/beggars_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/beggars_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/beggars_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/beggars_def.mp3"
+    },
+    "robert": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/robert_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/robert_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/robert_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/robert_def.mp3"
+    },
+    "protestant": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/protestant_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/protestant_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/protestant_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/protestant_def.mp3"
+    },
+    "grammar": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/grammar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/grammar_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/grammar_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/grammar_def.mp3"
+    },
+    "theatre": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/theatre_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/theatre_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/theatre_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/theatre_def.mp3"
+    },
+    "impotent": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/impotent_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/impotent_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/impotent_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/impotent_def.mp3"
+    },
+    "able-bodied": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/able_bodied_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/able_bodied_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/able_bodied_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/able_bodied_def.mp3"
+    },
+    "projection": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/projection_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/projection_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/projection_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/projection_def.mp3"
+    },
+    "charter": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/charter_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/charter_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/charter_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/charter_def.mp3"
+    },
+    "colony": {
+      "word_url": "/audio/arcade/lexicon_forge/eee/colony_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/eee/colony_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/eee/colony_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/eee/colony_def.mp3"
     }
   }
 }

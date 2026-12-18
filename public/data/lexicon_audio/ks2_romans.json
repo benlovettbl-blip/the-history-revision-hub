@@ -1,7 +1,7 @@
 {
   "unitId": "ks2_romans",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 30,
+  "generatedCount": 29,
   "terms": {
     "roundhouse": {
       "word_url": "/audio/arcade/lexicon_forge/ks2_romans/roundhouse_word.mp3",
@@ -182,6 +182,18 @@
       "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/roman_numerals_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/roman_numerals_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/ks2_romans/roman_numerals_def.mp3"
+    },
+    "destruction": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/destruction_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/destruction_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/destruction_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/destruction_def.mp3"
+    },
+    "numerals": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_romans/numerals_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_romans/numerals_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_romans/numerals_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_romans/numerals_def.mp3"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "unitId": "ocr_persian_empire",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 84,
+  "generatedCount": 63,
   "terms": {
     "anshan": {
       "word_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/anshan_word.mp3",
@@ -220,10 +220,10 @@
       "def_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/kush_ethiopia_def.mp3"
     },
     "kush": {
-      "word_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/kush_ethiopia_word.mp3",
-      "slow_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/kush_ethiopia_slow.mp3",
-      "sentence_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/kush_ethiopia_sent.mp3",
-      "def_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/kush_ethiopia_def.mp3"
+      "word_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/kush_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/kush_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/kush_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/kush_def.mp3"
     },
     "bardiya (smerdis)": {
       "word_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/bardiya_smerdis_word.mp3",
@@ -232,10 +232,10 @@
       "def_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/bardiya_smerdis_def.mp3"
     },
     "bardiya": {
-      "word_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/bardiya_smerdis_word.mp3",
-      "slow_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/bardiya_smerdis_slow.mp3",
-      "sentence_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/bardiya_smerdis_sent.mp3",
-      "def_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/bardiya_smerdis_def.mp3"
+      "word_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/bardiya_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/bardiya_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/bardiya_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/bardiya_def.mp3"
     },
     "gaumata the magian": {
       "word_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/gaumata_the_magian_word.mp3",
@@ -524,6 +524,60 @@
       "slow_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/cimon_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/cimon_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/cimon_def.mp3"
+    },
+    "festival": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/festival_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/festival_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/festival_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/festival_def.mp3"
+    },
+    "cylinder": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/cylinder_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/cylinder_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/cylinder_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/cylinder_def.mp3"
+    },
+    "winged": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/winged_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/winged_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/winged_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/winged_def.mp3"
+    },
+    "masonry": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/masonry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/masonry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/masonry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/masonry_def.mp3"
+    },
+    "tomyris": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/tomyris_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/tomyris_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/tomyris_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/tomyris_def.mp3"
+    },
+    "psammetichus": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/psammetichus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/psammetichus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/psammetichus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/psammetichus_def.mp3"
+    },
+    "desert": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/desert_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/desert_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/desert_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/desert_def.mp3"
+    },
+    "inscription": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/inscription_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/inscription_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/inscription_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/inscription_def.mp3"
+    },
+    "egyptian": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/egyptian_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/egyptian_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/egyptian_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_persian_empire/egyptian_def.mp3"
     }
   }
 }

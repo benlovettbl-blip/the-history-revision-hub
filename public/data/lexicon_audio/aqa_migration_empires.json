@@ -1,0 +1,391 @@
+{
+  "unitId": "aqa_migration_empires",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 64,
+  "terms": {
+    "longship": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/longship_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/longship_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/longship_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/longship_def.mp3"
+    },
+    "danelaw": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/danelaw_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/danelaw_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/danelaw_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/danelaw_def.mp3"
+    },
+    "burh": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/burh_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/burh_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/burh_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/burh_def.mp3"
+    },
+    "jorvik": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/jorvik_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/jorvik_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/jorvik_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/jorvik_def.mp3"
+    },
+    "thing": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/thing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/thing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/thing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/thing_def.mp3"
+    },
+    "danegeld": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/danegeld_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/danegeld_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/danegeld_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/danegeld_def.mp3"
+    },
+    "kingdom": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/kingdom_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/kingdom_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/kingdom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/kingdom_def.mp3"
+    },
+    "domesday": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/domesday_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/domesday_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/domesday_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/domesday_def.mp3"
+    },
+    "motte-and-bailey": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/motte_and_bailey_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/motte_and_bailey_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/motte_and_bailey_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/motte_and_bailey_def.mp3"
+    },
+    "angevin": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/angevin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/angevin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/angevin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/angevin_def.mp3"
+    },
+    "vassal": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/vassal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/vassal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/vassal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/vassal_def.mp3"
+    },
+    "pale": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/pale_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/pale_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/pale_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/pale_def.mp3"
+    },
+    "scutage": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/scutage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/scutage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/scutage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/scutage_def.mp3"
+    },
+    "magna": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/magna_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/magna_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/magna_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/magna_def.mp3"
+    },
+    "longbow": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/longbow_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/longbow_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/longbow_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/longbow_def.mp3"
+    },
+    "calais": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/calais_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/calais_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/calais_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/calais_def.mp3"
+    },
+    "woollen": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/woollen_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/woollen_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/woollen_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/woollen_def.mp3"
+    },
+    "identity": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/identity_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/identity_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/identity_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/identity_def.mp3"
+    },
+    "privateer": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/privateer_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/privateer_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/privateer_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/privateer_def.mp3"
+    },
+    "hawkins": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/hawkins_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/hawkins_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/hawkins_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/hawkins_def.mp3"
+    },
+    "barbados": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/barbados_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/barbados_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/barbados_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/barbados_def.mp3"
+    },
+    "passage": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/passage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/passage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/passage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/passage_def.mp3"
+    },
+    "maroons": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/maroons_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/maroons_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/maroons_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/maroons_def.mp3"
+    },
+    "joint-stock": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/joint_stock_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/joint_stock_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/joint_stock_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/joint_stock_def.mp3"
+    },
+    "powhatan": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/powhatan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/powhatan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/powhatan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/powhatan_def.mp3"
+    },
+    "commodities": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/commodities_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/commodities_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/commodities_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/commodities_def.mp3"
+    },
+    "pilgrim": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/pilgrim_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/pilgrim_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/pilgrim_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/pilgrim_def.mp3"
+    },
+    "mayflower": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/mayflower_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/mayflower_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/mayflower_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/mayflower_def.mp3"
+    },
+    "indentured": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/indentured_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/indentured_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/indentured_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/indentured_def.mp3"
+    },
+    "loyalists": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/loyalists_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/loyalists_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/loyalists_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/loyalists_def.mp3"
+    },
+    "huguenots": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/huguenots_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/huguenots_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/huguenots_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/huguenots_def.mp3"
+    },
+    "spitalfields": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/spitalfields_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/spitalfields_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/spitalfields_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/spitalfields_def.mp3"
+    },
+    "plantations": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/plantations_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/plantations_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/plantations_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/plantations_def.mp3"
+    },
+    "highland": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/highland_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/highland_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/highland_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/highland_def.mp3"
+    },
+    "sepoy": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/sepoy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/sepoy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/sepoy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/sepoy_def.mp3"
+    },
+    "diwani": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/diwani_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/diwani_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/diwani_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/diwani_def.mp3"
+    },
+    "nabob": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/nabob_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/nabob_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/nabob_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/nabob_def.mp3"
+    },
+    "alliance": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/alliance_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/alliance_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/alliance_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/alliance_def.mp3"
+    },
+    "enfield": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/enfield_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/enfield_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/enfield_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/enfield_def.mp3"
+    },
+    "lakshmibai": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/lakshmibai_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/lakshmibai_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/lakshmibai_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/lakshmibai_def.mp3"
+    },
+    "viceroy": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/viceroy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/viceroy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/viceroy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/viceroy_def.mp3"
+    },
+    "conference": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/conference_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/conference_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/conference_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/conference_def.mp3"
+    },
+    "rhodes": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/rhodes_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/rhodes_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/rhodes_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/rhodes_def.mp3"
+    },
+    "darwinism": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/darwinism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/darwinism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/darwinism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/darwinism_def.mp3"
+    },
+    "rural-to-urban": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/rural_to_urban_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/rural_to_urban_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/rural_to_urban_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/rural_to_urban_def.mp3"
+    },
+    "famine": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/famine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/famine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/famine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/famine_def.mp3"
+    },
+    "navvies": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/navvies_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/navvies_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/navvies_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/navvies_def.mp3"
+    },
+    "pogrom": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/pogrom_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/pogrom_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/pogrom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/pogrom_def.mp3"
+    },
+    "aliens": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/aliens_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/aliens_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/aliens_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/aliens_def.mp3"
+    },
+    "transportation": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/transportation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/transportation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/transportation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/transportation_def.mp3"
+    },
+    "satyagraha": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/satyagraha_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/satyagraha_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/satyagraha_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/satyagraha_def.mp3"
+    },
+    "action": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/action_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/action_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/action_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/action_def.mp3"
+    },
+    "windrush": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/windrush_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/windrush_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/windrush_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/windrush_def.mp3"
+    },
+    "claudia": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/claudia_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/claudia_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/claudia_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/claudia_def.mp3"
+    },
+    "jayaben": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/jayaben_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/jayaben_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/jayaben_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/jayaben_def.mp3"
+    },
+    "declaration": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/declaration_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/declaration_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/declaration_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/declaration_def.mp3"
+    },
+    "commonwealth": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/commonwealth_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/commonwealth_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/commonwealth_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/commonwealth_def.mp3"
+    },
+    "apartheid": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/apartheid_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/apartheid_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/apartheid_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/apartheid_def.mp3"
+    },
+    "falklands": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/falklands_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/falklands_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/falklands_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/falklands_def.mp3"
+    },
+    "belgrano": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/belgrano_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/belgrano_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/belgrano_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/belgrano_def.mp3"
+    },
+    "treaty": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/treaty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/treaty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/treaty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/treaty_def.mp3"
+    },
+    "movement": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/movement_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/movement_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/movement_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/movement_def.mp3"
+    },
+    "seeker": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/seeker_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/seeker_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/seeker_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/seeker_def.mp3"
+    },
+    "brexit": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/brexit_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/brexit_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/brexit_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_migration_empires/brexit_def.mp3"
+    }
+  }
+}

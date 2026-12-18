@@ -1,7 +1,7 @@
 {
   "unitId": "aqa_america_opportunity",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 96,
+  "generatedCount": 56,
   "terms": {
     "economic boom": {
       "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/economic_boom_word.mp3",
@@ -578,6 +578,204 @@
       "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/roe_v_wade_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/roe_v_wade_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/roe_v_wade_def.mp3"
+    },
+    "economic": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/economic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/economic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/economic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/economic_def.mp3"
+    },
+    "production": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/production_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/production_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/production_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/production_def.mp3"
+    },
+    "purchase": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/purchase_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/purchase_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/purchase_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/purchase_def.mp3"
+    },
+    "industries": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/industries_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/industries_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/industries_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/industries_def.mp3"
+    },
+    "popular": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/popular_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/popular_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/popular_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/popular_def.mp3"
+    },
+    "nineteenth": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/nineteenth_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/nineteenth_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/nineteenth_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/nineteenth_def.mp3"
+    },
+    "working-class": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/working_class_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/working_class_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/working_class_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/working_class_def.mp3"
+    },
+    "volstead": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/volstead_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/volstead_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/volstead_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/volstead_def.mp3"
+    },
+    "organised": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/organised_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/organised_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/organised_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/organised_def.mp3"
+    },
+    "immigration": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/immigration_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/immigration_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/immigration_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/immigration_def.mp3"
+    },
+    "failures": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/failures_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/failures_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/failures_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/failures_def.mp3"
+    },
+    "rugged": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/rugged_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/rugged_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/rugged_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/rugged_def.mp3"
+    },
+    "hundred": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/hundred_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/hundred_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/hundred_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/hundred_def.mp3"
+    },
+    "fireside": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/fireside_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/fireside_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/fireside_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/fireside_def.mp3"
+    },
+    "alphabet": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/alphabet_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/alphabet_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/alphabet_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/alphabet_def.mp3"
+    },
+    "wagner": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/wagner_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/wagner_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/wagner_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/wagner_def.mp3"
+    },
+    "industrial": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/industrial_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/industrial_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/industrial_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/industrial_def.mp3"
+    },
+    "sit-down": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/sit_down_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/sit_down_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/sit_down_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/sit_down_def.mp3"
+    },
+    "cabinet": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/cabinet_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/cabinet_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/cabinet_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/cabinet_def.mp3"
+    },
+    "indigenous": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/indigenous_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/indigenous_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/indigenous_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/indigenous_def.mp3"
+    },
+    "coughlin": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/coughlin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/coughlin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/coughlin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/coughlin_def.mp3"
+    },
+    "supreme": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/supreme_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/supreme_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/supreme_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/supreme_def.mp3"
+    },
+    "wartime": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/wartime_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/wartime_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/wartime_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/wartime_def.mp3"
+    },
+    "tuskegee": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/tuskegee_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/tuskegee_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/tuskegee_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/tuskegee_def.mp3"
+    },
+    "consumer": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/consumer_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/consumer_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/consumer_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/consumer_def.mp3"
+    },
+    "teenage": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/teenage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/teenage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/teenage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/teenage_def.mp3"
+    },
+    "emmett": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/emmett_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/emmett_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/emmett_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/emmett_def.mp3"
+    },
+    "kerner": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/kerner_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/kerner_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/kerner_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/kerner_def.mp3"
+    },
+    "carmichael": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/carmichael_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/carmichael_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/carmichael_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/carmichael_def.mp3"
+    },
+    "panthers": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/panthers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/panthers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/panthers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/panthers_def.mp3"
+    },
+    "frontier": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/frontier_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/frontier_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/frontier_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/frontier_def.mp3"
+    },
+    "society": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/society_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/society_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/society_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/society_def.mp3"
+    },
+    "friedan": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/friedan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/friedan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/friedan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_america_opportunity/friedan_def.mp3"
     }
   }
 }

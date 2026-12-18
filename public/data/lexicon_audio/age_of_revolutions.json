@@ -1,0 +1,157 @@
+{
+  "unitId": "age_of_revolutions",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 25,
+  "terms": {
+    "estates-general": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/estates_general_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/estates_general_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/estates_general_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/estates_general_def.mp3"
+    },
+    "estate": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/estate_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/estate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/estate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/estate_def.mp3"
+    },
+    "bastille": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/bastille_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/bastille_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/bastille_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/bastille_def.mp3"
+    },
+    "sans-culottes": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/sans_culottes_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/sans_culottes_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/sans_culottes_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/sans_culottes_def.mp3"
+    },
+    "assembly": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/assembly_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/assembly_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/assembly_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/assembly_def.mp3"
+    },
+    "jacobin": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/jacobin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/jacobin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/jacobin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/jacobin_def.mp3"
+    },
+    "guillotine": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/guillotine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/guillotine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/guillotine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/guillotine_def.mp3"
+    },
+    "abolition": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/abolition_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/abolition_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/abolition_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/abolition_def.mp3"
+    },
+    "emperor": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/emperor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/emperor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/emperor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/emperor_def.mp3"
+    },
+    "guerrilla": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/guerrilla_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/guerrilla_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/guerrilla_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/guerrilla_def.mp3"
+    },
+    "continental": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/continental_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/continental_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/continental_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/continental_def.mp3"
+    },
+    "waterloo": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/waterloo_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/waterloo_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/waterloo_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/waterloo_def.mp3"
+    },
+    "revolution": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/revolution_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/revolution_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/revolution_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/revolution_def.mp3"
+    },
+    "peterloo": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/peterloo_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/peterloo_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/peterloo_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/peterloo_def.mp3"
+    },
+    "chartism": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/chartism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/chartism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/chartism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/chartism_def.mp3"
+    },
+    "barricade": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/barricade_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/barricade_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/barricade_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/barricade_def.mp3"
+    },
+    "suffrage": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/suffrage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/suffrage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/suffrage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/suffrage_def.mp3"
+    },
+    "suffragist": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/suffragist_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/suffragist_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/suffragist_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/suffragist_def.mp3"
+    },
+    "suffragette": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/suffragette_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/suffragette_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/suffragette_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/suffragette_def.mp3"
+    },
+    "boycott": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/boycott_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/boycott_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/boycott_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/boycott_def.mp3"
+    },
+    "force-feeding": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/force_feeding_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/force_feeding_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/force_feeding_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/force_feeding_def.mp3"
+    },
+    "jiu-jitsu": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/jiu_jitsu_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/jiu_jitsu_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/jiu_jitsu_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/jiu_jitsu_def.mp3"
+    },
+    "backlash": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/backlash_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/backlash_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/backlash_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/backlash_def.mp3"
+    },
+    "pankhurst": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/pankhurst_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/pankhurst_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/pankhurst_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/pankhurst_def.mp3"
+    },
+    "revisionist": {
+      "word_url": "/audio/arcade/lexicon_forge/age_of_revolutions/revisionist_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/age_of_revolutions/revisionist_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/age_of_revolutions/revisionist_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/age_of_revolutions/revisionist_def.mp3"
+    }
+  }
+}

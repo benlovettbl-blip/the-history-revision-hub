@@ -1,7 +1,7 @@
 {
   "unitId": "australia",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 29,
+  "generatedCount": 24,
   "terms": {
     "terra nullius": {
       "word_url": "/audio/arcade/lexicon_forge/australia/terra_nullius_word.mp3",
@@ -176,6 +176,48 @@
       "slow_url": "/audio/arcade/lexicon_forge/australia/stolen_generations_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/australia/stolen_generations_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/australia/stolen_generations_def.mp3"
+    },
+    "nullius": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/nullius_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/nullius_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/nullius_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/nullius_def.mp3"
+    },
+    "guerrilla": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/guerrilla_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/guerrilla_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/guerrilla_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/guerrilla_def.mp3"
+    },
+    "martial": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/martial_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/martial_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/martial_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/martial_def.mp3"
+    },
+    "frontier": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/frontier_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/frontier_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/frontier_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/frontier_def.mp3"
+    },
+    "stockade": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/stockade_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/stockade_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/stockade_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/stockade_def.mp3"
+    },
+    "native": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/native_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/native_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/native_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/native_def.mp3"
+    },
+    "generations": {
+      "word_url": "/audio/arcade/lexicon_forge/australia/generations_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/australia/generations_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/australia/generations_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/australia/generations_def.mp3"
     }
   }
 }

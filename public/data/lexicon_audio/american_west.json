@@ -1,7 +1,7 @@
 {
   "unitId": "american_west",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 75,
+  "generatedCount": 32,
   "terms": {
     "indigenous peoples of the plains": {
       "word_url": "/audio/arcade/lexicon_forge/american_west/indigenous_peoples_of_the_plains_word.mp3",
@@ -584,6 +584,150 @@
       "slow_url": "/audio/arcade/lexicon_forge/american_west/surplus_land_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/american_west/surplus_land_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/american_west/surplus_land_def.mp3"
+    },
+    "counting": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/counting_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/counting_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/counting_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/counting_def.mp3"
+    },
+    "manifest": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/manifest_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/manifest_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/manifest_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/manifest_def.mp3"
+    },
+    "oregon": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/oregon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/oregon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/oregon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/oregon_def.mp3"
+    },
+    "donner": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/donner_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/donner_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/donner_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/donner_def.mp3"
+    },
+    "brigham": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/brigham_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/brigham_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/brigham_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/brigham_def.mp3"
+    },
+    "jumping": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/jumping_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/jumping_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/jumping_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/jumping_def.mp3"
+    },
+    "agents": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/agents_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/agents_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/agents_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/agents_def.mp3"
+    },
+    "committee": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/committee_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/committee_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/committee_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/committee_def.mp3"
+    },
+    "sydney": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/sydney_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/sydney_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/sydney_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/sydney_def.mp3"
+    },
+    "homestead": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/homestead_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/homestead_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/homestead_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/homestead_def.mp3"
+    },
+    "barbed": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/barbed_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/barbed_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/barbed_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/barbed_def.mp3"
+    },
+    "farming": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/farming_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/farming_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/farming_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/farming_def.mp3"
+    },
+    "longhorn": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/longhorn_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/longhorn_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/longhorn_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/longhorn_def.mp3"
+    },
+    "goodnight-loving": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/goodnight_loving_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/goodnight_loving_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/goodnight_loving_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/goodnight_loving_def.mp3"
+    },
+    "chisholm": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/chisholm_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/chisholm_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/chisholm_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/chisholm_def.mp3"
+    },
+    "cattle": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/cattle_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/cattle_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/cattle_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/cattle_def.mp3"
+    },
+    "gun-control": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/gun_control_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/gun_control_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/gun_control_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/gun_control_def.mp3"
+    },
+    "reeves": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/reeves_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/reeves_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/reeves_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/reeves_def.mp3"
+    },
+    "bozeman": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/bozeman_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/bozeman_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/bozeman_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/bozeman_def.mp3"
+    },
+    "exoduster": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/exoduster_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/exoduster_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/exoduster_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/exoduster_def.mp3"
+    },
+    "vendetta": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/vendetta_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/vendetta_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/vendetta_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/vendetta_def.mp3"
+    },
+    "manypenny": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/manypenny_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/manypenny_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/manypenny_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/manypenny_def.mp3"
+    },
+    "spotted": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/spotted_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/spotted_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/spotted_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/spotted_def.mp3"
+    },
+    "surplus": {
+      "word_url": "/audio/arcade/lexicon_forge/american_west/surplus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/american_west/surplus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/american_west/surplus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/american_west/surplus_def.mp3"
     }
   }
 }

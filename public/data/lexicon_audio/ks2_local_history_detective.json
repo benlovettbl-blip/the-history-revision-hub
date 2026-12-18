@@ -1,7 +1,7 @@
 {
   "unitId": "ks2_local_history_detective",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 30,
+  "generatedCount": 26,
   "terms": {
     "castra": {
       "word_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/castra_word.mp3",
@@ -182,6 +182,90 @@
       "slow_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/listed_building_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/listed_building_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/listed_building_def.mp3"
+    },
+    "domesday": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/domesday_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/domesday_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/domesday_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/domesday_def.mp3"
+    },
+    "ordnance": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/ordnance_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/ordnance_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/ordnance_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/ordnance_def.mp3"
+    },
+    "pillar": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/pillar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/pillar_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/pillar_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/pillar_def.mp3"
+    },
+    "window": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/window_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/window_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/window_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/window_def.mp3"
+    },
+    "cypher": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/cypher_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/cypher_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/cypher_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/cypher_def.mp3"
+    },
+    "register": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/register_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/register_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/register_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/register_def.mp3"
+    },
+    "logbook": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/logbook_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/logbook_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/logbook_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/logbook_def.mp3"
+    },
+    "branch": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/branch_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/branch_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/branch_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/branch_def.mp3"
+    },
+    "memorial": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/memorial_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/memorial_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/memorial_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/memorial_def.mp3"
+    },
+    "portland": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/portland_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/portland_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/portland_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/portland_def.mp3"
+    },
+    "plaque": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/plaque_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/plaque_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/plaque_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/plaque_def.mp3"
+    },
+    "history": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/history_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/history_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/history_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/history_def.mp3"
+    },
+    "decimal": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/decimal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/decimal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/decimal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/decimal_def.mp3"
+    },
+    "building": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/building_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/building_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/building_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_local_history_detective/building_def.mp3"
     }
   }
 }

@@ -182,6 +182,18 @@
       "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/legacy_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/legacy_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/legacy_def.mp3"
+    },
+    "olympus": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/olympus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/olympus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/olympus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/olympus_def.mp3"
+    },
+    "sacred": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/sacred_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/sacred_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/sacred_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_greece/sacred_def.mp3"
     }
   }
 }

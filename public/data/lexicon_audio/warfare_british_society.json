@@ -1,7 +1,7 @@
 {
   "unitId": "warfare_british_society",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 131,
+  "generatedCount": 81,
   "terms": {
     "composition of the army": {
       "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/composition_of_the_army_word.mp3",
@@ -872,6 +872,294 @@
       "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/self_censorship_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/self_censorship_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/self_censorship_def.mp3"
+    },
+    "mounted": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/mounted_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/mounted_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/mounted_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/mounted_def.mp3"
+    },
+    "bodkin": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/bodkin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/bodkin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/bodkin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/bodkin_def.mp3"
+    },
+    "feudal": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/feudal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/feudal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/feudal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/feudal_def.mp3"
+    },
+    "plunder": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/plunder_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/plunder_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/plunder_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/plunder_def.mp3"
+    },
+    "william": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/william_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/william_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/william_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/william_def.mp3"
+    },
+    "combined": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/combined_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/combined_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/combined_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/combined_def.mp3"
+    },
+    "scorched": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/scorched_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/scorched_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/scorched_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/scorched_def.mp3"
+    },
+    "sharpened": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/sharpened_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/sharpened_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/sharpened_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/sharpened_def.mp3"
+    },
+    "flintlock": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/flintlock_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/flintlock_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/flintlock_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/flintlock_def.mp3"
+    },
+    "standing": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/standing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/standing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/standing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/standing_def.mp3"
+    },
+    "socket": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/socket_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/socket_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/socket_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/socket_def.mp3"
+    },
+    "trained": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/trained_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/trained_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/trained_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/trained_def.mp3"
+    },
+    "self-denying": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/self_denying_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/self_denying_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/self_denying_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/self_denying_def.mp3"
+    },
+    "debates": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/debates_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/debates_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/debates_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/debates_def.mp3"
+    },
+    "quarter": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/quarter_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/quarter_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/quarter_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/quarter_def.mp3"
+    },
+    "assessment": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/assessment_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/assessment_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/assessment_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/assessment_def.mp3"
+    },
+    "excise": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/excise_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/excise_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/excise_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/excise_def.mp3"
+    },
+    "cromwell": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/cromwell_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/cromwell_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/cromwell_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/cromwell_def.mp3"
+    },
+    "prince": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/prince_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/prince_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/prince_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/prince_def.mp3"
+    },
+    "baggage": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/baggage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/baggage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/baggage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/baggage_def.mp3"
+    },
+    "artillery": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/artillery_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/artillery_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/artillery_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/artillery_def.mp3"
+    },
+    "fenton": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/fenton_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/fenton_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/fenton_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/fenton_def.mp3"
+    },
+    "reverse": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/reverse_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/reverse_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/reverse_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/reverse_def.mp3"
+    },
+    "infantry": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/infantry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/infantry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/infantry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/infantry_def.mp3"
+    },
+    "raglan": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/raglan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/raglan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/raglan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/raglan_def.mp3"
+    },
+    "brigade": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/brigade_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/brigade_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/brigade_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/brigade_def.mp3"
+    },
+    "logistics": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/logistics_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/logistics_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/logistics_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/logistics_def.mp3"
+    },
+    "chemical": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/chemical_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/chemical_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/chemical_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/chemical_def.mp3"
+    },
+    "nuclear": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/nuclear_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/nuclear_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/nuclear_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/nuclear_def.mp3"
+    },
+    "guerrilla": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/guerrilla_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/guerrilla_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/guerrilla_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/guerrilla_def.mp3"
+    },
+    "service": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/service_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/service_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/service_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/service_def.mp3"
+    },
+    "conscientious": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/conscientious_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/conscientious_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/conscientious_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/conscientious_def.mp3"
+    },
+    "western": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/western_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/western_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/western_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/western_def.mp3"
+    },
+    "creeping": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/creeping_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/creeping_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/creeping_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/creeping_def.mp3"
+    },
+    "battalions": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/battalions_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/battalions_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/battalions_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/battalions_def.mp3"
+    },
+    "operation": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/operation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/operation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/operation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/operation_def.mp3"
+    },
+    "high-tech": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/high_tech_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/high_tech_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/high_tech_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/high_tech_def.mp3"
+    },
+    "surveillance": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/surveillance_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/surveillance_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/surveillance_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/surveillance_def.mp3"
+    },
+    "inquiry": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/inquiry_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/inquiry_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/inquiry_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/inquiry_def.mp3"
+    },
+    "phoney": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/phoney_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/phoney_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/phoney_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/phoney_def.mp3"
+    },
+    "anderson": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/anderson_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/anderson_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/anderson_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/anderson_def.mp3"
+    },
+    "underground": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/underground_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/underground_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/underground_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/underground_def.mp3"
+    },
+    "bethnal": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/bethnal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/bethnal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/bethnal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/bethnal_def.mp3"
+    },
+    "morrison": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/morrison_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/morrison_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/morrison_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/morrison_def.mp3"
+    },
+    "leisure": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/leisure_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/leisure_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/leisure_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/leisure_def.mp3"
+    },
+    "intelligence": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/intelligence_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/intelligence_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/intelligence_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/intelligence_def.mp3"
+    },
+    "buckingham": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/buckingham_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/buckingham_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/buckingham_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/buckingham_def.mp3"
+    },
+    "victoria": {
+      "word_url": "/audio/arcade/lexicon_forge/warfare_british_society/victoria_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/warfare_british_society/victoria_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/warfare_british_society/victoria_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/warfare_british_society/victoria_def.mp3"
     }
   }
 }

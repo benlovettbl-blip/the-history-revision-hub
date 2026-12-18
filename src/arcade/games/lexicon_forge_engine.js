@@ -1558,6 +1558,188 @@ const RAW_CURATED_SPECS = [
     tricky_cue: 'Latin "great": M-a-g-n-a (g-n pronounced cleanly).',
     spellspeak_hint: 'MAG-na',
   },
+  {
+    term: 'Estates-General',
+    word_class: 'opaque_proper_noun',
+    requires_capital: true,
+    chunks: [
+      { text: 'Es', role: 'syllable', gloss: null },
+      { text: 'tates-', role: 'tricky_syllable', gloss: 'plural -es before hyphen' },
+      { text: 'Gen', role: 'syllable', gloss: null },
+      { text: 'er', role: 'syllable', gloss: null },
+      { text: 'al', role: 'syllable', gloss: null },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'tates',
+    tricky_cue: 'Capitalised hyphenated assembly: Es-tates-Gen-er-al (keep the "e" in -er-al).',
+    spellspeak_hint: 'es-TATES-JEN-er-al',
+  },
+  {
+    term: 'Sans-culottes',
+    word_class: 'opaque_proper_noun',
+    requires_capital: true,
+    chunks: [
+      { text: 'Sans-', role: 'syllable', gloss: 'French "without"' },
+      { text: 'cu', role: 'syllable', gloss: null },
+      { text: 'lot', role: 'tricky_syllable', gloss: 'double "t" in -lottes' },
+      { text: 'tes', role: 'syllable', gloss: null },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'lott',
+    tricky_cue: 'French "without knee-breeches": Sans-cu-lot-tes (double "t" before -es).',
+    spellspeak_hint: 'sahn-kyoo-LOT',
+  },
+  {
+    term: 'Bastille',
+    word_class: 'opaque_proper_noun',
+    requires_capital: true,
+    chunks: [
+      { text: 'Bas', role: 'syllable', gloss: null },
+      { text: 'til', role: 'tricky_syllable', gloss: 'French double "l"' },
+      { text: 'le', role: 'syllable', gloss: null },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'ille',
+    tricky_cue: 'French fortress-prison: Bas-til-le (double "l" followed by silent "e").',
+    spellspeak_hint: 'bas-TEEL-le',
+  },
+  {
+    term: 'Guillotine',
+    word_class: 'opaque_proper_noun',
+    requires_capital: true,
+    chunks: [
+      { text: 'Guil', role: 'tricky_syllable', gloss: 'silent "u" after g' },
+      { text: 'lo', role: 'tricky_syllable', gloss: 'double "l"' },
+      { text: 'tine', role: 'syllable', gloss: null },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'uill',
+    tricky_cue: 'Silent "u" after "g" and double "l": gu-il-lo-tine (ends in -tine).',
+    spellspeak_hint: 'GEE-oh-teen',
+  },
+  {
+    term: 'Jacobin',
+    word_class: 'opaque_proper_noun',
+    requires_capital: true,
+    chunks: [
+      { text: 'Ja', role: 'syllable', gloss: null },
+      { text: 'co', role: 'tricky_syllable', gloss: 'single "c", vowel "o"' },
+      { text: 'bin', role: 'syllable', gloss: null },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'cob',
+    tricky_cue: 'Radical Paris club: Ja-co-bin (single "c", "o", ends in -bin).',
+    spellspeak_hint: 'JAK-oh-bin',
+  },
+  {
+    term: 'Suffragist',
+    word_class: 'morphological',
+    chunks: [
+      { text: 'Suf', role: 'prefix', gloss: 'double "f" in suff-' },
+      { text: 'frag', role: 'root', gloss: 'right to vote' },
+      { text: 'ist', role: 'suffix', gloss: 'peaceful campaigner (-ist)' },
+    ],
+    chunk_foils: ['ism', 'er'],
+    tricky_sub: 'ffrag',
+    tricky_cue: 'Double "f" in suf-frag- and -ist (not -ette) for peaceful NUWSS campaigners.',
+    spellspeak_hint: 'SUFF-ra-jist',
+  },
+  {
+    term: 'Suffrage',
+    word_class: 'opaque_proper_noun',
+    chunks: [
+      { text: 'Suf', role: 'tricky_syllable', gloss: 'double "f"' },
+      { text: 'fra', role: 'syllable', gloss: null },
+      { text: 'ge', role: 'syllable', gloss: 'soft -ge ending' },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'ffra',
+    tricky_cue: 'Double "f" in suf- and ends in soft -ge (the legal right to vote).',
+    spellspeak_hint: 'SUFF-rij',
+  },
+  {
+    term: 'Pankhurst',
+    word_class: 'opaque_proper_noun',
+    requires_capital: true,
+    chunks: [
+      { text: 'Pa', role: 'syllable', gloss: null },
+      { text: 'nk', role: 'tricky_syllable', gloss: 'nk cluster' },
+      { text: 'hurst', role: 'tricky_syllable', gloss: '-hurst (u-r-s-t)' },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'khur',
+    tricky_cue: 'WSPU leaders: Pank + hurst (keep the "u" in -hurst).',
+    spellspeak_hint: 'PANK-hurst',
+  },
+  {
+    term: 'Peterloo',
+    word_class: 'opaque_proper_noun',
+    requires_capital: true,
+    chunks: [
+      { text: 'Pe', role: 'syllable', gloss: null },
+      { text: 'ter', role: 'syllable', gloss: 'St Peter’s Field' },
+      { text: 'loo', role: 'tricky_syllable', gloss: 'echoing Waterloo (-loo)' },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'loo',
+    tricky_cue: 'Named ironically after St Peter’s Field + Waterloo: ends in double "o".',
+    spellspeak_hint: 'PEE-ter-loo',
+  },
+  {
+    term: 'Waterloo',
+    word_class: 'opaque_proper_noun',
+    requires_capital: true,
+    chunks: [
+      { text: 'Wa', role: 'syllable', gloss: null },
+      { text: 'ter', role: 'syllable', gloss: null },
+      { text: 'loo', role: 'tricky_syllable', gloss: 'double "o"' },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'loo',
+    tricky_cue: 'Belgian battlefield of 1815: Wa-ter-loo (double "o" at the end).',
+    spellspeak_hint: 'WAW-ter-loo',
+  },
+  {
+    term: 'Force-Feeding',
+    word_class: 'opaque_proper_noun',
+    requires_capital: true,
+    chunks: [
+      { text: 'Force-', role: 'syllable', gloss: 'keep silent "e" before hyphen' },
+      { text: 'Feed', role: 'tricky_syllable', gloss: 'double "e"' },
+      { text: 'ing', role: 'syllable', gloss: null },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'eed',
+    tricky_cue: 'Hyphenated term: Force- (with "e") + double "e" in Feeding.',
+    spellspeak_hint: 'FORCE-FEED-ing',
+  },
+  {
+    term: 'Jiu-jitsu',
+    word_class: 'opaque_proper_noun',
+    requires_capital: true,
+    chunks: [
+      { text: 'Jiu-', role: 'tricky_syllable', gloss: 'j-i-u before hyphen' },
+      { text: 'jit', role: 'syllable', gloss: null },
+      { text: 'su', role: 'syllable', gloss: null },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'jiu',
+    tricky_cue: 'Japanese martial art: J-i-u before the hyphen, then -jitsu.',
+    spellspeak_hint: 'joo-JIT-soo',
+  },
+  {
+    term: 'Barricade',
+    word_class: 'opaque_proper_noun',
+    chunks: [
+      { text: 'Bar', role: 'syllable', gloss: null },
+      { text: 'ri', role: 'tricky_syllable', gloss: 'double "r"' },
+      { text: 'cade', role: 'syllable', gloss: null },
+    ],
+    chunk_foils: [],
+    tricky_sub: 'rri',
+    tricky_cue: 'Double "r" after ba- and -cade at the end: bar-ri-cade.',
+    spellspeak_hint: 'BAR-ri-kade',
+  },
 ];
 
 export const CURATED_HISTORY_WORDS = Object.freeze(
@@ -1603,6 +1785,21 @@ const GENERIC_PHRASE_WORDS = new Set([
   'dark', 'red', 'black', 'white', 'cold', 'hot', 'home', 'front', 'civil', 'world',
   'iron', 'age', 'stone', 'bronze', 'power', 'right', 'rights', 'vote', 'land',
   'trade', 'state', 'court', 'church', 'house', 'city', 'town', 'time', 'way', 'system',
+  'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday',
+  'january', 'february', 'march', 'april', 'may', 'june', 'july', 'august',
+  'september', 'october', 'november', 'december',
+  'hunger', 'strike', 'canary', 'girls', 'boys', 'women', 'woman', 'night',
+  'winter', 'summer', 'spring', 'autumn', 'national', 'modern', 'early', 'middle',
+  'upper', 'lower', 'north', 'south', 'east', 'west', 'british', 'english',
+  'french', 'german', 'russian', 'american', 'chinese', 'indian', 'korean',
+  'hungarian', 'royal', 'party', 'board', 'group', 'order', 'police', 'prison',
+  'street', 'square', 'bridge', 'market', 'money', 'prices', 'worker', 'school',
+  'paper', 'letter', 'speech', 'blood', 'silver', 'cotton', 'sugar', 'bread',
+  'water', 'river', 'ocean', 'island', 'valley', 'border', 'yellow', 'green',
+  'golden', 'bloody', 'colour', 'color', 'ruling', 'freedom', 'campaign',
+  'agreement', 'landings', 'perimeter', 'reservoir', 'democratic', 'crisis',
+  'attack', 'battle', 'revolt', 'rising', 'little', 'people', 'public', 'local',
+  'common', 'general', 'special', 'united', 'union',
 ]);
 
 const PHONICS_GRAPHEMES = [
@@ -1614,19 +1811,39 @@ const PHONICS_GRAPHEMES = [
   'll', 'ss', 'rr', 'tt', 'cc', 'mm', 'nn', 'pp', 'ff', 'dd', 'gg', 'bb', 'zz',
 ];
 
-function splitIntoPhonicsChunks(word) {
+function splitIntoPhonicsChunks(word, minChunks = 3) {
   if (!word) return [word];
   if (word.includes('-')) {
     const parts = word.split('-').filter(Boolean);
     const out = [];
     parts.forEach((p, idx) => {
-      const sub = p.length >= 6 && parts.length < 3 ? splitIntoPhonicsChunks(p) : [p];
+      const sub =
+        p.length >= 6 && parts.length <= 2
+          ? splitWordIntoSyllables(p, 2)
+          : p.length >= 5 && parts.length <= 2
+            ? splitIntoPhonicsChunks(p, 2)
+            : [p];
       sub.forEach((s, sIdx) => {
         const isEndOfPart = sIdx === sub.length - 1 && idx < parts.length - 1;
         out.push(isEndOfPart ? `${s}-` : s);
       });
     });
-    if (out.join('') === word && out.length >= 3) return out;
+    const maxHyphenChunks = word.length >= 14 ? 6 : 5;
+    while (out.length > maxHyphenChunks) {
+      let bestIdx = -1;
+      let bestLen = Infinity;
+      for (let k = 0; k < out.length - 1; k++) {
+        if (out[k].endsWith('-')) continue;
+        const combinedLen = out[k].length + out[k + 1].length;
+        if (combinedLen < bestLen) {
+          bestLen = combinedLen;
+          bestIdx = k;
+        }
+      }
+      if (bestIdx < 0) break;
+      out.splice(bestIdx, 2, out[bestIdx] + out[bestIdx + 1]);
+    }
+    if (out.join('') === word && out.length >= minChunks) return out;
   }
 
   const tokens = [];
@@ -1649,6 +1866,31 @@ function splitIntoPhonicsChunks(word) {
     }
   }
 
+  // Coalesce isolated 1-letter shards (especially single consonants) before capping
+  const hasVowel = (s) => /[aeiouy]/i.test(s);
+  let mergeGuard = 0;
+  while (tokens.length > minChunks && mergeGuard++ < 32) {
+    const singleIdx = tokens.findIndex((t, idx) => {
+      if (t.length !== 1) return false;
+      if (!hasVowel(t)) return true;
+      return idx > 0 && tokens[idx - 1].length === 1 && !hasVowel(tokens[idx - 1]);
+    });
+    const targetIdx = singleIdx >= 0 ? singleIdx : tokens.findIndex((t) => t.length === 1);
+    if (targetIdx < 0) break;
+
+    if (targetIdx === 0) {
+      tokens.splice(0, 2, tokens[0] + tokens[1]);
+    } else if (targetIdx === tokens.length - 1) {
+      tokens.splice(targetIdx - 1, 2, tokens[targetIdx - 1] + tokens[targetIdx]);
+    } else if (!hasVowel(tokens[targetIdx]) && hasVowel(tokens[targetIdx + 1]) && tokens[targetIdx + 1].length <= 3) {
+      tokens.splice(targetIdx, 2, tokens[targetIdx] + tokens[targetIdx + 1]);
+    } else if (tokens[targetIdx - 1].length <= tokens[targetIdx + 1].length) {
+      tokens.splice(targetIdx - 1, 2, tokens[targetIdx - 1] + tokens[targetIdx]);
+    } else {
+      tokens.splice(targetIdx, 2, tokens[targetIdx] + tokens[targetIdx + 1]);
+    }
+  }
+
   // If still > 5 tokens, merge shortest adjacent pair cleanly without exceeding 5 chunks
   while (tokens.length > 5) {
     let bestIdx = 0;
@@ -1663,8 +1905,8 @@ function splitIntoPhonicsChunks(word) {
     tokens.splice(bestIdx, 2, tokens[bestIdx] + tokens[bestIdx + 1]);
   }
 
-  // Guarantee >= 3 chunks for 4+ letter words (splitting longest token only if strictly needed)
-  while (tokens.length < 3 && tokens.some((t) => t.length >= 2)) {
+  // Guarantee >= minChunks for multi-letter words (splitting longest token only if strictly needed)
+  while (tokens.length < minChunks && tokens.some((t) => t.length >= 2)) {
     let maxIdx = 0;
     for (let k = 1; k < tokens.length; k++) {
       if (tokens[k].length > tokens[maxIdx].length) maxIdx = k;
@@ -1678,19 +1920,19 @@ function splitIntoPhonicsChunks(word) {
   return tokens.join('') === word ? tokens : [word];
 }
 
-function splitWordIntoSyllables(word) {
-  if (!word || word.length <= 4) return splitIntoPhonicsChunks(word);
+function splitWordIntoSyllables(word, minChunks = 3) {
+  if (!word || word.length <= 4) return splitIntoPhonicsChunks(word, minChunks);
   if (word.includes('-')) {
     const parts = word.split('-').filter(Boolean);
     if (parts.length >= 3) {
       return parts.map((p, idx) => (idx < parts.length - 1 ? `${p}-` : p));
     }
-    return splitIntoPhonicsChunks(word);
+    return splitIntoPhonicsChunks(word, minChunks);
   }
   // Protect multi-letter consonant digraphs before heuristic vowel-syllable splitting
   const protectedWord = word.replace(/(ph|ch|sh|th|wh|qu|ck|gn|kn|wr)/gi, (m) => `\u0001${m}\u0002`);
   const rawMatch = protectedWord.match(/(?:\u0001[^\u0002]+\u0002|[^aeiouy\u0001\u0002])*[aeiouy]+(?:(?:\u0001[^\u0002]+\u0002|[^aeiouy\u0001\u0002])(?=[^aeiouy]))?/gi);
-  if (!rawMatch) return splitIntoPhonicsChunks(word);
+  if (!rawMatch) return splitIntoPhonicsChunks(word, minChunks);
   const chunks = rawMatch.map((c) => c.replace(/[\u0001\u0002]/g, ''));
   const joined = chunks.join('');
   if (joined.length < word.length) {
@@ -1706,10 +1948,22 @@ function splitWordIntoSyllables(word) {
       merged.push(ch);
     }
   }
-  if (merged.join('') !== word || merged.length < 3) {
-    return splitIntoPhonicsChunks(word);
+  if (merged.join('') !== word || merged.length < minChunks) {
+    return splitIntoPhonicsChunks(word, minChunks);
+  }
+  if (merged.length > 5) {
+    return splitIntoPhonicsChunks(word, minChunks);
   }
   return merged;
+}
+
+function scoreOrthographicDistinctiveness(word) {
+  let score = 0;
+  if (/^[A-Z]/.test(word)) score += 3;
+  if (/([a-z])\1/i.test(word)) score += 2;
+  if (/tion|sion|cion|ph|gh|kn|wr|qu|eau|ae|oe|cz|tz|sch/i.test(word)) score += 2;
+  if (word.includes('-')) score += 2;
+  return score * 100 + word.length;
 }
 
 function resolveTargetTermFromPhrase(candidate) {
@@ -1729,7 +1983,7 @@ function resolveTargetTermFromPhrase(candidate) {
 
   const nonGeneric = words
     .filter((w) => !GENERIC_PHRASE_WORDS.has(w.toLowerCase()) && w.length >= 6)
-    .sort((a, b) => b.length - a.length);
+    .sort((a, b) => scoreOrthographicDistinctiveness(b) - scoreOrthographicDistinctiveness(a));
 
   if (nonGeneric.length > 0) {
     const picked = nonGeneric[0];
@@ -1743,20 +1997,20 @@ function resolveTargetTermFromPhrase(candidate) {
 
 function detectMorphologicalChunks(term, providedSyllables = '') {
   if (term.includes('-')) {
-    const parts = splitIntoPhonicsChunks(term);
+    const parts = splitIntoPhonicsChunks(term, 3);
     return {
       word_class: /^[A-Z]/.test(term) ? 'opaque_proper_noun' : 'morphological',
-      chunks: parts.map((p) => ({ text: p, role: 'syllable', gloss: null })),
+      chunks: parts.slice(0, 6).map((p) => ({ text: p, role: 'syllable', gloss: null })),
       chunk_foils: [],
     };
   }
 
   const low = term.toLowerCase();
 
-  // Respect curated/unit syllable splits FIRST if they have >= 3 clean segments
+  // Respect curated/unit syllable splits FIRST if they have 3..6 clean segments
   if (providedSyllables) {
     const rawParts = providedSyllables.split(/[·•\-\/\s]+/).filter(Boolean);
-    if (rawParts.length >= 3 && rawParts.join('').toLowerCase() === low) {
+    if (rawParts.length >= 3 && rawParts.length <= 6 && rawParts.join('').toLowerCase() === low) {
       let cursor = 0;
       const aligned = rawParts.map((rp) => {
         const seg = term.slice(cursor, cursor + rp.length);
@@ -1802,9 +2056,10 @@ function detectMorphologicalChunks(term, providedSyllables = '') {
     const chunks = [];
     if (prefix) chunks.push({ text: prefix, role: 'prefix', gloss: prefixGloss });
     if (root) {
-      if (root.length > 5 || (!prefix && suffix) || (prefix && !suffix)) {
-        const subParts = splitIntoPhonicsChunks(root);
-        if (subParts.length >= 2 && chunks.length + subParts.length + (suffix ? 1 : 0) <= 5) {
+      const minRootChunks = Math.max(1, 3 - (prefix ? 1 : 0) - (suffix ? 1 : 0));
+      if (root.length >= 4 && (root.length > 5 || (!prefix && suffix) || (prefix && !suffix) || minRootChunks > 1)) {
+        const subParts = splitIntoPhonicsChunks(root, minRootChunks);
+        if (subParts.length >= minRootChunks && chunks.length + subParts.length + (suffix ? 1 : 0) <= 6) {
           subParts.forEach((sp, i) =>
             chunks.push({ text: sp, role: i === 0 ? 'root' : 'medial', gloss: null }),
           );
@@ -1822,7 +2077,7 @@ function detectMorphologicalChunks(term, providedSyllables = '') {
       (f) => SAFE_AFFIX_FOIL_SET.has(f) && !chunkTextSet.has(f.toLowerCase()),
     );
 
-    if (chunks.length >= 3 && chunks.map((c) => c.text).join('') === term) {
+    if (chunks.length >= 3 && chunks.length <= 6 && chunks.map((c) => c.text).join('') === term) {
       return {
         word_class: 'morphological',
         chunks,
@@ -1831,7 +2086,7 @@ function detectMorphologicalChunks(term, providedSyllables = '') {
     }
   }
 
-  const sylls = splitWordIntoSyllables(term);
+  const sylls = splitWordIntoSyllables(term, 3).slice(0, 6);
   const isProper = /^[A-Z]/.test(term);
   return {
     word_class: isProper ? 'opaque_proper_noun' : 'morphological',
@@ -2017,8 +2272,8 @@ export function validateSpellingWord(wordObj) {
   const { term, word_class, chunks, chunk_foils, tricky_span, context_cloze } = wordObj;
   if (!term || typeof term !== 'string') errors.push('Missing term string');
 
-  if (!Array.isArray(chunks) || chunks.length < 3) {
-    errors.push(`${term}: expected >= 3 phonics/morpheme chunks (found ${chunks?.length || 0})`);
+  if (!Array.isArray(chunks) || chunks.length < 3 || chunks.length > 6) {
+    errors.push(`${term}: expected 3..6 phonics/morpheme chunks (found ${chunks?.length || 0})`);
   } else {
     const joined = chunks.map((c) => c?.text || '').join('');
     if (joined.toLowerCase() !== String(term || '').toLowerCase()) {
@@ -2073,14 +2328,18 @@ export function detectCohortKeyStage(unitId = '') {
     'medieval_england',
     'monarchy_religion_power',
     'first_british_empire',
+    'age_of_revolutions',
     'industrialisation_and_empire',
     'second_british_empire',
     'australia',
     'great_war',
     'great_war_part2',
+    'interwar_ww2',
+    'medieval_world_connected',
     'the_shoah',
-    'cold_war',
     'post_war_britain',
+    'us_civil_rights',
+    'cold_war',
   ]);
   if (ks3Ids.has(low)) return 'KS3';
   return 'GCSE';

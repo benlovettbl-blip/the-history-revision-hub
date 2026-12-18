@@ -182,6 +182,72 @@
       "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/espionage_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/espionage_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/post_war_britain/espionage_def.mp3"
+    },
+    "disobedience": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/disobedience_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/disobedience_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/disobedience_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/disobedience_def.mp3"
+    },
+    "welfare": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/welfare_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/welfare_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/welfare_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/welfare_def.mp3"
+    },
+    "beveridge": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/beveridge_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/beveridge_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/beveridge_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/beveridge_def.mp3"
+    },
+    "healthcare": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/healthcare_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/healthcare_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/healthcare_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/healthcare_def.mp3"
+    },
+    "security": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/security_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/security_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/security_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/security_def.mp3"
+    },
+    "action": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/action_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/action_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/action_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/action_def.mp3"
+    },
+    "defence": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/defence_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/defence_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/defence_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/defence_def.mp3"
+    },
+    "fallout": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/fallout_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/fallout_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/fallout_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/fallout_def.mp3"
+    },
+    "decriminalisation": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/decriminalisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/decriminalisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/decriminalisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/decriminalisation_def.mp3"
+    },
+    "flying": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/flying_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/flying_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/flying_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/flying_def.mp3"
+    },
+    "solidarity": {
+      "word_url": "/audio/arcade/lexicon_forge/post_war_britain/solidarity_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/post_war_britain/solidarity_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/post_war_britain/solidarity_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/post_war_britain/solidarity_def.mp3"
     }
   }
 }

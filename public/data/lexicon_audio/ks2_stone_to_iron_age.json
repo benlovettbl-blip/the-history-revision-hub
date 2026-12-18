@@ -1,7 +1,7 @@
 {
   "unitId": "ks2_stone_to_iron_age",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 30,
+  "generatedCount": 28,
   "terms": {
     "prehistory": {
       "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/prehistory_word.mp3",
@@ -182,6 +182,24 @@
       "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/torc_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/torc_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/torc_def.mp3"
+    },
+    "barrow": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/barrow_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/barrow_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/barrow_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/barrow_def.mp3"
+    },
+    "sewn-plank": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/sewn_plank_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/sewn_plank_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/sewn_plank_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/sewn_plank_def.mp3"
+    },
+    "rotary": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/rotary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/rotary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/rotary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_stone_to_iron_age/rotary_def.mp3"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "unitId": "aqa_germany",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 95,
+  "generatedCount": 52,
   "terms": {
     "kaiser": {
       "word_url": "/audio/arcade/lexicon_forge/aqa_germany/kaiser_word.mp3",
@@ -584,6 +584,168 @@
       "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/july_bomb_plot_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/july_bomb_plot_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/aqa_germany/july_bomb_plot_def.mp3"
+    },
+    "prussian": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/prussian_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/prussian_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/prussian_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/prussian_def.mp3"
+    },
+    "weariness": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/weariness_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/weariness_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/weariness_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/weariness_def.mp3"
+    },
+    "mutiny": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/mutiny_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/mutiny_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/mutiny_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/mutiny_def.mp3"
+    },
+    "criminals": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/criminals_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/criminals_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/criminals_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/criminals_def.mp3"
+    },
+    "weimar": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/weimar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/weimar_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/weimar_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/weimar_def.mp3"
+    },
+    "spartacist": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/spartacist_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/spartacist_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/spartacist_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/spartacist_def.mp3"
+    },
+    "locarno": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/locarno_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/locarno_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/locarno_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/locarno_def.mp3"
+    },
+    "kellogg-briand": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/kellogg_briand_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/kellogg_briand_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/kellogg_briand_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/kellogg_briand_def.mp3"
+    },
+    "depression": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/depression_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/depression_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/depression_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/depression_def.mp3"
+    },
+    "failures": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/failures_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/failures_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/failures_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/failures_def.mp3"
+    },
+    "unemployment": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/unemployment_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/unemployment_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/unemployment_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/unemployment_def.mp3"
+    },
+    "chancellor": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/chancellor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/chancellor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/chancellor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/chancellor_def.mp3"
+    },
+    "presidential": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/presidential_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/presidential_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/presidential_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/presidential_def.mp3"
+    },
+    "political": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/political_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/political_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/political_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/political_def.mp3"
+    },
+    "goebbels": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/goebbels_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/goebbels_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/goebbels_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/goebbels_def.mp3"
+    },
+    "electoral": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/electoral_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/electoral_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/electoral_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/electoral_def.mp3"
+    },
+    "backstairs": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/backstairs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/backstairs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/backstairs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/backstairs_def.mp3"
+    },
+    "enabling": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/enabling_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/enabling_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/enabling_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/enabling_def.mp3"
+    },
+    "one-party": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/one_party_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/one_party_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/one_party_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/one_party_def.mp3"
+    },
+    "four-year": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/four_year_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/four_year_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/four_year_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/four_year_def.mp3"
+    },
+    "marriage": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/marriage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/marriage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/marriage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/marriage_def.mp3"
+    },
+    "curriculum": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/curriculum_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/curriculum_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/curriculum_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/curriculum_def.mp3"
+    },
+    "hitler": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/hitler_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/hitler_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/hitler_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/hitler_def.mp3"
+    },
+    "confessional": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/confessional_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/confessional_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/confessional_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/confessional_def.mp3"
+    },
+    "nuremberg": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/nuremberg_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/nuremberg_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/nuremberg_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/nuremberg_def.mp3"
+    },
+    "wannsee": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/wannsee_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/wannsee_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/wannsee_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/wannsee_def.mp3"
+    },
+    "edelweiss": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_germany/edelweiss_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_germany/edelweiss_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_germany/edelweiss_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_germany/edelweiss_def.mp3"
     }
   }
 }

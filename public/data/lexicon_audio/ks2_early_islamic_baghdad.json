@@ -1,7 +1,7 @@
 {
   "unitId": "ks2_early_islamic_baghdad",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 30,
+  "generatedCount": 29,
   "terms": {
     "caliph": {
       "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/caliph_word.mp3",
@@ -182,6 +182,24 @@
       "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/legacy_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/legacy_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/legacy_def.mp3"
+    },
+    "madinat": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/madinat_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/madinat_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/madinat_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/madinat_def.mp3"
+    },
+    "translation": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/translation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/translation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/translation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/translation_def.mp3"
+    },
+    "obscura": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/obscura_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/obscura_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/obscura_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_early_islamic_baghdad/obscura_def.mp3"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "unitId": "ks2_anglo_saxons_vikings",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 30,
+  "generatedCount": 26,
   "terms": {
     "migration": {
       "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/migration_word.mp3",
@@ -182,6 +182,18 @@
       "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/conquest_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/conquest_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/conquest_def.mp3"
+    },
+    "shallow": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/shallow_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/shallow_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/shallow_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/shallow_def.mp3"
+    },
+    "shield": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/shield_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/shield_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/shield_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_anglo_saxons_vikings/shield_def.mp3"
     }
   }
 }

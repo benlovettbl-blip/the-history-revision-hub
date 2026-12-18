@@ -1,7 +1,7 @@
 {
   "unitId": "ks2_ancient_egypt",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 30,
+  "generatedCount": 29,
   "terms": {
     "civilisation": {
       "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/civilisation_word.mp3",
@@ -182,6 +182,24 @@
       "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/dynasty_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/dynasty_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/dynasty_def.mp3"
+    },
+    "canopic": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/canopic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/canopic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/canopic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/canopic_def.mp3"
+    },
+    "kingdom": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/kingdom_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/kingdom_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/kingdom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/kingdom_def.mp3"
+    },
+    "treaty": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/treaty_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/treaty_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/treaty_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_ancient_egypt/treaty_def.mp3"
     }
   }
 }

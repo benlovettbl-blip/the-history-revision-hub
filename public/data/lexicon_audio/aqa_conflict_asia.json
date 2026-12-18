@@ -1,0 +1,307 @@
+{
+  "unitId": "aqa_conflict_asia",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 50,
+  "terms": {
+    "syngman": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/syngman_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/syngman_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/syngman_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/syngman_def.mp3"
+    },
+    "containment": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/containment_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/containment_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/containment_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/containment_def.mp3"
+    },
+    "domino": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/domino_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/domino_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/domino_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/domino_def.mp3"
+    },
+    "pyongyang": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/pyongyang_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/pyongyang_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/pyongyang_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/pyongyang_def.mp3"
+    },
+    "seoul": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/seoul_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/seoul_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/seoul_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/seoul_def.mp3"
+    },
+    "boycott": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/boycott_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/boycott_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/boycott_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/boycott_def.mp3"
+    },
+    "macarthur": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/macarthur_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/macarthur_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/macarthur_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/macarthur_def.mp3"
+    },
+    "inchon": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/inchon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/inchon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/inchon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/inchon_def.mp3"
+    },
+    "rollback": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/rollback_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/rollback_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/rollback_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/rollback_def.mp3"
+    },
+    "dehuai": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/dehuai_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/dehuai_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/dehuai_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/dehuai_def.mp3"
+    },
+    "chosin": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/chosin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/chosin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/chosin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/chosin_def.mp3"
+    },
+    "limited": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/limited_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/limited_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/limited_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/limited_def.mp3"
+    },
+    "manchuria": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/manchuria_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/manchuria_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/manchuria_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/manchuria_def.mp3"
+    },
+    "supremacy": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/supremacy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/supremacy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/supremacy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/supremacy_def.mp3"
+    },
+    "atomic": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/atomic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/atomic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/atomic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/atomic_def.mp3"
+    },
+    "stalemate": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/stalemate_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/stalemate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/stalemate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/stalemate_def.mp3"
+    },
+    "panmunjom": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/panmunjom_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/panmunjom_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/panmunjom_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/panmunjom_def.mp3"
+    },
+    "voluntary": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/voluntary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/voluntary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/voluntary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/voluntary_def.mp3"
+    },
+    "joseph": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/joseph_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/joseph_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/joseph_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/joseph_def.mp3"
+    },
+    "armistice": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/armistice_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/armistice_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/armistice_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/armistice_def.mp3"
+    },
+    "demilitarised": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/demilitarised_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/demilitarised_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/demilitarised_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/demilitarised_def.mp3"
+    },
+    "accords": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/accords_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/accords_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/accords_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/accords_def.mp3"
+    },
+    "vietcong": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/vietcong_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/vietcong_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/vietcong_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/vietcong_def.mp3"
+    },
+    "advisers": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/advisers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/advisers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/advisers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/advisers_def.mp3"
+    },
+    "buddhist": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/buddhist_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/buddhist_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/buddhist_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/buddhist_def.mp3"
+    },
+    "guerrilla": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/guerrilla_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/guerrilla_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/guerrilla_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/guerrilla_def.mp3"
+    },
+    "napalm": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/napalm_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/napalm_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/napalm_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/napalm_def.mp3"
+    },
+    "orange": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/orange_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/orange_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/orange_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/orange_def.mp3"
+    },
+    "offensive": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/offensive_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/offensive_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/offensive_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/offensive_def.mp3"
+    },
+    "credibility": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/credibility_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/credibility_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/credibility_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/credibility_def.mp3"
+    },
+    "cronkite": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/cronkite_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/cronkite_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/cronkite_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/cronkite_def.mp3"
+    },
+    "william": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/william_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/william_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/william_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/william_def.mp3"
+    },
+    "thompson": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/thompson_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/thompson_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/thompson_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/thompson_def.mp3"
+    },
+    "seymour": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/seymour_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/seymour_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/seymour_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/seymour_def.mp3"
+    },
+    "vietnamisation": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/vietnamisation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/vietnamisation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/vietnamisation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/vietnamisation_def.mp3"
+    },
+    "operation": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/operation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/operation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/operation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/operation_def.mp3"
+    },
+    "cambodia": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/cambodia_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/cambodia_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/cambodia_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/cambodia_def.mp3"
+    },
+    "madman": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/madman_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/madman_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/madman_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/madman_def.mp3"
+    },
+    "living-room": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/living_room_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/living_room_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/living_room_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/living_room_def.mp3"
+    },
+    "fulbright": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/fulbright_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/fulbright_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/fulbright_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/fulbright_def.mp3"
+    },
+    "inequality": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/inequality_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/inequality_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/inequality_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/inequality_def.mp3"
+    },
+    "muhammad": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/muhammad_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/muhammad_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/muhammad_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/muhammad_def.mp3"
+    },
+    "pentagon": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/pentagon_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/pentagon_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/pentagon_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/pentagon_def.mp3"
+    },
+    "ellsberg": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/ellsberg_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/ellsberg_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/ellsberg_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/ellsberg_def.mp3"
+    },
+    "majority": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/majority_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/majority_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/majority_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/majority_def.mp3"
+    },
+    "watergate": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/watergate_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/watergate_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/watergate_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/watergate_def.mp3"
+    },
+    "nationalist": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/nationalist_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/nationalist_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/nationalist_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/nationalist_def.mp3"
+    },
+    "attrition": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/attrition_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/attrition_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/attrition_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/attrition_def.mp3"
+    },
+    "desertion": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/desertion_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/desertion_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/desertion_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/desertion_def.mp3"
+    },
+    "syndrome": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/syndrome_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/syndrome_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/syndrome_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_conflict_asia/syndrome_def.mp3"
+    }
+  }
+}

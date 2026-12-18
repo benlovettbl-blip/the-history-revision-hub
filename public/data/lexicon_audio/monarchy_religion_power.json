@@ -1,7 +1,7 @@
 {
   "unitId": "monarchy_religion_power",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 48,
+  "generatedCount": 41,
   "terms": {
     "reformation": {
       "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/reformation_word.mp3",
@@ -290,6 +290,30 @@
       "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/veto_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/veto_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/veto_def.mp3"
+    },
+    "governor": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/governor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/governor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/governor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/governor_def.mp3"
+    },
+    "divine": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/divine_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/divine_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/divine_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/divine_def.mp3"
+    },
+    "personal": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/personal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/personal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/personal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/personal_def.mp3"
+    },
+    "constitutional": {
+      "word_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/constitutional_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/constitutional_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/constitutional_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/monarchy_religion_power/constitutional_def.mp3"
     }
   }
 }

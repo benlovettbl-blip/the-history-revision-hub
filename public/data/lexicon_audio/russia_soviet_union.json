@@ -1,7 +1,7 @@
 {
   "unitId": "russia_soviet_union",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 100,
+  "generatedCount": 75,
   "terms": {
     "autocracy": {
       "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/autocracy_word.mp3",
@@ -602,6 +602,198 @@
       "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/koreans_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/koreans_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/koreans_def.mp3"
+    },
+    "garrison": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/garrison_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/garrison_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/garrison_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/garrison_def.mp3"
+    },
+    "provisional": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/provisional_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/provisional_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/provisional_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/provisional_def.mp3"
+    },
+    "alexander": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/alexander_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/alexander_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/alexander_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/alexander_def.mp3"
+    },
+    "offensive": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/offensive_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/offensive_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/offensive_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/offensive_def.mp3"
+    },
+    "kornilov": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/kornilov_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/kornilov_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/kornilov_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/kornilov_def.mp3"
+    },
+    "theses": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/theses_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/theses_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/theses_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/theses_def.mp3"
+    },
+    "trotsky": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/trotsky_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/trotsky_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/trotsky_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/trotsky_def.mp3"
+    },
+    "assembly": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/assembly_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/assembly_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/assembly_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/assembly_def.mp3"
+    },
+    "intervention": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/intervention_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/intervention_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/intervention_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/intervention_def.mp3"
+    },
+    "commissar": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/commissar_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/commissar_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/commissar_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/commissar_def.mp3"
+    },
+    "terror": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/terror_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/terror_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/terror_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/terror_def.mp3"
+    },
+    "communism": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/communism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/communism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/communism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/communism_def.mp3"
+    },
+    "kronstadt": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/kronstadt_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/kronstadt_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/kronstadt_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/kronstadt_def.mp3"
+    },
+    "scissors": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/scissors_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/scissors_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/scissors_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/scissors_def.mp3"
+    },
+    "changes": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/changes_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/changes_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/changes_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/changes_def.mp3"
+    },
+    "secretary": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/secretary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/secretary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/secretary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/secretary_def.mp3"
+    },
+    "opposition": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/opposition_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/opposition_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/opposition_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/opposition_def.mp3"
+    },
+    "trials": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/trials_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/trials_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/trials_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/trials_def.mp3"
+    },
+    "labour": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/labour_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/labour_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/labour_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/labour_def.mp3"
+    },
+    "official": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/official_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/official_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/official_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/official_def.mp3"
+    },
+    "socialist": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/socialist_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/socialist_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/socialist_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/socialist_def.mp3"
+    },
+    "pioneers": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/pioneers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/pioneers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/pioneers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/pioneers_def.mp3"
+    },
+    "morozov": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/morozov_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/morozov_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/morozov_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/morozov_def.mp3"
+    },
+    "course": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/course_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/course_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/course_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/course_def.mp3"
+    },
+    "rewriting": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/rewriting_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/rewriting_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/rewriting_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/rewriting_def.mp3"
+    },
+    "five-year": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/five_year_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/five_year_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/five_year_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/five_year_def.mp3"
+    },
+    "stakhanovite": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/stakhanovite_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/stakhanovite_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/stakhanovite_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/stakhanovite_def.mp3"
+    },
+    "conditions": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/conditions_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/conditions_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/conditions_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/conditions_def.mp3"
+    },
+    "social": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/social_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/social_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/social_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/social_def.mp3"
+    },
+    "passport": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/passport_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/passport_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/passport_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/passport_def.mp3"
+    },
+    "family": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/family_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/family_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/family_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/family_def.mp3"
+    },
+    "double": {
+      "word_url": "/audio/arcade/lexicon_forge/russia_soviet_union/double_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/russia_soviet_union/double_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/russia_soviet_union/double_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/russia_soviet_union/double_def.mp3"
     }
   }
 }

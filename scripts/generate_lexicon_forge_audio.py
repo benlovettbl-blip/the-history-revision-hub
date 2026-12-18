@@ -13,6 +13,7 @@ import asyncio
 import hashlib
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 import edge_tts
@@ -199,6 +200,53 @@ PRONUNCIATION_MAP = {
     "Tipi": "Tee-pee",
     "Paha Sapa": "Pah-hah Sah-pah",
     "Wounded Knee": "Woon-ded Knee",
+    # Age of Revolutions, Interwar, Medieval World, Mao's China, Conflict in Asia & Migration
+    "Estates-General": "Es-tates Gen-er-al",
+    "Sans-culottes": "Sahn kyoo-lot",
+    "Bastille": "Bas-teel",
+    "Guillotine": "Gill-uh-teen",
+    "Jacobin": "Jak-uh-bin",
+    "Robespierre": "Rohbz-pyair",
+    "Toussaint": "Too-sahn",
+    "Guerrilla": "Geh-ril-uh",
+    "Peterloo": "Pee-ter-loo",
+    "Pankhurst": "Pank-hurst",
+    "Jiu-jitsu": "Joo jit-soo",
+    "Suffragette": "Suf-ruh-jet",
+    "Suffragist": "Suf-ruh-jist",
+    "Anschluss": "Ahn-shluss",
+    "Sudetenland": "Soo-day-ten-land",
+    "Blitzkrieg": "Blits-kreeg",
+    "Appeasement": "Uh-peez-ment",
+    "Al-Andalus": "Al An-dah-loos",
+    "Dar al-Islam": "Dar al Iz-lahm",
+    "Astrolabe": "As-truh-layb",
+    "Genizah": "Geh-nee-zah",
+    "Caravanserai": "Kar-uh-van-seh-rye",
+    "Pax Mongolica": "Paks Mon-gol-ih-kah",
+    "Paiza": "Pie-zah",
+    "Celadon": "Sel-uh-don",
+    "Timbuktu": "Tim-buk-too",
+    "Mansa Musa": "Mahn-sah Moo-sah",
+    "Guomindang": "Gwoh-min-dang",
+    "Kuomintang": "Kwoh-min-tang",
+    "Politburo": "Pol-it-byoor-oh",
+    "Danwei": "Dahn-way",
+    "Hukou": "Hoo-koh",
+    "Qingshan": "Ching-shahn",
+    "Pyongyang": "Pyung-yang",
+    "Seoul": "Sohl",
+    "Inchon": "In-chon",
+    "MacArthur": "Mak-Ar-thur",
+    "Syngman Rhee": "Sing-man Ree",
+    "Peng Dehuai": "Pung Duh-hwy",
+    "Dien Bien Phu": "Dyen Byen Foo",
+    "Viet Minh": "Vyet Min",
+    "Viet Cong": "Vyet Kong",
+    "Jorvik": "Yor-vik",
+    "Danegeld": "Dayn-geld",
+    "Angevin": "An-juh-vin",
+    "Motte-and-bailey": "Mot and bay-lee",
 }
 
 # Sort longest keys first so multi-word phrases replace before single words
@@ -306,40 +354,51 @@ async def synth_one(
     return False
 
 
+def export_js_pool_terms(unit_id: str) -> list[dict]:
+    exporter = ROOT / "scripts" / "export_lexicon_forge_terms.mjs"
+    proc = subprocess.run(
+        ["node", str(exporter), unit_id],
+        cwd=str(ROOT),
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        check=True,
+    )
+    return json.loads(proc.stdout)
+
+
 async def generate_unit(unit_id: str, voice: str, concurrency: int, force: bool) -> None:
     unit_path = DATA_DIR / f"{unit_id}.json"
     if not unit_path.exists():
         raise FileNotFoundError(f"Unit JSON not found: {unit_path}")
 
-    unit_data = json.loads(unit_path.read_text(encoding="utf-8"))
     out_dir = AUDIO_BASE / unit_id
     out_dir.mkdir(parents=True, exist_ok=True)
     MANIFEST_DIR.mkdir(parents=True, exist_ok=True)
 
+    resolved_items = export_js_pool_terms(unit_id)
     seen = set()
     entries = []
-    for lesson in unit_data.get("lessons") or []:
-        for v in lesson.get("vocab") or []:
-            raw_term = strip_clean_text(v.get("term") or v.get("word") or "")
-            if not raw_term:
-                continue
-            low = raw_term.lower()
-            if low in seen:
-                continue
-            seen.add(low)
-            core_term = re.sub(r"\s*\([^)]*\)", "", raw_term).strip()
-            definition = strip_clean_text(v.get("definition") or v.get("def") or "")
-            sentence = find_context_sentence(lesson, raw_term)
-            entries.append(
-                {
-                    "term": raw_term,
-                    "low": low,
-                    "core_low": core_term.lower() if core_term else low,
-                    "slug": slugify_term(raw_term),
-                    "sentence": sentence,
-                    "definition": definition,
-                }
-            )
+    for item in resolved_items:
+        raw_term = strip_clean_text(item.get("term") or "")
+        if not raw_term:
+            continue
+        low = raw_term.lower()
+        if low in seen:
+            continue
+        seen.add(low)
+        sentence = strip_clean_text(item.get("sentence") or "")
+        definition = strip_clean_text(item.get("definition") or "")
+        entries.append(
+            {
+                "term": raw_term,
+                "low": low,
+                "core_low": low,
+                "slug": slugify_term(raw_term),
+                "sentence": sentence or f"In this topic, historians use the key term {raw_term}.",
+                "definition": definition or f"Key historical term: {raw_term}.",
+            }
+        )
 
     print(f"[Lexicon Forge Audio] Unit: {unit_id} | Terms: {len(entries)} | Voice: {voice}")
     sem = asyncio.Semaphore(concurrency)
@@ -359,16 +418,23 @@ async def generate_unit(unit_id: str, voice: str, concurrency: int, force: bool)
         tasks.append(synth_one(sem, e["term"], slow_file, voice, "-32%", force))
         job_meta.append((e, "slow_url", slow_file))
 
-        if e["sentence"]:
-            tasks.append(synth_one(sem, e["sentence"], sent_file, voice, "-4%", force))
-            job_meta.append((e, "sentence_url", sent_file))
+        tasks.append(synth_one(sem, e["sentence"], sent_file, voice, "-4%", force))
+        job_meta.append((e, "sentence_url", sent_file))
 
-        if e["definition"]:
-            tasks.append(synth_one(sem, e["definition"], def_file, voice, "-4%", force))
-            job_meta.append((e, "def_url", def_file))
+        tasks.append(synth_one(sem, e["definition"], def_file, voice, "-4%", force))
+        job_meta.append((e, "def_url", def_file))
 
     results = await asyncio.gather(*tasks)
+    manifest_path = MANIFEST_DIR / f"{unit_id}.json"
     manifest_terms = {}
+    if manifest_path.exists():
+        try:
+            existing = json.loads(manifest_path.read_text(encoding="utf-8"))
+            if isinstance(existing.get("terms"), dict):
+                manifest_terms = existing["terms"]
+        except Exception:
+            manifest_terms = {}
+
     ok_count = 0
     for (entry, key, file_path), ok in zip(job_meta, results):
         if ok:
@@ -376,9 +442,6 @@ async def generate_unit(unit_id: str, voice: str, concurrency: int, force: bool)
             rel_url = f"/audio/arcade/lexicon_forge/{unit_id}/{file_path.name}"
             bucket = manifest_terms.setdefault(entry["low"], {})
             bucket[key] = rel_url
-            if entry["core_low"] and entry["core_low"] != entry["low"]:
-                alias_bucket = manifest_terms.setdefault(entry["core_low"], {})
-                alias_bucket.setdefault(key, rel_url)
 
     manifest = {
         "unitId": unit_id,
@@ -386,7 +449,6 @@ async def generate_unit(unit_id: str, voice: str, concurrency: int, force: bool)
         "generatedCount": len(entries),
         "terms": manifest_terms,
     }
-    manifest_path = MANIFEST_DIR / f"{unit_id}.json"
     manifest_path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     total_bytes = sum(f.stat().st_size for f in out_dir.glob("*.mp3"))

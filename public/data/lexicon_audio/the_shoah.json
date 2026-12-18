@@ -1,7 +1,7 @@
 {
   "unitId": "the_shoah",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 35,
+  "generatedCount": 27,
   "terms": {
     "shtetl": {
       "word_url": "/audio/arcade/lexicon_forge/the_shoah/shtetl_word.mp3",
@@ -46,10 +46,10 @@
       "def_url": "/audio/arcade/lexicon_forge/the_shoah/kristallnacht_november_pogrom_def.mp3"
     },
     "kristallnacht": {
-      "word_url": "/audio/arcade/lexicon_forge/the_shoah/kristallnacht_november_pogrom_word.mp3",
-      "slow_url": "/audio/arcade/lexicon_forge/the_shoah/kristallnacht_november_pogrom_slow.mp3",
-      "sentence_url": "/audio/arcade/lexicon_forge/the_shoah/kristallnacht_november_pogrom_sent.mp3",
-      "def_url": "/audio/arcade/lexicon_forge/the_shoah/kristallnacht_november_pogrom_def.mp3"
+      "word_url": "/audio/arcade/lexicon_forge/the_shoah/kristallnacht_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/the_shoah/kristallnacht_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/the_shoah/kristallnacht_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/the_shoah/kristallnacht_def.mp3"
     },
     "social death": {
       "word_url": "/audio/arcade/lexicon_forge/the_shoah/social_death_word.mp3",
@@ -230,6 +230,90 @@
       "slow_url": "/audio/arcade/lexicon_forge/the_shoah/windermere_children_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/the_shoah/windermere_children_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/the_shoah/windermere_children_def.mp3"
+    },
+    "sephardic": {
+      "word_url": "/audio/arcade/lexicon_forge/the_shoah/sephardic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/the_shoah/sephardic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/the_shoah/sephardic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/the_shoah/sephardic_def.mp3"
+    },
+    "antisemitism": {
+      "word_url": "/audio/arcade/lexicon_forge/the_shoah/antisemitism_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/the_shoah/antisemitism_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/the_shoah/antisemitism_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/the_shoah/antisemitism_def.mp3"
+    },
+    "nuremberg": {
+      "word_url": "/audio/arcade/lexicon_forge/the_shoah/nuremberg_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/the_shoah/nuremberg_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/the_shoah/nuremberg_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/the_shoah/nuremberg_def.mp3"
+    },
+    "social": {
+      "word_url": "/audio/arcade/lexicon_forge/the_shoah/social_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/the_shoah/social_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/the_shoah/social_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/the_shoah/social_def.mp3"
+    },
+    "conference": {
+      "word_url": "/audio/arcade/lexicon_forge/the_shoah/conference_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/the_shoah/conference_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/the_shoah/conference_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/the_shoah/conference_def.mp3"
+    },
+    "shabbat": {
+      "word_url": "/audio/arcade/lexicon_forge/the_shoah/shabbat_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/the_shoah/shabbat_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/the_shoah/shabbat_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/the_shoah/shabbat_def.mp3"
+    },
+    "resistance": {
+      "word_url": "/audio/arcade/lexicon_forge/the_shoah/resistance_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/the_shoah/resistance_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/the_shoah/resistance_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/the_shoah/resistance_def.mp3"
+    },
+    "barbarossa": {
+      "word_url": "/audio/arcade/lexicon_forge/the_shoah/barbarossa_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/the_shoah/barbarossa_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/the_shoah/barbarossa_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/the_shoah/barbarossa_def.mp3"
+    },
+    "wannsee": {
+      "word_url": "/audio/arcade/lexicon_forge/the_shoah/wannsee_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/the_shoah/wannsee_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/the_shoah/wannsee_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/the_shoah/wannsee_def.mp3"
+    },
+    "operation": {
+      "word_url": "/audio/arcade/lexicon_forge/the_shoah/operation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/the_shoah/operation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/the_shoah/operation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/the_shoah/operation_def.mp3"
+    },
+    "extermination": {
+      "word_url": "/audio/arcade/lexicon_forge/the_shoah/extermination_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/the_shoah/extermination_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/the_shoah/extermination_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/the_shoah/extermination_def.mp3"
+    },
+    "karski": {
+      "word_url": "/audio/arcade/lexicon_forge/the_shoah/karski_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/the_shoah/karski_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/the_shoah/karski_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/the_shoah/karski_def.mp3"
+    },
+    "marches": {
+      "word_url": "/audio/arcade/lexicon_forge/the_shoah/marches_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/the_shoah/marches_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/the_shoah/marches_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/the_shoah/marches_def.mp3"
+    },
+    "windermere": {
+      "word_url": "/audio/arcade/lexicon_forge/the_shoah/windermere_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/the_shoah/windermere_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/the_shoah/windermere_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/the_shoah/windermere_def.mp3"
     }
   }
 }

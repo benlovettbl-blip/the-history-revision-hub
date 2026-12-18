@@ -1,7 +1,7 @@
 {
   "unitId": "water_and_sanitation",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 42,
+  "generatedCount": 32,
   "terms": {
     "aqueduct": {
       "word_url": "/audio/arcade/lexicon_forge/water_and_sanitation/aqueduct_word.mp3",
@@ -254,6 +254,54 @@
       "slow_url": "/audio/arcade/lexicon_forge/water_and_sanitation/sanitation_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/water_and_sanitation/sanitation_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/water_and_sanitation/sanitation_def.mp3"
+    },
+    "farmer": {
+      "word_url": "/audio/arcade/lexicon_forge/water_and_sanitation/farmer_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/water_and_sanitation/farmer_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/water_and_sanitation/farmer_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/water_and_sanitation/farmer_def.mp3"
+    },
+    "settling": {
+      "word_url": "/audio/arcade/lexicon_forge/water_and_sanitation/settling_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/water_and_sanitation/settling_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/water_and_sanitation/settling_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/water_and_sanitation/settling_def.mp3"
+    },
+    "closet": {
+      "word_url": "/audio/arcade/lexicon_forge/water_and_sanitation/closet_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/water_and_sanitation/closet_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/water_and_sanitation/closet_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/water_and_sanitation/closet_def.mp3"
+    },
+    "samuel": {
+      "word_url": "/audio/arcade/lexicon_forge/water_and_sanitation/samuel_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/water_and_sanitation/samuel_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/water_and_sanitation/samuel_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/water_and_sanitation/samuel_def.mp3"
+    },
+    "intercepting": {
+      "word_url": "/audio/arcade/lexicon_forge/water_and_sanitation/intercepting_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/water_and_sanitation/intercepting_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/water_and_sanitation/intercepting_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/water_and_sanitation/intercepting_def.mp3"
+    },
+    "engineering": {
+      "word_url": "/audio/arcade/lexicon_forge/water_and_sanitation/engineering_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/water_and_sanitation/engineering_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/water_and_sanitation/engineering_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/water_and_sanitation/engineering_def.mp3"
+    },
+    "theory": {
+      "word_url": "/audio/arcade/lexicon_forge/water_and_sanitation/theory_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/water_and_sanitation/theory_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/water_and_sanitation/theory_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/water_and_sanitation/theory_def.mp3"
+    },
+    "generation": {
+      "word_url": "/audio/arcade/lexicon_forge/water_and_sanitation/generation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/water_and_sanitation/generation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/water_and_sanitation/generation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/water_and_sanitation/generation_def.mp3"
     }
   }
 }

@@ -1397,7 +1397,10 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
       ? { name: 'Step 1b · Lock the Tricky Bit' }
       : STAGE_META[effectiveStage];
     const isSolved = Boolean(successBanner);
-    const hasDuplicateDefCloze = w.context_cloze.startsWith('Key term: _____') || w.context_cloze.startsWith('In History, _____');
+    const hasDuplicateDefCloze =
+      w.context_cloze.startsWith('Key term: _____') ||
+      w.context_cloze.startsWith('Key term (') ||
+      w.context_cloze.startsWith('In History, _____');
 
     return `
       <main class="lf-card" aria-label="Active spelling card">

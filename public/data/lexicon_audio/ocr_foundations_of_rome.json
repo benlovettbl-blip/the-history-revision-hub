@@ -1,7 +1,7 @@
 {
   "unitId": "ocr_foundations_of_rome",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 83,
+  "generatedCount": 66,
   "terms": {
     "aeneas": {
       "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/aeneas_word.mp3",
@@ -58,10 +58,10 @@
       "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/patres_patricians_def.mp3"
     },
     "patres": {
-      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/patres_patricians_word.mp3",
-      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/patres_patricians_slow.mp3",
-      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/patres_patricians_sent.mp3",
-      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/patres_patricians_def.mp3"
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/patres_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/patres_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/patres_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/patres_def.mp3"
     },
     "lictors": {
       "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/lictors_word.mp3",
@@ -130,10 +130,10 @@
       "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/fetiales_fetial_priests_def.mp3"
     },
     "fetiales": {
-      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/fetiales_fetial_priests_word.mp3",
-      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/fetiales_fetial_priests_slow.mp3",
-      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/fetiales_fetial_priests_sent.mp3",
-      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/fetiales_fetial_priests_def.mp3"
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/fetiales_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/fetiales_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/fetiales_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/fetiales_def.mp3"
     },
     "pons sublicius": {
       "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/pons_sublicius_word.mp3",
@@ -220,10 +220,10 @@
       "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/agger_servian_wall_def.mp3"
     },
     "agger": {
-      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/agger_servian_wall_word.mp3",
-      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/agger_servian_wall_slow.mp3",
-      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/agger_servian_wall_sent.mp3",
-      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/agger_servian_wall_def.mp3"
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/agger_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/agger_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/agger_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/agger_def.mp3"
     },
     "temple of diana": {
       "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/temple_of_diana_word.mp3",
@@ -238,10 +238,10 @@
       "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/mastarna_macstrna_def.mp3"
     },
     "mastarna": {
-      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/mastarna_macstrna_word.mp3",
-      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/mastarna_macstrna_slow.mp3",
-      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/mastarna_macstrna_sent.mp3",
-      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/mastarna_macstrna_def.mp3"
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/mastarna_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/mastarna_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/mastarna_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/mastarna_def.mp3"
     },
     "tullia": {
       "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/tullia_word.mp3",
@@ -548,6 +548,204 @@
       "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/military_tribunes_with_consular_power_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/military_tribunes_with_consular_power_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/military_tribunes_with_consular_power_def.mp3"
+    },
+    "fabius": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/fabius_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/fabius_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/fabius_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/fabius_def.mp3"
+    },
+    "villanovan": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/villanovan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/villanovan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/villanovan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/villanovan_def.mp3"
+    },
+    "salaria": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/salaria_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/salaria_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/salaria_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/salaria_def.mp3"
+    },
+    "spolia": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/spolia_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/spolia_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/spolia_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/spolia_def.mp3"
+    },
+    "pompilius": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/pompilius_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/pompilius_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/pompilius_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/pompilius_def.mp3"
+    },
+    "pontifex": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/pontifex_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/pontifex_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/pontifex_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/pontifex_def.mp3"
+    },
+    "sublicius": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sublicius_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sublicius_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sublicius_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sublicius_def.mp3"
+    },
+    "minores": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/minores_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/minores_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/minores_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/minores_def.mp3"
+    },
+    "cloaca": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/cloaca_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/cloaca_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/cloaca_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/cloaca_def.mp3"
+    },
+    "maximus": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/maximus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/maximus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/maximus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/maximus_def.mp3"
+    },
+    "navius": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/navius_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/navius_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/navius_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/navius_def.mp3"
+    },
+    "phalanx": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/phalanx_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/phalanx_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/phalanx_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/phalanx_def.mp3"
+    },
+    "centuriata": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/centuriata_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/centuriata_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/centuriata_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/centuriata_def.mp3"
+    },
+    "capite": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/capite_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/capite_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/capite_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/capite_def.mp3"
+    },
+    "sceleratus": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sceleratus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sceleratus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sceleratus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sceleratus_def.mp3"
+    },
+    "herdonius": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/herdonius_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/herdonius_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/herdonius_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/herdonius_def.mp3"
+    },
+    "sibylline": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sibylline_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sibylline_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sibylline_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sibylline_def.mp3"
+    },
+    "sacrorum": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sacrorum_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sacrorum_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sacrorum_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sacrorum_def.mp3"
+    },
+    "porsena": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/porsena_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/porsena_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/porsena_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/porsena_def.mp3"
+    },
+    "horatius": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/horatius_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/horatius_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/horatius_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/horatius_def.mp3"
+    },
+    "cassianum": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/cassianum_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/cassianum_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/cassianum_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/cassianum_def.mp3"
+    },
+    "satricanus": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/satricanus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/satricanus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/satricanus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/satricanus_def.mp3"
+    },
+    "agrippa": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/agrippa_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/agrippa_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/agrippa_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/agrippa_def.mp3"
+    },
+    "sacrata": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sacrata_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sacrata_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sacrata_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/sacrata_def.mp3"
+    },
+    "publicus": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/publicus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/publicus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/publicus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/publicus_def.mp3"
+    },
+    "cassius": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/cassius_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/cassius_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/cassius_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/cassius_def.mp3"
+    },
+    "gnaeus": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/gnaeus_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/gnaeus_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/gnaeus_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/gnaeus_def.mp3"
+    },
+    "publilius": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/publilius_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/publilius_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/publilius_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/publilius_def.mp3"
+    },
+    "publilia": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/publilia_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/publilia_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/publilia_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/publilia_def.mp3"
+    },
+    "concilium": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/concilium_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/concilium_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/concilium_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/concilium_def.mp3"
+    },
+    "twelve": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/twelve_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/twelve_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/twelve_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/twelve_def.mp3"
+    },
+    "valerio-horatian": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/valerio_horatian_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/valerio_horatian_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/valerio_horatian_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/valerio_horatian_def.mp3"
+    },
+    "canuleia": {
+      "word_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/canuleia_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/canuleia_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/canuleia_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ocr_foundations_of_rome/canuleia_def.mp3"
     }
   }
 }

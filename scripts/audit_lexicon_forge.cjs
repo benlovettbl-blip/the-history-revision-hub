@@ -4,9 +4,19 @@
 const fs = require('fs');
 const path = require('path');
 const assert = require('assert');
+const { registerHooks } = require('node:module');
 const { pathToFileURL } = require('url');
 
 async function main() {
+  registerHooks({
+    load(url, context, nextLoad) {
+      if (url.endsWith('.css')) {
+        return { format: 'module', source: 'export default {};', shortCircuit: true };
+      }
+      return nextLoad(url, context);
+    },
+  });
+
   const engineUrl = pathToFileURL(
     path.resolve(__dirname, '../src/arcade/games/lexicon_forge_engine.js'),
   ).href;
@@ -107,6 +117,68 @@ async function main() {
   const clozePct = Math.round((authenticClozeCount / medForge.length) * 100);
   assert(clozePct >= 70, `Expected >= 70% authentic context clozes in medieval_england, got ${clozePct}%`);
 
+  // 2c. Validate age_of_revolutions pool quality (chunks 3..6, zero everyday leaks, authentic clozes)
+  const aorData = JSON.parse(
+    fs.readFileSync(path.resolve(__dirname, '../data/age_of_revolutions.json'), 'utf8'),
+  );
+  const aorForge = adapter.buildArcadePools(aorData, 'age_of_revolutions', 'all').lexiconForgePool || [];
+  assert(aorForge.length >= 15, `Expected >= 15 terms in age_of_revolutions, found ${aorForge.length}`);
+  const bannedLeaks = new Set(['friday', 'hunger', 'canary', 'national']);
+  for (const w of aorForge) {
+    assert(
+      !bannedLeaks.has(w.term.toLowerCase()),
+      `age_of_revolutions leaked everyday word "${w.term}"`,
+    );
+    assert(
+      w.chunks.length >= 3 && w.chunks.length <= 6,
+      `age_of_revolutions ${w.term}: expected 3..6 chunks, got ${w.chunks.length}`,
+    );
+    if (!CURATED_HISTORY_WORDS[w.term.toLowerCase()] && w.term.length >= 6) {
+      const singleConsonant = w.chunks.find(
+        (c) => c.text.replace(/-/g, '').length === 1 && !/[aeiouy]/i.test(c.text),
+      );
+      assert(
+        !singleConsonant,
+        `age_of_revolutions ${w.term}: unexpected 1-letter consonant shard "${singleConsonant?.text}" in [${w.chunks.map((c) => c.text).join('·')}]`,
+      );
+    }
+    assert(
+      !w.context_cloze.startsWith('Key term'),
+      `age_of_revolutions ${w.term}: unexpected fallback cloze "${w.context_cloze}"`,
+    );
+    passed += 1;
+  }
+
+  // 2d. Validate 58-unit audio manifest coverage (100% of lexiconForgePool terms resolved)
+  if (!process.argv.includes('--skip-audio')) {
+    const catalogSrc = fs.readFileSync(
+      path.resolve(__dirname, '../src/data/unit_resources_catalog.js'),
+      'utf8',
+    );
+    const catalogUnitIds = [
+      ...new Set([...catalogSrc.matchAll(/^\s{2}([a-z0-9_]+):\s*\{/gm)].map((m) => m[1])),
+    ];
+    assert(catalogUnitIds.length >= 58, `Expected >= 58 catalog units, found ${catalogUnitIds.length}`);
+    for (const uid of catalogUnitIds) {
+      const manifestPath = path.resolve(__dirname, `../public/data/lexicon_audio/${uid}.json`);
+      assert(fs.existsSync(manifestPath), `Missing lexicon audio manifest: ${manifestPath}`);
+      const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+      const termsMap = manifest?.terms || {};
+      const uData = JSON.parse(
+        fs.readFileSync(path.resolve(__dirname, `../data/${uid}.json`), 'utf8'),
+      );
+      const uPool = adapter.buildArcadePools(uData, uid, 'all').lexiconForgePool || [];
+      assert(uPool.length >= 6, `Expected >= 6 terms in ${uid}, found ${uPool.length}`);
+      for (const w of uPool) {
+        const entry = termsMap[w.term.toLowerCase()];
+        assert(
+          entry && entry.word_url && entry.slow_url && entry.sentence_url && entry.def_url,
+          `${uid} missing audio manifest URLs for "${w.term}"`,
+        );
+      }
+    }
+  }
+
   // 3. Spaced-Mastery Scheduler Tests (KS2 / KS3 / GCSE)
   const gcseCfg = getCohortConfig('weimar_nazi_germany');
   assert.strictEqual(gcseCfg.defaultStartStage, 4, 'GCSE starts at Diagnostic Pre-Check Stage 4');
@@ -123,6 +195,11 @@ async function main() {
   const ks3Cfg = getCohortConfig('monarchy_religion_power');
   assert.strictEqual(ks3Cfg.defaultStartStage, 1, 'KS3 starts at Stage 1');
   assert.strictEqual(ks3Cfg.maxFoils, 1, 'KS3 allows at most 1 affix foil');
+  for (const ks3Uid of ['age_of_revolutions', 'interwar_ww2', 'medieval_world_connected', 'us_civil_rights']) {
+    const cfg = getCohortConfig(ks3Uid);
+    assert.strictEqual(cfg.keyStage, 'KS3', `${ks3Uid} should resolve to KS3`);
+    assert.strictEqual(cfg.defaultStartStage, 1, `${ks3Uid} should start at Stage 1`);
+  }
 
   // Progress S1 -> S2 -> S3 -> S4 -> S5 (tempered) -> Day 2 pass -> Day 9 pass (mastered)
   let rec = null;

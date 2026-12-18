@@ -1,7 +1,7 @@
 {
   "unitId": "aqa_health_people",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 128,
+  "generatedCount": 84,
   "terms": {
     "four humours": {
       "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/four_humours_word.mp3",
@@ -770,6 +770,330 @@
       "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/seven_aqa_factors_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/seven_aqa_factors_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/seven_aqa_factors_def.mp3"
+    },
+    "humours": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/humours_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/humours_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/humours_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/humours_def.mp3"
+    },
+    "islamic": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/islamic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/islamic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/islamic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/islamic_def.mp3"
+    },
+    "monastic": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/monastic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/monastic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/monastic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/monastic_def.mp3"
+    },
+    "farmers": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/farmers_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/farmers_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/farmers_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/farmers_def.mp3"
+    },
+    "houses": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/houses_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/houses_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/houses_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/houses_def.mp3"
+    },
+    "pneumonic": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/pneumonic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/pneumonic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/pneumonic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/pneumonic_def.mp3"
+    },
+    "herbal": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/herbal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/herbal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/herbal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/herbal_def.mp3"
+    },
+    "printing": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/printing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/printing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/printing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/printing_def.mp3"
+    },
+    "society": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/society_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/society_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/society_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/society_def.mp3"
+    },
+    "scientific": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/scientific_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/scientific_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/scientific_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/scientific_def.mp3"
+    },
+    "vesalius": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/vesalius_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/vesalius_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/vesalius_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/vesalius_def.mp3"
+    },
+    "william": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/william_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/william_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/william_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/william_def.mp3"
+    },
+    "cinchona": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/cinchona_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/cinchona_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/cinchona_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/cinchona_def.mp3"
+    },
+    "sydenham": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/sydenham_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/sydenham_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/sydenham_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/sydenham_def.mp3"
+    },
+    "patent": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/patent_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/patent_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/patent_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/patent_def.mp3"
+    },
+    "plague": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/plague_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/plague_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/plague_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/plague_def.mp3"
+    },
+    "voluntary": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/voluntary_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/voluntary_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/voluntary_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/voluntary_def.mp3"
+    },
+    "foundling": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/foundling_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/foundling_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/foundling_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/foundling_def.mp3"
+    },
+    "hunter": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/hunter_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/hunter_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/hunter_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/hunter_def.mp3"
+    },
+    "popliteal": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/popliteal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/popliteal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/popliteal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/popliteal_def.mp3"
+    },
+    "hunterian": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/hunterian_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/hunterian_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/hunterian_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/hunterian_def.mp3"
+    },
+    "resurrection": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/resurrection_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/resurrection_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/resurrection_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/resurrection_def.mp3"
+    },
+    "anatomy": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/anatomy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/anatomy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/anatomy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/anatomy_def.mp3"
+    },
+    "jenner": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/jenner_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/jenner_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/jenner_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/jenner_def.mp3"
+    },
+    "anti-vaccination": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/anti_vaccination_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/anti_vaccination_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/anti_vaccination_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/anti_vaccination_def.mp3"
+    },
+    "antiseptic": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/antiseptic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/antiseptic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/antiseptic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/antiseptic_def.mp3"
+    },
+    "carbolic": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/carbolic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/carbolic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/carbolic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/carbolic_def.mp3"
+    },
+    "aseptic": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/aseptic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/aseptic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/aseptic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/aseptic_def.mp3"
+    },
+    "theory": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/theory_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/theory_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/theory_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/theory_def.mp3"
+    },
+    "spontaneous": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/spontaneous_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/spontaneous_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/spontaneous_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/spontaneous_def.mp3"
+    },
+    "swan-neck": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/swan_neck_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/swan_neck_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/swan_neck_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/swan_neck_def.mp3"
+    },
+    "robert": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/robert_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/robert_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/robert_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/robert_def.mp3"
+    },
+    "ehrlich": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/ehrlich_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/ehrlich_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/ehrlich_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/ehrlich_def.mp3"
+    },
+    "bullets": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/bullets_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/bullets_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/bullets_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/bullets_def.mp3"
+    },
+    "back-to-back": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/back_to_back_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/back_to_back_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/back_to_back_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/back_to_back_def.mp3"
+    },
+    "chadwick": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/chadwick_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/chadwick_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/chadwick_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/chadwick_def.mp3"
+    },
+    "bazalgette": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/bazalgette_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/bazalgette_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/bazalgette_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/bazalgette_def.mp3"
+    },
+    "interceptor": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/interceptor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/interceptor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/interceptor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/interceptor_def.mp3"
+    },
+    "alexander": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/alexander_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/alexander_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/alexander_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/alexander_def.mp3"
+    },
+    "production": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/production_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/production_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/production_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/production_def.mp3"
+    },
+    "pharmaceutical": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/pharmaceutical_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/pharmaceutical_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/pharmaceutical_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/pharmaceutical_def.mp3"
+    },
+    "antibiotic": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/antibiotic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/antibiotic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/antibiotic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/antibiotic_def.mp3"
+    },
+    "alternative": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/alternative_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/alternative_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/alternative_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/alternative_def.mp3"
+    },
+    "transfusions": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/transfusions_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/transfusions_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/transfusions_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/transfusions_def.mp3"
+    },
+    "gillies": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/gillies_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/gillies_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/gillies_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/gillies_def.mp3"
+    },
+    "mcindoe": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/mcindoe_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/mcindoe_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/mcindoe_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/mcindoe_def.mp3"
+    },
+    "radiation": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/radiation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/radiation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/radiation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/radiation_def.mp3"
+    },
+    "keyhole": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/keyhole_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/keyhole_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/keyhole_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/keyhole_def.mp3"
+    },
+    "charles": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/charles_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/charles_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/charles_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/charles_def.mp3"
+    },
+    "rowntree": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/rowntree_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/rowntree_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/rowntree_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/rowntree_def.mp3"
+    },
+    "beveridge": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/beveridge_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/beveridge_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/beveridge_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/beveridge_def.mp3"
+    },
+    "aneurin": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/aneurin_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/aneurin_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/aneurin_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/aneurin_def.mp3"
+    },
+    "ageing": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/ageing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/ageing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/ageing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/ageing_def.mp3"
+    },
+    "smoking": {
+      "word_url": "/audio/arcade/lexicon_forge/aqa_health_people/smoking_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/aqa_health_people/smoking_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/aqa_health_people/smoking_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/aqa_health_people/smoking_def.mp3"
     }
   }
 }

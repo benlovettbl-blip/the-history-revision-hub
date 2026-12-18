@@ -1,0 +1,61 @@
+{
+  "unitId": "us_civil_rights",
+  "voice": "en-GB-RyanNeural",
+  "generatedCount": 9,
+  "terms": {
+    "segregation": {
+      "word_url": "/audio/arcade/lexicon_forge/us_civil_rights/segregation_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/us_civil_rights/segregation_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/us_civil_rights/segregation_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/us_civil_rights/segregation_def.mp3"
+    },
+    "lynching": {
+      "word_url": "/audio/arcade/lexicon_forge/us_civil_rights/lynching_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/us_civil_rights/lynching_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/us_civil_rights/lynching_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/us_civil_rights/lynching_def.mp3"
+    },
+    "boycott": {
+      "word_url": "/audio/arcade/lexicon_forge/us_civil_rights/boycott_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/us_civil_rights/boycott_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/us_civil_rights/boycott_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/us_civil_rights/boycott_def.mp3"
+    },
+    "sit-in": {
+      "word_url": "/audio/arcade/lexicon_forge/us_civil_rights/sit_in_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/us_civil_rights/sit_in_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/us_civil_rights/sit_in_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/us_civil_rights/sit_in_def.mp3"
+    },
+    "connor": {
+      "word_url": "/audio/arcade/lexicon_forge/us_civil_rights/connor_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/us_civil_rights/connor_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/us_civil_rights/connor_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/us_civil_rights/connor_def.mp3"
+    },
+    "literacy": {
+      "word_url": "/audio/arcade/lexicon_forge/us_civil_rights/literacy_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/us_civil_rights/literacy_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/us_civil_rights/literacy_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/us_civil_rights/literacy_def.mp3"
+    },
+    "commission": {
+      "word_url": "/audio/arcade/lexicon_forge/us_civil_rights/commission_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/us_civil_rights/commission_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/us_civil_rights/commission_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/us_civil_rights/commission_def.mp3"
+    },
+    "stephenson": {
+      "word_url": "/audio/arcade/lexicon_forge/us_civil_rights/stephenson_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/us_civil_rights/stephenson_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/us_civil_rights/stephenson_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/us_civil_rights/stephenson_def.mp3"
+    },
+    "claudia": {
+      "word_url": "/audio/arcade/lexicon_forge/us_civil_rights/claudia_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/us_civil_rights/claudia_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/us_civil_rights/claudia_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/us_civil_rights/claudia_def.mp3"
+    }
+  }
+}

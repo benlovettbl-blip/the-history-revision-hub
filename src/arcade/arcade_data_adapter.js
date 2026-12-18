@@ -560,7 +560,7 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all',
     const lTitle = cleanLessonTitle(lesson.title, idx);
     const safeTopic = cleanSpoilerFreeTopic(lTitle);
 
-    (lesson.timeline_anchor || []).forEach((ta) => {
+    (Array.isArray(lesson.timeline_anchor) ? lesson.timeline_anchor : []).forEach((ta) => {
       const parsed = parseHistoricalDate(ta.year || ta.date);
       const title = maskDatesInText(ta.title || ta.event || '');
       const detail = extractCompleteSentence(ta.summary || ta.desc || '');
@@ -818,7 +818,7 @@ export function buildArcadePools(unitData, unitId = 'unit', scopeLesson = 'all',
     const selectedYears = [];
     selectedLessons.forEach(({ lesson, idx }) => {
       const lTitle = cleanLessonTitle(lesson.title, idx);
-      (lesson.timeline_anchor || []).forEach((ta) => {
+      (Array.isArray(lesson.timeline_anchor) ? lesson.timeline_anchor : []).forEach((ta) => {
         const parsed = parseHistoricalDate(ta.year || ta.date);
         const title = maskDatesInText(ta.title || ta.event || '');
         if (parsed && title && title.length >= 8 && title.length <= 75) {
@@ -1591,7 +1591,7 @@ function collectUnitYears(allLessons, isExaminedPoolLesson) {
   const years = new Set();
   (allLessons || []).forEach((lesson, idx) => {
     if (isExaminedPoolLesson && !isExaminedPoolLesson(idx)) return;
-    (lesson.timeline_anchor || []).forEach((ta) => {
+    (Array.isArray(lesson.timeline_anchor) ? lesson.timeline_anchor : []).forEach((ta) => {
       const p = parseHistoricalDate(ta.year || ta.date);
       if (p && p.baseYear >= 400 && p.baseYear <= 2030) years.add(String(p.baseYear));
     });
@@ -2061,20 +2061,22 @@ function buildDominoPool(
   });
 }
 
-function findNarrativeContextSentence(lesson, targetTerm, originalTerm = '') {
+function findNarrativeContextSentence(lesson, targetTerm, originalTerm = '', allLessons = []) {
   if (!lesson || !targetTerm) return '';
 
   const splitSentencesClean = (rawText) =>
     stripCleanText(rawText)
+      .replace(/\[\d+(?:\.\d+)*(?:[–\-]\d+(?:\.\d+)*)?\]/g, '')
       .replace(/(\d)\.(\d)/g, '$1_DOT_$2')
       .split(/(?<=[.!?])\s+/)
-      .map((s) => s.replace(/_DOT_/g, '.').trim());
+      .map((s) => s.replace(/_DOT_/g, '.').replace(/^\s*\d+\]\s*/, '').trim());
 
   const candidateWords = [];
   if (targetTerm.includes(' ')) {
     targetTerm
       .split(/\s+/)
-      .filter((w) => w.length >= 4)
+      .filter((w) => w.length >= 5)
+      .sort((a, b) => b.length - a.length)
       .forEach((w) => candidateWords.push(w));
   }
   candidateWords.unshift(targetTerm);
@@ -2085,30 +2087,55 @@ function findNarrativeContextSentence(lesson, targetTerm, originalTerm = '') {
     return new RegExp(`\\b${esc}(?:s|es)?\\b`, 'i');
   });
 
-  // 1. Check lesson.vocab_cloze_text first (pre-written unit vocabulary cloze passages)
-  if (lesson.vocab_cloze_text) {
-    const clozeSentences = splitSentencesClean(lesson.vocab_cloze_text);
-    for (const re of wordPatterns) {
-      const hit = clozeSentences.find((s) => {
-        const unbracketed = s.replace(/[\[\]]/g, '');
-        return unbracketed.length >= 24 && unbracketed.length <= 280 && re.test(unbracketed);
-      });
-      if (hit) {
-        return hit.replace(/[\[\]]/g, '');
+  const scanLesson = (targetLesson) => {
+    if (!targetLesson) return '';
+    // 1. Check lesson.vocab_cloze_text first
+    if (targetLesson.vocab_cloze_text) {
+      const clozeSentences = splitSentencesClean(targetLesson.vocab_cloze_text);
+      for (const re of wordPatterns) {
+        const hit = clozeSentences.find((s) => {
+          const unbracketed = s.replace(/[\[\]]/g, '');
+          return unbracketed.length >= 24 && unbracketed.length <= 280 && re.test(unbracketed);
+        });
+        if (hit) {
+          return hit.replace(/[\[\]]/g, '');
+        }
       }
     }
-  }
 
-  // 2. Fall back to lesson.narrative_blocks
-  const blocks = Array.isArray(lesson.narrative_blocks) ? lesson.narrative_blocks : [];
-  for (const blk of blocks) {
-    const plain = stripCleanText(blk?.text || '');
-    if (!plain) continue;
-    const sentences = splitSentencesClean(plain);
-    for (const re of wordPatterns) {
-      const hit = sentences.find((s) => s.length >= 24 && s.length <= 280 && re.test(s));
-      if (hit) return hit;
+    // 2. Fall back to lesson.narrative_blocks
+    const blocks = Array.isArray(targetLesson.narrative_blocks) ? targetLesson.narrative_blocks : [];
+    for (const blk of blocks) {
+      const plain = stripCleanText(blk?.text || '');
+      if (!plain) continue;
+      const sentences = splitSentencesClean(plain);
+      for (const re of wordPatterns) {
+        const hit = sentences.find((s) => s.length >= 24 && s.length <= 280 && re.test(s));
+        if (hit) return hit;
+      }
     }
+
+    // 3. Fall back to lesson.sources (quote or caption)
+    const sources = Array.isArray(targetLesson.sources) ? targetLesson.sources : [];
+    for (const src of sources) {
+      const plain = stripCleanText([src?.quote, src?.caption].filter(Boolean).join(' '));
+      if (!plain) continue;
+      const sentences = splitSentencesClean(plain);
+      for (const re of wordPatterns) {
+        const hit = sentences.find((s) => s.length >= 24 && s.length <= 280 && re.test(s));
+        if (hit) return hit;
+      }
+    }
+    return '';
+  };
+
+  const directHit = scanLesson(lesson);
+  if (directHit) return directHit;
+
+  for (const other of allLessons || []) {
+    if (!other || other === lesson) continue;
+    const unitHit = scanLesson(other);
+    if (unitHit) return unitHit;
   }
   return '';
 }
@@ -2132,7 +2159,7 @@ function buildLexiconForgePool(
         if (!coreTerm) return;
 
         const def = stripCleanText(v.definition || v.def || '');
-        const contextSentence = findNarrativeContextSentence(lesson, coreTerm, rawTerm);
+        const contextSentence = findNarrativeContextSentence(lesson, coreTerm, rawTerm, allLessons);
         const item = analyzeSpellingTerm({
           id: generateQuestionId(unitId, lTitle, `lf_${coreTerm}`),
           term: rawTerm,

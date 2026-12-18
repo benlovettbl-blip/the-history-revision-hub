@@ -1,7 +1,7 @@
 {
   "unitId": "ks2_victorian_britain",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 30,
+  "generatedCount": 24,
   "terms": {
     "locomotive": {
       "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/locomotive_word.mp3",
@@ -182,6 +182,72 @@
       "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/diamond_jubilee_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/diamond_jubilee_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/diamond_jubilee_def.mp3"
+    },
+    "railway": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/railway_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/railway_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/railway_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/railway_def.mp3"
+    },
+    "constitutional": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/constitutional_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/constitutional_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/constitutional_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/constitutional_def.mp3"
+    },
+    "inspector": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/inspector_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/inspector_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/inspector_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/inspector_def.mp3"
+    },
+    "ragged": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/ragged_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/ragged_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/ragged_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/ragged_def.mp3"
+    },
+    "crystal": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/crystal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/crystal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/crystal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/crystal_def.mp3"
+    },
+    "telegraph": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/telegraph_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/telegraph_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/telegraph_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/telegraph_def.mp3"
+    },
+    "incandescent": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/incandescent_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/incandescent_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/incandescent_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/incandescent_def.mp3"
+    },
+    "back-to-back": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/back_to_back_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/back_to_back_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/back_to_back_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/back_to_back_def.mp3"
+    },
+    "holidays": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/holidays_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/holidays_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/holidays_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/holidays_def.mp3"
+    },
+    "bathing": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/bathing_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/bathing_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/bathing_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/bathing_def.mp3"
+    },
+    "jubilee": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/jubilee_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/jubilee_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/jubilee_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_victorian_britain/jubilee_def.mp3"
     }
   }
 }

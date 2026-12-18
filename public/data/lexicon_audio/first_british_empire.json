@@ -1,7 +1,7 @@
 {
   "unitId": "first_british_empire",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 64,
+  "generatedCount": 54,
   "terms": {
     "charter": {
       "word_url": "/audio/arcade/lexicon_forge/first_british_empire/charter_word.mp3",
@@ -386,6 +386,96 @@
       "slow_url": "/audio/arcade/lexicon_forge/first_british_empire/immediate_abolition_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/first_british_empire/immediate_abolition_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/first_british_empire/immediate_abolition_def.mp3"
+    },
+    "puppet": {
+      "word_url": "/audio/arcade/lexicon_forge/first_british_empire/puppet_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/first_british_empire/puppet_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/first_british_empire/puppet_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/first_british_empire/puppet_def.mp3"
+    },
+    "transatlantic": {
+      "word_url": "/audio/arcade/lexicon_forge/first_british_empire/transatlantic_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/first_british_empire/transatlantic_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/first_british_empire/transatlantic_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/first_british_empire/transatlantic_def.mp3"
+    },
+    "passage": {
+      "word_url": "/audio/arcade/lexicon_forge/first_british_empire/passage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/first_british_empire/passage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/first_british_empire/passage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/first_british_empire/passage_def.mp3"
+    },
+    "chattel": {
+      "word_url": "/audio/arcade/lexicon_forge/first_british_empire/chattel_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/first_british_empire/chattel_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/first_british_empire/chattel_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/first_british_empire/chattel_def.mp3"
+    },
+    "shipboard": {
+      "word_url": "/audio/arcade/lexicon_forge/first_british_empire/shipboard_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/first_british_empire/shipboard_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/first_british_empire/shipboard_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/first_british_empire/shipboard_def.mp3"
+    },
+    "guerrilla": {
+      "word_url": "/audio/arcade/lexicon_forge/first_british_empire/guerrilla_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/first_british_empire/guerrilla_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/first_british_empire/guerrilla_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/first_british_empire/guerrilla_def.mp3"
+    },
+    "customs": {
+      "word_url": "/audio/arcade/lexicon_forge/first_british_empire/customs_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/first_british_empire/customs_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/first_british_empire/customs_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/first_british_empire/customs_def.mp3"
+    },
+    "coercive": {
+      "word_url": "/audio/arcade/lexicon_forge/first_british_empire/coercive_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/first_british_empire/coercive_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/first_british_empire/coercive_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/first_british_empire/coercive_def.mp3"
+    },
+    "unalienable": {
+      "word_url": "/audio/arcade/lexicon_forge/first_british_empire/unalienable_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/first_british_empire/unalienable_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/first_british_empire/unalienable_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/first_british_empire/unalienable_def.mp3"
+    },
+    "loyalist": {
+      "word_url": "/audio/arcade/lexicon_forge/first_british_empire/loyalist_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/first_british_empire/loyalist_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/first_british_empire/loyalist_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/first_british_empire/loyalist_def.mp3"
+    },
+    "intervention": {
+      "word_url": "/audio/arcade/lexicon_forge/first_british_empire/intervention_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/first_british_empire/intervention_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/first_british_empire/intervention_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/first_british_empire/intervention_def.mp3"
+    },
+    "revolution": {
+      "word_url": "/audio/arcade/lexicon_forge/first_british_empire/revolution_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/first_british_empire/revolution_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/first_british_empire/revolution_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/first_british_empire/revolution_def.mp3"
+    },
+    "baptist": {
+      "word_url": "/audio/arcade/lexicon_forge/first_british_empire/baptist_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/first_british_empire/baptist_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/first_british_empire/baptist_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/first_british_empire/baptist_def.mp3"
+    },
+    "treadmill": {
+      "word_url": "/audio/arcade/lexicon_forge/first_british_empire/treadmill_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/first_british_empire/treadmill_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/first_british_empire/treadmill_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/first_british_empire/treadmill_def.mp3"
+    },
+    "abolition": {
+      "word_url": "/audio/arcade/lexicon_forge/first_british_empire/abolition_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/first_british_empire/abolition_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/first_british_empire/abolition_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/first_british_empire/abolition_def.mp3"
     }
   }
 }

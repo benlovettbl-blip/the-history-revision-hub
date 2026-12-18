@@ -1,7 +1,7 @@
 {
   "unitId": "anglo_saxon_norman",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 96,
+  "generatedCount": 79,
   "terms": {
     "witan": {
       "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/witan_word.mp3",
@@ -578,6 +578,228 @@
       "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/saint_tienne_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/saint_tienne_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/saint_tienne_def.mp3"
+    },
+    "novissima": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/novissima_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/novissima_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/novissima_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/novissima_def.mp3"
+    },
+    "claimants": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/claimants_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/claimants_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/claimants_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/claimants_def.mp3"
+    },
+    "banner": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/banner_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/banner_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/banner_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/banner_def.mp3"
+    },
+    "fyrd": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/fyrd_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/fyrd_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/fyrd_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/fyrd_def.mp3"
+    },
+    "fulford": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/fulford_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/fulford_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/fulford_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/fulford_def.mp3"
+    },
+    "stamford": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/stamford_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/stamford_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/stamford_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/stamford_def.mp3"
+    },
+    "shield": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/shield_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/shield_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/shield_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/shield_def.mp3"
+    },
+    "senlac": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/senlac_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/senlac_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/senlac_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/senlac_def.mp3"
+    },
+    "battle-axe": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/battle_axe_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/battle_axe_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/battle_axe_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/battle_axe_def.mp3"
+    },
+    "couched": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/couched_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/couched_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/couched_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/couched_def.mp3"
+    },
+    "feigned": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/feigned_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/feigned_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/feigned_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/feigned_def.mp3"
+    },
+    "combined": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/combined_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/combined_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/combined_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/combined_def.mp3"
+    },
+    "cinque": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/cinque_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/cinque_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/cinque_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/cinque_def.mp3"
+    },
+    "marcher": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/marcher_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/marcher_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/marcher_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/marcher_def.mp3"
+    },
+    "rougemont": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/rougemont_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/rougemont_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/rougemont_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/rougemont_def.mp3"
+    },
+    "robert": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/robert_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/robert_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/robert_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/robert_def.mp3"
+    },
+    "estrithson": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/estrithson_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/estrithson_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/estrithson_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/estrithson_def.mp3"
+    },
+    "guerrilla": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/guerrilla_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/guerrilla_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/guerrilla_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/guerrilla_def.mp3"
+    },
+    "turold": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/turold_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/turold_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/turold_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/turold_def.mp3"
+    },
+    "causeway": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/causeway_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/causeway_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/causeway_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/causeway_def.mp3"
+    },
+    "feudal": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/feudal_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/feudal_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/feudal_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/feudal_def.mp3"
+    },
+    "patronage": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/patronage_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/patronage_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/patronage_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/patronage_def.mp3"
+    },
+    "waltheof": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/waltheof_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/waltheof_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/waltheof_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/waltheof_def.mp3"
+    },
+    "wulfstan": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/wulfstan_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/wulfstan_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/wulfstan_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/wulfstan_def.mp3"
+    },
+    "prince": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/prince_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/prince_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/prince_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/prince_def.mp3"
+    },
+    "crowland": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/crowland_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/crowland_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/crowland_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/crowland_def.mp3"
+    },
+    "knight": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/knight_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/knight_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/knight_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/knight_def.mp3"
+    },
+    "labour": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/labour_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/labour_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/labour_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/labour_def.mp3"
+    },
+    "demesne": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/demesne_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/demesne_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/demesne_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/demesne_def.mp3"
+    },
+    "murdrum": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/murdrum_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/murdrum_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/murdrum_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/murdrum_def.mp3"
+    },
+    "penenden": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/penenden_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/penenden_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/penenden_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/penenden_def.mp3"
+    },
+    "forest": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/forest_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/forest_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/forest_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/forest_def.mp3"
+    },
+    "domesday": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/domesday_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/domesday_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/domesday_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/domesday_def.mp3"
+    },
+    "circuits": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/circuits_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/circuits_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/circuits_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/circuits_def.mp3"
+    },
+    "curthose": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/curthose_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/curthose_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/curthose_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/curthose_def.mp3"
+    },
+    "william": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/william_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/william_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/william_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/william_def.mp3"
+    },
+    "rochester": {
+      "word_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/rochester_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/rochester_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/rochester_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/anglo_saxon_norman/rochester_def.mp3"
     }
   }
 }

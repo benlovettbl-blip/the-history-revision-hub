@@ -1,7 +1,7 @@
 {
   "unitId": "ks2_maya_civilisation",
   "voice": "en-GB-RyanNeural",
-  "generatedCount": 28,
+  "generatedCount": 24,
   "terms": {
     "mesoamerica": {
       "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/mesoamerica_word.mp3",
@@ -170,6 +170,12 @@
       "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/huipil_slow.mp3",
       "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/huipil_sent.mp3",
       "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/huipil_def.mp3"
+    },
+    "corbelled": {
+      "word_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/corbelled_word.mp3",
+      "slow_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/corbelled_slow.mp3",
+      "sentence_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/corbelled_sent.mp3",
+      "def_url": "/audio/arcade/lexicon_forge/ks2_maya_civilisation/corbelled_def.mp3"
     }
   }
 }
