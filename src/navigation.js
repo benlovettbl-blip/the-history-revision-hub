@@ -1702,7 +1702,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     viewName = 'dashboard';
     param = null;
   } else if (
-    (viewName === 'research-labs' || viewName === 'step-into') &&
+    viewName === 'research-labs' &&
     !isStaffModeActive() &&
     (isKs2PortalSession() || hasOnlyKs2PinnedUnits())
   ) {
@@ -2251,7 +2251,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       }
     });
 
-    ['nav-masterpiece', 'nav-step-into'].forEach((navId) => {
+    ['nav-masterpiece'].forEach((navId) => {
       const navEl = document.getElementById(navId);
       if (!navEl) return;
       if (isKs2NavMode) {
@@ -2264,6 +2264,13 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         }
       }
     });
+    const navStepIntoEl = document.getElementById('nav-step-into');
+    if (navStepIntoEl) {
+      delete navStepIntoEl.dataset.hhHiddenByKs2;
+      if (navStepIntoEl.dataset.hhHiddenBySchool !== '1') {
+        navStepIntoEl.style.display = '';
+      }
+    }
 
     const globalChallengesLabel = document.querySelector('#nav-global-games-hub span');
     if (globalChallengesLabel) {
@@ -3273,7 +3280,9 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     }
   }
   const navUnitStepInto = document.getElementById('nav-unit-step-into');
-  const unitStepIntoPlace = !isLocked && !isKs2Active && unitId ? getStepIntoForUnit(unitId) : null;
+  const rawStepIntoPlace = !isLocked && unitId ? getStepIntoForUnit(unitId) : null;
+  const unitStepIntoPlace =
+    rawStepIntoPlace && (!isKs2Active || rawStepIntoPlace.ks2Safe === true) ? rawStepIntoPlace : null;
   const showUnitStepInto = Boolean(unitStepIntoPlace);
   if (navUnitStepInto) {
     if (showUnitStepInto) {

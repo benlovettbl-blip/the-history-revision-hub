@@ -784,19 +784,25 @@ export function renderDashboard() {
   let pendingGalleryKs2Flag = initialKs2Calm;
 
   const syncGallerySidebarVisibility = (ks2OnlyFlag) => {
-    ['nav-masterpiece', 'nav-step-into'].forEach((id) => {
-      const navEl = document.getElementById(id);
-      if (!navEl) return;
+    const navGallery = document.getElementById('nav-masterpiece');
+    if (navGallery) {
       if (ks2OnlyFlag) {
-        navEl.dataset.hhHiddenByKs2 = '1';
-        navEl.style.display = 'none';
+        navGallery.dataset.hhHiddenByKs2 = '1';
+        navGallery.style.display = 'none';
       } else {
-        delete navEl.dataset.hhHiddenByKs2;
-        if (navEl.dataset.hhHiddenBySchool !== '1') {
-          navEl.style.display = '';
+        delete navGallery.dataset.hhHiddenByKs2;
+        if (navGallery.dataset.hhHiddenBySchool !== '1') {
+          navGallery.style.display = '';
         }
       }
-    });
+    }
+    const navStepInto = document.getElementById('nav-step-into');
+    if (navStepInto) {
+      delete navStepInto.dataset.hhHiddenByKs2;
+      if (navStepInto.dataset.hhHiddenBySchool !== '1') {
+        navStepInto.style.display = '';
+      }
+    }
   };
 
   syncGallerySidebarVisibility(initialKs2Calm);

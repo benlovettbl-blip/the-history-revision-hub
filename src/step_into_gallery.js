@@ -3,8 +3,10 @@
  */
 
 import './step_into_gallery.css';
-import { STEP_INTO_CATALOG, getStepIntoById } from './data/step_into_catalog.js';
+import { getStepIntoCatalog, getStepIntoById } from './data/step_into_catalog.js';
 import { getAssetUrl } from './engine/assets.js';
+import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
+import { isStaffModeActive } from './data/unit_resources_catalog.js';
 
 let activePlayerInstance = null;
 let activeOverlayEl = null;
@@ -17,6 +19,11 @@ function escHtml(v) {
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#39;');
+}
+
+function isKs2ScopedSession(options = {}) {
+  if (typeof options.ks2Only === 'boolean') return options.ks2Only;
+  return Boolean(!isStaffModeActive() && (isKs2PortalSession() || hasOnlyKs2PinnedUnits()));
 }
 
 export function closeStepIntoPlayer() {
@@ -37,8 +44,14 @@ export function closeStepIntoPlayer() {
 }
 
 export async function openStepIntoPlayer(placeId = 'ypres', options = {}) {
-  const place = getStepIntoById(placeId);
-  if (!place) return null;
+  const ks2Only = isKs2ScopedSession(options);
+  const place = getStepIntoById(placeId, { ks2Only });
+  if (!place) {
+    if (ks2Only && typeof window !== 'undefined' && typeof window.switchView === 'function') {
+      window.switchView('step-into', null, true);
+    }
+    return null;
+  }
 
   const standIdx = Math.max(0, Number(options.standIdx) || 0);
   const backLabel = options.backLabel || 'Back';
@@ -101,6 +114,9 @@ export async function renderStepIntoView(options = {}) {
   const container = document.getElementById('main-content');
   if (!container) return;
 
+  const ks2Only = isKs2ScopedSession(options);
+  const catalog = getStepIntoCatalog({ ks2Only });
+
   if (typeof window.updateBreadcrumbs === 'function') {
     window.updateBreadcrumbs([
       { label: 'Dashboard', view: 'dashboard' },
@@ -114,15 +130,58 @@ export async function renderStepIntoView(options = {}) {
     document.title = 'Step Into — Interactive Historical Locations | HistoryStep';
   }
 
-  const featured = STEP_INTO_CATALOG[0];
-  const standShortcuts = [
-    { idx: 0, label: '1 · Cloth Hall' },
-    { idx: 1, label: '2 · Ramparts' },
-    { idx: 2, label: '3 · Essex Farm' },
-    { idx: 3, label: '4 · Passchendaele' },
-    { idx: 4, label: '5 · Tyne Cot' },
-    { idx: 5, label: '6 · Menin Gate' },
-  ];
+  const cardsHtml = catalog
+    .map((place) => {
+      const shortcuts = Array.isArray(place.standShortcuts) ? place.standShortcuts : [];
+      const badges = Array.isArray(place.featureBadges) && place.featureBadges.length
+        ? place.featureBadges
+        : [`${place.standCount} Sites`, `${place.audioClipCount} Studio Audio Clips`, 'Projector Board Mode'];
+      return `
+        <article class="hh-si-featured-card" data-si-card="${escHtml(place.id)}">
+          <div class="hh-si-featured-media">
+            <img src="${escHtml(getAssetUrl(place.heroImage))}" alt="${escHtml(place.heroAlt)}" />
+            <span class="hh-si-era-badge">${escHtml(place.eraPill)}</span>
+          </div>
+          <div class="hh-si-featured-body">
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <div>
+                <h2 class="hh-si-card-heading">${escHtml(place.title)}</h2>
+                <p class="hh-si-card-sub">${escHtml(place.subtitle)}</p>
+              </div>
+              <p class="hh-si-card-copy">${escHtml(place.summary)}</p>
+              <div class="hh-si-pill-row">
+                ${badges.map((b) => `<span class="hh-si-tag">${escHtml(b)}</span>`).join('')}
+              </div>
+              <div class="hh-si-pill-row">
+                ${(place.examTags || []).map((t) => `<span class="hh-si-tag is-exam">${escHtml(t)}</span>`).join('')}
+              </div>
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:10px;">
+              <div class="hh-si-actions">
+                <button type="button" class="hh-si-launch-btn" data-si-launch="${escHtml(place.id)}" data-stand-idx="0">
+                  <i class="fa-solid fa-play"></i>
+                  <span>Launch ${escHtml(place.title)}</span>
+                </button>
+              </div>
+              <div class="hh-si-site-jump-row" aria-label="Jump straight to a site">
+                ${shortcuts
+                  .map(
+                    (s) =>
+                      `<button type="button" class="hh-si-jump-chip" data-si-launch="${escHtml(place.id)}" data-stand-idx="${s.idx}">${escHtml(s.label)}</button>`,
+                  )
+                  .join('')}
+              </div>
+            </div>
+          </div>
+        </article>
+      `;
+    })
+    .join('');
+
+  const subtitle = ks2Only
+    ? 'Interactive historical places built for Year 3 to Year 6 — explore wartime London railway platforms, air raid shelters, and streets through photographs, story voices, and custom maps.'
+    : 'Guided spatial field studies built for interactive whiteboards and independent revision — pairing custom cartography, time-layer photography, and multi-perspective eyewitness voices.';
 
   container.innerHTML = `
     <div id="content-area" class="hh-si-gallery-shell">
@@ -130,52 +189,10 @@ export async function renderStepIntoView(options = {}) {
         <header class="hh-si-header">
           <span class="hh-si-kicker"><i class="fa-solid fa-location-dot"></i> Interactive Location Studies</span>
           <h1 class="hh-si-title">Step Into History</h1>
-          <p class="hh-si-sub">
-            Guided spatial field studies built for interactive whiteboards and independent revision — pairing real terrain elevation, historic maps, time-layer photography, and multi-perspective eyewitness voices.
-          </p>
+          <p class="hh-si-sub">${escHtml(subtitle)}</p>
         </header>
 
-        <article class="hh-si-featured-card">
-          <div class="hh-si-featured-media">
-            <img src="${escHtml(getAssetUrl(featured.heroImage))}" alt="${escHtml(featured.heroAlt)}" />
-            <span class="hh-si-era-badge">${escHtml(featured.eraPill)}</span>
-          </div>
-          <div class="hh-si-featured-body">
-            <div style="display:flex;flex-direction:column;gap:10px;">
-              <div>
-                <h2 class="hh-si-card-heading">${escHtml(featured.title)}</h2>
-                <p class="hh-si-card-sub">${escHtml(featured.subtitle)}</p>
-              </div>
-              <p class="hh-si-card-copy">${escHtml(featured.summary)}</p>
-              <div class="hh-si-pill-row">
-                <span class="hh-si-tag">${featured.standCount} Sites</span>
-                <span class="hh-si-tag">${featured.audioClipCount} Studio Audio Clips</span>
-                <span class="hh-si-tag">Copernicus DEM Relief</span>
-                <span class="hh-si-tag">Projector Board Mode</span>
-              </div>
-              <div class="hh-si-pill-row">
-                ${featured.examTags.map((t) => `<span class="hh-si-tag is-exam">${escHtml(t)}</span>`).join('')}
-              </div>
-            </div>
-
-            <div style="display:flex;flex-direction:column;gap:10px;">
-              <div class="hh-si-actions">
-                <button type="button" class="hh-si-launch-btn" data-si-launch="${escHtml(featured.id)}" data-stand-idx="0">
-                  <i class="fa-solid fa-play"></i>
-                  <span>Launch ${escHtml(featured.title)}</span>
-                </button>
-              </div>
-              <div class="hh-si-site-jump-row" aria-label="Jump straight to a site">
-                ${standShortcuts
-                  .map(
-                    (s) =>
-                      `<button type="button" class="hh-si-jump-chip" data-si-launch="${escHtml(featured.id)}" data-stand-idx="${s.idx}">${escHtml(s.label)}</button>`,
-                  )
-                  .join('')}
-              </div>
-            </div>
-          </div>
-        </article>
+        ${cardsHtml}
 
         <div class="hh-si-roadmap-strip">
           <span><strong style="color:#e2e8f0;">Classroom Keyboard Shortcuts:</strong> Spacebar (Play/Pause) · &larr; / &rarr; (Jump Steps) · B (Board Mode) · Esc (Return)</span>
@@ -187,9 +204,9 @@ export async function renderStepIntoView(options = {}) {
 
   container.querySelectorAll('[data-si-launch]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const pid = btn.getAttribute('data-si-launch') || 'ypres';
+      const pid = btn.getAttribute('data-si-launch') || catalog[0]?.id || 'wartime_london';
       const sIdx = Number(btn.getAttribute('data-stand-idx')) || 0;
-      openStepIntoPlayer(pid, { standIdx: sIdx, backLabel: 'Back to Step Into' });
+      openStepIntoPlayer(pid, { standIdx: sIdx, backLabel: 'Back to Step Into', ks2Only });
     });
   });
 
@@ -197,6 +214,7 @@ export async function renderStepIntoView(options = {}) {
     await openStepIntoPlayer(options.place, {
       standIdx: Number(options.standIdx) || 0,
       backLabel: 'Back to Step Into',
+      ks2Only,
     });
   }
 }

@@ -78,6 +78,24 @@ export function resolvePdfUrl(path) {
   return normalized;
 }
 
+export function resolveMapUrl(path) {
+  if (!path || typeof path !== 'string') return '';
+  const trimmed = path.trim();
+  if (!trimmed) return '';
+  if (/^https?:\/\//i.test(trimmed) || trimmed.startsWith('blob:') || trimmed.startsWith('data:')) {
+    return trimmed;
+  }
+  const normalized = trimmed.startsWith('/maps/')
+    ? trimmed
+    : trimmed.startsWith('maps/')
+      ? `/${trimmed}`
+      : trimmed;
+  if (IS_PROD && normalized.startsWith('/maps/')) {
+    return `${AUDIO_CDN_ORIGIN}${normalized}`;
+  }
+  return normalized;
+}
+
 function shouldPreferMobileRasterMaps() {
   if (typeof window === 'undefined') return false;
   // Never swap to raster during print/PDF rendering
@@ -123,6 +141,9 @@ export function getAssetUrl(path, explicitUnitId = null) {
   }
   if (path.startsWith('/pdfs/') || path.startsWith('pdfs/')) {
     return resolvePdfUrl(path);
+  }
+  if (path.startsWith('/maps/') || path.startsWith('maps/')) {
+    return resolveMapUrl(path);
   }
   if (path.startsWith('http')) return path;
   if (path.startsWith('/')) return maybeSwapSvgToMobileWebp(path);

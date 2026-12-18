@@ -1298,10 +1298,19 @@ function ensureGalleryStyles() {
       transition: opacity 0.4s ease;
     }
     .hrh-cinema-dialog.is-playing .hrh-cinema-top {
-      opacity: 0.3;
+      opacity: 0.45;
     }
     .hrh-cinema-dialog.is-playing .hrh-cinema-top:hover {
       opacity: 1;
+    }
+    @media (max-width: 768px), (hover: none) {
+      .hrh-cinema-top {
+        padding: 10px 14px 6px;
+        gap: 10px;
+      }
+      .hrh-cinema-dialog.is-playing .hrh-cinema-top {
+        opacity: 0.9;
+      }
     }
     .hrh-cinema-dialog.is-diptych .hrh-cinema-top,
     .hrh-cinema-dialog.is-diptych.is-playing .hrh-cinema-top {
@@ -1610,6 +1619,42 @@ function ensureGalleryStyles() {
     .hrh-beat-dot.is-active {
       width: 20px;
       background: #fbbf24;
+    }
+    @media (max-width: 768px) {
+      .hrh-cinema-bar-wrap {
+        padding: 4px 10px max(12px, env(safe-area-inset-bottom, 12px));
+      }
+      .hrh-cinema-bar {
+        display: flex;
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        border-radius: 18px;
+        padding: 8px 10px;
+        gap: 6px;
+      }
+      .hrh-cbtn {
+        padding: 6px 10px;
+        font-size: 0.74rem;
+        gap: 5px;
+      }
+      .hrh-beat-dots {
+        gap: 4px;
+        padding: 0 3px;
+      }
+      .hrh-beat-dot {
+        width: 6px;
+        height: 6px;
+      }
+      .hrh-beat-dot.is-active {
+        width: 16px;
+      }
+      .hrh-teacher-drawer {
+        bottom: 108px;
+        left: 10px;
+        right: 10px;
+        width: auto;
+      }
     }
 
     /* Optical Loupe */

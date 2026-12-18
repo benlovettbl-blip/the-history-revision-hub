@@ -268,7 +268,10 @@ async function main() {
 
     (stand.voicesOnSpot || []).forEach((voice, vIdx) => {
       const clipId = `s${sNum}_v${vIdx + 1}`;
-      const voiceKey = pickVoiceKeyForQuote(voice.perspective);
+      const voiceKey =
+        voice.voiceKey && ALL_STUDIO_VOICES[voice.voiceKey]
+          ? voice.voiceKey
+          : pickVoiceKeyForQuote(voice.perspective);
       const persona = ALL_STUDIO_VOICES[voiceKey];
       const styleHint = isSolemn
         ? `${persona.style}, speaking quietly and respectfully`

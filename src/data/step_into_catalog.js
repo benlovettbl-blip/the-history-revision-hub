@@ -1,15 +1,56 @@
 /**
  * HistoryStep: Step Into — Curated Catalog & Lesson Deep-Link Map
- * Strictly isolated secondary/KS3+ locations until age-calibrated KS2 modules are authored.
+ * Each entry declares `ks2Safe` so KS2 pupils only see age-calibrated locations
+ * (`Step Into: Wartime London`), keeping secondary conflict units strictly isolated.
  */
 
 export const STEP_INTO_CATALOG = [
+  {
+    id: 'wartime_london',
+    placeName: 'Wartime London',
+    title: 'Step Into: Wartime London',
+    subtitle: 'Liverpool Street to Whitehall — Home Front & Blitz Journey',
+    eraPill: '1938 · 1940–45 · Today',
+    ks2Safe: true,
+    stageProfile: 'ks2',
+    standCount: 6,
+    audioClipCount: 30,
+    heroImage: '/images/step_into/wartime_london/thames_docks_blitz_1940.jpg',
+    heroAlt: 'View looking east past Tower Bridge across the River Thames during the September 1940 London Docks Blitz',
+    summary:
+      'Follow six real London locations along the River Thames and Royal Parks: evacuation and Kindertransport platforms at Liverpool Street, Black Saturday docks, deep Tube and garden shelters, St Paul\'s firewatchers, Kensington Victory allotments, and VE Day in Whitehall.',
+    dataUrl: '/data/step_into/wartime_london.json',
+    featureBadges: ['6 Sites', '30 Studio Audio Clips', 'Archival Time Layers', 'Projector Board Mode'],
+    examTags: ['KS2 World War II (1933–1945)', 'Home Front & Evacuation'],
+    linkedUnits: ['ks2_ww2'],
+    unitLabel: 'Step Into: Wartime London',
+    standShortcuts: [
+      { idx: 0, label: '1 · Liverpool St' },
+      { idx: 1, label: '2 · Thames & Docks' },
+      { idx: 2, label: '3 · Shelters' },
+      { idx: 3, label: "4 · St Paul's" },
+      { idx: 4, label: '5 · Kensington' },
+      { idx: 5, label: '6 · Whitehall' },
+    ],
+    lessonDeepLinks: {
+      ks2_ww2: {
+        lesson_1: { standIdx: 1, label: 'Step Into: Blackout & London Docks' },
+        lesson_2: { standIdx: 0, label: 'Step Into: Evacuation Platforms (1939)' },
+        lesson_4: { standIdx: 0, label: 'Step Into: Kindertransport Arrival' },
+        lesson_6: { standIdx: 2, label: 'Step Into: London Blitz & Shelters' },
+        lesson_7: { standIdx: 4, label: 'Step Into: Dig for Victory Allotments' },
+        lesson_10: { standIdx: 5, label: 'Step Into: VE Day in Whitehall (1945)' },
+      },
+    },
+  },
   {
     id: 'ypres',
     placeName: 'Ypres',
     title: 'Step Into: Ypres',
     subtitle: 'The Salient Loop — Cloth Hall to Menin Gate',
     eraPill: '1304 · 1914–18 · Today',
+    ks2Safe: false,
+    stageProfile: 'ks3_gcse',
     standCount: 6,
     audioClipCount: 30,
     heroImage: '/images/step_into/ypres/cloth_hall_today.jpg',
@@ -17,9 +58,18 @@ export const STEP_INTO_CATALOG = [
     summary:
       'Trace the 33-metre Ypres Salient landscape from medieval Grote Markt and brick ramparts to Essex Farm canal bunkers, flooded Passchendaele clay, Tyne Cot ridges, and the Menin Gate.',
     dataUrl: '/data/step_into/ypres.json',
+    featureBadges: ['6 Sites', '30 Studio Audio Clips', 'Copernicus DEM Relief', 'Projector Board Mode'],
     examTags: ['Edexcel Medicine KT5', 'AQA WW1 KT2', 'KS3 Great War'],
     linkedUnits: ['edexcel_medicine', 'aqa_conflict_ww1', 'great_war_part2'],
     unitLabel: 'Step Into: Ypres Salient',
+    standShortcuts: [
+      { idx: 0, label: '1 · Cloth Hall' },
+      { idx: 1, label: '2 · Ramparts' },
+      { idx: 2, label: '3 · Essex Farm' },
+      { idx: 3, label: '4 · Passchendaele' },
+      { idx: 4, label: '5 · Tyne Cot' },
+      { idx: 5, label: '6 · Menin Gate' },
+    ],
     lessonDeepLinks: {
       edexcel_medicine: {
         lesson_5_1: { standIdx: 0, label: 'Step Into: Ypres (Salient & Terrain)' },
@@ -38,9 +88,16 @@ export const STEP_INTO_CATALOG = [
   },
 ];
 
-export function getStepIntoById(id) {
+export function getStepIntoCatalog({ ks2Only = false } = {}) {
+  return ks2Only ? STEP_INTO_CATALOG.filter((item) => Boolean(item.ks2Safe)) : STEP_INTO_CATALOG;
+}
+
+export function getStepIntoById(id, { ks2Only = false } = {}) {
+  const catalog = getStepIntoCatalog({ ks2Only });
+  if (!catalog.length) return null;
   const target = String(id || '').trim().toLowerCase();
-  return STEP_INTO_CATALOG.find((item) => item.id === target) || STEP_INTO_CATALOG[0] || null;
+  if (!target) return catalog[0];
+  return catalog.find((item) => item.id === target) || (ks2Only ? null : catalog[0]);
 }
 
 export function getStepIntoForUnit(unitId) {

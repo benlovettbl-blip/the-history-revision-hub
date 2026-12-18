@@ -270,15 +270,17 @@ function buildChainOfEvacuationSvg() {
   `;
 }
 
-function buildMiniMapOverlaySvg(stands, activeIdx, _prevIdx, aspect = 2.25, showCone = true) {
+function buildMiniMapOverlaySvg(stands, activeIdx, _prevIdx, aspect = 2.25, showCone = true, useYpresOffsets = true) {
   const getX = (s) => s?.orientation?.locatorX ?? s?.orientation?.mapX ?? 50;
   const getY = (s) => s?.orientation?.locatorY ?? s?.orientation?.mapY ?? 50;
 
-  const TOWN_PCT_OFFSETS = {
-    0: [-2.4, -1.4],
-    1: [0.2, 6.0],
-    5: [2.4, -4.2],
-  };
+  const TOWN_PCT_OFFSETS = useYpresOffsets
+    ? {
+        0: [-2.4, -1.4],
+        1: [0.2, 6.0],
+        5: [2.4, -4.2],
+      }
+    : {};
 
   const getVisualPct = (s, idx) => {
     const [dxPct, dyPct] = TOWN_PCT_OFFSETS[idx] || [0, 0];
@@ -837,7 +839,11 @@ export class StepIntoEngine {
       const beat = stand.audio?.beats?.[this.state.beatIdx] || stand.audio?.beats?.[0];
       const cw = beat?.cutaway;
       if (cw?.mode === 'establishing_zoom') {
-        return { showCone: false, chipLabel: 'Regional View · Belgium & France' };
+        const regLbl = this.data.mapConfig?.regionTabLabel;
+        return {
+          showCone: false,
+          chipLabel: cw.mapChipLabel || (regLbl ? `Regional View · ${regLbl}` : 'Regional View · Belgium & France'),
+        };
       }
       if (stand.id === 'stand_05_tyne_cot' && this.state.beatIdx === 1) {
         return { showCone: false, chipLabel: 'Tyne Cot · Captured Flandern I Bunkers' };
@@ -845,13 +851,22 @@ export class StepIntoEngine {
       if (stand.id === 'stand_05_tyne_cot' && this.state.beatIdx === 2) {
         return { showCone: false, chipLabel: 'Contrast · Tyne Cot & Langemark (5 km WNW)' };
       }
-      return { showCone: false, chipLabel: 'Archival Cutaway · Ypres Sector' };
+      return {
+        showCone: false,
+        chipLabel: cw?.archivalChipLabel || `Archival Cutaway · ${this.data.placeName || 'Ypres'}`,
+      };
     }
     if (stand.lens?.type === 'map_layers' && this.state.mapSightlineView) {
       return { showCone: false, chipLabel: 'West-to-East Transect · 12.3 km' };
     }
     if (stand.lens?.sightlineMode === 'chain_of_evacuation' && this.state.altViewActive) {
       return { showCone: false, chipLabel: 'Medical Schematic · 4 Evacuation Stages' };
+    }
+    if (stand.id === 'stand_03_underground_shelters' && (this.state.eraSideBySide || this.state.activeEraIdx > 0)) {
+      return {
+        showCone: false,
+        chipLabel: this.state.activeEraIdx === 2 ? 'Indoor Morrison Shelter · 1941' : 'Back-Garden Anderson Shelter · 1940',
+      };
     }
     if (stand.id === 'stand_04_passchendaele_mud' && (this.state.eraSideBySide || this.state.activeEraIdx > 0)) {
       return { showCone: false, chipLabel: '1917 Ypres Salient · Battlefield Archive' };
@@ -1263,7 +1278,7 @@ export class StepIntoEngine {
       this.state.activePinId = cue.pinId;
       if (stand?.lens?.type === 'map_layers') this.state.mapSightlineView = false;
     } else if (cue.type === 'altView') {
-      this.state.altViewActive = Boolean(cue.val);
+      this.state.altViewActive = typeof cue.val === 'number' ? cue.val : Boolean(cue.val);
       if (cue.pinId) this.state.activePinId = cue.pinId;
     }
   }
@@ -1292,7 +1307,7 @@ export class StepIntoEngine {
       if (cue.type === 'mapMode') this.state.mapSightlineView = cue.mode === 'sightline';
       if (cue.type === 'pin') this.state.activePinId = cue.pinId;
       if (cue.type === 'altView') {
-        this.state.altViewActive = Boolean(cue.val);
+        this.state.altViewActive = typeof cue.val === 'number' ? cue.val : Boolean(cue.val);
         if (cue.pinId) this.state.activePinId = cue.pinId;
       }
     }
@@ -2086,7 +2101,7 @@ export class StepIntoEngine {
             <span class="si-era-pill">${esc(this.data.eraPill)}</span>
           </div>
 
-          <nav class="si-stands-nav" aria-label="Ypres Salient Sites">
+          <nav class="si-stands-nav" aria-label="${esc(this.data.mapConfig?.sitePluralLabel || 'Ypres Salient Sites')}">
             ${standPillsHtml}
           </nav>
 
@@ -2126,7 +2141,7 @@ export class StepIntoEngine {
                 hopTarget
                   ? `
                     <div class="si-hop-banner" role="status">
-                      <span class="si-era-pill">Next Site Across the Ypres Salient</span>
+                      <span class="si-era-pill">${esc(this.data.mapConfig?.nextSiteBadge || 'Next Site Across the Ypres Salient')}</span>
                       <h2 class="si-stand-heading" style="margin:0;">Site ${hopTarget.order} &mdash; ${esc(hopTarget.title)}</h2>
                       <p class="si-wall-label" style="max-width:52ch;">${esc(hopTarget.orientation.walkBridgeFromPrev || hopTarget.orientation.sightlineLabel)}</p>
                       ${
@@ -2139,9 +2154,9 @@ export class StepIntoEngine {
                   : this.state.journeyComplete
                     ? `
                       <div class="si-hop-banner si-complete-banner" role="status">
-                        <span class="si-era-pill">Journey Complete &middot; Sites 1&ndash;6</span>
-                        <h2 class="si-stand-heading" style="margin:0;">From 1914 Channel Ports to the Menin Gate</h2>
-                        <p class="si-wall-label" style="max-width:54ch;">You have traced the 33-metre Ypres Salient arc: medieval city ruin, ridge encirclement, Stage 2 canal bunkers, shattered Flanders clay, Tyne Cot, and nightly remembrance.</p>
+                        <span class="si-era-pill">Journey Complete &middot; Sites 1&ndash;${this.stands.length}</span>
+                        <h2 class="si-stand-heading" style="margin:0;">${esc(this.data.placeId === 'ypres' ? 'From 1914 Channel Ports to the Menin Gate' : `From ${this.stands[0]?.shortTitle || 'Site 1'} to ${this.stands[this.stands.length - 1]?.shortTitle || 'Final Site'}`)}</h2>
+                        <p class="si-wall-label" style="max-width:54ch;">${esc(this.data.completionSummary || 'You have traced the 33-metre Ypres Salient arc: medieval city ruin, ridge encirclement, Stage 2 canal bunkers, shattered Flanders clay, Tyne Cot, and nightly remembrance.')}</p>
                         <div class="si-controls-group" style="justify-content:center;margin-top:4px;">
                           <button type="button" class="si-btn is-gold" data-si-action="complete-open-discuss">Final Reflection &rarr;</button>
                           <button type="button" class="si-btn is-active" data-si-action="complete-replay">&#x21BA; Replay from Site 1</button>
@@ -2170,16 +2185,16 @@ export class StepIntoEngine {
             </div>
           </section>
 
-          <aside class="si-right-col" aria-label="Topographic Location Map and Investigation Panel">
-            <section class="si-minimap-card" aria-label="Live Ypres Salient Topographic Map">
+          <aside class="si-right-col" aria-label="Location Map and Investigation Panel">
+            <section class="si-minimap-card" aria-label="${esc(this.data.mapConfig?.railTitle || 'Live Salient Map')}">
               <div class="si-minimap-frame" style="aspect-ratio:${locatorAspect};">
-                <button type="button" class="si-minimap-btn" data-si-action="open-map-modal" aria-label="Expand full Ypres Salient map">
-                  <img class="si-minimap-tile" src="${esc(locatorImg)}" alt="${esc(this.data.mapConfig?.locatorAlt || `Live Salient map showing Site ${stand.order}`)}" />
+                <button type="button" class="si-minimap-btn" data-si-action="open-map-modal" aria-label="Expand full location map">
+                  <img class="si-minimap-tile" src="${esc(locatorImg)}" alt="${esc(this.data.mapConfig?.locatorAlt || `Live map showing Site ${stand.order}`)}" />
                   <span class="si-map-compass-chip">${esc(mapSync.chipLabel)}</span>
                   <span class="si-scale-tag">${esc(locatorScale)}</span>
                   <span class="si-expand-chip">&#x2922; Expand</span>
                 </button>
-                ${buildMiniMapOverlaySvg(this.stands, this.state.standIdx, this.state.prevStandIdx, locatorAspect, mapSync.showCone)}
+                ${buildMiniMapOverlaySvg(this.stands, this.state.standIdx, this.state.prevStandIdx, locatorAspect, mapSync.showCone, this.data.placeId === 'ypres')}
               </div>
             </section>
 
@@ -2212,17 +2227,17 @@ export class StepIntoEngine {
             </section>
           </aside>
 
-          <aside class="si-board-map-rail" aria-label="Live Salient Location Map">
+          <aside class="si-board-map-rail" aria-label="${esc(this.data.mapConfig?.railTitle || 'Live Salient Location Map')}">
             <div class="si-rail-head">
-              <span class="si-compass-badge">Live Salient Map</span>
+              <span class="si-compass-badge">${esc(this.data.mapConfig?.railTitle || 'Live Salient Map')}</span>
             </div>
             <div class="si-minimap-frame is-board-rail" style="aspect-ratio:${locatorAspect};">
-              <button type="button" class="si-minimap-btn" data-si-action="open-map-modal" aria-label="Expand full Ypres Salient map">
-                <img class="si-minimap-tile" src="${esc(locatorImg)}" alt="${esc(this.data.mapConfig?.locatorAlt || `Live Salient map showing Site ${stand.order}`)}" />
+              <button type="button" class="si-minimap-btn" data-si-action="open-map-modal" aria-label="Expand full location map">
+                <img class="si-minimap-tile" src="${esc(locatorImg)}" alt="${esc(this.data.mapConfig?.locatorAlt || `Live map showing Site ${stand.order}`)}" />
                 <span class="si-scale-tag">${esc(locatorScale)}</span>
                 <span class="si-expand-chip">&#x2922; Expand</span>
               </button>
-              ${buildMiniMapOverlaySvg(this.stands, this.state.standIdx, this.state.prevStandIdx, locatorAspect, mapSync.showCone)}
+              ${buildMiniMapOverlaySvg(this.stands, this.state.standIdx, this.state.prevStandIdx, locatorAspect, mapSync.showCone, this.data.placeId === 'ypres')}
             </div>
             <div class="si-rail-active-meta">
               <strong>Site ${stand.order}/6 &middot; ${esc(stand.shortTitle)}</strong>
@@ -2242,7 +2257,7 @@ export class StepIntoEngine {
           </div>
           <div class="si-controls-group">
             <button type="button" class="si-btn ${this.state.boardShowMap ? 'is-active' : ''}" data-si-action="toggle-board-map" aria-pressed="${this.state.boardShowMap}">Map Rail</button>
-            ${!this.state.boardShowMap ? '<button type="button" class="si-btn" data-si-action="open-map-modal">&#x2922; Salient Map</button>' : ''}
+            ${!this.state.boardShowMap ? `<button type="button" class="si-btn" data-si-action="open-map-modal">&#x2922; ${esc(this.data.mapConfig?.shortMapLabel || 'Salient Map')}</button>` : ''}
             <button type="button" class="si-btn ${this.state.boardPopup === 'archive' ? 'is-active' : ''}" data-si-action="board-popup" data-popup="archive">Archive</button>
             <button type="button" class="si-btn ${this.state.boardPopup === 'voices' ? 'is-active' : ''}" data-si-action="board-popup" data-popup="voices">Voices (${(stand.voicesOnSpot || []).length})</button>
             <button type="button" class="si-btn ${this.state.boardPopup === 'discuss' ? 'is-active' : ''}" data-si-action="board-popup" data-popup="discuss">Discuss (Q)</button>
@@ -2251,7 +2266,7 @@ export class StepIntoEngine {
         </div>
         ${boardPopupHtml}
 
-        <dialog class="si-map-dialog" closedby="any" aria-label="Full Ypres Salient Map">
+        <dialog class="si-map-dialog" closedby="any" aria-label="${esc(this.data.mapConfig?.mapTitle || 'Full Ypres Salient Map')}">
           ${this.renderMapDialogInnerHtml()}
         </dialog>
       </div>
@@ -2307,12 +2322,16 @@ export class StepIntoEngine {
       )
       .join('');
 
+    const hasHistoric = mapCfg.historicTabLabel !== null && Boolean(mapCfg.tileImage) && mapCfg.tileImage !== mapCfg.locatorImage;
+    const regionLabel = mapCfg.regionTabLabel || 'Belgium & France';
+    const topoLabel = mapCfg.topoTabLabel || 'Ypres Topographic';
+    const historicLabel = mapCfg.historicTabLabel || '1917 War Office Sheet';
     const layerSwitchHtml = hasTopo
       ? `
         <div class="si-dialog-layer-switch" role="group" aria-label="Full-screen map layer">
-          ${hasRegion ? `<button type="button" class="si-era-btn ${isRegion ? 'is-active' : ''}" data-si-action="set-dialog-layer" data-layer="region">Belgium &amp; France</button>` : ''}
-          <button type="button" class="si-era-btn ${isTopo ? 'is-active' : ''}" data-si-action="set-dialog-layer" data-layer="topo">Ypres Topographic</button>
-          <button type="button" class="si-era-btn ${!isRegion && !isTopo ? 'is-active' : ''}" data-si-action="set-dialog-layer" data-layer="1917">1917 War Office Sheet</button>
+          ${hasRegion ? `<button type="button" class="si-era-btn ${isRegion ? 'is-active' : ''}" data-si-action="set-dialog-layer" data-layer="region">${esc(regionLabel)}</button>` : ''}
+          <button type="button" class="si-era-btn ${isTopo ? 'is-active' : ''}" data-si-action="set-dialog-layer" data-layer="topo">${esc(topoLabel)}</button>
+          ${hasHistoric ? `<button type="button" class="si-era-btn ${!isRegion && !isTopo ? 'is-active' : ''}" data-si-action="set-dialog-layer" data-layer="1917">${esc(historicLabel)}</button>` : ''}
         </div>
       `
       : '';
@@ -2321,7 +2340,7 @@ export class StepIntoEngine {
     const getPinY = (s) => (isTopo ? (s.orientation.locatorY ?? s.orientation.mapY) : s.orientation.mapY);
 
     const overlay1917Html =
-      !isRegion && !isTopo
+      !isRegion && !isTopo && this.data.placeId === 'ypres'
         ? `
           <svg class="si-map-overlay-svg" data-si-dialog-overlay="1" viewBox="0 0 100 100" preserveAspectRatio="none" style="opacity:${this.state.dialogOverlayOn ? '0.78' : '0'};" aria-hidden="true">
             <path d="M 16 4 L 23 36 L 32 70" fill="none" stroke="#38bdf8" stroke-width="0.9" stroke-dasharray="1.8 1"/>
@@ -2330,34 +2349,41 @@ export class StepIntoEngine {
         `
         : '';
 
+    const anchorX = Number(mapCfg.regionAnchorX ?? mapCfg.regionYpresX ?? 51.26);
+    const anchorY = Number(mapCfg.regionAnchorY ?? mapCfg.regionYpresY ?? 31.17);
+    const anchorLabel = mapCfg.regionAnchorLabel || 'Ypres Salient · Zoom In →';
+
     const pinsHtml = isRegion
       ? `
         <button
           type="button"
           class="si-dialog-pin is-active"
-          style="left:${Number(mapCfg.regionYpresX ?? 51.26)}%;top:${Number(mapCfg.regionYpresY ?? 31.17)}%;transform:translate(16px, 14px);"
+          style="left:${anchorX}%;top:${anchorY}%;transform:translate(16px, 14px);"
           data-si-action="set-dialog-layer"
           data-layer="topo"
         >
           <span class="si-dialog-pin-num">&#x21B3;</span>
-          <span>Ypres Salient &middot; Zoom In &rarr;</span>
+          <span>${esc(anchorLabel)}</span>
         </button>
       `
       : this.stands
           .map((s, idx) => {
             const px = getPinX(s);
             const py = getPinY(s);
-            const offsetMap = isTopo
-              ? {
-                  0: 'transform:translate(-100%, -100%) translate(-4px, -6px);',
-                  1: 'transform:translate(-35%, 10px);',
-                  5: 'transform:translate(10px, -110%);',
-                }
-              : {
-                  0: 'transform:translate(-100%, -50%) translateX(-6px);',
-                  1: 'transform:translate(-50%, 10px);',
-                  5: 'transform:translate(8px, -110%);',
-                };
+            const offsetMap =
+              this.data.placeId === 'ypres'
+                ? isTopo
+                  ? {
+                      0: 'transform:translate(-100%, -100%) translate(-4px, -6px);',
+                      1: 'transform:translate(-35%, 10px);',
+                      5: 'transform:translate(10px, -110%);',
+                    }
+                  : {
+                      0: 'transform:translate(-100%, -50%) translateX(-6px);',
+                      1: 'transform:translate(-50%, 10px);',
+                      5: 'transform:translate(8px, -110%);',
+                    }
+                : {};
             const extraTransform = offsetMap[idx] || '';
             return `
               <button
@@ -2375,19 +2401,21 @@ export class StepIntoEngine {
           .join('');
 
     const headTitle = isRegion
-      ? 'Western Front Context &mdash; Belgium, France &amp; the Channel Ports'
+      ? esc(mapCfg.regionHeadTitle || 'Western Front Context — Belgium, France & the Channel Ports')
       : isTopo
-        ? 'Ypres Salient Topographic Locator &mdash; Copernicus DEM (ESA)'
-        : 'Ypres Salient Map &mdash; Authentic 1917 War Office Sheet';
+        ? esc(mapCfg.topoHeadTitle || 'Ypres Salient Topographic Locator — Copernicus DEM (ESA)')
+        : esc(mapCfg.historicHeadTitle || 'Ypres Salient Map — Authentic 1917 War Office Sheet');
 
     const headSub = isRegion
-      ? 'Click Ypres Salient or pinch/zoom in to inspect the battlefield terrain &middot; Drag to pan when zoomed'
-      : 'Click any site pin (1&ndash;6) to jump &middot; Pinch, scroll, or &minus; at 1&times; to zoom out to Belgium &amp; France';
+      ? `Click ${esc(this.data.placeName || 'location')} or pinch/zoom in to inspect the terrain &middot; Drag to pan when zoomed`
+      : hasRegion
+        ? `Click any site pin (1&ndash;${this.stands.length}) to jump &middot; Pinch, scroll, or &minus; at 1&times; to zoom out to ${esc(regionLabel)}`
+        : `Click any site pin (1&ndash;${this.stands.length}) to jump &middot; Drag to pan when zoomed`;
 
     const footNote = isRegion
-      ? 'HistoryStep Cartography · Natural Earth boundaries with 1914&ndash;18 Western Front trace and Channel evacuation rail corridor.'
+      ? esc(mapCfg.regionFootNote || 'HistoryStep Cartography · Natural Earth boundaries with 1914–18 Western Front trace and Channel evacuation rail corridor.')
       : isTopo
-        ? 'HistoryStep Cartography · Elevation relief from Copernicus DEM (ESA GLO-90); waterways &amp; historic roads shown in true spatial alignment.'
+        ? esc(mapCfg.topoFootNote || 'HistoryStep Cartography · Elevation relief from Copernicus DEM (ESA GLO-90); waterways & historic roads shown in true spatial alignment.')
         : esc(mapCfg.frontlineGuardrail);
 
     return `
@@ -2820,7 +2848,7 @@ export class StepIntoEngine {
           if (standId === 'stand_01_cloth_hall') {
             if (idx === 1 && this.syncNarrationToViewIfPlaying(1)) return;
             if (idx === 0 && this.state.beatIdx === 1 && this.syncNarrationToViewIfPlaying(2)) return;
-          } else if (standId === 'stand_04_passchendaele_mud') {
+          } else if (standId === 'stand_04_passchendaele_mud' || standId === 'stand_03_underground_shelters') {
             if ((idx === 0 || idx === 1 || idx === 2) && this.syncNarrationToViewIfPlaying(idx)) return;
           }
           if (this.state.eraSideBySide) {

@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "clips": {
+    "s03_v1": {
+      "hash": "fbfd1b00d8d69c58",
+      "bytes": 75980,
+      "voiceKey": "domesday_grandma_saxon",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:49.301Z"
+    },
+    "s03_v2": {
+      "hash": "10f206a531a8de30",
+      "bytes": 72140,
+      "voiceKey": "ww1_british_tommy",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:49.686Z"
+    },
+    "s04_v2": {
+      "hash": "3e861732c96cb1d0",
+      "bytes": 63308,
+      "voiceKey": "rev_female_scottish_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:49.894Z"
+    },
+    "s01_v1": {
+      "hash": "0ce634c4a71166ac",
+      "bytes": 66284,
+      "voiceKey": "ww1_british_woman",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:50.128Z"
+    },
+    "s02_v2": {
+      "hash": "8d43bea4f0428888",
+      "bytes": 68396,
+      "voiceKey": "ww1_british_woman",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:50.314Z"
+    },
+    "s01_b2": {
+      "hash": "9aa396478a5b74b1",
+      "bytes": 66860,
+      "voiceKey": "ks2_storyteller_male",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:52.619Z"
+    },
+    "s01_v2": {
+      "hash": "9dcef9d6bffd8b86",
+      "bytes": 67724,
+      "voiceKey": "ks2_storyteller_male",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:52.805Z"
+    },
+    "s02_b2": {
+      "hash": "3f118c8f11488ccd",
+      "bytes": 79148,
+      "voiceKey": "ks2_storyteller_male",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:53.012Z"
+    },
+    "s03_b2": {
+      "hash": "6ff25d212aa72ab5",
+      "bytes": 75404,
+      "voiceKey": "ks2_storyteller_male",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:53.217Z"
+    },
+    "s04_b2": {
+      "hash": "806102f19794c0c0",
+      "bytes": 79916,
+      "voiceKey": "ks2_storyteller_male",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:53.454Z"
+    },
+    "s05_b2": {
+      "hash": "1ddc38be2a6a0cdc",
+      "bytes": 66572,
+      "voiceKey": "ks2_storyteller_male",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:53.661Z"
+    },
+    "s06_v1": {
+      "hash": "f8224d13effbe9fe",
+      "bytes": 66956,
+      "voiceKey": "ks2_storyteller_male",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:53.866Z"
+    },
+    "s02_v1": {
+      "hash": "d0fb71e313306399",
+      "bytes": 56492,
+      "voiceKey": "male_historian",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:54.311Z"
+    },
+    "s04_v1": {
+      "hash": "35eb2884b51279d6",
+      "bytes": 69644,
+      "voiceKey": "male_historian",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:54.511Z"
+    },
+    "s05_v1": {
+      "hash": "565e6b52fc08f132",
+      "bytes": 65516,
+      "voiceKey": "female_historian",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:54.737Z"
+    },
+    "s06_v2": {
+      "hash": "6e8f0b4f1b8b43ce",
+      "bytes": 58316,
+      "voiceKey": "female_historian",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:54.946Z"
+    },
+    "s05_v2": {
+      "hash": "aaac3f3733853572",
+      "bytes": 45548,
+      "voiceKey": "rev_male_modern_gb",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:55.203Z"
+    },
+    "s01_b1": {
+      "hash": "553e8517d80c6b15",
+      "bytes": 71852,
+      "voiceKey": "ks2_storyteller_female",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:59.398Z"
+    },
+    "s01_b3": {
+      "hash": "06a5c5a19df2f027",
+      "bytes": 72716,
+      "voiceKey": "ks2_storyteller_female",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:59.662Z"
+    },
+    "s02_b1": {
+      "hash": "9e9666a6245b1306",
+      "bytes": 68300,
+      "voiceKey": "ks2_storyteller_female",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:05:59.875Z"
+    },
+    "s02_b3": {
+      "hash": "5de01023fb12dbe1",
+      "bytes": 71468,
+      "voiceKey": "ks2_storyteller_female",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:06:00.127Z"
+    },
+    "s03_b1": {
+      "hash": "8c74ec160bd4511c",
+      "bytes": 75980,
+      "voiceKey": "ks2_storyteller_female",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:06:00.379Z"
+    },
+    "s03_b3": {
+      "hash": "5d67daeaa67696b6",
+      "bytes": 84044,
+      "voiceKey": "ks2_storyteller_female",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:06:00.626Z"
+    },
+    "s04_b1": {
+      "hash": "4df82b0f2d84e597",
+      "bytes": 70028,
+      "voiceKey": "ks2_storyteller_female",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:06:00.862Z"
+    },
+    "s04_b3": {
+      "hash": "a7701b4dbcbeb987",
+      "bytes": 67628,
+      "voiceKey": "ks2_storyteller_female",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:06:01.085Z"
+    },
+    "s05_b1": {
+      "hash": "58de780579de0eac",
+      "bytes": 85484,
+      "voiceKey": "ks2_storyteller_female",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:06:01.346Z"
+    },
+    "s05_b3": {
+      "hash": "128b83a4d6f08245",
+      "bytes": 72236,
+      "voiceKey": "ks2_storyteller_female",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:06:01.552Z"
+    },
+    "s06_b1": {
+      "hash": "3020b27f93d7bcca",
+      "bytes": 96428,
+      "voiceKey": "ks2_storyteller_female",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:06:01.809Z"
+    },
+    "s06_b2": {
+      "hash": "a9714453ba30494e",
+      "bytes": 85388,
+      "voiceKey": "ks2_storyteller_female",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:06:02.058Z"
+    },
+    "s06_b3": {
+      "hash": "f9bb130b9d4ee585",
+      "bytes": 82988,
+      "voiceKey": "ks2_storyteller_female",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T13:06:02.291Z"
+    }
+  }
+}
