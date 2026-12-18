@@ -396,6 +396,22 @@
               <i class="fa-solid fa-palette" style="color: #fbbf24"></i>
               <span>The Gallery</span>
             </div>
+            <div
+              class="nav-item"
+              id="nav-global-museum"
+              onclick="window.switchView && window.switchView('museum', 'ALL')"
+            >
+              <i class="fa-solid fa-landmark" style="color: #fbbf24"></i>
+              <span>The Museum</span>
+            </div>
+            <div
+              class="nav-item"
+              id="nav-step-into"
+              onclick="window.switchView && window.switchView('step-into')"
+            >
+              <i class="fa-solid fa-compass" style="color: #fbbf24"></i>
+              <span>Step Into</span>
+            </div>
             <a
               class="nav-item desktop-schools-entry"
               id="nav-schools"
@@ -500,6 +516,10 @@
             <div class="nav-item" id="nav-unit-museum" style="display: none">
               <i class="fa-solid fa-landmark" style="color: #fbbf24"></i>
               <span>Museum Archive <span class="hh-museum-live-count" id="nav-unit-museum-count" data-museum-format="parens"></span></span>
+            </div>
+            <div class="nav-item" id="nav-unit-step-into" style="display: none">
+              <i class="fa-solid fa-compass" style="color: #fbbf24"></i>
+              <span id="nav-unit-step-into-label">Step Into</span>
             </div>
             <!-- Secondary/Legacy anchors maintained for backwards compatibility -->
             <div id="nav-unit-booklet" style="display: none !important"></div>

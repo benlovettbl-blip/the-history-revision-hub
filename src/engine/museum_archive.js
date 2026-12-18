@@ -1594,8 +1594,8 @@ export function showExhibitUnlockToast(newlyUnlocked = []) {
 }
 
 if (typeof window !== 'undefined') {
-  window.hhOpenMuseumCabinet = openMuseumCabinetModal;
-  window.hhOpenMuseumExhibit = openMuseumExhibitLightbox;
+  if (!window.hhOpenMuseumCabinet) window.hhOpenMuseumCabinet = openMuseumCabinetModal;
+  if (!window.hhOpenMuseumExhibit) window.hhOpenMuseumExhibit = openMuseumExhibitLightbox;
   window.hhGetGalleryCuratorStamps = getGalleryCuratorStamps;
   window.hhRecordGalleryCuratorStamp = recordGalleryCuratorStamp;
   window._hhStepMuseumExhibit = function (delta) {

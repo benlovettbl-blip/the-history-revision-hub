@@ -94,7 +94,14 @@ if (typeof window !== 'undefined') {
     const isV1 =
       typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('museum') === 'v1';
     if (!isV1 && typeof window.switchView === 'function') {
-      return window.switchView('museum', args[0] || 'ALL');
+      const first = args[0];
+      const targetUnit =
+        typeof first === 'string'
+          ? first.trim() || 'ALL'
+          : first && typeof first === 'object' && typeof first.unitId === 'string'
+            ? first.unitId.trim() || 'ALL'
+            : 'ALL';
+      return window.switchView('museum', targetUnit);
     }
     const mod = await import('./engine/museum_archive.js');
     return mod.openMuseumCabinetModal(...args);
@@ -103,11 +110,22 @@ if (typeof window !== 'undefined') {
     const isV1 =
       typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('museum') === 'v1';
     if (!isV1) {
+      const first = args[0];
+      const targetId =
+        typeof first === 'string'
+          ? first.trim()
+          : first && typeof first === 'object' && typeof first.exhibitId === 'string'
+            ? first.exhibitId.trim()
+            : '';
       const mod = await import('./engine/museum_v2.js');
-      return mod.openMuseumV2Exhibit(args[0]);
+      return mod.openMuseumV2Exhibit(targetId);
     }
     const mod = await import('./engine/museum_archive.js');
     return mod.openMuseumExhibitLightbox(...args);
+  };
+  window.hhOpenStepInto = async (placeId = 'ypres', opts = {}) => {
+    const mod = await import('./step_into_gallery.js');
+    return mod.openStepIntoPlayer(placeId, opts);
   };
 
   setTimeout(() => {
@@ -750,6 +768,14 @@ const bootHistoryHubApp = async () => {
       normView = 'curriculum';
     } else if (normView === 'gallery') {
       normView = 'masterpiece';
+    } else if (
+      normView === 'step-into' ||
+      normView === 'step_into' ||
+      normView === 'stepinto' ||
+      normView === 'places'
+    ) {
+      normView = 'step-into';
+      normUnit = null;
     } else if (normView === 'mind-map' || normView === 'mind_map' || normView === 'mindmap') {
       normView = 'mindmap';
       normUnit = normUnit || 'cme_new';
@@ -963,6 +989,14 @@ const bootHistoryHubApp = async () => {
       lab: rawLab,
       caseId: rawCase,
       fromUrlBoot: Boolean(rawCase),
+    });
+  } else if (view === 'step-into') {
+    const rawPlace = (urlParams.get('place') || '').trim();
+    const rawStand = urlParams.get('stand');
+    const parsedStand = rawStand !== null && rawStand !== '' ? parseInt(rawStand, 10) : null;
+    await switchView('step-into', null, true, {
+      place: rawPlace || null,
+      standIdx: Number.isInteger(parsedStand) ? parsedStand : null,
     });
   } else if (['mock-review', 'mock_review', 'mock-feedback'].includes(initialRawView)) {
     await switchView(view, unit, true, { initialTab: 'review' });

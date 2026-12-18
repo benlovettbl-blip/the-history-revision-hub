@@ -21,6 +21,7 @@ import {
 } from './views.js'; // Trigger HMR
 import { isStaffModeActive, getUnitCatalogEntry } from './data/unit_resources_catalog.js';
 import { getUnitRelicCollection, isMuseumExcludedUnit } from './data/unit_relics.js';
+import { getStepIntoForUnit } from './data/step_into_catalog.js';
 import { getUnitCabinetProgress } from './engine/museum_archive.js';
 import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
 import {
@@ -1237,6 +1238,7 @@ export function updateBreadcrumbs(customTrail = null) {
     else if (viewName === 'marking' || viewName === 'answers') currentSectionLabel = 'Self-Checking Marking Bank';
     else if (viewName === 'masterpiece' || viewName === 'gallery')
       currentSectionLabel = 'Masterpiece Studio';
+    else if (viewName === 'step-into') currentSectionLabel = 'Step Into';
     else if (viewName === 'reader' || viewName === 'textbook-reader')
       currentSectionLabel = 'Dual-Spread Digital Reader';
     else if (
@@ -1653,6 +1655,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       'chess',
       'masterpiece',
       'gallery',
+      'step-into',
     ];
     if (restrictedViews.includes(viewName)) {
       console.warn(
@@ -1696,7 +1699,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     viewName = 'dashboard';
     param = null;
   } else if (
-    viewName === 'research-labs' &&
+    (viewName === 'research-labs' || viewName === 'step-into') &&
     !isStaffModeActive() &&
     (isKs2PortalSession() || hasOnlyKs2PinnedUnits())
   ) {
@@ -2184,6 +2187,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     viewName === 'chess' ||
     viewName === 'masterpiece' ||
     viewName === 'gallery' ||
+    viewName === 'step-into' ||
     (viewName === 'museum' && (!param || param === 'ALL')) ||
     (viewName === 'booklet' && (!param || param === 'all'));
 
@@ -2244,18 +2248,19 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       }
     });
 
-    const navGalleryEl = document.getElementById('nav-masterpiece');
-    if (navGalleryEl) {
+    ['nav-masterpiece', 'nav-step-into'].forEach((navId) => {
+      const navEl = document.getElementById(navId);
+      if (!navEl) return;
       if (isKs2NavMode) {
-        navGalleryEl.dataset.hhHiddenByKs2 = '1';
-        navGalleryEl.style.display = 'none';
+        navEl.dataset.hhHiddenByKs2 = '1';
+        navEl.style.display = 'none';
       } else {
-        delete navGalleryEl.dataset.hhHiddenByKs2;
-        if (navGalleryEl.dataset.hhHiddenBySchool !== '1') {
-          navGalleryEl.style.display = '';
+        delete navEl.dataset.hhHiddenByKs2;
+        if (navEl.dataset.hhHiddenBySchool !== '1') {
+          navEl.style.display = '';
         }
       }
-    }
+    });
 
     document
       .querySelectorAll('#sidebar-global-nav .nav-item, #sidebar-staff-section .nav-item')
@@ -2270,7 +2275,11 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
             ? 'nav-department-portal'
             : viewName === 'masterpiece'
               ? 'nav-masterpiece'
-              : viewName === 'competitions'
+              : viewName === 'step-into'
+                ? 'nav-step-into'
+                : viewName === 'museum'
+                ? 'nav-global-museum'
+                : viewName === 'competitions'
                 ? 'nav-competitions'
                 : viewName === 'chess'
                   ? 'nav-global-games-hub'
@@ -2299,6 +2308,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       'nav-taboo',
       'nav-individuals',
       'nav-reading',
+      'nav-unit-step-into',
     ].forEach((id) => {
       const el = document.getElementById(id);
       if (el) el.style.display = 'none';
@@ -2475,8 +2485,14 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     const { renderChessHubView } = await import('./chess_zone.js');
     renderChessHubView();
   } else if (viewName === 'museum') {
-    if (param && param !== 'ALL') {
-      await loadUnit(param);
+    const cleanMuseumUnit =
+      typeof param === 'string'
+        ? param.trim() || 'ALL'
+        : param && typeof param === 'object' && typeof param.unitId === 'string'
+          ? param.unitId.trim() || 'ALL'
+          : 'ALL';
+    if (cleanMuseumUnit && cleanMuseumUnit !== 'ALL') {
+      await loadUnit(cleanMuseumUnit);
       document
         .querySelectorAll('#sidebar-unit-workspace .nav-item')
         .forEach((el) => el.classList.remove('active'));
@@ -2490,7 +2506,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
 
     if (!isClassicV1Fallback) {
       const { renderMuseumV2View, openMuseumV2Exhibit } = await import('./engine/museum_v2.js');
-      renderMuseumV2View(param || 'ALL');
+      renderMuseumV2View(cleanMuseumUnit);
       if (exhibitParam && typeof openMuseumV2Exhibit === 'function') {
         try {
           const cleanUrl = new URL(window.location.href);
@@ -2501,7 +2517,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       }
     } else {
       const { renderMuseumArchiveView, openMuseumExhibitLightbox } = await import('./engine/museum_archive.js');
-      renderMuseumArchiveView(param || 'ALL');
+      renderMuseumArchiveView(cleanMuseumUnit);
       if (exhibitParam && typeof openMuseumExhibitLightbox === 'function') {
         try {
           const cleanUrl = new URL(window.location.href);
@@ -2513,6 +2529,9 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     }
   } else if (viewName === 'masterpiece' || viewName === 'gallery') {
     await renderMasterpieceView();
+  } else if (viewName === 'step-into') {
+    const { renderStepIntoGalleryView } = await import('./step_into_gallery.js');
+    await renderStepIntoGalleryView(options || {});
   } else if (viewName === 'reader' || viewName === 'textbook-reader') {
     const unitTarget =
       (param && typeof param === 'string' && param.split(':')[0]) ||
@@ -3241,6 +3260,28 @@ function updateSidebarForUnit(unitId, unitData = {}) {
       navUnitMuseum.onclick = null;
     }
   }
+  const navUnitStepInto = document.getElementById('nav-unit-step-into');
+  const unitStepIntoPlace = !isLocked && !isKs2Active && unitId ? getStepIntoForUnit(unitId) : null;
+  const showUnitStepInto = Boolean(unitStepIntoPlace);
+  if (navUnitStepInto) {
+    if (showUnitStepInto) {
+      const lbl = document.getElementById('nav-unit-step-into-label');
+      if (lbl) lbl.textContent = unitStepIntoPlace.title;
+      navUnitStepInto.style.display = 'flex';
+      navUnitStepInto.onclick = (e) => {
+        if (e) e.stopPropagation();
+        if (typeof window.hhOpenStepInto === 'function') {
+          window.hhOpenStepInto(unitStepIntoPlace.id, {
+            standIdx: 0,
+            backLabel: 'Back to Unit',
+          });
+        }
+      };
+    } else {
+      navUnitStepInto.style.display = 'none';
+      navUnitStepInto.onclick = null;
+    }
+  }
   const learnGroupLbl = document.getElementById('sidebar-unit-group-learn');
   if (learnGroupLbl) {
     learnGroupLbl.textContent = 'Learn';
@@ -3255,7 +3296,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   if (exploreGroupLbl) {
     exploreGroupLbl.style.display = isGcseUnitNav
       ? 'none'
-      : showUnitResearchLabs || showUnitMuseum
+      : showUnitResearchLabs || showUnitMuseum || showUnitStepInto
         ? ''
         : 'none';
   }
