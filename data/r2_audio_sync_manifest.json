@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-18T01:38:40.287Z",
+  "updatedAt": "2026-12-18T09:36:09.494Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -179638,11 +179638,11 @@
       "uploadedAt": "2026-12-15T11:43:28.289Z"
     },
     "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_b2.mp3": {
-      "sha256": "c931bcbf296aeb817def6f8812d00b520e3d67cf99c28d04daa2f74a9090753b",
-      "md5": "819b7d76da90ba6dfbb521c44b218d21",
-      "bytes": 240048,
-      "mtimeMs": 1797468914185,
-      "uploadedAt": "2026-12-17T00:56:19.827Z"
+      "sha256": "d290d0e5ad882548cd0f2206ca8dc4ecfc22d09f17a63ef5750f40b36651f3c2",
+      "md5": "13a446332a7d6c8c390df7fafbe7b6b2",
+      "bytes": 177068,
+      "mtimeMs": 1797586528302,
+      "uploadedAt": "2026-12-18T09:36:09.194Z"
     },
     "audio/lessons/medieval_world_connected/l5_mansa_musa_mali_timbuktu_b1.mp3": {
       "sha256": "4003163c9d167b8a0fa6ebdad9ebcda8624287bbe10a4eb87f6832285d4a8f99",
@@ -179680,11 +179680,11 @@
       "uploadedAt": "2026-12-13T10:32:23.159Z"
     },
     "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_b1.mp3": {
-      "sha256": "8d1bc977ac2e12db222816ec44064d958709166fdfba846acc74fd542d453028",
-      "md5": "663f09fac6bfcd70b5b54545cf2bb0fe",
-      "bytes": 234432,
-      "mtimeMs": 1797468909955,
-      "uploadedAt": "2026-12-17T00:56:19.836Z"
+      "sha256": "affc7c624558cee9add0eb576777acfaa8d0174bef25792472ec1dd799f69858",
+      "md5": "26b969c812974a570ac653a1056e7102",
+      "bytes": 173036,
+      "mtimeMs": 1797586521776,
+      "uploadedAt": "2026-12-18T09:36:09.164Z"
     },
     "audio/lessons/medieval_world_connected/l5_mansa_musa_mali_timbuktu_b5.mp3": {
       "sha256": "5be4d1bc777446624e3d31c939046d7455c4331dd874b96c8456294b917c3bca",
@@ -179694,32 +179694,32 @@
       "uploadedAt": "2026-12-13T10:32:23.191Z"
     },
     "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_b5.mp3": {
-      "sha256": "192e7f3cc957c36839998d487235356a513375ce8c5647d245c7c2cd41941e5e",
-      "md5": "1d1a17ec4f6378f371c28af680b3a43c",
-      "bytes": 251856,
-      "mtimeMs": 1797468914097,
-      "uploadedAt": "2026-12-17T00:56:19.870Z"
+      "sha256": "a0a205e0fa218cd28265f7e7960f599ca5a313783ae735e623aa1d646c8b3a66",
+      "md5": "939d6b56ea2020131c353f8ba518c6c7",
+      "bytes": 181964,
+      "mtimeMs": 1797586546994,
+      "uploadedAt": "2026-12-18T09:36:09.166Z"
     },
     "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_b4.mp3": {
-      "sha256": "b86e4ae5f9272b888b07a99fd64e5dd192cce0f8b4c64eb148c75b7111940583",
-      "md5": "7b702a68a1c4abf7785a4d824b4aac1f",
-      "bytes": 258480,
-      "mtimeMs": 1797468918733,
-      "uploadedAt": "2026-12-17T00:56:19.918Z"
+      "sha256": "5d1675050702e6104914b867a8036dcb0b29f67e00f9e2f5fc56cb568f05ff1a",
+      "md5": "32d2ab6b5c8d0d9fa4d2fd32dd531f15",
+      "bytes": 179084,
+      "mtimeMs": 1797586540752,
+      "uploadedAt": "2026-12-18T09:36:09.192Z"
     },
     "audio/lessons/medieval_world_connected/timings.json": {
-      "sha256": "22d15af936777d06e7dc54b220650fa557e4fa641a1c8d32ada892ad12a21d5e",
-      "md5": "baf3f7d799fbf3cd135218fa12fefa53",
-      "bytes": 12092,
-      "mtimeMs": 1797468918827,
-      "uploadedAt": "2026-12-17T00:56:19.764Z"
+      "sha256": "3f9c68b7011c3f1332908b1ebe8b3802f1ecd55260a494543fb3c9714a0e2311",
+      "md5": "a5cc72cf9a126e1d7c28cba90df1ec84",
+      "bytes": 11187,
+      "mtimeMs": 1797586551413,
+      "uploadedAt": "2026-12-18T09:36:09.162Z"
     },
     "audio/lessons/medieval_world_connected/l6_connected_worlds_before_1500_b3.mp3": {
-      "sha256": "0e4146f6baaf19bcecbcdb79ba7bc36bf5d4121accf18551f13a3f22c1794b62",
-      "md5": "857f717125b2e4cd01e5d9a7a8703920",
-      "bytes": 230544,
-      "mtimeMs": 1797468914258,
-      "uploadedAt": "2026-12-17T00:56:19.774Z"
+      "sha256": "b4ea60dc114e3a16ec309c1ca20f3d5333adec5b780f37713d287c0d904a546b",
+      "md5": "b27f65dc60f2d9fce395e6fd83895387",
+      "bytes": 172076,
+      "mtimeMs": 1797586534374,
+      "uploadedAt": "2026-12-18T09:36:09.494Z"
     },
     "audio/sources/medieval_world_connected/l1_baghdad_cairo_cordoba_sB.mp3": {
       "sha256": "dc04d18af1cb4fd6b56407626b8e076316269520f65efa28aade925fdb5a3784",

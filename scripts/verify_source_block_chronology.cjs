@@ -40,6 +40,72 @@ console.log('===================================================================
 let totalErrors = 0;
 let totalLessonsAudited = 0;
 
+function findTopLevelObjectBounds(raw) {
+  let i = 0;
+  const n = raw.length;
+  let firstBrace = -1;
+  while (i < n) {
+    if (raw[i] === '/' && raw[i + 1] === '/') {
+      while (i < n && raw[i] !== '\n') i++;
+      continue;
+    }
+    if (raw[i] === '/' && raw[i + 1] === '*') {
+      i += 2;
+      while (i < n && !(raw[i] === '*' && raw[i + 1] === '/')) i++;
+      i += 2;
+      continue;
+    }
+    if (raw[i] === '{') {
+      firstBrace = i;
+      break;
+    }
+    i++;
+  }
+  if (firstBrace === -1) throw new Error('No opening { found');
+  let depth = 0;
+  let inStr = null;
+  for (let j = firstBrace; j < n; j++) {
+    const ch = raw[j];
+    if (inStr) {
+      if (ch === '\\') {
+        j++;
+        continue;
+      }
+      if (ch === inStr) inStr = null;
+      continue;
+    }
+    if (ch === '"' || ch === "'" || ch === '`') {
+      inStr = ch;
+      continue;
+    }
+    if (ch === '{') depth++;
+    else if (ch === '}') {
+      depth--;
+      if (depth === 0) return { firstBrace, closeBrace: j };
+    }
+  }
+  throw new Error('Unbalanced braces');
+}
+
+function loadUnitData(unitId) {
+  const dataPath = path.join(ROOT_DIR, 'units', unitId, 'data.js');
+  if (fs.existsSync(dataPath)) {
+    const raw = fs.readFileSync(dataPath, 'utf8');
+    try {
+      const { firstBrace, closeBrace } = findTopLevelObjectBounds(raw);
+      const parsed = JSON.parse(raw.slice(firstBrace, closeBrace + 1));
+      if (parsed && Array.isArray(parsed.lessons)) return parsed;
+    } catch (_) {
+      const rawData = require(dataPath);
+      return rawData.default || rawData[`${unitId}_data`] || rawData.usa_data || rawData;
+    }
+  }
+  const canonicalPath = path.join(ROOT_DIR, 'data', `${unitId}.json`);
+  if (!fs.existsSync(canonicalPath)) return null;
+  const rawJson = JSON.parse(fs.readFileSync(canonicalPath, 'utf8'));
+  return rawJson.data || rawJson;
+}
+
 FIVE_BLOCK_UNITS.forEach((unitId) => {
   const dataPath = path.join(ROOT_DIR, 'units', unitId, 'data.js');
   if (!fs.existsSync(dataPath)) {
@@ -48,8 +114,7 @@ FIVE_BLOCK_UNITS.forEach((unitId) => {
     return;
   }
 
-  const rawData = require(dataPath);
-  const data = rawData.default || rawData[`${unitId}_data`] || rawData.usa_data || rawData;
+  const data = loadUnitData(unitId);
 
   if (!data.lessons || !Array.isArray(data.lessons)) {
     console.error(`❌ Unit ${unitId} contains no lessons array!`);

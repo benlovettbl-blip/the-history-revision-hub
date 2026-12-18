@@ -153,44 +153,34 @@
       "updatedAt": "2026-12-13T10:30:33.692Z"
     },
     "l6_connected_worlds_before_1500_b1": {
-      "hash": "c975d0d942bdda75",
-      "bytes": 234432,
+      "hash": "48d1866470045250",
+      "bytes": 173036,
       "words": 83,
-      "voice": "en-GB-SoniaNeural",
-      "engine": "edge_neural_fallback",
-      "updatedAt": "2026-12-17T00:55:18.823145+00:00"
+      "updatedAt": "2026-12-18T09:35:21.866Z"
     },
     "l6_connected_worlds_before_1500_b2": {
-      "hash": "5f7bda43dc6a07e2",
-      "bytes": 240048,
+      "hash": "6292068f2bbb3d81",
+      "bytes": 177068,
       "words": 82,
-      "voice": "en-GB-SoniaNeural",
-      "engine": "edge_neural_fallback",
-      "updatedAt": "2026-12-17T00:55:18.823145+00:00"
+      "updatedAt": "2026-12-18T09:35:28.387Z"
     },
     "l6_connected_worlds_before_1500_b3": {
-      "hash": "461146f074736cc2",
-      "bytes": 230544,
+      "hash": "cd2450b7f9963ab2",
+      "bytes": 172076,
       "words": 82,
-      "voice": "en-GB-SoniaNeural",
-      "engine": "edge_neural_fallback",
-      "updatedAt": "2026-12-17T00:55:18.823145+00:00"
+      "updatedAt": "2026-12-18T09:35:34.456Z"
     },
     "l6_connected_worlds_before_1500_b4": {
-      "hash": "05c91f61d74ece94",
-      "bytes": 258480,
+      "hash": "c6bc389cc4d1f389",
+      "bytes": 179084,
       "words": 87,
-      "voice": "en-GB-SoniaNeural",
-      "engine": "edge_neural_fallback",
-      "updatedAt": "2026-12-17T00:55:18.823145+00:00"
+      "updatedAt": "2026-12-18T09:35:40.854Z"
     },
     "l6_connected_worlds_before_1500_b5": {
-      "hash": "fd3996a27d0d87cf",
-      "bytes": 251856,
+      "hash": "a342215ecfb64e6c",
+      "bytes": 181964,
       "words": 87,
-      "voice": "en-GB-SoniaNeural",
-      "engine": "edge_neural_fallback",
-      "updatedAt": "2026-12-17T00:55:18.823145+00:00"
+      "updatedAt": "2026-12-18T09:35:47.076Z"
     }
   }
 }
