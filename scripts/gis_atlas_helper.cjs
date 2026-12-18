@@ -3,7 +3,7 @@
  * Used across GCSE Cold War, Conflict in the Middle East, Early Elizabethan England,
  * and Weimar & Nazi Germany (1918–39).
  * Enforces:
- * 1. 100% True d3-geo Natural Earth / Historical GIS Vectors (zero hand-coded polygons).
+ * 1. 100% True d3-geo Natural Earth / Historical GIS Vectors (zero hand-coded polygons) with COMPLETE continental fill (NEVER `return null` or drop visible neighbouring countries/islands like Germany, Luxembourg, Isle of Man, or microstates into blank sea).
  * 2. Spherical winding normalization (rewindForD3) + anti-inversion cleanPath().
  * 3. Zero floating multi-bullet essay boxes on the map face (pure Oxford/Cambridge atlas aesthetic).
  * 4. Automated Headless Chrome Bounding-Box 0-Overlap & 0-Edge-Clip Quality Gate + 2x Full-Res PNG render.

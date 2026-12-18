@@ -51,6 +51,9 @@ function loadCountries10mWithFallback() {
     const allFc = topojson.feature(worldTopo, worldTopo.objects.countries);
     const NAME_TO_A3 = {
       'United Kingdom': 'GBR',
+      'Isle of Man': 'IMN',
+      Jersey: 'JEY',
+      Guernsey: 'GGY',
       Ireland: 'IRL',
       France: 'FRA',
       Germany: 'DEU',
@@ -68,22 +71,55 @@ function loadCountries10mWithFallback() {
       Portugal: 'PRT',
       Poland: 'POL',
       Czechia: 'CZE',
+      Slovakia: 'SVK',
+      Hungary: 'HUN',
+      Slovenia: 'SVN',
+      Croatia: 'HRV',
+      Andorra: 'AND',
+      Liechtenstein: 'LIE',
+      Monaco: 'MCO',
+      'San Marino': 'SMR',
       Iceland: 'ISL',
       Greenland: 'GRL',
+      'Faeroe Is.': 'FRO',
       Canada: 'CAN',
       'United States of America': 'USA',
       Morocco: 'MAR',
       Algeria: 'DZA',
       Tunisia: 'TUN',
-      'Faroe Is.': 'FRO',
+      Russia: 'RUS',
+      Lithuania: 'LTU',
+      Latvia: 'LVA',
+      Estonia: 'EST',
+      Belarus: 'BLR',
+      Ukraine: 'UKR',
+      Romania: 'ROU',
+      Serbia: 'SRB',
+      'Bosnia and Herz.': 'BIH',
+      'St. Pierre and Miquelon': 'SPM',
     };
+    function hasVertexInEuropeOrNorthAtlantic(geom) {
+      let found = false;
+      const walk = (arr) => {
+        if (found || !arr) return;
+        if (typeof arr[0] === 'number') {
+          if (arr[0] >= -85 && arr[0] <= 30 && arr[1] >= 32 && arr[1] <= 74) found = true;
+          return;
+        }
+        for (const c of arr) walk(c);
+      };
+      if (geom) walk(geom.coordinates);
+      return found;
+    }
+    // Include EVERY country, microstate, and island intersecting Europe or the North Atlantic
+    // so NO neighbour (e.g. Germany, Luxembourg, Isle of Man, Channel Islands, Hungary) ever turns into blank ocean!
     const filtered = allFc.features
-      .filter((f) => NAME_TO_A3[f.properties && f.properties.name])
+      .filter((f) => hasVertexInEuropeOrNorthAtlantic(f.geometry))
       .map((f) => ({
         ...f,
         properties: {
           ...f.properties,
-          ADM0_A3: NAME_TO_A3[f.properties.name],
+          ADM0_A3: NAME_TO_A3[f.properties && f.properties.name] || String(f.id || f.properties.name || 'UNK'),
         },
       }));
     return rewindForD3({ type: 'FeatureCollection', features: filtered });
@@ -91,6 +127,18 @@ function loadCountries10mWithFallback() {
 }
 
 const c10 = loadCountries10mWithFallback();
+
+function loadCzechoslovakia1945Feature() {
+  const world10mPath = path.join(ROOT, 'node_modules/world-atlas/countries-10m.json');
+  const worldTopo = JSON.parse(fs.readFileSync(world10mPath, 'utf8'));
+  const geoms = worldTopo.objects.countries.geometries;
+  const cz = geoms.find((g) => g.properties && g.properties.name === 'Czechia');
+  const sk = geoms.find((g) => g.properties && g.properties.name === 'Slovakia');
+  const merged = topojson.merge(worldTopo, [cz, sk].filter(Boolean));
+  return rewindForD3({ type: 'Feature', properties: { ADM0_A3: 'CSK', name: 'Czechoslovakia' }, geometry: merged });
+}
+
+const csk1945 = loadCzechoslovakia1945Feature();
 let w38 = null;
 try {
   w38 = rewindForD3(loadWorld1938());
@@ -210,12 +258,32 @@ function chromeOverlayBar(title, subtitle, pill, compassX = W - 46, compassY = 1
   `;
 }
 
-function cityCallout(x, y, dx, dy, title, sub, dotColor = '#b91c1c', align = 'start') {
+function smoothPathFromCoords(ptFn, coords) {
+  const pts = coords.map(([lo, la]) => ptFn(lo, la));
+  if (pts.length < 2) return '';
+  let d = `M${pts[0][0]},${pts[0][1]}`;
+  for (let i = 0; i < pts.length - 1; i++) {
+    const p0 = pts[Math.max(0, i - 1)];
+    const p1 = pts[i];
+    const p2 = pts[i + 1];
+    const p3 = pts[Math.min(pts.length - 1, i + 2)];
+    const cp1x = p1[0] + (p2[0] - p0[0]) / 6;
+    const cp1y = p1[1] + (p2[1] - p0[1]) / 6;
+    const cp2x = p2[0] - (p3[0] - p1[0]) / 6;
+    const cp2y = p2[1] - (p3[1] - p1[1]) / 6;
+    d += ` C${cp1x.toFixed(1)},${cp1y.toFixed(1)} ${cp2x.toFixed(1)},${cp2y.toFixed(1)} ${p2[0]},${p2[1]}`;
+  }
+  return d;
+}
+
+function cityCallout(x, y, dx, dy, title, sub, dotColor = '#b91c1c', align = 'start', forceLeader = false) {
   const lx = x + dx;
   const ly = y + dy;
-  const needLeader = Math.hypot(dx, dy) > 20;
+  const needLeader = forceLeader || (Math.hypot(dx, dy) > 22 && align !== 'middle');
+  const endX = lx + (align === 'end' ? 4 : align === 'middle' ? 0 : -4);
+  const endY = dy < 0 && align === 'middle' ? (sub ? ly + 21 : ly + 6) : ly - 4;
   return `
-    ${needLeader ? `<line x1="${x}" y1="${y}" x2="${lx + (align === 'end' ? -4 : align === 'middle' ? 0 : 4)}" y2="${ly - 4}" stroke="#334155" stroke-width="1.3" stroke-dasharray="2.5,2"/>` : ''}
+    ${needLeader ? `<line x1="${x}" y1="${y}" x2="${endX}" y2="${endY}" stroke="#334155" stroke-width="1.35" stroke-dasharray="2.5,2"/>` : ''}
     <circle cx="${x}" cy="${y}" r="6.8" fill="#ffffff" stroke="${dotColor}" stroke-width="2.4"/>
     <circle cx="${x}" cy="${y}" r="3.4" fill="${dotColor}"/>
     <g data-check-box="1">
@@ -238,76 +306,94 @@ function renderCountries(geoPath, features, styleFn) {
 }
 
 // ============================================================================
-// MAP 1: OPERATION PIED PIPER — BRITISH EVACUATION (SEPT 1939)
+// MAP 1: OPERATION PIED PIPER — BRITISH EVACUATION (1–3 SEPTEMBER 1939)
 // ============================================================================
 function buildEvacuationMap() {
   const { geoPath, pt } = makeProj(-3.2, [50.5, 57.5], [-10.5, 49.7, 2.5, 58.6], 40, 18);
 
+  // Complete European landmass fill — NEVER return null (every visible neighbour including Germany, Luxembourg, Isle of Man & Channel Islands renders cleanly!)
   const landSvg = renderCountries(geoPath, c10.features, (f) => {
     const c = f.properties.ADM0_A3;
-    if (c === 'GBR') return { fill: '#f6efe0', stroke: '#334155', sw: 1.35 };
+    if (['GBR', 'IMN', 'JEY', 'GGY'].includes(c)) return { fill: '#f6efe0', stroke: '#334155', sw: 1.35 };
     if (c === 'IRL') return { fill: '#e5e7eb', stroke: '#64748b', sw: 1.1 };
-    if (['FRA', 'BEL', 'NLD'].includes(c)) return { fill: '#e2e8f0', stroke: '#64748b', sw: 1.1 };
-    return null;
+    return { fill: '#e2e8f0', stroke: '#64748b', sw: 1.1 };
   });
 
   const zones = [
-    { lon: -4.25, lat: 50.58, rx: 56, ry: 21, label: 'DEVON & CORNWALL' },
-    { lon: -2.75, lat: 51.16, rx: 54, ry: 18, label: 'SOMERSET & DORSET' },
-    { lon: -3.82, lat: 52.32, rx: 48, ry: 30, label: 'RURAL WALES' },
-    { lon: 0.98, lat: 52.32, rx: 46, ry: 24, label: 'EAST ANGLIA' },
-    { lon: 0.05, lat: 53.08, rx: 45, ry: 19, label: 'LINCOLNSHIRE' },
-    { lon: -3.12, lat: 54.52, rx: 46, ry: 22, label: 'LAKE DISTRICT' },
-    { lon: -4.45, lat: 57.05, rx: 60, ry: 28, label: 'SCOTTISH HIGHLANDS' },
+    { lon: -4.25, lat: 50.55, rx: 58, ry: 21, label: 'DEVON & CORNWALL' },
+    { lon: -2.78, lat: 51.18, rx: 55, ry: 18, label: 'SOMERSET & DORSET' },
+    { lon: -3.85, lat: 52.32, rx: 48, ry: 29, label: 'RURAL WALES' },
+    { lon: 1.18, lat: 52.42, rx: 52, ry: 25, label: 'NORFOLK &', sub: 'EAST ANGLIA' },
+    { lon: -0.05, lat: 53.06, rx: 46, ry: 19, label: 'LINCOLNSHIRE' },
+    { lon: -3.08, lat: 54.54, rx: 47, ry: 22, label: 'LAKE DISTRICT' },
+    { lon: -4.45, lat: 57.08, rx: 62, ry: 28, label: 'SCOTTISH HIGHLANDS' },
   ];
 
-  const zonesSvg = zones
+  // Draw green reception ovals first, routes second, and reception text labels ABOVE routes so arrowheads NEVER obscure text!
+  const zoneOvalsSvg = zones
     .map((z) => {
       const [zx, zy] = pt(z.lon, z.lat);
+      return `<ellipse cx="${zx}" cy="${zy}" rx="${z.rx}" ry="${z.ry}" fill="#bbf7d0" fill-opacity="0.72" stroke="#15803d" stroke-width="2" stroke-dasharray="5,3"/>`;
+    })
+    .join('\n');
+
+  const zoneLabelsSvg = zones
+    .map((z) => {
+      const [zx, zy] = pt(z.lon, z.lat);
+      if (z.sub) {
+        return `
+      <g data-check-box="1">
+        <text x="${zx}" y="${zy - 2}" text-anchor="middle" font-size="10.8" font-weight="900" fill="#14532d" stroke="#f0fdf4" stroke-width="3" paint-order="stroke">${esc(z.label)}</text>
+        <text x="${zx}" y="${zy + 10.5}" text-anchor="middle" font-size="10.8" font-weight="900" fill="#14532d" stroke="#f0fdf4" stroke-width="3" paint-order="stroke">${esc(z.sub)}</text>
+      </g>`;
+      }
       return `
-      <ellipse cx="${zx}" cy="${zy}" rx="${z.rx}" ry="${z.ry}" fill="#bbf7d0" fill-opacity="0.72" stroke="#15803d" stroke-width="2" stroke-dasharray="5,3"/>
       <g data-check-box="1">
         <text x="${zx}" y="${zy + 4}" text-anchor="middle" font-size="11.2" font-weight="900" fill="#14532d" stroke="#f0fdf4" stroke-width="3" paint-order="stroke">${esc(z.label)}</text>
       </g>`;
     })
     .join('\n');
 
+  // Arrowheads stop cleanly at the perimeter of each reception area (zero text collision!)
   const routes = [
-    [pt(-0.12, 51.51), pt(-3.95, 50.65), 34],   // London -> Devon
-    [pt(-0.12, 51.51), pt(-2.55, 51.16), -14],  // London -> Somerset
-    [pt(-0.12, 51.51), pt(0.92, 52.22), -14],   // London -> East Anglia
-    [pt(-1.18, 50.84), pt(-2.45, 51.05), 14],   // Portsmouth -> Dorset
-    [pt(-1.89, 52.48), pt(-3.55, 52.32), -12],  // Birmingham -> Wales
-    [pt(-2.99, 53.41), pt(-3.72, 52.62), 14],   // Liverpool -> N Wales
-    [pt(-2.24, 53.48), pt(-3.02, 54.35), -14],  // Manchester -> Lake District
-    [pt(-0.33, 53.74), pt(-0.18, 53.28), -10],  // Hull -> Lincolnshire
-    [pt(-1.61, 54.98), pt(-2.95, 54.62), 12],   // Newcastle -> Lake District
-    [pt(-4.32, 55.88), pt(-4.42, 56.82), -14],  // Glasgow -> Highlands
+    [pt(-0.12, 51.51), pt(-3.70, 50.72), 30],   // London -> Devon & Cornwall edge
+    [pt(-0.12, 51.51), pt(-2.05, 51.24), -12],  // London -> Somerset & Dorset edge
+    [pt(-0.12, 51.51), pt(0.66, 52.14), -12],   // London -> Norfolk & East Anglia edge
+    [pt(-1.15, 50.84), pt(-2.22, 51.02), 12],   // Portsmouth & Southampton -> Dorset/Somerset edge
+    [pt(-1.89, 52.48), pt(-3.16, 52.34), -8],   // Birmingham -> Rural Wales edge
+    [pt(-2.99, 53.41), pt(-3.62, 52.68), 12],   // Liverpool -> North/Rural Wales edge
+    [pt(-2.24, 53.48), pt(-2.88, 54.24), -12],  // Manchester -> Lake District edge
+    [pt(-1.47, 53.38), pt(-0.68, 53.14), 8],    // Sheffield -> Lincolnshire / rural East Midlands edge
+    [pt(-0.33, 53.74), pt(-0.12, 53.34), -8],   // Hull -> Lincolnshire edge
+    [pt(-1.61, 54.98), pt(-2.48, 54.70), 10],   // Newcastle -> Lake District edge
+    [pt(-4.32, 55.88), pt(-4.42, 56.72), -10],  // Glasgow & Clydebank -> Scottish Highlands edge
+    [pt(-3.19, 55.95), pt(-3.78, 56.76), 12],   // Edinburgh -> Scottish Highlands / Perthshire edge
   ];
 
   const routesSvg = routes
-    .map(([a, b, bend]) => `<path d="${quadArc(a, b, bend)}" fill="none" stroke="#15803d" stroke-width="3.2" marker-end="url(#arr-green)"/>`)
+    .map(([a, b, bend]) => `<path d="${quadArc(a, b, bend)}" fill="none" stroke="#15803d" stroke-width="3.0" marker-end="url(#arr-green)"/>`)
     .join('\n');
 
+  // Note: Belfast is intentionally omitted from Operation Pied Piper (1–3 Sept 1939):
+  // Northern Ireland did not conduct mass evacuation in Sept 1939 (evacuation followed in 1940–41).
   const cities = [
-    [...pt(-0.12, 51.51), 14, 5, 'LONDON', '600,000+ evacuated', '#b91c1c', 'start'],
-    [...pt(-1.15, 50.84), 13, 12, 'Portsmouth & Southampton', 'Naval ports', '#b91c1c', 'start'],
-    [...pt(-1.89, 52.48), 13, 4, 'Birmingham', 'Factory hub', '#b91c1c', 'start'],
-    [...pt(-2.99, 53.41), -14, -6, 'Liverpool', '', '#b91c1c', 'end'],
-    [...pt(-2.24, 53.48), 12, -10, 'Manchester', '', '#b91c1c', 'start'],
-    [...pt(-1.47, 53.38), -12, 15, 'Sheffield', '', '#b91c1c', 'end'],
-    [...pt(-0.33, 53.74), 13, -6, 'Hull', '', '#b91c1c', 'start'],
-    [...pt(-1.61, 54.98), 13, 4, 'Newcastle', '', '#b91c1c', 'start'],
-    [...pt(-4.32, 55.88), -13, 5, 'Glasgow & Clydebank', 'Shipyards', '#b91c1c', 'end'],
-    [...pt(-3.19, 55.95), 13, 4, 'Edinburgh', '', '#b91c1c', 'start'],
-    [...pt(-5.93, 54.60), -13, 4, 'Belfast', '', '#b91c1c', 'end'],
+    [...pt(-0.12, 51.51), 16, 5, 'LONDON', '600,000+ evacuated', '#b91c1c', 'start', false],
+    [...pt(-1.15, 50.84), 15, 12, 'Portsmouth & Southampton', 'Naval ports', '#b91c1c', 'start', false],
+    [...pt(-1.89, 52.48), 15, 4, 'Birmingham', 'Factory hub', '#b91c1c', 'start', false],
+    [...pt(-2.99, 53.41), -15, -4, 'Liverpool', '', '#b91c1c', 'end', false],
+    [...pt(-2.24, 53.48), -18, -32, 'Manchester', '', '#b91c1c', 'end', true],
+    [...pt(-1.47, 53.38), -4, 30, 'Sheffield', '', '#b91c1c', 'end', true],
+    [...pt(-0.33, 53.74), 15, -6, 'Hull', '', '#b91c1c', 'start', false],
+    [...pt(-1.61, 54.98), 15, 4, 'Newcastle', '', '#b91c1c', 'start', false],
+    [...pt(-4.32, 55.88), -15, 5, 'Glasgow & Clydebank', 'Shipyards', '#b91c1c', 'end', false],
+    [...pt(-3.19, 55.95), 15, 4, 'Edinburgh', '', '#b91c1c', 'start', false],
   ];
 
   const citiesSvg = cities.map((c) => cityCallout(...c)).join('\n');
 
-  const [ireX, ireY] = pt(-8.1, 53.2);
+  const [ireX, ireY] = pt(-7.85, 53.15);
   const [nthX, nthY] = pt(1.4, 55.2);
-  const [irSeaX, irSeaY] = pt(-4.8, 53.7);
+  const [irSeaX, irSeaY] = pt(-5.25, 53.72);
   const [chX, chY] = pt(-1.6, 50.1);
   const [fraX, fraY] = pt(1.5, 49.9);
 
@@ -316,143 +402,204 @@ function buildEvacuationMap() {
     ${landSvg}
     ${chromeOverlayBar(
       'OPERATION PIED PIPER: BRITISH EVACUATION',
-      '1–3 September 1939 • Moving 1.5 Million Children & Mothers from Cities to Safer Countryside',
+      '1–3 September 1939 • Moving 1.5 Million Children, Mothers & Teachers to Safer Countryside',
       'ENQUIRY 02 MAP'
     )}
     <text x="${nthX}" y="${nthY}" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="14" font-weight="700" fill="#3b6b8c" letter-spacing="2">NORTH SEA</text>
     <text x="${irSeaX}" y="${irSeaY}" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="12" font-weight="700" fill="#3b6b8c" letter-spacing="1.5">IRISH SEA</text>
     <text x="${chX}" y="${chY}" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="12.5" font-weight="700" fill="#3b6b8c" letter-spacing="1.5">ENGLISH CHANNEL</text>
-    <text x="${ireX}" y="${ireY}" text-anchor="middle" font-size="13" font-weight="800" fill="#64748b" letter-spacing="1">IRELAND (NEUTRAL)</text>
+    <text x="${ireX}" y="${ireY}" text-anchor="middle" font-size="12.5" font-weight="800" fill="#64748b" letter-spacing="0.8">IRELAND</text>
+    <text x="${ireX}" y="${ireY + 14}" text-anchor="middle" font-size="11" font-weight="700" fill="#64748b">(Neutral)</text>
     <text x="${fraX}" y="${fraY}" text-anchor="middle" font-size="13" font-weight="800" fill="#64748b" letter-spacing="1.2">FRANCE</text>
-    ${zonesSvg}
+    ${zoneOvalsSvg}
     ${routesSvg}
+    ${zoneLabelsSvg}
     ${citiesSvg}
     <!-- Top-Right Historical Note -->
     <g filter="url(#card-shadow)" data-check-box="1">
-      <rect x="820" y="90" width="295" height="92" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
-      <rect x="820" y="90" width="6" height="92" rx="3" fill="#d97706"/>
-      <text x="836" y="112" font-size="13" font-weight="900" fill="#0f172a">Why Move West &amp; North?</text>
-      <text x="836" y="130" font-size="11.5" font-weight="600" fill="#334155">Crowded docks &amp; factories in London,</text>
-      <text x="836" y="146" font-size="11.5" font-weight="600" fill="#334155">Liverpool, Birmingham &amp; Glasgow faced</text>
-      <text x="836" y="162" font-size="11.5" font-weight="600" fill="#334155">air raids; rural counties were safer.</text>
+      <rect x="810" y="90" width="305" height="96" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+      <rect x="810" y="90" width="6" height="96" rx="3" fill="#d97706"/>
+      <text x="826" y="112" font-size="13" font-weight="900" fill="#0f172a">Why Move to the Countryside?</text>
+      <text x="826" y="130" font-size="11.4" font-weight="600" fill="#334155">Crowded docks &amp; factories in London,</text>
+      <text x="826" y="146" font-size="11.4" font-weight="600" fill="#334155">Liverpool, Birmingham &amp; Glasgow faced</text>
+      <text x="826" y="162" font-size="11.4" font-weight="600" fill="#334155">air raids; quiet counties like Devon,</text>
+      <text x="826" y="178" font-size="11.4" font-weight="600" fill="#334155">Wales &amp; Norfolk were safer in Sept 1939.</text>
     </g>
     <!-- Bottom-Left Legend -->
     <g filter="url(#card-shadow)" data-check-box="1">
-      <rect x="28" y="646" width="346" height="168" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
-      <text x="44" y="670" font-size="12.5" font-weight="900" fill="#0f172a" letter-spacing="0.4">MAP KEY • OPERATION PIED PIPER (1939)</text>
-      <line x1="44" y1="678" x2="358" y2="678" stroke="#cbd5e1" stroke-width="1.2"/>
-      <circle cx="54" cy="698" r="6" fill="#ffffff" stroke="#b91c1c" stroke-width="2.2"/><circle cx="54" cy="698" r="3" fill="#b91c1c"/>
-      <text x="69" y="702" font-size="12" font-weight="700" fill="#1e293b">Industrial &amp; port cities at risk of bombing</text>
-      <rect x="45" y="715" width="18" height="12" rx="4" fill="#bbf7d0" stroke="#15803d" stroke-width="1.6" stroke-dasharray="3,2"/>
-      <text x="69" y="725" font-size="12" font-weight="700" fill="#1e293b">Safer countryside "reception areas"</text>
-      <line x1="44" y1="744" x2="63" y2="744" stroke="#15803d" stroke-width="3.2"/>
-      <text x="69" y="748" font-size="12" font-weight="700" fill="#1e293b">Steam train &amp; bus evacuation routes</text>
-      <text x="44" y="773" font-size="11.2" font-weight="700" fill="#475569">Key Fact: 1.5 million children &amp; mothers left cities</text>
-      <text x="44" y="789" font-size="11.2" font-weight="700" fill="#475569">in 3 days wearing brown luggage labels.</text>
+      <rect x="28" y="640" width="366" height="174" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+      <text x="44" y="664" font-size="12.5" font-weight="900" fill="#0f172a" letter-spacing="0.4">MAP KEY • OPERATION PIED PIPER (1939)</text>
+      <line x1="44" y1="672" x2="378" y2="672" stroke="#cbd5e1" stroke-width="1.2"/>
+      <circle cx="54" cy="692" r="6" fill="#ffffff" stroke="#b91c1c" stroke-width="2.2"/><circle cx="54" cy="692" r="3" fill="#b91c1c"/>
+      <text x="69" y="696" font-size="11.8" font-weight="700" fill="#1e293b">British cities evacuated in September 1939</text>
+      <rect x="45" y="709" width="18" height="12" rx="4" fill="#bbf7d0" stroke="#15803d" stroke-width="1.6" stroke-dasharray="3,2"/>
+      <text x="69" y="719" font-size="11.8" font-weight="700" fill="#1e293b">Safer countryside "reception areas"</text>
+      <line x1="44" y1="738" x2="63" y2="738" stroke="#15803d" stroke-width="3.2"/>
+      <text x="69" y="742" font-size="11.8" font-weight="700" fill="#1e293b">Steam train &amp; bus evacuation routes</text>
+      <text x="44" y="766" font-size="11.1" font-weight="700" fill="#475569">Key Fact: Around 1.5 million children, mothers &amp;</text>
+      <text x="44" y="782" font-size="11.1" font-weight="700" fill="#475569">teachers left cities in 3 days; pupils wore cardboard</text>
+      <text x="44" y="798" font-size="11.1" font-weight="700" fill="#475569">luggage labels and carried gas mask boxes.</text>
     </g>
   </svg>`;
 }
 
 // ============================================================================
-// MAP 2: KINDERTRANSPORT RESCUE ROUTES (DEC 1938 – AUG 1939)
+// MAP 2: KINDERTRANSPORT RESCUE ROUTES (DEC 1938 – SEPT 1939)
 // ============================================================================
 function buildKindertransportMap() {
   const { geoPath, pt } = makeProj(7.5, [49.0, 53.5], [-1.8, 47.4, 17.6, 54.6], 36, 18);
 
-  const landSvg = renderCountries(geoPath, w38.features, (f) => {
-    const n = f.properties.NAME || f.properties.SUBJECTO || '';
-    if (n === 'Germany' || n === 'East Prussia') return { fill: '#fed7aa', stroke: '#9a3412', sw: 1.4 };
-    if (n.includes('Czechoslovak')) return { fill: '#fde68a', stroke: '#92400e', sw: 1.3 };
-    if (n === 'Netherlands') return { fill: '#fef9c3', stroke: '#854d0e', sw: 1.3 };
-    if (n === 'United Kingdom' || n === 'Great Britain') return { fill: '#dcfce7', stroke: '#166534', sw: 1.4 };
-    return { fill: '#e5e7eb', stroke: '#64748b', sw: 1.0 };
-  });
-
-  // Also overlay GBR & NLD from 10m so coastal islands/estuaries are razor sharp
-  const sharpUkNl = renderCountries(
-    geoPath,
-    c10.features.filter((f) => ['GBR', 'NLD'].includes(f.properties.ADM0_A3)),
-    (f) =>
-      f.properties.ADM0_A3 === 'GBR'
-        ? { fill: '#dcfce7', stroke: '#166534', sw: 1.4 }
-        : { fill: '#fef9c3', stroke: '#854d0e', sw: 1.3 }
-  );
+  // Use true 1938 historical borders (Greater German Reich + Sudetenland + Rump Czechoslovakia):
+  // Load from world_1938.geojson if present, or fall back to preserved 1938 compiled SVG paths.
+  let basemapSvg = '';
+  if (w38) {
+    const landSvg = renderCountries(geoPath, w38.features, (f) => {
+      const n = f.properties.NAME || f.properties.SUBJECTO || '';
+      if (n === 'Germany' || n === 'East Prussia') return { fill: '#fed7aa', stroke: '#9a3412', sw: 1.4 };
+      if (n.includes('Czechoslovak')) return { fill: '#fde68a', stroke: '#92400e', sw: 1.3 };
+      if (n === 'Netherlands') return { fill: '#fef9c3', stroke: '#854d0e', sw: 1.3 };
+      if (n === 'United Kingdom' || n === 'Great Britain') return { fill: '#dcfce7', stroke: '#166534', sw: 1.4 };
+      return { fill: '#e5e7eb', stroke: '#64748b', sw: 1.0 };
+    });
+    const sharpUkNl = renderCountries(
+      geoPath,
+      c10.features.filter((f) => ['GBR', 'NLD'].includes(f.properties.ADM0_A3)),
+      (f) =>
+        f.properties.ADM0_A3 === 'GBR'
+          ? { fill: '#dcfce7', stroke: '#166534', sw: 1.4 }
+          : { fill: '#fef9c3', stroke: '#854d0e', sw: 1.3 }
+    );
+    basemapSvg = `${landSvg}\n${sharpUkNl}`;
+  } else {
+    const fragPath = path.join(ROOT, 'scripts/components/ks2_ww2_1938_kindertransport_basemap.svgfrag');
+    basemapSvg = fs.readFileSync(fragPath, 'utf8');
+  }
 
   const pVienna = pt(16.37, 48.21);
   const pPrague = pt(14.43, 50.08);
-  const pBerlin = pt(13.40, 52.52);
+  const pBerlin = pt(13.4, 52.52);
   const pFrankfurt = pt(8.68, 50.11);
-  const pBentheim = pt(7.16, 52.30);
+  const pBentheim = pt(7.16, 52.3);
+  const pEmmerich = pt(6.24, 51.84);
   const pHook = pt(4.13, 51.98);
   const pHarwich = pt(1.28, 51.94);
   const pLondon = pt(-0.08, 51.52);
 
-  const railRoutes = [
-    quadArc(pBerlin, pBentheim, -14),
-    quadArc(pPrague, pBerlin, 10),
-    quadArc(pPrague, pFrankfurt, -10),
-    quadArc(pVienna, pFrankfurt, 14),
-    quadArc(pFrankfurt, pHook, -12),
-    quadArc(pBentheim, pHook, -8),
+  // Authentic Kindertransport rail corridors (staying 100% inside Germany & Netherlands — ZERO Belgium crossing!):
+  // 1. Berlin -> Hannover -> Bad Bentheim border
+  // 2. Prague -> Dresden/Leipzig/Hannover -> Bad Bentheim border (Winton's 8 Prague trains, Mar–Aug 1939)
+  // 3. Bad Bentheim -> Utrecht/Rotterdam -> Hook of Holland
+  // 4. Vienna -> Nuremberg -> Frankfurt -> Cologne/Rhine Valley -> Emmerich Dutch border -> Hook of Holland
+  const railCorridors = [
+    [
+      [13.4, 52.52],
+      [10.8, 52.45],
+      [8.8, 52.38],
+      [7.16, 52.3],
+    ],
+    [
+      [14.43, 50.08],
+      [12.9, 50.95],
+      [11.2, 51.68],
+      [9.3, 52.12],
+      [7.16, 52.3],
+    ],
+    [
+      [7.16, 52.3],
+      [6.1, 52.22],
+      [5.1, 52.1],
+      [4.13, 51.98],
+    ],
+    [
+      [16.37, 48.21],
+      [13.6, 48.8],
+      [11.1, 49.48],
+      [8.68, 50.11],
+    ],
+    [
+      [8.68, 50.11],
+      [7.35, 50.8],
+      [6.72, 51.42],
+      [6.24, 51.84],
+    ],
+    [
+      [6.24, 51.84],
+      [5.25, 51.92],
+      [4.13, 51.98],
+    ],
   ];
 
-  const railSvg = railRoutes
-    .map((d) => `<path d="${d}" fill="none" stroke="#b91c1c" stroke-width="3.3" marker-end="url(#arr-red)"/>`)
+  const railSvg = railCorridors
+    .map((coords) => `<path d="${smoothPathFromCoords(pt, coords)}" fill="none" stroke="#b91c1c" stroke-width="3.3" marker-end="url(#arr-red)"/>`)
     .join('\n');
 
   const ferrySvg = `<path d="${quadArc(pHook, pHarwich, -20)}" fill="none" stroke="#1d4ed8" stroke-width="3.6" stroke-dasharray="8,5" marker-end="url(#arr-blue)"/>`;
   const ukTrainSvg = `<path d="${quadArc(pHarwich, pLondon, 12)}" fill="none" stroke="#15803d" stroke-width="3.6" marker-end="url(#arr-green)"/>`;
 
   const cities = [
-    [...pBerlin, 14, 4, 'BERLIN', '1st train: 1 Dec 1938', '#b91c1c', 'start'],
-    [...pPrague, 14, 5, 'PRAGUE', '669 children on 8 trains (Winton)', '#b91c1c', 'start'],
-    [...pVienna, -14, -6, 'VIENNA', 'Transports from Dec 1938', '#b91c1c', 'end'],
-    [...pFrankfurt, -12, 16, 'Frankfurt', '', '#b91c1c', 'end'],
-    [...pBentheim, 0, -18, 'Bentheim Border', 'Crossed into safe Netherlands', '#d97706', 'middle'],
-    [...pHook, 10, 22, 'Hook of Holland', 'Hot cocoa & North Sea ferry', '#1d4ed8', 'start'],
-    [...pHarwich, 0, -22, 'Harwich Port', 'Dovercourt Bay arrival', '#15803d', 'middle'],
-    [...pLondon, -14, 10, 'LONDON', 'Liverpool Street Station', '#15803d', 'end'],
+    [...pBerlin, 15, 4, 'BERLIN', '1st train: 1 Dec 1938', '#b91c1c', 'start', false],
+    [...pPrague, 15, -6, 'PRAGUE', '669 children on 8 trains', '#b91c1c', 'start', false],
+    [...pVienna, -15, -6, 'VIENNA', '1st train: 10 Dec 1938', '#b91c1c', 'end', false],
+    [...pFrankfurt, 16, -14, 'Frankfurt', 'Southern German hub', '#b91c1c', 'start', false],
+    [...pBentheim, 10, -28, 'Bentheim Border', 'Crossed into safe Netherlands', '#d97706', 'middle', false],
+    [...pHook, -14, 28, 'Hook of Holland', 'Hot cocoa & North Sea ferry', '#1d4ed8', 'end', false],
+    [...pHarwich, 0, -28, 'Harwich Port', 'North Sea ferry arrival (Essex)', '#15803d', 'middle', false],
+    [...pLondon, -14, 14, 'LONDON', 'Liverpool Street Station', '#15803d', 'end', false],
   ];
 
-  const [gerX, gerY] = pt(10.6, 51.3);
+  const [gerX, gerY] = pt(10.6, 50.9);
+  const [czX, czY] = pt(15.2, 49.4);
   const [nthX, nthY] = pt(2.6, 53.5);
-  const [ukX, ukY] = pt(-0.7, 52.8);
+  const [ukX, ukY] = pt(-1.15, 52.85);
   const [fraX, fraY] = pt(3.2, 49.2);
-  const [belX, belY] = pt(4.6, 50.65);
-  const [nldX, nldY] = pt(5.6, 52.85);
+  const [belX, belY] = pt(4.65, 50.65);
+  const [nldX, nldY] = pt(5.95, 52.95);
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
     ${headerBar()}
-    ${landSvg}
-    ${sharpUkNl}
+    ${basemapSvg}
     ${chromeOverlayBar(
       'THE KINDERTRANSPORT RESCUE ROUTES (1938–1939)',
-      'December 1938 – August 1939 • Nearly 10,000 Unaccompanied Children Rescued Across Europe to Britain',
+      'December 1938 – September 1939 • Nearly 10,000 Unaccompanied Children Rescued Across Europe to Britain',
       'ENQUIRIES 04 & 05'
     )}
     <text x="${nthX}" y="${nthY}" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="14.5" font-weight="700" fill="#3b6b8c" letter-spacing="2">NORTH SEA</text>
     <text x="${gerX}" y="${gerY}" text-anchor="middle" font-size="14" font-weight="800" fill="#7c2d12" letter-spacing="1.4">NAZI GERMANY</text>
-    <text x="${ukX}" y="${ukY}" text-anchor="middle" font-size="13" font-weight="800" fill="#14532d" letter-spacing="1">GREAT BRITAIN</text>
-    <text x="${nldX}" y="${nldY}" text-anchor="middle" font-size="11.5" font-weight="800" fill="#713f12">NETHERLANDS</text>
+    <text x="${czX}" y="${czY}" text-anchor="middle" font-size="10.8" font-weight="800" fill="#854d0e" letter-spacing="0.6">CZECHOSLOVAKIA</text>
+    <text x="${czX}" y="${czY + 12.5}" text-anchor="middle" font-size="9.5" font-weight="700" fill="#854d0e">(Occupied Mar 1939)</text>
+    <text x="${ukX}" y="${ukY}" text-anchor="middle" font-size="12.5" font-weight="800" fill="#14532d" letter-spacing="0.8">GREAT BRITAIN</text>
+    <text x="${nldX}" y="${nldY}" text-anchor="middle" font-size="11" font-weight="800" fill="#713f12">NETHERLANDS</text>
     <text x="${belX}" y="${belY}" text-anchor="middle" font-size="11.5" font-weight="800" fill="#64748b">BELGIUM</text>
     <text x="${fraX}" y="${fraY}" text-anchor="middle" font-size="13" font-weight="800" fill="#64748b" letter-spacing="1.2">FRANCE</text>
     ${railSvg}
     ${ferrySvg}
     ${ukTrainSvg}
+    <!-- Secondary Emmerich Dutch border crossing dot on Rhine route -->
+    <circle cx="${pEmmerich[0]}" cy="${pEmmerich[1]}" r="5.2" fill="#ffffff" stroke="#d97706" stroke-width="2.2"/>
+    <circle cx="${pEmmerich[0]}" cy="${pEmmerich[1]}" r="2.5" fill="#d97706"/>
     ${cities.map((c) => cityCallout(...c)).join('\n')}
     <!-- Bottom-Left Key -->
     <g filter="url(#card-shadow)" data-check-box="1">
-      <rect x="28" y="652" width="390" height="162" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
-      <text x="44" y="676" font-size="12.5" font-weight="900" fill="#0f172a">MAP KEY • KINDERTRANSPORT RESCUE (1938–39)</text>
-      <line x1="44" y1="684" x2="402" y2="684" stroke="#cbd5e1" stroke-width="1.2"/>
-      <line x1="44" y1="704" x2="68" y2="704" stroke="#b91c1c" stroke-width="3.3"/>
-      <text x="76" y="708" font-size="12" font-weight="700" fill="#1e293b">Sealed steam trains from Berlin, Prague &amp; Vienna</text>
-      <circle cx="56" cy="728" r="5.5" fill="#ffffff" stroke="#d97706" stroke-width="2.2"/><circle cx="56" cy="728" r="2.6" fill="#d97706"/>
-      <text x="76" y="732" font-size="12" font-weight="700" fill="#1e293b">Border crossing into safe transit in Netherlands</text>
-      <line x1="44" y1="752" x2="68" y2="752" stroke="#1d4ed8" stroke-width="3.5" stroke-dasharray="6,4"/>
-      <text x="76" y="756" font-size="12" font-weight="700" fill="#1e293b">Overnight North Sea ferry (Hook of Holland → Harwich)</text>
-      <line x1="44" y1="776" x2="68" y2="776" stroke="#15803d" stroke-width="3.5"/>
-      <text x="76" y="780" font-size="12" font-weight="700" fill="#1e293b">British boat train to London Liverpool Street Station</text>
+      <rect x="28" y="636" width="406" height="178" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+      <text x="44" y="660" font-size="12.5" font-weight="900" fill="#0f172a">MAP KEY • KINDERTRANSPORT RESCUE (1938–39)</text>
+      <line x1="44" y1="668" x2="418" y2="668" stroke="#cbd5e1" stroke-width="1.2"/>
+      <line x1="44" y1="687" x2="68" y2="687" stroke="#b91c1c" stroke-width="3.3"/>
+      <text x="76" y="691" font-size="11.8" font-weight="700" fill="#1e293b">Passenger steam trains (Berlin, Prague &amp; Vienna)</text>
+      <circle cx="56" cy="710" r="5.5" fill="#ffffff" stroke="#d97706" stroke-width="2.2"/><circle cx="56" cy="710" r="2.6" fill="#d97706"/>
+      <text x="76" y="714" font-size="11.8" font-weight="700" fill="#1e293b">German–Dutch border crossings (Bentheim &amp; Emmerich)</text>
+      <line x1="44" y1="733" x2="68" y2="733" stroke="#1d4ed8" stroke-width="3.5" stroke-dasharray="6,4"/>
+      <text x="76" y="737" font-size="11.8" font-weight="700" fill="#1e293b">Overnight North Sea ferry (Hook of Holland → Harwich)</text>
+      <line x1="44" y1="756" x2="68" y2="756" stroke="#15803d" stroke-width="3.5"/>
+      <text x="76" y="760" font-size="11.8" font-weight="700" fill="#1e293b">British boat train to London Liverpool Street Station</text>
+      <line x1="44" y1="774" x2="418" y2="774" stroke="#e2e8f0" stroke-width="1.1"/>
+      <rect x="44" y="786" width="13" height="11" rx="2" fill="#fed7aa" stroke="#9a3412" stroke-width="1.2"/>
+      <text x="61" y="795" font-size="10.4" font-weight="700" fill="#1e293b">Nazi Germany</text>
+      <rect x="148" y="786" width="13" height="11" rx="2" fill="#fde68a" stroke="#92400e" stroke-width="1.2"/>
+      <text x="165" y="795" font-size="10.4" font-weight="700" fill="#1e293b">Czechoslovakia</text>
+      <rect x="262" y="786" width="13" height="11" rx="2" fill="#fef9c3" stroke="#854d0e" stroke-width="1.2"/>
+      <text x="279" y="795" font-size="10.4" font-weight="700" fill="#1e293b">Netherlands</text>
+      <rect x="358" y="786" width="13" height="11" rx="2" fill="#dcfce7" stroke="#166534" stroke-width="1.2"/>
+      <text x="375" y="795" font-size="10.4" font-weight="700" fill="#1e293b">Britain</text>
     </g>
     <!-- Bottom-Right Case Study -->
     <g filter="url(#card-shadow)" data-check-box="1">
@@ -473,48 +620,87 @@ function buildKindertransportMap() {
 function buildBlitzCitiesMap() {
   const { geoPath, pt } = makeProj(-2.4, [50.0, 57.0], [-10.2, 49.0, 4.5, 58.2], 36, 18);
 
+  // Complete European landmass fill — NEVER return null!
+  // Shade ALL Nazi Germany & Nazi-occupied Western Europe (Sept 1940–May 1941), incl. Germany, Luxembourg, Denmark, Norway & Channel Islands!
   const landSvg = renderCountries(geoPath, c10.features, (f) => {
     const c = f.properties.ADM0_A3;
-    if (c === 'GBR') return { fill: '#f6efe0', stroke: '#334155', sw: 1.35 };
+    if (['GBR', 'IMN'].includes(c)) return { fill: '#f6efe0', stroke: '#334155', sw: 1.35 };
     if (c === 'IRL') return { fill: '#e5e7eb', stroke: '#64748b', sw: 1.1 };
-    if (['FRA', 'BEL', 'NLD'].includes(c)) return { fill: '#fecaca', stroke: '#991b1b', sw: 1.2 };
-    return null;
+    if (['FRA', 'BEL', 'NLD', 'LUX', 'DEU', 'DNK', 'NOR', 'JEY', 'GGY'].includes(c)) {
+      return { fill: '#fecaca', stroke: '#991b1b', sw: 1.2 };
+    }
+    return { fill: '#e5e7eb', stroke: '#64748b', sw: 1.0 };
   });
 
-  const bomberVectors = [
-    [pt(1.85, 50.95), pt(-0.08, 51.48), -8],   // Calais -> London
-    [pt(3.22, 51.32), pt(-1.46, 52.38), 12],   // Flanders -> Coventry
-    [pt(4.45, 52.10), pt(-0.30, 53.72), -10],  // Occupied NL -> Hull
-    [pt(-0.37, 49.22), pt(-1.20, 50.80), -8],  // Caen -> Portsmouth/Southampton
-    [pt(-1.62, 49.62), pt(-2.96, 53.36), -16], // Cherbourg -> Liverpool
-    [pt(-3.95, 48.68), pt(-4.14, 50.34), -8],  // Brittany -> Plymouth
+  // Historically accurate Luftwaffe approach corridors that stay clear of unrelated city text:
+  // - Calais -> London
+  // - Flanders/Netherlands -> north of Thames Estuary -> Coventry (cleanly north of London label!)
+  // - Occupied Netherlands -> Hull
+  // - Normandy (Caen) -> Portsmouth & Southampton (curving slightly south-west into Solent)
+  // - Cherbourg/Brittany -> Celtic/Irish Sea approach -> Liverpool (historically accurate over-water beam approach, zero collision with Bristol/Birmingham!)
+  // - Brittany -> Plymouth
+  const bomberPaths = [
+    [
+      [1.85, 50.95],
+      [0.85, 51.18],
+      [-0.08, 51.48],
+    ],
+    [
+      [3.22, 51.42],
+      [1.7, 52.15],
+      [0.15, 52.45],
+      [-1.44, 52.41],
+    ],
+    [
+      [4.45, 52.1],
+      [2.15, 52.95],
+      [-0.28, 53.72],
+    ],
+    [
+      [-0.37, 49.22],
+      [-1.05, 49.95],
+      [-1.24, 50.76],
+    ],
+    [
+      [-1.7, 49.55],
+      [-4.95, 49.75],
+      [-6.15, 51.45],
+      [-5.35, 53.25],
+      [-3.08, 53.41],
+    ],
+    [
+      [-3.95, 48.68],
+      [-4.1, 49.5],
+      [-4.14, 50.32],
+    ],
   ];
 
-  const vectorsSvg = bomberVectors
-    .map(([a, b, bend]) => `<path d="${quadArc(a, b, bend)}" fill="none" stroke="#b91c1c" stroke-width="2.9" stroke-dasharray="7,4" marker-end="url(#arr-red)"/>`)
+  const vectorsSvg = bomberPaths
+    .map((coords) => `<path d="${smoothPathFromCoords(pt, coords)}" fill="none" stroke="#b91c1c" stroke-width="2.8" stroke-dasharray="7,4" marker-end="url(#arr-red)"/>`)
     .join('\n');
 
   const cities = [
-    [...pt(-0.12, 51.51), 15, -4, 'LONDON', 'Bombed 57 nights in a row', '#991b1b', 'start'],
-    [...pt(-1.51, 52.41), 15, 4, 'COVENTRY', '14 Nov 1940 raid', '#991b1b', 'start'],
-    [...pt(-1.89, 52.48), -14, -4, 'Birmingham', 'Spitfire & shell factories', '#b91c1c', 'end'],
-    [...pt(-2.99, 53.41), -16, 12, 'Liverpool', 'Main Atlantic food port', '#991b1b', 'end'],
-    [...pt(-2.24, 53.48), -14, -18, 'Manchester', 'Christmas Blitz Dec 1940', '#b91c1c', 'end'],
-    [...pt(-1.47, 53.38), 14, 15, 'Sheffield', 'Steelworks', '#b91c1c', 'start'],
-    [...pt(-0.33, 53.74), 16, -8, 'Hull', '95% of homes damaged', '#991b1b', 'start'],
-    [...pt(-1.61, 54.98), 14, 4, 'Newcastle & Tyneside', 'Shipyards', '#b91c1c', 'start'],
-    [...pt(-4.40, 55.90), 14, -6, 'Clydebank (Glasgow)', 'Shipyards raided Mar 1941', '#991b1b', 'start'],
-    [...pt(-5.93, 54.60), -14, 4, 'Belfast', 'Docks raided Apr–May 1941', '#991b1b', 'end'],
-    [...pt(-3.55, 51.55), -14, -4, 'Swansea & Cardiff', 'Coal docks', '#b91c1c', 'end'],
-    [...pt(-2.59, 51.45), 13, 14, 'Bristol', 'Aircraft & docks', '#b91c1c', 'start'],
-    [...pt(-4.14, 50.37), -14, -4, 'Plymouth', 'Royal Navy dockyard', '#b91c1c', 'end'],
-    [...pt(-1.25, 50.85), 14, 14, 'Portsmouth & Southampton', 'Naval & Spitfire hub', '#b91c1c', 'start'],
+    [...pt(-0.12, 51.51), 16, -2, 'LONDON', 'Bombed 57 nights in a row', '#991b1b', 'start', false],
+    [...pt(-1.51, 52.41), 16, 4, 'COVENTRY', '14 Nov 1940 raid', '#991b1b', 'start', false],
+    [...pt(-1.89, 52.48), -15, -4, 'Birmingham', 'Spitfire & shell factories', '#b91c1c', 'end', false],
+    [...pt(-2.99, 53.41), -18, 12, 'Liverpool', 'Main Atlantic food port', '#991b1b', 'end', false],
+    [...pt(-2.24, 53.48), -8, -48, 'Manchester', 'Christmas Blitz Dec 1940', '#b91c1c', 'middle', true],
+    [...pt(-1.47, 53.38), 15, 16, 'Sheffield', 'Steelworks', '#b91c1c', 'start', false],
+    [...pt(-0.33, 53.74), 16, -16, 'Hull', '95% of homes damaged (1940–45)', '#991b1b', 'start', false],
+    [...pt(-1.61, 54.98), 15, 4, 'Newcastle & Tyneside', 'Shipyards', '#b91c1c', 'start', false],
+    [...pt(-4.4, 55.9), 15, -6, 'Clydebank (Glasgow)', 'Shipyards raided Mar 1941', '#991b1b', 'start', false],
+    [...pt(-5.93, 54.6), -15, 4, 'Belfast', 'Docks raided Apr–May 1941', '#991b1b', 'end', false],
+    [...pt(-3.55, 51.55), -15, -4, 'Swansea & Cardiff', 'Coal docks', '#b91c1c', 'end', false],
+    [...pt(-2.59, 51.45), 14, 14, 'Bristol', 'Aircraft & docks', '#b91c1c', 'start', false],
+    [...pt(-4.14, 50.37), -15, -4, 'Plymouth', 'Royal Navy dockyard', '#b91c1c', 'end', false],
+    [...pt(-1.25, 50.85), 18, 12, 'Portsmouth & Southampton', 'Naval & Spitfire hub', '#b91c1c', 'start', false],
   ];
 
-  const [nthX, nthY] = pt(2.0, 55.0);
-  const [irX, irY] = pt(-4.8, 53.9);
-  const [chX, chY] = pt(-1.6, 50.0);
-  const [occX, occY] = pt(2.3, 49.55);
+  const [nthX, nthY] = pt(2.65, 55.65);
+  const [irX, irY] = pt(-5.2, 53.8);
+  const [ireX, ireY] = pt(-7.85, 53.05);
+  const [chX, chY] = pt(-2.2, 50.0);
+  const [occX, occY] = pt(2.35, 49.55);
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
     ${headerBar()}
@@ -527,9 +713,11 @@ function buildBlitzCitiesMap() {
     <text x="${nthX}" y="${nthY}" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="14" font-weight="700" fill="#3b6b8c" letter-spacing="2">NORTH SEA</text>
     <text x="${irX}" y="${irY}" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="12" font-weight="700" fill="#3b6b8c" letter-spacing="1.4">IRISH SEA</text>
     <text x="${chX}" y="${chY}" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="12" font-weight="700" fill="#3b6b8c" letter-spacing="1.4">ENGLISH CHANNEL</text>
+    <text x="${ireX}" y="${ireY}" text-anchor="middle" font-size="12.5" font-weight="800" fill="#64748b" letter-spacing="0.8">IRELAND</text>
+    <text x="${ireX}" y="${ireY + 14}" text-anchor="middle" font-size="11" font-weight="700" fill="#64748b">(Neutral)</text>
     <g data-check-box="1">
-      <text x="${occX}" y="${occY}" text-anchor="middle" font-size="12.5" font-weight="900" fill="#7f1d1d">NAZI-OCCUPIED FRANCE &amp; BELGIUM</text>
-      <text x="${occX}" y="${occY + 15}" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">(Luftwaffe Night-Bomber Airfields)</text>
+      <text x="${occX}" y="${occY}" text-anchor="middle" font-size="12.2" font-weight="900" fill="#7f1d1d">NAZI GERMANY &amp; OCCUPIED EUROPE</text>
+      <text x="${occX}" y="${occY + 15}" text-anchor="middle" font-size="10.8" font-weight="700" fill="#991b1b">(Luftwaffe Night-Bomber Airfields)</text>
     </g>
     ${vectorsSvg}
     ${cities.map((c) => cityCallout(...c)).join('\n')}
@@ -602,8 +790,8 @@ function buildAtlanticLifelineMap() {
   const pGapLabel = pt(-37.2, 54.6);
 
   // Landmasses rendered ON TOP of sea patrol overlays so blue/red zones never tint Neutral Ireland or Occupied Europe
-  const ALLIED_A3 = new Set(['GBR', 'CAN', 'USA', 'ISL', 'GRL']);
-  const AXIS_A3 = new Set(['FRA', 'BEL', 'NLD', 'LUX', 'NOR', 'DNK', 'DEU', 'AUT', 'ITA', 'POL', 'CZE']);
+  const ALLIED_A3 = new Set(['GBR', 'IMN', 'FRO', 'CAN', 'USA', 'ISL', 'GRL']);
+  const AXIS_A3 = new Set(['FRA', 'BEL', 'NLD', 'LUX', 'NOR', 'DNK', 'DEU', 'AUT', 'ITA', 'POL', 'CZE', 'SVK', 'HUN', 'SVN', 'HRV', 'JEY', 'GGY']);
   const landSvg = renderCountries(geoPath, c10.features, (f) => {
     const c = f.properties.ADM0_A3;
     if (ALLIED_A3.has(c)) return { fill: '#dcfce7', stroke: '#166534', sw: 1.25 };
@@ -863,70 +1051,111 @@ function buildAtlanticLifelineMap() {
 }
 
 // ============================================================================
-// MAP 5: THE WINDERMERE CHILDREN AIRLIFT (AUGUST 1945)
+// MAP 5: THE WINDERMERE CHILDREN AIRLIFT (14 AUGUST 1945)
 // ============================================================================
 function buildWindermereMap() {
-  const { geoPath, pt } = makeProj(5.0, [50.0, 56.0], [-7.5, 48.2, 17.6, 57.2], 36, 18);
+  // Upright Mercator projection across Britain & Central Europe (True North straight up everywhere!)
+  const extent = [
+    [28, MAP_TOP + 12],
+    [W - 28, MAP_BOT - 12],
+  ];
+  const rawProj = d3Geo.geoMercator().fitExtent(extent, makeBoxFeature(-7.6, 46.2, 18.6, 57.5));
+  const clippedProj = d3Geo
+    .geoMercator()
+    .scale(rawProj.scale())
+    .translate(rawProj.translate())
+    .clipExtent([
+      [-40, MAP_TOP - 20],
+      [W + 40, MAP_BOT + 20],
+    ]);
+  const geoPath = d3Geo.geoPath(clippedProj);
+  const pt = (lon, lat) => {
+    const p = rawProj([lon, lat]);
+    return [Math.round(p[0] * 10) / 10, Math.round(p[1] * 10) / 10];
+  };
 
-  const landSvg = renderCountries(geoPath, c10.features, (f) => {
-    const c = f.properties.ADM0_A3;
-    if (c === 'GBR') return { fill: '#dcfce7', stroke: '#166534', sw: 1.35 };
-    if (c === 'CZE') return { fill: '#fef9c3', stroke: '#854d0e', sw: 1.3 };
-    return { fill: '#e5e7eb', stroke: '#64748b', sw: 1.0 };
-  });
+  // Render ALL visible Europe excluding modern split CZE/SVK, then render merged 1945 united Czechoslovakia!
+  const landSvg = renderCountries(
+    geoPath,
+    c10.features.filter((f) => !['CZE', 'SVK'].includes(f.properties.ADM0_A3)),
+    (f) => {
+      const c = f.properties.ADM0_A3;
+      if (['GBR', 'IMN', 'JEY', 'GGY'].includes(c)) return { fill: '#dcfce7', stroke: '#166534', sw: 1.35 };
+      return { fill: '#e5e7eb', stroke: '#64748b', sw: 1.0 };
+    }
+  );
+  const cskSvg = renderCountries(geoPath, [csk1945], () => ({ fill: '#fef9c3', stroke: '#854d0e', sw: 1.35 }));
 
   const pTerezin = pt(14.15, 50.51);
-  const pPrague = pt(14.26, 50.10);
-  const pCarlisle = pt(-2.85, 54.94);
-  const pWindermere = pt(-2.95, 54.39);
+  const pPrague = pt(14.26, 50.1);
+  const pCarlisle = pt(-2.81, 54.94); // RAF Crosby-on-Eden
+  const pWindermere = pt(-2.92, 54.39); // Calgarth Estate, Troutbeck Bridge
   const pLondon = pt(-0.12, 51.51);
-  const pBerlin = pt(13.40, 52.52);
+  const pBerlin = pt(13.4, 52.52);
 
-  const flightArc = quadArc(pPrague, pCarlisle, -52);
+  // Smooth northward great-circle-like arc across Germany & the North Sea (~789 mi direct / ~800 mi flown)
+  const flightArc = quadArc(pPrague, pCarlisle, -48);
   const coachArc = quadArc(pCarlisle, pWindermere, -8);
 
   const cities = [
-    [...pTerezin, -14, -8, 'Theresienstadt (Terezín)', 'Liberated May 1945', '#b45309', 'end'],
-    [...pPrague, -14, 16, '1. PRAGUE AIRFIELD', '300 child survivors board 10 RAF planes', '#1d4ed8', 'end'],
-    [...pCarlisle, 15, -6, '2. Carlisle (Crosby-on-Eden RAF)', 'Bombers land safely in Cumbria', '#1d4ed8', 'start'],
-    [...pWindermere, -15, 8, '3. LAKE WINDERMERE', 'Calgarth Estate sanctuary', '#15803d', 'end'],
-    [...pLondon, 13, 6, 'London', 'Leonard Montefiore & CBF organise rescue', '#475569', 'start'],
-    [...pBerlin, 13, 4, 'Berlin', '', '#64748b', 'start'],
+    [...pTerezin, 16, -12, 'Theresienstadt (Terezín)', 'Liberated May 1945', '#b45309', 'start', false],
+    [...pPrague, -16, 18, '1. PRAGUE AIRFIELD', '300 child survivors board 10 RAF planes', '#1d4ed8', 'end', false],
+    [...pCarlisle, 16, -8, '2. RAF Crosby-on-Eden (Carlisle)', 'Bombers land safely in Cumbria', '#1d4ed8', 'start', false],
+    [...pWindermere, -16, 10, '3. LAKE WINDERMERE', 'Calgarth Estate sanctuary', '#15803d', 'end', false],
+    [...pLondon, -16, 6, 'London', 'Central British Fund (CBF)', '#475569', 'end', false],
+    [...pBerlin, 14, 4, 'Berlin', '', '#64748b', 'start', false],
   ];
 
-  const [midX, midY] = pt(5.4, 54.0);
-  const [nthX, nthY] = pt(2.2, 55.6);
+  const [midX, midY] = pt(5.9, 53.75);
+  const [nthX, nthY] = pt(2.6, 55.8);
+  const [ukX, ukY] = pt(-1.6, 52.7);
+  const [ireX, ireY] = pt(-7.1, 53.1);
+  const [gerX, gerY] = pt(10.5, 52.8);
+  const [cskX, cskY] = pt(15.6, 49.45);
+  const [nldX, nldY] = pt(6.25, 53.12);
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">
     ${headerBar()}
     ${landSvg}
+    ${cskSvg}
     ${chromeOverlayBar(
       'AFTER THE WAR: THE WINDERMERE CHILDREN AIRLIFT (AUGUST 1945)',
       'How 10 Converted RAF Heavy Bombers Flew 300 Orphaned Child Survivors from Prague to Cumbria',
       'ENQUIRY 11 MAP'
     )}
     <text x="${nthX}" y="${nthY}" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="14" font-weight="700" fill="#3b6b8c" letter-spacing="2">NORTH SEA</text>
-    <line x1="${pTerezin[0]}" y1="${pTerezin[1]}" x2="${pPrague[0]}" y2="${pPrague[1]}" stroke="#b45309" stroke-width="3"/>
+    <text x="${ukX}" y="${ukY}" text-anchor="middle" font-size="12.5" font-weight="800" fill="#14532d" letter-spacing="0.8">GREAT BRITAIN</text>
+    <text x="${ireX}" y="${ireY}" text-anchor="middle" font-size="10.8" font-weight="800" fill="#64748b">IRELAND</text>
+    <text x="${ireX}" y="${ireY + 12}" text-anchor="middle" font-size="9.5" font-weight="700" fill="#64748b">(Neutral)</text>
+    <text x="${gerX}" y="${gerY}" text-anchor="middle" font-size="13.5" font-weight="800" fill="#64748b" letter-spacing="1.4">GERMANY</text>
+    <text x="${cskX}" y="${cskY}" text-anchor="middle" font-size="10.5" font-weight="800" fill="#854d0e" letter-spacing="0.5">CZECHOSLOVAKIA</text>
+    <text x="${nldX}" y="${nldY}" text-anchor="middle" font-size="9.8" font-weight="800" fill="#64748b">NETHERLANDS</text>
+    <line x1="${pTerezin[0]}" y1="${pTerezin[1]}" x2="${pPrague[0]}" y2="${pPrague[1]}" stroke="#b45309" stroke-width="3.2"/>
     <path d="${flightArc}" fill="none" stroke="#1d4ed8" stroke-width="4" stroke-dasharray="10,5" marker-end="url(#arr-blue)"/>
     <path d="${coachArc}" fill="none" stroke="#15803d" stroke-width="3.6" marker-end="url(#arr-green)"/>
     <!-- Flight Pill -->
     <g filter="url(#card-shadow)" data-check-box="1">
-      <rect x="${midX - 140}" y="${midY - 22}" width="280" height="40" rx="8" fill="#1e3a8a" stroke="#ffffff" stroke-width="1.6"/>
+      <rect x="${midX - 142}" y="${midY - 22}" width="284" height="40" rx="8" fill="#1e3a8a" stroke="#ffffff" stroke-width="1.6"/>
       <text x="${midX}" y="${midY - 4}" text-anchor="middle" font-size="12" font-weight="900" fill="#ffffff">✈ 10 RAF SHORT STIRLING BOMBERS</text>
-      <text x="${midX}" y="${midY + 11}" text-anchor="middle" font-size="10.8" font-weight="700" fill="#fde68a">14 August 1945 • ~750 Miles to Safety</text>
+      <text x="${midX}" y="${midY + 11}" text-anchor="middle" font-size="10.8" font-weight="700" fill="#fde68a">14 August 1945 • ~800 Miles to Safety</text>
     </g>
     ${cities.map((c) => cityCallout(...c)).join('\n')}
     <!-- Bottom-Left Key -->
     <g filter="url(#card-shadow)" data-check-box="1">
-      <rect x="28" y="666" width="380" height="146" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
-      <text x="44" y="690" font-size="12.5" font-weight="900" fill="#0f172a">MAP KEY • THE WINDERMERE AIRLIFT (AUG 1945)</text>
-      <line x1="44" y1="698" x2="392" y2="698" stroke="#cbd5e1" stroke-width="1.2"/>
-      <line x1="44" y1="718" x2="68" y2="718" stroke="#b45309" stroke-width="3.2"/>
-      <text x="76" y="722" font-size="12" font-weight="700" fill="#1e293b">Overland journey from liberated Theresienstadt</text>
-      <line x1="44" y1="744" x2="68" y2="744" stroke="#1d4ed8" stroke-width="3.6" stroke-dasharray="7,4"/>
-      <text x="76" y="748" font-size="12" font-weight="700" fill="#1e293b">Flight of 10 converted RAF Short Stirling bombers</text>
-      <line x1="44" y1="770" x2="68" y2="770" stroke="#15803d" stroke-width="3.6"/>
-      <text x="76" y="774" font-size="12" font-weight="700" fill="#1e293b">Coaches from Carlisle to Calgarth Estate, Windermere</text>
+      <rect x="28" y="646" width="386" height="166" rx="8" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+      <text x="44" y="670" font-size="12.5" font-weight="900" fill="#0f172a">MAP KEY • THE WINDERMERE AIRLIFT (AUG 1945)</text>
+      <line x1="44" y1="678" x2="398" y2="678" stroke="#cbd5e1" stroke-width="1.2"/>
+      <line x1="44" y1="698" x2="68" y2="698" stroke="#b45309" stroke-width="3.2"/>
+      <text x="76" y="702" font-size="11.8" font-weight="700" fill="#1e293b">Overland journey from liberated Theresienstadt</text>
+      <line x1="44" y1="722" x2="68" y2="722" stroke="#1d4ed8" stroke-width="3.6" stroke-dasharray="7,4"/>
+      <text x="76" y="726" font-size="11.8" font-weight="700" fill="#1e293b">Flight of 10 converted RAF Short Stirling bombers</text>
+      <line x1="44" y1="746" x2="68" y2="746" stroke="#15803d" stroke-width="3.6"/>
+      <text x="76" y="750" font-size="11.8" font-weight="700" fill="#1e293b">Coaches from Carlisle to Calgarth Estate, Windermere</text>
+      <line x1="44" y1="766" x2="398" y2="766" stroke="#e2e8f0" stroke-width="1.1"/>
+      <rect x="44" y="779" width="14" height="11" rx="2" fill="#fef9c3" stroke="#854d0e" stroke-width="1.2"/>
+      <text x="63" y="788" font-size="10.8" font-weight="700" fill="#1e293b">Czechoslovakia (1945)</text>
+      <rect x="208" y="779" width="14" height="11" rx="2" fill="#dcfce7" stroke="#166534" stroke-width="1.2"/>
+      <text x="227" y="788" font-size="10.8" font-weight="700" fill="#1e293b">Great Britain (Sanctuary)</text>
     </g>
     <!-- Bottom-Right Card -->
     <g filter="url(#card-shadow)" data-check-box="1">
