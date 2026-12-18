@@ -162,18 +162,23 @@ FIVE_BLOCK_UNITS.forEach((unitId) => {
     // 3. Check alignment between blocks and sources (supports Option A 0-2 sources/block OR strict 1-to-1)
     const usesOptionA = lesson.narrative_blocks.some((b) => Array.isArray(b.sources) && b.sources.length !== 1) ||
       lesson.sources.some((s) => s && Number.isInteger(Number(s.target_stage)) && Number(s.target_stage) >= 1);
+    const hasEmbeddedSources = lesson.narrative_blocks.some((b) => Array.isArray(b.sources) || Boolean(b.source));
 
     let runningSourceCursor = 0;
     lesson.narrative_blocks.forEach((block, bIdx) => {
       const step = bIdx + 1;
       const expectedLetter = expectedLetters[bIdx];
 
-      // Check act number
-      if (block.act !== step) {
+      // Check act number (only when explicitly defined; some KS3 lessons omit optional act)
+      if (block.act !== undefined && block.act !== step) {
         console.error(
           `   ❌ [${unitId} L${lessonNum} Block ${step}] act is ${block.act}, expected ${step}!`,
         );
         totalErrors++;
+      }
+
+      if (usesOptionA && !hasEmbeddedSources) {
+        return;
       }
 
       // Check inline sources count
@@ -247,7 +252,45 @@ FIVE_BLOCK_UNITS.forEach((unitId) => {
         }
       }
     });
-    if (usesOptionA && runningSourceCursor !== lesson.sources.length) {
+    if (usesOptionA && !hasEmbeddedSources) {
+      const stageCounts = new Map();
+      lesson.sources.forEach((rootSrc, sIdx) => {
+        const expectedLetter = expectedLetters[sIdx];
+        const stageNum = Number(rootSrc && rootSrc.target_stage);
+
+        if (!Number.isInteger(stageNum) || stageNum < 1 || stageNum > lesson.narrative_blocks.length) {
+          console.error(
+            `   ❌ [${unitId} L${lessonNum}] Root Source ${sIdx + 1} has invalid target_stage '${rootSrc && rootSrc.target_stage}' (expected 1..${lesson.narrative_blocks.length})!`,
+          );
+          totalErrors++;
+        } else {
+          stageCounts.set(stageNum, (stageCounts.get(stageNum) || 0) + 1);
+        }
+
+        if (rootSrc && rootSrc.letter && expectedLetter && rootSrc.letter !== expectedLetter) {
+          console.error(
+            `   ❌ [${unitId} L${lessonNum}] Root Source ${sIdx + 1} letter is '${rootSrc.letter}', expected '${expectedLetter}'!`,
+          );
+          totalErrors++;
+        }
+
+        if (rootSrc && rootSrc.src && rootSrc.image && rootSrc.src !== rootSrc.image) {
+          console.error(
+            `   ❌ [${unitId} L${lessonNum}] Root Source ${sIdx + 1} (${rootSrc.letter || expectedLetter}) src !== image ('${rootSrc.src}' vs '${rootSrc.image}')!`,
+          );
+          totalErrors++;
+        }
+      });
+
+      stageCounts.forEach((count, stageNum) => {
+        if (count > 2) {
+          console.error(
+            `   ❌ [${unitId} L${lessonNum} Block ${stageNum}] Has ${count} root sources targeting stage (Option A cap is 0-2 per block)!`,
+          );
+          totalErrors++;
+        }
+      });
+    } else if (usesOptionA && runningSourceCursor !== lesson.sources.length) {
       console.error(
         `   ❌ [${unitId} L${lessonNum}] Embedded block sources total (${runningSourceCursor}) !== root lesson.sources (${lesson.sources.length})!`,
       );
