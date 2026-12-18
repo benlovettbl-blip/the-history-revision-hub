@@ -12,7 +12,7 @@ import { isUnitAllowedForSchool, isGamesHubEnabledForSchool } from './engine/sch
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
 import { getAssetUrl } from './engine/assets.js';
-import { getScopedMuseumStats, getGalleryCuratorStamps } from './engine/museum_archive.js';
+import { getGalleryCuratorStamps } from './engine/museum_archive.js';
 
 const STORAGE_PINNED_UNITS = 'hh_pinned_units';
 const STORAGE_LAST_LESSON = 'hh_last_lesson';
@@ -840,12 +840,6 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
     });
   }
 
-  const scopedMuseum = getScopedMuseumStats({
-    explicitUnitId: isLockedKs2 || isKs2OnlyPinned ? 'ks2_ww2' : '',
-  });
-  const museumUnlocked = scopedMuseum.unlockedCount;
-  const museumTotal = scopedMuseum.totalCount;
-
   const iosInstallState = !isInstallBannerDismissed() ? getIosInstallState() : null;
   const showIosInstall = Boolean(iosInstallState);
   const showAndroidInstall =
@@ -855,8 +849,8 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
     !isStandaloneDisplayMode();
 
   // Band 1: Slim Utility Strip (replaces bulky dark gami strip + Personalise Your Hub box)
-  const museumUtilTarget = isLockedKs2 || isKs2OnlyPinned ? 'ks2_ww2' : 'ALL';
-  const museumUtilLabel = museumUnlocked > 0 ? `Museum (${museumUnlocked})` : 'Museum';
+  const museumUtilTarget = 'ALL';
+  const museumUtilLabel = 'Museum';
   const utilityStripHtml = isReturning
     ? `
       <div class="hh-dash-utility-strip is-returning no-print">
@@ -865,7 +859,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
             <span class="hh-util-streak-std"><i class="fa-solid fa-fire"></i> ${gStats.streak > 0 ? `${gStats.streak}d Streak` : 'Start Streak'}</span>
             <span class="hh-util-streak-ks2"><i class="fa-solid fa-star"></i> ${exploredCount} ${exploredCount === 1 ? 'Topic' : 'Topics'} Explored</span>
           </span>
-          <button type="button" class="hh-util-btn" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: '${museumUtilTarget}' })" title="Open My Museum artefact cabinet">
+          <button type="button" class="hh-util-btn" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: '${museumUtilTarget}' })" title="Open The Museum — Material Archive">
             <i class="fa-solid fa-landmark" style="color:#d97706;"></i>
             <span>${museumUtilLabel}</span>
           </button>
@@ -894,7 +888,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
           <span class="lbl-mob"><strong>New here?</strong> Choose your courses to hide the rest.</span>
         </div>
         <div class="hh-util-right">
-          <button type="button" class="hh-util-btn hh-mob-only-util" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: '${museumUtilTarget}' })" title="Open My Museum artefact cabinet">
+          <button type="button" class="hh-util-btn hh-mob-only-util" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: '${museumUtilTarget}' })" title="Open The Museum — Material Archive">
             <i class="fa-solid fa-landmark" style="color:#d97706;"></i>
             <span>${museumUtilLabel}</span>
           </button>
@@ -1086,32 +1080,23 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
     `;
   }
 
-  // Right Rail Card 1: My Museum & Calm Study Progress (shown to both returning and first-time visitors)
-  const galleryStampCount = getGalleryCuratorStamps().length;
-  const museumMetricLine =
-    museumUnlocked > 0 && galleryStampCount > 0
-      ? `${museumUnlocked} / ${museumTotal} artefacts &middot; ${galleryStampCount} Gallery ${galleryStampCount === 1 ? 'stamp' : 'stamps'}`
-      : museumUnlocked > 0
-        ? `${museumUnlocked} / ${museumTotal} artefacts collected`
-        : galleryStampCount > 0
-          ? `${galleryStampCount} Gallery ${galleryStampCount === 1 ? 'stamp' : 'stamps'} earned`
-          : 'Start your Museum';
+  // Right Rail Card 1: The Museum & Calm Study Progress (shown to both returning and first-time visitors)
   const progressRailCardHtml = `
       <div class="hh-rail-card hh-rail-progress" id="hh-rail-progress">
         <div class="hh-rail-card-head">
           <span class="hh-rail-eyebrow">
-            <span class="hh-util-streak-std"><i class="fa-solid fa-landmark" style="color:#d97706;"></i> My Museum</span>
+            <span class="hh-util-streak-std"><i class="fa-solid fa-landmark" style="color:#d97706;"></i> The Museum</span>
             <span class="hh-util-streak-ks2"><i class="fa-solid fa-star" style="color:#d97706;"></i> Your Progress</span>
           </span>
           <span class="hh-rail-badge" id="hh-rail-museum-count">
-            <span class="hh-util-streak-std">${museumUnlocked}/${museumTotal}</span>
+            <span class="hh-util-streak-std">192 objects</span>
             <span class="hh-util-streak-ks2">${exploredCount} explored</span>
           </span>
         </div>
         <div class="hh-rail-progress-metric">
           <div class="hh-util-streak-std">
-            <strong>${museumMetricLine}</strong>
-            <span>${gStats.streak > 0 ? `${gStats.streak}-day study streak &bull; ` : ''}Complete quizzes, Blitz rounds &amp; Gallery stories to curate your Museum.</span>
+            <strong>The Material Archive</strong>
+            <span>${gStats.streak > 0 ? `${gStats.streak}-day study streak &bull; ` : ''}Inspect real historical objects, tailored stories &amp; Audio Close-Looks across 32 units.</span>
           </div>
           <div class="hh-util-streak-ks2">
             <strong>${exploredCount} ${exploredCount === 1 ? 'topic' : 'topics'} explored</strong>
@@ -1122,8 +1107,8 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
           <button type="button" class="hh-rail-link-btn hh-rail-link-primary hh-util-streak-std" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ALL' })">
             <i class="fa-solid fa-landmark"></i> Open Museum
           </button>
-          <button type="button" class="hh-rail-link-btn hh-rail-link-primary hh-util-streak-ks2" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ks2_ww2' })">
-            <i class="fa-solid fa-landmark"></i> My Museum
+          <button type="button" class="hh-rail-link-btn hh-rail-link-primary hh-util-streak-ks2" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: 'ALL' })">
+            <i class="fa-solid fa-landmark"></i> Open Museum
           </button>
           ${
             isReturning

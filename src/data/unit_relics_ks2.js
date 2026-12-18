@@ -272,7 +272,7 @@ export const KS2_UNIT_RELIC_COLLECTIONS = {
         lessonIndex: null,
         isSynthesisExhibit: true,
         name: 'The PDSA Dickin Medal (“We Also Serve”)',
-        date: 'Instituted December 1943',
+        date: 'December 1943',
         lessonLink: 'Hidden History · Courage Beyond Soldiers',
         accreditationCue: 'Settle the History Detectives’ Debate below or finish a unit quiz',
         image: 'images/ks2_ww2/museum_06_pdsa_dickin_medal_ogl.jpg',

@@ -32,6 +32,7 @@ const state = {
   loupeActive: false,
   tourAudio: null,
   tourBeatIdx: 0,
+  tourHasStarted: false,
   tourPlaying: false,
   tourPauseBetweenBeats: false,
   tourAwaitContinue: false,
@@ -111,7 +112,8 @@ function renderImgHtml(ex, idAttr = '') {
 function formatLocationBadge(ex) {
   const raw = String(ex?.journeySummary || '').trim();
   const stripped = raw
-    .replace(/^\d+\s+(?:verified\s+|stamped\s+)?(?:stops|origins|routes)\s*·\s*/i, '')
+    .replace(/^\d+\s+(?:verified\s+|stamped\s+)?(?:stops|origins|routes)\s*[·•]\s*/i, '')
+    .replace(/^Single\s+site\s*[·•–—-]\s*/i, '')
     .trim();
   if (!stripped || /^[\d,]+\s*km$/i.test(stripped) || /^global sea route$/i.test(stripped)) {
     return ex?.location?.place || ex?.unitTitle || '';
@@ -189,6 +191,9 @@ function ensureLightboxDialog() {
     dlg.querySelector('#mv2-btn-hidelabel')?.addEventListener('click', () => {
       stopTourAudio();
       state.hideLabelMode = !state.hideLabelMode;
+      if (state.hideLabelMode) {
+        state.leftTab = 'photo';
+      }
       const ex = getMuseumV2ExhibitById(state.activeExhibitId, { ks2Only: isKs2Scope(state.unitScope) });
       if (ex) renderLightboxContent(ex);
     });
@@ -336,6 +341,9 @@ async function renderLeftStage(ex) {
       if (nextTab === state.leftTab) return;
       stopTourAudio();
       state.leftTab = nextTab;
+      if (nextTab === 'story') {
+        state.tourHasStarted = false;
+      }
       if (state.leftTab !== 'photo') {
         state.loupeActive = false;
         const lens = document.getElementById('mv2-loupe-lens');
@@ -350,6 +358,7 @@ async function renderLeftStage(ex) {
     const tour = ex.storyTour;
     const isSolemn = tour.tone === 'solemn' || ex.tone === 'solemn';
     const beat0 = tour.beats[state.tourBeatIdx] || tour.beats[0];
+    const isStarted = Boolean(state.tourHasStarted);
     const backdropStyle = isSolemn
       ? 'solemn_dark'
       : tour.backdropStyle || (ex.lightBackdrop ? 'parchment_paper' : 'dark');
@@ -367,7 +376,7 @@ async function renderLeftStage(ex) {
             ${isSolemn ? '' : '<span id="mv2-tour-spotlight" class="mv2-tour-spotlight" aria-hidden="true"></span>'}
           </div>
           <div class="mv2-tour-caption-bar">
-            <span id="mv2-tour-beat-label">${state.tourBeatIdx + 1} / ${tour.beats.length} &middot; ${escapeHtml(beat0.label)}</span>
+            <span id="mv2-tour-beat-label">${isStarted ? `${state.tourBeatIdx + 1} / ${tour.beats.length} &middot; ${escapeHtml(beat0.label)}` : `Audio Close-Look &middot; ${tour.beats.length} beats &middot; Press Play`}</span>
             <span class="mv2-tour-voice">${escapeHtml(tour.voiceLabel || 'British Historian')}</span>
           </div>
         </div>
@@ -378,7 +387,7 @@ async function renderLeftStage(ex) {
             ${tour.beats
               .map(
                 (b, i) =>
-                  `<button type="button" class="mv2-tour-beat-pill ${i === state.tourBeatIdx ? 'is-active' : ''}" data-tour-beat="${i}" title="${escapeHtml(b.label)}" aria-current="${i === state.tourBeatIdx ? 'step' : 'false'}">${i + 1}</button>`,
+                  `<button type="button" class="mv2-tour-beat-pill ${isStarted && i === state.tourBeatIdx ? 'is-active' : ''}" data-tour-beat="${i}" title="${escapeHtml(b.label)}" aria-current="${isStarted && i === state.tourBeatIdx ? 'step' : 'false'}">${i + 1}</button>`,
               )
               .join('')}
           </div>
@@ -395,7 +404,17 @@ async function renderLeftStage(ex) {
         </div>
       </div>`;
 
-    applyTourBeatVisual(ex, state.tourBeatIdx);
+    if (isStarted) {
+      applyTourBeatVisual(ex, state.tourBeatIdx);
+    } else {
+      const imgWrap = document.getElementById('mv2-tour-zoom-target');
+      if (imgWrap) {
+        imgWrap.style.transformOrigin = '50% 50%';
+        imgWrap.style.transform = 'scale(1)';
+      }
+      const spotEl = document.getElementById('mv2-tour-spotlight');
+      if (spotEl) spotEl.classList.remove('is-visible');
+    }
 
     const ensureAudio = () => {
       if (state.tourAudio) return state.tourAudio;
@@ -435,6 +454,7 @@ async function renderLeftStage(ex) {
     const jumpToBeat = (idx, autoPlay = false) => {
       const clamped = Math.max(0, Math.min(idx, tour.beats.length - 1));
       state.tourAwaitContinue = false;
+      state.tourHasStarted = true;
       applyTourBeatVisual(ex, clamped);
       const audio = ensureAudio();
       const targetSec = tour.beats[clamped].startSec || 0;
@@ -469,6 +489,10 @@ async function renderLeftStage(ex) {
         return;
       }
       pauseAllOtherPageAudio();
+      if (!state.tourHasStarted) {
+        state.tourHasStarted = true;
+        applyTourBeatVisual(ex, state.tourBeatIdx);
+      }
       if (audio.ended || (audio.currentTime === 0 && state.tourBeatIdx > 0)) {
         const t = tour.beats[state.tourBeatIdx]?.startSec || 0;
         try {
@@ -705,10 +729,15 @@ export function openMuseumV2Exhibit(exhibitId) {
   const dlg = ensureLightboxDialog();
   if (!dlg) return;
 
+  const hasStoryTour = Boolean(ex.storyTour && Array.isArray(ex.storyTour.beats) && ex.storyTour.beats.length > 0);
   state.activeExhibitId = ex.id;
-  state.leftTab = 'photo';
+  state.leftTab = hasStoryTour && !state.hideLabelMode ? 'story' : 'photo';
   state.tourBeatIdx = 0;
+  state.tourHasStarted = false;
   state.tourTranscriptOpen = false;
+  state.loupeActive = false;
+  const lens = document.getElementById('mv2-loupe-lens');
+  if (lens) lens.style.display = 'none';
   renderLightboxContent(ex);
   if (!dlg.open) dlg.showModal();
 }
@@ -830,7 +859,9 @@ export function renderMuseumV2View(unitId = 'ALL') {
   const pageSubtitle = unitCol
     ? isShoahUnit
       ? `${unitCol.keyStage} · ${unitCol.era} · Six primary archival witnesses documenting pre-war life, persecution, resistance, and rescue.`
-      : `${unitCol.keyStage} · ${unitCol.era} · Inspect all ${unitCol.exhibits.length} objects in this unit, or step out into the full cross-century museum.`
+      : ks2Only
+        ? `${unitCol.keyStage} · ${unitCol.era} · Inspect all ${unitCol.exhibits.length} objects in this topic, or explore all ${scopedUnits.length} Key Stage 2 museums.`
+        : `${unitCol.keyStage} · ${unitCol.era} · Inspect all ${unitCol.exhibits.length} objects in this unit, or step out into the full cross-century museum.`
     : 'Museum objects and primary documentary plates—calm close-looking, tailored object stories, and direct links to every lesson.';
 
   mainContent.innerHTML = `
@@ -846,7 +877,7 @@ export function renderMuseumV2View(unitId = 'ALL') {
           <div class="mv2-topbar-right">
             ${
               unitCol
-                ? `<button type="button" class="mv2-btn-gold" id="mv2-btn-all-units">Explore Full Museum (All Units) &rarr;</button>`
+                ? `<button type="button" class="mv2-btn-gold" id="mv2-btn-all-units">${ks2Only ? 'Explore All KS2 Museums &rarr;' : 'Explore Full Museum (All Units) &rarr;'}</button>`
                 : ''
             }
             <div class="mv2-mode-switch" role="group" aria-label="Museum View Mode">
