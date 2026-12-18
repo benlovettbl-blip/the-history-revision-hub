@@ -39,16 +39,37 @@ const GENERIC_BOILERPLATE_BADGES = new Set([
 ]);
 
 const IRREGULAR_PAST = {
-  begin: 'began', break: 'broke', build: 'built', become: 'became', bring: 'brought',
-  choose: 'chose', come: 'came', do: 'did', draw: 'drew', drive: 'drove', fall: 'fell',
-  feed: 'fed', fight: 'fought', find: 'found', fly: 'flew', forbid: 'forbade',
-  give: 'gave', grow: 'grew', hold: 'held', keep: 'kept', know: 'knew', lead: 'led',
-  lose: 'lost', make: 'made', meet: 'met', pay: 'paid', put: 'put', rise: 'rose',
-  run: 'ran', say: 'said', see: 'saw', seek: 'sought', send: 'sent', set: 'set',
-  show: 'showed', sink: 'sank', speak: 'spoke', spread: 'spread', stand: 'stood',
-  strike: 'struck', swear: 'swore', take: 'took', teach: 'taught', tear: 'tore',
-  tell: 'told', think: 'thought', throw: 'threw', understand: 'understood',
-  wear: 'wore', win: 'won', write: 'wrote',
+  arise: 'arose', awake: 'awoke', be: 'was', bear: 'bore', beat: 'beat', become: 'became',
+  begin: 'began', bend: 'bent', bet: 'bet', bind: 'bound', bite: 'bit', bleed: 'bled',
+  blow: 'blew', break: 'broke', breed: 'bred', bring: 'brought', broadcast: 'broadcast',
+  build: 'built', burst: 'burst', buy: 'bought', cast: 'cast', catch: 'caught',
+  choose: 'chose', cling: 'clung', come: 'came', cost: 'cost', creep: 'crept', cut: 'cut',
+  deal: 'dealt', dig: 'dug', do: 'did', draw: 'drew', drink: 'drank', drive: 'drove',
+  eat: 'ate', fall: 'fell', feed: 'fed', feel: 'felt', fight: 'fought', find: 'found',
+  flee: 'fled', fling: 'flung', fly: 'flew', forbid: 'forbade', foresee: 'foresaw',
+  forget: 'forgot', forgive: 'forgave', freeze: 'froze', get: 'got', give: 'gave',
+  go: 'went', grind: 'ground', grow: 'grew', hang: 'hung', have: 'had', hear: 'heard',
+  hide: 'hid', hit: 'hit', hold: 'held', hurt: 'hurt', keep: 'kept', kneel: 'knelt',
+  know: 'knew', lay: 'laid', lead: 'led', leave: 'left', lend: 'lent', let: 'let',
+  lie: 'lay', light: 'lit', lose: 'lost', make: 'made', mean: 'meant', meet: 'met',
+  mislead: 'misled', overcome: 'overcame', overhear: 'overheard', oversee: 'oversaw',
+  overtake: 'overtook', overthrow: 'overthrew', pay: 'paid', put: 'put', quit: 'quit',
+  read: 'read', rebuild: 'rebuilt', remake: 'remade', repay: 'repaid', rewrite: 'rewrote',
+  rid: 'rid', ride: 'rode', ring: 'rang', rise: 'rose', run: 'ran', say: 'said',
+  see: 'saw', seek: 'sought', sell: 'sold', send: 'sent', set: 'set', shake: 'shook',
+  shed: 'shed', shine: 'shone', shoot: 'shot', show: 'showed', shrink: 'shrank',
+  shut: 'shut', sing: 'sang', sink: 'sank', sit: 'sat', slay: 'slew', sleep: 'slept',
+  slide: 'slid', sling: 'slung', slit: 'slit', speak: 'spoke', speed: 'sped',
+  spend: 'spent', spin: 'spun', split: 'split', spread: 'spread', spring: 'sprang',
+  stand: 'stood', steal: 'stole', stick: 'stuck', sting: 'stung', stink: 'stank',
+  stride: 'strode', strike: 'struck', string: 'strung', strive: 'strove', swear: 'swore',
+  sweep: 'swept', swell: 'swelled', swim: 'swam', swing: 'swung', take: 'took',
+  teach: 'taught', tear: 'tore', tell: 'told', think: 'thought', throw: 'threw',
+  thrust: 'thrust', tread: 'trod', undercut: 'undercut', undergo: 'underwent',
+  understand: 'understood', undertake: 'undertook', undo: 'undid', uphold: 'upheld',
+  upset: 'upset', wake: 'woke', wear: 'wore', weave: 'wove', weep: 'wept', win: 'won',
+  wind: 'wound', withdraw: 'withdrew', withhold: 'withheld', withstand: 'withstood',
+  wring: 'wrung', write: 'wrote',
 };
 
 const COMMON_LOWERCASE_OPENER_RX =
@@ -110,7 +131,10 @@ function toPastTenseVerb(verb) {
 }
 
 const VERB_BASES_RX =
-  /^(?:accept|adopt|affect|allow|appear|argue|ask|attack|attempt|avoid|balance|ban|become|begin|believe|benefit|blame|break|build|burn|carry|cause|challenge|change|choose|claim|clean|clear|collapse|combine|contribute|control|convince|copy|create|defend|depend|develop|diagnose|discourage|dominate|encourage|end|enforce|expand|explain|fail|fall|fear|feed|feel|fight|force|form|gain|give|govern|grow|help|hold|impact|improve|increase|influence|invade|keep|launch|lead|limit|link|live|look|lose|make|manage|migrate|move|oppose|pass|persuade|preserve|prevent|proclaim|protect|protest|publish|punish|react|rebel|reduce|reform|reject|rely|remain|replace|resist|respond|rise|rule|seek|seem|settle|shape|show|sign|spark|spread|stay|stop|succeed|suffer|support|surrender|survive|teach|test|think|trade|train|treat|trigger|trust|try|turn|use|view|weaken|win|work)$/i;
+  /^(?:accept|achieve|act|adapt|add|adopt|advance|affect|allow|ally|alter|annex|appeal|appear|apply|argue|arrest|arrive|ask|assassinate|assist|attack|attempt|attract|avoid|back|balance|ban|beat|become|begin|believe|benefit|blame|block|boost|break|bring|build|burn|buy|capture|carry|catch|cause|celebrate|centralise|centralize|challenge|change|check|choose|cite|claim|clean|clear|close|coerce|collapse|collect|colonise|colonize|combine|command|commit|compare|compel|compete|complain|complete|concentrate|conclude|condemn|conduct|confront|conquer|consider|consolidate|construct|contain|continue|contribute|control|convert|convince|cooperate|cope|copy|corrupt|cost|counter|create|criticise|criticize|crush|cut|damage|dare|deal|debate|decide|declare|decline|decrease|defeat|defend|delay|deliver|demand|demonstrate|deny|depend|deploy|deport|depose|deprive|describe|deserve|design|desire|destroy|deter|determine|develop|diagnose|dictate|die|differ|diminish|direct|disagree|disappear|disarm|discourage|discover|discriminate|discuss|dismiss|displace|display|dispute|disrupt|distribute|distrust|divide|document|dominate|doubt|draft|drain|draw|drive|drop|earn|ease|educate|elect|eliminate|embody|emerge|emigrate|employ|empower|enable|enact|encounter|encourage|end|endanger|endorse|endure|enforce|engage|engineer|enhance|enjoy|enlist|ensure|enter|equip|eradicate|escalate|escape|establish|evacuate|evaluate|evict|evolve|exacerbate|examine|exclude|execute|exercise|exert|exhibit|exile|exist|expand|expel|experience|experiment|explain|exploit|explore|export|expose|express|extend|extract|face|facilitate|fail|fall|favour|favor|fear|feed|feel|fight|finance|find|finish|flee|flourish|focus|follow|forbid|force|forge|form|foster|found|frame|free|frustrate|fuel|fulfil|fulfill|fund|gain|gather|generate|give|govern|grant|grow|guarantee|guard|guide|halt|handle|happen|harm|harness|hate|have|heal|hear|help|hide|highlight|hinder|hire|hit|hold|honour|honor|hope|host|humiliate|hunt|hurt|identify|ignore|illustrate|imagine|imitate|impact|impose|imprison|improve|incite|include|incorporate|increase|induce|industrialise|industrialize|infect|inflame|inflict|influence|inform|inherit|initiate|injure|innovate|insist|inspect|inspire|install|institute|instruct|integrate|intend|intensify|interact|interfere|interpret|intervene|intimidate|introduce|invade|invent|invest|investigate|invite|involve|isolate|issue|join|judge|justify|keep|kill|know|label|lack|land|last|launch|lay|lead|learn|leave|legalise|legalize|legislate|lend|lessen|let|levy|liberate|lift|limit|link|listen|live|loan|lobby|locate|lock|look|lose|lower|maintain|make|manage|manipulate|manufacture|march|marginalise|marginalize|mark|marry|massacre|master|match|matter|maximise|maximize|mean|measure|mediate|meet|mention|merge|migrate|militarise|militarize|minimise|minimize|mislead|miss|misunderstand|mobilise|mobilize|mock|model|modernise|modernize|modify|monitor|monopolise|monopolize|motivate|mount|move|murder|name|narrow|nationalise|nationalize|navigate|need|neglect|negotiate|neutralise|neutralize|notice|nurture|obey|object|oblige|observe|obtain|occupy|occur|offend|offer|omit|open|operate|oppose|orchestrate|order|organise|organize|outlaw|outnumber|overcome|overhaul|overlook|oversee|overthrow|overturn|owe|own|pacify|paint|panic|pardon|participate|partition|pass|patrol|pay|penalise|penalize|penetrate|perceive|perform|permit|perpetuate|persecute|persist|persuade|petition|pioneer|place|plan|plant|play|plead|pledge|plot|plunder|point|poison|police|politicise|politicize|pollute|portray|pose|possess|postpone|pour|practise|practice|praise|pray|preach|precede|predict|prefer|prepare|prescribe|present|preserve|press|pressure|pretend|prevail|prevent|price|print|prioritise|prioritize|privatise|privatize|probe|proceed|process|proclaim|produce|profit|prohibit|project|prolong|promise|promote|prompt|propagate|propose|prosecute|prosper|protect|protest|prove|provide|provoke|publicise|publicize|publish|pull|punish|purchase|purge|pursue|push|put|qualify|question|quit|radicalise|radicalize|raid|raise|rally|rank|ratify|ration|reach|react|read|realise|realize|reap|rear|reason|reassert|reassure|rebel|rebuild|recall|recapture|receive|recognise|recognize|recommend|reconcile|reconstruct|record|recover|recruit|redeem|redefine|redirect|redistribute|reduce|reestablish|refer|refine|reflect|reform|refuse|regain|regard|register|regret|regulate|rehabilitate|reign|reinforce|reintroduce|reject|rejoin|relate|relax|release|relieve|relocate|rely|remain|remilitarise|remilitarize|remind|remove|rename|render|renew|renounce|reorganise|reorganize|repair|repay|repeal|repeat|repel|replace|report|represent|repress|reproduce|request|require|rescue|research|resemble|resent|reserve|reshape|reside|resign|resist|resolve|respect|respond|restore|restrain|restrict|result|resume|retain|retaliate|retire|retreat|return|reunite|reveal|revenge|reverse|review|revise|revive|revoke|revolt|reward|rid|ride|ring|rise|risk|rival|rob|roll|root|rotate|rouse|ruin|rule|run|rush|sabotage|sacrifice|safeguard|sail|sanction|satisfy|save|say|scale|scare|scatter|schedule|scheme|scorn|scrutinise|scrutinize|seal|search|secede|secure|see|seek|seem|seize|select|sell|send|sentence|separate|serve|set|settle|sever|shake|shame|shape|share|shatter|shelter|shield|shift|ship|shock|shoot|shorten|shout|show|shrink|shut|side|signal|sign|silence|simplify|sing|sink|sit|sketch|skip|slaughter|sleep|slide|slip|slow|smash|smuggle|snatch|soar|soften|solve|sort|sow|spare|spark|speak|specialise|specialize|specify|speculate|speed|spend|spin|split|spoil|sponsor|spot|spread|stabilise|stabilize|stack|stage|stagnate|stamp|stand|standardise|standardize|start|starve|state|station|stay|steal|steer|stem|step|stereotype|stifle|stimulate|stir|stock|stop|store|storm|strain|strand|strengthen|stress|stretch|strike|strip|strive|structure|struggle|study|stun|subdue|subject|submit|subordinate|subscribe|subsidise|subsidize|substitute|subvert|succeed|sue|suffer|suggest|suit|summon|supervise|supplement|supply|support|suppress|surge|surpass|surprise|surrender|surround|survey|survive|suspect|suspend|sustain|swallow|swap|sway|swear|sweep|swell|switch|symbolise|symbolize|sympathise|sympathize|systematise|systematize|tackle|tag|tailor|take|talk|tame|tap|target|tax|teach|tear|tell|tempt|tend|terminate|terrify|terrorise|terrorize|test|testify|thank|think|threaten|thwart|tie|tighten|time|tip|tolerate|topple|torment|torture|toss|total|touch|tour|trace|track|trade|train|trample|transfer|transform|translate|transmit|transport|trap|travel|treasure|treat|tremble|trick|trigger|trim|triumph|trouble|trust|try|tumble|turn|twist|uncover|undercut|undergo|undermine|understand|undertake|undo|unearth|unfold|unify|unite|unleash|unlock|unmask|unpack|unravel|unseat|unsettle|unveil|update|upgrade|uphold|uplift|uproot|upset|urge|use|usher|usurp|utilise|utilize|vacate|vaccinate|validate|value|vanish|vary|venture|verify|veto|view|violate|visit|visualise|visualize|voice|volunteer|vote|vow|wage|wait|waive|wake|walk|wander|want|ward|warn|warrant|wash|waste|watch|water|wave|waver|weaken|wear|weave|wed|weed|weigh|welcome|widen|wield|win|wipe|wire|wish|withdraw|withhold|withstand|witness|wonder|woo|work|worship|wound|wrap|wreck|wrestle|write|yield)$/i;
+
+const BE_PREDICATE_BOUNDARY_RX =
+  /\b(?:a\s|an\s|the\s+most\b|the\s+only\b|the\s+main\b|the\s+first\b|the\s+key\b|the\s+primary\b|the\s+biggest\b|the\s+largest\b|the\s+greatest\b|so\s|far\s|much\s|more\s|less\s|such\s|too\s|very\s|quite\s|only\s|not\s|never\s|still\s|often\s|rarely\s|largely\s|widely\s|deeply\s|heavily\s|completely\s|totally\s|nearly\s|almost\s|extremely\s|particularly\s|especially\s|increasingly\s|deliberately\s|fiercely\s|bitterly\s|initially\s|eventually\s|frequently\s|commonly\s|regularly\s|strictly\s|tightly\s|closely\s|poorly\s|badly\s|well\s|able\s+to\b|unable\s+to\b|accessible\b|crucial\b|vital\b|essential\b|useless\b|deadly\b|deadlier\b|dangerous\b|effective\b|ineffective\b|successful\b|unsuccessful\b|popular\b|unpopular\b|important\b|significant\b|insignificant\b|difficult\b|hard\b|easy\b|powerful\b|weak\b|strong\b|expensive\b|costly\b|cheap\b|scarce\b|rare\b|common\b|universal\b|controversial\b|alarming\b|shocking\b|decisive\b|catastrophic\b|devastating\b|harmful\b|helpful\b|beneficial\b|attractive\b|appealing\b|vulnerable\b|fragile\b|unstable\b|stable\b|key\b|central\b|critical\b|urgent\b|necessary\b|impossible\b|possible\b|dominant\b|influential\b|hostile\b|sympathetic\b|afraid\b|keen\b|eager\b|angry\b|suspicious\b|confident\b|reluctant\b|determined\b|willing\b|unwilling\b|ready\b|slow\b|quick\b|fast\b|strict\b|harsh\b|brutal\b|severe\b|lenient\b|chaotic\b|corrupt\b|inefficient\b|efficient\b|overcrowded\b|unsanitary\b|unhygienic\b|clean\b|safe\b|unsafe\b|loyal\b|disloyal\b|dependent\b|independent\b|reliant\b|responsible\b|guilty\b|innocent\b|unprepared\b|resistant\b|favourable\b|favorable\b|unfavourable\b|unfavorable\b|terrified\b|outraged\b|desperate\b|anxious\b|worried\b|sceptical\b|skeptical\b|supportive\b|useful\b|valuable\b|worthless\b|fatal\b|lethal\b|rampant\b|widespread\b|prevalent\b|held\b|seen\b|viewed\b|felt\b|made\b|built\b|kept\b|sent\b|lost\b|sold\b|told\b|paid\b|laid\b|led\b|fed\b|met\b|set\b|put\b|cut\b|hit\b|hurt\b|left\b|known\b|shown\b|grown\b|drawn\b|driven\b|written\b|spoken\b|broken\b|chosen\b|taken\b|given\b|forgotten\b|frozen\b|hidden\b|ridden\b|risen\b|shaken\b|stolen\b|sworn\b|torn\b|worn\b|begun\b|done\b|gone\b|won\b|found\b|bound\b|brought\b|bought\b|caught\b|fought\b|sought\b|taught\b|thought\b|struck\b|stuck\b|hung\b|spread\b|born\b|borne\b|spent\b|dealt\b|slept\b|swept\b|shot\b|understood\b|overthrown\b|withdrawn\b|withheld\b|[a-z]{3,}ed\b)/i;
 
 const CHOPPED_STEM_END_RX =
   /\b(?:a|an|the|of|to|for|with|in|on|at|into|from|between|and|or|their|his|her|its|our|ordered|overflowing|surrounding|combining|showing|proving|using|making|giving|taking|becoming|seeing|causing|creating|leading|forcing)\s*$/i;
@@ -141,15 +165,23 @@ export function buildQuestionGroundedStarters(questionText = '', hints = [], isK
   const primary = [];
   let pairSecond = null;
 
-  // 1-3. "How did / Why did / In what ways did <subj> <verb> <rest>"
-  const whMatch = q.match(/^(How|Why|In what ways)\s+did\s+(.+)$/i);
+  // 1-3. "How / Why / In what ways + did/could/would/should/might <subj> <verb> <rest>"
+  const whMatch = q.match(/^(How|Why|In what ways)\s+(did|could|would|should|might)\s+(.+)$/i);
   if (whMatch && primary.length === 0) {
-    const [, wh, tail] = whMatch;
+    const [, wh, aux, tail] = whMatch;
     const words = tail.split(/\s+/);
     let verbIdx = -1;
-    for (let i = 1; i < Math.min(words.length - 1, 9); i++) {
+    const auxLow = aux.toLowerCase();
+    const NOUN_COMPOUND_HEAD_RX =
+      /^(?:growth|routes?|rates?|levels?|systems?|polic(?:y|ies)|programmes?|programs?|leadership|rights?|laws?|reforms?|powers?|control|support|cuts?|prices?|taxes?|workers?|earners?|leaders?|forces?|camps?|trials?|acts?|bills?|treat(?:y|ies)|debts?|loans?|banks?|courts?|schools?|churches?|hospitals?|ships?|weapons?|arms|soldiers?|troops?|groups?|parties|classes?|movements?|campaigns?|ideas?|beliefs?|methods?|rules?|orders?|plans?|schemes?|markets?|towns?|cities|villages?|families?|people|men|women|children)$/i;
+    for (let i = 1; i < Math.min(words.length - 1, 13); i++) {
       const cleanW = words[i].replace(/[^a-z]/gi, '').toLowerCase();
+      const nextClean = (words[i + 1] || '').replace(/[^a-z]/gi, '').toLowerCase();
       if (VERB_BASES_RX.test(cleanW) && cleanW === words[i].toLowerCase()) {
+        // Avoid misreading noun modifiers like "real wage growth" or "trade routes" as the main verb
+        if (NOUN_COMPOUND_HEAD_RX.test(nextClean) && !/^(?:cause|create|shape|force|make|give|take|bring|build|break|change|close|cut|end|face|fight|find|form|gain|grow|harm|help|hold|hurt|keep|lead|leave|limit|lose|meet|need|open|pass|pay|play|protect|provide|raise|reach|reduce|reject|rely|remove|replace|resist|restore|restrict|save|secure|see|seize|sell|send|set|show|spark|spread|start|stop|strengthen|support|teach|threaten|train|treat|trigger|undermine|use|view|weaken|win)$/i.test(cleanW)) {
+          continue;
+        }
         verbIdx = i;
         break;
       }
@@ -157,15 +189,28 @@ export function buildQuestionGroundedStarters(questionText = '', hints = [], isK
     if (verbIdx >= 1) {
       const subjRaw = words.slice(0, verbIdx).join(' ');
       const verb = words[verbIdx];
-      const rest = stripTrailingPeriodParens(words.slice(verbIdx + 1).join(' '));
+      let rest = stripTrailingPeriodParens(words.slice(verbIdx + 1).join(' '));
+      if (auxLow === 'did') {
+        rest = rest.replace(/\b(but|yet)\s+([a-z]+)\b/i, (m, conj, v2) =>
+          VERB_BASES_RX.test(v2) ? `${conj} ${toPastTenseVerb(v2)}` : m,
+        );
+      }
       const subjCap = subjRaw.charAt(0).toUpperCase() + subjRaw.slice(1);
-      const past = toPastTenseVerb(verb);
+      const verbPhrase = auxLow === 'did' ? toPastTenseVerb(verb) : `${auxLow} ${verb.toLowerCase()}`;
       const hinge = wh.toLowerCase() === 'why' ? 'because' : 'by';
-      const reframed = `${subjCap} ${past} ${rest.trim()} ${hinge} `.replace(/\s{2,}/g, ' ');
-      if (reframed.length <= 125) {
+      const reframed = `${subjCap} ${verbPhrase} ${rest.trim()} ${hinge} `.replace(/\s{2,}/g, ' ');
+      if (reframed.length <= 145) {
         primary.push(reframed);
       }
     }
+  }
+
+  // 3b. "What role did <subj> play in <rest>"
+  const roleMatch = q.match(/^What\s+role\s+did\s+(.+?)\s+play\s+(in|during|for)\s+(.+)$/i);
+  if (roleMatch && primary.length === 0) {
+    const [, subj, prep, rest] = roleMatch;
+    const capSubj = subj.charAt(0).toUpperCase() + subj.slice(1);
+    primary.push(`${capSubj} played a key role ${prep} ${stripTrailingPeriodParens(rest)} by `);
   }
 
   // 4. "Explain why <rest>"
@@ -218,19 +263,45 @@ export function buildQuestionGroundedStarters(questionText = '', hints = [], isK
     pairSecond = 'This led directly to ';
   }
 
-  // 11. "Why was/were <subj> <pred>"
-  const whyWasMatch = q.match(/^Why\s+(was|were)\s+(.+)$/i);
-  if (whyWasMatch && primary.length === 0) {
-    const [, verb, tail] = whyWasMatch;
-    const predRx =
-      /\b(so\s|able\s+to\s|forced\s+to\s|seen\s+as\s|viewed\s+as\s|used\s+to\s|blamed\b|feared\b|important\b|significant\b|difficult\b|hard\b|effective\b|successful\b|unpopular\b|influential\b|powerful\b|weak\b|strong\b|kept\b|banned\b|divided\b|threatened\b|needed\b|created\b|passed\b|rejected\b)/i;
-    const m = tail.match(predRx);
-    if (m && m.index > 1) {
-      const subj = tail.slice(0, m.index).trim();
-      const pred = stripTrailingPeriodParens(tail.slice(m.index).trim());
-      const capSubj = subj.charAt(0).toUpperCase() + subj.slice(1);
-      primary.push(`${capSubj} ${verb.toLowerCase()} ${pred} because `);
+  // 11. "Why / How was/were <subj> <pred>"
+  const whBeMatch = q.match(/^(Why|How)\s+(was|were)\s+(.+)$/i);
+  if (whBeMatch && primary.length === 0) {
+    const [, wh, verb, tail] = whBeMatch;
+    // Skip leading determiners/adjectives inside the subject (e.g. "the pneumonic strain", "a major ...")
+    const words = tail.split(/\s+/);
+    let splitCharIdx = -1;
+    let offset = 0;
+    for (let i = 0; i < words.length; i++) {
+      if (i >= 1) {
+        const sliceFromHere = tail.slice(offset);
+        const m = sliceFromHere.match(BE_PREDICATE_BOUNDARY_RX);
+        if (m && m.index === 0) {
+          // Avoid splitting right inside a compound noun phrase like "right-wing" or "working-class" or prepositional phrase of subject
+          const prevWord = words[i - 1].toLowerCase();
+          if (!/^(?:the|a|an|of|to|in|on|for|with|and|or|from|by|at|into|their|his|her|its|our)$/i.test(prevWord)) {
+            splitCharIdx = offset;
+            break;
+          }
+        }
+      }
+      offset += words[i].length + 1;
     }
+    if (splitCharIdx > 1) {
+      const subj = tail.slice(0, splitCharIdx).trim();
+      const pred = stripTrailingPeriodParens(tail.slice(splitCharIdx).trim());
+      const capSubj = subj.charAt(0).toUpperCase() + subj.slice(1);
+      const hinge =
+        wh.toLowerCase() === 'why' || /^(?:believed|thought|considered|seen|viewed)\b/i.test(pred)
+          ? 'because'
+          : 'by';
+      primary.push(`${capSubj} ${verb.toLowerCase()} ${pred} ${hinge} `);
+    }
+  }
+
+  // 11b. "What made <subj> <pred>"
+  const whatMadeMatch = q.match(/^What\s+made\s+(.+)$/i);
+  if (whatMadeMatch && primary.length === 0) {
+    primary.push(`A key factor that made ${stripTrailingPeriodParens(whatMadeMatch[1])} was `);
   }
 
   // 12. "What caused / led to <topic>"

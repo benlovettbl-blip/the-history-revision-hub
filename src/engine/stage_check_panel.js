@@ -3,8 +3,9 @@
  *
  * Unified Inline Stage Question Bar & Progressive Scaffolding Engine:
  * - Default state: Stage Question + quiet `Hints` & `Answers` triggers (zero visible spoilers/scaffolds).
- * - `Hints`: 2–3 word retrieval cues (automatically hides if only placeholder "Key point N" hints exist)
- *   + tucked secondary `Need a sentence starter?` link inside (auto-opened when Easy Read / SEN mode is active).
+ * - Clicking anywhere along the question bar (outside action buttons) toggles `Hints` when hints exist.
+ * - `Hints`: 2–4 short retrieval cues (automatically hides if only placeholder "Key point N" hints exist)
+ *   + grounded sentence starter immediately visible beneath (zero double-click friction).
  * - `Answers`: Vertical list of `1–4` Evidence → So What bullets strictly from the narrative (`entry.passage`),
  *   a discrete `+` chip for wider historical stretch context (`entry.context`), and a real-only `Watch out`
  *   misconception alert (automatically suppressed when empty or generic boilerplate).
@@ -181,9 +182,10 @@ export function renderStageQuestionBarHTML({
           <span class="stage-question-prompt">${escHtml(cleanQ)}</span>
         </div>
         <div class="hh-sq-actions">
-          <button type="button" class="hh-sq-btn hh-sq-btn-hints" data-sq-toggle="hints" aria-expanded="false" title="Show quick clue words">
+          <button type="button" class="hh-sq-btn hh-sq-btn-hints" data-sq-toggle="hints" aria-expanded="false" title="Show quick clue words &amp; sentence starter">
             <i class="fa-regular fa-lightbulb" aria-hidden="true"></i>
             <span>Hints</span>
+            <i class="fa-solid fa-chevron-down hh-sq-hints-caret" aria-hidden="true"></i>
           </button>
           <button type="button" class="hh-sq-btn hh-sq-btn-answers" data-sq-toggle="answers" aria-expanded="false" title="Check your answer">
             <i class="fa-solid fa-check-double" aria-hidden="true"></i>
@@ -201,6 +203,7 @@ function populateBarFromEntry(barEl, entry) {
   const questionText = barEl.getAttribute('data-stage-question') || '';
   const fallbackAnswer = barEl.getAttribute('data-fallback-answer') || '';
   const isKs2 = barEl.getAttribute('data-is-ks2') === '1';
+  const barRow = barEl.querySelector('.hh-sq-bar-row');
   const hintsBtn = barEl.querySelector('[data-sq-toggle="hints"]');
   const answersBtn = barEl.querySelector('[data-sq-toggle="answers"]');
   const hintsPanel = barEl.querySelector('.hh-sq-hints-panel');
@@ -213,21 +216,25 @@ function populateBarFromEntry(barEl, entry) {
   if (hintsBtn) {
     hintsBtn.hidden = hints.length === 0;
   }
+  if (barRow) {
+    barRow.classList.toggle('has-hints-toggle', hints.length > 0);
+    if (hints.length > 0) {
+      barRow.setAttribute('title', 'Click anywhere on this bar to show or hide hints');
+    } else {
+      barRow.removeAttribute('title');
+    }
+  }
 
   if (hintsPanel) {
     if (hints.length > 0) {
-      const senAutoOpen = typeof document !== 'undefined' && document.body.classList.contains('sen-mode');
       const chipsHtml = hints
         .map((h) => `<span class="hh-sq-hint-chip"><i class="fa-solid fa-compass" aria-hidden="true"></i> ${escHtml(h)}</span>`)
         .join('');
       const startersHtml = starters.length
         ? `
-          <div class="hh-sq-starter-row">
-            <button type="button" class="hh-sq-starter-toggle" aria-expanded="${senAutoOpen ? 'true' : 'false'}">
-              <span>${senAutoOpen ? 'Hide sentence starter' : 'Need a sentence starter?'}</span>
-              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
-            </button>
-            <div class="hh-sq-starters-box"${senAutoOpen ? '' : ' hidden'}>
+          <div class="hh-sq-starters-box">
+            <span class="hh-sq-starter-label"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i> Start with:</span>
+            <div class="hh-sq-starter-lines">
               ${starters.map((st) => `<div class="hh-sq-starter-line">&ldquo;${escHtml(st)} &hellip;&rdquo;</div>`).join('')}
             </div>
           </div>`
@@ -239,18 +246,6 @@ function populateBarFromEntry(barEl, entry) {
           ${startersHtml}
         </div>
       `;
-
-      const stToggle = hintsPanel.querySelector('.hh-sq-starter-toggle');
-      const stBox = hintsPanel.querySelector('.hh-sq-starters-box');
-      if (stToggle && stBox) {
-        stToggle.addEventListener('click', () => {
-          const open = stBox.hidden;
-          stBox.hidden = !open;
-          stToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
-          const lbl = stToggle.querySelector('span');
-          if (lbl) lbl.textContent = open ? 'Hide sentence starter' : 'Need a sentence starter?';
-        });
-      }
     } else {
       hintsPanel.innerHTML = '';
     }
@@ -359,6 +354,7 @@ export async function hydrateStageQuestionBars(container, { unitId = '', lessonI
     const entry = resolveStageEntry(bank, { lessonId: lId, lessonIndex: lIdx, stageNum, proseFp });
     populateBarFromEntry(barEl, entry);
 
+    const barRow = barEl.querySelector('.hh-sq-bar-row');
     const hintsBtn = barEl.querySelector('[data-sq-toggle="hints"]');
     const answersBtn = barEl.querySelector('[data-sq-toggle="answers"]');
     const hintsPanel = barEl.querySelector('.hh-sq-hints-panel');
@@ -380,7 +376,20 @@ export async function hydrateStageQuestionBars(container, { unitId = '', lessonI
       }
     };
 
-    hintsBtn?.addEventListener('click', () => toggleMode('hints'));
-    answersBtn?.addEventListener('click', () => toggleMode('answers'));
+    barRow?.addEventListener('click', (e) => {
+      if (!hintsBtn || hintsBtn.hidden) return;
+      if (e.target.closest('.hh-sq-actions')) return;
+      if (typeof window !== 'undefined' && window.getSelection && window.getSelection().toString().trim()) return;
+      toggleMode('hints');
+    });
+
+    hintsBtn?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      toggleMode('hints');
+    });
+    answersBtn?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      toggleMode('answers');
+    });
   });
 }

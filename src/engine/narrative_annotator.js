@@ -575,7 +575,7 @@ export function createLessonNarrativeAnnotator({
           .replace(/[-/\\^$*+?.()|[\]{}]/g, '\\$&')
           .replace(/['’]/g, "['’]");
         const flags = caseSensitive ? 'g' : 'gi';
-        const rx = new RegExp(`(\\*\\*\\s*(${escaped})\\s*\\*\\*)|\\b(${escaped})\\b`, flags);
+        const rx = new RegExp(`(\\*\\*\\s*(${escaped}(?:['’]s)?)\\s*\\*\\*)|\\b(${escaped}(?:['’]s)?)\\b`, flags);
 
         let m;
         while ((m = rx.exec(contentStr)) !== null) {
