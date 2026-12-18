@@ -127,6 +127,12 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
   let prefs = loadForgePrefs();
   let progressMap = loadForgeProgress();
   const cohortCfg = getCohortConfig(unitId);
+
+  function getResolvedStartMode() {
+    if (cohortCfg.isKs2) return 'guided';
+    if (prefs.startMode === 'guided' || prefs.startMode === 'direct') return prefs.startMode;
+    return cohortCfg.defaultStartStage >= 4 ? 'direct' : 'guided';
+  }
   let manifestTerms = lexiconAudioManifestCache.has(unitId)
     ? lexiconAudioManifestCache.get(unitId)
     : undefined;
@@ -647,10 +653,11 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
   }
 
   function startBurst() {
+    const startMode = getResolvedStartMode();
     const chosen = assembleForgeBurst(pool, progressMap, unitId, cohortCfg);
     queue = chosen.map((w) => {
       const rec = progressMap[getWordProgressKey(unitId, w)];
-      let stage = getEffectiveWordStage(rec, cohortCfg);
+      let stage = getEffectiveWordStage(rec, cohortCfg, startMode);
       if (stage === 2 && (w.chunks?.length || 0) < 2) stage = 3;
       return {
         word: w,
@@ -716,6 +723,11 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
       const input = stageEl.querySelector('#lf-answer-input');
       if (input && !input.disabled) {
         input.focus();
+        return;
+      }
+      const readyBtn = stageEl.querySelector('#lf-ready-build-btn');
+      if (readyBtn && !readyBtn.disabled) {
+        readyBtn.focus();
       }
     }, 60);
   }
@@ -734,11 +746,18 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
   }
 
   function checkCapitalAndSpelling(attempt, target, activeStage) {
-    const cleanAttempt = String(attempt || '').trim();
+    const cleanAttempt = String(attempt || '')
+      .trim()
+      .replace(/[\u2010-\u2015\u2212]/g, '-')
+      .replace(/\s+/g, ' ');
     const exactMatch = cleanAttempt === target;
     const ciMatch = cleanAttempt.toLowerCase() === target.toLowerCase();
+    const spaceForHyphenMatch =
+      !ciMatch &&
+      target.includes('-') &&
+      cleanAttempt.toLowerCase() === target.replace(/-/g, ' ').toLowerCase();
 
-    if (!ciMatch) {
+    if (!ciMatch && !spaceForHyphenMatch) {
       return { ok: false, capWarning: '' };
     }
 
@@ -747,10 +766,21 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
       currentCard.word.requires_capital &&
       (activeStage === 4 || activeStage === 5);
 
-    if (needsStrictCap && !exactMatch) {
+    const hasCorrectLeadingCap =
+      !currentCard.word.requires_capital ||
+      cleanAttempt[0] === target[0];
+
+    if (needsStrictCap && ((!exactMatch && !spaceForHyphenMatch) || !hasCorrectLeadingCap)) {
       return {
         ok: false,
         capWarning: `Proper noun — remember the capital "${target[0]}" in ${target}.`,
+      };
+    }
+
+    if (spaceForHyphenMatch) {
+      return {
+        ok: true,
+        capWarning: `Great spelling — remember the hyphen in ${target}.`,
       };
     }
 
@@ -798,6 +828,7 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
           cleanFirstTry: wasCleanFirstTry,
           chunksLength: w.chunks?.length || 1,
           skipStage2: (w.chunks?.length || 0) < 2 || currentCard.trickyCheckDone,
+          activeStage: currentCard.activeStage,
         },
         cohortCfg,
       );
@@ -1027,6 +1058,11 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
           </div>
         </div>
         <div class="lf-controls-row">
+          ${
+            !cohortCfg.isKs2
+              ? `<button type="button" id="lf-mode-btn" class="lf-ctrl-btn" aria-pressed="${getResolvedStartMode() === 'guided' ? 'true' : 'false'}" title="${getResolvedStartMode() === 'guided' ? 'Switch to Direct Spelling to test yourself from memory right away' : 'Switch to Guided Chunks to study and snap word parts first'}">${getResolvedStartMode() === 'guided' ? 'Guided Chunks' : 'Direct Spelling'}</button>`
+              : ''
+          }
           <button type="button" id="lf-silent-btn" class="lf-ctrl-btn" aria-pressed="${prefs.silentRoom ? 'true' : 'false'}" title="Mute automatic audio playback">
             ${prefs.silentRoom ? 'Muted' : 'Auto-Voice'}
           </button>
@@ -1338,7 +1374,7 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
             <div class="lf-stage-footer">
               <button type="submit" id="lf-submit-btn" class="lf-btn-primary">Check Spelling</button>
               ${
-                cohortCfg.isKs2
+                cohortCfg.isKs2 || getResolvedStartMode() === 'guided' || currentCard.retryCount >= 1
                   ? `<button type="button" id="lf-peek-letter-btn" class="lf-btn-secondary">Peek Next Letter</button>`
                   : ''
               }
@@ -1347,6 +1383,10 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
         </div>
       `;
     }
+
+    const step4Placeholder = prefs.silentRoom
+      ? `Type the ${w.term.length}-letter word...`
+      : 'Listen and type here...';
 
     return `
       <div class="lf-interaction-stage">
@@ -1364,7 +1404,7 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
               autocapitalize="off"
               spellcheck="false"
               inputmode="text"
-              placeholder="Listen and type here..."
+              placeholder="${escHtml(step4Placeholder)}"
             />
             ${
               showSyllableHint
@@ -1375,7 +1415,7 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
           <div class="lf-stage-footer">
             <button type="submit" id="lf-submit-btn" class="lf-btn-primary">Check Spelling</button>
             ${
-              cohortCfg.isKs2
+              cohortCfg.isKs2 || getResolvedStartMode() === 'guided' || currentCard.retryCount >= 1
                 ? `<button type="button" id="lf-peek-letter-btn" class="lf-btn-secondary">Peek Next Letter</button>`
                 : ''
             }
@@ -1465,6 +1505,29 @@ export function mountLexiconForge(stageEl, pools, ctx = {}) {
   }
 
   function bindEvents() {
+    stageEl.querySelector('#lf-mode-btn')?.addEventListener('click', () => {
+      markGestureUnlocked();
+      const nextMode = getResolvedStartMode() === 'guided' ? 'direct' : 'guided';
+      prefs.startMode = nextMode;
+      saveForgePrefs(prefs);
+      if (currentCard && !successBanner && !repairState?.active) {
+        const rec = progressMap[getWordProgressKey(unitId, currentCard.word)];
+        if (!rec || !rec.stage || rec.status === 'unmapped' || currentCard.activeStage === 1 || currentCard.activeStage === 4) {
+          const nextStage = nextMode === 'guided' ? 1 : 4;
+          currentCard.activeStage = nextStage;
+          currentCard.inTrickyBeat = false;
+          stage1Phase = nextStage === 1 ? 'study' : 'build';
+          if (nextStage === 1) buildTileBankForCard(currentCard.word, 1);
+          else {
+            tileOptions = [];
+            selectedTileIds = [];
+          }
+        }
+      }
+      render();
+      focusPrimaryControl();
+    });
+
     stageEl.querySelector('#lf-silent-btn')?.addEventListener('click', () => {
       markGestureUnlocked();
       prefs.silentRoom = !prefs.silentRoom;

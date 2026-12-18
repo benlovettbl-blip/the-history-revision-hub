@@ -200,6 +200,18 @@ async function main() {
     assert.strictEqual(cfg.keyStage, 'KS3', `${ks3Uid} should resolve to KS3`);
     assert.strictEqual(cfg.defaultStartStage, 1, `${ks3Uid} should start at Stage 1`);
   }
+  assert.strictEqual(engine.getEffectiveWordStage(null, gcseCfg, 'guided'), 1, 'Guided override starts GCSE at Stage 1');
+  assert.strictEqual(engine.getEffectiveWordStage(null, ks3Cfg, 'direct'), 4, 'Direct override starts KS3 at Stage 4');
+  assert.strictEqual(
+    applyWordAttemptResult(null, { cleanFirstTry: true, chunksLength: 4, activeStage: 4 }, ks3Cfg, now).status,
+    'tempered',
+    'Direct Stage 4 pass promotes KS3 unmapped word directly to Tempered',
+  );
+  assert.strictEqual(
+    applyWordAttemptResult(null, { cleanFirstTry: true, chunksLength: 4, skipStage2: true, activeStage: 1 }, gcseCfg, now).stage,
+    3,
+    'Guided Stage 1b pass advances GCSE unmapped word to Stage 3 (not Stage 5)',
+  );
 
   // Progress S1 -> S2 -> S3 -> S4 -> S5 (tempered) -> Day 2 pass -> Day 9 pass (mastered)
   let rec = null;

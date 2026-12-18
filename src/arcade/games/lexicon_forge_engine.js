@@ -2375,7 +2375,7 @@ export function getCohortConfig(unitId = '') {
       allowFoils: true,
       maxFoils: 1,
       showStage3CharSlots: false,
-      allowSyllableHint: false,
+      allowSyllableHint: true,
       strictCaps: false,
       showDefinitionByDefault: true,
       autoReadSentence: false,
@@ -2392,7 +2392,7 @@ export function getCohortConfig(unitId = '') {
     allowFoils: true,
     maxFoils: 2,
     showStage3CharSlots: false,
-    allowSyllableHint: false,
+    allowSyllableHint: true,
     strictCaps: true,
     showDefinitionByDefault: true,
     autoReadSentence: false,
@@ -2435,6 +2435,7 @@ export function loadForgePrefs(storage = typeof localStorage !== 'undefined' ? l
     spacing: 'default', // 'default' | 'wide' | 'extra'
     fontChoice: 'sans', // 'sans' | 'verdana' | 'lexend'
     silentRoom: false,
+    startMode: 'auto', // 'auto' | 'guided' | 'direct'
   };
   if (!storage) return defaults;
   try {
@@ -2454,8 +2455,10 @@ export function saveForgePrefs(prefs, storage = typeof localStorage !== 'undefin
   } catch (_) {}
 }
 
-export function getEffectiveWordStage(record, cohortCfg) {
-  if (!record || !record.stage) {
+export function getEffectiveWordStage(record, cohortCfg, startMode = 'auto') {
+  if (!record || !record.stage || record.status === 'unmapped') {
+    if (startMode === 'guided') return 1;
+    if (startMode === 'direct') return 4;
     return cohortCfg?.defaultStartStage || 1;
   }
   return Math.max(1, Math.min(5, record.stage));
@@ -2472,7 +2475,9 @@ export function applyWordAttemptResult(existingRecord, outcome, cohortCfg, nowMs
     lastPracticedAt: 0,
   };
 
-  const currentStage = getEffectiveWordStage(prev, cohortCfg);
+  const currentStage = outcome.activeStage
+    ? Math.max(1, Math.min(5, outcome.activeStage))
+    : getEffectiveWordStage(prev, cohortCfg);
   const next = {
     ...prev,
     attempts: (prev.attempts || 0) + 1,
