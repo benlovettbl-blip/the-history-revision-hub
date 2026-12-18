@@ -1,8 +1,8 @@
 {
   "ks2benin_02": {
-    "hash": "e8a6f5f8af334bfc",
+    "hash": "56dcb8a58f2d1604",
     "engine": "gemini_studio",
-    "durationSec": 43.57,
+    "durationSec": 44.77,
     "backdropStyle": "parchment_blend",
     "beatHashes": {
       "b1": {
@@ -37,8 +37,8 @@
       {
         "id": "b2",
         "label": "The Oba’s Shining Wall",
-        "startSec": 13.6,
-        "endSec": 22.27,
+        "startSec": 14,
+        "endSec": 22.67,
         "scale": 1.55,
         "originX": 50,
         "originY": 62,
@@ -48,8 +48,8 @@
       {
         "id": "b3",
         "label": "The White Museum Number",
-        "startSec": 22.62,
-        "endSec": 35.2,
+        "startSec": 23.42,
+        "endSec": 36,
         "scale": 2.6,
         "originX": 10,
         "originY": 91,
@@ -66,8 +66,8 @@
       {
         "id": "b4",
         "label": "Where Treasures Belong",
-        "startSec": 35.55,
-        "endSec": 43.07,
+        "startSec": 36.75,
+        "endSec": 44.27,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -77,9 +77,9 @@
     ]
   },
   "sbe_02": {
-    "hash": "9a3af483d7c48619",
+    "hash": "66841f1791152934",
     "engine": "gemini_studio",
-    "durationSec": 50.22,
+    "durationSec": 51.57,
     "backdropStyle": "parchment_blend",
     "beatHashes": {
       "b1": {
@@ -114,8 +114,8 @@
       {
         "id": "b2",
         "label": "Lions, Shield & 1803",
-        "startSec": 15.11,
-        "endSec": 27.04,
+        "startSec": 15.56,
+        "endSec": 27.49,
         "scale": 2.05,
         "originX": 75,
         "originY": 52,
@@ -125,8 +125,8 @@
       {
         "id": "b3",
         "label": "Birmingham Steam Rim",
-        "startSec": 27.34,
-        "endSec": 40.65,
+        "startSec": 28.24,
+        "endSec": 41.55,
         "scale": 2.55,
         "originX": 75,
         "originY": 18,
@@ -136,8 +136,8 @@
       {
         "id": "b4",
         "label": "A Company Acting Like a King",
-        "startSec": 40.95,
-        "endSec": 49.72,
+        "startSec": 42.3,
+        "endSec": 51.07,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -147,9 +147,9 @@
     ]
   },
   "uscr_04": {
-    "hash": "85bf699d458cfc30",
+    "hash": "aa0ba03147741d3f",
     "engine": "gemini_studio",
-    "durationSec": 71.01,
+    "durationSec": 72.21,
     "backdropStyle": "parchment_paper",
     "beatHashes": {
       "b1": {
@@ -191,8 +191,8 @@
       {
         "id": "b2",
         "label": "Item 5: Six Honoured, Zero Keynotes",
-        "startSec": 23.21,
-        "endSec": 44.01,
+        "startSec": 23.61,
+        "endSec": 44.41,
         "scale": 2.2,
         "originX": 46,
         "originY": 44,
@@ -202,8 +202,8 @@
       {
         "id": "b3",
         "label": "Items 14 & 16: “Remarks”",
-        "startSec": 44.36,
-        "endSec": 62.12,
+        "startSec": 45.16,
+        "endSec": 62.92,
         "scale": 2.2,
         "originX": 52,
         "originY": 78,
@@ -213,8 +213,8 @@
       {
         "id": "b4",
         "label": "What Paper Remembers",
-        "startSec": 62.47,
-        "endSec": 70.41,
+        "startSec": 63.67,
+        "endSec": 71.61,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -224,7 +224,7 @@
     ]
   },
   "shoah_06": {
-    "hash": "52b1a3eead19d4f3",
+    "hash": "46518f4002d64217",
     "engine": "gemini_studio",
     "durationSec": 60.17,
     "backdropStyle": "solemn_dark",
@@ -294,9 +294,9 @@
     ]
   },
   "ks2ww2_01": {
-    "hash": "3d3db73e13f99f78",
+    "hash": "13bc1ced2c47db0f",
     "engine": "gemini_studio",
-    "durationSec": 46.24,
+    "durationSec": 47.44,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -331,8 +331,8 @@
       {
         "id": "b2",
         "label": "National Identity Card",
-        "startSec": 14.22,
-        "endSec": 28.77,
+        "startSec": 14.62,
+        "endSec": 29.17,
         "scale": 2,
         "originX": 57,
         "originY": 54,
@@ -342,8 +342,8 @@
       {
         "id": "b3",
         "label": "Always in Your Pocket",
-        "startSec": 29.12,
-        "endSec": 38.59,
+        "startSec": 29.92,
+        "endSec": 39.39,
         "scale": 1.9,
         "originX": 74,
         "originY": 72,
@@ -353,8 +353,8 @@
       {
         "id": "b4",
         "label": "Counted Overnight",
-        "startSec": 38.94,
-        "endSec": 45.74,
+        "startSec": 40.14,
+        "endSec": 46.94,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -364,9 +364,9 @@
     ]
   },
   "ks2ww2_02": {
-    "hash": "979cb6c6de9cb704",
+    "hash": "598b6fd91f2a83b8",
     "engine": "gemini_studio",
-    "durationSec": 43.48,
+    "durationSec": 44.68,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -401,8 +401,8 @@
       {
         "id": "b2",
         "label": "Padded Hood & Window",
-        "startSec": 11.01,
-        "endSec": 24.05,
+        "startSec": 11.41,
+        "endSec": 24.45,
         "scale": 2.15,
         "originX": 64,
         "originY": 58,
@@ -412,8 +412,8 @@
       {
         "id": "b3",
         "label": "Hand-Pumped Fresh Air",
-        "startSec": 24.4,
-        "endSec": 35.04,
+        "startSec": 25.2,
+        "endSec": 35.84,
         "scale": 2.2,
         "originX": 51,
         "originY": 76,
@@ -423,8 +423,8 @@
       {
         "id": "b4",
         "label": "Ready, Never Needed",
-        "startSec": 35.39,
-        "endSec": 42.98,
+        "startSec": 36.59,
+        "endSec": 44.18,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -434,9 +434,9 @@
     ]
   },
   "ks2ww2_03": {
-    "hash": "3b985135c69865c4",
+    "hash": "92cfdfed80a89eb3",
     "engine": "gemini_studio",
-    "durationSec": 40.77,
+    "durationSec": 41.97,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -459,7 +459,7 @@
     "compiledBeats": [
       {
         "id": "b1",
-        "label": "Heavy Leather Gloves",
+        "label": "Bucket & Rubber Hose",
         "startSec": 0,
         "endSec": 9.01,
         "scale": 2.15,
@@ -471,8 +471,8 @@
       {
         "id": "b2",
         "label": "Tall T-Shaped Handles",
-        "startSec": 9.36,
-        "endSec": 21.91,
+        "startSec": 9.76,
+        "endSec": 22.31,
         "scale": 2.05,
         "originX": 44,
         "originY": 44,
@@ -482,8 +482,8 @@
       {
         "id": "b3",
         "label": "Women Built the Kit",
-        "startSec": 22.26,
-        "endSec": 34.61,
+        "startSec": 23.06,
+        "endSec": 35.41,
         "scale": 1.9,
         "originX": 60,
         "originY": 32,
@@ -493,8 +493,8 @@
       {
         "id": "b4",
         "label": "Saving Whole Streets",
-        "startSec": 34.96,
-        "endSec": 40.27,
+        "startSec": 36.16,
+        "endSec": 41.47,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -504,9 +504,9 @@
     ]
   },
   "ks2ww2_04": {
-    "hash": "a0190ca44bc1842b",
+    "hash": "ac22611db5d0a20e",
     "engine": "gemini_studio",
-    "durationSec": 43.36,
+    "durationSec": 44.56,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -529,7 +529,7 @@
     "compiledBeats": [
       {
         "id": "b1",
-        "label": "Stitched Cloth Ears",
+        "label": "Empty Toy-Shop Shelves",
         "startSec": 0,
         "endSec": 14.57,
         "scale": 2,
@@ -541,8 +541,8 @@
       {
         "id": "b2",
         "label": "The Tiny Baby Elephant",
-        "startSec": 14.92,
-        "endSec": 24.52,
+        "startSec": 15.32,
+        "endSec": 24.92,
         "scale": 2.2,
         "originX": 39,
         "originY": 47,
@@ -559,8 +559,8 @@
       {
         "id": "b3",
         "label": "Old Curtain Skirt",
-        "startSec": 24.87,
-        "endSec": 35.61,
+        "startSec": 25.67,
+        "endSec": 36.41,
         "scale": 1.95,
         "originX": 56,
         "originY": 71,
@@ -570,8 +570,8 @@
       {
         "id": "b4",
         "label": "Handmade Christmas Magic",
-        "startSec": 35.96,
-        "endSec": 42.86,
+        "startSec": 37.16,
+        "endSec": 44.06,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -581,9 +581,9 @@
     ]
   },
   "ks2ww2_05": {
-    "hash": "374fde4d60994641",
+    "hash": "521a1c2b96c371a7",
     "engine": "gemini_studio",
-    "durationSec": 42.29,
+    "durationSec": 43.49,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
@@ -618,8 +618,8 @@
       {
         "id": "b2",
         "label": "Tangle of Green Wires",
-        "startSec": 12.86,
-        "endSec": 25.24,
+        "startSec": 13.26,
+        "endSec": 25.64,
         "scale": 2.3,
         "originX": 74,
         "originY": 48,
@@ -636,8 +636,8 @@
       {
         "id": "b3",
         "label": "26 Brass Pins",
-        "startSec": 25.59,
-        "endSec": 34.83,
+        "startSec": 26.39,
+        "endSec": 35.63,
         "scale": 2.25,
         "originX": 85,
         "originY": 48,
@@ -647,8 +647,8 @@
       {
         "id": "b4",
         "label": "Cracked at Bletchley Park",
-        "startSec": 35.18,
-        "endSec": 41.79,
+        "startSec": 36.38,
+        "endSec": 42.99,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -658,72 +658,72 @@
     ]
   },
   "ks2ww2_06": {
-    "hash": "14625362c98dfdf5",
+    "hash": "a3faea4299b4958e",
     "engine": "gemini_studio",
-    "durationSec": 48.73,
+    "durationSec": 44,
     "backdropStyle": "dark",
     "beatHashes": {
       "b1": {
-        "hash": "5a320e791fa9",
+        "hash": "809eabcdf0b3",
         "engine": "gemini_studio"
       },
       "b2": {
-        "hash": "9746ec07b7b2",
+        "hash": "3b978dd49558",
         "engine": "gemini_studio"
       },
       "b3": {
-        "hash": "ae7083fe0e5f",
+        "hash": "490e55fda595",
         "engine": "gemini_studio"
       },
       "b4": {
-        "hash": "da95e105134c",
+        "hash": "5888c55aa896",
         "engine": "gemini_studio"
       }
     },
     "compiledBeats": [
       {
         "id": "b1",
-        "label": "We Also Serve",
+        "label": "Sea, Land & Sky",
         "startSec": 0,
-        "endSec": 13.63,
-        "scale": 2.1,
+        "endSec": 10.76,
+        "scale": 2,
         "originX": 50,
-        "originY": 72,
+        "originY": 18,
         "spotlight": null,
-        "text": "No general, pilot, or soldier was ever allowed to win this bronze wartime medal. Read the raised words inside the wreath: For Gallantry — We Also Serve."
+        "text": "Look at the three stripes meeting in a V — sea, land, and sky. No human general or pilot was ever allowed to wear it."
       },
       {
         "id": "b2",
-        "label": "Three-Stripe Ribbon",
-        "startSec": 13.98,
-        "endSec": 24.92,
-        "scale": 1.95,
+        "label": "Clipped to a Collar",
+        "startSec": 11.51,
+        "endSec": 20.67,
+        "scale": 2.15,
         "originX": 50,
-        "originY": 22,
+        "originY": 54,
         "spotlight": null,
-        "text": "Hanging from its green, brown, and pale-blue ribbon, the Dickin Medal was created in 1943 for Britain’s bravest animal heroes."
+        "text": "Barely wider than a two-pound coin, this disc hung on a tiny metal ring — light enough to clip onto a terrier’s collar."
       },
       {
         "id": "b3",
-        "label": "Pigeons, Dogs & a Cat",
-        "startSec": 25.27,
-        "endSec": 41.51,
-        "scale": 1.9,
+        "label": "We Also Serve",
+        "startSec": 21.42,
+        "endSec": 34.42,
+        "scale": 2.2,
         "originX": 50,
-        "originY": 56,
+        "originY": 75,
         "spotlight": null,
-        "text": "Fifty-four animals won it during the war — messenger pigeons flying through storms, rescue dogs sniffing out Blitz survivors under rubble, police horses, and a ship’s cat named Simon."
+        "text": "Under sweeping script, firm block letters state: We Also Serve. A stray London dog called Rip won one after sniffing out trapped neighbours under Blitz rubble."
       },
       {
         "id": "b4",
-        "label": "Unsung Wartime Heroes",
-        "startSec": 41.86,
-        "endSec": 48.23,
+        "label": "Beyond the Medal",
+        "startSec": 35.17,
+        "endSec": 43.5,
         "scale": 1,
         "originX": 50,
         "originY": 50,
         "spotlight": null,
-        "text": "One small bronze medal reminds us that animals helped save lives too."
+        "text": "Fifty-four animals earned it — yet how many ordinary pets helped Britain through the blackout without any award?"
       }
     ]
   }

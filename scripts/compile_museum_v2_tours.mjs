@@ -14,7 +14,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { expandBritishDatesForSpeech } from './spoken_date_normalizer.mjs';
 import {
@@ -129,7 +129,18 @@ function synthesizeEdgeFallbackBeat(voiceKey, text, outMp3Path, rate = '-5%') {
   return 'edge_neural_fallback';
 }
 
-function stitchBeatsWithPauses(beatClips, outFinalMp3) {
+function measureLoudness(mp3Path) {
+  const res = spawnSync('ffmpeg', ['-i', mp3Path, '-af', 'volumedetect', '-f', 'null', '-'], { encoding: 'utf8' });
+  const err = res.stderr || '';
+  const meanMatch = err.match(/mean_volume:\s*([-\d.]+)\s*dB/);
+  const maxMatch = err.match(/max_volume:\s*([-\d.]+)\s*dB/);
+  return {
+    meanDb: meanMatch ? Number(meanMatch[1]) : null,
+    maxDb: maxMatch ? Number(maxMatch[1]) : null,
+  };
+}
+
+function stitchBeatsWithPauses(beatClips, outFinalMp3, tone = 'standard') {
   const args = ['-y'];
   const filterParts = [];
   let inputIdx = 0;
@@ -151,8 +162,11 @@ function stitchBeatsWithPauses(beatClips, outFinalMp3) {
     }
   }
 
+  const targetLufs = tone === 'solemn' ? -18 : -16;
   const concatInputs = streamLabels.join('');
-  filterParts.push(`${concatInputs}concat=n=${streamLabels.length}:v=0:a=1[outa]`);
+  filterParts.push(
+    `${concatInputs}concat=n=${streamLabels.length}:v=0:a=1[joined];[joined]loudnorm=I=${targetLufs}:TP=-1.5:LRA=11[outa]`
+  );
 
   args.push(
     '-filter_complex',
@@ -235,9 +249,11 @@ async function run() {
       .createHash('sha256')
       .update(
         JSON.stringify({
+          mixVersion: 2,
           voiceKey: tour.voiceKey,
           stylePrompt,
           backdropStyle,
+          tone: tour.tone || 'standard',
           beats: tour.beats,
           defaultPauseAfterSec: tour.defaultPauseAfterSec,
         })
@@ -255,7 +271,7 @@ async function run() {
     ) {
       console.log(`⏭️ [${tour.id}] Reusing cached Gemini Studio build (${prevMeta.durationSec}s)`);
       compiledMap[tour.id] = {
-        audio: `/audio/museum_tours/${tour.id}.mp3`,
+        audio: `/audio/museum_tours/${tour.id}.mp3?v=${tourDigest.slice(0, 8)}`,
         durationSec: prevMeta.durationSec,
         voiceLabel: persona.label,
         engine: prevMeta.engine,
@@ -306,7 +322,7 @@ async function run() {
       beatClips.push({ beat, clipPath, clipDur, pauseAfterSec });
     }
 
-    stitchBeatsWithPauses(beatClips, outFinalMp3);
+    stitchBeatsWithPauses(beatClips, outFinalMp3, tour.tone || 'standard');
     const totalDur = Number(ffprobeDuration(outFinalMp3).toFixed(2));
 
     const isSolemn = tour.tone === 'solemn';
@@ -342,7 +358,7 @@ async function run() {
     };
 
     compiledMap[tour.id] = {
-      audio: `/audio/museum_tours/${tour.id}.mp3`,
+      audio: `/audio/museum_tours/${tour.id}.mp3?v=${tourDigest.slice(0, 8)}`,
       durationSec: totalDur,
       voiceLabel: persona.label,
       engine: engineUsed,
@@ -367,6 +383,65 @@ async function run() {
     `export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = ${JSON.stringify(compiledMap, null, 2)};\n`;
   fs.writeFileSync(OUT_JS_PATH, outJs, 'utf8');
   console.log(`🎵 Wrote ${OUT_JS_PATH} (${Object.keys(compiledMap).length} Audio Close-Looks)`);
+
+  // Post-compile QA audit: loudness spread, wall-label overlap, Beat-4 anti-cliché, and pre-1900 bare years
+  let getExhibitById = null;
+  try {
+    const mod = await import('../src/data/museum_v2/pilot_curated.js');
+    getExhibitById = mod.getMuseumV2ExhibitById;
+  } catch (_) {}
+
+  const STOP_WORDS = new Set([
+    'the','and','for','with','from','that','this','into','were','was','are','not','one','two','all',
+    'but','had','its','has','his','her','they','their','you','your','who','what','when','where',
+    'how','why','over','under','through','after','before','more','most','only','just','even','still',
+    'also','like','made','used','shows','show','story','time',
+  ]);
+  const toTokens = (s) =>
+    new Set(
+      String(s || '')
+        .toLowerCase()
+        .replace(/[^a-z0-9\s]/g, ' ')
+        .split(/\s+/)
+        .filter((w) => w.length >= 4 && !STOP_WORDS.has(w))
+    );
+  const CLICHE_CLOSING_RE = /^One\s+(?:small|tiny|single|simple|folded|bronze)\b.*\breminds?\s+us\b/i;
+
+  console.log('\n📋 Museum V2 Audio Close-Look QA Audit:');
+  for (const tour of tours) {
+    const mp3Path = path.join(AUDIO_DIR, `${tour.id}.mp3`);
+    const loud = measureLoudness(mp3Path);
+    const spokenFull = tour.beats.map((b) => b.text).join(' ');
+    const lastText = tour.beats[tour.beats.length - 1]?.text || '';
+    const flags = [];
+
+    if (getExhibitById) {
+      const ex = getExhibitById(tour.id);
+      if (ex?.wallLabel) {
+        const wlToks = toTokens(ex.wallLabel);
+        const spToks = toTokens(spokenFull);
+        const shared = [...wlToks].filter((w) => spToks.has(w)).length;
+        const overlapPct = Math.round((shared / Math.max(1, wlToks.size)) * 100);
+        if (overlapPct > 45) flags.push(`⚠️ wallLabel overlap ${overlapPct}%`);
+        else flags.push(`overlap ${overlapPct}%`);
+      }
+    }
+    if (CLICHE_CLOSING_RE.test(lastText)) {
+      flags.push('⚠️ cliché Beat-4 closing');
+    }
+    const pre1900Years = spokenFull.match(/\b1[0-8]\d\d\b/g);
+    if (pre1900Years?.length) {
+      flags.push(`⚠️ bare pre-1900 year (${pre1900Years.join(', ')})`);
+    }
+    if (loud.maxDb !== null && loud.maxDb > -0.5) {
+      flags.push(`⚠️ peak hot (${loud.maxDb} dB)`);
+    }
+
+    console.log(
+      `   ${tour.id.padEnd(13)} ${String(compiledMap[tour.id].durationSec + 's').padEnd(8)} ` +
+        `mean:${String(loud.meanDb ?? '?').padStart(5)}dB max:${String(loud.maxDb ?? '?').padStart(5)}dB  ${flags.join(' · ')}`
+    );
+  }
 }
 
 run().catch((err) => {

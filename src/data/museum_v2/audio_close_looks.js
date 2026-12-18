@@ -5,8 +5,8 @@
 
 export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
   "ks2benin_02": {
-    "audio": "/audio/museum_tours/ks2benin_02.mp3",
-    "durationSec": 43.57,
+    "audio": "/audio/museum_tours/ks2benin_02.mp3?v=56dcb8a5",
+    "durationSec": 44.77,
     "voiceLabel": "British Female Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -26,8 +26,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b2",
         "label": "The Oba’s Shining Wall",
-        "startSec": 13.6,
-        "endSec": 22.27,
+        "startSec": 14,
+        "endSec": 22.67,
         "scale": 1.55,
         "originX": 50,
         "originY": 62,
@@ -37,8 +37,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b3",
         "label": "The White Museum Number",
-        "startSec": 22.62,
-        "endSec": 35.2,
+        "startSec": 23.42,
+        "endSec": 36,
         "scale": 2.6,
         "originX": 10,
         "originY": 91,
@@ -55,8 +55,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "Where Treasures Belong",
-        "startSec": 35.55,
-        "endSec": 43.07,
+        "startSec": 36.75,
+        "endSec": 44.27,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -66,8 +66,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "sbe_02": {
-    "audio": "/audio/museum_tours/sbe_02.mp3",
-    "durationSec": 50.22,
+    "audio": "/audio/museum_tours/sbe_02.mp3?v=66841f17",
+    "durationSec": 51.57,
     "voiceLabel": "British Male Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -87,8 +87,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b2",
         "label": "Lions, Shield & 1803",
-        "startSec": 15.11,
-        "endSec": 27.04,
+        "startSec": 15.56,
+        "endSec": 27.49,
         "scale": 2.05,
         "originX": 75,
         "originY": 52,
@@ -98,8 +98,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b3",
         "label": "Birmingham Steam Rim",
-        "startSec": 27.34,
-        "endSec": 40.65,
+        "startSec": 28.24,
+        "endSec": 41.55,
         "scale": 2.55,
         "originX": 75,
         "originY": 18,
@@ -109,8 +109,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "A Company Acting Like a King",
-        "startSec": 40.95,
-        "endSec": 49.72,
+        "startSec": 42.3,
+        "endSec": 51.07,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -120,8 +120,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "uscr_04": {
-    "audio": "/audio/museum_tours/uscr_04.mp3",
-    "durationSec": 71.01,
+    "audio": "/audio/museum_tours/uscr_04.mp3?v=aa0ba031",
+    "durationSec": 72.21,
     "voiceLabel": "British Female Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -148,8 +148,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b2",
         "label": "Item 5: Six Honoured, Zero Keynotes",
-        "startSec": 23.21,
-        "endSec": 44.01,
+        "startSec": 23.61,
+        "endSec": 44.41,
         "scale": 2.2,
         "originX": 46,
         "originY": 44,
@@ -159,8 +159,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b3",
         "label": "Items 14 & 16: “Remarks”",
-        "startSec": 44.36,
-        "endSec": 62.12,
+        "startSec": 45.16,
+        "endSec": 62.92,
         "scale": 2.2,
         "originX": 52,
         "originY": 78,
@@ -170,8 +170,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "What Paper Remembers",
-        "startSec": 62.47,
-        "endSec": 70.41,
+        "startSec": 63.67,
+        "endSec": 71.61,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -181,7 +181,7 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "shoah_06": {
-    "audio": "/audio/museum_tours/shoah_06.mp3",
+    "audio": "/audio/museum_tours/shoah_06.mp3?v=46518f40",
     "durationSec": 60.17,
     "voiceLabel": "British Male Historian",
     "engine": "gemini_studio",
@@ -235,8 +235,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2ww2_01": {
-    "audio": "/audio/museum_tours/ks2ww2_01.mp3",
-    "durationSec": 46.24,
+    "audio": "/audio/museum_tours/ks2ww2_01.mp3?v=13bc1ced",
+    "durationSec": 47.44,
     "voiceLabel": "British Male Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -256,8 +256,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b2",
         "label": "National Identity Card",
-        "startSec": 14.22,
-        "endSec": 28.77,
+        "startSec": 14.62,
+        "endSec": 29.17,
         "scale": 2,
         "originX": 57,
         "originY": 54,
@@ -267,8 +267,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b3",
         "label": "Always in Your Pocket",
-        "startSec": 29.12,
-        "endSec": 38.59,
+        "startSec": 29.92,
+        "endSec": 39.39,
         "scale": 1.9,
         "originX": 74,
         "originY": 72,
@@ -278,8 +278,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "Counted Overnight",
-        "startSec": 38.94,
-        "endSec": 45.74,
+        "startSec": 40.14,
+        "endSec": 46.94,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -289,8 +289,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2ww2_02": {
-    "audio": "/audio/museum_tours/ks2ww2_02.mp3",
-    "durationSec": 43.48,
+    "audio": "/audio/museum_tours/ks2ww2_02.mp3?v=598b6fd9",
+    "durationSec": 44.68,
     "voiceLabel": "British Female Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -310,8 +310,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b2",
         "label": "Padded Hood & Window",
-        "startSec": 11.01,
-        "endSec": 24.05,
+        "startSec": 11.41,
+        "endSec": 24.45,
         "scale": 2.15,
         "originX": 64,
         "originY": 58,
@@ -321,8 +321,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b3",
         "label": "Hand-Pumped Fresh Air",
-        "startSec": 24.4,
-        "endSec": 35.04,
+        "startSec": 25.2,
+        "endSec": 35.84,
         "scale": 2.2,
         "originX": 51,
         "originY": 76,
@@ -332,8 +332,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "Ready, Never Needed",
-        "startSec": 35.39,
-        "endSec": 42.98,
+        "startSec": 36.59,
+        "endSec": 44.18,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -343,8 +343,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2ww2_03": {
-    "audio": "/audio/museum_tours/ks2ww2_03.mp3",
-    "durationSec": 40.77,
+    "audio": "/audio/museum_tours/ks2ww2_03.mp3?v=92cfdfed",
+    "durationSec": 41.97,
     "voiceLabel": "British Male Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -352,7 +352,7 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     "beats": [
       {
         "id": "b1",
-        "label": "Heavy Leather Gloves",
+        "label": "Bucket & Rubber Hose",
         "startSec": 0,
         "endSec": 9.01,
         "scale": 2.15,
@@ -364,8 +364,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b2",
         "label": "Tall T-Shaped Handles",
-        "startSec": 9.36,
-        "endSec": 21.91,
+        "startSec": 9.76,
+        "endSec": 22.31,
         "scale": 2.05,
         "originX": 44,
         "originY": 44,
@@ -375,8 +375,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b3",
         "label": "Women Built the Kit",
-        "startSec": 22.26,
-        "endSec": 34.61,
+        "startSec": 23.06,
+        "endSec": 35.41,
         "scale": 1.9,
         "originX": 60,
         "originY": 32,
@@ -386,8 +386,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "Saving Whole Streets",
-        "startSec": 34.96,
-        "endSec": 40.27,
+        "startSec": 36.16,
+        "endSec": 41.47,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -397,8 +397,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2ww2_04": {
-    "audio": "/audio/museum_tours/ks2ww2_04.mp3",
-    "durationSec": 43.36,
+    "audio": "/audio/museum_tours/ks2ww2_04.mp3?v=ac22611d",
+    "durationSec": 44.56,
     "voiceLabel": "British Female Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -406,7 +406,7 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     "beats": [
       {
         "id": "b1",
-        "label": "Stitched Cloth Ears",
+        "label": "Empty Toy-Shop Shelves",
         "startSec": 0,
         "endSec": 14.57,
         "scale": 2,
@@ -418,8 +418,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b2",
         "label": "The Tiny Baby Elephant",
-        "startSec": 14.92,
-        "endSec": 24.52,
+        "startSec": 15.32,
+        "endSec": 24.92,
         "scale": 2.2,
         "originX": 39,
         "originY": 47,
@@ -436,8 +436,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b3",
         "label": "Old Curtain Skirt",
-        "startSec": 24.87,
-        "endSec": 35.61,
+        "startSec": 25.67,
+        "endSec": 36.41,
         "scale": 1.95,
         "originX": 56,
         "originY": 71,
@@ -447,8 +447,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "Handmade Christmas Magic",
-        "startSec": 35.96,
-        "endSec": 42.86,
+        "startSec": 37.16,
+        "endSec": 44.06,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -458,8 +458,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2ww2_05": {
-    "audio": "/audio/museum_tours/ks2ww2_05.mp3",
-    "durationSec": 42.29,
+    "audio": "/audio/museum_tours/ks2ww2_05.mp3?v=521a1c2b",
+    "durationSec": 43.49,
     "voiceLabel": "British Male Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -479,8 +479,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b2",
         "label": "Tangle of Green Wires",
-        "startSec": 12.86,
-        "endSec": 25.24,
+        "startSec": 13.26,
+        "endSec": 25.64,
         "scale": 2.3,
         "originX": 74,
         "originY": 48,
@@ -497,8 +497,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b3",
         "label": "26 Brass Pins",
-        "startSec": 25.59,
-        "endSec": 34.83,
+        "startSec": 26.39,
+        "endSec": 35.63,
         "scale": 2.25,
         "originX": 85,
         "originY": 48,
@@ -508,8 +508,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
       {
         "id": "b4",
         "label": "Cracked at Bletchley Park",
-        "startSec": 35.18,
-        "endSec": 41.79,
+        "startSec": 36.38,
+        "endSec": 42.99,
         "scale": 1,
         "originX": 50,
         "originY": 50,
@@ -519,8 +519,8 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     ]
   },
   "ks2ww2_06": {
-    "audio": "/audio/museum_tours/ks2ww2_06.mp3",
-    "durationSec": 48.73,
+    "audio": "/audio/museum_tours/ks2ww2_06.mp3?v=a3faea42",
+    "durationSec": 44,
     "voiceLabel": "British Female Historian",
     "engine": "gemini_studio",
     "tone": "standard",
@@ -528,47 +528,47 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
     "beats": [
       {
         "id": "b1",
-        "label": "We Also Serve",
+        "label": "Sea, Land & Sky",
         "startSec": 0,
-        "endSec": 13.63,
-        "scale": 2.1,
+        "endSec": 10.76,
+        "scale": 2,
         "originX": 50,
-        "originY": 72,
+        "originY": 18,
         "spotlight": null,
-        "text": "No general, pilot, or soldier was ever allowed to win this bronze wartime medal. Read the raised words inside the wreath: For Gallantry — We Also Serve."
+        "text": "Look at the three stripes meeting in a V — sea, land, and sky. No human general or pilot was ever allowed to wear it."
       },
       {
         "id": "b2",
-        "label": "Three-Stripe Ribbon",
-        "startSec": 13.98,
-        "endSec": 24.92,
-        "scale": 1.95,
+        "label": "Clipped to a Collar",
+        "startSec": 11.51,
+        "endSec": 20.67,
+        "scale": 2.15,
         "originX": 50,
-        "originY": 22,
+        "originY": 54,
         "spotlight": null,
-        "text": "Hanging from its green, brown, and pale-blue ribbon, the Dickin Medal was created in 1943 for Britain’s bravest animal heroes."
+        "text": "Barely wider than a two-pound coin, this disc hung on a tiny metal ring — light enough to clip onto a terrier’s collar."
       },
       {
         "id": "b3",
-        "label": "Pigeons, Dogs & a Cat",
-        "startSec": 25.27,
-        "endSec": 41.51,
-        "scale": 1.9,
+        "label": "We Also Serve",
+        "startSec": 21.42,
+        "endSec": 34.42,
+        "scale": 2.2,
         "originX": 50,
-        "originY": 56,
+        "originY": 75,
         "spotlight": null,
-        "text": "Fifty-four animals won it during the war — messenger pigeons flying through storms, rescue dogs sniffing out Blitz survivors under rubble, police horses, and a ship’s cat named Simon."
+        "text": "Under sweeping script, firm block letters state: We Also Serve. A stray London dog called Rip won one after sniffing out trapped neighbours under Blitz rubble."
       },
       {
         "id": "b4",
-        "label": "Unsung Wartime Heroes",
-        "startSec": 41.86,
-        "endSec": 48.23,
+        "label": "Beyond the Medal",
+        "startSec": 35.17,
+        "endSec": 43.5,
         "scale": 1,
         "originX": 50,
         "originY": 50,
         "spotlight": null,
-        "text": "One small bronze medal reminds us that animals helped save lives too."
+        "text": "Fifty-four animals earned it — yet how many ordinary pets helped Britain through the blackout without any award?"
       }
     ]
   }

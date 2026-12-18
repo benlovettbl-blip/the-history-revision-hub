@@ -802,7 +802,7 @@ dialog.mv2-dialog::backdrop {
 
 @media (prefers-reduced-motion: no-preference) {
   .mv2-tour-zoom-target {
-    transition: transform 1.6s cubic-bezier(0.22, 1, 0.36, 1);
+    transition: transform 1.0s cubic-bezier(0.22, 1, 0.36, 1);
   }
 }
 

@@ -11,7 +11,7 @@
       "backdropStyle": "parchment_blend",
       "image": "/images/ks2_kingdom_of_benin/museum/museum_02_palace_entrance_plaque_bm.jpg",
       "styleSuffix": "speaking warmly, clearly, and at a lively child-friendly pace for 7 to 11 year olds, like a friendly museum curator helping children imagine the real royal palace",
-      "defaultPauseAfterSec": 0.35,
+      "defaultPauseAfterSec": 0.75,
       "beats": [
         {
           "id": "b1",
@@ -66,7 +66,7 @@
       "backdropStyle": "parchment_blend",
       "image": "/images/second_british_empire/museum_02_eic_20_cash_coin_1803.jpg",
       "styleSuffix": "speaking at a brisk, crisp, engaging British pace for 11 to 14 year olds — energetic historical detective intrigue, sharp contrast, never sluggish",
-      "defaultPauseAfterSec": 0.3,
+      "defaultPauseAfterSec": 0.75,
       "beats": [
         {
           "id": "b1",
@@ -113,7 +113,7 @@
       "backdropStyle": "parchment_paper",
       "image": "/images/us_civil_rights/museum_04_march_on_washington_program_1963.jpg",
       "styleSuffix": "speaking with warm, incisive British historian authority and conversational momentum for GCSE students, letting real human stakes and quoted words breathe",
-      "defaultPauseAfterSec": 0.35,
+      "defaultPauseAfterSec": 0.75,
       "beats": [
         {
           "id": "b1",
@@ -218,7 +218,7 @@
       "backdropStyle": "dark",
       "image": "/images/ks2_ww2/museum_01_national_registration_card_1939.jpg",
       "styleSuffix": "speaking warmly, clearly, and at an engaging child-friendly pace for 7 to 11 year olds, bringing a 1939 wartime doorstep moment to life",
-      "defaultPauseAfterSec": 0.35,
+      "defaultPauseAfterSec": 0.75,
       "beats": [
         {
           "id": "b1",
@@ -265,7 +265,7 @@
       "backdropStyle": "dark",
       "image": "/images/ks2_ww2/museum_02_baby_antigas_helmet_1940.jpg",
       "styleSuffix": "speaking warmly, calmly, and reassuringly to 7 to 11 year olds as a museum curator explaining clever wartime care",
-      "defaultPauseAfterSec": 0.35,
+      "defaultPauseAfterSec": 0.75,
       "beats": [
         {
           "id": "b1",
@@ -312,11 +312,11 @@
       "backdropStyle": "dark",
       "image": "/images/ks2_ww2/museum_03_stirrup_pump_1941.jpg",
       "styleSuffix": "speaking with brisk, upbeat British storytelling energy for 7 to 11 year olds about wartime teamwork and factory work",
-      "defaultPauseAfterSec": 0.35,
+      "defaultPauseAfterSec": 0.75,
       "beats": [
         {
           "id": "b1",
-          "label": "Heavy Leather Gloves",
+          "label": "Bucket & Rubber Hose",
           "scale": 2.15,
           "originX": 76,
           "originY": 56,
@@ -359,11 +359,11 @@
       "backdropStyle": "dark",
       "image": "/images/ks2_ww2/museum_04_makedo_christmas_dolls_1943.jpg",
       "styleSuffix": "speaking warmly and fondly to 7 to 11 year olds, sharing a cosy wartime Christmas family story",
-      "defaultPauseAfterSec": 0.35,
+      "defaultPauseAfterSec": 0.75,
       "beats": [
         {
           "id": "b1",
-          "label": "Stitched Cloth Ears",
+          "label": "Empty Toy-Shop Shelves",
           "scale": 2.0,
           "originX": 43,
           "originY": 28,
@@ -414,7 +414,7 @@
       "backdropStyle": "dark",
       "image": "/images/ks2_ww2/museum_05_enigma_wired_rotor_cc0.jpg",
       "styleSuffix": "speaking with crisp, enthusiastic British codebreaker intrigue for 7 to 11 year olds — lively, clear, and exciting",
-      "defaultPauseAfterSec": 0.35,
+      "defaultPauseAfterSec": 0.75,
       "beats": [
         {
           "id": "b1",
@@ -469,40 +469,40 @@
       "backdropStyle": "dark",
       "image": "/images/ks2_ww2/museum_06_pdsa_dickin_medal_ogl.jpg",
       "styleSuffix": "speaking warmly and proudly to 7 to 11 year olds with a playful sense of surprise and admiration",
-      "defaultPauseAfterSec": 0.35,
+      "defaultPauseAfterSec": 0.75,
       "beats": [
         {
           "id": "b1",
-          "label": "We Also Serve",
-          "scale": 2.1,
+          "label": "Sea, Land & Sky",
+          "scale": 2.0,
           "originX": 50,
-          "originY": 72,
-          "text": "No general, pilot, or soldier was ever allowed to win this bronze wartime medal. Read the raised words inside the wreath: For Gallantry — We Also Serve."
+          "originY": 18,
+          "text": "Look at the three stripes meeting in a V — sea, land, and sky. No human general or pilot was ever allowed to wear it."
         },
         {
           "id": "b2",
-          "label": "Three-Stripe Ribbon",
-          "scale": 1.95,
+          "label": "Clipped to a Collar",
+          "scale": 2.15,
           "originX": 50,
-          "originY": 22,
-          "text": "Hanging from its green, brown, and pale-blue ribbon, the Dickin Medal was created in 1943 for Britain’s bravest animal heroes."
+          "originY": 54,
+          "text": "Barely wider than a two-pound coin, this disc hung on a tiny metal ring — light enough to clip onto a terrier’s collar."
         },
         {
           "id": "b3",
-          "label": "Pigeons, Dogs & a Cat",
-          "scale": 1.9,
+          "label": "We Also Serve",
+          "scale": 2.2,
           "originX": 50,
-          "originY": 56,
-          "text": "Fifty-four animals won it during the war — messenger pigeons flying through storms, rescue dogs sniffing out Blitz survivors under rubble, police horses, and a ship’s cat named Simon."
+          "originY": 75,
+          "text": "Under sweeping script, firm block letters state: We Also Serve. A stray London dog called Rip won one after sniffing out trapped neighbours under Blitz rubble."
         },
         {
           "id": "b4",
-          "label": "Unsung Wartime Heroes",
+          "label": "Beyond the Medal",
           "scale": 1.0,
           "originX": 50,
           "originY": 50,
           "pauseAfterSec": 0.5,
-          "text": "One small bronze medal reminds us that animals helped save lives too."
+          "text": "Fifty-four animals earned it — yet how many ordinary pets helped Britain through the blackout without any award?"
         }
       ]
     }
