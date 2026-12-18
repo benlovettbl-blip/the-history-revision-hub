@@ -140,7 +140,7 @@ const channelBannerSvg = `
 </svg>
 `;
 
-// 3. Facebook Page Cover 820x312 (Future-proof, proportional)
+// 3. Facebook Page Cover 820x312 (Safe-zone centered, anti-AI-slop museum authority)
 const facebookCoverSvg = `
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 312" width="820" height="312">
   <defs>
@@ -155,13 +155,20 @@ const facebookCoverSvg = `
       <stop offset="80%" stop-color="#fbbf24"/>
       <stop offset="100%" stop-color="#d97706" stop-opacity="0"/>
     </linearGradient>
+    <pattern id="fbGrid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.035"/>
+    </pattern>
   </defs>
   <rect width="820" height="312" fill="url(#fbBg)"/>
+  <rect width="820" height="312" fill="url(#fbGrid)"/>
   <rect x="14" y="14" width="792" height="284" rx="12" fill="none" stroke="#fbbf24" stroke-width="1.5" opacity="0.4"/>
-  <text x="410" y="54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" letter-spacing="4" fill="#fbbf24">HISTORY LEARNING &amp; REVISION</text>
-  <text x="410" y="108" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="52" font-weight="700" fill="#ffffff">History<tspan fill="#fbbf24">Step</tspan></text>
-  <rect x="225" y="124" width="370" height="2.5" rx="1.25" fill="url(#fbGold)"/>
-  <text x="410" y="156" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" letter-spacing="0.8" fill="#e2e8f0">Interactive Lessons  •  Primary Sources  •  <tspan fill="#fbbf24">historystep.co.uk</tspan></text>
+  <text x="410" y="54" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="3.8" fill="#fbbf24">HISTORY LEARNING &amp; REVISION</text>
+  <text x="410" y="110" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" fill="#ffffff">History<tspan fill="#fbbf24">Step</tspan></text>
+  <rect x="205" y="126" width="410" height="2.5" rx="1.25" fill="url(#fbGold)"/>
+  <rect x="176" y="145" width="468" height="30" rx="15" fill="#0f172a" fill-opacity="0.88" stroke="#fbbf24" stroke-width="1.4"/>
+  <text x="410" y="164.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#fef08a">100% VERIFIED MUSEUM ARCHIVES  •  ZERO AI ART</text>
+  <text x="410" y="205" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14.5" font-weight="700" letter-spacing="0.4" fill="#e2e8f0">KS2, KS3 &amp; GCSE History  •  Free Lessons &amp; Printable Booklets</text>
+  <text x="410" y="232" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="0.8" fill="#fbbf24">historystep.co.uk</text>
 </svg>
 `;
 

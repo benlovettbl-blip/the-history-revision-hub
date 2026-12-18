@@ -790,12 +790,13 @@ function seoCoursePagesPlugin() {
             <p style="line-height: 1.65; margin-bottom: 16px;">${escapeHtml(SCHOOLS_SEO_PAGE.metaDescription)}</p>
             <h2 style="font-size: 1.2rem; margin-bottom: 8px;">No Student Logins &bull; Print-Ready Booklets &bull; Studio Audio</h2>
             <ul style="line-height: 1.75; padding-left: 22px; margin-bottom: 20px;">
+              <li><strong>100% Verified Museum Archives &bull; Zero AI Art:</strong> Every historical source and portrait is drawn from curated museum and archive collections, published openly in our <a href="/master_rights_register.html">Master Rights Register</a>.</li>
               <li><strong>${totalRoutesCount} Complete Courses (${totalSchoolsLessons.toLocaleString()} Lessons):</strong> ${ks2RoutesCount} Key Stage 2 Primary units, ${ks3RoutesCount} Key Stage 3 units, and ${gcseRoutesCount} GCSE (9–1) units (${edexcelCount} Pearson Edexcel 1HI0, ${aqaCount} AQA 8145, and ${ocrCount} OCR Ancient History J198).</li>
               <li><strong>${totalSchoolsBlocks.toLocaleString()} Studio-Voiced Narrative Blocks &amp; ${totalSchoolsLiterary} Read-Aloud Literary Companions:</strong> British studio narration with sentence highlighting, Guided Source Audio Tours, coloured reading overlays, and Easy Read typography.</li>
               <li><strong>KS2 Primary Safeguarding, Core KS3 Edition v2 &amp; GCSE Word-Lock:</strong> 16-page illustrated KS2 textbooks, photocopy-ready monochrome KS3/GCSE workbooks with 8.5mm handwriting lines, and exact GCSE specification alignment.</li>
               <li><strong>Four Separate Print Booklets Per Course:</strong> Classroom Textbooks, Pupil Workbooks with Teacher Copies, Retrieval Packs (with Web Answer Keys &amp; printable Answer PDFs), and Timed GCSE Mock Papers with Mark Schemes.</li>
             </ul>
-            <p style="margin-bottom: 20px;">Questions, feedback, or curriculum mapping: <a href="mailto:contact@historystep.co.uk"><strong>contact@historystep.co.uk</strong></a></p>
+            <p style="margin-bottom: 20px;"><strong>Spring &amp; Summer Department Pilots:</strong> Want to trial a unit with your department and share feedback? Email <a href="mailto:contact@historystep.co.uk"><strong>contact@historystep.co.uk</strong></a>. Home educating in the UK? <a href="/home-ed/"><strong>View our Home Education guide</strong></a>.</p>
             <nav aria-label="All History Courses" style="font-size: 0.88rem; line-height: 1.8; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
               <a href="/" style="font-weight: 700; margin-right: 14px;">&larr; All Courses Home</a>
               <a href="/research-labs/" style="font-weight: 700; margin-right: 14px;">History Research Labs</a>
@@ -1198,6 +1199,7 @@ function seoCoursePagesPlugin() {
       const sitemapEntries = [
         `  <url>\n    <loc>${SITE_ORIGIN}/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>`,
         `  <url>\n    <loc>${schoolsCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${escapeHtml(SCHOOLS_SEO_PAGE.priority)}</priority>\n  </url>`,
+        `  <url>\n    <loc>${SITE_ORIGIN}/home-ed/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.88</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/about</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.65</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/privacy</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/terms</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>`,

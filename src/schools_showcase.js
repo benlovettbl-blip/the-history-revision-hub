@@ -402,7 +402,7 @@ export function renderSchoolsShowcase() {
       <section class="schools-hero">
         <div class="schools-hero-eyebrow">
           <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i>
-          <span>Built by a practising UK History teacher &bull; Zero student logins</span>
+          <span>Built by a practising UK History teacher &bull; Verified museum archives (zero AI art) &bull; Zero student logins</span>
         </div>
         <h1 id="schools-hero-heading" class="schools-hero-title">
           Complete history lessons, booklets, and teacher guides ready for tomorrow
@@ -484,7 +484,7 @@ export function renderSchoolsShowcase() {
           </div>
           <div class="schools-strip-item">
             <i class="fa-solid fa-print" style="color: #d97706;" aria-hidden="true"></i>
-            <span><strong>Printables + Teacher Copies</strong> &mdash; clean monochrome sheets paired with model answers and mark schemes.</span>
+            <span><strong>Printables + Verified Archives</strong> &mdash; zero AI art (<a href="/master_rights_register.html" class="schools-inline-link">Rights Register</a>), paired with Teacher Copies and mark schemes.</span>
           </div>
           <div class="schools-strip-item">
             <i class="fa-solid fa-headphones" style="color: #0284c7;" aria-hidden="true"></i>
@@ -649,10 +649,10 @@ export function renderSchoolsShowcase() {
       <section class="schools-footer-card">
         <div class="schools-footer-copy">
           <h2 class="schools-card-title">
-            Tried a sheet with your class? I&rsquo;d genuinely love to hear how it went.
+            Want to pilot a unit with your department this term?
           </h2>
           <p class="schools-card-body">
-            Email <a href="mailto:contact@historystep.co.uk" class="schools-inline-link" style="font-weight: 700;">contact@historystep.co.uk</a> with feedback, department requests, or a quick question &mdash; or download the <a href="${escapeHtml(wholeSchoolOverviewPdf)}" target="_blank" rel="noopener" class="schools-inline-link" style="font-weight: 700;">Whole-School Course List (3p PDF)</a>.
+            All ${totalCourses} courses and printable booklets are open with zero student logins. Email <a href="mailto:contact@historystep.co.uk" class="schools-inline-link" style="font-weight: 700;">contact@historystep.co.uk</a> to run a Spring or Summer pilot unit and share feedback &mdash; or download the <a href="${escapeHtml(wholeSchoolOverviewPdf)}" target="_blank" rel="noopener" class="schools-inline-link" style="font-weight: 700;">Whole-School Course List (3p PDF)</a>. Home educating in the UK? <a href="/home-ed/" class="schools-inline-link" style="font-weight: 700;">View our Home Education guide</a>.
           </p>
         </div>
         <div class="schools-footer-actions">
