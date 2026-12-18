@@ -117,8 +117,12 @@ if (typeof window !== 'undefined') {
           : first && typeof first === 'object' && typeof first.exhibitId === 'string'
             ? first.exhibitId.trim()
             : '';
+      const targetUnitId =
+        first && typeof first === 'object' && typeof first.unitId === 'string'
+          ? first.unitId.trim()
+          : '';
       const mod = await import('./engine/museum_v2.js');
-      return mod.openMuseumV2Exhibit(targetId);
+      return mod.openMuseumV2Exhibit(targetId, targetUnitId ? { unitId: targetUnitId } : undefined);
     }
     const mod = await import('./engine/museum_archive.js');
     return mod.openMuseumExhibitLightbox(...args);

@@ -1195,6 +1195,7 @@ export function updateBreadcrumbs(customTrail = null) {
         viewName === 'guided-reading' ||
         viewName === 'marking' ||
         viewName === 'answers' ||
+        viewName === 'museum' ||
         viewName === 'reader' ||
         viewName === 'textbook-reader')
     ) {
@@ -1241,6 +1242,13 @@ export function updateBreadcrumbs(customTrail = null) {
     else if (viewName === 'marking' || viewName === 'answers') currentSectionLabel = 'Self-Checking Marking Bank';
     else if (viewName === 'masterpiece' || viewName === 'gallery')
       currentSectionLabel = 'Masterpiece Studio';
+    else if (viewName === 'museum')
+      currentSectionLabel =
+        unitId === 'the_shoah'
+          ? 'Archival Witness'
+          : unitId
+            ? 'Museum Gallery'
+            : 'The Material Archive';
     else if (viewName === 'step-into') currentSectionLabel = 'Step Into';
     else if (viewName === 'reader' || viewName === 'textbook-reader')
       currentSectionLabel = 'Dual-Spread Digital Reader';

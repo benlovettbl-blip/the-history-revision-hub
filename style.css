@@ -15124,6 +15124,29 @@ details.archival-drawer[open] > summary .hh-evidential-move-pill {
   min-width: 0;
 }
 
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.cme-source-drawer > summary,
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.archival-drawer > summary {
+  flex-wrap: wrap !important;
+  gap: 8px 10px !important;
+  align-items: flex-start !important;
+}
+
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.cme-source-drawer > summary > div.hh-source-summary-left,
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.archival-drawer > summary > div.hh-source-summary-left {
+  flex: 1 1 210px !important;
+  flex-wrap: wrap !important;
+  min-width: 0 !important;
+  margin-right: 0 !important;
+}
+
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.cme-source-drawer > summary .archival-drawer-title,
+.standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid.is-side-by-side > details.archival-drawer > summary .archival-drawer-title {
+  flex: 1 1 180px !important;
+  min-width: 0 !important;
+  white-space: normal !important;
+  overflow-wrap: break-word;
+}
+
 .hh-paired-sources-grid.is-side-by-side .archival-image {
   max-height: 260px !important;
 }
@@ -15508,13 +15531,131 @@ body.hh-mobile-dark .standard-narrative-container.is-unified-stage-card > detail
 
 :root[data-theme='space'] .standard-narrative-container.is-unified-stage-card > details.cme-source-drawer .drawer-toggle-indicator,
 :root[data-theme='space'] .standard-narrative-container.is-unified-stage-card > details.archival-drawer .drawer-toggle-indicator,
+:root[data-theme='space'] .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer .drawer-toggle-indicator,
+:root[data-theme='space'] .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer .drawer-toggle-indicator,
 body.dark-mode .standard-narrative-container.is-unified-stage-card > details.cme-source-drawer .drawer-toggle-indicator,
 body.dark-mode .standard-narrative-container.is-unified-stage-card > details.archival-drawer .drawer-toggle-indicator,
+body.dark-mode .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer .drawer-toggle-indicator,
+body.dark-mode .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer .drawer-toggle-indicator,
 body.hh-mobile-dark .standard-narrative-container.is-unified-stage-card > details.cme-source-drawer .drawer-toggle-indicator,
-body.hh-mobile-dark .standard-narrative-container.is-unified-stage-card > details.archival-drawer .drawer-toggle-indicator {
+body.hh-mobile-dark .standard-narrative-container.is-unified-stage-card > details.archival-drawer .drawer-toggle-indicator,
+body.hh-mobile-dark .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer .drawer-toggle-indicator,
+body.hh-mobile-dark .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer .drawer-toggle-indicator {
   background: #0f172a !important;
   border-color: #d97706 !important;
   color: #fde68a !important;
+}
+
+:root[data-theme='space'] .standard-narrative-container.is-unified-stage-card .hh-paired-sources-group,
+body.dark-mode .standard-narrative-container.is-unified-stage-card .hh-paired-sources-group,
+body.hh-mobile-dark .standard-narrative-container.is-unified-stage-card .hh-paired-sources-group {
+  background: #0f172a !important;
+  border-top-color: #334155 !important;
+  border-left-color: #d97706 !important;
+}
+
+:root[data-theme='space'] .hh-paired-sources-bar,
+body.dark-mode .hh-paired-sources-bar,
+body.hh-mobile-dark .hh-paired-sources-bar {
+  background: #172033 !important;
+  border-bottom-color: #334155 !important;
+}
+
+:root[data-theme='space'] .hh-paired-bridge-text,
+body.dark-mode .hh-paired-bridge-text,
+body.hh-mobile-dark .hh-paired-bridge-text {
+  color: #e2e8f0 !important;
+}
+
+:root[data-theme='space'] .hh-paired-kicker,
+body.dark-mode .hh-paired-kicker,
+body.hh-mobile-dark .hh-paired-kicker {
+  background: #451a03 !important;
+  color: #fde68a !important;
+  border-color: #d97706 !important;
+}
+
+:root[data-theme='space'] .hh-pair-compare-btn,
+body.dark-mode .hh-pair-compare-btn,
+body.hh-mobile-dark .hh-pair-compare-btn {
+  background: #1e293b !important;
+  color: #fde68a !important;
+  border-color: #d97706 !important;
+}
+
+:root[data-theme='space'] .hh-pair-compare-btn:hover,
+body.dark-mode .hh-pair-compare-btn:hover,
+body.hh-mobile-dark .hh-pair-compare-btn:hover {
+  background: #334155 !important;
+  color: #fef3c7 !important;
+}
+
+:root[data-theme='space'] .hh-pair-compare-btn.is-active,
+:root[data-theme='space'] .hh-pair-compare-btn[aria-pressed='true'],
+body.dark-mode .hh-pair-compare-btn.is-active,
+body.dark-mode .hh-pair-compare-btn[aria-pressed='true'],
+body.hh-mobile-dark .hh-pair-compare-btn.is-active,
+body.hh-mobile-dark .hh-pair-compare-btn[aria-pressed='true'] {
+  background: #d97706 !important;
+  border-color: #f59e0b !important;
+  color: #0f172a !important;
+}
+
+:root[data-theme='space'] .hh-paired-sources-grid.is-side-by-side,
+body.dark-mode .hh-paired-sources-grid.is-side-by-side,
+body.hh-mobile-dark .hh-paired-sources-grid.is-side-by-side {
+  background: #0b1220 !important;
+}
+
+:root[data-theme='space'] .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer,
+:root[data-theme='space'] .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer,
+:root[data-theme='space'] .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer[open],
+:root[data-theme='space'] .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer[open],
+body.dark-mode .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer,
+body.dark-mode .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer,
+body.dark-mode .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer[open],
+body.dark-mode .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer[open],
+body.hh-mobile-dark .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer,
+body.hh-mobile-dark .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer,
+body.hh-mobile-dark .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer[open],
+body.hh-mobile-dark .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer[open] {
+  background: #1e293b !important;
+  border-color: #334155 !important;
+  color: #f8fafc !important;
+}
+
+:root[data-theme='space'] .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer > summary,
+:root[data-theme='space'] .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer > summary,
+body.dark-mode .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer > summary,
+body.dark-mode .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer > summary,
+body.hh-mobile-dark .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer > summary,
+body.hh-mobile-dark .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer > summary {
+  background: #1e293b !important;
+  border-bottom-color: #334155 !important;
+  color: #f8fafc !important;
+}
+
+:root[data-theme='space'] .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer > summary:hover,
+:root[data-theme='space'] .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer > summary:hover,
+:root[data-theme='space'] .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer[open] > summary,
+:root[data-theme='space'] .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer[open] > summary,
+body.dark-mode .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer > summary:hover,
+body.dark-mode .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer > summary:hover,
+body.dark-mode .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer[open] > summary,
+body.dark-mode .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer[open] > summary,
+body.hh-mobile-dark .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer > summary:hover,
+body.hh-mobile-dark .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer > summary:hover,
+body.hh-mobile-dark .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.cme-source-drawer[open] > summary,
+body.hh-mobile-dark .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details.archival-drawer[open] > summary {
+  background: #273549 !important;
+  border-bottom-color: #475569 !important;
+  color: #f8fafc !important;
+}
+
+:root[data-theme='space'] .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details > summary .archival-drawer-title,
+body.dark-mode .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details > summary .archival-drawer-title,
+body.hh-mobile-dark .standard-narrative-container.is-unified-stage-card .hh-paired-sources-grid > details > summary .archival-drawer-title {
+  color: #f8fafc !important;
 }
 
 body.sen-mode .standard-narrative-container.is-unified-stage-card > .unified-stage-header-card {
@@ -19460,10 +19601,76 @@ dialog::backdrop {
   padding: 12px 14px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
   min-width: 225px;
-  color: var(--text-primary, #1e293b);
+  color: var(--text-main, #1e293b);
   max-width: calc(100vw - 24px);
   box-sizing: border-box;
   margin: 0;
+}
+
+:root[data-theme='space'] .header-native-popover[popover],
+body.dark-mode .header-native-popover[popover],
+body.hh-mobile-dark .header-native-popover[popover] {
+  background: #0f172a;
+  border-color: #334155;
+  color: #f8fafc;
+  box-shadow: 0 14px 36px rgba(2, 6, 23, 0.68);
+}
+
+:root[data-theme='space'] .header-native-popover[popover] .hh-da-section,
+body.dark-mode .header-native-popover[popover] .hh-da-section,
+body.hh-mobile-dark .header-native-popover[popover] .hh-da-section {
+  border-bottom-color: #334155;
+}
+
+:root[data-theme='space'] .header-native-popover[popover] .hh-da-section-head,
+:root[data-theme='space'] .header-native-popover[popover] .hh-da-section-title,
+body.dark-mode .header-native-popover[popover] .hh-da-section-head,
+body.dark-mode .header-native-popover[popover] .hh-da-section-title,
+body.hh-mobile-dark .header-native-popover[popover] .hh-da-section-head,
+body.hh-mobile-dark .header-native-popover[popover] .hh-da-section-title {
+  color: #cbd5e1;
+}
+
+:root[data-theme='space'] .header-native-popover[popover] .hh-da-sub-val,
+body.dark-mode .header-native-popover[popover] .hh-da-sub-val,
+body.hh-mobile-dark .header-native-popover[popover] .hh-da-sub-val {
+  color: #93c5fd;
+}
+
+:root[data-theme='space'] .header-native-popover[popover] .hh-da-row-btn,
+:root[data-theme='space'] .header-native-popover[popover] .overlay-option-btn,
+body.dark-mode .header-native-popover[popover] .hh-da-row-btn,
+body.dark-mode .header-native-popover[popover] .overlay-option-btn,
+body.hh-mobile-dark .header-native-popover[popover] .hh-da-row-btn,
+body.hh-mobile-dark .header-native-popover[popover] .overlay-option-btn {
+  background: #1e293b;
+  border: 1px solid #334155;
+  color: #f8fafc;
+}
+
+:root[data-theme='space'] .header-native-popover[popover] .hh-da-row-btn:hover,
+:root[data-theme='space'] .header-native-popover[popover] .overlay-option-btn:hover,
+body.dark-mode .header-native-popover[popover] .hh-da-row-btn:hover,
+body.dark-mode .header-native-popover[popover] .overlay-option-btn:hover,
+body.hh-mobile-dark .header-native-popover[popover] .hh-da-row-btn:hover,
+body.hh-mobile-dark .header-native-popover[popover] .overlay-option-btn:hover {
+  background: #273549;
+  border-color: #60a5fa;
+  color: #ffffff;
+}
+
+:root[data-theme='space'] .header-native-popover[popover] .overlay-option-btn.selected,
+body.dark-mode .header-native-popover[popover] .overlay-option-btn.selected,
+body.hh-mobile-dark .header-native-popover[popover] .overlay-option-btn.selected {
+  background: #1e3a5f;
+  border-color: #60a5fa;
+  color: #ffffff;
+}
+
+:root[data-theme='space'] .header-native-popover[popover] .swatch-none,
+body.dark-mode .header-native-popover[popover] .swatch-none,
+body.hh-mobile-dark .header-native-popover[popover] .swatch-none {
+  color: #0f172a;
 }
 
 #theme-popover.header-native-popover[popover] {

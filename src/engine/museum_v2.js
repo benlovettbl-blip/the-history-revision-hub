@@ -9,7 +9,7 @@
 
 import './museum_v2.css';
 import { getAssetUrl, resolveAudioUrl } from './assets.js';
-import { isKs2ActiveContext, isKs2UnitId } from '../utils/ks2_mode.js';
+import { isKs2ActiveContext, isKs2PortalSession, isKs2UnitId } from '../utils/ks2_mode.js';
 import {
   MUSEUM_V2_ERAS,
   MUSEUM_V2_WINGS,
@@ -37,6 +37,8 @@ const state = {
   tourPauseBetweenBeats: false,
   tourAwaitContinue: false,
   tourTranscriptOpen: false,
+  pendingKs2AllScope: false,
+  activeKs2AllScope: false,
 };
 
 function formatTimeSec(sec) {
@@ -84,9 +86,25 @@ function isStaffModeDomActive() {
   return typeof document !== 'undefined' && Boolean(document.body?.classList?.contains('staff-mode-active'));
 }
 
+function isUnitLockedMode() {
+  if (typeof window === 'undefined') return false;
+  try {
+    const params = new URLSearchParams(window.location.search);
+    return (
+      params.get('locked') === 'true' ||
+      params.get('mode') === 'pupil' ||
+      params.get('safeguard') === 'true'
+    );
+  } catch (_) {
+    return false;
+  }
+}
+
 function isKs2Scope(explicitUnitId = '') {
+  if (isKs2PortalSession()) return true;
   if (isStaffModeDomActive()) return false;
   const clean = String(explicitUnitId || '').trim();
+  if ((!clean || clean === 'ALL') && state.activeKs2AllScope) return true;
   return Boolean((clean && clean !== 'ALL' && isKs2UnitId(clean)) || isKs2ActiveContext(clean));
 }
 
@@ -721,11 +739,30 @@ function renderLightboxContent(ex) {
   });
 }
 
-export function openMuseumV2Exhibit(exhibitId) {
+export function openMuseumV2Exhibit(exhibitId, options = {}) {
   stopTourAudio();
+  const explicitUnit = String(options?.unitId || '').trim();
+  if (explicitUnit) {
+    state.unitScope = explicitUnit;
+    state.wing = 'all';
+    state.era = 'all';
+    state.keyStage = 'all';
+    state.pilotOnly = false;
+    state.activeKs2AllScope = false;
+  }
   const ks2Only = isKs2Scope(state.unitScope === 'ALL' ? '' : state.unitScope);
   const ex = getMuseumV2ExhibitById(exhibitId, { ks2Only });
   if (!ex) return;
+  if (
+    (!explicitUnit && !document.getElementById('hh-museum-v2-root') && ex.unitId) ||
+    (state.unitScope !== 'ALL' && ex.unitId && ex.unitId !== state.unitScope)
+  ) {
+    state.unitScope = ex.unitId;
+    state.wing = 'all';
+    state.era = 'all';
+    state.keyStage = 'all';
+    state.pilotOnly = false;
+  }
   const dlg = ensureLightboxDialog();
   if (!dlg) return;
 
@@ -759,7 +796,7 @@ async function renderStageBody() {
       state.era = 'all';
       state.keyStage = 'all';
       state.pilotOnly = false;
-      renderMuseumV2View(state.unitScope);
+      renderMuseumV2View(state.unitScope, { preserveKs2AllScope: true });
     });
     return;
   }
@@ -833,12 +870,23 @@ async function renderStageBody() {
   });
 }
 
-export function renderMuseumV2View(unitId = 'ALL') {
+export function renderMuseumV2View(unitId = 'ALL', options = {}) {
   if (typeof document === 'undefined') return;
   const mainContent = document.getElementById('main-content');
   if (!mainContent) return;
 
   let cleanUnit = String(unitId || 'ALL').trim() || 'ALL';
+  if (cleanUnit === 'ALL') {
+    if (state.pendingKs2AllScope) {
+      state.activeKs2AllScope = true;
+      state.pendingKs2AllScope = false;
+    } else if (!options?.preserveKs2AllScope) {
+      state.activeKs2AllScope = false;
+    }
+  } else {
+    state.pendingKs2AllScope = false;
+    state.activeKs2AllScope = false;
+  }
   const ks2Only = isKs2Scope(cleanUnit === 'ALL' ? '' : cleanUnit);
   if (ks2Only && cleanUnit !== 'ALL' && !isKs2UnitId(cleanUnit)) {
     cleanUnit = 'ALL';
@@ -850,6 +898,7 @@ export function renderMuseumV2View(unitId = 'ALL') {
   const unitCol = state.unitScope !== 'ALL' ? getMuseumV2UnitMeta(state.unitScope) : null;
   const scopedUnits = getAllMuseumV2UnitIds({ ks2Only });
   const isShoahUnit = state.unitScope === 'the_shoah';
+  const unitLocked = isUnitLockedMode();
 
   const pageHeading = unitCol
     ? isShoahUnit
@@ -859,10 +908,14 @@ export function renderMuseumV2View(unitId = 'ALL') {
   const pageSubtitle = unitCol
     ? isShoahUnit
       ? `${unitCol.keyStage} · ${unitCol.era} · Six primary archival witnesses documenting pre-war life, persecution, resistance, and rescue.`
-      : ks2Only
-        ? `${unitCol.keyStage} · ${unitCol.era} · Inspect all ${unitCol.exhibits.length} objects in this topic, or explore all ${scopedUnits.length} Key Stage 2 museums.`
-        : `${unitCol.keyStage} · ${unitCol.era} · Inspect all ${unitCol.exhibits.length} objects in this unit, or step out into the full cross-century museum.`
-    : 'Museum objects and primary documentary plates—calm close-looking, tailored object stories, and direct links to every lesson.';
+      : unitLocked
+        ? `${unitCol.keyStage} · ${unitCol.era} · Inspect all ${unitCol.exhibits.length} objects in this topic.`
+        : ks2Only
+          ? `${unitCol.keyStage} · ${unitCol.era} · Inspect all ${unitCol.exhibits.length} objects in this topic, or explore all ${scopedUnits.length} Key Stage 2 museums.`
+          : `${unitCol.keyStage} · ${unitCol.era} · Inspect all ${unitCol.exhibits.length} objects in this unit, or step out into the full cross-century museum.`
+    : ks2Only
+      ? `Key Stage 2 Museum Objects across all ${scopedUnits.length} Primary topics—calm close-looking, object stories, and direct links to every lesson.`
+      : 'Museum objects and primary documentary plates—calm close-looking, tailored object stories, and direct links to every lesson.';
 
   mainContent.innerHTML = `
     <section class="mv2-page" id="hh-museum-v2-root" aria-label="The Material Archive">
@@ -876,7 +929,7 @@ export function renderMuseumV2View(unitId = 'ALL') {
 
           <div class="mv2-topbar-right">
             ${
-              unitCol
+              unitCol && !unitLocked
                 ? `<button type="button" class="mv2-btn-gold" id="mv2-btn-all-units">${ks2Only ? 'Explore All KS2 Museums &rarr;' : 'Explore Full Museum (All Units) &rarr;'}</button>`
                 : ''
             }
@@ -939,6 +992,7 @@ export function renderMuseumV2View(unitId = 'ALL') {
   `;
 
   document.getElementById('mv2-btn-all-units')?.addEventListener('click', () => {
+    state.pendingKs2AllScope = Boolean(ks2Only);
     if (typeof window.switchView === 'function') {
       window.switchView('museum', 'ALL');
     } else {
@@ -978,6 +1032,9 @@ export function renderMuseumV2View(unitId = 'ALL') {
 
   document.getElementById('mv2-unit-select')?.addEventListener('change', (e) => {
     const nextUnit = e.target.value;
+    if (nextUnit === 'ALL' && ks2Only) {
+      state.pendingKs2AllScope = true;
+    }
     if (typeof window.switchView === 'function') {
       window.switchView('museum', nextUnit);
     } else {
@@ -991,6 +1048,6 @@ export function renderMuseumV2View(unitId = 'ALL') {
 export function setMuseumV2ViewMode(mode) {
   if (['galleries', 'timeline'].includes(mode)) {
     state.view = mode;
-    renderMuseumV2View(state.unitScope);
+    renderMuseumV2View(state.unitScope, { preserveKs2AllScope: true });
   }
 }

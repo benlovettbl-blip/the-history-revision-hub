@@ -44,17 +44,18 @@ export function getCurrentActiveUnitId() {
   if (typeof window === 'undefined') return '';
   try {
     const params = new URLSearchParams(window.location.search);
-    const fromUrl = params.get('unit');
-    if (fromUrl) return fromUrl;
+    const fromUrl = String(params.get('unit') || '').trim();
+    if (fromUrl && fromUrl.toLowerCase() !== 'all') return fromUrl;
   } catch (_) {}
-  return (
+  const fallback = String(
     window.currentUnitId ||
-    window.state?.selectedUnitId ||
-    window.state?.currentUnitId ||
-    window.appStore?.state?.currentUnitId ||
-    window.appStore?.state?.selectedUnitId ||
-    ''
-  );
+      window.state?.selectedUnitId ||
+      window.state?.currentUnitId ||
+      window.appStore?.state?.currentUnitId ||
+      window.appStore?.state?.selectedUnitId ||
+      '',
+  ).trim();
+  return fallback.toLowerCase() === 'all' ? '' : fallback;
 }
 
 /**

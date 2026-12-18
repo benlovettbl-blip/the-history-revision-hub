@@ -1541,6 +1541,16 @@ export default defineConfig({
               priority: 98.5,
             },
             {
+              name: 'museum-v2-audio-tours',
+              test: /src[\\/]data[\\/]museum_v2[\\/]audio_close_looks\.js/,
+              priority: 98.4,
+            },
+            {
+              name: 'museum-v2-units-data',
+              test: /src[\\/]data[\\/]museum_v2[\\/]units[\\/]/,
+              priority: 98.3,
+            },
+            {
               name: 'core-boot-utils',
               test: /(?:src[\\/](?:state|storage|extension_registry)|src[\\/]utils[\\/]ks2_mode|src[\\/]engine[\\/](?:store|staff_auth|ios_audio_unlock|source_tour_engine|events|school_config|yield_helper))\.js/,
               priority: 98,

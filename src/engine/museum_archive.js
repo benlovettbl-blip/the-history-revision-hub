@@ -526,12 +526,58 @@ export function renderLessonMuseumFieldFindHTML(unitId, lessonIndex) {
   if (isKs2MuseumScopeActive(unitId) && !isKs2UnitId(unitId)) return '';
 
   const prog = getUnitCabinetProgress(unitId);
-  const museumState = loadUnitMuseumState();
-  const isCurated = prog.unlockedSet.has(ex.id);
-  const isExamined = (museumState.inspectedIds || []).includes(ex.id);
   const imgUrl = escapeHtml(resolveExhibitImgUrl(ex.image));
   const safeId = escapeHtml(ex.id).replace(/'/g, "\\'");
   const safeUnit = escapeHtml(unitId).replace(/'/g, "\\'");
+  const isV1Mode =
+    typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('museum') === 'v1';
+
+  if (!isV1Mode) {
+    const archiveShort = String(ex.archive || '').split('(')[0].split(',')[0].trim();
+    const metaPill = archiveShort || 'Material Archive';
+    const eyebrowDate = ex.date ? ` &bull; ${escapeHtml(ex.date)}` : '';
+
+    return `
+      <div
+        class="hh-lesson-fieldfind-slot no-print is-examined"
+        data-museum-unit="${escapeHtml(unitId)}"
+        data-museum-lesson-index="${Number(lessonIndex)}"
+      >
+        <div class="hh-lesson-fieldfind-left">
+          <div class="hh-lesson-fieldfind-thumb">
+            <img src="${imgUrl}" alt="${escapeHtml(ex.name)}" decoding="async" />
+          </div>
+          <div class="hh-lesson-fieldfind-copy">
+            <div class="hh-lesson-fieldfind-eyebrow">
+              <span>🏛️ From the Museum${eyebrowDate}</span>
+              <span class="hh-lesson-fieldfind-status is-examined">${escapeHtml(metaPill)}</span>
+            </div>
+            <div class="hh-lesson-fieldfind-title">${escapeHtml(ex.name)}</div>
+          </div>
+        </div>
+        <div class="hh-lesson-fieldfind-actions">
+          <button
+            type="button"
+            class="hh-museum-action-pill"
+            onclick="window.hhOpenMuseumExhibit && window.hhOpenMuseumExhibit({ exhibitId: '${safeId}', unitId: '${safeUnit}' });"
+          >
+            Inspect Object &rarr;
+          </button>
+          <button
+            type="button"
+            class="hh-museum-action-pill secondary"
+            onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: '${safeUnit}' });"
+          >
+            Unit Museum (${prog.total} Objects)
+          </button>
+        </div>
+      </div>
+    `;
+  }
+
+  const museumState = loadUnitMuseumState();
+  const isCurated = prog.unlockedSet.has(ex.id);
+  const isExamined = (museumState.inspectedIds || []).includes(ex.id);
   const showRealName = isExamined || isCurated;
   const displayTitle = showRealName
     ? ex.name
