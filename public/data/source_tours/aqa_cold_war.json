@@ -394,7 +394,7 @@
       "audioHash": "51954e7b83b1"
     },
     "aqacw_l01_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:27)",
       "matchSourceIds": [
@@ -577,7 +577,7 @@
       "audioHash": "af81f258557b"
     },
     "aqacw_l02_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:28)",
       "matchSourceIds": [
@@ -708,11 +708,12 @@
       "audioHash": "4c23ac2d257d"
     },
     "aqacw_l03_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:24)",
       "matchSourceIds": [
-        "aqa_cold_war_lesson_3_cameo"
+        "aqa_cold_war_lesson_3_cameo",
+        "aqa_cold_war_lesson_3_plate_3"
       ],
       "title": "Marshall Plan Recovery Billboard in West Germany (1953)",
       "eyebrow": "KEY DETAIL • EUROPEAN RECOVERY PROGRAM, 1948–1953",
@@ -741,7 +742,10 @@
         }
       ],
       "targetStage": 5,
-      "audioHash": "3bf10cf4ad35"
+      "audioHash": "3bf10cf4ad35",
+      "matchImageSubstrings": [
+        "l03_b3_marshall_plan_aid_1948.jpg"
+      ]
     },
     "aqacw_l03_src_a": {
       "mode": "source_tour",
@@ -839,7 +843,7 @@
       "audioHash": "1fc2402d86f3"
     },
     "aqacw_l04_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:24)",
       "matchSourceIds": [
@@ -970,7 +974,7 @@
       "audioHash": "5d63291c0d39"
     },
     "aqacw_l05_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:22)",
       "matchSourceIds": [
@@ -1101,7 +1105,7 @@
       "audioHash": "5240d74fa1d3"
     },
     "aqacw_l06_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:26)",
       "matchSourceIds": [
@@ -1232,7 +1236,7 @@
       "audioHash": "1ecdb445d27b"
     },
     "aqacw_l07_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:24)",
       "matchSourceIds": [
@@ -1414,7 +1418,7 @@
       "audioHash": "a902a75e4574"
     },
     "aqacw_l08_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:25)",
       "matchSourceIds": [
@@ -1597,7 +1601,7 @@
       "audioHash": "922f26950d7b"
     },
     "aqacw_l09_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:25)",
       "matchSourceIds": [
@@ -1728,7 +1732,7 @@
       "audioHash": "e86033f64c8d"
     },
     "aqacw_l10_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:30)",
       "matchSourceIds": [
@@ -1860,7 +1864,7 @@
       "audioHash": "45852138f8ae"
     },
     "aqacw_l11_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:27)",
       "matchSourceIds": [
@@ -1993,7 +1997,7 @@
       "audioHash": "769f4f816409"
     },
     "aqacw_l12_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:27)",
       "matchSourceIds": [

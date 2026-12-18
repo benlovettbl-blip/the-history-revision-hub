@@ -281,7 +281,7 @@
       "audioHash": "6925e5e89528"
     },
     "baghdad_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Coin Clue (0:31)",
       "matchSourceIds": [
@@ -516,7 +516,7 @@
       "audioHash": "72151f6c8179"
     },
     "baghdad_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Maths Clue (0:27)",
       "matchSourceIds": [
@@ -656,11 +656,12 @@
       "audioHash": "f2ee57dee167"
     },
     "baghdad_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Dirham Clue (0:30)",
       "matchSourceIds": [
-        "ks2_early_islamic_baghdad_lesson_4_cameo"
+        "ks2_early_islamic_baghdad_lesson_4_cameo",
+        "ks2_early_islamic_baghdad_l4_src_c"
       ],
       "title": "Abbasid Silver Dirham Trade Coin (9th Century AD)",
       "eyebrow": "OBJECT DETECTIVE CLUE • SILK & VIKING ROUTES",
@@ -698,7 +699,10 @@
         }
       ],
       "targetStage": 3,
-      "audioHash": "11639202c90e"
+      "audioHash": "11639202c90e",
+      "matchImageSubstrings": [
+        "abbasid_silver_dirham_coin.jpg"
+      ]
     },
     "baghdad_l4_src": {
       "mode": "source_tour",
@@ -796,11 +800,12 @@
       "audioHash": "4b937ace73a6"
     },
     "baghdad_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Lamp Clue (0:26)",
       "matchSourceIds": [
-        "ks2_early_islamic_baghdad_lesson_5_cameo"
+        "ks2_early_islamic_baghdad_lesson_5_cameo",
+        "ks2_early_islamic_baghdad_lesson_5_plate_3"
       ],
       "title": "Gilded and Enamelled Islamic Glass Mosque Lamp",
       "eyebrow": "OBJECT DETECTIVE CLUE • MASTER GLASSMAKING",
@@ -838,7 +843,10 @@
         }
       ],
       "targetStage": 3,
-      "audioHash": "8da35ec0bc6e"
+      "audioHash": "8da35ec0bc6e",
+      "matchImageSubstrings": [
+        "gilded_enameled_mosque_lamp_met.jpg"
+      ]
     },
     "baghdad_l5_src": {
       "mode": "source_tour",

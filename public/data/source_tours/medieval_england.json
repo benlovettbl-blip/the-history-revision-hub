@@ -432,7 +432,7 @@
       "audioHash": "e1100907d198"
     },
     "med_l2_william_brothers_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "ctaLabel": "William & His Half-Brothers (0:31)",
       "matchImageSubstrings": [
         "med7_l2_cameo_william_conqueror_bayeux.jpg"
@@ -528,7 +528,7 @@
       "audioHash": "478f5caa6193"
     },
     "med_l3_becket_glass_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "ctaLabel": "Becket in Stained Glass (0:38)",
       "matchImageSubstrings": [
         "med7_l3_cameo_thomas_becket_stained_glass.jpg"
@@ -624,7 +624,7 @@
       "audioHash": "162ce8c5a9ac"
     },
     "med_l4_king_john_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "ctaLabel": "How We Know John’s Face (0:36)",
       "matchImageSubstrings": [
         "med7_l4_cameo_king_john_portrait.jpg"
@@ -720,7 +720,7 @@
       "audioHash": "e3419b1ad822"
     },
     "med_l5_richard_ii_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "ctaLabel": "The Boy King in Gold Leaf (0:37)",
       "matchImageSubstrings": [
         "med7_l5_cameo_king_richard_ii_westminster_portrait.jpg"
@@ -768,7 +768,7 @@
       "audioHash": "1bdfdb88f79e"
     },
     "bayeux_scene30_coronation": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "ctaLabel": "Harold’s Coronation (0:37)",
       "matchImageSubstrings": [
         "med7_l1_cameo_harold_coronation_bayeux.jpg"

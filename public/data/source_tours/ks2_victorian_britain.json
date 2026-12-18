@@ -290,7 +290,7 @@
       "audioHash": "91f35a5b6a2b"
     },
     "vb_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Victoria’s Clue (0:32)",
       "matchSourceIds": [
@@ -430,7 +430,7 @@
       "audioHash": "691c4be07470"
     },
     "vb_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Brunel’s Clue (0:27)",
       "matchSourceIds": [
@@ -570,7 +570,7 @@
       "audioHash": "47464b336aa4"
     },
     "vb_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Shaftesbury’s Clue (0:29)",
       "matchSourceIds": [
@@ -710,7 +710,7 @@
       "audioHash": "9ae4fe081f2e"
     },
     "vb_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Barnardo’s Clue (0:27)",
       "matchSourceIds": [
@@ -850,7 +850,7 @@
       "audioHash": "d4dc3b3b1db9"
     },
     "vb_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Seacole’s Clue (0:29)",
       "matchSourceIds": [
@@ -990,7 +990,7 @@
       "audioHash": "a03f2551f832"
     },
     "vb_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Ada’s Clue (0:31)",
       "matchSourceIds": [

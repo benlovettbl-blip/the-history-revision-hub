@@ -418,7 +418,7 @@
       "audioHash": "646347d98e66"
     },
     "ocr_alex_l1_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Medallion Clue (0:37)",
       "matchSourceIds": [
@@ -508,7 +508,7 @@
       "audioHash": "01bb78e3511a"
     },
     "ocr_alex_l1_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Coin Clue (0:34)",
       "matchSourceIds": [
@@ -598,7 +598,7 @@
       "audioHash": "0d7d25a5c263"
     },
     "ocr_alex_l1_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Coin Clue (0:34)",
       "matchSourceIds": [
@@ -688,7 +688,7 @@
       "audioHash": "1b9ee12f51c1"
     },
     "ocr_alex_l2_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Inscription Clue (0:29)",
       "matchSourceIds": [
@@ -704,7 +704,7 @@
         {
           "id": "b1",
           "label": "1. Chiselled in Lifetime",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 2.05,
           "originX": 50,
           "originY": 32,
@@ -750,7 +750,7 @@
         {
           "id": "b1",
           "label": "1. Eight Hundred Metres Offshore",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.45,
           "originX": 50,
           "originY": 46,
@@ -778,7 +778,7 @@
       "audioHash": "e88277a83711"
     },
     "ocr_alex_l2_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Bronze Clue (0:38)",
       "matchSourceIds": [
@@ -840,7 +840,7 @@
         {
           "id": "b1",
           "label": "1. Heartlands Thrown Open",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.4,
           "originX": 50,
           "originY": 50,
@@ -849,7 +849,7 @@
         {
           "id": "b2",
           "label": "2. Excavated Palace Terrace",
-          "startSec": 14.0,
+          "startSec": 14,
           "scale": 2,
           "originX": 46,
           "originY": 80,
@@ -868,7 +868,7 @@
       "audioHash": "feb83f6509db"
     },
     "ocr_alex_l2_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:42)",
       "matchSourceIds": [
@@ -958,7 +958,7 @@
       "audioHash": "efb72e72571c"
     },
     "ocr_alex_l3_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Artefact Clue (0:42)",
       "matchSourceIds": [
@@ -1015,12 +1015,12 @@
       "image": "/images/ocr_ancient/alex_ai_khanoum_bactria.jpg",
       "audio": "/audio/source_tours/ocr_alex_l3_2_banner.mp3",
       "credit": "Hellenistic Limestone Relief of a Youth in Chlamys, Ai Khanoum (Afghanistan) • Wikimedia Commons (CC BY-SA 4.0)",
-      "durationSec": 40.0,
+      "durationSec": 40,
       "beats": [
         {
           "id": "b1",
           "label": "1. Edge of the Known World",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.45,
           "originX": 50,
           "originY": 48,
@@ -1048,7 +1048,7 @@
       "audioHash": "489f8943ede7"
     },
     "ocr_alex_l3_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Bust Clue (0:40)",
       "matchSourceIds": [
@@ -1110,7 +1110,7 @@
         {
           "id": "b1",
           "label": "1. Citadel of Maracanda",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.4,
           "originX": 50,
           "originY": 46,
@@ -1128,7 +1128,7 @@
         {
           "id": "b3",
           "label": "3. Reinventing the Army",
-          "startSec": 25.0,
+          "startSec": 25,
           "scale": 1.85,
           "originX": 74,
           "originY": 46,
@@ -1138,7 +1138,7 @@
       "audioHash": "d00e4525054e"
     },
     "ocr_alex_l3_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Coin Clue (0:40)",
       "matchSourceIds": [
@@ -1228,7 +1228,7 @@
       "audioHash": "da3eb13476fb"
     },
     "ocr_alex_l4_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Terracotta Clue (0:40)",
       "matchSourceIds": [
@@ -1318,7 +1318,7 @@
       "audioHash": "fec63d7db1e9"
     },
     "ocr_alex_l4_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:41)",
       "matchSourceIds": [
@@ -1408,7 +1408,7 @@
       "audioHash": "4cfcc7c97201"
     },
     "ocr_alex_l4_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Relief Clue (0:31)",
       "matchSourceIds": [
@@ -1424,7 +1424,7 @@
         {
           "id": "b1",
           "label": "1. Rounded Median Cap",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 2.25,
           "originX": 81,
           "originY": 26,
@@ -1433,7 +1433,7 @@
         {
           "id": "b2",
           "label": "2. Hand Raised to the Lips",
-          "startSec": 9.0,
+          "startSec": 9,
           "scale": 2.25,
           "originX": 76,
           "originY": 46,

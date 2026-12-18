@@ -388,7 +388,7 @@
       "audioHash": "b2f1e4050563"
     },
     "fbe_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "matchSourceIds": [
         "first_british_empire_lesson_1_cameo"
@@ -528,10 +528,11 @@
       "audioHash": "0011aa72802e"
     },
     "fbe_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "first_british_empire_lesson_2_cameo"
+        "first_british_empire_lesson_2_cameo",
+        "first_british_empire_lesson_2_plate_5"
       ],
       "title": "Granville Sharp — The Clerk Who Taught Himself English Law",
       "eyebrow": "HIDDEN CLUE IN THE PORTRAIT • 18TH CENTURY",
@@ -569,7 +570,10 @@
         }
       ],
       "targetStage": 5,
-      "audioHash": "12e04317290a"
+      "audioHash": "12e04317290a",
+      "matchImageSubstrings": [
+        "fbe_l2_cameo_granville_sharp_portrait.jpg"
+      ]
     },
     "fbe_l2_src": {
       "mode": "source_tour",
@@ -669,7 +673,7 @@
       "audioHash": "ab51f1d4ef29"
     },
     "fbe_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "matchSourceIds": [
         "first_british_empire_lesson_3_cameo"
@@ -808,7 +812,7 @@
       "audioHash": "7a5e44a4c9e7"
     },
     "fbe_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "matchSourceIds": [
         "first_british_empire_lesson_4_cameo"
@@ -947,7 +951,7 @@
       "audioHash": "ba144771c22b"
     },
     "fbe_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "matchSourceIds": [
         "first_british_empire_lesson_5_cameo"
@@ -1086,7 +1090,7 @@
       "audioHash": "879c8daf0df5"
     },
     "fbe_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "matchSourceIds": [
         "first_british_empire_lesson_6_cameo"
@@ -1227,7 +1231,7 @@
       "audioHash": "463b17644db8"
     },
     "fbe_l7_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "matchSourceIds": [
         "first_british_empire_lesson_7_cameo"

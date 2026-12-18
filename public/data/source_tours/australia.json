@@ -379,7 +379,7 @@
       "audioHash": "54734b81bcfc"
     },
     "aus_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "matchSourceIds": [
         "australia_lesson_1_cameo"
@@ -517,7 +517,7 @@
       "audioHash": "5a763be063e9"
     },
     "aus_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "matchSourceIds": [
         "australia_lesson_2_cameo"
@@ -656,7 +656,7 @@
       "audioHash": "376a184e8f4e"
     },
     "aus_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "matchSourceIds": [
         "australia_lesson_3_cameo"
@@ -795,7 +795,7 @@
       "audioHash": "a1b639f5c311"
     },
     "aus_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:37)",
@@ -937,7 +937,7 @@
       "audioHash": "eb811f6dba06"
     },
     "aus_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "matchSourceIds": [
         "australia_lesson_5_cameo"

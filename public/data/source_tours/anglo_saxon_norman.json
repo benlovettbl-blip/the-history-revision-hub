@@ -1480,7 +1480,7 @@
       "audioHash": "80bdc1ad498c"
     },
     "asn_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Brooch Clue (0:43)",
       "matchSourceIds": [
@@ -1525,7 +1525,7 @@
       "audioHash": "7dd97c819fd4"
     },
     "asn_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Weapon Clue (0:38)",
       "matchSourceIds": [
@@ -1570,7 +1570,7 @@
       "audioHash": "4d16668cc6af"
     },
     "asn_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:33)",
       "matchSourceIds": [
@@ -1615,7 +1615,7 @@
       "audioHash": "1e6661b644eb"
     },
     "asn_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Helmet Clue (0:38)",
       "matchSourceIds": [
@@ -1660,7 +1660,7 @@
       "audioHash": "024dce28f98a"
     },
     "asn_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Tapestry Clue (0:36)",
       "matchSourceIds": [
@@ -1705,7 +1705,7 @@
       "audioHash": "c5b368bbd73a"
     },
     "asn_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Ivory Clue (0:33)",
       "matchSourceIds": [
@@ -1750,7 +1750,7 @@
       "audioHash": "23058f804204"
     },
     "asn_l7_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Fortress Clue (0:43)",
       "matchSourceIds": [
@@ -1795,7 +1795,7 @@
       "audioHash": "be658e230b81"
     },
     "asn_l8_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Tapestry Clue (0:40)",
       "matchSourceIds": [
@@ -1840,7 +1840,7 @@
       "audioHash": "11b080797aef"
     },
     "asn_l9_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Manuscript Clue (0:44)",
       "matchSourceIds": [
@@ -1885,7 +1885,7 @@
       "audioHash": "e7ec586c18e5"
     },
     "asn_l10_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Bronze Clue (0:46)",
       "matchSourceIds": [
@@ -1930,7 +1930,7 @@
       "audioHash": "0939570af5e1"
     },
     "asn_l11_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Forest Clue (0:43)",
       "matchSourceIds": [
@@ -1975,7 +1975,7 @@
       "audioHash": "2e94114e9635"
     },
     "asn_l12_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Manuscript Clue (0:33)",
       "matchSourceIds": [

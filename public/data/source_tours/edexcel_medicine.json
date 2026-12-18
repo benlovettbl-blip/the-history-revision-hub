@@ -47,7 +47,7 @@
       ]
     },
     "med_l1_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Bacon’s Clue (0:37)",
       "matchSourceIds": [
@@ -183,7 +183,7 @@
       ]
     },
     "med_l1_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Avicenna’s Clue (0:37)",
       "matchSourceIds": [
@@ -319,7 +319,7 @@
       ]
     },
     "med_l1_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Dioscorides’ Clue (0:37)",
       "matchSourceIds": [
@@ -455,7 +455,7 @@
       ]
     },
     "med_l1_4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Physician’s Clue (0:37)",
       "matchSourceIds": [
@@ -591,7 +591,7 @@
       ]
     },
     "med_l1_5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Edward III’s Clue (0:39)",
       "matchSourceIds": [
@@ -727,7 +727,7 @@
       ]
     },
     "med_l2_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Boyle’s Clue (0:38)",
       "matchSourceIds": [
@@ -863,7 +863,7 @@
       ]
     },
     "med_l2_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Locke’s Clue (0:38)",
       "matchSourceIds": [
@@ -999,7 +999,7 @@
       ]
     },
     "med_l2_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Charles V’s Clue (0:35)",
       "matchSourceIds": [
@@ -1135,7 +1135,7 @@
       ]
     },
     "med_l2_4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Fabricius’s Clue (0:37)",
       "matchSourceIds": [
@@ -1271,7 +1271,7 @@
       ]
     },
     "med_l2_5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Pepys’s Clue (0:34)",
       "matchSourceIds": [
@@ -1407,7 +1407,7 @@
       ]
     },
     "med_l3_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Pasteur’s Clue (0:39)",
       "matchSourceIds": [
@@ -1543,7 +1543,7 @@
       ]
     },
     "med_l3_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Jenner’s Clue (0:35)",
       "matchSourceIds": [
@@ -1679,7 +1679,7 @@
       ]
     },
     "med_l3_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Nightingale’s Clue (0:36)",
       "matchSourceIds": [
@@ -1815,7 +1815,7 @@
       ]
     },
     "med_l3_4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Lister’s Clue (0:40)",
       "matchSourceIds": [
@@ -1951,7 +1951,7 @@
       ]
     },
     "med_l3_5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Snow’s Clue (0:40)",
       "matchSourceIds": [
@@ -2087,7 +2087,7 @@
       ]
     },
     "med_l4_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Crick’s Clue (0:35)",
       "matchSourceIds": [
@@ -2223,7 +2223,7 @@
       ]
     },
     "med_l4_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Röntgen’s Clue (0:36)",
       "matchSourceIds": [
@@ -2359,7 +2359,7 @@
       ]
     },
     "med_l4_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Beveridge’s Clue (0:36)",
       "matchSourceIds": [
@@ -2495,7 +2495,7 @@
       ]
     },
     "med_l4_4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Florey’s Clue (0:43)",
       "matchSourceIds": [
@@ -2631,7 +2631,7 @@
       ]
     },
     "med_l4_5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Doll’s Clue (0:37)",
       "matchSourceIds": [
@@ -2767,7 +2767,7 @@
       ]
     },
     "med_l5_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Ypres Clue (0:36)",
       "matchSourceIds": [
@@ -2906,7 +2906,7 @@
       ]
     },
     "med_l5_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Chavasse’s Clue (0:37)",
       "matchSourceIds": [
@@ -3042,7 +3042,7 @@
       ]
     },
     "med_l5_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Harrison’s Clue (0:39)",
       "matchSourceIds": [
@@ -3183,7 +3183,7 @@
       ]
     },
     "med_l5_4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "FANY Clue (0:38)",
       "matchSourceIds": [
@@ -3323,7 +3323,7 @@
       ]
     },
     "med_l5_5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Thomas’s Clue (0:36)",
       "matchSourceIds": [
@@ -3459,7 +3459,7 @@
       ]
     },
     "med_l5_6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Gillies’s Clue (0:39)",
       "matchSourceIds": [

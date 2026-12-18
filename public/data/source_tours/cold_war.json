@@ -389,7 +389,7 @@
       "audioHash": "b7af18425cac"
     },
     "cw_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Stalin’s Clue (0:39)",
       "matchSourceIds": [
@@ -528,7 +528,7 @@
       "audioHash": "164a5886b4c7"
     },
     "cw_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Truman’s Clue (0:35)",
       "matchSourceIds": [
@@ -667,7 +667,7 @@
       "audioHash": "cd7713e3ef1e"
     },
     "cw_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Fulton Clue (0:40)",
       "matchSourceIds": [
@@ -806,7 +806,7 @@
       "audioHash": "99f272ecb21a"
     },
     "cw_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Kennedy’s Clue (0:36)",
       "matchSourceIds": [
@@ -945,7 +945,7 @@
       "audioHash": "2769d2fe38b2"
     },
     "cw_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Ho’s Clue (0:37)",
       "matchSourceIds": [
@@ -1084,7 +1084,7 @@
       "audioHash": "45cb1fab3c3f"
     },
     "cw_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Gorbachev’s Clue (0:40)",
       "matchSourceIds": [
@@ -1223,7 +1223,7 @@
       "audioHash": "82ee6679d941"
     },
     "cw_l7_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Gagarin’s Clue (0:39)",
       "matchSourceIds": [

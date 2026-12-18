@@ -369,7 +369,7 @@
       "audioHash": "94d09ceb29ad"
     },
     "eee_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "The Darnley Portrait (0:34)",
       "matchSourceIds": [
@@ -508,7 +508,7 @@
       "audioHash": "175f2b9dd61f"
     },
     "eee_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "The Pelican Jewel (0:33)",
       "matchSourceIds": [
@@ -647,7 +647,7 @@
       "audioHash": "cbc2bda038d0"
     },
     "eee_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Pope Pius IV (0:36)",
       "matchSourceIds": [
@@ -786,7 +786,7 @@
       "audioHash": "5fa0684670f7"
     },
     "eee_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Mary Stuart’s Claim (0:32)",
       "matchSourceIds": [
@@ -925,7 +925,7 @@
       "audioHash": "39adc37183c3"
     },
     "eee_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Regnans in Excelsis (0:38)",
       "matchSourceIds": [
@@ -1064,7 +1064,7 @@
       "audioHash": "240b5dbcb733"
     },
     "eee_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "The Sieve Portrait (0:31)",
       "matchSourceIds": [
@@ -1203,7 +1203,7 @@
       "audioHash": "a04edfe6e8a2"
     },
     "eee_l7_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Lord High Admiral (0:32)",
       "matchSourceIds": [
@@ -1342,7 +1342,7 @@
       "audioHash": "f0cf6bb5d1ba"
     },
     "eee_l8_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Frobisher’s Pistol (0:32)",
       "matchSourceIds": [
@@ -1481,7 +1481,7 @@
       "audioHash": "a9422cfc6e1b"
     },
     "eee_l9_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Bess of Hardwick (0:35)",
       "matchSourceIds": [
@@ -1620,7 +1620,7 @@
       "audioHash": "8837848e5a79"
     },
     "eee_l10_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Silver Shilling (0:34)",
       "matchSourceIds": [
@@ -1759,7 +1759,7 @@
       "audioHash": "d25171a5d90c"
     },
     "eee_l11_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Drake’s Royal Jewel (0:36)",
       "matchSourceIds": [
@@ -1898,7 +1898,7 @@
       "audioHash": "908fc44a9c1f"
     },
     "eee_l12_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Raleigh’s Patent (0:35)",
       "matchSourceIds": [

@@ -366,7 +366,7 @@
       "audioHash": "4c35c0ebe780"
     },
     "ks2_greece_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Clue (0:25)",
       "matchSourceIds": [
@@ -601,7 +601,7 @@
       "audioHash": "30a5c282cfe9"
     },
     "ks2_greece_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Clue (0:28)",
       "matchSourceIds": [
@@ -741,7 +741,7 @@
       "audioHash": "86b048af60b8"
     },
     "ks2_greece_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Clue (0:29)",
       "matchSourceIds": [
@@ -881,11 +881,12 @@
       "audioHash": "36361a0a0dbe"
     },
     "ks2_greece_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Clue (0:29)",
       "matchSourceIds": [
-        "ks2_ancient_greece_lesson_6_cameo"
+        "ks2_ancient_greece_lesson_6_cameo",
+        "ks2_ancient_greece_l6_src_a"
       ],
       "title": "Silver Coin of Alexander Wearing Heracles’s Lion Skin (c. 325 BC)",
       "eyebrow": "OBJECT DETECTIVE CLUE • ROYAL SILVER TETRADRACHM",
@@ -923,7 +924,10 @@
         }
       ],
       "targetStage": 1,
-      "audioHash": "5cd267dda23e"
+      "audioHash": "5cd267dda23e",
+      "matchImageSubstrings": [
+        "alexander_heracles_silver_coin.jpg"
+      ]
     },
     "ks2_greece_l6_src": {
       "mode": "source_tour",

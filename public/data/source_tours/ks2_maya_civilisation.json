@@ -365,7 +365,7 @@
       "audioHash": "bd612aaa3401"
     },
     "maya_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Pakal’s Clue (0:31)",
       "matchSourceIds": [
@@ -505,7 +505,7 @@
       "audioHash": "5d812242e85d"
     },
     "maya_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Zero Clue (0:30)",
       "matchSourceIds": [
@@ -645,11 +645,12 @@
       "audioHash": "7d3a645596dc"
     },
     "maya_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Cacao Clue (0:31)",
       "matchSourceIds": [
-        "ks2_maya_civilisation_lesson_4_cameo"
+        "ks2_maya_civilisation_lesson_4_cameo",
+        "ks2_maya_civilisation_l4_src_a"
       ],
       "title": "Classic Maya Carved Cylinder Vase for Frothy Cacao (c. AD 650–800)",
       "eyebrow": "PORTRAIT DETECTIVE CLUE • ROYAL CHOCOLATE CUP",
@@ -687,7 +688,10 @@
         }
       ],
       "targetStage": 1,
-      "audioHash": "bcdac15a0f26"
+      "audioHash": "bcdac15a0f26",
+      "matchImageSubstrings": [
+        "carved_maya_cacao_drinking_vase.jpg"
+      ]
     },
     "maya_l4_src": {
       "mode": "source_tour",
@@ -785,11 +789,12 @@
       "audioHash": "806204f7e341"
     },
     "maya_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Incense Clue (0:30)",
       "matchSourceIds": [
-        "ks2_maya_civilisation_lesson_5_cameo"
+        "ks2_maya_civilisation_lesson_5_cameo",
+        "ks2_maya_civilisation_l5_src_b"
       ],
       "title": "Tall Terracotta God-Effigy Incense Stand from Palenque (c. AD 700)",
       "eyebrow": "PORTRAIT DETECTIVE CLUE • PALENQUE TEMPLE STAND, C. AD 700",
@@ -827,7 +832,10 @@
         }
       ],
       "targetStage": 1,
-      "audioHash": "7afaee9d2228"
+      "audioHash": "7afaee9d2228",
+      "matchImageSubstrings": [
+        "palenque_terracotta_god_censer.jpg"
+      ]
     },
     "maya_l5_src": {
       "mode": "source_tour",

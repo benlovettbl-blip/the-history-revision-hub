@@ -47,7 +47,7 @@
       ]
     },
     "cme_l0_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Cairo’s Clue (0:39)",
       "matchSourceIds": [
@@ -183,7 +183,7 @@
       ]
     },
     "cme_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Bevin’s Clue (0:35)",
       "matchSourceIds": [
@@ -319,7 +319,7 @@
       ]
     },
     "cme_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Weizmann’s Clue (0:44)",
       "matchSourceIds": [
@@ -457,7 +457,7 @@
       ]
     },
     "cme_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Nasser’s Clue (0:37)",
       "matchSourceIds": [
@@ -593,7 +593,7 @@
       ]
     },
     "cme_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Command Clue (0:40)",
       "matchSourceIds": [
@@ -729,7 +729,7 @@
       ]
     },
     "cme_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Dayan’s Clue (0:37)",
       "matchSourceIds": [
@@ -865,7 +865,7 @@
       ]
     },
     "cme_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Rabin’s Clue (0:42)",
       "matchSourceIds": [
@@ -1001,7 +1001,7 @@
       ]
     },
     "cme_l7_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Hussein’s Clue (0:36)",
       "matchSourceIds": [
@@ -1137,7 +1137,7 @@
       ]
     },
     "cme_l8_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Sadat’s Clue (0:40)",
       "matchSourceIds": [
@@ -1273,7 +1273,7 @@
       ]
     },
     "cme_l9_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Camp David Clue (0:35)",
       "matchSourceIds": [
@@ -1428,7 +1428,7 @@
       ]
     },
     "cme_l10_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:37)",
@@ -1673,7 +1673,7 @@
       ]
     },
     "cme_l11_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:36)",
       "matchSourceIds": [
@@ -1858,7 +1858,7 @@
       ]
     },
     "cme_l12_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Oslo II Clue (0:40)",
       "matchSourceIds": [

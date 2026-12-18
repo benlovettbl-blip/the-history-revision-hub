@@ -375,7 +375,7 @@
         {
           "id": "b1",
           "label": "1. Partition at the 38th Parallel",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
@@ -465,7 +465,7 @@
         {
           "id": "b1",
           "label": "1. Truman and the Soviet UN Boycott",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
@@ -555,7 +555,7 @@
         {
           "id": "b1",
           "label": "1. Why Mao Sent China Into Korea",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
@@ -645,7 +645,7 @@
         {
           "id": "b1",
           "label": "1. Grinding Stalemate and Air Devastation",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
@@ -735,7 +735,7 @@
         {
           "id": "b1",
           "label": "1. French Defeat at Dien Bien Phu",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
@@ -825,7 +825,7 @@
         {
           "id": "b1",
           "label": "1. Kennedy’s Advisers and Strategic Hamlets",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
@@ -915,7 +915,7 @@
         {
           "id": "b1",
           "label": "1. Vietcong Guerrilla Warfare and Tunnels",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
@@ -1005,7 +1005,7 @@
         {
           "id": "b1",
           "label": "1. Surprise Attacks Across South Vietnam",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
@@ -1095,7 +1095,7 @@
         {
           "id": "b1",
           "label": "1. Nixon, Kissinger and Peace With Honour",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
@@ -1185,7 +1185,7 @@
         {
           "id": "b1",
           "label": "1. Television and the Fulbright Hearings",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
@@ -1203,7 +1203,7 @@
         {
           "id": "b3",
           "label": "3. Key Enquiry: The Silent Majority Divide",
-          "startSec": 24.0,
+          "startSec": 24,
           "scale": 1.1,
           "originX": 50,
           "originY": 50,
@@ -1275,7 +1275,7 @@
         {
           "id": "b1",
           "label": "1. Four-Party Peace Signing in Paris",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
@@ -1365,7 +1365,7 @@
         {
           "id": "b1",
           "label": "1. Vietcong Willpower and Communist Backing",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.85,
           "originX": 48,
           "originY": 42,
@@ -1439,7 +1439,7 @@
       "audioHash": "f55ac9f2b6e6"
     },
     "aqaca_l01_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Audio Tour (0:35)",
       "matchSourceIds": [
@@ -1486,7 +1486,7 @@
       "audioHash": "f046862ab4db"
     },
     "aqaca_l02_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Audio Tour (0:31)",
       "matchSourceIds": [
@@ -1533,7 +1533,7 @@
       "audioHash": "0fdf40347d2a"
     },
     "aqaca_l03_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Audio Tour (0:34)",
       "matchSourceIds": [
@@ -1580,7 +1580,7 @@
       "audioHash": "78b2f803e052"
     },
     "aqaca_l04_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Audio Tour (0:34)",
       "matchSourceIds": [
@@ -1627,7 +1627,7 @@
       "audioHash": "afd16d5420f1"
     },
     "aqaca_l05_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Audio Tour (0:36)",
       "matchSourceIds": [
@@ -1674,7 +1674,7 @@
       "audioHash": "d34a4f2412cf"
     },
     "aqaca_l06_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Audio Tour (0:34)",
       "matchSourceIds": [
@@ -1721,7 +1721,7 @@
       "audioHash": "3d7cd9602f9f"
     },
     "aqaca_l07_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Audio Tour (0:34)",
       "matchSourceIds": [
@@ -1768,7 +1768,7 @@
       "audioHash": "dc0cb104d073"
     },
     "aqaca_l08_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:30)",
@@ -1816,7 +1816,7 @@
       "audioHash": "6ae24b2b8bfa"
     },
     "aqaca_l09_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Audio Tour (0:37)",
       "matchSourceIds": [
@@ -1863,7 +1863,7 @@
       "audioHash": "4d16272cf0b1"
     },
     "aqaca_l10_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Audio Tour (0:35)",
       "matchSourceIds": [
@@ -1910,7 +1910,7 @@
       "audioHash": "80a227d809aa"
     },
     "aqaca_l11_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Audio Tour (0:37)",
       "matchSourceIds": [
@@ -1957,7 +1957,7 @@
       "audioHash": "ab8ccb83c992"
     },
     "aqaca_l12_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Audio Tour (0:34)",
       "matchSourceIds": [

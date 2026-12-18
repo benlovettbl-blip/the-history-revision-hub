@@ -1500,7 +1500,7 @@
       "audioHash": "8ac212f397c6"
     },
     "aqaci_l01_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:51)",
       "matchSourceIds": [
@@ -1545,7 +1545,7 @@
       "audioHash": "d3043b5453b8"
     },
     "aqaci_l02_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:48)",
       "matchSourceIds": [
@@ -1590,7 +1590,7 @@
       "audioHash": "4d5d8b3b5ed7"
     },
     "aqaci_l03_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:46)",
       "matchSourceIds": [
@@ -1635,7 +1635,7 @@
       "audioHash": "0d921bc81c8b"
     },
     "aqaci_l04_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:39)",
       "matchSourceIds": [
@@ -1680,7 +1680,7 @@
       "audioHash": "10e28e6862ba"
     },
     "aqaci_l05_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:36)",
       "matchSourceIds": [
@@ -1725,7 +1725,7 @@
       "audioHash": "0cd1e4054be6"
     },
     "aqaci_l06_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:35)",
       "matchSourceIds": [
@@ -1770,7 +1770,7 @@
       "audioHash": "44f0fbb82f8e"
     },
     "aqaci_l07_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:39)",
       "matchSourceIds": [
@@ -1815,7 +1815,7 @@
       "audioHash": "07ec5f6fca2d"
     },
     "aqaci_l08_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:40)",
       "matchSourceIds": [
@@ -1860,7 +1860,7 @@
       "audioHash": "b4b3eac58d29"
     },
     "aqaci_l09_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Stamp Clue (0:41)",
       "matchSourceIds": [
@@ -1905,7 +1905,7 @@
       "audioHash": "dd8ab1059221"
     },
     "aqaci_l10_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:37)",
       "matchSourceIds": [
@@ -1950,7 +1950,7 @@
       "audioHash": "86867cc398f7"
     },
     "aqaci_l11_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:41)",
       "matchSourceIds": [
@@ -1995,7 +1995,7 @@
       "audioHash": "775b9937669f"
     },
     "aqaci_l12_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:44)",
       "matchSourceIds": [

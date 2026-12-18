@@ -1497,7 +1497,7 @@
       "audioHash": "75de0b34385c"
     },
     "h8_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Bust Clue (0:43)",
       "matchSourceIds": [
@@ -1542,7 +1542,7 @@
       "audioHash": "81c2c9f26daf"
     },
     "h8_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Exchequer Clue (0:43)",
       "matchSourceIds": [
@@ -1587,7 +1587,7 @@
       "audioHash": "4d1a8ec6198d"
     },
     "h8_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Manuscript Clue (0:45)",
       "matchSourceIds": [
@@ -1632,7 +1632,7 @@
       "audioHash": "5701bac3dc32"
     },
     "h8_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Seal Clue (0:46)",
       "matchSourceIds": [
@@ -1677,7 +1677,7 @@
       "audioHash": "555eea61684d"
     },
     "h8_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:46)",
       "matchSourceIds": [
@@ -1722,7 +1722,7 @@
       "audioHash": "8ca5305aea9d"
     },
     "h8_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:49)",
       "matchSourceIds": [
@@ -1767,7 +1767,7 @@
       "audioHash": "4098c8f95278"
     },
     "h8_l7_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:46)",
       "matchSourceIds": [
@@ -1812,7 +1812,7 @@
       "audioHash": "23ad5112ef83"
     },
     "h8_l8_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Miniature Clue (0:46)",
       "matchSourceIds": [
@@ -1857,7 +1857,7 @@
       "audioHash": "cac4e23fa1da"
     },
     "h8_l9_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:45)",
       "matchSourceIds": [
@@ -1902,7 +1902,7 @@
       "audioHash": "71822e980615"
     },
     "h8_l10_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:44)",
       "matchSourceIds": [
@@ -1947,7 +1947,7 @@
       "audioHash": "41d9fe96b2c3"
     },
     "h8_l11_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Reliquary Clue (0:46)",
       "matchSourceIds": [
@@ -1992,7 +1992,7 @@
       "audioHash": "01591cb83a11"
     },
     "h8_l12_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Badge Clue (0:41)",
       "matchSourceIds": [

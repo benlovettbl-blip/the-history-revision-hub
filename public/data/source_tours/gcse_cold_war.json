@@ -394,11 +394,12 @@
       "audioHash": "2149ba886d27"
     },
     "gcw_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Yalta’s Clue (0:38)",
       "matchSourceIds": [
-        "gcse_cold_war_lesson_1_cameo"
+        "gcse_cold_war_lesson_1_cameo",
+        "gcse_cw_l1_source_b"
       ],
       "title": "Churchill, Roosevelt, and Stalin at Livadia Palace, Yalta (February 1945)",
       "eyebrow": "PORTRAIT DETECTIVE CLUE • CRIMEA, FEBRUARY 1945",
@@ -436,7 +437,10 @@
         }
       ],
       "targetStage": 3,
-      "audioHash": "ed53b8d6c22a"
+      "audioHash": "ed53b8d6c22a",
+      "matchImageSubstrings": [
+        "yalta_conference_1945.jpg"
+      ]
     },
     "gcw_l1_src": {
       "mode": "source_tour",
@@ -534,7 +538,7 @@
       "audioHash": "0e20730437a1"
     },
     "gcw_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Fulton’s Clue (0:37)",
       "matchSourceIds": [
@@ -674,11 +678,12 @@
       "audioHash": "6e2887d78bc7"
     },
     "gcw_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Halvorsen’s Clue (0:37)",
       "matchSourceIds": [
-        "gcse_cold_war_lesson_3_cameo"
+        "gcse_cold_war_lesson_3_cameo",
+        "gcse_cw_l3_source_b"
       ],
       "title": "Lieutenant Gail Halvorsen — ‘The Candy Bomber’ Rigging Parachutes (1948)",
       "eyebrow": "PORTRAIT DETECTIVE CLUE • OPERATION LITTLE VITTLES, 1948",
@@ -716,7 +721,10 @@
         }
       ],
       "targetStage": 2,
-      "audioHash": "a78458678dbb"
+      "audioHash": "a78458678dbb",
+      "matchImageSubstrings": [
+        "candy_bomber_gail_halvorsen_1948.jpg"
+      ]
     },
     "gcw_l3_src": {
       "mode": "source_tour",
@@ -814,7 +822,7 @@
       "audioHash": "33a799036f2f"
     },
     "gcw_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Nagy’s Clue (0:38)",
       "matchSourceIds": [
@@ -954,7 +962,7 @@
       "audioHash": "dbf005402dfb"
     },
     "gcw_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Vienna’s Clue (0:38)",
       "matchSourceIds": [
@@ -1094,7 +1102,7 @@
       "audioHash": "b118a0888e50"
     },
     "gcw_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "ExComm’s Clue (0:36)",
       "matchSourceIds": [
@@ -1234,7 +1242,7 @@
       "audioHash": "db046a6271c6"
     },
     "gcw_l7_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Dubček’s Clue (0:40)",
       "matchSourceIds": [
@@ -1374,7 +1382,7 @@
       "audioHash": "05e683eec264"
     },
     "gcw_l8_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Occupation Clue (0:36)",
       "matchSourceIds": [
@@ -1514,7 +1522,7 @@
       "audioHash": "8764a3ebb552"
     },
     "gcw_l9_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "SALT 1 Clue (0:44)",
       "matchSourceIds": [
@@ -1654,7 +1662,7 @@
       "audioHash": "a95f4d86be18"
     },
     "gcw_l10_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Oval Office Clue (0:38)",
       "matchSourceIds": [
@@ -1794,7 +1802,7 @@
       "audioHash": "91e4ebc78637"
     },
     "gcw_l11_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Reykjavik’s Clue (0:38)",
       "matchSourceIds": [
@@ -1934,7 +1942,7 @@
       "audioHash": "7a3849098861"
     },
     "gcw_l12_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Mauerfall Clue (0:34)",
       "matchSourceIds": [

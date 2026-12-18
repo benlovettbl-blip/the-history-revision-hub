@@ -404,7 +404,7 @@
       "audioHash": "678184fafa60"
     },
     "ocr_rome_l1_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Altar Clue (0:39)",
       "matchSourceIds": [
@@ -494,7 +494,7 @@
       "audioHash": "f653b0369164"
     },
     "ocr_rome_l1_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Painting Clue (0:32)",
       "matchSourceIds": [
@@ -584,7 +584,7 @@
       "audioHash": "90a3f2ad2349"
     },
     "ocr_rome_l1_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Coin Clue (0:41)",
       "matchSourceIds": [
@@ -674,7 +674,7 @@
       "audioHash": "3723883bc95c"
     },
     "ocr_rome_l2_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Fresco Clue (0:40)",
       "matchSourceIds": [
@@ -764,7 +764,7 @@
       "audioHash": "e06e931987ca"
     },
     "ocr_rome_l2_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Relief Clue (0:40)",
       "matchSourceIds": [
@@ -854,7 +854,7 @@
       "audioHash": "c7d037e4217d"
     },
     "ocr_rome_l2_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Vessel Clue (0:36)",
       "matchSourceIds": [
@@ -944,7 +944,7 @@
       "audioHash": "9c8d7204e775"
     },
     "ocr_rome_l3_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Coin Clue (0:42)",
       "matchSourceIds": [
@@ -1034,7 +1034,7 @@
       "audioHash": "733354438726"
     },
     "ocr_rome_l3_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Coin Clue (0:36)",
       "matchSourceIds": [
@@ -1124,7 +1124,7 @@
       "audioHash": "d98b8db23816"
     },
     "ocr_rome_l3_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Coin Clue (0:33)",
       "matchSourceIds": [
@@ -1214,7 +1214,7 @@
       "audioHash": "a5960a493bfe"
     },
     "ocr_rome_l4_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Helmet Clue (0:31)",
       "matchSourceIds": [
@@ -1304,7 +1304,7 @@
       "audioHash": "539df92551d9"
     },
     "ocr_rome_l4_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Tablet Clue (0:42)",
       "matchSourceIds": [
@@ -1394,7 +1394,7 @@
       "audioHash": "3c6f7dc8f666"
     },
     "ocr_rome_l4_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Coin Clue (0:40)",
       "matchSourceIds": [

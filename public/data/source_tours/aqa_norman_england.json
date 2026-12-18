@@ -392,7 +392,7 @@
       "audioHash": "22a3e598e4ae"
     },
     "aqanorm_l01_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:22)",
       "matchSourceIds": [
@@ -523,7 +523,7 @@
       "audioHash": "b4928d8c1cf3"
     },
     "aqanorm_l02_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Coin Clue (0:22)",
       "matchSourceIds": [
@@ -654,7 +654,7 @@
       "audioHash": "566fcc32bd6f"
     },
     "aqanorm_l03_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Emblem Clue (0:24)",
       "matchSourceIds": [
@@ -785,7 +785,7 @@
       "audioHash": "6cf9606df872"
     },
     "aqanorm_l04_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:23)",
       "matchSourceIds": [
@@ -916,7 +916,7 @@
       "audioHash": "41ff598c5929"
     },
     "aqanorm_l05_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:22)",
       "matchSourceIds": [
@@ -1047,11 +1047,12 @@
       "audioHash": "bdb9aefeae62"
     },
     "aqanorm_l06_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Artefact Clue (0:25)",
       "matchSourceIds": [
-        "aqa_norman_england_lesson_6_cameo"
+        "aqa_norman_england_lesson_6_cameo",
+        "aqa_norman_england_lesson_6_plate_5"
       ],
       "title": "The Iron-Bound Domesday Treasury Chest",
       "eyebrow": "ARCHIVE ARTEFACT • WESTMINSTER & WINCHESTER",
@@ -1080,7 +1081,10 @@
         }
       ],
       "targetStage": 5,
-      "audioHash": "147e4a117910"
+      "audioHash": "147e4a117910",
+      "matchImageSubstrings": [
+        "l06_domesday_chest.jpg"
+      ]
     },
     "aqanorm_l06_src_a": {
       "mode": "source_tour",
@@ -1178,11 +1182,12 @@
       "audioHash": "69878f598e2a"
     },
     "aqanorm_l07_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Manuscript Clue (0:22)",
       "matchSourceIds": [
-        "aqa_norman_england_lesson_7_cameo"
+        "aqa_norman_england_lesson_7_cameo",
+        "aqa_norman_england_lesson_7_plate_2"
       ],
       "title": "Ox-Team Ploughing Miniature (Très Riches Heures, March)",
       "eyebrow": "ILLUMINATED MANUSCRIPT • LIMBOURG BROTHERS, c1412–16",
@@ -1211,7 +1216,10 @@
         }
       ],
       "targetStage": 1,
-      "audioHash": "18103754f441"
+      "audioHash": "18103754f441",
+      "matchImageSubstrings": [
+        "l07_ox_plough_ms.jpg"
+      ]
     },
     "aqanorm_l07_src_a": {
       "mode": "source_tour",
@@ -1309,11 +1317,12 @@
       "audioHash": "75d52f44d55d"
     },
     "aqanorm_l08_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Artefact Clue (0:22)",
       "matchSourceIds": [
-        "aqa_norman_england_lesson_8_cameo"
+        "aqa_norman_england_lesson_8_cameo",
+        "aqa_norman_england_lesson_8_plate_2"
       ],
       "title": "Walrus-Ivory Lewis Chessmen (Twelfth-Century Court Life)",
       "eyebrow": "ELITE CULTURE • BRITISH MUSEUM",
@@ -1342,7 +1351,10 @@
         }
       ],
       "targetStage": 5,
-      "audioHash": "d43bbd77535e"
+      "audioHash": "d43bbd77535e",
+      "matchImageSubstrings": [
+        "l08_lewis_chessmen.jpg"
+      ]
     },
     "aqanorm_l08_src_a": {
       "mode": "source_tour",
@@ -1440,7 +1452,7 @@
       "audioHash": "7587b5c46f80"
     },
     "aqanorm_l09_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Charter Clue (0:23)",
       "matchSourceIds": [
@@ -1666,7 +1678,7 @@
       "audioHash": "89059254e9e0"
     },
     "aqanorm_l11_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Manuscript Clue (0:23)",
       "matchSourceIds": [
@@ -1797,11 +1809,12 @@
       "audioHash": "8f006c5126b6"
     },
     "aqanorm_l12_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Manuscript Clue (0:31)",
       "matchSourceIds": [
-        "aqa_norman_england_lesson_12_cameo"
+        "aqa_norman_england_lesson_12_cameo",
+        "aqa_norman_england_lesson_12_plate_4"
       ],
       "title": "Monastic Scribe Copying Manuscripts in the Scriptorium",
       "eyebrow": "CLOISTER CULTURE • TWELFTH-CENTURY MANUSCRIPT",
@@ -1830,7 +1843,10 @@
         }
       ],
       "targetStage": 5,
-      "audioHash": "a7cfbd6c1bfd"
+      "audioHash": "a7cfbd6c1bfd",
+      "matchImageSubstrings": [
+        "l12_medieval_scriptorium_monk.jpg"
+      ]
     },
     "aqanorm_l12_src_a": {
       "mode": "source_tour",
@@ -1928,7 +1944,7 @@
       "audioHash": "9fa9b7e313e9"
     },
     "aqanorm_l13_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Site Gatehouse (0:25)",
       "matchSourceIds": [

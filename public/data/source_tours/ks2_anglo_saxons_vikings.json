@@ -375,7 +375,7 @@
       "audioHash": "be5fee782148"
     },
     "asv_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Helmet Clue (0:29)",
       "matchSourceIds": [
@@ -610,11 +610,12 @@
       "audioHash": "3a4e88e2c688"
     },
     "asv_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Alfred’s Clue (0:24)",
       "matchSourceIds": [
-        "ks2_anglo_saxons_vikings_lesson_4_cameo"
+        "ks2_anglo_saxons_vikings_lesson_4_cameo",
+        "ks2_anglo_saxons_vikings_l4_src_c"
       ],
       "title": "Engraved Back & Inscription of the Alfred Jewel (c. AD 880s)",
       "eyebrow": "OBJECT DETECTIVE CLUE • ATHELNEY, SOMERSET, C. AD 880S",
@@ -652,7 +653,10 @@
         }
       ],
       "targetStage": 3,
-      "audioHash": "096fa71e0a55"
+      "audioHash": "096fa71e0a55",
+      "matchImageSubstrings": [
+        "alfred_jewel_ashmolean.jpg"
+      ]
     },
     "asv_l4_src": {
       "mode": "source_tour",
@@ -750,11 +754,12 @@
       "audioHash": "a7c0d140ea5f"
     },
     "asv_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Helmet Secret (0:28)",
       "matchSourceIds": [
-        "ks2_anglo_saxons_vikings_lesson_5_cameo"
+        "ks2_anglo_saxons_vikings_lesson_5_cameo",
+        "ks2_anglo_saxons_vikings_l5_src_a"
       ],
       "title": "The Coppergate Helmet Unearthed in Waterlogged York (Late 8th Century)",
       "eyebrow": "OBJECT DETECTIVE CLUE • COPPERGATE, YORK",
@@ -792,7 +797,10 @@
         }
       ],
       "targetStage": 1,
-      "audioHash": "5ca3629982ca"
+      "audioHash": "5ca3629982ca",
+      "matchImageSubstrings": [
+        "coppergate_helmet_york.jpg"
+      ]
     },
     "asv_l5_src": {
       "mode": "source_tour",
@@ -890,7 +898,7 @@
       "audioHash": "918bb9ba4648"
     },
     "asv_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:26)",
       "matchSourceIds": [

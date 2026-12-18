@@ -290,11 +290,12 @@
       "audioHash": "bb656dacc3a1"
     },
     "ks2_cp_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Curse Clue (0:29)",
       "matchSourceIds": [
-        "ks2_crime_and_punishment_lesson_1_cameo"
+        "ks2_crime_and_punishment_lesson_1_cameo",
+        "ks2_crime_and_punishment_l1_src_c"
       ],
       "title": "A Secret Message to a Goddess — Roman Lead Curse Tablet",
       "eyebrow": "OBJECT DETECTIVE CLUE • AQUAE SULIS (BATH), c. AD 150–300",
@@ -332,7 +333,10 @@
         }
       ],
       "targetStage": 3,
-      "audioHash": "54b7cd6656dd"
+      "audioHash": "54b7cd6656dd",
+      "matchImageSubstrings": [
+        "bath_roman_lead_curse_tablet.jpg"
+      ]
     },
     "ks2_cp_l1_src": {
       "mode": "source_tour",
@@ -431,7 +435,7 @@
       "audioHash": "05bb96c32dc5"
     },
     "ks2_cp_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Alfred’s Clue (0:26)",
       "matchSourceIds": [
@@ -572,11 +576,12 @@
       "audioHash": "933346b3a617"
     },
     "ks2_cp_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Charter Clue (0:32)",
       "matchSourceIds": [
-        "ks2_crime_and_punishment_lesson_3_cameo"
+        "ks2_crime_and_punishment_lesson_3_cameo",
+        "ks2_crime_and_punishment_l3_src_a"
       ],
       "title": "Even Kings Must Obey the Law — Magna Carta (1215)",
       "eyebrow": "OBJECT DETECTIVE CLUE • RUNNYMEDE, JUNE 1215",
@@ -614,7 +619,10 @@
         }
       ],
       "targetStage": 2,
-      "audioHash": "7fd9f87d9253"
+      "audioHash": "7fd9f87d9253",
+      "matchImageSubstrings": [
+        "magna_carta_1215_british_library.jpg"
+      ]
     },
     "ks2_cp_l3_src": {
       "mode": "source_tour",
@@ -713,11 +721,12 @@
       "audioHash": "beff0b61c476"
     },
     "ks2_cp_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Lantern Clue (0:28)",
       "matchSourceIds": [
-        "ks2_crime_and_punishment_lesson_4_cameo"
+        "ks2_crime_and_punishment_lesson_4_cameo",
+        "ks2_crime_and_punishment_l4_src_b"
       ],
       "title": "Caught in the Cellars — Guy Fawkes’s Dark Lantern (1605)",
       "eyebrow": "OBJECT DETECTIVE CLUE • WESTMINSTER, 5 NOVEMBER 1605",
@@ -755,7 +764,10 @@
         }
       ],
       "targetStage": 2,
-      "audioHash": "ab5c6b31e7bc"
+      "audioHash": "ab5c6b31e7bc",
+      "matchImageSubstrings": [
+        "guy_fawkes_lantern_ashmolean.jpg"
+      ]
     },
     "ks2_cp_l4_src": {
       "mode": "source_tour",
@@ -854,7 +866,7 @@
       "audioHash": "7faea6500622"
     },
     "ks2_cp_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Fry’s Clue (0:32)",
       "matchSourceIds": [
@@ -995,7 +1007,7 @@
       "audioHash": "27d6087d254e"
     },
     "ks2_cp_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Peel’s Clue (0:29)",
       "matchSourceIds": [

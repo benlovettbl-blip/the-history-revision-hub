@@ -384,7 +384,7 @@
       "audioHash": "a27fe418d5bf"
     },
     "pwb_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Emmeline Pankhurst’s Clue (0:37)",
       "matchSourceIds": [
@@ -523,7 +523,7 @@
       "audioHash": "6e20e9b280ee"
     },
     "pwb_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Aneurin Bevan’s Clue (0:31)",
       "matchSourceIds": [
@@ -662,7 +662,7 @@
       "audioHash": "09ad4a1c341f"
     },
     "pwb_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Claudia Jones’s Clue (0:33)",
       "matchSourceIds": [
@@ -801,7 +801,7 @@
       "audioHash": "9f1ab4de6cf2"
     },
     "pwb_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Harold Wilson’s Clue (0:35)",
       "matchSourceIds": [
@@ -940,7 +940,7 @@
       "audioHash": "8bf7dd663e8b"
     },
     "pwb_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Bertrand Russell’s Clue (0:35)",
       "matchSourceIds": [
@@ -1181,7 +1181,7 @@
       "audioHash": "ce3006c9d0ec"
     },
     "pwb_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Betty Boothroyd’s Clue (0:33)",
       "matchSourceIds": [

@@ -47,7 +47,7 @@
       ]
     },
     "usa_l01_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Randolph’s Clue (0:36)",
       "matchSourceIds": [
@@ -183,7 +183,7 @@
       ]
     },
     "usa_l02_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Linda Brown’s Clue (0:36)",
       "matchSourceIds": [
@@ -319,7 +319,7 @@
       ]
     },
     "usa_l03_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Rosa Parks’s Clue (0:36)",
       "matchSourceIds": [
@@ -456,7 +456,7 @@
       ]
     },
     "usa_l04_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Thurmond’s Clue (0:33)",
       "matchSourceIds": [
@@ -592,7 +592,7 @@
       ]
     },
     "usa_l05_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "John Lewis’s Clue (0:35)",
       "matchSourceIds": [
@@ -731,7 +731,7 @@
       ]
     },
     "usa_l06_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Capitol Handshake Clue (0:37)",
       "matchSourceIds": [
@@ -867,7 +867,7 @@
       ]
     },
     "usa_l07_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Bobby Seale’s Clue (0:36)",
       "matchSourceIds": [
@@ -1004,7 +1004,7 @@
       ]
     },
     "usa_l08_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Dr King’s Clue (0:35)",
       "matchSourceIds": [
@@ -1140,7 +1140,7 @@
       ]
     },
     "usa_l09_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Diem’s Clue (0:40)",
       "matchSourceIds": [
@@ -1276,7 +1276,7 @@
       ]
     },
     "usa_l10_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Johnson’s Clue (0:39)",
       "matchSourceIds": [
@@ -1412,7 +1412,7 @@
       ]
     },
     "usa_l11_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Westmoreland’s Clue (0:36)",
       "matchSourceIds": [
@@ -1548,7 +1548,7 @@
       ]
     },
     "usa_l12_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Nixon’s Clue (0:39)",
       "matchSourceIds": [
@@ -1684,7 +1684,7 @@
       ]
     },
     "usa_l13_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Ali’s Clue (0:39)",
       "matchSourceIds": [
@@ -1822,7 +1822,7 @@
       ]
     },
     "usa_l14_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Nixon’s Clue (0:36)",
       "matchSourceIds": [
@@ -1958,7 +1958,7 @@
       ]
     },
     "usa_l15_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Kissinger’s Clue (0:34)",
       "matchSourceIds": [
@@ -2094,7 +2094,7 @@
       ]
     },
     "usa_l16_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Abrams’s Clue (0:37)",
       "matchSourceIds": [

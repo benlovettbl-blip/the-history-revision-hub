@@ -244,6 +244,8 @@ export function getSourceTourForAsset(imageUrl = '', sourceId = '', opts = {}) {
       if (
         tour.mode === 'banner_intro' ||
         tour.mode === 'cameo_intro' ||
+        tour.mode === 'portrait_audio' ||
+        tour.mode === 'archived_cameo' ||
         tour.mode === 'unit_cover_intro'
       ) {
         continue;
@@ -260,8 +262,8 @@ export function getSourceTourForAsset(imageUrl = '', sourceId = '', opts = {}) {
       }
     }
 
-    // Pass 3: Active-lesson exact-image Cameo fallback — attaches an existing cameo_intro recording
-    // directly to the matching Layer 2 plate or Layer 3 source ONLY within the active lesson.
+    // Pass 3: Active-lesson exact-image Portrait Audio fallback — attaches an existing portrait_audio
+    // (or legacy cameo_intro) recording directly to a matching Layer 2 plate or Layer 3 source ONLY within the active lesson.
     const activeLessonId = String(
       opts?.lessonId || (typeof window !== 'undefined' ? window.currentLessonId : '') || '',
     ).trim();
@@ -269,7 +271,7 @@ export function getSourceTourForAsset(imageUrl = '', sourceId = '', opts = {}) {
     if (activeUnit && activeLessonId && normBase) {
       const expectedCameoSlotId = `${activeUnit}_${activeLessonId}_cameo`.toLowerCase();
       for (const tour of orderedTours) {
-        if (!tour || tour.mode !== 'cameo_intro') continue;
+        if (!tour || (tour.mode !== 'portrait_audio' && tour.mode !== 'cameo_intro')) continue;
         if (tour.unitId && tour.unitId !== activeUnit) continue;
         const belongsToActiveLesson = tour.matchSourceIds?.some(
           (id) => String(id || '').toLowerCase() === expectedCameoSlotId,
@@ -299,11 +301,11 @@ function isGroupSceneCameo(tour) {
 }
 
 /**
- * Finds a recorded cameo_intro Guided Source Tour matching a Key Individual
+ * Finds a recorded portrait_audio (or legacy cameo_intro) recording matching a Key Individual
  * (by portrait image path or canonical name / alias within the active unit,
  * preferring dedicated single-person portraits and the active lesson).
  */
-export function getCameoTourForPerson(person, unitId = '', lessonId = '') {
+export function getPortraitAudioForPerson(person, unitId = '', lessonId = '') {
   if (!person || typeof person !== 'object') return null;
   const activeUnit = String(
     unitId || person.unitId || (typeof window !== 'undefined' ? window.currentUnitId : '') || '',
@@ -321,7 +323,10 @@ export function getCameoTourForPerson(person, unitId = '', lessonId = '') {
 
   const rawImg = String(person.image_url || person.image || '').trim().toLowerCase();
   const candidates = Object.values(SOURCE_TOUR_REGISTRY).filter(
-    (t) => t && t.mode === 'cameo_intro' && (!activeUnit || !t.unitId || t.unitId === activeUnit),
+    (t) =>
+      t &&
+      (t.mode === 'portrait_audio' || t.mode === 'cameo_intro') &&
+      (!activeUnit || !t.unitId || t.unitId === activeUnit),
   );
   if (!candidates.length) return null;
 
@@ -376,6 +381,8 @@ export function getCameoTourForPerson(person, unitId = '', lessonId = '') {
 
   return null;
 }
+
+export const getCameoTourForPerson = getPortraitAudioForPerson;
 
 /**
  * Returns whether a tour or unit requires dignified Solemn Archival Context styling.
@@ -1787,7 +1794,7 @@ export function openSourceTour(tourId) {
     tour.isOverture || tour.scoreAudio || (tour.beats || []).some((b) => b.image),
   );
   const isSourceTour = tour.mode === 'source_tour';
-  const isCameoTour = tour.mode === 'cameo_intro';
+  const isCameoTour = tour.mode === 'portrait_audio' || tour.mode === 'cameo_intro';
   const isKs2 = String(tour.unitId || '').toLowerCase().startsWith('ks2_');
   const hasScore = Boolean(tour.scoreAudio);
   const openedFromKeyIndividuals = Boolean(

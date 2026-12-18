@@ -378,7 +378,7 @@
       "audioHash": "807c0fda1013"
     },
     "gw2_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Kitchener’s Clue (0:39)",
       "matchSourceIds": [
@@ -515,7 +515,7 @@
       "audioHash": "fd9915d65cb4"
     },
     "gw2_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Haig’s Clue (0:35)",
       "matchSourceIds": [
@@ -652,7 +652,7 @@
       "audioHash": "d580e3a466cf"
     },
     "gw2_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Pratap Singh’s Clue (0:33)",
       "matchSourceIds": [
@@ -789,7 +789,7 @@
       "audioHash": "b0a3f36779c9"
     },
     "gw2_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Lloyd George’s Clue (0:32)",
       "matchSourceIds": [
@@ -926,7 +926,7 @@
       "audioHash": "af4310a97405"
     },
     "gw2_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Clemenceau’s Clue (0:34)",
       "matchSourceIds": [

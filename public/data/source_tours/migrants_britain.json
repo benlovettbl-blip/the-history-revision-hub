@@ -2258,7 +2258,7 @@
       "audioHash": "e53ccf73e0f4"
     },
     "mb_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Jewel Clue (0:41)",
       "matchSourceIds": [
@@ -2302,7 +2302,7 @@
       "audioHash": "a8b6a15b6304"
     },
     "mb_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Stone House Clue (0:39)",
       "matchSourceIds": [
@@ -2346,7 +2346,7 @@
       "audioHash": "0d91e4c38fdd"
     },
     "mb_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:38)",
@@ -2391,7 +2391,7 @@
       "audioHash": "743b2048e596"
     },
     "mb_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Coin Clue (0:34)",
       "matchSourceIds": [
@@ -2435,7 +2435,7 @@
       "audioHash": "1c764fbed370"
     },
     "mb_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Etching Clue (0:39)",
       "matchSourceIds": [
@@ -2479,7 +2479,7 @@
       "audioHash": "87e018d6c21c"
     },
     "mb_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:46)",
       "matchSourceIds": [
@@ -2523,7 +2523,7 @@
       "audioHash": "08bfd0c4f207"
     },
     "mb_l7_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Crypt Clue (0:46)",
       "matchSourceIds": [
@@ -2567,7 +2567,7 @@
       "audioHash": "9667b357f448"
     },
     "mb_l8_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Silver Clue (0:39)",
       "matchSourceIds": [
@@ -2611,7 +2611,7 @@
       "audioHash": "9304cff4bb3c"
     },
     "mb_l9_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:47)",
       "matchSourceIds": [
@@ -2655,7 +2655,7 @@
       "audioHash": "146c807cd720"
     },
     "mb_l10_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:42)",
       "matchSourceIds": [
@@ -2699,7 +2699,7 @@
       "audioHash": "df1c8eb1b9bc"
     },
     "mb_l11_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Engraving Clue (0:44)",
       "matchSourceIds": [
@@ -2743,7 +2743,7 @@
       "audioHash": "2e5ae0b6af1b"
     },
     "mb_l12_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:42)",
       "matchSourceIds": [
@@ -2787,7 +2787,7 @@
       "audioHash": "5b1eef44d54f"
     },
     "mb_l13_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Ship Clue (0:51)",
       "matchSourceIds": [
@@ -2831,7 +2831,7 @@
       "audioHash": "1624ef7dd479"
     },
     "mb_l14_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:47)",
       "matchSourceIds": [
@@ -2875,7 +2875,7 @@
       "audioHash": "445fdfe6510d"
     },
     "mb_l15_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Tribute Clue (0:40)",
       "matchSourceIds": [
@@ -2919,7 +2919,7 @@
       "audioHash": "506a1e421fbe"
     },
     "mb_l16_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Street Clue (0:39)",
       "matchSourceIds": [
@@ -2963,7 +2963,7 @@
       "audioHash": "09ec39256601"
     },
     "mb_l17_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Passport Clue (0:34)",
       "matchSourceIds": [
@@ -3007,7 +3007,7 @@
       "audioHash": "5051999f9161"
     },
     "mb_l18_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Steelpan Clue (0:37)",
       "matchSourceIds": [
@@ -3051,7 +3051,7 @@
       "audioHash": "6756361c8e6a"
     },
     "mb_l19_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:43)",
@@ -3096,7 +3096,7 @@
       "audioHash": "c58bf8017413"
     },
     "mb_l20_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Archive Clue (0:38)",
       "matchSourceIds": [

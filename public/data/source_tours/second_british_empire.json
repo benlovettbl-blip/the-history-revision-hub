@@ -384,7 +384,7 @@
       "audioHash": "00755db4e0cd"
     },
     "sbe_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Nelson’s Pinned Sleeve (0:35)",
       "matchSourceIds": [
@@ -523,7 +523,7 @@
       "audioHash": "80cae655c27f"
     },
     "sbe_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Battle in the Background (0:32)",
       "matchSourceIds": [
@@ -662,7 +662,7 @@
       "audioHash": "0087cd8bc1e4"
     },
     "sbe_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Weapons of Command (0:34)",
       "matchSourceIds": [
@@ -801,7 +801,7 @@
       "audioHash": "018b62765c2b"
     },
     "sbe_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Why No Uniform? (0:32)",
       "matchSourceIds": [
@@ -940,7 +940,7 @@
       "audioHash": "af39b61d3671"
     },
     "sbe_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Robes of the Raj (0:37)",
       "matchSourceIds": [
@@ -1184,7 +1184,7 @@
       "audioHash": "abb0f538b7be"
     },
     "sbe_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Audio Tour (0:31)",
       "matchSourceIds": [

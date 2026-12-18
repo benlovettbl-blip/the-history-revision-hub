@@ -291,7 +291,7 @@
       "audioHash": "9e56bf1d2eb6"
     },
     "ks2_lhd_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Domesday Clue (0:30)",
       "matchSourceIds": [
@@ -432,7 +432,7 @@
       "audioHash": "cfbcf21020c2"
     },
     "ks2_lhd_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Survey Clue (0:26)",
       "matchSourceIds": [
@@ -573,7 +573,7 @@
       "audioHash": "92bc60126384"
     },
     "ks2_lhd_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Census Clue (0:30)",
       "matchSourceIds": [
@@ -714,7 +714,7 @@
       "audioHash": "8b85c14f625c"
     },
     "ks2_lhd_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Octavia’s Clue (0:29)",
       "matchSourceIds": [
@@ -855,7 +855,7 @@
       "audioHash": "49c06d7e0125"
     },
     "ks2_lhd_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Grave Clue (0:28)",
       "matchSourceIds": [
@@ -996,7 +996,7 @@
       "audioHash": "a67785a1c0dd"
     },
     "ks2_lhd_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Archive Clue (0:34)",
       "matchSourceIds": [

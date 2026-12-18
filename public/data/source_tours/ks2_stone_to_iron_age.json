@@ -6,12 +6,12 @@
       "mode": "unit_cover_intro",
       "isOverture": true,
       "voice": "Two-Voice KS2 Storyteller Overture",
-      "ctaLabel": "Unit Trailer \u00b7 The Big Story (1:30)",
+      "ctaLabel": "Unit Trailer · The Big Story (1:30)",
       "matchSourceIds": [
         "ks2_stone_to_iron_age_unit_cover"
       ],
-      "title": "Stone Age to Iron Age Britain \u2014 The Big Story (c. 800,000 BC\u2013AD 43)",
-      "eyebrow": "KS2 HISTORY DETECTIVES \u2022 PREHISTORIC BRITAIN",
+      "title": "Stone Age to Iron Age Britain — The Big Story (c. 800,000 BC–AD 43)",
+      "eyebrow": "KS2 HISTORY DETECTIVES • PREHISTORIC BRITAIN",
       "image": "/units/ks2_stone_to_iron_age/assets/banner_unit_hero.jpg",
       "audio": "/audio/source_tours/ks2_stone_to_iron_age_unit_cover_voice.mp3",
       "audioHash": "1f4de6329120",
@@ -20,18 +20,18 @@
       "credit": "Archival site photography & museum artefacts: The British Museum (CC BY 2.0 / CC BY-SA 3.0 / CC0 / PD), Portable Antiquities Scheme & Historic British Heritage Sites (CC BY-SA)",
       "durationSec": 90.1,
       "openingTitle": {
-        "eyebrow": "KS2 HISTORY \u2022 c. 800,000 BC\u2013AD 43",
+        "eyebrow": "KS2 HISTORY • c. 800,000 BC–AD 43",
         "title": "Stone Age to Iron Age Britain",
-        "subtitle": "How did early humans turn wild camps into Britain\u2019s first villages?"
+        "subtitle": "How did early humans turn wild camps into Britain’s first villages?"
       },
       "closingTitle": {
-        "eyebrow": "STONE AGE TO IRON AGE BRITAIN \u2022 c. 800,000 BC\u2013AD 43",
-        "title": "Were prehistoric Britons simple hunters\u2014or bold inventors and builders?",
-        "tagline": "Six Enquiries \u2022 c. 10,500 BC\u2013AD 43 \u2022 Step Inside"
+        "eyebrow": "STONE AGE TO IRON AGE BRITAIN • c. 800,000 BC–AD 43",
+        "title": "Were prehistoric Britons simple hunters—or bold inventors and builders?",
+        "tagline": "Six Enquiries • c. 10,500 BC–AD 43 • Step Inside"
       },
       "endDilemma": {
-        "eyebrow": "UNIT LAUNCH \u2022 60-SECOND PARTNER TALK",
-        "question": "Before we open Enquiry 1: What changed life in prehistoric Britain most\u2014learning to farm and raise stone circles, or mastering bronze and iron metalworking?",
+        "eyebrow": "UNIT LAUNCH • 60-SECOND PARTNER TALK",
+        "question": "Before we open Enquiry 1: What changed life in prehistoric Britain most—learning to farm and raise stone circles, or mastering bronze and iron metalworking?",
         "tip": "Pick one prehistoric site or ancient artefact from the trailer and share your first detective guess with a partner before exploring all six enquiries.",
         "bookendNote": "Start of unit: lock in your detective guess. End of unit: replay this trailer and see how many clues you can now explain!",
         "museumCta": {
@@ -62,7 +62,7 @@
           {
             "index": 4,
             "num": "5",
-            "title": "Must Farm \u2014 Britain\u2019s Pompeii"
+            "title": "Must Farm — Britain’s Pompeii"
           },
           {
             "index": 5,
@@ -75,13 +75,13 @@
         {
           "id": "b1",
           "label": "1. Solstice Stones",
-          "eraBadge": "c. 800,000 BC\u2013AD 43",
+          "eraBadge": "c. 800,000 BC–AD 43",
           "speaker": "Storyteller",
           "voiceKey": "ks2_storyteller_male",
           "image": "/units/ks2_stone_to_iron_age/assets/banner_unit_hero.jpg",
           "objectPosition": "52% 52%",
           "startScale": 1.85,
-          "startSec": 0.0,
+          "startSec": 0,
           "speechStartSec": 1.8,
           "speechEndSec": 15.02,
           "durSec": 15.02,
@@ -89,12 +89,12 @@
           "scale": 1.48,
           "originX": 52,
           "originY": 52,
-          "subtitle": "Watch the midsummer sun rise straight between these giant stones. People built Stonehenge without wheels, iron, or cranes\u2014before the pyramids even stood!"
+          "subtitle": "Watch the midsummer sun rise straight between these giant stones. People built Stonehenge without wheels, iron, or cranes—before the pyramids even stood!"
         },
         {
           "id": "b2",
           "label": "2. Ice Age",
-          "eraBadge": "ICE AGE \u2022 c. 10,500 BC",
+          "eraBadge": "ICE AGE • c. 10,500 BC",
           "speaker": "Detective",
           "voiceKey": "ks2_storyteller_female",
           "image": "/images/ks2_stone_to_iron_age/museum/museum_01_creswell_horse_rib.jpg",
@@ -114,7 +114,7 @@
         {
           "id": "b3",
           "label": "3. Carved Stone",
-          "eraBadge": "NEOLITHIC \u2022 c. 3000 BC",
+          "eraBadge": "NEOLITHIC • c. 3000 BC",
           "speaker": "Storyteller",
           "voiceKey": "ks2_storyteller_male",
           "image": "/images/ks2_stone_to_iron_age/museum/museum_02_neolithic_carved_stone_ball.jpg",
@@ -129,12 +129,12 @@
           "scale": 1.03,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Later, Britain\u2019s first farmers cleared forests and built cosy stone homes. Why spend weeks carving this palm-sized rock covered in dozens of round knobs?"
+          "subtitle": "Later, Britain’s first farmers cleared forests and built cosy stone homes. Why spend weeks carving this palm-sized rock covered in dozens of round knobs?"
         },
         {
           "id": "b4",
           "label": "4. Shining Bronze",
-          "eraBadge": "BRONZE AGE \u2022 c. 2500\u2013800 BC",
+          "eraBadge": "BRONZE AGE • c. 2500–800 BC",
           "speaker": "Detective",
           "voiceKey": "ks2_storyteller_female",
           "image": "/images/ks2_stone_to_iron_age/museum/museum_04_ringlemere_gold_cup.jpg",
@@ -159,12 +159,12 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "Soon copper mines and Beaker potters brought gleaming bronze\u2014and one crushed cup beaten from a single lump of shining gold!"
+          "subtitle": "Soon copper mines and Beaker potters brought gleaming bronze—and one crushed cup beaten from a single lump of shining gold!"
         },
         {
           "id": "b5",
           "label": "5. Must Farm Stilt Village",
-          "eraBadge": "FENLANDS \u2022 c. 850 BC",
+          "eraBadge": "FENLANDS • c. 850 BC",
           "speaker": "Storyteller",
           "voiceKey": "ks2_storyteller_male",
           "image": "/units/ks2_stone_to_iron_age/assets/must_farm_stilt_village_dig.jpg",
@@ -184,7 +184,7 @@
         {
           "id": "b6",
           "label": "6. Iron Age Hillforts",
-          "eraBadge": "IRON AGE \u2022 c. 800 BC\u2013AD 43",
+          "eraBadge": "IRON AGE • c. 800 BC–AD 43",
           "speaker": "Detective",
           "voiceKey": "ks2_storyteller_female",
           "image": "/units/ks2_stone_to_iron_age/assets/castell_henllys_hillfort_roundhouse.jpg",
@@ -199,12 +199,12 @@
           "scale": 1.24,
           "originX": 50,
           "originY": 48,
-          "subtitle": "By the Iron Age, sharper iron ploughs fed booming tribes\u2014and proud Celtic hillforts crowned hilltops with earth ramparts and roundhouses."
+          "subtitle": "By the Iron Age, sharper iron ploughs fed booming tribes—and proud Celtic hillforts crowned hilltops with earth ramparts and roundhouses."
         },
         {
           "id": "b7",
           "label": "7. The Big Question",
-          "eraBadge": "PREHISTORIC BRITAIN \u2022 STEP INSIDE",
+          "eraBadge": "PREHISTORIC BRITAIN • STEP INSIDE",
           "speaker": "Storyteller",
           "voiceKey": "ks2_storyteller_male",
           "image": "/units/ks2_stone_to_iron_age/assets/banner_unit_hero.jpg",
@@ -220,7 +220,7 @@
           "scale": 1,
           "originX": 50,
           "originY": 50,
-          "subtitle": "So what changed prehistoric Britain most\u2014farming, stone circles, or clever metalcraft? Step inside the trail and test every clue!"
+          "subtitle": "So what changed prehistoric Britain most—farming, stone circles, or clever metalcraft? Step inside the trail and test every clue!"
         }
       ]
     },
@@ -232,11 +232,11 @@
       "matchSourceIds": [
         "ks2_stone_to_iron_age_lesson_1_banner"
       ],
-      "title": "Ice Age Woolly Mammoth on the Frozen Steppe (c. 800,000\u201310,000 BC)",
-      "eyebrow": "LESSON SCENE SETTER \u2022 ICE AGE BRITAIN",
+      "title": "Ice Age Woolly Mammoth on the Frozen Steppe (c. 800,000–10,000 BC)",
+      "eyebrow": "LESSON SCENE SETTER • ICE AGE BRITAIN",
       "image": "/units/ks2_stone_to_iron_age/assets/woolly_mammoth_reconstruction.jpg",
       "audio": "/audio/source_tours/stone_l1_banner.mp3",
-      "credit": "Tracy O, Life-size woolly mammoth reconstruction \u2022 Royal BC Museum / Wikimedia Commons (CC BY-SA 2.0)",
+      "credit": "Tracy O, Life-size woolly mammoth reconstruction • Royal BC Museum / Wikimedia Commons (CC BY-SA 2.0)",
       "durationSec": 26.9,
       "beats": [
         {
@@ -270,17 +270,17 @@
       "audioHash": "219683972ef3"
     },
     "stone_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Antler Clue (0:29)",
       "matchSourceIds": [
         "ks2_stone_to_iron_age_lesson_1_cameo"
       ],
       "title": "Carved Red-Deer Antler Headdress from Star Carr (c. 9000 BC)",
-      "eyebrow": "PORTRAIT DETECTIVE CLUE \u2022 STAR CARR, YORKSHIRE, C. 9000 BC",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • STAR CARR, YORKSHIRE, C. 9000 BC",
       "image": "/units/ks2_stone_to_iron_age/assets/star_carr_antler_headdress.jpg",
       "audio": "/audio/source_tours/stone_l1_cameo.mp3",
-      "credit": "Ethan Doyle White, Mesolithic carved red-deer antler headdress from Star Carr, North Yorkshire (c. 9000 BC) \u2022 British Museum / Wikimedia Commons (CC BY-SA 4.0)",
+      "credit": "Ethan Doyle White, Mesolithic carved red-deer antler headdress from Star Carr, North Yorkshire (c. 9000 BC) • British Museum / Wikimedia Commons (CC BY-SA 4.0)",
       "durationSec": 29.2,
       "beats": [
         {
@@ -319,7 +319,7 @@
       "voice": "British Male Historian",
       "watchQuestion": {
         "watchCue": "Compare the wide rounded base with the pointed chipped tip.",
-        "question": "Shaping flint takes practice and careful planning. Why couldn\u2019t early Stone Age hunters simply pick up any sharp river stone?"
+        "question": "Shaping flint takes practice and careful planning. Why couldn’t early Stone Age hunters simply pick up any sharp river stone?"
       },
       "matchSourceIds": [
         "ks2_stone_to_iron_age_l1_src_a"
@@ -328,10 +328,10 @@
         "palaeolithic_flint_handaxe.jpg"
       ],
       "title": "Tear-Drop Chipped Flint Handaxe (Old Stone Age, c. 400,000 BC)",
-      "eyebrow": "OBJECT DETECTIVE CLUE \u2022 OLD STONE AGE MULTI-TOOL",
+      "eyebrow": "OBJECT DETECTIVE CLUE • OLD STONE AGE MULTI-TOOL",
       "image": "/units/ks2_stone_to_iron_age/assets/palaeolithic_flint_handaxe.jpg",
       "audio": "/audio/source_tours/stone_l1_src.mp3",
-      "credit": "Sussex Archaeological Society / Laura Burnett, Palaeolithic flint handaxe (FindID 277003, c. 500,000\u2013300,000 BC) \u2022 Portable Antiquities Scheme / Wikimedia Commons (CC BY-SA 4.0)",
+      "credit": "Sussex Archaeological Society / Laura Burnett, Palaeolithic flint handaxe (FindID 277003, c. 500,000–300,000 BC) • Portable Antiquities Scheme / Wikimedia Commons (CC BY-SA 4.0)",
       "durationSec": 26.4,
       "beats": [
         {
@@ -350,7 +350,7 @@
           "scale": 2.1,
           "originX": 18,
           "originY": 78,
-          "subtitle": "There was no wooden handle at all. That rounded base fitted neatly inside a hunter\u2019s palm for slicing meat."
+          "subtitle": "There was no wooden handle at all. That rounded base fitted neatly inside a hunter’s palm for slicing meat."
         },
         {
           "id": "b3",
@@ -373,10 +373,10 @@
         "ks2_stone_to_iron_age_lesson_2_banner"
       ],
       "title": "Inside Neolithic House 7 at Skara Brae, Orkney (c. 3100 BC)",
-      "eyebrow": "LESSON SCENE SETTER \u2022 SKARA BRAE, ORKNEY, SCOTLAND",
+      "eyebrow": "LESSON SCENE SETTER • SKARA BRAE, ORKNEY, SCOTLAND",
       "image": "/units/ks2_stone_to_iron_age/assets/skara_brae_stone_dresser_hero.jpg",
       "audio": "/audio/source_tours/stone_l2_banner.mp3",
-      "credit": "S Marshall, Neolithic stone dresser and central hearth in House 7 at Skara Brae, Orkney \u2022 Wikimedia Commons (CC BY-SA 4.0)",
+      "credit": "S Marshall, Neolithic stone dresser and central hearth in House 7 at Skara Brae, Orkney • Wikimedia Commons (CC BY-SA 4.0)",
       "durationSec": 28.6,
       "beats": [
         {
@@ -423,10 +423,10 @@
         "neolithic_flint_sickle_blade.jpg"
       ],
       "title": "Curved Neolithic Flint Sickle Blade for Harvesting Grain (c. 3000 BC)",
-      "eyebrow": "OBJECT DETECTIVE CLUE \u2022 FIRST FARMERS\u2019 HARVEST BLADE",
+      "eyebrow": "OBJECT DETECTIVE CLUE • FIRST FARMERS’ HARVEST BLADE",
       "image": "/units/ks2_stone_to_iron_age/assets/neolithic_flint_sickle_blade.jpg",
       "audio": "/audio/source_tours/stone_l2_src.mp3",
-      "credit": "Isle of Wight Council / Frank Basford, Late Neolithic flint sickle blade (FindID 142070) \u2022 Portable Antiquities Scheme / Wikimedia Commons (CC BY-SA 2.0)",
+      "credit": "Isle of Wight Council / Frank Basford, Late Neolithic flint sickle blade (FindID 142070) • Portable Antiquities Scheme / Wikimedia Commons (CC BY-SA 2.0)",
       "durationSec": 27,
       "beats": [
         {
@@ -468,10 +468,10 @@
         "ks2_stone_to_iron_age_lesson_3_banner"
       ],
       "title": "Giant Sarsen Trilithons at Stonehenge, Wiltshire (c. 2500 BC)",
-      "eyebrow": "LESSON SCENE SETTER \u2022 SALISBURY PLAIN, WILTSHIRE",
+      "eyebrow": "LESSON SCENE SETTER • SALISBURY PLAIN, WILTSHIRE",
       "image": "/units/ks2_stone_to_iron_age/assets/stonehenge_sarsen_trilithons.jpg",
       "audio": "/audio/source_tours/stone_l3_banner.mp3",
-      "credit": "Diego Delso, Sarsen sandstone trilithons at Stonehenge, Wiltshire \u2022 Wikimedia Commons (CC BY-SA 4.0)",
+      "credit": "Diego Delso, Sarsen sandstone trilithons at Stonehenge, Wiltshire • Wikimedia Commons (CC BY-SA 4.0)",
       "durationSec": 29.4,
       "beats": [
         {
@@ -499,7 +499,7 @@
           "scale": 2.15,
           "originX": 72,
           "originY": 34,
-          "subtitle": "Why did communities haul Welsh bluestones and huge boulders here without wheels? Let\u2019s unlock the secrets of Stonehenge!"
+          "subtitle": "Why did communities haul Welsh bluestones and huge boulders here without wheels? Let’s unlock the secrets of Stonehenge!"
         }
       ],
       "audioHash": "81cc982440bf"
@@ -517,11 +517,11 @@
       "matchImageSubstrings": [
         "stonehenge_aerial_henge_ditch_1928.jpg"
       ],
-      "title": "1928 Royal Air Force Aeroplane Photograph of Stonehenge\u2019s Circular Henge",
-      "eyebrow": "OBJECT DETECTIVE CLUE \u2022 SALISBURY PLAIN FROM THE AIR, 1928",
+      "title": "1928 Royal Air Force Aeroplane Photograph of Stonehenge’s Circular Henge",
+      "eyebrow": "OBJECT DETECTIVE CLUE • SALISBURY PLAIN FROM THE AIR, 1928",
       "image": "/units/ks2_stone_to_iron_age/assets/stonehenge_aerial_henge_ditch_1928.jpg",
       "audio": "/audio/source_tours/stone_l3_src.mp3",
-      "credit": "Royal Air Force aerial photograph of Stonehenge and circular earthwork henge (12 July 1928) \u2022 Historic England / Wikimedia Commons (Public Domain)",
+      "credit": "Royal Air Force aerial photograph of Stonehenge and circular earthwork henge (12 July 1928) • Historic England / Wikimedia Commons (Public Domain)",
       "durationSec": 28.2,
       "beats": [
         {
@@ -544,12 +544,12 @@
         },
         {
           "id": "b3",
-          "label": "3. Pilot\u2019s Note at One Thousand Feet",
+          "label": "3. Pilot’s Note at One Thousand Feet",
           "startSec": 18.5,
           "scale": 2.4,
           "originX": 90,
           "originY": 10,
-          "subtitle": "Read the pilot\u2019s 1928 note in the top corner. Aeroplane photos spot ancient earthworks you could miss on foot!"
+          "subtitle": "Read the pilot’s 1928 note in the top corner. Aeroplane photos spot ancient earthworks you could miss on foot!"
         }
       ],
       "audioHash": "2869622c74fb"
@@ -557,16 +557,16 @@
     "stone_l4_banner": {
       "mode": "banner_intro",
       "voice": "British Female Historian",
-      "watchQuestion": "White chalk once gleamed on this hand-built mound above bronze daggers and fine Beaker pots. Why did a newcomer\u2019s grave suddenly carry rare metal and gold?",
+      "watchQuestion": "White chalk once gleamed on this hand-built mound above bronze daggers and fine Beaker pots. Why did a newcomer’s grave suddenly carry rare metal and gold?",
       "ctaLabel": "Enter the Scene (0:29)",
       "matchSourceIds": [
         "ks2_stone_to_iron_age_lesson_4_banner"
       ],
       "title": "Bronze Age Round Barrow Burial Mounds Near Stonehenge (Wiltshire)",
-      "eyebrow": "LESSON SCENE SETTER \u2022 NEW KING BARROWS, WILTSHIRE",
+      "eyebrow": "LESSON SCENE SETTER • NEW KING BARROWS, WILTSHIRE",
       "image": "/images/upgraded/ks2-world/stone_l4_banner_king_barrows.jpg",
       "audio": "/audio/source_tours/stone_l4_banner.mp3",
-      "credit": "Simon Burchell, Bronze Age round barrow burial mounds (New King Barrows) near Stonehenge, Wiltshire \u2022 Wikimedia Commons (CC BY-SA 4.0)",
+      "credit": "Simon Burchell, Bronze Age round barrow burial mounds (New King Barrows) near Stonehenge, Wiltshire • Wikimedia Commons (CC BY-SA 4.0)",
       "durationSec": 29.4,
       "beats": [
         {
@@ -585,7 +585,7 @@
           "scale": 2.05,
           "originX": 68,
           "originY": 52,
-          "subtitle": "Four thousand years ago, white chalk gleamed on its sides so travellers spotted leaders\u2019 graves from miles away."
+          "subtitle": "Four thousand years ago, white chalk gleamed on its sides so travellers spotted leaders’ graves from miles away."
         },
         {
           "id": "b3",
@@ -600,17 +600,18 @@
       "audioHash": "032464a3d15e"
     },
     "stone_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Gold Cape Clue (0:26)",
       "matchSourceIds": [
-        "ks2_stone_to_iron_age_lesson_4_cameo"
+        "ks2_stone_to_iron_age_lesson_4_cameo",
+        "ks2_stone_to_iron_age_lesson_4_plate_3"
       ],
-      "title": "The Mold Bronze Age Hammered Gold Cape (c. 1900\u20131600 BC)",
-      "eyebrow": "PORTRAIT DETECTIVE CLUE \u2022 MOLD, NORTH WALES, C. 1900\u20131600 BC",
+      "title": "The Mold Bronze Age Hammered Gold Cape (c. 1900–1600 BC)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • MOLD, NORTH WALES, C. 1900–1600 BC",
       "image": "/units/ks2_stone_to_iron_age/assets/mold_bronze_age_gold_cape.jpg",
       "audio": "/audio/source_tours/stone_l4_cameo.mp3",
-      "credit": "BabelStone, The Mold Bronze Age sheet-gold cape from Flintshire, North Wales (c. 1900\u20131600 BC) \u2022 British Museum / Wikimedia Commons (CC BY-SA 3.0)",
+      "credit": "BabelStone, The Mold Bronze Age sheet-gold cape from Flintshire, North Wales (c. 1900–1600 BC) • British Museum / Wikimedia Commons (CC BY-SA 3.0)",
       "durationSec": 25.7,
       "beats": [
         {
@@ -642,7 +643,10 @@
         }
       ],
       "targetStage": 3,
-      "audioHash": "e88004260894"
+      "audioHash": "e88004260894",
+      "matchImageSubstrings": [
+        "mold_bronze_age_gold_cape.jpg"
+      ]
     },
     "stone_l4_src": {
       "mode": "source_tour",
@@ -658,10 +662,10 @@
         "bell_beaker_pottery_vessels.jpg"
       ],
       "title": "Decorated Bronze Age Clay Pots, Hafted Axe & Bronze Blades",
-      "eyebrow": "OBJECT DETECTIVE CLUE \u2022 BEAKER POTS AND BRONZE METAL",
+      "eyebrow": "OBJECT DETECTIVE CLUE • BEAKER POTS AND BRONZE METAL",
       "image": "/units/ks2_stone_to_iron_age/assets/bell_beaker_pottery_vessels.jpg",
       "audio": "/audio/source_tours/stone_l4_src.mp3",
-      "credit": "Rept0n1x, Bronze Age Beaker pottery and metalwork collection \u2022 Worcester City Art Gallery & Museum / Wikimedia Commons (CC BY-SA 3.0)",
+      "credit": "Rept0n1x, Bronze Age Beaker pottery and metalwork collection • Worcester City Art Gallery & Museum / Wikimedia Commons (CC BY-SA 3.0)",
       "durationSec": 26.9,
       "beats": [
         {
@@ -703,10 +707,10 @@
         "ks2_stone_to_iron_age_lesson_5_banner"
       ],
       "title": "Reconstructed Bronze Age Roundhouse at Flag Fen (Cambridgeshire)",
-      "eyebrow": "LESSON SCENE SETTER \u2022 CAMBRIDGESHIRE FENLANDS, C. 900 BC",
+      "eyebrow": "LESSON SCENE SETTER • CAMBRIDGESHIRE FENLANDS, C. 900 BC",
       "image": "/units/ks2_stone_to_iron_age/assets/flag_fen_bronze_age_roundhouse.jpg",
       "audio": "/audio/source_tours/stone_l5_banner.mp3",
-      "credit": "Viv Hamilton, Reconstructed Bronze Age roundhouse at Flag Fen near Peterborough, Cambridgeshire \u2022 Wikimedia Commons (Public Domain)",
+      "credit": "Viv Hamilton, Reconstructed Bronze Age roundhouse at Flag Fen near Peterborough, Cambridgeshire • Wikimedia Commons (Public Domain)",
       "durationSec": 29.6,
       "beats": [
         {
@@ -753,10 +757,10 @@
         "flag_fen_bronze_axes_spearhead.jpg"
       ],
       "title": "Cast Bronze Axes and Socketed Spearhead from the Flag Fen Basin",
-      "eyebrow": "OBJECT DETECTIVE CLUE \u2022 FENLAND BRONZE TOOLMAKERS",
+      "eyebrow": "OBJECT DETECTIVE CLUE • FENLAND BRONZE TOOLMAKERS",
       "image": "/units/ks2_stone_to_iron_age/assets/flag_fen_bronze_axes_spearhead.jpg",
       "audio": "/audio/source_tours/stone_l5_src.mp3",
-      "credit": "Cmglee, Bronze Age axes and socketed spearhead from the Flag Fen Basin \u2022 Peterborough Museum / Wikimedia Commons (CC BY-SA 4.0)",
+      "credit": "Cmglee, Bronze Age axes and socketed spearhead from the Flag Fen Basin • Peterborough Museum / Wikimedia Commons (CC BY-SA 4.0)",
       "durationSec": 27.1,
       "beats": [
         {
@@ -798,10 +802,10 @@
         "ks2_stone_to_iron_age_lesson_6_banner"
       ],
       "title": "Reconstructed Iron Age Roundhouse Village at Butser Ancient Farm",
-      "eyebrow": "LESSON SCENE SETTER \u2022 CELTIC ROUNDHOUSE VILLAGE",
+      "eyebrow": "LESSON SCENE SETTER • CELTIC ROUNDHOUSE VILLAGE",
       "image": "/units/ks2_stone_to_iron_age/assets/butser_iron_age_roundhouse_village.jpg",
       "audio": "/audio/source_tours/stone_l6_banner.mp3",
-      "credit": "Reconstructed Iron Age roundhouses and wattle enclosures at Butser Ancient Farm, Hampshire \u2022 Wikimedia Commons (CC BY-SA 4.0)",
+      "credit": "Reconstructed Iron Age roundhouses and wattle enclosures at Butser Ancient Farm, Hampshire • Wikimedia Commons (CC BY-SA 4.0)",
       "durationSec": 29.7,
       "beats": [
         {
@@ -835,17 +839,18 @@
       "audioHash": "537271d7e6d1"
     },
     "stone_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Helmet Clue (0:29)",
       "matchSourceIds": [
-        "ks2_stone_to_iron_age_lesson_6_cameo"
+        "ks2_stone_to_iron_age_lesson_6_cameo",
+        "ks2_stone_to_iron_age_l6_src_b"
       ],
-      "title": "The Waterloo Bridge Ceremonial Bronze Horned Helmet (c. 150\u201350 BC)",
-      "eyebrow": "PORTRAIT DETECTIVE CLUE \u2022 RIVER THAMES, LONDON, C. 150\u201350 BC",
+      "title": "The Waterloo Bridge Ceremonial Bronze Horned Helmet (c. 150–50 BC)",
+      "eyebrow": "PORTRAIT DETECTIVE CLUE • RIVER THAMES, LONDON, C. 150–50 BC",
       "image": "/units/ks2_stone_to_iron_age/assets/waterloo_bridge_horned_helmet.jpg",
       "audio": "/audio/source_tours/stone_l6_cameo.mp3",
-      "credit": "WordRidden, Iron Age sheet-bronze horned helmet dredged from the River Thames at Waterloo Bridge (c. 150\u201350 BC) \u2022 British Museum / Wikimedia Commons (CC BY 2.0)",
+      "credit": "WordRidden, Iron Age sheet-bronze horned helmet dredged from the River Thames at Waterloo Bridge (c. 150–50 BC) • British Museum / Wikimedia Commons (CC BY 2.0)",
       "durationSec": 28.7,
       "beats": [
         {
@@ -877,7 +882,10 @@
         }
       ],
       "targetStage": 3,
-      "audioHash": "e5fdaab9d813"
+      "audioHash": "e5fdaab9d813",
+      "matchImageSubstrings": [
+        "waterloo_bridge_horned_helmet.jpg"
+      ]
     },
     "stone_l6_src": {
       "mode": "source_tour",
@@ -892,11 +900,11 @@
       "matchImageSubstrings": [
         "snettisham_twisted_gold_torc.jpg"
       ],
-      "title": "The Snettisham Great Torc \u2014 Twisted Gold Neck Ring (c. 100 BC)",
-      "eyebrow": "OBJECT DETECTIVE CLUE \u2022 SNETTISHAM, NORFOLK, C. 100 BC",
+      "title": "The Snettisham Great Torc — Twisted Gold Neck Ring (c. 100 BC)",
+      "eyebrow": "OBJECT DETECTIVE CLUE • SNETTISHAM, NORFOLK, C. 100 BC",
       "image": "/units/ks2_stone_to_iron_age/assets/snettisham_twisted_gold_torc.jpg",
       "audio": "/audio/source_tours/stone_l6_src.mp3",
-      "credit": "Paul Hudson, The Snettisham Great Torc found in Norfolk (c. 100 BC) \u2022 British Museum / Wikimedia Commons (CC BY 2.0)",
+      "credit": "Paul Hudson, The Snettisham Great Torc found in Norfolk (c. 100 BC) • British Museum / Wikimedia Commons (CC BY 2.0)",
       "durationSec": 30.4,
       "beats": [
         {

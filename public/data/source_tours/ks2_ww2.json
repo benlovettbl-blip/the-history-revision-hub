@@ -660,7 +660,7 @@
       "audioHash": "530ad51784a1"
     },
     "ww2_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Winton’s Clue (0:29)",
       "matchSourceIds": [
@@ -800,14 +800,16 @@
       "audioHash": "f8dbbfac20ae"
     },
     "ww2_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "St Paul’s Clue (0:26)",
       "matchSourceIds": [
-        "ks2_ww2_lesson_6_cameo"
+        "ks2_ww2_lesson_6_cameo",
+        "ks2_ww2_lesson_6_plate_3"
       ],
       "matchImageSubstrings": [
-        "st_pauls_blitz_damage_iwm_tr1693"
+        "st_pauls_blitz_damage_iwm_tr1693",
+        "st_pauls_blitz_damage_iwm_tr1693.jpg"
       ],
       "title": "St Paul’s Cathedral Above London’s Blitz Rubble (1944)",
       "eyebrow": "PORTRAIT DETECTIVE CLUE • LONDON, SECOND WORLD WAR",
@@ -1133,7 +1135,7 @@
       "audioHash": "e8d62eebfaa1"
     },
     "ww2_l9_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Turing’s Clue (0:29)",
       "matchSourceIds": [

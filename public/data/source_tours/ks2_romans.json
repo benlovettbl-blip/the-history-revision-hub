@@ -290,11 +290,12 @@
       "audioHash": "7568bc944fc5"
     },
     "rom_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Torc Clue (0:29)",
       "matchSourceIds": [
-        "ks2_romans_lesson_1_cameo"
+        "ks2_romans_lesson_1_cameo",
+        "ks2_romans_lesson_1_plate_3"
       ],
       "title": "The Snettisham Great Gold Torc (c. 150–50 BC)",
       "eyebrow": "OBJECT DETECTIVE CLUE • SNETTISHAM HOARD, NORFOLK",
@@ -332,7 +333,10 @@
         }
       ],
       "targetStage": 3,
-      "audioHash": "f30c488eb7bb"
+      "audioHash": "f30c488eb7bb",
+      "matchImageSubstrings": [
+        "snettisham_great_torc.jpg"
+      ]
     },
     "rom_l1_src": {
       "mode": "source_tour",
@@ -430,7 +434,7 @@
       "audioHash": "8b8eb4746a0d"
     },
     "rom_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Marble Clue (0:30)",
       "matchSourceIds": [
@@ -570,7 +574,7 @@
       "audioHash": "be2ebcfd4960"
     },
     "rom_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Chariot Clue (0:26)",
       "matchSourceIds": [
@@ -805,11 +809,12 @@
       "audioHash": "16472fb1e3df"
     },
     "rom_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Mosaic Clue (0:32)",
       "matchSourceIds": [
-        "ks2_romans_lesson_5_cameo"
+        "ks2_romans_lesson_5_cameo",
+        "ks2_romans_l5_src_c"
       ],
       "title": "‘Cupid on a Dolphin’ Floor Mosaic at Fishbourne Roman Palace (c. AD 160)",
       "eyebrow": "MOSAIC DETECTIVE CLUE • FISHBOURNE PALACE, SUSSEX",
@@ -847,7 +852,10 @@
         }
       ],
       "targetStage": 3,
-      "audioHash": "0914a57ac48b"
+      "audioHash": "0914a57ac48b",
+      "matchImageSubstrings": [
+        "fishbourne_cupid_dolphin_mosaic.jpg"
+      ]
     },
     "rom_l5_src": {
       "mode": "source_tour",
@@ -945,11 +953,12 @@
       "audioHash": "88ac650a5b64"
     },
     "rom_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Statue Clue (0:30)",
       "matchSourceIds": [
-        "ks2_romans_lesson_6_cameo"
+        "ks2_romans_lesson_6_cameo",
+        "ks2_romans_lesson_6_plate_2"
       ],
       "title": "Emperor Constantine the Great Proclaimed at Eboracum (York, AD 306)",
       "eyebrow": "STATUE DETECTIVE CLUE • EBORACUM / YORK, AD 306",
@@ -987,7 +996,10 @@
         }
       ],
       "targetStage": 3,
-      "audioHash": "4b959a7b3a31"
+      "audioHash": "4b959a7b3a31",
+      "matchImageSubstrings": [
+        "constantine_statue_york_minster.jpg"
+      ]
     },
     "rom_l6_src": {
       "mode": "source_tour",

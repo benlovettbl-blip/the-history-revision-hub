@@ -381,7 +381,7 @@
       "audioHash": "2157f15d4afd"
     },
     "mrp_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Holbein’s Miniature King (0:33)",
       "matchSourceIds": [
@@ -521,7 +521,7 @@
       "audioHash": "25a0b0c8ea0e"
     },
     "mrp_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "The Mask of Youth (0:36)",
       "matchSourceIds": [
@@ -661,7 +661,7 @@
       "audioHash": "1190008e7b4f"
     },
     "mrp_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "The Coffin-Plate Clue (0:35)",
       "matchSourceIds": [
@@ -801,7 +801,7 @@
       "audioHash": "85936f1e3fcd"
     },
     "mrp_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Warts and All (0:33)",
       "matchSourceIds": [
@@ -941,7 +941,7 @@
       "audioHash": "36a621d4f87d"
     },
     "mrp_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "The Wigless Philosopher (0:34)",
       "matchSourceIds": [

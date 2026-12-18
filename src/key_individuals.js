@@ -6,7 +6,7 @@ import {
   getCurrentActiveUnitId,
 } from './utils/ks2_mode.js';
 import {
-  getCameoTourForPerson,
+  getPortraitAudioForPerson,
   isSolemnTour,
   isUnitSourceToursLoaded,
   preloadUnitSourceTours,
@@ -194,7 +194,7 @@ function buildEntityPronounceBtnHTML(person, compact = false) {
 
 function buildEntityPortraitAudioBtnHTML(person, compact = false) {
   const unitId = person?.unitId || (typeof window !== 'undefined' ? window.currentUnitId : '') || '';
-  const tour = getCameoTourForPerson(person, unitId);
+  const tour = getPortraitAudioForPerson(person, unitId);
   if (!tour) return '';
   const solemn = isSolemnTour(tour, unitId);
   const label = solemn ? 'Archival Context' : 'Portrait Audio';

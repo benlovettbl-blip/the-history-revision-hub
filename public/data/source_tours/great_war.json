@@ -385,7 +385,7 @@
       "audioHash": "52ff478a4e2f"
     },
     "gw1_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Bismarck’s Clue (0:37)",
       "matchSourceIds": [
@@ -524,7 +524,7 @@
       "audioHash": "da0de487a370"
     },
     "gw1_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Wilhelm II’s Clue (0:37)",
       "matchSourceIds": [
@@ -663,7 +663,7 @@
       "audioHash": "c5a9225b20e6"
     },
     "gw1_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Jackie Fisher’s Clue (0:34)",
       "matchSourceIds": [
@@ -802,7 +802,7 @@
       "audioHash": "6c751693fb42"
     },
     "gw1_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Schlieffen’s Clue (0:36)",
       "matchSourceIds": [
@@ -941,7 +941,7 @@
       "audioHash": "5030b38460f5"
     },
     "gw1_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Franz Ferdinand’s Clue (0:37)",
       "matchSourceIds": [
@@ -1080,7 +1080,7 @@
       "audioHash": "bc2b2d1d4fe3"
     },
     "gw1_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Nicholas II’s Clue (0:39)",
       "matchSourceIds": [

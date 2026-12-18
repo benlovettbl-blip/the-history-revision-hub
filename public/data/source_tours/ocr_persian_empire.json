@@ -1020,7 +1020,7 @@
       "audioHash": "d740946fbd89"
     },
     "ocr_persia_l1_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Artefact Clue (0:37)",
       "matchSourceIds": [
@@ -1110,7 +1110,7 @@
       "audioHash": "4247bdb83ed4"
     },
     "ocr_persia_l1_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Stele Clue (0:38)",
       "matchSourceIds": [
@@ -1200,7 +1200,7 @@
       "audioHash": "f01c831fc268"
     },
     "ocr_persia_l1_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Artefact Clue (0:35)",
       "matchSourceIds": [
@@ -1290,7 +1290,7 @@
       "audioHash": "5090a9b53be7"
     },
     "ocr_persia_l2_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Coin Clue (0:31)",
       "matchSourceIds": [
@@ -1380,7 +1380,7 @@
       "audioHash": "caeb82cba416"
     },
     "ocr_persia_l2_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Artefact Clue (0:35)",
       "matchSourceIds": [
@@ -1470,7 +1470,7 @@
       "audioHash": "82b2b523cb37"
     },
     "ocr_persia_l2_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Coin Clue (0:39)",
       "matchSourceIds": [
@@ -1560,7 +1560,7 @@
       "audioHash": "74762eecb8f4"
     },
     "ocr_persia_l3_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Archive Clue (0:43)",
       "matchSourceIds": [
@@ -1650,7 +1650,7 @@
       "audioHash": "4de1d4ec5422"
     },
     "ocr_persia_l3_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Relief Clue (0:37)",
       "matchSourceIds": [
@@ -1740,7 +1740,7 @@
       "audioHash": "a0bc3163a911"
     },
     "ocr_persia_l3_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Helmet Clue (0:39)",
       "matchSourceIds": [
@@ -1830,7 +1830,7 @@
       "audioHash": "e3384a2d10d7"
     },
     "ocr_persia_l4_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Tomb Clue (0:39)",
       "matchSourceIds": [
@@ -1920,7 +1920,7 @@
       "audioHash": "c2541bd7f5f0"
     },
     "ocr_persia_l4_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Relief Clue (0:41)",
       "matchSourceIds": [
@@ -2010,7 +2010,7 @@
       "audioHash": "3c0015db1782"
     },
     "ocr_persia_l4_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Vase Clue (0:37)",
       "matchSourceIds": [

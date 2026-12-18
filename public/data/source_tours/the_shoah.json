@@ -229,7 +229,7 @@
       "audioHash": "40ddaf468432"
     },
     "shoah_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:37)",
@@ -370,7 +370,7 @@
       "audioHash": "a92320f1e549"
     },
     "shoah_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:41)",
@@ -511,7 +511,7 @@
       "audioHash": "46966e9da4b3"
     },
     "shoah_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:37)",
@@ -652,7 +652,7 @@
       "audioHash": "5f5a0a378263"
     },
     "shoah_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:37)",
@@ -793,7 +793,7 @@
       "audioHash": "29ffd41bef48"
     },
     "shoah_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:34)",
@@ -934,7 +934,7 @@
       "audioHash": "3d05ca969f10"
     },
     "shoah_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:41)",
@@ -1075,7 +1075,7 @@
       "audioHash": "add2f0f79c42"
     },
     "shoah_l7_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:39)",

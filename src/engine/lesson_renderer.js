@@ -1531,7 +1531,8 @@ export function renderLesson(lesson) {
 
         const rawDrawerTourLookup = getSourceTourForAsset(sourceImgUrl, source?.id);
         const drawerTourMatch =
-          rawDrawerTourLookup && !(rawDrawerTourLookup.mode === 'cameo_intro' && matchedVoicedMp)
+          rawDrawerTourLookup &&
+          !((rawDrawerTourLookup.mode === 'portrait_audio' || rawDrawerTourLookup.mode === 'cameo_intro') && matchedVoicedMp)
             ? rawDrawerTourLookup
             : null;
         const drawerTourSummaryPill = matchedVoicedMp
@@ -1586,7 +1587,8 @@ export function renderLesson(lesson) {
                   ? (() => {
                       const rawSourceTourLookup = getSourceTourForAsset(sourceImgUrl, source?.id);
                       const sourceTour =
-                        rawSourceTourLookup && !(rawSourceTourLookup.mode === 'cameo_intro' && matchedVoicedMp)
+                        rawSourceTourLookup &&
+                        !((rawSourceTourLookup.mode === 'portrait_audio' || rawSourceTourLookup.mode === 'cameo_intro') && matchedVoicedMp)
                           ? rawSourceTourLookup
                           : null;
                       const imgAction = sourceTour ? 'open-source-tour' : 'open-modal';
@@ -5519,7 +5521,8 @@ export function renderLesson(lesson) {
           } else {
             const rawSourceTourLookup = getSourceTourForAsset(rawSourceImgUrl, rawSource?.id);
             const rawSourceTour =
-              rawSourceTourLookup && !(rawSourceTourLookup.mode === 'cameo_intro' && matchedExamMp)
+              rawSourceTourLookup &&
+              !((rawSourceTourLookup.mode === 'portrait_audio' || rawSourceTourLookup.mode === 'cameo_intro') && matchedExamMp)
                 ? rawSourceTourLookup
                 : null;
             const rawImgAction = rawSourceTour ? 'open-source-tour' : 'open-modal';
@@ -5615,7 +5618,8 @@ export function renderLesson(lesson) {
           const drawerMatchedMp = rawDrawerMp && (!isKs2 || rawDrawerMp.ks2Safe) ? rawDrawerMp : null;
           const rawDrawerTourLookup = getSourceTourForAsset(rawSource?.image || rawSource?.src || '', rawSource?.id);
           const rawDrawerTourMatch =
-            rawDrawerTourLookup && !(rawDrawerTourLookup.mode === 'cameo_intro' && drawerMatchedMp)
+            rawDrawerTourLookup &&
+            !((rawDrawerTourLookup.mode === 'portrait_audio' || rawDrawerTourLookup.mode === 'cameo_intro') && drawerMatchedMp)
               ? rawDrawerTourLookup
               : null;
           const rawDrawerTourPill = rawDrawerTourMatch
@@ -6159,7 +6163,7 @@ export function renderLesson(lesson) {
           const plateTour =
             rawPlateTour &&
             !(
-              rawPlateTour.mode === 'cameo_intro' &&
+              (rawPlateTour.mode === 'portrait_audio' || rawPlateTour.mode === 'cameo_intro') &&
               plateMatchedMp &&
               lessonMasterpieces.some((mp) => mp.id === plateMatchedMp.id)
             )
@@ -6269,7 +6273,7 @@ export function renderLesson(lesson) {
         const plateTour =
           rawPlateTour &&
           !(
-            rawPlateTour.mode === 'cameo_intro' &&
+            (rawPlateTour.mode === 'portrait_audio' || rawPlateTour.mode === 'cameo_intro') &&
             plateMatchedMp &&
             lessonMasterpieces.some((mp) => mp.id === plateMatchedMp.id)
           )

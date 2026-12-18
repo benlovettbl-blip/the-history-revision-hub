@@ -22,7 +22,7 @@ import { isOrganisationEntity } from '../key_individuals.js';
 import { highlightGlossaryInProse } from './disciplinary_glossary.js';
 import { isKs2UnitId, extractKs2ShortHook } from '../utils/ks2_mode.js';
 import { getExtensionsForPersonSync, renderInlineExtensionPillHTML } from '../extension_registry.js';
-import { getCameoTourForPerson, isSolemnTour } from './source_tour_engine.js';
+import { getPortraitAudioForPerson, isSolemnTour } from './source_tour_engine.js';
 
 // Singleton registry shared across Vite code-split chunks (main + lesson-engine)
 const DOSSIER_ENTITY_REGISTRY =
@@ -928,15 +928,15 @@ export function initDossierPopover() {
       ? `<button type="button" class="ki-pronounce-btn no-print" onclick="event.stopPropagation(); window.speakVocabWord && window.speakVocabWord('${safeSpeakName}', this);" title="Pronounce ${escapeHtml(entity.displayName)} (British English)" aria-label="Pronounce ${escapeHtml(entity.displayName)}"><i class="fa-solid fa-volume-high" aria-hidden="true"></i><span>${pronounceLabel}</span></button>`
       : '';
 
-    const cameoTour = getCameoTourForPerson(entity, entity.unitId);
-    const portraitAudioHtml = cameoTour
+    const portraitTour = getPortraitAudioForPerson(entity, entity.unitId);
+    const portraitAudioHtml = portraitTour
       ? (() => {
-          const solemn = isSolemnTour(cameoTour, entity.unitId);
+          const solemn = isSolemnTour(portraitTour, entity.unitId);
           const audioLabel = solemn ? 'Archival Context' : 'Portrait Audio';
           const audioTitle = solemn
             ? `Listen to archival context for ${escapeHtml(entity.displayName)}`
             : `Listen to short portrait audio for ${escapeHtml(entity.displayName)}`;
-          return `<button type="button" class="ki-portrait-audio-btn is-compact${solemn ? ' is-solemn' : ''} no-print" data-action="open-source-tour" data-tour-id="${escapeHtml(cameoTour.id || '')}" onclick="window.hideDossierPopover && window.hideDossierPopover();" title="${audioTitle}" aria-label="${audioTitle}"><i class="fa-solid fa-headphones" aria-hidden="true"></i><span>${audioLabel}</span></button>`;
+          return `<button type="button" class="ki-portrait-audio-btn is-compact${solemn ? ' is-solemn' : ''} no-print" data-action="open-source-tour" data-tour-id="${escapeHtml(portraitTour.id || '')}" onclick="window.hideDossierPopover && window.hideDossierPopover();" title="${audioTitle}" aria-label="${audioTitle}"><i class="fa-solid fa-headphones" aria-hidden="true"></i><span>${audioLabel}</span></button>`;
         })()
       : '';
 

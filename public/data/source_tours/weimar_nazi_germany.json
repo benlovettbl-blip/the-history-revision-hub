@@ -374,7 +374,7 @@
       "audioHash": "992b1b493558"
     },
     "wng_l01_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Ebert’s Clue (0:41)",
       "matchSourceIds": [
@@ -513,7 +513,7 @@
       "audioHash": "b927fcba5e6c"
     },
     "wng_l02_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Rathenau’s Clue (0:37)",
       "matchSourceIds": [
@@ -652,7 +652,7 @@
       "audioHash": "5aba6786851d"
     },
     "wng_l03_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Stresemann’s Clue (0:37)",
       "matchSourceIds": [
@@ -791,7 +791,7 @@
       "audioHash": "5680b4cc4985"
     },
     "wng_l04_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Gropius’s Clue (0:37)",
       "matchSourceIds": [
@@ -930,7 +930,7 @@
       "audioHash": "92378609ba13"
     },
     "wng_l05_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Hitler’s Clue (0:41)",
       "matchSourceIds": [
@@ -1069,7 +1069,7 @@
       "audioHash": "8507076a487a"
     },
     "wng_l06_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Ludendorff’s Clue (0:34)",
       "matchSourceIds": [
@@ -1208,7 +1208,7 @@
       "audioHash": "954dcf17e919"
     },
     "wng_l07_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Brüning’s Clue (0:43)",
       "matchSourceIds": [
@@ -1347,7 +1347,7 @@
       "audioHash": "a4a1fc804312"
     },
     "wng_l08_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Hindenburg’s Clue (0:36)",
       "matchSourceIds": [
@@ -1486,7 +1486,7 @@
       "audioHash": "e9b90ee53f83"
     },
     "wng_l09_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Potsdam’s Clue (0:39)",
       "matchSourceIds": [
@@ -1625,7 +1625,7 @@
       "audioHash": "fb5792cba095"
     },
     "wng_l10_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:37)",
@@ -1765,7 +1765,7 @@
       "audioHash": "6d96b7382496"
     },
     "wng_l11_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:45)",
@@ -1905,7 +1905,7 @@
       "audioHash": "d0c336a3320e"
     },
     "wng_l12_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Niemöller’s Clue (0:37)",
       "matchSourceIds": [
@@ -2044,7 +2044,7 @@
       "audioHash": "6c4f51ea837e"
     },
     "wng_l13_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Poster Clue (0:38)",
       "matchSourceIds": [
@@ -2183,7 +2183,7 @@
       "audioHash": "56ab01205524"
     },
     "wng_l14_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Schirach’s Clue (0:38)",
       "matchSourceIds": [
@@ -2322,7 +2322,7 @@
       "audioHash": "826b00a13016"
     },
     "wng_l15_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Ley’s Clue (0:37)",
       "matchSourceIds": [
@@ -2462,7 +2462,7 @@
       "audioHash": "2e8fc9f92478"
     },
     "wng_l16_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:40)",

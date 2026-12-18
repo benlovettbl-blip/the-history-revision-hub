@@ -479,11 +479,12 @@
       "audioHash": "e08d3b2b4838"
     },
     "mwc_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Audio Tour (0:32)",
       "matchSourceIds": [
-        "medieval_world_connected_l1_baghdad_cairo_cordoba_cameo"
+        "medieval_world_connected_l1_baghdad_cairo_cordoba_cameo",
+        "medieval_world_connected_l1_baghdad_cairo_cordoba_plate_4"
       ],
       "title": "A Pocket Universe in Engraved Brass",
       "eyebrow": "ARTEFACT CLUE • MEDIEVAL ISLAMIC SCIENCE",
@@ -520,7 +521,10 @@
           "subtitle": "Those delicate curved brass spikes in the centre each point to a bright star — helping scholars across Baghdad, Cairo, and Córdoba track time, latitude, and prayer."
         }
       ],
-      "audioHash": "b04a300c491a"
+      "audioHash": "b04a300c491a",
+      "matchImageSubstrings": [
+        "l01_b4_astrolabe_met.jpg"
+      ]
     },
     "mwc_l1_src": {
       "mode": "source_tour",
@@ -615,11 +619,12 @@
       "audioHash": "d7feeece824f"
     },
     "mwc_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Audio Tour (0:37)",
       "matchSourceIds": [
-        "medieval_world_connected_l2_silk_roads_indian_ocean_cameo"
+        "medieval_world_connected_l2_silk_roads_indian_ocean_cameo",
+        "l2_silk_roads_indian_ocean_src_c"
       ],
       "title": "A Passport Backed by the Death Penalty",
       "eyebrow": "ARTEFACT CLUE • MONGOL PAIZA",
@@ -656,7 +661,10 @@
           "subtitle": "With this pass in hand, merchants claimed fresh horses and safe lodging at relay stations. How did violent Mongol conquests accidentally supercharge Eurasian trade?"
         }
       ],
-      "audioHash": "fa6b3d855caf"
+      "audioHash": "fa6b3d855caf",
+      "matchImageSubstrings": [
+        "l02_src_c_mongol_paiza_met.jpg"
+      ]
     },
     "mwc_l3_banner": {
       "mode": "banner_intro",
@@ -704,11 +712,12 @@
       "audioHash": "e8390db54226"
     },
     "mwc_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Audio Tour (0:39)",
       "matchSourceIds": [
-        "medieval_world_connected_l3_first_crusade_1095_1099_cameo"
+        "medieval_world_connected_l3_first_crusade_1095_1099_cameo",
+        "l3_first_crusade_1095_1099_src_a"
       ],
       "title": "The Emperor Who Got Far More Than He Asked For",
       "eyebrow": "KEY INDIVIDUAL CLUE • BYZANTINE EMPIRE",
@@ -745,7 +754,10 @@
           "subtitle": "Instead of hired soldiers, tens of thousands of armed pilgrims and rival European lords arrived outside Constantinople’s walls. How did his diplomatic gamble spiral out of control?"
         }
       ],
-      "audioHash": "eacb5e5ef39a"
+      "audioHash": "eacb5e5ef39a",
+      "matchImageSubstrings": [
+        "l03_src_b_alexios_komnenos.jpg"
+      ]
     },
     "mwc_l3_src": {
       "mode": "source_tour",
@@ -841,11 +853,12 @@
       "audioHash": "26293166c7a7"
     },
     "mwc_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Audio Tour (0:34)",
       "matchSourceIds": [
-        "medieval_world_connected_l4_crusader_states_coexistence_cameo"
+        "medieval_world_connected_l4_crusader_states_coexistence_cameo",
+        "l4_crusader_states_coexistence_src_e"
       ],
       "title": "No Face, Just Sovereign Power in Gold",
       "eyebrow": "ARTEFACT CLUE • CAIRO MINT, 1250",
@@ -882,7 +895,10 @@
           "subtitle": "Her Mamluk troops captured French King Louis the Ninth in Egypt — launching the dynasty that would finally bring Crusader Outremer to an end."
         }
       ],
-      "audioHash": "52053423b6b1"
+      "audioHash": "52053423b6b1",
+      "matchImageSubstrings": [
+        "l04_src_e_shajar_al_durr_dinar.jpg"
+      ]
     },
     "mwc_l4_src": {
       "mode": "source_tour",
@@ -977,7 +993,7 @@
       "audioHash": "c9f3735708da"
     },
     "mwc_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Audio Tour (0:44)",
       "matchSourceIds": [
@@ -1113,11 +1129,12 @@
       "audioHash": "62304772a9fb"
     },
     "mwc_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Audio Tour (0:37)",
       "matchSourceIds": [
-        "medieval_world_connected_l6_connected_worlds_before_1500_cameo"
+        "medieval_world_connected_l6_connected_worlds_before_1500_cameo",
+        "l6_connected_worlds_before_1500_src_b"
       ],
       "title": "Two Tiny Coins From the Swahili Coast",
       "eyebrow": "ARTEFACT CLUE • KILWA SULTANATE",
@@ -1154,7 +1171,10 @@
           "subtitle": "When traveller Ibn Battuta sailed into Kilwa in 1331, he called it one of the finest towns on earth. What happens when we redraw the medieval map around places like this?"
         }
       ],
-      "audioHash": "26169d6370c6"
+      "audioHash": "26169d6370c6",
+      "matchImageSubstrings": [
+        "l06_src_b_kilwa_coins.jpg"
+      ]
     }
   }
 }

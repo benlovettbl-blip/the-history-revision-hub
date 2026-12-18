@@ -402,7 +402,7 @@
       "audioHash": "97dd89e483ee"
     },
     "rsu_l01_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:32)",
       "matchSourceIds": [
@@ -593,7 +593,7 @@
       "audioHash": "ec29b362d31e"
     },
     "rsu_l02_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:34)",
       "matchSourceIds": [
@@ -734,7 +734,7 @@
       "audioHash": "ef70153d4fc7"
     },
     "rsu_l03_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:31)",
       "matchSourceIds": [
@@ -875,7 +875,7 @@
       "audioHash": "cce07f1a4a8e"
     },
     "rsu_l04_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:33)",
       "matchSourceIds": [
@@ -1066,7 +1066,7 @@
       "audioHash": "d0e38bf8a09b"
     },
     "rsu_l05_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:31)",
       "matchSourceIds": [
@@ -1257,7 +1257,7 @@
       "audioHash": "160cf4fa002a"
     },
     "rsu_l06_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:31)",
       "matchSourceIds": [
@@ -1449,7 +1449,7 @@
       "audioHash": "67f232419186"
     },
     "rsu_l07_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:34)",
       "matchSourceIds": [
@@ -1640,7 +1640,7 @@
       "audioHash": "1954911f0cd9"
     },
     "rsu_l08_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:30)",
       "matchSourceIds": [
@@ -1781,7 +1781,7 @@
       "audioHash": "8440fd8445d0"
     },
     "rsu_l09_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:32)",
       "matchSourceIds": [
@@ -1972,7 +1972,7 @@
       "audioHash": "67a6ffd41889"
     },
     "rsu_l10_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:32)",
       "matchSourceIds": [
@@ -2164,7 +2164,7 @@
       "audioHash": "b054b3c59bbc"
     },
     "rsu_l11_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:31)",
       "matchSourceIds": [
@@ -2355,7 +2355,7 @@
       "audioHash": "6794bee0c246"
     },
     "rsu_l12_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:31)",
       "matchSourceIds": [
@@ -2546,11 +2546,12 @@
       "audioHash": "971bb00e06c4"
     },
     "rsu_l13_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:32)",
       "matchSourceIds": [
-        "russia_soviet_union_lesson_4_1_cameo"
+        "russia_soviet_union_lesson_4_1_cameo",
+        "russia_soviet_union_lesson_4_1_plate_3"
       ],
       "title": "Expropriated Ukrainian peasant family beside household bundles during 1930 dekulakisation",
       "eyebrow": "KEY INDIVIDUAL CLUE • KT 4.1 • 1928 – 1934",
@@ -2589,7 +2590,10 @@
       ],
       "targetStage": 5,
       "shortTitle": "Dekulakised Ukrainian Peasant Family",
-      "audioHash": "a1dda375e19d"
+      "audioHash": "a1dda375e19d",
+      "matchImageSubstrings": [
+        "l13_b2_dekulakisation_1930.jpg"
+      ]
     },
     "rsu_l13_src_a": {
       "mode": "source_tour",
@@ -2737,7 +2741,7 @@
       "audioHash": "f6dbe926d942"
     },
     "rsu_l14_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:30)",
       "matchSourceIds": [
@@ -2928,11 +2932,12 @@
       "audioHash": "fd22c34eb3b2"
     },
     "rsu_l15_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:29)",
       "matchSourceIds": [
-        "russia_soviet_union_lesson_4_3_cameo"
+        "russia_soviet_union_lesson_4_3_cameo",
+        "russia_soviet_union_lesson_4_3_plate_5"
       ],
       "title": "Moscow’s ornate Kievskaya Metro station opened in the 1930s alongside cramped communal living",
       "eyebrow": "KEY INDIVIDUAL CLUE • KT 4.3 • 1928 – 1941",
@@ -2971,7 +2976,10 @@
       ],
       "targetStage": 5,
       "shortTitle": "Kievskaya Metro Station, Moscow",
-      "audioHash": "b85cdc7dc43e"
+      "audioHash": "b85cdc7dc43e",
+      "matchImageSubstrings": [
+        "l15_b2_moscow_metro_station_1935.jpg"
+      ]
     },
     "rsu_l15_src_a": {
       "mode": "source_tour",
@@ -3169,11 +3177,12 @@
       "audioHash": "618204880c86"
     },
     "rsu_l16_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:35)",
       "matchSourceIds": [
-        "russia_soviet_union_lesson_4_4_cameo"
+        "russia_soviet_union_lesson_4_4_cameo",
+        "russia_soviet_union_lesson_4_4_plate_5"
       ],
       "title": "Aulie-Ata rail hub in Kazakhstan where deported borderland minorities were resettled in 1937–41",
       "eyebrow": "KEY INDIVIDUAL CLUE • KT 4.4 • 1928 – 1941",
@@ -3212,7 +3221,10 @@
       ],
       "targetStage": 5,
       "shortTitle": "Aulie-Ata Rail Hub, Kazakhstan",
-      "audioHash": "056eb5b2e19a"
+      "audioHash": "056eb5b2e19a",
+      "matchImageSubstrings": [
+        "l16_b3_soviet_ethnic_deportation_1937.jpg"
+      ]
     },
     "rsu_l16_src_a": {
       "mode": "source_tour",

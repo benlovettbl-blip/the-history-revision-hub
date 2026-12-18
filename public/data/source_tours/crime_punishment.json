@@ -47,7 +47,7 @@
       ]
     },
     "cp_l1_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Conquest Clue (0:33)",
       "matchSourceIds": [
@@ -183,11 +183,12 @@
       ]
     },
     "cp_l1_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Domesday Clue (0:35)",
       "matchSourceIds": [
-        "crime_punishment_lesson_1_2_cameo"
+        "crime_punishment_lesson_1_2_cameo",
+        "crime_punishment_lesson_1_2_plate_5"
       ],
       "title": "Great Domesday Book Folio — Norman Control on Parchment (1086)",
       "eyebrow": "PORTRAIT DETECTIVE CLUE • ROYAL EXCHEQUER, 1086",
@@ -223,6 +224,9 @@
           "originY": 54,
           "subtitle": "Entries below even tally ruined houses in Barnstaple, showing why Norman kings could scrap family wergild and divert heavy murdrum fines straight into royal coffers."
         }
+      ],
+      "matchImageSubstrings": [
+        "kt1_domesday_book_page.jpg"
       ]
     },
     "cp_l1_2_src": {
@@ -412,7 +416,7 @@
       ]
     },
     "cp_l1_4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Papal Clue (0:37)",
       "matchSourceIds": [
@@ -548,7 +552,7 @@
       ]
     },
     "cp_l2_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Daemonologie Clue (0:35)",
       "matchSourceIds": [
@@ -771,11 +775,12 @@
       ]
     },
     "cp_l2_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Scaffold Clue (0:36)",
       "matchSourceIds": [
-        "crime_punishment_lesson_2_3_cameo"
+        "crime_punishment_lesson_2_3_cameo",
+        "crime_punishment_lesson_2_3_plate_3"
       ],
       "title": "Execution of the Gunpowder Plotters — Theatre of Deterrence (1606)",
       "eyebrow": "PORTRAIT DETECTIVE CLUE • WESTMINSTER & ST PAUL’S, JANUARY 1606",
@@ -811,6 +816,9 @@
           "originY": 45,
           "subtitle": "On the left platform beside billowing brazier smoke, hanging, drawing, and quartering turned treason punishment into an unforgettable public warning."
         }
+      ],
+      "matchImageSubstrings": [
+        "kt2_gunpowder_plot_execution_1606.jpg"
       ]
     },
     "cp_l2_3_src": {
@@ -907,7 +915,7 @@
       ]
     },
     "cp_l2_4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Hopkins’s Clue (0:36)",
       "matchSourceIds": [
@@ -1040,11 +1048,12 @@
       ]
     },
     "cp_l3_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Smugglers’ Clue (0:33)",
       "matchSourceIds": [
-        "crime_punishment_lesson_3_1_cameo"
+        "crime_punishment_lesson_3_1_cameo",
+        "crime_punishment_lesson_3_1_plate_3"
       ],
       "title": "George Morland’s Smugglers on a Beach — Why Deterrence Failed",
       "eyebrow": "PORTRAIT DETECTIVE CLUE • SOUTHERN COASTLINE, LATE 18TH CENTURY",
@@ -1080,6 +1089,9 @@
           "originY": 68,
           "subtitle": "Waiting packhorses and a covered cart show organised distribution: even parsons and squires bought smuggled tea, making Bloody Code hangings powerless until duties fell."
         }
+      ],
+      "matchImageSubstrings": [
+        "kt3_smugglers_brandy_casks_18c.jpg"
       ]
     },
     "cp_l3_1_src": {
@@ -1269,7 +1281,7 @@
       ]
     },
     "cp_l3_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Peel’s Clue (0:35)",
       "matchSourceIds": [
@@ -1405,11 +1417,12 @@
       ]
     },
     "cp_l3_4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Radial Plan Clue (0:38)",
       "matchSourceIds": [
-        "crime_punishment_lesson_3_4_cameo"
+        "crime_punishment_lesson_3_4_cameo",
+        "cp_lesson_3_4_source_d"
       ],
       "title": "Joshua Jebb’s Radial Plan — Inside the Separate System (1842)",
       "eyebrow": "PORTRAIT DETECTIVE CLUE • ROYAL ENGINEERS BLUEPRINT, 1842",
@@ -1445,6 +1458,9 @@
           "originY": 66,
           "subtitle": "Inspired by John Howard and Elizabeth Fry yet taken to extremes, twenty-three hours of daily solitude triggered hallucinations, psychosis, and suicides."
         }
+      ],
+      "matchImageSubstrings": [
+        "kt3_pentonville_chapel_1862.jpg"
       ]
     },
     "cp_l3_4_src": {
@@ -1541,11 +1557,12 @@
       ]
     },
     "cp_l4_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Traffic Clue (0:30)",
       "matchSourceIds": [
-        "crime_punishment_lesson_4_1_cameo"
+        "crime_punishment_lesson_4_1_cameo",
+        "crime_punishment_lesson_4_1_plate_4"
       ],
       "title": "Metropolitan Police Patrol Cars — How Mass Motoring Redefined Crime",
       "eyebrow": "PORTRAIT DETECTIVE CLUE • CENTRAL LONDON, MODERN ERA",
@@ -1581,6 +1598,9 @@
           "originY": 18,
           "subtitle": "Beneath roof sirens and blue lightbars, mass car ownership created new statutory offences — from joyriding and uninsured driving to the 1967 breathalyser limit."
         }
+      ],
+      "matchImageSubstrings": [
+        "kt4_british_police_patrol_car_modern.jpg"
       ]
     },
     "cp_l4_1_src": {
@@ -1674,11 +1694,12 @@
       ]
     },
     "cp_l4_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Galton’s Clue (0:39)",
       "matchSourceIds": [
-        "crime_punishment_lesson_4_2_cameo"
+        "crime_punishment_lesson_4_2_cameo",
+        "cp_lesson_4_2_source_c"
       ],
       "title": "Sir Francis Galton’s Rolled Patterns (1892) — Proving Uniqueness",
       "eyebrow": "PORTRAIT DETECTIVE CLUE • SCIENTIFIC PLATE, LONDON, 1892",
@@ -1714,6 +1735,9 @@
           "originY": 64,
           "subtitle": "Refined by Edward Henry’s filing code, Galton’s classification allowed Scotland Yard to launch its Fingerprint Branch in 1901 and secure its first murder conviction by 1905."
         }
+      ],
+      "matchImageSubstrings": [
+        "kt4_galton_fingerprints.jpg"
       ]
     },
     "cp_l4_2_src": {
@@ -1810,11 +1834,12 @@
       ]
     },
     "cp_l4_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Tribunal Clue (0:35)",
       "matchSourceIds": [
-        "crime_punishment_lesson_4_3_cameo"
+        "crime_punishment_lesson_4_3_cameo",
+        "cp_lesson_4_3_source_a"
       ],
       "title": "Military Service Act Tribunal Poster (1916) — Conscience on Trial",
       "eyebrow": "PORTRAIT DETECTIVE CLUE • OFFICIAL RECRUITING POSTER, FEBRUARY 1916",
@@ -1850,6 +1875,9 @@
           "originY": 88,
           "subtitle": "Yet that giant Attest Now banner below betrays the poster’s real aim: wartime tribunals rejected most absolutists, sending over a thousand to solitary hard labour."
         }
+      ],
+      "matchImageSubstrings": [
+        "kt4_white_feather_recruitment_ww1.jpg"
       ]
     },
     "cp_l4_3_src": {
@@ -2036,7 +2064,7 @@
       ]
     },
     "cp_l5_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Booth’s Map Clue (0:35)",
       "matchSourceIds": [
@@ -2172,7 +2200,7 @@
       ]
     },
     "cp_l5_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Dorset Street Clue (0:38)",
       "matchSourceIds": [
@@ -2444,7 +2472,7 @@
       ]
     },
     "cp_l1_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Effigy Clue (0:45)",
       "matchSourceIds": [
@@ -2487,7 +2515,7 @@
       ]
     },
     "cp_l2_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Charter Clue (0:45)",
       "matchSourceIds": [
@@ -2530,11 +2558,12 @@
       ]
     },
     "cp_l3_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Tree Clue (0:40)",
       "matchSourceIds": [
-        "crime_punishment_lesson_3_2_cameo"
+        "crime_punishment_lesson_3_2_cameo",
+        "crime_punishment_lesson_3_2_plate_2"
       ],
       "title": "The Ancient Martyrs’ Sycamore Tree on Tolpuddle Village Green, Dorset",
       "eyebrow": "CASE STUDY CLUE • TOLPUDDLE MARTYRS & TRANSPORTATION, 1834",
@@ -2570,10 +2599,13 @@
           "originY": 50,
           "subtitle": "Sentenced to seven years’ transportation in Australia, the six Tolpuddle Martyrs sparked eight-hundred-thousand-signature petitions and huge London marches demanding a royal pardon."
         }
+      ],
+      "matchImageSubstrings": [
+        "q09_cp_tolpuddle_sycamore_tree.jpg"
       ]
     },
     "cp_l4_4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:41)",
       "matchSourceIds": [
@@ -2616,7 +2648,7 @@
       ]
     },
     "cp_l5_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Artefact Clue (0:45)",
       "matchSourceIds": [
@@ -2659,7 +2691,7 @@
       ]
     },
     "cp_l5_4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Cartoon Clue (0:33)",
       "matchSourceIds": [

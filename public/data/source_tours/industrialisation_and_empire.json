@@ -378,7 +378,7 @@
       "audioHash": "04340eb2d537"
     },
     "iae_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Matthew Boulton’s Clue (0:34)",
       "matchSourceIds": [
@@ -517,7 +517,7 @@
       "audioHash": "711bb17a6c46"
     },
     "iae_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Arkwright’s Rise (0:32)",
       "matchSourceIds": [
@@ -656,7 +656,7 @@
       "audioHash": "b9c893eeaf9c"
     },
     "iae_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Dr John Snow (0:36)",
       "matchSourceIds": [
@@ -795,7 +795,7 @@
       "audioHash": "0d4f2398421a"
     },
     "iae_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "The Protest Cup (0:33)",
       "matchSourceIds": [
@@ -934,7 +934,7 @@
       "audioHash": "dca9f59b20df"
     },
     "iae_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Feargus O’Connor (0:37)",
       "matchSourceIds": [

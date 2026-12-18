@@ -48,6 +48,8 @@ function matchesTour(tours, imgUrl = '', srcId = '') {
       if (
         t.mode === 'banner_intro' ||
         t.mode === 'cameo_intro' ||
+        t.mode === 'portrait_audio' ||
+        t.mode === 'archived_cameo' ||
         t.mode === 'unit_cover_intro'
       ) {
         continue;

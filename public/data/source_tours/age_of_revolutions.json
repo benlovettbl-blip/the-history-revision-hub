@@ -1406,7 +1406,7 @@
       ]
     },
     "aor_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Audio Tour (0:32)",
       "matchSourceIds": [
@@ -1546,7 +1546,7 @@
       ]
     },
     "aor_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Audio Tour (0:34)",
       "matchSourceIds": [
@@ -1685,7 +1685,7 @@
       ]
     },
     "aor_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:35)",
@@ -1825,7 +1825,7 @@
       ]
     },
     "aor_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Audio Tour (0:40)",
       "matchSourceIds": [
@@ -1964,7 +1964,7 @@
       ]
     },
     "aor_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Audio Tour (0:36)",
       "matchSourceIds": [
@@ -2057,15 +2057,17 @@
       ]
     },
     "aor_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:37)",
       "matchSourceIds": [
-        "age_of_revolutions_l6_militancy_martyrdom_backlash_cameo"
+        "age_of_revolutions_l6_militancy_martyrdom_backlash_cameo",
+        "age_of_revolutions_l6_militancy_martyrdom_backlash_plate_4"
       ],
       "matchImageSubstrings": [
-        "l06_b4_davison_funeral_1913"
+        "l06_b4_davison_funeral_1913",
+        "l06_b4_davison_funeral_1913.jpg"
       ],
       "title": "The Funeral Procession of Emily Wilding Davison (14 June 1913)",
       "eyebrow": "KEY EVENT CLUE • LONDON, JUNE 1913",
@@ -2198,7 +2200,7 @@
       ]
     },
     "aor_l7_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Audio Tour (0:33)",
       "matchSourceIds": [

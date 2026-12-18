@@ -384,7 +384,7 @@
       "audioHash": "78fb5d63fdbb"
     },
     "was_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Emperor Claudius (0:37)",
       "matchSourceIds": [
@@ -524,7 +524,7 @@
       "audioHash": "0e387896299c"
     },
     "was_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "King Edward III (0:34)",
       "matchSourceIds": [
@@ -664,7 +664,7 @@
       "audioHash": "1f71032de2df"
     },
     "was_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Queen Elizabeth I (0:34)",
       "matchSourceIds": [
@@ -804,7 +804,7 @@
       "audioHash": "4f8426684d62"
     },
     "was_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Michael Faraday (0:33)",
       "matchSourceIds": [
@@ -944,7 +944,7 @@
       "audioHash": "403ad0b13147"
     },
     "was_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Dr Robert Koch (0:40)",
       "matchSourceIds": [
@@ -1084,7 +1084,7 @@
       "audioHash": "95a98b17a2bb"
     },
     "was_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Benjamin Disraeli (0:39)",
       "matchSourceIds": [

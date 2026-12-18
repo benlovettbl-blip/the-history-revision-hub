@@ -583,11 +583,12 @@
       ]
     },
     "aw_l3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "ctaLabel": "Stagecoach Clue (0:34)",
       "matchSourceIds": [
-        "american_west_lesson_3_cameo"
+        "american_west_lesson_3_cameo",
+        "american_west_lesson_3_plate_3"
       ],
       "title": "Wells Fargo Concord Stagecoach No. 251 — Gold on Lonely Trails",
       "eyebrow": "OBJECT DETECTIVE CLUE • OVERLAND MAIL & GOLD ROUTES",
@@ -623,6 +624,9 @@
           "originY": 60,
           "subtitle": "Massive yellow hickory wheels and thick oxhide suspension straps cushioned rutted mountain passes, where slow climbs left stagecoaches vulnerable to masked road agents."
         }
+      ],
+      "matchImageSubstrings": [
+        "l03_p3_stagecoach_wells_fargo.jpg"
       ]
     },
     "aw_l3_src": {
@@ -998,11 +1002,12 @@
       ]
     },
     "aw_l7_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Hickok’s Clue (0:31)",
       "matchSourceIds": [
-        "american_west_lesson_7_cameo"
+        "american_west_lesson_7_cameo",
+        "american_west_lesson_7_plate_2"
       ],
       "title": "James Butler “Wild Bill” Hickok — Abilene’s Salaried Marshal (1871)",
       "eyebrow": "PORTRAIT DETECTIVE CLUE • ABILENE, KANSAS, 1871",
@@ -1038,6 +1043,9 @@
           "originY": 44,
           "subtitle": "Yet Hickok policed largely from gambling tables and accidentally shot his own deputy dead, prompting Abilene’s council to dismiss him that December."
         }
+      ],
+      "matchImageSubstrings": [
+        "l07_p1_wild_bill_hickok.png"
       ]
     },
     "aw_l7_src": {
@@ -1134,12 +1142,13 @@
       ]
     },
     "aw_l8_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "tone": "solemn",
       "ctaLabel": "Archival Context (0:39)",
       "matchSourceIds": [
-        "american_west_lesson_8_cameo"
+        "american_west_lesson_8_cameo",
+        "american_west_lesson_8_plate_2"
       ],
       "title": "Dakota Family Held Inside Fort Snelling Internment Compound (1864)",
       "eyebrow": "ARCHIVAL CONTEXT • FORT SNELLING, MINNESOTA, 1864",
@@ -1175,6 +1184,9 @@
           "originY": 24,
           "subtitle": "Behind them crowd tipis where over sixteen hundred Dakota women, elders, and children suffered disease and cold before forced expulsion from Minnesota."
         }
+      ],
+      "matchImageSubstrings": [
+        "l08_p1_dakota_war_1862_camp.jpg"
       ]
     },
     "aw_l8_src": {
@@ -1457,11 +1469,12 @@
       ]
     },
     "aw_l11_cameo": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "ctaLabel": "Comanche’s Clue (0:30)",
       "matchSourceIds": [
-        "american_west_lesson_11_cameo"
+        "american_west_lesson_11_cameo",
+        "american_west_lesson_11_plate_2"
       ],
       "title": "Cavalry Horse Comanche — 7th Cavalry Survivor of Little Bighorn",
       "eyebrow": "PORTRAIT DETECTIVE CLUE • FORT MEADE, DAKOTA TERRITORY",
@@ -1497,6 +1510,9 @@
           "originY": 86,
           "subtitle": "Down by his hooves, John Grabill’s placard labels Custer’s defeat a massacre, fuelling public demands to crush Lakota independence completely."
         }
+      ],
+      "matchImageSubstrings": [
+        "l11_p1_comanche_7th_cavalry_horse.jpg"
       ]
     },
     "aw_l11_src": {
@@ -1647,7 +1663,7 @@
       ]
     },
     "aw_l1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:45)",
       "matchSourceIds": [
@@ -1690,7 +1706,7 @@
       ]
     },
     "aw_l2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:37)",
       "matchSourceIds": [
@@ -1733,7 +1749,7 @@
       ]
     },
     "aw_l4_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:39)",
       "matchSourceIds": [
@@ -1776,7 +1792,7 @@
       ]
     },
     "aw_l5_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Photo Clue (0:37)",
       "matchSourceIds": [
@@ -1819,7 +1835,7 @@
       ]
     },
     "aw_l6_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:39)",
       "matchSourceIds": [
@@ -1862,7 +1878,7 @@
       ]
     },
     "aw_l9_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:37)",
       "matchSourceIds": [
@@ -1905,7 +1921,7 @@
       ]
     },
     "aw_l10_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Female Historian",
       "ctaLabel": "Portrait Clue (0:38)",
       "matchSourceIds": [
@@ -1948,7 +1964,7 @@
       ]
     },
     "aw_l12_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:41)",
       "matchSourceIds": [

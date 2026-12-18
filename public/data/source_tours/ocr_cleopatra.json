@@ -391,7 +391,7 @@
         {
           "id": "b1",
           "label": "1. Crossroads of the Mediterranean",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.4,
           "originX": 50,
           "originY": 48,
@@ -419,7 +419,7 @@
       "audioHash": "5e5a64b09e3b"
     },
     "ocr_cleo_l1_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Coin Clue (0:39)",
       "matchSourceIds": [
@@ -430,12 +430,12 @@
       "image": "/images/ocr_ancient/q09_cleo_arsinoe_gold_octodrachm.jpg",
       "audio": "/audio/source_tours/ocr_cleo_l1_1_cameo.mp3",
       "credit": "Gold Octodrachm of Arsinoe II (Obverse, 1965.552.a), Cleveland Museum of Art • CC0 / Wikimedia Commons",
-      "durationSec": 39.0,
+      "durationSec": 39,
       "beats": [
         {
           "id": "b1",
           "label": "1. Diadem, Veil, and Sceptre",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 2.05,
           "originX": 48,
           "originY": 36,
@@ -444,7 +444,7 @@
         {
           "id": "b2",
           "label": "2. Royal Profile & Mint Control",
-          "startSec": 12.0,
+          "startSec": 12,
           "scale": 2.05,
           "originX": 44,
           "originY": 56,
@@ -509,7 +509,7 @@
       "audioHash": "ae2f205c5999"
     },
     "ocr_cleo_l1_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Coin Clue (0:44)",
       "matchSourceIds": [
@@ -571,7 +571,7 @@
         {
           "id": "b1",
           "label": "1. Pharaoh in Pale Limestone",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.45,
           "originX": 50,
           "originY": 44,
@@ -599,7 +599,7 @@
       "audioHash": "59871685b646"
     },
     "ocr_cleo_l1_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Fresco Clue (0:42)",
       "matchSourceIds": [
@@ -689,7 +689,7 @@
       "audioHash": "cb457b2ffbc7"
     },
     "ocr_cleo_l2_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Portrait Clue (0:38)",
       "matchSourceIds": [
@@ -751,7 +751,7 @@
         {
           "id": "b1",
           "label": "1. Expanding Rome’s Monumental Centre",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.45,
           "originX": 50,
           "originY": 54,
@@ -760,7 +760,7 @@
         {
           "id": "b2",
           "label": "2. Golden Cleopatra Beside Venus",
-          "startSec": 14.0,
+          "startSec": 14,
           "scale": 1.9,
           "originX": 36,
           "originY": 58,
@@ -779,7 +779,7 @@
       "audioHash": "c85d7b3f938f"
     },
     "ocr_cleo_l2_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Bust Clue (0:43)",
       "matchSourceIds": [
@@ -869,7 +869,7 @@
       "audioHash": "987ad8ec6227"
     },
     "ocr_cleo_l2_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Coin Clue (0:42)",
       "matchSourceIds": [
@@ -931,7 +931,7 @@
         {
           "id": "b1",
           "label": "1. Stone Streets of Tarsus",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.45,
           "originX": 50,
           "originY": 50,
@@ -959,7 +959,7 @@
       "audioHash": "e9e9d5d0ea41"
     },
     "ocr_cleo_l3_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Coin Clue (0:40)",
       "matchSourceIds": [
@@ -975,7 +975,7 @@
         {
           "id": "b1",
           "label": "1. Ivy Wreath of Dionysus",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 2.05,
           "originX": 25,
           "originY": 44,
@@ -1049,7 +1049,7 @@
       "audioHash": "d097abd48c41"
     },
     "ocr_cleo_l3_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Bust Clue (0:45)",
       "matchSourceIds": [
@@ -1139,7 +1139,7 @@
       "audioHash": "a3d347380ce9"
     },
     "ocr_cleo_l3_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Papyrus Clue (0:43)",
       "matchSourceIds": [
@@ -1155,7 +1155,7 @@
         {
           "id": "b1",
           "label": "1. Royal Greek Script on Reed",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.95,
           "originX": 50,
           "originY": 34,
@@ -1173,7 +1173,7 @@
         {
           "id": "b3",
           "label": "3. Financing the War Fleet",
-          "startSec": 28.0,
+          "startSec": 28,
           "scale": 1.4,
           "originX": 50,
           "originY": 50,
@@ -1229,7 +1229,7 @@
       "audioHash": "aee91266a4a7"
     },
     "ocr_cleo_l4_1_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "ctaLabel": "Coin Clue (0:32)",
       "matchSourceIds": [
@@ -1245,7 +1245,7 @@
         {
           "id": "b1",
           "label": "1. Oared War Galley",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 2.15,
           "originX": 73,
           "originY": 42,
@@ -1263,7 +1263,7 @@
         {
           "id": "b3",
           "label": "3. Caught Between Two Armies",
-          "startSec": 20.0,
+          "startSec": 20,
           "scale": 1.35,
           "originX": 50,
           "originY": 44,
@@ -1319,7 +1319,7 @@
       "audioHash": "acd3e05c2a43"
     },
     "ocr_cleo_l4_2_cameo": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "ctaLabel": "Coin Clue (0:37)",
       "matchSourceIds": [
@@ -1335,7 +1335,7 @@
         {
           "id": "b1",
           "label": "1. Four-Horse Triumphal Chariot",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 2.1,
           "originX": 50,
           "originY": 36,
@@ -1381,7 +1381,7 @@
         {
           "id": "b1",
           "label": "1. Pharaohs’ Granite in Rome",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.45,
           "originX": 50,
           "originY": 46,
@@ -1409,7 +1409,7 @@
       "audioHash": "9edf8e28e10f"
     },
     "ocr_cleo_l4_3_cameo": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "ctaLabel": "Statue Clue (0:44)",
       "matchSourceIds": [

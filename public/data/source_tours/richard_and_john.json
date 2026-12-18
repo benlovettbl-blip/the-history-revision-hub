@@ -1840,7 +1840,7 @@
       "audioHash": "104f78da8e5f"
     },
     "rj_l01_cameo_intro": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "matchSourceIds": [
         "richard_and_john_lesson_1_cameo"
@@ -1875,7 +1875,7 @@
       "audioHash": "d430af9ed14a"
     },
     "rj_l02_cameo_intro": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "matchSourceIds": [
         "richard_and_john_lesson_2_cameo"
@@ -1910,10 +1910,11 @@
       "audioHash": "813ec8bf6a0c"
     },
     "rj_l03_cameo_intro": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "richard_and_john_lesson_3_cameo"
+        "richard_and_john_lesson_3_cameo",
+        "richard_and_john_lesson_3_plate_3"
       ],
       "title": "Exchequer Wooden Tally Stick — Receipts Cut in Hazel",
       "eyebrow": "KEY TOPIC 1.3 • CAMEO ARTEFACT",
@@ -1942,10 +1943,13 @@
         }
       ],
       "targetStage": 3,
-      "audioHash": "ce7eb184c07b"
+      "audioHash": "ce7eb184c07b",
+      "matchImageSubstrings": [
+        "l03_b3_pipe_roll_exchequer.jpg"
+      ]
     },
     "rj_l04_cameo_intro": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Male Historian",
       "matchSourceIds": [
         "richard_and_john_lesson_4_cameo"
@@ -1980,10 +1984,11 @@
       "audioHash": "3b493da41894"
     },
     "rj_l05_cameo_intro": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "richard_and_john_lesson_5_cameo"
+        "richard_and_john_lesson_5_cameo",
+        "richard_and_john_lesson_5_plate_5"
       ],
       "title": "Emblem of the Knights Templar — Two Warriors, One Horse",
       "eyebrow": "KEY TOPIC 2.1 • CAMEO ARTEFACT",
@@ -2012,13 +2017,17 @@
         }
       ],
       "targetStage": 5,
-      "audioHash": "540dfd521bc9"
+      "audioHash": "540dfd521bc9",
+      "matchImageSubstrings": [
+        "l05_b5_knights_templar_seals_ms.jpg"
+      ]
     },
     "rj_l06_cameo_intro": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "richard_and_john_lesson_6_cameo"
+        "richard_and_john_lesson_6_cameo",
+        "richard_and_john_lesson_6_plate_4"
       ],
       "title": "Chertsey Abbey Floor Tiles — Lionheart Myth vs Reality",
       "eyebrow": "KEY TOPIC 2.2 • CAMEO ARTEFACT",
@@ -2047,13 +2056,17 @@
         }
       ],
       "targetStage": 5,
-      "audioHash": "9c838181872f"
+      "audioHash": "9c838181872f",
+      "matchImageSubstrings": [
+        "l06_b4_chertsey_tiles_richard_saladin.jpg"
+      ]
     },
     "rj_l07_cameo_intro": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "richard_and_john_lesson_7_cameo"
+        "richard_and_john_lesson_7_cameo",
+        "richard_and_john_lesson_7_plate_5"
       ],
       "title": "Rievaulx Abbey Ruins — Yorkshire Wool Seized for Ransom",
       "eyebrow": "KEY TOPIC 2.3 • CAMEO ARTEFACT",
@@ -2082,13 +2095,17 @@
         }
       ],
       "targetStage": 4,
-      "audioHash": "89b10cf00b11"
+      "audioHash": "89b10cf00b11",
+      "matchImageSubstrings": [
+        "l07_b5_richard_lionheart_ransom_charter.jpg"
+      ]
     },
     "rj_l08_cameo_intro": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "richard_and_john_lesson_8_cameo"
+        "richard_and_john_lesson_8_cameo",
+        "richard_and_john_lesson_8_plate_2"
       ],
       "title": "Château de Gisors — Lost Key to the Norman Vexin",
       "eyebrow": "KEY TOPIC 2.4 • CAMEO ARTEFACT",
@@ -2117,10 +2134,13 @@
         }
       ],
       "targetStage": 5,
-      "audioHash": "8adf5619c7ed"
+      "audioHash": "8adf5619c7ed",
+      "matchImageSubstrings": [
+        "l08_b2_gisors_castle_normandy.jpg"
+      ]
     },
     "rj_l09_cameo_intro": {
-      "mode": "cameo_intro",
+      "mode": "archived_cameo",
       "voice": "British Female Historian",
       "matchSourceIds": [
         "richard_and_john_lesson_9_cameo"
@@ -2155,7 +2175,7 @@
       "audioHash": "2002d87243b6"
     },
     "rj_l10_cameo_intro": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "matchSourceIds": [
         "richard_and_john_lesson_10_cameo"
@@ -2190,10 +2210,11 @@
       "audioHash": "0c9949cb56c3"
     },
     "rj_l11_cameo_intro": {
-      "mode": "cameo_intro",
+      "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "richard_and_john_lesson_11_cameo"
+        "richard_and_john_lesson_11_cameo",
+        "richard_and_john_lesson_11_plate_2"
       ],
       "title": "Runnymede Memorial — Neutral Ground Beside the Thames",
       "eyebrow": "KEY TOPIC 3.3 • CAMEO ARTEFACT",
@@ -2222,10 +2243,13 @@
         }
       ],
       "targetStage": 2,
-      "audioHash": "bf341f44b323"
+      "audioHash": "bf341f44b323",
+      "matchImageSubstrings": [
+        "l11_b2_articles_of_the_barons_1215.jpg"
+      ]
     },
     "rj_l12_cameo_intro": {
-      "mode": "cameo_intro",
+      "mode": "portrait_audio",
       "voice": "British Male Historian",
       "matchSourceIds": [
         "richard_and_john_lesson_12_cameo"
