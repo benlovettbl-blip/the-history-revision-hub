@@ -417,7 +417,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l1_src_b"
+        "aqa_elizabethan_england_l1_src_a"
       ],
       "matchImageSubstrings": [
         "l01_s_whitehall_hollar.jpg"
@@ -1003,7 +1003,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l7_src_a"
+        "aqa_elizabethan_england_l7_src_b"
       ],
       "matchImageSubstrings": [
         "l07_harman_vagabonds_1567.jpg"
@@ -1049,7 +1049,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l7_src_b"
+        "aqa_elizabethan_england_l7_src_a"
       ],
       "matchImageSubstrings": [
         "l07_spenser_shepherds_1579.jpg"
@@ -1275,7 +1275,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l9_src_c"
+        "aqa_elizabethan_england_l9_src_b"
       ],
       "matchImageSubstrings": [
         "l09_pope_pius_v.jpg"
@@ -1411,7 +1411,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l10_src_b"
+        "aqa_elizabethan_england_l10_src_a"
       ],
       "matchImageSubstrings": [
         "l10_latimer_preaching_woodcut.jpg"
@@ -1501,7 +1501,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l11_src_c"
+        "aqa_elizabethan_england_l11_src_b"
       ],
       "matchImageSubstrings": [
         "l11_anthony_babington.jpg"
@@ -1547,7 +1547,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l11_src_b"
+        "aqa_elizabethan_england_l11_src_a"
       ],
       "matchImageSubstrings": [
         "ki_walsingham.jpg"
@@ -1773,7 +1773,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l13_src_a"
+        "aqa_elizabethan_england_l13_src_b"
       ],
       "matchImageSubstrings": [
         "he_2028_kenilworth_castle_plan.jpg"
@@ -1819,7 +1819,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_elizabethan_england_l13_src_b"
+        "aqa_elizabethan_england_l13_src_a"
       ],
       "matchImageSubstrings": [
         "l11_medina_sidonia_armada.jpg"

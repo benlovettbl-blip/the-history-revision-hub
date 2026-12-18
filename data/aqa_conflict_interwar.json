@@ -462,7 +462,8 @@
           "image": "/images/aqa_conflict_interwar/l01_b2_devastated_france_1918.jpg",
           "image_alt": "1919 archival photograph showing the shattered ruins of the medieval Cloth Hall in Ypres after four years of artillery bombardment",
           "caption": "The shattered Cloth Hall of Ypres in 1919, showing the European destruction that contrasted sharply with America’s untouched homeland (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "pair_bridge": "Wilson’s idealistic speech vs British cartoon scepticism"
         },
         {
           "id": "aqa_conflict_interwar_l1_s3",
@@ -718,7 +719,10 @@
           "text": "What we demand in this war is that the world be made fit and safe to live in. Open covenants of peace, openly arrived at; national armaments reduced to the lowest point; and a general association of nations formed to guarantee political independence for great and small states alike.",
           "content": "What we demand in this war is that the world be made fit and safe to live in. Open covenants of peace, openly arrived at; national armaments reduced to the lowest point; and a general association of nations formed to guarantee political independence for great and small states alike.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_1_sA.mp3",
-          "studio_voice_label": "Woodrow Wilson’s Fourteen Points…"
+          "studio_voice_label": "Woodrow Wilson’s Fourteen Points…",
+          "target_stage": 2,
+          "evidential_move": "Sets Out Wilson's Idealist Peace Blueprint",
+          "story_bridge": "Read President Woodrow Wilson’s January 1918 address to trace how open diplomacy and a League of Nations aimed to prevent secret alliance wars."
         },
         {
           "id": "aqa_conflict_interwar_l1_source_b",
@@ -740,7 +744,10 @@
           "image": "/images/aqa_conflict_interwar/l01_src_c_wilson_overweighted_punch_1919.jpg",
           "src": "/images/aqa_conflict_interwar/l01_src_c_wilson_overweighted_punch_1919.jpg",
           "image_alt": "March 1919 Punch political cartoon showing smiling Woodrow Wilson handing a huge olive branch labelled League of Nations to a tiny worried dove of peace",
-          "caption": "Leonard Raven-Hill, \"Overweighted\" (Punch, 26 March 1919), showing President Woodrow Wilson handing a huge \"League of Nations\" branch to a small dove of peace (Public Domain)."
+          "caption": "Leonard Raven-Hill, \"Overweighted\" (Punch, 26 March 1919), showing President Woodrow Wilson handing a huge \"League of Nations\" branch to a small dove of peace (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Satirises League Idealism as Dangerously Heavy",
+          "story_bridge": "Compare this British Punch cartoon beside Wilson’s speech to see why sceptics doubted his League dove could bear such heavy peacekeeping duties."
         },
         {
           "id": "aqa_conflict_interwar_l1_source_c",
@@ -763,7 +770,10 @@
           "text": "America is far away, protected by the ocean. Not even Napoleon could touch England. You are both sheltered; we are not. Our towns lie in ashes, our young men lie beneath the soil, and Germany sits just across the Rhine.",
           "content": "America is far away, protected by the ocean. Not even Napoleon could touch England. You are both sheltered; we are not. Our towns lie in ashes, our young men lie beneath the soil, and Germany sits just across the Rhine.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_1_sC.mp3",
-          "studio_voice_label": "Georges Clemenceau Opens the Par…"
+          "studio_voice_label": "Georges Clemenceau Opens the Par…",
+          "target_stage": 3,
+          "evidential_move": "Justifies Harsh Security Through Geography",
+          "story_bridge": "Read Georges Clemenceau’s opening warning to understand why twice-invaded France rejected American idealism in favour of strict Rhine security."
         },
         {
           "id": "aqa_conflict_interwar_l1_source_d",
@@ -786,7 +796,10 @@
           "text": "You may strip Germany of her colonies and reduce her armaments, yet if she feels she has been unjustly treated in the peace of 1919 she will find means of exacting retribution from her conquerors. Injustice and arrogance displayed in the hour of triumph will never be forgotten.",
           "content": "You may strip Germany of her colonies and reduce her armaments, yet if she feels she has been unjustly treated in the peace of 1919 she will find means of exacting retribution from her conquerors. Injustice and arrogance displayed in the hour of triumph will never be forgotten.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_1_sD.mp3",
-          "studio_voice_label": "David Lloyd George’s Fontaineble…"
+          "studio_voice_label": "David Lloyd George’s Fontaineble…",
+          "target_stage": 4,
+          "evidential_move": "Warns Against Sowing Future German Revenge",
+          "story_bridge": "Look inside David Lloyd George’s private March 1919 memorandum to see how sharply his fears of future retribution differed from public election slogans."
         },
         {
           "id": "aqa_conflict_interwar_l1_source_e",
@@ -809,7 +822,10 @@
           "text": "Every afternoon the three men bend over huge floor maps with red and blue pencils, arguing over coal mines, ports, and frontiers. Outside the palace gates, hungry delegations from Poland, Czechoslovakia, and Arabia wait endlessly for a hearing.",
           "content": "Every afternoon the three men bend over huge floor maps with red and blue pencils, arguing over coal mines, ports, and frontiers. Outside the palace gates, hungry delegations from Poland, Czechoslovakia, and Arabia wait endlessly for a hearing.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_1_sE.mp3",
-          "studio_voice_label": "An American Delegate Describes t…"
+          "studio_voice_label": "An American Delegate Describes t…",
+          "target_stage": 5,
+          "evidential_move": "Exposes Three-Leader Monopoly Behind Closed Doors",
+          "story_bridge": "Study this April 1919 eyewitness note to see how three statesmen redrew borders on palace floors while smaller nations waited outside."
         }
       ],
       "vocab": [
@@ -2225,7 +2241,10 @@
           "text": "Germany’s military tyranny is broken at last. Her army is shrunk to a police force, her U-boats surrendered, and her western frontier cleared of forts. After four years of sacrifice, Europe can finally breathe without fear of Prussian aggression.",
           "content": "Germany’s military tyranny is broken at last. Her army is shrunk to a police force, her U-boats surrendered, and her western frontier cleared of forts. After four years of sacrifice, Europe can finally breathe without fear of Prussian aggression.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_2_sA.mp3",
-          "studio_voice_label": "British Newspaper Headline on th…"
+          "studio_voice_label": "British Newspaper Headline on th…",
+          "target_stage": 1,
+          "evidential_move": "Contrasts Allied Relief With German Rage",
+          "story_bridge": "Read this celebratory British editorial from June 1919 right alongside Germany’s Diktat outcry to feel the bitter divide surrounding the Versailles signing."
         },
         {
           "id": "aqa_conflict_interwar_l2_source_b",
@@ -2248,7 +2267,10 @@
           "text": "The Allied and Associated Governments affirm and Germany accepts the responsibility of Germany and her allies for causing all the loss and damage to which the Allied and Associated Governments and their nationals have been subjected as a consequence of the war imposed upon them by the aggression of Germany and her allies.",
           "content": "The Allied and Associated Governments affirm and Germany accepts the responsibility of Germany and her allies for causing all the loss and damage to which the Allied and Associated Governments and their nationals have been subjected as a consequence of the war imposed upon them by the aggression of Germany and her allies.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_2_sB.mp3",
-          "studio_voice_label": "Article 231 of the Treaty of Ver…"
+          "studio_voice_label": "Article 231 of the Treaty of Ver…",
+          "target_stage": 2,
+          "evidential_move": "Connects Moral Blame to Reparations Debt",
+          "story_bridge": "Examine the exact wording of Article 231 to see how forcing German responsibility unlocked the Allies’ legal claim for £6.6 billion in reparations."
         },
         {
           "id": "aqa_conflict_interwar_l2_source_c",
@@ -2271,7 +2293,10 @@
           "text": "Our town has been cut free from Berlin and placed under a League Commissioner so Polish ships can reach the Baltic. Nine out of ten neighbours here speak German, yet nobody ever asked us to vote on our future.",
           "content": "Our town has been cut free from Berlin and placed under a League Commissioner so Polish ships can reach the Baltic. Nine out of ten neighbours here speak German, yet nobody ever asked us to vote on our future.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_2_sC.mp3",
-          "studio_voice_label": "A Resident of Danzig Writes Abou…"
+          "studio_voice_label": "A Resident of Danzig Writes Abou…",
+          "target_stage": 3,
+          "evidential_move": "Highlights Ethnic Anger Over Polish Corridor",
+          "story_bridge": "Read this 1920 Danzig resident’s complaint to understand how carving out the Polish Corridor without a vote turned eastern borders into a lasting flashpoint."
         },
         {
           "id": "aqa_conflict_interwar_l2_source_d",
@@ -2294,7 +2319,10 @@
           "text": "The German military forces shall be demobilised and reduced to a total not exceeding one hundred thousand men. Universal compulsory military service shall be abolished. The armed forces of Germany must not include any military or naval air forces, nor any submarine vessels.",
           "content": "The German military forces shall be demobilised and reduced to a total not exceeding one hundred thousand men. Universal compulsory military service shall be abolished. The armed forces of Germany must not include any military or naval air forces, nor any submarine vessels.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_2_sD.mp3",
-          "studio_voice_label": "Treaty of Versailles Military Cl…"
+          "studio_voice_label": "Treaty of Versailles Military Cl…",
+          "target_stage": 4,
+          "evidential_move": "Details Disarmament Clauses Stripping German Arms",
+          "story_bridge": "Check these exact military articles to verify how Versailles shrank Germany’s army to 100,000 volunteers and outlawed aircraft and submarines altogether."
         },
         {
           "id": "aqa_conflict_interwar_l2_source_e",
@@ -2317,7 +2345,10 @@
           "text": "We know the full brunt of hate that confronts us here. It is demanded of us that we shall confess ourselves to be the only ones guilty of the war. Such a confession in my mouth would be a lie. Hundreds of thousands of non-combatants have died since 11 November because of the blockade.",
           "content": "We know the full brunt of hate that confronts us here. It is demanded of us that we shall confess ourselves to be the only ones guilty of the war. Such a confession in my mouth would be a lie. Hundreds of thousands of non-combatants have died since 11 November because of the blockade.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_2_sE.mp3",
-          "studio_voice_label": "German Foreign Minister Ulrich v…"
+          "studio_voice_label": "German Foreign Minister Ulrich v…",
+          "target_stage": 5,
+          "evidential_move": "Challenges Allied Fairness Over Continued Blockade",
+          "story_bridge": "Read Foreign Minister Brockdorff-Rantzau’s fierce protest to grasp why Germans condemned the settlement as moral hypocrisy long before the League opened."
         }
       ],
       "vocab": [
@@ -3542,7 +3573,8 @@
             "title": "Why None of the Big Three Left Paris Fully Satisfied",
             "placement": "stage",
             "prose_hash": "fea8af8e4724"
-          }
+          },
+          "pair_bridge": "US Senate isolationism vs French security fears"
         },
         {
           "id": "aqa_conflict_interwar_l3_s4",
@@ -3758,7 +3790,10 @@
           "text": "Today in the Hall of Mirrors the disgraceful treaty is being signed. Do not forget it! The German people will, with unceasing labour, press forward to reconquer the place among the nations to which it is entitled. Then will come vengeance for the shame of 1919.",
           "content": "Today in the Hall of Mirrors the disgraceful treaty is being signed. Do not forget it! The German people will, with unceasing labour, press forward to reconquer the place among the nations to which it is entitled. Then will come vengeance for the shame of 1919.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_3_sA.mp3",
-          "studio_voice_label": "German Newspaper \"Deutsche Zeitu…"
+          "studio_voice_label": "German Newspaper \"Deutsche Zeitu…",
+          "target_stage": 1,
+          "evidential_move": "Channels Nationalist Fury Against Hall Shame",
+          "story_bridge": "Read this furious Berlin headline from signing day to see how nationalist newspapers immediately painted Versailles as a wound needing vengeance."
         },
         {
           "id": "aqa_conflict_interwar_l3_source_b",
@@ -3781,7 +3816,10 @@
           "text": "I have loved but one flag and I cannot share that devotion with the mongrel banner invented for a League. We must not commit American soldiers to fight in endless European border quarrels decided by foreign statesmen in Geneva.",
           "content": "I have loved but one flag and I cannot share that devotion with the mongrel banner invented for a League. We must not commit American soldiers to fight in endless European border quarrels decided by foreign statesmen in Geneva.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_3_sB.mp3",
-          "studio_voice_label": "US Senator Henry Cabot Lodge Opp…"
+          "studio_voice_label": "US Senator Henry Cabot Lodge Opp…",
+          "target_stage": 3,
+          "evidential_move": "Explains American Rejection of Geneva Commitments",
+          "story_bridge": "Read Senator Lodge’s August 1919 attack to understand why the Republican US Senate refused to ratify Wilson’s League and treaty."
         },
         {
           "id": "aqa_conflict_interwar_l3_source_c",
@@ -3804,7 +3842,10 @@
           "text": "This is not a peace. It is an armistice for twenty years. By refusing to separate the Rhineland permanently from Germany, our allies have left France exposed the moment Germany recovers her strength.",
           "content": "This is not a peace. It is an armistice for twenty years. By refusing to separate the Rhineland permanently from Germany, our allies have left France exposed the moment Germany recovers her strength.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_3_sC.mp3",
-          "studio_voice_label": "French Marshal Ferdinand Foch’s…"
+          "studio_voice_label": "French Marshal Ferdinand Foch’s…",
+          "target_stage": 3,
+          "evidential_move": "Predicts Failure Without Detached Rhineland Buffer",
+          "story_bridge": "Pair Marshal Foch’s gloomy June 1919 warning with Lodge’s isolationism to see why neither France nor America felt satisfied by Paris."
         },
         {
           "id": "aqa_conflict_interwar_l3_source_d",
@@ -3827,7 +3868,10 @@
           "text": "No! No! Never! Two-thirds of our historic homeland and three million Hungarian brothers and sisters have been torn away and handed to neighbouring states without their consent. Hungary cannot live dismembered.",
           "content": "No! No! Never! Two-thirds of our historic homeland and three million Hungarian brothers and sisters have been torn away and handed to neighbouring states without their consent. Hungary cannot live dismembered.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_3_sD.mp3",
-          "studio_voice_label": "A Hungarian Protest Poster Again…"
+          "studio_voice_label": "A Hungarian Protest Poster Again…",
+          "target_stage": 4,
+          "evidential_move": "Reveals Bitter Revisionism Beyond German Borders",
+          "story_bridge": "Study this 1920 Hungarian slogan to look past Germany and see how the Treaty of Trianon fuelled lasting border anger across Central Europe."
         },
         {
           "id": "aqa_conflict_interwar_l3_source_e",
@@ -3850,7 +3894,10 @@
           "text": "After three centuries under Habsburg imperial rule, our people stand free as a democratic republic. We pledge to build a prosperous state where Czechs, Slovaks, and German-speaking citizens alike enjoy parliamentary rights.",
           "content": "After three centuries under Habsburg imperial rule, our people stand free as a democratic republic. We pledge to build a prosperous state where Czechs, Slovaks, and German-speaking citizens alike enjoy parliamentary rights.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_3_sE.mp3",
-          "studio_voice_label": "President Tomáš Masaryk Welcomes…"
+          "studio_voice_label": "President Tomáš Masaryk Welcomes…",
+          "target_stage": 5,
+          "evidential_move": "Celebrates Liberation From Fallen Habsburg Empire",
+          "story_bridge": "Contrast Tomáš Masaryk’s hopeful 1919 vision with Hungary’s anger to judge why Paris created proud new democracies alongside tense minority borders."
         }
       ],
       "vocab": [
@@ -5044,7 +5091,8 @@
             "title": "Four Pressures Shaping the Peacemakers at Paris",
             "placement": "stage",
             "prose_hash": "2eadd136e7c8"
-          }
+          },
+          "pair_bridge": "British cartoon prophecy vs French wartime defence"
         },
         {
           "id": "aqa_conflict_interwar_l4_s4",
@@ -5260,7 +5308,10 @@
           "text": "The Treaty includes no provisions for the economic rehabilitation of Europe—nothing to make the defeated Central Empires into good neighbours. If we aim deliberately at the impoverishment of Central Europe, vengeance, I dare predict, will not limp.",
           "content": "The Treaty includes no provisions for the economic rehabilitation of Europe—nothing to make the defeated Central Empires into good neighbours. If we aim deliberately at the impoverishment of Central Europe, vengeance, I dare predict, will not limp.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_4_sA.mp3",
-          "studio_voice_label": "John Maynard Keynes (1919)"
+          "studio_voice_label": "John Maynard Keynes (1919)",
+          "target_stage": 1,
+          "evidential_move": "Argues Impoverishment Will Provoke Rapid Vengeance",
+          "story_bridge": "Read John Maynard Keynes’s famous 1919 warning to see how his economic critique turned educated British opinion against the treaty."
         },
         {
           "id": "aqa_conflict_interwar_l4_source_b",
@@ -5283,7 +5334,10 @@
           "text": "Russia shall relinquish sovereignty over Poland, Lithuania, Courland, Livonia, Estonia, Ukraine, and Finland, surrendering one-third of her population, over half her industry, and nearly nine-tenths of her coal mines, alongside six billion marks in gold.",
           "content": "Russia shall relinquish sovereignty over Poland, Lithuania, Courland, Livonia, Estonia, Ukraine, and Finland, surrendering one-third of her population, over half her industry, and nearly nine-tenths of her coal mines, alongside six billion marks in gold.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_4_sB.mp3",
-          "studio_voice_label": "Terms of Germany’s Treaty of Bre…"
+          "studio_voice_label": "Terms of Germany’s Treaty of Bre…",
+          "target_stage": 2,
+          "evidential_move": "Measures Versailles Against Germany's Eastern Peace",
+          "story_bridge": "Compare the harsh figures Germany forced on Russia in March 1918 to test whether Versailles really broke contemporary wartime standards."
         },
         {
           "id": "aqa_conflict_interwar_l4_source_c",
@@ -5305,7 +5359,10 @@
           "image": "/images/aqa_conflict_interwar/l04_src_b_dyson_cannon_fodder_1919.jpg",
           "src": "/images/aqa_conflict_interwar/l04_src_b_dyson_cannon_fodder_1919.jpg",
           "image_alt": "May 1919 political cartoon by Will Dyson showing Clemenceau, Lloyd George, Wilson, and Orlando leaving the peace talks as Clemenceau remarks \"Curious! I seem to hear a child weeping!\" beside a crying child labelled \"1940 CLASS\"",
-          "caption": "Will Dyson, \"Peace and Future Cannon Fodder\" (Daily Herald, 17 May 1919): Clemenceau says \"Curious! I seem to hear a child weeping!\" while a crying child labelled \"1940 CLASS\" stands beside the discarded treaty (Public Domain)."
+          "caption": "Will Dyson, \"Peace and Future Cannon Fodder\" (Daily Herald, 17 May 1919): Clemenceau says \"Curious! I seem to hear a child weeping!\" while a crying child labelled \"1940 CLASS\" stands beside the discarded treaty (Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Critiques Peacemakers Amid Volatile 1919 Pressures",
+          "story_bridge": "Examine Will Dyson’s May 1919 cartoon to see why some London critics still accused the Big Four of sacrificing the next generation."
         },
         {
           "id": "aqa_conflict_interwar_l4_source_d",
@@ -5328,7 +5385,10 @@
           "text": "Critics forget who invaded whom in 1914. Our northern provinces were stripped of machinery and flooded with water by retreating German armies. Asking Germany to pay for rebuilding the homes and mines she deliberately wrecked is simple justice, not cruelty.",
           "content": "Critics forget who invaded whom in 1914. Our northern provinces were stripped of machinery and flooded with water by retreating German armies. Asking Germany to pay for rebuilding the homes and mines she deliberately wrecked is simple justice, not cruelty.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_4_sD.mp3",
-          "studio_voice_label": "French Prime Minister Georges Cl…"
+          "studio_voice_label": "French Prime Minister Georges Cl…",
+          "target_stage": 3,
+          "evidential_move": "Defends Reparations Using Devastated French Industry",
+          "story_bridge": "Balance Dyson’s warning against Clemenceau’s 1920 reply to feel the immense political pressure grieving French voters placed on Paris peacemakers."
         },
         {
           "id": "aqa_conflict_interwar_l4_source_e",
@@ -5351,7 +5411,10 @@
           "text": "The peacemakers did not have a blank slate. They worked amid collapsing empires, starving cities, and clashing democracies. Blaming Versailles alone for 1939 lets Hitler, the Great Depression, and the statesmen of the 1930s off far too lightly.",
           "content": "The peacemakers did not have a blank slate. They worked amid collapsing empires, starving cities, and clashing democracies. Blaming Versailles alone for 1939 lets Hitler, the Great Depression, and the statesmen of the 1930s off far too lightly.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_4_sE.mp3",
-          "studio_voice_label": "Historian Margaret MacMillan on…"
+          "studio_voice_label": "Historian Margaret MacMillan on…",
+          "target_stage": 5,
+          "evidential_move": "Weighs 1919 Chaos Against 1930s Failures",
+          "story_bridge": "Read Margaret MacMillan’s 2001 verdict to separate what the 1919 treaty actually did from later 1930s crises like the Great Depression."
         }
       ],
       "vocab": [
@@ -6506,7 +6569,8 @@
           "image": "/images/aqa_conflict_interwar/l05_b2_palais_wilson_geneva.jpg",
           "image_alt": "Archival exterior view of the Palais Wilson in Geneva beside Lake Geneva, the first headquarters of the League of Nations",
           "caption": "Palais Wilson on Lake Geneva, the original headquarters of the League of Nations named in honour of Woodrow Wilson (CC BY-SA 4.0).",
-          "image_align": "right"
+          "image_align": "right",
+          "pair_bridge": "Written Covenant pledge vs missing US keystone"
         },
         {
           "id": "aqa_conflict_interwar_l5_s2",
@@ -6792,7 +6856,10 @@
           "text": "Article 10: The Members of the League undertake to respect and preserve against external aggression the territorial integrity of all Members. Article 16: Should any Member resort to war, it shall be deemed to have committed an act of war against all other Members, who undertake immediately to sever all trade and financial relations.",
           "content": "Article 10: The Members of the League undertake to respect and preserve against external aggression the territorial integrity of all Members. Article 16: Should any Member resort to war, it shall be deemed to have committed an act of war against all other Members, who undertake immediately to sever all trade and financial relations.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_5_sA.mp3",
-          "studio_voice_label": "Articles 10 & 16 of the Covenant…"
+          "studio_voice_label": "Articles 10 & 16 of the Covenant…",
+          "target_stage": 1,
+          "evidential_move": "Codifies Collective Security and Trade Sanctions",
+          "story_bridge": "Examine Articles 10 and 16 of the Covenant to see how founding members promised collective defence and immediate trade boycotts."
         },
         {
           "id": "aqa_conflict_interwar_l5_source_b",
@@ -6814,7 +6881,10 @@
           "image": "/images/aqa_conflict_interwar/l05_src_b_gap_in_the_bridge_1919.jpg",
           "src": "/images/aqa_conflict_interwar/l05_src_b_gap_in_the_bridge_1919.jpg",
           "image_alt": "December 1919 Punch cartoon titled The Gap in the Bridge showing a stone bridge labelled Belgium, France, England, Italy missing its central keystone while Uncle Sam reclines smoking beside a block marked KEYSTONE USA",
-          "caption": "Leonard Raven-Hill, \"The Gap in the Bridge\" (Punch, 10 December 1919): Uncle Sam smokes casually beside the \"KEYSTONE USA\" while the League bridge lacks its central arch stone (Public Domain)."
+          "caption": "Leonard Raven-Hill, \"The Gap in the Bridge\" (Punch, 10 December 1919): Uncle Sam smokes casually beside the \"KEYSTONE USA\" while the League bridge lacks its central arch stone (Public Domain).",
+          "target_stage": 1,
+          "evidential_move": "Exposes Missing US Keystone at Birth",
+          "story_bridge": "Place this December 1919 Punch cartoon beside the Covenant rules to see how America’s withdrawal weakened the League arch before opening day."
         },
         {
           "id": "aqa_conflict_interwar_l5_source_c",
@@ -6837,7 +6907,10 @@
           "text": "Cynics say we have no divisions of infantry and no battleships under a Geneva flag. They forget that the League’s true weapon is the united conscience of civilised nations. No government dare defy the moral judgement of the whole world.",
           "content": "Cynics say we have no divisions of infantry and no battleships under a Geneva flag. They forget that the League’s true weapon is the united conscience of civilised nations. No government dare defy the moral judgement of the whole world.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_5_sC.mp3",
-          "studio_voice_label": "British Foreign Secretary Lord B…"
+          "studio_voice_label": "British Foreign Secretary Lord B…",
+          "target_stage": 3,
+          "evidential_move": "Relies on World Conscience Without Troops",
+          "story_bridge": "Read Lord Balfour’s 1920 speech to see why League founders trusted united moral condemnation even without a standing Geneva army."
         },
         {
           "id": "aqa_conflict_interwar_l5_source_d",
@@ -6859,7 +6932,10 @@
           "image": "/images/aqa_conflict_interwar/l05_src_d_us_senate_league_cartoon_1919.jpg",
           "src": "/images/aqa_conflict_interwar/l05_src_d_us_senate_league_cartoon_1919.jpg",
           "image_alt": "1919 Punch cartoon showing President Wilson dragging a reluctant small child wearing a USA hat toward the Temple of Peace where other nations are gathered",
-          "caption": "\"The Child Who Wanted to Play by Himself\" (Punch, London, 1919): President Wilson urges a reluctant child wearing a \"U.S.A.\" hat to enter the Temple of Peace (Public Domain)."
+          "caption": "\"The Child Who Wanted to Play by Himself\" (Punch, London, 1919): President Wilson urges a reluctant child wearing a \"U.S.A.\" hat to enter the Temple of Peace (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Mocks American Isolationism Outside Geneva Temple",
+          "story_bridge": "Study this 1919 Punch satire to grasp how bitterly European allies resented Wilson’s own country walking away from the League."
         },
         {
           "id": "aqa_conflict_interwar_l5_source_e",
@@ -6882,7 +6958,10 @@
           "text": "With America gone across the Atlantic and Britain cutting her army to save pounds, who will actually stop Germany if she rearms? Fine speeches in Geneva will not stop German divisions crossing the Rhine.",
           "content": "With America gone across the Atlantic and Britain cutting her army to save pounds, who will actually stop Germany if she rearms? Fine speeches in Geneva will not stop German divisions crossing the Rhine.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_5_sE.mp3",
-          "studio_voice_label": "A French Diplomat Explains Franc…"
+          "studio_voice_label": "A French Diplomat Explains Franc…",
+          "target_stage": 5,
+          "evidential_move": "Questions Geneva Security Without Allied Armies",
+          "story_bridge": "Read this 1920 French diplomat’s warning to understand why empty Geneva speeches pushed Paris into building separate eastern military alliances."
         }
       ],
       "vocab": [
@@ -8292,7 +8371,10 @@
           "text": "More than a million men, women, and children stand without homeland, papers, or bread across Europe and Asia Minor. Give them an international certificate of identity bearing the League’s seal so they may find work and dignity again.",
           "content": "More than a million men, women, and children stand without homeland, papers, or bread across Europe and Asia Minor. Give them an international certificate of identity bearing the League’s seal so they may find work and dignity again.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_6_sA.mp3",
-          "studio_voice_label": "Fridtjof Nansen Appeals to the L…"
+          "studio_voice_label": "Fridtjof Nansen Appeals to the L…",
+          "target_stage": 1,
+          "evidential_move": "Illustrates Early Goodwill Through Refugee Passports",
+          "story_bridge": "Alongside the peaceful 1921 border settlements in Aaland and Upper Silesia, Nansen’s 1922 refugee appeal captures Geneva’s early cooperative spirit."
         },
         {
           "id": "aqa_conflict_interwar_l6_source_b",
@@ -8314,7 +8396,10 @@
           "image": "/images/aqa_conflict_interwar/l06_src_b_league_cartoon_1920s.jpg",
           "src": "/images/aqa_conflict_interwar/l06_src_b_league_cartoon_1920s.jpg",
           "image_alt": "October 1919 cartoon by Elmer Andrews Bushnell showing Uncle Sam happily reading a World Series baseball scorecard while sitting on a bursting U.S. Bag of Troubles puffing out League of Nations, Peace Treaty, Unrest, Strikes, and Politics",
-          "caption": "Elmer Andrews Bushnell (October 1919): Uncle Sam happily reads a World’s Series baseball scorecard while ignoring his bursting \"U.S. Bag of Troubles\" labelled \"League of Nations\", \"Peace Treaty\", and \"Strikes\" (Public Domain)."
+          "caption": "Elmer Andrews Bushnell (October 1919): Uncle Sam happily reads a World’s Series baseball scorecard while ignoring his bursting \"U.S. Bag of Troubles\" labelled \"League of Nations\", \"Peace Treaty\", and \"Strikes\" (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Explains US Detachment From European Disputes",
+          "story_bridge": "Look at Uncle Sam ignoring Europe’s troubles to see why Britain and France hesitated to enforce League rules when Poland seized Vilna."
         },
         {
           "id": "aqa_conflict_interwar_l6_source_c",
@@ -8337,7 +8422,10 @@
           "text": "Italy’s honour is not a petty case to be debated by tiny republics in Geneva. If the League dares meddle in our dispute with Greece, Italy will leave the Council at once. This matter belongs strictly to the Great Powers in Paris.",
           "content": "Italy’s honour is not a petty case to be debated by tiny republics in Geneva. If the League dares meddle in our dispute with Greece, Italy will leave the Council at once. This matter belongs strictly to the Great Powers in Paris.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_6_sC.mp3",
-          "studio_voice_label": "Benito Mussolini Defies Geneva O…"
+          "studio_voice_label": "Benito Mussolini Defies Geneva O…",
+          "target_stage": 3,
+          "evidential_move": "Documents Dictator Intimidating Council Into Retreat",
+          "story_bridge": "Read Benito Mussolini’s blunt September 1923 threat to see how bullying Geneva forced Britain and France to settle Corfu behind closed doors."
         },
         {
           "id": "aqa_conflict_interwar_l6_source_d",
@@ -8360,7 +8448,10 @@
           "text": "Greece has obeyed the League’s order to withdraw from Bulgaria and pay compensation. Yet our people ask a bitter question: why did Geneva show such fierce speed against a small state like Greece, when two years ago it forced us to pay fifty million lire to Mussolini’s Italy after Corfu was shelled?",
           "content": "Greece has obeyed the League’s order to withdraw from Bulgaria and pay compensation. Yet our people ask a bitter question: why did Geneva show such fierce speed against a small state like Greece, when two years ago it forced us to pay fifty million lire to Mussolini’s Italy after Corfu was shelled?",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_6_sD.mp3",
-          "studio_voice_label": "Greek Foreign Ministry Statement…"
+          "studio_voice_label": "Greek Foreign Ministry Statement…",
+          "target_stage": 4,
+          "evidential_move": "Exposes Double Standards Between Great and Small",
+          "story_bridge": "Read this bitter November 1925 Greek protest right after the Bulgaria ceasefire to test why small states doubted Geneva’s impartiality."
         },
         {
           "id": "aqa_conflict_interwar_l6_source_e",
@@ -8383,7 +8474,10 @@
           "text": "When we began investigating trafficking in women and children and illegal narcotics, governments scoffed that Geneva was meddling. Today, forty nations exchange police data, close licensed brothels, and restrict opium shipments because public sunlight shames traffickers.",
           "content": "When we began investigating trafficking in women and children and illegal narcotics, governments scoffed that Geneva was meddling. Today, forty nations exchange police data, close licensed brothels, and restrict opium shipments because public sunlight shames traffickers.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_6_sE.mp3",
-          "studio_voice_label": "Dame Rachel Crowdy Reports on th…"
+          "studio_voice_label": "Dame Rachel Crowdy Reports on th…",
+          "target_stage": 5,
+          "evidential_move": "Demonstrates Quiet Progress Against Trafficking",
+          "story_bridge": "Pair Dame Rachel Crowdy’s 1928 social work report with Nansen’s refugee aid to weigh Geneva’s humanitarian success against its political failures."
         }
       ],
       "vocab": [
@@ -9641,7 +9735,8 @@
           "image": "/images/aqa_conflict_interwar/l05_b2_palais_wilson_geneva.jpg",
           "image_alt": "League of Nations headquarters at Palais Wilson in Geneva where disarmament hopes collapsed in 1933",
           "caption": "Geneva’s Palais Wilson: by October 1933, Hitler’s walkout from the Disarmament Conference and the League shattered the Covenant’s disarmament dream (CC BY-SA 4.0).",
-          "image_align": "right"
+          "image_align": "right",
+          "pair_bridge": "Germany’s walkout excuse vs sixty-nation disarmament hopes"
         }
       ],
       "workbook_stages": [
@@ -9819,7 +9914,10 @@
           "text": "Today Germany enters the League of Nations not as a reluctant outcast, but as a willing partner in European peace. Through Locarno we have proved that old enemies can choose cooperation over force.",
           "content": "Today Germany enters the League of Nations not as a reluctant outcast, but as a willing partner in European peace. Through Locarno we have proved that old enemies can choose cooperation over force.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_7_sA.mp3",
-          "studio_voice_label": "Gustav Stresemann Addresses the…"
+          "studio_voice_label": "Gustav Stresemann Addresses the…",
+          "target_stage": 1,
+          "evidential_move": "Signals Brief Post-Locarno Franco-German Reconciliation",
+          "story_bridge": "Read Gustav Stresemann’s September 1926 speech to feel the hopeful Locarno Spirit as Germany stepped onto the League Council."
         },
         {
           "id": "aqa_conflict_interwar_l7_source_b",
@@ -9842,7 +9940,10 @@
           "text": "Article I: The High Contracting Parties solemnly declare in the names of their respective peoples that they condemn recourse to war for the solution of international controversies, and renounce it as an instrument of national policy in their relations with one another.",
           "content": "Article I: The High Contracting Parties solemnly declare in the names of their respective peoples that they condemn recourse to war for the solution of international controversies, and renounce it as an instrument of national policy in their relations with one another.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_7_sB.mp3",
-          "studio_voice_label": "Text of the Kellogg-Briand Pact…"
+          "studio_voice_label": "Text of the Kellogg-Briand Pact…",
+          "target_stage": 2,
+          "evidential_move": "Reveals Grand Anti-War Pledge Without Sanctions",
+          "story_bridge": "Examine Article I of the 1928 Kellogg-Briand Pact to spot why sixty-five nations renouncing war offered zero actual enforcement against invasion."
         },
         {
           "id": "aqa_conflict_interwar_l7_source_c",
@@ -9865,7 +9966,10 @@
           "text": "Three million British families are on the dole and our shipyards stand silent. Ministers tell us to worry about faraway borders, yet hungry men in Glasgow and Jarrow will not support trade bans that shut our last factories.",
           "content": "Three million British families are on the dole and our shipyards stand silent. Ministers tell us to worry about faraway borders, yet hungry men in Glasgow and Jarrow will not support trade bans that shut our last factories.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_7_sC.mp3",
-          "studio_voice_label": "A British Trade Unionist on the…"
+          "studio_voice_label": "A British Trade Unionist on the…",
+          "target_stage": 3,
+          "evidential_move": "Links Mass Unemployment to Sanctions Paralysis",
+          "story_bridge": "Read this 1931 British trade unionist’s warning to grasp why mass unemployment made voters reject costly League trade boycotts."
         },
         {
           "id": "aqa_conflict_interwar_l7_source_d",
@@ -9888,7 +9992,10 @@
           "text": "While Germany faithfully disarmed under Versailles, heavily armed neighbours refuse to reduce their forces or grant us equal rights. Germany cannot remain in a Disarmament Conference or League that treats her as a second-class nation.",
           "content": "While Germany faithfully disarmed under Versailles, heavily armed neighbours refuse to reduce their forces or grant us equal rights. Germany cannot remain in a Disarmament Conference or League that treats her as a second-class nation.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_7_sD.mp3",
-          "studio_voice_label": "German Foreign Ministry Statemen…"
+          "studio_voice_label": "German Foreign Ministry Statemen…",
+          "target_stage": 5,
+          "evidential_move": "Exploits Allied Deadlock to Justify Walkout",
+          "story_bridge": "Read Berlin’s October 1933 exit statement to see how Adolf Hitler turned French disarmament fears into an excuse for leaving Geneva."
         },
         {
           "id": "aqa_conflict_interwar_l7_source_e",
@@ -9910,7 +10017,10 @@
           "image": "/images/aqa_conflict_interwar/l07_src_d_disarmament_conference_1932.jpg",
           "src": "/images/aqa_conflict_interwar/l07_src_d_disarmament_conference_1932.jpg",
           "image_alt": "February 1932 archival photograph showing hundreds of international delegates seated inside the vast hall of the World Disarmament Conference in Geneva",
-          "caption": "Delegates from sixty nations opening the World Disarmament Conference in Geneva in February 1932—twelve years after the League Covenant promised disarmament (Public Domain)."
+          "caption": "Delegates from sixty nations opening the World Disarmament Conference in Geneva in February 1932—twelve years after the League Covenant promised disarmament (Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Contrasts Sixty-Nation Opening Hopes With Collapse",
+          "story_bridge": "Compare this grand February 1932 conference hall photograph with Hitler’s 1933 walkout to measure how swiftly disarmament diplomacy unravelled."
         }
       ],
       "vocab": [
@@ -11036,7 +11146,8 @@
           "image": "/images/aqa_conflict_interwar/l08_b3_matsuoka_league_walkout_1933.jpg",
           "image_alt": "Archival February 1933 Tokyo newspaper photograph showing Japanese delegate Yosuke Matsuoka walking out of the League of Nations Assembly",
           "caption": "Japanese chief delegate Yosuke Matsuoka walking out of the League Assembly in 1933 after Geneva approved the Lytton Report (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "pair_bridge": "Previewing Abyssinian defence vs Lytton’s Manchuria verdict"
         },
         {
           "id": "aqa_conflict_interwar_l8_s3",
@@ -11299,7 +11410,10 @@
           "image": "/images/aqa_conflict_interwar/l08_src_d_abyssinia_manchuria_cartoon.jpg",
           "src": "/images/aqa_conflict_interwar/l08_src_d_abyssinia_manchuria_cartoon.jpg",
           "image_alt": "1936 archival photograph showing ranks of mounted Ethiopian cavalry soldiers in uniform preparing to defend their country against Fascist Italy",
-          "caption": "Mounted Ethiopian soldiers defending Abyssinia in 1936 against Italian aircraft, artillery, and illegal chemical weapons (Public Domain)."
+          "caption": "Mounted Ethiopian soldiers defending Abyssinia in 1936 against Italian aircraft, artillery, and illegal chemical weapons (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Previews Resistance Mussolini Targeted After Manchuria",
+          "story_bridge": "Look ahead to these 1936 Ethiopian riders to see the independent African member Mussolini attacked after watching Geneva fail over Manchuria."
         },
         {
           "id": "aqa_conflict_interwar_l8_source_b",
@@ -11322,7 +11436,10 @@
           "text": "The military operations of the Japanese troops during the night of 18 September 1931 cannot be regarded as measures of legitimate self-defence. The new state of Manchukuo was not created by a genuine independence movement, and Japanese forces must withdraw.",
           "content": "The military operations of the Japanese troops during the night of 18 September 1931 cannot be regarded as measures of legitimate self-defence. The new state of Manchukuo was not created by a genuine independence movement, and Japanese forces must withdraw.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_8_sB.mp3",
-          "studio_voice_label": "Summary of the Lytton Report on…"
+          "studio_voice_label": "Summary of the Lytton Report on…",
+          "target_stage": 2,
+          "evidential_move": "Proves Unarmed Verdict Failed to Deter",
+          "story_bridge": "Read the October 1932 Lytton Report verdict beside Ethiopia’s defence to see why condemning Japan without sanctions invited further aggression."
         },
         {
           "id": "aqa_conflict_interwar_l8_source_c",
@@ -11344,7 +11461,10 @@
           "image": "/images/aqa_conflict_interwar/l08_src_b_haile_selassie_geneva_1936.jpg",
           "src": "/images/aqa_conflict_interwar/l08_src_b_haile_selassie_geneva_1936.jpg",
           "image_alt": "Iconic 30 June 1936 archival photograph of Emperor Haile Selassie I of Ethiopia standing solemnly at the podium addressing the League of Nations Assembly in Geneva",
-          "caption": "Emperor Haile Selassie I of Ethiopia addressing the League of Nations Assembly in Geneva on 30 June 1936 to plead for collective security against Italian invasion (Public Domain)."
+          "caption": "Emperor Haile Selassie I of Ethiopia addressing the League of Nations Assembly in Geneva on 30 June 1936 to plead for collective security against Italian invasion (Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Captures Emperor's Lonely Plea Before Assembly",
+          "story_bridge": "Study this famous June 1936 photograph of Emperor Haile Selassie to feel the moral confrontation inside Geneva’s Assembly hall."
         },
         {
           "id": "aqa_conflict_interwar_l8_source_d",
@@ -11367,7 +11487,10 @@
           "text": "Not a single ship, machine, or soldier has been moved by any other League member to prepare for war with Italy. If Britain alone imposes an oil ban or shuts the Suez Canal, we risk fighting Mussolini single-handed while Hitler rearms on the Rhine.",
           "content": "Not a single ship, machine, or soldier has been moved by any other League member to prepare for war with Italy. If Britain alone imposes an oil ban or shuts the Suez Canal, we risk fighting Mussolini single-handed while Hitler rearms on the Rhine.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_8_sD.mp3",
-          "studio_voice_label": "British Foreign Secretary Sir Sa…"
+          "studio_voice_label": "British Foreign Secretary Sir Sa…",
+          "target_stage": 4,
+          "evidential_move": "Reveals Fear of Fighting Italy Alone",
+          "story_bridge": "Read Sir Samuel Hoare’s December 1935 defence to see why British ministers feared risking war over Suez while Hitler watched the Rhine."
         },
         {
           "id": "aqa_conflict_interwar_l8_source_e",
@@ -11390,7 +11513,10 @@
           "text": "I ask the fifty-two nations who gave the Ethiopian people a promise that they would not recognise aggression: what measures do you intend to take? Apart from the Kingdom of the Lord there is not on this earth any nation that is superior to any other. It is us today. It will be you tomorrow.",
           "content": "I ask the fifty-two nations who gave the Ethiopian people a promise that they would not recognise aggression: what measures do you intend to take? Apart from the Kingdom of the Lord there is not on this earth any nation that is superior to any other. It is us today. It will be you tomorrow.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_8_sE.mp3",
-          "studio_voice_label": "Emperor Haile Selassie’s Speech…"
+          "studio_voice_label": "Emperor Haile Selassie’s Speech…",
+          "target_stage": 5,
+          "evidential_move": "Condemns European Betrayal of Collective Security",
+          "story_bridge": "Read Haile Selassie’s prophetic warning to understand why abandoning Ethiopia in July 1936 ended the League as a credible peacekeeper."
         }
       ],
       "vocab": [
@@ -12593,7 +12719,8 @@
           "image": "/images/aqa_conflict_interwar/l09_b2_german_rearmament_1935.jpg",
           "image_alt": "1935 German Conscription Handbook (Wehrpflicht-Fibel) illustrating the new uniforms and insignia of the rearmed Heer, Kriegsmarine, and Luftwaffe",
           "caption": "A 1935 German Conscription Handbook (Wehrpflicht-Fibel) showcasing the newly expanded Army (Heer), Navy (Kriegsmarine), and banned Air Force (Luftwaffe) (CC BY-SA 4.0).",
-          "image_align": "left"
+          "image_align": "left",
+          "pair_bridge": "British Versailles guilt vs Hitler’s diplomatic charm"
         },
         {
           "id": "aqa_conflict_interwar_l9_s5",
@@ -12643,7 +12770,8 @@
             "placement": "stage",
             "continuity_anchor": "Throughout every shift, Hitler followed his Mein Kampf goals to destroy Versailles while Britain and France avoided war.",
             "prose_hash": "73e95c3fa738"
-          }
+          },
+          "pair_bridge": "Hitler’s private bluff vs Flandin’s urgent warning"
         }
       ],
       "workbook_stages": [
@@ -12821,7 +12949,10 @@
           "text": "The demand for restoration of the frontiers of 1914 is political nonsense. We must secure for the German people the land and soil to which they are entitled on this earth. When we speak of new territory in Europe today, we must think principally of Russia and her border states.",
           "content": "The demand for restoration of the frontiers of 1914 is political nonsense. We must secure for the German people the land and soil to which they are entitled on this earth. When we speak of new territory in Europe today, we must think principally of Russia and her border states.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_9_sA.mp3",
-          "studio_voice_label": "Adolf Hitler’s \"Mein Kampf\" on G…"
+          "studio_voice_label": "Adolf Hitler’s \"Mein Kampf\" on G…",
+          "target_stage": 1,
+          "evidential_move": "Proves Eastern Conquest Surpassed Versailles Revision",
+          "story_bridge": "Read Adolf Hitler’s 1925 blueprint in Mein Kampf to confirm his goals always reached far beyond restoring 1914 borders."
         },
         {
           "id": "aqa_conflict_interwar_l9_source_b",
@@ -12844,7 +12975,10 @@
           "text": "After all, the Germans are only going into their own backyard. The British public will never support dragging our country into a European war simply to stop German soldiers marching into German towns.",
           "content": "After all, the Germans are only going into their own backyard. The British public will never support dragging our country into a European war simply to stop German soldiers marching into German towns.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_9_sB.mp3",
-          "studio_voice_label": "British Politician Lord Lothian…"
+          "studio_voice_label": "British Politician Lord Lothian…",
+          "target_stage": 4,
+          "evidential_move": "Previews British Sympathy Behind Treaty Concessions",
+          "story_bridge": "Read Lord Lothian’s famous remark ahead of 1936 to sense the British guilt over Versailles that already drove the 1935 Naval Pact."
         },
         {
           "id": "aqa_conflict_interwar_l9_source_c",
@@ -12866,7 +13000,10 @@
           "image": "/images/aqa_conflict_interwar/l09_src_c_rearmament_rhineland_cartoon.jpg",
           "src": "/images/aqa_conflict_interwar/l09_src_c_rearmament_rhineland_cartoon.jpg",
           "image_alt": "1935 archival photograph of Adolf Hitler in formal dress greeting foreign diplomats in Berlin during Germany’s early diplomatic offensive",
-          "caption": "Adolf Hitler hosting foreign diplomats in Berlin in 1935, projecting respectable peaceful diplomacy even while secretly and openly expanding the Wehrmacht (Public Domain)."
+          "caption": "Adolf Hitler hosting foreign diplomats in Berlin in 1935, projecting respectable peaceful diplomacy even while secretly and openly expanding the Wehrmacht (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Masks Rearmament Behind Polite Bilateral Diplomacy",
+          "story_bridge": "Look closely at Hitler entertaining foreign diplomats in 1935 beside Lothian’s outlook to explain how Berlin split Britain from France."
         },
         {
           "id": "aqa_conflict_interwar_l9_source_d",
@@ -12889,7 +13026,10 @@
           "text": "The forty-eight hours after the march into the Rhineland were the most nerve-racking in my life. If the French had then marched into the Rhineland we would have had to withdraw with our tails between our legs, for the military resources at our disposal would have been wholly inadequate.",
           "content": "The forty-eight hours after the march into the Rhineland were the most nerve-racking in my life. If the French had then marched into the Rhineland we would have had to withdraw with our tails between our legs, for the military resources at our disposal would have been wholly inadequate.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_9_sD.mp3",
-          "studio_voice_label": "Adolf Hitler Reflects Privately…"
+          "studio_voice_label": "Adolf Hitler Reflects Privately…",
+          "target_stage": 5,
+          "evidential_move": "Admits Rhineland March Was Weak Bluff",
+          "story_bridge": "Read Hitler’s private confession about those tense forty-eight hours to see how easily firm French action could have stopped his gamble."
         },
         {
           "id": "aqa_conflict_interwar_l9_source_e",
@@ -12912,7 +13052,10 @@
           "text": "If you do not stop Germany today while she is still weak, tomorrow she will fortify the Rhine, lock France behind concrete, and swallow Austria, Czechoslovakia, and Poland one by one.",
           "content": "If you do not stop Germany today while she is still weak, tomorrow she will fortify the Rhine, lock France behind concrete, and swallow Austria, Czechoslovakia, and Poland one by one.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_9_sE.mp3",
-          "studio_voice_label": "French Foreign Minister Pierre-É…"
+          "studio_voice_label": "French Foreign Minister Pierre-É…",
+          "target_stage": 5,
+          "evidential_move": "Predicts Concrete Rhine Line Enabling Conquest",
+          "story_bridge": "Compare Pierre-Étienne Flandin’s March 1936 warning with Hitler’s admission to appreciate how decisively Allied inaction sealed Central Europe’s fate."
         }
       ],
       "vocab": [
@@ -14105,7 +14248,8 @@
               }
             ],
             "prose_hash": "c64744475705"
-          }
+          },
+          "pair_bridge": "Rigged Nazi ballot vs Chamberlain’s cautious retreat"
         },
         {
           "id": "aqa_conflict_interwar_l10_s5",
@@ -14302,7 +14446,10 @@
           "text": "Guernica, the most ancient town of the Basques, was completely destroyed yesterday afternoon by insurgent air raiders. For three hours and a quarter, waves of German-built bombers dropped high explosive and incendiary bombs upon ordinary market-day crowds, machine-gunning families who fled into the fields.",
           "content": "Guernica, the most ancient town of the Basques, was completely destroyed yesterday afternoon by insurgent air raiders. For three hours and a quarter, waves of German-built bombers dropped high explosive and incendiary bombs upon ordinary market-day crowds, machine-gunning families who fled into the fields.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_10_sA.mp3",
-          "studio_voice_label": "British Journalist George Steer…"
+          "studio_voice_label": "British Journalist George Steer…",
+          "target_stage": 1,
+          "evidential_move": "Explains Terror Behind Aerial Bombing Dread",
+          "story_bridge": "Read George Steer’s April 1937 dispatch from shattered Guernica to understand why horror of German bombers haunted British planners."
         },
         {
           "id": "aqa_conflict_interwar_l10_source_b",
@@ -14325,7 +14472,10 @@
           "text": "The German government has handed us an ultimatum demanding my resignation or German troops will march across the frontier tonight. We yield to force because we are not prepared to shed German blood even in this grave hour. God protect Austria!",
           "content": "The German government has handed us an ultimatum demanding my resignation or German troops will march across the frontier tonight. We yield to force because we are not prepared to shed German blood even in this grave hour. God protect Austria!",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_10_sB.mp3",
-          "studio_voice_label": "Austrian Chancellor Kurt Schusch…"
+          "studio_voice_label": "Austrian Chancellor Kurt Schusch…",
+          "target_stage": 3,
+          "evidential_move": "Exposes Armed Ultimatum Behind Forced Resignation",
+          "story_bridge": "Read Kurt Schuschnigg’s final broadcast on 11 March 1938 to prove German invasion threats forced Austria’s government to surrender."
         },
         {
           "id": "aqa_conflict_interwar_l10_source_c",
@@ -14347,7 +14497,10 @@
           "image": "/images/aqa_conflict_interwar/l10_src_c_anschluss_ballot_1938.jpg",
           "src": "/images/aqa_conflict_interwar/l10_src_c_anschluss_ballot_1938.jpg",
           "image_alt": "10 April 1938 German ballot paper (Stimmzettel) asking voters if they agree with the reunification of Austria with the German Reich and Adolf Hitler, featuring a huge central circle for Ja (Yes) and a tiny side circle for Nein (No)",
-          "caption": "Official ballot paper (Stimmzettel) from the 10 April 1938 Anschluss plebiscite: a giant central circle is printed for \"Ja\" (Yes) beside a tiny circle for \"Nein\" (No) (Public Domain)."
+          "caption": "Official ballot paper (Stimmzettel) from the 10 April 1938 Anschluss plebiscite: a giant central circle is printed for \"Ja\" (Yes) beside a tiny circle for \"Nein\" (No) (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Reveals Visual Coercion Behind Plebiscite Vote",
+          "story_bridge": "Inspect the giant Ja circle on this April 1938 ballot paper to see how Nazi occupation engineered a 99.7 per cent result."
         },
         {
           "id": "aqa_conflict_interwar_l10_source_d",
@@ -14370,7 +14523,10 @@
           "text": "The hard fact is that nothing could have arrested this action by Germany unless we and others with us had been prepared to use force to prevent it. Britain is not yet ready to fight a major European war over union between two German-speaking states.",
           "content": "The hard fact is that nothing could have arrested this action by Germany unless we and others with us had been prepared to use force to prevent it. Britain is not yet ready to fight a major European war over union between two German-speaking states.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_10_sD.mp3",
-          "studio_voice_label": "British Prime Minister Neville C…"
+          "studio_voice_label": "British Prime Minister Neville C…",
+          "target_stage": 4,
+          "evidential_move": "Defends Non-Intervention Through Military Unreadiness",
+          "story_bridge": "Compare Neville Chamberlain’s March 1938 Commons defence beside the rigged ballot to trace why Britain issued only protests over Vienna."
         },
         {
           "id": "aqa_conflict_interwar_l10_source_e",
@@ -14393,7 +14549,10 @@
           "text": "We must always demand so much from the Czech government that we can never be satisfied. Whenever Prague grants one concession, raise a fresh complaint until Czechoslovakia breaks apart from within.",
           "content": "We must always demand so much from the Czech government that we can never be satisfied. Whenever Prague grants one concession, raise a fresh complaint until Czechoslovakia breaks apart from within.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_10_sE.mp3",
-          "studio_voice_label": "Nazi Secret Instructions to Sude…"
+          "studio_voice_label": "Nazi Secret Instructions to Sude…",
+          "target_stage": 5,
+          "evidential_move": "Proves Sudeten Demands Were Pretext Only",
+          "story_bridge": "Read Hitler’s secret March 1938 order to Konrad Henlein to confirm that Sudeten autonomy talks were staged solely to destroy Czechoslovakia."
         }
       ],
       "vocab": [
@@ -15802,7 +15961,10 @@
           "text": "How horrible, fantastic, incredible it is that we should be digging trenches and trying on gas-masks here because of a quarrel in a far-away country between people of whom we know nothing. I am myself a man of peace to the depths of my soul.",
           "content": "How horrible, fantastic, incredible it is that we should be digging trenches and trying on gas-masks here because of a quarrel in a far-away country between people of whom we know nothing. I am myself a man of peace to the depths of my soul.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_11_sA.mp3",
-          "studio_voice_label": "Neville Chamberlain’s Radio Broa…"
+          "studio_voice_label": "Neville Chamberlain’s Radio Broa…",
+          "target_stage": 1,
+          "evidential_move": "Captures Genuine Peace Desire and Blindness",
+          "story_bridge": "Listen to Neville Chamberlain’s 27 September broadcast to weigh his real dread of gas-mask war against his dismissal of Czechoslovakia."
         },
         {
           "id": "aqa_conflict_interwar_l11_source_b",
@@ -15825,7 +15987,10 @@
           "text": "We were told this settlement saved peace with honour. Where is the honour in locking a brave democratic ally outside the room, tearing away her mountain forts, and leaving thousands of anti-Nazi and Jewish refugees at the mercy of the Gestapo?",
           "content": "We were told this settlement saved peace with honour. Where is the honour in locking a brave democratic ally outside the room, tearing away her mountain forts, and leaving thousands of anti-Nazi and Jewish refugees at the mercy of the Gestapo?",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_11_sB.mp3",
-          "studio_voice_label": "Independent MP Eleanor Rathbone…"
+          "studio_voice_label": "Independent MP Eleanor Rathbone…",
+          "target_stage": 2,
+          "evidential_move": "Exposes Human Cost Behind Munich Promises",
+          "story_bridge": "Read Independent MP Eleanor Rathbone’s sharp indictment to see why critics warned Munich betrayed democratic allies and exposed refugees to Gestapo terror."
         },
         {
           "id": "aqa_conflict_interwar_l11_source_c",
@@ -15847,7 +16012,10 @@
           "image": "/images/aqa_conflict_interwar/l11_src_c_appeasement_cartoon_berryman_1938.jpg",
           "src": "/images/aqa_conflict_interwar/l11_src_c_appeasement_cartoon_berryman_1938.jpg",
           "image_alt": "September 1938 Bundesarchiv black-and-white photograph showing Neville Chamberlain seated in a dark pinstripe suit listening intently with his hand near his chin across a round floral table from Adolf Hitler in uniform with a swastika armband, alongside Joachim von Ribbentrop and two foreground figures seen from behind.",
-          "caption": "Neville Chamberlain (centre) and Adolf Hitler (right, wearing a swastika armband) seated across a floral table during the September 1938 Anglo-German talks, with German Foreign Minister Joachim von Ribbentrop on the left and aides in the foreground (Bundesarchiv, CC BY-SA 3.0 DE)."
+          "caption": "Neville Chamberlain (centre) and Adolf Hitler (right, wearing a swastika armband) seated across a floral table during the September 1938 Anglo-German talks, with German Foreign Minister Joachim von Ribbentrop on the left and aides in the foreground (Bundesarchiv, CC BY-SA 3.0 DE).",
+          "target_stage": 3,
+          "evidential_move": "Tests Staged Summit Harmony Against Private Contempt",
+          "story_bridge": "Inspect this official German photograph from September 1938 to judge how formal table diplomacy masked Hitler’s contempt for Chamberlain."
         },
         {
           "id": "aqa_conflict_interwar_l11_source_d",
@@ -15870,7 +16038,10 @@
           "text": "The Soviet Union stood ready to honour its treaty obligations to Czechoslovakia if France moved too. Instead, London and Paris met Hitler in Munich without us, sacrificing Prague and turning their backs on collective security forever.",
           "content": "The Soviet Union stood ready to honour its treaty obligations to Czechoslovakia if France moved too. Instead, London and Paris met Hitler in Munich without us, sacrificing Prague and turning their backs on collective security forever.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_11_sD.mp3",
-          "studio_voice_label": "Soviet Foreign Minister Maxim Li…"
+          "studio_voice_label": "Soviet Foreign Minister Maxim Li…",
+          "target_stage": 4,
+          "evidential_move": "Explains Stalin Losing Trust in Western Powers",
+          "story_bridge": "Read Soviet Foreign Minister Maxim Litvinov’s autumn 1938 warning to understand why being snubbed at Munich pushed Moscow toward Berlin."
         },
         {
           "id": "aqa_conflict_interwar_l11_source_e",
@@ -15893,7 +16064,10 @@
           "text": "We have sustained a total and unmitigated defeat. Silent, mournful, abandoned, broken, Czechoslovakia recedes into the darkness. And do not suppose that this is the end. This is only the beginning of the reckoning.",
           "content": "We have sustained a total and unmitigated defeat. Silent, mournful, abandoned, broken, Czechoslovakia recedes into the darkness. And do not suppose that this is the end. This is only the beginning of the reckoning.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_11_sE.mp3",
-          "studio_voice_label": "Winston Churchill Condemns the M…"
+          "studio_voice_label": "Winston Churchill Condemns the M…",
+          "target_stage": 5,
+          "evidential_move": "Foretells Reckoning Confirmed When Prague Fell",
+          "story_bridge": "Read Winston Churchill’s prophetic October 1938 speech to appreciate why March 1939 tank tracks in Prague finally ended Appeasement."
         }
       ],
       "vocab": [
@@ -17059,7 +17233,8 @@
             "title": "Why Sworn Enemies Hitler and Stalin Made a Deal",
             "placement": "stage",
             "prose_hash": "85d6674a4a48"
-          }
+          },
+          "pair_bridge": "Secret Polish partition vs Stalin’s defensive excuse"
         },
         {
           "id": "aqa_conflict_interwar_l12_s3",
@@ -17293,7 +17468,10 @@
           "image": "/images/aqa_conflict_interwar/l12_src_a_berryman_honeymoon_1939.jpg",
           "src": "/images/aqa_conflict_interwar/l12_src_a_berryman_honeymoon_1939.jpg",
           "image_alt": "October 1939 political cartoon by Clifford K. Berryman titled Wonder How Long the Honeymoon Will Last? depicting Adolf Hitler as a smiling groom with swastikas and Joseph Stalin as a moustachioed bride in a wedding veil beside a cake decorated with swastikas and hammers and sickles",
-          "caption": "Clifford K. Berryman, \"Wonder How Long the Honeymoon Will Last?\" (Washington Evening Star, October 1939): Hitler as groom and Stalin as bride celebrate their cynical Nazi-Soviet wedding (Public Domain)."
+          "caption": "Clifford K. Berryman, \"Wonder How Long the Honeymoon Will Last?\" (Washington Evening Star, October 1939): Hitler as groom and Stalin as bride celebrate their cynical Nazi-Soviet wedding (Public Domain).",
+          "target_stage": 1,
+          "evidential_move": "Satirises Shocking Pact Ending Western Talks",
+          "story_bridge": "Look ahead to Clifford Berryman’s wedding cartoon to feel the world’s shock when slow Moscow talks collapsed into a Nazi-Soviet deal."
         },
         {
           "id": "aqa_conflict_interwar_l12_source_b",
@@ -17316,7 +17494,10 @@
           "text": "In the event of a territorial and political rearrangement of the areas belonging to the Polish state, the spheres of influence of Germany and the USSR shall be bounded approximately by the line of the rivers Narew, Vistula, and San.",
           "content": "In the event of a territorial and political rearrangement of the areas belonging to the Polish state, the spheres of influence of Germany and the USSR shall be bounded approximately by the line of the rivers Narew, Vistula, and San.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_12_sB.mp3",
-          "studio_voice_label": "Secret Additional Protocol of th…"
+          "studio_voice_label": "Secret Additional Protocol of th…",
+          "target_stage": 2,
+          "evidential_move": "Proves Pact Planned Secret Polish Partition",
+          "story_bridge": "Read the secret August 1939 protocol to prove Hitler and Stalin signed far more than a simple non-aggression promise."
         },
         {
           "id": "aqa_conflict_interwar_l12_source_c",
@@ -17339,7 +17520,10 @@
           "text": "Could any peace-loving state refuse a non-aggression treaty with a neighbour when Britain and France had locked us out at Munich, sent powerless clerks to Moscow by slow boat, and refused to let our troops defend Poland? We secured peace for our country for eighteen months and prepared our forces.",
           "content": "Could any peace-loving state refuse a non-aggression treaty with a neighbour when Britain and France had locked us out at Munich, sent powerless clerks to Moscow by slow boat, and refused to let our troops defend Poland? We secured peace for our country for eighteen months and prepared our forces.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_12_sC.mp3",
-          "studio_voice_label": "Joseph Stalin Justifies the Nazi…"
+          "studio_voice_label": "Joseph Stalin Justifies the Nazi…",
+          "target_stage": 2,
+          "evidential_move": "Frames Soviet Deal as Defensive Delay",
+          "story_bridge": "Place Stalin’s later defence beside the secret partition clause to test how Moscow blamed Western stalling for buying eighteen months to rearm."
         },
         {
           "id": "aqa_conflict_interwar_l12_source_d",
@@ -17362,7 +17546,10 @@
           "text": "This morning the British Ambassador in Berlin handed the German government a final note stating that unless we heard from them by eleven o’clock that they were prepared at once to withdraw their troops from Poland, a state of war would exist between us. I have to tell you now that no such undertaking has been received, and that consequently this country is at war with Germany.",
           "content": "This morning the British Ambassador in Berlin handed the German government a final note stating that unless we heard from them by eleven o’clock that they were prepared at once to withdraw their troops from Poland, a state of war would exist between us. I have to tell you now that no such undertaking has been received, and that consequently this country is at war with Germany.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_12_sD.mp3",
-          "studio_voice_label": "Neville Chamberlain’s Radio Broa…"
+          "studio_voice_label": "Neville Chamberlain’s Radio Broa…",
+          "target_stage": 4,
+          "evidential_move": "Records Britain Honouring Final Polish Ultimatum",
+          "story_bridge": "Read Neville Chamberlain’s solemn 3 September broadcast to mark the exact moment Britain finally stood firm over Poland."
         },
         {
           "id": "aqa_conflict_interwar_l12_source_e",
@@ -17385,7 +17572,10 @@
           "text": "Some historians argue Hitler followed a strict timetable of conquest written in Mein Kampf from day one. Others argue Hitler was a reckless opportunist who grabbed openings handed to him by Versailles guilt, League weakness, and Appeasement—until he miscalculated over Poland in September 1939.",
           "content": "Some historians argue Hitler followed a strict timetable of conquest written in Mein Kampf from day one. Others argue Hitler was a reckless opportunist who grabbed openings handed to him by Versailles guilt, League weakness, and Appeasement—until he miscalculated over Poland in September 1939.",
           "studio_audio": "/audio/sources/aqa_conflict_interwar/lesson_12_sE.mp3",
-          "studio_voice_label": "Historian A. J. P. Taylor vs Ort…"
+          "studio_voice_label": "Historian A. J. P. Taylor vs Ort…",
+          "target_stage": 5,
+          "evidential_move": "Compares Hitler Timetable Against Opportunist Debate",
+          "story_bridge": "Examine this historiographical summary to weigh whether Hitler followed a rigid blueprint or exploited every democratic misstep until 1939."
         }
       ],
       "vocab": [
