@@ -1203,7 +1203,10 @@ export function updateBreadcrumbs(customTrail = null) {
 
     let currentSectionLabel = '';
     if (viewName === 'interactive') currentSectionLabel = 'Interactive Quizzing';
-    else if (viewName === 'arcade') currentSectionLabel = 'Games Hub';
+    else if (viewName === 'arcade')
+      currentSectionLabel = String(unitId || '').startsWith('ks2_')
+        ? 'History Challenges'
+        : 'Practice Challenges';
     else if (viewName === 'timeline')
       currentSectionLabel = String(unitId || '').startsWith('ks2_')
         ? 'Story Timeline'
@@ -2262,6 +2265,11 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       }
     });
 
+    const globalChallengesLabel = document.querySelector('#nav-global-games-hub span');
+    if (globalChallengesLabel) {
+      globalChallengesLabel.textContent = isKs2NavMode ? 'History Challenges' : 'Practice Challenges';
+    }
+
     document
       .querySelectorAll('#sidebar-global-nav .nav-item, #sidebar-staff-section .nav-item')
       .forEach((el) => el.classList.remove('active'));
@@ -2664,9 +2672,12 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
           ? `Quizzing & Flashcards — ${unitTitleClean}`
           : 'Quizzing & Flashcards — HistoryStep';
       } else if (viewName === 'arcade') {
+        const challengeLabel = String(param || state.selectedUnitId || '').startsWith('ks2_')
+          ? 'History Challenges'
+          : 'Practice Challenges';
         document.title = unitTitleClean
-          ? `Games Hub — ${unitTitleClean}`
-          : 'Games Hub — HistoryStep';
+          ? `${challengeLabel} — ${unitTitleClean}`
+          : `${challengeLabel} — HistoryStep`;
       } else if (viewName === 'marking') {
         document.title = unitTitleClean
           ? `Marking Bank & Answers — ${unitTitleClean}`
@@ -3202,8 +3213,9 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     delete navArcade.dataset.action;
     navArcade.dataset.view = 'arcade';
     navArcade.dataset.unit = unitId;
+    const arcadeLabel = isKs2Active ? 'History Challenges' : 'Practice Challenges';
     navArcade.innerHTML =
-      '<i class="fa-solid fa-gamepad" style="color: #38bdf8;"></i><span>Games Hub</span>';
+      `<i class="fa-solid fa-puzzle-piece" style="color: #94a3b8;"></i><span>${arcadeLabel}</span>`;
     navArcade.onclick = (e) => {
       if (e) e.stopPropagation();
       saveUnitReturnOrigin();
@@ -3286,19 +3298,11 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   if (learnGroupLbl) {
     learnGroupLbl.textContent = 'Learn';
   }
-  const playGroupLbl = document.getElementById('sidebar-unit-group-play');
-  if (playGroupLbl) {
-    playGroupLbl.textContent = isGcseUnitNav ? 'Toolkit' : 'Play';
-    playGroupLbl.style.display =
-      isGcseUnitNav || isGamesHubEnabledForSchool() ? '' : 'none';
-  }
   const exploreGroupLbl = document.getElementById('sidebar-unit-group-explore');
   if (exploreGroupLbl) {
-    exploreGroupLbl.style.display = isGcseUnitNav
-      ? 'none'
-      : showUnitResearchLabs || showUnitMuseum || showUnitStepInto
-        ? ''
-        : 'none';
+    exploreGroupLbl.textContent = 'Go Deeper';
+    exploreGroupLbl.style.display =
+      showUnitResearchLabs || isGamesHubEnabledForSchool() ? '' : 'none';
   }
   const reviseGroupLbl = document.getElementById('sidebar-unit-group-revise');
   if (reviseGroupLbl) {
@@ -3519,7 +3523,7 @@ function highlightNarrativeBlockWhenReady(blockIndex) {
       target.classList.add('hh-relearn-highlight');
       const badge = document.createElement('div');
       badge.className = 'hh-relearn-badge';
-      badge.innerHTML = '📌 Review Focus — Jump from Games Hub';
+      badge.innerHTML = '📌 Review Focus — Jump from Practice Challenges';
       target.prepend(badge);
 
       try {

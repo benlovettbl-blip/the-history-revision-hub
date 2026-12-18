@@ -374,19 +374,11 @@
             </div>
             <div
               class="nav-item"
-              id="nav-global-games-hub"
-              onclick="window.openGlobalGamesHub && window.openGlobalGamesHub()"
+              id="nav-global-museum"
+              onclick="window.switchView && window.switchView('museum', 'ALL')"
             >
-              <i class="fa-solid fa-gamepad" style="color: #38bdf8"></i>
-              <span>Games Hub</span>
-            </div>
-            <div
-              class="nav-item"
-              id="nav-global-research-labs"
-              onclick="window.switchView && window.switchView('research-labs')"
-            >
-              <i class="fa-solid fa-flask-vial" style="color: #c084fc"></i>
-              <span>Research Labs</span>
+              <i class="fa-solid fa-landmark" style="color: #fbbf24"></i>
+              <span>The Museum</span>
             </div>
             <div
               class="nav-item"
@@ -398,19 +390,27 @@
             </div>
             <div
               class="nav-item"
-              id="nav-global-museum"
-              onclick="window.switchView && window.switchView('museum', 'ALL')"
-            >
-              <i class="fa-solid fa-landmark" style="color: #fbbf24"></i>
-              <span>The Museum</span>
-            </div>
-            <div
-              class="nav-item"
               id="nav-step-into"
               onclick="window.switchView && window.switchView('step-into')"
             >
               <i class="fa-solid fa-compass" style="color: #fbbf24"></i>
               <span>Step Into</span>
+            </div>
+            <div
+              class="nav-item"
+              id="nav-global-research-labs"
+              onclick="window.switchView && window.switchView('research-labs')"
+            >
+              <i class="fa-solid fa-flask-vial" style="color: #c084fc"></i>
+              <span>Research Labs</span>
+            </div>
+            <div
+              class="nav-item"
+              id="nav-global-games-hub"
+              onclick="window.openGlobalGamesHub && window.openGlobalGamesHub()"
+            >
+              <i class="fa-solid fa-puzzle-piece" style="color: #94a3b8"></i>
+              <span>Practice Challenges</span>
             </div>
             <a
               class="nav-item desktop-schools-entry"
@@ -472,6 +472,14 @@
               <i class="fa-solid fa-book-open-reader" style="color: #be185d"></i>
               <span>Literary Companion</span>
             </div>
+            <div class="nav-item" id="nav-unit-museum" style="display: none">
+              <i class="fa-solid fa-landmark" style="color: #fbbf24"></i>
+              <span>Museum Archive <span class="hh-museum-live-count" id="nav-unit-museum-count" data-museum-format="parens"></span></span>
+            </div>
+            <div class="nav-item" id="nav-unit-step-into" style="display: none">
+              <i class="fa-solid fa-compass" style="color: #fbbf24"></i>
+              <span id="nav-unit-step-into-label">Step Into</span>
+            </div>
 
             <div class="sidebar-unit-group-label" id="sidebar-unit-group-revise">Revise &amp; Exam</div>
 
@@ -496,14 +504,7 @@
               <span>Mind Map Studio</span>
             </div>
 
-            <div class="sidebar-unit-group-label" id="sidebar-unit-group-play">Play</div>
-
-            <div class="nav-item" id="nav-arcade" style="display: none">
-              <i class="fa-solid fa-gamepad" style="color: #38bdf8"></i>
-              <span>Games Hub</span>
-            </div>
-
-            <div class="sidebar-unit-group-label" id="sidebar-unit-group-explore">Explore Hub</div>
+            <div class="sidebar-unit-group-label" id="sidebar-unit-group-explore">Go Deeper</div>
 
             <div
               class="nav-item"
@@ -513,13 +514,9 @@
               <i class="fa-solid fa-flask-vial" style="color: #c084fc"></i>
               <span>Research Labs</span>
             </div>
-            <div class="nav-item" id="nav-unit-museum" style="display: none">
-              <i class="fa-solid fa-landmark" style="color: #fbbf24"></i>
-              <span>Museum Archive <span class="hh-museum-live-count" id="nav-unit-museum-count" data-museum-format="parens"></span></span>
-            </div>
-            <div class="nav-item" id="nav-unit-step-into" style="display: none">
-              <i class="fa-solid fa-compass" style="color: #fbbf24"></i>
-              <span id="nav-unit-step-into-label">Step Into</span>
+            <div class="nav-item" id="nav-arcade" style="display: none">
+              <i class="fa-solid fa-puzzle-piece" style="color: #94a3b8"></i>
+              <span>Practice Challenges</span>
             </div>
             <!-- Secondary/Legacy anchors maintained for backwards compatibility -->
             <div id="nav-unit-booklet" style="display: none !important"></div>
