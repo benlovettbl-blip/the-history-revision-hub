@@ -698,7 +698,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_america_opportunity_l4_src_b"
+        "aqa_america_opportunity_l4_src_a"
       ],
       "matchImageSubstrings": [
         "l04_src_a_immigration_quota_cartoon.jpg"
@@ -796,7 +796,7 @@
       "voice": "British Female Historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "aqa_america_opportunity_l5_src_c"
+        "aqa_america_opportunity_l5_src_b"
       ],
       "matchImageSubstrings": [
         "l05_src_b_breadline_1931.jpg"
@@ -990,7 +990,7 @@
       "voice": "British Female Historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "aqa_america_opportunity_l7_src_e"
+        "aqa_america_opportunity_l7_src_c"
       ],
       "matchImageSubstrings": [
         "l07_src_b_sharecroppers_1936.jpg"
@@ -1182,7 +1182,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_america_opportunity_l9_src_a"
+        "aqa_america_opportunity_l9_src_c"
       ],
       "matchImageSubstrings": [
         "l09_src_b_huac_hearings.jpg"
@@ -1278,7 +1278,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_america_opportunity_l10_src_b"
+        "aqa_america_opportunity_l10_src_a"
       ],
       "matchImageSubstrings": [
         "l10_src_a_little_rock_1957.jpg"
@@ -1343,7 +1343,7 @@
         {
           "id": "b1",
           "label": "1. Gloved Fist and Shoe Above the Podium",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 2.05,
           "originX": 50,
           "originY": 28,

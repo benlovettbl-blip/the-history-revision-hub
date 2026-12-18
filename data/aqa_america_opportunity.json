@@ -526,7 +526,8 @@
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l01_ex_midwest_farm_1920s.jpg",
           "image_alt": "Archival Depression-era photograph of displaced rural farming families travelling west in a packed Model T touring car",
-          "caption": "Struggling rural families packed into old cars as falling crop prices and bank foreclosures hit American farmers (FSA/LOC, Public Domain)."
+          "caption": "Struggling rural families packed into old cars as falling crop prices and bank foreclosures hit American farmers (FSA/LOC, Public Domain).",
+          "pair_bridge": "Overproduced wheat farms vs low-wage textile mills"
         },
         {
           "stage": 5,
@@ -721,7 +722,10 @@
           "discussion_prompt": "What hidden human cost for factory workers does Ford’s boast about \"repeating a single bolted turn\" leave unmentioned?",
           "quote": "Today every operation is timed to the second. A worker who moves only one step and repeats a single bolted turn produces far more than a skilled mechanic walking across the shop floor—and high volume lets us cut our price again.",
           "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l01_sA.mp3",
-          "studio_voice_label": "Henry Ford Explains the Moving A…"
+          "studio_voice_label": "Henry Ford Explains the Moving A…",
+          "target_stage": 1,
+          "evidential_move": "Links Timed Assembly Lines to Falling Prices",
+          "story_bridge": "Read Henry Ford's 1922 shop-floor explanation alongside his Detroit assembly line to see why repeating single tasks slashed the Model T price."
         },
         {
           "id": "aqa_america_opportunity_l1_src_b",
@@ -738,7 +742,10 @@
           "image": "/images/aqa_america_opportunity/l01_src_a_appliance_advert.jpg",
           "image_alt": "1922 colour mail-order catalogue cover advertising Sears Roebuck Honor Bilt Modern Homes with landscaped gardens",
           "caption": "Sears, Roebuck and Co. mail-order catalogue cover (1922), selling kit homes and consumer appliances nationwide via instalment credit (Public Domain).",
-          "src": "/images/aqa_america_opportunity/l01_src_a_appliance_advert.jpg"
+          "src": "/images/aqa_america_opportunity/l01_src_a_appliance_advert.jpg",
+          "target_stage": 2,
+          "evidential_move": "Reveals Aspirational Marketing Behind Easy Credit",
+          "story_bridge": "Inspect this 1922 Sears mail-order home catalogue to trace how glossy adverts and instalment plans persuaded cautious households to buy on credit."
         },
         {
           "id": "aqa_america_opportunity_l1_src_c",
@@ -754,7 +761,10 @@
           "discussion_prompt": "Why did Republican leaders veto federal farm aid even while protecting factory owners with high tariffs?",
           "quote": "We bought a tractor in 1919 when wheat fetched two dollars a bushel to feed Europe. Now European fields are back, tariffs block foreign buyers from earning dollars, and wheat barely brings ninety cents—not enough to pay the bank interest.",
           "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l01_sC.mp3",
-          "studio_voice_label": "A Kansas Wheat Farmer Describes…"
+          "studio_voice_label": "A Kansas Wheat Farmer Describes…",
+          "target_stage": 4,
+          "evidential_move": "Traces Tariffs and Surplus Crushing Farm Incomes",
+          "story_bridge": "Read this Kansas wheat farmer's 1927 account to understand how war loans, European recovery, and retaliatory tariffs trapped rural families in debt."
         },
         {
           "id": "aqa_america_opportunity_l1_src_d",
@@ -771,7 +781,10 @@
           "image": "/images/aqa_america_opportunity/l01_src_d_textile_mill_workers.jpg",
           "image_alt": "Archival Lewis Hine photograph of barefoot children and female textile mill workers standing outside wooden mill cottages in Knoxville, Tennessee",
           "caption": "Textile workers and children outside the Knoxville Cotton Mill; traditional cotton mills struggled against synthetic rayon and northern factory competition (LOC, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l01_src_d_textile_mill_workers.jpg"
+          "src": "/images/aqa_america_opportunity/l01_src_d_textile_mill_workers.jpg",
+          "target_stage": 4,
+          "evidential_move": "Records Low-Wage Strain Inside Southern Textile Mills",
+          "story_bridge": "Study these Tennessee mill workers beside the Kansas wheat testimony to see how shifting factories and cut-price pay squeezed older industrial towns."
         },
         {
           "id": "aqa_america_opportunity_l1_src_e",
@@ -788,7 +801,10 @@
           "image": "/images/aqa_america_opportunity/l01_src_c_coal_miners_1920s.jpg",
           "image_alt": "Archival photograph by Lewis Hine showing two soot-stained boys standing beside a mine mule inside a dark West Virginia coal tunnel",
           "caption": "Lewis Hine photograph of young pit-mule drivers in West Virginia coal mines, an old industry battered by 1920s wage cuts and oil rivalry (LOC, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l01_src_c_coal_miners_1920s.jpg"
+          "src": "/images/aqa_america_opportunity/l01_src_c_coal_miners_1920s.jpg",
+          "target_stage": 5,
+          "evidential_move": "Challenges Universal Prosperity Through Underground Child Labour",
+          "story_bridge": "Compare this West Virginia coal mine scene with 1920s corporate profits to measure the harsh poverty separating two halves of America."
         }
       ],
       "vocab": [
@@ -1933,34 +1949,42 @@
         {
           "id": "aqa_america_opportunity_l2_src_a",
           "letter": "A",
-          "title": "Source A: King Oliver & The Armstrongs Radio Broadcast Newspaper Notice (1924)",
+          "title": "Source A: Earle Theatre Marquee in Washington, D.C.",
+          "type": "image",
+          "provenance": "Historic American Buildings Survey photograph of the Earle Theatre, Washington, D.C.",
+          "question_badge": "Source Inference",
+          "enquiry_question": "What can historians infer from Source B about the scale and appeal of 1920s cinema?",
+          "question": "What can historians infer from Source A about the scale and appeal of 1920s cinema?",
+          "model_answer": "From the grand stone facade and illuminated marquee in Source A, historians can infer that studios spent heavily on luxurious \"picture palaces\" to attract huge middle- and working-class audiences every week.",
+          "context": "Following the 1927 release of The Jazz Singer, cinemas rushed to wire halls for sound, pushing weekly ticket sales above 100 million by 1929.",
+          "discussion_prompt": "Why might strict religious leaders have feared the influence of Hollywood \"picture palaces\" on young Americans?",
+          "image": "/images/aqa_america_opportunity/l02_src_b_silent_movie_theatre.jpg",
+          "image_alt": "Archival architectural photograph of the ornate stone Warner Bros. Earle Theatre marquee in Washington, D.C.",
+          "caption": "Warner Bros. Earle Theatre, one of the grand \"picture palaces\" built in American cities during the 1920s cinema boom (HABS/LOC, Public Domain).",
+          "src": "/images/aqa_america_opportunity/l02_src_b_silent_movie_theatre.jpg",
+          "target_stage": 1,
+          "evidential_move": "Illustrates Mass Appeal of Palace Cinemas",
+          "story_bridge": "Examine Washington's crowded Earle Theatre entrance to appreciate why weekly cinema trips turned films into a shared national habit during the 1920s."
+        },
+        {
+          "id": "aqa_america_opportunity_l2_src_b",
+          "letter": "B",
+          "title": "Source B: King Oliver & The Armstrongs Radio Broadcast Newspaper Notice (1924)",
           "type": "image",
           "provenance": "Newspaper radio programme notice for Station WGAZ, April 1924.",
           "question_badge": "Cultural Change",
           "enquiry_question": "What does Source A show about how radio and jazz reshaped American entertainment in the 1920s?",
-          "question": "Read the listed broadcast times (\"midnight to 2 a.m.\"), the \"packed\" WGAZ studio rooms, and the mix of Chicago Black jazz musicians with Indiana ensembles in Source A. What can you infer from these details about how commercial radio changed popular entertainment in 1924?",
+          "question": "Read the listed broadcast times (\"midnight to 2 a.m.\"), the \"packed\" WGAZ studio rooms, and the mix of Chicago Black jazz musicians with Indiana ensembles in Source B. What can you infer from these details about how commercial radio changed popular entertainment in 1924?",
           "model_answer": "The late-night jazz frolic and packed reception rooms show that live broadcasts generated huge local excitement while beaming Black Chicago performers like King Oliver and the Armstrongs into homes across Indiana. This suggests radio rapidly broke down regional boundaries and carried African American jazz to wider, mixed audiences.",
           "context": "By 1929, national radio networks reached over 40 million listeners nightly, blending music, sports commentaries, and advertising across state borders.",
           "discussion_prompt": "Why did broadcasting Black jazz over radio transform youth culture even while segregation laws remained strictly enforced in public venues?",
           "image": "/images/aqa_america_opportunity/l02_ex_jazz_broadcast_1924.jpg",
           "image_alt": "1924 newspaper clipping advertising a WGAZ radio broadcast featuring King Oliver’s Creole Jazz Band and Louis Armstrong",
-          "caption": "1924 newspaper notice promoting a live radio broadcast by Black jazz pioneers King Oliver and Louis Armstrong (Public Domain)."
-        },
-        {
-          "id": "aqa_america_opportunity_l2_src_b",
-          "letter": "B",
-          "title": "Source B: Earle Theatre Marquee in Washington, D.C.",
-          "type": "image",
-          "provenance": "Historic American Buildings Survey photograph of the Earle Theatre, Washington, D.C.",
-          "question_badge": "Source Inference",
-          "enquiry_question": "What can historians infer from Source B about the scale and appeal of 1920s cinema?",
-          "question": "What can historians infer from Source B about the scale and appeal of 1920s cinema?",
-          "model_answer": "From the grand stone facade and illuminated marquee in Source B, historians can infer that studios spent heavily on luxurious \"picture palaces\" to attract huge middle- and working-class audiences every week.",
-          "context": "Following the 1927 release of The Jazz Singer, cinemas rushed to wire halls for sound, pushing weekly ticket sales above 100 million by 1929.",
-          "discussion_prompt": "Why might strict religious leaders have feared the influence of Hollywood \"picture palaces\" on young Americans?",
-          "image": "/images/aqa_america_opportunity/l02_src_b_silent_movie_theatre.jpg",
-          "image_alt": "Archival architectural photograph of the ornate stone Warner Bros. Earle Theatre marquee in Washington, D.C.",
-          "caption": "Warner Bros. Earle Theatre, one of the grand \"picture palaces\" built in American cities during the 1920s cinema boom (HABS/LOC, Public Domain)."
+          "caption": "1924 newspaper notice promoting a live radio broadcast by Black jazz pioneers King Oliver and Louis Armstrong (Public Domain).",
+          "src": "/images/aqa_america_opportunity/l02_ex_jazz_broadcast_1924.jpg",
+          "target_stage": 2,
+          "evidential_move": "Tracks Late-Night Jazz Reaching Radio Listeners",
+          "story_bridge": "Read this 1924 WGAZ newspaper notice to trace how commercial radio stations broadcast Chicago Black jazz bands across state lines into family parlours."
         },
         {
           "id": "aqa_america_opportunity_l2_src_c",
@@ -1976,7 +2000,11 @@
           "discussion_prompt": "How did earning a weekly paycheque at a switchboard change a young woman’s choices at home compared with her mother’s generation?",
           "image": "/images/aqa_america_opportunity/l02_src_c_women_typists_1920s.jpg",
           "image_alt": "1927 archival photograph showing a long row of young women wearing headsets operating a telephone switchboard",
-          "caption": "Women working side by side at the Chesapeake and Potomac Telephone Company switchboard in April 1927 (NARA, Public Domain)."
+          "caption": "Women working side by side at the Chesapeake and Potomac Telephone Company switchboard in April 1927 (NARA, Public Domain).",
+          "src": "/images/aqa_america_opportunity/l02_src_c_women_typists_1920s.jpg",
+          "target_stage": 3,
+          "evidential_move": "Weighs New Office Roles Against Wage Gaps",
+          "story_bridge": "Look closely at these 1927 switchboard operators to weigh urban women's fresh clerical independence against lower pay and male supervision."
         },
         {
           "id": "aqa_america_opportunity_l2_src_d",
@@ -1992,7 +2020,10 @@
           "discussion_prompt": "Why might a rural mother in Kansas or a Black mill hand in Georgia disagree with the writer’s view of 1920s womanhood?",
           "quote": "We cut our hair short because it is cool and practical, we earn our own typing wages, and we refuse to wait behind velvet curtains for a chaperone before going to a dance or a cinema show.",
           "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l02_sD.mp3",
-          "studio_voice_label": "A 1920s Flapper Defends Her Free…"
+          "studio_voice_label": "A 1920s Flapper Defends Her Free…",
+          "target_stage": 4,
+          "evidential_move": "Voices Flapper Defiance of Chaperone Rules",
+          "story_bridge": "Read this 1922 flapper defence to hear how earning their own typing wages emboldened young city women to reject strict Victorian chaperones."
         },
         {
           "id": "aqa_america_opportunity_l2_src_e",
@@ -2008,7 +2039,11 @@
           "discussion_prompt": "Using Sources C, D, and E together, what verdict would you reach on how far women’s lives truly changed in the 1920s?",
           "image": "/images/aqa_america_opportunity/l02_src_e_rural_farm_woman.jpg",
           "image_alt": "Archival documentary photograph of a working-class African American woman bending over a metal washtub scrubbing laundry inside a modest kitchen lit by oil lamps",
-          "caption": "Woman washing clothes by hand in a kitchen lacking electric appliances—reflecting the daily reality for poor rural and Black households (LOC, Public Domain)."
+          "caption": "Woman washing clothes by hand in a kitchen lacking electric appliances—reflecting the daily reality for poor rural and Black households (LOC, Public Domain).",
+          "src": "/images/aqa_america_opportunity/l02_src_e_rural_farm_woman.jpg",
+          "target_stage": 5,
+          "evidential_move": "Exposes Domestic Toil Beyond Magazine Glamour",
+          "story_bridge": "Study this photograph of hand-scrubbed laundry beneath oil lamps to test flapper headlines against the daily grind facing working-class and rural mothers."
         }
       ],
       "vocab": [
@@ -3310,7 +3345,11 @@
           "discussion_prompt": "Why did church-backed campaigns win support in small rural towns yet fail to persuade immigrant communities in northern cities?",
           "image": "/images/aqa_america_opportunity/l03_src_a_temperance_cartoon.jpg",
           "image_alt": "Printed Anti-Saloon League of America pledge card inviting churchgoers to donate over five years toward National Prohibition",
-          "caption": "Anti-Saloon League five-year subscription card collecting church donations to lobby for National Prohibition (MOHAI/Wikimedia, Public Domain)."
+          "caption": "Anti-Saloon League five-year subscription card collecting church donations to lobby for National Prohibition (MOHAI/Wikimedia, Public Domain).",
+          "src": "/images/aqa_america_opportunity/l03_src_a_temperance_cartoon.jpg",
+          "target_stage": 1,
+          "evidential_move": "Reveals Grassroots Funding Driving Dry Campaigns",
+          "story_bridge": "Inspect this Anti-Saloon League church pledge card to see how small monthly donations organised nationwide pressure for the Eighteenth Amendment."
         },
         {
           "id": "aqa_america_opportunity_l3_src_b",
@@ -3326,7 +3365,10 @@
           "discussion_prompt": "How does Source B help explain why 1,500 federal agents stood little chance of enforcing the Volstead Act?",
           "quote": "Before 1920, respectable women rarely stepped inside a saloon. Once speakeasies opened behind unmarked brown doors, judges, shop clerks, and young women crowded together around jazz pianos—feeling that breaking an unfair law was half the fun.",
           "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l03_sB.mp3",
-          "studio_voice_label": "A Female Chicago Speakeasy Patro…"
+          "studio_voice_label": "A Female Chicago Speakeasy Patro…",
+          "target_stage": 2,
+          "evidential_move": "Shows Speakeasies Normalising Mixed Urban Drinking",
+          "story_bridge": "Read this Chicago patron's memory to understand how hidden speakeasies drew respectable clerks and young women into breaking Prohibition together."
         },
         {
           "id": "aqa_america_opportunity_l3_src_c",
@@ -3342,7 +3384,10 @@
           "discussion_prompt": "Why were ordinary federal officers vulnerable even when honest supervisors tried to lead raids?",
           "quote": "I was paid forty-eight dollars a week to patrol twenty miles of waterfront. When a bootlegger offered me five hundred dollars in crisp bills just to take my coffee break half an hour early, half the squad took the money and bought new suits.",
           "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l03_sC.mp3",
-          "studio_voice_label": "A Former Prohibition Agent Expla…"
+          "studio_voice_label": "A Former Prohibition Agent Expla…",
+          "target_stage": 3,
+          "evidential_move": "Confesses Low Salaries Fuelling Officer Bribery",
+          "story_bridge": "Read this former agent's 1928 confession to calculate why forty-eight-dollar weekly pay collapsed before five-hundred-dollar bootlegger bribes."
         },
         {
           "id": "aqa_america_opportunity_l3_src_d",
@@ -3358,7 +3403,10 @@
           "discussion_prompt": "What was Al Capone’s main motive in telling reporters he was just \"a businessman\"?",
           "quote": "I make my money by supplying a public demand. If I break the law, my customers—some of the best people in Chicago—are as guilty as I am. Everybody calls me a racketeer; I call myself a businessman.",
           "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l03_sD.mp3",
-          "studio_voice_label": "Al Capone Defends His Business t…"
+          "studio_voice_label": "Al Capone Defends His Business t…",
+          "target_stage": 4,
+          "evidential_move": "Tests Gangster Self-Justification Against Murderous Reality",
+          "story_bridge": "Scrutinise Al Capone's 1929 interview carefully to weigh his smooth claims of legitimate business against Chicago's violent bootlegging wars."
         },
         {
           "id": "aqa_america_opportunity_l3_src_e",
@@ -3374,7 +3422,11 @@
           "discussion_prompt": "Which mattered more in ending Prohibition in 1933: gangster violence like the 1929 massacre, or the economic shock of the Great Depression?",
           "image": "/images/aqa_america_opportunity/l03_src_e_repeal_prohibition_1933.jpg",
           "image_alt": "Archival 1933 photograph of jubilant men raising beer steins and hoisting a wooden keg upon the repeal of Prohibition",
-          "caption": "Citizens hoisting beer mugs and kegs in 1933 as the 21st Amendment ended thirteen years of Prohibition (New York Times/Wikimedia, Public Domain)."
+          "caption": "Citizens hoisting beer mugs and kegs in 1933 as the 21st Amendment ended thirteen years of Prohibition (New York Times/Wikimedia, Public Domain).",
+          "src": "/images/aqa_america_opportunity/l03_src_e_repeal_prohibition_1933.jpg",
+          "target_stage": 5,
+          "evidential_move": "Captures Public Relief at Twenty-First Amendment",
+          "story_bridge": "Examine this joyful December 1933 celebration photograph to see why Depression-hit voters welcomed legal drinks, brewery jobs, and fresh tax revenue."
         }
       ],
       "vocab": [
@@ -4323,7 +4375,8 @@
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l04_ex_harlem_1920s.jpg",
           "image_alt": "1921 photograph of an urban street-corner bank building in Harlem, New York during the Great Migration and Harlem Renaissance",
-          "caption": "Harlem, New York in 1921: the Great Migration built vibrant Black communities in the North even as housing discrimination persisted (CC BY-SA 4.0)."
+          "caption": "Harlem, New York in 1921: the Great Migration built vibrant Black communities in the North even as housing discrimination persisted (CC BY-SA 4.0).",
+          "pair_bridge": "Jim Crow terminal sign vs northern migration plea"
         },
         {
           "stage": 5,
@@ -4507,52 +4560,61 @@
         {
           "id": "aqa_america_opportunity_l4_src_a",
           "letter": "A",
-          "title": "Source A: Segregated \"Colored Waiting Room\" Bus Station Sign",
-          "type": "image",
-          "provenance": "Farm Security Administration / OWI documentary photograph by Esther Bubley, Rome, Georgia.",
-          "question_badge": "Evidence of Segregation",
-          "enquiry_question": "How does Source D illustrate the everyday reality of Jim Crow laws in the southern states?",
-          "question": "How does Source A illustrate the everyday reality of Jim Crow laws in the southern states?",
-          "model_answer": "Source A shows that legal segregation separated Black and white travellers physically into separate doors and waiting rooms, stamping second-class status onto daily public life under the false claim of \"separate but equal\".",
-          "context": "Confirmed by the 1896 Plessy v. Ferguson Supreme Court ruling, Jim Crow laws enforced strict separation across trains, buses, schools, hospitals, and water fountains until the 1950s–60s.",
-          "discussion_prompt": "Why could segregated schools and waiting rooms never genuinely be \"equal\" under Jim Crow?",
-          "image": "/images/aqa_america_opportunity/l04_src_d_jim_crow_sign.jpg",
-          "image_alt": "Archival FSA photograph by Esther Bubley showing a black-and-white sign reading Colored Waiting Room above a brick Greyhound bus station door",
-          "caption": "Segregated \"Colored Waiting Room\" sign outside a southern Greyhound bus terminal photographed for the federal FSA archive (LOC, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l04_src_d_jim_crow_sign.jpg"
-        },
-        {
-          "id": "aqa_america_opportunity_l4_src_b",
-          "letter": "B",
-          "title": "Source B: \"The Only Way to Handle It\" Immigration Quota Cartoon (1921)",
+          "title": "Source A: \"The Only Way to Handle It\" Immigration Quota Cartoon (1921)",
           "type": "image",
           "provenance": "Cartoon by Milton R. Halladay in the Providence Evening Bulletin, reprinted in The Literary Digest, 7 May 1921.",
           "question_badge": "Cartoon Message",
           "enquiry_question": "What message does the cartoonist convey in Source A about the 1921 Emergency Quota Act?",
-          "question": "What message does the cartoonist convey in Source B about the 1921 Emergency Quota Act?",
-          "model_answer": "Source B depicts European migrants as an overwhelming flood pouring through a funnel into America, arguing approvingly that Uncle Sam’s strict 3% quota gate is \"the only way to handle it\".",
+          "question": "What message does the cartoonist convey in Source A about the 1921 Emergency Quota Act?",
+          "model_answer": "Source A depicts European migrants as an overwhelming flood pouring through a funnel into America, arguing approvingly that Uncle Sam’s strict 3% quota gate is \"the only way to handle it\".",
           "context": "Congress passed the May 1921 Emergency Quota Act and tightened it further in 1924, cutting annual southern and eastern European visas by more than 80%.",
           "discussion_prompt": "What prejudices about European migrants are revealed by showing them packed inside a funnel labelled \"Europe\"?",
           "image": "/images/aqa_america_opportunity/l04_src_a_immigration_quota_cartoon.jpg",
           "image_alt": "1921 Literary Digest political cartoon showing Uncle Sam placing a narrow 3% gate across a giant funnel pouring European crowds into the USA",
           "caption": "1921 cartoon showing Uncle Sam sliding a narrow \"3%\" quota gate across a giant funnel bridging Europe and America (LOC, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l04_src_a_immigration_quota_cartoon.jpg"
+          "src": "/images/aqa_america_opportunity/l04_src_a_immigration_quota_cartoon.jpg",
+          "target_stage": 2,
+          "evidential_move": "Visualises Congressional Fear Behind Quota Laws",
+          "story_bridge": "Study Uncle Sam's funnel in this 1921 cartoon to see why lawmakers drafted percentage quotas shutting out southern and eastern Europeans."
         },
         {
-          "id": "aqa_america_opportunity_l4_src_c",
-          "letter": "C",
-          "title": "Source C: Bartolomeo Vanzetti Addresses the Court Before Sentencing (1927)",
+          "id": "aqa_america_opportunity_l4_src_b",
+          "letter": "B",
+          "title": "Source B: Bartolomeo Vanzetti Addresses the Court Before Sentencing (1927)",
           "type": "text",
           "provenance": "Adapted from Bartolomeo Vanzetti’s statement in Dedham Superior Court, Massachusetts, April 1927.",
           "question_badge": "Eyewitness Voice",
           "enquiry_question": "According to Source B, why does Vanzetti believe he was condemned to death?",
-          "question": "According to Source C, why does Vanzetti believe he was condemned to death?",
+          "question": "According to Source B, why does Vanzetti believe he was condemned to death?",
           "model_answer": "Vanzetti maintains his complete innocence of the robbery-murder and insists he was condemned solely because of anti-radical Red Scare fear and anti-Italian ethnic prejudice in court.",
           "context": "Judge Webster Thayer privately called Sacco and Vanzetti \"those anarchist bastards\" during the case, fuelling worldwide protests before their 1927 execution.",
           "discussion_prompt": "How does Vanzetti’s voice in Source B expose the gap between America’s constitutional promise of fair trials and 1920s reality?",
           "quote": "I have never committed a crime in my life, though I have struggled to bring freedom to the poor. I am suffering because I am a radical and indeed I am a radical; I have suffered because I was an Italian, and indeed I am an Italian.",
-          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l04_sC.mp3",
-          "studio_voice_label": "Bartolomeo Vanzetti Addresses th…"
+          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l04_sB.mp3",
+          "studio_voice_label": "Bartolomeo Vanzetti Addresses th…",
+          "target_stage": 3,
+          "evidential_move": "Argues Political Prejudice Condemned Italian Anarchists",
+          "story_bridge": "Read Bartolomeo Vanzetti's 1927 courtroom statement to judge how anti-radical fear and anti-Italian prejudice shaped the outcome of his trial."
+        },
+        {
+          "id": "aqa_america_opportunity_l4_src_c",
+          "letter": "C",
+          "title": "Source C: Segregated \"Colored Waiting Room\" Bus Station Sign",
+          "type": "image",
+          "provenance": "Farm Security Administration / OWI documentary photograph by Esther Bubley, Rome, Georgia.",
+          "question_badge": "Evidence of Segregation",
+          "enquiry_question": "How does Source D illustrate the everyday reality of Jim Crow laws in the southern states?",
+          "question": "How does Source C illustrate the everyday reality of Jim Crow laws in the southern states?",
+          "model_answer": "Source C shows that legal segregation separated Black and white travellers physically into separate doors and waiting rooms, stamping second-class status onto daily public life under the false claim of \"separate but equal\".",
+          "context": "Confirmed by the 1896 Plessy v. Ferguson Supreme Court ruling, Jim Crow laws enforced strict separation across trains, buses, schools, hospitals, and water fountains until the 1950s–60s.",
+          "discussion_prompt": "Why could segregated schools and waiting rooms never genuinely be \"equal\" under Jim Crow?",
+          "image": "/images/aqa_america_opportunity/l04_src_d_jim_crow_sign.jpg",
+          "image_alt": "Archival FSA photograph by Esther Bubley showing a black-and-white sign reading Colored Waiting Room above a brick Greyhound bus station door",
+          "caption": "Segregated \"Colored Waiting Room\" sign outside a southern Greyhound bus terminal photographed for the federal FSA archive (LOC, Public Domain).",
+          "src": "/images/aqa_america_opportunity/l04_src_d_jim_crow_sign.jpg",
+          "target_stage": 4,
+          "evidential_move": "Documents Everyday Segregation Across Southern Facilities",
+          "story_bridge": "Inspect this segregated bus terminal sign to picture the daily humiliation Jim Crow laws imposed across southern transport and public buildings."
         },
         {
           "id": "aqa_america_opportunity_l4_src_d",
@@ -4568,7 +4630,10 @@
           "discussion_prompt": "Why did Black newspapers like The Chicago Defender play such a vital role in encouraging migration despite southern white threats?",
           "quote": "I am writing to ask your paper for a railroad pass or job in the North. Here in Mississippi a Black man has no rights a white planter is bound to respect, schools close four months a year, and our crop is taken for store debt.",
           "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l04_sD.mp3",
-          "studio_voice_label": "A Great Migration Letter to Chic…"
+          "studio_voice_label": "A Great Migration Letter to Chic…",
+          "target_stage": 4,
+          "evidential_move": "Connects Southern Repression to Northern Migration",
+          "story_bridge": "Read this Great Migration letter alongside the Jim Crow sign to weigh the violence pushing families north against hopes of Chicago factory wages."
         },
         {
           "id": "aqa_america_opportunity_l4_src_e",
@@ -4585,7 +4650,10 @@
           "image": "/images/aqa_america_opportunity/l04_src_e_naacp_harlem_1920s.jpg",
           "image_alt": "Archival photograph of hundreds of African American men marching silently in suits down Fifth Avenue in New York carrying protest banners against lynching",
           "caption": "African American citizens marching in the NAACP Silent Parade in New York City, demanding federal anti-lynching protection and civil rights (LOC, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l04_src_e_naacp_harlem_1920s.jpg"
+          "src": "/images/aqa_america_opportunity/l04_src_e_naacp_harlem_1920s.jpg",
+          "target_stage": 5,
+          "evidential_move": "Proves Organised Black Protest Against Klan Terror",
+          "story_bridge": "Study this New York NAACP parade to see how African Americans mobilised public marches against lynching and the revived Ku Klux Klan."
         }
       ],
       "vocab": [
@@ -5352,7 +5420,7 @@
         ],
         "send_adaptation": "Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters before free-writing.",
         "stretch_challenge": "Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.",
-        "source_context": "\"The Only Way to Handle It\" Immigration Quota Cartoon (1921): Congress passed the May 1921 Emergency Quota Act and tightened it further in 1924, cutting annual southern and eastern European visas by more than 80%. Class Discussion: What prejudices about European migrants are revealed by showing them packed inside a funnel labelled \"Europe\"? (Additional source prompts: A: What prejudices about European migrants are revealed by showing them packed inside a funnel labelled \"Europe\"? | B: How does Vanzetti’s voice in Source B expose the gap between America’s constitutional promise of fair trials and 1920s reality? | C: Why did Black newspapers like The Chicago Defender play such a vital role in encouraging migration despite southern white threats? | D: Why could segregated schools and waiting rooms never genuinely be \"equal\" under Jim Crow? | E: Why did the NAACP choose silent, dignified marching rather than angry slogans for this Fifth Avenue protest?)"
+        "source_context": "\"The Only Way to Handle It\" Immigration Quota Cartoon (1921): Congress passed the May 1921 Emergency Quota Act and tightened it further in 1924, cutting annual southern and eastern European visas by more than 80%. Class Discussion: What prejudices about European migrants are revealed by showing them packed inside a funnel labelled \"Europe\"? (Additional source prompts: A: What prejudices about European migrants are revealed by showing them packed inside a funnel labelled \"Europe\"? | B: How does Vanzetti’s voice in Source A expose the gap between America’s constitutional promise of fair trials and 1920s reality? | C: Why did Black newspapers like The Chicago Defender play such a vital role in encouraging migration despite southern white threats? | D: Why could segregated schools and waiting rooms never genuinely be \"equal\" under Jim Crow? | E: Why did the NAACP choose silent, dignified marching rather than angry slogans for this Fifth Avenue protest?)"
       },
       "visual_story_sheet": {
         "id": "aqa_america_opportunity_vss_04",
@@ -5695,7 +5763,8 @@
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l05_b4_bonus_army_1932.jpg",
           "image_alt": "Archival 1932 news photographs showing Bonus Army First World War veterans marching on Washington and their Anacostia Flats shanty camp ablaze",
-          "caption": "First World War veterans of the Bonus Army marching in Washington before US troops cleared and burned their camp in July 1932 (LOC, Public Domain)."
+          "caption": "First World War veterans of the Bonus Army marching in Washington before US troops cleared and burned their camp in July 1932 (LOC, Public Domain).",
+          "pair_bridge": "Bonus Army eviction anger vs Roosevelt train campaign"
         }
       ],
       "workbook_stages": [
@@ -5860,23 +5929,7 @@
         {
           "id": "aqa_america_opportunity_l5_src_a",
           "letter": "A",
-          "title": "Source A: Bonus Army Veteran Describes the Eviction at Anacostia Flats (1932)",
-          "type": "text",
-          "provenance": "Adapted from a veteran’s eyewitness letter following the clearance of the Bonus Expeditionary Force camp, July 1932.",
-          "question_badge": "Cause & Consequence",
-          "enquiry_question": "How does Source E explain the political damage suffered by President Hoover in summer 1932?",
-          "question": "How does Source A explain the political damage suffered by President Hoover in summer 1932?",
-          "model_answer": "Source A shows patriotic war veterans and their families violently tear-gassed and burned out of their camp by US troops, turning voters nationwide against Hoover’s administration.",
-          "context": "Newsreel footage of tanks and troops clearing uniformed veterans shocked cinema audiences nationwide just four months before the November presidential vote.",
-          "discussion_prompt": "Why did the eviction of the Bonus Army carry far greater symbolic weight than many larger industrial strikes of the era?",
-          "quote": "We fought in France so our country would stand tall, yet when we brought our wives and children peacefully to ask Congress for our earned bonus, soldiers threw tear-gas bombs into our tents and watched our wooden shacks burn to ash.",
-          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l05_sA.mp3",
-          "studio_voice_label": "Bonus Army Veteran Describes the…"
-        },
-        {
-          "id": "aqa_america_opportunity_l5_src_b",
-          "letter": "B",
-          "title": "Source B: New York Times Reporter Recalls Black Tuesday (1929)",
+          "title": "Source A: New York Times Reporter Recalls Black Tuesday (1929)",
           "type": "text",
           "provenance": "Adapted from contemporary press dispatches printed in New York following the crash of 29 October 1929.",
           "question_badge": "Source Inference",
@@ -5886,42 +5939,70 @@
           "context": "By mid-November 1929, leading industrial shares had lost nearly half their September peak value, wiping out both wealthy speculators and middle-class savers.",
           "discussion_prompt": "Why did a collapse inside one Manhattan building rapidly cost millions of factory workers their jobs thousands of miles away?",
           "quote": "At ten o’clock the gong rang and a roar went up that sounded like surf breaking on rocks. Brokers pushed, shouted, and tore order slips until ticker machines fell two hours behind reality. Outside on Broad Street, thousands stood silently staring up at stone skyscrapers as fortunes vanished.",
-          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l05_sB.mp3",
-          "studio_voice_label": "New York Times Reporter Recalls…"
+          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l05_sA.mp3",
+          "studio_voice_label": "New York Times Reporter Recalls…",
+          "target_stage": 2,
+          "evidential_move": "Captures Stock Floor Panic and Public Shock",
+          "story_bridge": "Read the New York Times report from 29 October 1929 to feel the shift from frantic trading chaos inside to stunned silence on Broad Street."
         },
         {
-          "id": "aqa_america_opportunity_l5_src_c",
-          "letter": "C",
-          "title": "Source C: Unemployed Men Queuing at Al Capone’s Chicago Soup Kitchen (1931)",
+          "id": "aqa_america_opportunity_l5_src_b",
+          "letter": "B",
+          "title": "Source B: Unemployed Men Queuing at Al Capone’s Chicago Soup Kitchen (1931)",
           "type": "image",
           "provenance": "Press photograph of a Chicago storefront breadline sponsored by Al Capone, February 1931.",
           "question_badge": "Historical Irony & Context",
           "enquiry_question": "How does Source B highlight the failure of government relief before 1933?",
-          "question": "How does Source C highlight the failure of government relief before 1933?",
-          "model_answer": "Source C shows neatly dressed, out-of-work citizens forced to queue for basic soup and doughnuts funded by an infamous gangster because city charities and federal aid had run out.",
+          "question": "How does Source B highlight the failure of government relief before 1933?",
+          "model_answer": "Source B shows neatly dressed, out-of-work citizens forced to queue for basic soup and doughnuts funded by an infamous gangster because city charities and federal aid had run out.",
           "context": "With federal unemployment relief non-existent under Hoover, cities like Chicago owed teachers months of back pay and relied heavily on private soup kitchens.",
           "discussion_prompt": "What does it suggest about public faith in Washington when Al Capone fed hungry Chicagoans while the federal government refused direct dole payments?",
           "image": "/images/aqa_america_opportunity/l05_src_b_breadline_1931.jpg",
           "image_alt": "Line of men in dark coats and caps waiting outside a Chicago storefront bearing a painted banner reading Free Soup Coffee and Doughnuts for the Unemployed",
           "caption": "Unemployed Chicago men queueing outside a soup kitchen funded by gangster Al Capone in 1931 while official relief funds ran dry (Public Domain).",
-          "src": "/images/aqa_america_opportunity/l05_src_b_breadline_1931.jpg"
+          "src": "/images/aqa_america_opportunity/l05_src_b_breadline_1931.jpg",
+          "target_stage": 3,
+          "evidential_move": "Exposes Missing State Relief Through Gangster Charity",
+          "story_bridge": "Look closely at men queuing outside Al Capone's 1931 soup kitchen to judge the desperate vacuum left before federal unemployment relief existed."
         },
         {
-          "id": "aqa_america_opportunity_l5_src_d",
-          "letter": "D",
-          "title": "Source D: Black Blizzard Approaching Stratford, Texas (1935)",
+          "id": "aqa_america_opportunity_l5_src_c",
+          "letter": "C",
+          "title": "Source C: Black Blizzard Approaching Stratford, Texas (1935)",
           "type": "image",
           "provenance": "Documentary photograph taken during a severe Dust Bowl storm in Stratford, Texas, April 1935.",
           "question_badge": "Environmental & Social Impact",
           "enquiry_question": "What does Source C show about the obstacles facing Great Plains farmers during the 1930s?",
-          "question": "Look at the scale of the towering dust cloud compared with the low wooden houses and the two small figures standing in the foreground of Source D. What conclusions can you draw from this visual contrast about life on the Great Plains during the 1930s?",
+          "question": "Look at the scale of the towering dust cloud compared with the low wooden houses and the two small figures standing in the foreground of Source C. What conclusions can you draw from this visual contrast about life on the Great Plains during the 1930s?",
           "model_answer": "Dwarfed by an immense wall of loose topsoil, the small timber homes and watching residents appear completely defenceless against the incoming storm. The photograph makes clear why relentless drought and soil erosion overwhelmed Great Plains communities, ruining harvests and forcing many families to abandon their farms.",
           "context": "Over one hundred million acres across Oklahoma, Texas, Kansas, and Colorado lost much of their fertile topsoil during the Dust Bowl decade.",
           "discussion_prompt": "Why had modern tractors and heavy wartime ploughing in the 1910s and 1920s accidentally made this ecological disaster far worse?",
           "image": "/images/aqa_america_opportunity/l05_src_c_dust_bowl_1935.jpg",
           "image_alt": "Towering dark dust cloud billowing behind wooden houses in Stratford, Texas, as two residents stand watching in the foreground (April 1935)",
           "caption": "A monumental dust cloud engulfing houses in Stratford, Texas in April 1935 during the peak of the Dust Bowl crisis (NOAA, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l05_src_c_dust_bowl_1935.jpg"
+          "src": "/images/aqa_america_opportunity/l05_src_c_dust_bowl_1935.jpg",
+          "target_stage": 4,
+          "evidential_move": "Visualises Ecological Scale of Dust Bowl Storms",
+          "story_bridge": "Compare the tiny wooden houses against this towering 1935 Texas black blizzard to grasp why ruined soil drove millions of plains farmers west."
+        },
+        {
+          "id": "aqa_america_opportunity_l5_src_d",
+          "letter": "D",
+          "title": "Source D: Bonus Army Veteran Describes the Eviction at Anacostia Flats (1932)",
+          "type": "text",
+          "provenance": "Adapted from a veteran’s eyewitness letter following the clearance of the Bonus Expeditionary Force camp, July 1932.",
+          "question_badge": "Cause & Consequence",
+          "enquiry_question": "How does Source E explain the political damage suffered by President Hoover in summer 1932?",
+          "question": "How does Source D explain the political damage suffered by President Hoover in summer 1932?",
+          "model_answer": "Source D shows patriotic war veterans and their families violently tear-gassed and burned out of their camp by US troops, turning voters nationwide against Hoover’s administration.",
+          "context": "Newsreel footage of tanks and troops clearing uniformed veterans shocked cinema audiences nationwide just four months before the November presidential vote.",
+          "discussion_prompt": "Why did the eviction of the Bonus Army carry far greater symbolic weight than many larger industrial strikes of the era?",
+          "quote": "We fought in France so our country would stand tall, yet when we brought our wives and children peacefully to ask Congress for our earned bonus, soldiers threw tear-gas bombs into our tents and watched our wooden shacks burn to ash.",
+          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l05_sD.mp3",
+          "studio_voice_label": "Bonus Army Veteran Describes the…",
+          "target_stage": 5,
+          "evidential_move": "Records Military Eviction Destroying Hoover's Standing",
+          "story_bridge": "Read this Bonus Army veteran's 1932 account to understand why clearing unarmed war veterans with tear gas shattered Herbert Hoover's reputation."
         },
         {
           "id": "aqa_america_opportunity_l5_src_e",
@@ -5938,7 +6019,10 @@
           "image": "/images/aqa_america_opportunity/l05_ex_fdr_campaign_1932.jpg",
           "image_alt": "Franklin D. Roosevelt smiling and gripping the railing of a train observation car surrounded by crowds at Raleigh, North Carolina in 1932",
           "caption": "Franklin D. Roosevelt greeting crowds from the rear platform of his campaign train in 1932 while promising active relief for \"the forgotten man\" (Public Domain).",
-          "src": "/images/aqa_america_opportunity/l05_ex_fdr_campaign_1932.jpg"
+          "src": "/images/aqa_america_opportunity/l05_ex_fdr_campaign_1932.jpg",
+          "target_stage": 5,
+          "evidential_move": "Projects Energetic Leadership During 1932 Campaign",
+          "story_bridge": "Examine Franklin Roosevelt greeting Raleigh voters from his campaign train beside the Bonus Army testimony to see why his New Deal pledge swept forty-two states."
         }
       ],
       "vocab": [
@@ -7219,7 +7303,10 @@
           "discussion_prompt": "How did Roosevelt’s tone in Source B contrast with Herbert Hoover’s handling of public confidence?",
           "quote": "I want to talk for a few minutes with the people of the United States about banking. We had a bad banking situation. After all, there is an element in the readjustment of our financial system more important than currency, more important than gold, and that is the confidence of the people.",
           "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l06_sA.mp3",
-          "studio_voice_label": "FDR’s First Fireside Chat on the…"
+          "studio_voice_label": "FDR’s First Fireside Chat on the…",
+          "target_stage": 1,
+          "evidential_move": "Builds Public Trust Through Plain Radio Language",
+          "story_bridge": "Read Franklin Roosevelt's 12 March 1933 Fireside Chat to see how calm, everyday words persuaded millions to trust reopened banks with their savings."
         },
         {
           "id": "aqa_america_opportunity_l6_src_b",
@@ -7235,7 +7322,10 @@
           "discussion_prompt": "Why was the CCC more popular even among conservative taxpayers than simple unemployment cheques?",
           "quote": "Dear Ma, we got up at six again to plant pine seedlings along the ridge. The food here is thick and plentiful, I have gained twelve pounds since April, and the Army paymaster already mailed twenty-five dollars straight to Pa’s door.",
           "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l06_sB.mp3",
-          "studio_voice_label": "Letter from a Young Civilian Con…"
+          "studio_voice_label": "Letter from a Young Civilian Con…",
+          "target_stage": 2,
+          "evidential_move": "Links Youth Forestry Camps to Family Survival",
+          "story_bridge": "Read this 1934 CCC recruit's letter home to see how healthy camp rations and twenty-five-dollar postal cheques rescued whole families from hunger."
         },
         {
           "id": "aqa_america_opportunity_l6_src_c",
@@ -7252,7 +7342,10 @@
           "image": "/images/aqa_america_opportunity/l06_src_a_tva_norris_dam.jpg",
           "image_alt": "Tight overhead view of concrete powerhouse foundations, circular turbine chambers, timber scaffolding, and tiny construction workers during the building of Norris Dam in 1935",
           "caption": "Building the Norris Dam in Tennessee under the TVA (1935), delivering flood control, jobs, and rural hydroelectricity (TVA, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l06_src_a_tva_norris_dam.jpg"
+          "src": "/images/aqa_america_opportunity/l06_src_a_tva_norris_dam.jpg",
+          "target_stage": 3,
+          "evidential_move": "Demonstrates Scale of Hydroelectric Valley Renewal",
+          "story_bridge": "Study workers pouring Norris Dam's concrete turbines in 1935 to see how the Tennessee Valley Authority tackled both destructive flooding and rural darkness."
         },
         {
           "id": "aqa_america_opportunity_l6_src_d",
@@ -7269,7 +7362,10 @@
           "image": "/images/aqa_america_opportunity/l06_src_c_wpa_poster.jpg",
           "image_alt": "Bold 1930s graphic silkscreen poster reading Work Pays America Prosperity with silhouettes of builders, factory gears, and farms",
           "caption": "WPA poster celebrating public-works employment; Roosevelt insisted federal agencies pay real wages for useful work rather than charity handouts (LOC, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l06_src_c_wpa_poster.jpg"
+          "src": "/images/aqa_america_opportunity/l06_src_c_wpa_poster.jpg",
+          "target_stage": 4,
+          "evidential_move": "Defends Public Works Against Boondoggling Criticism",
+          "story_bridge": "Inspect this 1936 WPA poster to analyse how Roosevelt's administration countered claims of wasted money by showcasing lasting schools, bridges, and runways."
         },
         {
           "id": "aqa_america_opportunity_l6_src_e",
@@ -7286,7 +7382,10 @@
           "image": "/images/aqa_america_opportunity/l06_src_e_social_security_poster.jpg",
           "image_alt": "President Franklin D. Roosevelt seated at a desk signing the 1935 Social Security Act while Labor Secretary Frances Perkins stands immediately behind him",
           "caption": "FDR signing the Social Security Act in August 1935 flanked by Labor Secretary Frances Perkins, architect of America’s first pension law (LOC, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l06_src_e_social_security_poster.jpg"
+          "src": "/images/aqa_america_opportunity/l06_src_e_social_security_poster.jpg",
+          "target_stage": 5,
+          "evidential_move": "Marks Birth of Federal Welfare Safety Net",
+          "story_bridge": "Examine Frances Perkins standing behind Roosevelt at the August 1935 Social Security signing to mark the decisive break from old laissez-faire neglect."
         }
       ],
       "vocab": [
@@ -8172,7 +8271,8 @@
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l07_b1_nya_black_youths.jpg",
           "image_alt": "Gordon Parks 1943 photograph of a young Black female welding student wearing goggles in a National Youth Administration class at Bethune-Cookman College",
-          "caption": "A welding student trained by the National Youth Administration at Bethune-Cookman College, guided by Mary McLeod Bethune (FSA/OWI, Public Domain)."
+          "caption": "A welding student trained by the National Youth Administration at Bethune-Cookman College, guided by Mary McLeod Bethune (FSA/OWI, Public Domain).",
+          "pair_bridge": "Federal Black Cabinet gains vs bypassed Arkansas sharecroppers"
         },
         {
           "stage": 3,
@@ -8237,7 +8337,8 @@
             "title": "New Deal Critics: Left-Wing Populists vs Right-Wing Conservatives",
             "placement": "stage",
             "prose_hash": "b750fec5b66d"
-          }
+          },
+          "pair_bridge": "Corporate Liberty League attack vs Huey Long populism"
         },
         {
           "stage": 5,
@@ -8432,7 +8533,10 @@
           "discussion_prompt": "Why was Governor Murphy’s refusal to send strike-breaking troops so different from how 1920s or 1932 strikes had ended?",
           "quote": "We locked the factory doors on New Year’s Eve so management could not bring in strike-breakers. Our wives passed hot soup through the high windows while the National Guard kept peace outside, and after forty-four days General Motors finally signed with our union.",
           "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l07_sA.mp3",
-          "studio_voice_label": "A Flint Sit-Down Striker Describ…"
+          "studio_voice_label": "A Flint Sit-Down Striker Describ…",
+          "target_stage": 1,
+          "evidential_move": "Illustrates Union Leverage Inside Sit-Down Strikes",
+          "story_bridge": "Read this Flint striker's 1937 account to trace how Wagner Act protections and occupying factory floors forced General Motors to recognise industrial unions."
         },
         {
           "id": "aqa_america_opportunity_l7_src_b",
@@ -8448,57 +8552,69 @@
           "discussion_prompt": "Does Source E agree with or contradict the harsh reality captured in Source B?",
           "quote": "For the first time in our nation’s memory, doors to federal agencies opened to Black youth seeking skills and teachers seeking classrooms. We have far to march before segregation falls, yet our children stand inside the federal house where none stood before.",
           "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l07_sB.mp3",
-          "studio_voice_label": "Mary McLeod Bethune Reflects on…"
+          "studio_voice_label": "Mary McLeod Bethune Reflects on…",
+          "target_stage": 2,
+          "evidential_move": "Celebrates Federal Openings Despite Unfinished Equality",
+          "story_bridge": "Read Mary McLeod Bethune's 1938 reflection to weigh new Black Cabinet job training against continuing segregation and excluded rural trades."
         },
         {
           "id": "aqa_america_opportunity_l7_src_c",
           "letter": "C",
-          "title": "Source C: American Liberty League Pamphlet Attacking the New Deal (1935)",
-          "type": "text",
-          "provenance": "Adapted from conservative business arguments distributed by the American Liberty League, 1935.",
-          "question_badge": "Author’s Purpose",
-          "enquiry_question": "Why did the business leaders behind Source C oppose the New Deal so fiercely?",
-          "question": "Why did the business leaders behind Source C oppose the New Deal so fiercely?",
-          "model_answer": "Wealthy industrialists resented federal wage rules, pro-union legislation, and higher taxes on business profits, framing government regulation as a threat to free enterprise and personal liberty.",
-          "context": "Founded in 1934 by Republican politicians and DuPont executives, the Liberty League spent huge sums backing FDR’s opponents—yet failed to stop his 1936 landslide.",
-          "discussion_prompt": "Why did millions of ordinary voters ignore warning pamphlets like Source C in the 1936 presidential election?",
-          "quote": "Bureaucrats in Washington now tell the farmer how much cotton to plough, tell the shopkeeper what wages he must pay, and tax honest business profits to bribe voters with relief schemes. Free enterprise cannot survive under such unchecked presidential rule.",
-          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l07_sC.mp3",
-          "studio_voice_label": "American Liberty League Pamphlet…"
+          "title": "Source C: Sharecropper Family in Crittenden County, Arkansas (1936)",
+          "type": "image",
+          "provenance": "Documentary photograph by Resettlement Administration photographer Arthur Rothstein, Arkansas, 1936.",
+          "question_badge": "Limits of Recovery",
+          "enquiry_question": "How does Source B qualify claims that the New Deal cured rural poverty for all Americans?",
+          "question": "How does Source C qualify claims that the New Deal cured rural poverty for all Americans?",
+          "model_answer": "Source C depicts severe deprivation inside a rural sharecropper cabin in 1936, proving that AAA crop cuts and farm-labourer exclusions from Social Security left many southern sharecropper families in deep poverty.",
+          "context": "When southern landlords took AAA payments to reduce cotton acreage, thousands of tenant farmers and sharecroppers were turned out of cabins like this.",
+          "discussion_prompt": "Why did President Roosevelt avoid challenging Jim Crow exclusions even when photographers like Rothstein documented this poverty?",
+          "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
+          "image_alt": "Arthur Rothstein 1936 FSA photograph of a white sharecropper mother and three barefoot children inside a bare timber cabin doorway in Arkansas",
+          "caption": "A white sharecropper mother and children in Arkansas (1936), illustrating rural families left unprotected by AAA evictions and Social Security exclusions (FSA/LOC, Public Domain).",
+          "src": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
+          "target_stage": 2,
+          "evidential_move": "Exposes Rural Poverty Bypassed by Farm Subsidies",
+          "story_bridge": "Examine this 1936 Arkansas sharecropper mother and children beside Bethune's federal gains to verify how AAA acreage cuts and Social Security gaps left poor households destitute."
         },
         {
           "id": "aqa_america_opportunity_l7_src_d",
           "letter": "D",
-          "title": "Source D: Senator Huey Long Speaking on National Radio (1935)",
+          "title": "Source D: American Liberty League Pamphlet Attacking the New Deal (1935)",
+          "type": "text",
+          "provenance": "Adapted from conservative business arguments distributed by the American Liberty League, 1935.",
+          "question_badge": "Author’s Purpose",
+          "enquiry_question": "Why did the business leaders behind Source C oppose the New Deal so fiercely?",
+          "question": "Why did the business leaders behind Source D oppose the New Deal so fiercely?",
+          "model_answer": "Wealthy industrialists resented federal wage rules, pro-union legislation, and higher taxes on business profits, framing government regulation as a threat to free enterprise and personal liberty.",
+          "context": "Founded in 1934 by Republican politicians and DuPont executives, the Liberty League spent huge sums backing FDR’s opponents—yet failed to stop his 1936 landslide.",
+          "discussion_prompt": "Why did millions of ordinary voters ignore warning pamphlets like Source C in the 1936 presidential election?",
+          "quote": "Bureaucrats in Washington now tell the farmer how much cotton to plough, tell the shopkeeper what wages he must pay, and tax honest business profits to bribe voters with relief schemes. Free enterprise cannot survive under such unchecked presidential rule.",
+          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l07_sD.mp3",
+          "studio_voice_label": "American Liberty League Pamphlet…",
+          "target_stage": 4,
+          "evidential_move": "Voices Corporate Resistance to Federal Regulation",
+          "story_bridge": "Read this 1935 Liberty League pamphlet to see why wealthy business executives condemned minimum wages, farm quotas, and relief taxes as socialist tyranny."
+        },
+        {
+          "id": "aqa_america_opportunity_l7_src_e",
+          "letter": "E",
+          "title": "Source E: Senator Huey Long Speaking on National Radio (1935)",
           "type": "image",
           "provenance": "Press photograph of Senator Huey P. Long broadcasting over national radio networks, 1935.",
           "question_badge": "Political Threat",
           "enquiry_question": "Why did a populist critic like Huey Long in Source D worry Franklin D. Roosevelt more than conservative critics?",
-          "question": "Why did a populist critic like Huey Long in Source D worry Franklin D. Roosevelt more than conservative critics?",
+          "question": "Why did a populist critic like Huey Long in Source E worry Franklin D. Roosevelt more than conservative critics?",
           "model_answer": "Long appealed directly to impoverished working-class voters across the country with bold promises of capped wealth and family incomes, threatening to split Roosevelt’s democratic base in 1936.",
           "context": "Before Long’s assassination in September 1935, over twenty-seven thousand local Share Our Wealth clubs had sprung up nationwide.",
           "discussion_prompt": "How can we see Huey Long’s pressure reflected inside the tax and pension policies of Roosevelt’s 1935 Second New Deal?",
           "image": "/images/aqa_america_opportunity/l07_src_d_huey_long_speaking.jpg",
           "image_alt": "Louisiana Senator Huey Long gesturing passionately at an NBC microphone while delivering a radio speech in 1935",
           "caption": "Louisiana Senator Huey Long broadcasting his Share Our Wealth message in 1935, warning that FDR had left big wealth intact (Public Domain).",
-          "src": "/images/aqa_america_opportunity/l07_src_d_huey_long_speaking.jpg"
-        },
-        {
-          "id": "aqa_america_opportunity_l7_src_e",
-          "letter": "E",
-          "title": "Source E: Sharecropper Family in Crittenden County, Arkansas (1936)",
-          "type": "image",
-          "provenance": "Documentary photograph by Resettlement Administration photographer Arthur Rothstein, Arkansas, 1936.",
-          "question_badge": "Limits of Recovery",
-          "enquiry_question": "How does Source B qualify claims that the New Deal cured rural poverty for all Americans?",
-          "question": "How does Source E qualify claims that the New Deal cured rural poverty for all Americans?",
-          "model_answer": "Source E depicts severe deprivation inside a rural sharecropper cabin in 1936, proving that AAA crop cuts and farm-labourer exclusions from Social Security left many southern sharecropper families in deep poverty.",
-          "context": "When southern landlords took AAA payments to reduce cotton acreage, thousands of tenant farmers and sharecroppers were turned out of cabins like this.",
-          "discussion_prompt": "Why did President Roosevelt avoid challenging Jim Crow exclusions even when photographers like Rothstein documented this poverty?",
-          "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
-          "image_alt": "Arthur Rothstein 1936 FSA photograph of a white sharecropper mother and three barefoot children inside a bare timber cabin doorway in Arkansas",
-          "caption": "A white sharecropper mother and children in Arkansas (1936), illustrating rural families left unprotected by AAA evictions and Social Security exclusions (FSA/LOC, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg"
+          "src": "/images/aqa_america_opportunity/l07_src_d_huey_long_speaking.jpg",
+          "target_stage": 4,
+          "evidential_move": "Demonstrates Populist Appeal Outflanking New Deal",
+          "story_bridge": "Compare this 1935 broadcast image of Senator Huey Long with business pamphlets to understand why radical wealth-sharing promises alarmed Roosevelt from the left."
         }
       ],
       "vocab": [
@@ -9255,7 +9371,7 @@
         ],
         "send_adaptation": "Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters before free-writing.",
         "stretch_challenge": "Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.",
-        "source_context": "A Flint Sit-Down Striker Describes Occupying the Car Plant (1937): Governor Frank Murphy refused to order troops to shoot the unarmed Flint strikers, helping secure a landmark CIO contract in February 1937. Class Discussion: Why was Governor Murphy’s refusal to send strike-breaking troops so different from how 1920s or 1932 strikes had ended? (Additional source prompts: A: Why was Governor Murphy’s refusal to send strike-breaking troops so different from how 1920s or 1932 strikes had ended? | B: Why did President Roosevelt avoid challenging Jim Crow exclusions even when photographers like Rothstein documented this poverty? | C: Why did millions of ordinary voters ignore warning pamphlets like Source C in the 1936 presidential election? | D: How can we see Huey Long’s pressure reflected inside the tax and pension policies of Roosevelt’s 1935 Second New Deal? | E: Does Source B agree with or contradict the harsh reality captured in Source E?)"
+        "source_context": "A Flint Sit-Down Striker Describes Occupying the Car Plant (1937): Governor Frank Murphy refused to order troops to shoot the unarmed Flint strikers, helping secure a landmark CIO contract in February 1937. Class Discussion: Why was Governor Murphy’s refusal to send strike-breaking troops so different from how 1920s or 1932 strikes had ended? (Additional source prompts: A: Why was Governor Murphy’s refusal to send strike-breaking troops so different from how 1920s or 1932 strikes had ended? | B: Why did President Roosevelt avoid challenging Jim Crow exclusions even when photographers like Rothstein documented this poverty? | C: Why did millions of ordinary voters ignore warning pamphlets like Source D in the 1936 presidential election? | D: How can we see Huey Long’s pressure reflected inside the tax and pension policies of Roosevelt’s 1935 Second New Deal? | E: Does Source B agree with or contradict the harsh reality captured in Source C?)"
       },
       "visual_story_sheet": {
         "id": "aqa_america_opportunity_vss_07",
@@ -9803,7 +9919,10 @@
           "discussion_prompt": "Why did Hollywood musicals and Disney animations generally avoid depicting real soup kitchens during the early 1930s?",
           "quote": "Every Saturday my brother and I scraped together two quarters for the afternoon matinee. Inside the plush red balcony, nobody asked whether Father had found work that week; for three hours we walked beside Fred Astaire and forgot the bare pantry at home.",
           "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l08_sA.mp3",
-          "studio_voice_label": "Young Hollywood Fan Explains the…"
+          "studio_voice_label": "Young Hollywood Fan Explains the…",
+          "target_stage": 1,
+          "evidential_move": "Explains Cinema as Affordable Depression Escapism",
+          "story_bridge": "Read this 1936 young cinemagoer's memory to understand why twenty-five-cent double features helped cash-strapped families forget empty pantries for three hours."
         },
         {
           "id": "aqa_america_opportunity_l8_src_b",
@@ -9820,7 +9939,10 @@
           "image": "/images/aqa_america_opportunity/l08_src_a_swing_jazz_1939.jpg",
           "image_alt": "Black vibraphonist Lionel Hampton and white drummer Gene Krupa smiling while performing together on a bandstand beside a bass drum marked 'BG' in the late 1930s",
           "caption": "Lionel Hampton and Gene Krupa performing together during the 1930s swing boom; integrated quartets challenged commercial music segregation (LOC, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l08_src_a_swing_jazz_1939.jpg"
+          "src": "/images/aqa_america_opportunity/l08_src_a_swing_jazz_1939.jpg",
+          "target_stage": 2,
+          "evidential_move": "Shows Integrated Swing Challenging Stage Segregation",
+          "story_bridge": "Look at Lionel Hampton and Gene Krupa performing side by side in 1939 to trace how radio swing bands began breaking colour barriers onstage."
         },
         {
           "id": "aqa_america_opportunity_l8_src_c",
@@ -9837,7 +9959,10 @@
           "image": "/images/aqa_america_opportunity/l08_src_c_lend_lease_cargo.jpg",
           "image_alt": "Vast factory aisle filled with rows of heavy steel M3 Lee tanks under bright overhead industrial lamps during US wartime mobilisation",
           "caption": "Converted automobile plants building rows of M3 tanks for Lend-Lease and US forces (1941–1942), driving full economic recovery (LOC, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l08_src_c_lend_lease_cargo.jpg"
+          "src": "/images/aqa_america_opportunity/l08_src_c_lend_lease_cargo.jpg",
+          "target_stage": 3,
+          "evidential_move": "Evidences Wartime Industry Ending Mass Unemployment",
+          "story_bridge": "Inspect M3 tanks moving down a wartime Detroit line to see why Lend-Lease orders and total mobilisation wiped out joblessness far faster than relief agencies."
         },
         {
           "id": "aqa_america_opportunity_l8_src_d",
@@ -9854,7 +9979,10 @@
           "image": "/images/aqa_america_opportunity/l08_src_e_black_woman_welder_1943.jpg",
           "image_alt": "Close-up April 1943 photograph of a female aircraft factory worker wearing welding goggles, protective cloth cap, and gauntlets practising oxy-acetylene welding",
           "caption": "An aircraft factory worker learning heavier oxy-acetylene welding at night school in Buffalo in 1943; women proved skilled industrial competence yet faced lower pay and 1945 layoffs (OWI/LOC, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l08_src_e_black_woman_welder_1943.jpg"
+          "src": "/images/aqa_america_opportunity/l08_src_e_black_woman_welder_1943.jpg",
+          "target_stage": 4,
+          "evidential_move": "Tests Wartime Welding Gains Against Post-War Layoffs",
+          "story_bridge": "Study this 1943 female aircraft welder to weigh wartime factory breakthroughs against unequal hourly pay and widespread redundancies once servicemen returned."
         },
         {
           "id": "aqa_america_opportunity_l8_src_e",
@@ -9870,7 +9998,10 @@
           "discussion_prompt": "How did fighting Nazi Germany make southern segregation harder for American leaders to justify to the wider world?",
           "quote": "If our sons must cross oceans to bleed for the Four Freedoms against Hitler’s master race, then let us fight just as fiercely for freedom inside Mississippi and Detroit. Victory abroad is half empty without victory over Jim Crow at home.",
           "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l08_sE.mp3",
-          "studio_voice_label": "A Black Soldier Writes to the Pi…"
+          "studio_voice_label": "A Black Soldier Writes to the Pi…",
+          "target_stage": 5,
+          "evidential_move": "Links Overseas Anti-Fascism to Domestic Civil Rights",
+          "story_bridge": "Read this 1942 Double V letter to understand how fighting Nazi racism abroad sharpened African American demands to end Jim Crow at home."
         }
       ],
       "vocab": [
@@ -10825,7 +10956,8 @@
             "title": "How Cold War Panic Escalated (1949–1953)",
             "placement": "stage",
             "prose_hash": "0c3c938e38c8"
-          }
+          },
+          "pair_bridge": "Public HUAC film hearings vs atomic espionage trial"
         },
         {
           "stage": 5,
@@ -11009,51 +11141,60 @@
         {
           "id": "aqa_america_opportunity_l9_src_a",
           "letter": "A",
-          "title": "Source A: Actor Ronald Reagan Testifying Before HUAC (October 1947)",
+          "title": "Source A: Homebuyer & Covenant Clauses in Levittown, Long Island (1948–1951)",
+          "type": "text",
+          "provenance": "Adapted from Levittown sales brochures and original restrictive deed covenants, New York, 1948–1951.",
+          "question_badge": "Historical Paradox",
+          "enquiry_question": "What contradiction about the 1950s ‘American Dream’ does Source A expose?",
+          "question": "What contradiction about the 1950s ‘American Dream’ does Source A expose?",
+          "model_answer": "Source A exposes how Levittown offered generous modern comfort and affordable home ownership to white veterans while deliberately barring African American families through explicit racial lease clauses.",
+          "context": "When the first Black family moved into Levittown, Pennsylvania in 1957, angry white mobs stoned their house until state police intervened.",
+          "discussion_prompt": "Why did federal housing agencies quietly support white-only suburban restrictions like Source A for nearly two decades after 1945?",
+          "quote": "Every house sits neatly on its curved lane with built-in washing machine, green lawn, and easy GI mortgage payments under sixty dollars monthly. Yet clause twenty-five of our lease still states plainly that no dwelling may be used or occupied by any person other than members of the Caucasian race.",
+          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l09_sA.mp3",
+          "studio_voice_label": "Homebuyer & Covenant Clauses in…",
+          "target_stage": 2,
+          "evidential_move": "Exposes Racial Exclusion Written Into Suburban Deeds",
+          "story_bridge": "Read this Levittown lease covenant alongside GI Bill home ownership to expose how explicit racial clauses locked Black veterans out of suburban prosperity."
+        },
+        {
+          "id": "aqa_america_opportunity_l9_src_b",
+          "letter": "B",
+          "title": "Source B: A 1956 Newspaper Editorial Condemning Rock ’n’ Roll and Teenage Culture",
+          "type": "text",
+          "provenance": "Adapted from conservative small-town newspaper letters criticizing rock ’n’ roll and youth freedom, 1956.",
+          "question_badge": "Social Attitudes",
+          "enquiry_question": "Why did many older Americans react so anxiously to 1950s teenage culture as shown in Source C?",
+          "question": "Why did many older Americans react so anxiously to 1950s teenage culture as shown in Source B?",
+          "model_answer": "Conservative adults feared cars, spending money, and cross-racial rock ’n’ roll gave teenagers independent social spaces outside parental, religious, and racial boundaries.",
+          "context": "High-school graduation rates climbed past sixty per cent by 1960, making teenagers a recognised demographic group targeted directly by clothes, soda, and record firms.",
+          "discussion_prompt": "Notice the phrase \"jungle rhythms\" in Source C: what does that language reveal about racial prejudice inside white parental opposition to rock ’n’ roll?",
+          "quote": "Night after night our high-schoolers abandon tidy family parlours to cruise burger stands in loud motor cars, playing jungle rhythms by wild electric singers. Unless parents and town councils curb this reckless teenage independence, respect for church and authority will vanish.",
+          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l09_sB.mp3",
+          "studio_voice_label": "A 1956 Newspaper Editorial Conde…",
+          "target_stage": 3,
+          "evidential_move": "Captures Adult Moral Panic Over Teenage Independence",
+          "story_bridge": "Read this 1956 editorial condemning rock and roll to hear why pocket money, cars, and Black-influenced music alarmed conservative parents and churches."
+        },
+        {
+          "id": "aqa_america_opportunity_l9_src_c",
+          "letter": "C",
+          "title": "Source C: Actor Ronald Reagan Testifying Before HUAC (October 1947)",
           "type": "image",
           "provenance": "Congressional press photograph of Screen Actors Guild leader Ronald Reagan testifying to HUAC, Washington DC, October 1947.",
           "question_badge": "Source Inference",
           "enquiry_question": "What does Source B reveal about the reach and seriousness of HUAC’s anti-Communist hunt?",
-          "question": "Examine the three prominent broadcast microphones clustered directly in front of Ronald Reagan, dressed in a sharp suit, testifying in Source A. Why was the public staging of these 1947 HUAC hearings politically significant during the Second Red Scare?",
+          "question": "Examine the three prominent broadcast microphones clustered directly in front of Ronald Reagan, dressed in a sharp suit, testifying in Source C. Why was the public staging of these 1947 HUAC hearings politically significant during the Second Red Scare?",
           "model_answer": "Clustering broadcast microphones before a famous Hollywood star turned HUAC's hearings into nationwide political theatre rather than quiet congressional inquiries. Putting cooperative celebrities under the media spotlight maximised publicity and fuelled fears of hidden Communist influence in American cinema.",
           "context": "While friendly witnesses like Reagan cooperated, ten screenwriters and directors—the \"Hollywood Ten\"—refused to answer HUAC’s political questions and were jailed for contempt.",
           "discussion_prompt": "Why did Congress spend weeks investigating Hollywood screenwriters when atomic secrets lay inside military laboratories?",
           "image": "/images/aqa_america_opportunity/l09_src_b_huac_hearings.jpg",
           "image_alt": "Future president and film star Ronald Reagan leaning toward desk microphones while testifying before the House Un-American Activities Committee in 1947",
           "caption": "Screen Actors Guild president Ronald Reagan testifying before HUAC in October 1947 during hearings into alleged Communist influence in Hollywood (LOC, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l09_src_b_huac_hearings.jpg"
-        },
-        {
-          "id": "aqa_america_opportunity_l9_src_b",
-          "letter": "B",
-          "title": "Source B: Homebuyer & Covenant Clauses in Levittown, Long Island (1948–1951)",
-          "type": "text",
-          "provenance": "Adapted from Levittown sales brochures and original restrictive deed covenants, New York, 1948–1951.",
-          "question_badge": "Historical Paradox",
-          "enquiry_question": "What contradiction about the 1950s ‘American Dream’ does Source A expose?",
-          "question": "What contradiction about the 1950s ‘American Dream’ does Source B expose?",
-          "model_answer": "Source B exposes how Levittown offered generous modern comfort and affordable home ownership to white veterans while deliberately barring African American families through explicit racial lease clauses.",
-          "context": "When the first Black family moved into Levittown, Pennsylvania in 1957, angry white mobs stoned their house until state police intervened.",
-          "discussion_prompt": "Why did federal housing agencies quietly support white-only suburban restrictions like Source A for nearly two decades after 1945?",
-          "quote": "Every house sits neatly on its curved lane with built-in washing machine, green lawn, and easy GI mortgage payments under sixty dollars monthly. Yet clause twenty-five of our lease still states plainly that no dwelling may be used or occupied by any person other than members of the Caucasian race.",
-          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l09_sB.mp3",
-          "studio_voice_label": "Homebuyer & Covenant Clauses in…"
-        },
-        {
-          "id": "aqa_america_opportunity_l9_src_c",
-          "letter": "C",
-          "title": "Source C: A 1956 Newspaper Editorial Condemning Rock ’n’ Roll and Teenage Culture",
-          "type": "text",
-          "provenance": "Adapted from conservative small-town newspaper letters criticizing rock ’n’ roll and youth freedom, 1956.",
-          "question_badge": "Social Attitudes",
-          "enquiry_question": "Why did many older Americans react so anxiously to 1950s teenage culture as shown in Source C?",
-          "question": "Why did many older Americans react so anxiously to 1950s teenage culture as shown in Source C?",
-          "model_answer": "Conservative adults feared cars, spending money, and cross-racial rock ’n’ roll gave teenagers independent social spaces outside parental, religious, and racial boundaries.",
-          "context": "High-school graduation rates climbed past sixty per cent by 1960, making teenagers a recognised demographic group targeted directly by clothes, soda, and record firms.",
-          "discussion_prompt": "Notice the phrase \"jungle rhythms\" in Source C: what does that language reveal about racial prejudice inside white parental opposition to rock ’n’ roll?",
-          "quote": "Night after night our high-schoolers abandon tidy family parlours to cruise burger stands in loud motor cars, playing jungle rhythms by wild electric singers. Unless parents and town councils curb this reckless teenage independence, respect for church and authority will vanish.",
-          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l09_sC.mp3",
-          "studio_voice_label": "A 1956 Newspaper Editorial Conde…"
+          "src": "/images/aqa_america_opportunity/l09_src_b_huac_hearings.jpg",
+          "target_stage": 4,
+          "evidential_move": "Demonstrates Televised Staging of Loyalty Inquiries",
+          "story_bridge": "Inspect the broadcast microphones crowded before Ronald Reagan in 1947 to see how HUAC turned anti-communist investigations into national political theatre."
         },
         {
           "id": "aqa_america_opportunity_l9_src_d",
@@ -11070,7 +11211,10 @@
           "image": "/images/aqa_america_opportunity/l09_src_d_rosenberg_rally_1953.jpg",
           "image_alt": "Julius and Ethel Rosenberg sitting separated by a wire mesh screen inside a US Marshal prison vehicle after their espionage conviction",
           "caption": "Julius and Ethel Rosenberg inside a prison van after their 1951 conviction for passing atomic secrets to the USSR; both were executed in 1953 (LOC, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l09_src_d_rosenberg_rally_1953.jpg"
+          "src": "/images/aqa_america_opportunity/l09_src_d_rosenberg_rally_1953.jpg",
+          "target_stage": 4,
+          "evidential_move": "Reflects Extreme Judicial Climate of Atomic Panic",
+          "story_bridge": "Study Julius and Ethel Rosenberg inside a prison van alongside Reagan's HUAC hearing to trace how atomic spy fears culminated in peacetime executions."
         },
         {
           "id": "aqa_america_opportunity_l9_src_e",
@@ -11086,7 +11230,10 @@
           "discussion_prompt": "Why did almost every other senator stay silent about McCarthy between 1950 and early 1954?",
           "quote": "Those of us who shout loudest about Americanism in making character assassinations are all too frequently those who ignore the basic principles of Americanism: the right to criticize, the right to hold unpopular beliefs, and the right of independent thought.",
           "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l09_sE.mp3",
-          "studio_voice_label": "Senator Margaret Chase Smith’s \"…"
+          "studio_voice_label": "Senator Margaret Chase Smith’s \"…",
+          "target_stage": 5,
+          "evidential_move": "Defends Free Speech Against Senate Smear Campaigns",
+          "story_bridge": "Read Senator Margaret Chase Smith's June 1950 declaration to measure the rare political courage needed to challenge McCarthyism years before his Senate censure."
         }
       ],
       "vocab": [
@@ -11721,7 +11868,7 @@
         ],
         "send_adaptation": "Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters before free-writing.",
         "stretch_challenge": "Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.",
-        "source_context": "Homebuyer & Covenant Clauses in Levittown, Long Island (1948–1951): When the first Black family moved into Levittown, Pennsylvania in 1957, angry white mobs stoned their house until state police intervened. Class Discussion: Why did federal housing agencies quietly support white-only suburban restrictions like Source B for nearly two decades after 1945? (Additional source prompts: A: Why did federal housing agencies quietly support white-only suburban restrictions like Source B for nearly two decades after 1945? | B: Why did Congress spend weeks investigating Hollywood screenwriters when atomic secrets lay inside military laboratories? | C: Notice the phrase \"jungle rhythms\" in Source C: what does that language reveal about racial prejudice inside white parental opposition to rock ’n’ roll? | D: Why did the execution of Ethel Rosenberg remain far more controversial among historians than that of her husband Julius? | E: Why did almost every other senator stay silent about McCarthy between 1950 and early 1954?)"
+        "source_context": "Homebuyer & Covenant Clauses in Levittown, Long Island (1948–1951): When the first Black family moved into Levittown, Pennsylvania in 1957, angry white mobs stoned their house until state police intervened. Class Discussion: Why did federal housing agencies quietly support white-only suburban restrictions like Source A for nearly two decades after 1945? (Additional source prompts: A: Why did federal housing agencies quietly support white-only suburban restrictions like Source A for nearly two decades after 1945? | B: Why did Congress spend weeks investigating Hollywood screenwriters when atomic secrets lay inside military laboratories? | C: Notice the phrase \"jungle rhythms\" in Source B: what does that language reveal about racial prejudice inside white parental opposition to rock ’n’ roll? | D: Why did the execution of Ethel Rosenberg remain far more controversial among historians than that of her husband Julius? | E: Why did almost every other senator stay silent about McCarthy between 1950 and early 1954?)"
       },
       "visual_story_sheet": {
         "id": "aqa_america_opportunity_vss_09",
@@ -12001,7 +12148,8 @@
               }
             ],
             "prose_hash": "bf0a2b5ad90a"
-          }
+          },
+          "pair_bridge": "Grassroots Montgomery leaflet vs federal Little Rock troops"
         },
         {
           "stage": 3,
@@ -12058,7 +12206,8 @@
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/atlas/aqa_america_era_3_civil_rights_urban_unrest_1945_1973.svg",
           "image_alt": "Cartographic Era Atlas of 1945–1973 America mapping Little Rock, Montgomery, Greensboro, Birmingham, Selma civil rights sites alongside northern urban unrest",
-          "caption": "Era Atlas plotting key 1954–1965 southern Civil Rights campaigns alongside late-1960s northern urban unrest across the United States (Compiled from Natural Earth PD)."
+          "caption": "Era Atlas plotting key 1954–1965 southern Civil Rights campaigns alongside late-1960s northern urban unrest across the United States (Compiled from Natural Earth PD).",
+          "pair_bridge": "Mississippi beating testimony vs Selma voting march"
         }
       ],
       "workbook_stages": [
@@ -12223,68 +12372,80 @@
         {
           "id": "aqa_america_opportunity_l10_src_a",
           "letter": "A",
-          "title": "Source A: Fannie Lou Hamer’s Testimony on Mississippi Voter Registration (1964)",
-          "type": "text",
-          "provenance": "Adapted from Mississippi sharecropper Fannie Lou Hamer’s televised testimony to the Democratic National Convention Credentials Committee, August 1964.",
-          "question_badge": "Barriers to Rights",
-          "enquiry_question": "According to Source D, why did the 1964 Civil Rights Act alone fail to bring full equality across the Deep South?",
-          "question": "According to Source A, why did the 1964 Civil Rights Act alone fail to bring full equality across the Deep South?",
-          "model_answer": "Source A reveals that racist landlords evicted Black workers and local police savagely beat applicants simply for trying to register to vote, proving why a specific federal Voting Rights Act was needed in 1965.",
-          "context": "President Johnson briefly called an impromptu TV press conference to cut Hamer’s harrowing live testimony off evening screens—yet nightly news broadcasts aired it anyway.",
-          "discussion_prompt": "How did ordinary sharecroppers like Fannie Lou Hamer bring strengths to the movement that northern lawyers could not match alone?",
-          "quote": "Because I walked into Indianola courthouse in August 1962 to register to vote, my plantation boss turned my family off our cabin that very night. Later in Winona jail, officers forced prisoners to beat me until my flesh turned hard as bone—all because I wanted to become a first-class citizen.",
-          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l10_sA.mp3",
-          "studio_voice_label": "Fannie Lou Hamer’s Testimony on…"
-        },
-        {
-          "id": "aqa_america_opportunity_l10_src_b",
-          "letter": "B",
-          "title": "Source B: 101st Airborne Soldiers Escorting the Little Rock Nine (September 1957)",
+          "title": "Source A: 101st Airborne Soldiers Escorting the Little Rock Nine (September 1957)",
           "type": "image",
           "provenance": "Official photograph of US Army escort for Black students at Central High School, Little Rock, Arkansas, September 1957.",
           "question_badge": "Role of Federal Power",
           "enquiry_question": "What does Source A show about the difficulty of enforcing Brown v. Board of Education in the South?",
-          "question": "Look closely at the military markings ('101AB-327-1' on the Jeep and 'U.S. ARMY' on the station wagon) beside a solitary schoolgirl carrying books in Source B. What can you infer from this scene about the limits of Brown v. Board of Education without presidential enforcement?",
+          "question": "Look closely at the military markings ('101AB-327-1' on the Jeep and 'U.S. ARMY' on the station wagon) beside a solitary schoolgirl carrying books in Source A. What can you infer from this scene about the limits of Brown v. Board of Education without presidential enforcement?",
           "model_answer": "Deploying combat-ready 101st Airborne troops and official Army vehicles just to deliver one teenager safely to school proves that Supreme Court rulings alone could not overcome violent southern defiance. Only President Eisenhower's decision to federalise the Arkansas National Guard and send paratroopers turned paper integration rights into reality.",
           "context": "Eight of the nine pupils finished the year despite daily spitting, stair-shoves, and Governor Faubus closing all Little Rock high schools the following autumn rather than integrate.",
           "discussion_prompt": "Why did televised scenes like Source A force President Eisenhower to intervene even though he privately doubted laws could quickly change hearts?",
           "image": "/images/aqa_america_opportunity/l10_src_a_little_rock_1957.jpg",
           "image_alt": "A Black female student holding books beside an official US Army station wagon ('1C0242') outside Little Rock Central High School, guarded by 101st Airborne soldiers in a Jeep ('101AB-327-1') and on foot in September 1957",
           "caption": "Armed 101st Airborne troops escorting the Little Rock Nine into Central High School in September 1957 after Governor Faubus blocked court orders (NARA, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l10_src_a_little_rock_1957.jpg"
+          "src": "/images/aqa_america_opportunity/l10_src_a_little_rock_1957.jpg",
+          "target_stage": 2,
+          "evidential_move": "Demonstrates Need for Armed Federal Enforcement",
+          "story_bridge": "Inspect 101st Airborne soldiers guarding a Little Rock pupil in 1957 beside Montgomery's boycott to see why court rulings required presidential troops."
         },
         {
-          "id": "aqa_america_opportunity_l10_src_c",
-          "letter": "C",
-          "title": "Source C: Jo Ann Robinson’s Montgomery Bus Boycott Call to Action (December 1955)",
+          "id": "aqa_america_opportunity_l10_src_b",
+          "letter": "B",
+          "title": "Source B: Jo Ann Robinson’s Montgomery Bus Boycott Call to Action (December 1955)",
           "type": "text",
           "provenance": "Adapted from leaflets mimeographed overnight by Women’s Political Council leader Jo Ann Robinson, Montgomery, Alabama, 2 December 1955.",
           "question_badge": "Organisational Craft",
           "enquiry_question": "How does Source B challenge the myth that the Montgomery Bus Boycott happened purely by spontaneous accident?",
-          "question": "How does Source C challenge the myth that the Montgomery Bus Boycott happened purely by spontaneous accident?",
-          "model_answer": "Source C shows careful advance planning and grassroots organisation by Black female educators like Jo Ann Robinson, who printed and spread clear boycott instructions overnight following Rosa Parks’s arrest.",
+          "question": "How does Source B challenge the myth that the Montgomery Bus Boycott happened purely by spontaneous accident?",
+          "model_answer": "Source B shows careful advance planning and grassroots organisation by Black female educators like Jo Ann Robinson, who printed and spread clear boycott instructions overnight following Rosa Parks’s arrest.",
           "context": "Roughly seventy-five per cent of Montgomery’s bus passengers were Black commuters, meaning the 381-day boycott pushed the bus firm near bankruptcy before the Supreme Court intervened.",
           "discussion_prompt": "Why do textbook summaries often overlook local female organisers like Jo Ann Robinson while remembering only Martin Luther King Jr.?",
           "quote": "Another Negro woman has been arrested and thrown into jail because she refused to get up out of her seat on the bus for a white person. Until these abuses stop, don’t ride the buses to work, to town, or anywhere on Monday. If you work, take a cab, share a ride, or walk.",
-          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l10_sC.mp3",
-          "studio_voice_label": "Jo Ann Robinson’s Montgomery Bus…"
+          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l10_sB.mp3",
+          "studio_voice_label": "Jo Ann Robinson’s Montgomery Bus…",
+          "target_stage": 2,
+          "evidential_move": "Proves Careful Organising Behind Bus Boycott",
+          "story_bridge": "Read Jo Ann Robinson's overnight December 1955 leaflet to uncover the disciplined community planning that launched Montgomery's 381-day bus boycott."
         },
         {
-          "id": "aqa_america_opportunity_l10_src_d",
-          "letter": "D",
-          "title": "Source D: LBJ Signing the 1964 Civil Rights Act with Martin Luther King Jr. (2 July 1964)",
+          "id": "aqa_america_opportunity_l10_src_c",
+          "letter": "C",
+          "title": "Source C: LBJ Signing the 1964 Civil Rights Act with Martin Luther King Jr. (2 July 1964)",
           "type": "image",
           "provenance": "White House photograph by Cecil Stoughton of the Civil Rights Act signing ceremony, 2 July 1964.",
           "question_badge": "Leadership & Federal Action",
           "enquiry_question": "What does Source E suggest was essential to passing the 1964 Civil Rights Act?",
-          "question": "Observe the physical arrangement in Source D—President Johnson signing amid racks of ceremonial pens and microphones while Dr Martin Luther King Jr. stands prominently among white lawmakers behind him. How does this staging help explain the political alliance behind the 1964 Civil Rights Act?",
+          "question": "Observe the physical arrangement in Source C—President Johnson signing amid racks of ceremonial pens and microphones while Dr Martin Luther King Jr. stands prominently among white lawmakers behind him. How does this staging help explain the political alliance behind the 1964 Civil Rights Act?",
           "model_answer": "Placing Dr King at the centre of the lawmakers directly behind Johnson's desk symbolically linked grassroots civil rights protest to presidential and congressional power. The formal White House setting and racks of souvenir pens also signal Johnson's determination to present the Act as a historic national achievement, even as he privately feared losing the white South.",
           "context": "While signing the landmark bill, Johnson reportedly warned an aide that handing Black citizens equal legal status might cost the Democratic Party the white South for a generation.",
           "discussion_prompt": "Why did passing federal laws in Washington in 1964 and 1965 still leave many young Black citizens in northern cities deeply frustrated?",
           "image": "/images/aqa_america_opportunity/l10_src_e_civil_rights_act_1964.jpg",
           "image_alt": "President Lyndon B. Johnson seated at a desk with microphones and racks of pens signing the 1964 Civil Rights Act as Dr Martin Luther King Jr. and congressmen watch behind him",
           "caption": "President Lyndon B. Johnson seated signing the Civil Rights Act at the White House on 2 July 1964 while Dr Martin Luther King Jr. and congressional leaders stand watching behind him (LBJ Library, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l10_src_e_civil_rights_act_1964.jpg"
+          "src": "/images/aqa_america_opportunity/l10_src_e_civil_rights_act_1964.jpg",
+          "target_stage": 4,
+          "evidential_move": "Captures Political Alliance Securing 1964 Legislation",
+          "story_bridge": "Examine Martin Luther King Jr. standing behind President Johnson at the July 1964 signing to connect Birmingham and Washington marches directly to federal law."
+        },
+        {
+          "id": "aqa_america_opportunity_l10_src_d",
+          "letter": "D",
+          "title": "Source D: Fannie Lou Hamer’s Testimony on Mississippi Voter Registration (1964)",
+          "type": "text",
+          "provenance": "Adapted from Mississippi sharecropper Fannie Lou Hamer’s televised testimony to the Democratic National Convention Credentials Committee, August 1964.",
+          "question_badge": "Barriers to Rights",
+          "enquiry_question": "According to Source D, why did the 1964 Civil Rights Act alone fail to bring full equality across the Deep South?",
+          "question": "According to Source D, why did the 1964 Civil Rights Act alone fail to bring full equality across the Deep South?",
+          "model_answer": "Source D reveals that racist landlords evicted Black workers and local police savagely beat applicants simply for trying to register to vote, proving why a specific federal Voting Rights Act was needed in 1965.",
+          "context": "President Johnson briefly called an impromptu TV press conference to cut Hamer’s harrowing live testimony off evening screens—yet nightly news broadcasts aired it anyway.",
+          "discussion_prompt": "How did ordinary sharecroppers like Fannie Lou Hamer bring strengths to the movement that northern lawyers could not match alone?",
+          "quote": "Because I walked into Indianola courthouse in August 1962 to register to vote, my plantation boss turned my family off our cabin that very night. Later in Winona jail, officers forced prisoners to beat me until my flesh turned hard as bone—all because I wanted to become a first-class citizen.",
+          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l10_sD.mp3",
+          "studio_voice_label": "Fannie Lou Hamer’s Testimony on…",
+          "target_stage": 5,
+          "evidential_move": "Exposes Persistent Voter Terror Beyond Public Desegregation",
+          "story_bridge": "Read Fannie Lou Hamer's harrowing 1964 testimony to see why outlawing segregated cafés still left Mississippi sharecroppers beaten for trying to register."
         },
         {
           "id": "aqa_america_opportunity_l10_src_e",
@@ -12301,7 +12462,10 @@
           "image": "/images/aqa_america_opportunity/l10_src_c_selma_march_1965.jpg",
           "image_alt": "Long column of Black and white civil rights marchers carrying Stars and Stripes flags along an Alabama highway between Selma and Montgomery in 1965",
           "caption": "Civil rights marchers carrying US flags along the 54-mile Selma-to-Montgomery highway in March 1965, demanding protection against southern voter barriers (LOC, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l10_src_c_selma_march_1965.jpg"
+          "src": "/images/aqa_america_opportunity/l10_src_c_selma_march_1965.jpg",
+          "target_stage": 5,
+          "evidential_move": "Claims Constitutional Patriotism During Selma March",
+          "story_bridge": "Look closely at US flags along the 1965 Selma march beside Hamer's testimony to see how marchers shamed Washington into passing the Voting Rights Act."
         }
       ],
       "vocab": [
@@ -13067,7 +13231,7 @@
         ],
         "send_adaptation": "Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters before free-writing.",
         "stretch_challenge": "Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.",
-        "source_context": "101st Airborne Soldiers Escorting the Little Rock Nine (September 1957): Eight of the nine pupils finished the year despite daily spitting, stair-shoves, and Governor Faubus closing all Little Rock high schools the following autumn rather than integrate. Class Discussion: Why did televised scenes like Source B force President Eisenhower to intervene even though he privately doubted laws could quickly change hearts? (Additional source prompts: A: Why did televised scenes like Source B force President Eisenhower to intervene even though he privately doubted laws could quickly change hearts? | B: Why do textbook summaries often overlook local female organisers like Jo Ann Robinson while remembering only Martin Luther King Jr.? | C: Why did televised brutality on Edmund Pettus Bridge prove politically impossible for southern Democrats in Washington to defend? | D: How did ordinary sharecroppers like Fannie Lou Hamer bring strengths to the movement that northern lawyers could not match alone? | E: Why did passing federal laws in Washington in 1964 and 1965 still leave many young Black citizens in northern cities deeply frustrated?)"
+        "source_context": "101st Airborne Soldiers Escorting the Little Rock Nine (September 1957): Eight of the nine pupils finished the year despite daily spitting, stair-shoves, and Governor Faubus closing all Little Rock high schools the following autumn rather than integrate. Class Discussion: Why did televised scenes like Source A force President Eisenhower to intervene even though he privately doubted laws could quickly change hearts? (Additional source prompts: A: Why did televised scenes like Source A force President Eisenhower to intervene even though he privately doubted laws could quickly change hearts? | B: Why do textbook summaries often overlook local female organisers like Jo Ann Robinson while remembering only Martin Luther King Jr.? | C: Why did televised brutality on Edmund Pettus Bridge prove politically impossible for southern Democrats in Washington to defend? | D: How did ordinary sharecroppers like Fannie Lou Hamer bring strengths to the movement that northern lawyers could not match alone? | E: Why did passing federal laws in Washington in 1964 and 1965 still leave many young Black citizens in northern cities deeply frustrated?)"
       },
       "visual_story_sheet": {
         "id": "aqa_america_opportunity_vss_10",
@@ -13352,7 +13516,8 @@
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l11_b3_watts_unrest_1965.jpg",
           "image_alt": "Aerial 1965 photograph of thick black smoke pouring above burning commercial blocks in the Watts district of Los Angeles",
-          "caption": "Smoke rising across the Watts neighbourhood of Los Angeles during six days of August 1965 urban riots triggered by policing conflict and ghetto poverty (Public Domain)."
+          "caption": "Smoke rising across the Watts neighbourhood of Los Angeles during six days of August 1965 urban riots triggered by policing conflict and ghetto poverty (Public Domain).",
+          "pair_bridge": "Gutted Detroit streets vs official Kerner diagnosis"
         },
         {
           "stage": 3,
@@ -13417,7 +13582,8 @@
           "isReversed": true,
           "image": "/images/aqa_america_opportunity/l11_b1_malcolm_x_mlk_1964.jpg",
           "image_alt": "1969 AP Wirephoto collage showing four Black Panther Party leaders Eldridge Cleaver, Bobby Seale, Huey Newton, and Chicago chairman Fred Hampton",
-          "caption": "1969 news wirephoto profiling Black Panther Party leaders Eldridge Cleaver, Bobby Seale, Huey Newton, and Fred Hampton before Hampton was shot dead in a Chicago raid (Public Domain)."
+          "caption": "1969 news wirephoto profiling Black Panther Party leaders Eldridge Cleaver, Bobby Seale, Huey Newton, and Fred Hampton before Hampton was shot dead in a Chicago raid (Public Domain).",
+          "pair_bridge": "Mixed-race college rally vs armed patrol poster"
         },
         {
           "stage": 5,
@@ -13612,7 +13778,10 @@
           "discussion_prompt": "Why did arguments like Source A sound far more convincing to young Black residents in Harlem or Watts than to churchgoers in Montgomery?",
           "quote": "It is criminal to teach a man not to defend himself when he is the constant victim of brutal attacks. We are non-violent with people who are non-violent with us. If the government cannot enforce the law to protect our homes and churches in Alabama or Harlem, we have the natural right to defend ourselves.",
           "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l11_sA.mp3",
-          "studio_voice_label": "Malcolm X Speaks on \"The Ballot…"
+          "studio_voice_label": "Malcolm X Speaks on \"The Ballot…",
+          "target_stage": 1,
+          "evidential_move": "Justifies Self-Defence Where Federal Law Fails",
+          "story_bridge": "Read Malcolm X's April 1964 speech to understand why northern poverty and unpunished southern violence led him to reject strict non-violence."
         },
         {
           "id": "aqa_america_opportunity_l11_src_b",
@@ -13629,57 +13798,69 @@
           "image": "/images/aqa_america_opportunity/l11_src_c_detroit_1967.jpg",
           "image_alt": "Daytime street view in Detroit after July 1967 rioting showing gutted brick house shells, standing chimneys, and rubble beside an intact neighbouring home",
           "caption": "Burned-out brick houses in Detroit after five days of July 1967 urban riots left forty-three dead and thousands arrested (Public Domain).",
-          "src": "/images/aqa_america_opportunity/l11_src_c_detroit_1967.jpg"
+          "src": "/images/aqa_america_opportunity/l11_src_c_detroit_1967.jpg",
+          "target_stage": 2,
+          "evidential_move": "Records Physical Devastation of 1967 Northern Riots",
+          "story_bridge": "Inspect these gutted brick homes in Detroit after July 1967 to grasp the scale of urban anger that swept northern cities after 1965."
         },
         {
           "id": "aqa_america_opportunity_l11_src_c",
           "letter": "C",
-          "title": "Source C: Black Panther Party Rally at Hunter College, New York (1970)",
+          "title": "Source C: Conclusions of the National Advisory Commission on Civil Disorders (Kerner Report, 1968)",
+          "type": "text",
+          "provenance": "Excerpt from the Report of the National Advisory Commission on Civil Disorders (the Kerner Report), February 1968.",
+          "question_badge": "Reliability & Provenance",
+          "enquiry_question": "Why was the verdict in Source D so remarkable given who produced the Kerner Report?",
+          "question": "Why was the verdict in Source C so remarkable given who produced the Kerner Report?",
+          "model_answer": "Appointed by President Johnson and made up largely of moderate white politicians, the Kerner Commission was expected to blame agitators—yet honestly blamed systemic white racism, slums, and policing for the riots.",
+          "context": "Johnson ignored most of the Kerner Report’s costly housing and job recommendations because rising Cold War defence spending and conservative backlash blocked new funding.",
+          "discussion_prompt": "Why was President Johnson reluctant to adopt the Kerner Report’s bold urban spending plans in 1968?",
+          "quote": "This is our basic conclusion: our nation is moving toward two societies, one black, one white—separate and unequal. White racism is essentially responsible for the explosive mixture accumulating in our cities: pervasive discrimination in employment, education, and housing, plus aggressive policing inside impoverished ghettos.",
+          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l11_sC.mp3",
+          "studio_voice_label": "Conclusions of the National Advi…",
+          "target_stage": 2,
+          "evidential_move": "Attributes Urban Unrest to Systemic White Racism",
+          "story_bridge": "Read the Kerner Report's 1968 verdict beside Detroit's ruins to see why presidential investigators blamed slum housing and harsh policing rather than outside agitators."
+        },
+        {
+          "id": "aqa_america_opportunity_l11_src_d",
+          "letter": "D",
+          "title": "Source D: Black Panther Party Rally at Hunter College, New York (1970)",
           "type": "image",
           "provenance": "Documentary photograph of a Black Panther rally at Hunter College, New York, 1970.",
           "question_badge": "Source Inference",
           "enquiry_question": "What does Source B suggest about the Black Panthers’ appeal and relationship with the authorities by 1970?",
-          "question": "Examine the size and composition of the packed, racially mixed audience filling both floor and balcony at Hunter College in Source C. How does this visual evidence challenge or complicate typical portrayals of the Black Panther Party in 1970?",
+          "question": "Examine the size and composition of the packed, racially mixed audience filling both floor and balcony at Hunter College in Source D. How does this visual evidence challenge or complicate typical portrayals of the Black Panther Party in 1970?",
           "model_answer": "Rather than a small, isolated fringe group, the crowded auditorium filled with both Black and white attendees holding leaflets shows the Panthers drew broad urban and student sympathy during the Panther 21 trial. At the same time, needing a major legal defence rally reflects how severely FBI surveillance and mass arrests strained the party's survival.",
           "context": "The \"Panther 21\" arrested in New York in 1969 spent two years awaiting trial before a jury acquitted every defendant of all 156 charges in under two hours.",
           "discussion_prompt": "Why did militant imagery like berets and raised fists make white suburban voters fear the Black Panthers even while the party ran free breakfast kitchens?",
           "image": "/images/aqa_america_opportunity/l11_b4_black_panthers_rally.jpg",
           "image_alt": "Wide indoor view of a packed, racially mixed audience filling the main floor and balcony of Hunter College auditorium during a 1970 Panther 21 defence rally",
           "caption": "A packed, racially mixed crowd attending a 1970 Panther 21 defence rally at Hunter College in New York during intense police and FBI crackdowns (Public Domain).",
-          "src": "/images/aqa_america_opportunity/l11_b4_black_panthers_rally.jpg"
+          "src": "/images/aqa_america_opportunity/l11_b4_black_panthers_rally.jpg",
+          "target_stage": 4,
+          "evidential_move": "Complicates Media Stereotypes Through Integrated Audience",
+          "story_bridge": "Examine the packed, mixed-race audience at Hunter College in 1970 to test popular press portrayals of the Black Panthers against wider urban support."
         },
         {
-          "id": "aqa_america_opportunity_l11_src_d",
-          "letter": "D",
-          "title": "Source D: Black Panther Party Poster of Bobby Seale and Armed Huey P. Newton (c. 1967–71)",
+          "id": "aqa_america_opportunity_l11_src_e",
+          "letter": "E",
+          "title": "Source E: Black Panther Party Poster of Bobby Seale and Armed Huey P. Newton (c. 1967–71)",
           "type": "image",
           "provenance": "Printed Black Panther Party self-defence poster showing Bobby Seale and Huey P. Newton outside Oakland headquarters (Smithsonian NMAAHC).",
           "question_badge": "Historical Nuance",
           "enquiry_question": "What message did the Black Panther Party aim to send with armed self-defence posters like Source D, and why might historians treat this image carefully when judging the party’s wider role?",
-          "question": "What message did the Black Panther Party aim to send with armed self-defence posters like Source D, and why might historians treat this image carefully when judging the party’s wider role?",
-          "model_answer": "Source D projects bold armed self-defence against police brutality through leather jackets, berets, Newton’s shotgun, and his printed warning demanding police withdraw from Black communities. While this militant image helps explain why many white voters feared the Panthers, historians must weigh it alongside the party’s community survival programmes—such as free breakfasts for children and neighbourhood health clinics.",
+          "question": "What message did the Black Panther Party aim to send with armed self-defence posters like Source E, and why might historians treat this image carefully when judging the party’s wider role?",
+          "model_answer": "Source E projects bold armed self-defence against police brutality through leather jackets, berets, Newton’s shotgun, and his printed warning demanding police withdraw from Black communities. While this militant image helps explain why many white voters feared the Panthers, historians must weigh it alongside the party’s community survival programmes—such as free breakfasts for children and neighbourhood health clinics.",
           "context": "Founded in Oakland in 1966 by Huey Newton and Bobby Seale, the Black Panthers combined armed police-monitoring patrols with community welfare kitchens and clinics.",
           "discussion_prompt": "Why did Black Panther leaders deliberately publicise armed self-defence posters like Source D alongside running free children’s breakfast programmes?",
           "image": "/images/aqa_america_opportunity/l11_ex_black_panthers_breakfast.jpg",
           "image_alt": "Black-and-white Black Panther Party poster depicting co-founders Bobby Seale and armed Huey P. Newton holding a shotgun outside their Oakland storefront above Newton’s quote demanding racist policemen withdraw",
           "caption": "Black Panther Party self-defence poster depicting Bobby Seale and armed Huey P. Newton outside Oakland headquarters above Newton’s warning against police brutality (NMAAHC, CC0/PD).",
-          "src": "/images/aqa_america_opportunity/l11_ex_black_panthers_breakfast.jpg"
-        },
-        {
-          "id": "aqa_america_opportunity_l11_src_e",
-          "letter": "E",
-          "title": "Source E: Conclusions of the National Advisory Commission on Civil Disorders (Kerner Report, 1968)",
-          "type": "text",
-          "provenance": "Excerpt from the Report of the National Advisory Commission on Civil Disorders (the Kerner Report), February 1968.",
-          "question_badge": "Reliability & Provenance",
-          "enquiry_question": "Why was the verdict in Source D so remarkable given who produced the Kerner Report?",
-          "question": "Why was the verdict in Source E so remarkable given who produced the Kerner Report?",
-          "model_answer": "Appointed by President Johnson and made up largely of moderate white politicians, the Kerner Commission was expected to blame agitators—yet honestly blamed systemic white racism, slums, and policing for the riots.",
-          "context": "Johnson ignored most of the Kerner Report’s costly housing and job recommendations because rising Cold War defence spending and conservative backlash blocked new funding.",
-          "discussion_prompt": "Why was President Johnson reluctant to adopt the Kerner Report’s bold urban spending plans in 1968?",
-          "quote": "This is our basic conclusion: our nation is moving toward two societies, one black, one white—separate and unequal. White racism is essentially responsible for the explosive mixture accumulating in our cities: pervasive discrimination in employment, education, and housing, plus aggressive policing inside impoverished ghettos.",
-          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l11_sE.mp3",
-          "studio_voice_label": "Conclusions of the National Advi…"
+          "src": "/images/aqa_america_opportunity/l11_ex_black_panthers_breakfast.jpg",
+          "target_stage": 4,
+          "evidential_move": "Projects Armed Deterrence Against Police Brutality",
+          "story_bridge": "Compare this armed poster of Bobby Seale and Huey Newton with Hunter College's rally to weigh Panther shotgun patrols against their community breakfast schemes."
         }
       ],
       "vocab": [
@@ -14313,7 +14494,7 @@
         ],
         "send_adaptation": "Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters before free-writing.",
         "stretch_challenge": "Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.",
-        "source_context": "Malcolm X Speaks on \"The Ballot or the Bullet\" (April 1964): Shortly after making this speech in 1964, Malcolm X broke from Elijah Muhammad’s Nation of Islam, undertook his pilgrimage to Mecca, and began seeking united civil rights action. Class Discussion: Why did arguments like Source A sound far more convincing to young Black residents in Harlem or Watts than to churchgoers in Montgomery? (Additional source prompts: A: Why did arguments like Source A sound far more convincing to young Black residents in Harlem or Watts than to churchgoers in Montgomery? | B: Why did militant imagery like berets and raised fists make white suburban voters fear the Black Panthers even while the party ran free breakfast kitchens? | C: Why did devastating images like Source C cause many white suburban voters to demand \"law and order\" rather than higher anti-poverty spending? | D: Why was President Johnson reluctant to adopt the Kerner Report’s bold urban spending plans in 1968? | E: Why do you think school textbooks often mention Panther shotguns first while leaving their breakfast and health clinics in smaller print?)"
+        "source_context": "Malcolm X Speaks on \"The Ballot or the Bullet\" (April 1964): Shortly after making this speech in 1964, Malcolm X broke from Elijah Muhammad’s Nation of Islam, undertook his pilgrimage to Mecca, and began seeking united civil rights action. Class Discussion: Why did arguments like Source A sound far more convincing to young Black residents in Harlem or Watts than to churchgoers in Montgomery? (Additional source prompts: A: Why did arguments like Source A sound far more convincing to young Black residents in Harlem or Watts than to churchgoers in Montgomery? | B: Why did militant imagery like berets and raised fists make white suburban voters fear the Black Panthers even while the party ran free breakfast kitchens? | C: Why did devastating images like Source D cause many white suburban voters to demand \"law and order\" rather than higher anti-poverty spending? | D: Why was President Johnson reluctant to adopt the Kerner Report’s bold urban spending plans in 1968? | E: Why do you think school textbooks often mention Panther shotguns first while leaving their breakfast and health clinics in smaller print?)"
       },
       "visual_story_sheet": {
         "id": "aqa_america_opportunity_vss_11",
@@ -14632,7 +14813,8 @@
             "placement": "post_stage_5",
             "continuity_anchor": "Phyllis Schlafly’s STOP ERA campaign left the Equal Rights Amendment three states short, while wage gaps persisted.",
             "prose_hash": "c2c860e2f4be"
-          }
+          },
+          "pair_bridge": "Oval Office pay law vs suburban mystique critique"
         },
         {
           "stage": 5,
@@ -14651,7 +14833,8 @@
           "isReversed": false,
           "image": "/images/aqa_america_opportunity/l12_b4_era_feminism_march.jpg",
           "image_alt": "Demonstrators in 1972 holding placards reading The Equal Rights Amendment Is For Everyone during a California women’s equality march",
-          "caption": "Marchers in 1972 demanding ratification of the Equal Rights Amendment, which passed Congress smoothly before conservative opponents blocked final state approval (CC BY-SA 4.0)."
+          "caption": "Marchers in 1972 demanding ratification of the Equal Rights Amendment, which passed Congress smoothly before conservative opponents blocked final state approval (CC BY-SA 4.0).",
+          "pair_bridge": "Mass equality strike poster vs Supreme Court landmark"
         }
       ],
       "workbook_stages": [
@@ -14816,68 +14999,80 @@
         {
           "id": "aqa_america_opportunity_l12_src_a",
           "letter": "A",
-          "title": "Source A: JFK Signing the Equal Pay Act (10 June 1963)",
+          "title": "Source A: Lyndon B. Johnson Outlines the \"Great Society\" (May 1964)",
+          "type": "text",
+          "provenance": "Excerpt from President Lyndon B. Johnson’s commencement address at the University of Michigan, 22 May 1964.",
+          "question_badge": "Author’s Purpose",
+          "enquiry_question": "What was Lyndon B. Johnson trying to persuade young Americans to support in Source D?",
+          "question": "What was Lyndon B. Johnson trying to persuade young Americans to support in Source A?",
+          "model_answer": "Speaking to graduating students, Johnson wanted to rally broad idealistic support for sweeping federal laws tackling poverty, racial injustice, school funding, and urban decay beyond narrow partisan politics.",
+          "context": "Within eighteen months of this speech, Johnson steered Medicare, Medicaid, the Civil Rights Act, the Voting Rights Act, Head Start, and the Education Act through Congress.",
+          "discussion_prompt": "What real-world obstacle after 1966 prevented Johnson from turning every promise in Source D into reality?",
+          "quote": "The Great Society rests on abundance and liberty for all. It demands an end to poverty and racial injustice, to which we are totally committed in our time. It is a place where every child can find knowledge to enrich his mind and where cities serve not only the needs of commerce but the desire for beauty.",
+          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l12_sA.mp3",
+          "studio_voice_label": "Lyndon B. Johnson Outlines the \"…",
+          "target_stage": 2,
+          "evidential_move": "Articulates Federal Ambition to End Poverty",
+          "story_bridge": "Read Lyndon Johnson's May 1964 Great Society speech to see how he linked economic abundance with sweeping federal healthcare and anti-poverty laws."
+        },
+        {
+          "id": "aqa_america_opportunity_l12_src_b",
+          "letter": "B",
+          "title": "Source B: JFK Signing the Equal Pay Act (10 June 1963)",
           "type": "image",
           "provenance": "White House photograph by Abbie Rowe of President Kennedy signing the Equal Pay Act, 10 June 1963.",
           "question_badge": "Achievement & Limits",
           "enquiry_question": "What does Source A show about both progress and limits for working women in 1963?",
-          "question": "Notice how many women—including Esther Peterson and Black campaigners—crowd closely around President Kennedy's desk during the Oval Office signing of the 1963 Equal Pay Act in Source A. What can you infer from their prominent presence about both how the law was won and what remained unfinished?",
+          "question": "Notice how many women—including Esther Peterson and Black campaigners—crowd closely around President Kennedy's desk during the Oval Office signing of the 1963 Equal Pay Act in Source B. What can you infer from their prominent presence about both how the law was won and what remained unfinished?",
           "model_answer": "Surrounding Kennedy with female trade unionists and Women's Bureau officials like Esther Peterson acknowledges that sustained pressure from working women pushed equal pay onto the federal agenda. Yet the celebratory ceremony masked deep gaps in the law itself, as millions of women in executive, professional, and farm roles remained excluded.",
           "context": "Average full-time female earnings still stood at just fifty-nine cents for every male dollar in 1963, and employers regularly bypassed the law by relabelling identical roles with separate job titles.",
           "discussion_prompt": "Why did female campaigners realize after Source A that changing single pay laws was not enough without tackling hiring barriers and childcare?",
           "image": "/images/aqa_america_opportunity/l12_src_a_equal_pay_act_1963.jpg",
           "image_alt": "President John F. Kennedy surrounded by Esther Peterson and female trade union leaders while signing the 1963 Equal Pay Act at the White House",
           "caption": "President Kennedy signing the Equal Pay Act on 10 June 1963 beside Women’s Bureau director Esther Peterson; though a breakthrough, managers and professionals remained exempt (JFK Library, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l12_src_a_equal_pay_act_1963.jpg"
-        },
-        {
-          "id": "aqa_america_opportunity_l12_src_b",
-          "letter": "B",
-          "title": "Source B: Lyndon B. Johnson Outlines the \"Great Society\" (May 1964)",
-          "type": "text",
-          "provenance": "Excerpt from President Lyndon B. Johnson’s commencement address at the University of Michigan, 22 May 1964.",
-          "question_badge": "Author’s Purpose",
-          "enquiry_question": "What was Lyndon B. Johnson trying to persuade young Americans to support in Source D?",
-          "question": "What was Lyndon B. Johnson trying to persuade young Americans to support in Source B?",
-          "model_answer": "Speaking to graduating students, Johnson wanted to rally broad idealistic support for sweeping federal laws tackling poverty, racial injustice, school funding, and urban decay beyond narrow partisan politics.",
-          "context": "Within eighteen months of this speech, Johnson steered Medicare, Medicaid, the Civil Rights Act, the Voting Rights Act, Head Start, and the Education Act through Congress.",
-          "discussion_prompt": "What real-world obstacle after 1966 prevented Johnson from turning every promise in Source D into reality?",
-          "quote": "The Great Society rests on abundance and liberty for all. It demands an end to poverty and racial injustice, to which we are totally committed in our time. It is a place where every child can find knowledge to enrich his mind and where cities serve not only the needs of commerce but the desire for beauty.",
-          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l12_sB.mp3",
-          "studio_voice_label": "Lyndon B. Johnson Outlines the \"…"
+          "src": "/images/aqa_america_opportunity/l12_src_a_equal_pay_act_1963.jpg",
+          "target_stage": 4,
+          "evidential_move": "Highlights Female Organisers Winning Equal Pay Law",
+          "story_bridge": "Look closely at the women campaigners surrounding President Kennedy in June 1963 to understand both how the Equal Pay Act passed and why wage gaps endured."
         },
         {
           "id": "aqa_america_opportunity_l12_src_c",
           "letter": "C",
-          "title": "Source C: Women’s Strike for Equality Protest Poster (1971)",
+          "title": "Source C: Betty Friedan Describes \"The Problem That Has No Name\" (1963)",
+          "type": "text",
+          "provenance": "Excerpt from Betty Friedan, \"The Feminine Mystique\", New York, 1963.",
+          "question_badge": "Social Impact",
+          "enquiry_question": "Why did Source B ignite such a powerful reaction among millions of American women in 1963?",
+          "question": "Why did Source C ignite such a powerful reaction among millions of American women in 1963?",
+          "model_answer": "Friedan articulated the hidden boredom and lost ambition felt by educated suburban wives trapped inside domestic conformity, helping white middle-class women realise their frustration was shared rather than a personal failing.",
+          "context": "\"The Feminine Mystique\" sold over three million copies in paperback, though Black and working-class women later pointed out they had always worked outside the home out of economic necessity.",
+          "discussion_prompt": "How did the suburban \"American Dream\" of Levittown in 1955 look very different to a working mother versus the middle-class housewife described in Source B?",
+          "quote": "As she made the beds, shopped for groceries, matched slipcover material, ate peanut butter sandwiches with her children, lay beside her husband at night—she was afraid to ask even of herself the silent question: \"Is this all?\" For over fifteen years women were told the suburban housewife was the dream image of the young American woman.",
+          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l12_sC.mp3",
+          "studio_voice_label": "Betty Friedan Describes \"The Pro…",
+          "target_stage": 4,
+          "evidential_move": "Diagnoses Suburban Housewives' Unspoken Dissatisfaction",
+          "story_bridge": "Read Betty Friedan's 1963 bestseller alongside the Equal Pay signing to grasp why educated suburban women challenged domestic expectations and co-founded NOW."
+        },
+        {
+          "id": "aqa_america_opportunity_l12_src_d",
+          "letter": "D",
+          "title": "Source D: Women’s Strike for Equality Protest Poster (1971)",
           "type": "image",
           "provenance": "Screenprint protest poster commemorating the 26 August Women’s Strike for Equality, New York, 1971.",
           "question_badge": "Movement Tactics",
           "enquiry_question": "How does Source C show the women’s movement borrowing tactics and symbols from 1960s civil rights protests?",
-          "question": "How does Source C show the women’s movement borrowing tactics and symbols from 1960s civil rights protests?",
-          "model_answer": "Source C adopts the raised clenched fist of Black Power inside the female symbol and calls a mass street \"strike\", showing feminists moving from quiet books to assertive public protest.",
+          "question": "How does Source D show the women’s movement borrowing tactics and symbols from 1960s civil rights protests?",
+          "model_answer": "Source D adopts the raised clenched fist of Black Power inside the female symbol and calls a mass street \"strike\", showing feminists moving from quiet books to assertive public protest.",
           "context": "Scheduled for 26 August to mark the anniversary of women winning the federal vote in 1920, annual equality strikes drew tens of thousands across major cities.",
           "discussion_prompt": "Why did younger Women’s Liberation activists sometimes clash with Betty Friedan’s more cautious legal approach in NOW?",
           "image": "/images/aqa_america_opportunity/l12_ex_womens_strike_poster_1971.jpg",
           "image_alt": "1971 Women’s Strike for Equality poster showing a white raised clenched fist inside the female symbol against a blue background",
           "caption": "Poster for the August 1971 Women’s Strike for Equality march; the raised fist inside the Venus symbol united NOW reformers and younger Women’s Liberation activists (LOC, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l12_ex_womens_strike_poster_1971.jpg"
-        },
-        {
-          "id": "aqa_america_opportunity_l12_src_d",
-          "letter": "D",
-          "title": "Source D: Betty Friedan Describes \"The Problem That Has No Name\" (1963)",
-          "type": "text",
-          "provenance": "Excerpt from Betty Friedan, \"The Feminine Mystique\", New York, 1963.",
-          "question_badge": "Social Impact",
-          "enquiry_question": "Why did Source B ignite such a powerful reaction among millions of American women in 1963?",
-          "question": "Why did Source D ignite such a powerful reaction among millions of American women in 1963?",
-          "model_answer": "Friedan articulated the hidden boredom and lost ambition felt by educated suburban wives trapped inside domestic conformity, helping white middle-class women realise their frustration was shared rather than a personal failing.",
-          "context": "\"The Feminine Mystique\" sold over three million copies in paperback, though Black and working-class women later pointed out they had always worked outside the home out of economic necessity.",
-          "discussion_prompt": "How did the suburban \"American Dream\" of Levittown in 1955 look very different to a working mother versus the middle-class housewife described in Source B?",
-          "quote": "As she made the beds, shopped for groceries, matched slipcover material, ate peanut butter sandwiches with her children, lay beside her husband at night—she was afraid to ask even of herself the silent question: \"Is this all?\" For over fifteen years women were told the suburban housewife was the dream image of the young American woman.",
-          "studio_audio": "/audio/sources/aqa_america_opportunity/aqa_america_opportunity_l12_sD.mp3",
-          "studio_voice_label": "Betty Friedan Describes \"The Pro…"
+          "src": "/images/aqa_america_opportunity/l12_ex_womens_strike_poster_1971.jpg",
+          "target_stage": 5,
+          "evidential_move": "Connects 1970s Feminism to Mass Street Protest",
+          "story_bridge": "Inspect this 1971 Women's Strike for Equality poster to see how second-wave campaigners used raised fists and mass marches to press for equal rights."
         },
         {
           "id": "aqa_america_opportunity_l12_src_e",
@@ -14894,7 +15089,10 @@
           "image": "/images/aqa_america_opportunity/l12_src_e_supreme_court_1973.jpg",
           "image_alt": "Neoclassical marble portico and columns of the United States Supreme Court building in Washington DC inscribed Equal Justice Under Law",
           "caption": "The US Supreme Court building in Washington DC, where justices ruled 7–2 in Roe v. Wade (January 1973) protecting early-pregnancy abortion rights nationwide (LOC, Public Domain).",
-          "src": "/images/aqa_america_opportunity/l12_src_e_supreme_court_1973.jpg"
+          "src": "/images/aqa_america_opportunity/l12_src_e_supreme_court_1973.jpg",
+          "target_stage": 5,
+          "evidential_move": "Marks Constitutional Battleground Over Reproductive Rights",
+          "story_bridge": "Study the US Supreme Court building beside the 1971 protest poster to trace how Roe v. Wade extended legal rights while sparking fierce conservative backlash."
         }
       ],
       "vocab": [
@@ -15661,7 +15859,7 @@
         ],
         "send_adaptation": "Use Studio narration audio paired with highlighted [para-ref] cues and single-card Concept Steppers; scaffold Workbook Recto lines using the pre-printed sentence starters before free-writing.",
         "stretch_challenge": "Evaluate how far experiences within this lesson differed by race, class, region (North vs South/Rural vs Urban), and gender across different social groups.",
-        "source_context": "JFK Signing the Equal Pay Act (10 June 1963): Average full-time female earnings still stood at just fifty-nine cents for every male dollar in 1963, and employers regularly bypassed the law by relabelling identical roles with separate job titles. Class Discussion: Why did female campaigners realize after Source A that changing single pay laws was not enough without tackling hiring barriers and childcare? (Additional source prompts: A: Why did female campaigners realize after Source A that changing single pay laws was not enough without tackling hiring barriers and childcare? | B: How did the suburban \"American Dream\" of Levittown in 1955 look very different to a working mother versus the middle-class housewife described in Source D? | C: Why did younger Women’s Liberation activists sometimes clash with Betty Friedan’s more cautious legal approach in NOW? | D: What real-world obstacle after 1966 prevented Johnson from turning every promise in Source B into reality? | E: Looking back across 1920 to 1973, why did Supreme Court rulings like Brown (1954) and Roe (1973) so often reshape American equality faster than Congress?)"
+        "source_context": "JFK Signing the Equal Pay Act (10 June 1963): Average full-time female earnings still stood at just fifty-nine cents for every male dollar in 1963, and employers regularly bypassed the law by relabelling identical roles with separate job titles. Class Discussion: Why did female campaigners realize after Source B that changing single pay laws was not enough without tackling hiring barriers and childcare? (Additional source prompts: A: Why did female campaigners realize after Source B that changing single pay laws was not enough without tackling hiring barriers and childcare? | B: How did the suburban \"American Dream\" of Levittown in 1955 look very different to a working mother versus the middle-class housewife described in Source C? | C: Why did younger Women’s Liberation activists sometimes clash with Betty Friedan’s more cautious legal approach in NOW? | D: What real-world obstacle after 1966 prevented Johnson from turning every promise in Source A into reality? | E: Looking back across 1920 to 1973, why did Supreme Court rulings like Brown (1954) and Roe (1973) so often reshape American equality faster than Congress?)"
       },
       "visual_story_sheet": {
         "id": "aqa_america_opportunity_vss_12",

@@ -498,7 +498,8 @@ export default {
           "image": "/images/aqa_conflict_asia/l01_b2_mao_proclaims_prc_1949.jpg",
           "image_alt": "Mao Zedong proclaiming the People’s Republic of China in Beijing on 1 October 1949.",
           "caption": "Mao Zedong proclaiming the People’s Republic of China (1 October 1949), reshaping power across East Asia.",
-          "image_align": "left"
+          "image_align": "left",
+          "pair_bridge": "US-backed Rhee rally vs Soviet-backed Kim portrait"
         },
         {
           "id": "aqa_conflict_asia_l1_s3",
@@ -788,7 +789,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l01_s1_syngman_rhee_macarthur_1948.jpg",
           "src": "/images/aqa_conflict_asia/l01_s1_syngman_rhee_macarthur_1948.jpg",
           "image_alt": "Syngman Rhee Speaking at a Nationalist Rally in Seoul (October 1945)",
-          "caption": "Archival US Army photograph showing 70-year-old Korean nationalist Syngman Rhee speaking in Seoul before becoming President of South Korea with US backing."
+          "caption": "Archival US Army photograph showing 70-year-old Korean nationalist Syngman Rhee speaking in Seoul before becoming President of South Korea with US backing.",
+          "target_stage": 2,
+          "evidential_move": "Demonstrates US Backing for Rhee's Rule",
+          "story_bridge": "Inspect Syngman Rhee speaking in Seoul beside American support to see how Washington bolstered a staunch anti-communist ruler south of the 38th parallel."
         },
         {
           "id": "aqa_conflict_asia_l1_source_b",
@@ -810,7 +814,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l01_s4_kim_il_sung_1950.jpg",
           "src": "/images/aqa_conflict_asia/l01_s4_kim_il_sung_1950.jpg",
           "image_alt": "Portrait of North Korean Leader Kim Il Sung (c. 1946)",
-          "caption": "North Korean photograph of former anti-Japanese fighter Kim Il Sung speaking beneath Korean banners in the northern zone."
+          "caption": "North Korean photograph of former anti-Japanese fighter Kim Il Sung speaking beneath Korean banners in the northern zone.",
+          "target_stage": 2,
+          "evidential_move": "Projects Soviet-Backed Leadership in North Korea",
+          "story_bridge": "Compare this early portrait of Kim Il Sung with Rhee's Seoul rally to see how two rival leaders hardened Korea's partition before 1950."
         },
         {
           "id": "aqa_conflict_asia_l1_source_c",
@@ -837,7 +844,10 @@ export default {
           "text": "“I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.”",
           "content": "“I believe that it must be the policy of the United States to support free peoples who are resisting attempted subjugation by armed minorities or by outside pressures.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_1_sC.mp3",
-          "studio_voice_label": "President Harry S. Truman’s “Tru…"
+          "studio_voice_label": "President Harry S. Truman’s “Tru…",
+          "target_stage": 3,
+          "evidential_move": "Applies Global Containment Language to Asia",
+          "story_bridge": "Read President Truman's March 1947 containment pledge to connect global anti-communist doctrine with American fears after Mao's 1949 Chinese victory."
         },
         {
           "id": "aqa_conflict_asia_l1_source_d",
@@ -860,7 +870,10 @@ export default {
           "text": "“Kim Il Sung said that now, when China is completing its liberation, the turn has come to liberate the people of South Korea. The people of the South trust him and wait for our armed liberation.”",
           "content": "“Kim Il Sung said that now, when China is completing its liberation, the turn has come to liberate the people of South Korea. The people of the South trust him and wait for our armed liberation.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_1_sD.mp3",
-          "studio_voice_label": "Soviet Ambassador Shtykov’s Code…"
+          "studio_voice_label": "Soviet Ambassador Shtykov’s Code…",
+          "target_stage": 4,
+          "evidential_move": "Reveals Kim Seeking Stalin's Invasion Backing",
+          "story_bridge": "Read Ambassador Shtykov's January 1950 coded cable to verify how Kim Il Sung lobbied Stalin and Mao to back an armed strike south."
         },
         {
           "id": "aqa_conflict_asia_l1_source_e",
@@ -883,7 +896,10 @@ export default {
           "text": "“Before dawn on Sunday we heard thunder north of Seoul, though the sky was clear. By Tuesday the Han River bridge blew apart while civilians were still crossing, trapping families behind tank columns.”",
           "content": "“Before dawn on Sunday we heard thunder north of Seoul, though the sky was clear. By Tuesday the Han River bridge blew apart while civilians were still crossing, trapping families behind tank columns.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_1_sE.mp3",
-          "studio_voice_label": "Testimony of Lee Yong-su"
+          "studio_voice_label": "Testimony of Lee Yong-su",
+          "target_stage": 5,
+          "evidential_move": "Captures Civilian Panic During June Invasion",
+          "story_bridge": "Read teenager Lee Yong-su's memory of the shattered Han River bridge to witness how the 25 June 1950 invasion instantly trapped Seoul civilians."
         }
       ],
       "vocab": [
@@ -1999,7 +2015,8 @@ export default {
           "image": "/images/aqa_conflict_asia/l02_b2_un_security_council_korea_1950.jpg",
           "image_alt": "US Ambassador Warren Austin holding up a captured Soviet submachine gun at the UN Security Council in 1950.",
           "caption": "US envoy Warren Austin showing a captured Soviet gun at the UN Security Council (1950) to argue Moscow armed Pyongyang.",
-          "image_align": "left"
+          "image_align": "left",
+          "pair_bridge": "Naktong river struggle vs UN coalition mandate"
         },
         {
           "id": "aqa_conflict_asia_l2_s3",
@@ -2285,7 +2302,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l02_s1_pusan_perimeter_nakdong_1950.jpg",
           "src": "/images/aqa_conflict_asia/l02_s1_pusan_perimeter_nakdong_1950.jpg",
           "image_alt": "5th Regimental Combat Team Crossing the Naktong River on Assault Boats (August 1950)",
-          "caption": "US infantry soldiers paddling small canvas assault boats across the wide Naktong River to plug gaps along the Pusan Perimeter."
+          "caption": "US infantry soldiers paddling small canvas assault boats across the wide Naktong River to plug gaps along the Pusan Perimeter.",
+          "target_stage": 2,
+          "evidential_move": "Shows Tactical Strain Along Naktong River",
+          "story_bridge": "Examine US troops crossing the Naktong River in canvas assault boats to grasp how desperately UN forces defended the shrinking Pusan Perimeter."
         },
         {
           "id": "aqa_conflict_asia_l2_source_b",
@@ -2308,7 +2328,10 @@ export default {
           "text": "“Having determined that the armed attack upon the Republic of Korea by forces from North Korea constitutes a breach of the peace… recommends that the Members of the United Nations furnish such assistance to the Republic of Korea as may be necessary to repel the armed attack.”",
           "content": "“Having determined that the armed attack upon the Republic of Korea by forces from North Korea constitutes a breach of the peace… recommends that the Members of the United Nations furnish such assistance to the Republic of Korea as may be necessary to repel the armed attack.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_2_sB.mp3",
-          "studio_voice_label": "United Nations Security Council…"
+          "studio_voice_label": "United Nations Security Council…",
+          "target_stage": 2,
+          "evidential_move": "Supplies Legal Mandate for Sixteen-Nation Coalition",
+          "story_bridge": "Read UN Resolution 83 beside the Naktong crossing to trace the Security Council mandate passed during Moscow's boycott that authorised international troops at Pusan."
         },
         {
           "id": "aqa_conflict_asia_l2_source_c",
@@ -2330,7 +2353,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l02_s3_macarthur_wonsan_korea_1950.jpg",
           "src": "/images/aqa_conflict_asia/l02_s3_macarthur_wonsan_korea_1950.jpg",
           "image_alt": "General Douglas MacArthur Aboard USS Mount McKinley off Inchon (15 September 1950)",
-          "caption": "Douglas MacArthur smiling in his leather jacket with binoculars aboard the command flagship off Inchon beside staff officers."
+          "caption": "Douglas MacArthur smiling in his leather jacket with binoculars aboard the command flagship off Inchon beside staff officers.",
+          "target_stage": 3,
+          "evidential_move": "Projects Bold Command During Inchon Gamble",
+          "story_bridge": "Study General MacArthur aboard USS Mount McKinley off Inchon on 15 September 1950 to gauge how victory turned him into a hero reluctant to accept restraint."
         },
         {
           "id": "aqa_conflict_asia_l2_source_d",
@@ -2353,7 +2379,10 @@ export default {
           "text": "“The American forces are intent on crossing the 38th parallel and expanding the war. If US troops enter North Korea, China must take matters into its own hands and will not sit back with folded arms.”",
           "content": "“The American forces are intent on crossing the 38th parallel and expanding the war. If US troops enter North Korea, China must take matters into its own hands and will not sit back with folded arms.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_2_sD.mp3",
-          "studio_voice_label": "Chinese Premier Zhou Enlai’s Mid…"
+          "studio_voice_label": "Chinese Premier Zhou Enlai’s Mid…",
+          "target_stage": 4,
+          "evidential_move": "Delivers Blunt Chinese Warning Over 38th Parallel",
+          "story_bridge": "Read Zhou Enlai's 3 October 1950 midnight warning to see why crossing the 38th parallel from containment into rollback invited immediate Chinese intervention."
         },
         {
           "id": "aqa_conflict_asia_l2_source_e",
@@ -2376,7 +2405,10 @@ export default {
           "text": "“In the freezing dark we scrambled over twisted steel girders above the icy river because bombs had broken the bridge. Half a million neighbours trudged south without coats or rice as armies came and went.”",
           "content": "“In the freezing dark we scrambled over twisted steel girders above the icy river because bombs had broken the bridge. Half a million neighbours trudged south without coats or rice as armies came and went.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_2_sE.mp3",
-          "studio_voice_label": "Recollection of Kim Sung-ok"
+          "studio_voice_label": "Recollection of Kim Sung-ok",
+          "target_stage": 5,
+          "evidential_move": "Records Refugee Flight Through Winter Ruins",
+          "story_bridge": "Read Kim Sung-ok's memory of scrambling across bombed Taedong River girders in December 1950 to measure the human price of pushing north to the Yalu."
         }
       ],
       "vocab": [
@@ -3534,7 +3566,8 @@ export default {
             "discussion_prompt": "Did Truman’s defence of limited war save the world from a wider nuclear conflict?",
             "placement": "stage",
             "prose_hash": "caaf4f1e17"
-          }
+          },
+          "pair_bridge": "Five-star US prestige vs stealthy PVA ambush"
         },
         {
           "id": "aqa_conflict_asia_l3_s4",
@@ -3776,7 +3809,10 @@ export default {
           "text": "“If the US forces advance right up to the Yalu River, international and domestic reactionaries will grow arrogant. We conclude that to enter the war is greatly advantageous to China, to Korea, and to the East.”",
           "content": "“If the US forces advance right up to the Yalu River, international and domestic reactionaries will grow arrogant. We conclude that to enter the war is greatly advantageous to China, to Korea, and to the East.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_3_sA.mp3",
-          "studio_voice_label": "Mao Zedong’s Telegram Explaining…"
+          "studio_voice_label": "Mao Zedong’s Telegram Explaining…",
+          "target_stage": 1,
+          "evidential_move": "Explains Mao's Strategic Case for Intervention",
+          "story_bridge": "Read Mao Zedong's 13 October 1950 telegram to Zhou Enlai to understand why fearing American troops on the Yalu border convinced Beijing to enter Korea."
         },
         {
           "id": "aqa_conflict_asia_l3_source_b",
@@ -3798,7 +3834,10 @@ export default {
           "image": "/images/aqa_conflict_asia/atlas/era_1_korea_1950_1953.svg",
           "src": "/images/aqa_conflict_asia/atlas/era_1_korea_1950_1953.svg",
           "image_alt": "Reference Map: Chosin Reservoir, the Yalu River & the Winter Retreat (1950–1951)",
-          "caption": "Reference map showing Korea’s mountain terrain between the Yalu River, Chosin Reservoir, Pyongyang and Seoul."
+          "caption": "Reference map showing Korea’s mountain terrain between the Yalu River, Chosin Reservoir, Pyongyang and Seoul.",
+          "target_stage": 2,
+          "evidential_move": "Maps Frozen Ridges Trapping UN Columns",
+          "story_bridge": "Trace the mountain roads around Chosin Reservoir on this reference map to see why stretched UN forces walked straight into Chinese winter encirclement."
         },
         {
           "id": "aqa_conflict_asia_l3_source_c",
@@ -3820,7 +3859,10 @@ export default {
           "image": "/images/aqa_conflict_asia/ki_douglas_macarthur.jpg",
           "src": "/images/aqa_conflict_asia/ki_douglas_macarthur.jpg",
           "image_alt": "Portrait of General Douglas MacArthur in Five-Star Command Uniform (Korea Sector, 1950–1951)",
-          "caption": "Official US portrait celebrating MacArthur’s battlefield image prior to his April 1951 dismissal."
+          "caption": "Official US portrait celebrating MacArthur’s battlefield image prior to his April 1951 dismissal.",
+          "target_stage": 3,
+          "evidential_move": "Displays Five-Star Prestige Driving Escalation Calls",
+          "story_bridge": "Examine this five-star portrait of General MacArthur to appreciate why his enormous public stature complicated President Truman's insistence on limited war."
         },
         {
           "id": "aqa_conflict_asia_l3_source_d",
@@ -3843,7 +3885,10 @@ export default {
           "text": "“Each man carried five days of fried flour and millet in a cloth sock. We lay frozen in white sheets on snowy ridges all day without lighting fires so US planes could not spot us, then attacked with grenades at midnight.”",
           "content": "“Each man carried five days of fried flour and millet in a cloth sock. We lay frozen in white sheets on snowy ridges all day without lighting fires so US planes could not spot us, then attacked with grenades at midnight.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_3_sD.mp3",
-          "studio_voice_label": "Account of a Chinese People’s Vo…"
+          "studio_voice_label": "Account of a Chinese People’s Vo…",
+          "target_stage": 3,
+          "evidential_move": "Explains Light Infantry Defeating Heavy Firepower",
+          "story_bridge": "Read this Chinese scout's Chosin testimony beside MacArthur's portrait to see how stealthy night marches forced Washington to accept limited war near the 38th parallel."
         },
         {
           "id": "aqa_conflict_asia_l3_source_e",
@@ -3866,7 +3911,10 @@ export default {
           "text": "“We do not want to see the conflict in Korea extended. We are trying to prevent a world war—not to start one. I could not let a military commander publicly oppose the policy of his own government.”",
           "content": "“We do not want to see the conflict in Korea extended. We are trying to prevent a world war—not to start one. I could not let a military commander publicly oppose the policy of his own government.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_3_sE.mp3",
-          "studio_voice_label": "President Harry S. Truman’s Radi…"
+          "studio_voice_label": "President Harry S. Truman’s Radi…",
+          "target_stage": 5,
+          "evidential_move": "Asserts Civilian Supremacy to Avert Global War",
+          "story_bridge": "Read Truman's 11 April 1951 radio broadcast to weigh his defence of elected civilian control and nuclear restraint against fierce domestic fury."
         }
       ],
       "vocab": [
@@ -4963,7 +5011,8 @@ export default {
           "image": "/images/aqa_conflict_asia/l04_b3_pyongyang_bombing_damage_1951.jpg",
           "image_alt": "Ruined brick buildings and rubble in Pyongyang following heavy US aerial bombing in 1951.",
           "caption": "Ruined buildings in Pyongyang (1951) after heavy US aerial bombing flattened North Korean towns and factories.",
-          "image_align": "right"
+          "image_align": "right",
+          "pair_bridge": "Panmunjom ceasefire signatures vs flattened Korean cities"
         },
         {
           "id": "aqa_conflict_asia_l4_s2",
@@ -5052,7 +5101,8 @@ export default {
             ],
             "discussion_prompt": "Did the 1953 Armistice represent a victory for containment or a costly stalemate for all sides?",
             "prose_hash": "22520e356b"
-          }
+          },
+          "pair_bridge": "Divided family trauma vs Truman rearmament triumph"
         }
       ],
       "workbook_stages": [
@@ -5229,7 +5279,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l04_banner_panmunjom_armistice_1953.jpg",
           "src": "/images/aqa_conflict_asia/l04_banner_panmunjom_armistice_1953.jpg",
           "image_alt": "Signature Page of the Korean Armistice Agreement (27 July 1953)",
-          "caption": "Official 27 July 1953 Panmunjom truce page printed in English, Korean and Chinese and signed by North Korean, Chinese and UN representatives."
+          "caption": "Official 27 July 1953 Panmunjom truce page printed in English, Korean and Chinese and signed by North Korean, Chinese and UN representatives.",
+          "target_stage": 1,
+          "evidential_move": "Previews Incomplete Truce Freezing Stalemate Lines",
+          "story_bridge": "Examine the 1953 Korean Armistice signature page early to see how two years of stalemate ended in a truce that South Korea still refused to sign."
         },
         {
           "id": "aqa_conflict_asia_l4_source_b",
@@ -5252,7 +5305,10 @@ export default {
           "text": "“I would say that the entire, almost the entire Korean peninsula is just a terrible mess. Everything is destroyed. There is nothing standing worthy of the name… Just before the Chinese came in we were grounded; there were no more targets in Korea.”",
           "content": "“I would say that the entire, almost the entire Korean peninsula is just a terrible mess. Everything is destroyed. There is nothing standing worthy of the name… Just before the Chinese came in we were grounded; there were no more targets in Korea.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_4_sB.mp3",
-          "studio_voice_label": "Statement by US General Emmett O…"
+          "studio_voice_label": "Statement by US General Emmett O…",
+          "target_stage": 1,
+          "evidential_move": "Confirms Total Destruction Without Military Victory",
+          "story_bridge": "Read General O'Donnell's 1951 Senate testimony beside the armistice page to verify why flattening North Korean cities still failed to break tunnel resistance."
         },
         {
           "id": "aqa_conflict_asia_l4_source_c",
@@ -5275,7 +5331,10 @@ export default {
           "text": "“The first task of a new Administration will be to review and re-examine every course of action open to us with one goal in view: to bring the Korean War to an early and honourable end. That job requires a personal trip to Korea. I shall go to Korea.”",
           "content": "“The first task of a new Administration will be to review and re-examine every course of action open to us with one goal in view: to bring the Korean War to an early and honourable end. That job requires a personal trip to Korea. I shall go to Korea.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_4_sC.mp3",
-          "studio_voice_label": "Dwight D. Eisenhower’s Campaign…"
+          "studio_voice_label": "Dwight D. Eisenhower’s Campaign…",
+          "target_stage": 3,
+          "evidential_move": "Signals Electoral Pressure for Korean Peace",
+          "story_bridge": "Read Dwight Eisenhower's October 1952 campaign pledge to see how war-weariness pushed the incoming president toward Korea before Stalin's death unlocked peace."
         },
         {
           "id": "aqa_conflict_asia_l4_source_d",
@@ -5298,7 +5357,10 @@ export default {
           "text": "“Each time Seoul changed hands, we hid behind false walls in terror of both armies’ police. After the 1953 ceasefire silenced the guns, my brother and millions of relatives remained vanished behind barbed wire nobody could cross.”",
           "content": "“Each time Seoul changed hands, we hid behind false walls in terror of both armies’ police. After the 1953 ceasefire silenced the guns, my brother and millions of relatives remained vanished behind barbed wire nobody could cross.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_4_sD.mp3",
-          "studio_voice_label": "Pak Wan-so’s Account of Wartime…"
+          "studio_voice_label": "Pak Wan-so’s Account of Wartime…",
+          "target_stage": 5,
+          "evidential_move": "Measures Permanent Separation Behind DMZ Wire",
+          "story_bridge": "Read Pak Wan-so's wartime account to understand how the ceasefire froze ten million relatives on opposite sides of the Demilitarised Zone."
         },
         {
           "id": "aqa_conflict_asia_l4_source_e",
@@ -5321,7 +5383,10 @@ export default {
           "text": "“We have blocked the Soviet design in Korea, proved the collective strength of the United Nations, and woken the free world to rearm against Communist aggression across Europe and Asia.”",
           "content": "“We have blocked the Soviet design in Korea, proved the collective strength of the United Nations, and woken the free world to rearm against Communist aggression across Europe and Asia.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_4_sE.mp3",
-          "studio_voice_label": "Excerpt from President Truman’s…"
+          "studio_voice_label": "Excerpt from President Truman’s…",
+          "target_stage": 5,
+          "evidential_move": "Evaluates Rearmament Legacy Over Three Years",
+          "story_bridge": "Read President Truman's January 1953 farewell verdict beside Pak Wan-so's loss to weigh claimed containment success against quadrupled US arms budgets and human devastation."
         }
       ],
       "vocab": [
@@ -6471,7 +6536,8 @@ export default {
           "image": "/images/aqa_conflict_asia/l05_b3_diem_honor_guard_1957.jpg",
           "image_alt": "President Dwight D. Eisenhower welcoming South Vietnamese President Ngo Dinh Diem in May 1957.",
           "caption": "President Eisenhower greeting Ngo Dinh Diem in Washington (May 1957), cementing US financial and advisory aid.",
-          "image_align": "right"
+          "image_align": "right",
+          "pair_bridge": "US domino warning vs Geneva election promise"
         },
         {
           "id": "aqa_conflict_asia_l5_s4",
@@ -6712,7 +6778,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l05_s1_ho_chi_minh_dien_bien_phu_1954.jpg",
           "src": "/images/aqa_conflict_asia/l05_s1_ho_chi_minh_dien_bien_phu_1954.jpg",
           "image_alt": "Viet Minh Soldiers Raising Their Flag Over the Captured French Command Bunker at Dien Bien Phu (7 May 1954)",
-          "caption": "Viet Minh troops waving their gold-star red flag atop General de Castries’ battered command bunker."
+          "caption": "Viet Minh troops waving their gold-star red flag atop General de Castries’ battered command bunker.",
+          "target_stage": 1,
+          "evidential_move": "Captures Colonial Defeat at Dien Bien Phu",
+          "story_bridge": "Study Viet Minh fighters raising their flag above Dien Bien Phu on 7 May 1954 to mark the defeat that shattered French colonial rule."
         },
         {
           "id": "aqa_conflict_asia_l5_source_b",
@@ -6739,7 +6808,10 @@ export default {
           "text": "“You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly… Asia, after all, has already lost some 450 million of its peoples to the Communist dictatorship.”",
           "content": "“You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly… Asia, after all, has already lost some 450 million of its peoples to the Communist dictatorship.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_5_sB.mp3",
-          "studio_voice_label": "President Eisenhower Explaining…"
+          "studio_voice_label": "President Eisenhower Explaining…",
+          "target_stage": 3,
+          "evidential_move": "Uses Domino Metaphor to Justify Containment",
+          "story_bridge": "Read President Eisenhower's April 1954 falling-domino warning to see why Washington feared losing Vietnam would topple neighbouring Asian states next."
         },
         {
           "id": "aqa_conflict_asia_l5_source_c",
@@ -6762,7 +6834,10 @@ export default {
           "text": "“The Conference recognizes that the essential purpose of the agreement relating to Viet-Nam is to settle military questions… and that the military demarcation line is provisional and should not in any way be interpreted as constituting a political or territorial boundary… general elections shall be held in July 1956.”",
           "content": "“The Conference recognizes that the essential purpose of the agreement relating to Viet-Nam is to settle military questions… and that the military demarcation line is provisional and should not in any way be interpreted as constituting a political or territorial boundary… general elections shall be held in July 1956.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_5_sC.mp3",
-          "studio_voice_label": "Final Declaration of the Geneva…"
+          "studio_voice_label": "Final Declaration of the Geneva…",
+          "target_stage": 3,
+          "evidential_move": "Proves Cancelled Elections Broke Geneva Terms",
+          "story_bridge": "Examine the July 1954 Geneva Declaration beside Eisenhower's domino fears to verify how Diem and the USA sidestepped promised 1956 reunification votes."
         },
         {
           "id": "aqa_conflict_asia_l5_source_d",
@@ -6785,7 +6860,10 @@ export default {
           "text": "“Diem’s district chiefs marched in with landowners’ deeds, demanding three years of back-rent for rice fields villagers had farmed since the French left. When women petitioned peacefully at the town gate, troops arrested husbands and beat village elders.”",
           "content": "“Diem’s district chiefs marched in with landowners’ deeds, demanding three years of back-rent for rice fields villagers had farmed since the French left. When women petitioned peacefully at the town gate, troops arrested husbands and beat village elders.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_5_sD.mp3",
-          "studio_voice_label": "Memoir of Nguyen Thi Dinh Descri…"
+          "studio_voice_label": "Memoir of Nguyen Thi Dinh Descri…",
+          "target_stage": 4,
+          "evidential_move": "Voices Peasant Anger Over Diem's Rule",
+          "story_bridge": "Read Nguyen Thi Dinh's 1959 memoir to understand how landlord back-rent demands and police beatings turned southern villagers against Diem's regime."
         },
         {
           "id": "aqa_conflict_asia_l5_source_e",
@@ -6807,7 +6885,10 @@ export default {
           "image": "/images/aqa_conflict_asia/atlas/era_2_vietnam_escalation_1954_1968.svg",
           "src": "/images/aqa_conflict_asia/atlas/era_2_vietnam_escalation_1954_1968.svg",
           "image_alt": "Reference Map: Dien Bien Phu, the 17th Parallel & Early Supply Corridors (1954–1960)",
-          "caption": "Map showing Dien Bien Phu, Hanoi, the 17th parallel DMZ, the Ho Chi Minh Trail through Laos and Cambodia, and Saigon."
+          "caption": "Map showing Dien Bien Phu, Hanoi, the 17th parallel DMZ, the Ho Chi Minh Trail through Laos and Cambodia, and Saigon.",
+          "target_stage": 5,
+          "evidential_move": "Maps Cross-Border Supply Trails Feeding Insurgency",
+          "story_bridge": "Inspect this Indochina reference map to trace how mountain corridors through Laos and Cambodia armed the growing southern Vietcong movement from 1959."
         }
       ],
       "vocab": [
@@ -7919,7 +8000,8 @@ export default {
           "image": "/images/aqa_conflict_asia/l06_b2_buddhist_protest_1963.jpg",
           "image_alt": "South Vietnamese troops amidst smoke outside Viet Nam Quoc Tu pagoda during the 1963 Buddhist Crisis.",
           "caption": "Armed troops outside a Saigon pagoda during the 1963 Buddhist Crisis that destroyed Diem’s US support.",
-          "image_align": "left"
+          "image_align": "left",
+          "pair_bridge": "Hue Buddhist protest vs Cable 243 green light"
         },
         {
           "id": "aqa_conflict_asia_l6_s3",
@@ -8218,7 +8300,10 @@ export default {
           "text": "“On the Buddha’s sacred birthday our peaceful flags were torn down while armoured cars fired into chanting crowds outside Hue radio station. How can a government claiming to protect freedom persecute the faith of seven in ten citizens?”",
           "content": "“On the Buddha’s sacred birthday our peaceful flags were torn down while armoured cars fired into chanting crowds outside Hue radio station. How can a government claiming to protect freedom persecute the faith of seven in ten citizens?”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_6_sA.mp3",
-          "studio_voice_label": "Statement From the Buddhist Comm…"
+          "studio_voice_label": "Statement From the Buddhist Comm…",
+          "target_stage": 2,
+          "evidential_move": "Exposes Religious Persecution Under Diem's Government",
+          "story_bridge": "Read the Hue Buddhist Committee's May 1963 protest to challenge claims that South Vietnam protected religious freedom during the Buddhist Crisis."
         },
         {
           "id": "aqa_conflict_asia_l6_source_b",
@@ -8245,7 +8330,10 @@ export default {
           "text": "“The US Government cannot tolerate situation in which power lies in Nhu’s hands. Diem must be given chance remove Nhu… If Diem remains obdurate and refuses, then we must face the possibility that Diem himself cannot be preserved.”",
           "content": "“The US Government cannot tolerate situation in which power lies in Nhu’s hands. Diem must be given chance remove Nhu… If Diem remains obdurate and refuses, then we must face the possibility that Diem himself cannot be preserved.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_6_sB.mp3",
-          "studio_voice_label": "US State Department Telegram No.…"
+          "studio_voice_label": "US State Department Telegram No.…",
+          "target_stage": 2,
+          "evidential_move": "Signals US Backing for Anti-Diem Coup",
+          "story_bridge": "Inspect State Department Telegram 243 beside the Hue protest to pinpoint the August 1963 moment Washington cleared Saigon generals to remove Diem."
         },
         {
           "id": "aqa_conflict_asia_l6_source_c",
@@ -8267,7 +8355,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l06_s2_mcnamara_tonkin_briefing_1964.jpg",
           "src": "/images/aqa_conflict_asia/l06_s2_mcnamara_tonkin_briefing_1964.jpg",
           "image_alt": "Robert McNamara and General Wheeler Briefing on the Gulf of Tonkin (August 1964)",
-          "caption": "Pentagon chief Robert McNamara and General Earle Wheeler seated intently during tense Gulf of Tonkin briefings in August 1964."
+          "caption": "Pentagon chief Robert McNamara and General Earle Wheeler seated intently during tense Gulf of Tonkin briefings in August 1964.",
+          "target_stage": 3,
+          "evidential_move": "Demonstrates Confident White House Tonkin Claims",
+          "story_bridge": "Study Robert McNamara and General Wheeler briefing reporters in August 1964 to weigh confident official claims against secret doubts aboard USS Maddox."
         },
         {
           "id": "aqa_conflict_asia_l6_source_d",
@@ -8294,7 +8385,10 @@ export default {
           "text": "“Resolved by the Senate and House of Representatives… That the Congress approves and supports the determination of the President, as Commander in Chief, to take all necessary measures to repel any armed attack against the forces of the United States and to prevent further aggression.”",
           "content": "“Resolved by the Senate and House of Representatives… That the Congress approves and supports the determination of the President, as Commander in Chief, to take all necessary measures to repel any armed attack against the forces of the United States and to prevent further aggression.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_6_sD.mp3",
-          "studio_voice_label": "The Gulf of Tonkin Resolution —…"
+          "studio_voice_label": "The Gulf of Tonkin Resolution —…",
+          "target_stage": 4,
+          "evidential_move": "Grants Presidential Blank Cheque Without War",
+          "story_bridge": "Read Public Law 88-408 to examine the sweeping wording that enabled President Johnson to escalate fighting without a formal congressional declaration of war."
         },
         {
           "id": "aqa_conflict_asia_l6_source_e",
@@ -8317,7 +8411,10 @@ export default {
           "text": "“We splashed ashore in full combat gear expecting mortar fire on Red Beach, only to find South Vietnamese girls waving and placing flower garlands round our necks. Nobody realised we had just stepped into an endless jungle war.”",
           "content": "“We splashed ashore in full combat gear expecting mortar fire on Red Beach, only to find South Vietnamese girls waving and placing flower garlands round our necks. Nobody realised we had just stepped into an endless jungle war.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_6_sE.mp3",
-          "studio_voice_label": "Diary Entry of a US Marine Landi…"
+          "studio_voice_label": "Diary Entry of a US Marine Landi…",
+          "target_stage": 5,
+          "evidential_move": "Contrasts Red Beach Welcome With Long War",
+          "story_bridge": "Read this US Marine's 8 March 1965 Da Nang diary entry to contrast flower garlands on the beach with the brutal years ahead."
         }
       ],
       "vocab": [
@@ -9433,7 +9530,8 @@ export default {
           "image": "/images/aqa_conflict_asia/l07_b2_ho_chi_minh_trail_bicycles.jpg",
           "image_alt": "North Vietnamese supply teams pushing heavily loaded bicycles along the Ho Chi Minh Trail.",
           "caption": "Transport teams pushing loaded bicycles along the Ho Chi Minh Trail past American bombs.",
-          "image_align": "left"
+          "image_align": "left",
+          "pair_bridge": "Night trail clinic diary vs Vietcong village code"
         },
         {
           "id": "aqa_conflict_asia_l7_s3",
@@ -9500,7 +9598,8 @@ export default {
             "discussion_prompt": "Why did superior American choppers, bombs and chemicals fail to win the war in Vietnam’s villages?",
             "placement": "stage",
             "prose_hash": "11be735c6b"
-          }
+          },
+          "pair_bridge": "Wounded patrol soldier vs Westmoreland attrition boast"
         },
         {
           "id": "aqa_conflict_asia_l7_s4",
@@ -9736,7 +9835,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l07_s1_b52_rolling_thunder.jpg",
           "src": "/images/aqa_conflict_asia/l07_s1_b52_rolling_thunder.jpg",
           "image_alt": "US Air Force B-52 Stratofortress Dropping Bombs During Operation Rolling Thunder",
-          "caption": "A giant eight-engine US B-52 bomber releasing dozens of heavy bombs from high above clouds."
+          "caption": "A giant eight-engine US B-52 bomber releasing dozens of heavy bombs from high above clouds.",
+          "target_stage": 1,
+          "evidential_move": "Contrasts Heavy Bombers Against Guerrilla Evasion",
+          "story_bridge": "Examine this high-altitude B-52 releasing bombs to measure the mismatch between industrial air power and elusive guerrilla fighters on the ground."
         },
         {
           "id": "aqa_conflict_asia_l7_source_b",
@@ -9759,7 +9861,10 @@ export default {
           "text": "“The bombs shake the dirt floor of our clinic every night while we operate without painkillers on eighteen-year-old boys with shattered legs. Yet though helicopters hunt us over every ridge, our villagers still carry rice through darkness so the clinic stays open.”",
           "content": "“The bombs shake the dirt floor of our clinic every night while we operate without painkillers on eighteen-year-old boys with shattered legs. Yet though helicopters hunt us over every ridge, our villagers still carry rice through darkness so the clinic stays open.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_7_sB.mp3",
-          "studio_voice_label": "Diary of Hanoi Surgeon Dr Đặng T…"
+          "studio_voice_label": "Diary of Hanoi Surgeon Dr Đặng T…",
+          "target_stage": 2,
+          "evidential_move": "Reveals Civilian Support Sustaining Trail Clinics",
+          "story_bridge": "Read Dr Đặng Thùy Trâm's 1968 jungle diary to witness how night-time rice deliveries from local villagers kept hidden trail clinics operating under constant raids."
         },
         {
           "id": "aqa_conflict_asia_l7_source_c",
@@ -9782,7 +9887,10 @@ export default {
           "text": "“Remember that peasants are our eyes and shield. Pay fairly for every grain of rice borrowed, treat elders politely, and repair bamboo fences broken during marches. Never fire inside a hamlet unless villagers are safe or victory is certain.”",
           "content": "“Remember that peasants are our eyes and shield. Pay fairly for every grain of rice borrowed, treat elders politely, and repair bamboo fences broken during marches. Never fire inside a hamlet unless villagers are safe or victory is certain.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_7_sC.mp3",
-          "studio_voice_label": "Vietcong Political Cadre Instruc…"
+          "studio_voice_label": "Vietcong Political Cadre Instruc…",
+          "target_stage": 2,
+          "evidential_move": "Enforces Peasant Respect Inside Guerrilla Strategy",
+          "story_bridge": "Read these Vietcong village-conduct rules beside Dr Trâm's clinic diary to see why disciplined peasant respect built the rural loyalty US troops lacked."
         },
         {
           "id": "aqa_conflict_asia_l7_source_d",
@@ -9804,7 +9912,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l07_s4_vietnam_field_medic.jpg",
           "src": "/images/aqa_conflict_asia/l07_s4_vietnam_field_medic.jpg",
           "image_alt": "Field Medical Treatment of a Wounded Soldier in South Vietnam (1966)",
-          "caption": "A US Army medic treating a wounded comrade’s knee in dense grass amid hidden dangers."
+          "caption": "A US Army medic treating a wounded comrade’s knee in dense grass amid hidden dangers.",
+          "target_stage": 3,
+          "evidential_move": "Illustrates Trauma of Patrols and Traps",
+          "story_bridge": "Look closely at medics treating a wounded soldier in 1966 to grasp the relentless toll of hidden mines and ambushes during Search and Destroy sweeps."
         },
         {
           "id": "aqa_conflict_asia_l7_source_e",
@@ -9827,7 +9938,10 @@ export default {
           "text": "“Our Search and Destroy operations and superior firepower are grinding the enemy down faster than Hanoi can replace them. We have reached the point where the end begins to come into view—there is light at the end of the tunnel.”",
           "content": "“Our Search and Destroy operations and superior firepower are grinding the enemy down faster than Hanoi can replace them. We have reached the point where the end begins to come into view—there is light at the end of the tunnel.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_7_sE.mp3",
-          "studio_voice_label": "Assessment by General William We…"
+          "studio_voice_label": "Assessment by General William We…",
+          "target_stage": 3,
+          "evidential_move": "Tests Commander Optimism Against Guerrilla Stamina",
+          "story_bridge": "Read General Westmoreland's late-1967 attrition boast beside the field-medic scene to judge why body-count arithmetic fooled Washington weeks before the Tet Offensive."
         }
       ],
       "vocab": [
@@ -10994,7 +11108,8 @@ export default {
           "image": "/images/aqa_conflict_asia/l08_b4_lbj_withdrawal_1968.jpg",
           "image_alt": "President Lyndon B. Johnson speaking on TV on 31 March 1968 to withdraw from the race.",
           "caption": "President Lyndon B. Johnson on 31 March 1968 announcing partial bombing halts and his decision not to seek re-election.",
-          "image_align": "left"
+          "image_align": "left",
+          "pair_bridge": "Survivor ditch testimony vs Haeberle burning-hut photo"
         },
         {
           "id": "aqa_conflict_asia_l8_s5",
@@ -11039,7 +11154,8 @@ export default {
             ],
             "discussion_prompt": "Why did My Lai shock Americans more deeply than bombing cities from 30,000 feet?",
             "prose_hash": "d789a650a5"
-          }
+          },
+          "pair_bridge": "Hugh Thompson rescue vs Peers Inquiry aerial proof"
         }
       ],
       "workbook_stages": [
@@ -11217,7 +11333,10 @@ export default {
           "text": "“To say that we are close to victory today is to believe, in the face of the evidence, the optimists who have been wrong in the past… It seems now more certain than ever that the bloody experience of Vietnam is to end in a stalemate.”",
           "content": "“To say that we are close to victory today is to believe, in the face of the evidence, the optimists who have been wrong in the past… It seems now more certain than ever that the bloody experience of Vietnam is to end in a stalemate.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_8_sA.mp3",
-          "studio_voice_label": "CBS News Anchor Walter Cronkite’…"
+          "studio_voice_label": "CBS News Anchor Walter Cronkite’…",
+          "target_stage": 3,
+          "evidential_move": "Breaks Domestic Consensus Through Network Broadcast",
+          "story_bridge": "Read CBS anchor Walter Cronkite's 27 February 1968 verdict to understand why declaring Vietnam a stalemate shook President Johnson's hold over Middle America."
         },
         {
           "id": "aqa_conflict_asia_l8_source_b",
@@ -11240,7 +11359,10 @@ export default {
           "text": "“We ran from our cooking fires believing the soldiers had come only to search houses. They drove everyone—grandmothers, mothers and toddlers—into the muddy ditch. When bullets erupted, my mother fell on top of me to shield me, and I lay silent under bodies until dusk.”",
           "content": "“We ran from our cooking fires believing the soldiers had come only to search houses. They drove everyone—grandmothers, mothers and toddlers—into the muddy ditch. When bullets erupted, my mother fell on top of me to shield me, and I lay silent under bodies until dusk.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_8_sB.mp3",
-          "studio_voice_label": "Testimony of Pham Thi Thuan"
+          "studio_voice_label": "Testimony of Pham Thi Thuan",
+          "target_stage": 4,
+          "evidential_move": "Refutes Combat Claims Through Survivor Witness",
+          "story_bridge": "Read Pham Thi Thuan's 1968 testimony to demolish official excuses by proving unarmed mothers and toddlers were herded into ditches at My Lai."
         },
         {
           "id": "aqa_conflict_asia_l8_source_c",
@@ -11262,7 +11384,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l08_s3_my_lai_burning_1968.jpg",
           "src": "/images/aqa_conflict_asia/l08_s3_my_lai_burning_1968.jpg",
           "image_alt": "US Army Combat Photographer Ronald Haeberle’s Picture of Burning Homes at My Lai (16 March 1968)",
-          "caption": "Official US Army black-and-white print showing a US soldier setting fire to a villager’s thatched hut during the 16 March 1968 My Lai sweep."
+          "caption": "Official US Army black-and-white print showing a US soldier setting fire to a villager’s thatched hut during the 16 March 1968 My Lai sweep.",
+          "target_stage": 4,
+          "evidential_move": "Documents Burning Hamlet With Camera Proof",
+          "story_bridge": "Inspect Ronald Haeberle's 16 March 1968 photograph beside Pham Thi Thuan's testimony to verify how burning homes exposed the official cover-up once published."
         },
         {
           "id": "aqa_conflict_asia_l8_source_d",
@@ -11285,7 +11410,10 @@ export default {
           "text": "“When I saw a ditch choked with bleeding children and women and an officer firing at wounded survivors, I set my helicopter right down between my own countrymen and a bunker of civilians. I told my crew chief if any American shot at those villagers while we lifted them out, open fire on them.”",
           "content": "“When I saw a ditch choked with bleeding children and women and an officer firing at wounded survivors, I set my helicopter right down between my own countrymen and a bunker of civilians. I told my crew chief if any American shot at those villagers while we lifted them out, open fire on them.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_8_sD.mp3",
-          "studio_voice_label": "US Helicopter Pilot Warrant Offi…"
+          "studio_voice_label": "US Helicopter Pilot Warrant Offi…",
+          "target_stage": 5,
+          "evidential_move": "Exposes Command Failure Through Helicopter Rescue",
+          "story_bridge": "Read Warrant Officer Hugh Thompson's account to contrast one crew's moral courage in rescuing survivors against officers who buried the massacre."
         },
         {
           "id": "aqa_conflict_asia_l8_source_e",
@@ -11307,7 +11435,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l08_b5_peers_inquiry_my_lai_1970.jpg",
           "src": "/images/aqa_conflict_asia/l08_b5_peers_inquiry_my_lai_1970.jpg",
           "image_alt": "Aerial colour photograph taken from a US Army helicopter looking across green flooded rice paddies toward white smoke rising from burning homes at My Lai with another US Huey helicopter in flight",
-          "caption": "Colour aerial photograph entered in the 1970 Peers Commission Inquiry, viewed from inside a US Army helicopter looking over flooded paddies toward smoke rising from burning My Lai hamlet."
+          "caption": "Colour aerial photograph entered in the 1970 Peers Commission Inquiry, viewed from inside a US Army helicopter looking over flooded paddies toward smoke rising from burning My Lai hamlet.",
+          "target_stage": 5,
+          "evidential_move": "Corroborates Massacre Geography During Official Inquiry",
+          "story_bridge": "Examine this Peers Inquiry aerial photograph beside Thompson's testimony to understand why official cover-up revelations shattered US moral credibility worldwide."
         }
       ],
       "vocab": [
@@ -12400,7 +12531,8 @@ export default {
           "image": "/images/aqa_conflict_asia/l09_b1_nixon_kissinger_strategy.jpg",
           "image_alt": "President Richard Nixon and Henry Kissinger reviewing papers at Camp David.",
           "caption": "President Richard Nixon conferring with adviser Henry Kissinger at Camp David on Vietnam diplomacy.",
-          "image_align": "right"
+          "image_align": "right",
+          "pair_bridge": "Nixon credibility rhetoric vs Beijing summit handshake"
         },
         {
           "id": "aqa_conflict_asia_l9_s2",
@@ -12497,7 +12629,8 @@ export default {
           "image": "/images/aqa_conflict_asia/l09_b4_b52_linebacker_1972.jpg",
           "image_alt": "US Air Force B-52 bombers taking off during Operation Linebacker II in December 1972.",
           "caption": "US Air Force B-52 bombers lifting off for Operation Linebacker II strikes (December 1972).",
-          "image_align": "left"
+          "image_align": "left",
+          "pair_bridge": "Cambodian bombing trauma vs Lam Son 719 retreat"
         },
         {
           "id": "aqa_conflict_asia_l9_s5",
@@ -12738,7 +12871,10 @@ export default {
           "text": "“If, when the chips are down, the world’s most powerful nation acts like a pitiful, helpless giant, the forces of totalitarianism and anarchy will threaten free nations everywhere… We take this action not for the purpose of expanding the war into Cambodia, but for ending the war in Vietnam.”",
           "content": "“If, when the chips are down, the world’s most powerful nation acts like a pitiful, helpless giant, the forces of totalitarianism and anarchy will threaten free nations everywhere… We take this action not for the purpose of expanding the war into Cambodia, but for ending the war in Vietnam.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_9_sA.mp3",
-          "studio_voice_label": "President Nixon’s Speech Announc…"
+          "studio_voice_label": "President Nixon’s Speech Announc…",
+          "target_stage": 1,
+          "evidential_move": "Defends Credibility Behind Peace With Honour",
+          "story_bridge": "Read Nixon's warning against acting like a helpless giant to grasp why preserving US prestige shaped both his gradual drawdown and wider strikes."
         },
         {
           "id": "aqa_conflict_asia_l9_source_b",
@@ -12760,7 +12896,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l09_s2_nixon_beijing_1972.jpg",
           "src": "/images/aqa_conflict_asia/l09_s2_nixon_beijing_1972.jpg",
           "image_alt": "President Nixon Shaking Hands With Chairman Mao Zedong in Beijing (February 1972)",
-          "caption": "White House photo showing President Richard Nixon shaking hands warmly with Chinese Chairman Mao Zedong in Beijing (February 1972)."
+          "caption": "White House photo showing President Richard Nixon shaking hands warmly with Chinese Chairman Mao Zedong in Beijing (February 1972).",
+          "target_stage": 1,
+          "evidential_move": "Leverages China Rivalry to Pressure Hanoi",
+          "story_bridge": "Study Nixon shaking hands with Mao Zedong in 1972 beside his credibility speech to see how superpower summitry underpinned Peace with Honour."
         },
         {
           "id": "aqa_conflict_asia_l9_source_c",
@@ -12783,7 +12922,10 @@ export default {
           "text": "“We never saw an American soldier in our rice village, only tiny silver dots so high in the sky we heard nothing until the earth erupted and blew cattle and grandparents into craters. Soon black-clad Khmer Rouge recruits walked into terrified villages promising revenge.”",
           "content": "“We never saw an American soldier in our rice village, only tiny silver dots so high in the sky we heard nothing until the earth erupted and blew cattle and grandparents into craters. Soon black-clad Khmer Rouge recruits walked into terrified villages promising revenge.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_9_sC.mp3",
-          "studio_voice_label": "Recollection of Cambodian Villag…"
+          "studio_voice_label": "Recollection of Cambodian Villag…",
+          "target_stage": 4,
+          "evidential_move": "Reveals Bombing Driving Peasants to Extremists",
+          "story_bridge": "Read Cambodian villager Sophal Leng's memory to see how American B-52 craters devastated neutral villages and pushed survivors toward the Khmer Rouge."
         },
         {
           "id": "aqa_conflict_asia_l9_source_d",
@@ -12806,7 +12948,10 @@ export default {
           "text": "“Without US ground troops beside us, North Vietnamese tanks and anti-aircraft guns cut our supply road quickly. Television crews filmed frightened ARVN soldiers clinging to US helicopter skids to escape Laos—proving our army was not yet ready to stand alone.”",
           "content": "“Without US ground troops beside us, North Vietnamese tanks and anti-aircraft guns cut our supply road quickly. Television crews filmed frightened ARVN soldiers clinging to US helicopter skids to escape Laos—proving our army was not yet ready to stand alone.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_9_sD.mp3",
-          "studio_voice_label": "South Vietnamese Officer’s Refle…"
+          "studio_voice_label": "South Vietnamese Officer’s Refle…",
+          "target_stage": 4,
+          "evidential_move": "Exposes Vietnamisation Collapse Inside Laos Raid",
+          "story_bridge": "Read this ARVN officer's 1971 Laos reflection alongside Cambodia's devastation to prove South Vietnamese units still faltered without American infantry."
         },
         {
           "id": "aqa_conflict_asia_l9_source_e",
@@ -12828,7 +12973,10 @@ export default {
           "image": "/images/aqa_conflict_asia/atlas/era_3_indochina_endgame_1969_1975.svg",
           "src": "/images/aqa_conflict_asia/atlas/era_3_indochina_endgame_1969_1975.svg",
           "image_alt": "Reference Map: Cambodia, Laos, Linebacker II & the Endgame in Indochina (1969–1975)",
-          "caption": "Map showing 1969–1970 Cambodia zones, 1971 Laos incursions along the Trail, 1972 Linebacker II raids, and 1975 collapse."
+          "caption": "Map showing 1969–1970 Cambodia zones, 1971 Laos incursions along the Trail, 1972 Linebacker II raids, and 1975 collapse.",
+          "target_stage": 5,
+          "evidential_move": "Maps Regional Escalation Before Paris Settlement",
+          "story_bridge": "Trace the Cambodian, Laotian, and Linebacker II targets on this endgame map to connect Nixon's 1972 bombing blitz directly to renewed Paris talks."
         }
       ],
       "vocab": [
@@ -13959,7 +14107,8 @@ export default {
           "text": "<p>Angered by Nixon’s April 1970 Cambodia raid, student strikes closed four hundred colleges across the USA. After protesters torched the training hut at Ohio’s <strong>Kent State University</strong>, the state governor deployed armed <strong>National Guard</strong> troops.</p><p>During tense noon protests on <strong>4 May 1970</strong>, Guardsmen turned and fired sixty-seven rifle rounds in thirteen seconds. The Kent State University <strong>shootings</strong> killed four unarmed students and wounded nine, shocking the entire country.</p>",
           "content": "<p>Angered by Nixon’s April 1970 Cambodia raid, student strikes closed four hundred colleges across the USA. After protesters torched the training hut at Ohio’s <strong>Kent State University</strong>, the state governor deployed armed <strong>National Guard</strong> troops.</p><p>During tense noon protests on <strong>4 May 1970</strong>, Guardsmen turned and fired sixty-seven rifle rounds in thirteen seconds. The Kent State University <strong>shootings</strong> killed four unarmed students and wounded nine, shocking the entire country.</p>",
           "level_4": "On 4 May 1970 the Kent State University shootings by National Guardsmen killed four unarmed students.",
-          "prose_hash": "264e8a8f40"
+          "prose_hash": "264e8a8f40",
+          "pair_bridge": "Hard-Hat worker rally vs May 4 student poster"
         },
         {
           "id": "aqa_conflict_asia_l10_s4",
@@ -14048,7 +14197,8 @@ export default {
             "outcome": "Divided US politics forced steady troop drawdown while barring a total walkout until 1973.",
             "discussion_prompt": "Why could anti-war protesters lose the 1972 election yet still help win the battle to end US fighting?",
             "prose_hash": "465a4e936e"
-          }
+          },
+          "pair_bridge": "Kent State inquiry map vs Silent Majority telegrams"
         }
       ],
       "workbook_stages": [
@@ -14225,7 +14375,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l10_s1_draft_lottery_1969.jpg",
           "src": "/images/aqa_conflict_asia/l10_s1_draft_lottery_1969.jpg",
           "image_alt": "Selective Service Drawing Birth-Date Capsules in the First Vietnam Draft Lottery (1 December 1969)",
-          "caption": "Drawing blue birth-date capsules out of a glass bowl on live TV to set army call-up order."
+          "caption": "Drawing blue birth-date capsules out of a glass bowl on live TV to set army call-up order.",
+          "target_stage": 2,
+          "evidential_move": "Reforms Call-Up Amid Class Anger",
+          "story_bridge": "Inspect this December 1969 televised draft lottery to see how Washington tried to answer fierce protests over college exemptions and racial casualty gaps."
         },
         {
           "id": "aqa_conflict_asia_l10_source_b",
@@ -14247,7 +14400,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l10_s2_nixon_hardhat_1970.jpg",
           "src": "/images/aqa_conflict_asia/l10_s2_nixon_hardhat_1970.jpg",
           "image_alt": "President Richard Nixon standing outdoors beside naval and security aides reaching up to shake hands with a hard-hat worker leaning down from shipyard scaffolding in San Diego on 4 January 1972",
-          "caption": "Hard-hat shipyard workers leaning from scaffolding to shake hands warmly with President Richard Nixon at National Steel and Shipbuilding in San Diego, 4 January 1972 (NARA NAID 194751)."
+          "caption": "Hard-hat shipyard workers leaning from scaffolding to shake hands warmly with President Richard Nixon at National Steel and Shipbuilding in San Diego, 4 January 1972 (NARA NAID 194751).",
+          "target_stage": 3,
+          "evidential_move": "Shows Blue-Collar Backlash Against Campus Strikes",
+          "story_bridge": "Look closely at shipyard Hard-Hat workers greeting Nixon to understand why militant student strikes alienated many working-class voters after May 1970."
         },
         {
           "id": "aqa_conflict_asia_l10_source_c",
@@ -14269,7 +14425,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l10_s3_may4_student_strike_poster_1970.jpg",
           "src": "/images/aqa_conflict_asia/l10_s3_may4_student_strike_poster_1970.jpg",
           "image_alt": "National Student Strike Poster Calling for Action on 4 May After Kent State (May 1970)",
-          "caption": "Hand-lettered poster showing raised fists beneath the slogan: “Dare to Struggle, Dare to Win! Strike May 4th.”"
+          "caption": "Hand-lettered poster showing raised fists beneath the slogan: “Dare to Struggle, Dare to Win! Strike May 4th.”",
+          "target_stage": 3,
+          "evidential_move": "Mobilises Nationwide Campus Strike After Shootings",
+          "story_bridge": "Examine this May 1970 student strike poster beside the Hard-Hat rally to measure how the Kent State shootings both galvanised campuses and polarised America."
         },
         {
           "id": "aqa_conflict_asia_l10_source_d",
@@ -14291,7 +14450,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l10_b4_kent_state_scranton_map_1970.jpg",
           "src": "/images/aqa_conflict_asia/l10_b4_kent_state_scranton_map_1970.jpg",
           "image_alt": "Scranton Commission Official Investigation Map of the Kent State Shootings (September 1970)",
-          "caption": "Crime-scene diagram mapping Ohio National Guard movements, bullet strikes, and where four students died."
+          "caption": "Crime-scene diagram mapping Ohio National Guard movements, bullet strikes, and where four students died.",
+          "target_stage": 5,
+          "evidential_move": "Charts Official Inquiry Into Divided Blame",
+          "story_bridge": "Study the Scranton Commission's Kent State map alongside public opinion polls showing most voters blamed students rather than Guardsmen."
         },
         {
           "id": "aqa_conflict_asia_l10_source_e",
@@ -14313,7 +14475,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l10_s4_nixon_silent_majority_1969.jpg",
           "src": "/images/aqa_conflict_asia/l10_s4_nixon_silent_majority_1969.jpg",
           "image_alt": "President Nixon Seated Behind Stacks of “Silent Majority” Telegrams (4 November 1969)",
-          "caption": "Richard Nixon smiling behind high stacks of letters cheering his 3 November 1969 Silent Majority speech."
+          "caption": "Richard Nixon smiling behind high stacks of letters cheering his 3 November 1969 Silent Majority speech.",
+          "target_stage": 5,
+          "evidential_move": "Stages Silent Majority Support for Nixon",
+          "story_bridge": "Inspect Nixon behind staged telegram stacks in November 1969 beside the Kent State inquiry to see how he mobilised conservative voters against anti-war crowds."
         }
       ],
       "vocab": [
@@ -15664,7 +15829,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l11_s1_paris_peace_accords_signing_1973.jpg",
           "src": "/images/aqa_conflict_asia/l11_s1_paris_peace_accords_signing_1973.jpg",
           "image_alt": "Signing of the Paris Peace Accords Ending Direct US Involvement (27 January 1973)",
-          "caption": "US Secretary of State William Rogers signing the Paris Peace Accords on 27 January 1973."
+          "caption": "US Secretary of State William Rogers signing the Paris Peace Accords on 27 January 1973.",
+          "target_stage": 1,
+          "evidential_move": "Documents Fragile Ceasefire Ending US Combat",
+          "story_bridge": "Inspect the formal Paris signing on 27 January 1973 to identify the diplomatic compromises that ended direct American fighting while leaving northern armies inside the South."
         },
         {
           "id": "aqa_conflict_asia_l11_source_b",
@@ -15686,7 +15854,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l11_s2_operation_homecoming_1973.jpg",
           "src": "/images/aqa_conflict_asia/l11_s2_operation_homecoming_1973.jpg",
           "image_alt": "Freed US Prisoners of War Cheering Aboard an Operation Homecoming Plane (February 1973)",
-          "caption": "Cheering American POWs throwing arms aloft aboard a transport jet leaving Hanoi during Operation Homecoming."
+          "caption": "Cheering American POWs throwing arms aloft aboard a transport jet leaving Hanoi during Operation Homecoming.",
+          "target_stage": 2,
+          "evidential_move": "Celebrates Returning POWs Masking Saigon Risk",
+          "story_bridge": "Look at freed American prisoners cheering in February 1973 to understand why Operation Homecoming convinced voters the Vietnam ordeal had closed cleanly."
         },
         {
           "id": "aqa_conflict_asia_l11_source_c",
@@ -15713,7 +15884,10 @@ export default {
           "text": "“It is the purpose of this joint resolution to fulfill the intent of the framers of the Constitution… and insure that the collective judgment of both the Congress and the President will apply to the introduction of United States Armed Forces into hostilities…”",
           "content": "“It is the purpose of this joint resolution to fulfill the intent of the framers of the Constitution… and insure that the collective judgment of both the Congress and the President will apply to the introduction of United States Armed Forces into hostilities…”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_11_sC.mp3",
-          "studio_voice_label": "The War Powers Resolution"
+          "studio_voice_label": "The War Powers Resolution",
+          "target_stage": 3,
+          "evidential_move": "Restricts Presidential War Powers After Watergate",
+          "story_bridge": "Read the November 1973 War Powers Resolution to trace how Congress barred presidents from honouring Nixon's secret promise to rescue Saigon."
         },
         {
           "id": "aqa_conflict_asia_l11_source_d",
@@ -15735,7 +15909,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l11_s4_nguyen_thi_binh_signature_1973.jpg",
           "src": "/images/aqa_conflict_asia/l11_s4_nguyen_thi_binh_signature_1973.jpg",
           "image_alt": "Statement and Paris Signature of Foreign Minister Nguyễn Thị Bình (27 January 1973)",
-          "caption": "Official signature of Nguyễn Thị Bình on the 1973 Paris Accords alongside her statement: “We have fought for decades only for basic independence, sovereignty and peace so foreign armies leave our soil.”"
+          "caption": "Official signature of Nguyễn Thị Bình on the 1973 Paris Accords alongside her statement: “We have fought for decades only for basic independence, sovereignty and peace so foreign armies leave our soil.”",
+          "target_stage": 4,
+          "evidential_move": "Signals Revolutionary Resolve Outlasting US Withdrawal",
+          "story_bridge": "Recall PRG Foreign Minister Nguyễn Thị Bình's Paris signature to understand why northern and southern revolutionaries pressed their 1975 offensive once US bombers stayed grounded."
         },
         {
           "id": "aqa_conflict_asia_l11_source_e",
@@ -15758,7 +15935,10 @@ export default {
           "text": "“We heard Bing Crosby’s ‘White Christmas’ over US Armed Forces Radio—the secret signal to hurry towards roof pickup points. Waiting amid tear gas and panicked crowds outside the embassy wall, we clutched single bags as helicopters lifted us out to sea forever.”",
           "content": "“We heard Bing Crosby’s ‘White Christmas’ over US Armed Forces Radio—the secret signal to hurry towards roof pickup points. Waiting amid tear gas and panicked crowds outside the embassy wall, we clutched single bags as helicopters lifted us out to sea forever.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_11_sE.mp3",
-          "studio_voice_label": "Account of a South Vietnamese Te…"
+          "studio_voice_label": "Account of a South Vietnamese Te…",
+          "target_stage": 5,
+          "evidential_move": "Captures Embassy Rooftop Panic During Evacuation",
+          "story_bridge": "Read this South Vietnamese teacher's 29 April 1975 evacuation account to experience the frantic collapse of Saigon during Operation Frequent Wind."
         }
       ],
       "vocab": [
@@ -16851,7 +17031,8 @@ export default {
           "text": "<p>For Washington, Vietnam was a limited Cold War test; for Ho Chi Minh, Giap and Trail crews, it was a thirty-year fight for unity powered by deep <strong>nationalist commitment</strong>. Whereas US troops went home after 12-month tours, Vietnamese fighters stayed for decades.</p><p>North Vietnam never fought alone. Both the Soviet Union and <strong>Chinese supplies</strong> sent missiles, radar, artillery, rifles and rice, letting <strong>Vietcong guerrilla tactics</strong> recover from bombing until US forces left.</p>",
           "content": "<p>For Washington, Vietnam was a limited Cold War test; for Ho Chi Minh, Giap and Trail crews, it was a thirty-year fight for unity powered by deep <strong>nationalist commitment</strong>. Whereas US troops went home after 12-month tours, Vietnamese fighters stayed for decades.</p><p>North Vietnam never fought alone. Both the Soviet Union and <strong>Chinese supplies</strong> sent missiles, radar, artillery, rifles and rice, letting <strong>Vietcong guerrilla tactics</strong> recover from bombing until US forces left.</p>",
           "level_4": "Nationalist commitment, 30-year Vietcong guerrilla tactics and Chinese supplies fought against 12-month US tours.",
-          "prose_hash": "09079caa64"
+          "prose_hash": "09079caa64",
+          "pair_bridge": "Rolling Thunder air power vs McNamara nationalism admission"
         },
         {
           "id": "aqa_conflict_asia_l12_s2",
@@ -17189,7 +17370,10 @@ export default {
           "image": "/images/aqa_conflict_asia/l06_b3_f105_rolling_thunder_1965.jpg",
           "src": "/images/aqa_conflict_asia/l06_b3_f105_rolling_thunder_1965.jpg",
           "image_alt": "US Air Force F-105 Thunderchief Bombers Dropping Heavy Bombs Over North Vietnam",
-          "caption": "Four supersonic US F-105 Thunderchief jets dropping strings of heavy bombs across hazy hills."
+          "caption": "Four supersonic US F-105 Thunderchief jets dropping strings of heavy bombs across hazy hills.",
+          "target_stage": 1,
+          "evidential_move": "Highlights Limits of Industrial Air Power",
+          "story_bridge": "Look at F-105 bombers unloading over North Vietnam to see why Soviet radar, missiles, and Vietnamese resilience kept supply trails open."
         },
         {
           "id": "aqa_conflict_asia_l12_source_b",
@@ -17212,7 +17396,10 @@ export default {
           "text": "“We of the Kennedy and Johnson administrations acted according to what we thought were the principles of the Cold War… Yet we underestimated the power of nationalism to motivate a people to fight and die for their beliefs and values.”",
           "content": "“We of the Kennedy and Johnson administrations acted according to what we thought were the principles of the Cold War… Yet we underestimated the power of nationalism to motivate a people to fight and die for their beliefs and values.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_12_sB.mp3",
-          "studio_voice_label": "Former Defense Secretary Robert…"
+          "studio_voice_label": "Former Defense Secretary Robert…",
+          "target_stage": 1,
+          "evidential_move": "Confesses US Blindness to Vietnamese Nationalism",
+          "story_bridge": "Read Robert McNamara's 1995 admission beside the Rolling Thunder bombers to understand why Washington underestimated a thirty-year independence struggle."
         },
         {
           "id": "aqa_conflict_asia_l12_source_c",
@@ -17235,7 +17422,10 @@ export default {
           "text": "“American helicopters bombed us by day to destroy the Vietcong; Vietcong cadres taxed us by night to fight the Americans. In the middle stood the farmers whose ancestral rice paddies were poisoned, until surviving families fled across cities and oceans to survive.”",
           "content": "“American helicopters bombed us by day to destroy the Vietcong; Vietcong cadres taxed us by night to fight the Americans. In the middle stood the farmers whose ancestral rice paddies were poisoned, until surviving families fled across cities and oceans to survive.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_12_sC.mp3",
-          "studio_voice_label": "Testimony of Vietnamese Writer L…"
+          "studio_voice_label": "Testimony of Vietnamese Writer L…",
+          "target_stage": 2,
+          "evidential_move": "Proves Rural Alienation Between Two Armies",
+          "story_bridge": "Read Le Ly Hayslip's account of bombed rice paddies to trace how US firepower and fragile Saigon rule alienated ordinary villagers."
         },
         {
           "id": "aqa_conflict_asia_l12_source_d",
@@ -17257,7 +17447,10 @@ export default {
           "image": "/images/aqa_conflict_asia/ki_le_duc_tho.jpg",
           "src": "/images/aqa_conflict_asia/ki_le_duc_tho.jpg",
           "image_alt": "North Vietnamese Diplomat Le Duc Tho and US Negotiators Conferring in Paris (1973)",
-          "caption": "US and North Vietnamese diplomats facing one another across a green conference table during 1973 Paris talks."
+          "caption": "US and North Vietnamese diplomats facing one another across a green conference table during 1973 Paris talks.",
+          "target_stage": 4,
+          "evidential_move": "Illustrates Diplomatic Patience Outlasting US Politics",
+          "story_bridge": "Study Le Duc Tho conferring in Paris in 1973 to weigh how Hanoi's multi-year persistence exploited shifting American home-front and military weaknesses."
         },
         {
           "id": "aqa_conflict_asia_l12_source_e",
@@ -17280,7 +17473,10 @@ export default {
           "text": "“Today, America can regain the sense of pride that existed before Vietnam. But it cannot be achieved by re-fighting a war that is finished as far as America is concerned.”",
           "content": "“Today, America can regain the sense of pride that existed before Vietnam. But it cannot be achieved by re-fighting a war that is finished as far as America is concerned.”",
           "studio_audio": "/audio/sources/aqa_conflict_asia/lesson_12_sE.mp3",
-          "studio_voice_label": "President Gerald Ford’s Remarks…"
+          "studio_voice_label": "President Gerald Ford’s Remarks…",
+          "target_stage": 5,
+          "evidential_move": "Marks Post-War Retreat Into Vietnam Syndrome",
+          "story_bridge": "Read President Ford's April 1975 Tulane speech to sense America's relief at closing Vietnam and the lasting caution dubbed the Vietnam Syndrome."
         }
       ],
       "vocab": [

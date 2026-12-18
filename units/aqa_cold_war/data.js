@@ -464,7 +464,8 @@ export default {
           "image": "/images/aqa_cold_war/l01_b2_yalta_big_three_1945.jpg",
           "image_alt": "Winston Churchill, Franklin D. Roosevelt, and Joseph Stalin seated outdoors at Yalta in February 1945",
           "caption": "Churchill, a visibly frail Roosevelt, and Stalin in the courtyard of Livadia Palace during the February 1945 Yalta Conference (Crown Copyright Expired / Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "pair_bridge": "Divided Berlin reality vs secret Yalta treaty"
         },
         {
           "id": "aqa_cold_war_l1_s3",
@@ -720,7 +721,10 @@ export default {
           "image": "/images/aqa_cold_war/l01_s4_berlin_ruins_1945.jpg",
           "src": "/images/aqa_cold_war/l01_s4_berlin_ruins_1945.jpg",
           "image_alt": "Bombed-out Brandenburg Gate and shattered buildings in central Berlin, July 1945",
-          "caption": "Shattered central Berlin in July 1945, shortly before Allied troops partitioned the ruined capital into four occupation zones (Public Domain)."
+          "caption": "Shattered central Berlin in July 1945, shortly before Allied troops partitioned the ruined capital into four occupation zones (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Exposes Four-Zone Strains Across Berlin",
+          "story_bridge": "Look closely at Berlin's shattered Reichstag in July 1945 alongside Yalta's four-zone plan to grasp why dividing Germany created instant supply friction."
         },
         {
           "id": "aqa_cold_war_l1_source_b",
@@ -742,7 +746,10 @@ export default {
           "image": "/images/aqa_cold_war/l01_s1_yalta_document_1945.jpg",
           "src": "/images/aqa_cold_war/l01_s1_yalta_document_1945.jpg",
           "image_alt": "Photographic scan of the typed Top Secret Yalta Far East Agreement signed by Stalin, Roosevelt, and Churchill",
-          "caption": "Top Secret Yalta agreement signed by Stalin, Roosevelt, and Churchill on 11 February 1945 (NARA / Public Domain)."
+          "caption": "Top Secret Yalta agreement signed by Stalin, Roosevelt, and Churchill on 11 February 1945 (NARA / Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Records Secret Wartime Bargaining at Yalta",
+          "story_bridge": "Inspect this classified February 1945 Yalta agreement beside divided Berlin to trace the fragile wartime bargains over Japan and Eastern Europe."
         },
         {
           "id": "aqa_cold_war_l1_source_c",
@@ -765,7 +772,10 @@ export default {
           "text": "An iron curtain is drawn down upon their front. We do not know what is going on behind. There seems little doubt that the whole of the regions east of the line Lübeck–Trieste will soon be completely in their hands.",
           "content": "An iron curtain is drawn down upon their front. We do not know what is going on behind. There seems little doubt that the whole of the regions east of the line Lübeck–Trieste will soon be completely in their hands.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_1_sC.mp3",
-          "studio_voice_label": "Winston Churchill’s Private Warn…"
+          "studio_voice_label": "Winston Churchill’s Private Warn…",
+          "target_stage": 3,
+          "evidential_move": "Reveals Private Western Alarm Over Poland",
+          "story_bridge": "Read Winston Churchill's private May 1945 cable to new President Truman to measure how rapidly suspicion replaced Roosevelt's Yalta optimism."
         },
         {
           "id": "aqa_cold_war_l1_source_d",
@@ -787,7 +797,10 @@ export default {
           "image": "/images/aqa_cold_war/l01_s2_potsdam_truman_stalin_1945.jpg",
           "src": "/images/aqa_cold_war/l01_s2_potsdam_truman_stalin_1945.jpg",
           "image_alt": "Harry Truman, James Byrnes, Joseph Stalin, and Vyacheslav Molotov standing behind a white wrought-iron balcony railing during the Potsdam Conference in July 1945",
-          "caption": "James Byrnes, Harry Truman, Joseph Stalin, and Vyacheslav Molotov standing together on a balcony during the Potsdam Conference, July 1945 (NARA / Public Domain)."
+          "caption": "James Byrnes, Harry Truman, Joseph Stalin, and Vyacheslav Molotov standing together on a balcony during the Potsdam Conference, July 1945 (NARA / Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Tests Staged Potsdam Harmony Against Reality",
+          "story_bridge": "Examine this formal July 1945 Potsdam portrait to see what smiling diplomacy concealed about fierce deadlocks over German reparations and Polish borders."
         },
         {
           "id": "aqa_cold_war_l1_source_e",
@@ -809,7 +822,10 @@ export default {
           "image": "/images/aqa_cold_war/l01_s5_nagasaki_cloud_1945.jpg",
           "src": "/images/aqa_cold_war/l01_s5_nagasaki_cloud_1945.jpg",
           "image_alt": "Enormous atomic mushroom cloud rising above Nagasaki, Japan on 9 August 1945",
-          "caption": "The atomic cloud rising above Nagasaki on 9 August 1945, three days after Hiroshima (USAAF / Public Domain)."
+          "caption": "The atomic cloud rising above Nagasaki on 9 August 1945, three days after Hiroshima (USAAF / Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Captures Nuclear Shock Ending Grand Alliance",
+          "story_bridge": "Study the August 1945 atomic mushroom cloud over Nagasaki to understand why Truman's nuclear secret accelerated Stalin's own weapons race."
         }
       ],
       "vocab": [
@@ -2178,7 +2194,10 @@ export default {
           "text": "Mr Churchill now stands as a firebrand of war. The Soviet Union’s loss of life was several times greater than that of Britain and the United States put together. Can anyone wonder that the Soviet Union, anxious for its future safety, seeks governments in neighbouring countries loyal to the Soviet Union?",
           "content": "Mr Churchill now stands as a firebrand of war. The Soviet Union’s loss of life was several times greater than that of Britain and the United States put together. Can anyone wonder that the Soviet Union, anxious for its future safety, seeks governments in neighbouring countries loyal to the Soviet Union?",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_2_sA.mp3",
-          "studio_voice_label": "Joseph Stalin’s Interview in Pra…"
+          "studio_voice_label": "Joseph Stalin’s Interview in Pra…",
+          "target_stage": 1,
+          "evidential_move": "Frames Soviet Buffer Zones as Defence",
+          "story_bridge": "Read Joseph Stalin's fierce March 1946 Pravda reply right after Churchill's Fulton speech to test Moscow's defensive claims against its Red Army presence."
         },
         {
           "id": "aqa_cold_war_l2_source_b",
@@ -2200,7 +2219,10 @@ export default {
           "image": "/images/aqa_cold_war/l02_s2_soviet_election_poster_1946.jpg",
           "src": "/images/aqa_cold_war/l02_s2_soviet_election_poster_1946.jpg",
           "image_alt": "1946 Soviet propaganda poster showing a solo portrait of Joseph Stalin in Marshal’s uniform with a Gold Star medal above a red banner praising him as teacher, father, and leader",
-          "caption": "1946 Soviet state propaganda poster hailing Stalin as \"our teacher, our father, our leader\" — part of the ideological cult that underpinned one-party rule across the Eastern Bloc (Public Domain)."
+          "caption": "1946 Soviet state propaganda poster hailing Stalin as \"our teacher, our father, our leader\" — part of the ideological cult that underpinned one-party rule across the Eastern Bloc (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Projects Paternal Control During Eastern Takeover",
+          "story_bridge": "Examine this 1946 Soviet state poster to contrast Stalin's calm fatherly propaganda with the ruthless salami tactics removing rival parties across Eastern Europe."
         },
         {
           "id": "aqa_cold_war_l2_source_c",
@@ -2223,7 +2245,10 @@ export default {
           "text": "Communist action committees and armed workers’ militia now control every ministry, radio station, and newspaper in Prague. Democratic resistance has been paralysed without a single Soviet tank crossing the frontier, though the Red Army shadow hangs over every cabinet meeting.",
           "content": "Communist action committees and armed workers’ militia now control every ministry, radio station, and newspaper in Prague. Democratic resistance has been paralysed without a single Soviet tank crossing the frontier, though the Red Army shadow hangs over every cabinet meeting.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_2_sC.mp3",
-          "studio_voice_label": "US Embassy Telegram Reporting th…"
+          "studio_voice_label": "US Embassy Telegram Reporting th…",
+          "target_stage": 3,
+          "evidential_move": "Documents Armed Communist Seizure of Prague",
+          "story_bridge": "Read this US Embassy telegram from February 1948 to trace how armed workers' militias and Red Army intimidation toppled Czechoslovakia's last democracy."
         },
         {
           "id": "aqa_cold_war_l2_source_d",
@@ -2245,7 +2270,10 @@ export default {
           "image": "/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg",
           "src": "/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg",
           "image_alt": "July 1949 photograph of Mödlareuth showing a wooden sign reading BORDER US ZONE beside a small stream separating barefoot children and a border guard from a neighbour on the opposite bank",
-          "caption": "The divided village of Mödlareuth (“Little Berlin”) on the Soviet–US zonal boundary, July 1949 (Photo: Otto Donath, Bundesarchiv Bild 183-N0415-363, CC BY-SA 3.0 DE)."
+          "caption": "The divided village of Mödlareuth (“Little Berlin”) on the Soviet–US zonal boundary, July 1949 (Photo: Otto Donath, Bundesarchiv Bild 183-N0415-363, CC BY-SA 3.0 DE).",
+          "target_stage": 4,
+          "evidential_move": "Shows Border Division Inside Daily Life",
+          "story_bridge": "Look closely at villagers separated across this Mödlareuth stream in 1949 to picture how Europe's divided spheres cut straight through ordinary towns."
         },
         {
           "id": "aqa_cold_war_l2_source_e",
@@ -2268,7 +2296,10 @@ export default {
           "text": "No matter how much each of us loves the land of socialism, the USSR, he can in no case love his own country less. We study and take as an example the Soviet system, but we are developing socialism in our country in somewhat different forms.",
           "content": "No matter how much each of us loves the land of socialism, the USSR, he can in no case love his own country less. We study and take as an example the Soviet system, but we are developing socialism in our country in somewhat different forms.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_2_sE.mp3",
-          "studio_voice_label": "Marshal Tito Rejects Soviet Dema…"
+          "studio_voice_label": "Marshal Tito Rejects Soviet Dema…",
+          "target_stage": 5,
+          "evidential_move": "Asserts Independent Yugoslav Path Against Moscow",
+          "story_bridge": "Read Marshal Tito's May 1948 defiance to see why self-liberated Yugoslavia refused Kremlin orders and fractured Stalin's Eastern bloc."
         }
       ],
       "vocab": [
@@ -3388,7 +3419,8 @@ export default {
           "image": "/images/aqa_cold_war/l03_s2_truman_doctrine_doc_1947.jpg",
           "image_alt": "First printed page of House Document No. 171 recording President Truman’s 12 March 1947 Truman Doctrine address to Congress",
           "caption": "Printed record of President Truman’s 12 March 1947 address to Congress launching the Truman Doctrine of global containment (NARA / Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "pair_bridge": "Press cartoon satire vs Truman Congress speech"
         },
         {
           "id": "aqa_cold_war_l3_s3",
@@ -3452,7 +3484,8 @@ export default {
             "title": "US Containment vs Soviet Retaliation",
             "placement": "stage",
             "prose_hash": "4c87b9c87da0"
-          }
+          },
+          "pair_bridge": "Soviet trade bloc vs Cominform two-camps doctrine"
         },
         {
           "id": "aqa_cold_war_l3_s5",
@@ -3648,7 +3681,10 @@ export default {
           "image": "/images/aqa_cold_war/l03_s1_berryman_greek_aid_cartoon_1947.jpg",
           "src": "/images/aqa_cold_war/l03_s1_berryman_greek_aid_cartoon_1947.jpg",
           "image_alt": "1947 cartoon showing Senator Vandenberg and President Truman holding a bag marked $400 Million for Greece and Turkey O.K. U.S. Senate while Henry Wallace begs for money for Russia",
-          "caption": "Clifford Berryman political cartoon celebrating Senate approval of $400 million Truman Doctrine aid (NARA / Public Domain)."
+          "caption": "Clifford Berryman political cartoon celebrating Senate approval of $400 million Truman Doctrine aid (NARA / Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Satirises Critics of Mediterranean Aid",
+          "story_bridge": "Examine Clifford Berryman's April 1947 cartoon to see how pro-containment newspapers mocked lawmakers who opposed rushing funds to Greece and Turkey."
         },
         {
           "id": "aqa_cold_war_l3_source_b",
@@ -3671,7 +3707,10 @@ export default {
           "text": "At the present moment in world history nearly every nation must choose between alternative ways of life. One way of life is based upon the will of the majority, free elections, and freedom from political oppression. The second way of life relies upon terror and oppression, fixed elections, and the suppression of personal freedoms. I believe it must be the policy of the United States to support free peoples.",
           "content": "At the present moment in world history nearly every nation must choose between alternative ways of life. One way of life is based upon the will of the majority, free elections, and freedom from political oppression. The second way of life relies upon terror and oppression, fixed elections, and the suppression of personal freedoms. I believe it must be the policy of the United States to support free peoples.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_3_sB.mp3",
-          "studio_voice_label": "Harry S. Truman’s Address to Con…"
+          "studio_voice_label": "Harry S. Truman’s Address to Con…",
+          "target_stage": 2,
+          "evidential_move": "Frames Global Containment as Moral Choice",
+          "story_bridge": "Read President Truman's 12 March 1947 address beside Berryman's cartoon to see how framing freedom versus terror persuaded Congress to back containment."
         },
         {
           "id": "aqa_cold_war_l3_source_c",
@@ -3694,7 +3733,10 @@ export default {
           "text": "Our policy is directed not against any country or doctrine but against hunger, poverty, desperation, and chaos. Its purpose should be the revival of a working economy in the world so as to permit the emergence of political and social conditions in which free institutions can exist.",
           "content": "Our policy is directed not against any country or doctrine but against hunger, poverty, desperation, and chaos. Its purpose should be the revival of a working economy in the world so as to permit the emergence of political and social conditions in which free institutions can exist.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_3_sC.mp3",
-          "studio_voice_label": "George Marshall’s Speech at Harv…"
+          "studio_voice_label": "George Marshall’s Speech at Harv…",
+          "target_stage": 3,
+          "evidential_move": "Presents Economic Aid as Poverty Relief",
+          "story_bridge": "Read George Marshall's June 1947 Harvard speech carefully to note why Washington pitched Marshall Aid against hunger rather than naming Moscow directly."
         },
         {
           "id": "aqa_cold_war_l3_source_d",
@@ -3717,7 +3759,10 @@ export default {
           "text": "Since the governments of the United States and Britain have boycotted trade with the people’s democracies because those nations refuse to submit to the dictates of the Marshall Plan, the USSR, Poland, Czechoslovakia, Hungary, Romania, and Bulgaria have formed a Council for Mutual Economic Assistance.",
           "content": "Since the governments of the United States and Britain have boycotted trade with the people’s democracies because those nations refuse to submit to the dictates of the Marshall Plan, the USSR, Poland, Czechoslovakia, Hungary, Romania, and Bulgaria have formed a Council for Mutual Economic Assistance.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_3_sD.mp3",
-          "studio_voice_label": "Founding Communiqué of Comecon (…"
+          "studio_voice_label": "Founding Communiqué of Comecon (…",
+          "target_stage": 4,
+          "evidential_move": "Blames Western Boycotts for Rival Bloc",
+          "story_bridge": "Read Comecon's January 1949 communiqué to see how Moscow accused Western powers of economic bullying while binding satellite economies to Soviet trade."
         },
         {
           "id": "aqa_cold_war_l3_source_e",
@@ -3740,7 +3785,10 @@ export default {
           "text": "The Marshall Plan is nothing more than a plan for the economic enslavement of European countries by American monopoly capital. The world is now divided into two irreconcilable camps: the imperialist, anti-democratic camp led by the United States, and the anti-imperialist, democratic camp led by the Soviet Union.",
           "content": "The Marshall Plan is nothing more than a plan for the economic enslavement of European countries by American monopoly capital. The world is now divided into two irreconcilable camps: the imperialist, anti-democratic camp led by the United States, and the anti-imperialist, democratic camp led by the Soviet Union.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_3_sE.mp3",
-          "studio_voice_label": "Andrei Zhdanov’s \"Two Camps\" Spe…"
+          "studio_voice_label": "Andrei Zhdanov’s \"Two Camps\" Spe…",
+          "target_stage": 4,
+          "evidential_move": "Mirrors Truman's Rhetoric From Soviet Side",
+          "story_bridge": "Compare Andrei Zhdanov's September 1947 Cominform speech with Comecon's statement to see how Moscow forged both ideological and economic blocks against US influence."
         }
       ],
       "vocab": [
@@ -4881,7 +4929,8 @@ export default {
             "title": "Four Reasons the Berlin Airlift Defeated the Blockade",
             "placement": "stage",
             "prose_hash": "605b2001b09f"
-          }
+          },
+          "pair_bridge": "Candy Bomber morale vs Mayor Reuter defiance"
         },
         {
           "id": "aqa_cold_war_l4_s4",
@@ -5097,7 +5146,10 @@ export default {
           "text": "Owing to technical difficulties on the railway line between Berlin and the western zones, all passenger and freight traffic from the west into Berlin must cease from midnight tonight. Coal and barge traffic along the waterways is also suspended until essential repairs are finished.",
           "content": "Owing to technical difficulties on the railway line between Berlin and the western zones, all passenger and freight traffic from the west into Berlin must cease from midnight tonight. Coal and barge traffic along the waterways is also suspended until essential repairs are finished.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_4_sA.mp3",
-          "studio_voice_label": "Soviet Military Announcement Beg…"
+          "studio_voice_label": "Soviet Military Announcement Beg…",
+          "target_stage": 1,
+          "evidential_move": "Masks Political Siege Behind Repair Claims",
+          "story_bridge": "Read Moscow's 24 June 1948 blockade notice to spot how blaming technical railway faults disguised Stalin's fury over the new western Deutschmark."
         },
         {
           "id": "aqa_cold_war_l4_source_b",
@@ -5119,7 +5171,10 @@ export default {
           "image": "/images/aqa_cold_war/l04_s4_nato_signing_1949.jpg",
           "src": "/images/aqa_cold_war/l04_s4_nato_signing_1949.jpg",
           "image_alt": "President Harry S. Truman seated at his White House Oval Office desk signing the North Atlantic Treaty proclamation on 24 August 1949 while Secretary of State Dean Acheson, US defence chief Louis Johnson, and Allied diplomats stand behind him",
-          "caption": "President Truman seated at his White House Oval Office desk signing the proclamation bringing the North Atlantic Treaty into effect on 24 August 1949, flanked by Secretary of State Dean Acheson and Allied diplomats (NARA / Public Domain)."
+          "caption": "President Truman seated at his White House Oval Office desk signing the proclamation bringing the North Atlantic Treaty into effect on 24 August 1949, flanked by Secretary of State Dean Acheson and Allied diplomats (NARA / Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Previews Airlift Resolve Hardening Into Alliance",
+          "story_bridge": "Inspect President Truman signing the NATO Proclamation in August 1949 to preview how standing firm during the Berlin Airlift cemented permanent Western defence."
         },
         {
           "id": "aqa_cold_war_l4_source_c",
@@ -5141,7 +5196,10 @@ export default {
           "image": "/images/aqa_cold_war/l04_s2_candy_bomber_1948.jpg",
           "src": "/images/aqa_cold_war/l04_s2_candy_bomber_1948.jpg",
           "image_alt": "US Air Force pilot Lieutenant Gail Halvorsen tying tiny handkerchief parachutes to sweets during Operation Little Vittles in 1948",
-          "caption": "Lieutenant Gail Halvorsen tying miniature handkerchief parachutes to sweets for West Berlin children during the 1948–49 Airlift (USAF / Public Domain)."
+          "caption": "Lieutenant Gail Halvorsen tying miniature handkerchief parachutes to sweets for West Berlin children during the 1948–49 Airlift (USAF / Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Humanises Airlift Stamina Over Wartime Ruins",
+          "story_bridge": "Examine this 1948 Candy Bomber photograph to see how pilots like Gail Halvorsen lifted West Berlin's morale while Stalin dared not shoot cargo planes down."
         },
         {
           "id": "aqa_cold_war_l4_source_d",
@@ -5164,7 +5222,10 @@ export default {
           "text": "Peoples of the world, look upon this city! Recognise that you cannot and must not abandon this city and these people. Only one power threatens Berlin today, and we stand firm for freedom against tyranny.",
           "content": "Peoples of the world, look upon this city! Recognise that you cannot and must not abandon this city and these people. Only one power threatens Berlin today, and we stand firm for freedom against tyranny.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_4_sD.mp3",
-          "studio_voice_label": "Mayor Ernst Reuter’s Speech to 3…"
+          "studio_voice_label": "Mayor Ernst Reuter’s Speech to 3…",
+          "target_stage": 3,
+          "evidential_move": "Demonstrates Civilian Defiance Under Soviet Siege",
+          "story_bridge": "Read Mayor Ernst Reuter's September 1948 appeal beside the Candy Bomber scene to see why ninety-eight per cent of West Berliners rejected Soviet rations."
         },
         {
           "id": "aqa_cold_war_l4_source_e",
@@ -5187,7 +5248,10 @@ export default {
           "text": "The Parties agree that an armed attack against one or more of them in Europe or North America shall be considered an attack against them all; and consequently each will assist the Party so attacked by taking such action as it deems necessary, including the use of armed force.",
           "content": "The Parties agree that an armed attack against one or more of them in Europe or North America shall be considered an attack against them all; and consequently each will assist the Party so attacked by taking such action as it deems necessary, including the use of armed force.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_4_sE.mp3",
-          "studio_voice_label": "Article 5 of the North Atlantic…"
+          "studio_voice_label": "Article 5 of the North Atlantic…",
+          "target_stage": 5,
+          "evidential_move": "Binds Allies to Collective Military Defence",
+          "story_bridge": "Read Article 5 of the April 1949 North Atlantic Treaty to pinpoint the collective-defence pledge that ended American isolationism forever."
         }
       ],
       "vocab": [
@@ -6271,7 +6335,8 @@ export default {
           "image": "/images/aqa_cold_war/l05_b2_sino_soviet_mao_stalin.jpg",
           "image_alt": "Mao Zedong standing beside Joseph Stalin and Soviet officials in Moscow during Sino-Soviet talks",
           "caption": "Mao Zedong and Joseph Stalin applauding in Moscow ahead of the February 1950 Sino-Soviet Treaty of Friendship and Alliance (Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "pair_bridge": "Beijing revolution speech vs Moscow defence treaty"
         },
         {
           "id": "aqa_cold_war_l5_s2",
@@ -6525,7 +6590,10 @@ export default {
           "text": "Our nation will never again be an insulted nation. We have stood up! The Chinese people, comprising one quarter of humanity, have overturned imperialism and feudalism and established our independent democratic state.",
           "content": "Our nation will never again be an insulted nation. We have stood up! The Chinese people, comprising one quarter of humanity, have overturned imperialism and feudalism and established our independent democratic state.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_5_sA.mp3",
-          "studio_voice_label": "Mao Zedong Proclaiming the Peopl…"
+          "studio_voice_label": "Mao Zedong Proclaiming the Peopl…",
+          "target_stage": 1,
+          "evidential_move": "Marks Birth of Communist China",
+          "story_bridge": "Read Mao Zedong's 1 October 1949 Tiananmen declaration to grasp why a quarter of humanity turning communist shattered Washington's Asian strategy."
         },
         {
           "id": "aqa_cold_war_l5_source_b",
@@ -6548,7 +6616,10 @@ export default {
           "text": "In the event of either the Soviet Union or the People’s Republic of China being attacked by Japan or any state allied with Japan, and thus being involved in a state of war, the other Contracting Party shall immediately render military and other assistance by all means at its disposal.",
           "content": "In the event of either the Soviet Union or the People’s Republic of China being attacked by Japan or any state allied with Japan, and thus being involved in a state of war, the other Contracting Party shall immediately render military and other assistance by all means at its disposal.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_5_sB.mp3",
-          "studio_voice_label": "Article 1 of the Sino-Soviet Tre…"
+          "studio_voice_label": "Article 1 of the Sino-Soviet Tre…",
+          "target_stage": 1,
+          "evidential_move": "Formalises Sino-Soviet Mutual Defence Pact",
+          "story_bridge": "Examine Article 1 of the February 1950 Sino-Soviet Treaty alongside Mao's speech to see how Beijing and Moscow united against Japan and American allies."
         },
         {
           "id": "aqa_cold_war_l5_source_c",
@@ -6570,33 +6641,14 @@ export default {
           "image": "/images/aqa_cold_war/l05_s1_macarthur_inchon_1950.jpg",
           "src": "/images/aqa_cold_war/l05_s1_macarthur_inchon_1950.jpg",
           "image_alt": "General Douglas MacArthur seated on a warship bridge scanning the Korean coast through binoculars with staff officers in September 1950",
-          "caption": "General Douglas MacArthur (seated, with binoculars) commanding the September 1950 Inchon operation aboard USS Mount McKinley (US Navy / Public Domain)."
+          "caption": "General Douglas MacArthur (seated, with binoculars) commanding the September 1950 Inchon operation aboard USS Mount McKinley (US Navy / Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Projects Command Confidence at Inchon Landing",
+          "story_bridge": "Study this September 1950 photograph of General MacArthur off Inchon to weigh his daring amphibious triumph against the overconfidence that followed."
         },
         {
           "id": "aqa_cold_war_l5_source_d",
           "letter": "D",
-          "title": "Front Page of National Security Council Directive NSC-68 (April 1950)",
-          "type": "image",
-          "provenance": "Declassified US Executive Record: NSC-68 report presented to President Truman, 14 April 1950.",
-          "citation": "Declassified US Executive Record: NSC-68 report presented to President Truman, 14 April 1950.",
-          "question_badge": "Global Militarisation",
-          "question_type": "Global Militarisation",
-          "question": "How did the Korean War change the impact of the document shown in Source D?",
-          "model_answer": "Written two months before the Korean War, NSC-68 argued for tripling US defence budgets to contain communism globally; North Korea’s June 1950 attack gave Truman the urgent crisis needed to put NSC-68 into full action.",
-          "context": "Before Korea, US lawmakers resisted expensive peacetime armies; by 1951, American military spending had jumped from $13 billion to over $50 billion a year.",
-          "source_context": "Before Korea, US lawmakers resisted expensive peacetime armies; by 1951, American military spending had jumped from $13 billion to over $50 billion a year.",
-          "teacher_notes": {
-            "source_context": "Before Korea, US lawmakers resisted expensive peacetime armies; by 1951, American military spending had jumped from $13 billion to over $50 billion a year. **Class Discussion:** Would US containment have become heavily militarised worldwide without the Korean War?",
-            "class_discussion": "Would US containment have become heavily militarised worldwide without the Korean War?"
-          },
-          "image": "/images/aqa_cold_war/l05_s2_nsc_68_frontpage_1950.jpg",
-          "src": "/images/aqa_cold_war/l05_s2_nsc_68_frontpage_1950.jpg",
-          "image_alt": "Declassified title page of Top Secret United States National Security Council report NSC-68 dated 14 April 1950",
-          "caption": "Declassified cover of NSC-68 (14 April 1950), the secret US strategy paper calling for massive global military expansion (NARA / Public Domain)."
-        },
-        {
-          "id": "aqa_cold_war_l5_source_e",
-          "letter": "E",
           "title": "Korean Civilian Survivor Account of the Winter Retreat (January 1951)",
           "type": "text",
           "provenance": "Adapted from a South Korean civilian refugee testimony recorded by UN relief workers, winter 1951.",
@@ -6614,8 +6666,36 @@ export default {
           "quote": "We walked south on frozen roads with our children strapped to our backs while artillery shells flashed behind the hills. Every town between Seoul and the river had been bombed twice—once going north, once coming back south.",
           "text": "We walked south on frozen roads with our children strapped to our backs while artillery shells flashed behind the hills. Every town between Seoul and the river had been bombed twice—once going north, once coming back south.",
           "content": "We walked south on frozen roads with our children strapped to our backs while artillery shells flashed behind the hills. Every town between Seoul and the river had been bombed twice—once going north, once coming back south.",
-          "studio_audio": "/audio/sources/aqa_cold_war/lesson_5_sE.mp3",
-          "studio_voice_label": "Korean Civilian Survivor Account…"
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_5_sD.mp3",
+          "studio_voice_label": "Korean Civilian Survivor Account…",
+          "target_stage": 4,
+          "evidential_move": "Reveals Civilian Toll During Winter Retreat",
+          "story_bridge": "Read this January 1951 survivor testimony to feel the human devastation behind freezing winter retreats after Chinese armies forced UN troops southwards."
+        },
+        {
+          "id": "aqa_cold_war_l5_source_e",
+          "letter": "E",
+          "title": "Front Page of National Security Council Directive NSC-68 (April 1950)",
+          "type": "image",
+          "provenance": "Declassified US Executive Record: NSC-68 report presented to President Truman, 14 April 1950.",
+          "citation": "Declassified US Executive Record: NSC-68 report presented to President Truman, 14 April 1950.",
+          "question_badge": "Global Militarisation",
+          "question_type": "Global Militarisation",
+          "question": "How did the Korean War change the impact of the document shown in Source E?",
+          "model_answer": "Written two months before the Korean War, NSC-68 argued for tripling US defence budgets to contain communism globally; North Korea’s June 1950 attack gave Truman the urgent crisis needed to put NSC-68 into full action.",
+          "context": "Before Korea, US lawmakers resisted expensive peacetime armies; by 1951, American military spending had jumped from $13 billion to over $50 billion a year.",
+          "source_context": "Before Korea, US lawmakers resisted expensive peacetime armies; by 1951, American military spending had jumped from $13 billion to over $50 billion a year.",
+          "teacher_notes": {
+            "source_context": "Before Korea, US lawmakers resisted expensive peacetime armies; by 1951, American military spending had jumped from $13 billion to over $50 billion a year. **Class Discussion:** Would US containment have become heavily militarised worldwide without the Korean War?",
+            "class_discussion": "Would US containment have become heavily militarised worldwide without the Korean War?"
+          },
+          "image": "/images/aqa_cold_war/l05_s2_nsc_68_frontpage_1950.jpg",
+          "src": "/images/aqa_cold_war/l05_s2_nsc_68_frontpage_1950.jpg",
+          "image_alt": "Declassified title page of Top Secret United States National Security Council report NSC-68 dated 14 April 1950",
+          "caption": "Declassified cover of NSC-68 (14 April 1950), the secret US strategy paper calling for massive global military expansion (NARA / Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Catalyses Massive Rearmament Under NSC-68",
+          "story_bridge": "Inspect the front page of NSC-68 to connect the 1953 Korean stalemate directly to America quadrupling peacetime defence spending across Asia and Europe."
         }
       ],
       "vocab": [
@@ -7347,8 +7427,8 @@ export default {
           "Source A": "Many American politicians fiercely attacked Truman for \"losing China\", creating intense pressure on Washington not to lose South Korea eight months later. Class Discussion: Why did Mao frame China’s revolution as throwing off foreign \"insult\" just as much as winning a class war?",
           "Source B": "In reality, Stalin negotiated coldly with Mao in Moscow, keeping Soviet interests firmly ahead of Chinese pride—planting seeds of future Sino-Soviet rivalry. Class Discussion: Why was \"any state allied with Japan\" a clear diplomatic reference to the United States in 1950?",
           "Source C": "MacArthur’s gamble at Inchon succeeded brilliantly, yet his overconfidence marching toward China’s border triggered disastrous winter defeat. Class Discussion: Why did Truman sack MacArthur in April 1951 despite his fame as the hero of Inchon?",
-          "Source D": "Before Korea, US lawmakers resisted expensive peacetime armies; by 1951, American military spending had jumped from $13 billion to over $50 billion a year. Class Discussion: Would US containment have become heavily militarised worldwide without the Korean War?",
-          "Source E": "Roughly two million Korean civilians died or were wounded between 1950 and 1953, with Seoul changing hands four times in twelve months. Class Discussion: Why is it vital for historians studying Cold War \"containment\" in Asia to read ordinary civilian testimonies alongside diplomat treaties?"
+          "Source E": "Before Korea, US lawmakers resisted expensive peacetime armies; by 1951, American military spending had jumped from $13 billion to over $50 billion a year. Class Discussion: Would US containment have become heavily militarised worldwide without the Korean War?",
+          "Source D": "Roughly two million Korean civilians died or were wounded between 1950 and 1953, with Seoul changing hands four times in twelve months. Class Discussion: Why is it vital for historians studying Cold War \"containment\" in Asia to read ordinary civilian testimonies alongside diplomat treaties?"
         }
       },
       "visual_story_sheet": {
@@ -7629,7 +7709,8 @@ export default {
             "title": "How Indochina Became a Cold War Domino Test",
             "placement": "stage",
             "prose_hash": "5b04369b1fd9"
-          }
+          },
+          "pair_bridge": "Ho's 1945 independence plea vs Eisenhower's domino theory"
         },
         {
           "id": "aqa_cold_war_l6_s2",
@@ -7909,63 +7990,21 @@ export default {
           "text": "You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly. So you could have a beginning of a disintegration across Asia that would have the most profound influences.",
           "content": "You have a row of dominoes set up, you knock over the first one, and what will happen to the last one is the certainty that it will go over very quickly. So you could have a beginning of a disintegration across Asia that would have the most profound influences.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_6_sA.mp3",
-          "studio_voice_label": "President Eisenhower Explains th…"
+          "studio_voice_label": "President Eisenhower Explains th…",
+          "target_stage": 1,
+          "evidential_move": "Justifies Asian Intervention Through Domino Metaphor",
+          "story_bridge": "Read Eisenhower's April 1954 domino metaphor beside Ho's 1945 plea to see how Cold War fear overtook anti-colonial sympathy in Washington."
         },
         {
           "id": "aqa_cold_war_l6_source_b",
           "letter": "B",
-          "title": "Final Declaration of the Geneva Conference on Indochina (21 July 1954)",
-          "type": "text",
-          "provenance": "Adapted from Clause 6 and Clause 7 of the Final Declaration of the Geneva Accords, 21 July 1954.",
-          "citation": "Adapted from Clause 6 and Clause 7 of the Final Declaration of the Geneva Accords, 21 July 1954.",
-          "question_badge": "Treaty vs Reality",
-          "question_type": "Treaty vs Reality",
-          "question": "Why did the terms written in Source B fail to bring lasting peace to Vietnam?",
-          "model_answer": "Although Source B states the 17th Parallel was temporary until July 1956 elections, South Vietnamese ruler Diem—backed by Washington—refused to hold the vote out of fear Ho Chi Minh would win, turning a temporary truce into civil war.",
-          "context": "Neither the United States nor Diem’s South Vietnamese government actually signed the Final Declaration at Geneva.",
-          "source_context": "Neither the United States nor Diem’s South Vietnamese government actually signed the Final Declaration at Geneva.",
-          "teacher_notes": {
-            "source_context": "Neither the United States nor Diem’s South Vietnamese government actually signed the Final Declaration at Geneva. **Class Discussion:** Who bore greater responsibility for breaking the 1954 Geneva Accords—North Vietnam or Washington and Diem?",
-            "class_discussion": "Who bore greater responsibility for breaking the 1954 Geneva Accords—North Vietnam or Washington and Diem?"
-          },
-          "quote": "The Conference recognises that the military demarcation line along the 17th Parallel is provisional and should not in any way be interpreted as constituting a political or territorial boundary. General free elections by secret ballot shall be held in July 1956.",
-          "text": "The Conference recognises that the military demarcation line along the 17th Parallel is provisional and should not in any way be interpreted as constituting a political or territorial boundary. General free elections by secret ballot shall be held in July 1956.",
-          "content": "The Conference recognises that the military demarcation line along the 17th Parallel is provisional and should not in any way be interpreted as constituting a political or territorial boundary. General free elections by secret ballot shall be held in July 1956.",
-          "studio_audio": "/audio/sources/aqa_cold_war/lesson_6_sB.mp3",
-          "studio_voice_label": "Final Declaration of the Geneva…"
-        },
-        {
-          "id": "aqa_cold_war_l6_source_c",
-          "letter": "C",
-          "title": "US Army Combat Engineers at a Vietcong Tunnel Shaft",
-          "type": "image",
-          "provenance": "Official US Army photograph documenting Vietcong underground fortifications in South Vietnam.",
-          "citation": "Official US Army photograph documenting Vietcong underground fortifications in South Vietnam.",
-          "question_badge": "Guerrilla Warfare Evidence",
-          "question_type": "Guerrilla Warfare Evidence",
-          "question": "Looking closely at the cramped earth opening and the soldiers’ improvised gear, why did Vietcong tunnel networks neutralise America’s vast superiority in aircraft and artillery?",
-          "model_answer": "The narrow, camouflaged earthen entrance—barely wide enough for one combat engineer with satchel charges—illustrates how Vietcong fighters sheltered underground from B-52 bombing and artillery sweeps. Hidden complexes stretching beneath farmland let guerrillas ambush US patrols and vanish back into terrain that conventional Cold War armies could not hold.",
-          "context": "Some Vietcong tunnel complexes stretched for dozens of miles beneath farmland, housing kitchens, hospitals, and ammunition workshops.",
-          "source_context": "Some Vietcong tunnel complexes stretched for dozens of miles beneath farmland, housing kitchens, hospitals, and ammunition workshops.",
-          "teacher_notes": {
-            "source_context": "Some Vietcong tunnel complexes stretched for dozens of miles beneath farmland, housing kitchens, hospitals, and ammunition workshops. **Class Discussion:** Why did conventional superpower weapons trained for European tank battles struggle against the tactics shown in Source C?",
-            "class_discussion": "Why did conventional superpower weapons trained for European tank battles struggle against the tactics shown in Source C?"
-          },
-          "image": "/images/aqa_cold_war/l06_s4_vietcong_tunnel.jpg",
-          "src": "/images/aqa_cold_war/l06_s4_vietcong_tunnel.jpg",
-          "image_alt": "Black-and-white photograph of three US soldiers at a narrow dirt Vietcong tunnel shaft in South Vietnam as one soldier emerges gripping a canvas pack of demolition charges while a shirtless teammate hoists it and another crouches beside a second pack",
-          "caption": "US combat engineers hauling canvas demolition packs and firing wire from a narrow Vietcong tunnel shaft in South Vietnam (US Army / NARA, Public Domain)."
-        },
-        {
-          "id": "aqa_cold_war_l6_source_d",
-          "letter": "D",
           "title": "Ho Chi Minh’s Vietnamese Declaration of Independence (2 September 1945)",
           "type": "text",
           "provenance": "Adapted from Ho Chi Minh’s independence speech in Hanoi, deliberately quoting the 1776 US Declaration of Independence, 2 September 1945.",
           "citation": "Adapted from Ho Chi Minh’s independence speech in Hanoi, deliberately quoting the 1776 US Declaration of Independence, 2 September 1945.",
           "question_badge": "Audience & Purpose",
           "question_type": "Audience & Purpose",
-          "question": "Why did communist leader Ho Chi Minh quote the US Declaration of Independence in Source D?",
+          "question": "Why did communist leader Ho Chi Minh quote the US Declaration of Independence in Source B?",
           "model_answer": "Ho Chi Minh echoed America’s own founding anti-colonial ideals to persuade Washington in 1945 to support Vietnamese freedom against returning French colonial rule rather than treating him purely as a Soviet agent.",
           "context": "Despite Ho’s appeal, Cold War fears after Mao’s 1949 victory led Washington to fund France’s colonial army instead.",
           "source_context": "Despite Ho’s appeal, Cold War fears after Mao’s 1949 victory led Washington to fund France’s colonial army instead.",
@@ -7976,12 +8015,41 @@ export default {
           "quote": "All men are created equal; they are endowed by their Creator with certain inalienable rights: life, liberty, and the pursuit of happiness. Vietnam has the right to be a free and independent country—and in fact it is so already.",
           "text": "All men are created equal; they are endowed by their Creator with certain inalienable rights: life, liberty, and the pursuit of happiness. Vietnam has the right to be a free and independent country—and in fact it is so already.",
           "content": "All men are created equal; they are endowed by their Creator with certain inalienable rights: life, liberty, and the pursuit of happiness. Vietnam has the right to be a free and independent country—and in fact it is so already.",
-          "studio_audio": "/audio/sources/aqa_cold_war/lesson_6_sD.mp3",
-          "studio_voice_label": "Ho Chi Minh’s Vietnamese Declara…"
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_6_sB.mp3",
+          "studio_voice_label": "Ho Chi Minh’s Vietnamese Declara…",
+          "target_stage": 1,
+          "evidential_move": "Echoes US Liberty Principles Against France",
+          "story_bridge": "Read Ho Chi Minh's 2 September 1945 independence address to notice how he quoted America's own founding ideals before Cold War fear turned Washington toward France."
         },
         {
-          "id": "aqa_cold_war_l6_source_e",
-          "letter": "E",
+          "id": "aqa_cold_war_l6_source_c",
+          "letter": "C",
+          "title": "Final Declaration of the Geneva Conference on Indochina (21 July 1954)",
+          "type": "text",
+          "provenance": "Adapted from Clause 6 and Clause 7 of the Final Declaration of the Geneva Accords, 21 July 1954.",
+          "citation": "Adapted from Clause 6 and Clause 7 of the Final Declaration of the Geneva Accords, 21 July 1954.",
+          "question_badge": "Treaty vs Reality",
+          "question_type": "Treaty vs Reality",
+          "question": "Why did the terms written in Source C fail to bring lasting peace to Vietnam?",
+          "model_answer": "Although Source C states the 17th Parallel was temporary until July 1956 elections, South Vietnamese ruler Diem—backed by Washington—refused to hold the vote out of fear Ho Chi Minh would win, turning a temporary truce into civil war.",
+          "context": "Neither the United States nor Diem’s South Vietnamese government actually signed the Final Declaration at Geneva.",
+          "source_context": "Neither the United States nor Diem’s South Vietnamese government actually signed the Final Declaration at Geneva.",
+          "teacher_notes": {
+            "source_context": "Neither the United States nor Diem’s South Vietnamese government actually signed the Final Declaration at Geneva. **Class Discussion:** Who bore greater responsibility for breaking the 1954 Geneva Accords—North Vietnam or Washington and Diem?",
+            "class_discussion": "Who bore greater responsibility for breaking the 1954 Geneva Accords—North Vietnam or Washington and Diem?"
+          },
+          "quote": "The Conference recognises that the military demarcation line along the 17th Parallel is provisional and should not in any way be interpreted as constituting a political or territorial boundary. General free elections by secret ballot shall be held in July 1956.",
+          "text": "The Conference recognises that the military demarcation line along the 17th Parallel is provisional and should not in any way be interpreted as constituting a political or territorial boundary. General free elections by secret ballot shall be held in July 1956.",
+          "content": "The Conference recognises that the military demarcation line along the 17th Parallel is provisional and should not in any way be interpreted as constituting a political or territorial boundary. General free elections by secret ballot shall be held in July 1956.",
+          "studio_audio": "/audio/sources/aqa_cold_war/lesson_6_sC.mp3",
+          "studio_voice_label": "Final Declaration of the Geneva…",
+          "target_stage": 2,
+          "evidential_move": "Establishes Temporary Split Pending 1956 Elections",
+          "story_bridge": "Read the July 1954 Geneva Declaration carefully to check why the 17th Parallel was promised as a temporary truce line before 1956 elections."
+        },
+        {
+          "id": "aqa_cold_war_l6_source_d",
+          "letter": "D",
           "title": "US Combat Medic Treating a Wounded Soldier in Vietnam",
           "type": "image",
           "provenance": "Official US Army Signal Corps photograph from jungle operations in South Vietnam.",
@@ -7999,7 +8067,35 @@ export default {
           "image": "/images/aqa_cold_war/l06_s3_vietnam_medic.jpg",
           "src": "/images/aqa_cold_war/l06_s3_vietnam_medic.jpg",
           "image_alt": "A US combat medic tending to a wounded American infantryman in dense Vietnamese jungle",
-          "caption": "An American combat medic treating a wounded soldier during jungle operations in South Vietnam (US Army / Public Domain)."
+          "caption": "An American combat medic treating a wounded soldier during jungle operations in South Vietnam (US Army / Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Exposes Combat Reality Behind Adviser Label",
+          "story_bridge": "Examine this close-up scene of a combat medic bandaging a soldier in Vietnam to test Washington's claim that US forces were merely advisers."
+        },
+        {
+          "id": "aqa_cold_war_l6_source_e",
+          "letter": "E",
+          "title": "US Army Combat Engineers at a Vietcong Tunnel Shaft",
+          "type": "image",
+          "provenance": "Official US Army photograph documenting Vietcong underground fortifications in South Vietnam.",
+          "citation": "Official US Army photograph documenting Vietcong underground fortifications in South Vietnam.",
+          "question_badge": "Guerrilla Warfare Evidence",
+          "question_type": "Guerrilla Warfare Evidence",
+          "question": "Looking closely at the cramped earth opening and the soldiers’ improvised gear, why did Vietcong tunnel networks neutralise America’s vast superiority in aircraft and artillery?",
+          "model_answer": "The narrow, camouflaged earthen entrance—barely wide enough for one combat engineer with satchel charges—illustrates how Vietcong fighters sheltered underground from B-52 bombing and artillery sweeps. Hidden complexes stretching beneath farmland let guerrillas ambush US patrols and vanish back into terrain that conventional Cold War armies could not hold.",
+          "context": "Some Vietcong tunnel complexes stretched for dozens of miles beneath farmland, housing kitchens, hospitals, and ammunition workshops.",
+          "source_context": "Some Vietcong tunnel complexes stretched for dozens of miles beneath farmland, housing kitchens, hospitals, and ammunition workshops.",
+          "teacher_notes": {
+            "source_context": "Some Vietcong tunnel complexes stretched for dozens of miles beneath farmland, housing kitchens, hospitals, and ammunition workshops. **Class Discussion:** Why did conventional superpower weapons trained for European tank battles struggle against the tactics shown in Source E?",
+            "class_discussion": "Why did conventional superpower weapons trained for European tank battles struggle against the tactics shown in Source E?"
+          },
+          "image": "/images/aqa_cold_war/l06_s4_vietcong_tunnel.jpg",
+          "src": "/images/aqa_cold_war/l06_s4_vietcong_tunnel.jpg",
+          "image_alt": "Black-and-white photograph of three US soldiers at a narrow dirt Vietcong tunnel shaft in South Vietnam as one soldier emerges gripping a canvas pack of demolition charges while a shirtless teammate hoists it and another crouches beside a second pack",
+          "caption": "US combat engineers hauling canvas demolition packs and firing wire from a narrow Vietcong tunnel shaft in South Vietnam (US Army / NARA, Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Illustrates Underground Tunnels Neutralising Firepower",
+          "story_bridge": "Study US engineers peering down a cramped Vietcong tunnel shaft to understand how underground evasion blunted American jets and artillery."
         }
       ],
       "vocab": [
@@ -8729,10 +8825,10 @@ export default {
         "stretch_challenge": "Evaluate how structural superpower pressures interacted with individual choices in: Why did France’s 1954 defeat at Dien Bien Phu draw the United States deeper into Vietnam?",
         "source_context": {
           "Source A": "Despite Ho’s appeal, Cold War fears after Mao’s 1949 victory led Washington to fund France’s colonial army instead. Class Discussion: How might Cold War history in Asia have differed if Washington had viewed Ho Chi Minh as a Vietnamese Tito in 1945?",
-          "Source B": "Eisenhower refused direct US airstrikes to save Dien Bien Phu without British support, yet his Domino Theory locked America into defending South Vietnam afterwards. Class Discussion: Why did the Domino Theory persuade Americans after 1949 China and 1950 Korea even though Vietnam had little strategic industry?",
-          "Source C": "Neither the United States nor Diem’s South Vietnamese government actually signed the Final Declaration at Geneva. Class Discussion: Who bore greater responsibility for breaking the 1954 Geneva Accords—North Vietnam or Washington and Diem?",
-          "Source D": "Some Vietcong tunnel complexes stretched for dozens of miles beneath farmland, housing kitchens, hospitals, and ammunition workshops. Class Discussion: Why did conventional superpower weapons trained for European tank battles struggle against the tactics shown in Source C?",
-          "Source E": "Deepening US involvement left 16,300 American personnel risking jungle combat in South Vietnam by late 1963, turning Eisenhower’s early advisory aid into direct military commitment. Class Discussion: How did rising American casualties in Vietnam affect US willingness to negotiate with Moscow and Beijing by 1972?"
+          "Source C": "Eisenhower refused direct US airstrikes to save Dien Bien Phu without British support, yet his Domino Theory locked America into defending South Vietnam afterwards. Class Discussion: Why did the Domino Theory persuade Americans after 1949 China and 1950 Korea even though Vietnam had little strategic industry?",
+          "Source E": "Neither the United States nor Diem’s South Vietnamese government actually signed the Final Declaration at Geneva. Class Discussion: Who bore greater responsibility for breaking the 1954 Geneva Accords—North Vietnam or Washington and Diem?",
+          "Source B": "Some Vietcong tunnel complexes stretched for dozens of miles beneath farmland, housing kitchens, hospitals, and ammunition workshops. Class Discussion: Why did conventional superpower weapons trained for European tank battles struggle against the tactics shown in Source E?",
+          "Source D": "Deepening US involvement left 16,300 American personnel risking jungle combat in South Vietnam by late 1963, turning Eisenhower’s early advisory aid into direct military commitment. Class Discussion: How did rising American casualties in Vietnam affect US willingness to negotiate with Moscow and Beijing by 1972?"
         }
       },
       "visual_story_sheet": {
@@ -9272,7 +9368,10 @@ export default {
           "image": "/images/aqa_cold_war/l07_s1_upshot_knothole_1953.jpg",
           "src": "/images/aqa_cold_war/l07_s1_upshot_knothole_1953.jpg",
           "image_alt": "Official colour photograph of the blinding crimson and white nuclear fireball of Operation Upshot-Knothole Shot Badger rising behind a tall silhouetted steel blast tower and desert Joshua trees in Nevada, 18 April 1953",
-          "caption": "Operation Upshot-Knothole (Shot Badger, 23 kilotons), Nevada Proving Ground, 18 April 1953 (U.S. Department of Energy / NNSA — Public Domain)."
+          "caption": "Operation Upshot-Knothole (Shot Badger, 23 kilotons), Nevada Proving Ground, 18 April 1953 (U.S. Department of Energy / NNSA — Public Domain).",
+          "target_stage": 1,
+          "evidential_move": "Showcases Escalating Megaton Atomic Firepower",
+          "story_bridge": "Inspect this vivid 1953 Nevada nuclear blast beside early H-bomb tests to understand why neither superpower dared fall behind in destructive capability."
         },
         {
           "id": "aqa_cold_war_l7_source_b",
@@ -9295,7 +9394,10 @@ export default {
           "text": "Taking into account the situation created in Europe by the ratification of the Paris Agreements, which provide for a new military grouping with the participation of a remilitarised Western Germany, the Contracting Parties shall immediately assist any member attacked in Europe.",
           "content": "Taking into account the situation created in Europe by the ratification of the Paris Agreements, which provide for a new military grouping with the participation of a remilitarised Western Germany, the Contracting Parties shall immediately assist any member attacked in Europe.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_7_sB.mp3",
-          "studio_voice_label": "Preamble & Article 4 of the Wars…"
+          "studio_voice_label": "Preamble & Article 4 of the Wars…",
+          "target_stage": 2,
+          "evidential_move": "Links Warsaw Pact Creation to West Germany",
+          "story_bridge": "Read Article 4 of the May 1955 Warsaw Pact treaty to verify how Moscow used West Germany joining NATO to justify stationing troops across Eastern Europe."
         },
         {
           "id": "aqa_cold_war_l7_source_c",
@@ -9317,7 +9419,10 @@ export default {
           "image": "/images/aqa_cold_war/l07_s4_titan_icbm_silo.jpg",
           "src": "/images/aqa_cold_war/l07_s4_titan_icbm_silo.jpg",
           "image_alt": "Looking straight down a reinforced concrete underground silo holding a massive US Titan II Intercontinental Ballistic Missile",
-          "caption": "A US Titan II Intercontinental Ballistic Missile inside its hardened concrete launch silo (US Air Force / CC0)."
+          "caption": "A US Titan II Intercontinental Ballistic Missile inside its hardened concrete launch silo (US Air Force / CC0).",
+          "target_stage": 3,
+          "evidential_move": "Demonstrates Survivable Second-Strike ICBM Deterrence",
+          "story_bridge": "Look closely at this concrete-hardened Titan II silo to see how protected missile launchers and submarines locked both sides into Mutually Assured Destruction."
         },
         {
           "id": "aqa_cold_war_l7_source_d",
@@ -9339,7 +9444,10 @@ export default {
           "image": "/images/aqa_cold_war/l07_s3_yuri_gagarin_vostok_1961.jpg",
           "src": "/images/aqa_cold_war/l07_s3_yuri_gagarin_vostok_1961.jpg",
           "image_alt": "Black-and-white portrait of smiling Soviet cosmonaut Yuri Gagarin wearing his Air Force dress uniform, pilot wings, and Hero of the Soviet Union Gold Star medal in 1961",
-          "caption": "Yuri Gagarin smiling in his decorated Soviet Air Force dress uniform after becoming the first human in space on 12 April 1961 (Public Domain)."
+          "caption": "Yuri Gagarin smiling in his decorated Soviet Air Force dress uniform after becoming the first human in space on 12 April 1961 (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Leverages Orbital First Into Global Propaganda",
+          "story_bridge": "Examine Moscow's polished portrait of cosmonaut Yuri Gagarin after April 1961 to appreciate the propaganda shock that pushed Kennedy toward the Moon race."
         },
         {
           "id": "aqa_cold_war_l7_source_e",
@@ -9361,7 +9469,10 @@ export default {
           "image": "/images/aqa_cold_war/l07_s2_cold_war_bunker.jpg",
           "src": "/images/aqa_cold_war/l07_s2_cold_war_bunker.jpg",
           "image_alt": "Exterior view of the green concrete surface entrance, steel door, \"VIGILANCE STATE\" sign, radio mast, and security fence of the 1961 York Royal Observer Corps nuclear monitoring bunker beside suburban houses",
-          "caption": "Exterior surface entrance, radio mast, and grassy blast mound of the 1961 York Royal Observer Corps Cold War bunker built beside ordinary suburban housing to monitor nuclear fallout (Public Domain)."
+          "caption": "Exterior surface entrance, radio mast, and grassy blast mound of the 1961 York Royal Observer Corps Cold War bunker built beside ordinary suburban housing to monitor nuclear fallout (Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Grounds Nuclear Anxiety in Suburban Life",
+          "story_bridge": "Look at this 1961 nuclear bunker built beside ordinary homes to measure how 1960s arms and space spending lived alongside everyday civilian dread."
         }
       ],
       "vocab": [
@@ -10606,7 +10717,10 @@ export default {
           "text": "Stalin acted not through persuasion, explanation, and patient cooperation with people, but by imposing his concepts and demanding absolute submission to his opinion. Whoever opposed this was doomed to removal from the leading collective and subsequent moral and physical annihilation.",
           "content": "Stalin acted not through persuasion, explanation, and patient cooperation with people, but by imposing his concepts and demanding absolute submission to his opinion. Whoever opposed this was doomed to removal from the leading collective and subsequent moral and physical annihilation.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_8_sA.mp3",
-          "studio_voice_label": "Nikita Khrushchev’s \"Secret Spee…"
+          "studio_voice_label": "Nikita Khrushchev’s \"Secret Spee…",
+          "target_stage": 1,
+          "evidential_move": "Denounces Stalinist Terror Inside Closed Congress",
+          "story_bridge": "Read Nikita Khrushchev's February 1956 Secret Speech to trace how attacking Stalin's crimes sparked explosive reform hopes across Eastern Europe."
         },
         {
           "id": "aqa_cold_war_l8_source_b",
@@ -10628,7 +10742,10 @@ export default {
           "image": "/images/aqa_cold_war/l08_s2_hungarian_holed_flag_1956.jpg",
           "src": "/images/aqa_cold_war/l08_s2_hungarian_holed_flag_1956.jpg",
           "image_alt": "Hungarian red-white-and-green national flags hanging over a Budapest street in October 1956 with circular holes where the Soviet-style emblem was cut out",
-          "caption": "Hungarian national flags flying above Budapest in October 1956 with the communist coat-of-arms cut from their centres (CC BY-SA 3.0)."
+          "caption": "Hungarian national flags flying above Budapest in October 1956 with the communist coat-of-arms cut from their centres (CC BY-SA 3.0).",
+          "target_stage": 2,
+          "evidential_move": "Symbolises Nationalist Rejection of Soviet Rule",
+          "story_bridge": "Study this Budapest flag with its communist emblem sliced out in October 1956 to see how protesters claimed patriotic renewal before tanks intervened."
         },
         {
           "id": "aqa_cold_war_l8_source_c",
@@ -10651,7 +10768,10 @@ export default {
           "text": "This is Imre Nagy speaking, Chairman of the Council of Ministers of the Hungarian People’s Republic. Today at daybreak Soviet troops attacked our capital with the obvious intent of overthrowing the legal Hungarian democratic government. Our troops are in combat; the government is at its post. I notify the people of our country and the entire world of this fact.",
           "content": "This is Imre Nagy speaking, Chairman of the Council of Ministers of the Hungarian People’s Republic. Today at daybreak Soviet troops attacked our capital with the obvious intent of overthrowing the legal Hungarian democratic government. Our troops are in combat; the government is at its post. I notify the people of our country and the entire world of this fact.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_8_sC.mp3",
-          "studio_voice_label": "Prime Minister Imre Nagy’s Final…"
+          "studio_voice_label": "Prime Minister Imre Nagy’s Final…",
+          "target_stage": 3,
+          "evidential_move": "Broadcasts Desperate Plea Against Soviet Invasion",
+          "story_bridge": "Read Imre Nagy's dawn radio broadcast from 4 November 1956 to witness Hungary's futile appeal for Western rescue as Soviet tanks stormed Budapest."
         },
         {
           "id": "aqa_cold_war_l8_source_d",
@@ -10673,7 +10793,10 @@ export default {
           "image": "/images/aqa_cold_war/l08_s3_paris_summit_1960.jpg",
           "src": "/images/aqa_cold_war/l08_s3_paris_summit_1960.jpg",
           "image_alt": "Nikita Khrushchev and Dwight Eisenhower smiling warmly alongside their wives during Khrushchev’s September 1959 visit to the USA",
-          "caption": "Nikita Khrushchev and Dwight D. Eisenhower smiling during Khrushchev’s historic September 1959 US visit—shortly before the 1960 U-2 Crisis ruined talks (Public Domain)."
+          "caption": "Nikita Khrushchev and Dwight D. Eisenhower smiling during Khrushchev’s historic September 1959 US visit—shortly before the 1960 U-2 Crisis ruined talks (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Captures Pre-Crisis Summit Warmth at Camp David",
+          "story_bridge": "Examine this friendly September 1959 portrait of Eisenhower and Khrushchev to measure how sharply summit optimism shattered once the U-2 spy plane crashed."
         },
         {
           "id": "aqa_cold_war_l8_source_e",
@@ -10695,7 +10818,10 @@ export default {
           "image": "/images/aqa_cold_war/l08_s4_u2_wreckage_moscow_1960.jpg",
           "src": "/images/aqa_cold_war/l08_s4_u2_wreckage_moscow_1960.jpg",
           "image_alt": "Captured canvas pouch, British-made wire pacsaw, pliers, and Soviet museum label from CIA pilot Francis Gary Powers exhibited in Moscow",
-          "caption": "Captured escape survival equipment (wire pacsaw and pliers) recovered from CIA pilot Francis Gary Powers and exhibited by Soviet authorities in Moscow, 1960 (CC BY-SA 3.0)."
+          "caption": "Captured escape survival equipment (wire pacsaw and pliers) recovered from CIA pilot Francis Gary Powers and exhibited by Soviet authorities in Moscow, 1960 (CC BY-SA 3.0).",
+          "target_stage": 5,
+          "evidential_move": "Displays Captured Evidence Wrecking Paris Talks",
+          "story_bridge": "Inspect Gary Powers' captured escape kit exhibited in Moscow to understand why intact spy proof gave Khrushchev every reason to storm out of Paris."
         }
       ],
       "vocab": [
@@ -12027,7 +12153,10 @@ export default {
           "text": "To put a stop to hostile espionage and the systematic recruitment of our citizens by Western warmongers, effective border controls comparable to any sovereign state are hereby established around West Berlin.",
           "content": "To put a stop to hostile espionage and the systematic recruitment of our citizens by Western warmongers, effective border controls comparable to any sovereign state are hereby established around West Berlin.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_9_sA.mp3",
-          "studio_voice_label": "East German Government Decree Es…"
+          "studio_voice_label": "East German Government Decree Es…",
+          "target_stage": 1,
+          "evidential_move": "Covers Refugee Bleeding Under Spy Pretext",
+          "story_bridge": "Read East Germany's 13 August 1961 border decree alongside the 2.7 million refugee flight to spot how Ulbricht masked brain drain as western espionage."
         },
         {
           "id": "aqa_cold_war_l9_source_b",
@@ -12050,7 +12179,10 @@ export default {
           "text": "The Soviet Union cannot indefinitely accept an occupation regime in West Berlin sixteen years after the war. Unless a peaceful settlement is reached within six months, the USSR will sign a peace treaty with East Germany, transferring full control over all land and air access routes.",
           "content": "The Soviet Union cannot indefinitely accept an occupation regime in West Berlin sixteen years after the war. Unless a peaceful settlement is reached within six months, the USSR will sign a peace treaty with East Germany, transferring full control over all land and air access routes.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_9_sB.mp3",
-          "studio_voice_label": "Soviet Leader Khrushchev’s Vienn…"
+          "studio_voice_label": "Soviet Leader Khrushchev’s Vienn…",
+          "target_stage": 2,
+          "evidential_move": "Pressures Kennedy Through Six-Month Access Threat",
+          "story_bridge": "Read Khrushchev's June 1961 Vienna memorandum to gauge the hard deadline he handed President Kennedy over Western rights in Berlin."
         },
         {
           "id": "aqa_cold_war_l9_source_c",
@@ -12072,7 +12204,10 @@ export default {
           "image": "/images/aqa_cold_war/l09_s1_conrad_schumann_1961.jpg",
           "src": "/images/aqa_cold_war/l09_s1_conrad_schumann_1961.jpg",
           "image_alt": "Armed East German Kampfgruppen factory militia lined up side by side in front of the Brandenburg Gate in August 1961",
-          "caption": "Armed East German Kampfgruppen militia locking down the sector border at the Brandenburg Gate in August 1961 (Bundesarchiv / CC BY-SA 3.0 DE)."
+          "caption": "Armed East German Kampfgruppen militia locking down the sector border at the Brandenburg Gate in August 1961 (Bundesarchiv / CC BY-SA 3.0 DE).",
+          "target_stage": 3,
+          "evidential_move": "Stages Border Militia Across Brandenburg Gate",
+          "story_bridge": "Examine uniformed factory militia standing before armoured vehicles in August 1961 to see how East Berlin projected strength while sealing citizens inside."
         },
         {
           "id": "aqa_cold_war_l9_source_d",
@@ -12095,7 +12230,10 @@ export default {
           "text": "We cannot and will not permit the Communists to drive us out of Berlin, either gradually or by force. We do not want to fight—but we have fought before. The solemn pledge we have given to West Berlin cannot be broken.",
           "content": "We cannot and will not permit the Communists to drive us out of Berlin, either gradually or by force. We do not want to fight—but we have fought before. The solemn pledge we have given to West Berlin cannot be broken.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_9_sD.mp3",
-          "studio_voice_label": "President Kennedy’s Televised Ad…"
+          "studio_voice_label": "President Kennedy’s Televised Ad…",
+          "target_stage": 4,
+          "evidential_move": "Draws Defensive Red Line Around West Berlin",
+          "story_bridge": "Read Kennedy's 25 July 1961 speech carefully to see why defending only West Berlin explained his restrained reaction when barbed wire went up next door."
         },
         {
           "id": "aqa_cold_war_l9_source_e",
@@ -12118,7 +12256,10 @@ export default {
           "text": "There are many people in the world who really do not understand what is the great issue between the free world and the Communist world. Let them come to Berlin! Freedom has many difficulties and democracy is not perfect, but we have never had to put a wall up to keep our people in.",
           "content": "There are many people in the world who really do not understand what is the great issue between the free world and the Communist world. Let them come to Berlin! Freedom has many difficulties and democracy is not perfect, but we have never had to put a wall up to keep our people in.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_9_sE.mp3",
-          "studio_voice_label": "President Kennedy’s \"Ich bin ein…"
+          "studio_voice_label": "President Kennedy’s \"Ich bin ein…",
+          "target_stage": 5,
+          "evidential_move": "Turns Concrete Wall Into Propaganda Defeat",
+          "story_bridge": "Read Kennedy's June 1963 Berlin address to understand how a wall meant to stabilise East Germany became communism's starkest global indictment."
         }
       ],
       "vocab": [
@@ -13226,7 +13367,8 @@ export default {
           "image": "/images/aqa_cold_war/l10_b4_soviet_b59_sub_1962.jpg",
           "image_alt": "Soviet submarine B-59 surfaced in Atlantic waters while tracked overhead by a US Navy helicopter in October 1962",
           "caption": "Soviet submarine B-59 forced to surface near Cuba in October 1962—submarine officer Vasili Arkhipov refused to fire its nuclear torpedo under depth-charge fire (US Navy / Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "pair_bridge": "Presidential TV quarantine vs UN spy photo confrontation"
         },
         {
           "id": "aqa_cold_war_l10_s5",
@@ -13245,7 +13387,8 @@ export default {
           "image": "/images/aqa_cold_war/l10_b5_test_ban_treaty_1963.jpg",
           "image_alt": "President John F. Kennedy signing the Partial Nuclear Test Ban Treaty at the White House surrounded by senators and diplomats in 1963",
           "caption": "President Kennedy signing the Limited Test Ban Treaty in 1963—forbidding above-ground nuclear blasts after October 1962’s nuclear scare (JFK Library / Public Domain).",
-          "image_align": "right"
+          "image_align": "right",
+          "pair_bridge": "Timed US draft letter vs Khrushchev withdrawal offer"
         }
       ],
       "workbook_stages": [
@@ -13422,7 +13565,10 @@ export default {
           "image": "/images/aqa_cold_war/l10_s4_cuba_uss_barry_anosov_1962.jpg",
           "src": "/images/aqa_cold_war/l10_s4_cuba_uss_barry_anosov_1962.jpg",
           "image_alt": "Official US Navy photograph showing a P-3A Orion aircraft flying over the Soviet freighter Metallurg Anosov carrying covered missiles out of Cuba while US destroyer USS Barry tracks alongside, 10 November 1962",
-          "caption": "US Navy P-3A Orion (VP-44) and destroyer USS Barry (DD-933) inspecting the departing Soviet freighter Metallurg Anosov carrying missiles out of Cuba, 10 November 1962 (US Navy — Public Domain)."
+          "caption": "US Navy P-3A Orion (VP-44) and destroyer USS Barry (DD-933) inspecting the departing Soviet freighter Metallurg Anosov carrying missiles out of Cuba, 10 November 1962 (US Navy — Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Previews Sea Inspection Confirming Missile Removal",
+          "story_bridge": "Inspect this November 1962 US Navy check on a departing Soviet freighter early to preview how freighters smuggling missiles into Cuba were verified leaving."
         },
         {
           "id": "aqa_cold_war_l10_source_b",
@@ -13444,7 +13590,10 @@ export default {
           "image": "/images/aqa_cold_war/l10_s2_jfk_tv_address_1962.jpg",
           "src": "/images/aqa_cold_war/l10_s2_jfk_tv_address_1962.jpg",
           "image_alt": "President John F. Kennedy addressing the American public behind the presidential seal during his 22 October 1962 broadcast",
-          "caption": "President Kennedy broadcasting live to the nation on 22 October 1962 to announce the naval quarantine around Cuba (JFK Library / Public Domain)."
+          "caption": "President Kennedy broadcasting live to the nation on 22 October 1962 to announce the naval quarantine around Cuba (JFK Library / Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Announces Naval Quarantine on Live Television",
+          "story_bridge": "Study Kennedy behind the Presidential Seal on 22 October 1962 to see how live television warned Khrushchev while avoiding an instant airstrike."
         },
         {
           "id": "aqa_cold_war_l10_source_c",
@@ -13466,7 +13615,10 @@ export default {
           "image": "/images/aqa_cold_war/l10_s3_adlai_stevenson_un_1962.jpg",
           "src": "/images/aqa_cold_war/l10_s3_adlai_stevenson_un_1962.jpg",
           "image_alt": "Packed UN Security Council chamber on 25 October 1962 with a US aide standing beside enlarged U-2 photographs on an easel while Ambassador Adlai Stevenson sits at the UNITED STATES desk",
-          "caption": "Enlarged U-2 missile photographs displayed on an easel inside the UN Security Council chamber on 25 October 1962 as US Ambassador Adlai Stevenson (seated at the UNITED STATES desk) confronted the Soviet delegation (US Gov / Public Domain)."
+          "caption": "Enlarged U-2 missile photographs displayed on an easel inside the UN Security Council chamber on 25 October 1962 as US Ambassador Adlai Stevenson (seated at the UNITED STATES desk) confronted the Soviet delegation (US Gov / Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Exposes Soviet Missiles Through UN Photo Proof",
+          "story_bridge": "Look closely at Adlai Stevenson's enlarged reconnaissance boards at the UN on 25 October beside Kennedy's broadcast to see how photo evidence crushed Soviet denials."
         },
         {
           "id": "aqa_cold_war_l10_source_d",
@@ -13488,7 +13640,10 @@ export default {
           "image": "/images/aqa_cold_war/l10_s1_jfk_letter_draft_1962.jpg",
           "src": "/images/aqa_cold_war/l10_s1_jfk_letter_draft_1962.jpg",
           "image_alt": "Typed White House draft letter from President Kennedy to Chairman Khrushchev dated October 23 with handwritten pencil revisions",
-          "caption": "President Kennedy’s handwritten edits on his 23 October 1962 letter warning Khrushchev not to challenge the naval quarantine (JFK Library / Public Domain)."
+          "caption": "President Kennedy’s handwritten edits on his 23 October 1962 letter warning Khrushchev not to challenge the naval quarantine (JFK Library / Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Reveals Telegram Delays Driving Crisis Timing",
+          "story_bridge": "Examine the handwritten 14:00 timing note on Kennedy's 23 October draft to see why slow messages convinced both capitals to install a direct hotline."
         },
         {
           "id": "aqa_cold_war_l10_source_e",
@@ -13511,7 +13666,10 @@ export default {
           "text": "If you have not lost your self-control and sensibly conceive what this might lead to, then let us not pull on the ends of the rope in which you have tied the knot of war. Should you give assurances that the United States will not participate in an attack upon Cuba, the necessity for our specialists and weapons there disappears.",
           "content": "If you have not lost your self-control and sensibly conceive what this might lead to, then let us not pull on the ends of the rope in which you have tied the knot of war. Should you give assurances that the United States will not participate in an attack upon Cuba, the necessity for our specialists and weapons there disappears.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_10_sE.mp3",
-          "studio_voice_label": "Chairman Khrushchev’s First Pers…"
+          "studio_voice_label": "Chairman Khrushchev’s First Pers…",
+          "target_stage": 5,
+          "evidential_move": "Proposes Withdrawal Deal to Avert War",
+          "story_bridge": "Read Khrushchev's urgent 26 October personal letter beside Kennedy's draft timing note to trace how non-invasion assurances pulled both superpowers back from nuclear war."
         }
       ],
       "vocab": [
@@ -14574,7 +14732,8 @@ export default {
           "image": "/images/aqa_cold_war/l11_b2_prague_spring_assembly_1968.jpg",
           "image_alt": "Alexander Dubcek and Czechoslovak reform leaders seated smiling among citizens at an open-air Prague Spring gathering in 1968",
           "caption": "Alexander Dubček and Czechoslovak leaders listening to citizens at an open-air gathering during the 1968 Prague Spring reforms (Public Domain).",
-          "image_align": "left"
+          "image_align": "left",
+          "pair_bridge": "Official Action Programme vs radical Two Thousand Words"
         },
         {
           "id": "aqa_cold_war_l11_s3",
@@ -14830,7 +14989,10 @@ export default {
           "text": "Socialism cannot mean only the liberation of working people from private exploitation; it must give citizens a fuller free life than any bourgeois democracy. Freedom of assembly, expression, and movement shall be guaranteed by law, while Czechoslovakia remains a loyal member of the Warsaw Treaty.",
           "content": "Socialism cannot mean only the liberation of working people from private exploitation; it must give citizens a fuller free life than any bourgeois democracy. Freedom of assembly, expression, and movement shall be guaranteed by law, while Czechoslovakia remains a loyal member of the Warsaw Treaty.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_11_sA.mp3",
-          "studio_voice_label": "The Czechoslovak Communist Party…"
+          "studio_voice_label": "The Czechoslovak Communist Party…",
+          "target_stage": 2,
+          "evidential_move": "Pairs Civic Freedoms With Alliance Loyalty",
+          "story_bridge": "Read the April 1968 Action Programme to see how Dubček promised free speech and press openness while pledging loyalty to the Warsaw Pact."
         },
         {
           "id": "aqa_cold_war_l11_source_b",
@@ -14853,7 +15015,10 @@ export default {
           "text": "Power fell into the hands of wrong people who ruled through secret police and ruined our farms and factories. We must demand the departure of those who abused power, hold public rallies, and support the progressive wing—even defending our government with weapons if foreign forces intervene.",
           "content": "Power fell into the hands of wrong people who ruled through secret police and ruined our farms and factories. We must demand the departure of those who abused power, hold public rallies, and support the progressive wing—even defending our government with weapons if foreign forces intervene.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_11_sB.mp3",
-          "studio_voice_label": "Ludvík Vaculík’s \"Two Thousand W…"
+          "studio_voice_label": "Ludvík Vaculík’s \"Two Thousand W…",
+          "target_stage": 2,
+          "evidential_move": "Urges Faster Reform and Armed Defence",
+          "story_bridge": "Read Ludvík Vaculík's June 1968 manifesto alongside the Action Programme to understand why uncensored demands for popular pressure terrified Moscow."
         },
         {
           "id": "aqa_cold_war_l11_source_c",
@@ -14875,7 +15040,10 @@ export default {
           "image": "/images/aqa_cold_war/l11_s3_prague_street_protest_1968.jpg",
           "src": "/images/aqa_cold_war/l11_s3_prague_street_protest_1968.jpg",
           "image_alt": "Young Czechoslovak citizens carrying their national flag past a burning Soviet military vehicle on a cobbled Prague street in August 1968",
-          "caption": "Unarmed Czechoslovak demonstrators carrying their national flag past a burning Soviet military vehicle in Prague, August 1968 (Public Domain)."
+          "caption": "Unarmed Czechoslovak demonstrators carrying their national flag past a burning Soviet military vehicle in Prague, August 1968 (Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Captures Civilian Defiance Against Soviet Armour",
+          "story_bridge": "Examine unarmed Czech youths carrying their flag beside a burning Soviet vehicle in August 1968 to witness non-military resistance on Prague streets."
         },
         {
           "id": "aqa_cold_war_l11_source_d",
@@ -14898,7 +15066,10 @@ export default {
           "text": "When forces hostile to socialism try to turn the development of any socialist country toward capitalism, it becomes not only a problem of that country, but a common problem and concern of all socialist countries. Sovereignty cannot be opposed to the interests of world socialism.",
           "content": "When forces hostile to socialism try to turn the development of any socialist country toward capitalism, it becomes not only a problem of that country, but a common problem and concern of all socialist countries. Sovereignty cannot be opposed to the interests of world socialism.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_11_sD.mp3",
-          "studio_voice_label": "Leonid Brezhnev Explains the \"Br…"
+          "studio_voice_label": "Leonid Brezhnev Explains the \"Br…",
+          "target_stage": 4,
+          "evidential_move": "Claims Soviet Right to Crush Reform",
+          "story_bridge": "Read Leonid Brezhnev's November 1968 speech to see how the Brezhnev Doctrine stripped satellite states of sovereignty whenever one-party rule seemed threatened."
         },
         {
           "id": "aqa_cold_war_l11_source_e",
@@ -14920,7 +15091,10 @@ export default {
           "image": "/images/aqa_cold_war/l11_s4_ceausescu_bucharest_1968.jpg",
           "src": "/images/aqa_cold_war/l11_s4_ceausescu_bucharest_1968.jpg",
           "image_alt": "Romanian Communist leader Nicolae Ceausescu speaking from a Bucharest balcony before tens of thousands condemning the Warsaw Pact invasion of Czechoslovakia, 21 August 1968",
-          "caption": "Romania’s communist ruler Nicolae Ceaușescu addressing over 100,000 citizens in Bucharest on 21 August 1968 to denounce the Prague invasion (Public Domain)."
+          "caption": "Romania’s communist ruler Nicolae Ceaușescu addressing over 100,000 citizens in Bucharest on 21 August 1968 to denounce the Prague invasion (Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Exposes Fractured Unity Inside Communist Bloc",
+          "story_bridge": "Inspect Nicolae Ceaușescu addressing cheering crowds in Bucharest on 21 August 1968 to measure how invading an ally fractured international communist unity."
         }
       ],
       "vocab": [
@@ -15991,7 +16165,8 @@ export default {
           "image": "/images/aqa_cold_war/l12_b2_andrei_sakharov.jpg",
           "image_alt": "Soviet nuclear physicist and human rights campaigner Andrei Sakharov holding a note with audio recording reels nearby",
           "caption": "Hydrogen-bomb physicist Andrei Sakharov, who became the USSR’s foremost human-rights campaigner by co-founding the Moscow Human Rights Committee in 1970 (RIA Novosti / CC BY-SA 3.0).",
-          "image_align": "left"
+          "image_align": "left",
+          "pair_bridge": "Red Square protest arrest vs Nobel dissident spotlight"
         },
         {
           "id": "aqa_cold_war_l12_s3",
@@ -16252,7 +16427,10 @@ export default {
           "text": "At noon we sat around the Lobnoye Mesto in Red Square and unfurled our banners: \"For Your Freedom and Ours\" and \"Long Live Free Czechoslovakia.\" Within three minutes plain-clothes KGB men ran up shouting, \"They are all Jews! Beat the anti-Soviets!\" and dragged us away to prison and psychiatric wards.",
           "content": "At noon we sat around the Lobnoye Mesto in Red Square and unfurled our banners: \"For Your Freedom and Ours\" and \"Long Live Free Czechoslovakia.\" Within three minutes plain-clothes KGB men ran up shouting, \"They are all Jews! Beat the anti-Soviets!\" and dragged us away to prison and psychiatric wards.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_12_sA.mp3",
-          "studio_voice_label": "Poet Natalya Gorbanevskaya’s Acc…"
+          "studio_voice_label": "Poet Natalya Gorbanevskaya’s Acc…",
+          "target_stage": 2,
+          "evidential_move": "Witnesses Swift Suppression of Peaceful Dissent",
+          "story_bridge": "Read Natalya Gorbanevskaya's account of the August 1968 Red Square protest to witness how swiftly KGB agents silenced seven peaceful opponents of the Prague invasion."
         },
         {
           "id": "aqa_cold_war_l12_source_b",
@@ -16274,7 +16452,10 @@ export default {
           "image": "/images/aqa_cold_war/l12_s2_solzhenitsyn_1970.jpg",
           "src": "/images/aqa_cold_war/l12_s2_solzhenitsyn_1970.jpg",
           "image_alt": "Portrait of bearded Russian writer and Soviet dissident Aleksandr Solzhenitsyn",
-          "caption": "Aleksandr Solzhenitsyn, whose samizdat novels exposed Soviet prison camps and won the 1970 Nobel Prize for Literature (Public Domain)."
+          "caption": "Aleksandr Solzhenitsyn, whose samizdat novels exposed Soviet prison camps and won the 1970 Nobel Prize for Literature (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Highlights Global Spotlight on Soviet Camps",
+          "story_bridge": "Examine this portrait of 1970 Nobel laureate Aleksandr Solzhenitsyn beside Gorbanevskaya's testimony to see why imprisoned writers damaged Soviet prestige before Détente."
         },
         {
           "id": "aqa_cold_war_l12_source_c",
@@ -16296,7 +16477,10 @@ export default {
           "image": "/images/aqa_cold_war/l12_s1_nixon_kissinger_camp_david_1972.jpg",
           "src": "/images/aqa_cold_war/l12_s1_nixon_kissinger_camp_david_1972.jpg",
           "image_alt": "President Richard Nixon and National Security Adviser Henry Kissinger reviewing papers together at Camp David in 1972",
-          "caption": "Richard Nixon and Henry Kissinger strategising on foreign policy at Camp David in 1972 before the Moscow SALT I summit (White House / Public Domain)."
+          "caption": "Richard Nixon and Henry Kissinger strategising on foreign policy at Camp David in 1972 before the Moscow SALT I summit (White House / Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Illustrates Triangular Diplomacy Driving Superpower Talks",
+          "story_bridge": "Look closely at Nixon and Kissinger conferring at Camp David in 1972 to understand how Vietnam strain and opening China pressed Moscow toward negotiation."
         },
         {
           "id": "aqa_cold_war_l12_source_d",
@@ -16318,7 +16502,10 @@ export default {
           "image": "/images/aqa_cold_war/l12_s3_apollo_8_earthrise_1968.jpg",
           "src": "/images/aqa_cold_war/l12_s3_apollo_8_earthrise_1968.jpg",
           "image_alt": "Apollo 8 photograph showing the fragile blue and white Earth rising above the barren grey lunar horizon in December 1968",
-          "caption": "Apollo 8’s iconic \"Earthrise\" photograph captured on 24 December 1968, illustrating a single shared planet amid Cold War nuclear danger (NASA / Public Domain)."
+          "caption": "Apollo 8’s iconic \"Earthrise\" photograph captured on 24 December 1968, illustrating a single shared planet amid Cold War nuclear danger (NASA / Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Frames Fragile Earth Encouraging Arms Restraint",
+          "story_bridge": "Inspect Apollo 8's 1968 Earthrise photograph to connect shared global vulnerability with the Ostpolitik treaties and parity logic behind superpower restraint."
         },
         {
           "id": "aqa_cold_war_l12_source_e",
@@ -16341,7 +16528,10 @@ export default {
           "text": "The USA and the USSR will proceed from the common determination that in the nuclear age there is no alternative to conducting their mutual relations on the basis of peaceful coexistence. Differences in ideology and social systems are not obstacles to bilateral cooperation and arms limitation.",
           "content": "The USA and the USSR will proceed from the common determination that in the nuclear age there is no alternative to conducting their mutual relations on the basis of peaceful coexistence. Differences in ideology and social systems are not obstacles to bilateral cooperation and arms limitation.",
           "studio_audio": "/audio/sources/aqa_cold_war/lesson_12_sE.mp3",
-          "studio_voice_label": "US"
+          "studio_voice_label": "US",
+          "target_stage": 5,
+          "evidential_move": "Codifies Peaceful Coexistence Despite Ongoing Rivalry",
+          "story_bridge": "Read the May 1972 Moscow Basic Principles to weigh solemn superpower pledges of peaceful coexistence against the continuing arms race and human-rights abuses."
         }
       ],
       "vocab": [

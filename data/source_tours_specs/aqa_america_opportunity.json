@@ -19,7 +19,7 @@
         {
           "id": "b1",
           "label": "1. The Moving Line",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 40,
           "originY": 55,
           "text": "Look down Henry Ford’s steel track in Michigan. Instead of skilled craftsmen building one motor car from scratch, assembly workers repeat a single bolt-tightening task as heavy castings glide past."
@@ -77,7 +77,7 @@
         {
           "id": "b3",
           "label": "3. Credit and Quiet Debt",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 62,
           "originY": 88,
           "text": "Look below at the Chicago and Philadelphia imprint beside Sears’s medallion seal. Easy monthly instalments powered record retail profits, yet tied millions of households to fragile personal debt."
@@ -102,7 +102,7 @@
         {
           "id": "b1",
           "label": "1. The Crowned Cornet Leader",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 46,
           "originY": 32,
           "text": "Focus on the silhouetted band across the poster’s stage. Joe “King” Oliver had carried New Orleans jazz north to Chicago along the Great Migration, electrifying urban dance halls."
@@ -110,7 +110,7 @@
         {
           "id": "b2",
           "label": "2. Sunday Night Dance Prices",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 68,
           "text": "Look at Boyd’s Studio pricing below: Ladies forty cents, Gents one dollar ten. Promoters courted young office clerks and independent single women who kept disposable wages to spend."
@@ -144,7 +144,7 @@
         {
           "id": "b1",
           "label": "1. Six Bobbed-Hair Operators",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 56,
           "originY": 48,
           "text": "Study the row of young women perched on steel swivel stools in April nineteen twenty-seven. Short bobbed hair and lighter sleeves show modern city fashions reaching the working day."
@@ -185,7 +185,7 @@
         {
           "id": "b1",
           "label": "1. The Barrel Tipped Over",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 34,
           "originY": 58,
           "text": "Two men in vests and caps tilt a wooden cask over an open street drain. Under the Eighteenth Amendment and Volstead Act, brewing, selling, or transporting alcohol became a federal crime."
@@ -269,7 +269,7 @@
         {
           "id": "b1",
           "label": "1. Bared Chests in the Hall",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 34,
           "originY": 42,
           "text": "Step inside the tiled inspection room at Ellis Island. Steerage passengers from Europe stand with shirts pulled open, awaiting brief seconds of scrutiny that could send them straight back across the Atlantic."
@@ -297,7 +297,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_america_opportunity_l4_src_b"
+        "aqa_america_opportunity_l4_src_a"
       ],
       "matchImageSubstrings": [
         "l04_src_a_immigration_quota_cartoon.jpg"
@@ -311,7 +311,7 @@
         {
           "id": "b1",
           "label": "1. The Faceless European Crowd",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 25,
           "originY": 22,
           "text": "Look top left under the wooden sign reading Europe. Millions of bundled migrants are drawn packed like a flood inside an enormous tin funnel tilting toward American shores."
@@ -353,7 +353,7 @@
         {
           "id": "b1",
           "label": "1. Packed Beneath the Columns",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 30,
           "originY": 56,
           "text": "Look down into the shadowed stone canyon at the corner of Wall and Broad. Hundreds of worried investors and office workers press against Federal Hall’s steps as share tickers collapse inside."
@@ -382,7 +382,7 @@
       "voiceKey": "female_historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "aqa_america_opportunity_l5_src_c"
+        "aqa_america_opportunity_l5_src_b"
       ],
       "matchImageSubstrings": [
         "l05_src_b_breadline_1931.jpg"
@@ -487,7 +487,7 @@
         {
           "id": "b2",
           "label": "2. Farmer and Factory Hand United",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 46,
           "text": "Look at the central handshake across the rising wheat stalk stamped Prosperity. A farm labourer holding a hay rake clasps hands with an industrial builder holding a heavy mallet."
@@ -529,7 +529,7 @@
         {
           "id": "b2",
           "label": "2. Children Turning Away",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 54,
           "text": "Notice her two older children burying their faces into her worn cardigan while a baby sleeps in her lap. Seven families survived here on frozen vegetables and birds the children caught."
@@ -550,7 +550,7 @@
       "voiceKey": "female_historian",
       "tone": "solemn",
       "matchSourceIds": [
-        "aqa_america_opportunity_l7_src_e"
+        "aqa_america_opportunity_l7_src_c"
       ],
       "matchImageSubstrings": [
         "l07_src_b_sharecroppers_1936.jpg"
@@ -647,7 +647,7 @@
         {
           "id": "b1",
           "label": "1. Rows of Armoured Hulls",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 54,
           "originY": 58,
           "text": "Look down the endless factory floor bathed in daylight from glass curtain walls. Line after line of riveted M3 medium tank hulls move toward final turret assembly."
@@ -688,7 +688,7 @@
         {
           "id": "b1",
           "label": "1. Curve After Curve of Homes",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 48,
           "text": "Look across this vast aerial checkerboard of curving avenues and identical pitched roofs. Builders like William Levitt used assembly-line crews to raise a new suburban house every sixteen minutes."
@@ -716,7 +716,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_america_opportunity_l9_src_a"
+        "aqa_america_opportunity_l9_src_c"
       ],
       "matchImageSubstrings": [
         "l09_src_b_huac_hearings.jpg"
@@ -779,7 +779,7 @@
         {
           "id": "b2",
           "label": "2. NOW! Above the Crowd",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 56,
           "originY": 16,
           "text": "Glance upward at the bold printed placards reading NOW! and Employment. Veterans, church leaders, white allies, and young student activists stood shoulder to shoulder linking voting rights with fair jobs."
@@ -799,7 +799,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_america_opportunity_l10_src_b"
+        "aqa_america_opportunity_l10_src_a"
       ],
       "matchImageSubstrings": [
         "l10_src_a_little_rock_1957.jpg"
@@ -905,7 +905,7 @@
         {
           "id": "b2",
           "label": "2. Neighbours Beside Ashes",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 22,
           "originY": 46,
           "text": "Notice the intact neighbouring house standing untouched right beside the rubble. Forty-three people died in Detroit alone—most of them African American residents caught between fires and armed patrols."
@@ -988,7 +988,7 @@
         {
           "id": "b2",
           "label": "2. Inside the 1973 Ruling",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 50,
           "originY": 54,
           "text": "Look down between the tall marble shafts toward the bronze courtroom doors. In January nineteen seventy-three, justices ruled seven-to-two in Roe v. Wade that a constitutional right to privacy protected early abortion nationwide."
