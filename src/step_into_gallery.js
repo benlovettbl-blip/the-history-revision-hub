@@ -135,7 +135,7 @@ export async function renderStepIntoView(options = {}) {
       const shortcuts = Array.isArray(place.standShortcuts) ? place.standShortcuts : [];
       const badges = Array.isArray(place.featureBadges) && place.featureBadges.length
         ? place.featureBadges
-        : [`${place.standCount} Sites`, `${place.audioClipCount} Studio Audio Clips`, 'Projector Board Mode'];
+        : [`${place.standCount} Sites`, 'Interactive Map', 'Then & Now Views', 'Narrated Field Trip'];
       return `
         <article class="hh-si-featured-card" data-si-card="${escHtml(place.id)}">
           <div class="hh-si-featured-media">
@@ -180,8 +180,8 @@ export async function renderStepIntoView(options = {}) {
     .join('');
 
   const subtitle = ks2Only
-    ? 'Interactive historical places built for Year 3 to Year 6 — explore wartime London railway platforms, air raid shelters, and streets through photographs, story voices, and custom maps.'
-    : 'Guided spatial field studies built for interactive whiteboards and independent revision — pairing custom cartography, time-layer photography, and multi-perspective eyewitness voices.';
+    ? 'Interactive field trips built for Year 3 to Year 6 — explore wartime London on a living map woven with real historic and modern photographs.'
+    : 'Guided virtual field trips built for pupils who cannot visit in person — moving smoothly across a living map into matched historic and modern photographs.';
 
   container.innerHTML = `
     <div id="content-area" class="hh-si-gallery-shell">
@@ -195,7 +195,7 @@ export async function renderStepIntoView(options = {}) {
         ${cardsHtml}
 
         <div class="hh-si-roadmap-strip">
-          <span><strong style="color:#e2e8f0;">Classroom Keyboard Shortcuts:</strong> Spacebar (Play/Pause) · &larr; / &rarr; (Jump Steps) · B (Board Mode) · Esc (Return)</span>
+          <span><strong style="color:#e2e8f0;">Keyboard Shortcuts:</strong> Spacebar (Play/Pause) · &larr; / &rarr; (Steps) · M (Map) · C (Captions) · Esc (Return)</span>
           <span>Offline cartography &amp; commercially cleared archival media</span>
         </div>
       </div>

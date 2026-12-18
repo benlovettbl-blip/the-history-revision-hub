@@ -37,11 +37,11 @@
       "updatedAt": "2026-12-18T13:05:50.314Z"
     },
     "s01_b2": {
-      "hash": "9aa396478a5b74b1",
-      "bytes": 66860,
+      "hash": "b43e2d98e9579df4",
+      "bytes": 73580,
       "voiceKey": "ks2_storyteller_male",
       "engine": "gemini-3.8-flash-tts",
-      "updatedAt": "2026-12-18T13:05:52.619Z"
+      "updatedAt": "2026-12-18T22:05:18.290Z"
     },
     "s01_v2": {
       "hash": "9dcef9d6bffd8b86",
@@ -58,11 +58,11 @@
       "updatedAt": "2026-12-18T13:05:53.012Z"
     },
     "s03_b2": {
-      "hash": "6ff25d212aa72ab5",
-      "bytes": 75404,
+      "hash": "41876c147da0fdba",
+      "bytes": 66764,
       "voiceKey": "ks2_storyteller_male",
       "engine": "gemini-3.8-flash-tts",
-      "updatedAt": "2026-12-18T13:05:53.217Z"
+      "updatedAt": "2026-12-18T22:05:18.559Z"
     },
     "s04_b2": {
       "hash": "806102f19794c0c0",
@@ -72,11 +72,11 @@
       "updatedAt": "2026-12-18T13:05:53.454Z"
     },
     "s05_b2": {
-      "hash": "1ddc38be2a6a0cdc",
-      "bytes": 66572,
+      "hash": "330d0a3e8d07aabb",
+      "bytes": 68396,
       "voiceKey": "ks2_storyteller_male",
       "engine": "gemini-3.8-flash-tts",
-      "updatedAt": "2026-12-18T13:05:53.661Z"
+      "updatedAt": "2026-12-18T22:05:18.831Z"
     },
     "s06_v1": {
       "hash": "f8224d13effbe9fe",
@@ -121,11 +121,11 @@
       "updatedAt": "2026-12-18T13:05:55.203Z"
     },
     "s01_b1": {
-      "hash": "553e8517d80c6b15",
-      "bytes": 71852,
+      "hash": "76003752657ba2df",
+      "bytes": 87308,
       "voiceKey": "ks2_storyteller_female",
       "engine": "gemini-3.8-flash-tts",
-      "updatedAt": "2026-12-18T13:05:59.398Z"
+      "updatedAt": "2026-12-18T23:27:06.619Z"
     },
     "s01_b3": {
       "hash": "06a5c5a19df2f027",
@@ -149,25 +149,25 @@
       "updatedAt": "2026-12-18T13:06:00.127Z"
     },
     "s03_b1": {
-      "hash": "8c74ec160bd4511c",
-      "bytes": 75980,
+      "hash": "1cb85fc49688dbc3",
+      "bytes": 110924,
       "voiceKey": "ks2_storyteller_female",
       "engine": "gemini-3.8-flash-tts",
-      "updatedAt": "2026-12-18T13:06:00.379Z"
+      "updatedAt": "2026-12-18T23:27:06.863Z"
     },
     "s03_b3": {
-      "hash": "5d67daeaa67696b6",
-      "bytes": 84044,
+      "hash": "5ae724916d509c3e",
+      "bytes": 70796,
       "voiceKey": "ks2_storyteller_female",
       "engine": "gemini-3.8-flash-tts",
-      "updatedAt": "2026-12-18T13:06:00.626Z"
+      "updatedAt": "2026-12-18T22:05:17.678Z"
     },
     "s04_b1": {
-      "hash": "4df82b0f2d84e597",
-      "bytes": 70028,
+      "hash": "72937326f2177ca0",
+      "bytes": 96812,
       "voiceKey": "ks2_storyteller_female",
       "engine": "gemini-3.8-flash-tts",
-      "updatedAt": "2026-12-18T13:06:00.862Z"
+      "updatedAt": "2026-12-18T23:27:07.082Z"
     },
     "s04_b3": {
       "hash": "a7701b4dbcbeb987",
@@ -177,11 +177,11 @@
       "updatedAt": "2026-12-18T13:06:01.085Z"
     },
     "s05_b1": {
-      "hash": "58de780579de0eac",
-      "bytes": 85484,
+      "hash": "38dc09a9e8ca8224",
+      "bytes": 97868,
       "voiceKey": "ks2_storyteller_female",
       "engine": "gemini-3.8-flash-tts",
-      "updatedAt": "2026-12-18T13:06:01.346Z"
+      "updatedAt": "2026-12-18T23:27:07.322Z"
     },
     "s05_b3": {
       "hash": "128b83a4d6f08245",
@@ -210,6 +210,27 @@
       "voiceKey": "ks2_storyteller_female",
       "engine": "gemini-3.8-flash-tts",
       "updatedAt": "2026-12-18T13:06:02.291Z"
+    },
+    "s00_b1": {
+      "hash": "0ec3028c3e45b6d2",
+      "bytes": 63788,
+      "voiceKey": "ks2_storyteller_female",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T23:27:05.630Z"
+    },
+    "s00_b2": {
+      "hash": "e30b2e0d9bf2e56b",
+      "bytes": 68300,
+      "voiceKey": "ks2_storyteller_female",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T23:27:05.988Z"
+    },
+    "s00_b3": {
+      "hash": "a6b5f9ebf9145856",
+      "bytes": 97196,
+      "voiceKey": "ks2_storyteller_female",
+      "engine": "gemini-3.8-flash-tts",
+      "updatedAt": "2026-12-18T23:27:06.413Z"
     }
   }
 }

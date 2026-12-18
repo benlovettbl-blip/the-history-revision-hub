@@ -1,26 +1,15 @@
 {
-  "schemaVersion": "2.0",
+  "schemaVersion": "2.2",
   "placeId": "wartime_london",
-  "chapterId": "main",
   "slug": "wartime_london",
   "route": "/step-into/wartime_london/",
   "placeName": "Wartime London",
-  "chapterTitle": "Wartime London — Trains, Shelters, Firewatchers & VE Day",
   "eraPill": "1938 · 1940–45 · Today",
-  "themeSentence": "Follow six real places along the River Thames to see how Londoners carried gas masks, slept deep underground, grew vegetables in royal parks, and waited for peace.",
+  "themeSentence": "Follow six real London places along the River Thames — from evacuation platforms and burning docks to deep Tube tunnels, St Paul's, Kensington Gardens, and VE Day.",
+  "completionSummary": "You have travelled across Wartime London from Liverpool Street evacuation trains and burning East End docks to deep Tube shelters, St Paul's dome, Kensington vegetable plots, and VE Day in Whitehall.",
   "stageProfile": "ks2",
   "ageBand": "7-11",
   "ks2Safe": true,
-  "toneDefault": "standard",
-  "otherChapters": [],
-  "completionSummary": "You have travelled across Wartime London from Liverpool Street evacuation trains and burning East End docks to deep Tube shelters, St Paul's dome, Kensington vegetable plots, and VE Day in Whitehall.",
-  "linkedUnits": [
-    {
-      "unitId": "ks2_ww2",
-      "lesson": "Enquiries 1, 2, 4, 6, 7 & 10 (Home Front & Evacuation)",
-      "ctaLabel": "Step Into: Wartime London →"
-    }
-  ],
   "voiceCast": {
     "guide": {
       "key": "ks2_storyteller_female",
@@ -32,71 +21,198 @@
     }
   },
   "mapConfig": {
-    "tileImage": "/images/step_into/wartime_london/london_thames_locator.png",
-    "tileAlt": "Cartographic map of Wartime London showing Kensington Gardens, Swiss Cottage, Liverpool Street, St Paul's, Whitehall, and the East End Docks along the River Thames",
-    "tileCredit": "HistoryStep Cartography · Ordnance Mercator",
-    "scaleLabel": "2 km",
     "locatorImage": "/images/step_into/wartime_london/london_thames_locator.png",
-    "locatorAlt": "Cartographic map of Wartime London showing Kensington Gardens, Swiss Cottage, Liverpool Street, St Paul's, Whitehall, and the East End Docks along the River Thames",
-    "locatorCredit": "HistoryStep Cartography · Natural Earth / OS Mercator",
+    "locatorAlt": "1940 blackout map of Central and East London showing the real River Thames, Royal Parks, East End Docks, and all six wartime stops",
+    "modernLocatorImage": "/images/step_into/wartime_london/london_modern_base.png",
+    "modernLocatorAlt": "Modern map of Central and East London showing the River Thames, streets, railways, and Royal Parks",
     "locatorAspect": 2.25,
-    "locatorScaleLabel": "2 km",
-    "locatorLegend": [
-      {
-        "color": "#38bdf8",
-        "kind": "line",
-        "label": "River Thames & Regent's Canal"
-      },
-      {
-        "color": "#4ade80",
-        "kind": "fill",
-        "label": "Royal Parks (Dig for Victory plots)"
-      },
-      {
-        "color": "#f87171",
-        "kind": "fill",
-        "label": "East End Docks (1940 Blitz target)"
-      }
-    ],
-    "regionImage": "/images/step_into/wartime_london/london_channel_context.png",
-    "regionAlt": "Map of Southern Britain, the English Channel, and Occupied Northern France showing evacuation train routes out of London and bomber flight routes north across the Channel",
-    "regionCredit": "HistoryStep Cartography · Natural Earth 10m",
+    "regionImage": "/images/step_into/wartime_london/london_uk_modern.png",
+    "regionAlt": "Modern map of the United Kingdom, English Channel, and Northern France showing London in the south-east",
     "regionAspect": 2.25,
-    "regionAnchorX": 50.26,
-    "regionAnchorY": 34.43,
-    "regionAnchorLabel": "Wartime London · Zoom In →",
-    "mapTitle": "Wartime London Map",
-    "railTitle": "Live London Map",
-    "shortMapLabel": "London Map",
-    "sitePluralLabel": "Wartime London Sites",
-    "nextSiteBadge": "Next Stop Across Wartime London",
-    "regionTabLabel": "Britain & Channel",
-    "topoTabLabel": "Wartime London Map",
-    "historicTabLabel": null,
-    "regionHeadTitle": "Britain & the English Channel — Evacuation Trains & Blitz Approaches",
-    "topoHeadTitle": "Wartime London Locator — River Thames & Royal Parks",
-    "regionFootNote": "HistoryStep Cartography · Evacuation trains carried children out from London while aircraft crossed the Channel from northern France.",
-    "topoFootNote": "HistoryStep Cartography · All six wartime stops mapped along their true locations across Central and East London.",
-    "legend": [
-      {
-        "color": "#38bdf8",
-        "kind": "line",
-        "label": "River Thames & Regent's Canal"
-      },
-      {
-        "color": "#4ade80",
-        "kind": "fill",
-        "label": "Royal Parks (allotment plots)"
-      },
-      {
-        "color": "#f87171",
-        "kind": "fill",
-        "label": "East End Docks (1940 Blitz target)"
-      }
-    ],
-    "frontlineGuardrail": "Historical note: Bombs fell across many parts of London between 1940 and 1945, though the East End docks near the wide Thames bend were struck first and hardest on 7 September 1940."
+    "regionAnchorX": 53.57,
+    "regionAnchorY": 67.92,
+    "routePaths": {
+      "1-2": [
+        [
+          56.56,
+          51.61
+        ],
+        [
+          57.97,
+          59.11
+        ],
+        [
+          59.11,
+          68.08
+        ]
+      ],
+      "2-3": [
+        [
+          59.11,
+          68.08
+        ],
+        [
+          50.74,
+          54.02
+        ],
+        [
+          38.14,
+          43.3
+        ],
+        [
+          28.51,
+          29.9
+        ],
+        [
+          22.58,
+          17.84
+        ]
+      ],
+      "3-4": [
+        [
+          22.58,
+          17.84
+        ],
+        [
+          29.99,
+          29.9
+        ],
+        [
+          40.74,
+          44.64
+        ],
+        [
+          50.59,
+          56.96
+        ]
+      ],
+      "4-5": [
+        [
+          50.59,
+          56.96
+        ],
+        [
+          41.11,
+          60.72
+        ],
+        [
+          30.73,
+          67.41
+        ],
+        [
+          21.21,
+          72.1
+        ]
+      ],
+      "5-6": [
+        [
+          21.21,
+          72.1
+        ],
+        [
+          29.99,
+          71.43
+        ],
+        [
+          40.26,
+          72.23
+        ]
+      ]
+    },
+    "extraCallouts": {}
   },
   "stands": [
+    {
+      "id": "stand_00_london_overview",
+      "order": 0,
+      "isIntro": true,
+      "shortTitle": "Overview",
+      "title": "Before We Begin: Finding Wartime London",
+      "breadcrumbSub": "Overview · Before We Begin",
+      "tone": "standard",
+      "orientation": {
+        "locatorX": 50,
+        "locatorY": 52,
+        "compassBearingDeg": null,
+        "compassLabel": "",
+        "labelOffsetX": 0,
+        "labelOffsetY": 0,
+        "walkBridgeFromPrev": null
+      },
+      "photos": [],
+      "audio": {
+        "beats": [
+          {
+            "speaker": "guide",
+            "label": "1. Finding London in the UK",
+            "text": "Welcome to Wartime London. Let's start high above the United Kingdom. Down here in the south-east sits London, Britain's capital city — just a short flight across the narrow English Channel from mainland Europe.",
+            "voiceKey": "ks2_storyteller_female",
+            "audioSrc": "/audio/step_into/wartime_london/s00_b1.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "region",
+                "zoomTo": 2.3,
+                "durSec": 9
+              }
+            ]
+          },
+          {
+            "speaker": "guide",
+            "label": "2. Modern-Day London",
+            "text": "Zooming down into modern London today, you can see the giant curving River Thames winding right through the heart of the city, lined with bridges, busy streets, railway stations, and green royal parks.",
+            "voiceKey": "ks2_storyteller_female",
+            "audioSrc": "/audio/step_into/wartime_london/s00_b2.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "mapStyle": "modern",
+                "hidePins": true,
+                "mapFocus": {
+                  "x": 50,
+                  "y": 54,
+                  "zoom": 1
+                },
+                "travelLabel": "Modern London · River Thames, Streets & Royal Parks"
+              }
+            ]
+          },
+          {
+            "speaker": "guide",
+            "label": "3. Stepping Back to 1939",
+            "text": "Now let's turn the clock back to 1939, when the Second World War began. At night every streetlight went out for the blackout, yet enemy bombers could still follow the moonlit River Thames straight to the East End docks. Let's travel across six real places to see how ordinary Londoners survived.",
+            "voiceKey": "ks2_storyteller_female",
+            "audioSrc": "/audio/step_into/wartime_london/s00_b3.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "mapStyle": "modern",
+                "hidePins": true,
+                "mapFocus": {
+                  "x": 50,
+                  "y": 52,
+                  "zoom": 1
+                }
+              },
+              {
+                "atPct": 24,
+                "view": "map",
+                "mapStyle": "wartime",
+                "hidePins": false,
+                "mapFocus": {
+                  "x": 54,
+                  "y": 54,
+                  "zoom": 1.04
+                },
+                "travelLabel": "Wartime London (1939–1945) · 6 Real Places Along the Thames"
+              }
+            ]
+          }
+        ]
+      }
+    },
     {
       "id": "stand_01_liverpool_street",
       "order": 1,
@@ -104,780 +220,818 @@
       "title": "Liverpool Street Station (1938–1939 & Today)",
       "tone": "standard",
       "orientation": {
-        "mapX": 60.29,
-        "mapY": 52.76,
-        "locatorX": 60.29,
-        "locatorY": 52.76,
-        "coordsLabel": "51.5178° N, 0.0823° W",
+        "locatorX": 56.56,
+        "locatorY": 51.61,
         "compassBearingDeg": 155,
         "compassLabel": "SSE · Station Concourse & Hope Square",
-        "sightlineLabel": "Looking south-southeast into Liverpool Street Station entrance where evacuee and Kindertransport trains crossed",
-        "scaleAnchor": "18 busy platforms — enough to send whole schools out to Norfolk and Devon in three September days",
+        "labelOffsetX": 56,
+        "labelOffsetY": -6,
         "walkBridgeFromPrev": null
       },
-      "coldOpenHook": "Before bombs ever fell on London, two completely different train journeys met beneath this station's iron roof.",
-      "wallLabel": "Between December 1938 and August 1939, frightened Jewish refugee children stepped off boat trains here with one small suitcase under the Kindertransport rescue scheme. Just weeks later, in September 1939, thousands of London schoolchildren gathered at these same platforms wearing cardboard luggage tags for Operation Pied Piper.",
-      "anchorClues": [
-        "Dec 1938: Kindertransport boat trains arrive",
-        "1 Sept 1939: Operation Pied Piper begins",
-        "One suitcase: Tags around children's necks",
-        "Hope Square: Bronze memorial stands today"
+      "photos": [
+        {
+          "id": "trainshed",
+          "label": "Station Roof",
+          "src": "/images/step_into/wartime_london/liverpool_st_trainshed.jpg",
+          "alt": "Inside the vast Victorian iron-and-glass train shed and platforms at London Liverpool Street Station",
+          "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+        },
+        {
+          "id": "1939",
+          "label": "Sept 1939",
+          "eraLabel": "1939",
+          "inEraSwitch": true,
+          "src": "/images/step_into/wartime_london/liverpool_st_evacuees_1939.jpg",
+          "alt": "Uniformed railway officer checking a young evacuee's coat luggage label beside children carrying suitcases at Liverpool Street Station",
+          "credit": "Imperial War Museum / Public Domain"
+        },
+        {
+          "id": "today",
+          "label": "Memorial Today",
+          "eraLabel": "Today",
+          "inEraSwitch": true,
+          "src": "/images/step_into/wartime_london/liverpool_st_kindertransport_clean.jpg",
+          "alt": "Frank Meisler's bronze Kindertransport sculpture outside Liverpool Street Station showing five children with suitcases beside carved city plaques",
+          "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+        }
       ],
-      "lens": {
-        "type": "then_now",
-        "eras": [
-          {
-            "id": "1939",
-            "label": "Sept 1939 Trains",
-            "src": "/images/step_into/wartime_london/liverpool_st_evacuees_1939.jpg",
-            "alt": "Uniformed railway officer checking a young evacuee's label beside a nun and children carrying cardboard gas mask boxes",
-            "credit": "Imperial War Museum / Public Domain"
-          },
-          {
-            "id": "today",
-            "label": "Memorial Today",
-            "src": "/images/step_into/wartime_london/liverpool_st_kindertransport_memorial.jpg",
-            "alt": "Frank Meisler's bronze Kindertransport sculpture outside Liverpool Street Station showing children beside suitcases and carved departure cities",
-            "credit": "Wikimedia Commons (CC BY-SA)"
-          }
-        ],
-        "initialPair": [
-          "1939",
-          "today"
-        ],
-        "initialRevealPct": 10,
-        "revealCuePrompt": "Switch between the 1939 evacuation photograph and the Kindertransport bronze memorial standing outside Liverpool Street Station today."
-      },
       "audio": {
-        "mode": "two_voice_codiscovery",
-        "durationHint": "42s",
         "beats": [
           {
             "speaker": "guide",
             "label": "1. One City on the Edge of War",
-            "text": "In 1939, Britain prepared for air raids across the English Channel. Trains steamed out of London carrying schoolchildren north to Cambridgeshire and west to Devon, while refugee trains rolled in from the east coast ports.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "1939"
-            },
-            "cutaway": {
-              "mode": "establishing_zoom",
-              "src": "/images/step_into/wartime_london/london_channel_context.png",
-              "alt": "Regional map showing Southern Britain, the English Channel, occupied France, and railway routes radiating out from London",
-              "badge": "Geographic Context · Britain & English Channel",
-              "caption": "Children left London by train for safer countryside counties, while enemy airfields later sat just across the narrow English Channel.",
-              "credit": "HistoryStep Cartography · Natural Earth 10m",
-              "zoomOriginX": 50.26,
-              "zoomOriginY": 34.43,
-              "triggerPct": 0,
-              "endPct": 48,
-              "onlyWhilePlaying": true
-            },
+            "text": "Our first stop is Liverpool Street Station on the eastern edge of the City. In September 1939, before the bombs even started falling, huge crowds of schoolchildren gathered on these platforms to travel out to the countryside for safety — while rescue trains from Europe also rolled right in.",
             "voiceKey": "ks2_storyteller_female",
-            "audioSrc": "/audio/step_into/wartime_london/s01_b1.mp3"
+            "audioSrc": "/audio/step_into/wartime_london/s01_b1.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "mapFocus": {
+                  "x": 56.56,
+                  "y": 51.61,
+                  "zoom": 1.5
+                },
+                "travelLabel": "Site 1 · Liverpool Street Station — Evacuation & Rescue Trains"
+              },
+              {
+                "atPct": 42,
+                "view": "photo",
+                "photoId": "trainshed",
+                "camera": {
+                  "from": [
+                    50,
+                    44,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    56,
+                    1.08
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "coGuide",
-            "label": "2. Labels and Gas Mask Boxes",
-            "text": "Here at Liverpool Street Station on the first of September 1939, boys and girls gripped cardboard gas mask boxes and tiny suitcases. Helpers bent down to check the paper luggage labels pinned to every coat.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "1939"
-            },
+            "label": "2. Luggage Labels on the Platform",
+            "text": "Here on the platform at Liverpool Street on the first of September 1939, children stood beside the steam carriages gripping small suitcases and bundles. Uniformed helpers bent down to check the paper luggage labels pinned to every coat.",
             "voiceKey": "ks2_storyteller_male",
-            "audioSrc": "/audio/step_into/wartime_london/s01_b2.mp3"
+            "audioSrc": "/audio/step_into/wartime_london/s01_b2.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "1939",
+                "camera": {
+                  "from": [
+                    50,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    40,
+                    58,
+                    1.24
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "guide",
             "label": "3. Kindertransport Arrivals",
             "text": "Months earlier, nearly ten thousand Jewish children from Germany, Austria, and Czechoslovakia had arrived right here to safety. Today, this bronze statue of five children reminds commuters of every rescue train that stopped outside.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "today"
-            },
             "voiceKey": "ks2_storyteller_female",
-            "audioSrc": "/audio/step_into/wartime_london/s01_b3.mp3"
+            "audioSrc": "/audio/step_into/wartime_london/s01_b3.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "today",
+                "camera": {
+                  "from": [
+                    50,
+                    48,
+                    1
+                  ],
+                  "to": [
+                    56,
+                    42,
+                    1.1
+                  ]
+                }
+              }
+            ]
           }
         ]
-      },
-      "archiveSource": {
-        "title": "Liverpool Street Departure Tag & Gas Mask Box (1939)",
-        "image": "/units/ks2_ww2/assets/evacuee_luggage_tag.jpg",
-        "caption": "Every child in Operation Pied Piper wore a stiff luggage label showing their name, school number, and destination so billeting officers could match them with host families.",
-        "credit": "Imperial War Museum Archive / Public Domain"
-      },
-      "voicesOnSpot": [
-        {
-          "perspective": "Kindertransport",
-          "role": "Young Girl Arriving Off the Harwich Boat Train (Jan 1939)",
-          "speakerName": "Kindertransport Memory Archive",
-          "quote": "We stepped onto a huge smoky platform where people held up numbered cards and shouted our names in strange English accents. I gripped my tiny brown suitcase with two hands, terrified of losing my last link to home.",
-          "sourceCredit": "Adapted from UK Kindertransport oral histories (ks2_ww2 L4)",
-          "voiceKey": "ww1_british_woman",
-          "audioSrc": "/audio/step_into/wartime_london/s01_v1.mp3"
-        },
-        {
-          "perspective": "Evacuee Pupil",
-          "role": "London Schoolboy Leaving for the Countryside (1 Sept 1939)",
-          "speakerName": "Operation Pied Piper Pupil Recollection",
-          "quote": "Teacher tied a brown label to my jacket button and checked my gas mask string twice. Through the train window I waved until the tall station roof disappeared into steam and we saw real cows for the first time.",
-          "sourceCredit": "Adapted from British evacuation records (ks2_ww2 L2)",
-          "voiceKey": "ks2_storyteller_male",
-          "audioSrc": "/audio/step_into/wartime_london/s01_v2.mp3"
-        }
-      ],
-      "deeperTitle": "Not Every Child Left — Why Many Came Home",
-      "deeperBody": "Because no bombs fell on Britain during the first quiet autumn of 1939, many parents missed their children and brought nearly half of them back to London by Christmas — just before the real bombing started in 1940.",
-      "provocationPrompt": "What single precious object would you pack inside one small suitcase if you were told you could not carry anything else?",
-      "examLink": {
-        "boardTags": [
-          "KS2 WW2 L2 (Evacuation)",
-          "KS2 WW2 L4 (Kindertransport)"
-        ],
-        "summary": "Connects British children evacuated outward from London in September 1939 with European Kindertransport child refugees arriving at Liverpool Street in 1938–39."
       }
     },
     {
       "id": "stand_02_docks_blitz",
       "order": 2,
-      "shortTitle": "Thames & Docks",
-      "title": "Tower Bridge & The East End Docks (7 Sept 1940)",
+      "shortTitle": "Tower Bridge",
+      "title": "Tower Bridge & The East End Docks",
       "tone": "standard",
       "orientation": {
-        "mapX": 62.68,
-        "mapY": 68.16,
-        "locatorX": 62.68,
-        "locatorY": 68.16,
-        "coordsLabel": "51.5055° N, 0.0754° W",
+        "locatorX": 59.11,
+        "locatorY": 68.08,
         "compassBearingDeg": 90,
         "compassLabel": "E · Looking East Past Tower Bridge",
-        "sightlineLabel": "Looking east along the River Thames past Tower Bridge toward the Wapping and Surrey Docks",
-        "scaleAnchor": "400 metres between the North and South banks — the bright river acted like a silver signpost in the dark",
-        "walkBridgeFromPrev": "1.5 km south from Liverpool Street to the north bank of the River Thames."
+        "labelOffsetX": 52,
+        "labelOffsetY": 16,
+        "walkBridgeFromPrev": "1.5 km south to the north bank of the River Thames."
       },
-      "coldOpenHook": "Enemy pilots did not need street signs in 1940 — they simply followed this wide silver ribbon straight to the docks.",
-      "wallLabel": "From September 1939, Air Raid Precautions wardens patrolled streets shouting 'Put that light out!' so no chink of window light could guide bombers. Yet on Saturday afternoon, 7 September 1940, waves of bombers followed the broad River Thames loop past Tower Bridge and set the timber and sugar warehouses of the East End ablaze.",
-      "anchorClues": [
-        "Sept 1939: Blackout & ARP wardens",
-        "7 Sept 1940: 'Black Saturday' Blitz begins",
-        "River bend: Natural pointer to the docks",
-        "Warehouses: Stacked with food & timber"
+      "photos": [
+        {
+          "id": "1940",
+          "label": "7 Sept 1940 Blitz",
+          "eraLabel": "1940 Blitz",
+          "inEraSwitch": true,
+          "src": "/images/step_into/wartime_london/thames_docks_blitz_1940.jpg",
+          "alt": "View looking east along the River Thames past Tower Bridge as thick smoke billows from burning East End docks on 7 September 1940",
+          "credit": "Imperial War Museum / Public Domain"
+        },
+        {
+          "id": "today",
+          "label": "Looking East Today",
+          "eraLabel": "Today",
+          "inEraSwitch": true,
+          "src": "/images/step_into/wartime_london/tower_bridge_today_east.jpg",
+          "alt": "Modern view looking east along the River Thames past Tower Bridge toward Canary Wharf and former East End Docklands",
+          "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+        }
       ],
-      "lens": {
-        "type": "then_now",
-        "eras": [
-          {
-            "id": "1940",
-            "label": "7 Sept 1940 Blitz",
-            "src": "/images/step_into/wartime_london/thames_docks_blitz_1940.jpg",
-            "alt": "Black and white photograph looking east along the River Thames past Tower Bridge as thick black smoke billows from burning East End docks on 7 September 1940",
-            "credit": "Imperial War Museum / Public Domain"
-          },
-          {
-            "id": "today",
-            "label": "Thames Today",
-            "src": "/images/step_into/wartime_london/tower_bridge_today.jpg",
-            "alt": "Modern daylight view looking east along the River Thames toward Tower Bridge with raised bascules and glass skyscrapers behind",
-            "credit": "Paul Farmer / Geograph (CC BY-SA 2.0)"
-          }
-        ],
-        "initialPair": [
-          "1940",
-          "today"
-        ],
-        "initialRevealPct": 10,
-        "revealCuePrompt": "Compare the huge dock smoke cloud behind Tower Bridge on 7 September 1940 with the exact same eastern view today."
-      },
       "audio": {
-        "mode": "two_voice_codiscovery",
-        "durationHint": "42s",
         "beats": [
           {
             "speaker": "guide",
             "label": "1. Following the Silver River",
             "text": "Walk a mile south from Liverpool Street to the riverbank, and face east toward Tower Bridge. Families covered every window with thick blackout curtains, yet bombers could still spot moonlight shining on this huge curved river.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "1940"
-            },
             "voiceKey": "ks2_storyteller_female",
-            "audioSrc": "/audio/step_into/wartime_london/s02_b1.mp3"
+            "audioSrc": "/audio/step_into/wartime_london/s02_b1.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "routeFromPrev": true,
+                "mapFocus": {
+                  "x": 64,
+                  "y": 66,
+                  "zoom": 1.55
+                }
+              },
+              {
+                "atPct": 45,
+                "view": "photo",
+                "photoId": "1940",
+                "camera": {
+                  "from": [
+                    54,
+                    60,
+                    1
+                  ],
+                  "to": [
+                    72,
+                    66,
+                    1.12
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "coGuide",
             "label": "2. Black Saturday Over the Docks",
             "text": "On the afternoon of the seventh of September 1940, sirens wailed as hundreds of planes aimed straight for the dock warehouses ahead. Timber, tea, flour, and rubber burned so brightly that fires lit up London's sky for fifty-seven nights in a row.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "1940"
-            },
             "voiceKey": "ks2_storyteller_male",
-            "audioSrc": "/audio/step_into/wartime_london/s02_b2.mp3"
+            "audioSrc": "/audio/step_into/wartime_london/s02_b2.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "1940",
+                "camera": {
+                  "from": [
+                    60,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    38,
+                    42,
+                    1.16
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "guide",
             "label": "3. From Docks to Modern City",
             "text": "Look east across the water today and the giant shipping cranes and warehouses have vanished. Where wooden wharves burned in 1940, glass towers, riverboats, and leafy riverside paths now frame the twin stones of Tower Bridge.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "today"
-            },
             "voiceKey": "ks2_storyteller_female",
-            "audioSrc": "/audio/step_into/wartime_london/s02_b3.mp3"
+            "audioSrc": "/audio/step_into/wartime_london/s02_b3.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "today",
+                "camera": {
+                  "from": [
+                    44,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    64,
+                    48,
+                    1.12
+                  ]
+                }
+              }
+            ]
           }
         ]
-      },
-      "archiveSource": {
-        "title": "Blackout Kerb Precautions on London Streets (1941)",
-        "image": "/units/ks2_ww2/assets/blackout_kerb_precautions_london_1941.jpg",
-        "caption": "With every streetlamp switched off during the Blackout, painted white stripes along kerbs and trees helped pedestrians and bus drivers avoid bumping in the pitch dark.",
-        "credit": "Ministry of Information / Imperial War Museum"
-      },
-      "voicesOnSpot": [
-        {
-          "perspective": "ARP Warden",
-          "role": "Air Raid Precautions Warden on Street Patrol (1940)",
-          "speakerName": "East London ARP Logbook Voice",
-          "quote": "My tin helmet rattled whenever shrapnel tapped the cobbles, and my torch had a tiny masked slit pointing only at the pavement. One careless kitchen chink in a blackout curtain could give away a whole street.",
-          "sourceCredit": "Adapted from Home Front ARP warden accounts (ks2_ww2 L1)",
-          "voiceKey": "male_historian",
-          "audioSrc": "/audio/step_into/wartime_london/s02_v1.mp3"
-        },
-        {
-          "perspective": "Docklands Family",
-          "role": "Teenager Watching 7 September 1940 Fires from Wapping",
-          "speakerName": "East End Oral History Collection",
-          "quote": "Nobody needed a clock that evening because the eastern sky turned bright orange before sunset. We could smell scorched sugar and melted tar blowing across the water as the fire brigades pumped Thames water all night.",
-          "sourceCredit": "Adapted from East London Blitz witness testimonies (ks2_ww2 L6)",
-          "voiceKey": "ww1_british_woman",
-          "audioSrc": "/audio/step_into/wartime_london/s02_v2.mp3"
-        }
-      ],
-      "deeperTitle": "Why Were the East End Streets So Crowded and Risky?",
-      "deeperBody": "Dockworkers needed to live within walking distance of the ships, so rows of small brick terraced houses stood right beside huge warehouses packed with paint, oil, and timber — turning East London into the most heavily bombed borough.",
-      "provocationPrompt": "Why couldn't the Blackout hide London's docks completely from bombers flying overhead on clear nights?",
-      "examLink": {
-        "boardTags": [
-          "KS2 WW2 L1 (Blackout & ARP)",
-          "KS2 WW2 L6 (The Blitz)"
-        ],
-        "summary": "Explains why ARP wardens enforced blackouts and why the geography of the River Thames docks made East London the primary September 1940 target."
       }
     },
     {
-      "id": "stand_03_underground_shelters",
+      "id": "stand_03_swiss_cottage",
       "order": 3,
-      "shortTitle": "Shelters",
-      "title": "Deep Tube & Back-Garden Shelters (1940–1941)",
+      "shortTitle": "Swiss Cottage",
+      "title": "Swiss Cottage Underground Station",
       "tone": "standard",
       "orientation": {
-        "mapX": 28.52,
-        "mapY": 21.18,
-        "locatorX": 28.52,
-        "locatorY": 21.18,
-        "coordsLabel": "51.5430° N, 0.1740° W",
+        "locatorX": 22.58,
+        "locatorY": 17.84,
         "compassBearingDeg": 135,
-        "compassLabel": "SE · Bakerloo Line Platform Tunnel",
-        "sightlineLabel": "Inside Swiss Cottage Tube platform and a London back-garden Anderson shelter doorway",
-        "scaleAnchor": "30 metres beneath busy streets — deep Underground tunnels shielded families while garden Andersons sat under 1.2m of earth",
-        "walkBridgeFromPrev": "Across central London to compare three ways families kept safe when sirens sounded."
+        "compassLabel": "SE · Deep Platform Tunnel",
+        "labelOffsetX": 60,
+        "labelOffsetY": 8,
+        "walkBridgeFromPrev": "North-west across London to Swiss Cottage deep Tube shelter."
       },
-      "coldOpenHook": "When air-raid sirens wailed across London, families hurried down two very different sets of steps — into garden soil or deep Tube tunnels.",
-      "wallLabel": "At first, government officials worried people would refuse to leave Tube stations, so families bought tickets to camp on platforms anyway! By autumn 1940, three-tier metal bunks lined deep stations like Swiss Cottage, while families with tiny back yards dug corrugated-steel Anderson shelters under mounds of garden soil.",
-      "anchorClues": [
-        "Anderson Shelter: 6 steel panels in garden earth",
-        "Morrison Shelter: Heavy steel table indoors",
-        "Tube Platforms: Deep tunnels, bunks & tea trolleys",
-        "Swiss Cottage: Bakerloo Line shelter scene"
+      "photos": [
+        {
+          "id": "escalator",
+          "label": "Deep Escalators",
+          "src": "/images/step_into/wartime_london/tube_escalator_deep.jpg",
+          "alt": "Long steep escalator shaft descending deep beneath London streets into the Underground",
+          "credit": "Wikimedia Commons / Public Domain"
+        },
+        {
+          "id": "tube_1940",
+          "label": "1940 Shelter",
+          "eraLabel": "1940",
+          "inEraSwitch": true,
+          "src": "/images/step_into/wartime_london/swiss_cottage_tube_shelter_1940.jpg",
+          "alt": "Londoners sleeping inside three-tier metal bunks along the curved cream-tiled wall at Swiss Cottage station in 1940",
+          "credit": "Imperial War Museum / Public Domain"
+        },
+        {
+          "id": "tube_today",
+          "label": "Platform Today",
+          "eraLabel": "Today",
+          "inEraSwitch": true,
+          "src": "/images/step_into/wartime_london/swiss_cottage_platform_today.jpg",
+          "alt": "Modern Swiss Cottage Underground platform showing the exact same curved cream-tiled walls and green name frieze",
+          "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+        }
       ],
-      "lens": {
-        "type": "then_now",
-        "eras": [
-          {
-            "id": "tube",
-            "label": "Tube Shelter (1940)",
-            "src": "/images/step_into/wartime_london/swiss_cottage_tube_shelter_1940.jpg",
-            "alt": "Londoners tucked inside three-tier metal bunks along the curved tiled tunnel wall at Swiss Cottage Bakerloo Line station in 1940",
-            "credit": "Imperial War Museum / Public Domain"
-          },
-          {
-            "id": "anderson",
-            "label": "Garden Anderson (1940)",
-            "src": "/images/step_into/wartime_london/anderson_shelter_family_1940.jpg",
-            "alt": "Mother watching two children step down via a wooden chair into a corrugated-iron garden Anderson shelter carrying a cardboard gas mask box",
-            "credit": "Imperial War Museum / Public Domain"
-          },
-          {
-            "id": "morrison",
-            "label": "Indoor Morrison (1941)",
-            "src": "/images/step_into/wartime_london/morrison_shelter_1941_d2053.jpg",
-            "alt": "Heavy bolted steel Morrison indoor table shelter with wire mesh sides and bedding set up in a 1941 British dining room",
-            "credit": "Imperial War Museum (D 2053) / Public Domain"
-          }
-        ],
-        "initialPair": [
-          "tube",
-          "anderson"
-        ],
-        "initialRevealPct": 10,
-        "revealCuePrompt": "Switch between the three real wartime shelter photographs — Swiss Cottage Tube bunks, a back-garden Anderson shelter, and an indoor steel Morrison table — or compare Side-by-Side."
-      },
       "audio": {
-        "mode": "two_voice_codiscovery",
-        "durationHint": "45s",
         "beats": [
           {
             "speaker": "guide",
             "label": "1. Sleeping on Tube Platforms",
-            "text": "When the nightly sirens started, thousands of Londoners marched down the escalators with blankets and flasks. Look closely at this 1940 photograph at Swiss Cottage station: three-tier steel bunks were bolted right against the curved Bakerloo Line tiles.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "tube"
-            },
+            "text": "When air raids hit those burning docks, people needed somewhere deep and safe to sleep. Let's travel north-west across London to Swiss Cottage — far from the river, where deep Underground stations lay thirty metres below ground. Every night when sirens wailed, families marched down these escalators to three-tier bunks bolted against the curved Bakerloo tiles.",
             "voiceKey": "ks2_storyteller_female",
-            "audioSrc": "/audio/step_into/wartime_london/s03_b1.mp3"
+            "audioSrc": "/audio/step_into/wartime_london/s03_b1.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "routeFromPrev": true,
+                "mapFocus": {
+                  "x": 45,
+                  "y": 42,
+                  "zoom": 1.18
+                },
+                "travelLabel": "Heading NW across London · Tower Bridge → Swiss Cottage (Deep Tube Shelter)"
+              },
+              {
+                "atPct": 44,
+                "view": "photo",
+                "photoId": "escalator",
+                "camera": {
+                  "from": [
+                    50,
+                    30,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    62,
+                    1.12
+                  ]
+                }
+              },
+              {
+                "atPct": 70,
+                "view": "photo",
+                "photoId": "tube_1940",
+                "camera": {
+                  "from": [
+                    46,
+                    46,
+                    1
+                  ],
+                  "to": [
+                    38,
+                    36,
+                    1.1
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "coGuide",
-            "label": "2. Corrugated Steel in the Garden",
-            "text": "Families who had small back gardens dug deep holes and bolted curved corrugated-iron sheets into an Anderson shelter. A thick blanket of dug-up earth sat on top, strong enough to absorb blast waves while neighbours waited for the 'All Clear'.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "anderson"
-            },
+            "label": "2. Thirty Metres Underground",
+            "text": "Thirty metres beneath busy North London streets, deep clay tunnels muffled the blast of bombs overhead. Families unrolled blankets along these narrow platforms while neighbours shared flasks of tea and sang until morning.",
             "voiceKey": "ks2_storyteller_male",
-            "audioSrc": "/audio/step_into/wartime_london/s03_b2.mp3"
+            "audioSrc": "/audio/step_into/wartime_london/s03_b2.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "tube_1940",
+                "camera": {
+                  "from": [
+                    28,
+                    42,
+                    1.08
+                  ],
+                  "to": [
+                    72,
+                    54,
+                    1.08
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "guide",
-            "label": "3. Three Ways to Stay Safe",
-            "text": "Later, families without gardens tucked an indoor steel Morrison cage right under their dining-room table. Each shelter traded comfort for protection — from damp garden tin and living-room steel to deep Underground tunnels thirty metres below the street.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "morrison"
-            },
+            "label": "3. The Same Curved Tiles Today",
+            "text": "Step onto a quiet Underground platform today and trains glide past the same curved tiled walls every few minutes. Yet in 1940, stations like Swiss Cottage became whole underground villages every single night.",
             "voiceKey": "ks2_storyteller_female",
-            "audioSrc": "/audio/step_into/wartime_london/s03_b3.mp3"
+            "audioSrc": "/audio/step_into/wartime_london/s03_b3.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "tube_today",
+                "camera": {
+                  "from": [
+                    44,
+                    48,
+                    1
+                  ],
+                  "to": [
+                    32,
+                    34,
+                    1.1
+                  ]
+                }
+              }
+            ]
           }
         ]
-      },
-      "archiveSource": {
-        "title": "ARP Wardens on Night Duty at a Shelter Post (1941)",
-        "image": "/units/ks2_ww2/assets/arp_warden_duty_1941.jpg",
-        "caption": "Air Raid Precautions wardens wore steel helmets stamped 'W', checked blackout curtains, guided families into nearby shelters, and wrote incident logs when night sirens sounded.",
-        "credit": "Ministry of Information / Imperial War Museum"
-      },
-      "voicesOnSpot": [
-        {
-          "perspective": "Tube Shelterer",
-          "role": "Family Boarding Bunks on the Bakerloo Line (Oct 1940)",
-          "speakerName": "London Underground Shelter Memory",
-          "quote": "Every evening at five o'clock, Granny rolled out our pillows before the rush-hour trains even stopped! It smelled of damp wool and warm cocoa, and volunteers sang songs so younger children would not listen to the thuds outside.",
-          "sourceCredit": "Adapted from London Transport & IWM Blitz oral histories (ks2_ww2 L6)",
-          "voiceKey": "domesday_grandma_saxon",
-          "audioSrc": "/audio/step_into/wartime_london/s03_v1.mp3"
-        },
-        {
-          "perspective": "Garden Shelter",
-          "role": "Boy Sharing an East End Anderson Shelter (Winter 1940)",
-          "speakerName": "Home Front Child Witness",
-          "quote": "Our Anderson shelter was freezing in November until Mum balanced two hot-water bottles between our knees. Slugs crept down the cold tin wall, yet we felt braver huddled under our own pile of garden dirt.",
-          "sourceCredit": "Adapted from British child evacuee/Blitz collections (ks2_ww2 L6)",
-          "voiceKey": "ww1_british_tommy",
-          "audioSrc": "/audio/step_into/wartime_london/s03_v2.mp3"
-        }
-      ],
-      "deeperTitle": "Not Every Underground Station Was Safe — How Engineers Learnt",
-      "deeperBody": "Shallow stations right underneath busy streets (like Bank and Balham) did suffer direct bomb hits when pipes burst above them. Deep clay stations 25 to 35 metres down offered far better shelter once floodgates were fitted.",
-      "provocationPrompt": "If you lived in a London terrace in 1940, would you rather brave a cold garden Anderson shelter at home or queue every afternoon for a warm, noisy Tube platform?",
-      "examLink": {
-        "boardTags": [
-          "KS2 WW2 L6 (Blitz & Shelters)"
-        ],
-        "summary": "Compares the design, depth, and daily reality of Anderson shelters, indoor Morrison table cages, and deep Tube stations."
       }
     },
     {
       "id": "stand_04_st_pauls",
       "order": 4,
       "shortTitle": "St Paul's",
-      "title": "St Paul's Cathedral & Firewatchers (Dec 1940)",
+      "title": "St Paul's Cathedral (Dec 1940 & Today)",
       "tone": "standard",
       "orientation": {
-        "mapX": 54.71,
-        "mapY": 57.77,
-        "locatorX": 54.71,
-        "locatorY": 57.77,
-        "coordsLabel": "51.5138° N, 0.0984° W",
+        "locatorX": 50.59,
+        "locatorY": 56.96,
         "compassBearingDeg": 315,
         "compassLabel": "NW · Looking Toward St Paul's Dome",
-        "sightlineLabel": "Looking north-west toward St Paul's Cathedral dome rising above cleared City rubble",
-        "scaleAnchor": "111 metres tall to the golden cross — defended on roof walkways by volunteers armed with sand buckets and stirrup pumps",
-        "walkBridgeFromPrev": "Back into the historic City of London on Ludgate Hill, 1.8 km west of Tower Bridge."
+        "labelOffsetX": -48,
+        "labelOffsetY": -12,
+        "walkBridgeFromPrev": "South-east back into the City of London to St Paul's Cathedral."
       },
-      "coldOpenHook": "On one terrible December night, bombs flattened the streets all around — yet twenty-eight firebombs could not burn down this dome.",
-      "wallLabel": "During the Great Fire of London's second great blaze — on 29 December 1940 — German planes dropped thousands of small white-hot incendiary firebombs over the City. Streets around Paternoster Row collapsed in flames, yet volunteers of the St Paul's Watch climbed the high stone galleries to smother every bomb on the roof.",
-      "anchorClues": [
-        "29 Dec 1940: Firebomb raid on the City",
-        "St Paul's Watch: Volunteer roof firewatchers",
-        "Timber roof: Vulnerable wooden dome frame",
-        "IWM TR 1693: Rare colour blitz plate"
+      "photos": [
+        {
+          "id": "1940",
+          "label": "Blitz Rubble",
+          "eraLabel": "1940 Rubble",
+          "inEraSwitch": true,
+          "src": "/images/step_into/wartime_london/st_pauls_blitz_iwm_tr1693.jpg",
+          "alt": "St Paul's Cathedral rising undamaged behind cleared brick rubble and ruined City streets in a wartime colour photograph",
+          "credit": "Imperial War Museum (TR 1693) / Public Domain"
+        },
+        {
+          "id": "today",
+          "label": "Ludgate Hill Today",
+          "eraLabel": "Today",
+          "inEraSwitch": true,
+          "src": "/images/step_into/wartime_london/st_pauls_today_wide.jpg",
+          "alt": "Looking east up bustling Ludgate Hill toward St Paul's Cathedral dome and modern rebuilt City buildings",
+          "credit": "Geograph · Wikimedia Commons (CC BY-SA 2.0)"
+        }
       ],
-      "lens": {
-        "type": "then_now",
-        "eras": [
-          {
-            "id": "1940",
-            "label": "Blitz Rubble (TR 1693)",
-            "src": "/images/step_into/wartime_london/st_pauls_blitz_iwm_tr1693.jpg",
-            "alt": "Rare colour 1940s photograph of St Paul's Cathedral rising undamaged behind cleared brick rubble and ruined City streets",
-            "credit": "Imperial War Museum (TR 1693) / Public Domain"
-          },
-          {
-            "id": "today",
-            "label": "St Paul's Today",
-            "src": "/images/step_into/wartime_london/st_pauls_today.jpg",
-            "alt": "St Paul's Cathedral dome and golden cross illuminated by sunlight against dark clouds today",
-            "credit": "Chitrapa / Wikimedia Commons (CC BY-SA 4.0)"
-          }
-        ],
-        "initialPair": [
-          "1940",
-          "today"
-        ],
-        "initialRevealPct": 10,
-        "revealCuePrompt": "Look at the cleared cellar bricks surrounding St Paul's in the wartime colour photograph, then compare the clean white stonework today."
-      },
       "audio": {
-        "mode": "two_voice_codiscovery",
-        "durationHint": "42s",
         "beats": [
           {
             "speaker": "guide",
             "label": "1. Firebombs Over Ludgate Hill",
-            "text": "Standing inside the City of London, look up at Sir Christopher Wren's mighty dome. Beneath its outer lead skin sits an ancient wooden roof frame — which meant one stubborn firebomb could have burned the cathedral to ashes.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "1940"
-            },
+            "text": "When the all-clear sounded at dawn, Londoners climbed back up into the daylight. Let's follow the yellow line back south-east into the old City of London to St Paul's Cathedral — because beneath Sir Christopher Wren's mighty dome sat an ancient wooden roof frame that one stubborn firebomb could burn to ashes.",
             "voiceKey": "ks2_storyteller_female",
-            "audioSrc": "/audio/step_into/wartime_london/s04_b1.mp3"
+            "audioSrc": "/audio/step_into/wartime_london/s04_b1.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "routeFromPrev": true,
+                "mapFocus": {
+                  "x": 44,
+                  "y": 44,
+                  "zoom": 1.2
+                },
+                "travelLabel": "Heading SE back to the City · Swiss Cottage → St Paul's Cathedral"
+              },
+              {
+                "atPct": 44,
+                "view": "photo",
+                "photoId": "1940",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    44,
+                    34,
+                    1.14
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "coGuide",
             "label": "2. Sand Buckets on the Roof",
             "text": "On the twenty-ninth of December 1940, volunteer architects, clerks, and students known as the St Paul's Watch ran up spiral staircases in tin helmets. Using hand-pumps and canvas sandbags, they snuffed out twenty-eight incendiary bombs before morning.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "1940"
-            },
             "voiceKey": "ks2_storyteller_male",
-            "audioSrc": "/audio/step_into/wartime_london/s04_b2.mp3"
+            "audioSrc": "/audio/step_into/wartime_london/s04_b2.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "1940",
+                "camera": {
+                  "from": [
+                    44,
+                    34,
+                    1.12
+                  ],
+                  "to": [
+                    44,
+                    24,
+                    1.32
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "guide",
             "label": "3. Still Standing Above the City",
             "text": "Though surrounding printing streets turned into piles of broken brick like the foreground here, seeing that white dome survive gave exhausted Londoners fresh hope. Today, St Paul's shines just as brightly across the capital skyline.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "today"
-            },
             "voiceKey": "ks2_storyteller_female",
-            "audioSrc": "/audio/step_into/wartime_london/s04_b3.mp3"
+            "audioSrc": "/audio/step_into/wartime_london/s04_b3.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "1940",
+                "camera": {
+                  "from": [
+                    50,
+                    74,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    48,
+                    1.04
+                  ]
+                }
+              },
+              {
+                "atPct": 55,
+                "view": "photo",
+                "photoId": "today",
+                "camera": {
+                  "from": [
+                    50,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    48,
+                    40,
+                    1.08
+                  ]
+                }
+              }
+            ]
           }
         ]
-      },
-      "archiveSource": {
-        "title": "WVS Mobile Tea Canteen Serving Helpers After a Raid (1941)",
-        "image": "/units/ks2_ww2/assets/wvs_mobile_canteen_blitz_1941.jpg",
-        "caption": "After night raids, Women's Voluntary Service vans drove straight into bombed streets serving hot tea, cocoa, and thick sandwiches to firefighters, wardens, and homeless neighbours.",
-        "credit": "Imperial War Museum Archive / Public Domain"
-      },
-      "voicesOnSpot": [
-        {
-          "perspective": "St Paul's Watch",
-          "role": "Volunteer Roof Firewatcher on the Stone Gallery (Dec 1940)",
-          "speakerName": "St Paul's Watch Volunteer Record",
-          "quote": "Sparks blew across the lead roof like red snow while water hoses hissed below in the dark streets. When an incendiary clattered beside the stone balustrade, two of us smothered it fast with dry sand and went straight back on lookout.",
-          "sourceCredit": "Adapted from St Paul's Watch Blitz accounts (ks2_ww2 L6)",
-          "voiceKey": "male_historian",
-          "audioSrc": "/audio/step_into/wartime_london/s04_v1.mp3"
-        },
-        {
-          "perspective": "City Commuter",
-          "role": "London Office Clerk Walking Past Bomb Rubble (Morning, 30 Dec 1940)",
-          "speakerName": "City Morning Eyewitness",
-          "quote": "We climbed over warm bricks and tangled fire hoses expecting nothing left behind the smoke. Then the grey mist cleared for half a second and we saw St Paul's cross still gleaming above us, and someone shouted 'Thank goodness!'",
-          "sourceCredit": "Adapted from Mass Observation & IWM City accounts",
-          "voiceKey": "rev_female_scottish_gb",
-          "audioSrc": "/audio/step_into/wartime_london/s04_v2.mp3"
-        }
-      ],
-      "deeperTitle": "More Than Bricks — A Wartime Symbol",
-      "deeperBody": "Newspaper editors across Britain and America printed images of St Paul's standing tall above smoke clouds to show the world that London had not surrendered — even though whole surrounding blocks of bookshops and homes had been lost.",
-      "provocationPrompt": "Why did seeing one famous building survive a night of bombing matter so much to ordinary people in the morning?",
-      "examLink": {
-        "boardTags": [
-          "KS2 WW2 L6 (Blitz & Firewatchers)"
-        ],
-        "summary": "Highlights the role of unpaid civilian volunteers (St Paul's Watch and WVS helpers) during the December 1940 City fire raids."
       }
     },
     {
       "id": "stand_05_kensington_allotments",
       "order": 5,
       "shortTitle": "Kensington",
-      "title": "Kensington Gardens Victory Allotments (1942 & Today)",
+      "title": "Kensington Gardens Victory Allotments",
       "tone": "standard",
       "orientation": {
-        "mapX": 27.24,
-        "mapY": 71.92,
-        "locatorX": 27.24,
-        "locatorY": 71.92,
-        "coordsLabel": "51.5025° N, 0.1777° W",
+        "locatorX": 21.21,
+        "locatorY": 72.1,
         "compassBearingDeg": 180,
         "compassLabel": "S · Looking South Toward Albert Memorial",
-        "sightlineLabel": "Looking south across Kensington Gardens Flower Walk toward the spire of the Albert Memorial",
-        "scaleAnchor": "1.4 million Victory allotments dug across Britain — even manicured royal park lawns grew cabbages",
-        "walkBridgeFromPrev": "5.5 km west through Hyde Park into Kensington Gardens."
+        "labelOffsetX": 0,
+        "labelOffsetY": 22,
+        "walkBridgeFromPrev": "West past Hyde Park into Kensington Gardens."
       },
-      "coldOpenHook": "Normally a quiet royal lawn — yet in 1942, potatoes and cabbages grew right beneath the golden spire of the Albert Memorial.",
-      "wallLabel": "Because German submarines attacked cargo ships carrying sugar, butter, and wheat across the Atlantic Ocean, Britain ran short of food. Every family was issued a Ration Book with paper coupons — and the government launched 'Dig for Victory', turning football pitches, garden lawns, and royal parks into vegetable patches.",
-      "anchorClues": [
-        "1940 Rationing: Butter, bacon & sugar coupons",
-        "U-boats: Threat to Atlantic food ships",
-        "Royal Lawn: Cabbages beneath the Memorial",
-        "1.4M Plots: Neighbours sharing spades & seeds"
+      "photos": [
+        {
+          "id": "1942",
+          "label": "Victory Plot (1942)",
+          "eraLabel": "1942",
+          "inEraSwitch": true,
+          "src": "/images/step_into/wartime_london/kensington_allotment_1942_clean.jpg",
+          "alt": "Woman pouring compost beside a serviceman digging cabbage beds behind chicken wire beneath the Albert Memorial in 1942",
+          "credit": "Ministry of Information / Imperial War Museum"
+        },
+        {
+          "id": "today",
+          "label": "Kensington Today",
+          "eraLabel": "Today",
+          "inEraSwitch": true,
+          "src": "/images/step_into/wartime_london/albert_memorial_kensington_today.jpg",
+          "alt": "Modern view looking south along the same tree-lined Kensington Gardens path toward the gilded Albert Memorial spire",
+          "credit": "Txllxt TxllxT · Wikimedia Commons (CC BY-SA 4.0)"
+        }
       ],
-      "lens": {
-        "type": "then_now",
-        "eras": [
-          {
-            "id": "1942",
-            "label": "Victory Plot (1942)",
-            "src": "/images/step_into/wartime_london/kensington_allotment_1942.jpg",
-            "alt": "Woman pouring compost from a sack beside a uniformed serviceman digging cabbage beds behind chicken wire in Kensington Gardens with the Albert Memorial behind",
-            "credit": "Ministry of Information / Imperial War Museum"
-          },
-          {
-            "id": "today",
-            "label": "Kensington Today",
-            "src": "/images/step_into/wartime_london/albert_memorial_kensington_today.jpg",
-            "alt": "Modern view looking south along a tree-lined path in Kensington Gardens directly toward the gilded Albert Memorial spire",
-            "credit": "Txllxt TxllxT / Wikimedia Commons (CC BY-SA 4.0)"
-          }
-        ],
-        "initialPair": [
-          "1942",
-          "today"
-        ],
-        "initialRevealPct": 10,
-        "revealCuePrompt": "Compare the chicken-wire cabbage beds dug beneath the Albert Memorial in 1942 with the calm green lawn and tree path today."
-      },
       "audio": {
-        "mode": "two_voice_codiscovery",
-        "durationHint": "42s",
         "beats": [
           {
             "speaker": "guide",
             "label": "1. Digging Up Royal Parks",
-            "text": "West of the City, this quiet grassy path in Kensington Gardens hides an astonishing wartime secret. In 1942, chicken-wire fences and rows of young cabbages replaced manicured flowerbeds right in front of the Albert Memorial.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "1942"
-            },
+            "text": "Bombs were not the only danger — wartime ships struggled to bring food to Britain, so London had to grow its own vegetables. Let's travel west out of the bombed City, past Hyde Park into Kensington Gardens, where chicken-wire fences and rows of cabbages replaced royal flowerbeds right beside the Albert Memorial.",
             "voiceKey": "ks2_storyteller_female",
-            "audioSrc": "/audio/step_into/wartime_london/s05_b1.mp3"
+            "audioSrc": "/audio/step_into/wartime_london/s05_b1.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "routeFromPrev": true,
+                "mapFocus": {
+                  "x": 40,
+                  "y": 62,
+                  "zoom": 1.22
+                },
+                "travelLabel": "Heading West to the Royal Parks · St Paul's → Kensington Gardens"
+              },
+              {
+                "atPct": 44,
+                "view": "photo",
+                "photoId": "1942",
+                "camera": {
+                  "from": [
+                    50,
+                    48,
+                    1
+                  ],
+                  "to": [
+                    46,
+                    36,
+                    1.1
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "coGuide",
-            "label": "2. Why Ships Needed Help",
-            "text": "Enemy submarines were sinking merchant ships bringing food across the Atlantic, so families relied on rationing coupons for butter, meat, and sugar. Every potato grown on home soil saved precious cargo space on ocean convoys.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "1942"
-            },
+            "label": "2. Digging Up the Royal Lawn",
+            "text": "With wartime ships struggling to bring food across the ocean, every spare lawn in London was put to work. Right here beneath the royal spire, neighbours shared spades, poured compost, and fenced off cabbage beds behind chicken wire.",
             "voiceKey": "ks2_storyteller_male",
-            "audioSrc": "/audio/step_into/wartime_london/s05_b2.mp3"
+            "audioSrc": "/audio/step_into/wartime_london/s05_b2.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "1942",
+                "camera": {
+                  "from": [
+                    36,
+                    62,
+                    1.08
+                  ],
+                  "to": [
+                    64,
+                    62,
+                    1.12
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "guide",
             "label": "3. Back to Peaceful Lawns",
             "text": "Looking south down the exact same tree-lined walk today, only smooth grass remains beneath the golden spire. Yet children across Britain still learn 'Dig for Victory' recipes like carrot fudge and Woolton potato pie.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "today"
-            },
             "voiceKey": "ks2_storyteller_female",
-            "audioSrc": "/audio/step_into/wartime_london/s05_b3.mp3"
+            "audioSrc": "/audio/step_into/wartime_london/s05_b3.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "today",
+                "camera": {
+                  "from": [
+                    50,
+                    56,
+                    1
+                  ],
+                  "to": [
+                    51,
+                    44,
+                    1.1
+                  ]
+                }
+              }
+            ]
           }
         ]
-      },
-      "archiveSource": {
-        "title": "Housewife Handing Over Wartime Ration Coupons (1941)",
-        "image": "/units/ks2_ww2/assets/housewife_ration_book_grocer_1941.jpg",
-        "caption": "Money alone could not buy rationed bacon, cheese, tea, or sweets: shopkeepers snipped or stamped coupons inside each person's Ministry of Food ration book so rich and poor received fair shares.",
-        "credit": "Ministry of Information / Imperial War Museum"
-      },
-      "voicesOnSpot": [
-        {
-          "perspective": "Allotment Digger",
-          "role": "Park Gardener Growing Vegetables in London (1942)",
-          "speakerName": "Dig for Victory Allotment Witness",
-          "quote": "Neighbors who barely knew one another shared spades and swapped spare carrot seeds by the railings. Nobody wasted a single potato peel or stale crust, because our weekly cheese ration was smaller than a matchbox!",
-          "sourceCredit": "Adapted from Home Front Ministry of Food & allotment diaries (ks2_ww2 L7)",
-          "voiceKey": "female_historian",
-          "audioSrc": "/audio/step_into/wartime_london/s05_v1.mp3"
-        },
-        {
-          "perspective": "Corner Grocer",
-          "role": "Shopkeeper Checking Ration Books (1941)",
-          "speakerName": "Wartime Grocer's Ledger Account",
-          "quote": "Children always stood on tiptoe to watch me snip two ounces of boiled sweets from their personal coupon page. Families hated queueing in the rain, yet rationing meant nobody went hungry even in the hardest winter.",
-          "sourceCredit": "Adapted from British Home Front rationing records (ks2_ww2 L7)",
-          "voiceKey": "rev_male_modern_gb",
-          "audioSrc": "/audio/step_into/wartime_london/s05_v2.mp3"
-        }
-      ],
-      "deeperTitle": "Did Rationing Actually Make Children Healthier?",
-      "deeperBody": "Surprisingly, yes! Because sugary sweets and white flour were scarce while children got free school milk, cod-liver oil, and fresh allotment vegetables, many poorer British children actually grew taller and healthier during wartime rationing than in the 1930s.",
-      "provocationPrompt": "Would you rather have free choice of every sweet in the shop — or a fair rationing system that made sure every family received healthy food?",
-      "examLink": {
-        "boardTags": [
-          "KS2 WW2 L7 (Rationing & Dig for Victory)"
-        ],
-        "summary": "Links Atlantic U-boat blockades directly to domestic coupon rationing and the 1.4 million 'Dig for Victory' urban plots."
       }
     },
     {
       "id": "stand_06_whitehall_cenotaph",
       "order": 6,
       "shortTitle": "Whitehall",
-      "title": "Whitehall & The Cenotaph (VE Day, 8 May 1945)",
+      "title": "Whitehall & The Cenotaph (VE Day, 1945)",
       "tone": "solemn",
       "orientation": {
-        "mapX": 45.05,
-        "mapY": 72.05,
-        "locatorX": 45.05,
-        "locatorY": 72.05,
-        "coordsLabel": "51.5024° N, 0.1263° W",
+        "locatorX": 40.26,
+        "locatorY": 72.23,
         "compassBearingDeg": 200,
         "compassLabel": "SSW · Down Whitehall Past The Cenotaph",
-        "sightlineLabel": "Looking south-southwest down Whitehall past The Cenotaph toward Parliament Square",
-        "scaleAnchor": "A 450-metre ceremonial avenue uniting wild VE Day street celebrations and quiet remembrance side by side",
+        "labelOffsetX": 46,
+        "labelOffsetY": 14,
         "walkBridgeFromPrev": "3.5 km east across Green Park and St James's Park to Whitehall."
       },
-      "coldOpenHook": "In this single 1945 colour photograph, cheering crowds wave Allied flags — right beside Britain's quietest stone memorial.",
-      "wallLabel": "When Germany surrendered on 8 May 1945 — Victory in Europe Day — crowds packed Whitehall beneath Union Flags and American Stars and Stripes to hear Winston Churchill's speech. Yet standing silently in the right foreground is The Cenotaph, reminding families of loved ones lost and soldiers still fighting in Asia.",
-      "anchorClues": [
-        "8 May 1945: Victory in Europe (VE Day)",
-        "IWM TR 2876: Original 1945 colour view",
-        "The Cenotaph: Quiet stone tomb of remembrance",
-        "After 1945: New NHS & welfare rebuilt Britain"
+      "photos": [
+        {
+          "id": "1945",
+          "label": "VE Day (1945)",
+          "eraLabel": "1945 VE Day",
+          "inEraSwitch": true,
+          "src": "/images/step_into/wartime_london/whitehall_ve_day_1945.jpg",
+          "alt": "Original 1945 colour photograph looking south down Whitehall packed with cheering crowds and flags, with The Cenotaph on the right",
+          "credit": "Imperial War Museum (TR 2876) / Public Domain"
+        },
+        {
+          "id": "today",
+          "label": "Whitehall Today",
+          "eraLabel": "Today",
+          "inEraSwitch": true,
+          "src": "/images/step_into/wartime_london/whitehall_cenotaph_today_south.jpg",
+          "alt": "Modern view looking south down Whitehall past The Cenotaph with the Foreign Office on the right",
+          "credit": "Wikimedia Commons (CC BY-SA 2.0)"
+        }
       ],
-      "lens": {
-        "type": "then_now",
-        "eras": [
-          {
-            "id": "1945",
-            "label": "VE Day (8 May 1945)",
-            "src": "/images/step_into/wartime_london/whitehall_ve_day_1945.jpg",
-            "alt": "Original 1945 colour photograph of huge crowds packing Whitehall beneath draped Allied flags with The Cenotaph standing in the right foreground",
-            "credit": "Imperial War Museum (TR 2876) / Public Domain"
-          },
-          {
-            "id": "today",
-            "label": "Whitehall Today",
-            "src": "/images/step_into/wartime_london/whitehall_cenotaph_today.jpg",
-            "alt": "Modern view looking south along Whitehall showing the carved Portland-stone Cenotaph and red poppy wreaths",
-            "credit": "Paul Farmer / Geograph (CC BY-SA 2.0)"
-          }
-        ],
-        "initialPair": [
-          "1945",
-          "today"
-        ],
-        "initialRevealPct": 10,
-        "revealCuePrompt": "Look at The Cenotaph in both images: packed round by cheering crowds on VE Day in 1945, and draped in red poppy wreaths today."
-      },
       "audio": {
-        "mode": "solemn_guide",
-        "durationHint": "40s",
         "beats": [
           {
             "speaker": "guide",
             "label": "1. Flags Over Whitehall",
             "text": "Our final stop brings us east along St James's Park to Whitehall on the eighth of May 1945 — VE Day, Victory in Europe. People climbed lampposts and leaned from stone balconies to celebrate six long years of blackout ending at last.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "1945"
-            },
             "voiceKey": "ks2_storyteller_female",
-            "audioSrc": "/audio/step_into/wartime_london/s06_b1.mp3"
+            "audioSrc": "/audio/step_into/wartime_london/s06_b1.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "routeFromPrev": true,
+                "mapFocus": {
+                  "x": 42,
+                  "y": 70,
+                  "zoom": 1.45
+                }
+              },
+              {
+                "atPct": 38,
+                "view": "photo",
+                "photoId": "1945",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    42,
+                    42,
+                    1.08
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "guide",
             "label": "2. Joy and Quiet Remembrance",
             "text": "Yet look carefully at the right-hand side of this famous 1945 colour photograph. Even in the loudest celebration, The Cenotaph stood silently in the middle of the crowd, while heavy fighting in Asia continued until August 1945.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "1945"
-            },
             "voiceKey": "ks2_storyteller_female",
-            "audioSrc": "/audio/step_into/wartime_london/s06_b2.mp3"
+            "audioSrc": "/audio/step_into/wartime_london/s06_b2.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "1945",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    88,
+                    60,
+                    1.58
+                  ],
+                  "durSec": 10
+                }
+              }
+            ]
           },
           {
             "speaker": "guide",
             "label": "3. Passing the Torch to Peace",
             "text": "Standing along quiet Whitehall today, bright red poppy wreaths rest at the foot of the white stone monument. Together, all six stops remind us how ordinary children, wardens, firefighters, and families held their city together.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "today"
-            },
             "voiceKey": "ks2_storyteller_female",
-            "audioSrc": "/audio/step_into/wartime_london/s06_b3.mp3"
+            "audioSrc": "/audio/step_into/wartime_london/s06_b3.mp3",
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "today",
+                "camera": {
+                  "from": [
+                    32,
+                    54,
+                    1
+                  ],
+                  "to": [
+                    24,
+                    48,
+                    1.12
+                  ]
+                }
+              }
+            ]
           }
         ]
-      },
-      "archiveSource": {
-        "title": "VE Day Trestle-Table Street Party for Children (May 1945)",
-        "image": "/units/ks2_ww2/assets/ve_day_children_table_1945.jpg",
-        "caption": "Across London, neighbours carried tables out onto bombed or quiet streets, hung home-made bunting, and pooled scarce sugar and flour for huge street parties.",
-        "credit": "Imperial War Museum Archive / Public Domain"
-      },
-      "voicesOnSpot": [
-        {
-          "perspective": "VE Day Child",
-          "role": "Young Londoner at Street Parties & Whitehall (May 1945)",
-          "speakerName": "1945 VE Day Child Memory",
-          "quote": "For the first time in my whole memory, every streetlamp came on at night and nobody pulled down the blackout blinds! Grown-ups danced in circles while we ate jam sandwiches around one long street table.",
-          "sourceCredit": "Adapted from VE Day British Home Front testimonies (ks2_ww2 L10)",
-          "voiceKey": "ks2_storyteller_male",
-          "audioSrc": "/audio/step_into/wartime_london/s06_v1.mp3"
-        },
-        {
-          "perspective": "Remembrance",
-          "role": "Family Remembering Loved Ones & Asian Theatre Troops (May 1945)",
-          "speakerName": "Home Front Remembrance Letter",
-          "quote": "We hung out our Union Flag like everyone in the road, yet my mother cried quietly by the wireless because Uncle Arthur was still fighting far away in Burma and so many neighbours would never return.",
-          "sourceCredit": "Adapted from Mass Observation VE Day diaries (ks2_ww2 L10)",
-          "voiceKey": "female_historian",
-          "audioSrc": "/audio/step_into/wartime_london/s06_v2.mp3"
-        }
-      ],
-      "deeperTitle": "Rebuilding Britain After 1945",
-      "deeperBody": "VE Day did not end hardship overnight: food rationing lasted until 1954! Yet Britain's wartime teamwork helped inspire the new National Health Service in 1948 and new towns and homes rebuilt where blitz rubble once stood.",
-      "provocationPrompt": "Looking at the flags and The Cenotaph standing together on VE Day, why did people feel joy and sadness at the exact same moment?",
-      "examLink": {
-        "boardTags": [
-          "KS2 WW2 L10 (VE Day & Remembrance)"
-        ],
-        "summary": "Unites VE Day Home Front celebration, Commonwealth sacrifice, remembrance at The Cenotaph, and post-war rebuilding."
       }
     }
-  ],
-  "closingReflection": {
-    "title": "Review: Ordinary People Across Six London Places",
-    "prompt": "From children gripping labels at Liverpool Street to deep Tube bunks, St Paul's firewatchers, and Kensington vegetable patches — which quiet everyday job mattered most in keeping London going?"
-  }
+  ]
 }

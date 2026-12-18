@@ -209,14 +209,19 @@
 }
 
 /* Full-Viewport Overlay Player */
+body.hh-si-overlay-open #hh-mobile-bottom-nav {
+  display: none !important;
+}
+
 .hh-si-player-overlay {
   position: fixed;
   inset: 0;
   z-index: 9999;
-  background: #0b111e;
+  height: 100dvh;
+  background: #070b14;
   display: flex;
   flex-direction: column;
-  overflow: auto;
+  overflow: hidden;
 }
 
 .hh-si-player-mount {

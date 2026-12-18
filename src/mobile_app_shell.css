@@ -174,9 +174,10 @@
     display: none !important;
   }
 
-  /* Auto-hide bottom bar during active Arcade gameplay, Guided Revision Focus Tunnel, or iOS virtual keyboard */
+  /* Auto-hide bottom bar during active Arcade gameplay, Guided Revision Focus Tunnel, Step Into, or iOS virtual keyboard */
   body.hh-arcade-playing #hh-mobile-bottom-nav,
   body.hh-guided-focus-open #hh-mobile-bottom-nav,
+  body.hh-si-overlay-open #hh-mobile-bottom-nav,
   body.hh-keyboard-open #hh-mobile-bottom-nav {
     display: none !important;
   }

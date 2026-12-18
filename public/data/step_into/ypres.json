@@ -1,35 +1,15 @@
 {
-  "schemaVersion": "2.0",
+  "schemaVersion": "2.1",
   "placeId": "ypres",
-  "chapterId": "main",
   "slug": "ypres",
   "route": "/step-into/ypres/",
   "placeName": "Ypres",
-  "chapterTitle": "The Salient Loop — A City Wiped Off the Map and Rebuilt",
   "eraPill": "1304 · 1914–18 · Today",
-  "themeSentence": "How a 33-metre ring of Belgian ridges trapped two armies around one medieval city — and shaped medicine, mud, and memory.",
+  "themeSentence": "How a 33-metre ring of Belgian ridges trapped two armies around one medieval city — and shaped the ground you still walk today.",
+  "completionSummary": "From Grote Markt and the brick Vauban ramparts out along the Yser Canal, across the flooded Passchendaele floor, up to Tyne Cot Ridge, and full circle back through the Menin Gate.",
   "stageProfile": "ks3_gcse",
   "ageBand": "11-16",
   "ks2Safe": false,
-  "toneDefault": "standard",
-  "otherChapters": [],
-  "linkedUnits": [
-    {
-      "unitId": "edexcel_medicine",
-      "lesson": "KT5.1–5.4 (Western Front Medicine)",
-      "ctaLabel": "Step Into Ypres →"
-    },
-    {
-      "unitId": "aqa_conflict_ww1",
-      "lesson": "KT2.2–2.3 (Western Front & Passchendaele)",
-      "ctaLabel": "Step Into Ypres →"
-    },
-    {
-      "unitId": "great_war_part2",
-      "lesson": "Enquiry 2 (Trench Warfare)",
-      "ctaLabel": "Step Into Ypres →"
-    }
-  ],
   "voiceCast": {
     "guide": {
       "key": "rev_male_northern_gb",
@@ -41,73 +21,98 @@
     }
   },
   "mapConfig": {
-    "tileImage": "/images/step_into/ypres/ypres_1917_salient_crop.jpg",
-    "tileAlt": "1917 British War Office contour and progress map of the Ypres Salient (G.S.G.S. 3588)",
-    "tileCredit": "British War Office 1917 Progress Map / Public Domain",
-    "scaleLabel": "1 km",
     "locatorImage": "/images/step_into/ypres/ypres_topo_locator.png",
-    "locatorAlt": "Topographic relief map of the Ypres Salient based on Copernicus DEM (ESA) elevation data showing Ypres basin (21m), Yser Canal, Menin Road, and Passchendaele–Gheluvelt ridges (45–60m)",
-    "locatorCredit": "HistoryStep Cartography · Copernicus DEM (ESA)",
+    "locatorAlt": "Topographic relief map of the Ypres Salient based on Copernicus DEM elevation data showing Ypres basin (21m), Yser Canal, Menin Road, and Passchendaele–Gheluvelt ridges (45–60m)",
     "locatorAspect": 2.25,
-    "locatorScaleLabel": "2 km",
-    "locatorLegend": [
-      {
-        "color": "#38bdf8",
-        "kind": "line",
-        "label": "Yser Canal & Vauban moat"
-      },
-      {
-        "color": "#1e3a5f",
-        "kind": "fill",
-        "label": "Lowland clay basin (18–25m)"
-      },
-      {
-        "color": "#a87638",
-        "kind": "fill",
-        "label": "High-ground ridge (45–60m)"
-      }
-    ],
     "regionImage": "/images/step_into/ypres/ypres_western_front_context.png",
-    "regionAlt": "Regional map of Belgium, Northern France, and the English Channel showing the Ypres Salient along the 1914–18 Western Front and its proximity to the Channel ports",
-    "regionCredit": "HistoryStep Cartography · Natural Earth 10m",
+    "regionAlt": "Regional map of Belgium, Northern France, and the English Channel showing the Ypres Salient along the 1914–18 Western Front and proximity to Channel ports",
     "regionAspect": 2.25,
-    "regionYpresX": 51.26,
-    "regionYpresY": 31.17,
-    "regionLegend": [
-      {
-        "color": "#f5c85c",
-        "kind": "fill",
-        "label": "Ypres Salient (45 km to coast)"
+    "regionAnchorX": 51.26,
+    "regionAnchorY": 31.17,
+    "routePaths": {
+      "0-1": [
+        [
+          31.2,
+          66.2
+        ],
+        [
+          32.6,
+          67.6
+        ],
+        [
+          33.8,
+          68.7
+        ]
+      ],
+      "1-2": [
+        [
+          33.8,
+          68.7
+        ],
+        [
+          30.2,
+          58
+        ],
+        [
+          27.1,
+          42.8
+        ]
+      ],
+      "2-3": [
+        [
+          27.1,
+          42.8
+        ],
+        [
+          39.5,
+          50
+        ],
+        [
+          52.1,
+          54.1
+        ]
+      ],
+      "3-4": [
+        [
+          52.1,
+          54.1
+        ],
+        [
+          61,
+          39.2
+        ],
+        [
+          68.2,
+          24.3
+        ]
+      ],
+      "4-5": [
+        [
+          68.2,
+          24.3
+        ],
+        [
+          52,
+          48
+        ],
+        [
+          33,
+          65.1
+        ]
+      ]
+    },
+    "extraCallouts": {
+      "poperinghe": {
+        "label": "← Poperinghe (12 km W)",
+        "x": 11.5,
+        "y": 56.4
       },
-      {
-        "color": "#f87171",
-        "kind": "line",
-        "label": "1914–18 Western Front line"
-      },
-      {
-        "color": "#38bdf8",
-        "kind": "line",
-        "label": "Channel ports & hospital route"
+      "langemark": {
+        "label": "Langemark (5 km WNW)",
+        "x": 42,
+        "y": 11
       }
-    ],
-    "legend": [
-      {
-        "color": "#38bdf8",
-        "kind": "line",
-        "label": "Yser Canal waterway"
-      },
-      {
-        "color": "#b47b44",
-        "kind": "fill",
-        "label": "40–60m high-ground ridges (brown contours)"
-      },
-      {
-        "color": "#1e293b",
-        "kind": "line",
-        "label": "Dated dark lines: July–Nov 1917 Third Ypres advance"
-      }
-    ],
-    "frontlineGuardrail": "Historical guardrail: Front lines around Ypres shifted repeatedly across 1914–1918 (First, Second, and Third Ypres). This authentic 1917 British War Office sheet records the July–November 1917 Third Ypres advance only."
+    }
   },
   "stands": [
     {
@@ -117,144 +122,140 @@
       "title": "The Cloth Hall (Grote Markt)",
       "tone": "standard",
       "orientation": {
-        "mapX": 34,
-        "mapY": 74,
         "locatorX": 31.2,
         "locatorY": 66.2,
-        "coordsLabel": "50.8511° N, 2.8857° E",
         "compassBearingDeg": 15,
         "compassLabel": "NNE · Across Grote Markt",
-        "sightlineLabel": "View NNE across Grote Markt toward the 70-metre belfry",
-        "scaleAnchor": "125m wide — longer than 12 London buses nose-to-tail",
+        "labelOffsetX": -28,
+        "labelOffsetY": -36,
         "walkBridgeFromPrev": null
       },
-      "coldOpenHook": "Almost every stone in this photograph is younger than your great-grandparents — yet the Cloth Hall dates back to 1304.",
-      "wallLabel": "Built in 1304 from Flanders wool wealth, the Cloth Hall sheltered Allied columns in October 1914 before four years of German shelling reduced it to jagged rubble. After 1919, Ypres families rejected British proposals to freeze the town as a ruin and rebuilt every Gothic arch stone by stone.",
-      "anchorClues": [
-        "1304: Medieval civic wool market",
-        "Oct 1914: First Ypres troop bottleneck",
-        "1918–19: Hollow belfry shell survives",
-        "1920s–1967: Rebuilt brick by brick"
+      "photos": [
+        {
+          "id": "1914",
+          "label": "Oct 1914",
+          "eraLabel": "1914",
+          "inEraSwitch": true,
+          "src": "/images/step_into/ypres/cloth_hall_1914_aligned.jpg",
+          "alt": "Intact Cloth Hall in October 1914 with British horse-drawn wagons in Grote Markt",
+          "credit": "Wikimedia Commons / Public Domain"
+        },
+        {
+          "id": "1919",
+          "label": "1918–19 Ruin",
+          "eraLabel": "1919",
+          "inEraSwitch": true,
+          "src": "/images/step_into/ypres/cloth_hall_1919_ruin.jpg",
+          "alt": "Shattered stone skeleton of the Cloth Hall belfry and St Martin's tower in 1918–1919",
+          "credit": "Library and Archives Canada / Public Domain"
+        },
+        {
+          "id": "today",
+          "label": "Today (Rebuilt)",
+          "eraLabel": "Today",
+          "inEraSwitch": true,
+          "src": "/images/step_into/ypres/cloth_hall_today.jpg",
+          "alt": "Rebuilt Ypres Cloth Hall and St Martin's Cathedral lit at dusk across Grote Markt",
+          "credit": "Marc Ryckaert · Wikimedia Commons (CC BY-SA 4.0)"
+        }
       ],
-      "lens": {
-        "type": "then_now",
-        "eras": [
-          {
-            "id": "today",
-            "label": "Today (Rebuilt)",
-            "src": "/images/step_into/ypres/cloth_hall_today.jpg",
-            "alt": "Rebuilt Ypres Cloth Hall and St Martin's Cathedral lit at dusk across Grote Markt",
-            "credit": "Wikimedia Commons (CC BY-SA 4.0)"
-          },
-          {
-            "id": "1919",
-            "label": "1918–19 Ruin",
-            "src": "/images/step_into/ypres/cloth_hall_1919_ruin.jpg",
-            "alt": "Shattered stone skeleton of the Cloth Hall belfry and St Martin's tower in 1918–1919",
-            "credit": "Library and Archives Canada / Public Domain"
-          },
-          {
-            "id": "1914",
-            "label": "Oct 1914",
-            "src": "/images/step_into/ypres/cloth_hall_1914_aligned.jpg",
-            "alt": "Intact Cloth Hall in October 1914 with British horse-drawn wagons in Grote Markt",
-            "credit": "Wikimedia Commons / Public Domain"
-          }
-        ],
-        "initialPair": [
-          "today",
-          "1919"
-        ],
-        "initialRevealPct": 10,
-        "revealCuePrompt": "Switch between Oct 1914, 1918–19 Ruin, and Today — or open Side-by-Side to compare the destruction and Belgian stone-for-stone rebuild."
-      },
       "audio": {
-        "mode": "two_voice_codiscovery",
-        "durationHint": "45s",
         "beats": [
           {
             "speaker": "guide",
             "label": "1. Why Ypres Mattered",
-            "text": "In October 1914, Allied and German armies collided at Ypres, the last major Belgian town guarding the Channel ports. Rising seventy metres above the main square, this medieval Cloth Hall dates to 1304 — yet almost every stone standing here today is modern.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "today"
-            },
-            "cutaway": {
-              "mode": "establishing_zoom",
-              "src": "/images/step_into/ypres/ypres_western_front_context.png",
-              "alt": "Regional map of Belgium, Northern France, England, and the English Channel showing Ypres guarding the Channel ports along the 1914–18 Western Front",
-              "badge": "Geographic Context · Belgium, France & Channel Ports",
-              "caption": "Ypres sits just 45 km inland from Dunkirk and Calais — the last major Belgian town blocking the German advance toward the Channel ports.",
-              "credit": "HistoryStep Cartography · Natural Earth 10m",
-              "zoomOriginX": 51.26,
-              "zoomOriginY": 31.17,
-              "triggerPct": 0,
-              "endPct": 47,
-              "onlyWhilePlaying": true
-            },
+            "text": "In October 1914, Allied and German armies collided at Ypres, the last major Belgian town guarding the Channel ports. Standing in Grote Markt, the 70-metre Cloth Hall had towered above this square since 1304.",
+            "voiceKey": "rev_male_northern_gb",
             "audioSrc": "/audio/step_into/ypres/s01_b1.mp3",
-            "voiceKey": "rev_male_northern_gb"
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "region",
+                "zoomTo": 1.85,
+                "durSec": 6
+              },
+              {
+                "atPct": 48,
+                "view": "map",
+                "mapFocus": {
+                  "x": 32,
+                  "y": 66,
+                  "zoom": 1.9
+                },
+                "travelLabel": "Site 1 · Cloth Hall — Grote Markt, Ypres"
+              },
+              {
+                "atPct": 68,
+                "view": "photo",
+                "photoId": "1914",
+                "camera": {
+                  "from": [
+                    46,
+                    48,
+                    1
+                  ],
+                  "to": [
+                    38,
+                    42,
+                    1.14
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "coGuide",
             "label": "2. Four Years of Shellfire",
             "text": "By 1919, four years of relentless artillery fire had flattened the entire Gothic square into jagged brickwork, leaving only the hollow skeleton of the belfry upright.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "1919"
-            },
+            "voiceKey": "rev_female_modern_gb",
             "audioSrc": "/audio/step_into/ypres/s01_b2.mp3",
-            "voiceKey": "rev_female_modern_gb"
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "1919",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    44,
+                    42,
+                    1.1
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "guide",
             "label": "3. Rebuilt by Belgian Families",
             "text": "Winston Churchill proposed leaving the ruins untouched as a permanent British memorial. Returning Belgian residents refused — spending forty years rebuilding their civic home stone for stone.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "today"
-            },
+            "voiceKey": "rev_male_northern_gb",
             "audioSrc": "/audio/step_into/ypres/s01_b3.mp3",
-            "voiceKey": "rev_male_northern_gb"
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "today",
+                "camera": {
+                  "from": [
+                    50,
+                    52,
+                    1.04
+                  ],
+                  "to": [
+                    42,
+                    46,
+                    1
+                  ]
+                }
+              }
+            ]
           }
         ]
-      },
-      "archiveSource": {
-        "title": "Emily Paterson's 1919 Watercolour & The 'Sacred Ruin' Debate",
-        "image": "/images/cloth_hall_ruins_1919.jpg",
-        "caption": "War artist Emily Paterson painted these shattered arches in 1919 while British officials lobbied to keep Ypres as a permanent ruin. Belgian families insisted: 'We want our town back, not a monument.'",
-        "credit": "Public Domain archival artwork"
-      },
-      "voicesOnSpot": [
-        {
-          "perspective": "German Infantry",
-          "role": "German Soldier Marching Through Belgium (Sept 1914)",
-          "speakerName": "German First Army Field Diaries",
-          "quote": "For twenty days we have marched until our boots split and our feet bleed. Food carts cannot catch us over the ruined Belgian roads, and every village wall hides tired men collapsing in ditches. Where is the swift parade to Paris?",
-          "sourceCredit": "Adapted from surviving German First Army diaries (aqa_conflict_ww1 L5)",
-          "audioSrc": "/audio/step_into/ypres/s01_v1.mp3",
-          "voiceKey": "ww1_german_voice"
-        },
-        {
-          "perspective": "Indian Corps",
-          "role": "Sepoy Holding the Southern Salient at First Ypres (31 Oct 1914)",
-          "speakerName": "Sepoy Khudadad Khan, VC (129th Baluchis)",
-          "quote": "Our trench at Hollebeke was shelled until only two guns stayed standing. Five men beside me fell dead, yet I kept firing our machine gun to hold the Belgian road until darkness, even wounded, so the enemy could not break through to the coast.",
-          "sourceCredit": "Adapted from historical accounts of First Ypres (aqa_conflict_ww1 L5)",
-          "audioSrc": "/audio/step_into/ypres/s01_v2.mp3",
-          "voiceKey": "ww1_indian_sepoy"
-        }
-      ],
-      "deeperTitle": "Landscape as a Palimpsest (and What Remains Uncertain)",
-      "deeperBody": "A palimpsest is an old page scraped clean where earlier ink still shows through. Ypres wears three layers at once: 1304 cloth wealth, 1914–18 ruin, and 20th-century stone reconstruction. Historians note that exact pre-war vs. post-war timber proportions in the interior roof were modern steel-truss adaptations hidden beneath medieval stone.",
-      "provocationPrompt": "If your own home town were flattened in a war, would you keep one shattered building as a permanent warning — or rebuild every street exactly as it used to be?",
-      "examLink": {
-        "boardTags": [
-          "Edexcel 1HI0/11 KT5.1",
-          "AQA 8145 KT2.2"
-        ],
-        "summary": "First Ypres (Oct–Nov 1914) prevented German forces breaking through to the Channel ports (Calais, Boulogne, Dunkirk), locking Ypres into a vulnerable salient for four years."
       }
     },
     {
@@ -264,282 +265,231 @@
       "title": "The Ramparts & Salient Ridges",
       "tone": "standard",
       "orientation": {
-        "mapX": 36,
-        "mapY": 73,
         "locatorX": 33.8,
         "locatorY": 68.7,
-        "coordsLabel": "50.8489° N, 2.8935° E",
         "compassBearingDeg": 85,
         "compassLabel": "E · Looking toward the Ridges",
-        "sightlineLabel": "View east from Ypres's brick Vauban ramparts toward Passchendaele Ridge",
-        "scaleAnchor": "+33m ridge rise above Ypres (21m to 54m) — barely 7–8 double-decker buses, yet decisive on flat Flanders clay",
-        "walkBridgeFromPrev": "400m east of Grote Markt, on Ypres's brick Vauban ramparts."
+        "labelOffsetX": 36,
+        "labelOffsetY": 22,
+        "walkBridgeFromPrev": "400m east out of Grote Markt onto Ypres's brick Vauban ramparts."
       },
-      "coldOpenHook": "To a casual visitor Flanders looks tabletop flat — yet a 33-metre rise let German gunners watch inside Ypres.",
-      "wallLabel": "Because Allied trenches bulged east around Ypres in a horseshoe ('salient'), German forces held the higher brown-shaded ridges — Hill 60, Messines, and Passchendaele — on three sides. Every road and hospital inside the bowl lay exposed to artillery spotters.",
-      "anchorClues": [
-        "Salient: Horseshoe surrounded on 3 sides",
-        "Low basin (18–21m): Flooded clay plain",
-        "German ridges (44–54m): Dry observation posts",
-        "1917 shift: Authentic map tracks July–Nov advance"
-      ],
-      "lens": {
-        "type": "map_layers",
-        "mapImage": "/images/step_into/ypres/ypres_1917_salient_crop.jpg",
-        "mapAlt": "1917 British War Office contour and progress map of the Ypres Salient",
-        "mapCredit": "British War Office 1917 Progress Map (G.S.G.S. 3588) / Public Domain",
-        "defaultOpacity": 72,
-        "sightlineMode": "salient_elevation",
-        "elevationProfile": {
-          "source": "Copernicus DEM (ESA, 90m) · Vertical scale exaggerated 45×",
-          "points": [
-            {
-              "km": 0,
-              "elevM": 18,
-              "landmark": "Yser Canal",
-              "note": "Lowland canal bank (18m) shielding aid posts like Essex Farm"
-            },
-            {
-              "km": 0.28,
-              "elevM": 20
-            },
-            {
-              "km": 0.56,
-              "elevM": 18
-            },
-            {
-              "km": 0.84,
-              "elevM": 20
-            },
-            {
-              "km": 1.12,
-              "elevM": 21,
-              "landmark": "Ypres",
-              "note": "Town basin (21m) exposed to artillery spotters on the eastern ridges"
-            },
-            {
-              "km": 1.75,
-              "elevM": 24
-            },
-            {
-              "km": 2.38,
-              "elevM": 22
-            },
-            {
-              "km": 3.01,
-              "elevM": 19
-            },
-            {
-              "km": 3.64,
-              "elevM": 21,
-              "landmark": "Potijze",
-              "note": "Low forward approaches (21m) on the flat plain east of Ypres"
-            },
-            {
-              "km": 3.99,
-              "elevM": 22
-            },
-            {
-              "km": 4.33,
-              "elevM": 24
-            },
-            {
-              "km": 4.68,
-              "elevM": 26
-            },
-            {
-              "km": 5.03,
-              "elevM": 24,
-              "landmark": "Steenbeek",
-              "note": "Low stream valley (24m) where shellfire turned clay soil into flooded craters"
-            },
-            {
-              "km": 5.35,
-              "elevM": 23
-            },
-            {
-              "km": 5.67,
-              "elevM": 29
-            },
-            {
-              "km": 5.99,
-              "elevM": 34
-            },
-            {
-              "km": 6.31,
-              "elevM": 33,
-              "landmark": "Frezenberg",
-              "note": "Intermediate spur (33m), still overlooked by the higher crest behind it"
-            },
-            {
-              "km": 6.8,
-              "elevM": 24
-            },
-            {
-              "km": 7.3,
-              "elevM": 25
-            },
-            {
-              "km": 7.79,
-              "elevM": 24
-            },
-            {
-              "km": 8.28,
-              "elevM": 30,
-              "landmark": "Zonnebeke",
-              "note": "Shattered village ground (30m) at the foot of Passchendaele Ridge"
-            },
-            {
-              "km": 8.75,
-              "elevM": 32
-            },
-            {
-              "km": 9.22,
-              "elevM": 25
-            },
-            {
-              "km": 9.69,
-              "elevM": 34
-            },
-            {
-              "km": 10.16,
-              "elevM": 44,
-              "landmark": "Tyne Cot",
-              "note": "Western slope of the ridge (44m) fortified with German Flandern I concrete pillboxes"
-            },
-            {
-              "km": 10.71,
-              "elevM": 40
-            },
-            {
-              "km": 11.25,
-              "elevM": 45
-            },
-            {
-              "km": 11.79,
-              "elevM": 48
-            },
-            {
-              "km": 12.33,
-              "elevM": 54,
-              "landmark": "Passchendaele Crest",
-              "note": "Commanding ridge line (54m) — +33m above Ypres with unbroken sightlines west"
-            }
-          ]
-        },
-        "pins": [
+      "elevationProfile": {
+        "source": "Copernicus DEM (ESA, 90m) · Vertical scale exaggerated 45×",
+        "points": [
           {
-            "id": "pin_ypres_basin",
-            "x": 34,
-            "y": 74,
-            "label": "1. Ypres Basin (18–21m)",
-            "detail": "Sitting inside the hollow of the Salient, Ypres could be shelled from north, east, and south simultaneously."
+            "km": 0,
+            "elevM": 18,
+            "landmark": "Yser Canal",
+            "note": "Lowland canal bank (18m) shielding aid posts like Essex Farm"
           },
           {
-            "id": "pin_passchendaele_ridge",
-            "x": 73,
-            "y": 38,
-            "label": "2. Passchendaele Ridge (54m)",
-            "detail": "Brown contour shading marks the 17 Nov 1917 line; German spotters here overlooked British movement across miles of open fields."
+            "km": 0.28,
+            "elevM": 20
           },
           {
-            "id": "pin_gheluvelt_plateau",
-            "x": 68,
-            "y": 72,
-            "label": "3. Gheluvelt & Hill 60 High Ground",
-            "detail": "Southern shoulder straddling the Menin Road — holding this 50–60m plateau let German batteries target supply bottlenecks below."
+            "km": 0.56,
+            "elevM": 18
           },
           {
-            "id": "pin_yser_canal",
-            "x": 23,
-            "y": 36,
-            "label": "4. Yser Canal Line",
-            "detail": "Waterway running NNW out of Ypres; steep earthen banks sheltered British aid posts such as Essex Farm."
+            "km": 0.84,
+            "elevM": 20
+          },
+          {
+            "km": 1.12,
+            "elevM": 21,
+            "landmark": "Ypres",
+            "note": "Town basin (21m) exposed to artillery spotters on the eastern ridges"
+          },
+          {
+            "km": 1.75,
+            "elevM": 24
+          },
+          {
+            "km": 2.38,
+            "elevM": 22
+          },
+          {
+            "km": 3.01,
+            "elevM": 19
+          },
+          {
+            "km": 3.64,
+            "elevM": 21,
+            "landmark": "Potijze",
+            "note": "Low forward approaches (21m) on the flat plain east of Ypres"
+          },
+          {
+            "km": 3.99,
+            "elevM": 22
+          },
+          {
+            "km": 4.33,
+            "elevM": 24
+          },
+          {
+            "km": 4.68,
+            "elevM": 26
+          },
+          {
+            "km": 5.03,
+            "elevM": 24,
+            "landmark": "Steenbeek",
+            "note": "Low stream valley (24m) where shellfire turned clay soil into flooded craters"
+          },
+          {
+            "km": 5.35,
+            "elevM": 23
+          },
+          {
+            "km": 5.67,
+            "elevM": 29
+          },
+          {
+            "km": 5.99,
+            "elevM": 34
+          },
+          {
+            "km": 6.31,
+            "elevM": 33,
+            "landmark": "Frezenberg",
+            "note": "Intermediate spur (33m), still overlooked by the higher crest behind it"
+          },
+          {
+            "km": 6.8,
+            "elevM": 24
+          },
+          {
+            "km": 7.3,
+            "elevM": 25
+          },
+          {
+            "km": 7.79,
+            "elevM": 24
+          },
+          {
+            "km": 8.28,
+            "elevM": 30,
+            "landmark": "Zonnebeke",
+            "note": "Shattered village ground (30m) at the foot of Passchendaele Ridge"
+          },
+          {
+            "km": 8.75,
+            "elevM": 32
+          },
+          {
+            "km": 9.22,
+            "elevM": 25
+          },
+          {
+            "km": 9.69,
+            "elevM": 34
+          },
+          {
+            "km": 10.16,
+            "elevM": 44,
+            "landmark": "Tyne Cot",
+            "note": "Western slope of the ridge (44m) fortified with German Flandern I concrete pillboxes"
+          },
+          {
+            "km": 10.71,
+            "elevM": 40
+          },
+          {
+            "km": 11.25,
+            "elevM": 45
+          },
+          {
+            "km": 11.79,
+            "elevM": 48
+          },
+          {
+            "km": 12.33,
+            "elevM": 54,
+            "landmark": "Passchendaele Crest",
+            "note": "Commanding ridge line (54m) — +33m above Ypres with unbroken sightlines west"
           }
         ]
       },
+      "photos": [
+        {
+          "id": "ramparts",
+          "label": "Vauban Ramparts",
+          "src": "/images/step_into/ypres/ypres_ramparts_today.jpg",
+          "alt": "Brick Vauban ramparts and water-filled moat ringing the eastern edge of Ypres",
+          "credit": "Wikimedia Commons (CC BY 2.5)"
+        }
+      ],
       "audio": {
-        "mode": "single_guide",
-        "durationHint": "42s",
         "beats": [
           {
             "speaker": "guide",
-            "label": "1. Trapped Inside a Horseshoe",
-            "text": "To see why Ypres was shelled into rubble for four years, step four hundred metres east onto the town's brick ramparts. Allied lines bulged out around the city in a vulnerable horseshoe — especially after German forces first unleashed chlorine gas here in April 1915.",
-            "autoCue": {
-              "type": "mapMode",
-              "mode": "map"
-            },
-            "cutaway": {
-              "src": "/images/edexcel_medicine/kt5/med_kt5_l53_s4_vickers_ph_gas_helmet_q3995.jpg",
-              "alt": "British Vickers machine-gunners wearing early cloth PH gas hoods in a muddy trench",
-              "badge": "Archival Cutaway · Early Gas Protection (1915–16)",
-              "caption": "After German forces first released chlorine gas at Second Ypres (April 1915), Allied crews fought inside chemically treated cloth gas hoods.",
-              "credit": "Imperial War Museum (Q 3995) / Public Domain",
-              "triggerPct": 54
-            },
+            "label": "1. On the Brick Ramparts",
+            "text": "Walk four hundred metres east out of the square onto Ypres's brick Vauban ramparts. Look out across the moat and flat fields beyond — for four years, this brick wall was the edge of the besieged city.",
+            "voiceKey": "rev_male_northern_gb",
             "audioSrc": "/audio/step_into/ypres/s02_b1.mp3",
-            "voiceKey": "rev_male_northern_gb"
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "routeFromPrev": true,
+                "mapFocus": {
+                  "x": 33.8,
+                  "y": 68.7,
+                  "zoom": 1.9
+                }
+              },
+              {
+                "atPct": 32,
+                "view": "photo",
+                "photoId": "ramparts",
+                "camera": {
+                  "from": [
+                    45,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    56,
+                    46,
+                    1.1
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "guide",
-            "label": "2. The Shifting 1917 Front",
-            "text": "From First Ypres in 1914 through Third Ypres in late 1917, the frontline bent and shifted repeatedly. Only after three bloody months did Allied forces inch eastward across the muddy basin toward the surrounding ridges.",
-            "autoCue": {
-              "type": "pin",
-              "pinId": "pin_gheluvelt_plateau"
-            },
+            "label": "2. Trapped Inside a Horseshoe",
+            "text": "Pull back over the landscape and you can see why Ypres was trapped. Allied trenches bulged east in a narrow horseshoe, while German forces held the brown-shaded ridges around three sides of the bowl.",
+            "voiceKey": "rev_male_northern_gb",
             "audioSrc": "/audio/step_into/ypres/s02_b2.mp3",
-            "voiceKey": "rev_male_northern_gb"
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "mapFocus": {
+                  "x": 52,
+                  "y": 50,
+                  "zoom": 1
+                },
+                "travelLabel": "The Ypres Salient — Surrounded on 3 sides by 45–60m ridges"
+              }
+            ]
           },
           {
             "speaker": "guide",
             "label": "3. Thirty-Three Decisive Metres",
             "text": "Rising just thirty-three metres above Ypres — from twenty-one metres in the town basin to fifty-four on Passchendaele Crest — these low clay ridges handed German artillery spotters clear sightlines down onto every road and gun battery below.",
-            "autoCue": {
-              "type": "mapMode",
-              "mode": "sightline"
-            },
+            "voiceKey": "rev_male_northern_gb",
             "audioSrc": "/audio/step_into/ypres/s02_b3.mp3",
-            "voiceKey": "rev_male_northern_gb"
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "elevation"
+              }
+            ]
           }
         ]
-      },
-      "archiveSource": {
-        "title": "Small Box Respirators in the Ypres Sector (1917)",
-        "image": "/images/edexcel_medicine/kt5/med_kt5_l53_b6_small_box_respirators_ypres_1917.jpg",
-        "caption": "Ypres was the proving ground of poison gas: chlorine in April 1915 (Second Ypres), faster-acting phosgene in December 1915, and skin-blistering mustard gas in July 1917 — met by the Small Box Respirator.",
-        "credit": "Australian War Memorial / Imperial War Museum (Public Domain)"
-      },
-      "voicesOnSpot": [
-        {
-          "perspective": "German Command",
-          "role": "German Gas Attack Report, Second Ypres (22 April 1915)",
-          "speakerName": "Contemporary Eyewitness & German Tactical Report",
-          "quote": "At five in the afternoon a thick greenish-yellow cloud drifted lazily across no man's land on a northern breeze. Men choked, tore at their throats, and fell gasping as lungs filled with fluid — yet our own infantry dared not advance fast without masks.",
-          "sourceCredit": "Adapted from contemporary reports of Second Ypres (aqa_conflict_ww1 L6)",
-          "audioSrc": "/audio/step_into/ypres/s02_v1.mp3",
-          "voiceKey": "ww1_german_voice"
-        },
-        {
-          "perspective": "British Command",
-          "role": "British Commander's Strategic Defence (1919)",
-          "speakerName": "Field Marshal Sir Douglas Haig, Final Despatch",
-          "quote": "Had our offensive in Flanders halted in August, Germany could have thrown all her strength against the exhausted French army or crushed Italy. Even in terrible mud, our relentless pressure wore down German divisions until their 1918 collapse.",
-          "sourceCredit": "Adapted from Haig's Final Despatch, 1919 (aqa_conflict_ww1 L7)",
-          "audioSrc": "/audio/step_into/ypres/s02_v2.mp3",
-          "voiceKey": "ww1_british_officer"
-        }
-      ],
-      "deeperTitle": "Where Ypres Sits Inside Edexcel's Four Western Front Battles",
-      "deeperBody": "Edexcel Medicine (Section A) pairs three Ypres phases (First Ypres 1914, Second Ypres 1915 gas, Third Ypres/Passchendaele 1917 mud) with three battles further south in France: the Somme (July 1916, 57,000 day-one casualties), Arras (April 1917 chalk tunnels), and Cambrai (Nov 1917 tanks & first stored blood bank).",
-      "provocationPrompt": "Looking at the contour shading and Haig's argument, was holding the Ypres Salient vital strategic defence — or an avoidable trap?",
-      "examLink": {
-        "boardTags": [
-          "Edexcel 1HI0/11 KT5.1 & KT5.3",
-          "AQA 8145 KT2.3"
-        ],
-        "summary": "Core evidence for Salient terrain (high-ground observation, 3-sided shelling) plus the evolution of gas protection from 1915 urine pads to 1917 respirators."
       }
     },
     {
@@ -549,239 +499,252 @@
       "title": "Essex Farm Dressing Station (Yser Canal)",
       "tone": "standard",
       "orientation": {
-        "mapX": 29,
-        "mapY": 55,
         "locatorX": 27.1,
         "locatorY": 42.8,
-        "coordsLabel": "50.8712° N, 2.8729° E",
         "compassBearingDeg": 160,
         "compassLabel": "SSE · Along Yser Canal Bank",
-        "sightlineLabel": "View SSE along the western Yser Canal towpath facing the concrete ADS bunkers",
-        "scaleAnchor": "2 km north of Ypres — inside light artillery range, shielded by a 6m earth bank",
-        "walkBridgeFromPrev": "2 km north-northwest of Ypres along the Yser Canal bank."
+        "labelOffsetX": -54,
+        "labelOffsetY": -6,
+        "walkBridgeFromPrev": "2 km north-northwest along the sheltered Yser Canal bank."
       },
-      "coldOpenHook": "Medics cast concrete bunkers straight into this canal bank — because a Red Cross tent could not stop a shell.",
-      "wallLabel": "During Second Ypres (1915), British engineers poured thick concrete dressing chambers into the western slope of the Yser Canal. As an Advanced Dressing Station (Stage 2 of the Chain of Evacuation), medics stopped bleeding, injected anti-tetanus serum, and sorted triage tags before ambulance wagons rolled west.",
-      "anchorClues": [
-        "Canal bank: Earth slope blocked direct fire",
-        "Stage 2 (ADS): Stabilised wounds after RAP",
-        "May 1915: Lt-Col John McCrae served here",
-        "Triage: Sorted urgent vs lightly wounded"
+      "photos": [
+        {
+          "id": "bunkers",
+          "label": "Canal Bunkers",
+          "src": "/images/step_into/ypres/essex_farm_bunkers_today.jpg",
+          "alt": "Concrete First World War dressing station bunkers dug into the grass-topped Yser canal bank at Essex Farm",
+          "credit": "R/DV/RS · Wikimedia Commons (CC BY 2.0)"
+        },
+        {
+          "id": "canal_view",
+          "label": "Cemetery & Bank",
+          "src": "/images/step_into/ypres/essex_farm_canal_view.jpg",
+          "alt": "Rows of headstones beside the sloped Yser Canal bank and Cross of Sacrifice at Essex Farm",
+          "credit": "Wikimedia Commons (CC BY 4.0)"
+        }
       ],
-      "lens": {
-        "type": "forensic_plate",
-        "image": "/images/step_into/ypres/essex_farm_bunkers_today.jpg",
-        "alt": "Concrete First World War dressing station bunkers dug into the grass-topped Yser canal bank at Essex Farm",
-        "credit": "Wikimedia Commons (CC BY 2.0)",
-        "sightlineMode": "chain_of_evacuation"
-      },
       "audio": {
-        "mode": "two_voice_codiscovery",
-        "durationHint": "44s",
         "beats": [
           {
             "speaker": "guide",
             "label": "1. Buried Inside the Canal Bank",
             "text": "Because German spotters on those ridges could shell every open tent in the basin, British medics moved two kilometres north-northwest along the Yser Canal. In 1915, engineers cut these reinforced concrete dressing chambers straight into the six-metre western canal bank for protection.",
-            "autoCue": {
-              "type": "altView",
-              "val": false
-            },
+            "voiceKey": "rev_male_northern_gb",
             "audioSrc": "/audio/step_into/ypres/s03_b1.mp3",
-            "voiceKey": "rev_male_northern_gb"
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "routeFromPrev": true,
+                "mapFocus": {
+                  "x": 27.1,
+                  "y": 46,
+                  "zoom": 1.55
+                }
+              },
+              {
+                "atPct": 38,
+                "view": "photo",
+                "photoId": "bunkers",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    64,
+                    58,
+                    1.12
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "coGuide",
-            "label": "2. Stage Two Triage at Speed",
-            "text": "At this Advanced Dressing Station — Stage Two of the Chain of Evacuation — doctors worked fast. They halted deadly bleeding, injected anti-tetanus serum, pinned coloured triage labels onto tunics, and hurried urgent cases west.",
-            "autoCue": {
-              "type": "altView",
-              "val": false
-            },
+            "label": "2. Inside the Sheltered Bank",
+            "text": "Step closer to these low concrete doorways tucked beneath the grass bank. Hidden from German spotters on the eastern ridges, doctors and medics dressed wounds inside these damp chambers day and night.",
+            "voiceKey": "rev_female_modern_gb",
             "audioSrc": "/audio/step_into/ypres/s03_b2.mp3",
-            "voiceKey": "rev_female_modern_gb"
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "canal_view",
+                "camera": {
+                  "from": [
+                    46,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    54,
+                    48,
+                    1.08
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "guide",
-            "label": "3. The Chain of Evacuation",
-            "text": "Every wounded soldier followed a strict medical chain: from frontline Aid Posts through sunken canal dressing stations like Essex Farm, out by ambulance wagon to Casualty Clearing Stations and coastal Base Hospitals.",
-            "autoCue": {
-              "type": "altView",
-              "val": true
-            },
+            "label": "3. West to Poperinghe",
+            "text": "From this sheltered western bank, ambulances followed the canal and roads twelve kilometres west out of shell range toward Poperinghe — the first safe step on the long road back to the Channel coast.",
+            "voiceKey": "rev_male_northern_gb",
             "audioSrc": "/audio/step_into/ypres/s03_b3.mp3",
-            "voiceKey": "rev_male_northern_gb"
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "mapFocus": {
+                  "x": 20,
+                  "y": 54,
+                  "zoom": 1.15
+                },
+                "highlightCalloutId": "poperinghe",
+                "travelLabel": "Evacuation Route · 12 km west out of shell range toward Poperinghe"
+              }
+            ]
           }
         ]
-      },
-      "archiveSource": {
-        "title": "Lt-Col John McCrae (Canadian RAMC, May 1915)",
-        "image": "/images/ypres_essex_farm.jpg",
-        "caption": "Inside these canal bunkers during Second Ypres in May 1915, Canadian medical officer John McCrae treated streams of gassed and shelled soldiers — and after burying his friend Alexis Helmer outside, wrote 'In Flanders Fields'.",
-        "credit": "Library and Archives Canada / Public Domain"
-      },
-      "voicesOnSpot": [
-        {
-          "perspective": "Battalion Doctor",
-          "role": "Medical Officer at a Stage 1 Regimental Aid Post (1916)",
-          "speakerName": "Captain J. C. Dunn, RAMC",
-          "quote": "My duty as Battalion Medical Officer is not to perform operations, but to execute rapid triage: stop severe arterial haemorrhage with tourniquets, dress wounds with sterile gauze, inject antitetanic serum, administer morphine to ease agony, and label each man with a coloured tag.",
-          "sourceCredit": "Edexcel Medicine KT5.4 Source B (Diary of Capt J. C. Dunn)",
-          "audioSrc": "/audio/step_into/ypres/s03_v1.mp3",
-          "voiceKey": "ww1_british_officer"
-        },
-        {
-          "perspective": "CCS Nursing",
-          "role": "Surgical Sister at Stage 3 Casualty Clearing Station (Aug 1917)",
-          "speakerName": "Surgical Sister, Remy Siding CCS near Poperinghe",
-          "quote": "In the reception marquee, the Triage Officer sorts every ambulance load swiftly into three streams: lightly wounded men dressed and sent straight to the ambulance train; urgent abdominal, chest, and compound-fracture cases carried to the warmed resuscitation ward and six operating tables; and hopeless moribund cases made peaceful with morphia by VAD nurses.",
-          "sourceCredit": "Edexcel Medicine KT5.4 Source D (August 1917)",
-          "audioSrc": "/audio/step_into/ypres/s03_v2.mp3",
-          "voiceKey": "ww1_british_woman"
-        }
-      ],
-      "deeperTitle": "Exact Bunker Construction Dates (Honest Archival Note)",
-      "deeperBody": "While Essex Farm operated as a dressing station from 1915, historians note that several of the surviving reinforced concrete chambers visible today were strengthened or rebuilt later in 1916–1917 as artillery calibers grew heavier — a reminder to verify exact phasing when reading battlefield ruins.",
-      "provocationPrompt": "Why did strict three-stream triage save more lives overall — even though it felt agonisingly harsh to nurses and doctors sorting 'hopeless' cases?",
-      "examLink": {
-        "boardTags": [
-          "Edexcel 1HI0/11 KT5.4"
-        ],
-        "summary": "Core site study for the 4-stage Chain of Evacuation (RAP → ADS at Essex Farm → CCS at Remy Siding → Base Hospital) and triage under fire."
       }
     },
     {
       "id": "stand_04_passchendaele_mud",
       "order": 4,
       "shortTitle": "Passchendaele",
-      "title": "Passchendaele Floor & Menin Road Bottleneck (1917)",
+      "title": "Passchendaele Floor (1917 & Today)",
       "tone": "standard",
       "orientation": {
-        "mapX": 58,
-        "mapY": 63,
         "locatorX": 52.1,
         "locatorY": 54.1,
-        "coordsLabel": "50.8615° N, 2.9495° E",
         "compassBearingDeg": 72,
         "compassLabel": "ENE · Looking up toward the Ridge",
-        "sightlineLabel": "View ENE across low Flemish farmland toward Passchendaele church spire",
-        "scaleAnchor": "6 stretcher-bearers took 4–6 hours for a 2-mile carry walked in 20 mins today",
-        "walkBridgeFromPrev": "5 km east-southeast of the canal, across the low floor of the 1917 advance."
+        "labelOffsetX": 0,
+        "labelOffsetY": 28,
+        "walkBridgeFromPrev": "5 km east-southeast across the flat clay floor of the 1917 advance."
       },
-      "coldOpenHook": "Shelling broke Flanders's buried clay drainage pipes — turning green pasture into waist-deep liquid clay.",
-      "wallLabel": "Centuries of hidden ditches and clay tiles kept low Flanders fields dry. During Third Ypres (July–November 1917), millions of shells smashed topsoil into a waterproof clay bowl as heavy August rains arrived — bogging motor ambulances and forcing six-man stretcher squads onto narrow wooden duckboards.",
-      "anchorClues": [
-        "Clay subsoil: Trapped heavy 1917 rain",
-        "Menin Road: Single exposed supply bottleneck",
-        "6-bearer squads: Up to 6 hrs for 2 miles",
-        "Manure bacteria: Triggered gas gangrene"
+      "photos": [
+        {
+          "id": "today",
+          "label": "Farmland Today",
+          "eraLabel": "Today",
+          "inEraSwitch": true,
+          "src": "/images/step_into/ypres/passchendaele_farmland_today.jpg",
+          "alt": "Ploughed modern Flanders farmland looking gently uphill toward Passchendaele church spire",
+          "credit": "ViennaUK · Wikimedia Commons (CC BY-SA 4.0)"
+        },
+        {
+          "id": "mud_wagons",
+          "label": "Oct 1917 Mud",
+          "eraLabel": "1917 Mud",
+          "inEraSwitch": true,
+          "src": "/images/edexcel_medicine/kt5/med_kt5_l52_banner_passchendaele_mud_q5943.jpg",
+          "alt": "Horse-drawn transport wagon and mule sunk axle-deep in liquid Flanders clay at Passchendaele, October 1917",
+          "credit": "Imperial War Museum (Q 5943) / Public Domain"
+        },
+        {
+          "id": "duckboards",
+          "label": "Duckboards",
+          "eraLabel": "Duckboards",
+          "inEraSwitch": true,
+          "src": "/images/med_banner_kt5_1_ypres_salient.jpg",
+          "alt": "Soldiers walking single-file along wooden duckboards over flooded craters at Chateau Wood, Ypres, October 1917",
+          "credit": "Australian War Memorial / Public Domain"
+        }
       ],
-      "lens": {
-        "type": "then_now",
-        "eras": [
-          {
-            "id": "today",
-            "label": "Farmland Today",
-            "src": "/images/step_into/ypres/passchendaele_farmland_today.jpg",
-            "alt": "Ploughed modern Flanders farmland looking gently uphill toward Passchendaele church spire",
-            "credit": "Wikimedia Commons (CC BY-SA 4.0)"
-          },
-          {
-            "id": "1917",
-            "label": "Oct 1917 Mud",
-            "src": "/images/med_banner_kt5_1_ypres_salient.jpg",
-            "alt": "Soldiers walking single-file along wooden duckboards over flooded craters at Chateau Wood, Ypres, October 1917",
-            "credit": "Australian War Memorial / Public Domain"
-          },
-          {
-            "id": "mud_transport",
-            "label": "1917 Transport",
-            "src": "/images/edexcel_medicine/kt5/med_kt5_l52_banner_passchendaele_mud_q5943.jpg",
-            "alt": "Horse-drawn transport wagon and mule sunk axle-deep in liquid Flanders clay at Passchendaele, October 1917",
-            "credit": "Imperial War Museum (Q 5943) / Public Domain"
-          }
-        ],
-        "initialPair": [
-          "today",
-          "1917"
-        ],
-        "initialRevealPct": 12,
-        "revealCuePrompt": "Compare modern Flemish farmland with October 1917 Chateau Wood — or open Side-by-Side to view both landscapes together."
-      },
       "audio": {
-        "mode": "single_guide",
-        "durationHint": "42s",
         "beats": [
           {
             "speaker": "guide",
             "label": "1. A Shattered Drainage Bowl",
             "text": "That medical chain only worked if wounded men could reach the canal — yet five kilometres east-southeast, the ground itself broke down. Quiet Flemish farmland now slopes gently up toward Passchendaele's church spire, where October 1917 turned every field into a drowned, treeless crater swamp.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "today"
-            },
+            "voiceKey": "rev_male_northern_gb",
             "audioSrc": "/audio/step_into/ypres/s04_b1.mp3",
-            "voiceKey": "rev_male_northern_gb"
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "routeFromPrev": true,
+                "mapFocus": {
+                  "x": 46,
+                  "y": 52,
+                  "zoom": 1.25
+                }
+              },
+              {
+                "atPct": 35,
+                "view": "photo",
+                "photoId": "today",
+                "camera": {
+                  "from": [
+                    50,
+                    56,
+                    1
+                  ],
+                  "to": [
+                    64,
+                    34,
+                    1.15
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "guide",
             "label": "2. Rain Meets Flanders Clay",
-            "text": "Beneath these pastures lay centuries of fragile drainage ditches and clay pipes. Four million artillery shells shattered that system just as heavy August 1917 rains arrived — trapping water atop impermeable Flanders clay.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "1917"
-            },
+            "text": "Beneath these quiet pastures lay centuries of fragile drainage ditches and clay pipes. Four million shells smashed that network just as heavy August 1917 rains arrived — turning flat clay into waist-deep mud that swallowed wagons and horses alike.",
+            "voiceKey": "rev_male_northern_gb",
             "audioSrc": "/audio/step_into/ypres/s04_b2.mp3",
-            "voiceKey": "rev_male_northern_gb"
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "mud_wagons",
+                "camera": {
+                  "from": [
+                    46,
+                    56,
+                    1
+                  ],
+                  "to": [
+                    52,
+                    62,
+                    1.12
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "guide",
-            "label": "3. Mud, Exposure & Infection",
-            "text": "Heavy motor ambulances sank past their axles, funnelling wounded men onto narrow timber duckboards under constant shellfire — while manure-rich mud drove lethal gas gangrene spores deep into splinter wounds.",
-            "autoCue": {
-              "type": "era",
-              "eraId": "mud_transport"
-            },
+            "label": "3. Across Narrow Duckboards",
+            "text": "With every track drowned beneath liquid clay, soldiers and stretcher-bearers could only cross this shattered landscape single-file along narrow wooden duckboards — where one slip off the planks meant sinking into flooded craters.",
+            "voiceKey": "rev_male_northern_gb",
             "audioSrc": "/audio/step_into/ypres/s04_b3.mp3",
-            "voiceKey": "rev_male_northern_gb"
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "duckboards",
+                "camera": {
+                  "from": [
+                    36,
+                    62,
+                    1
+                  ],
+                  "to": [
+                    64,
+                    54,
+                    1.12
+                  ]
+                }
+              }
+            ]
           }
         ]
-      },
-      "archiveSource": {
-        "title": "Menin Road Traffic Jam: Wounded Beside a Ditched Lorry (1917)",
-        "image": "/images/edexcel_medicine/kt5/med_kt5_l51_banner_menin_road_ypres_1917.jpg",
-        "caption": "With side tracks swallowed by liquid mud, every ambulance, lorry, and walking wounded column funnelled along the exposed Menin Road — where ditched lorries left stretcher cases lying in the open.",
-        "credit": "Australian War Memorial / IWM (Public Domain)"
-      },
-      "voicesOnSpot": [
-        {
-          "perspective": "RAMC Diary",
-          "role": "RAMC Field Ambulance Officer (October 1917)",
-          "speakerName": "Official War Diary, Ypres Salient",
-          "quote": "The communication trenches have ceased to exist, having been obliterated by continuous heavy shelling and turned into channels of liquid clay three to four feet deep. Relieving stretcher squads took six hours to convey a single severely wounded casualty over a distance of barely two miles.",
-          "sourceCredit": "Edexcel Medicine KT5.1 Source B (October 1917)",
-          "audioSrc": "/audio/step_into/ypres/s04_v1.mp3",
-          "voiceKey": "ww1_british_officer"
-        },
-        {
-          "perspective": "Standing Orders",
-          "role": "Army Prevention Against Trench Foot (December 1915)",
-          "speakerName": "2nd Battalion Routine Standing Orders",
-          "quote": "Every man before entering the frontline trenches must grease his feet thoroughly with whale oil provided at company stores. Company commanders will ensure that every soldier carries two pairs of dry socks in his haversack.",
-          "sourceCredit": "Edexcel Medicine KT5.2 Source B (December 1915)",
-          "audioSrc": "/audio/step_into/ypres/s04_v2.mp3",
-          "voiceKey": "ww1_british_officer"
-        }
-      ],
-      "deeperTitle": "Was Autumn 1917 Rain Freakish or Predictable?",
-      "deeperBody": "Historians still debate weather records at Passchendaele: August 1917 saw roughly double normal rainfall, yet artillery officers knew beforehand that mass bombardment would shatter low Flanders drainage. Both geology and tactical choice turned rain into catastrophe.",
-      "provocationPrompt": "What hit Western Front medicine harder around Ypres — enemy bullets, or the mud itself?",
-      "examLink": {
-        "boardTags": [
-          "Edexcel 1HI0/11 KT5.1–5.3",
-          "AQA 8145 KT2.3"
-        ],
-        "summary": "Direct evidence linking shattered drainage & clay geology to bogged motor ambulances, 6-man stretcher teams, trench foot, and manure-borne gas gangrene."
       }
     },
     {
@@ -791,219 +754,300 @@
       "title": "Tyne Cot Cemetery (Passchendaele Ridge)",
       "tone": "solemn",
       "orientation": {
-        "mapX": 73,
-        "mapY": 38,
         "locatorX": 68.2,
         "locatorY": 24.3,
-        "coordsLabel": "50.8871° N, 2.9990° E",
         "compassBearingDeg": 55,
         "compassLabel": "NE · Up Toward Memorial Wall",
-        "sightlineLabel": "View NE uphill across Portland stone headstones toward the curving Memorial wall and northern rotunda",
-        "scaleAnchor": "11,965 buried here + 34,984 missing names along the rear wall (CWGC's largest Commonwealth cemetery)",
-        "walkBridgeFromPrev": "4.5 km north-east, up on the western slope of Passchendaele Ridge at Tyne Cot."
+        "labelOffsetX": 42,
+        "labelOffsetY": 24,
+        "walkBridgeFromPrev": "4.5 km north-east, climbing up Passchendaele Ridge to 44m elevation."
       },
-      "coldOpenHook": "King George V stood atop a captured German concrete pillbox here — and ordered the Cross of Sacrifice built directly on top.",
-      "wallLabel": "Captured in October 1917 after ferocious fighting around German concrete blockhouses ('Tyne Cot' to Northumberland Fusiliers), this crest became the Commonwealth's largest cemetery. Its 11,965 uniform headstones stand beside a curving wall bearing 34,984 more names of men who vanished after 15 August 1917.",
-      "anchorClues": [
-        "Ridge crest: German pillboxes still survive inside",
-        "Equal stones: Private & general identical height",
-        "34,984 names: Overflow from Menin Gate",
-        "70% unknown: Most graves read 'Known unto God'"
+      "photos": [
+        {
+          "id": "tyne_cot",
+          "label": "Tyne Cot Ridge",
+          "src": "/images/step_into/ypres/tyne_cot_ridge_today.jpg",
+          "alt": "Rows of uniform white Portland stone headstones looking out from Tyne Cot Ridge across the flat Flanders plain",
+          "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+        },
+        {
+          "id": "pillbox",
+          "label": "German Pillbox",
+          "src": "/images/step_into/ypres/tyne_cot_pillbox.jpg",
+          "alt": "Exposed German Flandern I concrete pillbox standing among the white headstones at Tyne Cot",
+          "credit": "Flanders Heritage (Onroerend Erfgoed) · H. Decoodt (CC BY 4.0)"
+        },
+        {
+          "id": "cross_pillbox",
+          "label": "Cross on Blockhouse",
+          "src": "/images/step_into/ypres/tyne_cot_cross_pillbox_wide.jpg",
+          "alt": "The Cross of Sacrifice at Tyne Cot standing directly atop the encased central German concrete blockhouse",
+          "credit": "Wikimedia Commons (CC BY-SA 3.0)"
+        },
+        {
+          "id": "langemark",
+          "label": "Langemark",
+          "src": "/images/step_into/ypres/langemark_german_cemetery.jpg",
+          "alt": "Dark Belgian granite slabs marking the collective mass grave at Langemark German cemetery, 5 km west",
+          "credit": "Nancy W. Beach · Wikimedia Commons (CC BY-SA 4.0)"
+        }
       ],
-      "lens": {
-        "type": "forensic_plate",
-        "image": "/images/ypres_tyne_cot.jpg",
-        "alt": "Rows of uniform white Portland stone headstones and curving Memorial to the Missing wall at Tyne Cot Cemetery on Passchendaele Ridge",
-        "credit": "Wikimedia Commons (CC BY-SA)"
-      },
       "audio": {
-        "mode": "solemn_guide",
-        "durationHint": "38s",
         "beats": [
           {
             "speaker": "guide",
             "label": "1. Up on the Captured Ridge",
             "text": "Every yard of that drowned clay was fought to climb four and a half kilometres north-east onto Passchendaele Ridge — taking the German high ground that had overlooked the entire Ypres plain throughout the war.",
+            "voiceKey": "rev_male_northern_gb",
             "audioSrc": "/audio/step_into/ypres/s05_b1.mp3",
-            "voiceKey": "rev_male_northern_gb"
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "routeFromPrev": true,
+                "mapFocus": {
+                  "x": 64,
+                  "y": 30,
+                  "zoom": 1.35
+                }
+              },
+              {
+                "atPct": 38,
+                "view": "photo",
+                "photoId": "tyne_cot",
+                "camera": {
+                  "from": [
+                    50,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    48,
+                    38,
+                    1.1
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "guide",
             "label": "2. Pillboxes Beneath the Cross",
             "text": "Captured in October 1917 around battered German concrete blockhouses, Tyne Cot became the largest Commonwealth cemetery in the world — with King George the Fifth asking that its central Cross stand squarely over the biggest pillbox.",
-            "cutaway": {
-              "mode": "compare",
-              "leftSrc": "/images/step_into/ypres/tyne_cot_pillbox.jpg",
-              "leftLabel": "Northern Exposed German Bunker (Flandern I)",
-              "leftCredit": "Flanders Heritage (Onroerend Erfgoed) · H. Decoodt (CC BY 4.0)",
-              "rightSrc": "/images/step_into/ypres/tyne_cot_cross_blockhouse.jpg",
-              "rightLabel": "Central Blockhouse Encased Beneath the Cross",
-              "rightCredit": "Wikimedia Commons · Thomas Quine (CC BY 2.0)",
-              "badge": "Archival Cutaway · Captured German Pillboxes at Tyne Cot",
-              "caption": "Exposed Flandern I concrete bunkers still stand among the headstones (left), while the Cross of Sacrifice encases the central blockhouse captured on 4 Oct 1917 (right — original concrete visible inside the bronze wreath).",
-              "triggerPct": 0
-            },
+            "voiceKey": "rev_male_northern_gb",
             "audioSrc": "/audio/step_into/ypres/s05_b2.mp3",
-            "voiceKey": "rev_male_northern_gb"
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "pillbox",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    48,
+                    48,
+                    1.08
+                  ]
+                }
+              },
+              {
+                "atPct": 46,
+                "view": "photo",
+                "photoId": "cross_pillbox",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    48,
+                    44,
+                    1.1
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "guide",
             "label": "3. Equal Stone & Collective Grief",
             "text": "Eleven thousand nine hundred and sixty-five uniform Portland headstones stand alongside thirty-four thousand nine hundred and eighty-four names of the missing — contrasting sharply with nearby Langemark, where dark German granite marks a single mass grave of twenty-four thousand nine hundred and seventeen soldiers.",
-            "cutaway": {
-              "mode": "compare",
-              "leftSrc": "/images/ypres_tyne_cot.jpg",
-              "leftLabel": "Tyne Cot · Commonwealth (White Portland Stone)",
-              "leftCredit": "Wikimedia Commons (CC BY-SA)",
-              "rightSrc": "/images/step_into/ypres/langemark_german_cemetery.jpg",
-              "rightLabel": "Langemark · German (Dark Granite Mass Grave)",
-              "rightCredit": "Wikimedia Commons · Nancy W. Beach (CC BY-SA 4.0)",
-              "badge": "Contrast · Commonwealth & German Memory",
-              "caption": "Five kilometres west of Tyne Cot, dark Belgian granite slabs and oak trees mark Langemark's collective mass grave of 24,917 German soldiers.",
-              "triggerPct": 0
-            },
+            "voiceKey": "rev_male_northern_gb",
             "audioSrc": "/audio/step_into/ypres/s05_b3.mp3",
-            "voiceKey": "rev_male_northern_gb"
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "tyne_cot"
+              },
+              {
+                "atPct": 48,
+                "view": "map",
+                "mapFocus": {
+                  "x": 54,
+                  "y": 20,
+                  "zoom": 1.3
+                },
+                "highlightCalloutId": "langemark",
+                "travelLabel": "Nearby Contrast · Langemark German Cemetery (5 km WNW)"
+              },
+              {
+                "atPct": 65,
+                "view": "photo",
+                "photoId": "langemark",
+                "camera": {
+                  "from": [
+                    50,
+                    52,
+                    1
+                  ],
+                  "to": [
+                    46,
+                    56,
+                    1.08
+                  ]
+                }
+              }
+            ]
           }
         ]
-      },
-      "archiveSource": {
-        "title": "Six Stretcher-Bearers Hauling One Casualty Up This Ridge (1917)",
-        "image": "/images/stretcher_bearers_passchendaele_1917.jpg",
-        "caption": "Carrying a wounded soldier off this very slope required six bearers — four holding the poles while two pulled teammates clear when waist-deep mud threatened to trap them.",
-        "credit": "Imperial War Museum / Library and Archives Canada (Public Domain)"
-      },
-      "voicesOnSpot": [
-        {
-          "perspective": "CWGC Policy",
-          "role": "Imperial War Graves Principle (1918)",
-          "speakerName": "Sir Fabian Ware & Sir Frederic Kenyon",
-          "quote": "Uniform Portland stone headstones stand shoulder to shoulder regardless of military rank or civilian wealth, ensuring every fallen serviceman shares equal dignity.",
-          "sourceCredit": "Imperial War Graves Commission founding standard (1918)",
-          "audioSrc": "/audio/step_into/ypres/s05_v1.mp3",
-          "voiceKey": "male_historian"
-        },
-        {
-          "perspective": "German Memory",
-          "role": "How German Cemeteries Nearby Contrast (Langemark, 5 km WNW)",
-          "speakerName": "Volksbund Deutsche Kriegsgräberfürsorge Historical Context",
-          "quote": "Five kilometres west at Langemark, dark Belgian granite slabs and a single mass grave holding 24,917 soldiers contrast sharply with Tyne Cot's bright white individual rows — reflecting post-war Germany's tighter resources and collective grief.",
-          "sourceCredit": "Historical comparison — Volksbund / Langemark record",
-          "audioSrc": "/audio/step_into/ypres/s05_v2.mp3",
-          "voiceKey": "female_historian"
-        }
-      ],
-      "deeperTitle": "Why Casualty Totals at Third Ypres Remain Debated",
-      "deeperBody": "Textbooks often cite ~275,000 British/Commonwealth and ~200,000–220,000 German casualties, yet serious military historians stress that exact totals remain uncertain: shattered bodies sank unrecorded in mud, and German vs. British armies counted 'lightly wounded' differently.",
-      "provocationPrompt": "Comparing Tyne Cot's individual white Commonwealth headstones with the German mass graves at nearby Langemark, what does this reveal about how different nations remembered the war?",
-      "examLink": {
-        "boardTags": [
-          "AQA 8145 KT2.3",
-          "KS3 Great War"
-        ],
-        "summary": "Physical proof of why capturing Passchendaele Ridge cost hundreds of thousands of casualties and reshaped how nations buried and named the missing."
       }
     },
     {
       "id": "stand_06_menin_gate",
       "order": 6,
       "shortTitle": "Menin Gate",
-      "title": "The Menin Gate — Full Circle Back in Ypres (8 p.m.)",
+      "title": "The Menin Gate — Full Circle Back in Ypres",
       "tone": "solemn",
       "orientation": {
-        "mapX": 37,
-        "mapY": 74,
-        "locatorX": 33.0,
+        "locatorX": 33,
         "locatorY": 65.1,
-        "coordsLabel": "50.8520° N, 2.8911° E",
         "compassBearingDeg": 270,
         "compassLabel": "W · Facing West Along Menin Road",
-        "sightlineLabel": "View west through the eastern arch of the Menin Gate back toward the Cloth Hall",
-        "scaleAnchor": "54,896 names carved inside these walls — sounded every evening since 1928",
-        "walkBridgeFromPrev": "9 km south-west off the ridge, back at Ypres's eastern gateway."
+        "labelOffsetX": 52,
+        "labelOffsetY": -12,
+        "walkBridgeFromPrev": "9 km south-west off the ridge, back to Ypres's eastern gateway."
       },
-      "coldOpenHook": "Look straight through the arch: Ypres's eastern memorial aligns directly with the rebuilt Cloth Hall tower in the town square.",
-      "wallLabel": "Hundreds of thousands of Allied troops marched east out through this gap in Ypres's ramparts toward Hellfire Corner and Passchendaele. Unveiled in 1927, the Menin Gate carries 54,896 names of the Commonwealth missing before 16 August 1917 — and every evening at 8 p.m., volunteer buglers still stop traffic for the Last Post.",
-      "anchorClues": [
-        "1927 Memorial: Spans the live eastern road",
-        "54,896 names: Missing before 16 Aug 1917",
-        "Sightline back: Frames the Cloth Hall belfry",
-        "8 p.m. nightly: Last Post since 1928"
+      "photos": [
+        {
+          "id": "arch",
+          "label": "Menin Gate Arch",
+          "src": "/images/step_into/ypres/menin_gate_arch_today.jpg",
+          "alt": "The Menin Gate Memorial to the Missing in Ypres framing the rebuilt Cloth Hall belfry directly through its central arch",
+          "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+        },
+        {
+          "id": "names",
+          "label": "Carved Names",
+          "src": "/images/step_into/ypres/menin_gate_names_inside.jpg",
+          "alt": "Endless rows of names of missing Commonwealth soldiers carved into the pale stone interior panels of the Menin Gate",
+          "credit": "Wikimedia Commons (CC BY-SA 4.0)"
+        },
+        {
+          "id": "last_post",
+          "label": "Last Post Ceremony",
+          "src": "/images/step_into/ypres/menin_gate_last_post.jpg",
+          "alt": "Crowds gathered beneath the coffered stone arches of the Menin Gate at dusk for the nightly Last Post ceremony",
+          "credit": "Wikimedia Commons (CC BY 4.0)"
+        }
       ],
-      "lens": {
-        "type": "forensic_plate",
-        "image": "/images/ypres_menin_gate.jpg",
-        "alt": "The Menin Gate Memorial to the Missing in Ypres framing the Cloth Hall belfry through its central stone arch",
-        "credit": "Wikimedia Commons (CC BY-SA)"
-      },
       "audio": {
-        "mode": "solemn_guide",
-        "durationHint": "36s",
         "beats": [
           {
             "speaker": "guide",
             "label": "1. The Eastern Gateway",
             "text": "Tyne Cot holds the missing from after mid-August 1917; to find the earlier names, we follow the Menin Road nine kilometres south-west back to Ypres's eastern gateway. Framed straight through the arch stands the rebuilt Cloth Hall belfry — bringing the story full circle.",
+            "voiceKey": "rev_male_northern_gb",
             "audioSrc": "/audio/step_into/ypres/s06_b1.mp3",
-            "voiceKey": "rev_male_northern_gb"
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "map",
+                "routeFromPrev": true,
+                "mapFocus": {
+                  "x": 42,
+                  "y": 58,
+                  "zoom": 1.25
+                }
+              },
+              {
+                "atPct": 42,
+                "view": "photo",
+                "photoId": "arch",
+                "camera": {
+                  "from": [
+                    50,
+                    54,
+                    1
+                  ],
+                  "to": [
+                    51,
+                    66,
+                    1.48
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "guide",
             "label": "2. Fifty-Four Thousand Names",
             "text": "Overlapping shellfire obliterated trenches, fields, and temporary graves alike across the salient. Unveiled in 1927, these stone walls carry fifty-four thousand eight hundred and ninety-six Commonwealth missing from before mid-August 1917.",
+            "voiceKey": "rev_male_northern_gb",
             "audioSrc": "/audio/step_into/ypres/s06_b2.mp3",
-            "voiceKey": "rev_male_northern_gb"
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "names",
+                "camera": {
+                  "from": [
+                    32,
+                    46,
+                    1
+                  ],
+                  "to": [
+                    68,
+                    50,
+                    1.1
+                  ]
+                }
+              }
+            ]
           },
           {
             "speaker": "guide",
             "label": "3. Eight Every Evening",
             "text": "Every evening at eight o'clock since 1928, local volunteer buglers stop the traffic beneath these arches to sound the Last Post — uniting Belgian townspeople and visiting classrooms more than a century on.",
+            "voiceKey": "rev_male_northern_gb",
             "audioSrc": "/audio/step_into/ypres/s06_b3.mp3",
-            "voiceKey": "rev_male_northern_gb"
+            "visualCues": [
+              {
+                "atPct": 0,
+                "view": "photo",
+                "photoId": "last_post",
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    54,
+                    46,
+                    1.08
+                  ]
+                }
+              }
+            ]
           }
         ]
-      },
-      "archiveSource": {
-        "title": "Why 90,000 Men Vanished: Belgian Air Photo of Ypres Craters (Jan 1918)",
-        "image": "/images/aerial_trench_ypres.jpg",
-        "caption": "Shot from 1,500 metres altitude in January 1918, this Belgian air-reconnaissance plate reveals farmland hammered into overlapping shell craters — explaining why tens of thousands of bodies could never be recovered or identified.",
-        "credit": "Belgian Aviation Militaire Belge, Jan 1918 (Public Domain)"
-      },
-      "voicesOnSpot": [
-        {
-          "perspective": "Belgian Civic",
-          "role": "Ypres Last Post Tradition (1928–Present)",
-          "speakerName": "Ypres Last Post Association",
-          "quote": "Every evening at 8 p.m. since 2 July 1928 (pausing only during the 1940–1944 German occupation, when ceremonies continued at Brookwood in Surrey), local buglers have sounded the Last Post under the arch as Ypres's civic thank-you.",
-          "sourceCredit": "Verified historical record — Last Post Association (Ieper)",
-          "audioSrc": "/audio/step_into/ypres/s06_v1.mp3",
-          "voiceKey": "female_historian"
-        },
-        {
-          "perspective": "British Command",
-          "role": "Menin Gate Unveiling Address (24 July 1927)",
-          "speakerName": "Field Marshal Lord Plumer (Commander, Second Army at Ypres)",
-          "quote": "When the Menin Gate was unveiled before thousands of bereaved relatives in July 1927, Lord Plumer told every family searching the walls for a lost son: 'He is not missing; he is here.'",
-          "sourceCredit": "Verified historical record — Menin Gate Unveiling Speech (24 July 1927)",
-          "audioSrc": "/audio/step_into/ypres/s06_v2.mp3",
-          "voiceKey": "ww1_british_officer"
-        }
-      ],
-      "deeperTitle": "Why the Menin Gate Holds No New Zealand Names",
-      "deeperBody": "Unlike Britain, Australia, Canada, India, and South Africa, New Zealand opted to honour its own missing soldiers directly on the ridges where they fought — notably at Tyne Cot and Messines — rather than on the Menin Gate.",
-      "provocationPrompt": "Looking through the Menin Gate back toward the rebuilt Cloth Hall, does Ypres feel more like a story of destruction — or survival?",
-      "examLink": {
-        "boardTags": [
-          "KS3 Great War",
-          "AQA 8145",
-          "Edexcel 1HI0/11"
-        ],
-        "summary": "Connects industrialised artillery destruction (1918 aerial crater evidence) directly to post-war commemoration and civic memory."
       }
     }
-  ],
-  "closingReflection": {
-    "title": "Review: How the Ground Shaped the Battle",
-    "prompt": "Across all 6 sites — from the Cloth Hall out to Passchendaele Ridge and back to the Menin Gate — how did a 33-metre ring of ridges dictate everything from trench survival to where medics dug bunkers?"
-  }
+  ]
 }

@@ -545,6 +545,15 @@ function buildOverlaySvg(demGrid) {
 
   <text x="${popX.toFixed(1)}" y="${popY.toFixed(1)}" text-anchor="start" fill="#94a3b8" font-size="15.5" font-weight="700" class="lbl-halo-sm">&#8592; Poperinghe (12 km)</text>
 
+  <!-- Clean Single Scale Bar (2 km at 50.85°N) -->
+  <g transform="translate(26, ${HEIGHT - 34})">
+    <rect x="-10" y="-15" width="${Math.round(((2 / (111.32 * Math.cos((50.85 * Math.PI) / 180))) / (LON_MAX - LON_MIN)) * WIDTH) + 20}" height="32" rx="6" fill="rgba(8, 16, 29, 0.84)" stroke="rgba(148, 163, 184, 0.3)"/>
+    <line x1="0" y1="6" x2="${(((2 / (111.32 * Math.cos((50.85 * Math.PI) / 180))) / (LON_MAX - LON_MIN)) * WIDTH).toFixed(1)}" y2="6" stroke="#f8fafc" stroke-width="2.6"/>
+    <line x1="0" y1="1" x2="0" y2="11" stroke="#f8fafc" stroke-width="2"/>
+    <line x1="${(((2 / (111.32 * Math.cos((50.85 * Math.PI) / 180))) / (LON_MAX - LON_MIN)) * WIDTH).toFixed(1)}" y1="1" x2="${(((2 / (111.32 * Math.cos((50.85 * Math.PI) / 180))) / (LON_MAX - LON_MIN)) * WIDTH).toFixed(1)}" y2="11" stroke="#f8fafc" stroke-width="2"/>
+    <text x="${(((2 / (111.32 * Math.cos((50.85 * Math.PI) / 180))) / (LON_MAX - LON_MIN)) * WIDTH / 2).toFixed(1)}" y="-2" text-anchor="middle" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="11.5" font-weight="700">2 km</text>
+  </g>
+
   <!-- Discreet Top-Right North Arrow -->
   <g transform="translate(${WIDTH - 38}, 36)">
     <circle cx="0" cy="0" r="18" fill="rgba(10, 16, 29, 0.72)" stroke="rgba(148, 163, 184, 0.35)" stroke-width="1.2"/>
@@ -592,7 +601,7 @@ async function run() {
   });
   try {
     const page = await browser.newPage();
-    await page.setViewport({ width: WIDTH, height: HEIGHT, deviceScaleFactor: 1 });
+    await page.setViewport({ width: WIDTH, height: HEIGHT, deviceScaleFactor: 2 });
     await page.setContent(`
       <!doctype html>
       <html>

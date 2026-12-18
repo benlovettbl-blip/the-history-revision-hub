@@ -53,5 +53,82 @@
     "width": 1556,
     "height": 1167,
     "bytes": 370575
+  },
+  {
+    "file": "/images/step_into/ypres/ypres_ramparts_today.jpg",
+    "wikimediaTitle": "File:Ieper - Vestingen 1.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ieper_-_Vestingen_1.jpg",
+    "license": "CC BY 2.5",
+    "artist": "User:LimoWreck",
+    "date": "2007-06-10",
+    "width": 2304,
+    "height": 1728,
+    "bytes": 915980
+  },
+  {
+    "file": "/images/step_into/ypres/essex_farm_canal_view.jpg",
+    "wikimediaTitle": "File:Essex Farm Cemetery, Ypres (DSCF9509).jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Essex_Farm_Cemetery,_Ypres_(DSCF9509).jpg",
+    "license": "CC BY 4.0",
+    "artist": "Trougnouf (Benoit Brummer)",
+    "date": "2018-09-11 09:56:16",
+    "width": 4893,
+    "height": 2714,
+    "bytes": 805153
+  },
+  {
+    "file": "/images/step_into/ypres/tyne_cot_ridge_today.jpg",
+    "wikimediaTitle": "File:Tyne Cot Cemetery.06.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Tyne_Cot_Cemetery.06.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Nenea hartia",
+    "date": "2022-04-30 14:49:18",
+    "width": 5472,
+    "height": 3648,
+    "bytes": 904590
+  },
+  {
+    "file": "/images/step_into/ypres/tyne_cot_cross_pillbox_wide.jpg",
+    "wikimediaTitle": "File:Cross of Sacrifice, Tyne Cot Cemetery, Passendale.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Cross_of_Sacrifice,_Tyne_Cot_Cemetery,_Passendale.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Davidh820",
+    "date": "2013-09-15 17:56:48",
+    "width": 4054,
+    "height": 3041,
+    "bytes": 415973
+  },
+  {
+    "file": "/images/step_into/ypres/menin_gate_arch_today.jpg",
+    "wikimediaTitle": "File:Ieper Menenpoort R05.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Ieper_Menenpoort_R05.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Marc Ryckaert",
+    "date": "2018-08-31 11:13:17",
+    "width": 3624,
+    "height": 2320,
+    "bytes": 555568
+  },
+  {
+    "file": "/images/step_into/ypres/menin_gate_names_inside.jpg",
+    "wikimediaTitle": "File:Rows of Names, Menin Gate.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Rows_of_Names,_Menin_Gate.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Partonez",
+    "date": "2015-07-13 09:25:25",
+    "width": 4230,
+    "height": 3246,
+    "bytes": 688665
+  },
+  {
+    "file": "/images/step_into/ypres/menin_gate_last_post.jpg",
+    "wikimediaTitle": "File:Last Post ceremony at the Menin Gate in Ypres (DSCF9452).jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Last_Post_ceremony_at_the_Menin_Gate_in_Ypres_(DSCF9452).jpg",
+    "license": "CC BY 4.0",
+    "artist": "Trougnouf (Benoit Brummer)",
+    "date": "2018-09-10 19:55:32",
+    "width": 4652,
+    "height": 3233,
+    "bytes": 571142
   }
 ]

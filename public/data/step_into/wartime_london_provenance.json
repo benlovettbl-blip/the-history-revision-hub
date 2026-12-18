@@ -7,26 +7,11 @@
     "notes": "Verified copy of public/units/ks2_ww2/assets/evacuees_railway_1939.jpg"
   },
   {
-    "file": "/images/step_into/wartime_london/liverpool_st_kindertransport_memorial.jpg",
-    "source": "Wikimedia Commons (Frank Meisler Kindertransport Memorial, Hope Square)",
-    "license": "CC BY-SA",
-    "date": "2008",
-    "notes": "Verified copy of public/units/ks2_ww2/assets/kindertransport_liverpool_street_memorial.jpg"
-  },
-  {
     "file": "/images/step_into/wartime_london/thames_docks_blitz_1940.jpg",
     "source": "Imperial War Museum / Ministry of Information (7 Sept 1940)",
     "license": "Public domain",
     "date": "1940-09-07",
     "notes": "Verified copy of public/images/upgraded/ks2-ww2/l06_banner_london_blitz_thames_7sep1940.jpg"
-  },
-  {
-    "file": "/images/step_into/wartime_london/tower_bridge_today.jpg",
-    "wikimediaTitle": "File:Tower Bridge - geograph.org.uk - 3951576.jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_-_geograph.org.uk_-_3951576.jpg",
-    "license": "CC BY-SA 2.0",
-    "artist": "Paul Farmer (Geograph)",
-    "date": "2014"
   },
   {
     "file": "/images/step_into/wartime_london/swiss_cottage_tube_shelter_1940.jpg",
@@ -36,34 +21,11 @@
     "notes": "Verified copy of public/units/ks2_ww2/assets/tube_station_shelter_1940.jpg"
   },
   {
-    "file": "/images/step_into/wartime_london/anderson_shelter_family_1940.jpg",
-    "source": "Imperial War Museum / Ministry of Information (1940)",
-    "license": "Public domain",
-    "date": "1940",
-    "notes": "Verified copy of public/units/ks2_ww2/assets/anderson_shelter_family.jpg"
-  },
-  {
-    "file": "/images/step_into/wartime_london/morrison_shelter_1941_d2053.jpg",
-    "wikimediaTitle": "File:A Morrison shelter set up in a diningroom, 1941. D2053.jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:A_Morrison_shelter_set_up_in_a_diningroom,_1941._D2053.jpg",
-    "source": "Imperial War Museum (D 2053 — Ministry of Information)",
-    "license": "Public domain",
-    "date": "1941"
-  },
-  {
     "file": "/images/step_into/wartime_london/st_pauls_blitz_iwm_tr1693.jpg",
     "source": "Imperial War Museum (TR 1693 — Crown Copyright expired)",
     "license": "Public domain",
     "date": "1941–1944",
     "notes": "Verified copy of public/units/ks2_ww2/assets/st_pauls_blitz_damage_iwm_tr1693.jpg"
-  },
-  {
-    "file": "/images/step_into/wartime_london/st_pauls_today.jpg",
-    "wikimediaTitle": "File:St Pauls Cathedral in London.jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:St_Pauls_Cathedral_in_London.jpg",
-    "license": "CC BY-SA 4.0",
-    "artist": "Chitrapa",
-    "date": "2013"
   },
   {
     "file": "/images/step_into/wartime_london/kensington_allotment_1942.jpg",
@@ -88,23 +50,117 @@
     "notes": "Verified copy of public/images/upgraded/ks2-ww2/l10_banner_ve_day_whitehall_colour_tr2876.jpg"
   },
   {
-    "file": "/images/step_into/wartime_london/whitehall_cenotaph_today.jpg",
-    "wikimediaTitle": "File:The Cenotaph, Whitehall - geograph.org.uk - 3572200.jpg",
-    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:The_Cenotaph,_Whitehall_-_geograph.org.uk_-_3572200.jpg",
-    "license": "CC BY-SA 2.0",
-    "artist": "Paul Farmer (Geograph)",
-    "date": "2013"
-  },
-  {
     "file": "/images/step_into/wartime_london/london_channel_context.png",
     "source": "HistoryStep Cartography (Natural Earth 10m)",
     "license": "HistoryStep IP + Natural Earth (Public Domain)",
     "date": "2026"
   },
   {
+    "file": "/images/step_into/wartime_london/liverpool_st_trainshed.jpg",
+    "wikimediaTitle": "File:Liverpool Street Station concourse.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Liverpool_Street_Station_concourse.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Richard Symonds",
+    "date": "2012-04-12",
+    "width": 3264,
+    "height": 2448,
+    "bytes": 982230
+  },
+  {
+    "file": "/images/step_into/wartime_london/liverpool_st_kindertransport_clean.jpg",
+    "wikimediaTitle": "File:Kindertransport – The Arrival - 20.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Kindertransport_%E2%80%93_The_Arrival_-_20.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Oleg Yunakov",
+    "date": "2026-06-25 18:14:46",
+    "width": 5712,
+    "height": 4284,
+    "bytes": 1097951
+  },
+  {
+    "file": "/images/step_into/wartime_london/tower_bridge_today_east.jpg",
+    "wikimediaTitle": "File:Tower Bridge from London City Hall 2015.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Tower_Bridge_from_London_City_Hall_2015.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Colin",
+    "date": "2015-09-19 13:51:01",
+    "width": 14258,
+    "height": 8021,
+    "bytes": 571092
+  },
+  {
+    "file": "/images/step_into/wartime_london/tube_escalator_deep.jpg",
+    "wikimediaTitle": "File:London Underground Escalator.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:London_Underground_Escalator.jpg",
+    "license": "Public domain",
+    "artist": "No machine-readable author provided. Martin Leng~commonswiki assumed (based on copyright claims).",
+    "date": "18 July 2005 (according to Exif data)",
+    "width": 1280,
+    "height": 960,
+    "bytes": 483356
+  },
+  {
+    "file": "/images/step_into/wartime_london/swiss_cottage_platform_today.jpg",
+    "wikimediaTitle": "File:Swiss Cottage stn eastbound look west.JPG",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Swiss_Cottage_stn_eastbound_look_west.JPG",
+    "license": "CC BY-SA 3.0",
+    "artist": "Sunil060902",
+    "date": "2008-09-01",
+    "width": 1600,
+    "height": 1200,
+    "bytes": 517710
+  },
+  {
+    "file": "/images/step_into/wartime_london/st_pauls_today_wide.jpg",
+    "wikimediaTitle": "File:Looking up Ludgate Hill to St Paul's Cathedral - geograph.org.uk - 2198251.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Looking_up_Ludgate_Hill_to_St_Paul%27s_Cathedral_-_geograph.org.uk_-_2198251.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Steve Daniels",
+    "date": "2010-08-24",
+    "width": 1500,
+    "height": 990,
+    "bytes": 234236
+  },
+  {
+    "file": "/images/step_into/wartime_london/whitehall_cenotaph_today_south.jpg",
+    "wikimediaTitle": "File:Foreign Office and Cenotaph, Whitehall.jpg",
+    "descriptionUrl": "https://commons.wikimedia.org/wiki/File:Foreign_Office_and_Cenotaph,_Whitehall.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Nigel Swales",
+    "date": "2010-01-02 12:44:03",
+    "width": 3648,
+    "height": 2736,
+    "bytes": 646032
+  },
+  {
+    "file": "/images/step_into/wartime_london/kensington_allotment_1942_clean.jpg",
+    "source": "Imperial War Museum / Ministry of Information (1942, white press-crop lines trimmed)",
+    "license": "Public domain",
+    "date": "1942",
+    "notes": "Trimmed clean crop of kensington_allotment_1942.jpg"
+  },
+  {
+    "file": "/images/step_into/wartime_london/london_uk_modern.png",
+    "source": "OpenFreeMap / © OpenMapTiles © OpenStreetMap contributors",
+    "license": "ODbL 1.0 / MIT",
+    "commercial_use_permitted": true,
+    "date": "2026",
+    "notes": "Baked offline static 2x map of the United Kingdom, English Channel & Northern France (zero runtime pings)"
+  },
+  {
+    "file": "/images/step_into/wartime_london/london_modern_base.png",
+    "source": "OpenFreeMap / © OpenMapTiles © OpenStreetMap contributors",
+    "license": "ODbL 1.0 / MIT",
+    "commercial_use_permitted": true,
+    "date": "2026",
+    "notes": "Baked offline static 2x map of modern Central & East London (pixel-locked to london_thames_locator.png)"
+  },
+  {
     "file": "/images/step_into/wartime_london/london_thames_locator.png",
-    "source": "HistoryStep Cartography (Mercator London Thames & Parks)",
-    "license": "HistoryStep IP + Natural Earth (Public Domain)",
-    "date": "2026"
+    "source": "OpenFreeMap / © OpenMapTiles © OpenStreetMap contributors",
+    "license": "ODbL 1.0 / MIT",
+    "commercial_use_permitted": true,
+    "date": "2026",
+    "notes": "Baked offline static 2x nocturnal 1940 blackout restyle of Central & East London with HistoryStep East End Docks overlay"
   }
 ]
