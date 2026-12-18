@@ -343,6 +343,24 @@ function main() {
         htmlContent.includes('id="visual-story-sheet"')
       ) {
         const vss = matchedLesson.visual_story_sheet;
+        const vssImgs = vss.cards.map((c) => (c && c.img) || '').filter(Boolean);
+        if (new Set(vssImgs).size < vss.cards.length) {
+          driftErrors.push(
+            `[${unitId}] Duplicate card.img in canonical data/${unitId}.json (${matchedLesson.id}) visual_story_sheet.cards`
+          );
+        }
+        const matMatch = htmlContent.match(/const MAT_CARDS = (\[[\s\S]*?\]);\s*\n/);
+        if (matMatch) {
+          try {
+            const matCards = JSON.parse(matMatch[1].replace(/<\\\//g, '</'));
+            const matImgs = matCards.map((c) => (c && c.img) || '').filter(Boolean);
+            if (new Set(matImgs).size < matCards.length) {
+              driftErrors.push(
+                `[${unitId}] Duplicate MAT_CARDS img in public/${relHtml} (run node scripts/sync_visual_story_sheets.cjs ${unitId})`
+              );
+            }
+          } catch (_) {}
+        }
         if (vss.title && !htmlContent.includes(escHtml(vss.title))) {
           driftErrors.push(
             `[${unitId}] Stale Visual Story Sheet HTML title in public/${relHtml} (run node scripts/sync_visual_story_sheets.cjs ${unitId})`

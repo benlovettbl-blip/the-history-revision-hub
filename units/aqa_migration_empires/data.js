@@ -1450,13 +1450,13 @@ const UNIT_DATA = {
             "step": 2,
             "date": "Stage 2 • c790–954",
             "heading": "Land Hunger and Conquest",
-            "img": "/images/aqa_migration_empires/l01_banner_viking_longship.jpg",
+            "img": "/images/aqa_migration_empires/l01_s1_lindisfarne_raider_stone.jpg",
             "mode": "caviglioli_svg",
             "stat": "Scarce Nordic farmland · Fertile eastern plains",
             "html": "Economic <strong>reasons for Viking invasions</strong> went far beyond simple greed for church gold. In Norway and western Denmark, rocky hillsides and thin soil left younger sons with no farms to inherit. Meanwhile, eastern England offered flat fertile land, weak kings, and busy river ports linked to European trade. By 865, Norse strategy shifted from summer raids to permanent conquest. The <strong>Great Heathen Army</strong> landed with horses, families, and iron tools. They camped through winter and seized Northumbria, East Anglia, and eastern Mercia.",
             "spoken": "Economic reasons for Viking invasions went far beyond simple greed for church gold. In Norway and western Denmark, rocky hillsides and thin soil left younger sons with no farms to inherit. Meanwhile, eastern England offered flat fertile land, weak kings, and busy river ports linked to European trade. By 865, Norse strategy shifted from summer raids to permanent conquest. The Great Heathen Army landed with horses, families, and iron tools. They camped through winter and seized Northumbria, East Anglia, and eastern Mercia.",
             "question": "What pushed Norse settlers to launch the 865 Great Heathen Army invasion?",
-            "image": "/images/aqa_migration_empires/l01_banner_viking_longship.jpg",
+            "image": "/images/aqa_migration_empires/l01_s1_lindisfarne_raider_stone.jpg",
             "alt": "Push and Pull Factors Behind Migration",
             "caption": "Push and Pull Factors Behind Migration",
             "svgConfig": {
@@ -1505,13 +1505,13 @@ const UNIT_DATA = {
             "step": 4,
             "date": "Stage 4 • c790–954",
             "heading": "The Danelaw and Burhs",
-            "img": "/images/aqa_migration_empires/l01_banner_viking_longship.jpg",
+            "img": "/images/aqa_migration_empires/l01_s2_bratton_camp_edington.jpg",
             "mode": "caviglioli_svg",
             "stat": "Watling Street boundary · Norse law and place-names",
             "html": "The <strong>creation of the Danelaw</strong> split England along <strong>Watling Street</strong> from London toward Chester. North and east of that line, Danish laws, Norse place-names ending in -by and -thorpe, and open courts called <strong>things</strong> reshaped village life across Yorkshire and Lincolnshire. South of the frontier, Alfred protected Wessex by building walled market towns called <strong>burhs</strong>. No village lay more than twenty miles from safety. He rotated half his army on active guard, built taller warships, and translated Latin books into Old English.",
             "spoken": "The creation of the Danelaw split England along Watling Street from London toward Chester. North and east of that line, Danish laws, Norse place-names ending in -by and -thorpe, and open courts called things reshaped village life across Yorkshire and Lincolnshire. South of the frontier, Alfred protected Wessex by building walled market towns called burhs . No village lay more than twenty miles from safety. He rotated half his army on active guard, built taller warships, and translated Latin books into Old English.",
             "question": "How did the Danelaw and Alfred’s burh system reshape England?",
-            "image": "/images/aqa_migration_empires/l01_banner_viking_longship.jpg",
+            "image": "/images/aqa_migration_empires/l01_s2_bratton_camp_edington.jpg",
             "alt": "Creating the Danelaw Frontier",
             "caption": "Creating the Danelaw Frontier",
             "svgConfig": {
@@ -2674,13 +2674,13 @@ const UNIT_DATA = {
             "step": 4,
             "date": "Stage 4 • 1002–1087",
             "heading": "Norman Conquest and French Ties",
-            "img": "/images/aqa_migration_empires/l02_banner_bayeux_hastings.jpg",
+            "img": "/images/aqa_migration_empires/l02_s5_cliffords_tower_york.jpg",
             "mode": "caviglioli_svg",
             "stat": "Harrying of the North · 200 Anglo-Norman barons",
             "html": "Revolts flared across Exeter and Northumbria, so William crushed northern counties in the brutal <strong>Harrying of the North</strong> (1069–70). Soldiers burned crops and homes across Yorkshire. Within twenty years, nearly every Anglo-Saxon noble lost land to 200 <strong>Norman Kingdom</strong> barons holding estates on both banks of the Channel. This cross-Channel nobility forged a tight <strong>relationship between England and France</strong>. Over 500 timber motte-and-bailey castles pinned down rebel shires, while French became the language of royal courts, judges, and new stone churches.",
             "spoken": "Revolts flared across Exeter and Northumbria, so William crushed northern counties in the brutal Harrying of the North (1069–70). Soldiers burned crops and homes across Yorkshire. Within twenty years, nearly every Anglo-Saxon noble lost land to 200 Norman Kingdom barons holding estates on both banks of the Channel. This cross-Channel nobility forged a tight relationship between England and France . Over 500 timber motte-and-bailey castles pinned down rebel shires, while French became the language of royal courts, judges, and new stone churches.",
             "question": "How did Norman castles and barons reshape England and France?",
-            "image": "/images/aqa_migration_empires/l02_banner_bayeux_hastings.jpg",
+            "image": "/images/aqa_migration_empires/l02_s5_cliffords_tower_york.jpg",
             "alt": "Establishing a Norman Kingdom",
             "caption": "Establishing a Norman Kingdom",
             "svgConfig": {
@@ -2733,7 +2733,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/C • KT 1.2",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_migration_empires/l02_banner_bayeux_hastings.jpg",
+            "img": "/images/aqa_migration_empires/l02_s1_cnut_silver_penny.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -2760,7 +2760,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Danegeld and the North Sea Empire</strong> through to <strong>Domesday Survey and Jewish Migration</strong> weighing War, Religion, Government, Economic Resources, Science &amp; Technology, Ideas, and Role of Individuals. Compare Scandinavian integration (1016) with French elite takeover (1066).",
             "spoken": "Exam Link for KT 1.2. Connect Danegeld and the North Sea Empire to Domesday Survey and Jewish Migration across AQA Paper 2A factors.",
-            "image": "/images/aqa_migration_empires/l02_banner_bayeux_hastings.jpg",
+            "image": "/images/aqa_migration_empires/l02_s1_cnut_silver_penny.jpg",
             "alt": "North Sea Empire & Norman Kingdom: Cnut, Emma and 1066 (1002–1087) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/C factor revision link for KT 1.2."
           }
@@ -3840,13 +3840,13 @@ const UNIT_DATA = {
             "step": 4,
             "date": "Stage 4 • 1154–1216",
             "heading": "Loss of Normandy and Bouvines",
-            "img": "/images/aqa_migration_empires/l03_banner_chateau_gaillard.jpg",
+            "img": "/images/aqa_migration_empires/l03_s5_battle_of_bouvines_1214.jpg",
             "mode": "caviglioli_svg",
             "stat": "Philip II outmanoeuvres John · 1204 Château Gaillard falls",
             "html": "Angevin power fell apart fast after Henry died. Clever French king Philip II Augustus used Plantagenet family quarrels and outspent King John across northern France. When John mistreated French nobles and was suspected of murdering his nephew Arthur, Norman lords opened gates to Philip without a fight. In March 1204, Richard the Lionheart’s prized fortress Château Gaillard fell, triggering huge <strong>losses under King John</strong> across Normandy, Anjou, and Brittany. John’s costly rescue alliance then shattered at the <strong>Battle of Bouvines</strong> in 1214, leaving only Gascony and Ireland.",
             "spoken": "Angevin power fell apart fast after Henry died. Clever French king Philip II Augustus used Plantagenet family quarrels and outspent King John across northern France. When John mistreated French nobles and was suspected of murdering his nephew Arthur, Norman lords opened gates to Philip without a fight. In March 1204, Richard the Lionheart’s prized fortress Château Gaillard fell, triggering huge losses under King John across Normandy, Anjou, and Brittany. John’s costly rescue alliance then shattered at the Battle of Bouvines in 1214, leaving only Gascony and Ireland.",
             "question": "Why did King John lose Normandy and Anjou by 1214?",
-            "image": "/images/aqa_migration_empires/l03_banner_chateau_gaillard.jpg",
+            "image": "/images/aqa_migration_empires/l03_s5_battle_of_bouvines_1214.jpg",
             "alt": "Losses Under King John (1204–1214)",
             "caption": "Losses Under King John (1204–1214)",
             "svgConfig": {
@@ -3899,7 +3899,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/C • KT 1.3",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_migration_empires/l03_banner_chateau_gaillard.jpg",
+            "img": "/images/aqa_migration_empires/l03_s1_richard_i_silver_penny.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -3926,7 +3926,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Henry II and the Angevin Superpower</strong> through to <strong>Magna Carta and English Roots</strong> weighing War, Religion, Government, Economic Resources, Science &amp; Technology, Ideas, and Role of Individuals. Explain why John’s French defeat separated French and English identities.",
             "spoken": "Exam Link for KT 1.3. Connect Henry II and the Angevin Superpower to Magna Carta and English Roots across AQA Paper 2A factors.",
-            "image": "/images/aqa_migration_empires/l03_banner_chateau_gaillard.jpg",
+            "image": "/images/aqa_migration_empires/l03_s1_richard_i_silver_penny.jpg",
             "alt": "The Angevin Empire, Ireland and Losses Under King John (1154–1216) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/C factor revision link for KT 1.3."
           }
@@ -4983,13 +4983,13 @@ const UNIT_DATA = {
             "step": 5,
             "date": "Stage 5 • 1337–1453",
             "heading": "Language and English Nationhood",
-            "img": "/images/aqa_migration_empires/l04_banner_agincourt_battle.jpg",
+            "img": "/images/aqa_migration_empires/l04_s1_agincourt_archers.jpg",
             "mode": "contain",
             "stat": "1362 Statute of Pleading · Chaucer & Henry V English",
             "html": "Above all, the long conflict witnessed <strong>the birth of English identity</strong>. In 1362 Parliament passed the <strong>Statute of Pleading</strong> so law courts used spoken English instead of French. Poet <strong>Geoffrey Chaucer</strong> showed English verse rivalled Europe’s finest writing, and Henry V wrote royal battle letters in English. Although defeat in 1453 sparked the Wars of the Roses at home, losing France freed England from costly continental land wars. Standing outside Europe as a proud English-speaking island shaped <strong>England’s future development</strong> deeply.",
             "spoken": "Above all, the long conflict witnessed the birth of English identity . In 1362 Parliament passed the Statute of Pleading so law courts used spoken English instead of French. Poet Geoffrey Chaucer showed English verse rivalled Europe’s finest writing, and Henry V wrote royal battle letters in English. Although defeat in 1453 sparked the Wars of the Roses at home, losing France freed England from costly continental land wars. Standing outside Europe as a proud English-speaking island shaped England’s future development deeply.",
             "question": "Why did the war forge the birth of English identity after 1453?",
-            "image": "/images/aqa_migration_empires/l04_banner_agincourt_battle.jpg",
+            "image": "/images/aqa_migration_empires/l04_s1_agincourt_archers.jpg",
             "alt": "The Birth of English Identity",
             "caption": "The Birth of English Identity"
           },
@@ -5000,7 +5000,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/C • KT 1.4",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_migration_empires/l04_banner_agincourt_battle.jpg",
+            "img": "/images/aqa_migration_empires/l04_s2_joan_of_arc_orleans.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -5027,7 +5027,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Wool Trade and Claims to France</strong> through to <strong>The Birth of English Identity</strong> weighing War, Religion, Government, Economic Resources, Science &amp; Technology, Ideas, and Role of Individuals. Link defeat in France (1453) directly to Britain’s later oceanic turn in Part 2.",
             "spoken": "Exam Link for KT 1.4. Connect Wool Trade and Claims to France to The Birth of English Identity across AQA Paper 2A factors.",
-            "image": "/images/aqa_migration_empires/l04_banner_agincourt_battle.jpg",
+            "image": "/images/aqa_migration_empires/l04_s2_joan_of_arc_orleans.jpg",
             "alt": "The Birth of English Identity: The Hundred Years’ War (1337–1453) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/C factor revision link for KT 1.4."
           }
@@ -6116,13 +6116,13 @@ const UNIT_DATA = {
             "step": 4,
             "date": "Stage 4 • c1550–1750",
             "heading": "Economic Impact on British Ports",
-            "img": "/images/aqa_migration_empires/l05_banner_slave_trade_biard.jpg",
+            "img": "/images/first_british_empire/maroon_treaty_cudjoe_1739.jpg",
             "mode": "caviglioli_svg",
             "stat": "Liverpool & Bristol docks · Lloyd’s insurance & banks",
             "html": "The economic and social impact of the slave trade on Britain changed towns far from the tropics. Bristol, London, and <strong>Liverpool</strong> built huge stone docks, shipyards, and sugar refineries fed by slave-grown Barbados rum and sweet syrup. Slave profits funded merchant banks like Heywood’s and Barclays, marine insurers at <strong>Lloyd’s of London</strong>, and Welsh copper smelters. Colonial sugar wealth also paid for early canals and factories across Britain.",
             "spoken": "The economic and social impact of the slave trade on Britain changed towns far from the tropics. Bristol, London, and Liverpool built huge stone docks, shipyards, and sugar refineries fed by slave-grown Barbados rum and sweet syrup. Slave profits funded merchant banks like Heywood’s and Barclays, marine insurers at Lloyd’s of London , and Welsh copper smelters. Colonial sugar wealth also paid for early canals and factories across Britain.",
             "question": "How did slave-trade profits transform Bristol, Liverpool, and British banks?",
-            "image": "/images/aqa_migration_empires/l05_banner_slave_trade_biard.jpg",
+            "image": "/images/first_british_empire/maroon_treaty_cudjoe_1739.jpg",
             "alt": "Economic Impact on Britain’s Ports",
             "caption": "Economic Impact on Britain’s Ports",
             "svgConfig": {
@@ -6175,7 +6175,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/C • KT 2.1",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_migration_empires/l05_banner_slave_trade_biard.jpg",
+            "img": "/images/first_british_empire/museum_06_east_india_sugar_bowl_bm.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -6202,7 +6202,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Tudor Piracy, Plunder and John Hawkins</strong> through to <strong>Social and Cultural Impact at Home</strong> weighing War, Religion, Government, Economic Resources, Science &amp; Technology, Ideas, and Role of Individuals. Explain both how Britain shaped the Caribbean and how slavery reshaped British cities.",
             "spoken": "Exam Link for KT 2.1. Connect Tudor Piracy, Plunder and John Hawkins to Social and Cultural Impact at Home across AQA Paper 2A factors.",
-            "image": "/images/aqa_migration_empires/l05_banner_slave_trade_biard.jpg",
+            "image": "/images/first_british_empire/museum_06_east_india_sugar_bowl_bm.jpg",
             "alt": "Sugar and the Caribbean: Piracy, John Hawkins and the Slave Trade (c1550–1750) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/C factor revision link for KT 2.1."
           }
@@ -7275,13 +7275,13 @@ const UNIT_DATA = {
             "step": 4,
             "date": "Stage 4 • 1584–c1750",
             "heading": "Pilgrim Fathers and Massachusetts",
-            "img": "/images/aqa_migration_empires/l06_banner_mayflower_plymouth_harbor.jpg",
+            "img": "/images/aqa_migration_empires/atlas/era2_looking_west.svg",
             "mode": "caviglioli_svg",
             "stat": "Puritan religious escape · Mayflower Compact self-rule",
             "html": "Profitable crops were joined in 1620 by fierce religious faith when 102 settlers aboard the <em>Mayflower</em> landed at Cape Cod. Called the <strong>Pilgrim Fathers</strong>, these Puritans fled Church of England rules to found Plymouth Colony. On board they signed the <strong>Mayflower Compact</strong>, pledging local self-government under God. During the 1630s, twenty thousand more Puritan families built tidy farms across Massachusetts. Wampanoag leader Massasoit shared vital food crops at first, yet spreading English cattle and land claims eventually sparked bloody frontier wars like King Philip’s War (1675).",
             "spoken": "Profitable crops were joined in 1620 by fierce religious faith when 102 settlers aboard the Mayflower landed at Cape Cod. Called the Pilgrim Fathers , these Puritans fled Church of England rules to found Plymouth Colony. On board they signed the Mayflower Compact , pledging local self-government under God. During the 1630s, twenty thousand more Puritan families built tidy farms across Massachusetts. Wampanoag leader Massasoit shared vital food crops at first, yet spreading English cattle and land claims eventually sparked bloody frontier wars like King Philip’s War (1675).",
             "question": "Why did the Pilgrim Fathers sail on the Mayflower (1620) to New England?",
-            "image": "/images/aqa_migration_empires/l06_banner_mayflower_plymouth_harbor.jpg",
+            "image": "/images/aqa_migration_empires/atlas/era2_looking_west.svg",
             "alt": "The Pilgrim Fathers and New England",
             "caption": "The Pilgrim Fathers and New England",
             "svgConfig": {
@@ -7334,7 +7334,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/C • KT 2.2",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_migration_empires/l06_banner_mayflower_plymouth_harbor.jpg",
+            "img": "/images/aqa_migration_empires/l06_s4_tobacco_cultivation_virginia.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -7361,7 +7361,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Raleigh’s Failed Virginia Dream</strong> through to <strong>Indentured Servants and Bound Labour</strong> weighing War, Religion, Government, Economic Resources, Science &amp; Technology, Ideas, and Role of Individuals. Contrast commercial commodities and religious exile across the Thirteen Colonies.",
             "spoken": "Exam Link for KT 2.2. Connect Raleigh’s Failed Virginia Dream to Indentured Servants and Bound Labour across AQA Paper 2A factors.",
-            "image": "/images/aqa_migration_empires/l06_banner_mayflower_plymouth_harbor.jpg",
+            "image": "/images/aqa_migration_empires/l06_s4_tobacco_cultivation_virginia.jpg",
             "alt": "Colonisation in North America: Raleigh, Jamestown and the Pilgrim Fathers (1584–c1750) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/C factor revision link for KT 2.2."
           }
@@ -8488,13 +8488,13 @@ const UNIT_DATA = {
             "step": 5,
             "date": "Stage 5 • 1754–1783",
             "heading": "1783 Peace and Empire’s Second Act",
-            "img": "/images/aqa_migration_empires/l07_banner_boston_tea_party.jpg",
+            "img": "/images/aqa_migration_empires/l07_s4_dunmore_proclamation_1775.jpg",
             "mode": "contain",
             "stat": "80,000 Loyalists reach Canada · Australia & India turn",
             "html": "Defeat in 1783 sparked vast forced and chosen flights around the sea lanes. Around 80,000 white Loyalists and 3,000 freed <strong>Black Loyalists</strong> sailed on British ships to Nova Scotia, Sierra Leone, and London. Meanwhile, Indigenous nations lost British shields against fast US western expansion. Yet the <strong>War of Independence</strong> did not kill Britain’s empire—it shifted its focus. Deprived of Georgia gaols and old trade laws, Britain turned east toward Botany Bay, Canada, and India. Soon, free trade with the new United States boomed faster than old colonial taxes.",
             "spoken": "Defeat in 1783 sparked vast forced and chosen flights around the sea lanes. Around 80,000 white Loyalists and 3,000 freed Black Loyalists sailed on British ships to Nova Scotia, Sierra Leone, and London. Meanwhile, Indigenous nations lost British shields against fast US western expansion. Yet the War of Independence did not kill Britain’s empire—it shifted its focus. Deprived of Georgia gaols and old trade laws, Britain turned east toward Botany Bay, Canada, and India. Soon, free trade with the new United States boomed faster than old colonial taxes.",
             "question": "How did the 1783 loss of America reshape migration and Britain’s empire?",
-            "image": "/images/aqa_migration_empires/l07_banner_boston_tea_party.jpg",
+            "image": "/images/aqa_migration_empires/l07_s4_dunmore_proclamation_1775.jpg",
             "alt": "Migration Shock and Britain’s Imperial Pivot",
             "caption": "Migration Shock and Britain’s Imperial Pivot"
           },
@@ -8505,7 +8505,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/C • KT 2.3",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_migration_empires/l07_banner_boston_tea_party.jpg",
+            "img": "/images/aqa_migration_empires/l07_s1_stamp_act_skull_1765.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -8532,7 +8532,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Debt, Taxation and the 1763 Proclamation</strong> through to <strong>Migration Shock and Britain’s Imperial Pivot</strong> weighing War, Religion, Government, Economic Resources, Science &amp; Technology, Ideas, and Role of Individuals. Connect losing the Thirteen Colonies directly to Canada, Botany Bay, and India.",
             "spoken": "Exam Link for KT 2.3. Connect Debt, Taxation and the 1763 Proclamation to Migration Shock and Britain’s Imperial Pivot across AQA Paper 2A factors.",
-            "image": "/images/aqa_migration_empires/l07_banner_boston_tea_party.jpg",
+            "image": "/images/aqa_migration_empires/l07_s1_stamp_act_skull_1765.jpg",
             "alt": "The War of Independence and Loss of the American Colonies (1754–1783) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/C factor revision link for KT 2.3."
           }
@@ -9599,13 +9599,13 @@ const UNIT_DATA = {
             "step": 5,
             "date": "Stage 5 • c1600–c1815",
             "heading": "Highland Clearances and Sheep",
-            "img": "/images/aqa_migration_empires/l08_banner_christ_church_spitalfields.jpg",
+            "img": "/images/aqa_migration_empires/l08_s2_hogarth_noon_huguenots.jpg",
             "mode": "contain",
             "stat": "Profitable Cheviot sheep wool · Burned crofts & coastal kelp",
             "html": "Between the 1760s and 1850s, rich landlords drove brutal <strong>Highland clearances</strong> across Sutherland, Skye, and Inverness. Seeing Yorkshire mills pay high sums for tough Cheviot sheep wool, agents handed out eviction slips, burned turf huts, and pushed villagers to rocky shores. Heartbroken Gaelic folk boarded packed ships for <strong>Nova Scotia</strong>, Canada, North Carolina, and mill towns like Glasgow. Huguenots, Ulster planters, and cleared Scots proved migration flowed into, across, and out of Britain at once.",
             "spoken": "Between the 1760s and 1850s, rich landlords drove brutal Highland clearances across Sutherland, Skye, and Inverness. Seeing Yorkshire mills pay high sums for tough Cheviot sheep wool, agents handed out eviction slips, burned turf huts, and pushed villagers to rocky shores. Heartbroken Gaelic folk boarded packed ships for Nova Scotia , Canada, North Carolina, and mill towns like Glasgow. Huguenots, Ulster planters, and cleared Scots proved migration flowed into, across, and out of Britain at once.",
             "question": "Why did Highland landlords evict crofters during the Clearances?",
-            "image": "/images/aqa_migration_empires/l08_banner_christ_church_spitalfields.jpg",
+            "image": "/images/aqa_migration_empires/l08_s2_hogarth_noon_huguenots.jpg",
             "alt": "Sheep, Evictions and Highland Clearances",
             "caption": "Sheep, Evictions and Highland Clearances"
           },
@@ -9616,7 +9616,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/C • KT 2.4",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_migration_empires/l08_banner_christ_church_spitalfields.jpg",
+            "img": "/images/aqa_migration_empires/l08_s3_derry_walls_ulster_1622.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -9643,7 +9643,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>French Persecution and Huguenot Refugees</strong> through to <strong>Sheep, Evictions and Highland Clearances</strong> weighing War, Religion, Government, Economic Resources, Science &amp; Technology, Ideas, and Role of Individuals. Compare welcome for Huguenot refugees with displacement in Ulster and Scotland.",
             "spoken": "Exam Link for KT 2.4. Connect French Persecution and Huguenot Refugees to Sheep, Evictions and Highland Clearances across AQA Paper 2A factors.",
-            "image": "/images/aqa_migration_empires/l08_banner_christ_church_spitalfields.jpg",
+            "image": "/images/aqa_migration_empires/l08_s3_derry_walls_ulster_1622.jpg",
             "alt": "Migrants to and from Britain: Huguenots, Ulster Plantations and Highland Clearances (c1600–c1815) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/C factor revision link for KT 2.4."
           }
@@ -10717,13 +10717,13 @@ const UNIT_DATA = {
             "step": 4,
             "date": "Stage 4 • 1600–1856",
             "heading": "India Act and Subsidiary Alliances",
-            "img": "/images/aqa_migration_empires/l09_banner_fort_william_calcutta.jpg",
+            "img": "/images/second_british_empire/museum_02_eic_20_cash_coin_1803.jpg",
             "mode": "caviglioli_svg",
             "stat": "1784 India Act board · Princes pay British troops",
             "html": "Fearful of losing India right after 1783’s defeat in America, Westminster and Prime Minister William Pitt passed the 1784 <strong>India Act</strong>. It set up a London Board of Control above Company bosses. Under Lord Cornwallis and Richard Wellesley, British rule grew fast through <strong>Subsidiary Alliances</strong>. These harsh deals forced Indian princes to pay for British troops inside their states or give up whole provinces. At the same time, missionaries opened English schools while steamships sped orders west. By 1850, Britain controlled nearly all India.",
             "spoken": "Fearful of losing India right after 1783’s defeat in America, Westminster and Prime Minister William Pitt passed the 1784 India Act . It set up a London Board of Control above Company bosses. Under Lord Cornwallis and Richard Wellesley, British rule grew fast through Subsidiary Alliances . These harsh deals forced Indian princes to pay for British troops inside their states or give up whole provinces. At the same time, missionaries opened English schools while steamships sped orders west. By 1850, Britain controlled nearly all India.",
             "question": "How did Westminster and Subsidiary Alliances spread Company power by 1850?",
-            "image": "/images/aqa_migration_empires/l09_banner_fort_william_calcutta.jpg",
+            "image": "/images/second_british_empire/museum_02_eic_20_cash_coin_1803.jpg",
             "alt": "Crown Control and Subsidiary Alliances",
             "caption": "Crown Control and Subsidiary Alliances",
             "svgConfig": {
@@ -10776,7 +10776,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/C • KT 3.1",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_migration_empires/l09_banner_fort_william_calcutta.jpg",
+            "img": "/images/aqa_migration_empires/l09_s2_shah_alam_diwani_1765.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -10803,7 +10803,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>From Merchant Forts to Imperial Rival</strong> through to <strong>Economic Impact on India and Britain</strong> weighing War, Religion, Government, Economic Resources, Science &amp; Technology, Ideas, and Role of Individuals. Explain how a London merchant firm turned into an Indian tax empire.",
             "spoken": "Exam Link for KT 3.1. Connect From Merchant Forts to Imperial Rival to Economic Impact on India and Britain across AQA Paper 2A factors.",
-            "image": "/images/aqa_migration_empires/l09_banner_fort_william_calcutta.jpg",
+            "image": "/images/aqa_migration_empires/l09_s2_shah_alam_diwani_1765.jpg",
             "alt": "Expansion in India: The East India Company, Robert Clive and Warren Hastings (1600–1856) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/C factor revision link for KT 3.1."
           }
@@ -11831,13 +11831,13 @@ const UNIT_DATA = {
             "step": 2,
             "date": "Stage 2 • 1848–1900",
             "heading": "Enfield Cartridges and Meerut (1857)",
-            "img": "/images/aqa_migration_empires/l10_banner_relief_of_lucknow_1857.jpg",
+            "img": "/images/second_british_empire/museum_03_enfield_cartridge_1857.jpg",
             "mode": "caviglioli_svg",
             "stat": "Cow & pig fat rumour · May 1857 Meerut chains",
             "html": "The instant flashpoint of the <strong>Indian Rebellion (1857)</strong> came from a new military weapon: the Pattern 1853 <strong>Enfield rifle</strong>. Loading meant biting open greased paper cartridges. Word spread fast, partly confirmed at Calcutta depots, that the grease mixed <strong>cow fat</strong> (sacred to Hindus) and <strong>pig fat</strong> (forbidden to Muslims). When 85 sepoys in <strong>Meerut</strong> refused the cartridges on 9 May 1857, officers marched them off in public chains. Angry comrades broke out next evening, killed British officers, rode to <strong>Delhi</strong>, and named old Mughal Emperor Bahadur Shah Zafar their leader.",
             "spoken": "The instant flashpoint of the Indian Rebellion (1857) came from a new military weapon: the Pattern 1853 Enfield rifle . Loading meant biting open greased paper cartridges. Word spread fast, partly confirmed at Calcutta depots, that the grease mixed cow fat (sacred to Hindus) and pig fat (forbidden to Muslims). When 85 sepoys in Meerut refused the cartridges on 9 May 1857, officers marched them off in public chains. Angry comrades broke out next evening, killed British officers, rode to Delhi , and named old Mughal Emperor Bahadur Shah Zafar their leader.",
             "question": "Why did greased Enfield rifle cartridges spark revolt at Meerut in May 1857?",
-            "image": "/images/aqa_migration_empires/l10_banner_relief_of_lucknow_1857.jpg",
+            "image": "/images/second_british_empire/museum_03_enfield_cartridge_1857.jpg",
             "alt": "Greased Cartridges and the Meerut Spark",
             "caption": "Greased Cartridges and the Meerut Spark",
             "svgConfig": {
@@ -11945,7 +11945,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/C • KT 3.2",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_migration_empires/l10_banner_relief_of_lucknow_1857.jpg",
+            "img": "/images/aqa_migration_empires/l10_s1_cashmere_gate_delhi_1858.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -11972,7 +11972,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Lord Dalhousie and Deep Grievances</strong> through to <strong>Railways, Famine and Early Nationalism</strong> weighing War, Religion, Government, Economic Resources, Science &amp; Technology, Ideas, and Role of Individuals. Link 1857 both backwards to EIC greed and forwards to 1885 nationalism.",
             "spoken": "Exam Link for KT 3.2. Connect Lord Dalhousie and Deep Grievances to Railways, Famine and Early Nationalism across AQA Paper 2A factors.",
-            "image": "/images/aqa_migration_empires/l10_banner_relief_of_lucknow_1857.jpg",
+            "image": "/images/aqa_migration_empires/l10_s1_cashmere_gate_delhi_1858.jpg",
             "alt": "The Indian Rebellion (1857): Causes, Impact and the British Raj (1848–1900) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/C factor revision link for KT 3.2."
           }
@@ -13097,13 +13097,13 @@ const UNIT_DATA = {
             "step": 5,
             "date": "Stage 5 • c1800–1902",
             "heading": "Social Darwinism & Propaganda",
-            "img": "/images/aqa_migration_empires/l11_banner_suez_canal_1869.jpg",
+            "img": "/images/aqa_migration_empires/l11_s4_berlin_cartoon_leopold_1884.jpg",
             "mode": "contain",
             "stat": "Pears Soap & 1897 Jubilee · Social Darwinist hierarchy",
             "html": "At home, bright <strong>imperial propaganda</strong> praised Queen Victoria’s pink maps as proof of British greatness. Soap adverts, biscuit tins, and 1897 Jubilee parades taught voters conquest was noble duty, summed up by Kipling’s poem <em>The White Man’s Burden</em>. False <strong>Social Darwinism</strong> ranked human races by twisted claims. Modern scholar Edward Said called Western views of Asian and African peoples as childlike \"Orientalism\". Yet high camp deaths and unfit city army recruits ended blind pride in Victorian empire.",
             "spoken": "At home, bright imperial propaganda praised Queen Victoria’s pink maps as proof of British greatness. Soap adverts, biscuit tins, and 1897 Jubilee parades taught voters conquest was noble duty, summed up by Kipling’s poem The White Man’s Burden . False Social Darwinism ranked human races by twisted claims. Modern scholar Edward Said called Western views of Asian and African peoples as childlike \"Orientalism\". Yet high camp deaths and unfit city army recruits ended blind pride in Victorian empire.",
             "question": "How did imperial propaganda and Social Darwinism justify conquest at home?",
-            "image": "/images/aqa_migration_empires/l11_banner_suez_canal_1869.jpg",
+            "image": "/images/aqa_migration_empires/l11_s4_berlin_cartoon_leopold_1884.jpg",
             "alt": "Imperial Propaganda and Social Darwinism",
             "caption": "Imperial Propaganda and Social Darwinism"
           },
@@ -13114,7 +13114,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/C • KT 3.3",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_migration_empires/l11_banner_suez_canal_1869.jpg",
+            "img": "/images/aqa_migration_empires/l11_s2_maxim_machine_gun_1895.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -13141,7 +13141,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Trade, Missionaries, Egypt and Suez</strong> through to <strong>Imperial Propaganda and Social Darwinism</strong> weighing War, Religion, Government, Economic Resources, Science &amp; Technology, Ideas, and Role of Individuals. Connect Suez strategy, South African mining wealth, and Victorian propaganda.",
             "spoken": "Exam Link for KT 3.3. Connect Trade, Missionaries, Egypt and Suez to Imperial Propaganda and Social Darwinism across AQA Paper 2A factors.",
-            "image": "/images/aqa_migration_empires/l11_banner_suez_canal_1869.jpg",
+            "image": "/images/aqa_migration_empires/l11_s2_maxim_machine_gun_1895.jpg",
             "alt": "Expansion in Africa: Scramble, Cecil Rhodes, the Boer War and Propaganda (c1800–1902) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/C factor revision link for KT 3.3."
           }
@@ -14220,13 +14220,13 @@ const UNIT_DATA = {
             "step": 5,
             "date": "Stage 5 • c1800–1905",
             "heading": "Indentured Indians in East & South Africa",
-            "img": "/images/aqa_migration_empires/l12_banner_albert_dock_liverpool.jpg",
+            "img": "/images/aqa_migration_empires/l12_s4_jewish_soup_kitchen.jpg",
             "mode": "contain",
             "stat": "Post-1833 plantation gap · Natal sugar & 1890s Uganda Railway",
             "html": "Equally, migration to and <strong>within the Empire</strong> flowed sideways across lands, including migration of <strong>Asians to Africa</strong>. After colonial slavery ended in 1833, sugar planters hired 1.5 million Indian workhands on five-year contracts in Natal, Mauritius, and the West Indies. In the 1890s, over 32,000 Punjabi and Gujarati builders sailed west to lay Britain’s <strong>Uganda Railway</strong> from Mombasa to Nairobi past fever and lions. South Asian shopkeepers soon built proud towns whose grandchildren Idi Amin later forced out in 1972.",
             "spoken": "Equally, migration to and within the Empire flowed sideways across lands, including migration of Asians to Africa . After colonial slavery ended in 1833, sugar planters hired 1.5 million Indian workhands on five-year contracts in Natal, Mauritius, and the West Indies. In the 1890s, over 32,000 Punjabi and Gujarati builders sailed west to lay Britain’s Uganda Railway from Mombasa to Nairobi past fever and lions. South Asian shopkeepers soon built proud towns whose grandchildren Idi Amin later forced out in 1972.",
             "question": "Why did Britain move Indian workers across the Empire to Africa?",
-            "image": "/images/aqa_migration_empires/l12_banner_albert_dock_liverpool.jpg",
+            "image": "/images/aqa_migration_empires/l12_s4_jewish_soup_kitchen.jpg",
             "alt": "Migration Within the Empire: Asians to Africa",
             "caption": "Migration Within the Empire: Asians to Africa"
           },
@@ -14237,7 +14237,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/C • KT 3.4",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_migration_empires/l12_banner_albert_dock_liverpool.jpg",
+            "img": "/images/aqa_migration_empires/l12_s1_tring_railway_navvies.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -14264,7 +14264,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Rural to Urban Settings and Navvies</strong> through to <strong>Migration Within the Empire: Asians to Africa</strong> weighing War, Religion, Government, Economic Resources, Science &amp; Technology, Ideas, and Role of Individuals. Explain why migration surged into, within, out of, and sideways across Victoria’s Empire.",
             "spoken": "Exam Link for KT 3.4. Connect Rural to Urban Settings and Navvies to Migration Within the Empire: Asians to Africa across AQA Paper 2A factors.",
-            "image": "/images/aqa_migration_empires/l12_banner_albert_dock_liverpool.jpg",
+            "image": "/images/aqa_migration_empires/l12_s1_tring_railway_navvies.jpg",
             "alt": "Victorian Migration: Irish, Jewish, Convict Transportation and Asians in Africa (c1800–1905) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/C factor revision link for KT 3.4."
           }
@@ -15273,13 +15273,13 @@ const UNIT_DATA = {
             "step": 2,
             "date": "Stage 2 • 1914–1965",
             "heading": "Gandhi and 1947 Indian Partition",
-            "img": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg",
+            "img": "/images/aqa_migration_empires/l13_s5_indian_partition_1947.jpg",
             "mode": "caviglioli_svg",
             "stat": "Gandhi peaceful Salt March · 1942 Quit India pressure",
             "html": "Rising <strong>nationalism</strong> and freedom campaigns spread rapidly across India and Africa. London-trained lawyer Mahatma <strong>Gandhi</strong> rejected violent revolt for peaceful marches. He led cloth boycotts, spun homespun cotton, and walked to the sea in the 1930 <strong>Salt March</strong>, filling British gaols. After 1942 \"Quit India\" strikes and post-war navy mutinies, Prime Minister Clement Attlee knew Britain lacked cash or troops to hold India. In August 1947, independence divided India and Pakistan fast, sparking brutal <strong>Partition</strong> bloodshed that killed up to one million folk.",
             "spoken": "Rising nationalism and freedom campaigns spread rapidly across India and Africa. London-trained lawyer Mahatma Gandhi rejected violent revolt for peaceful marches. He led cloth boycotts, spun homespun cotton, and walked to the sea in the 1930 Salt March , filling British gaols. After 1942 \"Quit India\" strikes and post-war navy mutinies, Prime Minister Clement Attlee knew Britain lacked cash or troops to hold India. In August 1947, independence divided India and Pakistan fast, sparking brutal Partition bloodshed that killed up to one million folk.",
             "question": "How did Gandhi and Attlee bring Indian independence in 1947?",
-            "image": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg",
+            "image": "/images/aqa_migration_empires/l13_s5_indian_partition_1947.jpg",
             "alt": "Gandhi and Indian Independence (1947)",
             "caption": "Gandhi and Indian Independence (1947)",
             "svgConfig": {
@@ -15387,7 +15387,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/C • KT 4.1",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg",
+            "img": "/images/aqa_migration_empires/l13_s2_suez_campaign_map_1956.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -15414,7 +15414,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Impact of the First and Second World Wars</strong> through to <strong>Jomo Kenyatta and Kenyan Independence</strong> weighing War, Religion, Government, Economic Resources, Science &amp; Technology, Ideas, and Role of Individuals. Connect global wars, Suez 1956, and nationalist leaders cleanly.",
             "spoken": "Exam Link for KT 4.1. Connect Impact of the First and Second World Wars to Jomo Kenyatta and Kenyan Independence across AQA Paper 2A factors.",
-            "image": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg",
+            "image": "/images/aqa_migration_empires/l13_s2_suez_campaign_map_1956.jpg",
             "alt": "The End of Empire: World Wars, Suez, Gandhi, Nkrumah and Kenyatta (1914–1965) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/C factor revision link for KT 4.1."
           }
@@ -16446,13 +16446,13 @@ const UNIT_DATA = {
             "step": 2,
             "date": "Stage 2 • 1948–1979",
             "heading": "Colour Bar and Claudia Jones",
-            "img": "/images/aqa_migration_empires/l14_banner_windrush_arrival_1948.jpg",
+            "img": "/images/migrants_britain/l20_b1_claudia_jones_plaque_w11.jpg",
             "mode": "caviglioli_svg",
             "stat": "Housing colour bar signs · 1958 Gazette newspaper",
             "html": "Warm job adverts clashed harshly with daily street racism. Caribbean nurses and engineers saw \"colour bar\" signs reading <em>\"No Blacks, No Irish, No Dogs\"</em> on guest-house windows. Anger boiled into white mob violence during the 1958 <strong>Notting Hill riots</strong>. Fighting back with pride, Trinidad-born writer <strong>Claudia Jones</strong> founded Britain’s first major Black newspaper, the <em>West Indian Gazette</em>, in 1958. To heal pain after Notting Hill, <strong>Claudia Jones in the UK</strong> staged an indoor 1959 Caribbean Carnival—planting the seeds of <strong>Notting Hill Carnival</strong>.",
             "spoken": "Warm job adverts clashed harshly with daily street racism. Caribbean nurses and engineers saw \"colour bar\" signs reading \"No Blacks, No Irish, No Dogs\" on guest-house windows. Anger boiled into white mob violence during the 1958 Notting Hill riots . Fighting back with pride, Trinidad-born writer Claudia Jones founded Britain’s first major Black newspaper, the West Indian Gazette , in 1958. To heal pain after Notting Hill, Claudia Jones in the UK staged an indoor 1959 Caribbean Carnival—planting the seeds of Notting Hill Carnival .",
             "question": "How did Claudia Jones respond to racism and the 1958 Notting Hill riots?",
-            "image": "/images/aqa_migration_empires/l14_banner_windrush_arrival_1948.jpg",
+            "image": "/images/migrants_britain/l20_b1_claudia_jones_plaque_w11.jpg",
             "alt": "Colour Bar and Claudia Jones in Britain",
             "caption": "Colour Bar and Claudia Jones in Britain",
             "svgConfig": {
@@ -16560,7 +16560,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/C • KT 4.2",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_migration_empires/l14_banner_windrush_arrival_1948.jpg",
+            "img": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -16587,7 +16587,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>1948 Windrush and Post-War Labour Call</strong> through to <strong>Grunwick, Rights and British Identity</strong> weighing War, Religion, Government, Economic Resources, Science &amp; Technology, Ideas, and Role of Individuals. Link Windrush and Ugandan Asians directly to earlier British imperial ties.",
             "spoken": "Exam Link for KT 4.2. Connect 1948 Windrush and Post-War Labour Call to Grunwick, Rights and British Identity across AQA Paper 2A factors.",
-            "image": "/images/aqa_migration_empires/l14_banner_windrush_arrival_1948.jpg",
+            "image": "/images/post_war_britain/bristol_bus_boycott_student_march_1963.jpg",
             "alt": "Legacy of Empire: Windrush, Claudia Jones and Migration from Asia and Africa (1948–1979) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/C factor revision link for KT 4.2."
           }
@@ -17604,13 +17604,13 @@ const UNIT_DATA = {
             "step": 2,
             "date": "Stage 2 • 1949–1999",
             "heading": "Apartheid Disputes and Post-Colonial Voice",
-            "img": "/images/aqa_migration_empires/l15_banner_falklands_san_carlos_1982.jpg",
+            "img": "/images/aqa_migration_empires/atlas/era4_britain_20c.svg",
             "mode": "caviglioli_svg",
             "stat": "1961 South Africa leaves · 1980 Zimbabwe freedom",
             "html": "Far from passive partners, former colonies pushed London fast toward racial justice. Led by African and Asian voices like Nehru and Nkrumah, members forced racist <strong>apartheid South Africa</strong> out in 1961 and pushed Britain to back black rule in Zimbabwe (1980). By the 1980s, fierce rows broke out when Prime Minister Margaret Thatcher opposed strict trade bans on South Africa. Threats of Games boycotts proved new Commonwealth states held real political clout over London.",
             "spoken": "Far from passive partners, former colonies pushed London fast toward racial justice. Led by African and Asian voices like Nehru and Nkrumah, members forced racist apartheid South Africa out in 1961 and pushed Britain to back black rule in Zimbabwe (1980). By the 1980s, fierce rows broke out when Prime Minister Margaret Thatcher opposed strict trade bans on South Africa. Threats of Games boycotts proved new Commonwealth states held real political clout over London.",
             "question": "How did African and Asian members challenge Britain inside the Commonwealth?",
-            "image": "/images/aqa_migration_empires/l15_banner_falklands_san_carlos_1982.jpg",
+            "image": "/images/aqa_migration_empires/atlas/era4_britain_20c.svg",
             "alt": "Apartheid, Sanctions and Commonwealth Voice",
             "caption": "Apartheid, Sanctions and Commonwealth Voice",
             "svgConfig": {
@@ -17718,7 +17718,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/C • KT 4.3",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_migration_empires/l15_banner_falklands_san_carlos_1982.jpg",
+            "img": "/images/aqa_migration_empires/l15_s4_windrush_square_brixton.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -17745,7 +17745,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>From British Empire to Modern Commonwealth</strong> through to <strong>Falklands Legacy and Post-Imperial Britain</strong> weighing War, Religion, Government, Economic Resources, Science &amp; Technology, Ideas, and Role of Individuals. Contrast equal Commonwealth talks with the 1982 Falklands surge of naval pride.",
             "spoken": "Exam Link for KT 4.3. Connect From British Empire to Modern Commonwealth to Falklands Legacy and Post-Imperial Britain across AQA Paper 2A factors.",
-            "image": "/images/aqa_migration_empires/l15_banner_falklands_san_carlos_1982.jpg",
+            "image": "/images/aqa_migration_empires/l15_s4_windrush_square_brixton.jpg",
             "alt": "Legacy of Empire: The Commonwealth and the Falklands War (1949–1999) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/C factor revision link for KT 4.3."
           }
@@ -18770,13 +18770,13 @@ const UNIT_DATA = {
             "step": 4,
             "date": "Stage 4 • 1945–Present",
             "heading": "Non-European Migrants and Global Crisis",
-            "img": "/images/aqa_migration_empires/l16_banner_edward_heath_eec.jpg",
+            "img": "/images/aqa_migration_empires/l16_s5_mangrove_nine_evidence.jpg",
             "mode": "caviglioli_svg",
             "stat": "Indian IT & Filipino nurses · Iraq/Syria asylum seekers",
             "html": "Meanwhile, Britain remained tied tightly to nations outside Europe through continuous <strong>non-European migration</strong>. Post-1971 curbs flexed whenever UK skill gaps opened. Indian tech engineers, Filipino nurses, Nigerian doctors, and Chinese students kept non-EU arrivals often higher than European numbers inside EU years. At the same time, wars in Bosnia, Iraq, Afghanistan, Syria, and Sudan drove thousands of asylum seekers across the Channel in lorries and small boats. Governments tightened border checks while Black and Asian citizens, like Baroness Lawrence, led modern civic equality.",
             "spoken": "Meanwhile, Britain remained tied tightly to nations outside Europe through continuous non-European migration . Post-1971 curbs flexed whenever UK skill gaps opened. Indian tech engineers, Filipino nurses, Nigerian doctors, and Chinese students kept non-EU arrivals often higher than European numbers inside EU years. At the same time, wars in Bosnia, Iraq, Afghanistan, Syria, and Sudan drove thousands of asylum seekers across the Channel in lorries and small boats. Governments tightened border checks while Black and Asian citizens, like Baroness Lawrence, led modern civic equality.",
             "question": "How did non-European migration and refugee crises continue alongside EU ties?",
-            "image": "/images/aqa_migration_empires/l16_banner_edward_heath_eec.jpg",
+            "image": "/images/aqa_migration_empires/l16_s5_mangrove_nine_evidence.jpg",
             "alt": "Non-European Migration and Asylum Debates",
             "caption": "Non-European Migration and Asylum Debates",
             "svgConfig": {
@@ -18829,7 +18829,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/C • KT 4.4",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_migration_empires/l16_banner_edward_heath_eec.jpg",
+            "img": "/images/aqa_migration_empires/l16_s2_dp_family_hamburg_1945.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -18856,7 +18856,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>From World War Poles to Joining the EEC (1973)</strong> through to <strong>The 2016 Brexit Referendum and Century-Long Arc</strong> weighing War, Religion, Government, Economic Resources, Science &amp; Technology, Ideas, and Role of Individuals. Connect modern European ties cleanly back to c790–1453 continental history.",
             "spoken": "Exam Link for KT 4.4. Connect From World War Poles to Joining the EEC (1973) to The 2016 Brexit Referendum and Century-Long Arc across AQA Paper 2A factors.",
-            "image": "/images/aqa_migration_empires/l16_banner_edward_heath_eec.jpg",
+            "image": "/images/aqa_migration_empires/l16_s2_dp_family_hamburg_1945.jpg",
             "alt": "Britain and Europe: Cold War, EU Membership and Modern Migration (1945–Present) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/C factor revision link for KT 4.4."
           }

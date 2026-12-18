@@ -1401,6 +1401,8 @@ function syncUnitVisualSheets(unitId, manifest, { dryRun = false } = {}) {
       }
     }
 
+    const seenCardImgs = new Map();
+    const dupImgs = [];
     for (const card of sheetCopy.cards) {
       if (card.heading && card.heading.length > 36) {
         console.warn(
@@ -1412,6 +1414,16 @@ function syncUnitVisualSheets(unitId, manifest, { dryRun = false } = {}) {
       if (!imgRel || !fs.existsSync(imgDisk)) {
         throw new Error(`[sync_visual_story_sheets] Missing image on disk: ${card.img} (${unitId}/${lesson.id})`);
       }
+      if (seenCardImgs.has(card.img)) {
+        dupImgs.push(path.basename(card.img));
+      } else {
+        seenCardImgs.set(card.img, true);
+      }
+    }
+    if (dupImgs.length > 0) {
+      throw new Error(
+        `[sync_visual_story_sheets] Duplicate card.img in ${unitId}/${lesson.id}: ${Array.from(new Set(dupImgs)).join(', ')}`
+      );
     }
 
     const bestQ = pickBestStepExamQuestion(lesson, cinemaLesson);
@@ -1489,11 +1501,6 @@ function main() {
   let targetUnits = unitArgs;
   if (runAll) {
     const NON_UNIT_FILES = new Set([
-      'american_west.json',
-      'anglo_saxon_norman.json',
-      'henry_viii_ministers.json',
-      'migrants_britain.json',
-      'warfare_british_society.json',
       'database.json',
       'curriculum_facts_manifest.json',
       'temp_water_backup.json',

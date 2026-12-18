@@ -1745,7 +1745,7 @@ window.UNIT_DATA = {
             "stat": "KT 1.1",
             "html": "Tsarina Alexandra’s German birth and reliance on the scandalous mystic <strong><strong>Rasputin</strong></strong> to dismiss capable ministers convinced nobles, Duma politicians, and ordinary citizens that the court was corrupt or treasonous.",
             "spoken": "Growing discontent among peasants & town workers • Impact of the First World War: military defeats; economic, political & social effects; the Tsar as commander-in-chief. Tsarina Alexandra’s German birth and reliance on the scandalous mystic Rasputin to dismiss capable ministers convinced nobles, Duma politicians, and ordinary citizens that the court was corrupt or treasonous.",
-            "img": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
+            "img": "/images/russia_soviet_union/unit_cover_russia_wide.jpg",
             "mode": "caviglioli_svg",
             "svgConfig": {
               "type": "balance",
@@ -9313,7 +9313,7 @@ window.UNIT_DATA = {
             "stat": "KT 2.2",
             "html": "Although Wrangel’s defeat sealed Communist survival by 1921, war wrecked industry to one-fifth of 1913 output, ruined railways, halted European revolution in Poland, and forged a militarised dictatorship.",
             "spoken": "Reasons for, key events & effects of the Civil War • Reasons for the Bolshevik victory (incl. the strengths of the Bolsheviks, role of Trotsky, foreign intervention & the weaknesses of the Whites). Although Wrangel’s defeat sealed Communist survival by 1921, war wrecked industry to one-fifth of 1913 output, ruined railways, halted European revolution in Poland, and forged a militarised dictatorship.",
-            "img": "/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg",
+            "img": "/images/russia_soviet_union/l05_b2_brest_litovsk_signing.jpg",
             "mode": "caviglioli_svg",
             "svgConfig": {
               "type": "balance",
@@ -12677,7 +12677,7 @@ window.UNIT_DATA = {
             "stat": "KT 2.4",
             "html": "Under Anatoly Lunacharsky, the 1920s saw bold Soviet <strong>culture</strong>—from Eisenstein’s revolutionary films and Constructivist workers’ clubs to <strong>Agitprop trains</strong>—even as the new Glavlit censorship board vetted books from 1922.",
             "spoken": "Reasons for & features of, War Communism; Causes of its unpopularity • Reasons for & features of, the New Economic Policy; Different reactions to the NEP; Its effects on the economy, 1921–24 • Social changes (incl. Bolshevik policies on women, education & culture). Under Anatoly Lunacharsky, the 1920s saw bold Soviet culture—from Eisenstein’s revolutionary films and Constructivist workers’ clubs to Agitprop trains—even as the new Glavlit censorship board vetted books from 1922.",
-            "img": "/images/russia_soviet_union/l08_b2_goelro_electrification.jpg",
+            "img": "/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg",
             "mode": "caviglioli_svg",
             "svgConfig": {
               "type": "balance",
@@ -25258,7 +25258,7 @@ window.UNIT_DATA = {
             "stat": "KT 4.4",
             "html": "Suspecting borderland communities of spying for Japan or Germany, Stalin deported 172,000 Soviet <strong>Koreans</strong> to Kazakhstan in 1937, launched NKVD national executions killing over 110,000 ethnic Poles, and deported Baltic elites after 1939.",
             "spoken": "Changes in family life & employment & the political position of women • Reasons for & features of, the persecution of ethnic minorities. Suspecting borderland communities of spying for Japan or Germany, Stalin deported 172,000 Soviet Koreans to Kazakhstan in 1937, launched NKVD national executions killing over 110,000 ethnic Poles, and deported Baltic elites after 1939.",
-            "img": "/images/russia_soviet_union/l16_b1_soviet_women_factory_1930s.jpg",
+            "img": "/images/russia_soviet_union/l11_b1_cult_of_stalin_parade.jpg",
             "mode": "caviglioli_svg",
             "svgConfig": {
               "type": "balance",

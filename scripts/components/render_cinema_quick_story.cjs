@@ -299,7 +299,110 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
   const stepDeepUrl = `https://historystep.co.uk/?unit=${encodeURIComponent(unitId)}&lesson=${encodeURIComponent(String(sheet.num || stepNum))}&open=quick_story`;
   const qrSvg = buildInlineQrSvg(stepDeepUrl);
 
-  const matCards = (sheet.cards || []).map((card, idx) => {
+  const rawCards = sheet.cards || [];
+  const rawImgs = rawCards.map((c) => c.img || '');
+  const hasRawDupOrMissing = new Set(rawImgs.filter(Boolean)).size < rawCards.length;
+
+  let resolvedCardImgs = rawImgs;
+  if (hasRawDupOrMissing && rawCards.length > 0) {
+    const cinemaPool = [];
+    const pushPool = (p) => {
+      if (p && typeof p === 'string' && !/\.webp$/i.test(p) && !cinemaPool.includes(p)) {
+        cinemaPool.push(p);
+      }
+    };
+    beats.forEach((b, bi) => { if (bi >= 2 && !b.isPullBack) pushPool(b.image); });
+    beats.forEach((b, bi) => { if (bi >= 2 && !b.isPullBack && b.midImage) pushPool(b.midImage); });
+    pushPool(cover.image || firstBeat.image);
+    beats.forEach((b) => pushPool(b.image));
+    beats.forEach((b) => { if (b.midImage) pushPool(b.midImage); });
+    beats.forEach((b) => {
+      if (Array.isArray(b.compareImages)) {
+        b.compareImages.forEach((ci) => pushPool(ci?.src));
+      }
+    });
+
+    const freq = {};
+    rawImgs.forEach((im) => {
+      if (im) freq[im] = (freq[im] || 0) + 1;
+    });
+
+    const matchedBeats = rawCards.map((card, idx) =>
+      beats.findIndex((b) =>
+        Number.isInteger(b.cardIdx) ? b.cardIdx === idx : Number(b.graphicIdx) === idx + 1,
+      ),
+    );
+
+    const used = new Set();
+    const resolved = new Array(rawCards.length).fill(null);
+
+    // Pass 1: Keep cards whose card.img already appears only once
+    rawCards.forEach((card, idx) => {
+      const im = rawImgs[idx];
+      if (im && freq[im] === 1 && !used.has(im)) {
+        resolved[idx] = im;
+        used.add(im);
+      }
+    });
+
+    // Pass 2: For duplicated card.imgs, keep the first non-caviglioli_svg card
+    rawCards.forEach((card, idx) => {
+      if (resolved[idx]) return;
+      const im = rawImgs[idx];
+      if (card.mode !== 'caviglioli_svg' && im && !used.has(im)) {
+        resolved[idx] = im;
+        used.add(im);
+      }
+    });
+
+    // Pass 3: Pick matched beat image when available and unused
+    rawCards.forEach((card, idx) => {
+      if (resolved[idx]) return;
+      const mb = matchedBeats[idx];
+      const beatImg = mb >= 0 ? beats[mb]?.image : null;
+      if (beatImg && !/\.webp$/i.test(beatImg) && !used.has(beatImg)) {
+        resolved[idx] = beatImg;
+        used.add(beatImg);
+      }
+    });
+
+    // Pass 4: Pick matched beat midImage when available and unused
+    rawCards.forEach((card, idx) => {
+      if (resolved[idx]) return;
+      const mb = matchedBeats[idx];
+      const midImg = mb >= 0 ? beats[mb]?.midImage : null;
+      if (midImg && !/\.webp$/i.test(midImg) && !used.has(midImg)) {
+        resolved[idx] = midImg;
+        used.add(midImg);
+      }
+    });
+
+    // Pass 5: Keep original card.img if still unused
+    rawCards.forEach((card, idx) => {
+      if (resolved[idx]) return;
+      const im = rawImgs[idx];
+      if (im && !used.has(im)) {
+        resolved[idx] = im;
+        used.add(im);
+      }
+    });
+
+    // Pass 6: Pull next unused image from cinemaPool
+    rawCards.forEach((card, idx) => {
+      if (resolved[idx]) return;
+      const next = cinemaPool.find((p) => !used.has(p));
+      if (next) {
+        resolved[idx] = next;
+        used.add(next);
+      } else {
+        resolved[idx] = rawImgs[idx] || firstBeat.image;
+      }
+    });
+
+    resolvedCardImgs = resolved;
+  }
+
+  const matCards = rawCards.map((card, idx) => {
     const matchedBeatIdx = beats.findIndex((b) =>
       Number.isInteger(b.cardIdx) ? b.cardIdx === idx : Number(b.graphicIdx) === idx + 1,
     );
@@ -309,7 +412,7 @@ function renderCinemaQuickStoryHtml(unitId, courseFooterTitle, sheet, cinemaLess
       date: card.date || '',
       num: card.heading || card.badge || `Stage ${idx + 1}`,
       lbl: card.stat || card.badge || '',
-      img: card.img || firstBeat.image,
+      img: resolvedCardImgs[idx] || card.img || firstBeat.image,
       html: card.html || '',
     };
   });

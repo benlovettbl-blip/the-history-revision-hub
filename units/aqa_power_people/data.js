@@ -1675,7 +1675,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/B • KT 1.1",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_power_people/l01_banner_runnymede.jpg",
+            "img": "/images/aqa_power_people/l01_s2_john_effigy_worcester.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -1702,7 +1702,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Feudalism & Kingship</strong> through to <strong>Runnymede Resolution</strong> weighing War, Religion, Economy, Ideas, Government, Communication &amp; Individuals.",
             "spoken": "Exam Link for KT 1.1. Link Feudalism & Kingship through to Runnymede Resolution using AQA's factors and exact dates.",
-            "image": "/images/aqa_power_people/l01_banner_runnymede.jpg",
+            "image": "/images/aqa_power_people/l01_s2_john_effigy_worcester.jpg",
             "alt": "Feudal Kingship, King John & the Road to Runnymede (c1170–1215) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/B factor revision link for KT 1.1."
           }
@@ -2893,7 +2893,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/B • KT 1.2",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_power_people/l02_banner_lincoln_magna_carta.jpg",
+            "img": "/images/richard_and_john/l03_src_d_corfe_castle_ruins.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -2920,7 +2920,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Terms of Magna Carta</strong> through to <strong>Short & Long-Term Impact</strong> weighing War, Religion, Economy, Ideas, Government, Communication &amp; Individuals.",
             "spoken": "Exam Link for KT 1.2. Link Terms of Magna Carta through to Short & Long-Term Impact using AQA's factors and exact dates.",
-            "image": "/images/aqa_power_people/l02_banner_lincoln_magna_carta.jpg",
+            "image": "/images/richard_and_john/l03_src_d_corfe_castle_ruins.jpg",
             "alt": "Magna Carta: Terms, War & Short- and Long-Term Impact (1215–1225) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/B factor revision link for KT 1.2."
           }
@@ -4112,7 +4112,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/B • KT 1.3",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_power_people/l03_banner_westminster_hall.jpg",
+            "img": "/images/aqa_power_people/l03_s3_knights_burgesses.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -4139,7 +4139,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Henry III & Baronial Anger</strong> through to <strong>Evesham & Long-Term Impact</strong> weighing War, Religion, Economy, Ideas, Government, Communication &amp; Individuals.",
             "spoken": "Exam Link for KT 1.3. Link Henry III & Baronial Anger through to Evesham & Long-Term Impact using AQA's factors and exact dates.",
-            "image": "/images/aqa_power_people/l03_banner_westminster_hall.jpg",
+            "image": "/images/aqa_power_people/l03_s3_knights_burgesses.jpg",
             "alt": "Henry III, Simon de Montfort & the Origins of Parliament (1258–1265) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/B factor revision link for KT 1.3."
           }
@@ -5278,13 +5278,13 @@ const UNIT_DATA = {
             "step": 4,
             "date": "15 Jun 1381",
             "heading": "Smithfield Confrontation",
-            "img": "/images/aqa_power_people/l04_b4_wat_tyler_smithfield.jpg",
+            "img": "/images/aqa_power_people/l04_s1_richard_ii_mile_end.jpg",
             "mode": "caviglioli_svg",
             "stat": "Walworth Strikes Tyler",
             "html": "At <strong>Smithfield</strong>, Mayor <strong>Walworth</strong> slew Wat Tyler while young <strong>Richard II</strong> galloped forward to rally city militia.",
             "spoken": "At Smithfield, Mayor Walworth slew Wat Tyler and Richard II dispersed the crowd.",
             "question": "How did the Crown break the revolt at Smithfield?",
-            "image": "/images/aqa_power_people/l04_b4_wat_tyler_smithfield.jpg",
+            "image": "/images/aqa_power_people/l04_s1_richard_ii_mile_end.jpg",
             "alt": "Death of Wat Tyler",
             "caption": "Smithfield confrontation (15 June 1381)",
             "svgConfig": {
@@ -5337,7 +5337,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/B • KT 1.4",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_power_people/l04_banner_peasants_revolt_1381.jpg",
+            "img": "/images/aqa_migration_empires/l04_b4_medieval_wool_shearing.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -5364,7 +5364,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Plague & Wage Freeze</strong> through to <strong>Impact of the Revolt</strong> weighing War, Religion, Economy, Ideas, Government, Communication &amp; Individuals.",
             "spoken": "Exam Link for KT 1.4. Link Plague & Wage Freeze through to Impact of the Revolt using AQA's factors and exact dates.",
-            "image": "/images/aqa_power_people/l04_banner_peasants_revolt_1381.jpg",
+            "image": "/images/aqa_migration_empires/l04_b4_medieval_wool_shearing.jpg",
             "alt": "The Peasants’ Revolt: Causes, Rebellion & Impact (1348–1381) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/B factor revision link for KT 1.4."
           }
@@ -6554,7 +6554,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/B • KT 2.1",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_power_people/l05_banner_york_micklegate.jpg",
+            "img": "/images/aqa_power_people/l05_s1_louth_church.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -6581,7 +6581,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Religious Anger in the North</strong> through to <strong>Retaliation & Impact</strong> weighing War, Religion, Economy, Ideas, Government, Communication &amp; Individuals.",
             "spoken": "Exam Link for KT 2.1. Link Religious Anger in the North through to Retaliation & Impact using AQA's factors and exact dates.",
-            "image": "/images/aqa_power_people/l05_banner_york_micklegate.jpg",
+            "image": "/images/aqa_power_people/l05_s1_louth_church.jpg",
             "alt": "The Pilgrimage of Grace: Causes, Rising & Royal Reaction (1536–1537) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/B factor revision link for KT 2.1."
           }
@@ -7713,13 +7713,13 @@ const UNIT_DATA = {
             "step": 4,
             "date": "Feb 1645",
             "heading": "The New Model Army",
-            "img": "/images/aqa_power_people/l06_banner_naseby_army.jpg",
+            "img": "/images/aqa_power_people/l06_s2_thomas_fairfax.jpg",
             "mode": "caviglioli_svg",
             "stat": "22,000 Regulars · Meritocracy",
             "html": "Parliament forged the paid, merit-promoted <strong>New Model Army</strong> under <strong>Thomas Fairfax</strong> and <strong>Oliver Cromwell</strong>.",
             "spoken": "Parliament created the disciplined, merit-promoted New Model Army under Fairfax and Cromwell.",
             "question": "What made the 1645 New Model Army revolutionary?",
-            "image": "/images/aqa_power_people/l06_banner_naseby_army.jpg",
+            "image": "/images/aqa_power_people/l06_s2_thomas_fairfax.jpg",
             "alt": "Naseby battle plan",
             "caption": "The 1645 New Model Army",
             "svgConfig": {
@@ -7772,7 +7772,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/B • KT 2.2",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_power_people/l06_banner_naseby_army.jpg",
+            "img": "/images/aqa_power_people/cover_era2_royal_authority.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -7799,7 +7799,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Divine Right vs Parliament</strong> through to <strong>Naseby Breaks Charles I</strong> weighing War, Religion, Economy, Ideas, Government, Communication &amp; Individuals.",
             "spoken": "Exam Link for KT 2.2. Link Divine Right vs Parliament through to Naseby Breaks Charles I using AQA's factors and exact dates.",
-            "image": "/images/aqa_power_people/l06_banner_naseby_army.jpg",
+            "image": "/images/aqa_power_people/cover_era2_royal_authority.jpg",
             "alt": "Causes of the English Revolution & Civil War (1603–1646) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/B factor revision link for KT 2.2."
           }
@@ -8993,7 +8993,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/B • KT 2.3",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_power_people/l07_banner_westminster_1647.jpg",
+            "img": "/images/monarchy_religion_power/trial_of_seven_bishops_1688.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -9020,7 +9020,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Putney Debates & Levellers</strong> through to <strong>Short & Long-Term Impact</strong> weighing War, Religion, Economy, Ideas, Government, Communication &amp; Individuals.",
             "spoken": "Exam Link for KT 2.3. Link Putney Debates & Levellers through to Short & Long-Term Impact using AQA's factors and exact dates.",
-            "image": "/images/aqa_power_people/l07_banner_westminster_1647.jpg",
+            "image": "/images/monarchy_religion_power/trial_of_seven_bishops_1688.jpg",
             "alt": "Political Radicalism, Charles I’s Trial & Cromwell’s Commonwealth (1646–1660) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/B factor revision link for KT 2.3."
           }
@@ -10207,7 +10207,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/B • KT 2.4",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_power_people/l08_banner_boston_landing_1768.jpg",
+            "img": "/images/aqa_power_people/l08_s5_treaty_of_paris_1783.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -10234,7 +10234,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Taxation Without MPs</strong> through to <strong>Impact on Britain</strong> weighing War, Religion, Economy, Ideas, Government, Communication &amp; Individuals.",
             "spoken": "Exam Link for KT 2.4. Link Taxation Without MPs through to Impact on Britain using AQA's factors and exact dates.",
-            "image": "/images/aqa_power_people/l08_banner_boston_landing_1768.jpg",
+            "image": "/images/aqa_power_people/l08_s5_treaty_of_paris_1783.jpg",
             "alt": "The American Revolution & Right to Representation (1763–1783) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/B factor revision link for KT 2.4."
           }
@@ -12587,13 +12587,13 @@ const UNIT_DATA = {
             "step": 4,
             "date": "10 Apr 1848",
             "heading": "Kennington Common (1848)",
-            "img": "/images/aqa_power_people/l10_banner_kennington_common_1848.jpg",
+            "img": "/images/crime_punishment/kt3_pentonville_aerial_plan_1842.jpg",
             "mode": "caviglioli_svg",
             "stat": "85k Constables · Cuffay Exiled",
             "html": "At <strong>Kennington Common</strong>, Wellington’s constables halted marches before forged signatures and <strong>William Cuffay</strong>’s exile.",
             "spoken": "At Kennington Common, 85,000 constables halted the march before forged names and Cuffays exile.",
             "question": "Why did Chartism collapse after April 1848?",
-            "image": "/images/aqa_power_people/l10_banner_kennington_common_1848.jpg",
+            "image": "/images/crime_punishment/kt3_pentonville_aerial_plan_1842.jpg",
             "alt": "Kennington Common Chartist crowd",
             "caption": "Kennington Common rally (1848)",
             "svgConfig": {
@@ -12646,7 +12646,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/B • KT 3.2",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_power_people/l10_banner_kennington_common_1848.jpg",
+            "img": "/images/migrants_britain/cinema/mb_l13_monet_parliament_1902.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -12673,7 +12673,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Why Workers Turned Chartist</strong> through to <strong>Short & Long-Term Impact</strong> weighing War, Religion, Economy, Ideas, Government, Communication &amp; Individuals.",
             "spoken": "Exam Link for KT 3.2. Link Why Workers Turned Chartist through to Short & Long-Term Impact using AQA's factors and exact dates.",
-            "image": "/images/aqa_power_people/l10_banner_kennington_common_1848.jpg",
+            "image": "/images/migrants_britain/cinema/mb_l13_monet_parliament_1902.jpg",
             "alt": "Chartism: Causes, Actions & Democratic Legacy (1836–1850s) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/B factor revision link for KT 3.2."
           }
@@ -13864,7 +13864,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/B • KT 3.3",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_power_people/l11_banner_antislavery_1840.jpg",
+            "img": "/images/aqa_power_people/l11_s4_elizabeth_heyrick_1824.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -13891,7 +13891,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Anti-Slavery Movement</strong> through to <strong>Why Campaigns Won</strong> weighing War, Religion, Economy, Ideas, Government, Communication &amp; Individuals.",
             "spoken": "Exam Link for KT 3.3. Link Anti-Slavery Movement through to Why Campaigns Won using AQA's factors and exact dates.",
-            "image": "/images/aqa_power_people/l11_banner_antislavery_1840.jpg",
+            "image": "/images/aqa_power_people/l11_s4_elizabeth_heyrick_1824.jpg",
             "alt": "Campaigning Groups: Anti-Slavery, Anti-Corn Law & Social Reform (1787–1875) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/B factor revision link for KT 3.3."
           }
@@ -14971,13 +14971,13 @@ const UNIT_DATA = {
             "step": 2,
             "date": "1834–1838",
             "heading": "Tolpuddle Martyrs",
-            "img": "/images/aqa_power_people/l12_b1_tolpuddle_march_1834.jpg",
+            "img": "/images/aqa_power_people/l12_s1_tolpuddle_martyrs_portraits.jpg",
             "mode": "caviglioli_svg",
             "stat": "6 Exiled · 800k Pardons",
             "html": "Exiling Dorset’s six <strong>Tolpuddle Martyrs</strong> under an oath law provoked 800,000 petitions and 1838 pardons.",
             "spoken": "Transporting six Tolpuddle Martyrs under an oath law sparked 800,000 union petitions.",
             "question": "How did unions win pardons for Tolpuddle?",
-            "image": "/images/aqa_power_people/l12_b1_tolpuddle_march_1834.jpg",
+            "image": "/images/aqa_power_people/l12_s1_tolpuddle_martyrs_portraits.jpg",
             "alt": "London Tolpuddle rally 1834",
             "caption": "London Copenhagen Fields march (1834)",
             "svgConfig": {
@@ -15085,7 +15085,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/B • KT 3.4",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_power_people/l12_banner_london_dock_strike_1889.jpg",
+            "img": "/images/aqa_power_people/l12_b4_dock_strike_committee_1889.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -15112,7 +15112,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Early Unions & GNCTU</strong> through to <strong>Impact of Trade Unionism</strong> weighing War, Religion, Economy, Ideas, Government, Communication &amp; Individuals.",
             "spoken": "Exam Link for KT 3.4. Link Early Unions & GNCTU through to Impact of Trade Unionism using AQA's factors and exact dates.",
-            "image": "/images/aqa_power_people/l12_banner_london_dock_strike_1889.jpg",
+            "image": "/images/aqa_power_people/l12_b4_dock_strike_committee_1889.jpg",
             "alt": "Workers’ Movements & Trade Unionism (1824–1900) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/B factor revision link for KT 3.4."
           }
@@ -16255,7 +16255,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/B • KT 4.1",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_power_people/l13_banner_wspu_banners_1910.jpg",
+            "img": "/images/aqa_power_people/l13_s4_canary_girls_1917.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -16282,7 +16282,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Why Women Wanted the Vote</strong> through to <strong>War Effort, 1918 & 1928 Acts</strong> weighing War, Religion, Economy, Ideas, Government, Communication &amp; Individuals.",
             "spoken": "Exam Link for KT 4.1. Link Why Women Wanted the Vote through to War Effort, 1918 & 1928 Acts using AQA's factors and exact dates.",
-            "image": "/images/aqa_power_people/l13_banner_wspu_banners_1910.jpg",
+            "image": "/images/aqa_power_people/l13_s4_canary_girls_1917.jpg",
             "alt": "Women’s Rights: Suffragists, Suffragettes & the Vote (1897–1928) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/B factor revision link for KT 4.1."
           }
@@ -17312,13 +17312,13 @@ const UNIT_DATA = {
             "step": 2,
             "date": "Jun 1968",
             "heading": "1968 Ford Dagenham Strike",
-            "img": "/images/aqa_power_people/l14_banner_ford_dagenham_works.jpg",
+            "img": "/images/aqa_power_people/l14_b2_barbara_castle.jpg",
             "mode": "caviglioli_svg",
             "stat": "187 Machinists · Castle",
             "html": "187 sewing machinists halted <strong>Ford Dagenham</strong> over pay grading, forcing minister <strong>Barbara Castle</strong> to act.",
             "spoken": "One hundred eighty-seven machinists halted Ford Dagenham, pressing Barbara Castle into action.",
             "question": "How did 187 machinists halt Ford?",
-            "image": "/images/aqa_power_people/l14_banner_ford_dagenham_works.jpg",
+            "image": "/images/aqa_power_people/l14_b2_barbara_castle.jpg",
             "alt": "Ford Dagenham manufacturing plant",
             "caption": "Dagenham car plant (strike site 1968)",
             "svgConfig": {
@@ -17426,7 +17426,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/B • KT 4.2",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_power_people/l14_banner_ford_dagenham_works.jpg",
+            "img": "/images/aqa_power_people/l09_banner_house_of_commons_1833.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -17453,7 +17453,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Post-War Legal & Workplace…</strong> through to <strong>Top Offices & Remaining Gaps</strong> weighing War, Religion, Economy, Ideas, Government, Communication &amp; Individuals.",
             "spoken": "Exam Link for KT 4.2. Link Post-War Legal & Workplace… through to Top Offices & Remaining Gaps using AQA's factors and exact dates.",
-            "image": "/images/aqa_power_people/l14_banner_ford_dagenham_works.jpg",
+            "image": "/images/aqa_power_people/l09_banner_house_of_commons_1833.jpg",
             "alt": "Women’s Rights: Progress Towards Equality (1945–Present) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/B factor revision link for KT 4.2."
           }
@@ -18591,7 +18591,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/B • KT 4.3",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_power_people/l15_banner_general_strike_1926.jpg",
+            "img": "/images/aqa_power_people/l15_b1_london_docks_1926.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -18618,7 +18618,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Coal Crisis & Red Friday</strong> through to <strong>Thatcher Reforms & 1984–85…</strong> weighing War, Religion, Economy, Ideas, Government, Communication &amp; Individuals.",
             "spoken": "Exam Link for KT 4.3. Link Coal Crisis & Red Friday through to Thatcher Reforms & 1984–85… using AQA's factors and exact dates.",
-            "image": "/images/aqa_power_people/l15_banner_general_strike_1926.jpg",
+            "image": "/images/aqa_power_people/l15_b1_london_docks_1926.jpg",
             "alt": "Workers’ Rights: The 1926 General Strike & Trade Union Reform AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/B factor revision link for KT 4.3."
           }
@@ -19784,7 +19784,7 @@ const UNIT_DATA = {
             "step": 6,
             "date": "AQA 8145/2A/B • KT 4.4",
             "heading": "AQA Paper 2A Exam & Factor Link",
-            "img": "/images/aqa_power_people/l16_banner_windrush_brixton.jpg",
+            "img": "/images/aqa_power_people/l16_s1_windrush_passenger_list.jpg",
             "mode": "caviglioli_svg",
             "isOutcome": true,
             "svgConfig": {
@@ -19811,7 +19811,7 @@ const UNIT_DATA = {
             "stat": "AQA 2A • Q1 Utility (8m) + Q2/Q3 + Q4 (16+4)",
             "html": "Link <strong>Windrush & Multi-Racial Soc…</strong> through to <strong>Scarman Report & Later Refo…</strong> weighing War, Religion, Economy, Ideas, Government, Communication &amp; Individuals.",
             "spoken": "Exam Link for KT 4.4. Link Windrush & Multi-Racial Soc… through to Scarman Report & Later Refo… using AQA's factors and exact dates.",
-            "image": "/images/aqa_power_people/l16_banner_windrush_brixton.jpg",
+            "image": "/images/aqa_power_people/l16_s1_windrush_passenger_list.jpg",
             "alt": "Minority Rights: Multi-Racial Society, Brixton & Scarman (1948–Present) AQA Paper 2A exam link diagram",
             "caption": "AQA 8145/2A/B factor revision link for KT 4.4."
           }

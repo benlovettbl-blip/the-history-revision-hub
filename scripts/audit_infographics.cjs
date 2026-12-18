@@ -134,6 +134,19 @@ for (const unitId of units) {
       if (!interactiveRel || !fs.existsSync(fullInteractivePath)) {
         console.error(`  ❌ ${prefix} Missing compiled Visual Story Sheet HTML on disk: ${item.interactiveUrl}`);
         totalErrors++;
+      } else {
+        const htmlContent = fs.readFileSync(fullInteractivePath, 'utf8');
+        const matMatch = htmlContent.match(/const MAT_CARDS = (\[[\s\S]*?\]);\s*\n/);
+        if (matMatch) {
+          try {
+            const matCards = JSON.parse(matMatch[1].replace(/<\\\//g, '</'));
+            const matImgs = matCards.map((c) => (c && c.img) || '').filter(Boolean);
+            if (new Set(matImgs).size < matCards.length) {
+              console.error(`  ❌ ${prefix} Duplicate card image(s) detected in MAT_CARDS (${new Set(matImgs).size}/${matCards.length} unique): ${item.interactiveUrl}`);
+              totalErrors++;
+            }
+          } catch (_) {}
+        }
       }
       const thumbRel = item.thumbUrl ? item.thumbUrl.replace(/^\//, '') : '';
       const fullThumbPath = path.join(ROOT_DIR, 'public', thumbRel);
