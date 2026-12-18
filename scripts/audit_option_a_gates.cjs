@@ -84,9 +84,18 @@ for (const unitId of units) {
     : null;
   const timings = fs.existsSync(timePath) ? JSON.parse(fs.readFileSync(timePath, 'utf8')) : null;
 
-  // Source tours check map
+  // Source tours check map (lesson sources + Layer 2 plates + exam_practice / section_b_suites)
   const tourPath = path.join(ROOT, 'public', 'data', 'source_tours', `${unitId}.json`);
   const sourceById = new Map();
+  if (unitData.section_b_suites && typeof unitData.section_b_suites === 'object') {
+    for (const suite of Object.values(unitData.section_b_suites)) {
+      if (!suite || typeof suite !== 'object') continue;
+      for (const k of ['sourceA', 'sourceB', 'sourceC', 'sourceD']) {
+        const s = suite[k];
+        if (s && s.id) sourceById.set(s.id, { image: s.image, kind: 'section_b_suite' });
+      }
+    }
+  }
 
   for (let li = 0; li < unitData.lessons.length; li++) {
     const lesson = unitData.lessons[li];
@@ -100,11 +109,20 @@ for (const unitId of units) {
           fail(unitId, `${lesson.id} B${bi + 1}: narrative_blocks prose/title changed ($0.00 TTS lock violated)`);
         }
       }
+      sourceById.set(`${unitId}_${lesson.id}_plate_${bi + 1}`, { image: b.image, kind: 'plate' });
     });
 
     (lesson.sources || []).forEach((s) => {
-      if (s.id) sourceById.set(s.id, s);
+      if (s.id) sourceById.set(s.id, { image: s.image, kind: 'lesson' });
     });
+
+    for (const q of (lesson.exam_practice && lesson.exam_practice.questions) || []) {
+      for (const s of (q.sources || []).concat(q.supporting_sources || [])) {
+        if (s && s.id && !sourceById.has(s.id)) {
+          sourceById.set(s.id, { image: s.image, kind: 'exam_practice' });
+        }
+      }
+    }
 
     if (partialLessons && !partialLessons.has(lesson.id)) continue;
 
@@ -231,7 +249,13 @@ for (const unitId of units) {
         if (!matched) {
           fail(unitId, `Source tour ${tk}: matchSourceIds references unknown source id '${id}'`);
         } else if (tv.image && matched.image && tv.image !== matched.image) {
-          fail(unitId, `Source tour ${tk}: image '${tv.image}' !== matched source '${id}' image '${matched.image}'`);
+          const aliasOk =
+            matched.kind !== 'lesson' &&
+            Array.isArray(tv.matchImageSubstrings) &&
+            tv.matchImageSubstrings.some((sub) => sub && matched.image.toLowerCase().includes(String(sub).toLowerCase()));
+          if (!aliasOk) {
+            fail(unitId, `Source tour ${tk}: image '${tv.image}' !== matched source '${id}' image '${matched.image}'`);
+          }
         }
       }
     }
