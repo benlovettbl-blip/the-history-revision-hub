@@ -219,18 +219,18 @@
       "updatedAt": "2026-11-20T17:02:06.271Z"
     },
     "lesson_11_sB": {
-      "hash": "74afe7fdb47a2fa6",
-      "bytes": 164780,
-      "voiceKey": "female_historian",
-      "badge": "Alice Goldberger · Calgarth (1945)",
-      "updatedAt": "2026-11-20T17:02:26.469Z"
-    },
-    "lesson_11_sC": {
       "hash": "3d0f4249921608fa",
       "bytes": 68588,
       "voiceKey": "male_historian",
       "badge": "Living Archive Voice",
       "updatedAt": "2026-12-12T21:23:49.502Z"
+    },
+    "lesson_11_sC": {
+      "hash": "74afe7fdb47a2fa6",
+      "bytes": 164780,
+      "voiceKey": "female_historian",
+      "badge": "Alice Goldberger · Calgarth (1945)",
+      "updatedAt": "2026-11-20T17:02:26.469Z"
     }
   }
 }

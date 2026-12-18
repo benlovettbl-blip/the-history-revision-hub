@@ -255,7 +255,10 @@
               "provenance": "Preserved in the Making the Modern World gallery, Science Museum, South Kensington, London.",
               "text": "Artefact note: Supported on large iron-rimmed driving wheels beneath a tall black smokestack, Stephenson’s preserved locomotive displays the angled side cylinders that turned steam pressure into speed.",
               "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_1_sA.mp3",
-              "studio_voice_label": "George and Robert Stephenson’s S…"
+              "studio_voice_label": "George and Robert Stephenson’s S…",
+              "target_stage": 1,
+              "evidential_move": "Explains Early Steam Speed",
+              "story_bridge": "Years before young Queen Victoria rode a steam train in 1842, Stephenson's 1829 Rocket proved fast rail travel worked."
             }
           ]
         },
@@ -269,11 +272,23 @@
           "caption": "Sir George Hayter’s painting of nineteen-year-old Queen Victoria’s coronation in Westminster Abbey (28 June 1838) — beginning a 63-year reign of rapid change.",
           "image_caption": "Sir George Hayter’s painting of nineteen-year-old Queen Victoria’s coronation in Westminster Abbey (28 June 1838) — beginning a 63-year reign of rapid change.",
           "isReversed": true,
+          "sources": []
+        },
+        {
+          "act": 3,
+          "title": "1840–1855: Railway Time and the Penny Black",
+          "text": "<span class=\"para-ref\">[1.5]</span> Before railways, each town set its local clock by when the sun was highest overhead. To stop missed connections and crashes, rail companies adopted shared Greenwich **Railway Time**. Soon all Britain followed one national timetable.<br><br><span class=\"para-ref\">[1.6]</span> Before 1840, the person receiving a letter on the doorstep had to pay high fees. Reformer **Sir Rowland Hill** launched the one-penny **Penny Black** stamp in May 1840. Red **V.R.** postboxes — short for *Victoria Regina*, Latin for Queen Victoria — soon let poor families write home.",
+          "content": "<span class=\"para-ref\">[1.5]</span> Before railways, each town set its local clock by when the sun was highest overhead. To stop missed connections and crashes, rail companies adopted shared Greenwich **Railway Time**. Soon all Britain followed one national timetable.<br><br><span class=\"para-ref\">[1.6]</span> Before 1840, the person receiving a letter on the doorstep had to pay high fees. Reformer **Sir Rowland Hill** launched the one-penny **Penny Black** stamp in May 1840. Red **V.R.** postboxes — short for *Victoria Regina*, Latin for Queen Victoria — soon let poor families write home.",
+          "image": "/units/ks2_victorian_britain/assets/brunel_clifton_suspension_bridge_bristol.jpg",
+          "image_alt": "Brunel’s suspension bridge with twin stone towers and iron chains spanning high above the steep Avon Gorge at Bristol",
+          "caption": "Clifton Suspension Bridge spanning the dramatic Avon Gorge at Bristol — designed by bold Victorian engineer Isambard Kingdom Brunel.",
+          "image_caption": "Clifton Suspension Bridge spanning the dramatic Avon Gorge at Bristol — designed by bold Victorian engineer Isambard Kingdom Brunel.",
+          "isReversed": false,
           "sources": [
             {
               "id": "ks2_victorian_britain_l1_src_b",
               "letter": "B",
-              "source_letter": "C",
+              "source_letter": "B",
               "type": "artefact",
               "src": "/units/ks2_victorian_britain/assets/src_l1_c_victorian_vr_pillar_postbox.jpg",
               "image": "/units/ks2_victorian_britain/assets/src_l1_c_victorian_vr_pillar_postbox.jpg",
@@ -289,25 +304,15 @@
               "provenance": "Victorian Andrew Handyside V.R. cast-iron pillar box preserved in Kingston upon Hull, England.",
               "text": "Artefact note: Painted bright pillar-box red above a black iron base stamped DERBY & LONDON, the curved front displays the raised curly monogram V.R. beneath the letter slot.",
               "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_1_sB.mp3",
-              "studio_voice_label": "Surviving Red Cast-Iron Victoria…"
-            }
-          ]
-        },
-        {
-          "act": 3,
-          "title": "1840–1855: Railway Time and the Penny Black",
-          "text": "<span class=\"para-ref\">[1.5]</span> Before railways, each town set its local clock by when the sun was highest overhead. To stop missed connections and crashes, rail companies adopted shared Greenwich **Railway Time**. Soon all Britain followed one national timetable.<br><br><span class=\"para-ref\">[1.6]</span> Before 1840, the person receiving a letter on the doorstep had to pay high fees. Reformer **Sir Rowland Hill** launched the one-penny **Penny Black** stamp in May 1840. Red **V.R.** postboxes — short for *Victoria Regina*, Latin for Queen Victoria — soon let poor families write home.",
-          "content": "<span class=\"para-ref\">[1.5]</span> Before railways, each town set its local clock by when the sun was highest overhead. To stop missed connections and crashes, rail companies adopted shared Greenwich **Railway Time**. Soon all Britain followed one national timetable.<br><br><span class=\"para-ref\">[1.6]</span> Before 1840, the person receiving a letter on the doorstep had to pay high fees. Reformer **Sir Rowland Hill** launched the one-penny **Penny Black** stamp in May 1840. Red **V.R.** postboxes — short for *Victoria Regina*, Latin for Queen Victoria — soon let poor families write home.",
-          "image": "/units/ks2_victorian_britain/assets/brunel_clifton_suspension_bridge_bristol.jpg",
-          "image_alt": "Brunel’s suspension bridge with twin stone towers and iron chains spanning high above the steep Avon Gorge at Bristol",
-          "caption": "Clifton Suspension Bridge spanning the dramatic Avon Gorge at Bristol — designed by bold Victorian engineer Isambard Kingdom Brunel.",
-          "image_caption": "Clifton Suspension Bridge spanning the dramatic Avon Gorge at Bristol — designed by bold Victorian engineer Isambard Kingdom Brunel.",
-          "isReversed": false,
-          "sources": [
+              "studio_voice_label": "Surviving Red Cast-Iron Victoria…",
+              "target_stage": 3,
+              "evidential_move": "Separates Victorian Castings From Today",
+              "story_bridge": "Linked to the new Penny Black post, cast-iron street pillar boxes marked V.R. let ordinary families send letters easily."
+            },
             {
               "id": "ks2_victorian_britain_l1_src_c",
               "letter": "C",
-              "source_letter": "B",
+              "source_letter": "C",
               "type": "artefact",
               "src": "/units/ks2_victorian_britain/assets/src_l1_b_penny_black_postage_stamp_1840.jpg",
               "image": "/units/ks2_victorian_britain/assets/src_l1_b_penny_black_postage_stamp_1840.jpg",
@@ -323,9 +328,13 @@
               "provenance": "First issue Great Britain 1d Penny Black adhesive stamps, May 1840 (Public Domain archival plate).",
               "text": "Artefact note: Neat rows of black-inked rectangular stamps repeat young Queen Victoria’s crowned side profile above the capital words ONE PENNY.",
               "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_1_sC.mp3",
-              "studio_voice_label": "Sheet of 1840 \"Penny Black\" Post…"
+              "studio_voice_label": "Sheet of 1840 \"Penny Black\" Post…",
+              "target_stage": 3,
+              "evidential_move": "Spots Missing Country Name",
+              "story_bridge": "Launched by Rowland Hill in May 1840, these black one-penny stamps made sending letters affordable for poorer families."
             }
-          ]
+          ],
+          "pair_bridge": "Red V.R. pillar postbox vs 1840 Penny Black stamp"
         }
       ],
       "sources": [
@@ -348,12 +357,15 @@
           "provenance": "Preserved in the Making the Modern World gallery, Science Museum, South Kensington, London.",
           "text": "Artefact note: Supported on large iron-rimmed driving wheels beneath a tall black smokestack, Stephenson’s preserved locomotive displays the angled side cylinders that turned steam pressure into speed.",
           "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_1_sA.mp3",
-          "studio_voice_label": "George and Robert Stephenson’s S…"
+          "studio_voice_label": "George and Robert Stephenson’s S…",
+          "target_stage": 1,
+          "evidential_move": "Explains Early Steam Speed",
+          "story_bridge": "Years before young Queen Victoria rode a steam train in 1842, Stephenson's 1829 Rocket proved fast rail travel worked."
         },
         {
           "id": "ks2_victorian_britain_l1_src_b",
           "letter": "B",
-          "source_letter": "C",
+          "source_letter": "B",
           "type": "artefact",
           "src": "/units/ks2_victorian_britain/assets/src_l1_c_victorian_vr_pillar_postbox.jpg",
           "image": "/units/ks2_victorian_britain/assets/src_l1_c_victorian_vr_pillar_postbox.jpg",
@@ -369,12 +381,15 @@
           "provenance": "Victorian Andrew Handyside V.R. cast-iron pillar box preserved in Kingston upon Hull, England.",
           "text": "Artefact note: Painted bright pillar-box red above a black iron base stamped DERBY & LONDON, the curved front displays the raised curly monogram V.R. beneath the letter slot.",
           "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_1_sB.mp3",
-          "studio_voice_label": "Surviving Red Cast-Iron Victoria…"
+          "studio_voice_label": "Surviving Red Cast-Iron Victoria…",
+          "target_stage": 3,
+          "evidential_move": "Separates Victorian Castings From Today",
+          "story_bridge": "Linked to the new Penny Black post, cast-iron street pillar boxes marked V.R. let ordinary families send letters easily."
         },
         {
           "id": "ks2_victorian_britain_l1_src_c",
           "letter": "C",
-          "source_letter": "B",
+          "source_letter": "C",
           "type": "artefact",
           "src": "/units/ks2_victorian_britain/assets/src_l1_b_penny_black_postage_stamp_1840.jpg",
           "image": "/units/ks2_victorian_britain/assets/src_l1_b_penny_black_postage_stamp_1840.jpg",
@@ -390,7 +405,10 @@
           "provenance": "First issue Great Britain 1d Penny Black adhesive stamps, May 1840 (Public Domain archival plate).",
           "text": "Artefact note: Neat rows of black-inked rectangular stamps repeat young Queen Victoria’s crowned side profile above the capital words ONE PENNY.",
           "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_1_sC.mp3",
-          "studio_voice_label": "Sheet of 1840 \"Penny Black\" Post…"
+          "studio_voice_label": "Sheet of 1840 \"Penny Black\" Post…",
+          "target_stage": 3,
+          "evidential_move": "Spots Missing Country Name",
+          "story_bridge": "Launched by Rowland Hill in May 1840, these black one-penny stamps made sending letters affordable for poorer families."
         }
       ],
       "causal_domino_spine": {
@@ -1061,8 +1079,8 @@
           }
         ],
         "source_context": {
-          "Source A": "Naked candle flames ignited deadly underground methane (\"firedamp\") gas—Davy’s fine metal wire mesh cooled the flame so gas outside did not explode! **Hinge Question:** Even after Davy’s clever safety lamp arrived, why did coal mining remain one of the most dangerous jobs in Victorian Britain?",
-          "Source B": "Spinning overhead leather drive-belts powered dozens of clattering iron looms at once—making conversation impossible except by lip-reading! **Hinge Question:** Look at the unguarded leather belts and moving iron gears—why were exhausted children in particular danger near the end of a twelve-hour shift?",
+          "Source B": "Naked candle flames ignited deadly underground methane (\"firedamp\") gas—Davy’s fine metal wire mesh cooled the flame so gas outside did not explode! **Hinge Question:** Even after Davy’s clever safety lamp arrived, why did coal mining remain one of the most dangerous jobs in Victorian Britain?",
+          "Source A": "Spinning overhead leather drive-belts powered dozens of clattering iron looms at once—making conversation impossible except by lip-reading! **Hinge Question:** Look at the unguarded leather belts and moving iron gears—why were exhausted children in particular danger near the end of a twelve-hour shift?",
           "Source C": "Most London MPs had never climbed down a coal pit—seeing these printed drawings in May 1842 left grown politicians horrified! **Hinge Question:** Why was this Underground Coal Seam far too low for pit ponies or tall men to stand upright inside?"
         },
         "delivery_plan": {
@@ -1083,7 +1101,7 @@
               {
                 "time": "25–42m",
                 "label": "Primary Evidence Detective (Sources B and C)",
-                "instruction": "Inspect Source B (1835 Lancashire power-loom weaving shed) and Source C (1842 coal-hurrier woodcut) in pairs."
+                "instruction": "Inspect Source A (1835 Lancashire power-loom weaving shed) and Source C (1842 coal-hurrier woodcut) in pairs."
               },
               {
                 "time": "42–50m",
@@ -1102,8 +1120,8 @@
               },
               {
                 "time": "08–22m",
-                "label": "Act 3 Reading and Source A",
-                "instruction": "Read Act 3 (coal-mine trappers, chained hurriers, firedamp gas, and Davy lamps) and inspect Source A."
+                "label": "Act 3 Reading and Source B",
+                "instruction": "Read Act 3 (coal-mine trappers, chained hurriers, firedamp gas, and Davy lamps) and inspect Source B."
               },
               {
                 "time": "22–42m",
@@ -1236,29 +1254,7 @@
           "caption": "Multi-storey steam cotton mills beside the canal in Ancoats, Manchester (1835) — rural families crowded into smoky industrial districts seeking regular pay.",
           "image_caption": "Multi-storey steam cotton mills beside the canal in Ancoats, Manchester (1835) — rural families crowded into smoky industrial districts seeking regular pay.",
           "isReversed": false,
-          "sources": [
-            {
-              "id": "ks2_victorian_britain_l2_src_a",
-              "letter": "A",
-              "source_letter": "C",
-              "type": "artefact",
-              "src": "/units/ks2_victorian_britain/assets/src_l2_c_davy_miners_safety_lamp.jpg",
-              "image": "/units/ks2_victorian_britain/assets/src_l2_c_davy_miners_safety_lamp.jpg",
-              "title": "Source A: Sir Humphry Davy’s Wire-Gauze Miner’s Safety Lamps (Science Museum, London)",
-              "caption": "Archival Science Museum photograph showing two early miner's safety lamps side by side, including Sir Humphry Davy’s 1815 cylindrical wire-gauze lamp on the left.",
-              "author": "Sir Humphry Davy (Royal Institution, London)",
-              "date": "1815 (Used Across Victorian Coal Pits)",
-              "context": "Naked candle flames ignited deadly underground methane (\"firedamp\") gas—Davy’s fine metal wire mesh cooled the flame so gas outside did not explode! **Hinge Question:** Even after Davy’s clever safety lamp arrived, why did coal mining remain one of the most dangerous jobs in Victorian Britain?",
-              "source_context": "Naked candle flames ignited deadly underground methane (\"firedamp\") gas—Davy’s fine metal wire mesh cooled the flame so gas outside did not explode! **Hinge Question:** Even after Davy’s clever safety lamp arrived, why did coal mining remain one of the most dangerous jobs in Victorian Britain?",
-              "question_badge": "Reliability & Provenance",
-              "question": "Look closely at the two safety lamps in this museum photo. What can silent objects NOT tell us about miners’ lives?",
-              "model_answer": "The wire-gauze mesh shows how Davy cooled flames safely. Yet the lamps cannot tell us how frightened or cold miners felt underground.",
-              "provenance": "Science Museum, South Kensington, London (Archival photograph, Public Domain).",
-              "text": "Artefact note: On the left stands a round brass oil base topped by a tall cylinder of fine woven wire mesh enclosing the tiny central wick.",
-              "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_2_sA.mp3",
-              "studio_voice_label": "Sir Humphry Davy’s Wire-Gauze Mi…"
-            }
-          ]
+          "sources": []
         },
         {
           "act": 2,
@@ -1272,13 +1268,13 @@
           "isReversed": true,
           "sources": [
             {
-              "id": "ks2_victorian_britain_l2_src_b",
-              "letter": "B",
+              "id": "ks2_victorian_britain_l2_src_a",
+              "letter": "A",
               "source_letter": "A",
               "type": "visual",
               "src": "/units/ks2_victorian_britain/assets/src_l2_a_lancashire_power_loom_weaving_shed.jpg",
               "image": "/units/ks2_victorian_britain/assets/src_l2_a_lancashire_power_loom_weaving_shed.jpg",
-              "title": "Source B: Thomas Allom’s Engraving of a Lancashire Power-Loom Weaving Shed (1835)",
+              "title": "Source A: Thomas Allom’s Engraving of a Lancashire Power-Loom Weaving Shed (1835)",
               "caption": "Contemporary 1835 engraving showing rows of belt-driven iron power looms tended by young female and child textile workers.",
               "author": "Drawn by Thomas Allom (Published in Edward Baines’s History of the Cotton Manufacture, 1835)",
               "date": "1835",
@@ -1289,8 +1285,11 @@
               "model_answer": "Long unguarded leather belts and iron gears spun non-stop beside workers. One tired slip could catch hair, clothes, or fingers.",
               "provenance": "Edward Baines, History of the Cotton Manufacture in Great Britain (London, 1835, Public Domain).",
               "text": "Artefact note: Long leather straps drop from spinning ceiling shafts to rows of cast-iron looms across a packed mill floor watched by a standing male overseer.",
-              "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_2_sB.mp3",
-              "studio_voice_label": "Thomas Allom’s Engraving of a La…"
+              "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_2_sA.mp3",
+              "studio_voice_label": "Thomas Allom’s Engraving of a La…",
+              "target_stage": 2,
+              "evidential_move": "Spots Unseen Mill Dangers",
+              "story_bridge": "Inside noisy Lancashire cotton sheds where piecers and scavengers worked, rows of power looms spun beneath leather belts."
             }
           ]
         },
@@ -1306,9 +1305,33 @@
           "isReversed": false,
           "sources": [
             {
+              "id": "ks2_victorian_britain_l2_src_b",
+              "letter": "B",
+              "source_letter": "B",
+              "type": "artefact",
+              "src": "/units/ks2_victorian_britain/assets/src_l2_c_davy_miners_safety_lamp.jpg",
+              "image": "/units/ks2_victorian_britain/assets/src_l2_c_davy_miners_safety_lamp.jpg",
+              "title": "Source B: Sir Humphry Davy’s Wire-Gauze Miner’s Safety Lamps (Science Museum, London)",
+              "caption": "Archival Science Museum photograph showing two early miner's safety lamps side by side, including Sir Humphry Davy’s 1815 cylindrical wire-gauze lamp on the left.",
+              "author": "Sir Humphry Davy (Royal Institution, London)",
+              "date": "1815 (Used Across Victorian Coal Pits)",
+              "context": "Naked candle flames ignited deadly underground methane (\"firedamp\") gas—Davy’s fine metal wire mesh cooled the flame so gas outside did not explode! **Hinge Question:** Even after Davy’s clever safety lamp arrived, why did coal mining remain one of the most dangerous jobs in Victorian Britain?",
+              "source_context": "Naked candle flames ignited deadly underground methane (\"firedamp\") gas—Davy’s fine metal wire mesh cooled the flame so gas outside did not explode! **Hinge Question:** Even after Davy’s clever safety lamp arrived, why did coal mining remain one of the most dangerous jobs in Victorian Britain?",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look closely at the two safety lamps in this museum photo. What can silent objects NOT tell us about miners’ lives?",
+              "model_answer": "The wire-gauze mesh shows how Davy cooled flames safely. Yet the lamps cannot tell us how frightened or cold miners felt underground.",
+              "provenance": "Science Museum, South Kensington, London (Archival photograph, Public Domain).",
+              "text": "Artefact note: On the left stands a round brass oil base topped by a tall cylinder of fine woven wire mesh enclosing the tiny central wick.",
+              "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_2_sB.mp3",
+              "studio_voice_label": "Sir Humphry Davy’s Wire-Gauze Mi…",
+              "target_stage": 3,
+              "evidential_move": "Tests Silent Safety Lamp",
+              "story_bridge": "Deep underground where invisible firedamp gas lurked, miners carried wire-mesh Davy lamps like these to stop deadly blasts."
+            },
+            {
               "id": "ks2_victorian_britain_l2_src_c",
               "letter": "C",
-              "source_letter": "B",
+              "source_letter": "C",
               "type": "visual",
               "src": "/units/ks2_victorian_britain/assets/src_l2_b_1842_mines_commission_hurrier_woodcut.jpg",
               "image": "/units/ks2_victorian_britain/assets/src_l2_b_1842_mines_commission_hurrier_woodcut.jpg",
@@ -1324,41 +1347,24 @@
               "provenance": "First Report of the Commissioners (Mines), Parliamentary Papers, 1842 (Public Domain).",
               "text": "Artefact note: Inside a rough black rock tunnel barely higher than a coal wagon, a harnessed child crawls forward on hands and feet while two young helpers push behind.",
               "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_2_sC.mp3",
-              "studio_voice_label": "Official Royal Commission Woodcu…"
+              "studio_voice_label": "Official Royal Commission Woodcu…",
+              "target_stage": 3,
+              "evidential_move": "Explains Shocking 1842 Inquiry",
+              "story_bridge": "Drawn for MPs in 1842, this coal-tunnel picture showed young hurriers hauling heavy wooden coal tubs on chains."
             }
-          ]
+          ],
+          "pair_bridge": "Wire-mesh Davy safety lamp vs harnessed child hurriers"
         }
       ],
       "sources": [
         {
           "id": "ks2_victorian_britain_l2_src_a",
           "letter": "A",
-          "source_letter": "C",
-          "type": "artefact",
-          "src": "/units/ks2_victorian_britain/assets/src_l2_c_davy_miners_safety_lamp.jpg",
-          "image": "/units/ks2_victorian_britain/assets/src_l2_c_davy_miners_safety_lamp.jpg",
-          "title": "Source A: Sir Humphry Davy’s Wire-Gauze Miner’s Safety Lamps (Science Museum, London)",
-          "caption": "Archival Science Museum photograph showing two early miner's safety lamps side by side, including Sir Humphry Davy’s 1815 cylindrical wire-gauze lamp on the left.",
-          "author": "Sir Humphry Davy (Royal Institution, London)",
-          "date": "1815 (Used Across Victorian Coal Pits)",
-          "context": "Naked candle flames ignited deadly underground methane (\"firedamp\") gas—Davy’s fine metal wire mesh cooled the flame so gas outside did not explode! **Hinge Question:** Even after Davy’s clever safety lamp arrived, why did coal mining remain one of the most dangerous jobs in Victorian Britain?",
-          "source_context": "Naked candle flames ignited deadly underground methane (\"firedamp\") gas—Davy’s fine metal wire mesh cooled the flame so gas outside did not explode! **Hinge Question:** Even after Davy’s clever safety lamp arrived, why did coal mining remain one of the most dangerous jobs in Victorian Britain?",
-          "question_badge": "Reliability & Provenance",
-          "question": "Look closely at the two safety lamps in this museum photo. What can silent objects NOT tell us about miners’ lives?",
-          "model_answer": "The wire-gauze mesh shows how Davy cooled flames safely. Yet the lamps cannot tell us how frightened or cold miners felt underground.",
-          "provenance": "Science Museum, South Kensington, London (Archival photograph, Public Domain).",
-          "text": "Artefact note: On the left stands a round brass oil base topped by a tall cylinder of fine woven wire mesh enclosing the tiny central wick.",
-          "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_2_sA.mp3",
-          "studio_voice_label": "Sir Humphry Davy’s Wire-Gauze Mi…"
-        },
-        {
-          "id": "ks2_victorian_britain_l2_src_b",
-          "letter": "B",
           "source_letter": "A",
           "type": "visual",
           "src": "/units/ks2_victorian_britain/assets/src_l2_a_lancashire_power_loom_weaving_shed.jpg",
           "image": "/units/ks2_victorian_britain/assets/src_l2_a_lancashire_power_loom_weaving_shed.jpg",
-          "title": "Source B: Thomas Allom’s Engraving of a Lancashire Power-Loom Weaving Shed (1835)",
+          "title": "Source A: Thomas Allom’s Engraving of a Lancashire Power-Loom Weaving Shed (1835)",
           "caption": "Contemporary 1835 engraving showing rows of belt-driven iron power looms tended by young female and child textile workers.",
           "author": "Drawn by Thomas Allom (Published in Edward Baines’s History of the Cotton Manufacture, 1835)",
           "date": "1835",
@@ -1369,13 +1375,40 @@
           "model_answer": "Long unguarded leather belts and iron gears spun non-stop beside workers. One tired slip could catch hair, clothes, or fingers.",
           "provenance": "Edward Baines, History of the Cotton Manufacture in Great Britain (London, 1835, Public Domain).",
           "text": "Artefact note: Long leather straps drop from spinning ceiling shafts to rows of cast-iron looms across a packed mill floor watched by a standing male overseer.",
+          "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_2_sA.mp3",
+          "studio_voice_label": "Thomas Allom’s Engraving of a La…",
+          "target_stage": 2,
+          "evidential_move": "Spots Unseen Mill Dangers",
+          "story_bridge": "Inside noisy Lancashire cotton sheds where piecers and scavengers worked, rows of power looms spun beneath leather belts."
+        },
+        {
+          "id": "ks2_victorian_britain_l2_src_b",
+          "letter": "B",
+          "source_letter": "B",
+          "type": "artefact",
+          "src": "/units/ks2_victorian_britain/assets/src_l2_c_davy_miners_safety_lamp.jpg",
+          "image": "/units/ks2_victorian_britain/assets/src_l2_c_davy_miners_safety_lamp.jpg",
+          "title": "Source B: Sir Humphry Davy’s Wire-Gauze Miner’s Safety Lamps (Science Museum, London)",
+          "caption": "Archival Science Museum photograph showing two early miner's safety lamps side by side, including Sir Humphry Davy’s 1815 cylindrical wire-gauze lamp on the left.",
+          "author": "Sir Humphry Davy (Royal Institution, London)",
+          "date": "1815 (Used Across Victorian Coal Pits)",
+          "context": "Naked candle flames ignited deadly underground methane (\"firedamp\") gas—Davy’s fine metal wire mesh cooled the flame so gas outside did not explode! **Hinge Question:** Even after Davy’s clever safety lamp arrived, why did coal mining remain one of the most dangerous jobs in Victorian Britain?",
+          "source_context": "Naked candle flames ignited deadly underground methane (\"firedamp\") gas—Davy’s fine metal wire mesh cooled the flame so gas outside did not explode! **Hinge Question:** Even after Davy’s clever safety lamp arrived, why did coal mining remain one of the most dangerous jobs in Victorian Britain?",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look closely at the two safety lamps in this museum photo. What can silent objects NOT tell us about miners’ lives?",
+          "model_answer": "The wire-gauze mesh shows how Davy cooled flames safely. Yet the lamps cannot tell us how frightened or cold miners felt underground.",
+          "provenance": "Science Museum, South Kensington, London (Archival photograph, Public Domain).",
+          "text": "Artefact note: On the left stands a round brass oil base topped by a tall cylinder of fine woven wire mesh enclosing the tiny central wick.",
           "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_2_sB.mp3",
-          "studio_voice_label": "Thomas Allom’s Engraving of a La…"
+          "studio_voice_label": "Sir Humphry Davy’s Wire-Gauze Mi…",
+          "target_stage": 3,
+          "evidential_move": "Tests Silent Safety Lamp",
+          "story_bridge": "Deep underground where invisible firedamp gas lurked, miners carried wire-mesh Davy lamps like these to stop deadly blasts."
         },
         {
           "id": "ks2_victorian_britain_l2_src_c",
           "letter": "C",
-          "source_letter": "B",
+          "source_letter": "C",
           "type": "visual",
           "src": "/units/ks2_victorian_britain/assets/src_l2_b_1842_mines_commission_hurrier_woodcut.jpg",
           "image": "/units/ks2_victorian_britain/assets/src_l2_b_1842_mines_commission_hurrier_woodcut.jpg",
@@ -1391,7 +1424,10 @@
           "provenance": "First Report of the Commissioners (Mines), Parliamentary Papers, 1842 (Public Domain).",
           "text": "Artefact note: Inside a rough black rock tunnel barely higher than a coal wagon, a harnessed child crawls forward on hands and feet while two young helpers push behind.",
           "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_2_sC.mp3",
-          "studio_voice_label": "Official Royal Commission Woodcu…"
+          "studio_voice_label": "Official Royal Commission Woodcu…",
+          "target_stage": 3,
+          "evidential_move": "Explains Shocking 1842 Inquiry",
+          "story_bridge": "Drawn for MPs in 1842, this coal-tunnel picture showed young hurriers hauling heavy wooden coal tubs on chains."
         }
       ],
       "causal_domino_spine": {
@@ -2268,7 +2304,10 @@
               "provenance": "Original steel etching by George Cruikshank for Charles Dickens’s Oliver Twist (London, 1838, Public Domain).",
               "text": "Artefact note: Standing alone on stone flagstones before rows of wide-eyed shaven-headed boys, tiny Oliver holds up his bowl and spoon to a stout aproned master.",
               "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_3_sA.mp3",
-              "studio_voice_label": "George Cruikshank’s Etching \"Oli…"
+              "studio_voice_label": "George Cruikshank’s Etching \"Oli…",
+              "target_stage": 1,
+              "evidential_move": "Contrasts Master With Hungry Boys",
+              "story_bridge": "Supporting Charles Dickens's 1838 story about workhouse cruelty, Cruikshank's etching shows hungry Oliver asking for extra gruel."
             }
           ]
         },
@@ -2282,29 +2321,7 @@
           "caption": "Salts Mill at Saltaire near Bradford — model mill owner Sir Titus Salt moved workers out of smoky slums into clean stone cottages with a school and park.",
           "image_caption": "Salts Mill at Saltaire near Bradford — model mill owner Sir Titus Salt moved workers out of smoky slums into clean stone cottages with a school and park.",
           "isReversed": true,
-          "sources": [
-            {
-              "id": "ks2_victorian_britain_l3_src_b",
-              "letter": "B",
-              "source_letter": "B",
-              "type": "photograph",
-              "src": "/units/ks2_victorian_britain/assets/src_l3_b_barnardo_children_archival_photo.jpg",
-              "image": "/units/ks2_victorian_britain/assets/src_l3_b_barnardo_children_archival_photo.jpg",
-              "title": "Source B: Archival Photograph of Newly Admitted Boys at Dr Barnardo’s Stepney Home",
-              "caption": "Victorian photograph by Stepney Causeway Studio showing boys gathered from city slums on their single day of admission, labelled 'The Raw Material'.",
-              "author": "Barnardo’s Homes Photographer (Wellcome Collection)",
-              "date": "Late 19th Century",
-              "context": "By the time Dr Thomas Barnardo died in 1905, his homes had sheltered, fed, educated, and trained nearly 60,000 destitute Victorian children! **Hinge Question:** Besides a warm bed and hot dinner, why did Dr Barnardo insist boys and girls also learned practical job skills like carpentry, printing, or sewing?",
-              "source_context": "By the time Dr Thomas Barnardo died in 1905, his homes had sheltered, fed, educated, and trained nearly 60,000 destitute Victorian children! **Hinge Question:** Besides a warm bed and hot dinner, why did Dr Barnardo insist boys and girls also learned practical job skills like carpentry, printing, or sewing?",
-              "question_badge": "Reliability & Provenance",
-              "question": "Read the caption calling these boys ‘Raw Material’ from Stepney Causeway Studio. Why might Barnardo’s own photo leave details out?",
-              "model_answer": "Barnardo took admission photos to show donors how ragged boys arrived. They do not show how lonely or strict life felt inside.",
-              "provenance": "Wellcome Collection archival photograph L0000901 (CC BY 4.0).",
-              "text": "Artefact note: Captioned as 'The Raw Material gathered in from the Slums of many Towns', rows of newly admitted boys in ragged coats, worn caps, and mismatched shirts pose together on their admission day.",
-              "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_3_sB.mp3",
-              "studio_voice_label": "Archival Photograph of Newly Adm…"
-            }
-          ],
+          "sources": [],
           "concept_widget": {
             "discussion_prompt": "Why were paid Factory Inspectors needed to make these new laws work?",
             "placement": "stage",
@@ -2345,6 +2362,30 @@
           "isReversed": false,
           "sources": [
             {
+              "id": "ks2_victorian_britain_l3_src_b",
+              "letter": "B",
+              "source_letter": "B",
+              "type": "photograph",
+              "src": "/units/ks2_victorian_britain/assets/src_l3_b_barnardo_children_archival_photo.jpg",
+              "image": "/units/ks2_victorian_britain/assets/src_l3_b_barnardo_children_archival_photo.jpg",
+              "title": "Source B: Archival Photograph of Newly Admitted Boys at Dr Barnardo’s Stepney Home",
+              "caption": "Victorian photograph by Stepney Causeway Studio showing boys gathered from city slums on their single day of admission, labelled 'The Raw Material'.",
+              "author": "Barnardo’s Homes Photographer (Wellcome Collection)",
+              "date": "Late 19th Century",
+              "context": "By the time Dr Thomas Barnardo died in 1905, his homes had sheltered, fed, educated, and trained nearly 60,000 destitute Victorian children! **Hinge Question:** Besides a warm bed and hot dinner, why did Dr Barnardo insist boys and girls also learned practical job skills like carpentry, printing, or sewing?",
+              "source_context": "By the time Dr Thomas Barnardo died in 1905, his homes had sheltered, fed, educated, and trained nearly 60,000 destitute Victorian children! **Hinge Question:** Besides a warm bed and hot dinner, why did Dr Barnardo insist boys and girls also learned practical job skills like carpentry, printing, or sewing?",
+              "question_badge": "Reliability & Provenance",
+              "question": "Read the caption calling these boys ‘Raw Material’ from Stepney Causeway Studio. Why might Barnardo’s own photo leave details out?",
+              "model_answer": "Barnardo took admission photos to show donors how ragged boys arrived. They do not show how lonely or strict life felt inside.",
+              "provenance": "Wellcome Collection archival photograph L0000901 (CC BY 4.0).",
+              "text": "Artefact note: Captioned as 'The Raw Material gathered in from the Slums of many Towns', rows of newly admitted boys in ragged coats, worn caps, and mismatched shirts pose together on their admission day.",
+              "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_3_sB.mp3",
+              "studio_voice_label": "Archival Photograph of Newly Adm…",
+              "target_stage": 3,
+              "evidential_move": "Questions Donor Publicity Photo",
+              "story_bridge": "Just after meeting Jim Jarvis in 1870, Thomas Barnardo photographed newly arrived boys at his Stepney refuge home."
+            },
+            {
               "id": "ks2_victorian_britain_l3_src_c",
               "letter": "C",
               "source_letter": "C",
@@ -2363,9 +2404,13 @@
               "provenance": "Wellcome Collection historical print L0002066: Ragged School, Whitechapel (CC BY 4.0).",
               "text": "Artefact note: Beneath wooden roof beams in Whitechapel, volunteer men and women lean warmly over crowded benches of poor boys and girls reading books together.",
               "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_3_sC.mp3",
-              "studio_voice_label": "Nineteenth-Century Engraving of…"
+              "studio_voice_label": "Nineteenth-Century Engraving of…",
+              "target_stage": 3,
+              "evidential_move": "Spots Volunteer School Tools",
+              "story_bridge": "Welcoming shoeless London children for free, volunteer Ragged Schools taught reading and sums like this Whitechapel room shows."
             }
-          ]
+          ],
+          "pair_bridge": "Barnardo's Stepney arrival photo vs Whitechapel Ragged School"
         }
       ],
       "sources": [
@@ -2388,7 +2433,10 @@
           "provenance": "Original steel etching by George Cruikshank for Charles Dickens’s Oliver Twist (London, 1838, Public Domain).",
           "text": "Artefact note: Standing alone on stone flagstones before rows of wide-eyed shaven-headed boys, tiny Oliver holds up his bowl and spoon to a stout aproned master.",
           "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_3_sA.mp3",
-          "studio_voice_label": "George Cruikshank’s Etching \"Oli…"
+          "studio_voice_label": "George Cruikshank’s Etching \"Oli…",
+          "target_stage": 1,
+          "evidential_move": "Contrasts Master With Hungry Boys",
+          "story_bridge": "Supporting Charles Dickens's 1838 story about workhouse cruelty, Cruikshank's etching shows hungry Oliver asking for extra gruel."
         },
         {
           "id": "ks2_victorian_britain_l3_src_b",
@@ -2409,7 +2457,10 @@
           "provenance": "Wellcome Collection archival photograph L0000901 (CC BY 4.0).",
           "text": "Artefact note: Captioned as 'The Raw Material gathered in from the Slums of many Towns', rows of newly admitted boys in ragged coats, worn caps, and mismatched shirts pose together on their admission day.",
           "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_3_sB.mp3",
-          "studio_voice_label": "Archival Photograph of Newly Adm…"
+          "studio_voice_label": "Archival Photograph of Newly Adm…",
+          "target_stage": 3,
+          "evidential_move": "Questions Donor Publicity Photo",
+          "story_bridge": "Just after meeting Jim Jarvis in 1870, Thomas Barnardo photographed newly arrived boys at his Stepney refuge home."
         },
         {
           "id": "ks2_victorian_britain_l3_src_c",
@@ -2430,7 +2481,10 @@
           "provenance": "Wellcome Collection historical print L0002066: Ragged School, Whitechapel (CC BY 4.0).",
           "text": "Artefact note: Beneath wooden roof beams in Whitechapel, volunteer men and women lean warmly over crowded benches of poor boys and girls reading books together.",
           "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_3_sC.mp3",
-          "studio_voice_label": "Nineteenth-Century Engraving of…"
+          "studio_voice_label": "Nineteenth-Century Engraving of…",
+          "target_stage": 3,
+          "evidential_move": "Spots Volunteer School Tools",
+          "story_bridge": "Welcoming shoeless London children for free, volunteer Ragged Schools taught reading and sums like this Whitechapel room shows."
         }
       ],
       "causal_domino_spine": {
@@ -3272,7 +3326,7 @@
             {
               "id": "ks2_victorian_britain_l4_src_a",
               "letter": "A",
-              "source_letter": "B",
+              "source_letter": "A",
               "type": "photograph",
               "src": "/units/ks2_victorian_britain/assets/src_l4_b_victorian_classroom_children_photo.jpg",
               "image": "/units/ks2_victorian_britain/assets/src_l4_b_victorian_classroom_children_photo.jpg",
@@ -3288,7 +3342,10 @@
               "provenance": "Wellcome Collection archival photograph L0024915: Orange Street School, 1894 (CC BY 4.0).",
               "text": "Artefact note: Arranged in four tight rows beside their teacher in black, twenty-four Southwark pupils in pinafores, jackets, and heavy boots gaze straight at the camera behind their Orange Street class slate.",
               "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_4_sA.mp3",
-              "studio_voice_label": "Class Photograph of Pupils at Or…"
+              "studio_voice_label": "Class Photograph of Pupils at Or…",
+              "target_stage": 1,
+              "evidential_move": "Checks Posed Board School Photo",
+              "story_bridge": "Taken three years after the 1891 free schooling law, this Southwark photo shows proud children at a Board School."
             }
           ]
         },
@@ -3306,7 +3363,7 @@
             {
               "id": "ks2_victorian_britain_l4_src_b",
               "letter": "B",
-              "source_letter": "A",
+              "source_letter": "B",
               "type": "artefact",
               "src": "/units/ks2_victorian_britain/assets/src_l4_a_victorian_writing_slate_pencil.jpg",
               "image": "/units/ks2_victorian_britain/assets/src_l4_a_victorian_writing_slate_pencil.jpg",
@@ -3322,21 +3379,11 @@
               "provenance": "Preserved late-nineteenth-century wooden-framed school writing slate (Museum archival collection, Public Domain).",
               "text": "Artefact note: Bound inside dovetailed hardwood corners to stop the brittle grey stone cracking if dropped, this flat dark slate shows faint ruled guide lines.",
               "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_4_sB.mp3",
-              "studio_voice_label": "Wooden-Framed Victorian Classroo…"
-            }
-          ]
-        },
-        {
-          "act": 3,
-          "title": "Canes, Separate Yards and Iron Hoops",
-          "text": "<span class=\"para-ref\">[4.5]</span> Stern Victorian headmasters ruled huge classes through total silence! Talking out of turn or smudging wet black ink brought sharp swipes of a **bamboo cane** across the palm. Meanwhile, slow learners sat shamed on a high stool wearing a pointed paper **Dunce’s Cap**.<br><br><span class=\"para-ref\">[4.6]</span> Boys and girls walked through separate carved stone doorways. Afternoon timetables taught boys woodwork and drawing while girls stitched neat needlework samplers. Outside at breaktime, military **drill** [DRIL] mixed with bowling **iron hoops**, skipping ropes, clay marbles, and chalk hopscotch!",
-          "content": "<span class=\"para-ref\">[4.5]</span> Stern Victorian headmasters ruled huge classes through total silence! Talking out of turn or smudging wet black ink brought sharp swipes of a **bamboo cane** across the palm. Meanwhile, slow learners sat shamed on a high stool wearing a pointed paper **Dunce’s Cap**.<br><br><span class=\"para-ref\">[4.6]</span> Boys and girls walked through separate carved stone doorways. Afternoon timetables taught boys woodwork and drawing while girls stitched neat needlework samplers. Outside at breaktime, military **drill** [DRIL] mixed with bowling **iron hoops**, skipping ropes, clay marbles, and chalk hopscotch!",
-          "image": "/units/ks2_victorian_britain/assets/victorian_children_drill_playground.jpg",
-          "image_alt": "Historical Wellcome engraving of a Victorian schoolmaster addressing rows of attentive schoolchildren seated on benches in a large hall",
-          "caption": "Large Victorian elementary school hall — strict posture, silence, and instant obedience to the schoolmaster’s commands shaped every lesson.",
-          "image_caption": "Large Victorian elementary school hall — strict posture, silence, and instant obedience to the schoolmaster’s commands shaped every lesson.",
-          "isReversed": false,
-          "sources": [
+              "studio_voice_label": "Wooden-Framed Victorian Classroo…",
+              "target_stage": 2,
+              "evidential_move": "Matches Slate To Daily Sums",
+              "story_bridge": "Because paper was costly for younger beginners, children scratched morning sums onto ruled wooden-framed Welsh slates like this."
+            },
             {
               "id": "ks2_victorian_britain_l4_src_c",
               "letter": "C",
@@ -3356,16 +3403,32 @@
               "provenance": "Modern eight-rod 2/5-bead counting frame model (Wikimedia Commons, CC BY-SA 4.0), illustrating classroom bead-frame arithmetic.",
               "text": "Artefact note: Eight metal rods run across a cream-and-wood tabletop counting frame, each threaded with two upper and five lower red counting beads to show place value.",
               "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_4_sC.mp3",
-              "studio_voice_label": "Eight-Rod Bead Counting Frame (M…"
+              "studio_voice_label": "Eight-Rod Bead Counting Frame (M…",
+              "target_stage": 2,
+              "evidential_move": "Compares Bead Frames With Today",
+              "story_bridge": "To help sixty pupils see tens and ones during morning arithmetic, Victorian infant teachers slid beads across frames like this."
             }
-          ]
+          ],
+          "pair_bridge": "Child's ruled writing slate vs whole-class bead frame"
+        },
+        {
+          "act": 3,
+          "title": "Canes, Separate Yards and Iron Hoops",
+          "text": "<span class=\"para-ref\">[4.5]</span> Stern Victorian headmasters ruled huge classes through total silence! Talking out of turn or smudging wet black ink brought sharp swipes of a **bamboo cane** across the palm. Meanwhile, slow learners sat shamed on a high stool wearing a pointed paper **Dunce’s Cap**.<br><br><span class=\"para-ref\">[4.6]</span> Boys and girls walked through separate carved stone doorways. Afternoon timetables taught boys woodwork and drawing while girls stitched neat needlework samplers. Outside at breaktime, military **drill** [DRIL] mixed with bowling **iron hoops**, skipping ropes, clay marbles, and chalk hopscotch!",
+          "content": "<span class=\"para-ref\">[4.5]</span> Stern Victorian headmasters ruled huge classes through total silence! Talking out of turn or smudging wet black ink brought sharp swipes of a **bamboo cane** across the palm. Meanwhile, slow learners sat shamed on a high stool wearing a pointed paper **Dunce’s Cap**.<br><br><span class=\"para-ref\">[4.6]</span> Boys and girls walked through separate carved stone doorways. Afternoon timetables taught boys woodwork and drawing while girls stitched neat needlework samplers. Outside at breaktime, military **drill** [DRIL] mixed with bowling **iron hoops**, skipping ropes, clay marbles, and chalk hopscotch!",
+          "image": "/units/ks2_victorian_britain/assets/victorian_children_drill_playground.jpg",
+          "image_alt": "Historical Wellcome engraving of a Victorian schoolmaster addressing rows of attentive schoolchildren seated on benches in a large hall",
+          "caption": "Large Victorian elementary school hall — strict posture, silence, and instant obedience to the schoolmaster’s commands shaped every lesson.",
+          "image_caption": "Large Victorian elementary school hall — strict posture, silence, and instant obedience to the schoolmaster’s commands shaped every lesson.",
+          "isReversed": false,
+          "sources": []
         }
       ],
       "sources": [
         {
           "id": "ks2_victorian_britain_l4_src_a",
           "letter": "A",
-          "source_letter": "B",
+          "source_letter": "A",
           "type": "photograph",
           "src": "/units/ks2_victorian_britain/assets/src_l4_b_victorian_classroom_children_photo.jpg",
           "image": "/units/ks2_victorian_britain/assets/src_l4_b_victorian_classroom_children_photo.jpg",
@@ -3381,12 +3444,15 @@
           "provenance": "Wellcome Collection archival photograph L0024915: Orange Street School, 1894 (CC BY 4.0).",
           "text": "Artefact note: Arranged in four tight rows beside their teacher in black, twenty-four Southwark pupils in pinafores, jackets, and heavy boots gaze straight at the camera behind their Orange Street class slate.",
           "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_4_sA.mp3",
-          "studio_voice_label": "Class Photograph of Pupils at Or…"
+          "studio_voice_label": "Class Photograph of Pupils at Or…",
+          "target_stage": 1,
+          "evidential_move": "Checks Posed Board School Photo",
+          "story_bridge": "Taken three years after the 1891 free schooling law, this Southwark photo shows proud children at a Board School."
         },
         {
           "id": "ks2_victorian_britain_l4_src_b",
           "letter": "B",
-          "source_letter": "A",
+          "source_letter": "B",
           "type": "artefact",
           "src": "/units/ks2_victorian_britain/assets/src_l4_a_victorian_writing_slate_pencil.jpg",
           "image": "/units/ks2_victorian_britain/assets/src_l4_a_victorian_writing_slate_pencil.jpg",
@@ -3402,7 +3468,10 @@
           "provenance": "Preserved late-nineteenth-century wooden-framed school writing slate (Museum archival collection, Public Domain).",
           "text": "Artefact note: Bound inside dovetailed hardwood corners to stop the brittle grey stone cracking if dropped, this flat dark slate shows faint ruled guide lines.",
           "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_4_sB.mp3",
-          "studio_voice_label": "Wooden-Framed Victorian Classroo…"
+          "studio_voice_label": "Wooden-Framed Victorian Classroo…",
+          "target_stage": 2,
+          "evidential_move": "Matches Slate To Daily Sums",
+          "story_bridge": "Because paper was costly for younger beginners, children scratched morning sums onto ruled wooden-framed Welsh slates like this."
         },
         {
           "id": "ks2_victorian_britain_l4_src_c",
@@ -3423,7 +3492,10 @@
           "provenance": "Modern eight-rod 2/5-bead counting frame model (Wikimedia Commons, CC BY-SA 4.0), illustrating classroom bead-frame arithmetic.",
           "text": "Artefact note: Eight metal rods run across a cream-and-wood tabletop counting frame, each threaded with two upper and five lower red counting beads to show place value.",
           "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_4_sC.mp3",
-          "studio_voice_label": "Eight-Rod Bead Counting Frame (M…"
+          "studio_voice_label": "Eight-Rod Bead Counting Frame (M…",
+          "target_stage": 2,
+          "evidential_move": "Compares Bead Frames With Today",
+          "story_bridge": "To help sixty pupils see tens and ones during morning arithmetic, Victorian infant teachers slid beads across frames like this."
         }
       ],
       "causal_domino_spine": {
@@ -4292,7 +4364,10 @@
               "provenance": "Library of Congress / Dickinson’s Comprehensive Pictures of the Great Exhibition of 1851 (Public Domain).",
               "text": "Artefact note: Sunlight floods through curved iron-and-glass ribs onto red gallery banners marked INDIA and SILK GOODS, a tiered glass fountain, and a full-grown green elm tree.",
               "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_5_sA.mp3",
-              "studio_voice_label": "Colour Lithograph of the Great E…"
+              "studio_voice_label": "Colour Lithograph of the Great E…",
+              "target_stage": 1,
+              "evidential_move": "Explains 1851 World Showcase",
+              "story_bridge": "Opening in Hyde Park in May 1851, Joseph Paxton's sparkling glass Crystal Palace sheltered living trees and world trade banners."
             }
           ]
         },
@@ -4326,21 +4401,11 @@
               "provenance": "Nineteenth-century technical engraving of the incandescent carbon-filament lamp and socket (Public Domain).",
               "text": "Artefact note: Inside a pear-shaped glass bulb, a hair-thin horseshoe loop of carbon connects to wires leading down into a threaded metal socket.",
               "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_5_sB.mp3",
-              "studio_voice_label": "Nineteenth-Century Carbon-Filame…"
-            }
-          ]
-        },
-        {
-          "act": 3,
-          "title": "Pioneers Ada Lovelace and Mary Seacole",
-          "text": "<span class=\"para-ref\">[5.5]</span> Pioneering women shaped future computing and battlefield nursing too. In 1843, mathematician **Ada Lovelace** studied Charles Babbage’s **Analytical Engine** and wrote the first computer **algorithm** [AL-guh-rith-um]. She saw machines could manipulate symbols and compose music, not just calculate sums.<br><br><span class=\"para-ref\">[5.6]</span> Born in Kingston, Jamaica, healer **Mary Seacole** funded her own British Hotel near Balaclava during the 1855 Crimean War. Alongside Florence Nightingale’s clean wards, Seacole served hot food and remedies to wounded soldiers under fire.",
-          "content": "<span class=\"para-ref\">[5.5]</span> Pioneering women shaped future computing and battlefield nursing too. In 1843, mathematician **Ada Lovelace** studied Charles Babbage’s **Analytical Engine** and wrote the first computer **algorithm** [AL-guh-rith-um]. She saw machines could manipulate symbols and compose music, not just calculate sums.<br><br><span class=\"para-ref\">[5.6]</span> Born in Kingston, Jamaica, healer **Mary Seacole** funded her own British Hotel near Balaclava during the 1855 Crimean War. Alongside Florence Nightingale’s clean wards, Seacole served hot food and remedies to wounded soldiers under fire.",
-          "image": "/units/ks2_victorian_britain/assets/babbage_analytical_engine_science_museum.jpg",
-          "image_alt": "Precision interlocking brass gear wheels and vertical shafts of Charles Babbage’s Analytical Engine Mill in the Science Museum, London",
-          "caption": "Trial brass gear mill of Charles Babbage’s Analytical Engine (Science Museum, London) — Ada Lovelace’s 1843 notes explained how to code instructions for it step by step.",
-          "image_caption": "Trial brass gear mill of Charles Babbage’s Analytical Engine (Science Museum, London) — Ada Lovelace’s 1843 notes explained how to code instructions for it step by step.",
-          "isReversed": false,
-          "sources": [
+              "studio_voice_label": "Nineteenth-Century Carbon-Filame…",
+              "target_stage": 2,
+              "evidential_move": "Compares Gas Jets With Bulbs",
+              "story_bridge": "Following Sir Joseph Swan's 1878 invention, glowing carbon filaments inside airless glass bulbs replaced smoky indoor gas jets."
+            },
             {
               "id": "ks2_victorian_britain_l5_src_c",
               "letter": "C",
@@ -4360,9 +4425,25 @@
               "provenance": "Rankin Kennedy, Electrical Installations, Vol. V (Public Domain archival plate).",
               "text": "Artefact note: Set into a polished upright mahogany cabinet above a wooden hand-key, a round white dial displays alphabet letters flanking a vertical magnetic needle.",
               "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_5_sC.mp3",
-              "studio_voice_label": "Single-Needle Victorian Railway…"
+              "studio_voice_label": "Single-Needle Victorian Railway…",
+              "target_stage": 2,
+              "evidential_move": "Spots Limits Of Machine Drawing",
+              "story_bridge": "Built by Cooke and Wheatstone along railway tracks, swinging needle telegraphs spelled out fast coded messages across Britain."
             }
-          ]
+          ],
+          "pair_bridge": "Airless electric lightbulb vs swinging railway telegraph dial"
+        },
+        {
+          "act": 3,
+          "title": "Pioneers Ada Lovelace and Mary Seacole",
+          "text": "<span class=\"para-ref\">[5.5]</span> Pioneering women shaped future computing and battlefield nursing too. In 1843, mathematician **Ada Lovelace** studied Charles Babbage’s **Analytical Engine** and wrote the first computer **algorithm** [AL-guh-rith-um]. She saw machines could manipulate symbols and compose music, not just calculate sums.<br><br><span class=\"para-ref\">[5.6]</span> Born in Kingston, Jamaica, healer **Mary Seacole** funded her own British Hotel near Balaclava during the 1855 Crimean War. Alongside Florence Nightingale’s clean wards, Seacole served hot food and remedies to wounded soldiers under fire.",
+          "content": "<span class=\"para-ref\">[5.5]</span> Pioneering women shaped future computing and battlefield nursing too. In 1843, mathematician **Ada Lovelace** studied Charles Babbage’s **Analytical Engine** and wrote the first computer **algorithm** [AL-guh-rith-um]. She saw machines could manipulate symbols and compose music, not just calculate sums.<br><br><span class=\"para-ref\">[5.6]</span> Born in Kingston, Jamaica, healer **Mary Seacole** funded her own British Hotel near Balaclava during the 1855 Crimean War. Alongside Florence Nightingale’s clean wards, Seacole served hot food and remedies to wounded soldiers under fire.",
+          "image": "/units/ks2_victorian_britain/assets/babbage_analytical_engine_science_museum.jpg",
+          "image_alt": "Precision interlocking brass gear wheels and vertical shafts of Charles Babbage’s Analytical Engine Mill in the Science Museum, London",
+          "caption": "Trial brass gear mill of Charles Babbage’s Analytical Engine (Science Museum, London) — Ada Lovelace’s 1843 notes explained how to code instructions for it step by step.",
+          "image_caption": "Trial brass gear mill of Charles Babbage’s Analytical Engine (Science Museum, London) — Ada Lovelace’s 1843 notes explained how to code instructions for it step by step.",
+          "isReversed": false,
+          "sources": []
         }
       ],
       "sources": [
@@ -4385,7 +4466,10 @@
           "provenance": "Library of Congress / Dickinson’s Comprehensive Pictures of the Great Exhibition of 1851 (Public Domain).",
           "text": "Artefact note: Sunlight floods through curved iron-and-glass ribs onto red gallery banners marked INDIA and SILK GOODS, a tiered glass fountain, and a full-grown green elm tree.",
           "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_5_sA.mp3",
-          "studio_voice_label": "Colour Lithograph of the Great E…"
+          "studio_voice_label": "Colour Lithograph of the Great E…",
+          "target_stage": 1,
+          "evidential_move": "Explains 1851 World Showcase",
+          "story_bridge": "Opening in Hyde Park in May 1851, Joseph Paxton's sparkling glass Crystal Palace sheltered living trees and world trade banners."
         },
         {
           "id": "ks2_victorian_britain_l5_src_b",
@@ -4406,7 +4490,10 @@
           "provenance": "Nineteenth-century technical engraving of the incandescent carbon-filament lamp and socket (Public Domain).",
           "text": "Artefact note: Inside a pear-shaped glass bulb, a hair-thin horseshoe loop of carbon connects to wires leading down into a threaded metal socket.",
           "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_5_sB.mp3",
-          "studio_voice_label": "Nineteenth-Century Carbon-Filame…"
+          "studio_voice_label": "Nineteenth-Century Carbon-Filame…",
+          "target_stage": 2,
+          "evidential_move": "Compares Gas Jets With Bulbs",
+          "story_bridge": "Following Sir Joseph Swan's 1878 invention, glowing carbon filaments inside airless glass bulbs replaced smoky indoor gas jets."
         },
         {
           "id": "ks2_victorian_britain_l5_src_c",
@@ -4427,7 +4514,10 @@
           "provenance": "Rankin Kennedy, Electrical Installations, Vol. V (Public Domain archival plate).",
           "text": "Artefact note: Set into a polished upright mahogany cabinet above a wooden hand-key, a round white dial displays alphabet letters flanking a vertical magnetic needle.",
           "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_5_sC.mp3",
-          "studio_voice_label": "Single-Needle Victorian Railway…"
+          "studio_voice_label": "Single-Needle Victorian Railway…",
+          "target_stage": 2,
+          "evidential_move": "Spots Limits Of Machine Drawing",
+          "story_bridge": "Built by Cooke and Wheatstone along railway tracks, swinging needle telegraphs spelled out fast coded messages across Britain."
         }
       ],
       "causal_domino_spine": {
@@ -5279,29 +5369,7 @@
           "caption": "Preserved Victorian back-to-back brick houses in Birmingham — built wall-to-wall round narrow shared courtyards with one outdoor tap and washhouse.",
           "image_caption": "Preserved Victorian back-to-back brick houses in Birmingham — built wall-to-wall round narrow shared courtyards with one outdoor tap and washhouse.",
           "isReversed": false,
-          "sources": [
-            {
-              "id": "ks2_victorian_britain_l6_src_a",
-              "letter": "A",
-              "source_letter": "B",
-              "type": "photograph",
-              "src": "/units/ks2_victorian_britain/assets/src_l6_b_early_victorian_fa_cup_football_team.jpg",
-              "image": "/units/ks2_victorian_britain/assets/src_l6_b_early_victorian_fa_cup_football_team.jpg",
-              "title": "Source A: Photograph of the Royal Engineers Team at the First FA Cup Final (1872)",
-              "caption": "Team photograph of the Royal Engineers Football Club who contested history’s very first Football Association Challenge Cup Final at Kennington Oval in March 1872.",
-              "author": "Victorian Sports Photographer",
-              "date": "1872",
-              "context": "Before the Football Association wrote one shared rulebook in 1863, every school and town argued whether players could catch or trip with the ball! **Hinge Question:** How did the 1847 Factory Acts, Saturday afternoon half-holidays, and steam railways help turn Saturday football into a national passion?",
-              "source_context": "Before the Football Association wrote one shared rulebook in 1863, every school and town argued whether players could catch or trip with the ball! **Hinge Question:** How did the 1847 Factory Acts, Saturday afternoon half-holidays, and steam railways help turn Saturday football into a national passion?",
-              "question_badge": "Source Inference",
-              "question": "Look at the players’ laced boots, caps, and coats in this 1872 photo. How was early football kit different from today?",
-              "model_answer": "Players wore heavy woollen sweaters, caps, long shorts, and leather ankle boots. Four players even posed in smart Victorian jackets.",
-              "provenance": "Royal Engineers AFC 1872 first FA Cup Final squad photograph (Public Domain).",
-              "text": "Artefact note: Eleven moustachioed Victorian players pose in knitted woollen jerseys,caps, long knickerbocker shorts, and striped socks—holding a laced leather football.",
-              "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_6_sA.mp3",
-              "studio_voice_label": "Photograph of the Royal Engineer…"
-            }
-          ],
+          "sources": [],
           "concept_widget": {
             "discussion_prompt": "Which daily job in a back-to-back house sounds hardest, and why?",
             "sides": {
@@ -5344,9 +5412,33 @@
           "isReversed": true,
           "sources": [
             {
+              "id": "ks2_victorian_britain_l6_src_a",
+              "letter": "A",
+              "source_letter": "A",
+              "type": "photograph",
+              "src": "/units/ks2_victorian_britain/assets/src_l6_b_early_victorian_fa_cup_football_team.jpg",
+              "image": "/units/ks2_victorian_britain/assets/src_l6_b_early_victorian_fa_cup_football_team.jpg",
+              "title": "Source A: Photograph of the Royal Engineers Team at the First FA Cup Final (1872)",
+              "caption": "Team photograph of the Royal Engineers Football Club who contested history’s very first Football Association Challenge Cup Final at Kennington Oval in March 1872.",
+              "author": "Victorian Sports Photographer",
+              "date": "1872",
+              "context": "Before the Football Association wrote one shared rulebook in 1863, every school and town argued whether players could catch or trip with the ball! **Hinge Question:** How did the 1847 Factory Acts, Saturday afternoon half-holidays, and steam railways help turn Saturday football into a national passion?",
+              "source_context": "Before the Football Association wrote one shared rulebook in 1863, every school and town argued whether players could catch or trip with the ball! **Hinge Question:** How did the 1847 Factory Acts, Saturday afternoon half-holidays, and steam railways help turn Saturday football into a national passion?",
+              "question_badge": "Source Inference",
+              "question": "Look at the players’ laced boots, caps, and coats in this 1872 photo. How was early football kit different from today?",
+              "model_answer": "Players wore heavy woollen sweaters, caps, long shorts, and leather ankle boots. Four players even posed in smart Victorian jackets.",
+              "provenance": "Royal Engineers AFC 1872 first FA Cup Final squad photograph (Public Domain).",
+              "text": "Artefact note: Eleven moustachioed Victorian players pose in knitted woollen jerseys,caps, long knickerbocker shorts, and striped socks—holding a laced leather football.",
+              "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_6_sA.mp3",
+              "studio_voice_label": "Photograph of the Royal Engineer…",
+              "target_stage": 2,
+              "evidential_move": "Compares 1872 Football Kit",
+              "story_bridge": "As Saturday half-holidays filled stadiums for the new FA Cup, the 1872 Royal Engineers wore heavy woollen kit like this."
+            },
+            {
               "id": "ks2_victorian_britain_l6_src_b",
               "letter": "B",
-              "source_letter": "A",
+              "source_letter": "B",
               "type": "artefact",
               "src": "/units/ks2_victorian_britain/assets/src_l6_a_victorian_penny_farthing_bicycle.jpg",
               "image": "/units/ks2_victorian_britain/assets/src_l6_a_victorian_penny_farthing_bicycle.jpg",
@@ -5362,9 +5454,13 @@
               "provenance": "Coventry Transport Museum archival display, Coventry, England (CC BY 2.0).",
               "text": "Artefact note: A towering spoked iron front wheel with direct hub pedals dwarfs the tiny trailing back wheel beneath a high leather saddle.",
               "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_6_sB.mp3",
-              "studio_voice_label": "High-Wheeled Victorian \"Penny-Fa…"
+              "studio_voice_label": "High-Wheeled Victorian \"Penny-Fa…",
+              "target_stage": 2,
+              "evidential_move": "Tests Early Bicycle Design",
+              "story_bridge": "Before Starley's safer 1885 chain-driven bicycle arrived, riders balanced high over giant penny-farthing front wheels like this."
             }
-          ]
+          ],
+          "pair_bridge": "1872 FA Cup finalists vs towering penny-farthing bike"
         },
         {
           "act": 3,
@@ -5396,7 +5492,10 @@
               "provenance": "Great Britain 1887 silver half-crown, Royal Mint (CC BY-SA 4.0).",
               "text": "Artefact note: Struck in gleaming silver, the left coin face shows crowned Queen Victoria in profile while the reverse bears the crowned shield of the United Kingdom dated 1887.",
               "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_6_sC.mp3",
-              "studio_voice_label": "Silver Half-Crown Coin Struck fo…"
+              "studio_voice_label": "Silver Half-Crown Coin Struck fo…",
+              "target_stage": 3,
+              "evidential_move": "Weighs Official Jubilee Coin",
+              "story_bridge": "Celebrating Queen Victoria's long reign alongside her 1897 Diamond Jubilee, this 1887 silver coin shows her proud official portrait."
             }
           ]
         }
@@ -5405,7 +5504,7 @@
         {
           "id": "ks2_victorian_britain_l6_src_a",
           "letter": "A",
-          "source_letter": "B",
+          "source_letter": "A",
           "type": "photograph",
           "src": "/units/ks2_victorian_britain/assets/src_l6_b_early_victorian_fa_cup_football_team.jpg",
           "image": "/units/ks2_victorian_britain/assets/src_l6_b_early_victorian_fa_cup_football_team.jpg",
@@ -5421,12 +5520,15 @@
           "provenance": "Royal Engineers AFC 1872 first FA Cup Final squad photograph (Public Domain).",
           "text": "Artefact note: Eleven moustachioed Victorian players pose in knitted woollen jerseys,caps, long knickerbocker shorts, and striped socks—holding a laced leather football.",
           "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_6_sA.mp3",
-          "studio_voice_label": "Photograph of the Royal Engineer…"
+          "studio_voice_label": "Photograph of the Royal Engineer…",
+          "target_stage": 2,
+          "evidential_move": "Compares 1872 Football Kit",
+          "story_bridge": "As Saturday half-holidays filled stadiums for the new FA Cup, the 1872 Royal Engineers wore heavy woollen kit like this."
         },
         {
           "id": "ks2_victorian_britain_l6_src_b",
           "letter": "B",
-          "source_letter": "A",
+          "source_letter": "B",
           "type": "artefact",
           "src": "/units/ks2_victorian_britain/assets/src_l6_a_victorian_penny_farthing_bicycle.jpg",
           "image": "/units/ks2_victorian_britain/assets/src_l6_a_victorian_penny_farthing_bicycle.jpg",
@@ -5442,7 +5544,10 @@
           "provenance": "Coventry Transport Museum archival display, Coventry, England (CC BY 2.0).",
           "text": "Artefact note: A towering spoked iron front wheel with direct hub pedals dwarfs the tiny trailing back wheel beneath a high leather saddle.",
           "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_6_sB.mp3",
-          "studio_voice_label": "High-Wheeled Victorian \"Penny-Fa…"
+          "studio_voice_label": "High-Wheeled Victorian \"Penny-Fa…",
+          "target_stage": 2,
+          "evidential_move": "Tests Early Bicycle Design",
+          "story_bridge": "Before Starley's safer 1885 chain-driven bicycle arrived, riders balanced high over giant penny-farthing front wheels like this."
         },
         {
           "id": "ks2_victorian_britain_l6_src_c",
@@ -5463,7 +5568,10 @@
           "provenance": "Great Britain 1887 silver half-crown, Royal Mint (CC BY-SA 4.0).",
           "text": "Artefact note: Struck in gleaming silver, the left coin face shows crowned Queen Victoria in profile while the reverse bears the crowned shield of the United Kingdom dated 1887.",
           "studio_audio": "/audio/sources/ks2_victorian_britain/lesson_6_sC.mp3",
-          "studio_voice_label": "Silver Half-Crown Coin Struck fo…"
+          "studio_voice_label": "Silver Half-Crown Coin Struck fo…",
+          "target_stage": 3,
+          "evidential_move": "Weighs Official Jubilee Coin",
+          "story_bridge": "Celebrating Queen Victoria's long reign alongside her 1897 Diamond Jubilee, this 1887 silver coin shows her proud official portrait."
         }
       ],
       "causal_domino_spine": {

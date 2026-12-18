@@ -66,7 +66,7 @@
         {
           "id": "b2",
           "label": "2. Dressed in Mourning Black",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 56,
           "originY": 36,
           "text": "Notice her dark silk dress and royal medals. After Prince Albert died, Victoria wore mourning black for forty years."
@@ -188,7 +188,7 @@
         {
           "id": "b2",
           "label": "2. Giant Iron Chains",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 26,
           "originY": 38,
           "text": "Look at the huge iron chain links towering behind his shoulders. Each link is nearly as wide as Brunel’s chest!"
@@ -302,7 +302,7 @@
         {
           "id": "b1",
           "label": "1. A Serious Expression",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 34,
           "text": "Study Lord Shaftesbury’s lined brow and serious, thoughtful eyes. Though born a rich nobleman, he fought for Britain’s poorest children."
@@ -432,7 +432,7 @@
         {
           "id": "b2",
           "label": "2. Safe Homes in East London",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 56,
           "text": "Shocked to find homeless children sleeping on freezing roofs, he opened free schools and safe homes across East London."
@@ -546,7 +546,7 @@
         {
           "id": "b1",
           "label": "1. Determined Gaze",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 40,
           "originY": 38,
           "text": "Meet Jamaican-Scottish healer Mary Seacole, painted in warm oil colours in 1869. She learned herbal medicine from her mother."

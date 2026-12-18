@@ -239,7 +239,7 @@
             {
               "id": "ks2_local_history_detective_l1_src_a",
               "letter": "A",
-              "source_letter": "C",
+              "source_letter": "A",
               "type": "document",
               "src": "/units/ks2_local_history_detective/assets/l1_src_c_domesday_book_place_names_folio.jpg",
               "image": "/units/ks2_local_history_detective/assets/l1_src_c_domesday_book_place_names_folio.jpg",
@@ -255,7 +255,10 @@
               "provenance": "Archival engraving of Great and Little Domesday Books, kept at The National Archives, Kew (Public Domain).",
               "text": "Artefact note: Two thick sheepskin-parchment volumes—Great Domesday and smaller Little Domesday—rest in heavy metal-studded bindings beside medieval tally rolls.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_1_sA.mp3",
-              "studio_voice_label": "Great and Little Domesday Books…"
+              "studio_voice_label": "Great and Little Domesday Books…",
+              "target_stage": 1,
+              "evidential_move": "Proves Pages Beat Book Covers",
+              "story_bridge": "Inside thick parchment bindings like these, Norman scribes recorded 13,000 old English place-names in the 1086 Domesday Book."
             }
           ],
           "concept_widget": {
@@ -299,7 +302,7 @@
             {
               "id": "ks2_local_history_detective_l1_src_b",
               "letter": "B",
-              "source_letter": "A",
+              "source_letter": "B",
               "type": "map",
               "src": "/units/ks2_local_history_detective/assets/l1_src_a_ordnance_survey_19th_century_map.jpg",
               "image": "/units/ks2_local_history_detective/assets/l1_src_a_ordnance_survey_19th_century_map.jpg",
@@ -315,7 +318,10 @@
               "provenance": "Ordnance Survey 1:500 Victorian Town Plan of Gloucester (1880s, Public Domain).",
               "text": "Map clue: Diagonal hatching shades solid Victorian buildings (County of Gloucester Bank, Theatre Royal, Fire Engine Station, Post Office), dotted crosses mark vanished medieval churches (\"Site of\"), and \"B.M. 68.6\" marks a carved street benchmark.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_1_sB.mp3",
-              "studio_voice_label": "Large-Scale 1880s Ordnance Surve…"
+              "studio_voice_label": "Large-Scale 1880s Ordnance Surve…",
+              "target_stage": 2,
+              "evidential_move": "Reads Victorian Street Plan",
+              "story_bridge": "Surveyed in the 1880s to map every lane and garden wall, this Gloucester town plan marks working shops and vanished churches."
             }
           ]
         },
@@ -333,7 +339,7 @@
             {
               "id": "ks2_local_history_detective_l1_src_c",
               "letter": "C",
-              "source_letter": "B",
+              "source_letter": "C",
               "type": "artefact",
               "src": "/units/ks2_local_history_detective/assets/l1_src_b_os_carved_benchmark_stone_arrow.jpg",
               "image": "/units/ks2_local_history_detective/assets/l1_src_b_os_carved_benchmark_stone_arrow.jpg",
@@ -349,7 +355,10 @@
               "provenance": "Carved Ordnance Survey benchmark on historic British coastal masonry (Wikimedia Commons, CC BY-SA 4.0).",
               "text": "Artefact note: Cut directly into heavy dressed sandstone blocks beside red brickwork, a three-pronged upward arrow points to a horizontal chiseled bar where surveyors rested an angle-iron bracket.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_1_sC.mp3",
-              "studio_voice_label": "Carved Ordnance Survey Benchmark…"
+              "studio_voice_label": "Carved Ordnance Survey Benchmark…",
+              "target_stage": 3,
+              "evidential_move": "Links Stone Arrow To Heights",
+              "story_bridge": "Chiselled straight into solid sandstone walls, this broad arrow benchmark gave Ordnance Survey teams a lasting sea-level height mark."
             }
           ]
         }
@@ -358,7 +367,7 @@
         {
           "id": "ks2_local_history_detective_l1_src_a",
           "letter": "A",
-          "source_letter": "C",
+          "source_letter": "A",
           "type": "document",
           "src": "/units/ks2_local_history_detective/assets/l1_src_c_domesday_book_place_names_folio.jpg",
           "image": "/units/ks2_local_history_detective/assets/l1_src_c_domesday_book_place_names_folio.jpg",
@@ -374,12 +383,15 @@
           "provenance": "Archival engraving of Great and Little Domesday Books, kept at The National Archives, Kew (Public Domain).",
           "text": "Artefact note: Two thick sheepskin-parchment volumes—Great Domesday and smaller Little Domesday—rest in heavy metal-studded bindings beside medieval tally rolls.",
           "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_1_sA.mp3",
-          "studio_voice_label": "Great and Little Domesday Books…"
+          "studio_voice_label": "Great and Little Domesday Books…",
+          "target_stage": 1,
+          "evidential_move": "Proves Pages Beat Book Covers",
+          "story_bridge": "Inside thick parchment bindings like these, Norman scribes recorded 13,000 old English place-names in the 1086 Domesday Book."
         },
         {
           "id": "ks2_local_history_detective_l1_src_b",
           "letter": "B",
-          "source_letter": "A",
+          "source_letter": "B",
           "type": "map",
           "src": "/units/ks2_local_history_detective/assets/l1_src_a_ordnance_survey_19th_century_map.jpg",
           "image": "/units/ks2_local_history_detective/assets/l1_src_a_ordnance_survey_19th_century_map.jpg",
@@ -395,12 +407,15 @@
           "provenance": "Ordnance Survey 1:500 Victorian Town Plan of Gloucester (1880s, Public Domain).",
           "text": "Map clue: Diagonal hatching shades solid Victorian buildings (County of Gloucester Bank, Theatre Royal, Fire Engine Station, Post Office), dotted crosses mark vanished medieval churches (\"Site of\"), and \"B.M. 68.6\" marks a carved street benchmark.",
           "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_1_sB.mp3",
-          "studio_voice_label": "Large-Scale 1880s Ordnance Surve…"
+          "studio_voice_label": "Large-Scale 1880s Ordnance Surve…",
+          "target_stage": 2,
+          "evidential_move": "Reads Victorian Street Plan",
+          "story_bridge": "Surveyed in the 1880s to map every lane and garden wall, this Gloucester town plan marks working shops and vanished churches."
         },
         {
           "id": "ks2_local_history_detective_l1_src_c",
           "letter": "C",
-          "source_letter": "B",
+          "source_letter": "C",
           "type": "artefact",
           "src": "/units/ks2_local_history_detective/assets/l1_src_b_os_carved_benchmark_stone_arrow.jpg",
           "image": "/units/ks2_local_history_detective/assets/l1_src_b_os_carved_benchmark_stone_arrow.jpg",
@@ -416,7 +431,10 @@
           "provenance": "Carved Ordnance Survey benchmark on historic British coastal masonry (Wikimedia Commons, CC BY-SA 4.0).",
           "text": "Artefact note: Cut directly into heavy dressed sandstone blocks beside red brickwork, a three-pronged upward arrow points to a horizontal chiseled bar where surveyors rested an angle-iron bracket.",
           "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_1_sC.mp3",
-          "studio_voice_label": "Carved Ordnance Survey Benchmark…"
+          "studio_voice_label": "Carved Ordnance Survey Benchmark…",
+          "target_stage": 3,
+          "evidential_move": "Links Stone Arrow To Heights",
+          "story_bridge": "Chiselled straight into solid sandstone walls, this broad arrow benchmark gave Ordnance Survey teams a lasting sea-level height mark."
         }
       ],
       "causal_domino_spine": {
@@ -1086,8 +1104,8 @@
           }
         ],
         "source_context": {
-          "Source A": "Britain never swaps old postboxes when a new monarch is crowned—so over 1,500 genuine Victorian \"V.R.\" boxes still collect letters today! **Hinge Question:** If you spot a red postbox stamped \"V.R.\" outside a row of houses, what does that prove about the age of that street?",
-          "Source B": "Even when an old chapel, school, or institute is later turned into flats or a library, its carved stone datestone keeps telling passers-by its true birthday and original job! **Hinge Question:** Why is a datestone carved straight into a building’s stone wall usually a reliable clue to when it opened?",
+          "Source B": "Britain never swaps old postboxes when a new monarch is crowned—so over 1,500 genuine Victorian \"V.R.\" boxes still collect letters today! **Hinge Question:** If you spot a red postbox stamped \"V.R.\" outside a row of houses, what does that prove about the age of that street?",
+          "Source A": "Even when an old chapel, school, or institute is later turned into flats or a library, its carved stone datestone keeps telling passers-by its true birthday and original job! **Hinge Question:** Why is a datestone carved straight into a building’s stone wall usually a reliable clue to when it opened?",
           "Source C": "Signwriters standing on tall wooden ladders painted lead-based adverts onto high brick gable ends so horse-bus and tram passengers could read them from far down the road! **Hinge Question:** Why do historians call these faded painted brick adverts \"ghost signs\"—and why are they disappearing slowly each winter?"
         },
         "delivery_plan": {
@@ -1108,7 +1126,7 @@
               {
                 "time": "25–42m",
                 "label": "Primary Evidence Detective (Sources A and B)",
-                "instruction": "Inspect Source A (Victorian V.R. Penfold pillar box) and Source B (1874 Mechanics Institute carved datestone) in pairs."
+                "instruction": "Inspect Source B (Victorian V.R. Penfold pillar box) and Source A (1874 Mechanics Institute carved datestone) in pairs."
               },
               {
                 "time": "42–50m",
@@ -1260,29 +1278,7 @@
           "caption": "Overhanging Tudor oak timber frames at Little Moreton Hall, Cheshire — upper \"jetty\" floors gave extra room above narrow streets.",
           "image_caption": "Overhanging Tudor oak timber frames at Little Moreton Hall, Cheshire — upper \"jetty\" floors gave extra room above narrow streets.",
           "isReversed": false,
-          "sources": [
-            {
-              "id": "ks2_local_history_detective_l2_src_a",
-              "letter": "A",
-              "source_letter": "A",
-              "type": "artefact",
-              "src": "/units/ks2_local_history_detective/assets/l2_src_a_victorian_vr_pillar_postbox.jpg",
-              "image": "/units/ks2_local_history_detective/assets/l2_src_a_victorian_vr_pillar_postbox.jpg",
-              "title": "Source A: Hexagonal Victorian \"V.R.\" Penfold Cast-Iron Pillar Postbox",
-              "caption": "Six-sided red cast-iron Victorian Penfold pillar postbox stamped with \"POST OFFICE\", the royal coat of arms, and intertwined \"V R\" initials.",
-              "author": "Designed by John Wornham Penfold (Cast by Cochrane, Grove and Co., Dudley)",
-              "date": "c. 1866–1879 (Reign of Queen Victoria)",
-              "context": "Britain never swaps old postboxes when a new monarch is crowned—so over 1,500 genuine Victorian \"V.R.\" boxes still collect letters today! **Hinge Question:** If you spot a red postbox stamped \"V.R.\" outside a row of houses, what does that prove about the age of that street?",
-              "source_context": "Britain never swaps old postboxes when a new monarch is crowned—so over 1,500 genuine Victorian \"V.R.\" boxes still collect letters today! **Hinge Question:** If you spot a red postbox stamped \"V.R.\" outside a row of houses, what does that prove about the age of that street?",
-              "question_badge": "Source Inference",
-              "question": "Look at the raised letters \"V R\" on this red postbox. What do they tell us about this street’s age?",
-              "model_answer": "\"V R\" stands for Queen Victoria, who reigned from 1837 to 1901. It proves people lived here over 125 years ago.",
-              "provenance": "Preserved Victorian Penfold hexagonal pillar postbox at Abercromby Square, Liverpool (CC BY-SA 4.0).",
-              "text": "Artefact note: Topped by an ornate acanthus-bud cap, this six-sided bright red iron pillar displays raised \"POST OFFICE\" lettering above intertwined \"V R\" initials and foundry marks at its black base.",
-              "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_2_sA.mp3",
-              "studio_voice_label": "Hexagonal Victorian \"V.R.\" Penfo…"
-            }
-          ]
+          "sources": []
         },
         {
           "act": 2,
@@ -1296,25 +1292,28 @@
           "isReversed": true,
           "sources": [
             {
-              "id": "ks2_local_history_detective_l2_src_b",
-              "letter": "B",
-              "source_letter": "B",
+              "id": "ks2_local_history_detective_l2_src_a",
+              "letter": "A",
+              "source_letter": "A",
               "type": "artefact",
               "src": "/units/ks2_local_history_detective/assets/l2_src_b_carved_building_datestone_initials.jpg",
               "image": "/units/ks2_local_history_detective/assets/l2_src_b_carved_building_datestone_initials.jpg",
-              "title": "Source B: Carved Stone Building Datestone (\"Mechanics Institute 1874\")",
+              "title": "Source A: Carved Stone Building Datestone (\"Mechanics Institute 1874\")",
               "caption": "Circular carved sandstone datestone set into Yorkshire stone walling reading \"MECHANICS INSTITUTE 1874\".",
               "author": "Victorian Stonemason at Northowram, Yorkshire",
               "date": "AD 1874",
               "context": "Even when an old chapel, school, or institute is later turned into flats or a library, its carved stone datestone keeps telling passers-by its true birthday and original job! **Hinge Question:** Why is a datestone carved straight into a building’s stone wall usually a reliable clue to when it opened?",
               "source_context": "Even when an old chapel, school, or institute is later turned into flats or a library, its carved stone datestone keeps telling passers-by its true birthday and original job! **Hinge Question:** Why is a datestone carved straight into a building’s stone wall usually a reliable clue to when it opened?",
               "question_badge": "Reliability & Provenance",
-              "question": "Source B is carved with \"MECHANICS INSTITUTE 1874\". Why might the building’s rooms today have a very different use?",
+              "question": "Source A is carved with \"MECHANICS INSTITUTE 1874\". Why might the building’s rooms today have a very different use?",
               "model_answer": "The stone tells us the building opened in 1874 as a Mechanics Institute. Over time, old halls often became flats or shops.",
               "provenance": "Carved 1874 sandstone datestone on the former Mechanics Institute, Northowram, West Yorkshire (CC BY-SA 2.0).",
               "text": "Artefact note: Set flush into squared sandstone blocks, raised carved letters curve inside a stone circle reading \"MECHANICS INSTITUTE\" around bold central numerals \"1874\".",
-              "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_2_sB.mp3",
-              "studio_voice_label": "Carved Stone Building Datestone…"
+              "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_2_sA.mp3",
+              "studio_voice_label": "Carved Stone Building Datestone…",
+              "target_stage": 2,
+              "evidential_move": "Checks Carved 1874 Datestone",
+              "story_bridge": "Just as Victorian towns built proud brick and stone halls, this carved 1874 datestone marks when a Mechanics Institute opened."
             }
           ],
           "concept_widget": {
@@ -1359,6 +1358,30 @@
           "isReversed": false,
           "sources": [
             {
+              "id": "ks2_local_history_detective_l2_src_b",
+              "letter": "B",
+              "source_letter": "B",
+              "type": "artefact",
+              "src": "/units/ks2_local_history_detective/assets/l2_src_a_victorian_vr_pillar_postbox.jpg",
+              "image": "/units/ks2_local_history_detective/assets/l2_src_a_victorian_vr_pillar_postbox.jpg",
+              "title": "Source B: Hexagonal Victorian \"V.R.\" Penfold Cast-Iron Pillar Postbox",
+              "caption": "Six-sided red cast-iron Victorian Penfold pillar postbox stamped with \"POST OFFICE\", the royal coat of arms, and intertwined \"V R\" initials.",
+              "author": "Designed by John Wornham Penfold (Cast by Cochrane, Grove and Co., Dudley)",
+              "date": "c. 1866–1879 (Reign of Queen Victoria)",
+              "context": "Britain never swaps old postboxes when a new monarch is crowned—so over 1,500 genuine Victorian \"V.R.\" boxes still collect letters today! **Hinge Question:** If you spot a red postbox stamped \"V.R.\" outside a row of houses, what does that prove about the age of that street?",
+              "source_context": "Britain never swaps old postboxes when a new monarch is crowned—so over 1,500 genuine Victorian \"V.R.\" boxes still collect letters today! **Hinge Question:** If you spot a red postbox stamped \"V.R.\" outside a row of houses, what does that prove about the age of that street?",
+              "question_badge": "Source Inference",
+              "question": "Look at the raised letters \"V R\" on this red postbox. What do they tell us about this street’s age?",
+              "model_answer": "\"V R\" stands for Queen Victoria, who reigned from 1837 to 1901. It proves people lived here over 125 years ago.",
+              "provenance": "Preserved Victorian Penfold hexagonal pillar postbox at Abercromby Square, Liverpool (CC BY-SA 4.0).",
+              "text": "Artefact note: Topped by an ornate acanthus-bud cap, this six-sided bright red iron pillar displays raised \"POST OFFICE\" lettering above intertwined \"V R\" initials and foundry marks at its black base.",
+              "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_2_sB.mp3",
+              "studio_voice_label": "Hexagonal Victorian \"V.R.\" Penfo…",
+              "target_stage": 3,
+              "evidential_move": "Dates Street By Royal Cypher",
+              "story_bridge": "Beside painted wall adverts and datestones, this bright red Penfold postbox bears Queen Victoria's V.R. cypher on the pavement."
+            },
+            {
               "id": "ks2_local_history_detective_l2_src_c",
               "letter": "C",
               "source_letter": "C",
@@ -1377,9 +1400,13 @@
               "provenance": "Surviving painted brick ghost sign (\"Consumers Teas Always Please\") on a British gable wall (Public Domain).",
               "text": "Artefact note: High up on a triangular red-brick gable end, pale sun-bleached white capital letters spell out \"CONSUMERS TEAS ALWAYS PLEASE\" across weathered courses of brick.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_2_sC.mp3",
-              "studio_voice_label": "Faded Painted Brick \"Ghost Sign\"…"
+              "studio_voice_label": "Faded Painted Brick \"Ghost Sign\"…",
+              "target_stage": 3,
+              "evidential_move": "Reads Faded Brick Shop Sign",
+              "story_bridge": "High on weathered brick gables, faded Victorian ghost signs still show where old grocers painted adverts for tea and cocoa."
             }
-          ]
+          ],
+          "pair_bridge": "Pavement V.R. pillar box vs high brick ghost sign"
         }
       ],
       "sources": [
@@ -1388,9 +1415,33 @@
           "letter": "A",
           "source_letter": "A",
           "type": "artefact",
+          "src": "/units/ks2_local_history_detective/assets/l2_src_b_carved_building_datestone_initials.jpg",
+          "image": "/units/ks2_local_history_detective/assets/l2_src_b_carved_building_datestone_initials.jpg",
+          "title": "Source A: Carved Stone Building Datestone (\"Mechanics Institute 1874\")",
+          "caption": "Circular carved sandstone datestone set into Yorkshire stone walling reading \"MECHANICS INSTITUTE 1874\".",
+          "author": "Victorian Stonemason at Northowram, Yorkshire",
+          "date": "AD 1874",
+          "context": "Even when an old chapel, school, or institute is later turned into flats or a library, its carved stone datestone keeps telling passers-by its true birthday and original job! **Hinge Question:** Why is a datestone carved straight into a building’s stone wall usually a reliable clue to when it opened?",
+          "source_context": "Even when an old chapel, school, or institute is later turned into flats or a library, its carved stone datestone keeps telling passers-by its true birthday and original job! **Hinge Question:** Why is a datestone carved straight into a building’s stone wall usually a reliable clue to when it opened?",
+          "question_badge": "Reliability & Provenance",
+          "question": "Source A is carved with \"MECHANICS INSTITUTE 1874\". Why might the building’s rooms today have a very different use?",
+          "model_answer": "The stone tells us the building opened in 1874 as a Mechanics Institute. Over time, old halls often became flats or shops.",
+          "provenance": "Carved 1874 sandstone datestone on the former Mechanics Institute, Northowram, West Yorkshire (CC BY-SA 2.0).",
+          "text": "Artefact note: Set flush into squared sandstone blocks, raised carved letters curve inside a stone circle reading \"MECHANICS INSTITUTE\" around bold central numerals \"1874\".",
+          "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_2_sA.mp3",
+          "studio_voice_label": "Carved Stone Building Datestone…",
+          "target_stage": 2,
+          "evidential_move": "Checks Carved 1874 Datestone",
+          "story_bridge": "Just as Victorian towns built proud brick and stone halls, this carved 1874 datestone marks when a Mechanics Institute opened."
+        },
+        {
+          "id": "ks2_local_history_detective_l2_src_b",
+          "letter": "B",
+          "source_letter": "B",
+          "type": "artefact",
           "src": "/units/ks2_local_history_detective/assets/l2_src_a_victorian_vr_pillar_postbox.jpg",
           "image": "/units/ks2_local_history_detective/assets/l2_src_a_victorian_vr_pillar_postbox.jpg",
-          "title": "Source A: Hexagonal Victorian \"V.R.\" Penfold Cast-Iron Pillar Postbox",
+          "title": "Source B: Hexagonal Victorian \"V.R.\" Penfold Cast-Iron Pillar Postbox",
           "caption": "Six-sided red cast-iron Victorian Penfold pillar postbox stamped with \"POST OFFICE\", the royal coat of arms, and intertwined \"V R\" initials.",
           "author": "Designed by John Wornham Penfold (Cast by Cochrane, Grove and Co., Dudley)",
           "date": "c. 1866–1879 (Reign of Queen Victoria)",
@@ -1401,29 +1452,11 @@
           "model_answer": "\"V R\" stands for Queen Victoria, who reigned from 1837 to 1901. It proves people lived here over 125 years ago.",
           "provenance": "Preserved Victorian Penfold hexagonal pillar postbox at Abercromby Square, Liverpool (CC BY-SA 4.0).",
           "text": "Artefact note: Topped by an ornate acanthus-bud cap, this six-sided bright red iron pillar displays raised \"POST OFFICE\" lettering above intertwined \"V R\" initials and foundry marks at its black base.",
-          "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_2_sA.mp3",
-          "studio_voice_label": "Hexagonal Victorian \"V.R.\" Penfo…"
-        },
-        {
-          "id": "ks2_local_history_detective_l2_src_b",
-          "letter": "B",
-          "source_letter": "B",
-          "type": "artefact",
-          "src": "/units/ks2_local_history_detective/assets/l2_src_b_carved_building_datestone_initials.jpg",
-          "image": "/units/ks2_local_history_detective/assets/l2_src_b_carved_building_datestone_initials.jpg",
-          "title": "Source B: Carved Stone Building Datestone (\"Mechanics Institute 1874\")",
-          "caption": "Circular carved sandstone datestone set into Yorkshire stone walling reading \"MECHANICS INSTITUTE 1874\".",
-          "author": "Victorian Stonemason at Northowram, Yorkshire",
-          "date": "AD 1874",
-          "context": "Even when an old chapel, school, or institute is later turned into flats or a library, its carved stone datestone keeps telling passers-by its true birthday and original job! **Hinge Question:** Why is a datestone carved straight into a building’s stone wall usually a reliable clue to when it opened?",
-          "source_context": "Even when an old chapel, school, or institute is later turned into flats or a library, its carved stone datestone keeps telling passers-by its true birthday and original job! **Hinge Question:** Why is a datestone carved straight into a building’s stone wall usually a reliable clue to when it opened?",
-          "question_badge": "Reliability & Provenance",
-          "question": "Source B is carved with \"MECHANICS INSTITUTE 1874\". Why might the building’s rooms today have a very different use?",
-          "model_answer": "The stone tells us the building opened in 1874 as a Mechanics Institute. Over time, old halls often became flats or shops.",
-          "provenance": "Carved 1874 sandstone datestone on the former Mechanics Institute, Northowram, West Yorkshire (CC BY-SA 2.0).",
-          "text": "Artefact note: Set flush into squared sandstone blocks, raised carved letters curve inside a stone circle reading \"MECHANICS INSTITUTE\" around bold central numerals \"1874\".",
           "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_2_sB.mp3",
-          "studio_voice_label": "Carved Stone Building Datestone…"
+          "studio_voice_label": "Hexagonal Victorian \"V.R.\" Penfo…",
+          "target_stage": 3,
+          "evidential_move": "Dates Street By Royal Cypher",
+          "story_bridge": "Beside painted wall adverts and datestones, this bright red Penfold postbox bears Queen Victoria's V.R. cypher on the pavement."
         },
         {
           "id": "ks2_local_history_detective_l2_src_c",
@@ -1444,7 +1477,10 @@
           "provenance": "Surviving painted brick ghost sign (\"Consumers Teas Always Please\") on a British gable wall (Public Domain).",
           "text": "Artefact note: High up on a triangular red-brick gable end, pale sun-bleached white capital letters spell out \"CONSUMERS TEAS ALWAYS PLEASE\" across weathered courses of brick.",
           "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_2_sC.mp3",
-          "studio_voice_label": "Faded Painted Brick \"Ghost Sign\"…"
+          "studio_voice_label": "Faded Painted Brick \"Ghost Sign\"…",
+          "target_stage": 3,
+          "evidential_move": "Reads Faded Brick Shop Sign",
+          "story_bridge": "High on weathered brick gables, faded Victorian ghost signs still show where old grocers painted adverts for tea and cocoa."
         }
       ],
       "causal_domino_spine": {
@@ -2323,7 +2359,10 @@
               "provenance": "1881 Census of England and Wales, Chelsea / Kensington (The National Archives RG11, Public Domain).",
               "text": "Document clue: Printed columns head neat handwritten rows at Thistle Grove Lane: \"NAME and Surname\", \"RELATION to Head of Family\", \"AGE last Birthday\", \"Rank, Profession, or OCCUPATION\" (Artist, Domestic Servt, Accountant, Joiner, Governess, Carpenter), and \"WHERE BORN\".",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_3_sA.mp3",
-              "studio_voice_label": "Handwritten 1881 Census Enumerat…"
+              "studio_voice_label": "Handwritten 1881 Census Enumerat…",
+              "target_stage": 1,
+              "evidential_move": "Tracks Jobs And Birthplaces",
+              "story_bridge": "Written down by enumerators on 1881 Census night, this Chelsea sheet lists each neighbour's exact age, birthplace, and job."
             }
           ]
         },
@@ -2357,21 +2396,11 @@
               "provenance": "English parish church baptism register entry, No. 172, November 1863 (Public Domain).",
               "text": "Document clue: Entry No. 172 reads: \"1863 Nov. 1 (born 8 Sep 1863) | William Wymark Son of | William Gage and Sophia | Jacobs | 5, Crombie’s Row | Commercial Wharf | Jhn Kingston.\"",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_3_sB.mp3",
-              "studio_voice_label": "Handwritten 1863 Parish Baptism…"
-            }
-          ]
-        },
-        {
-          "act": 3,
-          "title": "Inside the Headteacher’s School Logbook",
-          "text": "<span class=\"para-ref\">[3.5]</span> From **1862**, rules required headteachers in British schools to write a weekly **School Logbook**. Kept today in local **County Record Office** archives, logbooks recorded daily school life for visiting inspectors.<br><br><span class=\"para-ref\">[3.6]</span> Those pages explain why desks sat empty. Older children missed class harvesting corn or potatoes, snowstorms blocked lanes, and measles closed rooms. Present pupils practised sums on grey **slate** boards beside the coal stove.",
-          "content": "<span class=\"para-ref\">[3.5]</span> From **1862**, rules required headteachers in British schools to write a weekly **School Logbook**. Kept today in local **County Record Office** archives, logbooks recorded daily school life for visiting inspectors.<br><br><span class=\"para-ref\">[3.6]</span> Those pages explain why desks sat empty. Older children missed class harvesting corn or potatoes, snowstorms blocked lanes, and measles closed rooms. Present pupils practised sums on grey **slate** boards beside the coal stove.",
-          "image": "/units/ks2_local_history_detective/assets/l3_p3_victorian_schoolroom_desks_slates.jpg",
-          "image_alt": "Preserved Victorian classroom with wooden desks, chalkboard dated 15th June 1856, abacus, and Boys and Girls doors",
-          "caption": "Preserved Victorian schoolroom with wooden inkwell desks and chalkboard — locked inside the master’s desk lay the weekly School Logbook.",
-          "image_caption": "Preserved Victorian schoolroom with wooden inkwell desks and chalkboard — locked inside the master’s desk lay the weekly School Logbook.",
-          "isReversed": false,
-          "sources": [
+              "studio_voice_label": "Handwritten 1863 Parish Baptism…",
+              "target_stage": 2,
+              "evidential_move": "Verifies 1863 Baptism Clues",
+              "story_bridge": "Kept safe inside dry church chests since 1538, this handwritten 1863 baptism register records baby William's parents and street."
+            },
             {
               "id": "ks2_local_history_detective_l3_src_c",
               "letter": "C",
@@ -2391,9 +2420,25 @@
               "provenance": "Eighteenth-century carved limestone headstone of Robert and Mary May in an English parish churchyard (CC BY-SA 4.0).",
               "text": "Artefact note: Beneath a carved winged emblem, deep capital letters read: \"HERE LYETH THE BODY OF ROBERT MAY WHO DIED IANUARY THE 10th 1728 AGED 70 Y... HERE ALSO LYETH MARY MAY WIFE OF ROBERT MAY.\"",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_3_sC.mp3",
-              "studio_voice_label": "Carved 1728 English Churchyard H…"
+              "studio_voice_label": "Carved 1728 English Churchyard H…",
+              "target_stage": 2,
+              "evidential_move": "Checks Weather-Worn Stone Text",
+              "story_bridge": "Standing outdoors beside the parish church, Robert and Mary May's 1728 headstone shows how frost and moss slowly wear lettering."
             }
-          ]
+          ],
+          "pair_bridge": "Dry 1863 baptism ink vs worn 1728 churchyard stone"
+        },
+        {
+          "act": 3,
+          "title": "Inside the Headteacher’s School Logbook",
+          "text": "<span class=\"para-ref\">[3.5]</span> From **1862**, rules required headteachers in British schools to write a weekly **School Logbook**. Kept today in local **County Record Office** archives, logbooks recorded daily school life for visiting inspectors.<br><br><span class=\"para-ref\">[3.6]</span> Those pages explain why desks sat empty. Older children missed class harvesting corn or potatoes, snowstorms blocked lanes, and measles closed rooms. Present pupils practised sums on grey **slate** boards beside the coal stove.",
+          "content": "<span class=\"para-ref\">[3.5]</span> From **1862**, rules required headteachers in British schools to write a weekly **School Logbook**. Kept today in local **County Record Office** archives, logbooks recorded daily school life for visiting inspectors.<br><br><span class=\"para-ref\">[3.6]</span> Those pages explain why desks sat empty. Older children missed class harvesting corn or potatoes, snowstorms blocked lanes, and measles closed rooms. Present pupils practised sums on grey **slate** boards beside the coal stove.",
+          "image": "/units/ks2_local_history_detective/assets/l3_p3_victorian_schoolroom_desks_slates.jpg",
+          "image_alt": "Preserved Victorian classroom with wooden desks, chalkboard dated 15th June 1856, abacus, and Boys and Girls doors",
+          "caption": "Preserved Victorian schoolroom with wooden inkwell desks and chalkboard — locked inside the master’s desk lay the weekly School Logbook.",
+          "image_caption": "Preserved Victorian schoolroom with wooden inkwell desks and chalkboard — locked inside the master’s desk lay the weekly School Logbook.",
+          "isReversed": false,
+          "sources": []
         }
       ],
       "sources": [
@@ -2416,7 +2461,10 @@
           "provenance": "1881 Census of England and Wales, Chelsea / Kensington (The National Archives RG11, Public Domain).",
           "text": "Document clue: Printed columns head neat handwritten rows at Thistle Grove Lane: \"NAME and Surname\", \"RELATION to Head of Family\", \"AGE last Birthday\", \"Rank, Profession, or OCCUPATION\" (Artist, Domestic Servt, Accountant, Joiner, Governess, Carpenter), and \"WHERE BORN\".",
           "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_3_sA.mp3",
-          "studio_voice_label": "Handwritten 1881 Census Enumerat…"
+          "studio_voice_label": "Handwritten 1881 Census Enumerat…",
+          "target_stage": 1,
+          "evidential_move": "Tracks Jobs And Birthplaces",
+          "story_bridge": "Written down by enumerators on 1881 Census night, this Chelsea sheet lists each neighbour's exact age, birthplace, and job."
         },
         {
           "id": "ks2_local_history_detective_l3_src_b",
@@ -2437,7 +2485,10 @@
           "provenance": "English parish church baptism register entry, No. 172, November 1863 (Public Domain).",
           "text": "Document clue: Entry No. 172 reads: \"1863 Nov. 1 (born 8 Sep 1863) | William Wymark Son of | William Gage and Sophia | Jacobs | 5, Crombie’s Row | Commercial Wharf | Jhn Kingston.\"",
           "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_3_sB.mp3",
-          "studio_voice_label": "Handwritten 1863 Parish Baptism…"
+          "studio_voice_label": "Handwritten 1863 Parish Baptism…",
+          "target_stage": 2,
+          "evidential_move": "Verifies 1863 Baptism Clues",
+          "story_bridge": "Kept safe inside dry church chests since 1538, this handwritten 1863 baptism register records baby William's parents and street."
         },
         {
           "id": "ks2_local_history_detective_l3_src_c",
@@ -2458,7 +2509,10 @@
           "provenance": "Eighteenth-century carved limestone headstone of Robert and Mary May in an English parish churchyard (CC BY-SA 4.0).",
           "text": "Artefact note: Beneath a carved winged emblem, deep capital letters read: \"HERE LYETH THE BODY OF ROBERT MAY WHO DIED IANUARY THE 10th 1728 AGED 70 Y... HERE ALSO LYETH MARY MAY WIFE OF ROBERT MAY.\"",
           "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_3_sC.mp3",
-          "studio_voice_label": "Carved 1728 English Churchyard H…"
+          "studio_voice_label": "Carved 1728 English Churchyard H…",
+          "target_stage": 2,
+          "evidential_move": "Checks Weather-Worn Stone Text",
+          "story_bridge": "Standing outdoors beside the parish church, Robert and Mary May's 1728 headstone shows how frost and moss slowly wear lettering."
         }
       ],
       "causal_domino_spine": {
@@ -3313,7 +3367,10 @@
               "provenance": "Preserved carved limestone turnpike obelisk milestone and trough in Lincolnshire (Geograph / CC BY-SA 2.0).",
               "text": "Artefact note: A tall tapered limestone obelisk carries recessed black-painted lettering (\"FROM LINCOLN 18 MILES / FROM GRANTHAM 7 MILES / FROM LONDON 117 MILES\") above a metal spout and rectangular stone drinking trough.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_4_sA.mp3",
-              "studio_voice_label": "Carved Turnpike Stone Milestone…"
+              "studio_voice_label": "Carved Turnpike Stone Milestone…",
+              "target_stage": 1,
+              "evidential_move": "Spots Horse-Age Road Clues",
+              "story_bridge": "Paid for by 1700s turnpike trusts along busy market lanes, this stone milestone showed coach distances above a horse trough."
             }
           ]
         },
@@ -3347,7 +3404,10 @@
               "provenance": "Narrowboat leaving Cowley Lock on the Grand Union Canal, England (Geograph / CC BY-SA 2.0).",
               "text": "Artefact note: Inside a narrow stone-walled water chamber, a blue-and-cream steel narrowboat glides past open mitred timber gates fitted with long black-and-white wooden balance beams.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_4_sB.mp3",
-              "studio_voice_label": "Narrowboat Passing Through Woode…"
+              "studio_voice_label": "Narrowboat Passing Through Woode…",
+              "target_stage": 2,
+              "evidential_move": "Explains Narrow Canal Lock Design",
+              "story_bridge": "Replacing muddy cart tracks for fragile goods, smooth narrow canals lifted heavy narrowboats uphill through tight wooden lock gates."
             }
           ]
         },
@@ -3381,7 +3441,10 @@
               "provenance": "Preserved cast-iron street signs on historic British brickwork (Geograph / CC BY-SA 2.0).",
               "text": "Artefact note: Bolted onto warm hand-made red brick, two white-painted cast-iron plates with raised black letters read \"BROAD ST\" above \"NARROW LANE — NO COACHES\".",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_4_sC.mp3",
-              "studio_voice_label": "Historic Cast-Iron British Stree…"
+              "studio_voice_label": "Historic Cast-Iron British Stree…",
+              "target_stage": 3,
+              "evidential_move": "Cross-Checks Iron Street Signs",
+              "story_bridge": "Long after steam trains and old workshops disappeared, raised cast-iron signs bolted to brick corners still preserve clues to local trade."
             }
           ]
         }
@@ -3406,7 +3469,10 @@
           "provenance": "Preserved carved limestone turnpike obelisk milestone and trough in Lincolnshire (Geograph / CC BY-SA 2.0).",
           "text": "Artefact note: A tall tapered limestone obelisk carries recessed black-painted lettering (\"FROM LINCOLN 18 MILES / FROM GRANTHAM 7 MILES / FROM LONDON 117 MILES\") above a metal spout and rectangular stone drinking trough.",
           "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_4_sA.mp3",
-          "studio_voice_label": "Carved Turnpike Stone Milestone…"
+          "studio_voice_label": "Carved Turnpike Stone Milestone…",
+          "target_stage": 1,
+          "evidential_move": "Spots Horse-Age Road Clues",
+          "story_bridge": "Paid for by 1700s turnpike trusts along busy market lanes, this stone milestone showed coach distances above a horse trough."
         },
         {
           "id": "ks2_local_history_detective_l4_src_b",
@@ -3427,7 +3493,10 @@
           "provenance": "Narrowboat leaving Cowley Lock on the Grand Union Canal, England (Geograph / CC BY-SA 2.0).",
           "text": "Artefact note: Inside a narrow stone-walled water chamber, a blue-and-cream steel narrowboat glides past open mitred timber gates fitted with long black-and-white wooden balance beams.",
           "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_4_sB.mp3",
-          "studio_voice_label": "Narrowboat Passing Through Woode…"
+          "studio_voice_label": "Narrowboat Passing Through Woode…",
+          "target_stage": 2,
+          "evidential_move": "Explains Narrow Canal Lock Design",
+          "story_bridge": "Replacing muddy cart tracks for fragile goods, smooth narrow canals lifted heavy narrowboats uphill through tight wooden lock gates."
         },
         {
           "id": "ks2_local_history_detective_l4_src_c",
@@ -3448,7 +3517,10 @@
           "provenance": "Preserved cast-iron street signs on historic British brickwork (Geograph / CC BY-SA 2.0).",
           "text": "Artefact note: Bolted onto warm hand-made red brick, two white-painted cast-iron plates with raised black letters read \"BROAD ST\" above \"NARROW LANE — NO COACHES\".",
           "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_4_sC.mp3",
-          "studio_voice_label": "Historic Cast-Iron British Stree…"
+          "studio_voice_label": "Historic Cast-Iron British Stree…",
+          "target_stage": 3,
+          "evidential_move": "Cross-Checks Iron Street Signs",
+          "story_bridge": "Long after steam trains and old workshops disappeared, raised cast-iron signs bolted to brick corners still preserve clues to local trade."
         }
       ],
       "causal_domino_spine": {
@@ -4324,7 +4396,10 @@
               "provenance": "1914–1918 Marble War Memorial Tablet inside St Mary’s Parish Church, Henham, Essex (CC BY-SA 4.0).",
               "text": "Artefact note: Framed in dark slate between furled standards and a poppy wreath, white marble reads \"1914 – 1918 ... IN GRATEFUL MEMORY OF THESE MEN OF HENHAM WHO GAVE THEIR LIVES\", listing 21 names including Frank and Albert Camp and Arthur and Walter Hammond.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_5_sA.mp3",
-              "studio_voice_label": "Parish Church 1914"
+              "studio_voice_label": "Parish Church 1914",
+              "target_stage": 1,
+              "evidential_move": "Spots Repeated Family Surnames",
+              "story_bridge": "Because fallen soldiers were buried overseas, villagers built church plaques like Henham's marble roll of honour to mourn local brothers."
             }
           ]
         },
@@ -4342,7 +4417,7 @@
             {
               "id": "ks2_local_history_detective_l5_src_b",
               "letter": "B",
-              "source_letter": "C",
+              "source_letter": "B",
               "type": "photograph",
               "src": "/units/ks2_local_history_detective/assets/l5_src_c_cwgc_headstone_regimental_badge.jpg",
               "image": "/units/ks2_local_history_detective/assets/l5_src_c_cwgc_headstone_regimental_badge.jpg",
@@ -4358,7 +4433,10 @@
               "provenance": "Commonwealth War Graves Commission headstone of Private John Graham, Manchester Regiment (Public Domain).",
               "text": "Artefact note: Beneath a carved coat-of-arms badge, incised capital letters read: \"1521 PRIVATE J. GRAHAM, MANCHESTER REGIMENT, 14TH DECEMBER 1914\" above an engraved cross and tribute.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_5_sB.mp3",
-              "studio_voice_label": "Commonwealth War Graves Headston…"
+              "studio_voice_label": "Commonwealth War Graves Headston…",
+              "target_stage": 2,
+              "evidential_move": "Verifies Official Headstone Details",
+              "story_bridge": "Guided by Sir Fabian Ware's equal rule, this Portland limestone headstone carves Private Graham's number, regiment, and death date."
             }
           ]
         },
@@ -4376,7 +4454,7 @@
             {
               "id": "ks2_local_history_detective_l5_src_c",
               "letter": "C",
-              "source_letter": "B",
+              "source_letter": "C",
               "type": "artefact",
               "src": "/units/ks2_local_history_detective/assets/l5_src_b_ww1_bronze_memorial_plaque_penny.jpg",
               "image": "/units/ks2_local_history_detective/assets/l5_src_b_ww1_bronze_memorial_plaque_penny.jpg",
@@ -4392,7 +4470,10 @@
               "provenance": "First World War bronze Next-of-Kin Memorial Plaque named to Lemuel John Bagnall (Auckland War Memorial Museum AM 2014.34.3-1, CC BY 4.0).",
               "text": "Artefact note: Around Britannia holding a laurel wreath above a striding British lion run raised capital letters \"HE DIED FOR FREEDOM AND HONOUR\", framing a rectangular tablet cast with the full name \"LEMUEL JOHN BAGNALL\".",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_5_sC.mp3",
-              "studio_voice_label": "First World War Bronze Memorial…"
+              "studio_voice_label": "First World War Bronze Memorial…",
+              "target_stage": 3,
+              "evidential_move": "Notes Equal Rank-Free Tribute",
+              "story_bridge": "Alongside census streets and war registers, bronze Dead Man's Penny plaques honoured every fallen British soldier equally without army rank."
             }
           ]
         }
@@ -4417,12 +4498,15 @@
           "provenance": "1914–1918 Marble War Memorial Tablet inside St Mary’s Parish Church, Henham, Essex (CC BY-SA 4.0).",
           "text": "Artefact note: Framed in dark slate between furled standards and a poppy wreath, white marble reads \"1914 – 1918 ... IN GRATEFUL MEMORY OF THESE MEN OF HENHAM WHO GAVE THEIR LIVES\", listing 21 names including Frank and Albert Camp and Arthur and Walter Hammond.",
           "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_5_sA.mp3",
-          "studio_voice_label": "Parish Church 1914"
+          "studio_voice_label": "Parish Church 1914",
+          "target_stage": 1,
+          "evidential_move": "Spots Repeated Family Surnames",
+          "story_bridge": "Because fallen soldiers were buried overseas, villagers built church plaques like Henham's marble roll of honour to mourn local brothers."
         },
         {
           "id": "ks2_local_history_detective_l5_src_b",
           "letter": "B",
-          "source_letter": "C",
+          "source_letter": "B",
           "type": "photograph",
           "src": "/units/ks2_local_history_detective/assets/l5_src_c_cwgc_headstone_regimental_badge.jpg",
           "image": "/units/ks2_local_history_detective/assets/l5_src_c_cwgc_headstone_regimental_badge.jpg",
@@ -4438,12 +4522,15 @@
           "provenance": "Commonwealth War Graves Commission headstone of Private John Graham, Manchester Regiment (Public Domain).",
           "text": "Artefact note: Beneath a carved coat-of-arms badge, incised capital letters read: \"1521 PRIVATE J. GRAHAM, MANCHESTER REGIMENT, 14TH DECEMBER 1914\" above an engraved cross and tribute.",
           "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_5_sB.mp3",
-          "studio_voice_label": "Commonwealth War Graves Headston…"
+          "studio_voice_label": "Commonwealth War Graves Headston…",
+          "target_stage": 2,
+          "evidential_move": "Verifies Official Headstone Details",
+          "story_bridge": "Guided by Sir Fabian Ware's equal rule, this Portland limestone headstone carves Private Graham's number, regiment, and death date."
         },
         {
           "id": "ks2_local_history_detective_l5_src_c",
           "letter": "C",
-          "source_letter": "B",
+          "source_letter": "C",
           "type": "artefact",
           "src": "/units/ks2_local_history_detective/assets/l5_src_b_ww1_bronze_memorial_plaque_penny.jpg",
           "image": "/units/ks2_local_history_detective/assets/l5_src_b_ww1_bronze_memorial_plaque_penny.jpg",
@@ -4459,7 +4546,10 @@
           "provenance": "First World War bronze Next-of-Kin Memorial Plaque named to Lemuel John Bagnall (Auckland War Memorial Museum AM 2014.34.3-1, CC BY 4.0).",
           "text": "Artefact note: Around Britannia holding a laurel wreath above a striding British lion run raised capital letters \"HE DIED FOR FREEDOM AND HONOUR\", framing a rectangular tablet cast with the full name \"LEMUEL JOHN BAGNALL\".",
           "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_5_sC.mp3",
-          "studio_voice_label": "First World War Bronze Memorial…"
+          "studio_voice_label": "First World War Bronze Memorial…",
+          "target_stage": 3,
+          "evidential_move": "Notes Equal Rank-Free Tribute",
+          "story_bridge": "Alongside census streets and war registers, bronze Dead Man's Penny plaques honoured every fallen British soldier equally without army rank."
         }
       ],
       "causal_domino_spine": {
@@ -5120,8 +5210,8 @@
         ],
         "source_context": {
           "Source A": "Stand in the exact same spot with a 1900 photograph in your hand (\"Then and Now\" fieldwork!): notice zero tarmac lines, zero traffic lights, canvas sun-blinds shading butter and meat in shop windows, and a pony trap waiting by the kerb! **Hinge Question:** How does holding a dated 1900 or 1960 street photograph help a historian test and enrich an older resident’s spoken memories?",
-          "Source B": "Started in London in 1866—and now echoed by civic society plaques in towns right across the UK—Blue Plaques turn ordinary brick walls into free history lessons! **Hinge Question:** If your class could award ONE new Blue Plaque in your own town or village, which person or event from local history deserves it most?",
-          "Source C": "Before portable tape recorders arrived in the 1950s and 1960s, ordinary grandparents’ regional accents, childhood songs, and spoken shop memories vanished unrecorded! **Hinge Question:** Why is an open question like \"Tell me about your walk to school in the 1960s\" much better in an oral history interview than \"Did you walk to school?\""
+          "Source C": "Started in London in 1866—and now echoed by civic society plaques in towns right across the UK—Blue Plaques turn ordinary brick walls into free history lessons! **Hinge Question:** If your class could award ONE new Blue Plaque in your own town or village, which person or event from local history deserves it most?",
+          "Source B": "Before portable tape recorders arrived in the 1950s and 1960s, ordinary grandparents’ regional accents, childhood songs, and spoken shop memories vanished unrecorded! **Hinge Question:** Why is an open question like \"Tell me about your walk to school in the 1960s\" much better in an oral history interview than \"Did you walk to school?\""
         },
         "delivery_plan": {
           "format": "2-Session Primary Enquiry Sequence (2 × 45–50 mins)",
@@ -5141,7 +5231,7 @@
               {
                 "time": "25–42m",
                 "label": "Primary Evidence Detective (Sources B and A)",
-                "instruction": "Inspect Source B (Octavia Hill English Heritage Blue Plaque) and Source A (c. 1900 Curzon Street, Calne photograph) in pairs."
+                "instruction": "Inspect Source C (Octavia Hill English Heritage Blue Plaque) and Source A (c. 1900 Curzon Street, Calne photograph) in pairs."
               },
               {
                 "time": "42–50m",
@@ -5160,8 +5250,8 @@
               },
               {
                 "time": "08–22m",
-                "label": "Act 3 Reading and Source C",
-                "instruction": "Read Act 3 (designing a community Heritage Trail combining all 6 detective skills) and examine Source C (portable Uher oral history tape recorder)."
+                "label": "Act 3 Reading and Source B",
+                "instruction": "Read Act 3 (designing a community Heritage Trail combining all 6 detective skills) and examine Source B (portable Uher oral history tape recorder)."
               },
               {
                 "time": "22–42m",
@@ -5298,7 +5388,7 @@
             {
               "id": "ks2_local_history_detective_l6_src_a",
               "letter": "A",
-              "source_letter": "B",
+              "source_letter": "A",
               "type": "photograph",
               "src": "/units/ks2_local_history_detective/assets/l6_src_b_vintage_sepia_british_street_photo.jpg",
               "image": "/units/ks2_local_history_detective/assets/l6_src_b_vintage_sepia_british_street_photo.jpg",
@@ -5314,9 +5404,37 @@
               "provenance": "Archival c. 1900 photograph of Curzon Street, Calne, Wiltshire (Public Domain).",
               "text": "Photograph note: Two women in wide Edwardian hats sit in a two-wheeled pony trap outside striped shop awnings on an unpaved street leading toward a stone clock tower and \"BUCKERIDGE\" corner store.",
               "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_6_sA.mp3",
-              "studio_voice_label": "Archival c. 1900 Street Photogra…"
+              "studio_voice_label": "Archival c. 1900 Street Photogra…",
+              "target_stage": 1,
+              "evidential_move": "Checks Spoken Memory Against Photo",
+              "story_bridge": "Because spoken memories can muddle dates, dated high-street photos from around 1900 help detectives check pony traps, awnings, and lamps."
+            },
+            {
+              "id": "ks2_local_history_detective_l6_src_b",
+              "letter": "B",
+              "source_letter": "B",
+              "type": "artefact",
+              "src": "/units/ks2_local_history_detective/assets/l6_src_c_audio_recorder_oral_history_interview.jpg",
+              "image": "/units/ks2_local_history_detective/assets/l6_src_c_audio_recorder_oral_history_interview.jpg",
+              "title": "Source B: Portable Field Tape Recorder Used for Oral History Interviews",
+              "caption": "Brushed-metal Uher 4000 Report portable reel-to-reel audio recorder carried by oral historians to record spoken community memories.",
+              "author": "Uher Werke (Oral History Fieldwork Equipment)",
+              "date": "c. 1960s–1980s",
+              "context": "Before portable tape recorders arrived in the 1950s and 1960s, ordinary grandparents’ regional accents, childhood songs, and spoken shop memories vanished unrecorded! **Hinge Question:** Why is an open question like \"Tell me about your walk to school in the 1960s\" much better in an oral history interview than \"Did you walk to school?\"",
+              "source_context": "Before portable tape recorders arrived in the 1950s and 1960s, ordinary grandparents’ regional accents, childhood songs, and spoken shop memories vanished unrecorded! **Hinge Question:** Why is an open question like \"Tell me about your walk to school in the 1960s\" much better in an oral history interview than \"Did you walk to school?\"",
+              "question_badge": "Reliability & Provenance",
+              "question": "Source B is a portable tape recorder used to save spoken memories. Why might a speaker’s memory sometimes need checking?",
+              "model_answer": "Recordings capture real voices and feelings clearly. Even so, people can forget exact years or muddle dates from long ago.",
+              "provenance": "Uher 4000 Report portable field tape recorder used in broadcast and oral history archives (CC BY-SA 3.0).",
+              "text": "Artefact note: A compact grey metal carry-handle audio recorder features front speaker grilles, piano-key record/stop buttons, microphone socket, and sound-level meter.",
+              "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_6_sB.mp3",
+              "studio_voice_label": "Portable Field Tape Recorder Use…",
+              "target_stage": 1,
+              "evidential_move": "Weighs Recorded Oral Memories",
+              "story_bridge": "After asking older neighbours for clear consent, oral historians used portable tape recorders like this to save real voices and accents."
             }
-          ]
+          ],
+          "pair_bridge": "Dated 1900 Calne photo vs recorded oral history tape"
         },
         {
           "act": 2,
@@ -5330,13 +5448,13 @@
           "isReversed": true,
           "sources": [
             {
-              "id": "ks2_local_history_detective_l6_src_b",
-              "letter": "B",
-              "source_letter": "A",
+              "id": "ks2_local_history_detective_l6_src_c",
+              "letter": "C",
+              "source_letter": "C",
               "type": "artefact",
               "src": "/units/ks2_local_history_detective/assets/l6_src_a_ceramic_blue_plaque_london.jpg",
               "image": "/units/ks2_local_history_detective/assets/l6_src_a_ceramic_blue_plaque_london.jpg",
-              "title": "Source B: English Heritage Ceramic Blue Plaque for Octavia Hill (1838–1912)",
+              "title": "Source C: English Heritage Ceramic Blue Plaque for Octavia Hill (1838–1912)",
               "caption": "Round glazed ceramic Blue Plaque set into dark London brick: \"ENGLISH HERITAGE — OCTAVIA HILL 1838–1912 Housing Reformer Co-founder of The National Trust began her work here\".",
               "author": "English Heritage Blue Plaques Scheme",
               "date": "Commemorating Octavia Hill (1838–1912)",
@@ -5347,8 +5465,11 @@
               "model_answer": "It celebrates Octavia Hill as a housing reformer and co-founder of the National Trust. She began her work right here.",
               "provenance": "English Heritage glazed ceramic Blue Plaque for Octavia Hill in Marylebone, London (CC BY 2.0).",
               "text": "Artefact note: Set into dark mortared brick, a circular cobalt-blue glazed ceramic disc with white raised lettering reads: \"ENGLISH HERITAGE / OCTAVIA HILL / 1838–1912 / Housing Reformer / Co-founder of The National Trust / began her work here\".",
-              "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_6_sB.mp3",
-              "studio_voice_label": "English Heritage Ceramic Blue Pl…"
+              "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_6_sC.mp3",
+              "studio_voice_label": "English Heritage Ceramic Blue Pl…",
+              "target_stage": 2,
+              "evidential_move": "Reads Heritage Conservation Plaque",
+              "story_bridge": "Helping citizens save old places, London's glazed Blue Plaques mark walls where reformers like National Trust co-founder Octavia Hill worked."
             }
           ]
         },
@@ -5362,36 +5483,14 @@
           "caption": "Outdoor Bedale Heritage Trail board in Yorkshire — combining old school photos, surviving street pumps, and a numbered Blue Plaque map!",
           "image_caption": "Outdoor Bedale Heritage Trail board in Yorkshire — combining old school photos, surviving street pumps, and a numbered Blue Plaque map!",
           "isReversed": false,
-          "sources": [
-            {
-              "id": "ks2_local_history_detective_l6_src_c",
-              "letter": "C",
-              "source_letter": "C",
-              "type": "artefact",
-              "src": "/units/ks2_local_history_detective/assets/l6_src_c_audio_recorder_oral_history_interview.jpg",
-              "image": "/units/ks2_local_history_detective/assets/l6_src_c_audio_recorder_oral_history_interview.jpg",
-              "title": "Source C: Portable Field Tape Recorder Used for Oral History Interviews",
-              "caption": "Brushed-metal Uher 4000 Report portable reel-to-reel audio recorder carried by oral historians to record spoken community memories.",
-              "author": "Uher Werke (Oral History Fieldwork Equipment)",
-              "date": "c. 1960s–1980s",
-              "context": "Before portable tape recorders arrived in the 1950s and 1960s, ordinary grandparents’ regional accents, childhood songs, and spoken shop memories vanished unrecorded! **Hinge Question:** Why is an open question like \"Tell me about your walk to school in the 1960s\" much better in an oral history interview than \"Did you walk to school?\"",
-              "source_context": "Before portable tape recorders arrived in the 1950s and 1960s, ordinary grandparents’ regional accents, childhood songs, and spoken shop memories vanished unrecorded! **Hinge Question:** Why is an open question like \"Tell me about your walk to school in the 1960s\" much better in an oral history interview than \"Did you walk to school?\"",
-              "question_badge": "Reliability & Provenance",
-              "question": "Source C is a portable tape recorder used to save spoken memories. Why might a speaker’s memory sometimes need checking?",
-              "model_answer": "Recordings capture real voices and feelings clearly. Even so, people can forget exact years or muddle dates from long ago.",
-              "provenance": "Uher 4000 Report portable field tape recorder used in broadcast and oral history archives (CC BY-SA 3.0).",
-              "text": "Artefact note: A compact grey metal carry-handle audio recorder features front speaker grilles, piano-key record/stop buttons, microphone socket, and sound-level meter.",
-              "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_6_sC.mp3",
-              "studio_voice_label": "Portable Field Tape Recorder Use…"
-            }
-          ]
+          "sources": []
         }
       ],
       "sources": [
         {
           "id": "ks2_local_history_detective_l6_src_a",
           "letter": "A",
-          "source_letter": "B",
+          "source_letter": "A",
           "type": "photograph",
           "src": "/units/ks2_local_history_detective/assets/l6_src_b_vintage_sepia_british_street_photo.jpg",
           "image": "/units/ks2_local_history_detective/assets/l6_src_b_vintage_sepia_british_street_photo.jpg",
@@ -5407,16 +5506,43 @@
           "provenance": "Archival c. 1900 photograph of Curzon Street, Calne, Wiltshire (Public Domain).",
           "text": "Photograph note: Two women in wide Edwardian hats sit in a two-wheeled pony trap outside striped shop awnings on an unpaved street leading toward a stone clock tower and \"BUCKERIDGE\" corner store.",
           "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_6_sA.mp3",
-          "studio_voice_label": "Archival c. 1900 Street Photogra…"
+          "studio_voice_label": "Archival c. 1900 Street Photogra…",
+          "target_stage": 1,
+          "evidential_move": "Checks Spoken Memory Against Photo",
+          "story_bridge": "Because spoken memories can muddle dates, dated high-street photos from around 1900 help detectives check pony traps, awnings, and lamps."
         },
         {
           "id": "ks2_local_history_detective_l6_src_b",
           "letter": "B",
-          "source_letter": "A",
+          "source_letter": "B",
+          "type": "artefact",
+          "src": "/units/ks2_local_history_detective/assets/l6_src_c_audio_recorder_oral_history_interview.jpg",
+          "image": "/units/ks2_local_history_detective/assets/l6_src_c_audio_recorder_oral_history_interview.jpg",
+          "title": "Source B: Portable Field Tape Recorder Used for Oral History Interviews",
+          "caption": "Brushed-metal Uher 4000 Report portable reel-to-reel audio recorder carried by oral historians to record spoken community memories.",
+          "author": "Uher Werke (Oral History Fieldwork Equipment)",
+          "date": "c. 1960s–1980s",
+          "context": "Before portable tape recorders arrived in the 1950s and 1960s, ordinary grandparents’ regional accents, childhood songs, and spoken shop memories vanished unrecorded! **Hinge Question:** Why is an open question like \"Tell me about your walk to school in the 1960s\" much better in an oral history interview than \"Did you walk to school?\"",
+          "source_context": "Before portable tape recorders arrived in the 1950s and 1960s, ordinary grandparents’ regional accents, childhood songs, and spoken shop memories vanished unrecorded! **Hinge Question:** Why is an open question like \"Tell me about your walk to school in the 1960s\" much better in an oral history interview than \"Did you walk to school?\"",
+          "question_badge": "Reliability & Provenance",
+          "question": "Source B is a portable tape recorder used to save spoken memories. Why might a speaker’s memory sometimes need checking?",
+          "model_answer": "Recordings capture real voices and feelings clearly. Even so, people can forget exact years or muddle dates from long ago.",
+          "provenance": "Uher 4000 Report portable field tape recorder used in broadcast and oral history archives (CC BY-SA 3.0).",
+          "text": "Artefact note: A compact grey metal carry-handle audio recorder features front speaker grilles, piano-key record/stop buttons, microphone socket, and sound-level meter.",
+          "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_6_sB.mp3",
+          "studio_voice_label": "Portable Field Tape Recorder Use…",
+          "target_stage": 1,
+          "evidential_move": "Weighs Recorded Oral Memories",
+          "story_bridge": "After asking older neighbours for clear consent, oral historians used portable tape recorders like this to save real voices and accents."
+        },
+        {
+          "id": "ks2_local_history_detective_l6_src_c",
+          "letter": "C",
+          "source_letter": "C",
           "type": "artefact",
           "src": "/units/ks2_local_history_detective/assets/l6_src_a_ceramic_blue_plaque_london.jpg",
           "image": "/units/ks2_local_history_detective/assets/l6_src_a_ceramic_blue_plaque_london.jpg",
-          "title": "Source B: English Heritage Ceramic Blue Plaque for Octavia Hill (1838–1912)",
+          "title": "Source C: English Heritage Ceramic Blue Plaque for Octavia Hill (1838–1912)",
           "caption": "Round glazed ceramic Blue Plaque set into dark London brick: \"ENGLISH HERITAGE — OCTAVIA HILL 1838–1912 Housing Reformer Co-founder of The National Trust began her work here\".",
           "author": "English Heritage Blue Plaques Scheme",
           "date": "Commemorating Octavia Hill (1838–1912)",
@@ -5427,29 +5553,11 @@
           "model_answer": "It celebrates Octavia Hill as a housing reformer and co-founder of the National Trust. She began her work right here.",
           "provenance": "English Heritage glazed ceramic Blue Plaque for Octavia Hill in Marylebone, London (CC BY 2.0).",
           "text": "Artefact note: Set into dark mortared brick, a circular cobalt-blue glazed ceramic disc with white raised lettering reads: \"ENGLISH HERITAGE / OCTAVIA HILL / 1838–1912 / Housing Reformer / Co-founder of The National Trust / began her work here\".",
-          "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_6_sB.mp3",
-          "studio_voice_label": "English Heritage Ceramic Blue Pl…"
-        },
-        {
-          "id": "ks2_local_history_detective_l6_src_c",
-          "letter": "C",
-          "source_letter": "C",
-          "type": "artefact",
-          "src": "/units/ks2_local_history_detective/assets/l6_src_c_audio_recorder_oral_history_interview.jpg",
-          "image": "/units/ks2_local_history_detective/assets/l6_src_c_audio_recorder_oral_history_interview.jpg",
-          "title": "Source C: Portable Field Tape Recorder Used for Oral History Interviews",
-          "caption": "Brushed-metal Uher 4000 Report portable reel-to-reel audio recorder carried by oral historians to record spoken community memories.",
-          "author": "Uher Werke (Oral History Fieldwork Equipment)",
-          "date": "c. 1960s–1980s",
-          "context": "Before portable tape recorders arrived in the 1950s and 1960s, ordinary grandparents’ regional accents, childhood songs, and spoken shop memories vanished unrecorded! **Hinge Question:** Why is an open question like \"Tell me about your walk to school in the 1960s\" much better in an oral history interview than \"Did you walk to school?\"",
-          "source_context": "Before portable tape recorders arrived in the 1950s and 1960s, ordinary grandparents’ regional accents, childhood songs, and spoken shop memories vanished unrecorded! **Hinge Question:** Why is an open question like \"Tell me about your walk to school in the 1960s\" much better in an oral history interview than \"Did you walk to school?\"",
-          "question_badge": "Reliability & Provenance",
-          "question": "Source C is a portable tape recorder used to save spoken memories. Why might a speaker’s memory sometimes need checking?",
-          "model_answer": "Recordings capture real voices and feelings clearly. Even so, people can forget exact years or muddle dates from long ago.",
-          "provenance": "Uher 4000 Report portable field tape recorder used in broadcast and oral history archives (CC BY-SA 3.0).",
-          "text": "Artefact note: A compact grey metal carry-handle audio recorder features front speaker grilles, piano-key record/stop buttons, microphone socket, and sound-level meter.",
           "studio_audio": "/audio/sources/ks2_local_history_detective/lesson_6_sC.mp3",
-          "studio_voice_label": "Portable Field Tape Recorder Use…"
+          "studio_voice_label": "English Heritage Ceramic Blue Pl…",
+          "target_stage": 2,
+          "evidential_move": "Reads Heritage Conservation Plaque",
+          "story_bridge": "Helping citizens save old places, London's glazed Blue Plaques mark walls where reformers like National Trust co-founder Octavia Hill worked."
         }
       ],
       "causal_domino_spine": {

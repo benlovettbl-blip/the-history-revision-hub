@@ -222,7 +222,8 @@
           "image_alt": "Ministry of Home Security poster reading 'Hitler will send no warning — so always carry your gas mask' (1939)",
           "caption": "Ministry of Home Security poster ('Hitler will send no warning — so always carry your gas mask', 1939), reminding children and adults to carry their cardboard gas mask box everywhere.",
           "isReversed": true,
-          "content": "<span class=\"para-ref\">[1.3]</span> People still feared deadly poison gas from the First World War. Leaders worried enemy planes might drop gas bombs on crowded towns. Before war broke out, the government gave **38 million** free **gas masks** to the public.<br><br><span class=\"para-ref\">[1.4]</span> Adults and schoolchildren carried black rubber masks inside square cardboard boxes on shoulder strings. Toddlers wore bright red-and-blue **\"Mickey Mouse\" gas masks** so they looked less scary. Babies lay in padded gas helmets with hand pumps, while pupils practised fast mask drills."
+          "content": "<span class=\"para-ref\">[1.3]</span> People still feared deadly poison gas from the First World War. Leaders worried enemy planes might drop gas bombs on crowded towns. Before war broke out, the government gave **38 million** free **gas masks** to the public.<br><br><span class=\"para-ref\">[1.4]</span> Adults and schoolchildren carried black rubber masks inside square cardboard boxes on shoulder strings. Toddlers wore bright red-and-blue **\"Mickey Mouse\" gas masks** so they looked less scary. Babies lay in padded gas helmets with hand pumps, while pupils practised fast mask drills.",
+          "pair_bridge": "Rubber mask leaflet vs playground drill photograph"
         },
         {
           "act": 3,
@@ -620,7 +621,7 @@
         {
           "id": "ks2_ww2_l1_src_a",
           "letter": "A",
-          "source_letter": "B",
+          "source_letter": "A",
           "type": "artefact",
           "src": "/units/ks2_ww2/assets/gas_mask_box_1939.jpg",
           "image": "/units/ks2_ww2/assets/gas_mask_box_1939.jpg",
@@ -636,12 +637,15 @@
           "text": "Home Office Air Raid Precautions Leaflet No. 2 (July 1939): \"Take care of your gas mask and know how to put it on quickly. Carry it with you wherever you go. Never carry anything else inside the cardboard box, for sharp edges might pierce the rubber or scratch the window. Hold the mask in front of your face with your thumbs inside the straps, thrust your chin well forward into the mask, and pull the straps right over your head.\"",
           "provenance": "Home Office Air Raid Precautions Department, Public Information Leaflet No. 2: Your Gas Mask — How to Keep It and How to Use It (HMSO, July 1939, The National Archives HO 186).",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_1_sA.mp3",
-          "studio_voice_label": "Home Office Leaflet (July 1939)"
+          "studio_voice_label": "Home Office Leaflet (July 1939)",
+          "target_stage": 2,
+          "evidential_move": "Pairs Leaflet With Rubber Mask",
+          "story_bridge": "Sent home alongside Britain's 38 million free gas masks, this rubber mask and leaflet taught families fast care rules."
         },
         {
           "id": "ks2_ww2_l1_src_b",
           "letter": "B",
-          "source_letter": "A",
+          "source_letter": "B",
           "type": "visual",
           "src": "/units/ks2_ww2/assets/gas_masks_children_1939.jpg",
           "image": "/units/ks2_ww2/assets/gas_masks_children_1939.jpg",
@@ -656,7 +660,10 @@
           "source_context": "From the outbreak of war, the British government feared enemy bombers would drop poison gas on civilian cities. Over 38 million gas masks were distributed, and children practised putting them on in seconds. **Hinge Question:** Why did the government make carrying a gas mask compulsory for every child, even though poison gas was never actually used against British cities?",
           "text": "Artefact note: Look closely at the brick school behind this line of pupils wearing rubber gas masks. Shattered upper panes and a brick blast wall across the ground-floor windows show how air-raid precautions changed everyday school life.",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_1_sB.mp3",
-          "studio_voice_label": "Living Archive Voice"
+          "studio_voice_label": "Living Archive Voice",
+          "target_stage": 2,
+          "evidential_move": "Spots Playground Drill Clues",
+          "story_bridge": "Showing how children practised gas mask drills at school, this London photo reveals masked pupils beside brick blast walls."
         },
         {
           "id": "ks2_ww2_l1_src_c",
@@ -677,7 +684,10 @@
           "text": "Home Office Lighting (Restrictions) Blackout Order (1 September 1939): \"Throughout the hours of darkness, every occupant of a house, shop, or factory must ensure that all windows, skylights, and glazed doors are completely screened with dark blinds or heavy curtains so that no light whatever is visible from outside. Hand torches used in the street must be dimmed with two thicknesses of white tissue paper and pointed strictly downwards at the pavement.\"",
           "provenance": "Statutory Rules and Orders 1939 No. 1098: The Lighting (Restrictions) Order, dated 1 September 1939 (Home Office / Air Raid Precautions Warden Handbook, HMSO).",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_1_sC.mp3",
-          "studio_voice_label": "ARP Blackout Order (Sept 1939)"
+          "studio_voice_label": "ARP Blackout Order (Sept 1939)",
+          "target_stage": 3,
+          "evidential_move": "Checks Daytime Warden Snapshot",
+          "story_bridge": "Inside a local wardens' post, this 1941 photograph and Blackout order show how volunteer ARP wardens guarded darkened streets."
         }
       ],
       "workbook_stages": [
@@ -1496,7 +1506,7 @@
         {
           "id": "ks2_ww2_l2_src_a",
           "letter": "A",
-          "source_letter": "B",
+          "source_letter": "A",
           "type": "visual",
           "src": "/units/ks2_ww2/assets/evacuee_luggage_tag.jpg",
           "image": "/units/ks2_ww2/assets/evacuee_luggage_tag.jpg",
@@ -1512,12 +1522,15 @@
           "text": "London County Council Evacuation Notice to Parents (August 1939): \"Should an emergency arise, the children will assemble at their school and travel in charge of their teachers by special train to safer areas in the country. Each child should bring in one knapsack or pillowcase: a gas mask, one change of underclothing, night-clothes, plimsolls, toothbrush, comb, towel, soap, handkerchiefs, a warm coat, and packets of sandwiches and biscuits for the journey—no liquids.\"",
           "provenance": "London County Council Education Officer's Department, Official Evacuation Instruction Leaflet to Parents of Schoolchildren (August 1939, London Metropolitan Archives).",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_2_sB.mp3",
-          "studio_voice_label": "LCC Evacuation Notice (Aug 1939)"
+          "studio_voice_label": "LCC Evacuation Notice (Aug 1939)",
+          "target_stage": 1,
+          "evidential_move": "Tracks Escorted School March",
+          "story_bridge": "Matching Operation Pied Piper on 1 September 1939, Stepney pupils march in orderly lines wearing luggage labels and carrying bags."
         },
         {
           "id": "ks2_ww2_l2_src_b",
           "letter": "B",
-          "source_letter": "C",
+          "source_letter": "B",
           "type": "visual",
           "src": "/units/ks2_ww2/assets/evacuees_devon_arrival.jpg",
           "image": "/units/ks2_ww2/assets/evacuees_devon_arrival.jpg",
@@ -1532,12 +1545,15 @@
           "source_context": "When evacuee trains arrived in rural villages, children were led to village halls or church rooms where local families picked which children they would take into their homes. Some children were picked immediately, while others felt unwanted as foster parents picked older boys or girls first. **Hinge Question:** Why did the 'billeting' system in village halls sometimes create heartbreak and culture clash between city children and wealthy rural hosts?",
           "text": "Artefact note: On the platform at Brent station, children in heavy coats carry small suitcases, canvas bags, and square gas-mask boxes beside the railway carriages. Notice how one boy grins for the camera while younger children wait quietly near the doors.",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_2_sC.mp3",
-          "studio_voice_label": "Living Archive Voice"
+          "studio_voice_label": "Living Archive Voice",
+          "target_stage": 2,
+          "evidential_move": "Questions Platform Arrival Photo",
+          "story_bridge": "Arriving in quiet rural Devon before meeting their Billeting Officer, these London evacuees wait on Brent station platform with suitcases."
         },
         {
           "id": "ks2_ww2_l2_src_c",
           "letter": "C",
-          "source_letter": "E",
+          "source_letter": "C",
           "type": "visual",
           "src": "/units/ks2_ww2/assets/evacuation_poster_dont_do_it_mother_1939.jpg",
           "image": "/units/ks2_ww2/assets/evacuation_poster_dont_do_it_mother_1939.jpg",
@@ -1553,7 +1569,10 @@
           "provenance": "Issued by the Ministry of Health (HMSO Poster, autumn 1939, Imperial War Museum PST 8235) alongside Minister of Health Walter Elliot's BBC broadcast appeals, November–December 1939.",
           "text": "Ministry of Health Poster & Broadcast Warning (Autumn 1939): \"'Take them back! Take them back!' whispers Hitler. DON'T do it, Mother — LEAVE THE CHILDREN WHERE THEY ARE. Because heavy air raids have not yet struck our cities this autumn, thousands of families are tempted to bring their evacuated children home for Christmas. Remember why they went away: bombers give little warning, and the safest place for city children remains the countryside.\"",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_2_sE.mp3",
-          "studio_voice_label": "Ministry of Health Appeal (1939)"
+          "studio_voice_label": "Ministry of Health Appeal (1939)",
+          "target_stage": 3,
+          "evidential_move": "Exposes Poster Persuasion Tactics",
+          "story_bridge": "When homesick evacuees drifted back to cities during the quiet 1939 Phoney War, this stark poster warned mothers not to return."
         }
       ],
       "workbook_stages": [
@@ -2424,12 +2443,15 @@
           "source_context": "Before Nazi persecution, Jewish sports clubs like Hakoah Vienna and Maccabi brought thousands of young athletes, swimmers, and footballers together across Central Europe. **Hinge Question:** Why do historians study pre-war photographs of thriving sports clubs and family life before examining Nazi anti-Jewish laws?",
           "text": "Artefact note: Two football teams line up before a packed stadium in 1927 as SC Hakoah Vienna in white shirts shake hands and swap club pennants with American hosts Indiana Flooring. The photograph captures thriving pre-war Jewish sporting and community life.",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_3_sA.mp3",
-          "studio_voice_label": "Living Archive Voice"
+          "studio_voice_label": "Living Archive Voice",
+          "target_stage": 1,
+          "evidential_move": "Shows Thriving Pre-War Community",
+          "story_bridge": "Showing ordinary Jewish community life before 1933, SC Hakoah Vienna footballers swap club pennants before a packed stadium crowd."
         },
         {
           "id": "ks2_ww2_l3_src_b",
           "letter": "B",
-          "source_letter": "C",
+          "source_letter": "B",
           "type": "artefact",
           "image": "/units/ks2_ww2/assets/anti_jewish_sign_germany_1935.jpg",
           "title": "Source B: Anti-Jewish Exclusion Sign in Germany: \"Jews Are Not Served Here\" (c. 1935–1937)",
@@ -2444,12 +2466,15 @@
           "source_context": "Between 1933 and 1938, anti-Jewish exclusion signs like this one (\"Juden werden hier nicht bedient\" — \"Jews are not served here\") spread across bakeries, cafés, shops, public parks, and swimming pools in Nazi Germany. Ordinary Jewish families and children were publicly turned away in the neighbourhoods where they had lived happily for generations. **Hinge Question:** How did everyday exclusion signs in local shops and parks make Jewish children feel isolated in their own hometowns?",
           "text": "Artefact note: Four corner screw holes show where this rusted white enamel sign was fixed to a German shop or café wall. Its bold black lettering reads 'Juden werden hier nicht bedient', meaning 'Jews are not served here'.",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_3_sC.mp3",
-          "studio_voice_label": "Living Archive Voice"
+          "studio_voice_label": "Living Archive Voice",
+          "target_stage": 2,
+          "evidential_move": "Proves Public Street Exclusion",
+          "story_bridge": "Screwed right onto German shop and cafe doors during the 1930s laws, enamel signs like this shut Jewish families out."
         },
         {
           "id": "ks2_ww2_l3_src_c",
           "letter": "C",
-          "source_letter": "E",
+          "source_letter": "C",
           "type": "Eyewitness Testimony",
           "title": "Source C: Bertha Leverton MBE Recalling Life in Munich in November 1938 (Kindertransport Testimony)",
           "author": "Bertha Leverton MBE (née Engelhard)",
@@ -2463,7 +2488,10 @@
           "question": "Bertha Leverton shared this memory many years after 1938. Why is her testimony valuable for historians, and what might its limits be?",
           "model_answer": "As a teenager in Munich in 1938, Bertha witnessed ruined synagogues and lost friendships first-hand. However, memories recalled fifty years later can fade, so historians check them against other records.",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_3_sE.mp3",
-          "studio_voice_label": "Bertha Leverton MBE · Testimony"
+          "studio_voice_label": "Bertha Leverton MBE · Testimony",
+          "target_stage": 3,
+          "evidential_move": "Weighs Later Survivor Memory",
+          "story_bridge": "Recalling how shattered shops and ruined synagogues ended school life in November 1938, Bertha Leverton describes her parents' urgent choice."
         }
       ],
       "workbook_stages": [
@@ -3307,7 +3335,7 @@
         {
           "id": "ks2_ww2_l4_src_a",
           "letter": "A",
-          "source_letter": "C",
+          "source_letter": "A",
           "type": "manuscript",
           "src": "/units/ks2_ww2/assets/reisepass_leo_ermann_j_stamp_1938.jpg",
           "image": "/units/ks2_ww2/assets/reisepass_leo_ermann_j_stamp_1938.jpg",
@@ -3323,7 +3351,10 @@
           "text": "Official Entries on German Reich Passport (Reisepass Nr. 3870, stamped 29 November 1939): \"DEUTSCHES REICH — REISEPASS Nr. 3870. [Stamped in red ink at top left: J — 29.11.39]. Name of Passport Holder (Name des Paßinhabers): Israel Leo Ermann. Accompanied by his wife: — and by: — children. Nationality (Staatsangehörigkeit): Deutsches Reich.\"",
           "provenance": "German Reich Passport (Reisepass Nr. 3870) of Leo Ermann with compulsory red \"J\" stamp (5 October 1938 Reich Passport Decree), Wikimedia Commons (CC BY 3.0 de).",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_4_sC.mp3",
-          "studio_voice_label": "Reisepass Nr. 3870 (\"J\" Stamp, 1939)"
+          "studio_voice_label": "Reisepass Nr. 3870 (\"J\" Stamp, 1939)",
+          "target_stage": 1,
+          "evidential_move": "Reveals Border-Control Labelling",
+          "story_bridge": "Showing why Jewish families raced to secure British Kindertransport permits in late 1938, this German passport bears a red J stamp."
         },
         {
           "id": "ks2_ww2_l4_src_b",
@@ -3344,12 +3375,15 @@
           "text": "Vera Schaufeld MBE (née Věra Löwyová, recalling leaving Prague aged nine in May 1939): \"At Wilson Railway Station in Prague, all the parents were standing on the platform crying and waving. My mother and father told me to be brave and promised that they would come to England very soon. I held tightly onto my doll and my little diary. When our train finally crossed the border into Holland, kind Dutch ladies came onto the platform with trays of hot chocolate, white rolls, and oranges—it was the first moment we felt safe.\"",
           "provenance": "Photograph: Bundesarchiv Bild 183-1987-0928-501 (CC BY-SA 3.0 de). Oral history extract: Vera Schaufeld MBE (née Věra-Helga Löwyová, 1930–2025), Imperial War Museum Sound Archive (Cat. No. 19660).",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_4_sB.mp3",
-          "studio_voice_label": "Vera Schaufeld MBE · Testimony"
+          "studio_voice_label": "Vera Schaufeld MBE · Testimony",
+          "target_stage": 2,
+          "evidential_move": "Pairs Suitcase Photo With Memory",
+          "story_bridge": "Just like nine-year-old Vera clutching her doll and diary on the train through Holland, these tired girls rest beside one suitcase."
         },
         {
           "id": "ks2_ww2_l4_src_c",
           "letter": "C",
-          "source_letter": "A",
+          "source_letter": "C",
           "type": "visual",
           "src": "/units/ks2_ww2/assets/kindertransport_arrival.jpg",
           "image": "/units/ks2_ww2/assets/kindertransport_arrival.jpg",
@@ -3364,7 +3398,10 @@
           "source_context": "Following the violent Kristallnacht pogroms in Nazi Germany in November 1938, the British Parliament agreed to allow 10,000 unaccompanied refugee children under seventeen to enter Britain, provided private charities guaranteed £50 per child. **Hinge Question:** Why did the British government agree to accept refugee children on the Kindertransport, but refuse to admit their adult parents?",
           "text": "Artefact note: Young refugee girls in dark winter coats and hats stand along a ship's rope-railed gangway at Harwich port in December 1938, carrying small handbags as an adult escort waits at the foot of the ramp.",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_4_sA.mp3",
-          "studio_voice_label": "Living Archive Voice"
+          "studio_voice_label": "Living Archive Voice",
+          "target_stage": 3,
+          "evidential_move": "Tests Harbour Arrival Snapshot",
+          "story_bridge": "Stepping off the overnight Hook of Holland ferry at Harwich port in 1938, young refugees walk down the gangway to safety."
         }
       ],
       "workbook_stages": [
@@ -3797,7 +3834,8 @@
           "image_alt": "Original printed Kindertransport cardboard identity tag issued by the Hilfsverein der Juden in Deutschland in Berlin",
           "caption": "An original printed Kindertransport identity necklace card issued in Berlin (issued in Berlin, 1938–1939), worn on string so volunteer helpers at stations, borders, and ferries could guide every child safely to their foster sponsor.",
           "isReversed": true,
-          "content": "<span class=\"para-ref\">[5.3]</span> Saving the children took brave volunteers from the British Committee for Refugees from Czechoslovakia. **Doreen Warriner** organised relief work across Prague. Meanwhile, Dorset Latin teacher **Trevor Chadwick** stayed behind after Nazi troops marched in and led children past armed guards onto trains.<br><br><span class=\"para-ref\">[5.4]</span> Back in London, Winton worked at the Stock Exchange by day. Every night, he ran the rescue with his mother Babi, pushing for **visas**, foster families, and £50 sponsors."
+          "content": "<span class=\"para-ref\">[5.3]</span> Saving the children took brave volunteers from the British Committee for Refugees from Czechoslovakia. **Doreen Warriner** organised relief work across Prague. Meanwhile, Dorset Latin teacher **Trevor Chadwick** stayed behind after Nazi troops marched in and led children past armed guards onto trains.<br><br><span class=\"para-ref\">[5.4]</span> Back in London, Winton worked at the Stock Exchange by day. Every night, he ran the rescue with his mother Babi, pushing for **visas**, foster families, and £50 sponsors.",
+          "pair_bridge": "Stoke-on-Trent foster appeal vs Prague rescue plaque"
         },
         {
           "act": 3,
@@ -4182,7 +4220,7 @@
         {
           "id": "ks2_ww2_l5_src_a",
           "letter": "A",
-          "source_letter": "D",
+          "source_letter": "A",
           "type": "manuscript",
           "src": "/units/ks2_ww2/assets/kindertransport_girls_england_1938_ba.jpg",
           "image": "/units/ks2_ww2/assets/kindertransport_girls_england_1938_ba.jpg",
@@ -4199,12 +4237,15 @@
           "provenance": "Verbatim extract from 'Among The Ladies: Refugee Children And Heart Rending Tragedies Of Broken Homes' by Helene Rylands (Staffordshire Sentinel / City Times, 1939), preserved in Sir Nicholas Winton's Scrapbook (Yad Vashem / Winton Family Archive).",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_5_sA.mp3",
           "studio_voice_label": "1939 Newspaper Clipping · Scrapbook",
-          "image_alt": "Three young Jewish refugee girls sitting closely together in warm coats after arriving safely in England in December 1938"
+          "image_alt": "Three young Jewish refugee girls sitting closely together in warm coats after arriving safely in England in December 1938",
+          "target_stage": 2,
+          "evidential_move": "Weighs Newspaper Foster Appeal",
+          "story_bridge": "To win the £50 sponsors and foster homes children needed, Winton's scrapbook kept local newspaper appeals from Stoke-on-Trent."
         },
         {
           "id": "ks2_ww2_l5_src_b",
           "letter": "B",
-          "source_letter": "C",
+          "source_letter": "B",
           "type": "artefact",
           "src": "/units/ks2_ww2/assets/doreen_warriner_prague_plaque.jpg",
           "image": "/units/ks2_ww2/assets/doreen_warriner_prague_plaque.jpg",
@@ -4220,12 +4261,15 @@
           "text": "Sir Nicholas Winton (recalling the Prague Kindertransport rescue of 1939): \"There was nobody in Prague dealing with the unaccompanied children at all, and parents were desperate to get their sons and daughters out to safety even if they could not escape themselves. The British Home Office agreed to issue an entry permit for every child under seventeen on two strict conditions: we had to find a British foster family willing to care for the child, and deposit a fifty-pound guarantee for their eventual return home.\"",
           "provenance": "Sir Nicholas Winton MBE (1909–2015), Prague Rescue Oral History Recording (Imperial War Museum Sound Archive) & Hotel Alcron Memorial Plaque, Prague (CC BY-SA 4.0).",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_5_sB.mp3",
-          "studio_voice_label": "Sir Nicholas Winton · Testimony"
+          "studio_voice_label": "Sir Nicholas Winton · Testimony",
+          "target_stage": 2,
+          "evidential_move": "Links Plaque To Rescue Rules",
+          "story_bridge": "Honouring Prague leader Doreen Warriner alongside Nicholas Winton's own words, this source explains the strict visa and foster rules."
         },
         {
           "id": "ks2_ww2_l5_src_c",
           "letter": "C",
-          "source_letter": "A",
+          "source_letter": "C",
           "type": "artefact",
           "src": "/units/ks2_ww2/assets/fuer_das_kind_winton_memorial_liverpool_st.jpg",
           "image": "/units/ks2_ww2/assets/fuer_das_kind_winton_memorial_liverpool_st.jpg",
@@ -4240,7 +4284,10 @@
           "source_context": "In December 1938, Nicholas Winton visited refugee camps in the Sudetenland where families lived in freezing conditions after fleeing the Nazis. Realising children were in mortal danger, Winton set up a desk in a Prague hotel dining room, taking down names of children whose parents were begging him to save them. **Hinge Question:** What motivated a young 29-year-old stockbroker to risk his job and reputation to save children he had never met?",
           "text": "Artefact note: Bronze statues of a girl standing and a boy sitting beside a strapped suitcase rest on a pale stone plinth at Liverpool Street Station. The words 'Für Das Kind' and 'Pro Dítě' carve 'For the Child' in German and Czech.",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_5_sC.mp3",
-          "studio_voice_label": "Living Archive Voice"
+          "studio_voice_label": "Living Archive Voice",
+          "target_stage": 3,
+          "evidential_move": "Honours Arrival At Liverpool Street",
+          "story_bridge": "Standing where all 669 rescued Prague children stepped off trains in 1939, this Liverpool Street bronze memorial keeps their story alive."
         }
       ],
       "workbook_stages": [
@@ -5110,7 +5157,10 @@
           "source_context": "Between September 1940 and May 1941, London was bombed for fifty-seven consecutive nights. The Luftwaffe dropped over 100,000 explosive bombs and millions of incendiaries, targeting docks, railways, and factories. **Hinge Question:** Why did the British government keep detailed bomb damage maps classified as 'MOST SECRET' during the war?",
           "text": "Artefact note: Stamped 'MOST SECRET' in red ink at the top right, this November 1941 Ministry of Home Security map shades London by bomb density. The darkest red band hugs the winding River Thames around the docks, where up to 256 bombs fell per square kilometre.",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_6_sA.mp3",
-          "studio_voice_label": "Living Archive Voice"
+          "studio_voice_label": "Living Archive Voice",
+          "target_stage": 1,
+          "evidential_move": "Maps Dockland Blitz Targets",
+          "story_bridge": "Matching the East End raids from Black Saturday onwards, this secret map shades London's hardest-hit dockland bands in dark red."
         },
         {
           "id": "ks2_ww2_l6_src_b",
@@ -5131,7 +5181,10 @@
           "text": "Home Office Anderson Shelter Instructions (February 1939): \"This shelter is made of fourteen heavy curved and straight sheets of galvanised corrugated steel bolted firmly together. Dig a pit in your garden four feet deep, assemble the steel arch inside the pit, and pile at least fifteen inches of dug earth right over the roof and sides. Properly sunk in the ground, the shelter will protect six people against bomb splinters, falling masonry, and blast from anything except a direct hit.\"",
           "provenance": "Home Office Air Raid Precautions Department, Directions for the Erection and Sinking of the Galvanised Corrugated Steel Shelter (HMSO, February 1939, The National Archives HO 186).",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_6_sB.mp3",
-          "studio_voice_label": "Anderson Shelter Guide (1939)"
+          "studio_voice_label": "Anderson Shelter Guide (1939)",
+          "target_stage": 2,
+          "evidential_move": "Pairs Shelter Rules With Photo",
+          "story_bridge": "Buried deep under garden soil in backyards across Britain, this corrugated steel Anderson shelter shielded six people from blasts."
         },
         {
           "id": "ks2_ww2_l6_src_c",
@@ -5151,7 +5204,10 @@
           "source_context": "Initially, the government banned citizens from using London Underground stations as shelters, fearing disease and train disruption. However, thousands of citizens bought tickets and refused to leave, turning deep tube stations into underground subterranean cities with tea canteens and libraries. **Hinge Question:** How did spending every night in crowded Underground stations foster a famous sense of community and the 'Blitz Spirit'?",
           "text": "Artefact note: Beneath curved station tiles marked 'SWISS COTTAGE' and 'BAKERLOO LINE', Londoners rest under blankets in three-tier metal bunks with a suitcase wedged between the frames.",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_6_sC.mp3",
-          "studio_voice_label": "Living Archive Voice"
+          "studio_voice_label": "Living Archive Voice",
+          "target_stage": 3,
+          "evidential_move": "Checks Official Underground Photo",
+          "story_bridge": "Down on London's deep Tube platforms where 150,000 sheltered nightly, families tucked suitcases under triple metal bunks at Swiss Cottage."
         }
       ],
       "workbook_stages": [
@@ -6046,7 +6102,10 @@
           "provenance": "Official Royal Navy photograph (IWM A 15393) taken aboard escort destroyer HMS Inglefield as towering North Atlantic storm waves crash across her forward gun while protecting merchant food ships.",
           "text": "Artefact note: A towering white North Atlantic wave crashes straight over the forward gun turret and lashed life raft of Royal Navy escort destroyer HMS Inglefield while guarding merchant food ships in 1943.",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_7_sA.mp3",
-          "studio_voice_label": "Living Archive Voice"
+          "studio_voice_label": "Living Archive Voice",
+          "target_stage": 1,
+          "evidential_move": "Connects Sea Danger To Rationing",
+          "story_bridge": "Battling freezing North Atlantic waves and U-boat attacks to guard food ships, Royal Navy escorts show why Britain started rationing."
         },
         {
           "id": "ks2_ww2_l7_src_b",
@@ -6067,7 +6126,10 @@
           "text": "Ministry of Food Child's Ration Book Regulations (1940): \"Coupons already detached from the leaf are invalid. Every family must register their book with one chosen grocer, butcher, and dairy. Under Instruction 13, it is a summary offence punishable by a fine of up to one hundred pounds or six months' imprisonment to hold more than one ration book, to use another person's book unlawfully, or to buy more than the fair weekly ration allowed for each coupon.\"",
           "provenance": "Verbatim text from inside front cover ('Instructions — continued', Clauses 6–13) of Ministry of Food Child's Ration Book R.B.2 issued to G. M. E. Bourne, Wyke Regis, 1940 (Wellcome Collection / HMSO).",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_7_sB.mp3",
-          "studio_voice_label": "Child’s Ration Book Rules (1940)"
+          "studio_voice_label": "Child’s Ration Book Rules (1940)",
+          "target_stage": 2,
+          "evidential_move": "Checks Child Ration Book Rules",
+          "story_bridge": "Issued under the Ministry of Food's Fair Shares motto, this 1940 child's ration book lists coupons and strict rules against cheating."
         },
         {
           "id": "ks2_ww2_l7_src_c",
@@ -6087,7 +6149,10 @@
           "source_context": "Designed by artist Mary Tunbridge, this cheerful poster showed that even young children could take part in the 'Dig for Victory' campaign. Schools dug up playing-field corners to plant rows of potatoes, carrots, and cabbages, turning gardening lessons into practical war work that reduced Britain's reliance on imported food. **Hinge Question:** Why did choosing a young child in a sunhat — rather than a soldier — make this 'Dig for Victory' poster so persuasive for British families?",
           "text": "Artefact note: Seen from behind in white shorts and a wide sunhat, a young child carries a garden hoe and spade towards bold black and red lettering that reads 'DIG FOR VICTORY'.",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_7_sC.mp3",
-          "studio_voice_label": "Living Archive Voice"
+          "studio_voice_label": "Living Archive Voice",
+          "target_stage": 3,
+          "evidential_move": "Spots Child Poster Appeal",
+          "story_bridge": "Encouraging families and pupils to plant 1.4 million unrationed vegetable plots, this Dig for Victory poster shows a young gardener."
         }
       ],
       "workbook_stages": [
@@ -6517,7 +6582,8 @@
           "image_alt": "Women's Land Army recruitment poster from 1941 showing a smiling Land Girl",
           "caption": "Original wartime colour photograph of a Women's Land Army 'Land Girl' in green jersey and breeches driving a farm tractor to plough fields and grow food for rationed Britain.",
           "isReversed": true,
-          "content": "<span class=\"para-ref\">[8.3]</span> To keep Britain fed, over 80,000 women joined the Women's Land Army as **\"Land Girls\"**. Wearing green jumpers, brown breeches, and heavy boots, they ploughed fields, milked cows, cut wheat, and caught rats.<br><br><span class=\"para-ref\">[8.4]</span> Thousands more joined the **Women's Timber Corps**, known as **\"Lumberjills\"**. Deep in British woods, they swung heavy axes and saws. Lumberjills cut down pine trees for coal-mine pit props, telegraph poles, and army crates."
+          "content": "<span class=\"para-ref\">[8.3]</span> To keep Britain fed, over 80,000 women joined the Women's Land Army as **\"Land Girls\"**. Wearing green jumpers, brown breeches, and heavy boots, they ploughed fields, milked cows, cut wheat, and caught rats.<br><br><span class=\"para-ref\">[8.4]</span> Thousands more joined the **Women's Timber Corps**, known as **\"Lumberjills\"**. Deep in British woods, they swung heavy axes and saws. Lumberjills cut down pine trees for coal-mine pit props, telegraph poles, and army crates.",
+          "pair_bridge": "Sunny harvest poster vs quiet war artist painting"
         },
         {
           "act": 3,
@@ -6929,7 +6995,7 @@
         {
           "id": "ks2_ww2_l8_src_a",
           "letter": "A",
-          "source_letter": "B",
+          "source_letter": "A",
           "type": "visual",
           "src": "/units/ks2_ww2/assets/land_army_poster_1941.jpg",
           "image": "/units/ks2_ww2/assets/land_army_poster_1941.jpg",
@@ -6945,12 +7011,15 @@
           "text": "Women's Land Army Recruitment Appeal (1942): \"Come and help with the VICTORY HARVEST — You are needed in the fields! Apply to your nearest Employment Exchange for leaflet and enrolment form, or write direct to the Department of Agriculture. Across Britain, over eighty thousand Land Girls are ploughing fields, driving tractors, milking dairy herds at dawn, and harvesting grain so that our island never goes hungry.\"",
           "provenance": "Department of Agriculture for Scotland & Ministry of Agriculture and Fisheries Recruitment Poster (HMSO, c. 1942, Imperial War Museum / National Museums Scotland).",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_8_sB.mp3",
-          "studio_voice_label": "Women’s Land Army Appeal (1942)"
+          "studio_voice_label": "Women’s Land Army Appeal (1942)",
+          "target_stage": 2,
+          "evidential_move": "Spots Poster Persuasion Tricks",
+          "story_bridge": "Calling town women to join Britain's 80,000 Land Girls, this sunny poster made hard farm work look bright and joyful."
         },
         {
           "id": "ks2_ww2_l8_src_b",
           "letter": "B",
-          "source_letter": "A",
+          "source_letter": "B",
           "type": "visual",
           "src": "/units/ks2_ww2/assets/womens_land_army_harvest.jpg",
           "image": "/units/ks2_ww2/assets/womens_land_army_harvest.jpg",
@@ -6965,7 +7034,10 @@
           "source_context": "Over 80,000 women joined the Women's Land Army (WLA). Leaving city jobs and offices, 'Land Girls' moved into farm cottages, doing tough physical work: driving tractors, ploughing fields, milking cows, and felling timber for the war effort. **Hinge Question:** Why did many farmers who were initially sceptical of female workers come to rely completely on the Women's Land Army?",
           "text": "Artefact note: Painted in soft watercolours, Women's Land Army workers rest together in the shade of a tall tree beside a haystack, with long wooden pitchforks propped beside them during the harvest.",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_8_sA.mp3",
-          "studio_voice_label": "Living Archive Voice"
+          "studio_voice_label": "Living Archive Voice",
+          "target_stage": 2,
+          "evidential_move": "Compares Painting With Poster",
+          "story_bridge": "Painted beside a real haystack and wooden pitchforks, this official Land Girls scene offers a quieter contrast to recruitment posters."
         },
         {
           "id": "ks2_ww2_l8_src_c",
@@ -6986,7 +7058,10 @@
           "text": "Lettice Curtis (Air Transport Auxiliary First Officer, recalling wartime ferry flying): \"Once in the cockpit, an aeroplane did not know whether the hands on the controls belonged to a man or a woman. Equipped only with a map strapped to our knee, a compass, and a small pocket book of pilot's ferry notes, we flew every type of aircraft from nimble Spitfires and Hurricanes to four-engined Lancaster heavy bombers—delivering them safely through British cloud and fog from factory to front-line squadron.\"",
           "provenance": "Lettice Curtis (1915–2014), The Forgotten Pilots: A Story of the Air Transport Auxiliary, 1939–1945 (Foulis, 1971) / Imperial War Museum Sound Archive.",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_8_sC.mp3",
-          "studio_voice_label": "Lettice Curtis · ATA Pilot Memoir"
+          "studio_voice_label": "Lettice Curtis · ATA Pilot Memoir",
+          "target_stage": 3,
+          "evidential_move": "Proves Solo Bomber Flying Skill",
+          "story_bridge": "Alongside factory workers, ATA ferry pilot Lettice Curtis flew fighters and heavy bombers to airfields using only maps and a compass."
         }
       ],
       "workbook_stages": [
@@ -7862,7 +7937,10 @@
           "source_context": "The Enigma machine scrambled secret military radio messages into random letters using three or four rotors and a plugboard, producing 158 million million million (158,962,555,217,826,360,000) possible daily settings. The German military believed it was 100% unbreakable. **Hinge Question:** Why were German military commanders so utterly convinced that no human or machine could ever crack the Enigma code?",
           "text": "Artefact note: Inside its open oak carrying case at Bletchley Park, this German Enigma machine reveals its silver badge in the lid, round typewriter keys, and three notched metal cipher rotors.",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_9_sA.mp3",
-          "studio_voice_label": "Living Archive Voice"
+          "studio_voice_label": "Living Archive Voice",
+          "target_stage": 1,
+          "evidential_move": "Explains Scrambled Rotor Wheels",
+          "story_bridge": "Revealing why intercepted Morse radio beeps read like nonsense, this three-rotor German Enigma machine scrambled letters with every key press."
         },
         {
           "id": "ks2_ww2_l9_src_b",
@@ -7883,12 +7961,15 @@
           "text": "Secret Letter from Alan Turing and Hut 6 & 8 Codebreakers to Prime Minister Winston Churchill (21 October 1941): \"Dear Prime Minister, Some weeks ago you paid us the honour of a visit, and we believe that you regard our work as important... All night work on the Bombes is being held up because we have not enough staff to run them at full speed. We are writing directly to you because nothing less than immediate action will prevent our falling behind.\" — Winston Churchill's red-ink order that same day: \"ACTION THIS DAY: Make sure they have all they want on extreme priority and report to me that this has been done.\"",
           "provenance": "Letter from Alan Turing, Gordon Welchman, C. H. O'D. Alexander, and P. S. Milner-Barry at Bletchley Park to Winston Churchill, 21 October 1941, with Churchill's minute to General Ismay (The National Archives, Kew, HW 1/155).",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_9_sB.mp3",
-          "studio_voice_label": "Turing to Churchill (21 Oct 1941)"
+          "studio_voice_label": "Turing to Churchill (21 Oct 1941)",
+          "target_stage": 2,
+          "evidential_move": "Links Bombe Machine To Churchill",
+          "story_bridge": "Built at Bletchley Park to rule out wrong Enigma settings fast, this spinning Bombe pairs with Alan Turing's urgent 1941 letter."
         },
         {
           "id": "ks2_ww2_l9_src_c",
           "letter": "C",
-          "source_letter": "D",
+          "source_letter": "C",
           "type": "visual",
           "src": "/units/ks2_ww2/assets/colossus_computer_bletchley.jpg",
           "image": "/units/ks2_ww2/assets/colossus_computer_bletchley.jpg",
@@ -7904,7 +7985,10 @@
           "text": "Dorothy Du Boisson (WRNS Colossus Operator at Bletchley Park, recalling 1944): \"Before we even stepped inside Bletchley Park, we signed the Official Secrets Act and promised never to breathe a word of our work—not even to our own parents—for thirty years. Colossus filled the room with the warmth of two thousand glowing glass valves, while the punched paper message tape raced round the metal wheels at thirty miles an hour until we cracked the German high-command cipher.\"",
           "provenance": "Dorothy Du Boisson MBE (WRNS Newmanry Operator, Hut F, Bletchley Park), Bletchley Park Trust Oral History Project / Copeland, Colossus: The Secrets of Bletchley Park's Codebreaking Computers (Oxford University Press, 2006).",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_9_sD.mp3",
-          "studio_voice_label": "Dorothy Du Boisson · WRNS (1944)"
+          "studio_voice_label": "Dorothy Du Boisson · WRNS (1944)",
+          "target_stage": 3,
+          "evidential_move": "Highlights Women's Secret Work",
+          "story_bridge": "Among the 7,500 silent women codebreakers at Bletchley Park, Wrens Dorothy Du Boisson and Elsie Booker ran giant Colossus computers."
         }
       ],
       "workbook_stages": [
@@ -8760,7 +8844,10 @@
           "source_context": "On Tuesday 8 May 1945, Victory in Europe (VE Day) was declared following Nazi Germany's unconditional surrender. Millions celebrated in streets draped with Union Jacks and bunting, dancing, singing, and pooling ration coupons to bake cakes for children. **Hinge Question:** Why were VE Day street party celebrations both joyous and deeply bittersweet for families who had lost loved ones?",
           "text": "Artefact note: Dense crowds fill Trafalgar Square around the base of Nelson's Column on 8 May 1945. Giant painted banners read 'VICTORY OVER GERMANY 1945' on the front and 'GIVE THANKS BY SAVING' on the side.",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_10_sA.mp3",
-          "studio_voice_label": "Living Archive Voice"
+          "studio_voice_label": "Living Archive Voice",
+          "target_stage": 1,
+          "evidential_move": "Spots Celebration And Saving Banners",
+          "story_bridge": "Captured right outside Whitehall on 8 May 1945, huge VE Day crowds packed Nelson's Column under banners cheering Victory Over Germany."
         },
         {
           "id": "ks2_ww2_l10_src_b",
@@ -8780,7 +8867,10 @@
           "source_context": "Even amidst the joy of VE Day, the landscape of Britain was scarred by ruins, and thousands of fathers, brothers, and sons were still fighting in the Far East or would never return. Children celebrated peace surrounded by the physical reminders of the Blitz. **Hinge Question:** How does the contrast between cheerful party flags and shattered brick rubble symbolise Britain's wartime experience?",
           "text": "Artefact note: Two young children stand atop loose bricks and bombed-out rubble in Battersea in May 1945. The older girl cheers with a Union Flag while the younger child in dungarees holds a smaller flag looking quiet and serious.",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_10_sB.mp3",
-          "studio_voice_label": "Living Archive Voice"
+          "studio_voice_label": "Living Archive Voice",
+          "target_stage": 2,
+          "evidential_move": "Contrasts Flags With Bomb Rubble",
+          "story_bridge": "Capturing mixed joy and grief beside two million wrecked homes, two Battersea children wave flags atop loose brick rubble."
         },
         {
           "id": "ks2_ww2_l10_src_c",
@@ -8801,7 +8891,10 @@
           "text": "Words Spoken at the Whitehall Cenotaph on Remembrance Sunday (Laurence Binyon, 'For the Fallen'): \"They shall grow not old, as we that are left grow old: Age shall not weary them, nor the years condemn. At the going down of the sun and in the morning, We will remember them.\"",
           "provenance": "Laurence Binyon, 'For the Fallen' (fourth stanza, first published in The Times, 21 September 1914), adopted for national Remembrance services at the Whitehall Cenotaph for the fallen of both World Wars.",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_10_sC.mp3",
-          "studio_voice_label": "For the Fallen · Remembrance Ode"
+          "studio_voice_label": "For the Fallen · Remembrance Ode",
+          "target_stage": 3,
+          "evidential_move": "Traces Shared November Remembrance",
+          "story_bridge": "Every November since 1945, crowds have gathered beside London's stone Cenotaph with red poppies to honour the fallen of both wars."
         }
       ],
       "workbook_stages": [
@@ -9063,8 +9156,8 @@
         ],
         "source_context": {
           "Source A": "In summer 1945, the Central British Fund for Jewish Relief persuaded the British Home Office to welcome orphaned child Holocaust survivors to Britain. On 14 August 1945, ten converted RAF Short Stirling bombers flew the first 300 children from Prague to Crosby-on-Eden RAF airfield near Carlisle in Cumbria, where welcoming officials checked their chalk-marked bags before coaches carried them to Lake Windermere. **Hinge Question:** Why was it so important to bring deeply traumatised child survivors to a quiet lakeside sanctuary in Cumbria rather than a noisy city hospital?",
-          "Source B": "At Calgarth, child psychologists, doctors, and volunteer teachers provided care, fresh food, and English lessons. The children had spent years in camps where education was forbidden; learning English helped them rebuild their confidence and prepare for new lives in Britain. **Hinge Question:** How did friendship and solidarity among the 'Windermere Children' help them heal from unimaginable trauma?",
-          "Source C": "Photographed by Royal Air Force official photographer Flight Lieutenant Miller in August 1945, this famous image captures the exact moment orphaned child camp survivors stepped out of converted RAF bombers into safety in Britain—beginning the lifelong friendship later celebrated by The ’45 Aid Society and shared with schools and authors such as Tom Palmer. **Hinge Question:** What details in the children’s faces and the helper’s arms in Source C capture the transition from wartime terror to peacetime care?"
+          "Source C": "At Calgarth, child psychologists, doctors, and volunteer teachers provided care, fresh food, and English lessons. The children had spent years in camps where education was forbidden; learning English helped them rebuild their confidence and prepare for new lives in Britain. **Hinge Question:** How did friendship and solidarity among the 'Windermere Children' help them heal from unimaginable trauma?",
+          "Source B": "Photographed by Royal Air Force official photographer Flight Lieutenant Miller in August 1945, this famous image captures the exact moment orphaned child camp survivors stepped out of converted RAF bombers into safety in Britain—beginning the lifelong friendship later celebrated by The ’45 Aid Society and shared with schools and authors such as Tom Palmer. **Hinge Question:** What details in the children’s faces and the helper’s arms in Source B capture the transition from wartime terror to peacetime care?"
         },
         "literacy_and_archive_links": [
           "Literacy Link: Tom Palmer's novel 'After the War: From Auschwitz to Ambleside' (Barrington Stoke) — free classroom chapters, maps, and survivor interviews at tompalmer.co.uk/after-the-war/",
@@ -9088,7 +9181,7 @@
               {
                 "time": "25–42m",
                 "label": "Archival Detective Work",
-                "instruction": "Inspect Source C (Child Survivors Smiling from the Doorway of an RAF Short Stirling…) and Source B (Post-War Refugee Care & Calgarth Estate Report…) in pairs, identifying concrete visual details and discussing what life felt like for children and families at the time."
+                "instruction": "Inspect Source B (Child Survivors Smiling from the Doorway of an RAF Short Stirling…) and Source C (Post-War Refugee Care & Calgarth Estate Report…) in pairs, identifying concrete visual details and discussing what life felt like for children and families at the time."
               },
               {
                 "time": "42–50m",
@@ -9231,7 +9324,8 @@
           "image_alt": "Royal Air Force Short Stirling aircraft at Prague Airport preparing to fly child survivors to Britain in August 1945",
           "caption": "Map of the August 1945 Windermere airlift, tracing how ten converted RAF Short Stirling heavy bombers flew 300 child survivors 750 miles from Prague to Carlisle before coaches carried them to Lake Windermere.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[11.1]</span> In May 1945, Allied soldiers freed Nazi camps and found starving Jewish child survivors. Their parents had been killed and their old homes were gone, leaving them with nowhere safe to go.<br><br><span class=\"para-ref\">[11.2]</span> Paid for by the **Central British Fund**, Britain gave them a safe home. On 14 August 1945, 10 RAF Short Stirling bombers flew **300 children** out of Prague. They landed at **RAF Crosby-on-Eden** in Cumbria and rode by coach to **Lake Windermere**."
+          "content": "<span class=\"para-ref\">[11.1]</span> In May 1945, Allied soldiers freed Nazi camps and found starving Jewish child survivors. Their parents had been killed and their old homes were gone, leaving them with nowhere safe to go.<br><br><span class=\"para-ref\">[11.2]</span> Paid for by the **Central British Fund**, Britain gave them a safe home. On 14 August 1945, 10 RAF Short Stirling bombers flew **300 children** out of Prague. They landed at **RAF Crosby-on-Eden** in Cumbria and rode by coach to **Lake Windermere**.",
+          "pair_bridge": "Chalk-numbered airfield suitcases vs RAF bomber doorway"
         },
         {
           "act": 2,
@@ -9666,16 +9760,42 @@
           "provenance": "Oral history testimony of Sir Ben Helfgott MBE (1929–2023), Chairman of The '45 Aid Society, recorded in the Lake District Holocaust Project (LDHP) & Imperial War Museum Sound Archive.",
           "text": "Sir Ben Helfgott MBE (Child Holocaust Survivor, recalling arriving at Lake Windermere in August 1945): \"When our Royal Air Force Stirling bombers landed near Carlisle and the coaches drove us through the green hills to Lake Windermere, we could hardly believe our eyes. For five years we had known only starvation, terror, and barbed wire. Here were clean white sheets on every bed, hot soup and white bread on the tables, and nobody shouting at us or carrying a gun. One of the boys looked out across the water and cried out: 'Boys, we have arrived in Paradise!'\"",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_11_sA.mp3",
-          "studio_voice_label": "Sir Ben Helfgott MBE · Windermere"
+          "studio_voice_label": "Sir Ben Helfgott MBE · Windermere",
+          "target_stage": 1,
+          "evidential_move": "Pairs Suitcase Photo With Voice",
+          "story_bridge": "As ten RAF bombers landed at Crosby-on-Eden in August 1945, officials checked chalk-marked bags while Ben Helfgott felt relief."
         },
         {
           "id": "ks2_ww2_l11_src_b",
           "letter": "B",
           "source_letter": "B",
           "type": "visual",
+          "src": "/units/ks2_ww2/assets/windermere_raf_orphans_arrival_ch15903.jpg",
+          "image": "/units/ks2_ww2/assets/windermere_raf_orphans_arrival_ch15903.jpg",
+          "title": "Source B: Child Survivors Smiling from the Doorway of an RAF Short Stirling on Arrival in Britain (August 1945)",
+          "caption": "Official Royal Air Force photograph showing smiling orphaned child survivors peering from the fuselage doorway of a converted RAF Short Stirling heavy bomber with their small suitcase as a British helper lifts the youngest child down the ladder onto British soil.",
+          "author": "Flight Lieutenant Miller, Royal Air Force Official Photographer (Imperial War Museum CH 15903)",
+          "date": "August 1945",
+          "context": "Photographed by Royal Air Force official photographer Flight Lieutenant Miller in August 1945, this famous image captures the exact moment orphaned child camp survivors stepped out of converted RAF bombers into safety in Britain—beginning the lifelong friendship later celebrated by The ’45 Aid Society and shared with schools and authors such as Tom Palmer. **Hinge Question:** What details in the children’s faces and the helper’s arms in Source B capture the transition from wartime terror to peacetime care?",
+          "question_badge": "Historical Significance",
+          "question": "Why did the Royal Air Force fly orphaned children to Britain inside converted bomber planes like this Short Stirling?",
+          "model_answer": "In August 1945, peacetime passenger planes were scarce, so RAF bombers carried 300 child survivors to safety. Using bombers to rescue children turned machines of war into lifelines of peace.",
+          "source_context": "Photographed by Royal Air Force official photographer Flight Lieutenant Miller in August 1945, this famous image captures the exact moment orphaned child camp survivors stepped out of converted RAF bombers into safety in Britain—beginning the lifelong friendship later celebrated by The ’45 Aid Society and shared with schools and authors such as Tom Palmer. **Hinge Question:** What details in the children’s faces and the helper’s arms in Source B capture the transition from wartime terror to peacetime care?",
+          "text": "Artefact note: Smiling from the oval doorway of a converted RAF Short Stirling bomber in August 1945, four young camp survivors hold a small suitcase as a British helper lifts the youngest child onto the boarding ladder.",
+          "studio_audio": "/audio/sources/ks2_ww2/lesson_11_sB.mp3",
+          "studio_voice_label": "Living Archive Voice",
+          "target_stage": 1,
+          "evidential_move": "Captures Bomber Rescue Arrival",
+          "story_bridge": "Peering out from an RAF Short Stirling doorway on arrival in August 1945, young survivors step down to safety in Britain."
+        },
+        {
+          "id": "ks2_ww2_l11_src_c",
+          "letter": "C",
+          "source_letter": "C",
+          "type": "visual",
           "src": "/units/ks2_ww2/assets/dp_family_registration_hamburg_1945_bu6634.jpg",
           "image": "/units/ks2_ww2/assets/dp_family_registration_hamburg_1945_bu6634.jpg",
-          "title": "Source B: Post-War Refugee Care & Calgarth Estate Report (1945)",
+          "title": "Source C: Post-War Refugee Care & Calgarth Estate Report (1945)",
           "caption": "Displaced families registering with British officers for shelter and care in Hamburg, 18 May 1945 (Sgt J. Mapham, No. 5 AFPU; IWM BU 6634), paired with Alice Goldberger's autumn 1945 report from the Calgarth Estate at Lake Windermere.",
           "author": "Sgt J. Mapham (IWM BU 6634) & Alice Goldberger",
           "date": "May–Autumn 1945",
@@ -9686,29 +9806,12 @@
           "source_context": "At Calgarth, child psychologists, doctors, and volunteer teachers provided care, fresh food, and English lessons. The children had spent years in camps where education was forbidden; learning English helped them rebuild their confidence and prepare for new lives in Britain. **Hinge Question:** How did friendship and solidarity among the 'Windermere Children' help them heal from unimaginable trauma?",
           "text": "Alice Goldberger & Calgarth Estate Care Team Report (Lake Windermere, Autumn 1945): \"At the first meals, many of the children hid crusts of bread inside their pockets and beneath their pillows because years of camp hunger had taught them never to trust that food would come again tomorrow. We never forced them to speak of their nightmares. Instead, through patience, painting, music, English lessons, football on the grass, and gentle daily kindness, we watched laughter and trust slowly return.\"",
           "provenance": "Alice Goldberger (1897–1986) & Oscar Friedmann, Calgarth Estate Child Rehabilitation Records, autumn 1945 (The Wiener Holocaust Library / Lake District Holocaust Project, Windermere).",
-          "studio_audio": "/audio/sources/ks2_ww2/lesson_11_sB.mp3",
-          "studio_voice_label": "Alice Goldberger · Calgarth (1945)",
-          "image_alt": "A smiling refugee mother handing registration papers across an outdoor wooden table to a British officer, with children beside her in Hamburg, May 1945"
-        },
-        {
-          "id": "ks2_ww2_l11_src_c",
-          "letter": "C",
-          "source_letter": "C",
-          "type": "visual",
-          "src": "/units/ks2_ww2/assets/windermere_raf_orphans_arrival_ch15903.jpg",
-          "image": "/units/ks2_ww2/assets/windermere_raf_orphans_arrival_ch15903.jpg",
-          "title": "Source C: Child Survivors Smiling from the Doorway of an RAF Short Stirling on Arrival in Britain (August 1945)",
-          "caption": "Official Royal Air Force photograph showing smiling orphaned child survivors peering from the fuselage doorway of a converted RAF Short Stirling heavy bomber with their small suitcase as a British helper lifts the youngest child down the ladder onto British soil.",
-          "author": "Flight Lieutenant Miller, Royal Air Force Official Photographer (Imperial War Museum CH 15903)",
-          "date": "August 1945",
-          "context": "Photographed by Royal Air Force official photographer Flight Lieutenant Miller in August 1945, this famous image captures the exact moment orphaned child camp survivors stepped out of converted RAF bombers into safety in Britain—beginning the lifelong friendship later celebrated by The ’45 Aid Society and shared with schools and authors such as Tom Palmer. **Hinge Question:** What details in the children’s faces and the helper’s arms in Source C capture the transition from wartime terror to peacetime care?",
-          "question_badge": "Historical Significance",
-          "question": "Why did the Royal Air Force fly orphaned children to Britain inside converted bomber planes like this Short Stirling?",
-          "model_answer": "In August 1945, peacetime passenger planes were scarce, so RAF bombers carried 300 child survivors to safety. Using bombers to rescue children turned machines of war into lifelines of peace.",
-          "source_context": "Photographed by Royal Air Force official photographer Flight Lieutenant Miller in August 1945, this famous image captures the exact moment orphaned child camp survivors stepped out of converted RAF bombers into safety in Britain—beginning the lifelong friendship later celebrated by The ’45 Aid Society and shared with schools and authors such as Tom Palmer. **Hinge Question:** What details in the children’s faces and the helper’s arms in Source C capture the transition from wartime terror to peacetime care?",
-          "text": "Artefact note: Smiling from the oval doorway of a converted RAF Short Stirling bomber in August 1945, four young camp survivors hold a small suitcase as a British helper lifts the youngest child onto the boarding ladder.",
           "studio_audio": "/audio/sources/ks2_ww2/lesson_11_sC.mp3",
-          "studio_voice_label": "Living Archive Voice"
+          "studio_voice_label": "Alice Goldberger · Calgarth (1945)",
+          "image_alt": "A smiling refugee mother handing registration papers across an outdoor wooden table to a British officer, with children beside her in Hamburg, May 1945",
+          "target_stage": 2,
+          "evidential_move": "Weighs Carer Report Against Survivors",
+          "story_bridge": "Inside Calgarth Estate's gentle lakeside refuge, carer Alice Goldberger watched children hide bread crusts until trust slowly returned."
         }
       ],
       "workbook_stages": [

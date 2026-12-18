@@ -256,7 +256,10 @@ window.UNIT_DATA = {
               "text": "Artefact note: Three bronze suspension loops hang on the thicker left end of this green-aged Roman balance bar, while a long straight measuring arm stretches right to a round terminal knob.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_1_sA.mp3",
               "studio_voice_label": "Roman Bronze Steelyard Balance B…",
-              "image_alt": "Green-patinated Roman bronze balance beam with three rings at one end and a round knob at the other."
+              "image_alt": "Green-patinated Roman bronze balance beam with three rings at one end and a round knob at the other.",
+              "target_stage": 1,
+              "evidential_move": "Checks Honest Market Scales",
+              "story_bridge": "Just as basilica magistrates checked market weights, this bronze balance helped Roman town officials catch dishonest traders."
             }
           ]
         },
@@ -291,7 +294,10 @@ window.UNIT_DATA = {
               "text": "Artefact note: Grass-covered seating banks rise across a wide green field in South Wales, pierced by stone-walled entrance passages where Roman crowds and guards once entered.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_1_sB.mp3",
               "studio_voice_label": "Roman Legionary Amphitheatre at…",
-              "image_alt": "Green field looking toward the low grass-covered circular banks of Caerleon Roman amphitheatre beneath distant hills."
+              "image_alt": "Green field looking toward the low grass-covered circular banks of Caerleon Roman amphitheatre beneath distant hills.",
+              "target_stage": 2,
+              "evidential_move": "Tests Ruined Amphitheatre Clues",
+              "story_bridge": "Where enslaved prisoners faced harsh public deterrence, these grassy amphitheatre banks at Caerleon still mark Roman arenas."
             }
           ]
         },
@@ -326,7 +332,10 @@ window.UNIT_DATA = {
               "text": "Artefact note: Faint scratched Latin letters run across this thin, bent sheet of dull grey Roman lead. Notice the deep crease lines where its angry writer folded the secret curse before dropping it into Bath’s hot spring.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_1_sC.mp3",
               "studio_voice_label": "Roman Lead Curse Tablet From Aqu…",
-              "image_alt": "Irregular dark grey sheet of Roman lead mounted on four clear plastic pegs in a museum case."
+              "image_alt": "Irregular dark grey sheet of Roman lead mounted on four clear plastic pegs in a museum case.",
+              "target_stage": 3,
+              "evidential_move": "Reads Folded Lead Curse",
+              "story_bridge": "Dropped into Bath's steaming spring by a robbed bather, this folded lead sheet held secret Latin pleas for help."
             }
           ]
         }
@@ -352,7 +361,10 @@ window.UNIT_DATA = {
           "text": "Artefact note: Three bronze suspension loops hang on the thicker left end of this green-aged Roman balance bar, while a long straight measuring arm stretches right to a round terminal knob.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_1_sA.mp3",
           "studio_voice_label": "Roman Bronze Steelyard Balance B…",
-          "image_alt": "Green-patinated Roman bronze balance beam with three rings at one end and a round knob at the other."
+          "image_alt": "Green-patinated Roman bronze balance beam with three rings at one end and a round knob at the other.",
+          "target_stage": 1,
+          "evidential_move": "Checks Honest Market Scales",
+          "story_bridge": "Just as basilica magistrates checked market weights, this bronze balance helped Roman town officials catch dishonest traders."
         },
         {
           "id": "ks2_crime_and_punishment_l1_src_b",
@@ -374,7 +386,10 @@ window.UNIT_DATA = {
           "text": "Artefact note: Grass-covered seating banks rise across a wide green field in South Wales, pierced by stone-walled entrance passages where Roman crowds and guards once entered.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_1_sB.mp3",
           "studio_voice_label": "Roman Legionary Amphitheatre at…",
-          "image_alt": "Green field looking toward the low grass-covered circular banks of Caerleon Roman amphitheatre beneath distant hills."
+          "image_alt": "Green field looking toward the low grass-covered circular banks of Caerleon Roman amphitheatre beneath distant hills.",
+          "target_stage": 2,
+          "evidential_move": "Tests Ruined Amphitheatre Clues",
+          "story_bridge": "Where enslaved prisoners faced harsh public deterrence, these grassy amphitheatre banks at Caerleon still mark Roman arenas."
         },
         {
           "id": "ks2_crime_and_punishment_l1_src_c",
@@ -396,7 +411,10 @@ window.UNIT_DATA = {
           "text": "Artefact note: Faint scratched Latin letters run across this thin, bent sheet of dull grey Roman lead. Notice the deep crease lines where its angry writer folded the secret curse before dropping it into Bath’s hot spring.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_1_sC.mp3",
           "studio_voice_label": "Roman Lead Curse Tablet From Aqu…",
-          "image_alt": "Irregular dark grey sheet of Roman lead mounted on four clear plastic pegs in a museum case."
+          "image_alt": "Irregular dark grey sheet of Roman lead mounted on four clear plastic pegs in a museum case.",
+          "target_stage": 3,
+          "evidential_move": "Reads Folded Lead Curse",
+          "story_bridge": "Dropped into Bath's steaming spring by a robbed bather, this folded lead sheet held secret Latin pleas for help."
         }
       ],
       "causal_domino_spine": {
@@ -1277,7 +1295,10 @@ window.UNIT_DATA = {
               "text": "Artefact note: Dressed in a bright yellow tunic and red hose inside a blue-and-gold border, a horn-blower raises a curved red horn to his lips while two hounds leap forward.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_2_sA.mp3",
               "studio_voice_label": "Medieval Bestiary Illumination o…",
-              "image_alt": "Illuminated manuscript painting of a man in a yellow tunic blowing a curved horn alongside two hounds and a beaver."
+              "image_alt": "Illuminated manuscript painting of a man in a yellow tunic blowing a curved horn alongside two hounds and a beaver.",
+              "target_stage": 1,
+              "evidential_move": "Shows Horn-Blast Alarm Call",
+              "story_bridge": "Because Anglo-Saxon villages had no police, loud horn calls like this picture started the Hue and Cry chase."
             }
           ]
         },
@@ -1312,7 +1333,10 @@ window.UNIT_DATA = {
               "text": "Artefact note: Neat lines of dark Old English script cross creamy animal-skin parchment, opening with a large red-and-gold initial reading GODES FEOH (\"God’s property\") at the top of the royal fine list.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_2_sB.mp3",
               "studio_voice_label": "Old English Royal Law Code in Te…",
-              "image_alt": "Open Textus Roffensis manuscript inside a museum glass case showing Old English script and a red initial G."
+              "image_alt": "Open Textus Roffensis manuscript inside a museum glass case showing Old English script and a red initial G.",
+              "target_stage": 2,
+              "evidential_move": "Preserves Written Silver Fines",
+              "story_bridge": "To stop deadly family blood feuds, kings wrote exact wergild silver fines onto parchment like this old English book."
             }
           ],
           "concept_widget": {
@@ -1371,7 +1395,10 @@ window.UNIT_DATA = {
               "text": "Artefact note: Beneath bold black-letter German print, an empty wooden riverside jetty juts over rippling water where a bound woman floats on her back beside a trailing rope.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_2_sC.mp3",
               "studio_voice_label": "Woodcut of the Cold-Water Ordeal…",
-              "image_alt": "1584 German printed title page with a woodcut showing a bound person floating in water beside an empty wooden jetty."
+              "image_alt": "1584 German printed title page with a woodcut showing a bound person floating in water beside an empty wooden jetty.",
+              "target_stage": 3,
+              "evidential_move": "Questions Later Ordeal Picture",
+              "story_bridge": "When village witnesses could not agree, priests used Trial by Ordeal in water like this later woodcut shows."
             }
           ]
         }
@@ -1397,7 +1424,10 @@ window.UNIT_DATA = {
           "text": "Artefact note: Dressed in a bright yellow tunic and red hose inside a blue-and-gold border, a horn-blower raises a curved red horn to his lips while two hounds leap forward.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_2_sA.mp3",
           "studio_voice_label": "Medieval Bestiary Illumination o…",
-          "image_alt": "Illuminated manuscript painting of a man in a yellow tunic blowing a curved horn alongside two hounds and a beaver."
+          "image_alt": "Illuminated manuscript painting of a man in a yellow tunic blowing a curved horn alongside two hounds and a beaver.",
+          "target_stage": 1,
+          "evidential_move": "Shows Horn-Blast Alarm Call",
+          "story_bridge": "Because Anglo-Saxon villages had no police, loud horn calls like this picture started the Hue and Cry chase."
         },
         {
           "id": "ks2_crime_and_punishment_l2_src_b",
@@ -1419,7 +1449,10 @@ window.UNIT_DATA = {
           "text": "Artefact note: Neat lines of dark Old English script cross creamy animal-skin parchment, opening with a large red-and-gold initial reading GODES FEOH (\"God’s property\") at the top of the royal fine list.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_2_sB.mp3",
           "studio_voice_label": "Old English Royal Law Code in Te…",
-          "image_alt": "Open Textus Roffensis manuscript inside a museum glass case showing Old English script and a red initial G."
+          "image_alt": "Open Textus Roffensis manuscript inside a museum glass case showing Old English script and a red initial G.",
+          "target_stage": 2,
+          "evidential_move": "Preserves Written Silver Fines",
+          "story_bridge": "To stop deadly family blood feuds, kings wrote exact wergild silver fines onto parchment like this old English book."
         },
         {
           "id": "ks2_crime_and_punishment_l2_src_c",
@@ -1441,7 +1474,10 @@ window.UNIT_DATA = {
           "text": "Artefact note: Beneath bold black-letter German print, an empty wooden riverside jetty juts over rippling water where a bound woman floats on her back beside a trailing rope.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_2_sC.mp3",
           "studio_voice_label": "Woodcut of the Cold-Water Ordeal…",
-          "image_alt": "1584 German printed title page with a woodcut showing a bound person floating in water beside an empty wooden jetty."
+          "image_alt": "1584 German printed title page with a woodcut showing a bound person floating in water beside an empty wooden jetty.",
+          "target_stage": 3,
+          "evidential_move": "Questions Later Ordeal Picture",
+          "story_bridge": "When village witnesses could not agree, priests used Trial by Ordeal in water like this later woodcut shows."
         }
       ],
       "causal_domino_spine": {
@@ -2091,8 +2127,8 @@ window.UNIT_DATA = {
           }
         ],
         "source_context": {
-          "Source A": "Unlike ankle stocks where offenders sat down, the tall wooden pillory locked your head and hands upright—though crowds sometimes cheered popular prisoners with flowers instead of rotten food! **Hinge Question:** How could public shaming in a market-square pillory backfire if local townspeople actually liked the prisoner?",
-          "Source B": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgment by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
+          "Source B": "Unlike ankle stocks where offenders sat down, the tall wooden pillory locked your head and hands upright—though crowds sometimes cheered popular prisoners with flowers instead of rotten food! **Hinge Question:** How could public shaming in a market-square pillory backfire if local townspeople actually liked the prisoner?",
+          "Source A": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgment by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
           "Source C": "Monks watched from a small chamber above Durham’s north door day and night to let breathless fugitives inside and ring the Galilee bell! **Hinge Question:** Why did medieval England allow churches to shelter fugitives for nearly forty days instead of letting angry crowds grab them?"
         },
         "delivery_plan": {
@@ -2113,7 +2149,7 @@ window.UNIT_DATA = {
               {
                 "time": "25–42m",
                 "label": "Primary Evidence Detective (Sources C and B)",
-                "instruction": "Inspect Source C (Durham Sanctuary Knocker) and Source B (1215 Magna Carta parchment) in pairs."
+                "instruction": "Inspect Source C (Durham Sanctuary Knocker) and Source A (1215 Magna Carta parchment) in pairs."
               },
               {
                 "time": "42–50m",
@@ -2132,8 +2168,8 @@ window.UNIT_DATA = {
               },
               {
                 "time": "08–22m",
-                "label": "Act 3 Reading and Source A",
-                "instruction": "Read Act 3 (Durham Church sanctuary, village ankle stocks, and upright pillories) and examine Source A (pillory engraving)."
+                "label": "Act 3 Reading and Source B",
+                "instruction": "Read Act 3 (Durham Church sanctuary, village ankle stocks, and upright pillories) and examine Source B (pillory engraving)."
               },
               {
                 "time": "22–42m",
@@ -2266,30 +2302,7 @@ window.UNIT_DATA = {
           "caption": "Fallow deer among ancient oaks — Norman Forest Laws reserved vast woodlands for royal hunting, turning peasant deer hunting into harshly punished poaching.",
           "image_caption": "Fallow deer among ancient oaks — Norman Forest Laws reserved vast woodlands for royal hunting, turning peasant deer hunting into harshly punished poaching.",
           "isReversed": false,
-          "sources": [
-            {
-              "id": "ks2_crime_and_punishment_l3_src_a",
-              "letter": "A",
-              "source_letter": "A",
-              "type": "visual",
-              "src": "/units/ks2_crime_and_punishment/assets/medieval_wooden_pillory_engraving.jpg",
-              "image": "/units/ks2_crime_and_punishment/assets/medieval_wooden_pillory_engraving.jpg",
-              "title": "Source A: Engraving of a Prisoner Standing in a Wooden Street Pillory (\"Defoe in the Pillory\")",
-              "caption": "19th-century engraving of writer Daniel Defoe in 1703, locked upright by neck and wrists in a wooden street pillory first used in medieval towns.",
-              "author": "Historical Engraving After Eyre Crowe (Wellcome Collection)",
-              "date": "Depicting Traditional English Pillory Punishment",
-              "context": "Unlike ankle stocks where offenders sat down, the tall wooden pillory locked your head and hands upright—though crowds sometimes cheered popular prisoners with flowers instead of rotten food! **Hinge Question:** How could public shaming in a market-square pillory backfire if local townspeople actually liked the prisoner?",
-              "source_context": "Unlike ankle stocks where offenders sat down, the tall wooden pillory locked your head and hands upright—though crowds sometimes cheered popular prisoners with flowers instead of rotten food! **Hinge Question:** How could public shaming in a market-square pillory backfire if local townspeople actually liked the prisoner?",
-              "question_badge": "Reliability & Provenance",
-              "question": "Look at the people with flowers and the date in Source A. Why should we check this picture carefully?",
-              "model_answer": "It shows how a wooden pillory trapped a standing prisoner’s head and hands. However, it shows 1703, long after the Middle Ages, and a kindly crowd.",
-              "provenance": "Wellcome Collection L0002774 engraving after Eyre Crowe (CC BY 4.0).",
-              "text": "Artefact note: High on a wooden street platform, a prisoner stands with head and hands trapped through a T-shaped timber beam while guards with halberds watch a lively town crowd below.",
-              "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_3_sA.mp3",
-              "studio_voice_label": "Engraving of a Prisoner Standing…",
-              "image_alt": "Engraving of Daniel Defoe standing in a tall wooden street pillory surrounded by guards and a crowd holding flowers."
-            }
-          ]
+          "sources": []
         },
         {
           "act": 2,
@@ -2303,26 +2316,29 @@ window.UNIT_DATA = {
           "isReversed": true,
           "sources": [
             {
-              "id": "ks2_crime_and_punishment_l3_src_b",
-              "letter": "B",
-              "source_letter": "B",
+              "id": "ks2_crime_and_punishment_l3_src_a",
+              "letter": "A",
+              "source_letter": "A",
               "type": "artefact",
               "src": "/units/ks2_crime_and_punishment/assets/magna_carta_1215_british_library.jpg",
               "image": "/units/ks2_crime_and_punishment/assets/magna_carta_1215_british_library.jpg",
-              "title": "Source B: Original 1215 Sheepskin Exemplar of Magna Carta (British Library)",
+              "title": "Source A: Original 1215 Sheepskin Exemplar of Magna Carta (British Library)",
               "caption": "One of the four surviving original 1215 Latin parchment copies of Magna Carta sealed under King John at Runnymede.",
               "author": "Royal Chancery Scribes and English Barons at Runnymede",
               "date": "June 1215",
               "context": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgment by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
               "source_context": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgment by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
               "question_badge": "Historical Significance",
-              "question": "Look closely at this worn 1215 parchment in Source B. Why do people still celebrate its written promises today?",
+              "question": "Look closely at this worn 1215 parchment in Source A. Why do people still celebrate its written promises today?",
               "model_answer": "Magna Carta wrote down that even the King had to obey the law. It also promised free people a fair trial before being locked up.",
               "provenance": "British Library Cotton MS Augustus II.106 (1215 Runnymede exemplar of Magna Carta, Public Domain).",
               "text": "Artefact note: Tiny, tightly packed rows of brown Latin ink cover every centimetre of this pale rectangular sheepskin parchment, written over eight hundred years ago beside the River Thames.",
-              "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_3_sB.mp3",
+              "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_3_sA.mp3",
               "studio_voice_label": "Original 1215 Sheepskin Exemplar…",
-              "image_alt": "Age-darkened 1215 sheepskin parchment of Magna Carta covered in dense rows of brown Latin handwriting."
+              "image_alt": "Age-darkened 1215 sheepskin parchment of Magna Carta covered in dense rows of brown Latin handwriting.",
+              "target_stage": 2,
+              "evidential_move": "Preserves 1215 Fair-Trial Promise",
+              "story_bridge": "Sealed at Runnymede in 1215 as Henry II's juries grew, this parchment wrote down fair trial promises for free people."
             }
           ]
         },
@@ -2337,6 +2353,31 @@ window.UNIT_DATA = {
           "image_caption": "Preserved village oak ankle stocks at Belstone, Devon — petty offenders sat locked by the ankles in front of neighbours as public shaming deterrence.",
           "isReversed": false,
           "sources": [
+            {
+              "id": "ks2_crime_and_punishment_l3_src_b",
+              "letter": "B",
+              "source_letter": "B",
+              "type": "visual",
+              "src": "/units/ks2_crime_and_punishment/assets/medieval_wooden_pillory_engraving.jpg",
+              "image": "/units/ks2_crime_and_punishment/assets/medieval_wooden_pillory_engraving.jpg",
+              "title": "Source B: Engraving of a Prisoner Standing in a Wooden Street Pillory (\"Defoe in the Pillory\")",
+              "caption": "19th-century engraving of writer Daniel Defoe in 1703, locked upright by neck and wrists in a wooden street pillory first used in medieval towns.",
+              "author": "Historical Engraving After Eyre Crowe (Wellcome Collection)",
+              "date": "Depicting Traditional English Pillory Punishment",
+              "context": "Unlike ankle stocks where offenders sat down, the tall wooden pillory locked your head and hands upright—though crowds sometimes cheered popular prisoners with flowers instead of rotten food! **Hinge Question:** How could public shaming in a market-square pillory backfire if local townspeople actually liked the prisoner?",
+              "source_context": "Unlike ankle stocks where offenders sat down, the tall wooden pillory locked your head and hands upright—though crowds sometimes cheered popular prisoners with flowers instead of rotten food! **Hinge Question:** How could public shaming in a market-square pillory backfire if local townspeople actually liked the prisoner?",
+              "question_badge": "Reliability & Provenance",
+              "question": "Look at the people with flowers and the date in Source B. Why should we check this picture carefully?",
+              "model_answer": "It shows how a wooden pillory trapped a standing prisoner’s head and hands. However, it shows 1703, long after the Middle Ages, and a kindly crowd.",
+              "provenance": "Wellcome Collection L0002774 engraving after Eyre Crowe (CC BY 4.0).",
+              "text": "Artefact note: High on a wooden street platform, a prisoner stands with head and hands trapped through a T-shaped timber beam while guards with halberds watch a lively town crowd below.",
+              "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_3_sB.mp3",
+              "studio_voice_label": "Engraving of a Prisoner Standing…",
+              "image_alt": "Engraving of Daniel Defoe standing in a tall wooden street pillory surrounded by guards and a crowd holding flowers.",
+              "target_stage": 3,
+              "evidential_move": "Checks Street Pillory Shaming",
+              "story_bridge": "Alongside cathedral shelter, market towns shamed dishonest traders in tall wooden pillories like this street engraving shows."
+            },
             {
               "id": "ks2_crime_and_punishment_l3_src_c",
               "letter": "C",
@@ -2357,9 +2398,13 @@ window.UNIT_DATA = {
               "text": "Artefact note: Cast in dark bronze against weathered cathedral oak, a fierce lion face with deeply grooved mane flames holds a thick ring inside its jaws, with hollow eye sockets that once glowed.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_3_sC.mp3",
               "studio_voice_label": "Bronze Lion-Head Sanctuary Knock…",
-              "image_alt": "Bronze lion-head Sanctuary Knocker with hollow eyes and thick ring mounted on a weathered oak cathedral door."
+              "image_alt": "Bronze lion-head Sanctuary Knocker with hollow eyes and thick ring mounted on a weathered oak cathedral door.",
+              "target_stage": 3,
+              "evidential_move": "Marks Cathedral Safety Door",
+              "story_bridge": "On Durham Cathedral's heavy oak door, breathless fugitives grabbed this bronze lion ring to claim forty days of sanctuary."
             }
-          ]
+          ],
+          "pair_bridge": "Street pillory shaming vs cathedral sanctuary shelter"
         }
       ],
       "sources": [
@@ -2367,45 +2412,51 @@ window.UNIT_DATA = {
           "id": "ks2_crime_and_punishment_l3_src_a",
           "letter": "A",
           "source_letter": "A",
-          "type": "visual",
-          "src": "/units/ks2_crime_and_punishment/assets/medieval_wooden_pillory_engraving.jpg",
-          "image": "/units/ks2_crime_and_punishment/assets/medieval_wooden_pillory_engraving.jpg",
-          "title": "Source A: Engraving of a Prisoner Standing in a Wooden Street Pillory (\"Defoe in the Pillory\")",
-          "caption": "19th-century engraving of writer Daniel Defoe in 1703, locked upright by neck and wrists in a wooden street pillory first used in medieval towns.",
-          "author": "Historical Engraving After Eyre Crowe (Wellcome Collection)",
-          "date": "Depicting Traditional English Pillory Punishment",
-          "context": "Unlike ankle stocks where offenders sat down, the tall wooden pillory locked your head and hands upright—though crowds sometimes cheered popular prisoners with flowers instead of rotten food! **Hinge Question:** How could public shaming in a market-square pillory backfire if local townspeople actually liked the prisoner?",
-          "source_context": "Unlike ankle stocks where offenders sat down, the tall wooden pillory locked your head and hands upright—though crowds sometimes cheered popular prisoners with flowers instead of rotten food! **Hinge Question:** How could public shaming in a market-square pillory backfire if local townspeople actually liked the prisoner?",
-          "question_badge": "Reliability & Provenance",
-          "question": "Look at the people with flowers and the date in Source A. Why should we check this picture carefully?",
-          "model_answer": "It shows how a wooden pillory trapped a standing prisoner’s head and hands. However, it shows 1703, long after the Middle Ages, and a kindly crowd.",
-          "provenance": "Wellcome Collection L0002774 engraving after Eyre Crowe (CC BY 4.0).",
-          "text": "Artefact note: High on a wooden street platform, a prisoner stands with head and hands trapped through a T-shaped timber beam while guards with halberds watch a lively town crowd below.",
-          "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_3_sA.mp3",
-          "studio_voice_label": "Engraving of a Prisoner Standing…",
-          "image_alt": "Engraving of Daniel Defoe standing in a tall wooden street pillory surrounded by guards and a crowd holding flowers."
-        },
-        {
-          "id": "ks2_crime_and_punishment_l3_src_b",
-          "letter": "B",
-          "source_letter": "B",
           "type": "artefact",
           "src": "/units/ks2_crime_and_punishment/assets/magna_carta_1215_british_library.jpg",
           "image": "/units/ks2_crime_and_punishment/assets/magna_carta_1215_british_library.jpg",
-          "title": "Source B: Original 1215 Sheepskin Exemplar of Magna Carta (British Library)",
+          "title": "Source A: Original 1215 Sheepskin Exemplar of Magna Carta (British Library)",
           "caption": "One of the four surviving original 1215 Latin parchment copies of Magna Carta sealed under King John at Runnymede.",
           "author": "Royal Chancery Scribes and English Barons at Runnymede",
           "date": "June 1215",
           "context": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgment by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
           "source_context": "Clause 39 of Magna Carta declared that not even the King could lock up free people without lawful judgment by their peers or the law of the land! **Hinge Question:** Why do courts around the world still quote 1215 Magna Carta more than 800 years later?",
           "question_badge": "Historical Significance",
-          "question": "Look closely at this worn 1215 parchment in Source B. Why do people still celebrate its written promises today?",
+          "question": "Look closely at this worn 1215 parchment in Source A. Why do people still celebrate its written promises today?",
           "model_answer": "Magna Carta wrote down that even the King had to obey the law. It also promised free people a fair trial before being locked up.",
           "provenance": "British Library Cotton MS Augustus II.106 (1215 Runnymede exemplar of Magna Carta, Public Domain).",
           "text": "Artefact note: Tiny, tightly packed rows of brown Latin ink cover every centimetre of this pale rectangular sheepskin parchment, written over eight hundred years ago beside the River Thames.",
-          "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_3_sB.mp3",
+          "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_3_sA.mp3",
           "studio_voice_label": "Original 1215 Sheepskin Exemplar…",
-          "image_alt": "Age-darkened 1215 sheepskin parchment of Magna Carta covered in dense rows of brown Latin handwriting."
+          "image_alt": "Age-darkened 1215 sheepskin parchment of Magna Carta covered in dense rows of brown Latin handwriting.",
+          "target_stage": 2,
+          "evidential_move": "Preserves 1215 Fair-Trial Promise",
+          "story_bridge": "Sealed at Runnymede in 1215 as Henry II's juries grew, this parchment wrote down fair trial promises for free people."
+        },
+        {
+          "id": "ks2_crime_and_punishment_l3_src_b",
+          "letter": "B",
+          "source_letter": "B",
+          "type": "visual",
+          "src": "/units/ks2_crime_and_punishment/assets/medieval_wooden_pillory_engraving.jpg",
+          "image": "/units/ks2_crime_and_punishment/assets/medieval_wooden_pillory_engraving.jpg",
+          "title": "Source B: Engraving of a Prisoner Standing in a Wooden Street Pillory (\"Defoe in the Pillory\")",
+          "caption": "19th-century engraving of writer Daniel Defoe in 1703, locked upright by neck and wrists in a wooden street pillory first used in medieval towns.",
+          "author": "Historical Engraving After Eyre Crowe (Wellcome Collection)",
+          "date": "Depicting Traditional English Pillory Punishment",
+          "context": "Unlike ankle stocks where offenders sat down, the tall wooden pillory locked your head and hands upright—though crowds sometimes cheered popular prisoners with flowers instead of rotten food! **Hinge Question:** How could public shaming in a market-square pillory backfire if local townspeople actually liked the prisoner?",
+          "source_context": "Unlike ankle stocks where offenders sat down, the tall wooden pillory locked your head and hands upright—though crowds sometimes cheered popular prisoners with flowers instead of rotten food! **Hinge Question:** How could public shaming in a market-square pillory backfire if local townspeople actually liked the prisoner?",
+          "question_badge": "Reliability & Provenance",
+          "question": "Look at the people with flowers and the date in Source B. Why should we check this picture carefully?",
+          "model_answer": "It shows how a wooden pillory trapped a standing prisoner’s head and hands. However, it shows 1703, long after the Middle Ages, and a kindly crowd.",
+          "provenance": "Wellcome Collection L0002774 engraving after Eyre Crowe (CC BY 4.0).",
+          "text": "Artefact note: High on a wooden street platform, a prisoner stands with head and hands trapped through a T-shaped timber beam while guards with halberds watch a lively town crowd below.",
+          "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_3_sB.mp3",
+          "studio_voice_label": "Engraving of a Prisoner Standing…",
+          "image_alt": "Engraving of Daniel Defoe standing in a tall wooden street pillory surrounded by guards and a crowd holding flowers.",
+          "target_stage": 3,
+          "evidential_move": "Checks Street Pillory Shaming",
+          "story_bridge": "Alongside cathedral shelter, market towns shamed dishonest traders in tall wooden pillories like this street engraving shows."
         },
         {
           "id": "ks2_crime_and_punishment_l3_src_c",
@@ -2427,7 +2478,10 @@ window.UNIT_DATA = {
           "text": "Artefact note: Cast in dark bronze against weathered cathedral oak, a fierce lion face with deeply grooved mane flames holds a thick ring inside its jaws, with hollow eye sockets that once glowed.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_3_sC.mp3",
           "studio_voice_label": "Bronze Lion-Head Sanctuary Knock…",
-          "image_alt": "Bronze lion-head Sanctuary Knocker with hollow eyes and thick ring mounted on a weathered oak cathedral door."
+          "image_alt": "Bronze lion-head Sanctuary Knocker with hollow eyes and thick ring mounted on a weathered oak cathedral door.",
+          "target_stage": 3,
+          "evidential_move": "Marks Cathedral Safety Door",
+          "story_bridge": "On Durham Cathedral's heavy oak door, breathless fugitives grabbed this bronze lion ring to claim forty days of sanctuary."
         }
       ],
       "causal_domino_spine": {
@@ -3310,7 +3364,10 @@ window.UNIT_DATA = {
               "text": "Artefact note: Below bold Tudor print dated 1567 (\"Vagabones, set forth by Thomas Harman\"), a woodcut shows a big-wheeled horse cart pulling two tied men while a guard behind raises a branched birch rod.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_4_sA.mp3",
               "studio_voice_label": "Elizabethan Title-Page Woodcut o…",
-              "image_alt": "1567 Tudor book title page with a woodcut showing a horse cart, two men behind it, and a man holding a tall forked birch rod."
+              "image_alt": "1567 Tudor book title page with a woodcut showing a horse cart, two men behind it, and a man holding a tall forked birch rod.",
+              "target_stage": 1,
+              "evidential_move": "Questions Harsh Tudor Pamphlet",
+              "story_bridge": "While Tudor laws punished sturdy beggars, this 1567 London title page stirred up fear of jobless wanderers."
             }
           ]
         },
@@ -3345,7 +3402,10 @@ window.UNIT_DATA = {
               "text": "Artefact note: Made of dark riveted sheet iron with a domed chimney cap, this tall hand lantern carries a curved Latin brass plaque recording its capture with Guy Fawkes beneath Parliament in 1605.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_4_sB.mp3",
               "studio_voice_label": "Sheet-Iron Dark Lantern Carried…",
-              "image_alt": "Archival photograph of Guy Fawkes's damaged iron dark lantern lying on its side with a Latin brass plaque."
+              "image_alt": "Archival photograph of Guy Fawkes's damaged iron dark lantern lying on its side with a Latin brass plaque.",
+              "target_stage": 2,
+              "evidential_move": "Proves 1605 Plotter Equipment",
+              "story_bridge": "Held by Guy Fawkes beside thirty-six gunpowder barrels under Parliament, this real iron lantern survived from 1605."
             }
           ]
         },
@@ -3380,7 +3440,10 @@ window.UNIT_DATA = {
               "text": "Artefact note: Wearing a wide Stuart hat, cape, and collared boots, Matthew Hopkins stands beneath the banner \"Witch Finder Generall\" while two seated women point at odd little creatures labelled Pyewackett and Vinegar Tom.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_4_sC.mp3",
               "studio_voice_label": "Woodcut Frontispiece From Matthe…",
-              "image_alt": "1647 woodcut of Matthew Hopkins standing between two seated women surrounded by labelled animals including Vinegar tom."
+              "image_alt": "1647 woodcut of Matthew Hopkins standing between two seated women surrounded by labelled animals including Vinegar tom.",
+              "target_stage": 3,
+              "evidential_move": "Exposes Hopkins Witch-Hunt Tactics",
+              "story_bridge": "During Civil War panic in East Anglia, Matthew Hopkins printed this picture to defend his cruel witch trials."
             }
           ]
         }
@@ -3406,7 +3469,10 @@ window.UNIT_DATA = {
           "text": "Artefact note: Below bold Tudor print dated 1567 (\"Vagabones, set forth by Thomas Harman\"), a woodcut shows a big-wheeled horse cart pulling two tied men while a guard behind raises a branched birch rod.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_4_sA.mp3",
           "studio_voice_label": "Elizabethan Title-Page Woodcut o…",
-          "image_alt": "1567 Tudor book title page with a woodcut showing a horse cart, two men behind it, and a man holding a tall forked birch rod."
+          "image_alt": "1567 Tudor book title page with a woodcut showing a horse cart, two men behind it, and a man holding a tall forked birch rod.",
+          "target_stage": 1,
+          "evidential_move": "Questions Harsh Tudor Pamphlet",
+          "story_bridge": "While Tudor laws punished sturdy beggars, this 1567 London title page stirred up fear of jobless wanderers."
         },
         {
           "id": "ks2_crime_and_punishment_l4_src_b",
@@ -3428,7 +3494,10 @@ window.UNIT_DATA = {
           "text": "Artefact note: Made of dark riveted sheet iron with a domed chimney cap, this tall hand lantern carries a curved Latin brass plaque recording its capture with Guy Fawkes beneath Parliament in 1605.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_4_sB.mp3",
           "studio_voice_label": "Sheet-Iron Dark Lantern Carried…",
-          "image_alt": "Archival photograph of Guy Fawkes's damaged iron dark lantern lying on its side with a Latin brass plaque."
+          "image_alt": "Archival photograph of Guy Fawkes's damaged iron dark lantern lying on its side with a Latin brass plaque.",
+          "target_stage": 2,
+          "evidential_move": "Proves 1605 Plotter Equipment",
+          "story_bridge": "Held by Guy Fawkes beside thirty-six gunpowder barrels under Parliament, this real iron lantern survived from 1605."
         },
         {
           "id": "ks2_crime_and_punishment_l4_src_c",
@@ -3450,7 +3519,10 @@ window.UNIT_DATA = {
           "text": "Artefact note: Wearing a wide Stuart hat, cape, and collared boots, Matthew Hopkins stands beneath the banner \"Witch Finder Generall\" while two seated women point at odd little creatures labelled Pyewackett and Vinegar Tom.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_4_sC.mp3",
           "studio_voice_label": "Woodcut Frontispiece From Matthe…",
-          "image_alt": "1647 woodcut of Matthew Hopkins standing between two seated women surrounded by labelled animals including Vinegar tom."
+          "image_alt": "1647 woodcut of Matthew Hopkins standing between two seated women surrounded by labelled animals including Vinegar tom.",
+          "target_stage": 3,
+          "evidential_move": "Exposes Hopkins Witch-Hunt Tactics",
+          "story_bridge": "During Civil War panic in East Anglia, Matthew Hopkins printed this picture to defend his cruel witch trials."
         }
       ],
       "causal_domino_spine": {
@@ -4325,7 +4397,10 @@ window.UNIT_DATA = {
               "text": "Artefact note: Polished walnut wood and chased silver mounts frame a steel flint-jaw cock and priming pan on this single-shot horse pistol carried in saddle holsters.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_5_sA.mp3",
               "studio_voice_label": "Eighteenth-Century Flintlock Hor…",
-              "image_alt": "Ornate silver-mounted 18th-century flintlock pistol with floral patterns on the grip and stock."
+              "image_alt": "Ornate silver-mounted 18th-century flintlock pistol with floral patterns on the grip and stock.",
+              "target_stage": 1,
+              "evidential_move": "Explains Horseback Coach Robbery",
+              "story_bridge": "Out on dark turnpike roads at night, mounted highwaymen like Dick Turpin aimed small flintlock pistols like this one."
             }
           ]
         },
@@ -4339,6 +4414,18 @@ window.UNIT_DATA = {
           "caption": "Fast armed Royal Mail coach — guarded coaches, banknotes, and horse patrols defeated highwaymen far more effectively than Bloody Code gallows.",
           "image_caption": "Fast armed Royal Mail coach — guarded coaches, banknotes, and horse patrols defeated highwaymen far more effectively than Bloody Code gallows.",
           "isReversed": true,
+          "sources": []
+        },
+        {
+          "act": 3,
+          "title": "Hulks, Australia and Elizabeth Fry",
+          "text": "<span class=\"para-ref\">[5.5]</span> Judges held convicts on old dismasted warships called Thames **prison hulks**. Between 1787 and 1868, Britain shipped over 160,000 prisoners via **transportation** to Australia to build colonial roads.<br><br><span class=\"para-ref\">[5.6]</span> In London’s Newgate Prison, reformer **Elizabeth Fry** visited freezing women in 1813. In 1817, Fry opened a children’s school, Bible classes, and paid patchwork sewing. Helping prisoners rebuild their lives proved **rehabilitation** [ree-huh-bil-ih-TAY-shun] worked and inspired the 1823 Gaols Act.",
+          "content": "<span class=\"para-ref\">[5.5]</span> Judges held convicts on old dismasted warships called Thames **prison hulks**. Between 1787 and 1868, Britain shipped over 160,000 prisoners via **transportation** to Australia to build colonial roads.<br><br><span class=\"para-ref\">[5.6]</span> In London’s Newgate Prison, reformer **Elizabeth Fry** visited freezing women in 1813. In 1817, Fry opened a children’s school, Bible classes, and paid patchwork sewing. Helping prisoners rebuild their lives proved **rehabilitation** [ree-huh-bil-ih-TAY-shun] worked and inspired the 1823 Gaols Act.",
+          "image": "/units/ks2_crime_and_punishment/assets/british_convict_prison_hulk_ship.jpg",
+          "image_alt": "Atmospheric early nineteenth-century painting of dismasted wooden convict prison hulks moored on the River Thames",
+          "caption": "Dismasted wooden convict prison hulks on the River Thames — overcrowded floating gaols holding prisoners awaiting transportation ships to Australia.",
+          "image_caption": "Dismasted wooden convict prison hulks on the River Thames — overcrowded floating gaols holding prisoners awaiting transportation ships to Australia.",
+          "isReversed": false,
           "sources": [
             {
               "id": "ks2_crime_and_punishment_l5_src_b",
@@ -4360,21 +4447,11 @@ window.UNIT_DATA = {
               "text": "Artefact note: Heavy crenellated stone towers with small iron-barred windows flank a dark arched roadway beneath the carved banner \"Prison of London Called NEW GATE\".",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_5_sB.mp3",
               "studio_voice_label": "Historical Gatehouse Engraving o…",
-              "image_alt": "1655 engraving of Newgate Prison in London showing twin stone towers, barred windows, statues, and a heavy barred archway."
-            }
-          ]
-        },
-        {
-          "act": 3,
-          "title": "Hulks, Australia and Elizabeth Fry",
-          "text": "<span class=\"para-ref\">[5.5]</span> Judges held convicts on old dismasted warships called Thames **prison hulks**. Between 1787 and 1868, Britain shipped over 160,000 prisoners via **transportation** to Australia to build colonial roads.<br><br><span class=\"para-ref\">[5.6]</span> In London’s Newgate Prison, reformer **Elizabeth Fry** visited freezing women in 1813. In 1817, Fry opened a children’s school, Bible classes, and paid patchwork sewing. Helping prisoners rebuild their lives proved **rehabilitation** [ree-huh-bil-ih-TAY-shun] worked and inspired the 1823 Gaols Act.",
-          "content": "<span class=\"para-ref\">[5.5]</span> Judges held convicts on old dismasted warships called Thames **prison hulks**. Between 1787 and 1868, Britain shipped over 160,000 prisoners via **transportation** to Australia to build colonial roads.<br><br><span class=\"para-ref\">[5.6]</span> In London’s Newgate Prison, reformer **Elizabeth Fry** visited freezing women in 1813. In 1817, Fry opened a children’s school, Bible classes, and paid patchwork sewing. Helping prisoners rebuild their lives proved **rehabilitation** [ree-huh-bil-ih-TAY-shun] worked and inspired the 1823 Gaols Act.",
-          "image": "/units/ks2_crime_and_punishment/assets/british_convict_prison_hulk_ship.jpg",
-          "image_alt": "Atmospheric early nineteenth-century painting of dismasted wooden convict prison hulks moored on the River Thames",
-          "caption": "Dismasted wooden convict prison hulks on the River Thames — overcrowded floating gaols holding prisoners awaiting transportation ships to Australia.",
-          "image_caption": "Dismasted wooden convict prison hulks on the River Thames — overcrowded floating gaols holding prisoners awaiting transportation ships to Australia.",
-          "isReversed": false,
-          "sources": [
+              "image_alt": "1655 engraving of Newgate Prison in London showing twin stone towers, barred windows, statues, and a heavy barred archway.",
+              "target_stage": 3,
+              "evidential_move": "Separates Stone Walls From Inside",
+              "story_bridge": "Before Elizabeth Fry brought schooling and sewing inside, Newgate Prison's grim stone towers hid freezing crowded cells."
+            },
             {
               "id": "ks2_crime_and_punishment_l5_src_c",
               "letter": "C",
@@ -4395,9 +4472,13 @@ window.UNIT_DATA = {
               "text": "Artefact note: Standing in a coarse prison cap and jacket, an elderly convict wears a leather waist strap supporting heavy iron chains shackled around both ankles.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_5_sC.mp3",
               "studio_voice_label": "Transported Tasmanian Convict Bi…",
-              "image_alt": "Sepia studio photograph of transported convict Bill Thompson in a wool cap, dark jacket, and heavy iron ankle chains."
+              "image_alt": "Sepia studio photograph of transported convict Bill Thompson in a wool cap, dark jacket, and heavy iron ankle chains.",
+              "target_stage": 3,
+              "evidential_move": "Reveals Australian Convict Chains",
+              "story_bridge": "Shipped far across the sea to Tasmania instead of hanging, transported convicts wore heavy ankle chains like Bill Thompson."
             }
-          ]
+          ],
+          "pair_bridge": "London's Newgate prison gate vs Tasmanian convict chains"
         }
       ],
       "sources": [
@@ -4421,7 +4502,10 @@ window.UNIT_DATA = {
           "text": "Artefact note: Polished walnut wood and chased silver mounts frame a steel flint-jaw cock and priming pan on this single-shot horse pistol carried in saddle holsters.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_5_sA.mp3",
           "studio_voice_label": "Eighteenth-Century Flintlock Hor…",
-          "image_alt": "Ornate silver-mounted 18th-century flintlock pistol with floral patterns on the grip and stock."
+          "image_alt": "Ornate silver-mounted 18th-century flintlock pistol with floral patterns on the grip and stock.",
+          "target_stage": 1,
+          "evidential_move": "Explains Horseback Coach Robbery",
+          "story_bridge": "Out on dark turnpike roads at night, mounted highwaymen like Dick Turpin aimed small flintlock pistols like this one."
         },
         {
           "id": "ks2_crime_and_punishment_l5_src_b",
@@ -4443,7 +4527,10 @@ window.UNIT_DATA = {
           "text": "Artefact note: Heavy crenellated stone towers with small iron-barred windows flank a dark arched roadway beneath the carved banner \"Prison of London Called NEW GATE\".",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_5_sB.mp3",
           "studio_voice_label": "Historical Gatehouse Engraving o…",
-          "image_alt": "1655 engraving of Newgate Prison in London showing twin stone towers, barred windows, statues, and a heavy barred archway."
+          "image_alt": "1655 engraving of Newgate Prison in London showing twin stone towers, barred windows, statues, and a heavy barred archway.",
+          "target_stage": 3,
+          "evidential_move": "Separates Stone Walls From Inside",
+          "story_bridge": "Before Elizabeth Fry brought schooling and sewing inside, Newgate Prison's grim stone towers hid freezing crowded cells."
         },
         {
           "id": "ks2_crime_and_punishment_l5_src_c",
@@ -4465,7 +4552,10 @@ window.UNIT_DATA = {
           "text": "Artefact note: Standing in a coarse prison cap and jacket, an elderly convict wears a leather waist strap supporting heavy iron chains shackled around both ankles.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_5_sC.mp3",
           "studio_voice_label": "Transported Tasmanian Convict Bi…",
-          "image_alt": "Sepia studio photograph of transported convict Bill Thompson in a wool cap, dark jacket, and heavy iron ankle chains."
+          "image_alt": "Sepia studio photograph of transported convict Bill Thompson in a wool cap, dark jacket, and heavy iron ankle chains.",
+          "target_stage": 3,
+          "evidential_move": "Reveals Australian Convict Chains",
+          "story_bridge": "Shipped far across the sea to Tasmania instead of hanging, transported convicts wore heavy ankle chains like Bill Thompson."
         }
       ],
       "causal_domino_spine": {
@@ -5317,7 +5407,10 @@ window.UNIT_DATA = {
               "text": "Artefact note: Six turned hardwood batons painted with gold royal crowns and V.R. cyphers hang in a row beside a wooden alarm rattle-bell used before metal whistles.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_6_sA.mp3",
               "studio_voice_label": "Painted Wooden Police Truncheons…",
-              "image_alt": "Six painted wooden police truncheons and a hanging wooden alarm tool displayed on a blue museum board."
+              "image_alt": "Six painted wooden police truncheons and a hanging wooden alarm tool displayed on a blue museum board.",
+              "target_stage": 1,
+              "evidential_move": "Compares Wooden Batons With Guns",
+              "story_bridge": "To win Londoners' trust without looking like soldiers, Peel's 1829 Bobbies carried painted wooden truncheons and rattles like these."
             }
           ]
         },
@@ -5352,7 +5445,10 @@ window.UNIT_DATA = {
               "text": "Artefact note: Standing side by side beneath a pitched shed roof, a row of prisoners grip a wooden handrail while stepping up the paddles of a wide horizontal cylinder.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_6_sB.mp3",
               "studio_voice_label": "Broadside Engraving of Prisoners…",
-              "image_alt": "1822 London broadside titled THE TREAD-MILL with an engraving of prisoners stepping on a long wheel and two columns of text."
+              "image_alt": "1822 London broadside titled THE TREAD-MILL with an engraving of prisoners stepping on a long wheel and two columns of text.",
+              "target_stage": 2,
+              "evidential_move": "Weighs Cheap Penny Broadside",
+              "story_bridge": "Before Britain ended harsh prisons and public hangings, inmates climbed endless wooden treadwheels like this penny sheet shows."
             }
           ]
         },
@@ -5387,7 +5483,10 @@ window.UNIT_DATA = {
               "text": "Artefact note: Beside a digital power pack and tiny capped sample tubes sits a clear plastic gel tank wired with red and black electrodes alongside a precision white micropipette.",
               "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_6_sC.mp3",
               "studio_voice_label": "Modern Forensic DNA Micropipette…",
-              "image_alt": "Modern genetics laboratory bench with a digital power pack, white micropipette, tip boxes, and clear gel electrophoresis tank."
+              "image_alt": "Modern genetics laboratory bench with a digital power pack, white micropipette, tip boxes, and clear gel electrophoresis tank.",
+              "target_stage": 3,
+              "evidential_move": "Tracks Science Replacing Guesswork",
+              "story_bridge": "Following Sir Alec Jeffreys's 1984 Leicester breakthrough, modern lab tools like this match tiny DNA traces to the real culprit."
             }
           ],
           "concept_widget": {
@@ -5439,7 +5538,10 @@ window.UNIT_DATA = {
           "text": "Artefact note: Six turned hardwood batons painted with gold royal crowns and V.R. cyphers hang in a row beside a wooden alarm rattle-bell used before metal whistles.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_6_sA.mp3",
           "studio_voice_label": "Painted Wooden Police Truncheons…",
-          "image_alt": "Six painted wooden police truncheons and a hanging wooden alarm tool displayed on a blue museum board."
+          "image_alt": "Six painted wooden police truncheons and a hanging wooden alarm tool displayed on a blue museum board.",
+          "target_stage": 1,
+          "evidential_move": "Compares Wooden Batons With Guns",
+          "story_bridge": "To win Londoners' trust without looking like soldiers, Peel's 1829 Bobbies carried painted wooden truncheons and rattles like these."
         },
         {
           "id": "ks2_crime_and_punishment_l6_src_b",
@@ -5461,7 +5563,10 @@ window.UNIT_DATA = {
           "text": "Artefact note: Standing side by side beneath a pitched shed roof, a row of prisoners grip a wooden handrail while stepping up the paddles of a wide horizontal cylinder.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_6_sB.mp3",
           "studio_voice_label": "Broadside Engraving of Prisoners…",
-          "image_alt": "1822 London broadside titled THE TREAD-MILL with an engraving of prisoners stepping on a long wheel and two columns of text."
+          "image_alt": "1822 London broadside titled THE TREAD-MILL with an engraving of prisoners stepping on a long wheel and two columns of text.",
+          "target_stage": 2,
+          "evidential_move": "Weighs Cheap Penny Broadside",
+          "story_bridge": "Before Britain ended harsh prisons and public hangings, inmates climbed endless wooden treadwheels like this penny sheet shows."
         },
         {
           "id": "ks2_crime_and_punishment_l6_src_c",
@@ -5483,7 +5588,10 @@ window.UNIT_DATA = {
           "text": "Artefact note: Beside a digital power pack and tiny capped sample tubes sits a clear plastic gel tank wired with red and black electrodes alongside a precision white micropipette.",
           "studio_audio": "/audio/sources/ks2_crime_and_punishment/lesson_6_sC.mp3",
           "studio_voice_label": "Modern Forensic DNA Micropipette…",
-          "image_alt": "Modern genetics laboratory bench with a digital power pack, white micropipette, tip boxes, and clear gel electrophoresis tank."
+          "image_alt": "Modern genetics laboratory bench with a digital power pack, white micropipette, tip boxes, and clear gel electrophoresis tank.",
+          "target_stage": 3,
+          "evidential_move": "Tracks Science Replacing Guesswork",
+          "story_bridge": "Following Sir Alec Jeffreys's 1984 Leicester breakthrough, modern lab tools like this match tiny DNA traces to the real culprit."
         }
       ],
       "causal_domino_spine": {

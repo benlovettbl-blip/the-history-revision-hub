@@ -280,7 +280,7 @@
         {
           "id": "b3",
           "label": "3. One Common Law",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 28,
           "originY": 31,
           "text": "From beneath these oak wings, royal judges rode out so every English county followed one shared Common Law."
@@ -355,7 +355,7 @@
         {
           "id": "b2",
           "label": "2. Flaming Bronze Mane",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 22,
           "text": "Count the curling bronze mane locks fanning out like flames. Inside the cathedral, monks listened night and day."

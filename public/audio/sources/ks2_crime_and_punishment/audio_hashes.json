@@ -107,18 +107,18 @@
       "updatedAt": "2026-12-17T18:20:52.693Z"
     },
     "lesson_3_sA": {
-      "hash": "a4dd54ba03997ac4",
-      "bytes": 63116,
-      "voiceKey": "female_historian",
-      "badge": "Engraving of a Prisoner Standing…",
-      "updatedAt": "2026-11-27T09:28:16.507Z"
-    },
-    "lesson_3_sB": {
       "hash": "b12c4ac0f781c0cc",
       "bytes": 62444,
       "voiceKey": "male_historian",
       "badge": "Original 1215 Sheepskin Exemplar…",
       "updatedAt": "2026-11-27T09:28:10.032Z"
+    },
+    "lesson_3_sB": {
+      "hash": "a4dd54ba03997ac4",
+      "bytes": 63116,
+      "voiceKey": "female_historian",
+      "badge": "Engraving of a Prisoner Standing…",
+      "updatedAt": "2026-11-27T09:28:16.507Z"
     },
     "lesson_3_sC": {
       "hash": "8428c5550913e631",

@@ -197,7 +197,7 @@
         {
           "id": "b3",
           "label": "3. The Three-Foot Brass Wheel",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 47,
           "originY": 68,
           "text": "Inside the round base sits a three-foot brass circle for measuring angles, founding Britain’s Ordnance Survey maps!"
@@ -210,7 +210,7 @@
       "voiceKey": "female_historian",
       "ctaLabel": "Audio Tour",
       "matchSourceIds": [
-        "ks2_local_history_detective_l2_src_a"
+        "ks2_local_history_detective_l2_src_b"
       ],
       "matchImageSubstrings": [
         "l2_src_a_victorian_vr_pillar_postbox"
@@ -526,7 +526,7 @@
         {
           "id": "b3",
           "label": "3. Names That Unlock Stories",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 72,
           "originY": 78,
           "text": "Above the white roses read the words: SHALL NOT BE FORGOTTEN. Every carved surname unlocks a neighbour’s story."

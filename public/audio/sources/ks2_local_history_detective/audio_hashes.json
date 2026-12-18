@@ -1,20 +1,6 @@
 {
   "version": 1,
   "clips": {
-    "lesson_2_sA": {
-      "hash": "c4c00c0b13fc4e97",
-      "bytes": 75980,
-      "voiceKey": "male_historian",
-      "badge": "Hexagonal Victorian \"V.R.\" Penfo…",
-      "updatedAt": "2026-11-27T14:33:18.117Z"
-    },
-    "lesson_2_sC": {
-      "hash": "b58125839737299c",
-      "bytes": 62828,
-      "voiceKey": "male_historian",
-      "badge": "Faded Painted Brick \"Ghost Sign\"…",
-      "updatedAt": "2026-11-27T14:33:18.478Z"
-    },
     "lesson_3_sA": {
       "hash": "522331a2ad4848cd",
       "bytes": 98540,
@@ -42,13 +28,6 @@
       "voiceKey": "male_historian",
       "badge": "Historic Cast-Iron British Stree…",
       "updatedAt": "2026-11-27T14:33:22.838Z"
-    },
-    "lesson_2_sB": {
-      "hash": "464ac0d18b11b6b0",
-      "bytes": 72620,
-      "voiceKey": "female_historian",
-      "badge": "Carved Stone Building Datestone…",
-      "updatedAt": "2026-11-27T14:33:26.703Z"
     },
     "lesson_3_sB": {
       "hash": "6dd577956ee298f4",
@@ -106,6 +85,27 @@
       "badge": "First World War Bronze Memorial…",
       "updatedAt": "2026-11-27T14:33:28.150Z"
     },
+    "lesson_2_sA": {
+      "hash": "464ac0d18b11b6b0",
+      "bytes": 72620,
+      "voiceKey": "female_historian",
+      "badge": "Carved Stone Building Datestone…",
+      "updatedAt": "2026-11-27T14:33:26.703Z"
+    },
+    "lesson_2_sB": {
+      "hash": "c4c00c0b13fc4e97",
+      "bytes": 75980,
+      "voiceKey": "male_historian",
+      "badge": "Hexagonal Victorian \"V.R.\" Penfo…",
+      "updatedAt": "2026-11-27T14:33:18.117Z"
+    },
+    "lesson_2_sC": {
+      "hash": "b58125839737299c",
+      "bytes": 62828,
+      "voiceKey": "male_historian",
+      "badge": "Faded Painted Brick \"Ghost Sign\"…",
+      "updatedAt": "2026-11-27T14:33:18.478Z"
+    },
     "lesson_6_sA": {
       "hash": "b6b8f96642fe26da",
       "bytes": 70892,
@@ -114,18 +114,18 @@
       "updatedAt": "2026-11-27T14:33:28.740Z"
     },
     "lesson_6_sB": {
-      "hash": "511c6e8ce64c6905",
-      "bytes": 95468,
-      "voiceKey": "male_historian",
-      "badge": "English Heritage Ceramic Blue Pl…",
-      "updatedAt": "2026-11-27T14:33:19.954Z"
-    },
-    "lesson_6_sC": {
       "hash": "a7366aef6836781b",
       "bytes": 58412,
       "voiceKey": "male_historian",
       "badge": "Portable Field Tape Recorder Use…",
       "updatedAt": "2026-11-27T14:33:20.399Z"
+    },
+    "lesson_6_sC": {
+      "hash": "511c6e8ce64c6905",
+      "bytes": 95468,
+      "voiceKey": "male_historian",
+      "badge": "English Heritage Ceramic Blue Pl…",
+      "updatedAt": "2026-11-27T14:33:19.954Z"
     }
   }
 }
