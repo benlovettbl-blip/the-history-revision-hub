@@ -1,0 +1,76 @@
+{
+  "siteId": "aqa_he_norman_2027_battle_of_hastings",
+  "voiceKey": "male_historian",
+  "clips": {
+    "master_guide": {
+      "hash": "52c92840654bc83c",
+      "bytes": 670028,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:39:13.860Z"
+    },
+    "stop_pevensey_landing": {
+      "hash": "02320508e23a1aad",
+      "bytes": 109196,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:39:14.137Z"
+    },
+    "stop_stamford_march": {
+      "hash": "8af7f7e8bb7f2ed3",
+      "bytes": 110636,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:39:14.412Z"
+    },
+    "stop_senlac_bottleneck": {
+      "hash": "32bf7c3d5ec27cb6",
+      "bytes": 97388,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:39:14.677Z"
+    },
+    "stop_senlac_shieldwall": {
+      "hash": "96b0daa7a0700ea4",
+      "bytes": 97580,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:39:14.942Z"
+    },
+    "stop_marshy_flanks": {
+      "hash": "7c39fba7f13cd2ee",
+      "bytes": 105548,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:39:15.228Z"
+    },
+    "stop_breton_rumour": {
+      "hash": "b423a8b1d2620d4e",
+      "bytes": 96908,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:39:15.498Z"
+    },
+    "stop_feigned_retreats": {
+      "hash": "f93f81ae4ea9cee7",
+      "bytes": 94508,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:39:15.767Z"
+    },
+    "stop_battle_abbey_altar": {
+      "hash": "1948834d0ce1809d",
+      "bytes": 97388,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:39:16.013Z"
+    },
+    "stop_berkhamsted_coronation": {
+      "hash": "3f6aaeca2215ce11",
+      "bytes": 97868,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:39:16.272Z"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "siteId": "aqa_he_norman_2028_white_tower",
+  "voiceKey": "female_historian",
+  "clips": {
+    "master_guide": {
+      "hash": "bcca45d31e4d5342",
+      "bytes": 764012,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:36:35.232Z"
+    },
+    "stop_council_chamber": {
+      "hash": "e5b15b568abc42d9",
+      "bytes": 126572,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:36:35.549Z"
+    },
+    "stop_st_johns_chapel": {
+      "hash": "bb407b28b3cc48e1",
+      "bytes": 115244,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:36:35.826Z"
+    },
+    "stop_great_banqueting_hall": {
+      "hash": "00f723565108339c",
+      "bytes": 101228,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:36:36.075Z"
+    },
+    "stop_thick_caen_walls": {
+      "hash": "aaffa1de722182aa",
+      "bytes": 101900,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:36:36.336Z"
+    },
+    "stop_spiral_staircases": {
+      "hash": "f3d230934629e0ec",
+      "bytes": 118028,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:36:36.628Z"
+    },
+    "stop_well_basement": {
+      "hash": "3e2752f5e0896f76",
+      "bytes": 99788,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:36:36.913Z"
+    }
+  }
+}

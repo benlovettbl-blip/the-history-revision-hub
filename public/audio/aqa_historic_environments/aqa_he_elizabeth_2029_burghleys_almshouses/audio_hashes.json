@@ -1,0 +1,55 @@
+{
+  "siteId": "aqa_he_elizabeth_2029_burghleys_almshouses",
+  "voiceKey": "female_historian",
+  "clips": {
+    "master_guide": {
+      "hash": "4bdeb836db832930",
+      "bytes": 764876,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:33:17.627Z"
+    },
+    "stop_stamford_bridge_site": {
+      "hash": "3a3b1324f867ac37",
+      "bytes": 127724,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:33:17.942Z"
+    },
+    "stop_almshouse_gabled_end": {
+      "hash": "820521190388206b",
+      "bytes": 118604,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:33:18.219Z"
+    },
+    "stop_tall_stone_chimneys": {
+      "hash": "d0339160f9c62698",
+      "bytes": 114956,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:36:33.103Z"
+    },
+    "stop_stone_mullioned_windows": {
+      "hash": "d82857ef39e1472c",
+      "bytes": 101708,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:36:33.364Z"
+    },
+    "stop_bedsmen_rooms_row": {
+      "hash": "733dd3ca22951e58",
+      "bytes": 123884,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:36:33.679Z"
+    },
+    "stop_gardens_and_river_meadow": {
+      "hash": "eb42ebf403559db5",
+      "bytes": 107564,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:36:33.964Z"
+    }
+  }
+}

@@ -1932,6 +1932,7 @@ async function renderRegister() {
     'medieval_world_connected',
     'age_of_revolutions',
     'us_civil_rights',
+    'step_into_ypres',
   ]) {
     if (db.units && db.units[extraUnitId]) {
       console.log(`🖨️ Rendering Standalone ${extraUnitId} Unit Source Bibliography...`);

@@ -11,27 +11,30 @@ Reference template: `data/quick_story_cinema/edexcel_medicine.json` (`26` lesson
 
 ---
 
-## 1. The 10-Beat Narrative & Visual Architecture
+## 1. The 10-Beat Narrative & Visual Architecture (v3 Spoken-Clarity Gold Standard)
 
-1. **Voice & BBC Radio 4 Register:**
-   - Locked style on every beat: `"clear, composed British BBC Radio 4 historian speaking at a steady, natural pace at normal broadcast volume"`.
+1. **Voice, Cast Rotation & Spoken-Clarity Targets (Reference Pilot: `weimar_nazi_germany` + `scripts/audit_cinema_v3_clarity.cjs`):**
+   - Audio stays **100% pure voice** with zero intro/outro brand jingles (instant `0:00` cold start + seamless auto-play cliffhanger endings across playlists).
    - Zero `"teacher"`, `"GCSE Pod"`, exam mark tariffs, or school names anywhere in spoken text, titles, or graphics.
-   - Checkerboard British voices (`female_historian` `"Close Eye"` on `b0, b1, b3, b5, b7, b9`; `male_historian` `"Historian"` on `b2, b4, b6, b8`).
+   - **Rotating HistoryStep Revision Casts (`scripts/studio_voice_registry.mjs`):** Rotate between **Cast A** (`rev_female_modern_gb` `"Presenter A"` on `b0, b1, b3, b5, b7, b9`; `rev_male_northern_gb` `"Presenter B"` on `b2, b4, b6, b8`) on odd Key Topics (KT1 & KT3) and **Cast B** (`rev_female_scottish_gb` `"Presenter A"` + `rev_male_modern_gb` `"Presenter B"`) on even Key Topics (KT2 & KT4).
+   - **Phone-in-Pocket + On-Screen Clarity:** Keep `avgWps <= 14.5`, `maxSentWords <= 24`, `Reading Age <= 14.5`, and **zero camera-only deictics** (`zoom in`, `this photo`, `shown here`, `look closely`) so every lesson works identically on headphones in a pocket or on screen. Keep all Grade 9 names, dates, and causal turning points intact using plain short clauses.
+   - **Pre-TTS Gate:** Always run `node scripts/audit_cinema_v3_clarity.cjs <unit_id>` before Batch TTS compilation so spoken numbers/stats align with `graphics[]` and `0` deictics slip through.
 2. **`b0` — Orient the Pupil Before Zooming (`18–28 words`, `scale: 1`):**
-   - When pupils press **Play Story**, the cover title hides immediately. `b0` MUST orient them cleanly to **when, where, and what big enquiry question the lesson is answering**, then introduce the opening visual naturally (`pauseBeforeSec: 0.65`, `pauseAfterSec: 0.75`).
+   - When pupils press **Play Step**, the cover title hides immediately. `b0` MUST orient them cleanly to **when, where, and what big enquiry question the lesson is answering**, then introduce the opening visual naturally (`pauseBeforeSec: 0.12`, `pauseAfterSec: 0.16`).
    - **STRICTLY ZERO SPOKEN `"Source A"`–`"Source F"` LABELS** anywhere in `beats[].text` or `beats[].ttsText` (`Source A` / `Key Evidence` belongs strictly on the visual badge/card, never read aloud as *"Source A — ..."*).
 3. **`b1` — Deep Scene Immersion (`32–42 words`, zoomed `scale: 1.52–1.68`):**
-   - Zoom onto concrete human or physical visual details in the opening plate (`<short pause>` mid-beat).
-   - **No premature source-utility critique spoilers at `0:08`:** let pupils enter the historical scene in `b1` first; save provenance limits and archival follow-up strictly for `b8`–`b9`.
+   - Enter the opening historical scene through concrete sensory detail (`<short pause>` mid-beat).
 4. **`b2`–`b6` — Balanced Alternating Narrative (`34–44 words`, `driftScale: 1.13–1.14`):**
-   - Keep beats crisp and breathable (`<= 45w` hard cap, target `~36–39w` avg across the lesson).
+   - Keep sentences crisp and spoken-ready (`avgWps <= 14.5`, max sentence `<= 24w`).
    - Hand-target `(originX, originY)` via **Eyes-First** `read_file` inspection of every plate (zero generic `(50, 48/50)` defaults unless centred composition genuinely demands it).
-   - Add selective `midImage` (`midAtFrac ~ 0.55–0.58`) when a beat pivots between two concrete historical moments/records, and whenever a beat introduces a major named historical leader or turning-point event (e.g. President Kennedy escalating Vietnam advisers) ensure they appear in a verified archival action/conference scene rather than remaining unseen.
+   - Add selective `midImage` (`midAtFrac ~ 0.55–0.58`) when a beat pivots between two concrete historical moments/records, and whenever a beat introduces a major named historical leader or turning-point event ensure they appear in a verified archival action/conference scene rather than remaining unseen.
 5. **`b7` — Three-Way Synthesis / Contrast (`scale: 1.12`, `compareImages[3]`, `strip3.rows[3]`):**
    - Compare 3 distinct visual panels side-by-side; pair with `graphics[6]` (`type: 'strip3'`) defining **`rows: [row1, row2, row3]`** (never `cards`).
-6. **`b8`–`b9` — Pull-Back Verdict (`isPullBack: true`, `scale: 1`, `image: cover.image`, `verdict3.cards[3]`):**
+6. **`b8`–`b9` — Pull-Back Verdict & Right-Hand Exam Transfer Finale (`isPullBack: true`, `scale: 1`, `image: cover.image`, `verdict3.cards[3]`):**
+   - Renderer handles `b8` (focuses Card 1) -> `b9` (reveals Cards 2 & 3 on spoken keyword cues without flicker, then replaces the right-hand photo with the large clickable **`🎯 EXAM QUESTION` / `✍️ Have a Go at This Xm Exam Q →`** card linked to the lesson's matched non-source exam stem).
+   - `sync_visual_story_sheets.cjs` prioritizes **non-source causal/narrative/judgement stems** (`Explain why...`, `Write a narrative account...`, `Explain two consequences...`, `How far do you agree...`) and hard-bans any stem referencing unseen Sources/Interpretations/Passages.
    - **Thematic / Overview Lessons:** `variant: "thematic_change"`, weighing Change / Impact + Continuity / Limitation + Key Factors.
-   - **Historic Environment / Source Utility Lessons (e.g. Paper 1 Section A):** `variant: "source_utility"`, `cards` kickers strictly `['CONTENT', 'PROVENANCE', "WHAT'S MISSING"]`, developing ONE sharp provenance angle deeply (never a shallow NOP list) and naming the exact archival follow-up record + why it fills the gap.
+   - **Historic Environment / Source Utility Lessons:** `variant: "source_utility"`, `cards` kickers strictly `['CONTENT', 'PROVENANCE', "WHAT'S MISSING"]`, developing ONE sharp provenance angle deeply (never a shallow NOP list).
 
 ---
 

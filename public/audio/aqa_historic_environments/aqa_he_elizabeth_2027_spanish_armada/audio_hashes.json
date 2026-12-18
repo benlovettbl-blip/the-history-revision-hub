@@ -1,0 +1,69 @@
+{
+  "siteId": "aqa_he_elizabeth_2027_spanish_armada",
+  "voiceKey": "female_historian",
+  "clips": {
+    "master_guide": {
+      "hash": "3f75f79d1d2725e8",
+      "bytes": 802316,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:33:13.325Z"
+    },
+    "stop_plymouth_breakout": {
+      "hash": "f96550307915e1e3",
+      "bytes": 119468,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:33:13.682Z"
+    },
+    "stop_crescent_formation": {
+      "hash": "a9e803a07c8892dd",
+      "bytes": 114284,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:33:14.004Z"
+    },
+    "stop_isle_of_wight": {
+      "hash": "f71fa3a12da08902",
+      "bytes": 101804,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:33:14.589Z"
+    },
+    "stop_calais_fireships": {
+      "hash": "bc62854948019ed2",
+      "bytes": 113228,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:33:15.013Z"
+    },
+    "stop_dutch_blockade": {
+      "hash": "a47e0d6ab1916cba",
+      "bytes": 115436,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:33:15.475Z"
+    },
+    "stop_gravelines_broadsides": {
+      "hash": "f933ec1d19baad02",
+      "bytes": 114668,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:33:15.783Z"
+    },
+    "stop_tilbury_militia": {
+      "hash": "0818d0a1a20ebb86",
+      "bytes": 107372,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:33:16.043Z"
+    },
+    "stop_irish_storm_wrecks": {
+      "hash": "8599c59bdb87792a",
+      "bytes": 98636,
+      "voiceKey": "female_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:33:16.305Z"
+    }
+  }
+}

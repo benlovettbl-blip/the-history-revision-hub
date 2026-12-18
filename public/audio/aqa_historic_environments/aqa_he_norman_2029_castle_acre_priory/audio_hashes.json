@@ -1,0 +1,55 @@
+{
+  "siteId": "aqa_he_norman_2029_castle_acre_priory",
+  "voiceKey": "male_historian",
+  "clips": {
+    "master_guide": {
+      "hash": "0256cf7b5b050143",
+      "bytes": 677900,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:41:21.821Z"
+    },
+    "stop_romanesque_west_front": {
+      "hash": "18ef2d656148a7ac",
+      "bytes": 122156,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:41:22.142Z"
+    },
+    "stop_priors_lodging": {
+      "hash": "6305cc98f29f7b07",
+      "bytes": 105548,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:41:22.495Z"
+    },
+    "stop_cloister_chapter_house": {
+      "hash": "63804761d0c11c3e",
+      "bytes": 113324,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:41:22.830Z"
+    },
+    "stop_river_nar_drainage": {
+      "hash": "28024cec4d3cc883",
+      "bytes": 99308,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:41:23.099Z"
+    },
+    "stop_monastic_gatehouse": {
+      "hash": "acc65ae250110c5d",
+      "bytes": 94604,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:41:23.414Z"
+    },
+    "stop_castle_priory_link": {
+      "hash": "78274a89313c3089",
+      "bytes": 109292,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:41:23.842Z"
+    }
+  }
+}

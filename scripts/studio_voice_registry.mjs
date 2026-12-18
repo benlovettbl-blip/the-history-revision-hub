@@ -255,6 +255,53 @@ export const KS2_STORYTELLER_VOICES = {
   },
 };
 
+export const HISTORYSTEP_REVISION_VOICES = {
+  rev_female_modern_gb: {
+    key: 'rev_female_modern_gb',
+    display_name: 'HistoryStep Revision Female — Modern British (30s)',
+    label: 'HistoryStep Female — Modern British (30s)',
+    gender: 'female',
+    language_code: 'en-GB',
+    prompt:
+      'An engaging, sharp British woman in her early 30s with a warm, natural modern Southern British accent—never stiff or archaic RP—speaking like a favourite BBC Radio 4 podcaster and GCSE History specialist: crisp consonants, lively conversational warmth, upbeat revision pace around 155 words per minute, zero lecturing tone.',
+    style:
+      'lively, warm, crisp early-30s modern British history podcaster speaking at an engaging revision pace (150–160 WPM) with sharp diction and natural energy',
+  },
+  rev_male_northern_gb: {
+    key: 'rev_male_northern_gb',
+    display_name: 'HistoryStep Revision Male — Warm Northern English (30s)',
+    label: 'HistoryStep Male — Warm Northern English (30s)',
+    gender: 'male',
+    language_code: 'en-GB',
+    prompt:
+      'A warm, approachable British man in his early 30s with a natural, educated Northern English accent (soft Yorkshire/Manchester—authentic, grounded, never exaggerated or broad caricature), clear articulation, friendly authority, and brisk conversational storytelling pace around 155 words per minute.',
+    style:
+      'warm, grounded, lively early-30s Northern English history podcaster speaking crisply at an engaging revision pace (150–160 WPM) with natural warmth',
+  },
+  rev_female_scottish_gb: {
+    key: 'rev_female_scottish_gb',
+    display_name: 'HistoryStep Revision Female — Educated Scottish (30s)',
+    label: 'HistoryStep Female — Educated Scottish (30s)',
+    gender: 'female',
+    language_code: 'en-GB',
+    prompt:
+      'A warm, articulate Scottish woman in her early 30s with a clear, natural educated Edinburgh/central Scottish accent—trustworthy, crisp consonants, engaging storytelling energy, never heavy caricature—speaking at a brisk, natural revision pace around 155 words per minute.',
+    style:
+      'warm, trustworthy, crisp early-30s educated Scottish history podcaster speaking at a lively revision pace (150–160 WPM) with clean diction',
+  },
+  rev_male_modern_gb: {
+    key: 'rev_male_modern_gb',
+    display_name: 'HistoryStep Revision Male — Modern British (30s)',
+    label: 'HistoryStep Male — Modern British (30s)',
+    gender: 'male',
+    language_code: 'en-GB',
+    prompt:
+      'A sharp, relatable British man in his early 30s with a warm, natural modern Standard British accent—never posh or stiff—speaking like an engaging young UK history podcaster with clear articulation, brisk conversational momentum around 155 words per minute, and natural vocal variety.',
+    style:
+      'relatable, sharp, energetic early-30s modern British history podcaster speaking crisply at a lively revision pace (150–160 WPM)',
+  },
+};
+
 export const ALL_STUDIO_VOICES = {
   ...HOUSE_VOICES,
   ...WW1_CHARACTER_VOICES,
@@ -263,6 +310,7 @@ export const ALL_STUDIO_VOICES = {
   ...AMERICAN_WEST_CHARACTER_VOICES,
   ...YOUTUBE_REVISION_VOICES,
   ...KS2_STORYTELLER_VOICES,
+  ...HISTORYSTEP_REVISION_VOICES,
 };
 
 /**

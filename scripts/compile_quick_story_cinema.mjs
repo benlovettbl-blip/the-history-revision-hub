@@ -120,7 +120,7 @@ function auditVisualIntegrity(unitId, spec, rightsByPath, strictVisuals) {
       if (Array.isArray(b.compareImages)) {
         b.compareImages.forEach((ci, cIdx) => checkReg(ci?.src, `b${idx}.compareImages[${cIdx}]`));
       }
-      if (idx >= 2 && idx < lesson.beats.length - 1) {
+      if (idx >= 2 && !b.isPullBack && idx < lesson.beats.length - 1) {
         if (b.image === heroImg) {
           errors.push(`[${unitId}/${lesson.lessonId}] b${idx}: reuses hero b0 image (${heroImg})`);
         }
@@ -151,6 +151,28 @@ function auditVisualIntegrity(unitId, spec, rightsByPath, strictVisuals) {
   if (warnings.length) {
     console.warn(`⚠️  [${unitId}] ${warnings.length} visual provenance/repeat warning(s) (pass --strict-visuals to enforce).`);
   }
+}
+
+function ensureRiffWavBuffer(rawBuf) {
+  if (rawBuf.length >= 12 && rawBuf.subarray(0, 4).toString('ascii') === 'RIFF') {
+    return rawBuf;
+  }
+  const header = Buffer.alloc(44);
+  const dataSize = rawBuf.length;
+  header.write('RIFF', 0);
+  header.writeUInt32LE(36 + dataSize, 4);
+  header.write('WAVE', 8);
+  header.write('fmt ', 12);
+  header.writeUInt32LE(16, 16);
+  header.writeUInt16LE(1, 20);
+  header.writeUInt16LE(1, 22);
+  header.writeUInt32LE(24000, 24);
+  header.writeUInt32LE(48000, 28);
+  header.writeUInt16LE(2, 32);
+  header.writeUInt16LE(16, 34);
+  header.write('data', 36);
+  header.writeUInt32LE(dataSize, 40);
+  return Buffer.concat([header, rawBuf]);
 }
 
 function sha256_18(str) {
@@ -204,7 +226,7 @@ function validateCinemaUnitSpec(unitId, spec) {
       throw new Error(`[${unitId}/${lesson.lessonId}] Forbidden term detected in spec.`);
     }
     lesson.beats.forEach((b, idx) => {
-      if (!['female_historian', 'male_historian', 'ks2_storyteller_female', 'ks2_storyteller_male'].includes(b.voiceKey)) {
+      if (!['female_historian', 'male_historian', 'ks2_storyteller_female', 'ks2_storyteller_male', 'rev_female_modern_gb', 'rev_male_northern_gb', 'rev_female_scottish_gb', 'rev_male_modern_gb'].includes(b.voiceKey)) {
         throw new Error(`[${unitId}/${lesson.lessonId}] Beat ${idx + 1}: invalid voiceKey '${b.voiceKey}'`);
       }
       if (!b.style || !b.text) {
@@ -302,7 +324,7 @@ async function runBatchChunk(apiKey, voiceId, jobs, labelPrefix) {
           throw new Error(`Missing audio in batch ${batchName} response for ${job.lessonId} beat ${job.beatIdx + 1}`);
         }
         fs.mkdirSync(path.dirname(job.cachedWav), { recursive: true });
-        fs.writeFileSync(job.cachedWav, Buffer.from(b64, 'base64'));
+        fs.writeFileSync(job.cachedWav, ensureRiffWavBuffer(Buffer.from(b64, 'base64')));
       });
       return;
     }
@@ -387,10 +409,16 @@ function stitchLessonMp3(unitId, lesson, rightsByPath = new Map(), versionTag = 
       normWavs.map((p) => `file '${p.replace(/\\/g, '/')}'`).join('\n') + '\n',
       'utf8'
     );
+    const rawConcatWav = path.join(tmpDir, 'raw_concat.wav');
+    execFileSync(
+      'ffmpeg',
+      ['-y', '-f', 'concat', '-safe', '0', '-i', concatList, '-ar', '24000', '-ac', '1', rawConcatWav],
+      { stdio: 'pipe' }
+    );
     fs.mkdirSync(path.dirname(outMp3Disk), { recursive: true });
     execFileSync(
       'ffmpeg',
-      ['-y', '-f', 'concat', '-safe', '0', '-i', concatList, '-codec:a', 'libmp3lame', '-ar', '24000', '-ac', '1', '-b:a', '64k', outMp3Disk],
+      ['-y', '-i', rawConcatWav, '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-codec:a', 'libmp3lame', '-ar', '24000', '-ac', '1', '-b:a', '96k', outMp3Disk],
       { stdio: 'pipe' }
     );
 
@@ -407,11 +435,15 @@ function stitchLessonMp3(unitId, lesson, rightsByPath = new Map(), versionTag = 
           b.speaker ||
           (b.voiceKey === 'male_historian'
             ? 'Historian'
-            : b.voiceKey === 'ks2_storyteller_male'
-              ? 'Explorer'
-              : b.voiceKey === 'ks2_storyteller_female'
-                ? 'Storyteller'
-                : 'Close Eye'),
+            : b.voiceKey === 'rev_male_northern_gb' || b.voiceKey === 'rev_male_modern_gb'
+              ? 'Presenter B'
+              : b.voiceKey === 'rev_female_modern_gb' || b.voiceKey === 'rev_female_scottish_gb'
+                ? 'Presenter A'
+                : b.voiceKey === 'ks2_storyteller_male'
+                  ? 'Explorer'
+                  : b.voiceKey === 'ks2_storyteller_female'
+                    ? 'Storyteller'
+                    : 'Close Eye'),
         voiceKey: b.voiceKey,
         image: b.image,
         caption: b.caption,

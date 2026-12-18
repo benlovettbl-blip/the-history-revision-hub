@@ -1,0 +1,55 @@
+{
+  "siteId": "aqa_he_elizabeth_2028_kenilworth_castle",
+  "voiceKey": "male_historian",
+  "clips": {
+    "master_guide": {
+      "hash": "880113f4375ae9b1",
+      "bytes": 779756,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:39:17.561Z"
+    },
+    "stop_leicesters_building": {
+      "hash": "7d126a20d6623811",
+      "bytes": 134732,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:39:17.884Z"
+    },
+    "stop_leicesters_gatehouse": {
+      "hash": "929e6d78658ed0f3",
+      "bytes": 105548,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:41:19.505Z"
+    },
+    "stop_great_mere": {
+      "hash": "90773b00a79e805e",
+      "bytes": 125420,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:41:19.821Z"
+    },
+    "stop_norman_keep": {
+      "hash": "1ded2b6616a5b2c7",
+      "bytes": 117548,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:41:20.117Z"
+    },
+    "stop_great_hall": {
+      "hash": "855b817e177c0bb4",
+      "bytes": 89996,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:41:20.359Z"
+    },
+    "stop_privy_garden": {
+      "hash": "37ce3588f55cc3f0",
+      "bytes": 111692,
+      "voiceKey": "male_historian",
+      "engine": "gemini_studio",
+      "updatedAt": "2026-12-15T13:41:20.639Z"
+    }
+  }
+}

@@ -18,6 +18,7 @@
  *   node scripts/upload_youtube_api.mjs --list-captions <videoId>
  *   node scripts/upload_youtube_api.mjs --upload-captions <videoId> <srtPath> [--language en-GB] [--name "English (UK)"]
  *   node scripts/upload_youtube_api.mjs --upload-lesson <unit_id> <lessonFolder> [--start-date YYYY-MM-DD] [--time 16:00] [--privacy scheduled|unlisted|private] [--dry-run]
+ *   node scripts/upload_youtube_api.mjs --upload-kt <UPLOAD_METADATA.json> [--privacy public|scheduled|unlisted|private] [--publish-at YYYY-MM-DDTHH:MM:SSZ] [--dry-run]
  *   node scripts/upload_youtube_api.mjs --upload-v4-shorts [--ids=id1,id2] [--schedule-dates=YYYY-MM-DD,...] [--time=16:00] [--privacy=scheduled] [--dry-run]
  */
 
@@ -509,7 +510,7 @@ async function setThumbnail(accessToken, videoId, imagePath) {
   return data;
 }
 
-async function uploadVideoResumable(accessToken, { filePath, title, description, privacy, publishAt }) {
+async function uploadVideoResumable(accessToken, { filePath, title, description, tags, privacy, publishAt }) {
   const abs = path.resolve(filePath);
   if (!fs.existsSync(abs)) throw new Error(`Video file not found: ${abs}`);
   const stat = fs.statSync(abs);
@@ -528,6 +529,7 @@ async function uploadVideoResumable(accessToken, { filePath, title, description,
       description,
       categoryId: '27', // Education
       defaultLanguage: 'en-GB',
+      ...(Array.isArray(tags) && tags.length ? { tags } : {}),
     },
     status,
   };
@@ -1070,6 +1072,104 @@ async function main() {
     const name = typeof flags.name === 'string' ? flags.name : 'English (UK)';
     const token = await getAccessToken();
     await uploadCaptionTrack(token, { videoId, srtPath, language, name, isDraft: false });
+    return;
+  }
+
+  if (flags['upload-kt']) {
+    const metaPath = path.resolve(String(flags['upload-kt']));
+    if (!fs.existsSync(metaPath)) throw new Error(`Missing metadata JSON: ${metaPath}`);
+    const meta = JSON.parse(fs.readFileSync(metaPath, 'utf8'));
+    const privacy = String(flags.privacy || 'scheduled').trim();
+    if (!['public', 'scheduled', 'unlisted', 'private'].includes(privacy)) {
+      throw new Error(`Invalid --privacy "${privacy}". Use public, scheduled, unlisted, or private.`);
+    }
+    const publishAt = privacy === 'scheduled' ? String(flags['publish-at'] || '').trim() : null;
+    if (privacy === 'scheduled' && !/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(publishAt)) {
+      throw new Error(`--publish-at YYYY-MM-DDTHH:MM:SSZ is required when --privacy scheduled (got "${publishAt}")`);
+    }
+    if (!fs.existsSync(meta.mp4Path)) throw new Error(`Missing MP4: ${meta.mp4Path}`);
+    if (meta.thumbPath && !fs.existsSync(meta.thumbPath)) throw new Error(`Missing thumbnail: ${meta.thumbPath}`);
+    if (meta.srtPath && !fs.existsSync(meta.srtPath)) throw new Error(`Missing SRT: ${meta.srtPath}`);
+
+    const token = await getAccessToken();
+    const existingVideos = await listChannelVideos(token, 150);
+    const titleNorm = String(meta.seoTitle || '').slice(0, 100).trim().toLowerCase();
+    const dup = existingVideos.find((v) => String(v.snippet?.title || '').trim().toLowerCase() === titleNorm);
+    if (dup) {
+      const dupId = dup.contentDetails?.videoId || dup.snippet?.resourceId?.videoId;
+      throw new Error(`Duplicate-title guard aborted: "${meta.seoTitle}" already exists on channel as https://youtu.be/${dupId}`);
+    }
+
+    const sizeMb = (fs.statSync(meta.mp4Path).size / (1024 * 1024)).toFixed(2);
+    console.log(`\n🚀 KT Upload Plan (${meta.unitId} KT${meta.ktNum}):`);
+    console.log(`   Title:     ${meta.seoTitle} (${String(meta.seoTitle || '').length}c)`);
+    console.log(`   MP4:       ${meta.mp4Path} (${sizeMb} MB)`);
+    console.log(`   SRT:       ${meta.srtPath || 'none'}`);
+    console.log(`   Thumb:     ${meta.thumbPath || 'none'}`);
+    console.log(`   Playlist:  ${meta.playlistTitle || 'none'} (${meta.playlistId || 'lookup/create'})`);
+    console.log(`   Privacy:   ${publishAt ? `scheduled @ ${publishAt}` : privacy}`);
+    console.log('   Duplicate: Clear (0 matching titles on channel)');
+
+    if (flags['dry-run']) {
+      console.log('\n[DRY RUN] No files were uploaded.');
+      return;
+    }
+
+    const uploaded = await uploadVideoResumable(token, {
+      filePath: meta.mp4Path,
+      title: meta.seoTitle,
+      description: meta.description,
+      tags: meta.tags,
+      privacy,
+      publishAt,
+    });
+
+    if (meta.thumbPath) {
+      await setThumbnail(token, uploaded.id, meta.thumbPath);
+    }
+    if (meta.srtPath) {
+      try {
+        await uploadCaptionTrack(token, {
+          videoId: uploaded.id,
+          srtPath: meta.srtPath,
+          language: 'en-GB',
+          name: 'English (UK)',
+          isDraft: false,
+        });
+      } catch (capErr) {
+        console.warn(`⚠️  Caption upload skipped for ${uploaded.id}: ${capErr.message}`);
+      }
+    }
+
+    let playlistId = meta.playlistId || null;
+    if (!playlistId && meta.playlistTitle) {
+      const existingPlaylists = await listPlaylists(token);
+      const playlistCache = new Map(existingPlaylists.map((p) => [p.snippet.title, p.id]));
+      playlistId = await ensurePlaylist(token, meta.playlistTitle, playlistCache);
+    }
+    if (playlistId) {
+      await addVideoToPlaylist(token, playlistId, uploaded.id);
+      console.log(`📂 Added ${uploaded.id} to playlist ${playlistId}`);
+    }
+
+    const receipt = {
+      unitId: meta.unitId,
+      ktNum: meta.ktNum,
+      ktTitle: meta.ktTitle,
+      videoId: uploaded.id,
+      url: `https://youtu.be/${uploaded.id}`,
+      studioUrl: `https://studio.youtube.com/video/${uploaded.id}/edit`,
+      title: meta.seoTitle,
+      privacy,
+      publishAt: publishAt || 'LIVE NOW',
+      playlistId,
+      playlistTitle: meta.playlistTitle,
+      durationSec: meta.durationSec,
+      uploadedAt: new Date().toISOString(),
+    };
+    const receiptPath = path.join(path.dirname(metaPath), 'UPLOAD_RECEIPT.json');
+    fs.writeFileSync(receiptPath, JSON.stringify(receipt, null, 2) + '\n', 'utf8');
+    console.log(`🎉 KT upload complete! Receipt: ${receiptPath}`);
     return;
   }
 
