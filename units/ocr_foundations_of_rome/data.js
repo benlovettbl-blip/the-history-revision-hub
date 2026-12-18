@@ -523,7 +523,8 @@ export default {
           "content": "<span class=\"para-ref\">[3.1]</span> Assessing the nature and origin of the historical evidence for this period, including archaeological and geographical issues, begins with a vast time gap. Neither **Livy** nor Greek scholar **Dionysius of Halicarnassus** witnessed early Rome. Both wrote under Emperor Augustus after 30 BC, seven centuries after 753 BC. They relied on oral ballads, priestly lists, and early senator **Fabius Pictor** (around 200 BC).\n\n<span class=\"para-ref\">[3.2]</span> Crucially, **Livy's Preface** openly admits that accounts before Rome's founding were poetic tales rather than firm records. Even so, he argued ancients deserved pardon for mingling gods with human origins. Meanwhile, Dionysius reshaped foundation legends to persuade Greek audiences that Romans descended from noble **Greeks**. Even **Remus' murder** raised awkward questions about why Rome's story began with brother killing brother.",
           "inlineSourceIds": [
             "src_rome_1_1_c"
-          ]
+          ],
+          "pair_bridge": "Dionysius' Greek-friendly revision vs Livy's Augustan moral preface"
         },
         {
           "act": 4,
@@ -673,29 +674,10 @@ export default {
       },
       "sources": [
         {
-          "id": "src_rome_1_1_c",
+          "id": "src_rome_1_1_a",
           "letter": "A",
-          "badge": "GREEK HISTORIOGRAPHY",
-          "title": "Source A: Dionysius of Halicarnassus, Roman Antiquities 1.5, 1.87 (Rome's 'Greek' Roots & Celer's Blow)",
-          "provenance": "Dionysius of Halicarnassus, Greek historian teaching in Rome from 30 BC, Book 1 published 7 BC. Hub Classroom Classics™ modern-English translation.",
-          "extract": "1.5: \"I promise to prove that the founders of Rome were in truth Greeks, drawn together from no mean or barbarian tribes, but from the noblest peoples, and that right from the start after their founding they lived a Greek way of life.\" — 1.87: \"When Remus learned of the deceit over the vultures and saw the wall-ditch barely knee-deep, he mocked the work crying, 'Why, an enemy could cross this as easily as I do!' and leaped straight over it. Thereupon Celer, the overseer of the builders, answered, 'And any enemy who does will swiftly be punished by one of us!' and struck Remus upon the temple with his digging-spade, killing him on the spot—leaving Romulus plunged into grief and tears.\"",
-          "golden_quotes": [
-            "prove that the founders of Rome were in truth Greeks",
-            "lived a Greek way of life",
-            "Celer, the overseer of the builders... struck Remus upon the temple with his digging-spade"
-          ],
-          "question": "How and why does Dionysius' version in Source A differ from Livy's account of Rome's origins?",
-          "model_answer": "Writing to reconcile Greek readers to Roman rule, Dionysius insists Rome's founders \"were in truth Greeks\" and softens Romulus' guilt by blaming foreman Celer's digging-spade blow—leaving Romulus in tears rather than personally murdering his twin as in Livy's harsher version.",
-          "source_context": "Comparing Livy 1.7 and Dionysius 1.87 side by side shows why ancient historians differed: Dionysius wanted a civilised, Greek-spirited founder innocent of deliberate fratricide! Class Discussion: Does blaming a loyal subordinate like Celer make Romulus look nobler, or like a ruler dodging responsibility?",
-          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_1_1_sA.mp3",
-          "studio_voice_label": "Dionysius of Halicarnassus",
-          "question_badge": "Cross-Referencing"
-        },
-        {
-          "id": "src_rome_1_1_b",
-          "letter": "B",
           "badge": "BRONZE EMBLEM & DATING DEBATE",
-          "title": "Source B: The Capitoline She-Wolf (Lupa Capitolina, Capitoline Museums, Rome)",
+          "title": "Source A: The Capitoline She-Wolf (Lupa Capitolina, Capitoline Museums, Rome)",
           "provenance": "Hollow-cast bronze wolf (traditionally dated 5th century BC Etruscan work, though recent radiocarbon/casting tests debate medieval recasting), with suckling bronze twins added in the late 15th century AD by Antonio del Pollaiuolo.",
           "image": "/images/ocr_ancient/rome_cover_capitoline_wolf.jpg",
           "caption": "The bronze Capitoline She-Wolf in Rome's Capitoline Museums: fierce sentinel stance with stylised neck curls above Renaissance-added figures of Romulus and Remus.",
@@ -723,10 +705,35 @@ export default {
           "model_answer": "Even if the wolf draws on an ancient Roman symbol recorded on third-century BC coins and monuments (296 BC), the suckling bronze twins beneath it were added during the Renaissance and the sculpture post-dates 753 BC by centuries, so it proves later Roman belief in the myth rather than Romulus' existence.",
           "source_context": "Notice the difference between what an artefact proves about 753 BC (nothing direct!) versus what ancient wolf statues and coins from c. 296–269 BC prove (that Romans already celebrated the she-wolf myth long before Livy wrote). Class Discussion: Why was being nursed by Mars' fierce wolf a prouder emblem for an expanding military state than peaceful origins?",
           "question_badge": "Reliability & Provenance",
-          "src": "/images/ocr_ancient/rome_cover_capitoline_wolf.jpg"
+          "src": "/images/ocr_ancient/rome_cover_capitoline_wolf.jpg",
+          "target_stage": 2,
+          "evidential_move": "Dates Bronze Emblem Against Foundation Myth",
+          "story_bridge": "Cast centuries after 753 BC with Renaissance twins added later, the Capitoline She-Wolf tests how Romans symbolised Romulus' survival."
         },
         {
-          "id": "src_rome_1_1_a",
+          "id": "src_rome_1_1_b",
+          "letter": "B",
+          "badge": "GREEK HISTORIOGRAPHY",
+          "title": "Source B: Dionysius of Halicarnassus, Roman Antiquities 1.5, 1.87 (Rome's 'Greek' Roots & Celer's Blow)",
+          "provenance": "Dionysius of Halicarnassus, Greek historian teaching in Rome from 30 BC, Book 1 published 7 BC. Hub Classroom Classics™ modern-English translation.",
+          "extract": "1.5: \"I promise to prove that the founders of Rome were in truth Greeks, drawn together from no mean or barbarian tribes, but from the noblest peoples, and that right from the start after their founding they lived a Greek way of life.\" — 1.87: \"When Remus learned of the deceit over the vultures and saw the wall-ditch barely knee-deep, he mocked the work crying, 'Why, an enemy could cross this as easily as I do!' and leaped straight over it. Thereupon Celer, the overseer of the builders, answered, 'And any enemy who does will swiftly be punished by one of us!' and struck Remus upon the temple with his digging-spade, killing him on the spot—leaving Romulus plunged into grief and tears.\"",
+          "golden_quotes": [
+            "prove that the founders of Rome were in truth Greeks",
+            "lived a Greek way of life",
+            "Celer, the overseer of the builders... struck Remus upon the temple with his digging-spade"
+          ],
+          "question": "How and why does Dionysius' version in Source B differ from Livy's account of Rome's origins?",
+          "model_answer": "Writing to reconcile Greek readers to Roman rule, Dionysius insists Rome's founders \"were in truth Greeks\" and softens Romulus' guilt by blaming foreman Celer's digging-spade blow—leaving Romulus in tears rather than personally murdering his twin as in Livy's harsher version.",
+          "source_context": "Comparing Livy 1.7 and Dionysius 1.87 side by side shows why ancient historians differed: Dionysius wanted a civilised, Greek-spirited founder innocent of deliberate fratricide! Class Discussion: Does blaming a loyal subordinate like Celer make Romulus look nobler, or like a ruler dodging responsibility?",
+          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_1_1_sB.mp3",
+          "studio_voice_label": "Dionysius of Halicarnassus",
+          "question_badge": "Cross-Referencing",
+          "target_stage": 3,
+          "evidential_move": "Exposes Pro-Greek Spin On Remus' Death",
+          "story_bridge": "Writing for Greek readers under Augustus, Dionysius insists Rome began as a Greek colony and shifts Remus' killing onto Celer."
+        },
+        {
+          "id": "src_rome_1_1_c",
           "letter": "C",
           "badge": "AUGUSTAN LITERARY FOUNDATION",
           "title": "Source C: Livy, The History of Rome Preface & 1.6–7 (Poetic Myths, Twelve Vultures & Death of Remus)",
@@ -743,7 +750,10 @@ export default {
           "source_context": "Quoting Livy's Preface is an instant Grade 9 move whenever an exam question asks about myth versus reality: Livy was NOT gullible—he kept legends deliberately for Roman identity! Class Discussion: Why would Romans writing after brutal first-century BC civil wars between Caesar and Pompey feel haunted by a founding story in which one brother killed the other?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_1_1_sC.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "target_stage": 3,
+          "evidential_move": "Distinguishes Augustan Moral Myth From Fact",
+          "story_bridge": "Livy admits early legends read like poetic tales while preserving Romulus' fratricide to warn citizens about sacred city walls."
         },
         {
           "id": "src_rome_1_1_d",
@@ -771,7 +781,10 @@ export default {
           "model_answer": "Paired with Palatine rock-cut post-holes, this miniature bronze dwelling shows that eighth-century communities around the Tiber lived in modest oval timber-and-thatch huts—not a marble city—while burying their dead inside house-shaped cinerary urns.",
           "source_context": "Pair Source D with the Palatine post-holes whenever an essay asks you to separate myth from reality in KT1: Rome's earliest houses looked just like this urn! Class Discussion: Why did later Emperors like Augustus carefully rebuild a thatched 'Hut of Romulus' on the Palatine right beside marble palaces?",
           "question_badge": "Source Inference",
-          "src": "/images/ocr_ancient/rome_villanovan_hut_urn.jpg"
+          "src": "/images/ocr_ancient/rome_villanovan_hut_urn.jpg",
+          "target_stage": 4,
+          "evidential_move": "Reconstructs Iron Age Huts From Bronze",
+          "story_bridge": "Beside Palatine post-holes, this eighth-century Villanovan hut urn proves early Tiber settlers lived in thatched ovals, not marble palaces."
         },
         {
           "id": "src_rome_1_1_e",
@@ -790,7 +803,10 @@ export default {
           "source_context": "Cicero gives you every geographical point OCR's mark scheme loves—hills for defence/health, fresh springs, inland safety from pirates, and Tiber trade—all in one crisp passage! Class Discussion: Which mattered more to Rome's early rise—Tiber river trade or the north-south Tiber Island land crossing between Etruria and Latium?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_1_1_sE.mp3",
           "studio_voice_label": "Cicero",
-          "question_badge": "Cause & Consequence"
+          "question_badge": "Cause & Consequence",
+          "target_stage": 5,
+          "evidential_move": "Tests Geographical Advantage Behind Founding Myth",
+          "story_bridge": "Though Cicero credits mythic Romulus for choosing the site, his geographical points show why Tiber trade and hills built Rome."
         }
       ],
       "visual_story_sheet": {
@@ -2064,7 +2080,10 @@ export default {
           "source_context": "Keep Livy's note on the twelve Etruscan lictors in mind for KT2: archaeology suggests Etruscan symbols of royal imperium actually entered Rome in the late seventh and sixth centuries BC rather than 753 BC! Class Discussion: Why would wealthy late Republican senators love attributing the Senate and patron-client obedience right back to Rome's founding father?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_1_2_sA.mp3",
           "studio_voice_label": "Livy 1.8 vs Dionysius of Halicar…",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "target_stage": 1,
+          "evidential_move": "Contrasts Outcast Asylum With Noble Blueprint",
+          "story_bridge": "Livy's rough asylum of runaways clashes sharply with Dionysius' polished Greek portrait of Romulus designing Senate and patron-client harmony."
         },
         {
           "id": "src_rome_1_2_c",
@@ -2109,7 +2128,10 @@ export default {
           "question": "What does this 89 BC silver denarius prove about when and why Roman families used the Sabine myth?",
           "model_answer": "Minted sixty years before Livy wrote, L. Titurius Sabinus' coin proves the Titus Tatius and Sabine abduction legend was already famous visual currency in Republican Rome, used during the 89 BC Social War to remind citizens that Rome grew strong by sharing citizenship with Italian neighbours.",
           "source_context": "Flip between Obverse and Reverse! Notice that this 89 BC coin is NOT contemporary evidence for 750 BC, yet it IS hard primary proof thatLivy did not invent the Sabine story out of thin air. Class Discussion: Why did Roman moneyers stamp ancestral legends onto everyday silver coins?",
-          "question_badge": "Source Inference"
+          "question_badge": "Source Inference",
+          "target_stage": 2,
+          "evidential_move": "Dates Sabine Legend Through Republican Coinage",
+          "story_bridge": "Minted in 89 BC, this silver denarius proves Romans celebrated King Titus Tatius and the Sabine union long before Livy wrote."
         },
         {
           "id": "src_rome_1_2_d",
@@ -2128,7 +2150,10 @@ export default {
           "source_context": "Spotting anachronism is a top-band AO3 skill on OCR Foundations of Rome: eighth-century Tiber villages raided cattle with small warbands, whereas Livy modelled Fidenae on Hannibal's ambushes! Class Discussion: Why did later Romans assume their legionary discipline had existed fully formed under their very first king?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_1_2_sC.mp3",
           "studio_voice_label": "Dionysius of Halicarnassus 2.7…",
-          "question_badge": "Change & Continuity"
+          "question_badge": "Change & Continuity",
+          "target_stage": 3,
+          "evidential_move": "Spots Military Anachronisms In Early Army",
+          "story_bridge": "While three tribes and thirty curiae reflect archaic kinship groups, Dionysius and Livy project later legion tactics onto small clan warbands."
         },
         {
           "id": "src_rome_1_2_b",
@@ -2148,7 +2173,10 @@ export default {
           "source_context": "Interestingly, Emperor Augustus himself claimed to rebuild the tiny ruined Temple of Jupiter Feretrius in the 20s BC while Livy was writing Book 1—giving this passage sharp contemporary resonance! Class Discussion: How does Rome absorbing the Sabines as full citizens differ from how classical Greek city-states like Athens or Sparta treated conquered neighbours?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_1_2_sD.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Historical Significance"
+          "question_badge": "Historical Significance",
+          "target_stage": 4,
+          "evidential_move": "Pairs Martial Trophy With Civic Diplomacy",
+          "story_bridge": "Livy sets Romulus dedicating Acron's armour at Jupiter's shrine beside the Sabine mothers' courage that turned enemies into fellow citizens."
         },
         {
           "id": "src_rome_1_2_e",
@@ -2168,7 +2196,10 @@ export default {
           "source_context": "Think about when Livy wrote this in c. 27 BC—barely seventeen years after senators stabbed Julius Caesar to death in 44 BC before Caesar was deified as a god! Class Discussion: Could Livy's whisper of senators murdering Romulus reflect memories of Julius Caesar's assassination?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_1_2_sE.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 5,
+          "evidential_move": "Tests Divine Apotheosis Against Murder Rumour",
+          "story_bridge": "Recording both Quirinus' storm ascent and whispers of senatorial murder, Livy exposes deep Roman unease toward unchecked royal power."
         }
       ],
       "visual_story_sheet": {
@@ -3233,7 +3264,8 @@ export default {
           "inlineSourceIds": [
             "src_rome_1_3_b",
             "src_rome_1_3_d"
-          ]
+          ],
+          "pair_bridge": "Livy's dramatic razing tale vs Alban Hills village archaeology"
         },
         {
           "act": 3,
@@ -3444,10 +3476,13 @@ export default {
           "source_context": "Notice another vivid Augustan parallel: Livy explicitly notes in 1.19 that Emperor Augustus shut the doors of the Temple of Janus in 29 BC after Actium—linking Augustus directly to Numa's golden peace! Class Discussion: Does Livy believe Numa genuinely met the nymph Egeria, or invented her wisely to make stubborn soldiers obey sacred laws?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_1_3_sA.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "target_stage": 1,
+          "evidential_move": "Analyses Sacred Institutions As Civil Restraint",
+          "story_bridge": "Livy shows how Numa used Egeria's counsel, new priesthoods, and the Temple of Janus to tame warlike Romans through law."
         },
         {
-          "id": "src_rome_1_3_d",
+          "id": "src_rome_1_3_b",
           "letter": "B",
           "badge": "WARFARE & ABSORPTION",
           "title": "Source B: Livy, The History of Rome 1.28–30 (Execution of Mettius Fufetius, Razing Alba & Caelian Growth)",
@@ -3464,33 +3499,16 @@ export default {
           "source_context": "Notice that archaeological excavations under the Forum Comitium DO confirm sixth-century roof tiles and stone paving where the Curia Hostilia stood—slightly later than Tullus' traditional dates, yet proving real archaic institutional growth! Class Discussion: Why did Livy insist Mettius' chariot execution was 'the very first and last' inhumane Roman punishment?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_1_3_sB.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Historical Significance"
+          "question_badge": "Historical Significance",
+          "target_stage": 2,
+          "evidential_move": "Balances Brutal Deterrence With Citizen Inclusion",
+          "story_bridge": "Tullus combined gruesome punishment for Mettius' treachery and Alba Longa's destruction with absorbing defeated Albans directly into Rome's Senate."
         },
         {
           "id": "src_rome_1_3_c",
           "letter": "C",
-          "badge": "LEGAL PRECEDENT • PROVOCATIO",
-          "title": "Source C: Livy, The History of Rome 1.26 (Horatia's Murder, Duumviri Judges & First Citizen Appeal)",
-          "provenance": "Livy, Ab Urbe Condita 1.26 (c. 27–25 BC). Hub Classroom Classics™ modern-English translation.",
-          "extract": "\"Fierce Publius Horatius marched ahead bearing his triple spoils when his maiden sister met him before the Capena Gate and, recognising on her brother's shoulders the military cloak she had woven with her own hands for her slain betrothed among the Curiatii, loosened her hair and wept aloud his name. Stung to fury by a sister's lament amid public joy, the youth drew his sword and stabbed the girl, crying: 'Go to your betrothed with your untimely love—and so perish every Roman woman who mourns an enemy!' Horrid though this crime seemed to Senate and plebs, his fresh merit stood in the way. Unwilling to act himself as author of so grim a sentence, King Tullus convened the people and appointed two judges (duumviri) to try Horatius for treason (perduellio), explicitly granting: 'If he appeals from the duumviri, let the appeal (provocatio) be tried before the people!' Moved above all by his father Publius' tears—begging citizens not to leave him childless after seeing three fine sons at dawn—the people acquitted him more from admiration of his valour than the justice of his cause.\"",
-          "golden_quotes": [
-            "so perish every Roman woman who mourns an enemy!",
-            "appointed two judges (duumviri) to try Horatius for treason (perduellio)",
-            "let the appeal (provocatio) be tried before the people!",
-            "acquitted him more from admiration of his valour than the justice of his cause"
-          ],
-          "question": "When Horatius stabs his sister before the Capena Gate for weeping over her Curiatii betrothed's cloak, why does King Tullus avoid sentencing him personally and instead appoint 'duumviri' with a right of 'provocatio' to the people?",
-          "model_answer": "Tullus avoids taking the blame for executing a national hero by delegating judgement to two 'duumviri' and letting the people acquit Horatius on appeal, placing public military valour above private grief while establishing citizen 'provocatio'.",
-          "source_context": "Lock the Latin term provocatio (citizen right of appeal to the people against execution) into your long-term memory: in KT3 and KT4, protecting provocatio becomes a cornerstone of Republican liberty! Class Discussion: How does Horatia's punishment for mourning her fiancé contrast with how Rome celebrated Hersilia and the Sabine women in KT 1.2?",
-          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_1_3_sC.mp3",
-          "studio_voice_label": "Livy",
-          "question_badge": "Cause & Consequence"
-        },
-        {
-          "id": "src_rome_1_3_b",
-          "letter": "D",
           "badge": "TOPOGRAPHY VS LEGEND",
-          "title": "Source D: Lake Albano and the Alban Hills Ridge — Traditional Site of Alba Longa",
+          "title": "Source C: Lake Albano and the Alban Hills Ridge — Traditional Site of Alba Longa",
           "provenance": "Oil landscape study of Lake Albano and Castel Gandolfo in the Alban Hills by Jean-Baptiste-Camille Corot (Metropolitan Museum of Art, Open Access Public Domain), overlooking the volcanic crater ridge identified with Alba Longa.",
           "image": "/images/ocr_ancient/rome_alba_longa_lake.jpg",
           "caption": "Volcanic Lake Albano and the steep Alban Hills ridge south-east of Rome, where Roman historians placed Ascanius' royal capital of Alba Longa destroyed by Tullus Hostilius.",
@@ -3512,7 +3530,33 @@ export default {
           "model_answer": "Archaeology around Lake Albano shows scattered Iron Age Latin villages and shared hilltop shrines rather than a single grand royal capital, suggesting Roman historians used Tullus Hostilius' total destruction of Alba Longa to explain neatly why no ruins of Aeneas' supposed intermediate capital survived!",
           "source_context": "Remember this smart historiographical link from KT 1.1: if Fabius Pictor enlarged Alba Longa to bridge 400 years from Troy to 753 BC, having Tullus raze it to the ground conveniently explained why nobody in classical Rome could visit its palaces! Class Discussion: Which details in the Alba Longa story—such as absorbing Latin clans like the Julii onto the Caelian Hill—could still reflect real seventh-century Latin migration?",
           "question_badge": "Reliability & Provenance",
-          "src": "/images/ocr_ancient/rome_alba_longa_lake.jpg"
+          "src": "/images/ocr_ancient/rome_alba_longa_lake.jpg",
+          "target_stage": 2,
+          "evidential_move": "Tests Alban Hills Archaeology Against Legend",
+          "story_bridge": "Landscape evidence around Lake Albano reveals scattered Latin villages instead of a vast city, explaining why legend had Tullus erase Alba."
+        },
+        {
+          "id": "src_rome_1_3_d",
+          "letter": "D",
+          "badge": "LEGAL PRECEDENT • PROVOCATIO",
+          "title": "Source D: Livy, The History of Rome 1.26 (Horatia's Murder, Duumviri Judges & First Citizen Appeal)",
+          "provenance": "Livy, Ab Urbe Condita 1.26 (c. 27–25 BC). Hub Classroom Classics™ modern-English translation.",
+          "extract": "\"Fierce Publius Horatius marched ahead bearing his triple spoils when his maiden sister met him before the Capena Gate and, recognising on her brother's shoulders the military cloak she had woven with her own hands for her slain betrothed among the Curiatii, loosened her hair and wept aloud his name. Stung to fury by a sister's lament amid public joy, the youth drew his sword and stabbed the girl, crying: 'Go to your betrothed with your untimely love—and so perish every Roman woman who mourns an enemy!' Horrid though this crime seemed to Senate and plebs, his fresh merit stood in the way. Unwilling to act himself as author of so grim a sentence, King Tullus convened the people and appointed two judges (duumviri) to try Horatius for treason (perduellio), explicitly granting: 'If he appeals from the duumviri, let the appeal (provocatio) be tried before the people!' Moved above all by his father Publius' tears—begging citizens not to leave him childless after seeing three fine sons at dawn—the people acquitted him more from admiration of his valour than the justice of his cause.\"",
+          "golden_quotes": [
+            "so perish every Roman woman who mourns an enemy!",
+            "appointed two judges (duumviri) to try Horatius for treason (perduellio)",
+            "let the appeal (provocatio) be tried before the people!",
+            "acquitted him more from admiration of his valour than the justice of his cause"
+          ],
+          "question": "When Horatius stabs his sister before the Capena Gate for weeping over her Curiatii betrothed's cloak, why does King Tullus avoid sentencing him personally and instead appoint 'duumviri' with a right of 'provocatio' to the people?",
+          "model_answer": "Tullus avoids taking the blame for executing a national hero by delegating judgement to two 'duumviri' and letting the people acquit Horatius on appeal, placing public military valour above private grief while establishing citizen 'provocatio'.",
+          "source_context": "Lock the Latin term provocatio (citizen right of appeal to the people against execution) into your long-term memory: in KT3 and KT4, protecting provocatio becomes a cornerstone of Republican liberty! Class Discussion: How does Horatia's punishment for mourning her fiancé contrast with how Rome celebrated Hersilia and the Sabine women in KT 1.2?",
+          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_1_3_sD.mp3",
+          "studio_voice_label": "Livy",
+          "question_badge": "Cause & Consequence",
+          "target_stage": 3,
+          "evidential_move": "Traces Citizen Appeal To Tragic Precedent",
+          "story_bridge": "Livy turns Horatius' tragic killing of his grieving sister into the legal precedent that established citizen appeal against death sentences."
         },
         {
           "id": "src_rome_1_3_e",
@@ -3532,7 +3576,10 @@ export default {
           "source_context": "Archaeological reality check on Ostia: the oldest excavated colony walls at Ostia actually date to the fourth century BC (~380–350 BC), though archaic Romans certainly exploited coastal salt pans near the Tiber mouth much earlier! Class Discussion: Why was convincing citizens and soldiers that every Roman war was a divinely approved 'just war' (bellum iustum) politically powerful?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_1_3_sE.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Change & Continuity"
+          "question_badge": "Change & Continuity",
+          "target_stage": 5,
+          "evidential_move": "Evaluates Synthesis Of Piety And Expansion",
+          "story_bridge": "Livy casts Ancus Marcius as uniting Numa's fetial war-law with bold expansion across the Janiculum bridge down to Ostia's coast."
         }
       ],
       "visual_story_sheet": {
@@ -3792,7 +3839,7 @@ export default {
                 "title": "Passage A: Livy, The History of Rome 1.26 (Hub Classroom Classics™ modern-English translation)",
                 "provenance": "Livy narrates the trial of surviving triplet Publius Horatius under King Tullus Hostilius.",
                 "content": "Fierce Publius Horatius marched ahead bearing his triple spoils when his maiden sister met him before the Capena Gate and, recognising on her brother's shoulders the military cloak she had woven with her own hands for her slain betrothed among the Curiatii, loosened her hair and wept aloud his name. Stung to fury, the youth drew his sword and stabbed the girl, crying: 'So perish every Roman woman who mourns an enemy!' Horrid though this crime seemed to Senate and plebs, his fresh merit stood in the way. Unwilling to act himself as author of so grim a sentence, King Tullus convened the people and appointed two judges (duumviri) to try Horatius for treason (perduellio), explicitly granting: 'If he appeals from the duumviri, let the appeal (provocatio) be tried before the people!' Moved above all by his father's tears, the people acquitted him more from admiration of his valour than the justice of his cause.",
-                "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_1_3_sC.mp3",
+                "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_1_3_sD.mp3",
                 "studio_voice_label": "Livy"
               }
             ],
@@ -3878,7 +3925,7 @@ export default {
                 "title": "Passage A: Livy, The History of Rome 1.26 (Same Passage A as Question 3)",
                 "provenance": "Livy narrates Publius Horatius' murder of his sister and the provocatio appeal under Tullus Hostilius.",
                 "content": "Fierce Publius Horatius marched ahead bearing his triple spoils when his maiden sister met him before the Capena Gate and, recognising on her brother's shoulders the military cloak she had woven with her own hands for her slain betrothed among the Curiatii, loosened her hair and wept aloud his name. Stung to fury, the youth drew his sword and stabbed the girl, crying: 'So perish every Roman woman who mourns an enemy!' Horrid though this crime seemed to Senate and plebs, his fresh merit stood in the way. Unwilling to act himself as author of so grim a sentence, King Tullus convened the people and appointed two judges (duumviri) to try Horatius for treason (perduellio), explicitly granting: 'If he appeals from the duumviri, let the appeal (provocatio) be tried before the people!' Moved above all by his father's tears, the people acquitted him more from admiration of his valour than the justice of his cause.",
-                "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_1_3_sC.mp3",
+                "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_1_3_sD.mp3",
                 "studio_voice_label": "Livy"
               }
             ],
@@ -4806,7 +4853,10 @@ export default {
           "source_context": "Remember Demaratus of Corinth! Archaeological finds of Corinthian pottery and Greek roof-tile craft in seventh-century Etruria genuinely match the backdrop of wealthy Greco-Etruscan families migrating south to Rome. Class Discussion: Was adding 100 talented new men into the Senate cynical 'court-packing', healthy social mobility, or both?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_2_1_sA.mp3",
           "studio_voice_label": "Livy 1.34",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "target_stage": 1,
+          "evidential_move": "Contrasts Ambitious Bribery With Royal Generosity",
+          "story_bridge": "Livy condemns Priscus' populist campaigning as corrupt bribery, whereas Dionysius praises his generosity and Tanaquil's omen for stabilising Rome."
         },
         {
           "id": "src_rome_2_1_d",
@@ -4826,7 +4876,10 @@ export default {
           "source_context": "Wait—compare KT 1.2 with Source B! Livy 1.8 said Romulus introduced the twelve Etruscan lictors in 753 BC, whereas Dionysius 3.61 places their arrival under Priscus! That contradiction proves ancient historians debated when Etruscan trappings entered Rome. Class Discussion: Do modern historians think Tarquinius Priscus actually conquered all twelve major cities of Etruria—or exaggerated minor border raids?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_2_1_sB.mp3",
           "studio_voice_label": "Dionysius of Halicarnassus",
-          "question_badge": "Cross-Referencing"
+          "question_badge": "Cross-Referencing",
+          "target_stage": 2,
+          "evidential_move": "Checks Constitutional Decrees Behind Etruscan Regalia",
+          "story_bridge": "Dionysius claims Priscus wore Etruria's gold crown and twelve axes only after Senate and citizen decrees approved them."
         },
         {
           "id": "src_rome_2_1_b",
@@ -4854,7 +4907,10 @@ export default {
           "model_answer": "While stones cannot verify whether Priscus personally vowed the shrine during a Sabine battle (Livy 1.38) before Superbus finished it, these massive sixth-century tufa foundations physically confirm that Rome underwent a real monumental urban boom under Etruscan cultural and engineering influence.",
           "source_context": "Italian archaeologists call sixth-century Rome 'La Grande Roma dei Tarquini' ('Great Rome of the Tarquins') precisely because Forum paving, Cloaca drainage, Sant'Omobono, and this huge Capitoline podium all appear in the archaeological record between c. 620 and 500 BC! Class Discussion: Why does sixth-century stone architecture make KT2 much easier to verify archaeologically than KT1?",
           "question_badge": "Reliability & Provenance",
-          "src": "/images/ocr_ancient/rome_jupiter_capitolinus.jpg"
+          "src": "/images/ocr_ancient/rome_jupiter_capitolinus.jpg",
+          "target_stage": 3,
+          "evidential_move": "Verifies Urban Monumentality Through Archaic Masonry",
+          "story_bridge": "Squared sixth-century volcanic tufa blocks beneath the Capitol physically prove Rome underwent ambitious Etruscan-era monumental urban building."
         },
         {
           "id": "src_rome_2_1_c",
@@ -4874,7 +4930,10 @@ export default {
           "source_context": "Spot the concrete archaeological match in Source D: Giacomo Boni and Einar Gjerstad's Forum corings proved that marshy valley ground really WAS filled in and drained around 625–600 BC—right on cue for Priscus' traditional accession! Class Discussion: How did dividing Circus Maximus seating so senators and knights sat twelve feet above ordinary citizens reinforce social hierarchy even during fun spectacles?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_2_1_sD.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Cause & Consequence"
+          "question_badge": "Cause & Consequence",
+          "target_stage": 4,
+          "evidential_move": "Links Conquest Plunder To Urban Infrastructure",
+          "story_bridge": "Livy traces how Apiolae's war spoils and Collatia's surrender financed the Circus Maximus stands and Forum drainage works."
         },
         {
           "id": "src_rome_2_1_e",
@@ -4894,7 +4953,10 @@ export default {
           "source_context": "Notice how cleverly Priscus got his military reform anyway: he kept the three sacred Romulean names to satisfy Attus Navius' priests while doubling actual cavalry numbers to 1,800 horsemen! Class Discussion: Why did Ancus' sons choose to murder eighty-year-old Tarquinius Priscus rather than assassinating young favourite Servius Tullius?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_2_1_sE.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Historical Significance"
+          "question_badge": "Historical Significance",
+          "target_stage": 5,
+          "evidential_move": "Balances Augural Limits With Dynastic Murder",
+          "story_bridge": "Attus Navius' whetstone miracle checked royal reform before Ancus' resentful sons proved how fragile unguarded succession remained."
         }
       ],
       "visual_story_sheet": {
@@ -6043,7 +6105,8 @@ export default {
           "inlineSourceIds": [
             "src_rome_2_2_d",
             "src_rome_2_2_e"
-          ]
+          ],
+          "pair_bridge": "Livy's popular land-grant king vs Etruscan Mastarna warband fresco"
         }
       ],
       "workbook_stages": [
@@ -6172,7 +6235,10 @@ export default {
           "source_context": "Notice how Livy connects constitutional decline step by step: Priscus campaigned ambitiously (ambitus), Servius skipped the popular vote initially, and next Superbus will seize power by murder without people OR Senate! Class Discussion: Why did Livy prefer claiming Servius' mother Ocresia was a captured Latin princess from Corniculum rather than an ordinary slave?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_2_2_sA.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "target_stage": 1,
+          "evidential_move": "Explains Divine Omens Masking Unvoted Coup",
+          "story_bridge": "Livy pairs the sleeping crown of fire with Tanaquil's window stratagem to explain how an unvoted outsider took Rome's throne."
         },
         {
           "id": "src_rome_2_2_b",
@@ -6192,33 +6258,16 @@ export default {
           "source_context": "Anachronism alert for top marks! Rome did NOT mint bronze coin asses worth 100,000 in 550 BC (Rome still weighed raw bronze lumps, aes rude)—so Livy's five fine-tuned cash tiers reflect later Republican censorship, though a real sixth-century shift to citizen hoplite infantry is archaeologically sound! Class Discussion: Was exempting the poorest citizens from buying expensive bronze armour and dying in front-rank phalanx battles a fair trade for losing voting clout?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_2_2_sB.mp3",
           "studio_voice_label": "Livy 1.42",
-          "question_badge": "Cross-Referencing"
-        },
-        {
-          "id": "src_rome_2_2_e",
-          "letter": "C",
-          "badge": "WARFARE, LAND & POPULAR VOTE",
-          "title": "Source C: Livy, The History of Rome 1.42 & 1.46 (Defeating Veii, Distributing Land & Securing Popular Ratification)",
-          "provenance": "Livy, Ab Urbe Condita 1.42, 1.46 (c. 27–25 BC). Hub Classroom Classics™ modern-English translation.",
-          "extract": "1.42: \"Most opportunely for preserving tranquility at home, war broke out with Veii—for the hundred-year truce had expired—and with other Etruscans. In that war both the valour and good fortune of Tullius shone out conspicuously: routing a vast host of enemies, he returned to Rome no longer doubtful of his kingship whether he tested the disposition of the patres or the plebs.\" — 1.46: \"Though Servius now clearly possessed the throne by long usage, hearing young Lucius Tarquinius Carp at him for reigning without the people's bidding, he first conciliated the goodwill of the plebs by dividing land captured from enemies man by man among each citizen, and then boldly put the question to the people whether they willed and commanded him to be king—whereupon he was declared king with greater unanimity than any monarch before him!\"",
-          "golden_quotes": [
-            "war broke out with Veii—for the hundred-year truce had expired",
-            "returned to Rome no longer doubtful of his kingship",
-            "dividing land captured from enemies man by man among each citizen",
-            "declared king with greater unanimity than any monarch before him"
-          ],
-          "question": "Explain the political and economic significance of Servius Tullius' victories over Veii in Source C.",
-          "model_answer": "Militarily routing Veii silenced elite doubts over his unvoted palace coup, while economically confiscating Veientine farmland and \"dividing land captured from enemies man by man\" enriched poorer citizens, enabling Servius to win retrospective election \"with greater unanimity than any monarch\"—though enraging young Tarquinius Superbus and jealous patricians.",
-          "source_context": "Watch that land-distribution detail carefully: giving conquered public land (ager publicus) to poor plebeians enraged patrician nobles and gave Tarquinius Superbus his pretext to murder Servius in KT 2.3! Class Discussion: Do you believe Livy's later hint (1.48) that populist Servius secretly planned to abdicate and establish a free Republic?",
-          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_2_2_sC.mp3",
-          "studio_voice_label": "Livy",
-          "question_badge": "Cause & Consequence"
+          "question_badge": "Cross-Referencing",
+          "target_stage": 3,
+          "evidential_move": "Exposes Wealth Bias Inside Centuriate Voting",
+          "story_bridge": "Comparing Livy and Dionysius reveals how Servius' census tied bronze hoplite duty to voting power that favoured wealthy citizens."
         },
         {
           "id": "src_rome_2_2_c",
-          "letter": "D",
+          "letter": "C",
           "badge": "URBAN TRIBES & DIANA'S OMEN",
-          "title": "Source D: Livy, The History of Rome 1.44–45 (Enlarging Rome, the Agger & the Sabine Heifer at Diana's Shrine)",
+          "title": "Source C: Livy, The History of Rome 1.44–45 (Enlarging Rome, the Agger & the Sabine Heifer at Diana's Shrine)",
           "provenance": "Livy, Ab Urbe Condita 1.44–45 (c. 27–25 BC). Hub Classroom Classics™ modern-English translation.",
           "extract": "1.44: \"Dividing the city into four regions according to its inhabited hills and districts, Servius called them 'tribes'—from tributum (war-tax), I think—and added the Quirinal and Viminal hills, enlarging the Esquiline and dwelling there himself to dignify the spot. He surrounded the city with earth rampart (agger), trenches, and wall, extending the sacred boundary (pomerium).\" — 1.45: \"Now that Rome's greatness stood secure by arms, Servius sought to enlarge command by diplomacy too: just as Asian cities jointly built Artemis' temple at Ephesus, he persuaded Latin peoples to build a shrine of Diana in Rome with the Roman people—tacitly conceding that Rome was the capital! When a wondrously huge heifer was born on a Sabine farm and prophets sang empire would belong to whichever state sacrificed it to Diana, the Roman priest warned the Sabine owner not to sacrifice with unwashed hands: while the Sabine ran down to the Tiber, the Roman sacrificed the cow himself—vastly pleasing king and state!\"",
           "golden_quotes": [
@@ -6227,12 +6276,38 @@ export default {
             "persuaded Latin peoples to build a shrine of Diana in Rome",
             "while the Sabine ran down to the Tiber, the Roman sacrificed the cow himself"
           ],
-          "question": "How did Servius Tullius use urban reforms, sacred architecture, and omens to strengthen Rome in Source D?",
+          "question": "How did Servius Tullius use urban reforms, sacred architecture, and omens to strengthen Rome in Source C?",
           "model_answer": "Internally, four geographic tribes and the eastern \"agger\" rampart unified and defended enlarged Rome; externally, co-building Diana's Aventine shrine modelled on Greek Ephesus tricked Latin neighbours into treating Rome as capital, sealed religiously when Rome's priest outsmarted the Sabine owner to sacrifice the prophetic heifer.",
           "source_context": "Archaeological check on the 'Servian Wall': traces of an archaic sixth-century earthwork bank (agger) have been detected on the Esquiline/Viminal plateau, whereas the massive Grotta Oscura tufa stone blocks standing near Termini today were quarried near Veii AFTER Veii fell in 396 BC and the Gauls sacked Rome in 390 BC! Class Discussion: Why was copying a famous Greek federal temple at Ephesus such clever soft-power diplomacy over Latin neighbours?",
+          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_2_2_sC.mp3",
+          "studio_voice_label": "Livy",
+          "question_badge": "Change & Continuity",
+          "target_stage": 4,
+          "evidential_move": "Tests Urban Rampart Against Federal Trickery",
+          "story_bridge": "Livy pairs Servius' urban tribes and eastern rampart with the cunning Sabine heifer sacrifice that elevated Diana's Aventine shrine."
+        },
+        {
+          "id": "src_rome_2_2_e",
+          "letter": "D",
+          "badge": "WARFARE, LAND & POPULAR VOTE",
+          "title": "Source D: Livy, The History of Rome 1.42 & 1.46 (Defeating Veii, Distributing Land & Securing Popular Ratification)",
+          "provenance": "Livy, Ab Urbe Condita 1.42, 1.46 (c. 27–25 BC). Hub Classroom Classics™ modern-English translation.",
+          "extract": "1.42: \"Most opportunely for preserving tranquility at home, war broke out with Veii—for the hundred-year truce had expired—and with other Etruscans. In that war both the valour and good fortune of Tullius shone out conspicuously: routing a vast host of enemies, he returned to Rome no longer doubtful of his kingship whether he tested the disposition of the patres or the plebs.\" — 1.46: \"Though Servius now clearly possessed the throne by long usage, hearing young Lucius Tarquinius Carp at him for reigning without the people's bidding, he first conciliated the goodwill of the plebs by dividing land captured from enemies man by man among each citizen, and then boldly put the question to the people whether they willed and commanded him to be king—whereupon he was declared king with greater unanimity than any monarch before him!\"",
+          "golden_quotes": [
+            "war broke out with Veii—for the hundred-year truce had expired",
+            "returned to Rome no longer doubtful of his kingship",
+            "dividing land captured from enemies man by man among each citizen",
+            "declared king with greater unanimity than any monarch before him"
+          ],
+          "question": "Explain the political and economic significance of Servius Tullius' victories over Veii in Source D.",
+          "model_answer": "Militarily routing Veii silenced elite doubts over his unvoted palace coup, while economically confiscating Veientine farmland and \"dividing land captured from enemies man by man\" enriched poorer citizens, enabling Servius to win retrospective election \"with greater unanimity than any monarch\"—though enraging young Tarquinius Superbus and jealous patricians.",
+          "source_context": "Watch that land-distribution detail carefully: giving conquered public land (ager publicus) to poor plebeians enraged patrician nobles and gave Tarquinius Superbus his pretext to murder Servius in KT 2.3! Class Discussion: Do you believe Livy's later hint (1.48) that populist Servius secretly planned to abdicate and establish a free Republic?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_2_2_sD.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Change & Continuity"
+          "question_badge": "Cause & Consequence",
+          "target_stage": 5,
+          "evidential_move": "Connects War Loot To Popular Ratification",
+          "story_bridge": "Crushing Veii and dividing captured farmland among ordinary citizens won Servius overdue ratification while stirring patrician resentment."
         },
         {
           "id": "src_rome_2_2_d",
@@ -6268,7 +6343,10 @@ export default {
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_2_2_sE.mp3",
           "studio_voice_label": "The François Tomb Fresco at Vulc…",
           "question_badge": "Reliability & Provenance",
-          "src": "/images/ocr_ancient/rome_francois_tomb_mastarna.jpg"
+          "src": "/images/ocr_ancient/rome_francois_tomb_mastarna.jpg",
+          "target_stage": 5,
+          "evidential_move": "Cross-Checks Roman Legend With Etruscan Fresco",
+          "story_bridge": "Painted at Vulci and echoed by Emperor Claudius, the Mastarna fresco offers an independent Etruscan window onto sixth-century Rome."
         }
       ],
       "visual_story_sheet": {
@@ -7547,7 +7625,10 @@ export default {
           "source_context": "Contrast female portraits across KT2! Where Tanaquil used intelligence and prophecy to stabilise Rome in 616 and 578 BC, Livy turns Tullia into an unnatural Greek-tragedy fury to justify abolishing monarchy in 509 BC. Class Discussion: Why was refusing to refill vacant Senate seats smarter for an autocrat than abolishing the Senate outright?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_2_3_sA.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "target_stage": 1,
+          "evidential_move": "Catalogues Violations Defining Unlawful Tyranny",
+          "story_bridge": "Livy stacks Tullia's carriage crime, armed guards, and unconsulted senators to paint Superbus as a pure tyrant."
         },
         {
           "id": "src_rome_2_3_b",
@@ -7567,7 +7648,10 @@ export default {
           "source_context": "Notice Livy 1.56 is slightly more balanced than Dionysius on the building works, pointing out that colonies at Signia/Circeii gave some poor men land even though ditch-digging angered citizens after years of proud soldiering! Class Discussion: Why did merging Latin and Roman troops inside the same small units make allied mutiny almost impossible?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_2_3_sB.mp3",
           "studio_voice_label": "Livy 1.51",
-          "question_badge": "Cause & Consequence"
+          "question_badge": "Cause & Consequence",
+          "target_stage": 2,
+          "evidential_move": "Traces Coercion Across Allies And Plebeians",
+          "story_bridge": "Framing Turnus Herdonius abroad while imposing flat taxes and sewer labour at home kept both Latins and Roman plebeians subdued."
         },
         {
           "id": "src_rome_2_3_e",
@@ -7587,7 +7671,10 @@ export default {
           "source_context": "Fun archaeological link: Pliny the Elder (Natural History 35.157) names the famous Etruscan sculptor summoned from Veii to craft Capitoline Jupiter's terracotta statue—Vulca of Veii, from the same workshop that produced the magnificent terracotta Apollo of Veii! Class Discussion: Why was it bitterly ironic for Superbus that the consuls of the brand-new Republic—not Tarquin himself—dedicated his finished Capitoline Temple in 509 BC?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_2_3_sC.mp3",
           "studio_voice_label": "Livy 1.55",
-          "question_badge": "Historical Significance"
+          "question_badge": "Historical Significance",
+          "target_stage": 3,
+          "evidential_move": "Balances Tyrant Oppression With Civic Grandeur",
+          "story_bridge": "Even critical historians credit Superbus' forced building drive with raising Jupiter's colossal Capitoline Temple and securing the Sibylline Books."
         },
         {
           "id": "src_rome_2_3_c",
@@ -7606,7 +7693,10 @@ export default {
           "source_context": "Examiner Gold! Quoting BOTH the Greek Herodotean poppy-head borrowing AND the real archaic Gabii oxhide shield inside Sancus' temple hits the highest mark band on Theme 4 (Separating Myth from Reality) every single time! Class Discussion: If Gabii actually signed a treaty of 'equal civic rights' on that oxhide shield, why did Roman storytellers invent Sextus' dramatic trickery?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_2_3_sD.mp3",
           "studio_voice_label": "Livy 1.54 & Dionysius 4.58",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 4,
+          "evidential_move": "Contrasts Herodotus Borrowing With Oxhide Treaty",
+          "story_bridge": "Livy copies Herodotus' poppy-head fable at Gabii, yet Dionysius saw a real archaic peace treaty painted onto oxhide nearby."
         },
         {
           "id": "src_rome_2_3_d",
@@ -7647,7 +7737,10 @@ export default {
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_2_3_sE.mp3",
           "studio_voice_label": "The Bilingual Pyrgi Gold Tablets…",
           "question_badge": "Cross-Referencing",
-          "src": "/images/ocr_ancient/rome_pyrgi_tablets.jpg"
+          "src": "/images/ocr_ancient/rome_pyrgi_tablets.jpg",
+          "target_stage": 5,
+          "evidential_move": "Verifies Archaic Kingship Via Gold Epigraphy",
+          "story_bridge": "Carved right inside the sixth century BC, the Forum Lapis Niger and Pyrgi gold sheets prove archaic kings and Carthaginian ties."
         }
       ],
       "visual_story_sheet": {
@@ -8909,7 +9002,10 @@ export default {
           "source_context": "Notice how Livy connects a private household crime directly to public constitutional revolution—just as he will later mirror Lucretia’s story in 449 BC with plebeian Verginia! Class Discussion: Why might Augustan-era Romans like Livy have found Lucretia’s self-sacrifice inspiring, yet why do modern historians suspect her story was shaped like a Greek moral tragedy?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_1_sA.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "target_stage": 1,
+          "evidential_move": "Links Household Honour To Constitutional Revolution",
+          "story_bridge": "Livy uses Lucretia's suicide and Brutus' dagger oath to turn a royal assault into the permanent abolition of kingship."
         },
         {
           "id": "src_rome_3_1_b",
@@ -8945,7 +9041,11 @@ export default {
           "source_context": "Even if the sitter was an unknown third-century statesman rather than 509 BC Brutus himself, later Romans like Brutus’ descendant Marcus Brutus (assassin of Julius Caesar in 44 BC) minted coins copying this exact bearded profile! Class Discussion: How did powerful noble families use ancestral portraits like this to boost their own election chances in Rome?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_1_sB.mp3",
           "studio_voice_label": "The ‘Capitoline Brutus’ Bronze H…",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "src": "/images/ocr_ancient/rome_capitoline_brutus.jpg",
+          "target_stage": 2,
+          "evidential_move": "Tests Republican Bronze Against 509 BC",
+          "story_bridge": "Cast two centuries after Superbus' expulsion, this stern bronze head reveals how middle-Republican Romans imagined Brutus' severe civic duty."
         },
         {
           "id": "src_rome_3_1_c",
@@ -8963,7 +9063,10 @@ export default {
           "source_context": "Dionysius wrote for Greek readers and loved neat constitutional debates—comparing Rome’s two consuls to Sparta’s two kings! Modern historians like Mary Beard caution that the consulship likely evolved gradually out of *praetors* and *dictators* rather than springing into life overnight in one speech. Class Discussion: Why was a one-year term limit arguably an even stronger check against tyranny than having two colleagues?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_1_sC.mp3",
           "studio_voice_label": "Dionysius of Halicarnassus",
-          "question_badge": "Change & Continuity"
+          "question_badge": "Change & Continuity",
+          "target_stage": 3,
+          "evidential_move": "Evaluates Collegiality As Anti-Tyranny Safeguard",
+          "story_bridge": "Dionysius reconstructs how splitting royal command between two annual consuls let the young Republic keep military strength without tyranny."
         },
         {
           "id": "src_rome_3_1_d",
@@ -8981,7 +9084,10 @@ export default {
           "source_context": "Romans traced the legal rod of emancipation (*vindicta*) directly to Vindicius’ name! Notice how an enslaved outsider protects Republican law when Brutus’ own patrician sons betray it. Class Discussion: Why was it politically impossible for Brutus to pardon his own sons if the new Republic’s rule of law was going to be believed?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_1_sD.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Source Inference"
+          "question_badge": "Source Inference",
+          "target_stage": 4,
+          "evidential_move": "Contrasts Enslaved Loyalty With Noble Treason",
+          "story_bridge": "Livy honours enslaved Vindicius for exposing the royalist conspiracy that forced Consul Brutus to execute his own treasonous sons."
         },
         {
           "id": "src_rome_3_1_e",
@@ -8999,7 +9105,10 @@ export default {
           "source_context": "Later Valerii loved celebrating their ancestor Publicola, and historians note *provocatio* had to be re-enacted in 449 BC and 300 BC—suggesting 509 BC rights were fragile at first! Class Discussion: How did removing the execution axes inside Rome’s sacred boundary (*pomerium*) while keeping them on campaign balance domestic liberty with battlefield discipline?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_1_sE.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Historical Significance"
+          "question_badge": "Historical Significance",
+          "target_stage": 5,
+          "evidential_move": "Traces Citizen Appeal To Lowered Fasces",
+          "story_bridge": "By dipping his lictors' rods before the assembly and enacting provocatio, Valerius Publicola anchored popular liberty inside city walls."
         }
       ],
       "visual_story_sheet": {
@@ -10034,7 +10143,8 @@ export default {
             "<span class=\"para-ref\">[2.2]</span> Warned by **Mucius Scaevola** that three hundred Roman youths shared his oath, shaken Porsena dropped Tarquin for Veii’s land and child hostages. Immediately, young hostage **Cloelia** swam the River Tiber under javelin fire to lead Rome’s hostage girls home. Kept to treaty terms, Rome returned her, yet admiring Porsena freed Cloelia with young boys and Rome raised her equestrian statue on the **Sacred Way**."
           ],
           "text": "<span class=\"para-ref\">[2.1]</span> Next, Superbus appealed to **Lars Porsena**, king of Etruscan Clusium, who stormed the **Janiculum Hill** around 508 BC. While axes felled the wooden Pons Sublicius, Horatius Cocles held the bridgehead with Larcius and Herminius before leaping armed into the Tiber. Starving under siege, Gaius Mucius entered Porsena’s camp, mistakenly stabbed the royal pay-clerk, and burned his right hand in an altar fire.\n\n<span class=\"para-ref\">[2.2]</span> Warned by **Mucius Scaevola** that three hundred Roman youths shared his oath, shaken Porsena dropped Tarquin for Veii’s land and child hostages. Immediately, young hostage **Cloelia** swam the River Tiber under javelin fire to lead Rome’s hostage girls home. Kept to treaty terms, Rome returned her, yet admiring Porsena freed Cloelia with young boys and Rome raised her equestrian statue on the **Sacred Way**.",
-          "content": "<span class=\"para-ref\">[2.1]</span> Next, Superbus appealed to **Lars Porsena**, king of Etruscan Clusium, who stormed the **Janiculum Hill** around 508 BC. While axes felled the wooden Pons Sublicius, Horatius Cocles held the bridgehead with Larcius and Herminius before leaping armed into the Tiber. Starving under siege, Gaius Mucius entered Porsena’s camp, mistakenly stabbed the royal pay-clerk, and burned his right hand in an altar fire.\n\n<span class=\"para-ref\">[2.2]</span> Warned by **Mucius Scaevola** that three hundred Roman youths shared his oath, shaken Porsena dropped Tarquin for Veii’s land and child hostages. Immediately, young hostage **Cloelia** swam the River Tiber under javelin fire to lead Rome’s hostage girls home. Kept to treaty terms, Rome returned her, yet admiring Porsena freed Cloelia with young boys and Rome raised her equestrian statue on the **Sacred Way**."
+          "content": "<span class=\"para-ref\">[2.1]</span> Next, Superbus appealed to **Lars Porsena**, king of Etruscan Clusium, who stormed the **Janiculum Hill** around 508 BC. While axes felled the wooden Pons Sublicius, Horatius Cocles held the bridgehead with Larcius and Herminius before leaping armed into the Tiber. Starving under siege, Gaius Mucius entered Porsena’s camp, mistakenly stabbed the royal pay-clerk, and burned his right hand in an altar fire.\n\n<span class=\"para-ref\">[2.2]</span> Warned by **Mucius Scaevola** that three hundred Roman youths shared his oath, shaken Porsena dropped Tarquin for Veii’s land and child hostages. Immediately, young hostage **Cloelia** swam the River Tiber under javelin fire to lead Rome’s hostage girls home. Kept to treaty terms, Rome returned her, yet admiring Porsena freed Cloelia with young boys and Rome raised her equestrian statue on the **Sacred Way**.",
+          "pair_bridge": "Horatius' evolving bridge stand vs Cloelia's Tiber hostage swim"
         },
         {
           "act": 3,
@@ -10077,7 +10187,8 @@ export default {
             "<span class=\"para-ref\">[3.2]</span> Why then did Porsena not restore **Tarquinius Superbus** to the throne? Most scholars conclude Porsena fought for Clusium’s own power rather than Tarquin’s pride. Around 504 BC, Porsena’s son **Arruns** marched south to besiege Latin **Aricia**. Allied Latin cities backed by Greek general **Aristodemus of Cumae** routed Clusium’s army, breaking Etruscan control and leaving Rome an independent Republic."
           ],
           "text": "<span class=\"para-ref\">[3.1]</span> Modern historians suspect Livy’s inspiring tales disguised a humiliating Roman defeat. Earlier Greek historian **Polybius** wrote that Horatius drowned in the Tiber in full armour. More tellingly, Roman senator **Tacitus** admitted that Rome surrendered to **Lars Porsena**. Pliny the Elder likewise quoted a treaty clause forbidding Romans from using iron except in agriculture.\n\n<span class=\"para-ref\">[3.2]</span> Why then did Porsena not restore **Tarquinius Superbus** to the throne? Most scholars conclude Porsena fought for Clusium’s own power rather than Tarquin’s pride. Around 504 BC, Porsena’s son **Arruns** marched south to besiege Latin Aricia. Allied Latin cities backed by Greek general Aristodemus of Cumae routed Clusium’s army, breaking Etruscan control and leaving Rome an independent Republic.",
-          "content": "<span class=\"para-ref\">[3.1]</span> Modern historians suspect Livy’s inspiring tales disguised a humiliating Roman defeat. Earlier Greek historian **Polybius** wrote that Horatius drowned in the Tiber in full armour. More tellingly, Roman senator **Tacitus** admitted that Rome surrendered to **Lars Porsena**. Pliny the Elder likewise quoted a treaty clause forbidding Romans from using iron except in agriculture.\n\n<span class=\"para-ref\">[3.2]</span> Why then did Porsena not restore **Tarquinius Superbus** to the throne? Most scholars conclude Porsena fought for Clusium’s own power rather than Tarquin’s pride. Around 504 BC, Porsena’s son **Arruns** marched south to besiege Latin Aricia. Allied Latin cities backed by Greek general Aristodemus of Cumae routed Clusium’s army, breaking Etruscan control and leaving Rome an independent Republic."
+          "content": "<span class=\"para-ref\">[3.1]</span> Modern historians suspect Livy’s inspiring tales disguised a humiliating Roman defeat. Earlier Greek historian **Polybius** wrote that Horatius drowned in the Tiber in full armour. More tellingly, Roman senator **Tacitus** admitted that Rome surrendered to **Lars Porsena**. Pliny the Elder likewise quoted a treaty clause forbidding Romans from using iron except in agriculture.\n\n<span class=\"para-ref\">[3.2]</span> Why then did Porsena not restore **Tarquinius Superbus** to the throne? Most scholars conclude Porsena fought for Clusium’s own power rather than Tarquin’s pride. Around 504 BC, Porsena’s son **Arruns** marched south to besiege Latin Aricia. Allied Latin cities backed by Greek general Aristodemus of Cumae routed Clusium’s army, breaking Etruscan control and leaving Rome an independent Republic.",
+          "pair_bridge": "Humiliating surrender records vs Rome's archaic Mediterranean treaties"
         },
         {
           "act": 4,
@@ -10258,7 +10369,10 @@ export default {
           "source_context": "Notice how Brutus’ death in 509 BC echoes Greek heroic duels—conveniently leaving Publius Valerius sole consul to pass his popular reforms! Class Discussion: Why would Livy include the detail ‘believed to be the god Silvanus’ rather than stating flatly as fact that a god spoke?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_2_sA.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Source Inference"
+          "question_badge": "Source Inference",
+          "target_stage": 1,
+          "evidential_move": "Separates Frontier Clash From Heroic Duel",
+          "story_bridge": "Livy frames Veii's counter-attack at Silva Arsia with Brutus and Arruns killing each other before Silvanus' midnight voice."
         },
         {
           "id": "src_rome_3_2_c",
@@ -10276,31 +10390,58 @@ export default {
           "source_context": "Notice how many early Roman stories grew around real physical monuments standing in the city—Horatius’ statue in the Comitium, the *Muciani Prata* ('Mucian Meadows') across the Tiber, and Cloelia’s equestrian statue on the Via Sacra! Class Discussion: How does Cloelia choosing young boys for release reinforce Roman ideals of self-restraint and civic wisdom alongside physical bravery?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_2_sB.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Historical Significance"
+          "question_badge": "Historical Significance",
+          "target_stage": 2,
+          "evidential_move": "Examines Female Bravery Behind Street Statue",
+          "story_bridge": "Cloelia's daring Tiber escape extended Republican courage to Roman women while explaining an ancient equestrian statue on the Sacred Way."
+        },
+        {
+          "id": "src_rome_3_2_b",
+          "letter": "C",
+          "badge": "EVOLVING LEGEND COMPARISON",
+          "title": "Source C: Polybius, Histories 6.55 vs Livy 2.10 (Did Horatius Cocles Drown or Swim Alive?)",
+          "provenance": "Greek historian Polybius (writing c. 150 BC) compared with Livy (writing c. 25 BC) on the Pons Sublicius stand.",
+          "extract": "Polybius 6.55 (c. 150 BC): \"Horatius, nicknamed Cocles, held off the enemy rush at the bridgehead alone until his comrades behind him cut down the bridge; once it collapsed, he threw himself into the river in full armour and deliberately gave up his life, valuing his country’s safety and future glory above his own existence.\" — Livy 2.10 (c. 25 BC): \"Hearing the crash of the broken bridge, Horatius prayed, ‘Father Tiber, receive these arms and this soldier kindly in your stream!’ Leaping fully armed into the Tiber through a hail of spears, he swam safely across to his cheering comrades—a feat that will win more fame than belief among posterity.\"",
+          "golden_quotes": [
+            "deliberately gave up his life, valuing his country’s safety",
+            "a feat that will win more fame than belief among posterity"
+          ],
+          "question": "Compare Polybius' c. 150 BC statement that Horatius 'deliberately gave up his life' in the Tiber with Livy's c. 25 BC version where he swims safely ashore despite inviting 'more fame than belief': why did the bridge legend transform across that century?",
+          "model_answer": "Over the century between Polybius and Livy, patriotic annalists reshaped a bleak tale of heroic self-sacrifice into a miraculous survival story for Augustan readers—though Livy's own sceptical aside shows he recognised how far oral memory had embellished the original account.",
+          "source_context": "Even Livy winks at critical readers with his phrase ‘more fame than belief’! Class Discussion: Which version of Horatius Cocles—drowning for Rome in Polybius or swimming out alive in Livy—actually makes a stronger moral *exemplum* for young Roman soldiers?",
+          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_2_sC.mp3",
+          "studio_voice_label": "Polybius",
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 2,
+          "evidential_move": "Tracks Evolving Survival Myth Across Centuries",
+          "story_bridge": "Comparing Polybius' drowning hero with Livy's miraculous swimmer reveals how Roman writers polished Porsena's siege into patriotic legend."
         },
         {
           "id": "src_rome_3_2_d",
-          "letter": "C",
+          "letter": "D",
           "badge": "REVISIONIST EVIDENCE • DEFEAT SUPPRESSED",
-          "title": "Source C: Tacitus, Histories 3.72 & Pliny the Elder, Natural History 34.139 (Rome’s Surrender to Porsena)",
+          "title": "Source D: Tacitus, Histories 3.72 & Pliny the Elder, Natural History 34.139 (Rome’s Surrender to Porsena)",
           "provenance": "Two first-century AD Roman writers preserving non-Livian archival memories of Lars Porsena’s campaign.",
           "extract": "Tacitus, Histories 3.72 (AD 69/105): \"This was the most shameful disaster to befall our Capitoline shrine since the foundation of the city—for earlier, although the city was surrendered to Porsena [dedita urbe], neither Porsena nor the Gauls who captured Rome were ever able to violate Jupiter’s sanctuary.\" — Pliny the Elder, Natural History 34.139 (c. AD 77): \"In the treaty which Porsena granted to the Roman people after the expulsion of the kings, we find an explicit clause stipulating that the Romans should not use iron except in agriculture.\"",
           "golden_quotes": [
             "although the city was surrendered to Porsena",
             "stipulating that the Romans should not use iron except in agriculture"
           ],
-          "question": "How strongly does Source C challenge Livy’s patriotic narrative of Lars Porsena’s invasion?",
-          "model_answer": "Source C severely undermines Livy: because patriotic Romans would never invent a humiliating surrender or an iron-disarmament clause, Tacitus and Pliny almost certainly preserve genuine archaic treaty memories that Livy’s annalistic sources covered up with hero stories.",
+          "question": "How strongly does Source D challenge Livy’s patriotic narrative of Lars Porsena’s invasion?",
+          "model_answer": "Source D severely undermines Livy: because patriotic Romans would never invent a humiliating surrender or an iron-disarmament clause, Tacitus and Pliny almost certainly preserve genuine archaic treaty memories that Livy’s annalistic sources covered up with hero stories.",
           "source_context": "In historical source analysis, historians call this the ‘criterion of embarrassment’: when proud Roman senators admit an embarrassing defeat (*dedita urbe*), it is almost certainly true! Class Discussion: If Porsena really forced Rome to surrender around 508 BC, why did Clusium’s control collapse within just four years at the Battle of Aricia?",
-          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_2_sC.mp3",
+          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_2_sD.mp3",
           "studio_voice_label": "Tacitus",
-          "question_badge": "Cross-Referencing"
+          "question_badge": "Cross-Referencing",
+          "target_stage": 3,
+          "evidential_move": "Uncovers Suppressed Defeat Through Roman Embarrassment",
+          "story_bridge": "Tacitus' admission of surrender and Pliny's iron-ban treaty overturn Livy's heroic tales by preserving humiliating memories of Clusium's victory."
         },
         {
           "id": "src_rome_3_2_e",
-          "letter": "D",
+          "letter": "E",
           "badge": "CONTEMPORARY GOLD TABLETS & TREATY CONTEXT",
-          "title": "Source D: The Golden Pyrgi Tablets (c. 500 BC) & Polybius 3.22 (First Roman-Carthaginian Treaty, 509 BC)",
+          "title": "Source E: The Golden Pyrgi Tablets (c. 500 BC) & Polybius 3.22 (First Roman-Carthaginian Treaty, 509 BC)",
           "provenance": "Three inscribed gold-leaf plaques excavated at Pyrgi (port of Etruscan Caere, Villa Giulia Museum, Rome) alongside Polybius’ transcription of a 509 BC bronze treaty on the Capitol.",
           "image": "/images/ocr_ancient/rome_pyrgi_tablets.jpg",
           "caption": "Line transcription of the three gold Pyrgi Tablets (c. 500 BC, Villa Giulia Museum): one Phoenician plaque (left) and two Etruscan plaques (centre and right) dedicated by ruler Thefarie Velianas of Caere.",
@@ -10328,28 +10469,13 @@ export default {
           "question": "How do the Pyrgi Tablets and Polybius’ 509 BC Carthaginian Treaty enrich our understanding of Rome’s crisis years?",
           "model_answer": "Both contemporary documents confirm that around 509–500 BC central-Italian cities like Rome and Caere were substantial Mediterranean powers signing bilingual treaties with Carthage—explaining why losing royal dominance triggered fierce Latin and Etruscan wars from Silva Arsia to Lake Regillus.",
           "source_context": "Notice how Polybius struggled to read the archaic Latin of the 509 BC Carthaginian treaty even with Rome’s smartest scholars helping him—proving it was genuinely sixth-century Latin, not a late forgery! Class Discussion: Why would Latin towns like Ardea and Tusculum suddenly rebel against Rome right after Superbus was expelled if Rome had dominated them under the Tarquins?",
-          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_2_sD.mp3",
+          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_2_sE.mp3",
           "studio_voice_label": "The Golden Pyrgi Tablets (c. 500…",
           "question_badge": "Cause & Consequence",
-          "src": "/images/ocr_ancient/rome_pyrgi_tablets.jpg"
-        },
-        {
-          "id": "src_rome_3_2_b",
-          "letter": "E",
-          "badge": "EVOLVING LEGEND COMPARISON",
-          "title": "Source E: Polybius, Histories 6.55 vs Livy 2.10 (Did Horatius Cocles Drown or Swim Alive?)",
-          "provenance": "Greek historian Polybius (writing c. 150 BC) compared with Livy (writing c. 25 BC) on the Pons Sublicius stand.",
-          "extract": "Polybius 6.55 (c. 150 BC): \"Horatius, nicknamed Cocles, held off the enemy rush at the bridgehead alone until his comrades behind him cut down the bridge; once it collapsed, he threw himself into the river in full armour and deliberately gave up his life, valuing his country’s safety and future glory above his own existence.\" — Livy 2.10 (c. 25 BC): \"Hearing the crash of the broken bridge, Horatius prayed, ‘Father Tiber, receive these arms and this soldier kindly in your stream!’ Leaping fully armed into the Tiber through a hail of spears, he swam safely across to his cheering comrades—a feat that will win more fame than belief among posterity.\"",
-          "golden_quotes": [
-            "deliberately gave up his life, valuing his country’s safety",
-            "a feat that will win more fame than belief among posterity"
-          ],
-          "question": "Compare Polybius' c. 150 BC statement that Horatius 'deliberately gave up his life' in the Tiber with Livy's c. 25 BC version where he swims safely ashore despite inviting 'more fame than belief': why did the bridge legend transform across that century?",
-          "model_answer": "Over the century between Polybius and Livy, patriotic annalists reshaped a bleak tale of heroic self-sacrifice into a miraculous survival story for Augustan readers—though Livy's own sceptical aside shows he recognised how far oral memory had embellished the original account.",
-          "source_context": "Even Livy winks at critical readers with his phrase ‘more fame than belief’! Class Discussion: Which version of Horatius Cocles—drowning for Rome in Polybius or swimming out alive in Livy—actually makes a stronger moral *exemplum* for young Roman soldiers?",
-          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_2_sE.mp3",
-          "studio_voice_label": "Polybius",
-          "question_badge": "Reliability & Provenance"
+          "src": "/images/ocr_ancient/rome_pyrgi_tablets.jpg",
+          "target_stage": 3,
+          "evidential_move": "Anchors Diplomatic Standing With Archaic Treaties",
+          "story_bridge": "Contemporary Pyrgi gold and Polybius' archaic Carthaginian treaty prove Rome negotiated Mediterranean pacts even amid Etruscan border crises."
         }
       ],
       "visual_story_sheet": {
@@ -11189,12 +11315,12 @@ export default {
             {
               "phase": "Lesson 1, Part 1 (25 mins)",
               "focus": "Spaced Do Now + Beats 1–2: Silva Arsia & Livy’s Three Heroes Against Porsena",
-              "activity": "Compare Brutus’ death at Silva Arsia with Cocles, Scaevola, and Cloelia—spotting Polybius’ drowning version in Source E."
+              "activity": "Compare Brutus’ death at Silva Arsia with Cocles, Scaevola, and Cloelia—spotting Polybius’ drowning version in Source C."
             },
             {
               "phase": "Lesson 1, Part 2 (25 mins)",
               "focus": "Beat 3 Detective Investigation: Tacitus, Pliny, Pyrgi Tablets & Battle of Aricia",
-              "activity": "Cross-examine Livy against Source C (Tacitus/Pliny) and Source D (Pyrgi Tablets + 509 BC Carthage treaty)."
+              "activity": "Cross-examine Livy against Source D (Tacitus/Pliny) and Source E (Pyrgi Tablets + 509 BC Carthage treaty)."
             },
             {
               "phase": "Lesson 2, Part 1 (20 mins)",
@@ -11434,7 +11560,8 @@ export default {
             "<span class=\"para-ref\">[3.2]</span> As angry debtors filled Rome and **Volscian** armies marched near, the two consuls of 495 BC split sharply. Moderate consul **Publius Servilius** paused debt arrests for any man who enlisted, routing the Volsci in days. Yet upon their return, hardline colleague **Appius Claudius Sabinus** clapped victorious veterans straight back into chains, shattering trust in the Senate."
           ],
           "text": "<span class=\"para-ref\">[3.1]</span> Tensions boiled over in the **Roman Forum** in 495 BC when a gaunt old man burst into the square crying for help. Bystanders recognised a brave former **centurion** showing twenty-eight chest battle scars alongside fresh whip-marks across his back. Sabine raiders had burned his farm, wartime **tributum** forced loans, and **nexum** enslaved him.\n\n<span class=\"para-ref\">[3.2]</span> As angry debtors filled Rome and **Volscian** armies marched near, the two consuls of 495 BC split sharply. Moderate consul **Publius Servilius** paused debt arrests for any man who enlisted, routing the Volsci in days. Yet upon their return, hardline colleague **Appius Claudius Sabinus** clapped victorious veterans straight back into chains, shattering trust in the Senate.",
-          "content": "<span class=\"para-ref\">[3.1]</span> Tensions boiled over in the **Roman Forum** in 495 BC when a gaunt old man burst into the square crying for help. Bystanders recognised a brave former **centurion** showing twenty-eight chest battle scars alongside fresh whip-marks across his back. Sabine raiders had burned his farm, wartime **tributum** forced loans, and **nexum** enslaved him.\n\n<span class=\"para-ref\">[3.2]</span> As angry debtors filled Rome and **Volscian** armies marched near, the two consuls of 495 BC split sharply. Moderate consul **Publius Servilius** paused debt arrests for any man who enlisted, routing the Volsci in days. Yet upon their return, hardline colleague **Appius Claudius Sabinus** clapped victorious veterans straight back into chains, shattering trust in the Senate."
+          "content": "<span class=\"para-ref\">[3.1]</span> Tensions boiled over in the **Roman Forum** in 495 BC when a gaunt old man burst into the square crying for help. Bystanders recognised a brave former **centurion** showing twenty-eight chest battle scars alongside fresh whip-marks across his back. Sabine raiders had burned his farm, wartime **tributum** forced loans, and **nexum** enslaved him.\n\n<span class=\"para-ref\">[3.2]</span> As angry debtors filled Rome and **Volscian** armies marched near, the two consuls of 495 BC split sharply. Moderate consul **Publius Servilius** paused debt arrests for any man who enlisted, routing the Volsci in days. Yet upon their return, hardline colleague **Appius Claudius Sabinus** clapped victorious veterans straight back into chains, shattering trust in the Senate.",
+          "pair_bridge": "Veteran debtor's Forum cry vs consular deadlock over arrests"
         },
         {
           "act": 4,
@@ -11497,7 +11624,8 @@ export default {
             "<span class=\"para-ref\">[5.2]</span> Most excitingly, in 1977 archaeologists at **Satricum** uncovered the c. 500 BC **Lapis Satricanus** stone. Its archaic Latin dedicates the block to Mars from the *suodales* (armed companions) of **Poplios Valesios**—Publius Valerius! Proving Valerius was real yet led a private clan warband, it leaves Rome’s angry citizen-soldiers ready to strike in 494 BC."
           ],
           "text": "<span class=\"para-ref\">[5.1]</span> Even so, contemporary archaeology and inscriptions confirm real upheaval around 500–484 BC. Early Fasti Consulares lists include non-patrician plebeian names before 485 BC, proving the patriciate closed its monopoly gradually. Dated temple foundations of **Saturn** (497 BC), Castor, and Aventine **Ceres** (493 BC) precede a fifth-century drop in Greek pottery imports and urban trade.\n\n<span class=\"para-ref\">[5.2]</span> Most excitingly, in 1977 archaeologists at **Satricum** uncovered the c. 500 BC **Lapis Satricanus** stone. Its archaic Latin dedicates the block to Mars from the *suodales* (armed companions) of Poplios Valesios—Publius Valerius! Proving Valerius was real yet led a private clan warband, it leaves Rome’s angry citizen-soldiers ready to strike in 494 BC.",
-          "content": "<span class=\"para-ref\">[5.1]</span> Even so, contemporary archaeology and inscriptions confirm real upheaval around 500–484 BC. Early Fasti Consulares lists include non-patrician plebeian names before 485 BC, proving the patriciate closed its monopoly gradually. Dated temple foundations of **Saturn** (497 BC), Castor, and Aventine **Ceres** (493 BC) precede a fifth-century drop in Greek pottery imports and urban trade.\n\n<span class=\"para-ref\">[5.2]</span> Most excitingly, in 1977 archaeologists at **Satricum** uncovered the c. 500 BC **Lapis Satricanus** stone. Its archaic Latin dedicates the block to Mars from the *suodales* (armed companions) of Poplios Valesios—Publius Valerius! Proving Valerius was real yet led a private clan warband, it leaves Rome’s angry citizen-soldiers ready to strike in 494 BC."
+          "content": "<span class=\"para-ref\">[5.1]</span> Even so, contemporary archaeology and inscriptions confirm real upheaval around 500–484 BC. Early Fasti Consulares lists include non-patrician plebeian names before 485 BC, proving the patriciate closed its monopoly gradually. Dated temple foundations of **Saturn** (497 BC), Castor, and Aventine **Ceres** (493 BC) precede a fifth-century drop in Greek pottery imports and urban trade.\n\n<span class=\"para-ref\">[5.2]</span> Most excitingly, in 1977 archaeologists at **Satricum** uncovered the c. 500 BC **Lapis Satricanus** stone. Its archaic Latin dedicates the block to Mars from the *suodales* (armed companions) of Poplios Valesios—Publius Valerius! Proving Valerius was real yet led a private clan warband, it leaves Rome’s angry citizen-soldiers ready to strike in 494 BC.",
+          "pair_bridge": "Plebeian Aventine temple archive vs Valerius' contemporary Satricum stone"
         }
       ],
       "workbook_stages": [
@@ -11609,10 +11737,73 @@ export default {
       },
       "sources": [
         {
-          "id": "src_rome_3_3_d",
+          "id": "src_rome_3_3_a",
           "letter": "A",
+          "badge": "PLEBEIAN VETERAN GRIEVANCE",
+          "title": "Source A: Livy, The History of Rome 2.23 (The Scarred Centurion in the Forum, 495 BC)",
+          "provenance": "Livy dramatises the outbreak of the debt bondage crisis after Tarquinius Superbus’ death in 495 BC. Hub Classroom Classics™ translation.",
+          "extract": "While fighting abroad for freedom and empire, plebeians complained they had been enslaved and oppressed at home by their own fellow citizens. An elderly man rushed into the Forum bearing every mark of misery: filthy rags covered a wasted body, yet bystanders recognised him as a former centurion of renowned bravery. Baring his chest to display the honourable battle scars won in service, and turning to show fresh whip-welts across his back, he explained: \"While I served in the Sabine war, enemy raiders devastated my crops, burned my cottage, plundered my goods, and drove off my cattle; then wartime tax (tributum) was demanded at that worst possible moment, forcing me into debt. Compounding interest stripped me first of my father’s and grandfather’s farm, and finally seized my own body—dragging me not into slavery, but into a prison workhouse and torture chamber!\"",
+          "golden_quotes": [
+            "fighting abroad for freedom and empire, plebeians complained they had been enslaved and oppressed at home",
+            "stripped me first of my father’s and grandfather’s farm, and finally seized my own body"
+          ],
+          "question": "Trace the chain of misfortune described by the elderly centurion in Source A—from Sabine raids and 'tributum' tax to compounding interest and 'nexum' chains: how do his words explain why unpaid hoplite service turned war heroes into angry debtors?",
+          "model_answer": "Unpaid campaigning left smallholders' crops and cottages undefended against Sabine raids just as wartime 'tributum' fell due, forcing veterans into high-interest loans under harsh 'nexum' law that allowed patrician creditors to seize their farms and whip free soldiers.",
+          "source_context": "Modern historians note how vividly this speech echoes Tiberius Gracchus’ famous 133 BC lament that Roman soldiers fought and died for luxury while lacking a clod of earth of their own—yet archaeological evidence of fifth-century recession and Twelve Tables *nexum* clauses prove debt bondage itself was painfully real! Class Discussion: Why was displaying chest scars on the front AND whip-marks on the back such an explosive visual contrast in Roman military culture?",
+          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_3_sA.mp3",
+          "studio_voice_label": "Livy",
+          "question_badge": "Cause & Consequence",
+          "target_stage": 3,
+          "evidential_move": "Traces Debt Bondage Behind Veteran Anger",
+          "story_bridge": "Through the scarred centurion's speech, Livy links unpaid hoplite service and wartime tributum directly to brutal nexum chains."
+        },
+        {
+          "id": "src_rome_3_3_b",
+          "letter": "B",
+          "badge": "PATRICIAN FACTIONAL DIVIDE",
+          "title": "Source B: Livy, The History of Rome 2.23–24 & 2.27 (Consul Servilius vs Consul Appius Claudius, 495 BC)",
+          "provenance": "Livy contrasts the two consuls of 495 BC during the Volscian emergency. Hub Classroom Classics™ translation.",
+          "extract": "Consul Appius Claudius—a man of fierce temper—argued the riot stemmed from insolent licence rather than real hardship, demanding consular force to arrest ring-leaders; his colleague Publius Servilius, gentler by nature, insisted bendable remedies were safer than breaking desperate citizens. When Latin horsemen galloped in shouting that Volscian armies were marching to besiege Rome, plebeians refused to give their names for the levy, crying that patricians should fight alone since patricians took all rewards! Sent out by the Senate, Servilius proclaimed that no Roman citizen should be held in chains from enlisting, nor have his land seized or children harmed while under arms. Debtors poured joyfully into the legions and routed the Volsci—yet upon returning home, harsh Appius Claudius handed debtors straight back to their creditors in chains, mocking Servilius as a people-pleaser!",
+          "golden_quotes": [
+            "plebeians refused to give their names for the levy",
+            "Appius Claudius handed debtors straight back to their creditors in chains"
+          ],
+          "question": "How does Source B demonstrate both the division inside the patrician Senate and the emerging weapon of the plebeians?",
+          "model_answer": "Source B shows patricians split between pragmatic moderates (Servilius, trading concessions for soldiers) and uncompromising hardliners (Appius Claudius), while revealing that plebeian hoplites had discovered their decisive political weapon: refusing to enlist when enemies marched on Rome.",
+          "source_context": "Notice how Appius Claudius Sabinus had only migrated to Rome from Sabine territory around 504 BC—yet Livy casts him as the fiercest defender of patrician privilege! Class Discussion: Why could moderate consul Servilius not stop his co-consul Appius Claudius from re-arresting debtors once the army disbanded?",
+          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_3_sB.mp3",
+          "studio_voice_label": "Livy",
+          "question_badge": "Source Inference",
+          "target_stage": 3,
+          "evidential_move": "Exposes Consular Split Over Enlistment Leverage",
+          "story_bridge": "Watch how Servilius' debt concessions clashed with Appius Claudius' arrests, teaching plebeian soldiers the power of refusing enlistment."
+        },
+        {
+          "id": "src_rome_3_3_c",
+          "letter": "C",
+          "badge": "HISTORIOGRAPHICAL SELF-AWARENESS",
+          "title": "Source C: Livy, The History of Rome 2.21 & 6.1 (Chronological Confusion and the 390 BC Gallic Fire)",
+          "provenance": "Livy pauses his narrative to warn readers directly about the fragile state of fifth-century BC Roman records.",
+          "extract": "Livy 2.21: \"There are so many chronological uncertainties across these years—with different authorities arranging the magistrate lists differently—that the extreme antiquity both of the events and of the writers makes it impossible to untangle which consuls followed which, or in what exact year each deed occurred.\" — Livy 6.1: \"Up to the capture of Rome by the Gauls [c. 390 BC], matters remain obscure both through excessive age, like objects barely visible from afar, and because written records—the sole trustworthy guardian of historical memory—were sparse in those times, and even what existed in the pontiffs’ commentaries and other public and private monuments mostly perished when the city burned.\"",
+          "golden_quotes": [
+            "different authorities arranging the magistrate lists differently",
+            "written records—the sole trustworthy guardian of historical memory—were sparse in those times"
+          ],
+          "question": "How does Source C help you evaluate the reliability of Roman literary narratives for the period 509–440 BC?",
+          "model_answer": "Livy’s own candid admission proves he was no naive copyist: he warns that pre-390 BC written archives were scarce, partially destroyed by fire, and contradicted across rival magistrate lists, meaning speeches and precise dates before 390 BC are literary reconstructions built around surviving temple dedications and *Fasti*.",
+          "source_context": "Quoting Livy 2.21 and 6.1 in a 20-mark Q5* essay on separating myth from reality is a Grade 9 masterstroke—showing that even Rome’s greatest historian acknowledged the evidential gap! Class Discussion: Since modern excavations find heavy fire damage in Rome around 500 BC rather than 390 BC, why might early historians like Fabius Pictor have exaggerated the Gallic fire’s destruction of archives?",
+          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_3_sC.mp3",
+          "studio_voice_label": "Livy",
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 4,
+          "evidential_move": "Tests Livy's Own Warnings On Sources",
+          "story_bridge": "Livy candidly warns that conflicting magistrate lists and lost pre-390 BC records make fifth-century dates and speeches uncertain."
+        },
+        {
+          "id": "src_rome_3_3_d",
+          "letter": "D",
           "badge": "PLEBEIAN CULT & ARCHAEOLOGICAL RECESSION",
-          "title": "Source A: Dionysius of Halicarnassus 6.17 & Pliny 35.154 (Aventine Temple of Ceres, 493 BC)",
+          "title": "Source D: Dionysius of Halicarnassus 6.17 & Pliny 35.154 (Aventine Temple of Ceres, 493 BC)",
           "provenance": "Ancient literary and art-historical records of the Aventine Temple of Ceres, Liber, and Libera vowed during famine (496 BC) and dedicated by Spurius Cassius (493 BC).",
           "extract": "Dionysius 6.17: \"Facing crop failure and fear that imported grain would run out during the Latin war, Dictator Aulus Postumius consulted the Greek Sibylline Books and vowed temples to Ceres, Liber, and Libera, which Consul Spurius Cassius dedicated in 493 BC beside the Circus Maximus at the foot of the Aventine Hill.\" — Pliny, Natural History 35.154: \"Before this temple, everything in Roman shrines was Tuscan [Etruscan] work; the Aventine Temple of Ceres was the first in Rome decorated by celebrated Greek painters and terracotta modellers, Damophilus and Gorgasus, bearing Greek verses!\"",
           "golden_quotes": [
@@ -11622,66 +11813,15 @@ export default {
           "question": "From the Sibylline consultation during the 496 BC crop failure to Pliny's note that Greek artists Damophilus and Gorgasus decorated the Aventine shrine instead of Etruscan craftsmen, why was the 493 BC Temple of Ceres culturally distinct from patrician temples?",
           "model_answer": "Built outside the patrician Capitoline sphere during wartime famine and adorned with Greek art rather than Etruscan terracotta work, the grain-goddess temple on the Aventine gave Rome's plebeians a sacred focal point, archive, and treasury rooted in Mediterranean grain trade.",
           "source_context": "Contrast the patricians’ Etruscan-style Jupiter Temple on the Capitoline Hill with the plebeians’ Greek-decorated Ceres Temple on the Aventine Hill! Class Discussion: Why was a grain-goddess temple on the Aventine such a natural headquarters for hungry urban artisans and indebted farmers?",
-          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_3_sA.mp3",
+          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_3_sD.mp3",
           "studio_voice_label": "Dionysius of Halicarnassus 6.17…",
-          "question_badge": "Historical Significance"
-        },
-        {
-          "id": "src_rome_3_3_b",
-          "letter": "B",
-          "badge": "PLEBEIAN VETERAN GRIEVANCE",
-          "title": "Source B: Livy, The History of Rome 2.23 (The Scarred Centurion in the Forum, 495 BC)",
-          "provenance": "Livy dramatises the outbreak of the debt bondage crisis after Tarquinius Superbus’ death in 495 BC. Hub Classroom Classics™ translation.",
-          "extract": "While fighting abroad for freedom and empire, plebeians complained they had been enslaved and oppressed at home by their own fellow citizens. An elderly man rushed into the Forum bearing every mark of misery: filthy rags covered a wasted body, yet bystanders recognised him as a former centurion of renowned bravery. Baring his chest to display the honourable battle scars won in service, and turning to show fresh whip-welts across his back, he explained: \"While I served in the Sabine war, enemy raiders devastated my crops, burned my cottage, plundered my goods, and drove off my cattle; then wartime tax (tributum) was demanded at that worst possible moment, forcing me into debt. Compounding interest stripped me first of my father’s and grandfather’s farm, and finally seized my own body—dragging me not into slavery, but into a prison workhouse and torture chamber!\"",
-          "golden_quotes": [
-            "fighting abroad for freedom and empire, plebeians complained they had been enslaved and oppressed at home",
-            "stripped me first of my father’s and grandfather’s farm, and finally seized my own body"
-          ],
-          "question": "Trace the chain of misfortune described by the elderly centurion in Source B—from Sabine raids and 'tributum' tax to compounding interest and 'nexum' chains: how do his words explain why unpaid hoplite service turned war heroes into angry debtors?",
-          "model_answer": "Unpaid campaigning left smallholders' crops and cottages undefended against Sabine raids just as wartime 'tributum' fell due, forcing veterans into high-interest loans under harsh 'nexum' law that allowed patrician creditors to seize their farms and whip free soldiers.",
-          "source_context": "Modern historians note how vividly this speech echoes Tiberius Gracchus’ famous 133 BC lament that Roman soldiers fought and died for luxury while lacking a clod of earth of their own—yet archaeological evidence of fifth-century recession and Twelve Tables *nexum* clauses prove debt bondage itself was painfully real! Class Discussion: Why was displaying chest scars on the front AND whip-marks on the back such an explosive visual contrast in Roman military culture?",
-          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_3_sB.mp3",
-          "studio_voice_label": "Livy",
-          "question_badge": "Cause & Consequence"
-        },
-        {
-          "id": "src_rome_3_3_c",
-          "letter": "C",
-          "badge": "PATRICIAN FACTIONAL DIVIDE",
-          "title": "Source C: Livy, The History of Rome 2.23–24 & 2.27 (Consul Servilius vs Consul Appius Claudius, 495 BC)",
-          "provenance": "Livy contrasts the two consuls of 495 BC during the Volscian emergency. Hub Classroom Classics™ translation.",
-          "extract": "Consul Appius Claudius—a man of fierce temper—argued the riot stemmed from insolent licence rather than real hardship, demanding consular force to arrest ring-leaders; his colleague Publius Servilius, gentler by nature, insisted bendable remedies were safer than breaking desperate citizens. When Latin horsemen galloped in shouting that Volscian armies were marching to besiege Rome, plebeians refused to give their names for the levy, crying that patricians should fight alone since patricians took all rewards! Sent out by the Senate, Servilius proclaimed that no Roman citizen should be held in chains from enlisting, nor have his land seized or children harmed while under arms. Debtors poured joyfully into the legions and routed the Volsci—yet upon returning home, harsh Appius Claudius handed debtors straight back to their creditors in chains, mocking Servilius as a people-pleaser!",
-          "golden_quotes": [
-            "plebeians refused to give their names for the levy",
-            "Appius Claudius handed debtors straight back to their creditors in chains"
-          ],
-          "question": "How does Source C demonstrate both the division inside the patrician Senate and the emerging weapon of the plebeians?",
-          "model_answer": "Source C shows patricians split between pragmatic moderates (Servilius, trading concessions for soldiers) and uncompromising hardliners (Appius Claudius), while revealing that plebeian hoplites had discovered their decisive political weapon: refusing to enlist when enemies marched on Rome.",
-          "source_context": "Notice how Appius Claudius Sabinus had only migrated to Rome from Sabine territory around 504 BC—yet Livy casts him as the fiercest defender of patrician privilege! Class Discussion: Why could moderate consul Servilius not stop his co-consul Appius Claudius from re-arresting debtors once the army disbanded?",
-          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_3_sC.mp3",
-          "studio_voice_label": "Livy",
-          "question_badge": "Source Inference"
+          "question_badge": "Historical Significance",
+          "target_stage": 5,
+          "evidential_move": "Contrasts Plebeian Sanctuary With Patrician Temples",
+          "story_bridge": "Dated temple records on the Aventine confirm plebeians forged a distinct Greek-decorated grain sanctuary outside Rome's patrician Capitoline stronghold."
         },
         {
           "id": "src_rome_3_3_e",
-          "letter": "D",
-          "badge": "HISTORIOGRAPHICAL SELF-AWARENESS",
-          "title": "Source D: Livy, The History of Rome 2.21 & 6.1 (Chronological Confusion and the 390 BC Gallic Fire)",
-          "provenance": "Livy pauses his narrative to warn readers directly about the fragile state of fifth-century BC Roman records.",
-          "extract": "Livy 2.21: \"There are so many chronological uncertainties across these years—with different authorities arranging the magistrate lists differently—that the extreme antiquity both of the events and of the writers makes it impossible to untangle which consuls followed which, or in what exact year each deed occurred.\" — Livy 6.1: \"Up to the capture of Rome by the Gauls [c. 390 BC], matters remain obscure both through excessive age, like objects barely visible from afar, and because written records—the sole trustworthy guardian of historical memory—were sparse in those times, and even what existed in the pontiffs’ commentaries and other public and private monuments mostly perished when the city burned.\"",
-          "golden_quotes": [
-            "different authorities arranging the magistrate lists differently",
-            "written records—the sole trustworthy guardian of historical memory—were sparse in those times"
-          ],
-          "question": "How does Source D help you evaluate the reliability of Roman literary narratives for the period 509–440 BC?",
-          "model_answer": "Livy’s own candid admission proves he was no naive copyist: he warns that pre-390 BC written archives were scarce, partially destroyed by fire, and contradicted across rival magistrate lists, meaning speeches and precise dates before 390 BC are literary reconstructions built around surviving temple dedications and *Fasti*.",
-          "source_context": "Quoting Livy 2.21 and 6.1 in a 20-mark Q5* essay on separating myth from reality is a Grade 9 masterstroke—showing that even Rome’s greatest historian acknowledged the evidential gap! Class Discussion: Since modern excavations find heavy fire damage in Rome around 500 BC rather than 390 BC, why might early historians like Fabius Pictor have exaggerated the Gallic fire’s destruction of archives?",
-          "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_3_sD.mp3",
-          "studio_voice_label": "Livy",
-          "question_badge": "Reliability & Provenance"
-        },
-        {
-          "id": "src_rome_3_3_a",
           "letter": "E",
           "badge": "CONTEMPORARY EPIGRAPHIC BREAKTHROUGH",
           "title": "Source E: The Lapis Satricanus / Stone of Satricum (c. 500 BC, Villa Giulia Museum)",
@@ -11715,7 +11855,10 @@ export default {
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_3_3_sE.mp3",
           "studio_voice_label": "The Lapis Satricanus / Stone of…",
           "question_badge": "Cross-Referencing",
-          "src": "/images/ocr_ancient/rome_lapis_satricanus.jpg"
+          "src": "/images/ocr_ancient/rome_lapis_satricanus.jpg",
+          "target_stage": 5,
+          "evidential_move": "Verifies Valerius Through Contemporary Stone Epigraphy",
+          "story_bridge": "Excavated at Satricum from around 500 BC, this Latin stone confirms Publius Valerius was real while revealing archaic clan warbands."
         }
       ],
       "visual_story_sheet": {
@@ -12559,12 +12702,12 @@ export default {
             {
               "phase": "Lesson 1, Part 2 (25 mins)",
               "focus": "Facet 3 Role-Debate: The 495 BC Scarred Centurion & Servilius vs Appius Claudius",
-              "activity": "Analyse Sources B and C to see why consular collegiality failed to protect returning veterans from Appius Claudius."
+              "activity": "Analyse Sources A and B to see why consular collegiality failed to protect returning veterans from Appius Claudius."
             },
             {
               "phase": "Lesson 2, Part 1 (20 mins)",
               "focus": "Facets 4–5 Evidential Audit: Annalists & Gracchi vs Fasti, Ceres Temple & Lapis Satricanus",
-              "activity": "Inspect the *Lapis Satricanus* (`POPLIOSIO VALESIOSIO SUODALES MAMARTEI`) alongside Livy 2.21 & 6.1 (Source E)."
+              "activity": "Inspect the *Lapis Satricanus* (`POPLIOSIO VALESIOSIO SUODALES MAMARTEI`) alongside Livy 2.21 & 6.1 (Source C)."
             },
             {
               "phase": "Lesson 2, Part 2 (30 mins)",
@@ -12750,7 +12893,8 @@ export default {
             "<span class=\"para-ref\">[2.2]</span> Instead, Sicinius seized the standards and marched across the **River Anio** to **Mons Sacer**, three miles out, while another tradition names the **Aventine Hill**. Fortifying a ditch and rampart without any general, disciplined soldiers took only daily bread. Urban artisans soon slipped out of Rome’s gates to join them, leaving terrified patricians inside an unguarded city."
           ],
           "text": "<span class=\"para-ref\">[2.1]</span> Keeping armed, angry citizens in camp backfired, sparking **Sicinius** and the **First Secession** of the Plebeians. Bound by their military oath (*sacramentum*) to obey the consuls, hotheads briefly debated murdering the commanders. Veteran soldier Lucius Sicinius Vellutus warned them that no sacred liberty could ever begin with a crime.\n\n<span class=\"para-ref\">[2.2]</span> Instead, Sicinius seized the standards and marched across the **River Anio** to Mons Sacer, three miles out, while another tradition names the **Aventine Hill**. Fortifying a ditch and rampart without any general, disciplined soldiers took only daily bread. Urban artisans soon slipped out of Rome’s gates to join them, leaving terrified patricians inside an unguarded city.",
-          "content": "<span class=\"para-ref\">[2.1]</span> Keeping armed, angry citizens in camp backfired, sparking **Sicinius** and the **First Secession** of the Plebeians. Bound by their military oath (*sacramentum*) to obey the consuls, hotheads briefly debated murdering the commanders. Veteran soldier Lucius Sicinius Vellutus warned them that no sacred liberty could ever begin with a crime.\n\n<span class=\"para-ref\">[2.2]</span> Instead, Sicinius seized the standards and marched across the **River Anio** to Mons Sacer, three miles out, while another tradition names the **Aventine Hill**. Fortifying a ditch and rampart without any general, disciplined soldiers took only daily bread. Urban artisans soon slipped out of Rome’s gates to join them, leaving terrified patricians inside an unguarded city."
+          "content": "<span class=\"para-ref\">[2.1]</span> Keeping armed, angry citizens in camp backfired, sparking **Sicinius** and the **First Secession** of the Plebeians. Bound by their military oath (*sacramentum*) to obey the consuls, hotheads briefly debated murdering the commanders. Veteran soldier Lucius Sicinius Vellutus warned them that no sacred liberty could ever begin with a crime.\n\n<span class=\"para-ref\">[2.2]</span> Instead, Sicinius seized the standards and marched across the **River Anio** to Mons Sacer, three miles out, while another tradition names the **Aventine Hill**. Fortifying a ditch and rampart without any general, disciplined soldiers took only daily bread. Urban artisans soon slipped out of Rome’s gates to join them, leaving terrified patricians inside an unguarded city.",
+          "pair_bridge": "Rival mob vs discipline accounts beside Sicinius' walkout"
         },
         {
           "act": 3,
@@ -12975,7 +13119,10 @@ export default {
           "source_context": "Remember both authors lived right after Rome’s bloody Late Republican civil wars (Caesar, Antony, Octavian)—colouring how they judged popular protests! Class Discussion: Which portrait—Dionysius’ estate-raiding debtors or Livy’s quiet fortified camp—seems more realistic when thousands of unpaid men camp outside a city for weeks?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_4_1_sA.mp3",
           "studio_voice_label": "Dionysius of Halicarnassus 6.46…",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 2,
+          "evidential_move": "Contrasts Mob Tumult With Soldier Discipline",
+          "story_bridge": "Comparing Dionysius' looting debtors with Livy's quiet camp exposes how late Republican fears shaped accounts of the 494 BC walkout."
         },
         {
           "id": "src_rome_4_1_a",
@@ -12993,7 +13140,10 @@ export default {
           "source_context": "Notice how Rome’s constant frontier wars turned plebeian military service from a burden into an unbeatable bargaining chip! Class Discussion: Why was keeping strict military discipline on Mons Sacer—taking only essential bread—crucial for winning moderate senatorial sympathy?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_4_1_sB.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Historical Significance"
+          "question_badge": "Historical Significance",
+          "target_stage": 2,
+          "evidential_move": "Analyses Non-Violent Military Strike Strategy",
+          "story_bridge": "Livy shows how Sicinius marched legions out intact under their standards, forcing negotiations without sparking civil bloodshed inside Rome."
         },
         {
           "id": "src_rome_4_1_b",
@@ -13011,7 +13161,10 @@ export default {
           "source_context": "Greek and Near Eastern literature already knew body-politic fables, yet Romans loved attributing this homely speech to Menenius Agrippa—and noted proudly that when Menenius died poor a year later, grateful plebeians paid pennies for his public funeral! Class Discussion: If you were a scarred veteran debtor listening on Mons Sacer, what flaw might you immediately spot in comparing greedy debt-creditors to a nourishing stomach?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_4_1_sC.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "target_stage": 3,
+          "evidential_move": "Decodes Aristocratic Persuasion Inside Body Fable",
+          "story_bridge": "Menenius' fable flatters plebeian soldiers as vital working limbs while quietly defending the Senate's central governing role in Rome."
         },
         {
           "id": "src_rome_4_1_c",
@@ -13029,7 +13182,10 @@ export default {
           "source_context": "Historians call the early plebeian organisation a ‘state within a state’: own officers (Tribunes and Aediles), own sanctuary (Aventine Ceres), and own collective vigilante oath (*lex sacrata*)! Class Discussion: Why was barring patricians strictly from standing for Tribune essential to stop wealthy clans hijacking the new office?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_4_1_sD.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Change & Continuity"
+          "question_badge": "Change & Continuity",
+          "target_stage": 4,
+          "evidential_move": "Examines Collective Oath Protecting New Tribunes",
+          "story_bridge": "Lacking royal lictors or statutory backing at first, plebeians relied on the religious lex sacrata to shield their first Tribunes."
         },
         {
           "id": "src_rome_4_1_d",
@@ -13060,7 +13216,10 @@ export default {
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_4_1_sE.mp3",
           "studio_voice_label": "Public Grain Stores",
           "question_badge": "Cause & Consequence",
-          "src": "/images/ocr_ancient/rome_temple_saturn.jpg"
+          "src": "/images/ocr_ancient/rome_temple_saturn.jpg",
+          "target_stage": 5,
+          "evidential_move": "Weighs Famine Pressure Against Tribunician Power",
+          "story_bridge": "Tracing Sicilian grain disputes through Coriolanus' trial and Veturia's embassy shows both rising plebeian leverage and enduring economic hardship."
         }
       ],
       "visual_story_sheet": {
@@ -14319,7 +14478,10 @@ export default {
           "source_context": "Spot the unmistakable Gracchan echo here! In 122 BC Gaius Gracchus lost popular support when senators stoked citizen jealousy over his plan to grant allies citizenship—exactly the tactic Livy describes against Spurius Cassius in 486 BC! Class Discussion: Why was dedicating an executed ‘would-be king’s’ bronze statue at the plebeian Temple of Ceres so symbolically pointed?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_4_2_sA.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "target_stage": 1,
+          "evidential_move": "Exposes Kingship Charge Killing Land Reform",
+          "story_bridge": "Livy reveals how patricians used citizen jealousy over Latin allies and fears of kingship to destroy reformer Spurius Cassius."
         },
         {
           "id": "src_rome_4_2_b",
@@ -14337,7 +14499,10 @@ export default {
           "source_context": "Notice how both 494 BC (Sicinius) and 473 BC (Volero) begin with proud infantry veterans refusing degraded treatment during a military levy! Class Discussion: Why were independent rural smallholders voting in geographic tribes far harder for wealthy patricians to intimidate than urban clients in the *curiae*?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_4_2_sB.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Historical Significance"
+          "question_badge": "Historical Significance",
+          "target_stage": 2,
+          "evidential_move": "Connects Levy Defiance To Structural Reform",
+          "story_bridge": "Volero's refusal to be flogged during the levy launched a drive to free tribune elections from patrician client control."
         },
         {
           "id": "src_rome_4_2_e",
@@ -14368,7 +14533,10 @@ export default {
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_4_2_sC.mp3",
           "studio_voice_label": "Aristocratic Clan Power",
           "question_badge": "Reliability & Provenance",
-          "src": "/images/ocr_ancient/rome_lapis_satricanus.jpg"
+          "src": "/images/ocr_ancient/rome_lapis_satricanus.jpg",
+          "target_stage": 3,
+          "evidential_move": "Explains Clan Retinues Broken By Tribes",
+          "story_bridge": "Pairing Satricum's warband stone with the Claudian and Fabian clienteles explains why shifting votes to geographic tribes transformed plebeian independence."
         },
         {
           "id": "src_rome_4_2_c",
@@ -14386,7 +14554,10 @@ export default {
           "source_context": "Spot the recurring narrative pair across Livy Books 2–3: Servilius vs Appius (495 BC), Menenius vs Appius (494 BC), Quinctius vs Appius (471 BC), and Valerius/Horatius vs Appius (449 BC)! Class Discussion: Do you think every real Claudian consul behaved identically—or did Roman historians turn the Claudii into a literary symbol of aristocratic arrogance?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_4_2_sD.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Cause & Consequence"
+          "question_badge": "Cause & Consequence",
+          "target_stage": 4,
+          "evidential_move": "Contrasts Patrician Hardliner With Conciliator",
+          "story_bridge": "Livy's Forum standoff shows how moderate consuls like Titus Quinctius repeatedly stepped between hardline Claudians and armed plebeians."
         },
         {
           "id": "src_rome_4_2_d",
@@ -14404,7 +14575,10 @@ export default {
           "source_context": "Notice Livy’s grudging admiration for Appius’ unbreakable courage in 470 BC: even while condemning his cruelty, Romans respected fearless aristocratic *constantia*! Class Discussion: What did Appius’ passive army mutiny prove to the Senate about the military cost of appointing a commander hated by his own troops?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_4_2_sE.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Change & Continuity"
+          "question_badge": "Change & Continuity",
+          "target_stage": 5,
+          "evidential_move": "Tests Military Imperium Beyond City Limits",
+          "story_bridge": "Appius' brutal decimation outside Rome contrasted sharply with his defiance when independent tribunes prosecuted him in the Forum."
         }
       ],
       "visual_story_sheet": {
@@ -15502,7 +15676,8 @@ export default {
             "<span class=\"para-ref\">[4.2]</span> In 445 BC Tribune Gaius Canuleius passed the **Lex Canuleia** legalising patrician-plebeian intermarriage. His push for plebeian consuls forced a 444 BC compromise creating **Military Tribunes with Consular Power**, while patricians kept citizen rolls under patrician **Censors** in 443 BC. During the 440 BC famine, Servilius Ahala slew grain-giver **Spurius Maelius** in 439 BC for alleged *regnum*."
           ],
           "text": "<span class=\"para-ref\">[4.1]</span> Restoring ten tribunes, new consuls passed the **Valerio-Horatian laws** and the other **reforms of the 440s** reshaped Rome. Elected for 449 BC, Valerius and Horatius made *plebiscita* binding, outlawed creating any office exempt from **provocatio** appeal, and gave statutory sacrosanctity to Tribunes. They archived Senate decrees at Ceres’ shrine and mounted the bronze **Twelve Tables** as Appius died in prison.\n\n<span class=\"para-ref\">[4.2]</span> In 445 BC Tribune Gaius Canuleius passed the Lex Canuleia legalising patrician-plebeian intermarriage. His push for plebeian consuls forced a 444 BC compromise creating **Military Tribunes with Consular Power**, while patricians kept citizen rolls under patrician **Censors** in 443 BC. During the 440 BC famine crisis, grain shortages tested fragile plebeian-patrician unity at the very close of our 753–440 BC exam boundary.",
-          "content": "<span class=\"para-ref\">[4.1]</span> Restoring ten tribunes, new consuls passed the **Valerio-Horatian laws** and the other **reforms of the 440s** reshaped Rome. Elected for 449 BC, Valerius and Horatius made *plebiscita* binding, outlawed creating any office exempt from **provocatio** appeal, and gave statutory sacrosanctity to Tribunes. They archived Senate decrees at Ceres’ shrine and mounted the bronze **Twelve Tables** as Appius died in prison.\n\n<span class=\"para-ref\">[4.2]</span> In 445 BC Tribune Gaius Canuleius passed the Lex Canuleia legalising patrician-plebeian intermarriage. His push for plebeian consuls forced a 444 BC compromise creating **Military Tribunes with Consular Power**, while patricians kept citizen rolls under patrician **Censors** in 443 BC. During the 440 BC famine crisis, grain shortages tested fragile plebeian-patrician unity at the very close of our 753–440 BC exam boundary."
+          "content": "<span class=\"para-ref\">[4.1]</span> Restoring ten tribunes, new consuls passed the **Valerio-Horatian laws** and the other **reforms of the 440s** reshaped Rome. Elected for 449 BC, Valerius and Horatius made *plebiscita* binding, outlawed creating any office exempt from **provocatio** appeal, and gave statutory sacrosanctity to Tribunes. They archived Senate decrees at Ceres’ shrine and mounted the bronze **Twelve Tables** as Appius died in prison.\n\n<span class=\"para-ref\">[4.2]</span> In 445 BC Tribune Gaius Canuleius passed the Lex Canuleia legalising patrician-plebeian intermarriage. His push for plebeian consuls forced a 444 BC compromise creating **Military Tribunes with Consular Power**, while patricians kept citizen rolls under patrician **Censors** in 443 BC. During the 440 BC famine crisis, grain shortages tested fragile plebeian-patrician unity at the very close of our 753–440 BC exam boundary.",
+          "pair_bridge": "Valerio-Horatian statutory settlement vs Canuleius' 445 BC speech"
         },
         {
           "act": 5,
@@ -15674,7 +15849,10 @@ export default {
           "source_context": "Listen to that terse, agricultural fifth-century rhythm (pack-animals, pounds of spelt grain, fifteen-pound iron fetters)! Unlike polished Augustan speeches, almost every modern historian agrees these fragments reflect genuine mid-fifth-century Roman society. Class Discussion: Why was having harsh laws written openly on bronze in the Forum still a major victory compared to unwritten law?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_4_3_sA.mp3",
           "studio_voice_label": "Surviving Fragments of the Twelv…",
-          "question_badge": "Change & Continuity"
+          "question_badge": "Change & Continuity",
+          "target_stage": 2,
+          "evidential_move": "Audits Written Clauses For Plebeian Gains",
+          "story_bridge": "Preserved fifth-century legal fragments show written rules capping fetter weights while still leaving harsh debt slavery and Table XI intact."
         },
         {
           "id": "src_rome_4_3_b",
@@ -15692,7 +15870,10 @@ export default {
           "source_context": "Compare Source B word-for-word with Livy 1.58–59 in Lesson 3.1 (Lucretia and Brutus’ bloody knife curse)! Livy explicitly tells readers in 3.44 that Verginia brought down the Decemvirs for the exact same cause Lucretia brought down the kings. Class Discussion: Why does historian Mary Beard find Verginius killing his own innocent teenage daughter even more unsettling than Lucretia’s story?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_4_3_sB.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Cause & Consequence"
+          "question_badge": "Cause & Consequence",
+          "target_stage": 3,
+          "evidential_move": "Connects Family Tragedy To Legionary Mutiny",
+          "story_bridge": "Livy shows Verginius carrying his daughter's tragedy straight to Mount Algidus, turning private grief into an armed soldier walkout."
         },
         {
           "id": "src_rome_4_3_c",
@@ -15710,7 +15891,10 @@ export default {
           "source_context": "Critical historians note a puzzle: Roman law records THREE laws making *plebiscita* binding on all citizens (449 BC Valerio-Horatian, 339 BC Publilian, and 287 BC Hortensian)! Most scholars think 449 BC made *plebiscita* binding ONLY when ratified by the patrician Senate (*auctoritas patrum*), whereas annalists retrojected 287 BC’s unconditional power! Class Discussion: Why was storing official Senate decrees with Plebeian Aediles at Ceres’ temple such a smart anti-corruption check?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_4_3_sC.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Historical Significance"
+          "question_badge": "Historical Significance",
+          "target_stage": 4,
+          "evidential_move": "Traces Statutory Integration Of Plebeian Rights",
+          "story_bridge": "Livy summarises how the 449 BC Valerio-Horatian laws placed tribunes, provocatio appeal, and plebiscita formally inside Rome's written constitution."
         },
         {
           "id": "src_rome_4_3_d",
@@ -15728,7 +15912,10 @@ export default {
           "source_context": "Remarkably, when Emperor Claudius spoke to the Senate in AD 48 on the surviving bronze Lyon Tablet (asking senators to admit wealthy Gauls!), Claudius copied this exact historical argument from Livy 4.3–4! Yet notice: although Military Tribunes with Consular Power opened in 444 BC, patrician prestige kept any plebeian from winning election until 400 BC! Class Discussion: Why did wealthy plebeian families care far more about intermarriage (*conubium*) and Consular Tribunes in 445 BC than poor indebted farmers did?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_4_3_sD.mp3",
           "studio_voice_label": "Livy",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "target_stage": 4,
+          "evidential_move": "Tests Elite Snobbery Using Royal Precedent",
+          "story_bridge": "Canuleius' speech turns Rome's own immigrant kings against Table XI, forcing the 444 BC compromise opening military tribune posts."
         },
         {
           "id": "src_rome_4_3_e",
@@ -15758,7 +15945,11 @@ export default {
           "source_context": "Look at the twin consul pairs: 509 BC has **Valerius** Publicola + **Horatius** Pulvillus passing *provocatio*; 449 BC has **Valerius** Potitus + **Horatius** Barbatus passing *provocatio*! Class Discussion: Even if Verginia’s story was dramatised to mirror Lucretia, why do the authentic Twelve Tables fragments and the 444–443 BC creation of Consular Tribunes and Censors prove a major constitutional crisis really happened around 450–443 BC?",
           "studio_audio": "/audio/sources/ocr_foundations_of_rome/lesson_4_3_sE.mp3",
           "studio_voice_label": "Portrait Memory & Cicero",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "src": "/images/ocr_ancient/rome_capitoline_brutus.jpg",
+          "target_stage": 5,
+          "evidential_move": "Unmasks Literary Parallels Between Two Revolutions",
+          "story_bridge": "Comparing Verginia and Lucretia alongside paired Valerii and Horatii exposes how late annalists shaped 449 BC around 509 BC."
         }
       ],
       "visual_story_sheet": {

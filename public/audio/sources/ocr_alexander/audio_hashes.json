@@ -253,13 +253,6 @@
       "badge": "Passage A",
       "updatedAt": "2026-11-30T00:12:18.001Z"
     },
-    "lesson_2_2_sA": {
-      "hash": "7ad6b8c6a039e195",
-      "bytes": 370220,
-      "voiceKey": "female_historian",
-      "badge": "Set Source A",
-      "updatedAt": "2026-11-30T00:12:18.860Z"
-    },
     "lesson_2_3_sA": {
       "hash": "083789d093cf3917",
       "bytes": 337196,
@@ -315,6 +308,13 @@
       "voiceKey": "female_historian",
       "badge": "Set Source A",
       "updatedAt": "2026-11-30T00:12:34.804Z"
+    },
+    "lesson_2_2_sC": {
+      "hash": "7ad6b8c6a039e195",
+      "bytes": 370220,
+      "voiceKey": "female_historian",
+      "badge": "Set Source A",
+      "updatedAt": "2026-11-30T00:12:18.860Z"
     }
   }
 }

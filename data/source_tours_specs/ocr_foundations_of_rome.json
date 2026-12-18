@@ -967,7 +967,7 @@
       "voiceKey": "male_historian",
       "ctaLabel": "Guided Source Tour: The Capitoline She-Wolf",
       "matchSourceIds": [
-        "src_rome_1_1_b"
+        "src_rome_1_1_a"
       ],
       "matchImageSubstrings": [
         "rome_cover_capitoline_wolf.jpg"
@@ -1053,7 +1053,7 @@
       "voiceKey": "male_historian",
       "ctaLabel": "Guided Source Tour: Lake Albano & Alba Longa",
       "matchSourceIds": [
-        "src_rome_1_3_b"
+        "src_rome_1_3_c"
       ],
       "matchImageSubstrings": [
         "rome_alba_longa_lake.jpg"
@@ -1302,7 +1302,7 @@
       "voiceKey": "male_historian",
       "ctaLabel": "Guided Source Tour: The Stone of Satricum",
       "matchSourceIds": [
-        "src_rome_3_3_a"
+        "src_rome_3_3_e"
       ],
       "title": "The Lapis Satricanus — Archaic Latin Proof of Publicola (c. 500 BC)",
       "eyebrow": "ARCHAEOLOGICAL INSCRIPTION TOUR • SATRICUM ACROPOLIS, LATIUM, c. 500 BC",

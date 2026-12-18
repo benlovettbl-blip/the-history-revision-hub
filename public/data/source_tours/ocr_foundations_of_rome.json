@@ -505,7 +505,7 @@
       "image": "/images/ocr_ancient/q09_rome_hersilia_sabine_women_david.jpg",
       "audio": "/audio/source_tours/ocr_rome_l1_2_cameo.mp3",
       "credit": "Jacques-Louis David, The Intervention of the Sabine Women (1799), Musée du Louvre • Wikimedia Commons (Public Domain)",
-      "durationSec": 32.0,
+      "durationSec": 32,
       "beats": [
         {
           "id": "b1",
@@ -879,7 +879,7 @@
         {
           "id": "b2",
           "label": "2. Ribbon Handles and Rim Knobs",
-          "startSec": 10.0,
+          "startSec": 10,
           "scale": 2.05,
           "originX": 74,
           "originY": 38,
@@ -1068,7 +1068,7 @@
         {
           "id": "b3",
           "label": "3. From War to Foedus Cassianum",
-          "startSec": 22.0,
+          "startSec": 22,
           "scale": 1.45,
           "originX": 50,
           "originY": 50,
@@ -1338,7 +1338,7 @@
         {
           "id": "b3",
           "label": "3. Liberation or Class Fence?",
-          "startSec": 28.0,
+          "startSec": 28,
           "scale": 1.9,
           "originX": 56,
           "originY": 66,
@@ -1443,7 +1443,7 @@
       "voice": "British Male Historian",
       "ctaLabel": "Guided Source Tour: The Capitoline She-Wolf (0:41)",
       "matchSourceIds": [
-        "src_rome_1_1_b"
+        "src_rome_1_1_a"
       ],
       "matchImageSubstrings": [
         "rome_cover_capitoline_wolf.jpg"
@@ -1545,7 +1545,7 @@
       "voice": "British Male Historian",
       "ctaLabel": "Guided Source Tour: Lake Albano & Alba Longa (0:40)",
       "matchSourceIds": [
-        "src_rome_1_3_b"
+        "src_rome_1_3_c"
       ],
       "matchImageSubstrings": [
         "rome_alba_longa_lake.jpg"
@@ -1680,7 +1680,7 @@
         {
           "id": "b3",
           "label": "3. Rival Roman Defeat",
-          "startSec": 22.0,
+          "startSec": 22,
           "scale": 1.95,
           "originX": 86,
           "originY": 48,
@@ -1842,7 +1842,7 @@
       "voice": "British Male Historian",
       "ctaLabel": "Guided Source Tour: The Stone of Satricum (0:42)",
       "matchSourceIds": [
-        "src_rome_3_3_a"
+        "src_rome_3_3_e"
       ],
       "title": "The Lapis Satricanus — Archaic Latin Proof of Publicola (c. 500 BC)",
       "eyebrow": "ARCHAEOLOGICAL INSCRIPTION TOUR • SATRICUM ACROPOLIS, LATIUM, c. 500 BC",

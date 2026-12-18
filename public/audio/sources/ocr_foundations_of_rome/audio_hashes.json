@@ -148,27 +148,6 @@
       "badge": "Livy",
       "updatedAt": "2026-11-30T00:21:46.529Z"
     },
-    "lesson_1_1_sA": {
-      "hash": "344b229b9e35d640",
-      "bytes": 195020,
-      "voiceKey": "male_historian",
-      "badge": "Dionysius of Halicarnassus",
-      "updatedAt": "2026-11-30T00:01:08.547Z"
-    },
-    "lesson_1_1_sC": {
-      "hash": "8e0aca9a1c9916c9",
-      "bytes": 300044,
-      "voiceKey": "male_historian",
-      "badge": "Livy",
-      "updatedAt": "2026-11-30T00:00:51.174Z"
-    },
-    "lesson_1_1_sE": {
-      "hash": "4a7e3470db602447",
-      "bytes": 183692,
-      "voiceKey": "male_historian",
-      "badge": "Cicero",
-      "updatedAt": "2026-11-30T00:01:09.278Z"
-    },
     "lesson_1_2_sA": {
       "hash": "13161e502f93025e",
       "bytes": 267020,
@@ -197,34 +176,6 @@
       "badge": "Livy",
       "updatedAt": "2026-11-30T00:01:11.498Z"
     },
-    "lesson_1_3_sA": {
-      "hash": "956a46642fcf1c6f",
-      "bytes": 284204,
-      "voiceKey": "male_historian",
-      "badge": "Livy",
-      "updatedAt": "2026-11-30T00:01:13.059Z"
-    },
-    "lesson_1_3_sB": {
-      "hash": "f5fca5225ebeaca7",
-      "bytes": 274316,
-      "voiceKey": "female_historian",
-      "badge": "Livy",
-      "updatedAt": "2026-11-30T00:21:42.293Z"
-    },
-    "lesson_1_3_sC": {
-      "hash": "2ca8fd24be9514f1",
-      "bytes": 313580,
-      "voiceKey": "male_historian",
-      "badge": "Livy",
-      "updatedAt": "2026-11-30T00:01:13.886Z"
-    },
-    "lesson_1_3_sE": {
-      "hash": "72f054e166dcba0b",
-      "bytes": 412748,
-      "voiceKey": "male_historian",
-      "badge": "Livy",
-      "updatedAt": "2026-11-30T00:01:45.065Z"
-    },
     "lesson_2_1_sA": {
       "hash": "556f86a9f3f258d2",
       "bytes": 324140,
@@ -252,41 +203,6 @@
       "voiceKey": "male_historian",
       "badge": "Livy",
       "updatedAt": "2026-11-30T00:01:47.232Z"
-    },
-    "lesson_2_2_sA": {
-      "hash": "1115cd2da35befca",
-      "bytes": 353708,
-      "voiceKey": "male_historian",
-      "badge": "Livy",
-      "updatedAt": "2026-11-30T00:01:48.555Z"
-    },
-    "lesson_2_2_sB": {
-      "hash": "e13b8c4e052dd9e0",
-      "bytes": 359372,
-      "voiceKey": "female_historian",
-      "badge": "Livy 1.42",
-      "updatedAt": "2026-11-30T00:21:43.733Z"
-    },
-    "lesson_2_2_sC": {
-      "hash": "db51830295c83822",
-      "bytes": 350924,
-      "voiceKey": "male_historian",
-      "badge": "Livy",
-      "updatedAt": "2026-11-30T00:01:49.939Z"
-    },
-    "lesson_2_2_sD": {
-      "hash": "b777bd7e11ac9a8a",
-      "bytes": 290924,
-      "voiceKey": "male_historian",
-      "badge": "Livy",
-      "updatedAt": "2026-11-30T00:01:49.195Z"
-    },
-    "lesson_2_2_sE": {
-      "hash": "cdb495cc9c163c6b",
-      "bytes": 181868,
-      "voiceKey": "female_historian",
-      "badge": "The François Tomb Fresco at Vulc…",
-      "updatedAt": "2026-11-30T00:21:44.240Z"
     },
     "lesson_2_3_sA": {
       "hash": "5b2048251bc30da7",
@@ -322,76 +238,6 @@
       "voiceKey": "female_historian",
       "badge": "The Bilingual Pyrgi Gold Tablets…",
       "updatedAt": "2026-11-30T00:21:45.467Z"
-    },
-    "lesson_3_2_sA": {
-      "hash": "850e5fed9ed0a7b0",
-      "bytes": 226316,
-      "voiceKey": "male_historian",
-      "badge": "Livy",
-      "updatedAt": "2026-11-30T00:02:34.777Z"
-    },
-    "lesson_3_2_sB": {
-      "hash": "70eb55025d07e411",
-      "bytes": 231404,
-      "voiceKey": "male_historian",
-      "badge": "Livy",
-      "updatedAt": "2026-11-30T00:02:35.349Z"
-    },
-    "lesson_3_2_sC": {
-      "hash": "0e7d075241e616c5",
-      "bytes": 189548,
-      "voiceKey": "male_historian",
-      "badge": "Tacitus",
-      "updatedAt": "2026-11-30T00:02:35.846Z"
-    },
-    "lesson_3_2_sD": {
-      "hash": "92414eb63190edac",
-      "bytes": 190028,
-      "voiceKey": "male_historian",
-      "badge": "The Golden Pyrgi Tablets (c. 500…",
-      "updatedAt": "2026-11-30T00:02:36.379Z"
-    },
-    "lesson_3_2_sE": {
-      "hash": "065bab74a56c27bb",
-      "bytes": 225260,
-      "voiceKey": "female_historian",
-      "badge": "Polybius",
-      "updatedAt": "2026-11-30T00:13:29.159Z"
-    },
-    "lesson_3_3_sA": {
-      "hash": "cdccb3c6fe996b24",
-      "bytes": 199916,
-      "voiceKey": "male_historian",
-      "badge": "Dionysius of Halicarnassus 6.17…",
-      "updatedAt": "2026-11-30T00:02:39.636Z"
-    },
-    "lesson_3_3_sB": {
-      "hash": "6bdd393520e5a84b",
-      "bytes": 266060,
-      "voiceKey": "female_historian",
-      "badge": "Livy",
-      "updatedAt": "2026-11-30T00:13:29.797Z"
-    },
-    "lesson_3_3_sC": {
-      "hash": "548488315caad0bf",
-      "bytes": 250700,
-      "voiceKey": "male_historian",
-      "badge": "Livy",
-      "updatedAt": "2026-11-30T00:02:38.075Z"
-    },
-    "lesson_3_3_sD": {
-      "hash": "7098bbb94f2a647f",
-      "bytes": 210956,
-      "voiceKey": "male_historian",
-      "badge": "Livy",
-      "updatedAt": "2026-11-30T00:02:40.166Z"
-    },
-    "lesson_3_3_sE": {
-      "hash": "16979dfb1238c55c",
-      "bytes": 105740,
-      "voiceKey": "male_historian",
-      "badge": "The Lapis Satricanus / Stone of…",
-      "updatedAt": "2026-11-30T00:02:37.447Z"
     },
     "lesson_4_1_sA": {
       "hash": "bc1d85bbdc2d775d",
@@ -462,6 +308,160 @@
       "voiceKey": "female_historian",
       "badge": "Livy",
       "updatedAt": "2026-11-30T00:13:32.248Z"
+    },
+    "lesson_1_1_sB": {
+      "hash": "344b229b9e35d640",
+      "bytes": 195020,
+      "voiceKey": "male_historian",
+      "badge": "Dionysius of Halicarnassus",
+      "updatedAt": "2026-11-30T00:01:08.547Z"
+    },
+    "lesson_1_1_sC": {
+      "hash": "8e0aca9a1c9916c9",
+      "bytes": 300044,
+      "voiceKey": "male_historian",
+      "badge": "Livy",
+      "updatedAt": "2026-11-30T00:00:51.174Z"
+    },
+    "lesson_1_1_sE": {
+      "hash": "4a7e3470db602447",
+      "bytes": 183692,
+      "voiceKey": "male_historian",
+      "badge": "Cicero",
+      "updatedAt": "2026-11-30T00:01:09.278Z"
+    },
+    "lesson_1_3_sA": {
+      "hash": "956a46642fcf1c6f",
+      "bytes": 284204,
+      "voiceKey": "male_historian",
+      "badge": "Livy",
+      "updatedAt": "2026-11-30T00:01:13.059Z"
+    },
+    "lesson_1_3_sB": {
+      "hash": "f5fca5225ebeaca7",
+      "bytes": 274316,
+      "voiceKey": "female_historian",
+      "badge": "Livy",
+      "updatedAt": "2026-11-30T00:21:42.293Z"
+    },
+    "lesson_1_3_sD": {
+      "hash": "2ca8fd24be9514f1",
+      "bytes": 313580,
+      "voiceKey": "male_historian",
+      "badge": "Livy",
+      "updatedAt": "2026-11-30T00:01:13.886Z"
+    },
+    "lesson_1_3_sE": {
+      "hash": "72f054e166dcba0b",
+      "bytes": 412748,
+      "voiceKey": "male_historian",
+      "badge": "Livy",
+      "updatedAt": "2026-11-30T00:01:45.065Z"
+    },
+    "lesson_2_2_sA": {
+      "hash": "1115cd2da35befca",
+      "bytes": 353708,
+      "voiceKey": "male_historian",
+      "badge": "Livy",
+      "updatedAt": "2026-11-30T00:01:48.555Z"
+    },
+    "lesson_2_2_sB": {
+      "hash": "e13b8c4e052dd9e0",
+      "bytes": 359372,
+      "voiceKey": "female_historian",
+      "badge": "Livy 1.42",
+      "updatedAt": "2026-11-30T00:21:43.733Z"
+    },
+    "lesson_2_2_sC": {
+      "hash": "b777bd7e11ac9a8a",
+      "bytes": 290924,
+      "voiceKey": "male_historian",
+      "badge": "Livy",
+      "updatedAt": "2026-11-30T00:01:49.195Z"
+    },
+    "lesson_2_2_sD": {
+      "hash": "db51830295c83822",
+      "bytes": 350924,
+      "voiceKey": "male_historian",
+      "badge": "Livy",
+      "updatedAt": "2026-11-30T00:01:49.939Z"
+    },
+    "lesson_2_2_sE": {
+      "hash": "cdb495cc9c163c6b",
+      "bytes": 181868,
+      "voiceKey": "female_historian",
+      "badge": "The François Tomb Fresco at Vulc…",
+      "updatedAt": "2026-11-30T00:21:44.240Z"
+    },
+    "lesson_3_2_sA": {
+      "hash": "850e5fed9ed0a7b0",
+      "bytes": 226316,
+      "voiceKey": "male_historian",
+      "badge": "Livy",
+      "updatedAt": "2026-11-30T00:02:34.777Z"
+    },
+    "lesson_3_2_sB": {
+      "hash": "70eb55025d07e411",
+      "bytes": 231404,
+      "voiceKey": "male_historian",
+      "badge": "Livy",
+      "updatedAt": "2026-11-30T00:02:35.349Z"
+    },
+    "lesson_3_2_sC": {
+      "hash": "065bab74a56c27bb",
+      "bytes": 225260,
+      "voiceKey": "female_historian",
+      "badge": "Polybius",
+      "updatedAt": "2026-11-30T00:13:29.159Z"
+    },
+    "lesson_3_2_sD": {
+      "hash": "0e7d075241e616c5",
+      "bytes": 189548,
+      "voiceKey": "male_historian",
+      "badge": "Tacitus",
+      "updatedAt": "2026-11-30T00:02:35.846Z"
+    },
+    "lesson_3_2_sE": {
+      "hash": "92414eb63190edac",
+      "bytes": 190028,
+      "voiceKey": "male_historian",
+      "badge": "The Golden Pyrgi Tablets (c. 500…",
+      "updatedAt": "2026-11-30T00:02:36.379Z"
+    },
+    "lesson_3_3_sA": {
+      "hash": "6bdd393520e5a84b",
+      "bytes": 266060,
+      "voiceKey": "female_historian",
+      "badge": "Livy",
+      "updatedAt": "2026-11-30T00:13:29.797Z"
+    },
+    "lesson_3_3_sB": {
+      "hash": "548488315caad0bf",
+      "bytes": 250700,
+      "voiceKey": "male_historian",
+      "badge": "Livy",
+      "updatedAt": "2026-11-30T00:02:38.075Z"
+    },
+    "lesson_3_3_sC": {
+      "hash": "7098bbb94f2a647f",
+      "bytes": 210956,
+      "voiceKey": "male_historian",
+      "badge": "Livy",
+      "updatedAt": "2026-11-30T00:02:40.166Z"
+    },
+    "lesson_3_3_sD": {
+      "hash": "cdccb3c6fe996b24",
+      "bytes": 199916,
+      "voiceKey": "male_historian",
+      "badge": "Dionysius of Halicarnassus 6.17…",
+      "updatedAt": "2026-11-30T00:02:39.636Z"
+    },
+    "lesson_3_3_sE": {
+      "hash": "16979dfb1238c55c",
+      "bytes": 105740,
+      "voiceKey": "male_historian",
+      "badge": "The Lapis Satricanus / Stone of…",
+      "updatedAt": "2026-11-30T00:02:37.447Z"
     }
   }
 }

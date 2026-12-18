@@ -85,20 +85,6 @@
       "badge": "Passage A",
       "updatedAt": "2026-11-29T23:58:34.579Z"
     },
-    "lesson_2_3_sA": {
-      "hash": "6cf055d4879f59ca",
-      "bytes": 387884,
-      "voiceKey": "male_historian",
-      "badge": "Herodotus",
-      "updatedAt": "2026-11-29T23:58:35.607Z"
-    },
-    "lesson_2_3_sC": {
-      "hash": "51271882ec9ad6f4",
-      "bytes": 294380,
-      "voiceKey": "male_historian",
-      "badge": "Herodotus",
-      "updatedAt": "2026-11-29T23:58:36.321Z"
-    },
     "lesson_2_3_ep3_sA": {
       "hash": "2931762df24c1c62",
       "bytes": 238028,
@@ -260,13 +246,6 @@
       "badge": "Sacred Apis Bull & Cambyses’ Yea…",
       "updatedAt": "2026-11-30T00:12:35.658Z"
     },
-    "lesson_2_3_sB": {
-      "hash": "985435b29ff1ea43",
-      "bytes": 305996,
-      "voiceKey": "female_historian",
-      "badge": "Darius I’s Bisitun (Behistun) Ro…",
-      "updatedAt": "2026-11-30T00:12:36.375Z"
-    },
     "lesson_3_1_sB": {
       "hash": "0982f0941ed727c1",
       "bytes": 326156,
@@ -308,6 +287,27 @@
       "voiceKey": "female_historian",
       "badge": "Persepolis Hall of a Hundred Col…",
       "updatedAt": "2026-11-30T00:12:41.148Z"
+    },
+    "lesson_2_3_sA": {
+      "hash": "6cf055d4879f59ca",
+      "bytes": 387884,
+      "voiceKey": "male_historian",
+      "badge": "Herodotus",
+      "updatedAt": "2026-11-29T23:58:35.607Z"
+    },
+    "lesson_2_3_sB": {
+      "hash": "51271882ec9ad6f4",
+      "bytes": 294380,
+      "voiceKey": "male_historian",
+      "badge": "Herodotus",
+      "updatedAt": "2026-11-29T23:58:36.321Z"
+    },
+    "lesson_2_3_sC": {
+      "hash": "985435b29ff1ea43",
+      "bytes": 305996,
+      "voiceKey": "female_historian",
+      "badge": "Darius I’s Bisitun (Behistun) Ro…",
+      "updatedAt": "2026-11-30T00:12:36.375Z"
     }
   }
 }

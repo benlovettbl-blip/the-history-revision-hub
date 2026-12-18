@@ -1140,7 +1140,7 @@
       "voiceKey": "female_historian",
       "ctaLabel": "Guided Source Tour: Darius’ Bisitun Relief",
       "matchSourceIds": [
-        "src_persia_2_3_b"
+        "src_persia_2_3_c"
       ],
       "matchImageSubstrings": [
         "persia_bisitun_relief_darius"

@@ -622,7 +622,7 @@
       "voice": "British Female Historian",
       "ctaLabel": "Guided Source Tour: Darius’ Bisitun Relief (0:41)",
       "matchSourceIds": [
-        "src_persia_2_3_b"
+        "src_persia_2_3_c"
       ],
       "matchImageSubstrings": [
         "persia_bisitun_relief_darius"
@@ -1301,7 +1301,7 @@
       "image": "/images/ocr_ancient/q09_persia_samos_silver_coin.jpg",
       "audio": "/audio/source_tours/ocr_persia_l2_1_cameo.mp3",
       "credit": "Silver Tetradrachm of Samos, Münzkabinett Berlin / ArchaiOptix • Wikimedia Commons (CC BY-SA 4.0)",
-      "durationSec": 31.0,
+      "durationSec": 31,
       "beats": [
         {
           "id": "b1",
@@ -1315,7 +1315,7 @@
         {
           "id": "b2",
           "label": "2. Currency of Sea Power",
-          "startSec": 9.0,
+          "startSec": 9,
           "scale": 1.75,
           "originX": 50,
           "originY": 58,
@@ -1391,7 +1391,7 @@
       "image": "/images/ocr_ancient/q09_persia_apis_bull_bronze_met.jpg",
       "audio": "/audio/source_tours/ocr_persia_l2_2_cameo.mp3",
       "credit": "Glazed Statuette of the Apis Bull (Late Period), Metropolitan Museum of Art • Open Access (CC0)",
-      "durationSec": 35.0,
+      "durationSec": 35,
       "beats": [
         {
           "id": "b1",

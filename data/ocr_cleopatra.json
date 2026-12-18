@@ -640,7 +640,8 @@
           "hollywood_myth_buster": {
             "myth": "Modern films cast Cleopatra primarily as a flawless physical beauty who conquered Roman generals by looks alone.",
             "reality": "Plutarch (Antony 27) explicitly notes her physical beauty was 'not in itself incomparable'—her irresistible hold came from razor-sharp wit, musical conversation, playful humour, and political nerve."
-          }
+          },
+          "pair_bridge": "Formal marble court bust vs Plutarch's spoken-wit portrait"
         },
         {
           "act": 4,
@@ -962,7 +963,11 @@
           "question": "Looking closely at the royal diadem, Dionysiac leaf wreath, and scaly aegis around the king’s neck on this silver coin, what image of kingship was Ptolemy XII trying to project to Alexandrians despite his financial dependence on Rome?",
           "model_answer": "The combination of the Macedonian diadem, Dionysiac wreath, and Zeus’s scaly aegis projects Ptolemy XII as a powerful, divinely favoured Hellenistic ruler in the mould of Ptolemy I. Circulating these royal and divine symbols on silver currency masked his real-world dependence on Roman political backing and massive loans.",
           "source_context": "Compare this proud silver coin against Auletes’ 6,000-talent and 10,000-talent bribes to Caesar and Gabinius! Coins broadcast an image of unshakeable dynastic continuity, never reality’s humiliating debts. Class Discussion: Why would Cleopatra later copy her father’s prominent hooked nose onto her own coins if he had been unpopular in Alexandria?",
-          "question_badge": "Source Inference"
+          "question_badge": "Source Inference",
+          "src": "/images/ocr_ancient/cleo_ptolemy_xii_coin.jpg",
+          "target_stage": 1,
+          "evidential_move": "Contrasts Coin Majesty With Hidden Debt",
+          "story_bridge": "Struck at Alexandria, Auletes' silver coin displays proud Macedonian and Dionysiac authority that masked Egypt's growing financial vulnerability."
         },
         {
           "id": "src_cleo_1_1_bm_head",
@@ -1000,7 +1005,11 @@
           "question": "What can historians reliably infer about Cleopatra’s royal image from the broad diadem, melon-wave hairstyle, and braided bun on this marble head, and why must they treat unlabelled ancient busts with caution?",
           "model_answer": "The broad Hellenistic diadem and parted melon waves drawn into a braided bun match Cleopatra’s coin portraits, confirming the formal Greek royal image her court promoted. However, because ancient marble busts lack contemporary inscriptions and idealise youthful features—and parallel heads like the British Museum limestone piece lack even a diadem—identification can never be proven with total certainty.",
           "source_context": "Examiner Tip: For the British Museum limestone 'Head of Cleopatra as a young woman', remember that because it lacks an inscription or diadem, archaeologists cannot be 100% certain whether it shows princess Cleopatra before 51 BC or a noblewoman copying her melon hairstyle! Class Discussion: Why do Cleopatra’s sculpted marble heads look gentler than her stern silver coins?",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "src": "/images/ocr_ancient/cleo_vatican_marble_head.jpg",
+          "target_stage": 3,
+          "evidential_move": "Tests Royal Bust Against Plutarch's Claims",
+          "story_bridge": "Carved with a broad diadem and melon hairstyle, this uninscribed Hellenistic portrait tests how royal image differed from beauty myths."
         },
         {
           "id": "src_cleo_1_1_plut_27_29",
@@ -1042,7 +1051,10 @@
           "source_context": "Notice how even Cleopatra’s salted-fish joke in Chapter 29 carries a shrewd political message: she flatters Antony as a conqueror of \"cities, kingdoms, and continents\" while subtly reminding him that Pharos and Canopus belong to her! Class Discussion: Why might Roman writers have exaggerated Cleopatra’s 'inescapable' conversational charm?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_1_sC.mp3",
           "studio_voice_label": "Set Source C",
-          "question_badge": "Historical Significance"
+          "question_badge": "Historical Significance",
+          "target_stage": 3,
+          "evidential_move": "Traces Political Power In Multilingual Wit",
+          "story_bridge": "Plutarch shows how Cleopatra's nine languages and playful salted-fish wit captivated allies without relying on physical beauty alone."
         }
       ],
       "visual_story_sheet": {
@@ -2180,7 +2192,8 @@
           },
           "inlineSourceIds": [
             "src_cleo_1_2_plut_caes_48"
-          ]
+          ],
+          "pair_bridge": "Eyewitness palace insults vs Plutarch's rival war causes"
         },
         {
           "act": 5,
@@ -2437,7 +2450,10 @@
           "source_context": "Spot Plutarch’s balanced historiography in 48.3–48.4! He explicitly contrasts TWO ancient explanations for Caesar’s war in Egypt: passion for Cleopatra versus Pothinus’ plots and unpaid debt—even before Caesar had met Cleopatra! Class Discussion: Why did Pothinus put wooden and clay dishes on the royal banquet table?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_2_sA.mp3",
           "studio_voice_label": "Set Source A",
-          "question_badge": "Cause & Consequence"
+          "question_badge": "Cause & Consequence",
+          "target_stage": 4,
+          "evidential_move": "Traces Palace Provocations To Roman Takeover",
+          "story_bridge": "Plutarch reveals how killing Pompey and mocking Roman troops with rotten grain backfired by drawing Caesar straight into Alexandria's palace."
         },
         {
           "id": "src_cleo_1_2_plut_pompey_context",
@@ -2462,7 +2478,10 @@
           "source_context": "Whenever Plutarch writes \"some say... others blame...\", quote it in Q13 or Q15*! Examiners love candidates who show Plutarch weighing competing traditions rather than blindly accepting gossip. Class Discussion: Why could thirteen-year-old Ptolemy XIII not rule independently in 48 BC?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_2_sB.mp3",
           "studio_voice_label": "Set Source B",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 4,
+          "evidential_move": "Weighs Rival Explanations Of Alexandrian War",
+          "story_bridge": "By contrasting rumours of passion with Pothinus' deadly plots, Plutarch exposes the political forces driving Caesar's clash in Egypt."
         },
         {
           "id": "src_cleo_1_2_dio_42_siblings",
@@ -2487,7 +2506,10 @@
           "source_context": "Compare Cleopatra’s early mistake with Ptolemy XIII (dropping him openly in 51 BC, which triggered civil war) against her smarter approach with Ptolemy XIV in 47 BC (keeping him on coins and papyri while holding real power herself)! Class Discussion: Why did Caesar also fear handing Egypt to a Roman senator?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_2_sC.mp3",
           "studio_voice_label": "Set Source C",
-          "question_badge": "Source Inference"
+          "question_badge": "Source Inference",
+          "target_stage": 5,
+          "evidential_move": "Explains Nominal Co-Rule Behind Sole Power",
+          "story_bridge": "Cassius Dio explains how Caesar preserved nominal Ptolemaic co-rule through young Ptolemy XIV while leaving real authority in Cleopatra's hands."
         }
       ],
       "visual_story_sheet": {
@@ -3877,7 +3899,10 @@
           "source_context": "Look closely at Plutarch’s own caution word \"it is said\" on the bed-sack story—and note that modern historians think dockyard warehouses of papyrus scrolls burned rather than the entire Great Library! Class Discussion: Why does Cassius Dio omit the bed-sack story while Plutarch highlights it?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_3_sA.mp3",
           "studio_voice_label": "Set Source A",
-          "question_badge": "Source Inference"
+          "question_badge": "Source Inference",
+          "target_stage": 1,
+          "evidential_move": "Evaluates Bold Nerve Behind Bed-Sack Trick",
+          "story_bridge": "Plutarch's account of the linen bed-sack captures the fearless daring that first won Julius Caesar's respect inside besieged Alexandria."
         },
         {
           "id": "src_cleo_1_3_dio_42",
@@ -3914,7 +3939,10 @@
           "source_context": "Notice how Dio 42.44 gives you BOTH sides of a 10m or 20m Caesar essay in four sentences: hard political strategy (stopping a rival Roman governor) AND personal favour toward Cleopatra! Class Discussion: Why was leaving three Roman legions in Alexandria just as helpful to Caesar as it was to Cleopatra?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_3_sB.mp3",
           "studio_voice_label": "Set Source B",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 4,
+          "evidential_move": "Analyses Geopolitical Caution Over Annexing Egypt",
+          "story_bridge": "Cassius Dio explains why Caesar avoided annexing Egypt outright while guarding Cleopatra's new sole rule with three Roman legions."
         },
         {
           "id": "src_cleo_1_3_suet_52",
@@ -3951,7 +3979,10 @@
           "source_context": "Examiner Gold Dust: Think about Gaius Oppius’ motive! After 44 BC, Oppius backed nineteen-year-old Octavian as Caesar’s adopted son—so Oppius HAD to publish a book denying that Cleopatra’s biological son Caesarion was truly Caesar’s! Class Discussion: Why was Helvius Cinna’s rumoured polygamy law explosive in Republican Rome?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_1_3_sC.mp3",
           "studio_voice_label": "Set Source C",
-          "question_badge": "Cross-Referencing"
+          "question_badge": "Cross-Referencing",
+          "target_stage": 5,
+          "evidential_move": "Cross-Examines Rival Claims Over Caesarion's Father",
+          "story_bridge": "Suetonius preserves both Antony's Senate testimony and Oppius' counter-pamphlet, exposing how Caesarion's paternity became a weapon in Rome."
         }
       ],
       "visual_story_sheet": {
@@ -5315,48 +5346,46 @@
       },
       "sources": [
         {
-          "id": "src_cleo_2_1_dendera",
+          "id": "src_cleo_2_1_ascalon_coin",
           "letter": "A",
           "is_prescribed": true,
-          "prescribed_ref": "OCR Appendix 5h Set Artefact • Relief portraits of Cleopatra and Caesarion from Dendera",
-          "badge": "OCR PRESCRIBED RELIEF LAB",
-          "title": "Set Source A: Sandstone Relief of Cleopatra VII and Ptolemy XV Caesarion at Dendera (c. 44–35 BC)",
-          "provenance": "Prescribed OCR Set Monument: Exterior south wall of the Temple of Hathor at Dendera, Upper Egypt.",
-          "image": "/images/ocr_ancient/cleo_dendera_stone.jpg",
-          "caption": "Close-up of the prescribed sandstone relief on the south wall of the Temple of Hathor at Dendera: Cleopatra VII stands left in Isis-Hathor crown raising a sistrum behind her son Pharaoh Ptolemy XV Caesarion in the Double Crown offering incense.",
-          "plain_gist": "Carved onto a sacred Upper Egyptian temple wall, Cleopatra places her son Caesarion in front as traditional male pharaoh while presenting herself right behind him as the living goddess Isis-Hathor.",
-          "ao3_how_knew": "Contemporary monumental temple relief commissioned during Cleopatra and Caesarion’s joint reign (44–30 BC) in Upper Egypt.",
-          "ao3_agenda": "Sacred pharaonic propaganda—uses timeless Egyptian canon (zero personal facial realism) to satisfy native priests that a legitimate male pharaoh and divine Isis-mother maintain cosmic order.",
+          "prescribed_ref": "OCR Appendix 5h Set Artefact • Coin of Cleopatra, with distinctive hairstyle and hooked nose, British Museum",
+          "badge": "OCR PRESCRIBED COIN LAB",
+          "title": "Set Source A: Silver Coin of Cleopatra VII with Distinctive Hairstyle and Hooked Nose (Ascalon / BM Type)",
+          "provenance": "Prescribed OCR Set Type: Silver tetradrachm minted at Ascalon (British Museum / Berlin studio type, c. 50/49 or 39 BC).",
+          "image": "/images/ocr_ancient/cleo_portrait_coin_ascalon.jpg",
+          "caption": "Silver tetradrachm of Cleopatra VII showing her ribbed 'melon' hairstyle drawn into a braided bun, broad Hellenistic royal diadem, pearl necklet, and prominent hooked Ptolemaic nose.",
+          "plain_gist": "Minted for Greek-speaking Levantine trade and soldiers, this silver portrait coin deliberately stresses Cleopatra’s stern authority, royal diadem, and family resemblance to her father Ptolemy XII—not idealised beauty.",
+          "ao3_how_knew": "Contemporary civic/royal silver coinage struck in southern Palestine (Ascalon, a loyal pro-Ptolemaic port).",
+          "ao3_agenda": "Projects tough Hellenistic dynastic legitimacy—corroborating Plutarch Antony 27’s remark that her physical beauty was 'not in itself incomparable'.",
           "hotspots": [
             {
-              "x": 18,
-              "y": 18,
-              "label": "Isis-Hathor Horns, Solar Disc & Plumes",
-              "detail": "Crowning Cleopatra VII on the left: cow-horns framing the sun disc beneath twin tall feathers visually fuse the queen with patron goddesses Isis and Hathor."
+              "x": 45,
+              "y": 21,
+              "label": "Broad Royal Macedonian Diadem",
+              "detail": "Worn prominently across her hair—proclaiming full Hellenistic monarchical sovereignty in her own right."
             },
             {
-              "x": 39,
-              "y": 32,
-              "label": "Sacred Sistrum Rattle Held Aloft",
-              "detail": "Cleopatra shakes the ritual bronze sistrum rattle used in Isis-Hathor temple worship—contrasting sharply with Virgil’s later mockery of her rattling a sistrum at Actium!"
+              "x": 20,
+              "y": 52,
+              "label": "Distinctive 'Melon' Hairstyle & Bun",
+              "detail": "Ribbed waves pulled tightly back into a braided chignon at the nape, Cleopatra’s signature Greek portrait hairstyle across coins and busts."
             },
             {
-              "x": 55,
-              "y": 14,
-              "label": "Ptolemy XV Caesarion in Double Crown",
-              "detail": "Carved deliberately larger and in front of his mother wearing the Pschent (Double Crown of Upper and Lower Egypt) to satisfy Egyptian religious need for a reigning male pharaoh."
-            },
-            {
-              "x": 82,
-              "y": 33,
-              "label": "Incense Offering & Royal Cartouches",
-              "detail": "Caesarion extends a smoking incense burner toward Hathor and Horus beneath hieroglyphic cartouches naming Ptolemy Caesar and Queen Cleopatra."
+              "x": 74,
+              "y": 47,
+              "label": "Prominent Hooked Ptolemaic Nose",
+              "detail": "Deliberately mirrors the aquiline nose on Ptolemy XII Auletes’ coinage to advertise legitimate father-daughter succession (Thea Philopator)."
             }
           ],
-          "question": "Looking at the placement and royal crowns of the two figures on the Dendera temple wall—Caesarion standing in front wearing the pharaonic Double Crown while Cleopatra stands behind him in Hathor’s horned sun-disc—what message was Cleopatra sending to Egyptian priests and worshippers?",
-          "model_answer": "By placing Caesarion in front as the male pharaoh offering incense in the Double Crown, Cleopatra showed strict respect for traditional Egyptian kingship. At the same time, wearing Isis-Hathor’s cow-horns and sun-disc while shaking a sacred sistrum elevated her as the divine mother-protector legitimising her son’s rule.",
-          "source_context": "Examiner Favourite: Compare Dendera (where Caesarion is carved as a grown male pharaoh in front) with the Cyprus coin (where Caesarion is a tiny baby at Cleopatra’s breast)! Both promote the exact same mother-and-son dynasty tailored to two different audiences. Class Discussion: Why does Cleopatra not look anything like her hooked-nose Ascalon coin on this temple wall?",
-          "question_badge": "Author’s Purpose"
+          "question": "Using details from Set Source A, evaluate how accurate this coin is as a guide to Cleopatra’s appearance and public persona.",
+          "model_answer": "Set Source A accurately shows how Cleopatra wanted Greek-speaking audiences to view her Hellenistic authority—wearing the royal diadem and melon hairstyle while corroborating Plutarch 27 that her looks were not conventionally flawless—though its stern hooked nose was deliberately sharpened as dynastic propaganda to match her father Ptolemy XII Auletes.",
+          "source_context": "Pair Set Source A with Plutarch Antony 27 in every character essay! Together they demolish the Hollywood myth that Cleopatra’s power came from glamour rather than intellect and royal legitimacy. Class Discussion: Why did Ascalon on the coast of Palestine mint coins honouring Cleopatra?",
+          "question_badge": "Reliability & Provenance",
+          "src": "/images/ocr_ancient/cleo_portrait_coin_ascalon.jpg",
+          "target_stage": 2,
+          "evidential_move": "Tests Harsh Coin Realism Against Myths",
+          "story_bridge": "Minted at Ascalon, this silver coin pairs Cleopatra's hooked Ptolemaic nose with the royal diadem to assert dynastic legitimacy."
         },
         {
           "id": "src_cleo_2_1_cyprus_coin",
@@ -5413,45 +5442,59 @@
           "question": "Examining both sides of this bronze coin—Cleopatra wearing a stephane and sceptre while cradling infant Caesarion on the front, and the double cornucopia with the Greek legend 'Of Queen Cleopatra' and Cyprus monogram on the back—what dynastic claims was she asserting in 47–44 BC?",
           "model_answer": "Cradling baby Caesarion as Isis-Aphrodite legitimised her newborn son as dynastic heir, while the Cyprus monogram celebrated Rome’s restoration of the island to Egyptian control. On the reverse, the double cornucopia and solo title 'Of Queen Cleopatra' broadcast prosperity and unchallenged royal authority.",
           "source_context": "Use the 'Flip Coin (Obverse ↔ Reverse)' button above! Discussing BOTH the Isis-Caesarion obverse AND the double-cornucopia / ΚΛΕΟΠΑΤΡΑΣ ΒΑΣΙΛΙΣΣΗΣ reverse unlocks top-band AO3 credit on Q12, Q13, and Q15*. Class Discussion: Why was Cyprus the perfect place to blend Egyptian Isis with Greek Aphrodite?",
-          "question_badge": "Source Inference"
+          "question_badge": "Source Inference",
+          "src": "/images/ocr_ancient/cleo_cyprus_coin_obv.jpg",
+          "target_stage": 4,
+          "evidential_move": "Reads Both Faces For Dynastic Claims",
+          "story_bridge": "Struck on newly restored Cyprus, both sides of this bronze coin bind Isis-Aphrodite motherhood to Cleopatra's sole royal authority."
         },
         {
-          "id": "src_cleo_2_1_ascalon_coin",
+          "id": "src_cleo_2_1_dendera",
           "letter": "C",
           "is_prescribed": true,
-          "prescribed_ref": "OCR Appendix 5h Set Artefact • Coin of Cleopatra, with distinctive hairstyle and hooked nose, British Museum",
-          "badge": "OCR PRESCRIBED COIN LAB",
-          "title": "Set Source C: Silver Coin of Cleopatra VII with Distinctive Hairstyle and Hooked Nose (Ascalon / BM Type)",
-          "provenance": "Prescribed OCR Set Type: Silver tetradrachm minted at Ascalon (British Museum / Berlin studio type, c. 50/49 or 39 BC).",
-          "image": "/images/ocr_ancient/cleo_portrait_coin_ascalon.jpg",
-          "caption": "Silver tetradrachm of Cleopatra VII showing her ribbed 'melon' hairstyle drawn into a braided bun, broad Hellenistic royal diadem, pearl necklet, and prominent hooked Ptolemaic nose.",
-          "plain_gist": "Minted for Greek-speaking Levantine trade and soldiers, this silver portrait coin deliberately stresses Cleopatra’s stern authority, royal diadem, and family resemblance to her father Ptolemy XII—not idealised beauty.",
-          "ao3_how_knew": "Contemporary civic/royal silver coinage struck in southern Palestine (Ascalon, a loyal pro-Ptolemaic port).",
-          "ao3_agenda": "Projects tough Hellenistic dynastic legitimacy—corroborating Plutarch Antony 27’s remark that her physical beauty was 'not in itself incomparable'.",
+          "prescribed_ref": "OCR Appendix 5h Set Artefact • Relief portraits of Cleopatra and Caesarion from Dendera",
+          "badge": "OCR PRESCRIBED RELIEF LAB",
+          "title": "Set Source C: Sandstone Relief of Cleopatra VII and Ptolemy XV Caesarion at Dendera (c. 44–35 BC)",
+          "provenance": "Prescribed OCR Set Monument: Exterior south wall of the Temple of Hathor at Dendera, Upper Egypt.",
+          "image": "/images/ocr_ancient/cleo_dendera_stone.jpg",
+          "caption": "Close-up of the prescribed sandstone relief on the south wall of the Temple of Hathor at Dendera: Cleopatra VII stands left in Isis-Hathor crown raising a sistrum behind her son Pharaoh Ptolemy XV Caesarion in the Double Crown offering incense.",
+          "plain_gist": "Carved onto a sacred Upper Egyptian temple wall, Cleopatra places her son Caesarion in front as traditional male pharaoh while presenting herself right behind him as the living goddess Isis-Hathor.",
+          "ao3_how_knew": "Contemporary monumental temple relief commissioned during Cleopatra and Caesarion’s joint reign (44–30 BC) in Upper Egypt.",
+          "ao3_agenda": "Sacred pharaonic propaganda—uses timeless Egyptian canon (zero personal facial realism) to satisfy native priests that a legitimate male pharaoh and divine Isis-mother maintain cosmic order.",
           "hotspots": [
             {
-              "x": 45,
-              "y": 21,
-              "label": "Broad Royal Macedonian Diadem",
-              "detail": "Worn prominently across her hair—proclaiming full Hellenistic monarchical sovereignty in her own right."
+              "x": 18,
+              "y": 18,
+              "label": "Isis-Hathor Horns, Solar Disc & Plumes",
+              "detail": "Crowning Cleopatra VII on the left: cow-horns framing the sun disc beneath twin tall feathers visually fuse the queen with patron goddesses Isis and Hathor."
             },
             {
-              "x": 20,
-              "y": 52,
-              "label": "Distinctive 'Melon' Hairstyle & Bun",
-              "detail": "Ribbed waves pulled tightly back into a braided chignon at the nape, Cleopatra’s signature Greek portrait hairstyle across coins and busts."
+              "x": 39,
+              "y": 32,
+              "label": "Sacred Sistrum Rattle Held Aloft",
+              "detail": "Cleopatra shakes the ritual bronze sistrum rattle used in Isis-Hathor temple worship—contrasting sharply with Virgil’s later mockery of her rattling a sistrum at Actium!"
             },
             {
-              "x": 74,
-              "y": 47,
-              "label": "Prominent Hooked Ptolemaic Nose",
-              "detail": "Deliberately mirrors the aquiline nose on Ptolemy XII Auletes’ coinage to advertise legitimate father-daughter succession (Thea Philopator)."
+              "x": 55,
+              "y": 14,
+              "label": "Ptolemy XV Caesarion in Double Crown",
+              "detail": "Carved deliberately larger and in front of his mother wearing the Pschent (Double Crown of Upper and Lower Egypt) to satisfy Egyptian religious need for a reigning male pharaoh."
+            },
+            {
+              "x": 82,
+              "y": 33,
+              "label": "Incense Offering & Royal Cartouches",
+              "detail": "Caesarion extends a smoking incense burner toward Hathor and Horus beneath hieroglyphic cartouches naming Ptolemy Caesar and Queen Cleopatra."
             }
           ],
-          "question": "Using details from Set Source C, evaluate how accurate this coin is as a guide to Cleopatra’s appearance and public persona.",
-          "model_answer": "Set Source C accurately shows how Cleopatra wanted Greek-speaking audiences to view her Hellenistic authority—wearing the royal diadem and melon hairstyle while corroborating Plutarch 27 that her looks were not conventionally flawless—though its stern hooked nose was deliberately sharpened as dynastic propaganda to match her father Ptolemy XII Auletes.",
-          "source_context": "Pair Set Source C with Plutarch Antony 27 in every character essay! Together they demolish the Hollywood myth that Cleopatra’s power came from glamour rather than intellect and royal legitimacy. Class Discussion: Why did Ascalon on the coast of Palestine mint coins honouring Cleopatra?",
-          "question_badge": "Reliability & Provenance"
+          "question": "Looking at the placement and royal crowns of the two figures on the Dendera temple wall—Caesarion standing in front wearing the pharaonic Double Crown while Cleopatra stands behind him in Hathor’s horned sun-disc—what message was Cleopatra sending to Egyptian priests and worshippers?",
+          "model_answer": "By placing Caesarion in front as the male pharaoh offering incense in the Double Crown, Cleopatra showed strict respect for traditional Egyptian kingship. At the same time, wearing Isis-Hathor’s cow-horns and sun-disc while shaking a sacred sistrum elevated her as the divine mother-protector legitimising her son’s rule.",
+          "source_context": "Examiner Favourite: Compare Dendera (where Caesarion is carved as a grown male pharaoh in front) with the Cyprus coin (where Caesarion is a tiny baby at Cleopatra’s breast)! Both promote the exact same mother-and-son dynasty tailored to two different audiences. Class Discussion: Why does Cleopatra not look anything like her hooked-nose Ascalon coin on this temple wall?",
+          "question_badge": "Author’s Purpose",
+          "src": "/images/ocr_ancient/cleo_dendera_stone.jpg",
+          "target_stage": 5,
+          "evidential_move": "Decodes Pharaonic Protocol On Temple Stone",
+          "story_bridge": "Carved high on Hathor's southern temple wall at Dendera, this relief presents Caesarion in front to honour native Egyptian priesthoods."
         }
       ],
       "visual_story_sheet": {
@@ -6286,7 +6329,7 @@
           "phases": [
             {
               "phase": "Lesson 1, Part 1 (20 mins)",
-              "focus": "Spaced Do Now + Themes 1–2 + Set Source C (Ascalon Silver Coin Hotspot Lab)",
+              "focus": "Spaced Do Now + Themes 1–2 + Set Source A (Ascalon Silver Coin Hotspot Lab)",
               "activity": "Compare Greek vs Egyptian royal visual codes and inspect all 3 hotspots on the Ascalon hooked-nose portrait coin."
             },
             {
@@ -6296,12 +6339,12 @@
             },
             {
               "phase": "Lesson 2, Part 1 (20 mins)",
-              "focus": "Theme 5 + Set Source A (Dendera Temple Relief Hotspot Lab)",
+              "focus": "Theme 5 + Set Source C (Dendera Temple Relief Hotspot Lab)",
               "activity": "Inspect the four Dendera relief hotspots—Isis-Hathor horns/plumes, sistrum, Double-Crowned Caesarion, and incense offering—completing Roadmap Stage 5."
             },
             {
               "phase": "Lesson 2, Part 2 (30 mins)",
-              "focus": "OCR Section C Exam Practice: Q12 & Q13 on Visual Set Source A + Q15* Material vs Literary Essay",
+              "focus": "OCR Section C Exam Practice: Q12 & Q13 on Visual Set Source C + Q15* Material vs Literary Essay",
               "activity": "Write Q12 and Q13 directly on the Dendera relief, practising how to evaluate visual propaganda without claiming 'statues don’t lie'."
             }
           ]
@@ -6823,7 +6866,10 @@
           "source_context": "Look at the geography of Plutarch’s language list! Ethiopians and Troglodytes = southern Nile & Red Sea trade; Hebrews, Arabs, and Syrians = the exact 37 BC Antioch territorial grants! Class Discussion: Why had earlier Ptolemaic kings refused to learn Egyptian for over two centuries?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_2_2_sA.mp3",
           "studio_voice_label": "Set Source A",
-          "question_badge": "Historical Significance"
+          "question_badge": "Historical Significance",
+          "target_stage": 1,
+          "evidential_move": "Connects Multilingual Diplomacy To Domestic Peace",
+          "story_bridge": "Plutarch shows how speaking native Egyptian alongside regional languages helped Cleopatra win lasting trust across the Nile countryside."
         },
         {
           "id": "src_cleo_2_2_dendera_lepsius",
@@ -6861,7 +6907,11 @@
           "question": "What can historians infer from the royal cartouches, incense offering to Hathor, and hieroglyphic inscriptions recorded in Lepsius’s drawing of Dendera about Cleopatra’s rule after 44 BC—and why is this stone evidence so important compared to Roman literary sources?",
           "model_answer": "Funding monumental Upper Egyptian temple reliefs that named Caesarion in royal cartouches beside Hathor shows Cleopatra secured domestic stability by honouring native Egyptian priesthoods. Because hostile Roman writers almost entirely ignore how she governed Egypt day-to-day, contemporary temple records like Dendera fill a vital blind spot in the written evidence.",
           "source_context": "Because Roman writers almost completely ignore how Cleopatra governed ordinary Egyptians day-to-day, temple monuments like Dendera fill a crucial blind spot in our literary record! Class Discussion: Why was replacing teenaged brother Ptolemy XIV with three-year-old Caesarion in 44 BC safer for Cleopatra?",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "src": "/images/ocr_ancient/cleo_dendera_relief.jpg",
+          "target_stage": 3,
+          "evidential_move": "Fills Roman Silence Using Temple Epigraphy",
+          "story_bridge": "Where Roman writers ignored Egyptian governance, Lepsius' copy of the post-44 BC Dendera cartouches proves her investment in native temples."
         },
         {
           "id": "src_cleo_2_2_plut_36",
@@ -6886,7 +6936,10 @@
           "source_context": "Read Plutarch’s second sentence carefully! Even Plutarch admits Antony reorganised lots of eastern client rulers—yet Roman prejudice hated seeing rich territories entrusted to an Egyptian queen. Class Discussion: Why did treeless Egypt prize 'a large part of Cilicia' above almost every other gift?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_2_2_sC.mp3",
           "studio_voice_label": "Set Source C",
-          "question_badge": "Cause & Consequence"
+          "question_badge": "Cause & Consequence",
+          "target_stage": 4,
+          "evidential_move": "Separates Strategic Resources From Roman Prejudice",
+          "story_bridge": "Plutarch's list of Levant ports, Cilician forests, and Judaean balsam reveals why the 37 BC grants sparked fury in Rome."
         }
       ],
       "visual_story_sheet": {
@@ -8262,7 +8315,10 @@
           "source_context": "Spot the exaggeration word \"worst of all\"! Brutus and Cassius killed Caesar primarily to restore the Republic from Dictator Perpetuo—not simply because Cleopatra stayed across the Tiber. Class Discussion: Why did Caesar still push through official Senate recognition despite Roman gossip?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_2_3_sA.mp3",
           "studio_voice_label": "Set Source A",
-          "question_badge": "Cross-Referencing"
+          "question_badge": "Cross-Referencing",
+          "target_stage": 2,
+          "evidential_move": "Separates Treaty Gains From Senatorial Outrage",
+          "story_bridge": "Cassius Dio confirms Cleopatra won official Senate alliance status even as residing inside Caesar's household scandalised conservative Romans."
         },
         {
           "id": "src_cleo_2_3_cicero",
@@ -8287,7 +8343,10 @@
           "source_context": "STAR EXAM SOURCE: Memorise \"I detest the Queen\" and \"arrogance of the Queen herself\"!Notice that in 44 BC Cicero does NOT accuse Cleopatra of seduction or witchcraft—that came later under Octavian’s 30s BC propaganda! Class Discussion: Why would Cleopatra’s normal court etiquette in Alexandria look like 'arrogance' to a Roman senator?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_2_3_sB.mp3",
           "studio_voice_label": "Set Source B",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 3,
+          "evidential_move": "Tests Contemporary Anger Before Actium Spin",
+          "story_bridge": "Written privately in June 44 BC, Cicero's sharp letter proves senatorial resentment over Cleopatra's arrogance predated later Augustan propaganda."
         },
         {
           "id": "src_cleo_2_3_suet_52_rome",
@@ -8312,7 +8371,10 @@
           "source_context": "Remember: Caesar’s actual Roman will adopted Octavian and never mentioned Cinna’s bill—suggesting the rumoured polygamy law may have been exaggerated by Caesar’s enemies to justify the Ides of March! Class Discussion: How does Suetonius’ claim that Caesar 'did not send her back' clash with what actually drove Cleopatra home in April 44 BC?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_2_3_sC.mp3",
           "studio_voice_label": "Set Source C",
-          "question_badge": "Cause & Consequence"
+          "question_badge": "Cause & Consequence",
+          "target_stage": 4,
+          "evidential_move": "Evaluates Rumoured Polygamy Behind Caesar's Murder",
+          "story_bridge": "Suetonius preserves the rumours around Caesarion's name and Cinna's marriage bill that deepened Republican dread before the Ides of March."
         }
       ],
       "visual_story_sheet": {
@@ -9711,7 +9773,10 @@
           "source_context": "Examiner Gold Dust: Quintus Dellius himself wrote a history of Antony’s eastern wars that Plutarch read! That means Chapter 25’s account of Dellius’ meeting with Cleopatra goes straight back to the actual envoy in the room! Class Discussion: Why was Ephesus hailing Antony as 'Dionysus' the exact clue Cleopatra needed to plan her Tarsus costume?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_1_sA.mp3",
           "studio_voice_label": "Set Source A",
-          "question_badge": "Source Inference"
+          "question_badge": "Source Inference",
+          "target_stage": 2,
+          "evidential_move": "Traces Diplomatic Leverage From Ephesus Summons",
+          "story_bridge": "Drawing on envoy Dellius' own memoirs, Plutarch reveals how Antony's need for Parthian war cash shifted leverage toward Cleopatra."
         },
         {
           "id": "src_cleo_3_1_plut_26_27",
@@ -9748,7 +9813,10 @@
           "source_context": "Notice what Plutarch leaves OUT of Chapters 26–27! While dazzling readers with purple sails and chandeliers, Plutarch omits the ruthless political treaty signed at Tarsus (executing rival Arsinoe IV at Ephesus, attested in Appian and Josephus!). Class Discussion: Why did making Antony board her ship FIRST matter politically?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_1_sB.mp3",
           "studio_voice_label": "Set Source B",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "target_stage": 3,
+          "evidential_move": "Separates Royal Pageantry From Hidden Diplomacy",
+          "story_bridge": "Plutarch's dazzling scene on the River Cydnus showcases Cleopatra's Aphrodite spectacle while leaving out her ruthless Tarsus security pact."
         },
         {
           "id": "src_cleo_3_1_plut_28_29",
@@ -9773,7 +9841,10 @@
           "source_context": "MEMORISE PHILOTAS! Naming 'Philotas of Amphissa, friend of Plutarch’s grandfather Lamprias' on Q13 or Q15* instantly lifts your AO3 evaluation into Level 5 because it shows EXACTLY how Plutarch gathered his Alexandrian stories! Class Discussion: Is roasting eight boars for twelve guests trustworthy evidence of court wealth, or cook’s boasting?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_1_sC.mp3",
           "studio_voice_label": "Set Source C",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 5,
+          "evidential_move": "Tests Eyewitness Anecdote Against Moral Framing",
+          "story_bridge": "Through his grandfather's physician friend Philotas, Plutarch preserves intimate Alexandrian kitchen details wrapped inside moral disapproval of Antony's winter."
         }
       ],
       "visual_story_sheet": {
@@ -11166,7 +11237,10 @@
           "source_context": "Use Chapters 30–33 in any 20-mark essay to demolish lazy claims that Antony 'abandoned Rome the day he met Cleopatra at Tarsus'—he stayed away from Cleopatra for three and a half years! Class Discussion: Why might Plutarch suggest Cleopatra secretly paid that 'Egyptian astrologer' to tell Antony to stay far away from Octavian?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_2_sA.mp3",
           "studio_voice_label": "Set Source A",
-          "question_badge": "Change & Continuity"
+          "question_badge": "Change & Continuity",
+          "target_stage": 1,
+          "evidential_move": "Refutes Continuous Control Using Three-Year Split",
+          "story_bridge": "Plutarch's account of Brundisium and Antony's settled years in Athens with Octavia disproves claims that Cleopatra controlled him after Tarsus."
         },
         {
           "id": "src_cleo_3_2_plut_36_37",
@@ -11203,7 +11277,10 @@
           "source_context": "Look at Plutarch’s literary clue \"like the disobedient, unmanageable horse of the soul in Plato\"! Whenever Plutarch quotes Plato, your AO3 radar should light up: he is writing Greek moral philosophy, not neutral military analysis! Class Discussion: Why did acknowledging foreign twins 'Sun' and 'Moon' offend Romans even more than handing over Cilician forests?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_2_sB.mp3",
           "studio_voice_label": "Set Source B",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 2,
+          "evidential_move": "Peels Moral Metaphor Off Antioch Strategy",
+          "story_bridge": "Look past Plutarch's Platonic horse metaphor to trace the urgent Parthian logistics and eastern territory grants forged at Antioch."
         },
         {
           "id": "src_cleo_3_2_plut_51_53_vell",
@@ -11245,7 +11322,10 @@
           "source_context": "Do the maths on Plutarch 53! At Tarentum (37 BC) Octavian owed Antony 20,000 legionaries for 120 ships—yet in 35 BC he sent Octavia with only 2,000 men! Antony HAD to stick with Egypt’s rich treasury to survive! Class Discussion: Why does Plutarch say Octavia’s noble refusal to leave Antony’s Roman house actually hurt Antony unintentionally?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_2_sC.mp3",
           "studio_voice_label": "Set Source C",
-          "question_badge": "Cross-Referencing"
+          "question_badge": "Cross-Referencing",
+          "target_stage": 4,
+          "evidential_move": "Compares Hostile Condemnation With Troop Numbers",
+          "story_bridge": "Plutarch's troop figures at Leucocome and Athens reveal why Octavian's broken legion promise pushed Antony closer to Egyptian silver."
         }
       ],
       "visual_story_sheet": {
@@ -12634,7 +12714,10 @@
           "source_context": "Never forget Plutarch 55 in a 'causes of war' essay! Antony’s four counter-charges against Octavian prove that Octavian was aggressively monopolising the West long before Actium! Class Discussion: Why was Canidius’ military argument at Ephesus (Ch. 56)—that Cleopatra paid 20,000 talents and 200 ships—actually hard for Antony to ignore?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_3_sA.mp3",
           "studio_voice_label": "Set Source A",
-          "question_badge": "Cause & Consequence"
+          "question_badge": "Cause & Consequence",
+          "target_stage": 3,
+          "evidential_move": "Balances Rival Triumviral Charges In Rome",
+          "story_bridge": "Plutarch pairs Octavian's outrage over the Donations and Octavia's eviction with Antony's counter-charges exposing Octavian's monopoly in the West."
         },
         {
           "id": "src_cleo_3_3_plut_58_59",
@@ -12671,7 +12754,10 @@
           "source_context": "GOLD-STANDARD AO3 QUOTE: Memorise \"most of Calvisius’ accusations were widely thought to be lies\"! Quoting Plutarch himself exposing Augustan fake news in Chapter 59 scores instant top-band AO3 marks! Class Discussion: Why was Octavian’s decision to declare war ONLY on Cleopatra—and not on Mark Antony—a political masterstroke?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_3_3_sB.mp3",
           "studio_voice_label": "Set Source B",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 4,
+          "evidential_move": "Distinguishes Witnessed Will From Wartime Lies",
+          "story_bridge": "Plutarch shows Octavian mixing real clauses from Antony's seized will with fabricated Calvisius rumours to swing Roman senators behind war."
         },
         {
           "id": "src_cleo_3_3_denarius",
@@ -12728,7 +12814,11 @@
           "question": "Comparing both faces of this 32 BC silver denarius—Antony’s bare-headed portrait paired with the Armenian tiara and 'Armenia Vanquished' on one side, and Cleopatra’s diademed bust with a warship prow and the title 'Queen of Kings' on the other—how did their joint propaganda appeal to eastern soldiers while handing Octavian political ammunition?",
           "model_answer": "By stamping Antony’s triumph over Armenia alongside a warship prow honouring Cleopatra’s naval contribution, the coin presented them to eastern legions as an invincible military partnership. However, crowning a foreign monarch as 'Queen of Kings' on Roman silver handed Octavian tangible proof that Cleopatra stood at the centre of Antony’s regime.",
           "source_context": "FLIP THIS COIN ON EVERY 34–32 BC ESSAY! It proves TWO things at once: (1) Antony was careful NOT to wear a king’s diadem himself on the obverse, yet (2) stamping diademed Cleopatra as REGINA REGUM on Roman silver handed Octavian visual proof that Cleopatra stood at the heart of Antony’s regime! Class Discussion: Why was the inscription written in Latin rather than Greek?",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "src": "/images/ocr_ancient/cleo_armenia_denarius_obv.jpg",
+          "target_stage": 5,
+          "evidential_move": "Evaluates Joint Silver Coinage In Breakdown",
+          "story_bridge": "Weighing Cleopatra's role in the breakdown, this 32 BC coin proves her joint royal promotion armed Octavian's Italian propaganda campaign."
         }
       ],
       "visual_story_sheet": {
@@ -14098,40 +14188,18 @@
           "source_context": "On Q13, ALWAYS critique Chapter 60’s omens (the swallows on the Antonias and toppled Dionysus statue): Plutarch includes retrospective portents to build tragic doom, whereas his military list of eastern client kings in Ch. 61 comes from solid campaign records! Class Discussion: Why was King Herod of Judaea actually lucky NOT to be at Actium in person?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_1_sA.mp3",
           "studio_voice_label": "Set Source A",
-          "question_badge": "Cause & Consequence"
-        },
-        {
-          "id": "src_cleo_4_1_plut_62_63",
-          "letter": "B",
-          "is_prescribed": true,
-          "prescribed_ref": "OCR Appendix 5h Set Text • Plutarch, Life of Antony 62–63",
-          "badge": "OCR PRESCRIBED SET SOURCE",
-          "title": "Set Source B: Plutarch, Life of Antony 62–63 (Undercrewed Ships, Methone & Canidius’ Reversal)",
-          "provenance": "Plutarch of Chaeronea (c. AD 110), Life of Antony 62–63.",
-          "extract": "Ch. 62: \"So completely had Antony now become an appendage of the woman that although he was far superior on land, he wanted victory to belong to the navy for Cleopatra’s sake—even when he saw his trierarchs kidnapping travellers, mule-drivers, harvest reapers, and teenaged boys out of long-suffering Greece for lack of crews, and still leaving the ships undermanned and clumsily rowed! Octavian, by contrast, sailed across with ships built not for height or showy mass, but nimble, swift-turning, and fully crewed...\" — Ch. 63: \"After Agrippa stormed Methone and cut supplies, Domitius Ahenobarbus—already burning with fever—rowed over in a small boat to Octavian, and kings Amyntas and Deiotarus deserted too. Even Canidius now changed his mind in the face of danger and advised Antony to send Cleopatra away, withdraw from the coast, and fight a land battle in Thrace or Macedonia; yet Cleopatra prevailed with her opinion that the war should be decided by the ships—already contemplating flight herself, not how best to win, but how easiest to escape if all were lost!\"",
-          "golden_quotes": [
-            "become an appendage of the woman",
-            "wanted victory to belong to the navy for Cleopatra’s sake",
-            "kidnapping travellers, mule-drivers, harvest reapers",
-            "Canidius now changed his mind"
-          ],
-          "plain_gist": "Plutarch exposes Antony’s severe oar-crew shortage, Agrippa’s Methone blockade, Domitius and client kings defecting, and Canidius begging to fight on land—while blaming Cleopatra for forcing a sea fight so she could flee.",
-          "ao3_how_knew": "Plutarch’s own great-grandfather Nicarchus of Chaeronea (cited in Ch. 68!) personally experienced Antonian requisitioning in Greece!",
-          "ao3_agenda": "Plutarch’s phrase 'appendage of the woman' is pure Roman patriarchal hostility: in truth, once Agrippa blockaded Actium’s peninsula by sea and Octavian’s fortified hill camp refused open land battle, breaking out by sea was the ONLY way to save Cleopatra’s treasury and surviving ships!",
-          "question": "Using details from Set Source B, evaluate how accurate Plutarch’s explanation of why Antony fought at sea at Actium is.",
-          "model_answer": "Plutarch’s logistical details—captains \"kidnapping travellers, mule-drivers, harvest reapers\" for undermanned hulls (corroborated by his own great-grandfather Nicarchus in Greece), Agrippa storming Methone, and Canidius urging land retreat—are highly accurate; however, claiming Antony fought at sea solely as \"an appendage of the woman\" ignores strategic reality: hemmed into a malarial peninsula where Octavian refused open land battle, only a naval breakout could save their war chest.",
-          "source_context": "Spot the contradiction in Plutarch 63! If Cleopatra was ONLY thinking cowardly about flight, why did Antony load sails onto the warships too (Ch. 64)? Modern historians argue BOTH leaders agreed on a strategic naval breakout back to Egypt once malaria ruined Actium! Class Discussion: Why did Octavian smartly refuse Antony’s invitations to fight an open land battle outside Actium?",
-          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_1_sB.mp3",
-          "studio_voice_label": "Set Source B",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Cause & Consequence",
+          "target_stage": 2,
+          "evidential_move": "Pairs Military Reliance With Propaganda Pretext",
+          "story_bridge": "Plutarch reveals how Cleopatra's crucial ships and silver gave Octavian the exact target needed to declare war on a foreign queen."
         },
         {
           "id": "src_cleo_4_1_vell_83_84",
-          "letter": "C",
+          "letter": "B",
           "is_prescribed": true,
           "prescribed_ref": "OCR Appendix 5h Set Text • Velleius Paterculus, Roman History 2.83–2.84",
           "badge": "OCR PRESCRIBED SET SOURCE",
-          "title": "Set Source C: Velleius Paterculus, Roman History 2.83–84 (Plancus & Dellius Defect; Agrippa’s Naval Blockade)",
+          "title": "Set Source B: Velleius Paterculus, Roman History 2.83–84 (Plancus & Dellius Defect; Agrippa’s Naval Blockade)",
           "provenance": "Velleius Paterculus (AD 30), Roman History 2.83–84.",
           "extract": "2.83: \"Meanwhile Munatius Plancus—traitor by habit rather than principle, who had painted himself blue and danced naked on his knees as sea-god Glaucus with a reed crown and fish-tail at Cleopatra’s banquet!—deserted to Caesar [Octavian] after Antony cooled toward him over unmistakable thefts...\" — 2.84: \"Then in the consulship of Caesar and Messalla Corvinus, victory was already completely certain long before the battle was fought! On Caesar’s side soldiers and commander burned with vigour; on Antony’s side everything lay drooping and feeble. Antony’s rowers were perishing of starvation, forcing desertions daily; King Amyntas followed the better and more useful side; Dellius stayed true to his habit of switching masters; and eminent Cn. Domitius crossed over despite grave risk! Before Caesar even crossed, Marcus Agrippa had stormed Leucas, captured Patrae, occupied Corinth, and twice routed the enemy’s fleet before the final clash.\"",
           "golden_quotes": [
@@ -14143,12 +14211,43 @@
           "plain_gist": "Even while flattering Augustus and mocking turncoat Plancus, Tiberian officer Velleius gives priceless military proof that Agrippa’s capture of Leucas, Patrae, and Corinth plus starvation and defections decided Actium BEFORE 2 September!",
           "ao3_how_knew": "Written by a Roman military commander using Augustan campaign memoirs (including Agrippa’s and Messalla’s).",
           "ao3_agenda": "Loyalist imperial hindsight ('victory was already completely certain'), yet militarily sharper than Virgil on Agrippa’s pre-battle victories!",
-          "question": "Why is Set Source C such valuable military evidence for explaining the outcome at Actium?",
+          "question": "Why is Set Source B such valuable military evidence for explaining the outcome at Actium?",
           "model_answer": "Despite loyalist hindsight praising Octavian, military officer Velleius accurately pinpoints why the campaign was won before 2 September: \"Marcus Agrippa had stormed Leucas, captured Patrae, occupied Corinth, and twice routed the enemy’s fleet\", leaving \"Antony’s rowers... perishing of starvation\" and triggering the defections of Amyntas, Dellius, and Domitius.",
           "source_context": "Pair Velleius 2.84 with Plutarch 62–63 in EVERY Actium essay! Velleius names the exact three ports Agrippa seized after Methone—Leucas, Patrae, and Corinth—proving Agrippa strangled Antony’s supply lines long before battle day! Class Discussion: Even though Plancus defected to Octavian’s side, why does Tiberian senator Velleius still mock Plancus viciously in 2.83?",
-          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_1_sC.mp3",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_1_sB.mp3",
           "studio_voice_label": "Set Source C",
-          "question_badge": "Historical Significance"
+          "question_badge": "Historical Significance",
+          "target_stage": 4,
+          "evidential_move": "Traces Sea Blockade Behind Campaign Collapse",
+          "story_bridge": "Despite flattering Octavian, military officer Velleius pinpoints how Agrippa's capture of Leucas, Patrae, and Corinth strangled Antony's supply routes."
+        },
+        {
+          "id": "src_cleo_4_1_plut_62_63",
+          "letter": "C",
+          "is_prescribed": true,
+          "prescribed_ref": "OCR Appendix 5h Set Text • Plutarch, Life of Antony 62–63",
+          "badge": "OCR PRESCRIBED SET SOURCE",
+          "title": "Set Source C: Plutarch, Life of Antony 62–63 (Undercrewed Ships, Methone & Canidius’ Reversal)",
+          "provenance": "Plutarch of Chaeronea (c. AD 110), Life of Antony 62–63.",
+          "extract": "Ch. 62: \"So completely had Antony now become an appendage of the woman that although he was far superior on land, he wanted victory to belong to the navy for Cleopatra’s sake—even when he saw his trierarchs kidnapping travellers, mule-drivers, harvest reapers, and teenaged boys out of long-suffering Greece for lack of crews, and still leaving the ships undermanned and clumsily rowed! Octavian, by contrast, sailed across with ships built not for height or showy mass, but nimble, swift-turning, and fully crewed...\" — Ch. 63: \"After Agrippa stormed Methone and cut supplies, Domitius Ahenobarbus—already burning with fever—rowed over in a small boat to Octavian, and kings Amyntas and Deiotarus deserted too. Even Canidius now changed his mind in the face of danger and advised Antony to send Cleopatra away, withdraw from the coast, and fight a land battle in Thrace or Macedonia; yet Cleopatra prevailed with her opinion that the war should be decided by the ships—already contemplating flight herself, not how best to win, but how easiest to escape if all were lost!\"",
+          "golden_quotes": [
+            "become an appendage of the woman",
+            "wanted victory to belong to the navy for Cleopatra’s sake",
+            "kidnapping travellers, mule-drivers, harvest reapers",
+            "Canidius now changed his mind"
+          ],
+          "plain_gist": "Plutarch exposes Antony’s severe oar-crew shortage, Agrippa’s Methone blockade, Domitius and client kings defecting, and Canidius begging to fight on land—while blaming Cleopatra for forcing a sea fight so she could flee.",
+          "ao3_how_knew": "Plutarch’s own great-grandfather Nicarchus of Chaeronea (cited in Ch. 68!) personally experienced Antonian requisitioning in Greece!",
+          "ao3_agenda": "Plutarch’s phrase 'appendage of the woman' is pure Roman patriarchal hostility: in truth, once Agrippa blockaded Actium’s peninsula by sea and Octavian’s fortified hill camp refused open land battle, breaking out by sea was the ONLY way to save Cleopatra’s treasury and surviving ships!",
+          "question": "Using details from Set Source C, evaluate how accurate Plutarch’s explanation of why Antony fought at sea at Actium is.",
+          "model_answer": "Plutarch’s logistical details—captains \"kidnapping travellers, mule-drivers, harvest reapers\" for undermanned hulls (corroborated by his own great-grandfather Nicarchus in Greece), Agrippa storming Methone, and Canidius urging land retreat—are highly accurate; however, claiming Antony fought at sea solely as \"an appendage of the woman\" ignores strategic reality: hemmed into a malarial peninsula where Octavian refused open land battle, only a naval breakout could save their war chest.",
+          "source_context": "Spot the contradiction in Plutarch 63! If Cleopatra was ONLY thinking cowardly about flight, why did Antony load sails onto the warships too (Ch. 64)? Modern historians argue BOTH leaders agreed on a strategic naval breakout back to Egypt once malaria ruined Actium! Class Discussion: Why did Octavian smartly refuse Antony’s invitations to fight an open land battle outside Actium?",
+          "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_1_sC.mp3",
+          "studio_voice_label": "Set Source B",
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 5,
+          "evidential_move": "Questions Cowardice Motif Against Crew Shortages",
+          "story_bridge": "Plutarch's grim evidence of kidnapped rowers and Canidius' urgent reversal undercuts claims that fighting at sea rested purely on whim."
         }
       ],
       "visual_story_sheet": {
@@ -14992,12 +15091,12 @@
             },
             {
               "phase": "Lesson 1, Part 2 (30 mins)",
-              "focus": "Beats 3–4 (Domitius vs Cleopatra & Agrippa’s Methone/Corinth Blockade) + Set Source C",
+              "focus": "Beats 3–4 (Domitius vs Cleopatra & Agrippa’s Methone/Corinth Blockade) + Set Source B",
               "activity": "Trace Agrippa’s surprise southern strike on Methone, Leucas, Patrae, and Corinth in Velleius 2.84, completing Spine Stages 1–4."
             },
             {
               "phase": "Lesson 2, Part 1 (20 mins)",
-              "focus": "Beat 5 (Malaria, Defections of Dellius/Amyntas/Domitius & Canidius’ Reversal) + Set Source B",
+              "focus": "Beat 5 (Malaria, Defections of Dellius/Amyntas/Domitius & Canidius’ Reversal) + Set Source C",
               "activity": "Close-read Plutarch Antony 62–63 and debate whether Cleopatra stayed in camp out of vanity or hard financial self-defence."
             },
             {
@@ -15544,7 +15643,10 @@
           "source_context": "TOP-BAND EXAM MOVE: Pointing out how Plutarch 64 ('put the sails on board') undercuts Plutarch 66 ('lover’s soul')—AND naming Augustus’ Memoirs + great-grandfather Nicarchus in Ch. 68—is pure Grade 9 AO3 gold! Class Discussion: Why did Antony’s scarred centurion beg him not to trust 'wretched planks of wood'?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_2_sA.mp3",
           "studio_voice_label": "Set Source A",
-          "question_badge": "Source Inference"
+          "question_badge": "Source Inference",
+          "target_stage": 3,
+          "evidential_move": "Tests Flight Legend Against Loaded Sails",
+          "story_bridge": "Plutarch's own note that Antony loaded ocean sails before battle undercuts later moralising that his breakout was mere romantic panic."
         },
         {
           "id": "src_cleo_4_2_vell_84_86",
@@ -15569,7 +15671,10 @@
           "source_context": "Clever AO3 Insight: Why did Velleius praise Antony’s Roman soldiers so warmly? Because after Actium, Octavian absorbed and settled those soldiers in his own legions—honouring their bravery healed civil-war wounds while heaping all blame onto Cleopatra! Class Discussion: How far does Velleius exaggerate Octavian’s 'astonishing clemency' in 2.86?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_2_sB.mp3",
           "studio_voice_label": "Set Source B",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 4,
+          "evidential_move": "Separates Loyalist Rhetoric From Battlefield Resilience",
+          "story_bridge": "Velleius praises the stubborn loyalty of Antony's legionaries while reshaping Actium into a heroic contrast between Octavian and foreign flight."
         },
         {
           "id": "src_cleo_4_2_virgil",
@@ -15606,7 +15711,10 @@
           "source_context": "COMPARE DENDERA vs VIRGIL ON Q15*! At Dendera (KT 2.1), Cleopatra shakes the sacred sistrum rattle piously before Hathor and Horus; in Virgil 8.696, that exact same sistrum is mocked alongside 'barking Anubis' and 'twin snakes' as barbaric madness! Class Discussion: Why does Virgil refuse even once to write the name 'Cleopatra'?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_2_sC.mp3",
           "studio_voice_label": "Set Source C",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "target_stage": 5,
+          "evidential_move": "Exposes Epic Myth Erasing Civil War",
+          "story_bridge": "Virgil's epic shield turns a messy Roman civil war into a divine clash between Apollo and Cleopatra's Egyptian gods."
         }
       ],
       "visual_story_sheet": {
@@ -16994,7 +17102,10 @@
           "source_context": "Contrast Ch. 75 (ghost music = tragic omen!) against Ch. 77–79 (ropes + ladder = eyewitness Olympus!) in Q13 or Q15*! That shows examiners you judge EACH detail inside Plutarch on its specific provenance rather than labelling the whole book 'reliable' or 'unreliable'. Class Discussion: Why was Octavian so terrified of Cleopatra lighting the torchwood inside her mausoleum?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_3_sA.mp3",
           "studio_voice_label": "Set Source A",
-          "question_badge": "Source Inference"
+          "question_badge": "Source Inference",
+          "target_stage": 2,
+          "evidential_move": "Separates Tragic Omens From Eyewitness Capture",
+          "story_bridge": "Contrasting ghostly night music with Proculeius' ladder shows how Plutarch wove tragic drama around real eyewitness details inside Alexandria."
         },
         {
           "id": "src_cleo_4_3_plut_81_86",
@@ -17031,7 +17142,10 @@
           "source_context": "STAR EXAM QUOTES: Memorise BOTH \"Olympus her personal physician... published a history\" (Ch. 82) AND \"no one knows the truth of her death\" (Ch. 86)! Notice too why Cleopatra loved the asp symbol even if she used poison: the Egyptian cobra WAS the pharaonic uraeus of Isis conferring royal immortality! Class Discussion: How did Cleopatra turn the tables and trick Octavian during the Seleucus jewellery scene in Ch. 83?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_3_sB.mp3",
           "studio_voice_label": "Set Source B",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 4,
+          "evidential_move": "Credits Physician Memoir While Admitting Mystery",
+          "story_bridge": "Drawing on her doctor Olympus, Plutarch records Caesarion's death while honestly admitting nobody knew for sure how Cleopatra died."
         },
         {
           "id": "src_cleo_4_3_horace_vell",
@@ -17068,7 +17182,10 @@
           "source_context": "SPOT BOTH EXAM GOLD NUGGETS IN SOURCE C: (1) Horace NEVER mentions Mark Antony once in the entire poem—erasing Roman civil war completely! (2) Velleius 2.87’s boast that Octavian executed 'nobody' is refuted by Plutarch 81 (Antyllus and Caesarion executed!). Class Discussion: Which image of Cleopatra lingered longer in world history—Octavian’s 'fatal monster' or Horace’s 'no humble woman'?",
           "studio_audio": "/audio/sources/ocr_cleopatra/lesson_4_3_sC.mp3",
           "studio_voice_label": "Set Source C",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "target_stage": 5,
+          "evidential_move": "Measures Augustan Triumph Against Grudging Awe",
+          "story_bridge": "Horace's victory ode shifts from cursing a crazed monster to saluting Cleopatra's royal defiance while testing Velleius' claims of clemency."
         }
       ],
       "visual_story_sheet": {

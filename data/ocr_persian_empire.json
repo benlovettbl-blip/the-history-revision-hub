@@ -755,7 +755,10 @@
           "source_context": "Comparing Near Eastern cuneiform tablets with Greek narrative histories is a superpower in OCR Ancient History: Herodotus dresses the coup in palace revenge drama around Harpagus, yet the core mutiny is independently confirmed on Babylonian clay. Class Discussion: Why did Cyrus spare Astyages’ life and keep Median generals like Harpagus in high command rather than executing them?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_1_sA.mp3",
           "studio_voice_label": "Nabonidus Chronicle II.1",
-          "question_badge": "Cross-Referencing"
+          "question_badge": "Cross-Referencing",
+          "target_stage": 2,
+          "evidential_move": "Cross-Checks Babylonian Clay Against Herodotus",
+          "story_bridge": "Comparing the contemporary Nabonidus Chronicle with Herodotus confirms that Astyages' Median army mutinied and handed him over to Cyrus."
         },
         {
           "id": "src_persia_1_1_b",
@@ -788,7 +791,11 @@
           "question": "Why does a tiny gold coin like the Sardis Croeseid stater carry such weight in explaining both Croesus’ diplomatic power and Cyrus’ strategic interest in Lydia?",
           "model_answer": "Striking pure refined gold with a standardised royal lion-and-bull emblem demonstrates Lydia’s exceptional gold reserves and minting expertise at Sardis, explaining how Croesus financed mercenaries and Delphic gifts and why capturing Sardis transformed Persia’s imperial treasury.",
           "source_context": "Remarkably, after conquering Sardis around 546 BC, Cyrus and Cambyses continued minting lion-and-bull Croeseid coins at Sardis for decades before Darius I introduced the gold Daric—proving Persian administrative continuity! Class Discussion: Why was keeping Croesus’ trusted coin design smarter for trade in Asia Minor than melting the dies immediately?",
-          "question_badge": "Historical Significance"
+          "question_badge": "Historical Significance",
+          "src": "/images/ocr_ancient/persia_croeseid_gold_stater.jpg",
+          "target_stage": 3,
+          "evidential_move": "Measures Lydian Wealth Through Pure Coinage",
+          "story_bridge": "Struck at Sardis, this pure gold stater reveals the immense Lydian bullion that funded Croesus' alliances and drew Cyrus west."
         },
         {
           "id": "src_persia_1_1_c",
@@ -828,7 +835,11 @@
           "source_context": "Notice how Myson painted this vase forty years BEFORE Herodotus wrote his Histories—proving Greeks were already fascinated by Croesus’ pyre within living memory of 546 BC. Class Discussion: If Persian religion viewed fire as sacred and polluted by dead bodies, why might Greeks have invented the detail that Cyrus ordered the pyre?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_1_sC.mp3",
           "studio_voice_label": "Attic Red-Figure Amphora by Myso…",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "src": "/images/ocr_ancient/persia_croesus_pyre_louvre.jpg",
+          "target_stage": 5,
+          "evidential_move": "Tests Athenian Vase Myth Against Religion",
+          "story_bridge": "Painted decades before Herodotus wrote, Myson's amphora shows how Greeks pictured Croesus' pyre despite Persian rules protecting sacred fire."
         }
       ],
       "visual_story_sheet": {
@@ -2173,7 +2184,10 @@
           "source_context": "Notice that \"without battle\" applies specifically to entering the city of Babylon on 12 October—the bloody fighting had already happened days earlier at Opis! Class Discussion: Who inside Babylon stood to gain most by opening the gates peacefully to Ugbaru once Nabonidus lost at Opis?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_2_sA.mp3",
           "studio_voice_label": "Nabonidus Chronicle III.12",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 2,
+          "evidential_move": "Tests Herodotus' River Tale With Cuneiform",
+          "story_bridge": "Whereas Herodotus imagines Cyrus diverting the Euphrates, the contemporary Nabonidus Chronicle proves Babylon surrendered peacefully after Opis fell."
         },
         {
           "id": "src_persia_1_2_b",
@@ -2214,7 +2228,11 @@
           "source_context": "Buried inside Babylon’s walls for Marduk and future kings to read, the Cyrus Cylinder echoed seventh-century BC inscriptions of Assyrian King Ashurbanipal almost phrase-for-phrase. Class Discussion: Why is calling the Cyrus Cylinder \"ancient Mesopotamian coronation propaganda\" much more historically accurate than calling it a \"modern human rights charter\"?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_2_sB.mp3",
           "studio_voice_label": "The Cyrus Cylinder",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "src": "/images/ocr_ancient/persia_cyrus_cylinder_closeup.jpg",
+          "target_stage": 3,
+          "evidential_move": "Exposes Royal Spin Inside Akkadian Clay",
+          "story_bridge": "Buried inside Babylon's walls, the Cyrus Cylinder borrows Mesopotamian royal language to cast Persian conquest as Marduk's rescue."
         },
         {
           "id": "src_persia_1_2_c",
@@ -2233,7 +2251,10 @@
           "source_context": "Notice the striking parallel: on the Cyrus Cylinder Marduk \"takes Cyrus’ hand\", while in Isaiah 45:1 Yahweh says \"whose right hand I have grasped\"! Class Discussion: How did planting grateful returned exiles in Jerusalem help Persia strategically as it looked south-west towards independent Egypt?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_2_sC.mp3",
           "studio_voice_label": "Book of Ezra 1",
-          "question_badge": "Cross-Referencing"
+          "question_badge": "Cross-Referencing",
+          "target_stage": 5,
+          "evidential_move": "Compares Hebrew Gratitude With Persian Strategy",
+          "story_bridge": "Ezra and Isaiah echo Babylon's cylinder in Hebrew scripture, showing how restoring Jerusalem's temple secured loyal allies near Egypt."
         }
       ],
       "visual_story_sheet": {
@@ -3582,7 +3603,11 @@
           "question": "Look closely at the figure’s crown, robe, and wings on the Gate R relief: what message about Cyrus’ empire was this doorway sculpture meant to convey to visitors entering Pasargadae?",
           "model_answer": "By blending an Elamite royal robe, four Mesopotamian protective wings, and a Syrian-Egyptian hemhem crown into one royal guardian, the sculpture visually proclaimed that Cyrus’ kingship united and honoured the ancient traditions of his subject lands.",
           "source_context": "Nineteenth-century travellers saw a lost trilingual inscription above this relief reading \"I, Cyrus the King, an Achaemenid\", which historians now think Darius I added slightly later to tie his own family branch to Cyrus! Class Discussion: Why did Cyrus borrow artistic symbols from conquered peoples instead of carving scenes of enslaved captives in chains?",
-          "question_badge": "Source Inference"
+          "question_badge": "Source Inference",
+          "src": "/images/ocr_ancient/persia_pasargadae_winged_figure.jpg",
+          "target_stage": 2,
+          "evidential_move": "Decodes Multicultural Empire In Carved Stone",
+          "story_bridge": "Uniting Elamite dress, Assyrian wings, and an Egyptian crown, Gate R's guardian proclaimed Cyrus' empire honoured subject traditions."
         },
         {
           "id": "src_persia_1_3_b",
@@ -3623,7 +3648,11 @@
           "source_context": "Notice how Arrian also confirms Pasargadae’s lush irrigated *pairidaeza* park (\"grove of all kinds of trees and irrigated by running streams\")! Class Discussion: What impression of Cyrus was his modest tomb inscription (\"do not therefore begrudge me this monument\") designed to leave on future rulers?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_3_sB.mp3",
           "studio_voice_label": "The Tomb of Cyrus at Pasargadae…",
-          "question_badge": "Cross-Referencing"
+          "question_badge": "Cross-Referencing",
+          "src": "/images/ocr_ancient/persia_cover_cyrus_tomb.jpg",
+          "target_stage": 3,
+          "evidential_move": "Challenges Blood-Wineskin Tale With Tomb",
+          "story_bridge": "Pasargadae's stepped limestone tomb and Aristobulus' eyewitness description of Cyrus' golden coffin strongly contradict tales of his lost body."
         },
         {
           "id": "src_persia_1_3_c",
@@ -3642,7 +3671,10 @@
           "source_context": "Look closely at Herodotus’ honest admission: \"Of the many stories told about the end of Cyrus’ life, this one seems to me the most convincing\"—a gift quote for OCR exams! Class Discussion: Why is Ctesias’ less theatrical version (Cyrus dying of a battle wound three days later while campaigning on the steppe, allowing his army to carry his body home to Pasargadae) favoured by many historians today?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_1_3_sC.mp3",
           "studio_voice_label": "Herodotus",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 4,
+          "evidential_move": "Contrasts Moral Tragedy With Idealised Farewell",
+          "story_bridge": "Herodotus' bloody Massagetae battle clashes with Xenophon's peaceful deathbed portrait, reminding readers how Greek authors shaped Cyrus' end."
         }
       ],
       "visual_story_sheet": {
@@ -4939,7 +4971,10 @@
           "source_context": "Spot how shrewd Herodotus actually is here: he spots Egyptian patriotic spin (\"in this they distort the truth\") because Persian law forbade a bastard or non-Persian throne-seizer from succeeding when Cyrus was married to the noble Persian queen Cassandane! Class Discussion: Beyond personal grudges, why could Cambyses not safely leave a rich, fleet-owning Egypt independent on his south-western border?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_1_sA.mp3",
           "studio_voice_label": "Herodotus",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 1,
+          "evidential_move": "Separates Court Gossip From Strategic Ambition",
+          "story_bridge": "Herodotus records rival Persian and Egyptian tales over Princess Nitetis while shrewdly spotting patriotic spin behind Egypt's version."
         },
         {
           "id": "src_persia_2_1_b",
@@ -4958,7 +4993,10 @@
           "source_context": "Keep this passage in your back pocket for 20-mark essays on Cambyses! Even Herodotus—who later paints Cambyses going mad inside Egypt—portrays his 526–525 BC invasion planning as textbook strategic brilliance. Class Discussion: How does Cambyses’ alliance with the Sinai Arabs echo Cyrus’ habit of working with local rulers rather than fighting everyone at once?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_1_sB.mp3",
           "studio_voice_label": "Herodotus",
-          "question_badge": "Cause & Consequence"
+          "question_badge": "Cause & Consequence",
+          "target_stage": 2,
+          "evidential_move": "Rebuilds Desert Logistics Through Mercenary Intelligence",
+          "story_bridge": "Herodotus' details on Phanes' defection and Arabian camel water-runs overturn clichés of Cambyses as a reckless invader."
         },
         {
           "id": "src_persia_2_1_c",
@@ -4977,7 +5015,10 @@
           "source_context": "Herodotus even visited the Pelusium battlefield decades later and remarked that Persian skulls were thin (from wearing felt caps) while Egyptian skulls were rock-hard (from shaving their heads in the sun)! Class Discussion: Why was executing 2,000 Egyptian nobles ten-for-one after the murdered Mytilenean truce crew seen by ancients as calculated royal justice rather than madness?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_1_sC.mp3",
           "studio_voice_label": "Herodotus",
-          "question_badge": "Change & Continuity"
+          "question_badge": "Change & Continuity",
+          "target_stage": 5,
+          "evidential_move": "Balances Siege Brutality With Initial Clemency",
+          "story_bridge": "From Pelusium's blood oaths to sparing Psammetichus after Memphis fell, Herodotus reveals both terror and Cyrus-style diplomacy in Cambyses' settlement."
         }
       ],
       "visual_story_sheet": {
@@ -6323,7 +6364,10 @@
           "source_context": "Remember in Lesson 2.3 that Herodotus claims Cambyses later died from an accidental dagger wound in the EXACT SAME SPOT on his thigh—classic Greek tragic symmetry (hubris → nemesis)! Class Discussion: Why would Egyptian temple guides telling stories to Greek tourists love linking Cambyses’ death to stabbing their sacred bull?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_2_sA.mp3",
           "studio_voice_label": "Herodotus",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 1,
+          "evidential_move": "Tests Priestly Madness Story Against Silence",
+          "story_bridge": "Herodotus relays Egyptian priestly tales of a wounded Apis bull secretly buried behind Cambyses' back seventy-five years after Memphis fell."
         },
         {
           "id": "src_persia_2_2_b",
@@ -6364,7 +6408,11 @@
           "source_context": "Careful historians note that a new Apis calf was born after this 524 BC funeral, though it lived well into Darius I’s reign (dying in Year 4 of Darius, 518 BC)—leaving almost zero chronological space for Cambyses to have murdered a calf! Class Discussion: Why was kneeling as \"Uniter of the Two Lands\" at Memphis just as smart for Cambyses as Cyrus bowing to Marduk at Babylon?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_2_sB.mp3",
           "studio_voice_label": "Sacred Apis Bull & Cambyses’ Yea…",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "src": "/images/ocr_ancient/persia_apis_stele_cambyses_louvre.jpg",
+          "target_stage": 3,
+          "evidential_move": "Refutes Secret Burial Using Granite Epitaph",
+          "story_bridge": "Carved in 524 BC inside Saqqara's vaults, Cambyses' own royal epitaph stele proves he honoured the Apis bull in full pharaonic state."
         },
         {
           "id": "src_persia_2_2_c",
@@ -6406,7 +6454,11 @@
           "source_context": "Look at his left wrist on the photograph: a genuine Persian royal bracelet carved right onto an Egyptian priestly statue! Class Discussion: Does Udjahorresnet’s collaboration make him a traitor to Egypt—or a realist who saved Sais’ temples and medical school from foreign troops?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_2_sC.mp3",
           "studio_voice_label": "Green Basalt shrine-holding Stat…",
-          "question_badge": "Cross-Referencing"
+          "question_badge": "Cross-Referencing",
+          "src": "/images/ocr_ancient/persia_udjahorresnet_vatican.jpg",
+          "target_stage": 4,
+          "evidential_move": "Weighs Local Collaborator's Candid Temple Record",
+          "story_bridge": "Admiral Udjahorresnet's candid biography admits troops camped in Sais' shrine before proving Cambyses purified the temple as Pharaoh Mesuti-Re."
         }
       ],
       "visual_story_sheet": {
@@ -7732,13 +7784,38 @@
           "source_context": "Spot how Herodotus’ Syrian \"Ecbatana\" oracle repeats the exact same Greek narrative trick as Croesus misreading Delphi in Lesson 1.1! Class Discussion: What might Darius’ strange phrase \"Cambyses died his own death\" (accident, suicide, or natural causes) have been written to deny?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_3_sA.mp3",
           "studio_voice_label": "Herodotus",
-          "question_badge": "Cross-Referencing"
+          "question_badge": "Cross-Referencing",
+          "target_stage": 2,
+          "evidential_move": "Compares Thigh Wound With Vague Epitaph",
+          "story_bridge": "Herodotus stages Cambyses' fatal dagger slip as poetic justice, whereas Darius' cliff text offers four suspiciously brief words on his end."
         },
         {
           "id": "src_persia_2_3_b",
           "letter": "B",
+          "badge": "GREEK CONSPIRACY NARRATIVE",
+          "title": "Source B: Herodotus, Histories 3.67–69 & 3.78 (Tax Cuts, Missing Ears & The Seven Conspirators)",
+          "provenance": "Herodotus of Halicarnassus (c. 440 BC), preserving oral traditions of the aristocratic families descended from the Seven Persian Conspirators.",
+          "extract": "During the seven months that the Magian reigned as Smerdis son of Cyrus, he performed great acts of generosity towards all his subjects—so much so that when he died, every nation in Asia mourned for him except the Persians themselves; for right after taking power, he sent word to every nation he ruled proclaiming three years’ freedom from military service and from tribute! Yet in the eighth month he was unmasked by Otanes... Suspecting the king was the Magian whose ears Cyrus had cut off for some grave offence, Otanes instructed his daughter Phaidyme, when her turn came to sleep beside the king, to feel softly whether he had ears; waiting until he slept deeply, Phaidyme felt his head, easily discovered the man had no ears, and reported to her father at dawn... Joined last of all by Darius son of Hystaspes arriving hot-foot from Persia, the Seven pushed past the guards into the inner chamber; Gobryas wrestled with the Magian in the dark, telling Darius to strike even through both their bodies—and by luck Darius’ dagger hit the Magian alone.",
+          "golden_quotes": [
+            "every nation in Asia mourned for him except the Persians themselves",
+            "three years’ freedom from military service and from tribute",
+            "discovered the man had no ears"
+          ],
+          "question": "How does Herodotus’ story of the Seven Conspirators mix aristocratic family folklore with an accidental clue about why Persian nobles backed Darius’ coup?",
+          "model_answer": "While Phaidyme secretly feeling for missing ears in the dark reads like noble fireside legend passed down by conspirators’ families, Herodotus’ report that \"every nation in Asia mourned\" the slain king for his \"three years’ freedom from military service and from tribute\" reveals why Persian aristocrats resented policies that cut their war-booty and privileges.",
+          "source_context": "Notice the contradiction between Source C and Source B: at Bisitun (§14) Darius claims Gaumata *stole* people’s herds and houses, whereas Herodotus (3.67) admits every nation in Asia *mourned* him because he cancelled tribute for three years! Class Discussion: Which parts of Herodotus’ story sound like genuine political history, and which parts (feeling for severed ears in the dark; a horse neighing at dawn) sound like aristocratic fireside folklore?",
+          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_3_sB.mp3",
+          "studio_voice_label": "Herodotus",
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 3,
+          "evidential_move": "Contrasts Tax Relief With Conspiracy Folklore",
+          "story_bridge": "Behind Phaidyme feeling for missing ears in the dark, Herodotus reveals why Bardiya's three-year tax cuts alarmed Persian nobles."
+        },
+        {
+          "id": "src_persia_2_3_c",
+          "letter": "C",
           "badge": "MONUMENTAL CLIFF INSCRIPTION & RELIEF",
-          "title": "Source B: Darius I’s Bisitun (Behistun) Rock Relief & Inscription §12–14 (Kermanshah, Iran, c. 520 BC)",
+          "title": "Source C: Darius I’s Bisitun (Behistun) Rock Relief & Inscription §12–14 (Kermanshah, Iran, c. 520 BC)",
           "provenance": "Carved limestone cliff relief (6 m × 3.2 m) set 100 metres above the Babylon–Ecbatana Royal Road, flanked by Old Persian, Elamite, and Babylonian cuneiform.",
           "image": "/images/ocr_ancient/persia_bisitun_relief_darius.jpg",
           "caption": "Darius I’s monumental Bisitun Rock Relief in western Iran: Darius tramples pinned flat \"Gaumata the Magian\" beneath the winged figure of Ahuramazda while nine roped rebel \"liar-kings\" stand captive.",
@@ -7780,31 +7857,16 @@
               "detail": "Inscribed in Old Persian, Elamite, and Babylonian Akkadian (with Aramaic papyrus copies sent to Egypt!) so the whole empire heard Darius’ official story."
             }
           ],
-          "question": "Carved high above the Royal Road and circulated in Aramaic copies as far as Egypt, what political insecurities was Darius trying to silence through Source B?",
+          "question": "Carved high above the Royal Road and circulated in Aramaic copies as far as Egypt, what political insecurities was Darius trying to silence through Source C?",
           "model_answer": "As a distant cousin seizing the throne from a ruler many subjects recognised as Cyrus’ son, Darius used Ahuramazda’s divine backing and dramatic images of nine roped \"liar-kings\" beneath his foot to brand his coup as heroic liberation rather than usurpation.",
           "source_context": "Archaeologists found fragments of an Aramaic papyrus copy of this exact Bisitun text at Elephantine in southern Egypt! Class Discussion: Look at Darius’ claim that \"Nobody dared say anything... lest they recognise: He is not Bardiya\"—isn’t that the cleverest excuse in history for why everyone had called the dead king Bardiya while he was alive?",
-          "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_3_sB.mp3",
-          "studio_voice_label": "Darius I’s Bisitun (Behistun) Ro…",
-          "question_badge": "Author’s Purpose"
-        },
-        {
-          "id": "src_persia_2_3_c",
-          "letter": "C",
-          "badge": "GREEK CONSPIRACY NARRATIVE",
-          "title": "Source C: Herodotus, Histories 3.67–69 & 3.78 (Tax Cuts, Missing Ears & The Seven Conspirators)",
-          "provenance": "Herodotus of Halicarnassus (c. 440 BC), preserving oral traditions of the aristocratic families descended from the Seven Persian Conspirators.",
-          "extract": "During the seven months that the Magian reigned as Smerdis son of Cyrus, he performed great acts of generosity towards all his subjects—so much so that when he died, every nation in Asia mourned for him except the Persians themselves; for right after taking power, he sent word to every nation he ruled proclaiming three years’ freedom from military service and from tribute! Yet in the eighth month he was unmasked by Otanes... Suspecting the king was the Magian whose ears Cyrus had cut off for some grave offence, Otanes instructed his daughter Phaidyme, when her turn came to sleep beside the king, to feel softly whether he had ears; waiting until he slept deeply, Phaidyme felt his head, easily discovered the man had no ears, and reported to her father at dawn... Joined last of all by Darius son of Hystaspes arriving hot-foot from Persia, the Seven pushed past the guards into the inner chamber; Gobryas wrestled with the Magian in the dark, telling Darius to strike even through both their bodies—and by luck Darius’ dagger hit the Magian alone.",
-          "golden_quotes": [
-            "every nation in Asia mourned for him except the Persians themselves",
-            "three years’ freedom from military service and from tribute",
-            "discovered the man had no ears"
-          ],
-          "question": "How does Herodotus’ story of the Seven Conspirators mix aristocratic family folklore with an accidental clue about why Persian nobles backed Darius’ coup?",
-          "model_answer": "While Phaidyme secretly feeling for missing ears in the dark reads like noble fireside legend passed down by conspirators’ families, Herodotus’ report that \"every nation in Asia mourned\" the slain king for his \"three years’ freedom from military service and from tribute\" reveals why Persian aristocrats resented policies that cut their war-booty and privileges.",
-          "source_context": "Notice the contradiction between Source B and Source C: at Bisitun (§14) Darius claims Gaumata *stole* people’s herds and houses, whereas Herodotus (3.67) admits every nation in Asia *mourned* him because he cancelled tribute for three years! Class Discussion: Which parts of Herodotus’ story sound like genuine political history, and which parts (feeling for severed ears in the dark; a horse neighing at dawn) sound like aristocratic fireside folklore?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_2_3_sC.mp3",
-          "studio_voice_label": "Herodotus",
-          "question_badge": "Reliability & Provenance"
+          "studio_voice_label": "Darius I’s Bisitun (Behistun) Ro…",
+          "question_badge": "Author’s Purpose",
+          "src": "/images/ocr_ancient/persia_bisitun_relief_darius.jpg",
+          "target_stage": 5,
+          "evidential_move": "Interrogates Royal Cliff Propaganda At Bisitun",
+          "story_bridge": "Carved high above the Royal Road and sent to Egypt, Darius' Bisitun relief brands his overthrown rival a lying Magian usurper."
         }
       ],
       "visual_story_sheet": {
@@ -8675,7 +8737,7 @@
             {
               "phase": "Lesson 2, Part 1 (20 mins)",
               "focus": "Beat 5 (Proclaiming Victory at Bisitun & Pinpoint Lab) + 5-Mark SPaG Drill",
-              "activity": "Explore the 5 pinpoint dots on Source B (Darius, Gaumata, Ahuramazda, Nine Liar-Kings, Trilingual Cuneiform + Elephantine copies) and drill key spellings."
+              "activity": "Explore the 5 pinpoint dots on Source C (Darius, Gaumata, Ahuramazda, Nine Liar-Kings, Trilingual Cuneiform + Elephantine copies) and drill key spellings."
             },
             {
               "phase": "Lesson 2, Part 2 (30 mins)",
@@ -9150,7 +9212,10 @@
           "source_context": "Notice that Herodotus’ close informant in Athens may have been Zopyrus’ own grandson (also named Zopyrus!), who naturally glorified his grandfather’s loyalty! Class Discussion: Even if Zopyrus’ sliced-off nose is family legend, what grim detail at the end of Herodotus’ story matches Darius’ harsher treatment of rebel leaders?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_1_sA.mp3",
           "studio_voice_label": "Bisitun Inscription §18",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 1,
+          "evidential_move": "Tests Zopyrus Legend Against Contemporary Rock",
+          "story_bridge": "Bisitun's dated victories over Nidintu-Bel and Arakha correct Herodotus' long Zopyrus siege tale that glorified an Athenian informant's family."
         },
         {
           "id": "src_persia_3_1_b",
@@ -9197,7 +9262,11 @@
           "source_context": "Compare this Persepolis relief with Darius’ earlier Bisitun cliff relief from Lesson 2.3: at Bisitun rebel kings wore neck-ropes, whereas at Persepolis envoys walk tall! Class Discussion: Why did Darius switch from carving defeated enemies at Bisitun to carving smiling gift-bearers at Persepolis?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_1_sB.mp3",
           "studio_voice_label": "Persepolis Apadana Tribute Relie…",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "src": "/images/ocr_ancient/persia_persepolis_apadana_tribute.jpg",
+          "target_stage": 3,
+          "evidential_move": "Reads Imperial Harmony Across Stone Art",
+          "story_bridge": "Pairing Susa's foundation charter with Persepolis' camel-leading delegates reveals how Darius replaced violent rebellion reliefs with peaceful collaboration."
         },
         {
           "id": "src_persia_3_1_c",
@@ -9244,7 +9313,11 @@
           "source_context": "In 8.98 Herodotus marvelled at Darius’ mounted couriers: \"Neither snow, nor rain, nor heat, nor gloom of night stays these couriers from the swift completion of their appointed rounds!\" Class Discussion: Why was a seven-day courier road just as important for stopping rebellions as an army of spears?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_1_sC.mp3",
           "studio_voice_label": "Gold Daric of Darius I & Herodot…",
-          "question_badge": "Historical Significance"
+          "question_badge": "Historical Significance",
+          "src": "/images/ocr_ancient/persia_gold_daric_coin.jpg",
+          "target_stage": 5,
+          "evidential_move": "Connects Pure Coinage To Satrapy Taxes",
+          "story_bridge": "The Great King's archer stamped on gold Darics worked beside fixed silver satrapy quotas and relay couriers to bind Asia."
         }
       ],
       "visual_story_sheet": {
@@ -10577,7 +10650,10 @@
           "source_context": "Look closely at Histiaeus’ blunt speech at the Danube bridge: if Darius fell, every Ionian city would instantly choose democracy over its Persian-backed tyrant! Class Discussion: Was Darius’ European campaign a humiliating failure in Scythia—or a strategic success because Megabazus kept Thrace and Macedon?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_2_sA.mp3",
           "studio_voice_label": "Herodotus",
-          "question_badge": "Source Inference"
+          "question_badge": "Source Inference",
+          "target_stage": 2,
+          "evidential_move": "Exposes Ionian Fragility At Danube Bridge",
+          "story_bridge": "Herodotus follows Skylax's voyage and Darius' Bosporus bridge to the Danube debate, revealing how Ionian tyrants depended on Persian backing."
         },
         {
           "id": "src_persia_3_2_b",
@@ -10596,7 +10672,10 @@
           "source_context": "Remember 507 BC too! Darius probably already knew perfectly well \"who the Athenians were\" because Athenian envoys had given earth and water at Sardis nine years earlier—breaking that sacred oath made torching Sardis doubly unforgivable! Class Discussion: Why did Persians take the burning of Cybele’s temple so seriously when we look ahead to Athens in 480 BC?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_2_sB.mp3",
           "studio_voice_label": "Herodotus",
-          "question_badge": "Cause & Consequence"
+          "question_badge": "Cause & Consequence",
+          "target_stage": 4,
+          "evidential_move": "Traces Persian Vengeance To Burning Sardis",
+          "story_bridge": "Herodotus marks Athens' twenty ships and the fiery raid on Cybele's Sardis sanctuary as the spark behind Darius' lasting anger."
         },
         {
           "id": "src_persia_3_2_c",
@@ -10643,7 +10722,11 @@
           "source_context": "Notice Athens fining the playwright Phrynichus 1,000 drachmas because audiences sobbed at *The Capture of Miletus*—Athenians knew they had abandoned Miletus after 498 BC and feared Athens was next! Class Discussion: Why was Artaphernes’ decision NOT to raise Ionian taxes in 493 BC far smarter than punishing every city equally?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_2_sC.mp3",
           "studio_voice_label": "Attic Red-Figure Kylix of a Gree…",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "src": "/images/ocr_ancient/persia_greek_hoplite_vs_persian_kylix.jpg",
+          "target_stage": 5,
+          "evidential_move": "Balances Athenian Pottery With Diplomatic Settlement",
+          "story_bridge": "Placed beside Athens' celebratory hoplite drinking cup, Herodotus' record of Artaphernes' 493 BC land survey shows pragmatic Persian restraint."
         }
       ],
       "visual_story_sheet": {
@@ -12001,7 +12084,10 @@
           "source_context": "Spot how Mardonius learned directly from the 499 BC Ionian Revolt: instead of forcing Greek cities back under tyrants, Persia happily allowed local democracies so long as silver tribute arrived on time! Class Discussion: Why did Datis in 490 BC choose an island-hopping sea route across Naxos and Eretria instead of following Mardonius’ northern coastal road?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_3_sA.mp3",
           "studio_voice_label": "Herodotus",
-          "question_badge": "Change & Continuity"
+          "question_badge": "Change & Continuity",
+          "target_stage": 2,
+          "evidential_move": "Tests Disaster Narrative Against Thrace Conquest",
+          "story_bridge": "Setting Mardonius' Ionian democracies and northern conquests beside his Mount Athos storm and Darius' 491 BC heralds nuances simple failure."
         },
         {
           "id": "src_persia_3_3_b",
@@ -12048,7 +12134,11 @@
           "source_context": "Historians still ask a famous Marathon mystery: if Hippias chose Marathon specifically for Persian cavalry, why are Persian horsemen barely mentioned during the battle itself? Class Discussion: Could Miltiades have launched his surprise dawn run at the exact moment Datis began loading his horses back onto ships to sail round to Athens?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_3_sB.mp3",
           "studio_voice_label": "Greek Bronze Corinthian Helmet (…",
-          "question_badge": "Source Inference"
+          "question_badge": "Source Inference",
+          "src": "/images/ocr_ancient/persia_corinthian_bronze_helmet.jpg",
+          "target_stage": 3,
+          "evidential_move": "Connects Armour Design To Landing Delays",
+          "story_bridge": "Bronze hoplite armour and Herodotus' account of Hippias' landing and Sparta's moon festival explain the tense standoff above Marathon plain."
         },
         {
           "id": "src_persia_3_3_c",
@@ -12068,7 +12158,10 @@
           "source_context": "Notice how Herodotus balances both sides fairly here: Persian and Sacae infantry in the centre actually *broke* the Greek centre before Miltiades’ wings closed the trap! Class Discussion: Why was a revolt in wealthy, grain-producing Egypt in 486 BC a far bigger emergency for Persia than losing 6,400 men on a Greek beach?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_3_3_sC.mp3",
           "studio_voice_label": "Herodotus",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 5,
+          "evidential_move": "Separates Marathon Tactics From Lopsided Numbers",
+          "story_bridge": "Herodotus tracks Athens' rapid wing envelopment alongside exaggerated Persian casualties and Darius' massive mobilisation interrupted by Egypt's 486 BC revolt."
         }
       ],
       "visual_story_sheet": {
@@ -13442,7 +13535,10 @@
           "source_context": "Notice there was ZERO bloodshed between Artobazanes and Xerxes—in fact, Artobazanes’ family served Xerxes loyally! Class Discussion: Why was being Cyrus the Great’s grandson through Atossa far more valuable politically than Demaratus’ clever Spartan legal tip?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_1_sA.mp3",
           "studio_voice_label": "Xerxes’ Harem Inscription (XPf)…",
-          "question_badge": "Cross-Referencing"
+          "question_badge": "Cross-Referencing",
+          "target_stage": 1,
+          "evidential_move": "Corroborates Succession Dispute With Royal Stone",
+          "story_bridge": "Xerxes' Persepolis inscription admits Darius had elder sons, matching Herodotus' account of why Atossa's son inherited the Persian throne."
         },
         {
           "id": "src_persia_4_1_b",
@@ -13461,7 +13557,10 @@
           "source_context": "Older historians once assumed XPh meant Xerxes smashed Marduk’s Esagila temple in Babylon, yet modern cuneiform scholars proved Esagila kept operating and XPh uses timeless royal religious language against any rebellious shrine! Class Discussion: Why must GCSE historians test hostile Greek rumours against Babylonian clay tablets?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_1_sB.mp3",
           "studio_voice_label": "Xerxes’ Daiva Inscription (XPh §…",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 2,
+          "evidential_move": "Contextualises Harsh Cult Demolition Inside Rebellion",
+          "story_bridge": "Reading XPh beside Egyptian and Babylonian revolts shows Xerxes punishing rebel shrines politically rather than banning subject religions outright."
         },
         {
           "id": "src_persia_4_1_c",
@@ -13480,7 +13579,10 @@
           "source_context": "Notice that Herodotus himself calls the Persians \"the bravest\" troops—never say Herodotus called Persian soldiers cowards! Class Discussion: Why were \"large bows\", wicker shields, and trousers brilliant for conquering Media, Babylon, and Egypt, yet awkward inside a rocky fifty-foot pass in Greece?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_1_sC.mp3",
           "studio_voice_label": "Herodotus",
-          "question_badge": "Cause & Consequence"
+          "question_badge": "Cause & Consequence",
+          "target_stage": 4,
+          "evidential_move": "Measures Light Infantry Gear Against Hoplites",
+          "story_bridge": "Herodotus' catalogue of golden-pomegranate Immortals, wicker shields, and reed arrows explains both Persia's open-plain power and narrow-pass vulnerability."
         }
       ],
       "visual_story_sheet": {
@@ -14810,7 +14912,10 @@
           "source_context": "In the 1990s British and Greek geophysicists mapped Xerxes’ buried canal across the Athos peninsula—proving Roman writers who doubted it were wrong and Xerxes’ engineers succeeded! Class Discussion: Could whipping and fettering the turbulent Hellespont have been a symbolic Persian religious ritual against chaotic waters (\"the Lie\") misunderstood by Greeks as madness?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_2_sA.mp3",
           "studio_voice_label": "Herodotus",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "target_stage": 1,
+          "evidential_move": "Extracts Rational Engineering From Hubris Critique",
+          "story_bridge": "Beneath Herodotus' scorn for sea-whipping pride, his exact Athos canal and bridge dimensions reveal methodical Persian invasion logistics."
         },
         {
           "id": "src_persia_4_2_b",
@@ -14857,7 +14962,11 @@
           "source_context": "In 1939 Greek archaeologist Spyridon Marinatos dug the exact hillock Herodotus described for the last stand—and unearthed this literal hailstorm of 5th-century BC Persian bronze arrowheads! Class Discussion: Why did Xerxes finish off the last 300 Spartans and 700 Thespians from a distance with arrows on Day 3 rather than sending his Immortals in hand-to-hand again?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_2_sB.mp3",
           "studio_voice_label": "Excavated Arrowheads & Spearhead…",
-          "question_badge": "Cross-Referencing"
+          "question_badge": "Cross-Referencing",
+          "src": "/images/ocr_ancient/persia_thermopylae_arrowheads.jpg",
+          "target_stage": 4,
+          "evidential_move": "Confirms Two Combat Phases Through Weapons",
+          "story_bridge": "Heavy iron spearheads and dense bronze Persian arrowheads excavated at Kolonos Hill physically verify the shifting phases at Thermopylae."
         },
         {
           "id": "src_persia_4_2_c",
@@ -14877,7 +14986,10 @@
           "source_context": "Look at the sacred olive tree detail Herodotus adds right after this: the exiles reported Athena’s burned olive tree sprouted a fresh green cubit-long shoot overnight! Class Discussion: If Xerxes had already avenged Sardis and captured Athens in September 480 BC, why didn’t he stop right there instead of risking his fleet at Salamis?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_2_sC.mp3",
           "studio_voice_label": "Herodotus",
-          "question_badge": "Author’s Purpose"
+          "question_badge": "Author’s Purpose",
+          "target_stage": 5,
+          "evidential_move": "Contrasts Vengeance Dispatch With Local Cults",
+          "story_bridge": "Herodotus reveals how Xerxes broadcast burning Athens' Acropolis to Susa while ordering local exiles to sacrifice there next day."
         }
       ],
       "visual_story_sheet": {
@@ -16269,7 +16381,11 @@
           "source_context": "Think about that: if Aeschylus had invented fake battle details in 472 BC, thousands of Athenians sitting in the Theatre of Dionysus who had literally rowed at Salamis eight years earlier would have jeered him off the stage! Class Discussion: Which parts of Aeschylus’ play can we trust completely (battlefield chaos in the straits), and which parts (Persian queens weeping in Susa) are Athenian poetic imagination?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_3_sA.mp3",
           "studio_voice_label": "Athenian Lenormant Trireme Relie…",
-          "question_badge": "Reliability & Provenance"
+          "question_badge": "Reliability & Provenance",
+          "src": "/images/ocr_ancient/persia_lenormant_trireme_relief.jpg",
+          "target_stage": 2,
+          "evidential_move": "Tests Veteran Playwright Against Strait Tactics",
+          "story_bridge": "Paired with the Acropolis trireme relief, veteran Aeschylus' tragedy captures how narrow waters jammed Persia's fleet under Athenian bronze rams."
         },
         {
           "id": "src_persia_4_3_b",
@@ -16316,7 +16432,11 @@
           "source_context": "Look at the scale of Xerxes’ Persepolis building boom between 479 and 465 BC: he built MORE stone palaces at Persepolis than Darius himself had finished! Class Discussion: Why did Greek authors know almost nothing about Persepolis until Alexander the Great marched into Iran 150 years later?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_3_sB.mp3",
           "studio_voice_label": "Persepolis Hall of a Hundred Col…",
-          "question_badge": "Historical Significance"
+          "question_badge": "Historical Significance",
+          "src": "/images/ocr_ancient/persia_persepolis_hundred_columns.jpg",
+          "target_stage": 4,
+          "evidential_move": "Refutes Imperial Collapse Through Palace Scale",
+          "story_bridge": "Vast construction across Persepolis after 479 BC proves Xerxes retained deep imperial wealth and control despite Greek naval victories."
         },
         {
           "id": "src_persia_4_3_c",
@@ -16335,7 +16455,10 @@
           "source_context": "Top AO2/AO3 nuance for OCR examiners: notice Plutarch lived 550+ years after Eurymedon, yet honestly quotes Callisthenes’ scepticism right inside the same paragraph! Class Discussion: Whether a formal treaty was carved on stone in the 460s BC or not, what practical reality in the Aegean Sea had Cimon’s victory at Eurymedon clearly established by Xerxes’ death in 465 BC?",
           "studio_audio": "/audio/sources/ocr_persian_empire/lesson_4_3_sC.mp3",
           "studio_voice_label": "Plutarch",
-          "question_badge": "Cross-Referencing"
+          "question_badge": "Cross-Referencing",
+          "target_stage": 5,
+          "evidential_move": "Weighs Athenian Victory Boast Against Scepticism",
+          "story_bridge": "Plutarch celebrates Cimon's double victory at Eurymedon while honestly quoting Callisthenes' doubts over Athens' boasted peace treaty with Persia."
         }
       ],
       "visual_story_sheet": {
