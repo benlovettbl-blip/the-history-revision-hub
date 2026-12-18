@@ -651,7 +651,8 @@
           "title": "Runnymede Resolution",
           "text": "<p><span class=\"para-ref\">[5.1]</span> Trapped militarily between rebel London and loyal Windsor Castle, John rode out to the water-meadows of <strong>Runnymede</strong> in June 1215. For five tense days, Langton shuttled between royal tents and the armed barons while clerks drafted the <strong>Articles of the Barons</strong>. Neither side wanted a ruinous siege across southern England while crops stood unharvested in summer fields.</p><p><span class=\"para-ref\">[5.2]</span> On <strong>15 June 1215</strong>, King John pressed his Great Seal onto the peace settlement later known as <strong>Magna Carta</strong>, bringing temporary resolution through renewed feudal homage four days later. Yet written parchment alone could not heal years of poisoned suspicion; within weeks, both king and rebels quietly prepared for war again beside the quiet meadows of the Thames.</p>",
           "prose_hash": "f890d86cd3",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Trapped militarily between rebel London and loyal Windsor Castle, John rode out to the water-meadows of <strong>Runnymede</strong> in June 1215. For five tense days, Langton shuttled between royal tents and the armed barons while clerks drafted the <strong>Articles of the Barons</strong>. Neither side wanted a ruinous siege across southern England while crops stood unharvested in summer fields.</p><p><span class=\"para-ref\">[5.2]</span> On <strong>15 June 1215</strong>, King John pressed his Great Seal onto the peace settlement later known as <strong>Magna Carta</strong>, bringing temporary resolution through renewed feudal homage four days later. Yet written parchment alone could not heal years of poisoned suspicion; within weeks, both king and rebels quietly prepared for war again beside the quiet meadows of the Thames.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Trapped militarily between rebel London and loyal Windsor Castle, John rode out to the water-meadows of <strong>Runnymede</strong> in June 1215. For five tense days, Langton shuttled between royal tents and the armed barons while clerks drafted the <strong>Articles of the Barons</strong>. Neither side wanted a ruinous siege across southern England while crops stood unharvested in summer fields.</p><p><span class=\"para-ref\">[5.2]</span> On <strong>15 June 1215</strong>, King John pressed his Great Seal onto the peace settlement later known as <strong>Magna Carta</strong>, bringing temporary resolution through renewed feudal homage four days later. Yet written parchment alone could not heal years of poisoned suspicion; within weeks, both king and rebels quietly prepared for war again beside the quiet meadows of the Thames.</p>",
+          "pair_bridge": "Worcester royal tomb vs Lincoln Charter sanctuary"
         }
       ],
       "workbook_stages": [
@@ -815,7 +816,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_1_sA.mp3",
-          "studio_voice_label": "Manorial Customary Roll Entry fo…"
+          "studio_voice_label": "Manorial Customary Roll Entry fo…",
+          "target_stage": 1,
+          "evidential_move": "Contrasts Villein Bondage with Noble Liberty",
+          "story_bridge": "Read this Midlands manor roll to see how unpaid week-work and marriage fines bound ordinary villeins while barons debated royal power."
         },
         {
           "id": "aqa_pp_l1_source_b",
@@ -833,7 +837,10 @@
           "image": "/images/aqa_power_people/l01_s1_john_great_seal.jpg",
           "src": "/images/aqa_power_people/l01_s1_john_great_seal.jpg",
           "image_alt": "Beeswax impression of the equestrian side of King John’s Great Seal showing the monarch mounted on horseback",
-          "caption": "Reverse (equestrian) side of King John’s wax Great Seal showing the king riding armed on horseback (Public Domain)."
+          "caption": "Reverse (equestrian) side of King John’s wax Great Seal showing the king riding armed on horseback (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Contrasts Royal Image with Normandy Losses",
+          "story_bridge": "Inspect King John’s armed wax seal to compare the warlike authority he projected with baronial anger after losing Normandy in 1204."
         },
         {
           "id": "aqa_pp_l1_source_c",
@@ -852,7 +859,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_1_sC.mp3",
-          "studio_voice_label": "Roger of Wendover’s Chronicle on…"
+          "studio_voice_label": "Roger of Wendover’s Chronicle on…",
+          "target_stage": 3,
+          "evidential_move": "Documents Baronial Fury After Bouvines Defeat",
+          "story_bridge": "Read Roger of Wendover’s chronicle to see how scutage demands after Bouvines drove northern nobles to threaten open revolt."
         },
         {
           "id": "aqa_pp_l1_source_d",
@@ -870,7 +880,10 @@
           "image": "/images/aqa_power_people/l01_s2_john_effigy_worcester.jpg",
           "src": "/images/aqa_power_people/l01_s2_john_effigy_worcester.jpg",
           "image_alt": "Carved Purbeck marble tomb effigy of King John wearing his crown in Worcester Cathedral",
-          "caption": "Purbeck marble tomb effigy of King John at Worcester Cathedral, sculpted after his death in 1216 (Public Domain)."
+          "caption": "Purbeck marble tomb effigy of King John at Worcester Cathedral, sculpted after his death in 1216 (Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Reflects Post-1216 Effort to Mend Kingship",
+          "story_bridge": "Examine King John’s dignified Purbeck marble tomb at Worcester to judge how Henry III’s court reshaped royal memory after 1215."
         },
         {
           "id": "aqa_pp_l1_source_e",
@@ -888,7 +901,10 @@
           "image": "/images/aqa_power_people/l01_s3_langton_seal.jpg",
           "src": "/images/aqa_power_people/l01_s3_langton_seal.jpg",
           "image_alt": "Aerial photograph looking down at Lincoln Cathedral Gothic stone cloister courtyard and octagonal Chapter House roof",
-          "caption": "Lincoln Cathedral’s medieval cloister and Chapter House precinct—sanctuary guarding one of four surviving 1215 Magna Carta copies (Public Domain / CC)."
+          "caption": "Lincoln Cathedral’s medieval cloister and Chapter House precinct—sanctuary guarding one of four surviving 1215 Magna Carta copies (Public Domain / CC).",
+          "target_stage": 5,
+          "evidential_move": "Marks Church Preservation of Magna Carta",
+          "story_bridge": "Look across Lincoln Cathedral’s Chapter House precinct, where Archbishop Langton and English clergy guarded original 1215 Magna Carta copies after Runnymede."
         }
       ],
       "do_now": {
@@ -1868,7 +1884,8 @@
           "title": "Reissued Under Henry III",
           "text": "<p><span class=\"para-ref\">[4.1]</span> John’s death left his nine-year-old son, <strong>Henry III</strong>, on a shaky throne managed by loyal knight <strong>William Marshal</strong>. Marshal’s regency immediately reissued Magna Carta in November 1216 to win moderate rebels away from Prince Louis. They dropped Clause 61’s twenty-five barons and Clause 12’s tax veto while keeping core legal guarantees.</p><p><span class=\"para-ref\">[4.2]</span> Royalists routed French forces at Lincoln and Dover in 1217, forcing Louis to withdraw for cash alongside a new Charter of the Forest. In <strong>1225</strong>, adult Henry III confirmed a shortened thirty-seven-clause Magna Carta freely for tax consent, turning an annulled treaty into lasting English statute law.</p>",
           "prose_hash": "587272134b",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> John’s death left his nine-year-old son, <strong>Henry III</strong>, on a shaky throne managed by loyal knight <strong>William Marshal</strong>. Marshal’s regency immediately reissued Magna Carta in November 1216 to win moderate rebels away from Prince Louis. They dropped Clause 61’s twenty-five barons and Clause 12’s tax veto while keeping core legal guarantees.</p><p><span class=\"para-ref\">[4.2]</span> Royalists routed French forces at Lincoln and Dover in 1217, forcing Louis to withdraw for cash alongside a new Charter of the Forest. In <strong>1225</strong>, adult Henry III confirmed a shortened thirty-seven-clause Magna Carta freely for tax consent, turning an annulled treaty into lasting English statute law.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> John’s death left his nine-year-old son, <strong>Henry III</strong>, on a shaky throne managed by loyal knight <strong>William Marshal</strong>. Marshal’s regency immediately reissued Magna Carta in November 1216 to win moderate rebels away from Prince Louis. They dropped Clause 61’s twenty-five barons and Clause 12’s tax veto while keeping core legal guarantees.</p><p><span class=\"para-ref\">[4.2]</span> Royalists routed French forces at Lincoln and Dover in 1217, forcing Louis to withdraw for cash alongside a new Charter of the Forest. In <strong>1225</strong>, adult Henry III confirmed a shortened thirty-seven-clause Magna Carta freely for tax consent, turning an annulled treaty into lasting English statute law.</p>",
+          "pair_bridge": "Lincoln military victory vs 1217 Forest Charter"
         },
         {
           "id": 5,
@@ -2074,7 +2091,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_2_sA.mp3",
-          "studio_voice_label": "Clauses 39"
+          "studio_voice_label": "Clauses 39",
+          "target_stage": 1,
+          "evidential_move": "Distinguishes Lawful Trial from Rebel Enforcement",
+          "story_bridge": "Read Clauses 39, 40, and 61 side by side to see why fair-trial promises lasted while armed enforcement split the realm."
         },
         {
           "id": "aqa_pp_l2_source_b",
@@ -2092,7 +2112,10 @@
           "image": "/images/aqa_power_people/l02_s1_articles_of_barons.jpg",
           "src": "/images/aqa_power_people/l02_s1_articles_of_barons.jpg",
           "image_alt": "Classical circular stone columned Magna Carta Memorial rotunda standing beneath an oak tree overlooking Runnymede green meadow",
-          "caption": "Magna Carta Memorial rotunda erected in 1957 overlooking Runnymede Meadow, Surrey, honouring the 1215 charter across centuries (CC BY-SA 4.0)."
+          "caption": "Magna Carta Memorial rotunda erected in 1957 overlooking Runnymede Meadow, Surrey, honouring the 1215 charter across centuries (CC BY-SA 4.0).",
+          "target_stage": 2,
+          "evidential_move": "Contrasts 1215 Breakdown with Later Legacy",
+          "story_bridge": "Look across Runnymede Meadow, where Magna Carta’s narrow baronial protections collapsed within weeks despite inspiring later global memorials."
         },
         {
           "id": "aqa_pp_l2_source_c",
@@ -2110,7 +2133,10 @@
           "image": "/images/aqa_power_people/l02_s4_dover_siege.jpg",
           "src": "/images/aqa_power_people/l02_s4_dover_siege.jpg",
           "image_alt": "Great stone square keep and curved northern gatehouse ramparts rising above grassy chalk banks at Dover Castle",
-          "caption": "Dover Castle’s stone keep and northern ramparts—fortified and defended against French Prince Louis in 1216 during the First Barons’ War (Public Domain)."
+          "caption": "Dover Castle’s stone keep and northern ramparts—fortified and defended against French Prince Louis in 1216 during the First Barons’ War (Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Proves 1215 Settlement Sparked Civil War",
+          "story_bridge": "Inspect Dover Castle’s battered northern ramparts to verify how papal annulment and French invasion shattered Magna Carta in 1216."
         },
         {
           "id": "aqa_pp_l2_source_d",
@@ -2128,7 +2154,10 @@
           "image": "/images/aqa_power_people/l02_s2_battle_lincoln_ms.jpg",
           "src": "/images/aqa_power_people/l02_s2_battle_lincoln_ms.jpg",
           "image_alt": "Thirteenth-century chronicle drawing by Matthew Paris showing mounted knights clashing at Lincoln Fair in 1217",
-          "caption": "Matthew Paris’s drawing of William Marshal’s 1217 victory at Lincoln, which secured Henry III’s reissued Magna Carta (Public Domain)."
+          "caption": "Matthew Paris’s drawing of William Marshal’s 1217 victory at Lincoln, which secured Henry III’s reissued Magna Carta (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Explains How Royalist Victory Saved Charter",
+          "story_bridge": "Examine Matthew Paris’s Battle of Lincoln drawing to understand how William Marshal’s victory kept Henry III’s reissued Magna Carta alive."
         },
         {
           "id": "aqa_pp_l2_source_e",
@@ -2147,7 +2176,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_2_sE.mp3",
-          "studio_voice_label": "1217 Charter of the Forest"
+          "studio_voice_label": "1217 Charter of the Forest",
+          "target_stage": 4,
+          "evidential_move": "Extends Practical Relief to Rural Commoners",
+          "story_bridge": "Read the 1217 Charter of the Forest alongside Lincoln’s victory to see how Henry III’s regency ended brutal deer penalties for commoners."
         }
       ],
       "do_now": {
@@ -3050,7 +3082,8 @@
           "image_alt": "Stained-glass portrait roundel of Simon de Montfort, Earl of Leicester, in Chartres Cathedral on horseback",
           "caption": "Chartres Cathedral roundel depicting Simon de Montfort—the ambitious Earl of Leicester who led the Second Barons’ War (Public Domain).",
           "prose_hash": "8fdb33c6f9",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Cornered, Henry III swore to obey the <strong>Provisions of Oxford</strong> in June 1258, drafted by twenty-four reformers including his French-born brother-in-law <strong>Simon de Montfort</strong>, Earl of Leicester. Going far beyond Magna Carta, these provisions forced the king to govern through an elected baronial <strong>Council of Fifteen</strong> who controlled sheriffs, castle keepers, and royal spending.</p><p><span class=\"para-ref\">[2.2]</span> Equally important, the Provisions ordered three regular meetings each year called <strong>parliaments</strong> (from French <em>parler</em>, to speak). County knights sat alongside great barons to check abuses by royal and noble bailiffs alike. However, Henry soon secured papal release from his oath in 1261, splitting reformers between cautious moderates and uncompromising Montfortians.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Cornered, Henry III swore to obey the <strong>Provisions of Oxford</strong> in June 1258, drafted by twenty-four reformers including his French-born brother-in-law <strong>Simon de Montfort</strong>, Earl of Leicester. Going far beyond Magna Carta, these provisions forced the king to govern through an elected baronial <strong>Council of Fifteen</strong> who controlled sheriffs, castle keepers, and royal spending.</p><p><span class=\"para-ref\">[2.2]</span> Equally important, the Provisions ordered three regular meetings each year called <strong>parliaments</strong> (from French <em>parler</em>, to speak). County knights sat alongside great barons to check abuses by royal and noble bailiffs alike. However, Henry soon secured papal release from his oath in 1261, splitting reformers between cautious moderates and uncompromising Montfortians.</p>",
+          "pair_bridge": "Friars’ consent verse vs 1258 Oxford decree"
         },
         {
           "id": 3,
@@ -3276,7 +3309,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_3_sA.mp3",
-          "studio_voice_label": "The Song of Lewes"
+          "studio_voice_label": "The Song of Lewes",
+          "target_stage": 2,
+          "evidential_move": "Voices Idea That Law Binds Kings",
+          "story_bridge": "Although sung after Lewes in 1264, this friar’s Latin verse expresses the belief in counsel and law driving the 1258 reforms."
         },
         {
           "id": "aqa_pp_l3_source_b",
@@ -3295,7 +3331,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_3_sB.mp3",
-          "studio_voice_label": "Provisions of Oxford"
+          "studio_voice_label": "Provisions of Oxford",
+          "target_stage": 2,
+          "evidential_move": "Establishes Council of Fifteen and Parliaments",
+          "story_bridge": "Read the official Provisions of Oxford to see how reformers bound Henry III to an elected baronial council and thrice-yearly parliaments."
         },
         {
           "id": "aqa_pp_l3_source_c",
@@ -3313,7 +3352,10 @@
           "image": "/images/aqa_power_people/l03_s1_battle_of_lewes_1264.jpg",
           "src": "/images/aqa_power_people/l03_s1_battle_of_lewes_1264.jpg",
           "image_alt": "Archival tactical plan of the 1264 Battle of Lewes showing baronial positions above Lewes Castle and Priory",
-          "caption": "Historical tactical plan of the Battle of Lewes (14 May 1264), where Montfort captured Henry III and Prince Edward (Public Domain)."
+          "caption": "Historical tactical plan of the Battle of Lewes (14 May 1264), where Montfort captured Henry III and Prince Edward (Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Traces High Ground Winning Montfort Power",
+          "story_bridge": "Study the troop lines above Lewes to trace how Montfort’s ridge surprise and Prince Edward’s rash pursuit decided control of England."
         },
         {
           "id": "aqa_pp_l3_source_d",
@@ -3332,7 +3374,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_3_sD.mp3",
-          "studio_voice_label": "Montfort’s Royal Writ Summoning…"
+          "studio_voice_label": "Montfort’s Royal Writ Summoning…",
+          "target_stage": 4,
+          "evidential_move": "Proves Townsmen Joined 1265 Westminster Talks",
+          "story_bridge": "Read Montfort’s December 1264 writ summoning city burgesses alongside knights to confirm why January 1265 marked a parliamentary milestone."
         },
         {
           "id": "aqa_pp_l3_source_e",
@@ -3350,7 +3395,10 @@
           "image": "/images/aqa_power_people/l03_s2_battle_of_evesham_ms.jpg",
           "src": "/images/aqa_power_people/l03_s2_battle_of_evesham_ms.jpg",
           "image_alt": "Medieval manuscript ink drawing showing Simon de Montfort’s dismembered body beneath his red lion shield at Evesham 1265",
-          "caption": "Fourteenth-century chronicle illustration of Simon de Montfort’s brutal killing at the Battle of Evesham, August 1265 (Public Domain)."
+          "caption": "Fourteenth-century chronicle illustration of Simon de Montfort’s brutal killing at the Battle of Evesham, August 1265 (Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Balances Royalist Terror with Monastic Martyrdom",
+          "story_bridge": "Inspect this chronicle drawing of Evesham to weigh royalist brutality against later monastic sympathy for Montfort’s fallen cause."
         }
       ],
       "do_now": {
@@ -4286,7 +4334,8 @@
             "discussion_prompt": "Without the 1381 Third Poll Tax, would anger over the 1351 Statute of Labourers still have caused a nationwide revolt?"
           },
           "prose_hash": "b617ed12eb",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Explaining the social, economic and political causes of the Peasants Revolt means linking wage caps to war taxes and preaching. Losing war against France pushed young <strong>Richard II</strong>’s council, led by unpopular uncle <strong>John of Gaunt</strong>, to levy three flat <strong>Poll Taxes</strong> in 1377, 1379, and 1381. Charging every adult one shilling squeezed poor labourers brutally.</p><p><span class=\"para-ref\">[2.2]</span> Meanwhile, radical Kent priest <strong>John Ball</strong> electrified crowds with biblical equality: \"When Adam delved and Eve span, who was then the gentleman?\" When commissioners entered Essex to catch tax evaders in May 1381, villagers drove them out and sparked coordinated county risings.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Explaining the social, economic and political causes of the Peasants Revolt means linking wage caps to war taxes and preaching. Losing war against France pushed young <strong>Richard II</strong>’s council, led by unpopular uncle <strong>John of Gaunt</strong>, to levy three flat <strong>Poll Taxes</strong> in 1377, 1379, and 1381. Charging every adult one shilling squeezed poor labourers brutally.</p><p><span class=\"para-ref\">[2.2]</span> Meanwhile, radical Kent priest <strong>John Ball</strong> electrified crowds with biblical equality: \"When Adam delved and Eve span, who was then the gentleman?\" When commissioners entered Essex to catch tax evaders in May 1381, villagers drove them out and sparked coordinated county risings.</p>",
+          "pair_bridge": "Enthroned royal majesty vs John Ball’s sermon"
         },
         {
           "id": 3,
@@ -4482,7 +4531,10 @@
           "image": "/images/aqa_power_people/l04_s4_richard_ii_portrait.jpg",
           "src": "/images/aqa_power_people/l04_s4_richard_ii_portrait.jpg",
           "image_alt": "Large gold-ground panel portrait of King Richard II seated crowned on a throne in Westminster Abbey",
-          "caption": "Richard II enthroned in Westminster Abbey (c.1390)—asserting divine majesty after revoking the 1381 peasant charters (Public Domain)."
+          "caption": "Richard II enthroned in Westminster Abbey (c.1390)—asserting divine majesty after revoking the 1381 peasant charters (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Projects Divine Majesty Over Taxed Subjects",
+          "story_bridge": "Painted around 1390 after Richard survived the rising, this enthroned portrait conveys the unyielding royal majesty behind the hated Poll Taxes."
         },
         {
           "id": "aqa_pp_l4_source_b",
@@ -4501,7 +4553,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_4_sB.mp3",
-          "studio_voice_label": "John Ball’s Sermon & Rebel Verse…"
+          "studio_voice_label": "John Ball’s Sermon & Rebel Verse…",
+          "target_stage": 2,
+          "evidential_move": "Attacks Serfdom Through Biblical Equality",
+          "story_bridge": "Contrast Richard’s enthroned majesty with John Ball’s Blackheath sermon questioning aristocratic privilege as tax collectors triggered county revolt."
         },
         {
           "id": "aqa_pp_l4_source_c",
@@ -4519,7 +4574,10 @@
           "image": "/images/aqa_power_people/l04_s1_richard_ii_mile_end.jpg",
           "src": "/images/aqa_power_people/l04_s1_richard_ii_mile_end.jpg",
           "image_alt": "Fifteenth-century illuminated miniature showing Richard II in a royal Thames barge meeting armed 1381 peasant rebels on shore",
-          "caption": "Froissart illumination of King Richard II’s tense Thames parley with armed rebels on the river bank (June 1381, Public Domain)."
+          "caption": "Froissart illumination of King Richard II’s tense Thames parley with armed rebels on the river bank (June 1381, Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Captures Court Fear Alongside Later Anachronism",
+          "story_bridge": "Inspect Froissart’s miniature of Richard II on his royal barge to weigh terrified court precautions against fifteenth-century artistic exaggeration."
         },
         {
           "id": "aqa_pp_l4_source_d",
@@ -4537,7 +4595,10 @@
           "image": "/images/aqa_power_people/l04_s3_walworth_dagger.jpg",
           "src": "/images/aqa_power_people/l04_s3_walworth_dagger.jpg",
           "image_alt": "1784 monochrome copperplate portrait engraving of Lord Mayor Sir William Walworth in civic robes holding his dagger beside City of London and Fishmongers’ heraldry",
-          "caption": "1784 portrait engraving of Lord Mayor Sir William Walworth holding the dagger linked to Wat Tyler’s death at Smithfield (Public Domain)."
+          "caption": "1784 portrait engraving of Lord Mayor Sir William Walworth holding the dagger linked to Wat Tyler’s death at Smithfield (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Reflects Elite Pride in Stopping Tyler",
+          "story_bridge": "Examine this civic portrait of Mayor Walworth holding his Smithfield dagger to understand how London elites celebrated crushing Wat Tyler."
         },
         {
           "id": "aqa_pp_l4_source_e",
@@ -4556,7 +4617,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_4_sE.mp3",
-          "studio_voice_label": "Suffolk & Essex Royal Trial Roll…"
+          "studio_voice_label": "Suffolk & Essex Royal Trial Roll…",
+          "target_stage": 5,
+          "evidential_move": "Proves Rebels Targeted Bondage Documents",
+          "story_bridge": "Read this autumn 1381 court indictment to see why rebels carefully burned manor rolls while royal judges hanged leaders after Mile End."
         }
       ],
       "do_now": {
@@ -5524,7 +5588,8 @@
             "discussion_prompt": "Did Robert Aske fail mainly because he trusted Henry VIII’s royal pardon in December 1536, or because 1537 Bigod gave Henry his excuse?"
           },
           "prose_hash": "6e29c4215f",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Henry never intended to honour promises wrung from him by armed subjects. When impatient Catholic zealot Sir Francis Bigod staged a tiny fresh rising in Cumberland in January 1537, Henry declared the December truce broken. Troops swept north under martial law, arresting Aske, Lord Darcy, northern abbots, and humble village captains alike.</p><p><span class=\"para-ref\">[5.2]</span> Evaluating <strong>the impact of the uprising</strong> reveals total short-term royal victory. Around 216 rebels were hanged across northern towns, including Aske in iron chains at York. Yet terrified of future religious backlash, Henry strengthened the <strong>Council of the North</strong> for firmer local policing while silently closing every remaining abbey by 1540.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Henry never intended to honour promises wrung from him by armed subjects. When impatient Catholic zealot Sir Francis Bigod staged a tiny fresh rising in Cumberland in January 1537, Henry declared the December truce broken. Troops swept north under martial law, arresting Aske, Lord Darcy, northern abbots, and humble village captains alike.</p><p><span class=\"para-ref\">[5.2]</span> Evaluating <strong>the impact of the uprising</strong> reveals total short-term royal victory. Around 216 rebels were hanged across northern towns, including Aske in iron chains at York. Yet terrified of future religious backlash, Henry strengthened the <strong>Council of the North</strong> for firmer local policing while silently closing every remaining abbey by 1540.</p>",
+          "pair_bridge": "Henry’s execution dispatch vs ruined Jervaulx Abbey"
         }
       ],
       "workbook_stages": [
@@ -5687,7 +5752,10 @@
           "image": "/images/aqa_power_people/l05_s1_louth_church.jpg",
           "src": "/images/aqa_power_people/l05_s1_louth_church.jpg",
           "image_alt": "Tall limestone parish spire of St James’s Church in Louth, Lincolnshire, where the October 1536 uprising began",
-          "caption": "St James’s Church, Louth, where ordinary parishioners rang the alarm bells on 1 October 1536 against Tudor commissioners (CC BY-SA)."
+          "caption": "St James’s Church, Louth, where ordinary parishioners rang the alarm bells on 1 October 1536 against Tudor commissioners (CC BY-SA).",
+          "target_stage": 1,
+          "evidential_move": "Shows Parish Pride Sparking Northern Revolt",
+          "story_bridge": "Look up at Louth’s tall parish spire to understand why fears over church silver drove ordinary Lincolnshire townspeople to ring alarm bells."
         },
         {
           "id": "aqa_pp_l5_source_b",
@@ -5706,7 +5774,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_5_sB.mp3",
-          "studio_voice_label": "The Pilgrims’ Oath Drafted by Ro…"
+          "studio_voice_label": "The Pilgrims’ Oath Drafted by Ro…",
+          "target_stage": 2,
+          "evidential_move": "Balances Royal Loyalty Against Evil Counsellors",
+          "story_bridge": "Read Robert Aske’s recruiting oath to see how 30,000 pilgrims attacked Thomas Cromwell while swearing allegiance to Henry VIII himself."
         },
         {
           "id": "aqa_pp_l5_source_c",
@@ -5724,7 +5795,10 @@
           "image": "/images/aqa_power_people/l05_s3_pilgrimage_ricketts.jpg",
           "src": "/images/aqa_power_people/l05_s3_pilgrimage_ricketts.jpg",
           "image_alt": "Detailed archival woodcut of monks, priests bearing IHS and Five Wounds banners, and northern villagers during the Pilgrimage of Grace",
-          "caption": "Illustration by Charles Ricketts depicting monks, gentry, and commons carrying Five Wounds banners in 1536 (Public Domain)."
+          "caption": "Illustration by Charles Ricketts depicting monks, gentry, and commons carrying Five Wounds banners in 1536 (Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Illustrates Cross-Class Religious Cohesion",
+          "story_bridge": "Study Charles Ricketts’s later illustration of clergy and gentry under Five Wounds banners, testing how Victorian art reflects 1536 unity."
         },
         {
           "id": "aqa_pp_l5_source_d",
@@ -5743,7 +5817,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_5_sD.mp3",
-          "studio_voice_label": "Robert Aske’s Tower Interrogatio…"
+          "studio_voice_label": "Robert Aske’s Tower Interrogatio…",
+          "target_stage": 5,
+          "evidential_move": "Contrasts Grassroots Grievances with Royal Terror",
+          "story_bridge": "Compare Aske’s Tower testimony with Henry VIII’s ruthless letter to Norfolk to measure how Tudor martial law crushed northern resistance."
         },
         {
           "id": "aqa_pp_l5_source_e",
@@ -5761,7 +5838,10 @@
           "image": "/images/aqa_power_people/l05_s4_jervaulx_abbey.jpg",
           "src": "/images/aqa_power_people/l05_s4_jervaulx_abbey.jpg",
           "image_alt": "Wind-swept stone abbey walls and grassy cloister ruins of Jervaulx Abbey in North Yorkshire",
-          "caption": "Ruins of Jervaulx Abbey, Yorkshire—whose abbot was executed in 1537 as Henry VIII crushed northern resistance (Public Domain)."
+          "caption": "Ruins of Jervaulx Abbey, Yorkshire—whose abbot was executed in 1537 as Henry VIII crushed northern resistance (Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Proves Rising Accelerated Major Abbey Closures",
+          "story_bridge": "Inspect Jervaulx Abbey’s roofless stones to confirm that Bigod’s collapse gave Henry VIII pretext to attaint and seize major northern houses."
         }
       ],
       "do_now": {
@@ -6712,7 +6792,8 @@
             "discussion_prompt": "Was Charles I’s failure in the Civil War caused more by his religious policies in Scotland or by the discipline of the New Model Army?"
           },
           "prose_hash": "952a9654bf",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Three years of indecisive battles between amateur county militias frustrated energetic Parliamentarian commanders like <strong>Oliver Cromwell</strong>. Amateur aristocratic generals hesitated to crush their own king decisively. In February 1645, MPs passed the Self-Denying Ordinance removing peers and created a national, taxpayer-funded standing force: the <strong>New Model Army</strong>.</p><p><span class=\"para-ref\">[4.2]</span> Led by Captain-General <strong>Thomas Fairfax</strong> and cavalry chief Cromwell, the 22,000-strong army transformed warfare. Soldiers received regular red-coat pay and strict discipline against looting. Promotion followed merit rather than noble birth, creating \"plain russet-coated captains\" who fiercely debated politics around campfires.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Three years of indecisive battles between amateur county militias frustrated energetic Parliamentarian commanders like <strong>Oliver Cromwell</strong>. Amateur aristocratic generals hesitated to crush their own king decisively. In February 1645, MPs passed the Self-Denying Ordinance removing peers and created a national, taxpayer-funded standing force: the <strong>New Model Army</strong>.</p><p><span class=\"para-ref\">[4.2]</span> Led by Captain-General <strong>Thomas Fairfax</strong> and cavalry chief Cromwell, the 22,000-strong army transformed warfare. Soldiers received regular red-coat pay and strict discipline against looting. Promotion followed merit rather than noble birth, creating \"plain russet-coated captains\" who fiercely debated politics around campfires.</p>",
+          "pair_bridge": "Parliamentary tax ordinance vs Fairfax command portrait"
         },
         {
           "id": 5,
@@ -6888,7 +6969,10 @@
           "image": "/images/aqa_power_people/l06_s1_charles_i_vandyck.jpg",
           "src": "/images/aqa_power_people/l06_s1_charles_i_vandyck.jpg",
           "image_alt": "Full-length oil portrait of King Charles I standing in ermine-lined robes of state and lace collar beside the royal crown and orb",
-          "caption": "Anthony van Dyck’s full-length portrait of Charles I in Robes of State (1636), with the crown and orb beside him to project Divine Right majesty (Public Domain)."
+          "caption": "Anthony van Dyck’s full-length portrait of Charles I in Robes of State (1636), with the crown and orb beside him to project Divine Right majesty (Public Domain).",
+          "target_stage": 1,
+          "evidential_move": "Projects Divine Right While Hiding Dissent",
+          "story_bridge": "Inspect van Dyck’s 1636 court portrait to contrast Charles I’s serene Divine Right image with mounting parliamentary anger during Personal Rule."
         },
         {
           "id": "aqa_pp_l6_source_b",
@@ -6906,7 +6990,10 @@
           "image": "/images/aqa_power_people/l06_s3_archbishop_laud.jpg",
           "src": "/images/aqa_power_people/l06_s3_archbishop_laud.jpg",
           "image_alt": "Portrait of Archbishop William Laud dressed in white church sleeves and black academic robes",
-          "caption": "Archbishop William Laud (c.1636)—whose \"Beauty of Holiness\" and Scottish Prayer Book provoked war and Parliament’s 1640 return (Public Domain)."
+          "caption": "Archbishop William Laud (c.1636)—whose \"Beauty of Holiness\" and Scottish Prayer Book provoked war and Parliament’s 1640 return (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Exposes Puritan Fear of Clerical Power",
+          "story_bridge": "Study van Dyck’s portrait of Archbishop Laud to understand why restoring stone altars and imposing Scotland’s Prayer Book ruined royal consensus."
         },
         {
           "id": "aqa_pp_l6_source_c",
@@ -6925,7 +7012,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_6_sC.mp3",
-          "studio_voice_label": "Parliamentary Ordinance for Rais…"
+          "studio_voice_label": "Parliamentary Ordinance for Rais…",
+          "target_stage": 4,
+          "evidential_move": "Proves Tax Discipline Built Standing Force",
+          "story_bridge": "Read Parliament’s February 1645 ordinance funding 22,000 soldiers through monthly parish taxes to end unpaid looting across England."
         },
         {
           "id": "aqa_pp_l6_source_d",
@@ -6943,7 +7033,10 @@
           "image": "/images/aqa_power_people/l06_s2_thomas_fairfax.jpg",
           "src": "/images/aqa_power_people/l06_s2_thomas_fairfax.jpg",
           "image_alt": "Early nineteenth-century monochrome equestrian line engraving by Francis Engleheart after Edward Bower showing Sir Thomas Fairfax in steel armour on horseback above Parliament’s battle formations",
-          "caption": "Sir Thomas Fairfax, commander of the 1645 New Model Army under the meritocratic Self-Denying Ordinance (Public Domain)."
+          "caption": "Sir Thomas Fairfax, commander of the 1645 New Model Army under the meritocratic Self-Denying Ordinance (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Highlights Meritocratic Command Replacing Peers",
+          "story_bridge": "Pair the army’s pay ordinance with Sir Thomas Fairfax’s portrait to see how the Self-Denying Ordinance forged disciplined Parliamentary leadership."
         },
         {
           "id": "aqa_pp_l6_source_e",
@@ -6962,7 +7055,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_6_sE.mp3",
-          "studio_voice_label": "Parliamentary Petition of Glouce…"
+          "studio_voice_label": "Parliamentary Petition of Glouce…",
+          "target_stage": 5,
+          "evidential_move": "Links Redcoat Politics to Post-War Clash",
+          "story_bridge": "Read ordinary Clubmen warnings beside Cromwell’s praise for russet-coated captains to see why victory left Parliament confronting a politicised army."
         }
       ],
       "do_now": {
@@ -7865,7 +7961,8 @@
           "image_alt": "Printed 1649 title page of A Manifestation from Lieutenant Col. John Lilburne and others imprisoned in the Tower, styled Levellers",
           "caption": "1649 Levellers Manifestation issued by John Lilburne from the Tower of London—demanding accountable republican democracy (Public Domain).",
           "prose_hash": "d00949260c",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Even bolder groups blossomed while war raged. In April 1649, former cloth merchant <strong>Gerrard Winstanley</strong> led peaceful <strong>Diggers</strong> onto common land at St George’s Hill, Surrey, farming crops without landlords or rent. Meanwhile, <strong>Quakers</strong> led by George Fox rejected priests, tithes, and removing hats before judges—inviting women and labourers to preach.</p><p><span class=\"para-ref\">[2.2]</span> Fearing anarchy across English property, Cromwell and Fairfax crushed radical challenges quickly. When Leveller regiments mutinied in May 1649, Cromwell shot three ringleaders at Burford churchyard, while local landowners burned Digger huts. Working-class democracy stalled yet left enduring egalitarian ideas.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Even bolder groups blossomed while war raged. In April 1649, former cloth merchant <strong>Gerrard Winstanley</strong> led peaceful <strong>Diggers</strong> onto common land at St George’s Hill, Surrey, farming crops without landlords or rent. Meanwhile, <strong>Quakers</strong> led by George Fox rejected priests, tithes, and removing hats before judges—inviting women and labourers to preach.</p><p><span class=\"para-ref\">[2.2]</span> Fearing anarchy across English property, Cromwell and Fairfax crushed radical challenges quickly. When Leveller regiments mutinied in May 1649, Cromwell shot three ringleaders at Burford churchyard, while local landowners burned Digger huts. Working-class democracy stalled yet left enduring egalitarian ideas.</p>",
+          "pair_bridge": "Digger common land vs women’s Leveller petition"
         },
         {
           "id": 3,
@@ -8094,7 +8191,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_7_sA.mp3",
-          "studio_voice_label": "The Putney Debates Transcript: R…"
+          "studio_voice_label": "The Putney Debates Transcript: R…",
+          "target_stage": 1,
+          "evidential_move": "Contrasts Birthright Consent with Property Rule",
+          "story_bridge": "Read William Clarke’s verbatim notes of Rainborough clashing with Ireton to trace why Putney divided New Model soldiers from their generals."
         },
         {
           "id": "aqa_pp_l7_source_b",
@@ -8112,7 +8212,10 @@
           "image": "/images/aqa_power_people/l07_s1_diggers_memorial_winstanley.jpg",
           "src": "/images/aqa_power_people/l07_s1_diggers_memorial_winstanley.jpg",
           "image_alt": "Carved stone memorial stone at Cobham inscribed with Gerrard Winstanley’s 1649 slogan Worke Together Eat Bread Together",
-          "caption": "Memorial bearing Gerrard Winstanley’s 1649 True Leveller (Digger) slogan at St George’s Hill, Surrey (CC BY-SA 2.0)."
+          "caption": "Memorial bearing Gerrard Winstanley’s 1649 True Leveller (Digger) slogan at St George’s Hill, Surrey (CC BY-SA 2.0).",
+          "target_stage": 2,
+          "evidential_move": "Separates Land Communism from Mere Suffrage",
+          "story_bridge": "Inspect Winstanley’s carved Digger slogan to see why True Levellers challenged private land ownership altogether at St George’s Hill."
         },
         {
           "id": "aqa_pp_l7_source_c",
@@ -8131,7 +8234,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_7_sC.mp3",
-          "studio_voice_label": "The Women’s Petition to the Rump…"
+          "studio_voice_label": "The Women’s Petition to the Rump…",
+          "target_stage": 2,
+          "evidential_move": "Asserts Female Citizenship Amid Radical Crackdown",
+          "story_bridge": "Pair the Diggers’ monument with this 1649 Women’s Petition demanding release of jailed Levellers and equal voice under Commonwealth laws."
         },
         {
           "id": "aqa_pp_l7_source_d",
@@ -8149,7 +8255,10 @@
           "image": "/images/aqa_power_people/l07_s3_cromwell_dunbar.jpg",
           "src": "/images/aqa_power_people/l07_s3_cromwell_dunbar.jpg",
           "image_alt": "Oil painting depicting Oliver Cromwell on horseback lifting his hat while Commonwealth troops charge at sunrise",
-          "caption": "Oliver Cromwell at Dunbar (painted 1886)—military success underpinned his authority as Commonwealth Lord Protector (Public Domain)."
+          "caption": "Oliver Cromwell at Dunbar (painted 1886)—military success underpinned his authority as Commonwealth Lord Protector (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Tests Victorian Heroism Against Protectorate Force",
+          "story_bridge": "Examine Andrew Carrick Gow’s 1886 painting of Dunbar to weigh how army victories underpinned Cromwell’s Commonwealth despite later romanticism."
         },
         {
           "id": "aqa_pp_l7_source_e",
@@ -8167,7 +8276,10 @@
           "image": "/images/aqa_power_people/l07_s2_death_warrant_1649.jpg",
           "src": "/images/aqa_power_people/l07_s2_death_warrant_1649.jpg",
           "image_alt": "Original 1649 parchment death warrant of King Charles I showing columns of red wax seals and fifty-nine commissioners’ signatures",
-          "caption": "Original Death Warrant of Charles I (29 January 1649) bearing fifty-nine judges’ signatures and wax seals (Public Domain)."
+          "caption": "Original Death Warrant of Charles I (29 January 1649) bearing fifty-nine judges’ signatures and wax seals (Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Shows Formal Regicide Legacy and 1660 Fear",
+          "story_bridge": "Inspect the fifty-nine regicide signatures on Charles I’s 1649 warrant to see the irreversible break with monarchy alongside fear of Restoration revenge."
         }
       ],
       "do_now": {
@@ -9290,7 +9402,10 @@
           "image": "/images/aqa_power_people/l08_s1_stamp_act_skull_1765.jpg",
           "src": "/images/aqa_power_people/l08_s1_stamp_act_skull_1765.jpg",
           "image_alt": "1765 Pennsylvania Journal woodcut showing a skull and crossbones in place of the British government tax stamp",
-          "caption": "William Bradford’s October 1765 skull-and-crossbones emblem printed in The Pennsylvania Journal where the British Stamp Act tax stamp belonged (Public Domain)."
+          "caption": "William Bradford’s October 1765 skull-and-crossbones emblem printed in The Pennsylvania Journal where the British Stamp Act tax stamp belonged (Public Domain).",
+          "target_stage": 1,
+          "evidential_move": "Turns Tax Resistance into Liberty Struggle",
+          "story_bridge": "Inspect William Bradford’s 1765 skull woodcut to see why American printers framed the Stamp Act as the death of colonial liberty."
         },
         {
           "id": "aqa_pp_l8_source_b",
@@ -9308,7 +9423,10 @@
           "image": "/images/aqa_power_people/l08_s2_able_doctor_1774.jpg",
           "src": "/images/aqa_power_people/l08_s2_able_doctor_1774.jpg",
           "image_alt": "1774 satirical print showing British ministers forcing tea down America’s throat while France watches and Britannia weeps",
-          "caption": "1774 London satire condemning Lord North’s Intolerable Acts against Boston as violent tyranny (Public Domain)."
+          "caption": "1774 London satire condemning Lord North’s Intolerable Acts against Boston as violent tyranny (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Proves British Public Divided Over Coercion",
+          "story_bridge": "Study this 1774 London satire showing Lord North force-feeding tea to America to measure domestic British backlash against the Intolerable Acts."
         },
         {
           "id": "aqa_pp_l8_source_c",
@@ -9327,7 +9445,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_8_sC.mp3",
-          "studio_voice_label": "Phillis Wheatley’s Letter to Sam…"
+          "studio_voice_label": "Phillis Wheatley’s Letter to Sam…",
+          "target_stage": 3,
+          "evidential_move": "Exposes Slavery Hypocrisy Inside Patriot Claims",
+          "story_bridge": "Read formerly enslaved poet Phillis Wheatley’s 1774 letter challenging Patriots who demanded freedom from Britain while holding enslaved families."
         },
         {
           "id": "aqa_pp_l8_source_d",
@@ -9345,7 +9466,10 @@
           "image": "/images/aqa_power_people/l08_s5_treaty_of_paris_1783.jpg",
           "src": "/images/aqa_power_people/l08_s5_treaty_of_paris_1783.jpg",
           "image_alt": "Handwritten 1783 Treaty of Paris final parchment page displaying Article 10th calligraphy, handwritten signatures, and four red wax seals",
-          "caption": "Signed final parchment leaf of the 1783 Treaty of Paris with red wax seals of David Hartley, John Adams, Benjamin Franklin, and John Jay (US National Archives, PD)."
+          "caption": "Signed final parchment leaf of the 1783 Treaty of Paris with red wax seals of David Hartley, John Adams, Benjamin Franklin, and John Jay (US National Archives, PD).",
+          "target_stage": 4,
+          "evidential_move": "Confirms Formal Loss of Thirteen Colonies",
+          "story_bridge": "Examine the crimson wax seals on the 1783 Treaty of Paris confirming British recognition of thirteen independent United States."
         },
         {
           "id": "aqa_pp_l8_source_e",
@@ -9363,7 +9487,10 @@
           "image": "/images/aqa_power_people/l08_s4_stamp_act_teapot_1766.jpg",
           "src": "/images/aqa_power_people/l08_s4_stamp_act_teapot_1766.jpg",
           "image_alt": "Antique Staffordshire creamware teapot painted with red lettering inside a decorative wreath reading Stamp Act Repeal'd",
-          "caption": "1766 Staffordshire teapot celebrating Stamp Act repeal—proving British industrialists pressed Parliament to retreat (Public Domain)."
+          "caption": "1766 Staffordshire teapot celebrating Stamp Act repeal—proving British industrialists pressed Parliament to retreat (Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Traces Commercial Pressure Shaping Westminster",
+          "story_bridge": "Look back to this 1766 Staffordshire teapot showing how British port and factory pressure already bent Westminster long before 1783’s wider reforms."
         }
       ],
       "do_now": {
@@ -10299,7 +10426,8 @@
           "image_alt": "George Cruikshank’s 1819 satirical etching showing drunken Manchester cavalry sabre-charging peaceful reformers beneath Britannia’s banner",
           "caption": "George Cruikshank’s 1819 etching mocking yeomanry cavalry slashing unarmed Manchester families at St Peter’s Field (Public Domain).",
           "prose_hash": "75067341cd",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Hunger and banned assemblies fuelled waves of peaceful <strong>radical protest</strong> after 1815. Journalist <strong>William Cobbett</strong> slashed his <em>Political Register</em> price to two pence, reaching thousands of cottages, while popular speakers demanded votes for all adult men and Corn Law repeal. On <strong>16 August 1819</strong>, sixty thousand neatly dressed families gathered peacefully at <strong>St Peter’s Field, Manchester</strong>, to hear reformer Henry Hunt.</p><p><span class=\"para-ref\">[2.2]</span> Panicking magistrates ordered mounted yeomanry and regular cavalry with drawn sabres straight into the unarmed crowd, killing eighteen and injuring six hundred in the infamous <strong>Peterloo Massacre</strong>. Lord Liverpool’s Tory cabinet still responded harshly via the 1819 <strong>Six Acts</strong>, taxing radical newspapers and banning large reform meetings—temporarily driving working-class reformers underground.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Hunger and banned assemblies fuelled waves of peaceful <strong>radical protest</strong> after 1815. Journalist <strong>William Cobbett</strong> slashed his <em>Political Register</em> price to two pence, reaching thousands of cottages, while popular speakers demanded votes for all adult men and Corn Law repeal. On <strong>16 August 1819</strong>, sixty thousand neatly dressed families gathered peacefully at <strong>St Peter’s Field, Manchester</strong>, to hear reformer Henry Hunt.</p><p><span class=\"para-ref\">[2.2]</span> Panicking magistrates ordered mounted yeomanry and regular cavalry with drawn sabres straight into the unarmed crowd, killing eighteen and injuring six hundred in the infamous <strong>Peterloo Massacre</strong>. Lord Liverpool’s Tory cabinet still responded harshly via the 1819 <strong>Six Acts</strong>, taxing radical newspapers and banning large reform meetings—temporarily driving working-class reformers underground.</p>",
+          "pair_bridge": "Radical print leader vs Peterloo cavalry broadside"
         },
         {
           "id": 3,
@@ -10325,7 +10453,8 @@
           "image_alt": "1832 satirical print celebrating Lord Russell’s Reform Bill destroying 60 rotten boroughs and giving seats to Manchester and Birmingham",
           "caption": "1832 celebratory cartoon showing Lord Russell atop a Reform column abolishing Old Sarum while enfranchising industrial cities (Public Domain).",
           "prose_hash": "496e487669",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Passed in June 1832, the Great Reform Act, causes and impact permanently broke aristocratic control over rotten boroughs. Fifty-six tiny seats like Old Sarum lost every MP, and thirty small boroughs lost one seat. In their place, forty-two industrial towns—including Manchester, Birmingham, Sheffield, and Leeds—won MPs for the first time.</p><p><span class=\"para-ref\">[4.2]</span> Yet the Act deliberately betrayed working-class allies. Setting a £10 annual property rule widened the electorate from 400,000 to only 650,000 middle-class men, barely eighteen percent of adult males. Adding the word \"male\" into law barred women from voting altogether, while open public voting kept landlord bribery thriving.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Passed in June 1832, the Great Reform Act, causes and impact permanently broke aristocratic control over rotten boroughs. Fifty-six tiny seats like Old Sarum lost every MP, and thirty small boroughs lost one seat. In their place, forty-two industrial towns—including Manchester, Birmingham, Sheffield, and Leeds—won MPs for the first time.</p><p><span class=\"para-ref\">[4.2]</span> Yet the Act deliberately betrayed working-class allies. Setting a £10 annual property rule widened the electorate from 400,000 to only 650,000 middle-class men, barely eighteen percent of adult males. Adding the word \"male\" into law barred women from voting altogether, while open public voting kept landlord bribery thriving.</p>",
+          "pair_bridge": "Birmingham seat map vs Sheffield victory broadside"
         },
         {
           "id": 5,
@@ -10498,7 +10627,10 @@
           "image": "/images/aqa_power_people/l09_s2_william_cobbett.jpg",
           "src": "/images/aqa_power_people/l09_s2_william_cobbett.jpg",
           "image_alt": "19th-century line portrait of radical journalist William Cobbett sitting with folded arms in top hat above his signature",
-          "caption": "William Cobbett, publisher of the twopenny Political Register and newly elected MP for Oldham in 1832 (Public Domain)."
+          "caption": "William Cobbett, publisher of the twopenny Political Register and newly elected MP for Oldham in 1832 (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Links Cheap Radical Print to Protest",
+          "story_bridge": "Inspect this contemporary print of William Cobbett to see how twopenny journalism carried parliamentary reform arguments into ordinary cottages."
         },
         {
           "id": "aqa_pp_l9_source_b",
@@ -10516,7 +10648,10 @@
           "image": "/images/aqa_power_people/l09_s1_peterloo_dreadful_scene.jpg",
           "src": "/images/aqa_power_people/l09_s1_peterloo_dreadful_scene.jpg",
           "image_alt": "1819 engraving showing cavalry slashing peaceful Manchester families and female banner carriers at St Peters Field",
-          "caption": "1819 broadside engraving of the Peterloo Massacre showing women protesters alongside mounted cavalry (Public Domain)."
+          "caption": "1819 broadside engraving of the Peterloo Massacre showing women protesters alongside mounted cavalry (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Contrasts Peaceful Banners with Sabre Charge",
+          "story_bridge": "Pair Cobbett’s journalism with J. Evans’s 1819 Peterloo broadside contrasting families’ peaceful reform banners against charging yeomanry cavalry."
         },
         {
           "id": "aqa_pp_l9_source_c",
@@ -10534,7 +10669,10 @@
           "image": "/images/aqa_power_people/l09_s4_reform_bill_1832_text.jpg",
           "src": "/images/aqa_power_people/l09_s4_reform_bill_1832_text.jpg",
           "image_alt": "1831 Ordnance Survey map outlining Birmingham and surrounding industrial parishes with thick red proposed borough boundary",
-          "caption": "Official 1831 Boundary Commission map carving out Birmingham’s first parliamentary constituency (Public Domain)."
+          "caption": "Official 1831 Boundary Commission map carving out Birmingham’s first parliamentary constituency (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Proves Industrial Cities Won First MPs",
+          "story_bridge": "Examine this 1831 Boundary Commission map carving out Birmingham’s new parliamentary seat to verify how 1832 ended Old Sarum monopolies."
         },
         {
           "id": "aqa_pp_l9_source_d",
@@ -10552,7 +10690,10 @@
           "image": "/images/aqa_power_people/l09_s3_sheffield_reform_act_1832.jpg",
           "src": "/images/aqa_power_people/l09_s3_sheffield_reform_act_1832.jpg",
           "image_alt": "Ornate 1832 printed Sheffield celebratory broadside showing a printing press arch commemorating the English Reform Bill",
-          "caption": "Sheffield Typographical Society broadside printed live during Sheffield’s June 1832 Reform Bill parade (Public Domain)."
+          "caption": "Sheffield Typographical Society broadside printed live during Sheffield’s June 1832 Reform Bill parade (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Captures Urban Euphoria Hiding £10 Limits",
+          "story_bridge": "Compare Birmingham’s boundary map with Sheffield’s celebratory June 1832 broadside to weigh middle-class triumph against working-class exclusion."
         },
         {
           "id": "aqa_pp_l9_source_e",
@@ -10571,7 +10712,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_9_sE.mp3",
-          "studio_voice_label": "Mary Fildes’s Eyewitness Account…"
+          "studio_voice_label": "Mary Fildes’s Eyewitness Account…",
+          "target_stage": 5,
+          "evidential_move": "Reminds Historians Whom 1832 Left Excluded",
+          "story_bridge": "Recorded at Peterloo in 1819, Mary Fildes’s testimony underscores the working-class women barred completely by 1832’s male-only franchise and forced to campaign onward."
         }
       ],
       "do_now": {
@@ -11526,7 +11670,8 @@
           "title": "Kennington Common 1848",
           "text": "<p><span class=\"para-ref\">[4.1]</span> As democratic revolutions toppled kings across Europe in 1848, Chartism staged one final dramatic surge. Feargus O’Connor summoned supporters to <strong>Kennington Common</strong> in London on 10 April 1848 to carry a third petition claiming nearly six million names straight across Westminster Bridge.</p><p><span class=\"para-ref\">[4.2]</span> Prime Minister Russell swore in 85,000 middle-class special constables under the elderly Duke of Wellington and blocked Thames bridges calmly. Fearing bloodshed, O’Connor urged crowds to disperse peacefully while cabs took the petition to Parliament—where clerks mocked forged names like \"Victoria Rex\" and \"Pug Nose.\" Months later, Black London tailor <strong>William Cuffay</strong> led an attempted summer rising, before spies betrayed him to Australian penal exile.</p>",
           "prose_hash": "6cc2e0a48e",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> As democratic revolutions toppled kings across Europe in 1848, Chartism staged one final dramatic surge. Feargus O’Connor summoned supporters to <strong>Kennington Common</strong> in London on 10 April 1848 to carry a third petition claiming nearly six million names straight across Westminster Bridge.</p><p><span class=\"para-ref\">[4.2]</span> Prime Minister Russell swore in 85,000 middle-class special constables under the elderly Duke of Wellington and blocked Thames bridges calmly. Fearing bloodshed, O’Connor urged crowds to disperse peacefully while cabs took the petition to Parliament—where clerks mocked forged names like \"Victoria Rex\" and \"Pug Nose.\" Months later, Black London tailor <strong>William Cuffay</strong> led an attempted summer rising, before spies betrayed him to Australian penal exile.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> As democratic revolutions toppled kings across Europe in 1848, Chartism staged one final dramatic surge. Feargus O’Connor summoned supporters to <strong>Kennington Common</strong> in London on 10 April 1848 to carry a third petition claiming nearly six million names straight across Westminster Bridge.</p><p><span class=\"para-ref\">[4.2]</span> Prime Minister Russell swore in 85,000 middle-class special constables under the elderly Duke of Wellington and blocked Thames bridges calmly. Fearing bloodshed, O’Connor urged crowds to disperse peacefully while cabs took the petition to Parliament—where clerks mocked forged names like \"Victoria Rex\" and \"Pug Nose.\" Months later, Black London tailor <strong>William Cuffay</strong> led an attempted summer rising, before spies betrayed him to Australian penal exile.</p>",
+          "pair_bridge": "Peaceful Kennington rally vs Cuffay courtroom defiance"
         },
         {
           "id": 5,
@@ -11699,7 +11844,10 @@
           "image": "/images/aqa_power_people/l10_s1_westgate_hotel_newport.jpg",
           "src": "/images/aqa_power_people/l10_s1_westgate_hotel_newport.jpg",
           "image_alt": "Carved stone steps at Newport reading The Six Points of the Peoples Charter: 1. A Vote for Every Man and 2. The Ballot",
-          "caption": "Chartist memorial in Newport carving Points 1 and 2 of the 1838 People’s Charter (CC BY-SA 3.0)."
+          "caption": "Chartist memorial in Newport carving Points 1 and 2 of the 1838 People’s Charter (CC BY-SA 3.0).",
+          "target_stage": 1,
+          "evidential_move": "Explains Why Six Points Terrified MPs",
+          "story_bridge": "Read Points 1 and 2 carved on Newport’s memorial to grasp why universal male suffrage and secret ballots alarmed wealthy 1838 MPs."
         },
         {
           "id": "aqa_pp_l10_source_b",
@@ -11717,7 +11865,10 @@
           "image": "/images/aqa_power_people/l10_s3_feargus_oconnor.jpg",
           "src": "/images/aqa_power_people/l10_s3_feargus_oconnor.jpg",
           "image_alt": "Archival portrait of bearded Irish Chartist leader and Northern Star proprietor Feargus O’Connor MP",
-          "caption": "Feargus O’Connor MP (1794–1855)—fiery Northern Star editor whose Physical Force rhetoric thrilled crowds yet split Chartism (Public Domain)."
+          "caption": "Feargus O’Connor MP (1794–1855)—fiery Northern Star editor whose Physical Force rhetoric thrilled crowds yet split Chartism (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Weighs Charisma Against Factional Splits",
+          "story_bridge": "Inspect this portrait of Feargus O’Connor MP to weigh how Physical Force speeches rallied Northern Star readers yet divided Chartist strategy."
         },
         {
           "id": "aqa_pp_l10_source_c",
@@ -11736,7 +11887,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_10_sC.mp3",
-          "studio_voice_label": "Female Chartists of Sheffield &…"
+          "studio_voice_label": "Female Chartists of Sheffield &…",
+          "target_stage": 3,
+          "evidential_move": "Connects Household Taxes to Women’s Petitioning",
+          "story_bridge": "Read Sheffield Female Chartists linking bread and soap taxes to suffrage during the mass petitioning years from 1839 onward."
         },
         {
           "id": "aqa_pp_l10_source_d",
@@ -11754,7 +11908,10 @@
           "image": "/images/aqa_power_people/l10_s2_kennington_daguerreotype.jpg",
           "src": "/images/aqa_power_people/l10_s2_kennington_daguerreotype.jpg",
           "image_alt": "Rare 1848 daguerreotype photograph showing vast packed crowd and speaker wagons at Kennington Common Chartist rally",
-          "caption": "William Kilburn’s 10 April 1848 daguerreotype of the Kennington Common Chartist meeting—world’s first crowd protest photo (Public Domain)."
+          "caption": "William Kilburn’s 10 April 1848 daguerreotype of the Kennington Common Chartist meeting—world’s first crowd protest photo (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Documents Orderly Crowds Amid London Fears",
+          "story_bridge": "Examine William Kilburn’s 10 April 1848 daguerreotype to test police crowd claims against this live photograph of peaceful Kennington protesters."
         },
         {
           "id": "aqa_pp_l10_source_e",
@@ -11773,7 +11930,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_10_sE.mp3",
-          "studio_voice_label": "William Cuffay’s Courtroom Defen…"
+          "studio_voice_label": "William Cuffay’s Courtroom Defen…",
+          "target_stage": 4,
+          "evidential_move": "Proves Black Leadership in London Chartism",
+          "story_bridge": "Pair Kennington’s peaceful rally with Black London tailor William Cuffay’s defiant September 1848 Old Bailey speech after his arrested rising."
         }
       ],
       "do_now": {
@@ -12662,7 +12822,8 @@
           "image_alt": "Josiah Wedgwood 1787 black-and-white jasperware anti-slavery medallion inscribed Am I Not a Man and a Brother",
           "caption": "Josiah Wedgwood’s iconic 1787 cameo medallion—turning anti-slavery symbolism into wearable consumer protest across Britain (Public Domain).",
           "prose_hash": "a730405157",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Between 1787 and 1875, focused protest and change: campaigning groups and their methods and impact transformed British society peacefully. First came the <strong>Anti-Slavery movement</strong>, led jointly by Black survivors and British Quakers. Formerly enslaved writer <strong>Olaudah Equiano</strong> toured British towns lecturing with his 1789 autobiography, while pottery baron <strong>Josiah Wedgwood</strong> stamped cameos reading \"Am I Not a Man and a Brother?\"</p><p><span class=\"para-ref\">[1.2]</span> Thomas Clarkson gathered brutal leg-irons from Bristol ships while <strong>William Wilberforce</strong> pressed bills inside Parliament. Enslaved Bermudian woman <strong>Mary Prince</strong> published her searing 1831 book, and Quaker <strong>Elizabeth Heyrick</strong> led 300,000 families in sugar boycotts. Alongside enslaved Caribbean revolts, they drove Westminster to pass the 1807 and 1833 Abolition Acts.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Between 1787 and 1875, focused protest and change: campaigning groups and their methods and impact transformed British society peacefully. First came the <strong>Anti-Slavery movement</strong>, led jointly by Black survivors and British Quakers. Formerly enslaved writer <strong>Olaudah Equiano</strong> toured British towns lecturing with his 1789 autobiography, while pottery baron <strong>Josiah Wedgwood</strong> stamped cameos reading \"Am I Not a Man and a Brother?\"</p><p><span class=\"para-ref\">[1.2]</span> Thomas Clarkson gathered brutal leg-irons from Bristol ships while <strong>William Wilberforce</strong> pressed bills inside Parliament. Enslaved Bermudian woman <strong>Mary Prince</strong> published her searing 1831 book, and Quaker <strong>Elizabeth Heyrick</strong> led 300,000 families in sugar boycotts. Alongside enslaved Caribbean revolts, they drove Westminster to pass the 1807 and 1833 Abolition Acts.</p>",
+          "pair_bridge": "Mary Prince narrative vs 1792 boycott satire"
         },
         {
           "id": 2,
@@ -12901,7 +13062,10 @@
           "image": "/images/aqa_power_people/l11_b3_mary_prince_cover_1831.jpg",
           "src": "/images/aqa_power_people/l11_b3_mary_prince_cover_1831.jpg",
           "image_alt": "1831 London first edition title page reading The History of Mary Prince a West Indian Slave Related by Herself",
-          "caption": "1831 London title page of Mary Prince’s narrative—whose eyewitness testimony shattered pro-slavery defences before 1833 emancipation (Public Domain)."
+          "caption": "1831 London title page of Mary Prince’s narrative—whose eyewitness testimony shattered pro-slavery defences before 1833 emancipation (Public Domain).",
+          "target_stage": 1,
+          "evidential_move": "Brings Enslaved Woman’s Voice to London",
+          "story_bridge": "Inspect the 1831 title page of Mary Prince’s narrative to see how first-hand Black testimony shattered planters’ defences before 1833 emancipation."
         },
         {
           "id": "aqa_pp_l11_source_b",
@@ -12919,7 +13083,10 @@
           "image": "/images/aqa_power_people/l11_s1_sugar_boycott_1792.jpg",
           "src": "/images/aqa_power_people/l11_s1_sugar_boycott_1792.jpg",
           "image_alt": "1792 Gillray cartoon showing King George III and Queen Charlotte urging princesses to drink unsweetened tea during anti-slavery sugar boycott",
-          "caption": "Gillray’s 1792 Anti-Saccharrites cartoon—proving the anti-slavery sugar boycott hit top royal circles (Public Domain)."
+          "caption": "Gillray’s 1792 Anti-Saccharrites cartoon—proving the anti-slavery sugar boycott hit top royal circles (Public Domain).",
+          "target_stage": 1,
+          "evidential_move": "Uses Royal Satire to Prove Boycott Reach",
+          "story_bridge": "Compare Mary Prince’s London book with James Gillray’s 1792 cartoon mocking royal tea tables during Britain’s massive sugar boycott."
         },
         {
           "id": "aqa_pp_l11_source_c",
@@ -12938,7 +13105,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_11_sC.mp3",
-          "studio_voice_label": "Elizabeth Cooper’s Testimony to…"
+          "studio_voice_label": "Elizabeth Cooper’s Testimony to…",
+          "target_stage": 3,
+          "evidential_move": "Uses Child Testimony to Shame MPs",
+          "story_bridge": "Read ten-year-old worker Elizabeth Cooper’s sworn evidence to Michael Sadler’s 1832 committee to see how eyewitness proof drove factory law."
         },
         {
           "id": "aqa_pp_l11_source_d",
@@ -12956,7 +13126,10 @@
           "image": "/images/aqa_power_people/l11_b5_elizabeth_fry_newgate.jpg",
           "src": "/images/aqa_power_people/l11_b5_elizabeth_fry_newgate.jpg",
           "image_alt": "Monochrome engraving after Jerry Barrett depicting Quaker Elizabeth Fry seated calmly with an open Bible among impoverished women and children in Newgate Prison",
-          "caption": "Elizabeth Fry visiting Newgate Gaol—whose calm grassroots model inspired Britain’s 1823 Gaols Act (Public Domain)."
+          "caption": "Elizabeth Fry visiting Newgate Gaol—whose calm grassroots model inspired Britain’s 1823 Gaols Act (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Illustrates Calm Prison Reform vs Harshness",
+          "story_bridge": "Examine this engraving of Elizabeth Fry inside Newgate women’s ward to weigh her educational methods against idealised Victorian sentiment."
         },
         {
           "id": "aqa_pp_l11_source_e",
@@ -12974,7 +13147,10 @@
           "image": "/images/aqa_power_people/l11_s4_elizabeth_heyrick_1824.jpg",
           "src": "/images/aqa_power_people/l11_s4_elizabeth_heyrick_1824.jpg",
           "image_alt": "1824 London pamphlet cover reading Immediate, Not Gradual Abolition or an Inquiry into getting rid of West Indian Slavery",
-          "caption": "Elizabeth Heyrick’s 1824 pamphlet Immediate, Not Gradual Abolition—challenging gradualist male MPs to end slavery immediately (Public Domain)."
+          "caption": "Elizabeth Heyrick’s 1824 pamphlet Immediate, Not Gradual Abolition—challenging gradualist male MPs to end slavery immediately (Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Highlights Tactical Urgency Driving Campaign Success",
+          "story_bridge": "Inspect Elizabeth Heyrick’s 1824 pamphlet calling for immediate action to see how grassroots impatience pushed cautious MPs toward victory."
         }
       ],
       "do_now": {
@@ -13877,7 +14053,8 @@
           "image_alt": "Archival 1834 engraving showing 30,000–50,000 British trade unionists marching in London to Copenhagen Fields to protest Tolpuddle sentences",
           "caption": "April 1834 Copenhagen Fields demonstration in London protesting the transportation of the six Tolpuddle Martyrs to Australia (Public Domain).",
           "prose_hash": "543689a23d",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Days after Owen formed the GNCTU, rural despair struck in Dorset. Having had weekly pay cut from nine shillings down to seven, Methodist preacher <strong>George Loveless</strong> and five Tolpuddle farm labourers formed the Friendly Society of Agricultural Labourers in early 1834. Because joining an Owenite lodge involved swearing a solemn secret oath, magistrates arrested the six men under an obsolete 1797 naval mutiny law.</p><p><span class=\"para-ref\">[2.2]</span> Branded the <strong>Tolpuddle Martyrs</strong>, all six were sentenced brutally to seven years’ transportation to Australia as convicts in March 1834. Shocked workers organised huge London marches with Robert Owen and an 800,000-signature petition. Home Secretary Lord John Russell pardoned all six by 1838, proving solidarity could shame government.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Days after Owen formed the GNCTU, rural despair struck in Dorset. Having had weekly pay cut from nine shillings down to seven, Methodist preacher <strong>George Loveless</strong> and five Tolpuddle farm labourers formed the Friendly Society of Agricultural Labourers in early 1834. Because joining an Owenite lodge involved swearing a solemn secret oath, magistrates arrested the six men under an obsolete 1797 naval mutiny law.</p><p><span class=\"para-ref\">[2.2]</span> Branded the <strong>Tolpuddle Martyrs</strong>, all six were sentenced brutally to seven years’ transportation to Australia as convicts in March 1834. Shocked workers organised huge London marches with Robert Owen and an 800,000-signature petition. Home Secretary Lord John Russell pardoned all six by 1838, proving solidarity could shame government.</p>",
+          "pair_bridge": "Loveless courtroom defence vs Canadian exile grave"
         },
         {
           "id": 3,
@@ -13929,7 +14106,8 @@
           "image_alt": "Original 1888 photograph of the Bryant & May Matchgirls Strike Committee with Annie Besant, Herbert Burrows, and Sarah Chapman",
           "caption": "July 1888 Bryant & May Matchgirls Strike Committee with Annie Besant and Sarah Chapman—kickstarting New Unionism (Public Domain).",
           "prose_hash": "1d1e1c68b3",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Everything burst open in the late 1880s through militant <strong>new unionism</strong>—specifically the famous <strong>match girls’ and dockers’ strikes</strong>. In July 1888, 1,400 young women at Bow’s Bryant & May match factory walked out led by worker <strong>Sarah Chapman</strong> and journalist <strong>Annie Besant</strong>. Suffering terrible \"phossy jaw\" poisoning and arbitrary pay fines, the Matchgirls stunned London, winning public sympathy and full victory inside two weeks.</p><p><span class=\"para-ref\">[4.2]</span> Inspired by the girls’ courage, <strong>Ben Tillett</strong>, Tom Mann, and John Burns led London dockers out in August 1889 demanding sixpence an hour (the <strong>Dockers’ Tanner</strong>). Marching peacefully with brass bands through the City, strikers collected £30,000 in Australian union solidarity and won outright—proving unskilled workers could win without high fees.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Everything burst open in the late 1880s through militant <strong>new unionism</strong>—specifically the famous <strong>match girls’ and dockers’ strikes</strong>. In July 1888, 1,400 young women at Bow’s Bryant & May match factory walked out led by worker <strong>Sarah Chapman</strong> and journalist <strong>Annie Besant</strong>. Suffering terrible \"phossy jaw\" poisoning and arbitrary pay fines, the Matchgirls stunned London, winning public sympathy and full victory inside two weeks.</p><p><span class=\"para-ref\">[4.2]</span> Inspired by the girls’ courage, <strong>Ben Tillett</strong>, Tom Mann, and John Burns led London dockers out in August 1889 demanding sixpence an hour (the <strong>Dockers’ Tanner</strong>). Marching peacefully with brass bands through the City, strikers collected £30,000 in Australian union solidarity and won outright—proving unskilled workers could win without high fees.</p>",
+          "pair_bridge": "Bow wage ledger vs toxic phosphorus boxes"
         },
         {
           "id": 5,
@@ -14103,7 +14281,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_12_sA.mp3",
-          "studio_voice_label": "George Loveless’s Courtroom Addr…"
+          "studio_voice_label": "George Loveless’s Courtroom Addr…",
+          "target_stage": 2,
+          "evidential_move": "Contrasts Peaceful Unionism with Mutiny Charge",
+          "story_bridge": "Read George Loveless’s dignified courtroom note and convict-ship verse to see how Methodist Dorset labourers answered obsolete mutiny charges."
         },
         {
           "id": "aqa_pp_l12_source_b",
@@ -14121,7 +14302,10 @@
           "image": "/images/aqa_power_people/l12_s1_tolpuddle_martyrs_portraits.jpg",
           "src": "/images/aqa_power_people/l12_s1_tolpuddle_martyrs_portraits.jpg",
           "image_alt": "Carved marble twin-oval cemetery gravestone inscribed with names and dates for George Loveless died May 6 1874 and Elizabeth Loveless died Mar 9 1868",
-          "caption": "Gravestone of George Loveless (d. 1874) and Elizabeth Loveless at Siloam Cemetery, Ontario—blacklisted Dorset unionists who emigrated after 1836 pardons (Public Domain)."
+          "caption": "Gravestone of George Loveless (d. 1874) and Elizabeth Loveless at Siloam Cemetery, Ontario—blacklisted Dorset unionists who emigrated after 1836 pardons (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Reveals Blacklisting After 1836 Royal Pardon",
+          "story_bridge": "Pair Loveless’s 1834 speech with his Ontario gravestone to realise why Dorset blacklisting forced five pardoned martyrs to emigrate."
         },
         {
           "id": "aqa_pp_l12_source_c",
@@ -14139,7 +14323,10 @@
           "image": "/images/aqa_power_people/l12_s3_matchgirl_register_1888.jpg",
           "src": "/images/aqa_power_people/l12_s3_matchgirl_register_1888.jpg",
           "image_alt": "Handwritten 1888 East London strike register listing teenage matchgirls’ names, addresses, and tiny weekly wages of 5 to 6 shillings",
-          "caption": "Handwritten July 1888 Bryant & May Matchgirls strike register showing actual weekly wages of 4s 8d–7s 1d (Public Domain)."
+          "caption": "Handwritten July 1888 Bryant & May Matchgirls strike register showing actual weekly wages of 4s 8d–7s 1d (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Documents Starvation Pay Driving 1888 Walkout",
+          "story_bridge": "Inspect lines from Bow’s 1888 strike ledger recording weekly starvation pay that drove 1,400 young matchgirls onto the picket line."
         },
         {
           "id": "aqa_pp_l12_source_d",
@@ -14157,7 +14344,10 @@
           "image": "/images/aqa_power_people/l12_s4_safety_matches_1890.jpg",
           "src": "/images/aqa_power_people/l12_s4_safety_matches_1890.jpg",
           "image_alt": "Victorian Bryant and May matchboxes labelled Special Safety Match Is Not Poisonous alongside Pearl Matches",
-          "caption": "Bryant & May matchboxes (Wellcome, CC BY 4.0)—showing safe non-poisonous matches existed while workers suffered phossy jaw."
+          "caption": "Bryant & May matchboxes (Wellcome, CC BY 4.0)—showing safe non-poisonous matches existed while workers suffered phossy jaw.",
+          "target_stage": 4,
+          "evidential_move": "Exposes Choice of Toxic White Phosphorus",
+          "story_bridge": "Compare those ledger wages with Bryant & May’s matchboxes proving safe red phosphorus existed even while workers suffered phossy jaw."
         },
         {
           "id": "aqa_pp_l12_source_e",
@@ -14175,7 +14365,10 @@
           "image": "/images/aqa_power_people/l12_b4_dock_strike_committee_1889.jpg",
           "src": "/images/aqa_power_people/l12_b4_dock_strike_committee_1889.jpg",
           "image_alt": "1889 General Manifesto poster of the London Dock Strike signed by Ben Tillett, John Burns, and Tom Mann listing wage rates",
-          "caption": "South Side Central Strike Committee Manifesto (10 Sept 1889) signed by Ben Tillett, John Burns, and Tom Mann (Public Domain)."
+          "caption": "South Side Central Strike Committee Manifesto (10 Sept 1889) signed by Ben Tillett, John Burns, and Tom Mann (Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Shows Cross-Trade Solidarity Remaking Unionism",
+          "story_bridge": "Read the 1889 Dock Strike manifesto signed by Tillett, Burns, and Mann to trace how New Unionism doubled membership toward Labour politics."
         }
       ],
       "do_now": {
@@ -15120,7 +15313,8 @@
           "caption": "Kensington WSPU shopfront (c. 1910), selling purple, white, and green badges and newspapers under the \"Deeds, not words\" banner (LSE Library).",
           "image_alt": "Women campaigners standing outside the Kensington Women’s Social and Political Union shop c1910",
           "prose_hash": "cc0c3963af",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Frustrated by forty years of polite failure, <strong>Emmeline Pankhurst</strong> and daughters Christabel and Sylvia founded the <strong>Women’s Social and Political Union (WSPU)</strong> in Manchester in 1903. Adopting the sharp motto \"Deeds, not words\", these <strong>Suffragettes</strong> dressed in purple, white, and green sashes to seize front-page headlines. Working-class activists like Annie Kenney and Hannah Mitchell heckled Liberal cabinet ministers loudly until police dragged them out.</p><p><span class=\"para-ref\">[3.2]</span> After MPs repeatedly talked out Conciliation Bills between 1910 and 1912, WSPU militancy escalated sharply. Suffragettes smashed Oxford Street shopfronts, slashed museum paintings, cut telegraph wires, and bombed empty country houses. Tragedy struck in June 1913 when <strong>Emily Wilding Davison</strong> stepped before the King’s horse at the Epsom Derby and died, inspiring a vast London funeral procession.</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Frustrated by forty years of polite failure, <strong>Emmeline Pankhurst</strong> and daughters Christabel and Sylvia founded the <strong>Women’s Social and Political Union (WSPU)</strong> in Manchester in 1903. Adopting the sharp motto \"Deeds, not words\", these <strong>Suffragettes</strong> dressed in purple, white, and green sashes to seize front-page headlines. Working-class activists like Annie Kenney and Hannah Mitchell heckled Liberal cabinet ministers loudly until police dragged them out.</p><p><span class=\"para-ref\">[3.2]</span> After MPs repeatedly talked out Conciliation Bills between 1910 and 1912, WSPU militancy escalated sharply. Suffragettes smashed Oxford Street shopfronts, slashed museum paintings, cut telegraph wires, and bombed empty country houses. Tragedy struck in June 1913 when <strong>Emily Wilding Davison</strong> stepped before the King’s horse at the Epsom Derby and died, inspiring a vast London funeral procession.</p>",
+          "pair_bridge": "Punch anti-militant mockery vs Davison funeral cortege"
         },
         {
           "id": 4,
@@ -15133,7 +15327,8 @@
           "caption": "1913 WSPU poster condemning the Liberal government’s Cat and Mouse Act after starving hunger-strikers were repeatedly released and rearrested (Wikimedia Commons).",
           "image_alt": "1913 WSPU poster depicting a giant cat gripping a limp suffragette with text The Cat and Mouse Act Passed by the Liberal Government",
           "prose_hash": "6eea997c59",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Parliament and police <strong>responses</strong> hardened fiercely against WSPU unrest. On \"Black Friday\" in November 1910, mounted officers battered protesting women outside Parliament for six hours. Inside Holloway Prison, suffragettes like Marion Wallace Dunlop launched hunger strikes to claim political prisoner status. Rather than concede, ministers ordered doctors to force-feed starving prisoners through rubber stomach tubes.</p><p><span class=\"para-ref\">[4.2]</span> Brutal force-feeding triggered widespread public disgust. Hoping to avoid prison deaths, Asquith passed the 1913 <strong>Cat and Mouse Act</strong> (Temporary Discharge for Ill Health Act). Starving women were released until healthy, then rearrested. Meanwhile, <strong>Sylvia Pankhurst</strong> split from her mother to build the non-violent East London Federation with working mothers and dockers.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Parliament and police <strong>responses</strong> hardened fiercely against WSPU unrest. On \"Black Friday\" in November 1910, mounted officers battered protesting women outside Parliament for six hours. Inside Holloway Prison, suffragettes like Marion Wallace Dunlop launched hunger strikes to claim political prisoner status. Rather than concede, ministers ordered doctors to force-feed starving prisoners through rubber stomach tubes.</p><p><span class=\"para-ref\">[4.2]</span> Brutal force-feeding triggered widespread public disgust. Hoping to avoid prison deaths, Asquith passed the 1913 <strong>Cat and Mouse Act</strong> (Temporary Discharge for Ill Health Act). Starving women were released until healthy, then rearrested. Meanwhile, <strong>Sylvia Pankhurst</strong> split from her mother to build the non-violent East London Federation with working mothers and dockers.</p>",
+          "pair_bridge": "Strangeways working-class memoir vs hunger-strike medal"
         },
         {
           "id": 5,
@@ -15306,7 +15501,10 @@
           "image": "/images/aqa_power_people/l13_s1_suffragette_punch_1910.jpg",
           "src": "/images/aqa_power_people/l13_s1_suffragette_punch_1910.jpg",
           "image_alt": "1910 Punch cartoon showing shocked policemen thrown over iron park railings by one suffragette beside a Votes for Women sign",
-          "caption": "Punch cartoon by Arthur Wallis Mills (6 July 1910) ridiculing Suffragette self-defence clashes with London police (Public Domain)."
+          "caption": "Punch cartoon by Arthur Wallis Mills (6 July 1910) ridiculing Suffragette self-defence clashes with London police (Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Exposes Establishment Ridicule of WSPU Militancy",
+          "story_bridge": "Study Punch’s 1910 cartoon mocking Suffragette self-defence classes to see how conservative press caricature framed WSPU street clashes."
         },
         {
           "id": "aqa_pp_l13_source_b",
@@ -15324,7 +15522,10 @@
           "image": "/images/aqa_power_people/l13_b4_emily_davison_funeral_1913.jpg",
           "src": "/images/aqa_power_people/l13_b4_emily_davison_funeral_1913.jpg",
           "image_alt": "1913 funeral parade for Emily Wilding Davison with women carrying wreaths and banner reading Fight On and God Will Give the Victory",
-          "caption": "Funeral cortege of Emily Wilding Davison in London (14 June 1913) flanked by five thousand white-clad suffragettes (IWM / PD)."
+          "caption": "Funeral cortege of Emily Wilding Davison in London (14 June 1913) flanked by five thousand white-clad suffragettes (IWM / PD).",
+          "target_stage": 3,
+          "evidential_move": "Shows Solemn Martyrdom Countering Press Mockery",
+          "story_bridge": "Contrast Punch’s slapstick mockery with five thousand white-clad marchers honouring Emily Wilding Davison after the 1913 Epsom Derby."
         },
         {
           "id": "aqa_pp_l13_source_c",
@@ -15343,7 +15544,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_13_sC.mp3",
-          "studio_voice_label": "Lancashire Seamstress & Suffrage…"
+          "studio_voice_label": "Lancashire Seamstress & Suffrage…",
+          "target_stage": 4,
+          "evidential_move": "Exposes Class Burden After Prison Release",
+          "story_bridge": "Read Lancashire seamstress Hannah Mitchell’s account of leaving Strangeways Gaol to see how working women endured poverty alongside police repression."
         },
         {
           "id": "aqa_pp_l13_source_d",
@@ -15361,7 +15565,10 @@
           "image": "/images/aqa_power_people/l13_s2_wspu_hunger_medal.jpg",
           "src": "/images/aqa_power_people/l13_s2_wspu_hunger_medal.jpg",
           "image_alt": "WSPU silver Hunger Strike medal with purple white and green ribbon engraved For Valour and Fed by Force 1912",
-          "caption": "Helen MacRae’s 1912 WSPU Hunger Strike Medal in silk presentation box, engraved \"Fed by Force 1912\" (Public Domain)."
+          "caption": "Helen MacRae’s 1912 WSPU Hunger Strike Medal in silk presentation box, engraved \"Fed by Force 1912\" (Public Domain).",
+          "target_stage": 4,
+          "evidential_move": "Turns Force-Feeding Into Badge of Valour",
+          "story_bridge": "Inspect Helen MacRae’s 1912 force-feeding medal alongside Mitchell’s memoir to see how the WSPU turned Holloway suffering into proud valour."
         },
         {
           "id": "aqa_pp_l13_source_e",
@@ -15379,7 +15586,10 @@
           "image": "/images/aqa_power_people/l13_s4_canary_girls_1917.jpg",
           "src": "/images/aqa_power_people/l13_s4_canary_girls_1917.jpg",
           "image_alt": "1917 photograph of female munitions workers in overalls guiding rows of heavy artillery shells inside Chilwell factory",
-          "caption": "Female munitions workers guiding heavy artillery shells at Chilwell Filling Factory, 1917 (Imperial War Museum, Public Domain)."
+          "caption": "Female munitions workers guiding heavy artillery shells at Chilwell Filling Factory, 1917 (Imperial War Museum, Public Domain).",
+          "target_stage": 5,
+          "evidential_move": "Weighs Wartime Propaganda Against Real Sacrifice",
+          "story_bridge": "Examine this 1917 Ministry of Munitions photograph of Chilwell workers to weigh war effort morale against toxic hazards reshaping 1918 suffrage."
         }
       ],
       "do_now": {
@@ -16231,7 +16441,8 @@
           "title": "Ford Dagenham Sewing Machinists Strike",
           "text": "<p><span class=\"para-ref\">[2.1]</span> Everything sharpened in June 1968 when 187 female sewing machinists at Ford’s giant car plant in <strong>Dagenham</strong> walked out on strike. Ford had regraded their demanding car-seat upholstery stitching as \"unskilled\" Grade B work, paying them fifteen percent less than male workers doing lighter assembly jobs. Without seat covers, every car line across Dagenham and Halewood halted within days.</p><p><span class=\"para-ref\">[2.2]</span> Led by shop stewards including <strong>Rose Boland</strong> and Lilian O’Callaghan, the machinists marched outside Westminster carrying banners demanding equal pay. Employment Secretary <strong>Barbara Castle</strong> stepped in directly over tea at her ministry, winning them ninety-two percent of the male rate and promising nationwide legislation. Two decades later, a second Dagenham walkout in 1984 finally forced Ford to classify them as skilled Grade C workers.</p>",
           "prose_hash": "0009713e21",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> Everything sharpened in June 1968 when 187 female sewing machinists at Ford’s giant car plant in <strong>Dagenham</strong> walked out on strike. Ford had regraded their demanding car-seat upholstery stitching as \"unskilled\" Grade B work, paying them fifteen percent less than male workers doing lighter assembly jobs. Without seat covers, every car line across Dagenham and Halewood halted within days.</p><p><span class=\"para-ref\">[2.2]</span> Led by shop stewards including <strong>Rose Boland</strong> and Lilian O’Callaghan, the machinists marched outside Westminster carrying banners demanding equal pay. Employment Secretary <strong>Barbara Castle</strong> stepped in directly over tea at her ministry, winning them ninety-two percent of the male rate and promising nationwide legislation. Two decades later, a second Dagenham walkout in 1984 finally forced Ford to classify them as skilled Grade C workers.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> Everything sharpened in June 1968 when 187 female sewing machinists at Ford’s giant car plant in <strong>Dagenham</strong> walked out on strike. Ford had regraded their demanding car-seat upholstery stitching as \"unskilled\" Grade B work, paying them fifteen percent less than male workers doing lighter assembly jobs. Without seat covers, every car line across Dagenham and Halewood halted within days.</p><p><span class=\"para-ref\">[2.2]</span> Led by shop stewards including <strong>Rose Boland</strong> and Lilian O’Callaghan, the machinists marched outside Westminster carrying banners demanding equal pay. Employment Secretary <strong>Barbara Castle</strong> stepped in directly over tea at her ministry, winning them ninety-two percent of the male rate and promising nationwide legislation. Two decades later, a second Dagenham walkout in 1984 finally forced Ford to classify them as skilled Grade C workers.</p>",
+          "pair_bridge": "Dagenham plant scale vs Rose Boland testimony"
         },
         {
           "id": 3,
@@ -16254,7 +16465,8 @@
           "title": "Grassroots Feminist Protest Movements",
           "text": "<p><span class=\"para-ref\">[4.1]</span> Outside Parliament, the <strong>Women’s Liberation Movement</strong> turned private struggles into political action. Over six hundred activists attended its 1970 Oxford conference to launch four bold demands: equal pay, equal education and opportunities, free contraception and abortion, and 24-hour nurseries. Activists also protested beauty pageants like Miss World in 1970.</p><p><span class=\"para-ref\">[4.2]</span> Practical grassroots groups changed daily survival too. Erin Pizzey opened Britain’s first domestic violence refuge in Chiswick in 1971, sparking Women’s Aid and the 1976 Domestic Violence Act. Later in December 1982, thirty thousand women linked hands to \"Embrace the Base\" at RAF <strong>Greenham Common</strong> against nuclear missiles.</p>",
           "prose_hash": "f8783b3417",
-          "content": "<p><span class=\"para-ref\">[4.1]</span> Outside Parliament, the <strong>Women’s Liberation Movement</strong> turned private struggles into political action. Over six hundred activists attended its 1970 Oxford conference to launch four bold demands: equal pay, equal education and opportunities, free contraception and abortion, and 24-hour nurseries. Activists also protested beauty pageants like Miss World in 1970.</p><p><span class=\"para-ref\">[4.2]</span> Practical grassroots groups changed daily survival too. Erin Pizzey opened Britain’s first domestic violence refuge in Chiswick in 1971, sparking Women’s Aid and the 1976 Domestic Violence Act. Later in December 1982, thirty thousand women linked hands to \"Embrace the Base\" at RAF <strong>Greenham Common</strong> against nuclear missiles.</p>"
+          "content": "<p><span class=\"para-ref\">[4.1]</span> Outside Parliament, the <strong>Women’s Liberation Movement</strong> turned private struggles into political action. Over six hundred activists attended its 1970 Oxford conference to launch four bold demands: equal pay, equal education and opportunities, free contraception and abortion, and 24-hour nurseries. Activists also protested beauty pageants like Miss World in 1970.</p><p><span class=\"para-ref\">[4.2]</span> Practical grassroots groups changed daily survival too. Erin Pizzey opened Britain’s first domestic violence refuge in Chiswick in 1971, sparking Women’s Aid and the 1976 Domestic Violence Act. Later in December 1982, thirty thousand women linked hands to \"Embrace the Base\" at RAF <strong>Greenham Common</strong> against nuclear missiles.</p>",
+          "pair_bridge": "1982 Greenham direct action vs 1970 Oxford manifesto"
         },
         {
           "id": 5,
@@ -16458,7 +16670,10 @@
           "image": "/images/aqa_power_people/l14_s1_ford_works_1973.jpg",
           "src": "/images/aqa_power_people/l14_s1_ford_works_1973.jpg",
           "image_alt": "1973 photograph showing the vast exterior of the Ford Dagenham industrial car plant",
-          "caption": "Ford Motor Company complex at Dagenham (1973), flagship plant brought to a standstill by 187 female machinists in June 1968 (Public Domain)."
+          "caption": "Ford Motor Company complex at Dagenham (1973), flagship plant brought to a standstill by 187 female machinists in June 1968 (Public Domain).",
+          "target_stage": 2,
+          "evidential_move": "Illustrates Industrial Scale Behind 1968 Strike",
+          "story_bridge": "Look across Ford’s huge Dagenham plant to understand why 187 female machinists halting car-seat lines could paralyse national exports in 1968."
         },
         {
           "id": "aqa_pp_l14_source_b",
@@ -16477,7 +16692,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_14_sB.mp3",
-          "studio_voice_label": "1968 Ford Dagenham Sewing Machin…"
+          "studio_voice_label": "1968 Ford Dagenham Sewing Machin…",
+          "target_stage": 2,
+          "evidential_move": "Explains Machinists’ Leverage Over Grade B Pay",
+          "story_bridge": "Read shop steward Rose Boland’s account beside the Dagenham complex to hear how skilled women forced Barbara Castle to back equal pay."
         },
         {
           "id": "aqa_pp_l14_source_c",
@@ -16496,7 +16714,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_14_sC.mp3",
-          "studio_voice_label": "Key Clauses of the Sex Discrimin…"
+          "studio_voice_label": "Key Clauses of the Sex Discrimin…",
+          "target_stage": 3,
+          "evidential_move": "Closes Hiring and Mortgage Loopholes",
+          "story_bridge": "Read Sections 1 and 6 of the 1975 Sex Discrimination Act to see how law outlawed bias in hiring, promotion, and bank loans."
         },
         {
           "id": "aqa_pp_l14_source_d",
@@ -16514,7 +16735,10 @@
           "image": "/images/aqa_power_people/l14_s3_greenham_common_1982.jpg",
           "src": "/images/aqa_power_people/l14_s3_greenham_common_1982.jpg",
           "image_alt": "1982 colour photograph of women protesters in winter coats and boots gathered along the muddy barbed-wire perimeter fence at RAF Greenham Common",
-          "caption": "Women protesters in heavy winter coats gathered beside the muddy barbed-wire perimeter fence with wool strands strung across at RAF Greenham Common, 12 Dec 1982 (Geograph, CC BY-SA 2.0)."
+          "caption": "Women protesters in heavy winter coats gathered beside the muddy barbed-wire perimeter fence with wool strands strung across at RAF Greenham Common, 12 Dec 1982 (Geograph, CC BY-SA 2.0).",
+          "target_stage": 4,
+          "evidential_move": "Documents Sustained Women-Led Direct Action",
+          "story_bridge": "Examine this 1982 Greenham Common perimeter snapshot showing thirty thousand women staging sustained, peaceful direct action outside the airbase."
         },
         {
           "id": "aqa_pp_l14_source_e",
@@ -16533,7 +16757,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_14_sE.mp3",
-          "studio_voice_label": "Founding Manifesto"
+          "studio_voice_label": "Founding Manifesto",
+          "target_stage": 4,
+          "evidential_move": "Links Pay Equality to Nurseries and Rights",
+          "story_bridge": "Compare Greenham’s 1982 protest with the 1970 Oxford Women’s Liberation manifesto pairing equal pay demands directly with 24-hour childcare."
         }
       ],
       "do_now": {
@@ -17385,7 +17612,8 @@
           "caption": "Middle-class volunteers unloading food cargoes at London Docks under guard during the May 1926 General Strike (National Maritime Museum, Public Domain).",
           "image_alt": "Black-and-white photograph of 1926 volunteer workers handling crates inside London docks",
           "prose_hash": "34ac424418",
-          "content": "<p><span class=\"para-ref\">[2.1]</span> On 4 May 1926, over 1.7 million railwaymen, dockers, bus crews, steelworkers, and printers struck in solidarity with locked-out coal miners. Britain’s trains, ports, and newspapers halted overnight. Anxious to avoid accusations of revolution, moderate TUC leaders asked volunteers to stay peaceful, leading to friendly football matches between strikers and police in towns like Plymouth.</p><p><span class=\"para-ref\">[2.2]</span> Even so, strikers could not match Baldwin’s long preparation. Backed by police and army lorries, university students and middle-class OMS volunteers drove buses, unloaded food ships at London docks, and kept power stations running. Exhausted of strike funds and fearful of violent clashes, frightened TUC chiefs called off the <strong>General Strike (1926)</strong> after nine days on 12 May without winning promises for miners.</p>"
+          "content": "<p><span class=\"para-ref\">[2.1]</span> On 4 May 1926, over 1.7 million railwaymen, dockers, bus crews, steelworkers, and printers struck in solidarity with locked-out coal miners. Britain’s trains, ports, and newspapers halted overnight. Anxious to avoid accusations of revolution, moderate TUC leaders asked volunteers to stay peaceful, leading to friendly football matches between strikers and police in towns like Plymouth.</p><p><span class=\"para-ref\">[2.2]</span> Even so, strikers could not match Baldwin’s long preparation. Backed by police and army lorries, university students and middle-class OMS volunteers drove buses, unloaded food ships at London docks, and kept power stations running. Exhausted of strike funds and fearful of violent clashes, frightened TUC chiefs called off the <strong>General Strike (1926)</strong> after nine days on 12 May without winning promises for miners.</p>",
+          "pair_bridge": "TUC strike paper vs strikebreaker emergency medal"
         },
         {
           "id": 3,
@@ -17445,7 +17673,8 @@
             "discussion_prompt": "Did Thatcher learn more from Stanley Baldwin’s 1926 victory or Edward Heath’s 1974 defeat when planning her 1980s union reforms?"
           },
           "prose_hash": "1c0ba40a7e",
-          "content": "<p><span class=\"para-ref\">[5.1]</span> Elected in 1979, Conservative Prime Minister <strong>Margaret Thatcher</strong> launched systematic trade union reform in the late 20th century. Her <strong>1980, 1982, and 1984 Employment Acts</strong> banned secondary \"flying\" picketing and ended forced \"closed shops\". She also stripped union immunity from court fines and required secret postal ballots before legal strikes.</p><p><span class=\"para-ref\">[5.2]</span> The decisive clash arrived in March 1984 when NUM President <strong>Arthur Scargill</strong> called a national Miners’ Strike against twenty pit closures without a national secret ballot. Just like Baldwin in 1926, Thatcher had built huge coal stocks while Nottinghamshire miners broke away. After bitter picket violence at Orgreave, defeated miners returned in March 1985—almost halving UK union numbers by 2000.</p>"
+          "content": "<p><span class=\"para-ref\">[5.1]</span> Elected in 1979, Conservative Prime Minister <strong>Margaret Thatcher</strong> launched systematic trade union reform in the late 20th century. Her <strong>1980, 1982, and 1984 Employment Acts</strong> banned secondary \"flying\" picketing and ended forced \"closed shops\". She also stripped union immunity from court fines and required secret postal ballots before legal strikes.</p><p><span class=\"para-ref\">[5.2]</span> The decisive clash arrived in March 1984 when NUM President <strong>Arthur Scargill</strong> called a national Miners’ Strike against twenty pit closures without a national secret ballot. Just like Baldwin in 1926, Thatcher had built huge coal stocks while Nottinghamshire miners broke away. After bitter picket violence at Orgreave, defeated miners returned in March 1985—almost halving UK union numbers by 2000.</p>",
+          "pair_bridge": "Police colliery deployment vs Scargill solidarity rally"
         }
       ],
       "workbook_stages": [
@@ -17609,7 +17838,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_15_sA.mp3",
-          "studio_voice_label": "TUC \"The British Worker\" Appeal…"
+          "studio_voice_label": "TUC \"The British Worker\" Appeal…",
+          "target_stage": 2,
+          "evidential_move": "Defends Wage Dispute Against Revolution Charge",
+          "story_bridge": "Read The British Worker’s May 1926 appeal alongside Wilf Anderson’s memory to hear strikers’ peaceful defence against revolutionary accusations."
         },
         {
           "id": "aqa_pp_l15_source_b",
@@ -17627,7 +17859,10 @@
           "image": "/images/aqa_power_people/l15_s4_lms_1926_medallion.jpg",
           "src": "/images/aqa_power_people/l15_s4_lms_1926_medallion.jpg",
           "image_alt": "Bronze 1926 LMS Railway strike-breaking commemorative medallion",
-          "caption": "London, Midland and Scottish Railway medallion presented to volunteer strikebreakers after the May 1926 General Strike (CC BY-SA)."
+          "caption": "London, Midland and Scottish Railway medallion presented to volunteer strikebreakers after the May 1926 General Strike (CC BY-SA).",
+          "target_stage": 2,
+          "evidential_move": "Exposes Volunteer Strikebreaking Breaking Paralysis",
+          "story_bridge": "Contrast the TUC appeal with this bronze LMS Railway volunteer medal explaining how OMS strikebreakers kept vital trains moving during May 1926."
         },
         {
           "id": "aqa_pp_l15_source_c",
@@ -17645,7 +17880,10 @@
           "image": "/images/aqa_power_people/l15_s1_tillett_wilkinson_1926.jpg",
           "src": "/images/aqa_power_people/l15_s1_tillett_wilkinson_1926.jpg",
           "image_alt": "1926 black-and-white portrait of veteran union leader Ben Tillett holding his hat beside smiling Labour MP Ellen Wilkinson",
-          "caption": "1926 portrait of 1889 Dock Strike veteran Ben Tillett standing beside Labour MP Ellen Wilkinson (Library of Congress, Public Domain)."
+          "caption": "1926 portrait of 1889 Dock Strike veteran Ben Tillett standing beside Labour MP Ellen Wilkinson (Library of Congress, Public Domain).",
+          "target_stage": 3,
+          "evidential_move": "Bridges Old Unionism and Parliament Press",
+          "story_bridge": "Examine this 1926 portrait pairing 1889 veteran Ben Tillett with MP Ellen Wilkinson, who helped produce The British Worker."
         },
         {
           "id": "aqa_pp_l15_source_d",
@@ -17663,7 +17901,10 @@
           "image": "/images/aqa_power_people/l15_b4_miners_strike_1984.jpg",
           "src": "/images/aqa_power_people/l15_b4_miners_strike_1984.jpg",
           "image_alt": "1984–85 photograph of four uniformed West Midlands Police officers standing in a colliery yard beside railway tracks and pithead towers",
-          "caption": "Four uniformed West Midlands Police officers stationed at a colliery railway yard during the 1984–85 UK Miners’ Strike (West Midlands Police, CC / OGL)."
+          "caption": "Four uniformed West Midlands Police officers stationed at a colliery railway yard during the 1984–85 UK Miners’ Strike (West Midlands Police, CC / OGL).",
+          "target_stage": 5,
+          "evidential_move": "Shows State Policing Enforcing Picketing Bans",
+          "story_bridge": "Inspect this official West Midlands Police colliery photo to weigh state enforcement of Thatcher’s 1980s union laws against missing miner voices."
         },
         {
           "id": "aqa_pp_l15_source_e",
@@ -17681,7 +17922,10 @@
           "image": "/images/aqa_power_people/l15_s2_arthur_scargill.jpg",
           "src": "/images/aqa_power_people/l15_s2_arthur_scargill.jpg",
           "image_alt": "1984 colour photograph of NUM President Arthur Scargill speaking passionately into a microphone at an Islington rally",
-          "caption": "NUM leader Arthur Scargill speaking at a 1984 strike solidarity rally in Islington, London (Julia Manning-Morton, CC BY-SA 4.0)."
+          "caption": "NUM leader Arthur Scargill speaking at a 1984 strike solidarity rally in Islington, London (Julia Manning-Morton, CC BY-SA 4.0).",
+          "target_stage": 5,
+          "evidential_move": "Illustrates Passion and Division Over Ballots",
+          "story_bridge": "Pair police deployment with this 1984 Islington rally photo showing how Arthur Scargill inspired urban solidarity while splitting miners without a national ballot."
         }
       ],
       "do_now": {
@@ -18523,7 +18767,8 @@
           "caption": "HMT Empire Windrush arriving at Tilbury Docks on 22 June 1948, marking the landmark expansion of post-war multi-racial Britain (Science Museum Group, PD).",
           "image_alt": "1948 black-and-white photograph of the passenger ship HMT Empire Windrush approaching dock",
           "prose_hash": "f1b48a29f2",
-          "content": "<p><span class=\"para-ref\">[1.1]</span> Faced with severe postwar labour shortages across hospitals, London buses, and factories, Parliament passed the <strong>1948 British Nationality Act</strong> confirming Commonwealth citizens’ equal right to live and work in Britain. On 22 June 1948, HMT <strong>Empire Windrush</strong> docked at Tilbury carrying Caribbean nurses, veterans, and builders. Alongside South Asian and African arrivals, this expanded Britain’s multi-racial society since the Second World War.</p><p><span class=\"para-ref\">[1.2]</span> Despite rebuilding the NHS and transport, Black and Asian Britons faced brutal racism daily. Landlords pinned racist signs reading \"No Blacks, No Dogs, No Irish\" in lodging windows. After white teddy-boy gangs attacked homes during the <strong>1958 Notting Hill riots</strong>, activist <strong>Claudia Jones</strong> launched the <em>West Indian Gazette</em> newspaper and the indoor 1959 Notting Hill Carnival.</p>"
+          "content": "<p><span class=\"para-ref\">[1.1]</span> Faced with severe postwar labour shortages across hospitals, London buses, and factories, Parliament passed the <strong>1948 British Nationality Act</strong> confirming Commonwealth citizens’ equal right to live and work in Britain. On 22 June 1948, HMT <strong>Empire Windrush</strong> docked at Tilbury carrying Caribbean nurses, veterans, and builders. Alongside South Asian and African arrivals, this expanded Britain’s multi-racial society since the Second World War.</p><p><span class=\"para-ref\">[1.2]</span> Despite rebuilding the NHS and transport, Black and Asian Britons faced brutal racism daily. Landlords pinned racist signs reading \"No Blacks, No Dogs, No Irish\" in lodging windows. After white teddy-boy gangs attacked homes during the <strong>1958 Notting Hill riots</strong>, activist <strong>Claudia Jones</strong> launched the <em>West Indian Gazette</em> newspaper and the indoor 1959 Notting Hill Carnival.</p>",
+          "pair_bridge": "1958 Gazette response vs 1948 Windrush manifest"
         },
         {
           "id": 2,
@@ -18546,7 +18791,8 @@
           "title": "Sus Law & Mangrove Nine",
           "text": "<p><span class=\"para-ref\">[3.1]</span> Even after the 1968 Act, Black communities across Notting Hill, Brixton, and Chapeltown faced heavy police harassment. Using an outdated 1824 \"Sus Law\" (suspected person), officers stopped and searched young Black men disproportionately on city streets. Community activist <strong>Olive Morris</strong> co-founded the Brixton Black Women’s Group in 1973 and challenged racist policing and housing evictions across South London.</p><p><span class=\"para-ref\">[3.2]</span> Resistance reached the Old Bailey in 1971 after police raided Frank Crichlow’s Notting Hill restaurant, The Mangrove, twelve times in fourteen months without finding crime. When 150 protesters marched, nine activists, led by Darcus Howe and Altheia Jones-LeCointe, faced riot charges as the <strong>Mangrove Nine</strong>. Defending themselves in court, all nine won acquittal and forced a judge to recognise police \"racial hatred\".</p>",
           "prose_hash": "2d88a6c23b",
-          "content": "<p><span class=\"para-ref\">[3.1]</span> Even after the 1968 Act, Black communities across Notting Hill, Brixton, and Chapeltown faced heavy police harassment. Using an outdated 1824 \"Sus Law\" (suspected person), officers stopped and searched young Black men disproportionately on city streets. Community activist <strong>Olive Morris</strong> co-founded the Brixton Black Women’s Group in 1973 and challenged racist policing and housing evictions across South London.</p><p><span class=\"para-ref\">[3.2]</span> Resistance reached the Old Bailey in 1971 after police raided Frank Crichlow’s Notting Hill restaurant, The Mangrove, twelve times in fourteen months without finding crime. When 150 protesters marched, nine activists, led by Darcus Howe and Altheia Jones-LeCointe, faced riot charges as the <strong>Mangrove Nine</strong>. Defending themselves in court, all nine won acquittal and forced a judge to recognise police \"racial hatred\".</p>"
+          "content": "<p><span class=\"para-ref\">[3.1]</span> Even after the 1968 Act, Black communities across Notting Hill, Brixton, and Chapeltown faced heavy police harassment. Using an outdated 1824 \"Sus Law\" (suspected person), officers stopped and searched young Black men disproportionately on city streets. Community activist <strong>Olive Morris</strong> co-founded the Brixton Black Women’s Group in 1973 and challenged racist policing and housing evictions across South London.</p><p><span class=\"para-ref\">[3.2]</span> Resistance reached the Old Bailey in 1971 after police raided Frank Crichlow’s Notting Hill restaurant, The Mangrove, twelve times in fourteen months without finding crime. When 150 protesters marched, nine activists, led by Darcus Howe and Altheia Jones-LeCointe, faced riot charges as the <strong>Mangrove Nine</strong>. Defending themselves in court, all nine won acquittal and forced a judge to recognise police \"racial hatred\".</p>",
+          "pair_bridge": "1971 Mangrove defence flyer vs 1970 police photo"
         },
         {
           "id": 4,
@@ -18783,7 +19029,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_16_sA.mp3",
-          "studio_voice_label": "Claudia Jones Founding Editorial…"
+          "studio_voice_label": "Claudia Jones Founding Editorial…",
+          "target_stage": 1,
+          "evidential_move": "Shows Print Organising Against Notting Hill Racism",
+          "story_bridge": "Read Claudia Jones’s 1958 West Indian Gazette editorial to see how Black Britons organised publicly against Notting Hill racism."
         },
         {
           "id": "aqa_pp_l16_source_b",
@@ -18801,7 +19050,10 @@
           "image": "/images/aqa_power_people/l16_s1_windrush_passenger_list.jpg",
           "src": "/images/aqa_power_people/l16_s1_windrush_passenger_list.jpg",
           "image_alt": "1948 official passenger list header typed MV Empire Windrush and handwritten Tilbury with 22 JUN 1948 immigration stamp",
-          "caption": "Official Board of Trade passenger list for M.V. Empire Windrush stamped at Tilbury on 22 June 1948 (TNA BT 26/1237)."
+          "caption": "Official Board of Trade passenger list for M.V. Empire Windrush stamped at Tilbury on 22 June 1948 (TNA BT 26/1237).",
+          "target_stage": 1,
+          "evidential_move": "Proves Legal Arrival as British Subjects",
+          "story_bridge": "Set Jones’s 1958 editorial beside this 22 June 1948 Tilbury passenger manifest proving Windrush arrivals landed lawfully as British citizens."
         },
         {
           "id": "aqa_pp_l16_source_c",
@@ -18819,7 +19071,10 @@
           "image": "/images/aqa_power_people/l16_s3_mangrove_nine_flyer.jpg",
           "src": "/images/aqa_power_people/l16_s3_mangrove_nine_flyer.jpg",
           "image_alt": "1971 printed black-and-white solidarity leaflet defending the Mangrove Nine protesters at the Old Bailey",
-          "caption": "1971 Mangrove Nine campaign flyer kept in court files, rallying public support before historic acquittals (TNA, OGL)."
+          "caption": "1971 Mangrove Nine campaign flyer kept in court files, rallying public support before historic acquittals (TNA, OGL).",
+          "target_stage": 3,
+          "evidential_move": "Documents Grassroots Solidarity Before Acquittals",
+          "story_bridge": "Read this December 1971 Old Bailey picket flyer to see how Black community solidarity backed the Mangrove Nine before their acquittals."
         },
         {
           "id": "aqa_pp_l16_source_d",
@@ -18837,7 +19092,10 @@
           "image": "/images/aqa_power_people/l16_s2_mangrove_nine_photo.jpg",
           "src": "/images/aqa_power_people/l16_s2_mangrove_nine_photo.jpg",
           "image_alt": "1970 black-and-white police evidence photograph showing protesters marching with a Black Panther flag past brick flats marked Lansdowne Lodge alongside uniformed police officers",
-          "caption": "1970 Old Bailey court evidence photograph from the Mangrove Nine trial (The National Archives CRIM 1/5532)."
+          "caption": "1970 Old Bailey court evidence photograph from the Mangrove Nine trial (The National Archives CRIM 1/5532).",
+          "target_stage": 3,
+          "evidential_move": "Tests Police Riot Claims Against Evidence",
+          "story_bridge": "Compare that 1971 campaign flyer with this 1970 Metropolitan Police evidence photograph from Notting Hill to test official riot claims."
         },
         {
           "id": "aqa_pp_l16_source_e",
@@ -18856,7 +19114,10 @@
           "image": null,
           "src": null,
           "studio_audio": "/audio/sources/aqa_power_people/lesson_16_sE.mp3",
-          "studio_voice_label": "Lord Scarman’s Judicial Inquiry…"
+          "studio_voice_label": "Lord Scarman’s Judicial Inquiry…",
+          "target_stage": 5,
+          "evidential_move": "Links Stop-and-Search Reform to Unresolved Limits",
+          "story_bridge": "Read Lord Scarman’s November 1981 findings to trace how Brixton sparked PACE policing reforms while stopping short of naming institutional racism."
         }
       ],
       "do_now": {

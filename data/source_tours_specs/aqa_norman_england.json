@@ -58,7 +58,7 @@
         {
           "id": "b1",
           "label": "1. Crown & Sceptre",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 46,
           "originY": 44,
           "text": "Follow the embroidered Latin letters spelling Edward Rex as the bearded old king sits crowned under twin arches holding a gilded sceptre."
@@ -78,7 +78,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_norman_england_l01_source_c"
+        "aqa_norman_england_l01_source_d"
       ],
       "matchImageSubstrings": [
         "l01_bayeux_harold_oath.jpg"
@@ -140,7 +140,7 @@
         {
           "id": "b2",
           "label": "2. Packed Warhorses",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 68,
           "originY": 56,
           "text": "Stretched inside open dragon-prowed hulls stand armoured warhorse heads shoulder to shoulder—an amphibious cavalry transport unseen in northern Europe."
@@ -206,7 +206,7 @@
         {
           "id": "b1",
           "label": "1. The Eye Arrow",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 42,
           "originY": 48,
           "text": "Beneath the Latin caption Harold Rex Interfectus Est stands a mailed warrior gripping an arrow shaft beside his eye underneath plunging Norman volleys."
@@ -214,7 +214,7 @@
         {
           "id": "b2",
           "label": "2. Mounted Blow",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 68,
           "originY": 56,
           "text": "Right alongside, a charging Norman knight slashes downward with a broadsword against a falling axeman—representing either two stages of Harold’s death or slain companions."
@@ -400,7 +400,7 @@
         {
           "id": "b1",
           "label": "1. Clerical Tonsure",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 42,
           "text": "Look under the central arch at Bishop Odo of Bayeux raising two fingers in blessing above a semicircular feast before Hastings."
@@ -514,7 +514,7 @@
         {
           "id": "b1",
           "label": "1. Pointing Hand",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 52,
           "originY": 46,
           "text": "Turned toward his half-brother William sits Count Robert of Mortain, wearing a belted tunic and gesturing urgently across the Hastings council."
@@ -628,7 +628,7 @@
         {
           "id": "b1",
           "label": "1. Triple Iron Locks",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 48,
           "originY": 62,
           "text": "Examine the three heavy wrought-iron padlocks bolted across the front plank—designed so no royal official could open the survey chests without witnesses."
@@ -648,7 +648,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_norman_england_l06_source_c"
+        "aqa_norman_england_l06_source_b"
       ],
       "matchImageSubstrings": [
         "l06_new_forest_beech.jpg"
@@ -762,7 +762,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_norman_england_l07_source_d"
+        "aqa_norman_england_l07_source_e"
       ],
       "matchImageSubstrings": [
         "l06_domesday_yorkshire.jpg"
@@ -876,7 +876,7 @@
       "mode": "source_tour",
       "voiceKey": "female_historian",
       "matchSourceIds": [
-        "aqa_norman_england_l08_source_b"
+        "aqa_norman_england_l08_source_a"
       ],
       "matchImageSubstrings": [
         "l05_paxs_lincoln_penny.jpg"
@@ -890,7 +890,7 @@
         {
           "id": "b1",
           "label": "1. Cross & Letters",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 75,
           "originY": 50,
           "text": "Trace the short equal-armed cross dividing four tiny circles stamped P-A-X-S—peace—set cleanly inside pure hammered English silver."
@@ -990,7 +990,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_norman_england_l09_source_b"
+        "aqa_norman_england_l09_source_d"
       ],
       "matchImageSubstrings": [
         "l10_winchester_transept.jpg"
@@ -1072,7 +1072,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_norman_england_l10_source_c"
+        "aqa_norman_england_l10_source_d"
       ],
       "matchImageSubstrings": [
         "he_2028_st_johns_chapel.jpg"
@@ -1280,7 +1280,7 @@
         {
           "id": "b1",
           "label": "1. Quill & Knife",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 54,
           "originY": 44,
           "text": "Look closely inside this gilded initial at the tonsured monk hunched over sloped lectern parchment—holding quill pen in right hand and scraping knife in left."
@@ -1300,7 +1300,7 @@
       "mode": "source_tour",
       "voiceKey": "male_historian",
       "matchSourceIds": [
-        "aqa_norman_england_l12_source_d"
+        "aqa_norman_england_l12_source_e"
       ],
       "matchImageSubstrings": [
         "he_2029_castle_acre_cloister.jpg"
@@ -1436,7 +1436,7 @@
         {
           "id": "b2",
           "label": "2. Apse Chapel",
-          "scale": 2.0,
+          "scale": 2,
           "originX": 74,
           "originY": 60,
           "text": "Notice the projecting semicircular eastern apse of St John’s Chapel pushing boldly beyond the rectangle—lighting the king’s private altar inside the keep."

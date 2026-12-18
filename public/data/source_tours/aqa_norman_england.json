@@ -431,7 +431,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_norman_england_l01_source_c"
+        "aqa_norman_england_l01_source_d"
       ],
       "matchImageSubstrings": [
         "l01_bayeux_harold_oath.jpg"
@@ -1086,7 +1086,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_norman_england_l06_source_c"
+        "aqa_norman_england_l06_source_b"
       ],
       "matchImageSubstrings": [
         "l06_new_forest_beech.jpg"
@@ -1217,7 +1217,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_norman_england_l07_source_d"
+        "aqa_norman_england_l07_source_e"
       ],
       "matchImageSubstrings": [
         "l06_domesday_yorkshire.jpg"
@@ -1348,7 +1348,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "aqa_norman_england_l08_source_b"
+        "aqa_norman_england_l08_source_a"
       ],
       "matchImageSubstrings": [
         "l05_paxs_lincoln_penny.jpg"
@@ -1479,7 +1479,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_norman_england_l09_source_b"
+        "aqa_norman_england_l09_source_d"
       ],
       "matchImageSubstrings": [
         "l10_winchester_transept.jpg"
@@ -1574,7 +1574,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_norman_england_l10_source_c"
+        "aqa_norman_england_l10_source_d"
       ],
       "matchImageSubstrings": [
         "he_2028_st_johns_chapel.jpg"
@@ -1836,7 +1836,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "aqa_norman_england_l12_source_d"
+        "aqa_norman_england_l12_source_e"
       ],
       "matchImageSubstrings": [
         "he_2029_castle_acre_cloister.jpg"
