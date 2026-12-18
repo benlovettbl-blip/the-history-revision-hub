@@ -592,7 +592,8 @@
           "image": "/images/russia_soviet_union/ki_rasputin.jpg",
           "image_alt": "Archival studio portrait of Grigory Rasputin, whose influence over Tsarina Alexandra undermined support for the Romanov monarchy",
           "caption": "Grigory Rasputin (c1916): his sway over Tsarina Alexandra deepened public contempt for the monarchy (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> With Nicholas at Mogilev, German-born Tsarina Alexandra oversaw domestic affairs and leaned heavily on <strong>Rasputin</strong>, a Siberian mystic who eased her son Alexei’s painful haemophilia. Ordinary soldiers and nobles alike hated hearing rumours that a dirty, drunken peasant influenced cabinet appointments while Russians died fighting Germany.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> To save the dynasty, Prince Felix Yusupov and two nobles assassinated <strong>Rasputin</strong> in December 1916. Yet Nicholas still rejected <strong>State Duma</strong> calls for a responsible parliament, stubbornly defending complete autocracy even as bread queues froze outside palace gates.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> With Nicholas at Mogilev, German-born Tsarina Alexandra oversaw domestic affairs and leaned heavily on <strong>Rasputin</strong>, a Siberian mystic who eased her son Alexei’s painful haemophilia. Ordinary soldiers and nobles alike hated hearing rumours that a dirty, drunken peasant influenced cabinet appointments while Russians died fighting Germany.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> To save the dynasty, Prince Felix Yusupov and two nobles assassinated <strong>Rasputin</strong> in December 1916. Yet Nicholas still rejected <strong>State Duma</strong> calls for a responsible parliament, stubbornly defending complete autocracy even as bread queues froze outside palace gates.</p>",
+          "pair_bridge": "Public street mockery vs private palace defiance"
         }
       ],
       "workbook_stages": [
@@ -894,7 +895,10 @@
           "image": "/images/russia_soviet_union/l01_src_a_duma_february.jpg",
           "source": "/images/russia_soviet_union/l01_src_a_duma_february.jpg",
           "caption": "Admission pass to the Imperial State Duma (Public Domain archival artefact).",
-          "desc": "Pre-1917 Imperial Russian admission ticket number 39 printed in old Cyrillic for entry to the State Duma chamber"
+          "desc": "Pre-1917 Imperial Russian admission ticket number 39 printed in old Cyrillic for entry to the State Duma chamber",
+          "target_stage": 1,
+          "evidential_move": "Reflects Fragile Parliamentary Limits Under Tsarism",
+          "story_bridge": "Inspect this State Duma admission pass alongside Russia's 1914 to 1916 military disasters to see how tightly Nicholas II restricted parliament during wartime."
         },
         {
           "id": "russia_lesson_1_1_source_b",
@@ -918,7 +922,10 @@
           "quote": "“We sit knee-deep in freezing mud with two rifles for every five men while German guns hammer us day and night. Home letters say our wives have no horse left to plough and grain sits unbought because money buys nothing. Tell me: who are we dying for now?”",
           "text": "“We sit knee-deep in freezing mud with two rifles for every five men while German guns hammer us day and night. Home letters say our wives have no horse left to plough and grain sits unbought because money buys nothing. Tell me: who are we dying for now?”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_1_sB.mp3",
-          "studio_voice_label": "From an Infantryman’s Unsent Tre…"
+          "studio_voice_label": "From an Infantryman’s Unsent Tre…",
+          "target_stage": 2,
+          "evidential_move": "Connects Frontline Defeat to Village Strain",
+          "story_bridge": "Read this infantryman's unsent January 1917 trench letter to see how army conscription and vanished farm horses broke morale simultaneously at front and village."
         },
         {
           "id": "russia_lesson_1_1_source_c",
@@ -942,7 +949,10 @@
           "quote": "“Food prices have risen catastrophically. Mothers spend entire nights shivering outside empty bakeries for a single loaf of black bread. Patience is exhausted: workers whisper openly in queues that nothing will improve while this government rules from Mogilev.”",
           "text": "“Food prices have risen catastrophically. Mothers spend entire nights shivering outside empty bakeries for a single loaf of black bread. Patience is exhausted: workers whisper openly in queues that nothing will improve while this government rules from Mogilev.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_1_sC.mp3",
-          "studio_voice_label": "Secret Petrograd Okhrana Police…"
+          "studio_voice_label": "Secret Petrograd Okhrana Police…",
+          "target_stage": 3,
+          "evidential_move": "Confirms Urban Hunger Turning Into Unrest",
+          "story_bridge": "Read this secret Petrograd Okhrana report from October 1916 to hear how overnight bread queues and soaring prices pushed exhausted city workers toward revolution."
         },
         {
           "id": "russia_lesson_1_1_source_d",
@@ -966,7 +976,10 @@
           "image": "/images/russia_soviet_union/l01_src_b_rasputin_cartoon.jpg",
           "source": "/images/russia_soviet_union/l01_src_b_rasputin_cartoon.jpg",
           "caption": "Underground 1916 Russian postcard satire titled “The Russian Ruling House” (Public Domain).",
-          "desc": "Anti-monarchy 1916 caricature showing a giant looming Rasputin cradling miniature puppet figures of Tsar Nicholas II and Tsarina Alexandra in his hands"
+          "desc": "Anti-monarchy 1916 caricature showing a giant looming Rasputin cradling miniature puppet figures of Tsar Nicholas II and Tsarina Alexandra in his hands",
+          "target_stage": 5,
+          "evidential_move": "Satirises Imperial Weakness Around Rasputin",
+          "story_bridge": "Study this 1916 underground postcard caricature to see how rumours of Rasputin towering over Nicholas and Alexandra destroyed royal authority in Petrograd."
         },
         {
           "id": "russia_lesson_1_1_source_e",
@@ -990,7 +1003,10 @@
           "quote": "“Be Peter the Great, Ivan the Terrible, Emperor Paul — crush them all under you. Never give way to that rotten Duma! Our Friend Grigori begged me to tell you to hold firm as Autocrat and dismiss ministers who dare disobey.”",
           "text": "“Be Peter the Great, Ivan the Terrible, Emperor Paul — crush them all under you. Never give way to that rotten Duma! Our Friend Grigori begged me to tell you to hold firm as Autocrat and dismiss ministers who dare disobey.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_1_sE.mp3",
-          "studio_voice_label": "Letter from Tsarina Alexandra to…"
+          "studio_voice_label": "Letter from Tsarina Alexandra to…",
+          "target_stage": 5,
+          "evidential_move": "Reveals Autocratic Resistance Inside Royal Court",
+          "story_bridge": "Read Tsarina Alexandra's private December 1916 letter to Mogilev to understand why Nicholas II refused Duma reform even after princes plotted Rasputin's murder."
         }
       ],
       "quiz": [
@@ -1989,7 +2005,8 @@
           "image": "/images/russia_soviet_union/l01_scene_strikes_pitylov.jpg",
           "image_alt": "Barricades of wooden crates and captured artillery cannons manned by revolutionary soldiers along snowy Liteiny Prospekt in Petrograd",
           "caption": "Armed revolutionary soldiers with captured field guns and crate barricades controlling Liteiny Prospekt, Petrograd, February 1917 (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> On Saturday night, 25 February, Nicholas II telegraphed Petrograd commander General Khabalov ordering him to crush disorder by rifle fire the next day. On Sunday 26 February, training detachments opened fire along Nevsky Prospekt, killing roughly forty unarmed demonstrators and turning shock into cold fury.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> That night brought the decisive <strong>mutiny in the army</strong> inside the Petrograd Garrison. Sergeants in the Volynsky Regiment refused to shoot civilians; next morning they shot their officer and rallied other barracks. Within hours, 66,000—soon 170,000—mutinied and opened the Peter and Paul Fortress arsenals to workers.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> On Saturday night, 25 February, Nicholas II telegraphed Petrograd commander General Khabalov ordering him to crush disorder by rifle fire the next day. On Sunday 26 February, training detachments opened fire along Nevsky Prospekt, killing roughly forty unarmed demonstrators and turning shock into cold fury.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> That night brought the decisive <strong>mutiny in the army</strong> inside the Petrograd Garrison. Sergeants in the Volynsky Regiment refused to shoot civilians; next morning they shot their officer and rallied other barracks. Within hours, 66,000—soon 170,000—mutinied and opened the Peter and Paul Fortress arsenals to workers.</p>",
+          "pair_bridge": "Barracks mutiny testimony vs armed street patrols"
         },
         {
           "act": 4,
@@ -2333,7 +2350,10 @@
           "quote": "“Today was Women’s Day. Nobody—not one Socialist party leader—planned an uprising. Yet tens of thousands of women textile workers poured across the frozen Neva bridges demanding ‘Bread!’. Factory gates swung open everywhere to join them, and by evening I knew I was watching a true revolution begin spontaneously.”",
           "text": "“Today was Women’s Day. Nobody—not one Socialist party leader—planned an uprising. Yet tens of thousands of women textile workers poured across the frozen Neva bridges demanding ‘Bread!’. Factory gates swung open everywhere to join them, and by evening I knew I was watching a true revolution begin spontaneously.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_2_sA.mp3",
-          "studio_voice_label": "Account by Menshevik Witness Nik…"
+          "studio_voice_label": "Account by Menshevik Witness Nik…",
+          "target_stage": 1,
+          "evidential_move": "Captures Spontaneous Women's Bread March",
+          "story_bridge": "Read eyewitness Nikolai Sukhanov's account of 23 February 1917 to see how Vyborg women textile workers sparked Petrograd's uprising ahead of socialist party leaders."
         },
         {
           "id": "russia_lesson_1_2_source_b",
@@ -2357,7 +2377,10 @@
           "quote": "“The situation is serious. The capital is in a state of anarchy. The government is paralysed; transport and food supply have broken down completely. Firing has broken out in the streets, and troops are shooting at one another. Any delay means death!”",
           "text": "“The situation is serious. The capital is in a state of anarchy. The government is paralysed; transport and food supply have broken down completely. Firing has broken out in the streets, and troops are shooting at one another. Any delay means death!”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_2_sB.mp3",
-          "studio_voice_label": "Urgent Telegram from Duma Presid…"
+          "studio_voice_label": "Urgent Telegram from Duma Presid…",
+          "target_stage": 2,
+          "evidential_move": "Warns Tsar of Capital's Paralysis",
+          "story_bridge": "Read Duma Chairman Rodzianko's urgent 26 February telegram as strikes paralysed Petrograd, while remembering Nicholas II dismissed his desperate warning from Mogilev."
         },
         {
           "id": "russia_lesson_1_2_source_c",
@@ -2381,7 +2404,10 @@
           "quote": "“On Sunday we obeyed orders and fired on our own people on Nevsky Prospekt; my men returned to barracks pale and sick at heart. By dawn we knew we could never shed workers’ blood again. When Captain Lashkevich ordered us out next morning, we raised our rifles against him instead and marched out calling the barracks to freedom.”",
           "text": "“On Sunday we obeyed orders and fired on our own people on Nevsky Prospekt; my men returned to barracks pale and sick at heart. By dawn we knew we could never shed workers’ blood again. When Captain Lashkevich ordered us out next morning, we raised our rifles against him instead and marched out calling the barracks to freedom.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_2_sC.mp3",
-          "studio_voice_label": "From Sergeant Timofei Kirpichnik…"
+          "studio_voice_label": "From Sergeant Timofei Kirpichnik…",
+          "target_stage": 3,
+          "evidential_move": "Traces Garrison Guilt Into Armed Mutiny",
+          "story_bridge": "Follow Sergeant Kirpichnikov's confession from Sunday's Nevsky Prospekt shootings to Monday's Volynsky Regiment revolt when Petrograd troops turned rifles against their officers."
         },
         {
           "id": "russia_lesson_1_2_source_d",
@@ -2405,7 +2431,10 @@
           "image": "/images/russia_soviet_union/l02_src_a_order_no1_soldiers.jpg",
           "source": "/images/russia_soviet_union/l02_src_a_order_no1_soldiers.jpg",
           "caption": "Armed Petrograd soldiers and commandeered car patrolling the city during the February/March Revolution (Public Domain).",
-          "desc": "Soldiers of the Petrograd garrison wearing fur papakha hats and armed with rifles surrounding an open commandeered motor car outside a public building in March 1917"
+          "desc": "Soldiers of the Petrograd garrison wearing fur papakha hats and armed with rifles surrounding an open commandeered motor car outside a public building in March 1917",
+          "target_stage": 3,
+          "evidential_move": "Shows Armed Soldiers Patrolling Revolutionary Streets",
+          "story_bridge": "Examine this photograph of mutinous Petrograd garrison troops on patrol to witness how armed soldiers swung physical street power away from Tsarist police."
         },
         {
           "id": "russia_lesson_1_2_source_e",
@@ -2429,7 +2458,10 @@
           "quote": "“In these decisive days in the life of Russia, We consider it a duty of conscience to ease the close union of Our people and the rallying of all national forces for the fastest victory, and in agreement with the State Duma We have judged it right to renounce the Throne of the Russian State.”",
           "text": "“In these decisive days in the life of Russia, We consider it a duty of conscience to ease the close union of Our people and the rallying of all national forces for the fastest victory, and in agreement with the State Duma We have judged it right to renounce the Throne of the Russian State.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_2_sE.mp3",
-          "studio_voice_label": "Official Instrument of Abdicatio…"
+          "studio_voice_label": "Official Instrument of Abdicatio…",
+          "target_stage": 5,
+          "evidential_move": "Frames Forced Abdication as Patriotic Duty",
+          "story_bridge": "Read Nicholas II's formal 2 March 1917 Pskov abdication manifesto to see how the fallen Tsar disguised total military defeat as national sacrifice."
         }
       ],
       "quiz": [
@@ -3721,7 +3753,10 @@
           "quote": "“Kerensky has crushed Kornilov only by throwing himself into the arms of the Soviets and arming 40,000 Petrograd workmen. Now his conservative officers refuse to lift a finger for him, while the Bolsheviks hold every rifle inside the city.”",
           "text": "“Kerensky has crushed Kornilov only by throwing himself into the arms of the Soviets and arming 40,000 Petrograd workmen. Now his conservative officers refuse to lift a finger for him, while the Bolsheviks hold every rifle inside the city.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_3_sA.mp3",
-          "studio_voice_label": "From British Ambassador Sir Geor…"
+          "studio_voice_label": "From British Ambassador Sir Geor…",
+          "target_stage": 1,
+          "evidential_move": "Judges Unelected Cabinet's Collapse Into Soviets",
+          "story_bridge": "Read Ambassador Buchanan's September verdict alongside the Provisional Government's March launch to see how quickly unelected ministers lost control to armed Petrograd workers."
         },
         {
           "id": "russia_lesson_1_3_source_b",
@@ -3745,7 +3780,10 @@
           "quote": "“3. In all political actions, each military unit is subordinate to the Soviet of Workers’ and Soldiers’ Deputies and its committees. 4. Orders of the Military Commission of the State Duma shall be carried out only in such cases as do not conflict with orders and decrees of the Soviet. 5. All arms—rifles, machine guns, armoured cars—must remain under the control of company and battalion committees.”",
           "text": "“3. In all political actions, each military unit is subordinate to the Soviet of Workers’ and Soldiers’ Deputies and its committees. 4. Orders of the Military Commission of the State Duma shall be carried out only in such cases as do not conflict with orders and decrees of the Soviet. 5. All arms—rifles, machine guns, armoured cars—must remain under the control of company and battalion committees.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_3_sB.mp3",
-          "studio_voice_label": "Soviet Order Number 1 Issued by…"
+          "studio_voice_label": "Soviet Order Number 1 Issued by…",
+          "target_stage": 2,
+          "evidential_move": "Subordinates Army Commands to Soviet Approval",
+          "story_bridge": "Read Clauses 3 to 5 of Soviet Order Number 1 to trace how soldiers' committees stripped the Provisional Government of real military command on day one."
         },
         {
           "id": "russia_lesson_1_3_source_c",
@@ -3769,7 +3807,10 @@
           "quote": "“The Land Question cannot be solved by any seizure of estates. Violence and robbery are the most dangerous methods in the economic sphere. Only the future Constituent Assembly, elected by all Russia’s citizens, holds the sacred legal authority to prepare new land laws carefully.”",
           "text": "“The Land Question cannot be solved by any seizure of estates. Violence and robbery are the most dangerous methods in the economic sphere. Only the future Constituent Assembly, elected by all Russia’s citizens, holds the sacred legal authority to prepare new land laws carefully.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_3_sC.mp3",
-          "studio_voice_label": "Declaration by the Provisional G…"
+          "studio_voice_label": "Declaration by the Provisional G…",
+          "target_stage": 3,
+          "evidential_move": "Delays Land Reform Pending Elected Assembly",
+          "story_bridge": "Examine the Provisional Government's March 1917 land declaration to see why telling impatient peasants to wait for elections fuelled thousands of estate seizures."
         },
         {
           "id": "russia_lesson_1_3_source_d",
@@ -3793,7 +3834,10 @@
           "image": "/images/russia_soviet_union/l03_src_b_jun_demonstration.jpg",
           "source": "/images/russia_soviet_union/l03_src_b_jun_demonstration.jpg",
           "caption": "Political demonstration in Petrograd, 18 June 1917: banners read “Down with the Capitalist Ministers” and “All Land to the People” (Public Domain).",
-          "desc": "Large street demonstration in Petrograd on 18 June 1917 carrying banners reading All Power to the People and Down with the Capitalist Ministers"
+          "desc": "Large street demonstration in Petrograd on 18 June 1917 carrying banners reading All Power to the People and Down with the Capitalist Ministers",
+          "target_stage": 4,
+          "evidential_move": "Displays Street Hostility Toward Cabinet Ministers",
+          "story_bridge": "Inspect the anti-ministerial banners in this 18 June 1917 Petrograd photograph, marched out on the exact day Kerensky gambled everything on his Galicia offensive."
         },
         {
           "id": "russia_lesson_1_3_source_e",
@@ -3817,7 +3861,10 @@
           "quote": "“Russian people! Our great Motherland is dying under the treason of German spies inside the Provisional Government. I, General Kornilov, declare I seek nothing for myself—only to lead our nation safely to the Constituent Assembly and restore iron honour in army and rear!”",
           "text": "“Russian people! Our great Motherland is dying under the treason of German spies inside the Provisional Government. I, General Kornilov, declare I seek nothing for myself—only to lead our nation safely to the Constituent Assembly and restore iron honour in army and rear!”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_3_sE.mp3",
-          "studio_voice_label": "Proclamation by General Lavr Kor…"
+          "studio_voice_label": "Proclamation by General Lavr Kor…",
+          "target_stage": 5,
+          "evidential_move": "Claims Patriotic Duty Behind Armed Coup",
+          "story_bridge": "Read General Kornilov's 27 August proclamation carefully to weigh his stated aim of saving the Constituent Assembly against Kerensky's terror of military dictatorship."
         }
       ],
       "quiz": [
@@ -4789,7 +4836,8 @@
             "placement": "stage",
             "prose_hash": "8e8a3590809e"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Understanding the <strong>roles of Trotsky and Lenin</strong> explains why October 1917 succeeded. Slipping back into Petrograd in disguise, <strong>Lenin</strong> badgered his hesitant Central Committee on 10 October into voting 10–2 for armed seizure. He rejected Zinoviev and Kamenev’s warnings and insisted on striking before the Soviet Congress opened.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> While Lenin supplied relentless political will, <strong>Leon Trotsky</strong> directed the practical takeover. Newly elected Chairman of the Petrograd Soviet, Trotsky formed the <strong>Military Revolutionary Committee (MRC)</strong> on 9 October, claiming to defend Petrograd from German troops. Instead, he used the MRC legally to win over garrison troops and deploy Red Guards.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Understanding the <strong>roles of Trotsky and Lenin</strong> explains why October 1917 succeeded. Slipping back into Petrograd in disguise, <strong>Lenin</strong> badgered his hesitant Central Committee on 10 October into voting 10–2 for armed seizure. He rejected Zinoviev and Kamenev’s warnings and insisted on striking before the Soviet Congress opened.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> While Lenin supplied relentless political will, <strong>Leon Trotsky</strong> directed the practical takeover. Newly elected Chairman of the Petrograd Soviet, Trotsky formed the <strong>Military Revolutionary Committee (MRC)</strong> on 9 October, claiming to defend Petrograd from German troops. Instead, he used the MRC legally to win over garrison troops and deploy Red Guards.</p>",
+          "pair_bridge": "Lenin's printed land offer vs Trotsky's armed MRC"
         },
         {
           "act": 4,
@@ -5109,7 +5157,10 @@
           "quote": "“No support for the Provisional Government; all power must pass to the Soviets of Workers’ Deputies! The war remains an imperialist, predatory war. All landed estates must be confiscated immediately and transferred to local Soviets of Peasants’ Deputies. Peace, Bread and Land!”",
           "text": "“No support for the Provisional Government; all power must pass to the Soviets of Workers’ Deputies! The war remains an imperialist, predatory war. All landed estates must be confiscated immediately and transferred to local Soviets of Peasants’ Deputies. Peace, Bread and Land!”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_4_sA.mp3",
-          "studio_voice_label": "From Vladimir Lenin’s April Thes…"
+          "studio_voice_label": "From Vladimir Lenin’s April Thes…",
+          "target_stage": 1,
+          "evidential_move": "Breaks Bolshevik Truce With Cabinet",
+          "story_bridge": "Read Lenin's April Theses printed in Pravda to see how his blunt slogans for peace, bread, and land ended Bolshevik cooperation with Kerensky's cabinet."
         },
         {
           "id": "russia_lesson_1_4_source_b",
@@ -5133,7 +5184,10 @@
           "image": "/images/russia_soviet_union/l04_src_b_decree_peace_land.jpg",
           "source": "/images/russia_soviet_union/l04_src_b_decree_peace_land.jpg",
           "caption": "Front page of Izvestia (28 October 1917): printing the Bolshevik Decree on Land ratified at 2 am on 26 October (Public Domain).",
-          "desc": "Historic front page of Izvestia dated 28 October 1917 headed Decree on Land printed in bold Cyrillic columns and signed by Vladimir Ulyanov Lenin"
+          "desc": "Historic front page of Izvestia dated 28 October 1917 headed Decree on Land printed in bold Cyrillic columns and signed by Vladimir Ulyanov Lenin",
+          "target_stage": 3,
+          "evidential_move": "Turns Peasant Demands Into Immediate Decree",
+          "story_bridge": "Examine this Izvestia front page printing Lenin's Decree on Land as Lenin pushed his hesitant Central Committee to seize power and deliver immediate action."
         },
         {
           "id": "russia_lesson_1_4_source_c",
@@ -5157,7 +5211,10 @@
           "image": "/images/russia_soviet_union/l04_src_a_mrc_trotsky.jpg",
           "source": "/images/russia_soviet_union/l04_src_a_mrc_trotsky.jpg",
           "caption": "Leon Trotsky inspecting armed Red fighters (Public Domain).",
-          "desc": "Leon Trotsky in military coat and peaked cap saluting lines of armed Red Guards and soldiers in front of Kremlin walls"
+          "desc": "Leon Trotsky in military coat and peaked cap saluting lines of armed Red Guards and soldiers in front of Kremlin walls",
+          "target_stage": 3,
+          "evidential_move": "Projects Trotsky's Command Over Armed Guards",
+          "story_bridge": "View this photograph of Leon Trotsky inspecting armed Red fighters to appreciate his decisive organisational role commanding the Petrograd Soviet's Military Revolutionary Committee."
         },
         {
           "id": "russia_lesson_1_4_source_d",
@@ -5181,7 +5238,10 @@
           "quote": "“On Nevsky Prospekt streetcars still rattled past brightly lit cinemas and ladies in furs shopping for shoes, even as Red Guards crouched behind stacked logs a block away. When we walked right up to the Winter Palace gate, nobody stopped us; inside, exhausted cadets were drifting home.”",
           "text": "“On Nevsky Prospekt streetcars still rattled past brightly lit cinemas and ladies in furs shopping for shoes, even as Red Guards crouched behind stacked logs a block away. When we walked right up to the Winter Palace gate, nobody stopped us; inside, exhausted cadets were drifting home.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_4_sD.mp3",
-          "studio_voice_label": "John Reed’s Eyewitness Account o…"
+          "studio_voice_label": "John Reed’s Eyewitness Account o…",
+          "target_stage": 4,
+          "evidential_move": "Tests Storming Myths Against Street Reality",
+          "story_bridge": "Read American journalist John Reed's 25 October eyewitness notes to contrast quiet open trams and fading cadets against later Soviet films of bloody mass combat."
         },
         {
           "id": "russia_lesson_1_4_source_e",
@@ -5205,7 +5265,10 @@
           "quote": "“This military conspiracy carried out behind the back of the Congress by one armed party destroys the chance of a united democratic socialist government. Rather than endorse this Bolshevik dictatorship of bayonets, we leave this hall!”",
           "text": "“This military conspiracy carried out behind the back of the Congress by one armed party destroys the chance of a united democratic socialist government. Rather than endorse this Bolshevik dictatorship of bayonets, we leave this hall!”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_1_4_sE.mp3",
-          "studio_voice_label": "Protest Letter from Menshevik Le…"
+          "studio_voice_label": "Protest Letter from Menshevik Le…",
+          "target_stage": 5,
+          "evidential_move": "Explains Rival Walkout Handing Lenin Legitimacy",
+          "story_bridge": "Read Menshevik leader Julius Martov's furious protest from Smolny to understand how moderate socialists walking out handed Lenin unchallenged control of the Soviet Congress."
         }
       ],
       "quiz": [
@@ -6543,7 +6606,8 @@
           "image": "/images/russia_soviet_union/l04_src_b_decree_peace_land.jpg",
           "image_alt": "Front page of Izvestia dated 28 October 1917 printing the Bolshevik Decree on Land",
           "caption": "Izvestia newspaper, 28 October 1917, publishing the Decree on Land to win immediate peasant backing (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> On 26 October 1917, Lenin formed a new Bolshevik cabinet called <strong>Sovnarkom</strong>, the Council of People’s Commissars. Issuing early Bolshevik <strong>decrees</strong> of November–December 1917 brought urgent popularity across Russia. The Decree on Peace called for an immediate armistice without conquered territory, appealing to exhausted front-line soldiers.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Simultaneously, the Decree on Land legalised peasant seizures of aristocratic, Crown and Church estates without compensation. Factory workers gained an eight-hour working day, unemployment insurance and workshop committees. Early decrees also ended noble titles and granted women legal equality.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> On 26 October 1917, Lenin formed a new Bolshevik cabinet called <strong>Sovnarkom</strong>, the Council of People’s Commissars. Issuing early Bolshevik <strong>decrees</strong> of November–December 1917 brought urgent popularity across Russia. The Decree on Peace called for an immediate armistice without conquered territory, appealing to exhausted front-line soldiers.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Simultaneously, the Decree on Land legalised peasant seizures of aristocratic, Crown and Church estates without compensation. Factory workers gained an eight-hour working day, unemployment insurance and workshop committees. Early decrees also ended noble titles and granted women legal equality.</p>",
+          "pair_bridge": "Domestic land decree vs mapped territorial sacrifice"
         },
         {
           "act": 2,
@@ -6597,7 +6661,8 @@
           "image": "/images/russia_soviet_union/l05_b2_brest_litovsk_signing.jpg",
           "image_alt": "German, Austro-Hungarian and Soviet delegates seated across the negotiating table at Brest-Litovsk in 1918",
           "caption": "Delegates negotiating the Treaty of Brest-Litovsk inside the fortress town, winter 1917–18 (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.7]</span> Lenin’s core reasons for seeking the <strong>Treaty of Brest-Litovsk</strong> were survival and keeping his promise of peace. Russia’s army had melted away, and when Trotsky walked out of talks hoping German workers would revolt, German forces marched rapidly eastward in February 1918. Lenin warned his divided party that refusing Germany’s ultimatum would destroy Bolshevik rule overnight.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.8]</span> Signed on 3 March 1918, the terms stripped Russia of huge western lands: Poland, Finland, Ukraine and the Baltic states. Russia lost 34 per cent of its population, 54 per cent of its industry and 89 per cent of its coalfields. Moscow also lost over half its farmland and owed three billion gold roubles.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.7]</span> Lenin’s core reasons for seeking the <strong>Treaty of Brest-Litovsk</strong> were survival and keeping his promise of peace. Russia’s army had melted away, and when Trotsky walked out of talks hoping German workers would revolt, German forces marched rapidly eastward in February 1918. Lenin warned his divided party that refusing Germany’s ultimatum would destroy Bolshevik rule overnight.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.8]</span> Signed on 3 March 1918, the terms stripped Russia of huge western lands: Poland, Finland, Ukraine and the Baltic states. Russia lost 34 per cent of its population, 54 per cent of its industry and 89 per cent of its coalfields. Moscow also lost over half its farmland and owed three billion gold roubles.</p>",
+          "pair_bridge": "Lenin's peace warning vs deserting soldier reality"
         },
         {
           "act": 5,
@@ -6935,7 +7000,10 @@
           "quote": "“Landlord ownership of land is abolished forthwith without any compensation. Landed estates, as also all crown, monastery, and church lands, with all their livestock, implements, buildings and everything pertaining thereto, shall be placed at the disposal of the peasant land committees.”",
           "text": "“Landlord ownership of land is abolished forthwith without any compensation. Landed estates, as also all crown, monastery, and church lands, with all their livestock, implements, buildings and everything pertaining thereto, shall be placed at the disposal of the peasant land committees.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_1_sA.mp3",
-          "studio_voice_label": "The Bolshevik Decree on Land"
+          "studio_voice_label": "The Bolshevik Decree on Land",
+          "target_stage": 1,
+          "evidential_move": "Legalises Peasant Seizures to Secure Support",
+          "story_bridge": "Read the 26 October Decree on Land to see how Sovnarkom immediately adopted Socialist Revolutionary peasant policy to lock in rural backing."
         },
         {
           "id": "russia_lesson_2_1_source_b",
@@ -6959,7 +7027,10 @@
           "image": "/images/russia_soviet_union/l05_src_a_brest_map_1918.png",
           "source": "/images/russia_soviet_union/l05_src_a_brest_map_1918.png",
           "caption": "Territories severed from Soviet Russia under the March 1918 Treaty of Brest-Litovsk (Public Domain).",
-          "desc": "Historical map showing western Russian territories lost under the March 1918 Treaty of Brest-Litovsk"
+          "desc": "Historical map showing western Russian territories lost under the March 1918 Treaty of Brest-Litovsk",
+          "target_stage": 1,
+          "evidential_move": "Maps Harsh Territorial Price of Peace",
+          "story_bridge": "Examine this Brest-Litovsk map alongside Sovnarkom's initial Decree on Peace to see the vast western farmland and industry Russia later sacrificed to stop fighting."
         },
         {
           "id": "russia_lesson_2_1_source_c",
@@ -6983,7 +7054,10 @@
           "image": "/images/russia_soviet_union/l05_src_b_chernov_sr_poster.jpg",
           "source": "/images/russia_soviet_union/l05_src_b_chernov_sr_poster.jpg",
           "caption": "Citizens demonstrating in support of the Constituent Assembly in Petrograd, 5 January 1918 (Public Domain).",
-          "desc": "Large winter crowd of citizens marching with banners demanding power for the Constituent Assembly in January 1918"
+          "desc": "Large winter crowd of citizens marching with banners demanding power for the Constituent Assembly in January 1918",
+          "target_stage": 3,
+          "evidential_move": "Shows Public Resistance to Assembly Closure",
+          "story_bridge": "Inspect this 5 January 1918 street photograph of pro-Assembly marchers just before Bolshevik guards dispersed crowds and shut down Russia's elected parliament."
         },
         {
           "id": "russia_lesson_2_1_source_d",
@@ -7007,7 +7081,10 @@
           "quote": "“If you do not sign this peace, you will sign a death warrant for Soviet power within three weeks. The peasants do not want to fight; the army cannot fight. We must gain breathing space at any price.”",
           "text": "“If you do not sign this peace, you will sign a death warrant for Soviet power within three weeks. The peasants do not want to fight; the army cannot fight. We must gain breathing space at any price.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_1_sD.mp3",
-          "studio_voice_label": "Lenin’s Address to the Bolshevik…"
+          "studio_voice_label": "Lenin’s Address to the Bolshevik…",
+          "target_stage": 4,
+          "evidential_move": "Argues Survival Requires Immediate German Peace",
+          "story_bridge": "Read Lenin's urgent February 1918 warning to his divided Central Committee to grasp why he traded huge western provinces for Soviet breathing space."
         },
         {
           "id": "russia_lesson_2_1_source_e",
@@ -7031,7 +7108,10 @@
           "quote": "“Brothers in the village, nobody here waits for officers anymore. We heard land is being divided back home, so men drop their rifles and cram onto freight roofs. Better a bad peace alive than rotting in German wire.”",
           "text": "“Brothers in the village, nobody here waits for officers anymore. We heard land is being divided back home, so men drop their rifles and cram onto freight roofs. Better a bad peace alive than rotting in German wire.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_1_sE.mp3",
-          "studio_voice_label": "Peasant Soldier’s Letter Home on…"
+          "studio_voice_label": "Peasant Soldier’s Letter Home on…",
+          "target_stage": 4,
+          "evidential_move": "Confirms Frontline Collapse Driving Peace Talks",
+          "story_bridge": "Read this peasant soldier's 1918 letter home to corroborate Lenin's warning that front-line troops were abandoning trenches to divide village land."
         }
       ],
       "quiz": [
@@ -8045,7 +8125,8 @@
           "image": "/images/russia_soviet_union/l06_b1_white_armies_kolchak.jpg",
           "image_alt": "White Army commander General Anton Denikin photographed later in exile after the defeat of anti-Bolshevik forces",
           "caption": "Former White commander General Anton Denikin (seen later in exile): divided White leaders refused to coordinate or promise peasants land (CC BY-SA).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.7]</span> Geography and unity gave Lenin decisive reasons for Bolshevik <strong>victory</strong>. The Reds held Russia’s central heartland containing Moscow, Petrograd, main armaments factories and railway hubs. Operating on short internal rail lines, Red commanders shifted troops rapidly from Kolchak in the east to Denikin in the south and Yudenich outside Petrograd.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[6.8]</span> Conversely, White <strong>defeat</strong> flowed from bitter disunity and social blindness. Separated across Siberia, southern Russia and Estonia, White generals quarrelled over power, rarely attacked together, and let officers loot villages. Crucially, returning seized estates to former landlords convinced Russian peasants that a White triumph meant losing their land.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.7]</span> Geography and unity gave Lenin decisive reasons for Bolshevik <strong>victory</strong>. The Reds held Russia’s central heartland containing Moscow, Petrograd, main armaments factories and railway hubs. Operating on short internal rail lines, Red commanders shifted troops rapidly from Kolchak in the east to Denikin in the south and Yudenich outside Petrograd.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[6.8]</span> Conversely, White <strong>defeat</strong> flowed from bitter disunity and social blindness. Separated across Siberia, southern Russia and Estonia, White generals quarrelled over power, rarely attacked together, and let officers loot villages. Crucially, returning seized estates to former landlords convinced Russian peasants that a White triumph meant losing their land.</p>",
+          "pair_bridge": "Red recruitment appeal vs White rear-area corruption"
         },
         {
           "act": 5,
@@ -8382,7 +8463,10 @@
           "image": "/images/russia_soviet_union/l06_src_b_white_poster.jpg",
           "source": "/images/russia_soviet_union/l06_src_b_white_poster.jpg",
           "caption": "White Army propaganda poster depicting Trotsky above Moscow and piles of skulls, 1919 (Public Domain).",
-          "desc": "Anti-Bolshevik White propaganda poster portraying Leon Trotsky as a monstrous red figure looming over Moscow above piles of human skulls"
+          "desc": "Anti-Bolshevik White propaganda poster portraying Leon Trotsky as a monstrous red figure looming over Moscow above piles of human skulls",
+          "target_stage": 1,
+          "evidential_move": "Attacks Bolshevik Leadership Through Demonising Caricature",
+          "story_bridge": "Study this 1919 White Army poster depicting Trotsky above skulls to see how anti-Bolshevik factions tried rallying support without offering peasants land."
         },
         {
           "id": "russia_lesson_2_2_source_b",
@@ -8406,7 +8490,10 @@
           "quote": "“Were they to win, they owed it not to foreign bayonets, for we Allies gave only half-hearted aid—sending old rifles and surplus uniforms while refusing to commit our own exhausted armies to Moscow.”",
           "text": "“Were they to win, they owed it not to foreign bayonets, for we Allies gave only half-hearted aid—sending old rifles and surplus uniforms while refusing to commit our own exhausted armies to Moscow.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_2_sB.mp3",
-          "studio_voice_label": "Winston Churchill on British Aid…"
+          "studio_voice_label": "Winston Churchill on British Aid…",
+          "target_stage": 2,
+          "evidential_move": "Admits Half-Hearted Allied Intervention in Russia",
+          "story_bridge": "Read Winston Churchill's candid verdict on Western surplus aid and reluctance to deploy troops to understand why foreign intervention never saved the Whites."
         },
         {
           "id": "russia_lesson_2_2_source_c",
@@ -8430,7 +8517,10 @@
           "quote": "“I give warning that if any unit retreats without orders, the first to be shot will be the commissar, and second the commander. Cowards, self-seekers and traitors will not escape the bullet.”",
           "text": "“I give warning that if any unit retreats without orders, the first to be shot will be the commissar, and second the commander. Cowards, self-seekers and traitors will not escape the bullet.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_2_sC.mp3",
-          "studio_voice_label": "Trotsky’s Order on Deserters and…"
+          "studio_voice_label": "Trotsky’s Order on Deserters and…",
+          "target_stage": 3,
+          "evidential_move": "Enforces Red Army Obedience Through Executions",
+          "story_bridge": "Read Trotsky's ruthless 1918 order threatening both commissars and commanders with firing squads to see how he forged iron discipline inside the Red Army."
         },
         {
           "id": "russia_lesson_2_2_source_d",
@@ -8454,7 +8544,10 @@
           "image": "/images/russia_soviet_union/l06_src_a_bolshevik_poster_vrangel.jpg",
           "source": "/images/russia_soviet_union/l06_src_a_bolshevik_poster_vrangel.jpg",
           "caption": "Dmitry Moor’s famous Civil War recruitment poster asking citizens: “Have you volunteered?” (Public Domain).",
-          "desc": "Iconic 1920 Soviet propaganda poster by Dmitry Moor showing a Red Army soldier pointing directly at the viewer asking Have You Volunteered?"
+          "desc": "Iconic 1920 Soviet propaganda poster by Dmitry Moor showing a Red Army soldier pointing directly at the viewer asking Have You Volunteered?",
+          "target_stage": 4,
+          "evidential_move": "Mobilises Popular Recruitment Across Railway Hubs",
+          "story_bridge": "Inspect Dmitry Moor's iconic 1920 recruitment poster to see how bold Red messaging rallied factory workers and literate recruits across central Russia."
         },
         {
           "id": "russia_lesson_2_2_source_e",
@@ -8478,7 +8571,10 @@
           "quote": "“We are not delivering Russia, we are plundering her. Officers are turning towns into personal estates, taking bribes, drinking and driving the peasants straight back into the arms of the Bolsheviks.”",
           "text": "“We are not delivering Russia, we are plundering her. Officers are turning towns into personal estates, taking bribes, drinking and driving the peasants straight back into the arms of the Bolsheviks.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_2_sE.mp3",
-          "studio_voice_label": "Report on White Rule in Southern…"
+          "studio_voice_label": "Report on White Rule in Southern…",
+          "target_stage": 4,
+          "evidential_move": "Exposes White Looting Alienating Russian Peasants",
+          "story_bridge": "Read General Wrangel's damning 1919 internal report to understand why corrupt White officers drove angry southern villagers directly back toward Bolshevik victory."
         }
       ],
       "quiz": [
@@ -9470,7 +9566,8 @@
           "image": "/images/russia_soviet_union/l07_b1_cheka_lubyanka_1919.jpg",
           "image_alt": "Official 1923 archival Cheka document extract detailing arrests and executions during early Soviet political repression",
           "caption": "Archival Soviet secret police execution extract illustrating the Cheka’s sweeping summary powers during the Red Terror (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.1]</span> As Czech Legion forces neared Yekaterinburg in July 1918, local Bolsheviks feared White rescue of a monarchist symbol. On 16–17 July, Moscow sanctioned the <strong>execution of Tsar Nicholas II</strong> and his family. Empress Alexandra, five children and four servants died inside Ipatiev House cellar.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[7.2]</span> Six weeks later, Socialist Revolutionary Fanny Kaplan shot and wounded Lenin in Moscow, while Petrograd Cheka chief Uritsky was murdered. In retaliation, Dzerzhinsky’s <strong>Cheka</strong> unleashed the <strong>Red Terror</strong>. Squads arrested \"class enemies\", priests and strikers without trial, shooting perhaps 140,000 victims by 1922.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[7.1]</span> As Czech Legion forces neared Yekaterinburg in July 1918, local Bolsheviks feared White rescue of a monarchist symbol. On 16–17 July, Moscow sanctioned the <strong>execution of Tsar Nicholas II</strong> and his family. Empress Alexandra, five children and four servants died inside Ipatiev House cellar.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[7.2]</span> Six weeks later, Socialist Revolutionary Fanny Kaplan shot and wounded Lenin in Moscow, while Petrograd Cheka chief Uritsky was murdered. In retaliation, Dzerzhinsky’s <strong>Cheka</strong> unleashed the <strong>Red Terror</strong>. Squads arrested \"class enemies\", priests and strikers without trial, shooting perhaps 140,000 victims by 1922.</p>",
+          "pair_bridge": "Captive royal family vs Cheka summary terror"
         },
         {
           "act": 2,
@@ -9870,7 +9967,10 @@
           "image": "/images/russia_soviet_union/l07_src_a_romanov_ekaterinburg.jpg",
           "source": "/images/russia_soviet_union/l07_src_a_romanov_ekaterinburg.jpg",
           "caption": "Nicholas II and his children during captivity in Tobolsk prior to their execution in Yekaterinburg, July 1918 (Public Domain).",
-          "desc": "Deposed Tsar Nicholas II standing with three of his daughters on a snowy roof during Siberian captivity in Tobolsk before their transfer to Yekaterinburg"
+          "desc": "Deposed Tsar Nicholas II standing with three of his daughters on a snowy roof during Siberian captivity in Tobolsk before their transfer to Yekaterinburg",
+          "target_stage": 1,
+          "evidential_move": "Captures Doomed Romanov Family Before Execution",
+          "story_bridge": "Study this Tobolsk photograph of Nicholas II and his children before their July 1918 cellar execution as Reds eliminated any royalist rallying symbol."
         },
         {
           "id": "russia_lesson_2_3_source_b",
@@ -9894,7 +9994,10 @@
           "quote": "“We stand for organised terror—this should be frankly stated. Terror is an absolute necessity during times of revolution. We judge quickly. In most cases only a day passes between the apprehension of a criminal and his sentence.”",
           "text": "“We stand for organised terror—this should be frankly stated. Terror is an absolute necessity during times of revolution. We judge quickly. In most cases only a day passes between the apprehension of a criminal and his sentence.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_3_sB.mp3",
-          "studio_voice_label": "Felix Dzerzhinsky Explaining Che…"
+          "studio_voice_label": "Felix Dzerzhinsky Explaining Che…",
+          "target_stage": 1,
+          "evidential_move": "Justifies Cheka Summary Terror Before Kaplan",
+          "story_bridge": "Read Cheka founder Felix Dzerzhinsky's June 1918 declaration to see that summary terror was openly defended even weeks before Fanny Kaplan shot Lenin."
         },
         {
           "id": "russia_lesson_2_3_source_c",
@@ -9918,7 +10021,10 @@
           "image": "/images/russia_soviet_union/l07_src_b_famine_relief_1921.jpg",
           "source": "/images/russia_soviet_union/l07_src_b_famine_relief_1921.jpg",
           "caption": "International famine relief card from the 1921 Volga famine crisis following Civil War and War Communism (Public Domain).",
-          "desc": "1921 humanitarian relief card published during the Russian Volga famine appealing for urgent grain aid for starving children"
+          "desc": "1921 humanitarian relief card published during the Russian Volga famine appealing for urgent grain aid for starving children",
+          "target_stage": 3,
+          "evidential_move": "Documents Human Toll of 1921 Famine",
+          "story_bridge": "Examine this Save the Children relief card from the 1921 Volga famine to witness the starvation caused by War Communism grain seizures and drought."
         },
         {
           "id": "russia_lesson_2_3_source_d",
@@ -9942,7 +10048,10 @@
           "quote": "“Because the present Soviets do not express the will of the workers and peasants, immediately hold new elections by secret ballot. Grant freedom of speech and press to workers, peasants and Left socialist parties. Give peasants full freedom over their own land.”",
           "text": "“Because the present Soviets do not express the will of the workers and peasants, immediately hold new elections by secret ballot. Grant freedom of speech and press to workers, peasants and Left socialist parties. Give peasants full freedom over their own land.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_3_sD.mp3",
-          "studio_voice_label": "Demands of the Kronstadt Sailors…"
+          "studio_voice_label": "Demands of the Kronstadt Sailors…",
+          "target_stage": 4,
+          "evidential_move": "Articulates Sailor Demands for Soviet Democracy",
+          "story_bridge": "Read the Kronstadt sailors' 1 March 1921 manifesto to see why former revolutionary heroes demanded secret Soviet elections and an end to grain requisitioning."
         },
         {
           "id": "russia_lesson_2_3_source_e",
@@ -9966,7 +10075,10 @@
           "quote": "“Kronstadt lit up reality better than anything else. We had gone too far along the road of seizing peasant surpluses; if we do not grant concessions to the peasantry right now, Soviet power cannot survive.”",
           "text": "“Kronstadt lit up reality better than anything else. We had gone too far along the road of seizing peasant surpluses; if we do not grant concessions to the peasantry right now, Soviet power cannot survive.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_3_sE.mp3",
-          "studio_voice_label": "Lenin Admitting Retreat at the T…"
+          "studio_voice_label": "Lenin Admitting Retreat at the T…",
+          "target_stage": 5,
+          "evidential_move": "Links Economic Retreat to Party Centralisation",
+          "story_bridge": "Read Lenin's Tenth Party Congress warning to trace how Kronstadt forced economic concessions right alongside the Ban on Factions tightening Party power."
         }
       ],
       "quiz": [
@@ -11011,7 +11123,8 @@
             "placement": "stage",
             "prose_hash": "6378c75d7c4c"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[8.7]</span> Education Commissar Anatoly Lunacharsky declared that citizens who could not read could not build socialism. In December 1919, Bolshevik leader Lenin launched <strong>Likbez</strong>—the Campaign to Liquidate Illiteracy. Literate citizens were ordered to teach reading inside factory clubs, village huts and Red Army barracks.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[8.8]</span> In <strong>education</strong>, Sovnarkom scrapped fees, banned corporal punishment and introduced mixed co-educational schools. Special worker faculties (<em>Rabfaks</em>) helped factory youths reach university. Simultaneously, the <strong>Komsomol</strong> and <strong>Young Pioneers</strong> (founded 1922) blended summer camps with Marxist atheism and devotion to Communist leadership.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[8.7]</span> Education Commissar Anatoly Lunacharsky declared that citizens who could not read could not build socialism. In December 1919, Bolshevik leader Lenin launched <strong>Likbez</strong>—the Campaign to Liquidate Illiteracy. Literate citizens were ordered to teach reading inside factory clubs, village huts and Red Army barracks.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[8.8]</span> In <strong>education</strong>, Sovnarkom scrapped fees, banned corporal punishment and introduced mixed co-educational schools. Special worker faculties (<em>Rabfaks</em>) helped factory youths reach university. Simultaneously, the <strong>Komsomol</strong> and <strong>Young Pioneers</strong> (founded 1922) blended summer camps with Marxist atheism and devotion to Communist leadership.</p>",
+          "pair_bridge": "Mandatory adult literacy vs uniformed youth camps"
         },
         {
           "act": 5,
@@ -11327,7 +11440,10 @@
           "quote": "“Only an agreement with the peasantry can save the socialist revolution in Russia until revolution occurs in other countries. We must concede freedom of local trade to the small farmer; state capitalism under our supervision is not fatal.”",
           "text": "“Only an agreement with the peasantry can save the socialist revolution in Russia until revolution occurs in other countries. We must concede freedom of local trade to the small farmer; state capitalism under our supervision is not fatal.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_sA.mp3",
-          "studio_voice_label": "Vladimir Lenin Defending the NEP…"
+          "studio_voice_label": "Vladimir Lenin Defending the NEP…",
+          "target_stage": 1,
+          "evidential_move": "Defends Limited Capitalism for Regime Survival",
+          "story_bridge": "Read Lenin's March 1921 speech to sceptical Party delegates to see why he framed free local grain trade as temporary state capitalism."
         },
         {
           "id": "russia_lesson_2_4_source_b",
@@ -11351,7 +11467,10 @@
           "quote": "“While my comrades lie in graves from the Civil War and my sister queues for bread, silk-hatted Nepmen dine on pastries in Arbat cafés. Did we bleed against Kolchak so new shopkeepers could grow fat?”",
           "text": "“While my comrades lie in graves from the Civil War and my sister queues for bread, silk-hatted Nepmen dine on pastries in Arbat cafés. Did we bleed against Kolchak so new shopkeepers could grow fat?”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_sB.mp3",
-          "studio_voice_label": "Moscow Worker’s Reaction to Nepm…"
+          "studio_voice_label": "Moscow Worker’s Reaction to Nepm…",
+          "target_stage": 2,
+          "evidential_move": "Captures Worker Bitterness Against Rich Nepmen",
+          "story_bridge": "Read this 1923 Moscow worker's angry complaint about silk-hatted Nepmen in Arbat cafés to understand why urban militants resented uneven NEP recovery."
         },
         {
           "id": "russia_lesson_2_4_source_c",
@@ -11375,7 +11494,10 @@
           "quote": "“The working woman will no longer weep over dirty pots alone in a cramped kitchen. Public dining halls, free laundries and state crèches will lift housework from women’s backs so she enters factory and Soviet equal to man.”",
           "text": "“The working woman will no longer weep over dirty pots alone in a cramped kitchen. Public dining halls, free laundries and state crèches will lift housework from women’s backs so she enters factory and Soviet equal to man.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_sC.mp3",
-          "studio_voice_label": "Aleksandra Kollontai on Family E…"
+          "studio_voice_label": "Aleksandra Kollontai on Family E…",
+          "target_stage": 3,
+          "evidential_move": "Envisions State Support Freeing Working Women",
+          "story_bridge": "Read Aleksandra Kollontai's 1920 vision of public laundries and crèches alongside NEP funding cuts to judge how far law outpaced women's daily reality."
         },
         {
           "id": "russia_lesson_2_4_source_d",
@@ -11399,7 +11521,10 @@
           "quote": "“Every citizen of the Republic between eight and fifty years of age who cannot read or write is obliged to study literacy in their native language or Russian, with two hours paid off factory shifts to attend classes.”",
           "text": "“Every citizen of the Republic between eight and fifty years of age who cannot read or write is obliged to study literacy in their native language or Russian, with two hours paid off factory shifts to attend classes.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_2_4_sD.mp3",
-          "studio_voice_label": "Decree on the Liquidation of Ill…"
+          "studio_voice_label": "Decree on the Liquidation of Ill…",
+          "target_stage": 4,
+          "evidential_move": "Mandates Adult Reading Across Factory Shifts",
+          "story_bridge": "Examine the 1919 Likbez decree granting paid shift time for reading classes to see how the state tackled mass illiteracy across factories and barracks."
         },
         {
           "id": "russia_lesson_2_4_source_e",
@@ -11423,7 +11548,10 @@
           "image": "/images/russia_soviet_union/l08_src_b_pioneers_1922.jpg",
           "source": "/images/russia_soviet_union/l08_src_b_pioneers_1922.jpg",
           "caption": "Soviet Young Pioneers troop photographed during the mid-1920s youth movement expansion (Public Domain).",
-          "desc": "Group of uniformed boys and girls wearing Young Pioneer neckerchiefs standing in front of an arched camp banner in the 1920s"
+          "desc": "Group of uniformed boys and girls wearing Young Pioneer neckerchiefs standing in front of an arched camp banner in the 1920s",
+          "target_stage": 4,
+          "evidential_move": "Illustrates Youth Socialisation Inside Young Pioneers",
+          "story_bridge": "Study this mid-1920s Young Pioneers camp photograph to see how uniformed youth clubs blended outdoor leisure with Communist ideology."
         }
       ],
       "quiz": [
@@ -12791,7 +12919,8 @@
           "image": "/images/russia_soviet_union/ki_lenin.jpg",
           "image_alt": "Vladimir Lenin, Bolshevik leader whose incapacitating strokes and January 1924 death left an explosive Political Testament",
           "caption": "Vladimir Lenin: his 1922–23 Political Testament warned comrades to remove Stalin as General Secretary (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[9.1]</span> After suffering strokes from 1922, Vladimir Lenin died in January 1924 without a legal heir, sparking a fierce <strong>struggle for power</strong>. Earlier in his secret Political Testament, Lenin warned that Joseph Stalin held \"unlimited authority\" as Party <strong>General Secretary</strong>. He even advised comrades to remove Stalin for rudeness.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[9.2]</span> Yet Lenin’s Testament also criticised Trotsky’s overconfidence and recalled Kamenev and Zinoviev’s hesitation during October 1917. Every top Politburo leader felt embarrassed by Lenin’s verdicts. Therefore, Zinoviev and Kamenev persuaded the Central Committee in May 1924 to hide the letter—rescuing Stalin.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[9.1]</span> After suffering strokes from 1922, Vladimir Lenin died in January 1924 without a legal heir, sparking a fierce <strong>struggle for power</strong>. Earlier in his secret Political Testament, Lenin warned that Joseph Stalin held \"unlimited authority\" as Party <strong>General Secretary</strong>. He even advised comrades to remove Stalin for rudeness.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[9.2]</span> Yet Lenin’s Testament also criticised Trotsky’s overconfidence and recalled Kamenev and Zinoviev’s hesitation during October 1917. Every top Politburo leader felt embarrassed by Lenin’s verdicts. Therefore, Zinoviev and Kamenev persuaded the Central Committee in May 1924 to hide the letter—rescuing Stalin.</p>",
+          "pair_bridge": "Curated bedside loyalty vs suppressed warning note"
         },
         {
           "act": 2,
@@ -13188,7 +13317,10 @@
           "image": "/images/russia_soviet_union/l09_src_a_stalin_lenin_gorki.jpg",
           "source": "/images/russia_soviet_union/l09_src_a_stalin_lenin_gorki.jpg",
           "caption": "Stalin visiting an unwell Lenin at Gorki in 1922—widely reproduced by Stalin after 1924 to prove close personal devotion (Public Domain).",
-          "desc": "Ailing Vladimir Lenin seated outdoors at his Gorki estate beside a smiling Joseph Stalin in summer 1922"
+          "desc": "Ailing Vladimir Lenin seated outdoors at his Gorki estate beside a smiling Joseph Stalin in summer 1922",
+          "target_stage": 1,
+          "evidential_move": "Stages Close Bedside Loyalty to Lenin",
+          "story_bridge": "Inspect this widely circulated 1922 Gorki photograph of Stalin beside an ailing Lenin to see how Stalin projected loyal succession despite growing private friction."
         },
         {
           "id": "russia_lesson_3_1_source_b",
@@ -13212,7 +13344,10 @@
           "quote": "“Comrade Stalin, having become General Secretary, has unlimited authority concentrated in his hands, and I am not sure whether he will always be capable of using that authority with sufficient caution. Stalin is too rude… I suggest comrades think about removing Stalin from that post.”",
           "text": "“Comrade Stalin, having become General Secretary, has unlimited authority concentrated in his hands, and I am not sure whether he will always be capable of using that authority with sufficient caution. Stalin is too rude… I suggest comrades think about removing Stalin from that post.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_1_sB.mp3",
-          "studio_voice_label": "Extracts from Lenin’s Secret Pol…"
+          "studio_voice_label": "Extracts from Lenin’s Secret Pol…",
+          "target_stage": 1,
+          "evidential_move": "Warns Party Against Stalin's Rudeness",
+          "story_bridge": "Read Lenin's secret Political Testament warning against Stalin's concentrated power to grasp how narrowly Zinoviev and Kamenev saved Stalin by hiding it in May 1924."
         },
         {
           "id": "russia_lesson_3_1_source_c",
@@ -13236,7 +13371,10 @@
           "quote": "“Trotsky lacks faith in the Russian proletariat, claiming we cannot build socialism without Western workers rescuing us. Our country possesses everything necessary for building a complete socialist society by our own creative strength.”",
           "text": "“Trotsky lacks faith in the Russian proletariat, claiming we cannot build socialism without Western workers rescuing us. Our country possesses everything necessary for building a complete socialist society by our own creative strength.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_1_sC.mp3",
-          "studio_voice_label": "Stalin’s Speech Defending “Socia…"
+          "studio_voice_label": "Stalin’s Speech Defending “Socia…",
+          "target_stage": 3,
+          "evidential_move": "Appeals to Pride Over World Revolution",
+          "story_bridge": "Read Stalin's December 1924 speech promoting Socialism in One Country to understand how his patriotic slogan isolated Trotsky and won over weary Party delegates."
         },
         {
           "id": "russia_lesson_3_1_source_d",
@@ -13261,7 +13399,10 @@
           "source": "/images/russia_soviet_union/l09_src_b_trotsky_coyoacan.jpg",
           "caption": "Leon Trotsky’s preserved exile study in Coyoacán, Mexico, showing his desk, books, walking cane, and a map of Mexico on the wall (Public Domain).",
           "desc": "Preserved empty study of exiled Leon Trotsky in Mexico surrounded by his books, desk papers, and wall map",
-          "image_alt": "Colour photograph of Leon Trotsky’s preserved study in Coyoacán, Mexico, showing a wooden desk stacked with books, rush-seated chairs, a bookcase with a bust, and a map of Mexico on the wall."
+          "image_alt": "Colour photograph of Leon Trotsky’s preserved study in Coyoacán, Mexico, showing a wooden desk stacked with books, rush-seated chairs, a bookcase with a bust, and a map of Mexico on the wall.",
+          "target_stage": 4,
+          "evidential_move": "Reveals Trotsky's Total Removal From Power",
+          "story_bridge": "View Trotsky's preserved Coyoacán study in Mexico to trace his complete fall from Red Army commander to deported exile after 1927."
         },
         {
           "id": "russia_lesson_3_1_source_e",
@@ -13285,7 +13426,10 @@
           "quote": "“Stalin is an unprincipled intriguer who subordinates everything to preserving his own power. He changes his theories depending on whom he needs to eliminate at any given moment. Wait—he will strangle us all!”",
           "text": "“Stalin is an unprincipled intriguer who subordinates everything to preserving his own power. He changes his theories depending on whom he needs to eliminate at any given moment. Wait—he will strangle us all!”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_1_sE.mp3",
-          "studio_voice_label": "Nikolai Bukharin’s Secret Warnin…"
+          "studio_voice_label": "Nikolai Bukharin’s Secret Warnin…",
+          "target_stage": 5,
+          "evidential_move": "Exposes Stalin's Opportunist Policy Reversals",
+          "story_bridge": "Read Nikolai Bukharin's frantic July 1928 warning to Kamenev as Stalin abandoned the NEP and prepared to crush his former Right allies."
         }
       ],
       "quiz": [
@@ -14286,7 +14430,8 @@
             "placement": "stage",
             "prose_hash": "f0b7af107723"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[10.3]</span> The most public theatre of the terror lay in three <strong>show trials</strong> in Moscow between August 1936 and March 1938. In August 1936, Kamenev, Zinoviev and fourteen colleagues stood accused of murdering Kirov and plotting Stalin’s death with exiled Trotsky. Prosecuted by vicious Andrei Vyshinsky—who screamed \"shoot the mad dogs!\"—all sixteen were shot.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[10.4]</span> Subsequent trials destroyed senior managers in 1937 and Lenin’s close ally Nikolai <strong>Bukharin</strong> in 1938. Foreign diplomats marvelled that famous Bolsheviks calmly confessed bizarre treason with Nazi Germany and Japan. In secret, sleep deprivation, beatings and threats to execute their wives and children broke defendants into reading scripts to spare their families.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[10.3]</span> The most public theatre of the terror lay in three <strong>show trials</strong> in Moscow between August 1936 and March 1938. In August 1936, Kamenev, Zinoviev and fourteen colleagues stood accused of murdering Kirov and plotting Stalin’s death with exiled Trotsky. Prosecuted by vicious Andrei Vyshinsky—who screamed \"shoot the mad dogs!\"—all sixteen were shot.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[10.4]</span> Subsequent trials destroyed senior managers in 1937 and Lenin’s close ally Nikolai <strong>Bukharin</strong> in 1938. Foreign diplomats marvelled that famous Bolsheviks calmly confessed bizarre treason with Nazi Germany and Japan. In secret, sleep deprivation, beatings and threats to execute their wives and children broke defendants into reading scripts to spare their families.</p>",
+          "pair_bridge": "Silent prison queues vs filmed courtroom fury"
         },
         {
           "act": 3,
@@ -14313,7 +14458,8 @@
           "image": "/images/russia_soviet_union/atlas/rsu_atlas_kt3_stalin_terror_gulags.svg",
           "image_alt": "GIS Atlas of the USSR 1930 to 1941 displaying Moscow Show Trial centres and major NKVD Gulag camp regions including Solovki, Vorkuta, Norilsk and Kolyma",
           "caption": "Map of the Stalinist Terror network: Moscow trial courts fed millions into Arctic and Siberian Gulag labour camps extracting gold, timber and coal.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[10.9]</span> Survivors of firing squads poured into brutal NKVD <strong>labour camps</strong> collectively known as the <strong>Gulag</strong>. Conditions in freezing Kolyma gold mines, Vorkuta coal pits and the Belomor Canal were lethal. Millions of <em>zeks</em> hacked permafrost in thin rags on tiny rations, facing winter death rates up to twenty per cent.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[10.10]</span> By late 1938, terror threatened to wreck railways and defence, so Stalin made Yezhov his scapegoat and brought in Lavrentiy Beria. The importance of terror through 1939 was profound: 700,000 shot in 1937–38, wrecked army command, and silent conformity everywhere.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[10.9]</span> Survivors of firing squads poured into brutal NKVD <strong>labour camps</strong> collectively known as the <strong>Gulag</strong>. Conditions in freezing Kolyma gold mines, Vorkuta coal pits and the Belomor Canal were lethal. Millions of <em>zeks</em> hacked permafrost in thin rags on tiny rations, facing winter death rates up to twenty per cent.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[10.10]</span> By late 1938, terror threatened to wreck railways and defence, so Stalin made Yezhov his scapegoat and brought in Lavrentiy Beria. The importance of terror through 1939 was profound: 700,000 shot in 1937–38, wrecked army command, and silent conformity everywhere.</p>",
+          "pair_bridge": "Arctic Gulag frost vs erased NKVD chief"
         }
       ],
       "workbook_stages": [
@@ -14618,7 +14764,10 @@
           "quote": "“In the terrible years of the Yezhov terror I spent seventeen months waiting in queues outside Leningrad prisons. Once a blue-lipped woman whispered in my ear: ‘Can you describe this?’ And I answered: ‘I can.’ Then something like a smile slid across her face.”",
           "text": "“In the terrible years of the Yezhov terror I spent seventeen months waiting in queues outside Leningrad prisons. Once a blue-lipped woman whispered in my ear: ‘Can you describe this?’ And I answered: ‘I can.’ Then something like a smile slid across her face.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_2_sA.mp3",
-          "studio_voice_label": "Poet Anna Akhmatova Remembering…"
+          "studio_voice_label": "Poet Anna Akhmatova Remembering…",
+          "target_stage": 2,
+          "evidential_move": "Preserves Private Anguish Outside Prison Gates",
+          "story_bridge": "Read poet Anna Akhmatova's memory of seventeen months in Leningrad prison queues to contrast silent family dread against public Moscow courtroom theatre."
         },
         {
           "id": "russia_lesson_3_2_source_b",
@@ -14642,7 +14791,10 @@
           "quote": "“This entire band of traitors, spies, wreckers and murderers sold out our socialist Motherland to fascist intelligence! I demand that these mad dogs be shot, every single one of them!”",
           "text": "“This entire band of traitors, spies, wreckers and murderers sold out our socialist Motherland to fascist intelligence! I demand that these mad dogs be shot, every single one of them!”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_2_sB.mp3",
-          "studio_voice_label": "Andrei Vyshinsky’s Closing Speec…"
+          "studio_voice_label": "Andrei Vyshinsky’s Closing Speec…",
+          "target_stage": 2,
+          "evidential_move": "Broadcasts State Fury During Show Trials",
+          "story_bridge": "Read prosecutor Andrei Vyshinsky's venomous August 1936 courtroom demand to see how filmed Show Trials branded Old Bolsheviks as foreign spies."
         },
         {
           "id": "russia_lesson_3_2_source_c",
@@ -14666,7 +14818,10 @@
           "image": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
           "source": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
           "caption": "An 8 November 1937 Kharkiv Oblast NKVD Special Troika extract typed “To Be Shot” (“Rasstrelyat”) condemning 63-year-old Ukrainian folk bard Ivan Kuchuhura-Kucherenko—hundreds of thousands were sentenced on brief typed sheets without lawyers or jury (Public Domain).",
-          "desc": "Official typed 1937 NKVD Troika document ordering immediate execution by shooting of listed prisoners during the Great Terror"
+          "desc": "Official typed 1937 NKVD Troika document ordering immediate execution by shooting of listed prisoners during the Great Terror",
+          "target_stage": 3,
+          "evidential_move": "Exemplifies Bureaucratic Paperwork Enabling Mass Executions",
+          "story_bridge": "Inspect this November 1937 NKVD Special Troika sheet typed to be shot, illustrating how summary lists executed hundreds of thousands without real trials."
         },
         {
           "id": "russia_lesson_3_2_source_d",
@@ -14690,7 +14845,10 @@
           "quote": "“In the Arctic mines a healthy prisoner turned into an exhausted shadow within three weeks. Wooden barracks let frost creep inside your boots while guards deducted bread rations if your pickaxe failed to smash frozen rock quotas.”",
           "text": "“In the Arctic mines a healthy prisoner turned into an exhausted shadow within three weeks. Wooden barracks let frost creep inside your boots while guards deducted bread rations if your pickaxe failed to smash frozen rock quotas.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_2_sD.mp3",
-          "studio_voice_label": "Kolyma Gulag Survivor Varlam Sha…"
+          "studio_voice_label": "Kolyma Gulag Survivor Varlam Sha…",
+          "target_stage": 5,
+          "evidential_move": "Records Lethal Frost Inside Arctic Gulags",
+          "story_bridge": "Read Kolyma survivor Varlam Shalamov's stark testimony to understand the brutal frost, pickaxes, and bread deductions inside Stalin's Gulag empire."
         },
         {
           "id": "russia_lesson_3_2_source_e",
@@ -14714,7 +14872,10 @@
           "image": "/images/russia_soviet_union/l10_src_a_yezhov_erased_before.jpg",
           "source": "/images/russia_soviet_union/l10_src_a_yezhov_erased_before.jpg",
           "caption": "Stalin (second right) beside NKVD head Nikolai Yezhov (right) in 1937—censors later airbrushed Yezhov completely out of this photograph after his 1939–40 fall (Public Domain).",
-          "desc": "Archival 1937 photograph showing Voroshilov, Molotov, Stalin and NKVD chief Nikolai Yezhov strolling along the Moscow-Volga Canal before Yezhov was purged and airbrushed out"
+          "desc": "Archival 1937 photograph showing Voroshilov, Molotov, Stalin and NKVD chief Nikolai Yezhov strolling along the Moscow-Volga Canal before Yezhov was purged and airbrushed out",
+          "target_stage": 5,
+          "evidential_move": "Exposes Censorship Erasing Fallen Terror Chief",
+          "story_bridge": "Study this 1937 canal photograph showing Stalin beside Nikolai Yezhov before censors erased Yezhov completely once Stalin made him scapegoat in 1939."
         }
       ],
       "quiz": [
@@ -15692,7 +15853,8 @@
           "image": "/images/russia_soviet_union/l11_b2_worker_kolkhoz_woman_1937.jpg",
           "image_alt": "Vera Mukhina’s towering 1937 stainless-steel socialist realist sculpture Worker and Kolkhoz Woman raising hammer and sickle aloft",
           "caption": "Vera Mukhina’s famous 1937 sculpture Worker and Kolkhoz Woman—a triumph of socialist realism glorifying heroic Soviet labour (CC BY-SA).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[11.3]</span> Stalin ended 1920s avant-garde experimentation in April 1932, forcing creators into state-controlled Soviet unions. <strong>Official culture</strong> demanded strict obedience to <strong>socialist realism</strong>. Artists and writers had to depict life in radiant \"revolutionary development\" to inspire workers rather than show grim struggles.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[11.4]</span> Maxim Gorky’s Writers’ Union praised novels about selfless steelworkers hitting targets. Meanwhile, Vera Mukhina’s statue <em>Worker and Kolkhoz Woman</em> raised hammer and sickle proudly at the 1937 Paris Exhibition. By contrast, critical poet Osip Mandelstam perished en route to a Gulag camp.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[11.3]</span> Stalin ended 1920s avant-garde experimentation in April 1932, forcing creators into state-controlled Soviet unions. <strong>Official culture</strong> demanded strict obedience to <strong>socialist realism</strong>. Artists and writers had to depict life in radiant \"revolutionary development\" to inspire workers rather than show grim struggles.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[11.4]</span> Maxim Gorky’s Writers’ Union praised novels about selfless steelworkers hitting targets. Meanwhile, Vera Mukhina’s statue <em>Worker and Kolkhoz Woman</em> raised hammer and sickle proudly at the 1937 Paris Exhibition. By contrast, critical poet Osip Mandelstam perished en route to a Gulag camp.</p>",
+          "pair_bridge": "Monumental skyline model vs written artistic rules"
         },
         {
           "act": 3,
@@ -16076,7 +16238,10 @@
           "image": "/images/russia_soviet_union/l11_src_b_palace_of_soviets_plan.jpg",
           "source": "/images/russia_soviet_union/l11_src_b_palace_of_soviets_plan.jpg",
           "caption": "Design for the colossal Palace of Soviets meant to replace Moscow’s demolished Cathedral of Christ the Saviour with a 415-metre Lenin tower (Public Domain).",
-          "desc": "Dramatic towering architectural model of the never-completed Palace of Soviets crowned by a giant statue of Vladimir Lenin on the Moscow site of the demolished Cathedral"
+          "desc": "Dramatic towering architectural model of the never-completed Palace of Soviets crowned by a giant statue of Vladimir Lenin on the Moscow site of the demolished Cathedral",
+          "target_stage": 2,
+          "evidential_move": "Projects Totalitarian Grandeur Over Moscow Skyline",
+          "story_bridge": "Inspect this colossal Palace of Soviets design alongside Mukhina's Paris sculpture to see how monumental architecture expressed socialist realism on an epic scale."
         },
         {
           "id": "russia_lesson_3_3_source_b",
@@ -16100,7 +16265,10 @@
           "quote": "“Socialist realism demands of the artist a truthful, historically concrete representation of reality in its revolutionary development. The artist must educate working people in the spirit of socialism and show tomorrow’s radiant victory.”",
           "text": "“Socialist realism demands of the artist a truthful, historically concrete representation of reality in its revolutionary development. The artist must educate working people in the spirit of socialism and show tomorrow’s radiant victory.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_3_sB.mp3",
-          "studio_voice_label": "Rules of Socialist Realism at th…"
+          "studio_voice_label": "Rules of Socialist Realism at th…",
+          "target_stage": 2,
+          "evidential_move": "Mandates Radiant Optimism Across Soviet Art",
+          "story_bridge": "Read the 1934 Writers' Congress rules defining socialist realism to see why artists were forbidden from showing bleak everyday tragedy."
         },
         {
           "id": "russia_lesson_3_3_source_c",
@@ -16124,7 +16292,10 @@
           "image": "/images/russia_soviet_union/l11_src_a_bezbozhnik_poster.jpg",
           "source": "/images/russia_soviet_union/l11_src_a_bezbozhnik_poster.jpg",
           "caption": "Dmitry Moor’s anti-religious poster attacking Christianity as a tool of wealthy exploitation keeping chained workers obedient, 1930s (Public Domain).",
-          "desc": "Soviet anti-religious satirical poster by Dmitry Moor (“The Triumph of Christianity”) depicting a top-hatted capitalist whipping chained, bloodied workers hauling a giant yellow cross behind Christ"
+          "desc": "Soviet anti-religious satirical poster by Dmitry Moor (“The Triumph of Christianity”) depicting a top-hatted capitalist whipping chained, bloodied workers hauling a giant yellow cross behind Christ",
+          "target_stage": 3,
+          "evidential_move": "Attacks Faith as Capitalist Class Tool",
+          "story_bridge": "Study Dmitry Moor's anti-religious poster alongside church demolitions to trace how Soviet propaganda linked Christianity to wealthy exploitation."
         },
         {
           "id": "russia_lesson_3_3_source_d",
@@ -16148,7 +16319,10 @@
           "quote": "“Article 125: Citizens of the USSR are guaranteed by law freedom of speech, freedom of the press and freedom of assembly… Article 126: Citizens unite in the Communist Party, which is the vanguard of the working people and the leading core of all organisations, both public and state.”",
           "text": "“Article 125: Citizens of the USSR are guaranteed by law freedom of speech, freedom of the press and freedom of assembly… Article 126: Citizens unite in the Communist Party, which is the vanguard of the working people and the leading core of all organisations, both public and state.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_3_sD.mp3",
-          "studio_voice_label": "Article 125 & Article 126 of the…"
+          "studio_voice_label": "Article 125 & Article 126 of the…",
+          "target_stage": 4,
+          "evidential_move": "Exposes Democratic Rights Under One-Party Monopoly",
+          "story_bridge": "Read Articles 125 and 126 of the 1936 Constitution side by side to see how Communist Party supremacy nullified written free speech promises."
         },
         {
           "id": "russia_lesson_3_3_source_e",
@@ -16172,7 +16346,10 @@
           "quote": "“A conference in Moscow province closed with a tribute to Comrade Stalin. Applause thundered on for three minutes, four minutes, eight minutes! Palms burned, older men gasped, yet nobody dared sit down first because NKVD agents watched from the hall—until the factory director finally stopped and was arrested that night.”",
           "text": "“A conference in Moscow province closed with a tribute to Comrade Stalin. Applause thundered on for three minutes, four minutes, eight minutes! Palms burned, older men gasped, yet nobody dared sit down first because NKVD agents watched from the hall—until the factory director finally stopped and was arrested that night.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_3_sE.mp3",
-          "studio_voice_label": "Alexander Solzhenitsyn Describin…"
+          "studio_voice_label": "Alexander Solzhenitsyn Describin…",
+          "target_stage": 5,
+          "evidential_move": "Illustrates Terror Enforcing Ritual Stalin Praise",
+          "story_bridge": "Read Solzhenitsyn's account of endless terrified applause at a Moscow conference while weighing genuine popular admiration among promoted youths."
         }
       ],
       "quiz": [
@@ -17130,7 +17307,8 @@
           "image": "/images/russia_soviet_union/l08_src_b_pioneers_1922.jpg",
           "image_alt": "Uniformed Soviet pupils wearing Young Pioneer neckerchiefs standing beneath an official camp banner",
           "caption": "Uniformed Soviet youth wearing Pioneer neckerchiefs—classroom discipline, exams, and youth organisations trained loyal future citizens (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[12.1]</span> Stalin sharply overhauled Soviet <strong>education</strong>, reversing 1920s permissive classrooms to train reliable engineers and loyal citizens. From 1931–35, decrees restored strict teacher authority, exams, school uniforms and homework. Expanding primary schooling pushed adult literacy above 87 per cent by 1939.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[12.2]</span> Yet every subject carried heavy ideological weight and strict <strong>censorship</strong>. Nursery rhymes praised Lenin’s wisdom, arithmetic exercises counted kolkhoz grain targets, and posters over desks read \"Thank You, Dear Comrade Stalin, for Our Happy Childhood!\". Compulsory Russian language lessons also spread across non-Russian republics from 1938, tying schooling tightly into central state control.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[12.1]</span> Stalin sharply overhauled Soviet <strong>education</strong>, reversing 1920s permissive classrooms to train reliable engineers and loyal citizens. From 1931–35, decrees restored strict teacher authority, exams, school uniforms and homework. Expanding primary schooling pushed adult literacy above 87 per cent by 1939.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[12.2]</span> Yet every subject carried heavy ideological weight and strict <strong>censorship</strong>. Nursery rhymes praised Lenin’s wisdom, arithmetic exercises counted kolkhoz grain targets, and posters over desks read \"Thank You, Dear Comrade Stalin, for Our Happy Childhood!\". Compulsory Russian language lessons also spread across non-Russian republics from 1938, tying schooling tightly into central state control.</p>",
+          "pair_bridge": "Fatherly leader image vs politicised reading campaign"
         },
         {
           "act": 2,
@@ -17530,7 +17708,10 @@
           "image": "/images/russia_soviet_union/l12_src_a_stalin_children_mamlakat.jpg",
           "source": "/images/russia_soviet_union/l12_src_a_stalin_children_mamlakat.jpg",
           "caption": "Smiling Stalin holding his young daughter Svetlana in 1935—carefully curated fatherly images underpinned the Cult of Stalin in schools and homes (Public Domain).",
-          "desc": "Smiling Joseph Stalin carrying his young daughter Svetlana on a wooden veranda beside a glass-paned doorway in 1935"
+          "desc": "Smiling Joseph Stalin carrying his young daughter Svetlana on a wooden veranda beside a glass-paned doorway in 1935",
+          "target_stage": 1,
+          "evidential_move": "Markets Fatherly Cult Image to Families",
+          "story_bridge": "Look closely at this tender 1935 photograph of smiling Stalin holding daughter Svetlana, echoed by classroom slogans thanking Stalin for childhood."
         },
         {
           "id": "russia_lesson_3_4_source_b",
@@ -17554,7 +17735,10 @@
           "image": "/images/russia_soviet_union/l12_src_b_short_course_history.jpg",
           "source": "/images/russia_soviet_union/l12_src_b_short_course_history.jpg",
           "caption": "Soviet anti-illiteracy poster urging citizens to master reading—expanding literacy opened technical careers yet bound citizens into Party newspapers and textbooks (Public Domain).",
-          "desc": "Bold red-and-black Soviet poster celebrating the eradication of illiteracy showing a worker learning to read from an open book"
+          "desc": "Bold red-and-black Soviet poster celebrating the eradication of illiteracy showing a worker learning to read from an open book",
+          "target_stage": 1,
+          "evidential_move": "Ties Adult Literacy Directly to Leninism",
+          "story_bridge": "Examine this anti-illiteracy poster linking reading to Lenin's guidance to understand how expanding 1930s schools simultaneously served Party political control."
         },
         {
           "id": "russia_lesson_3_4_source_c",
@@ -17578,7 +17762,10 @@
           "quote": "“Trotsky, Zinoviev, Kamenev and Bukharin—these dregs of humanity formed a contemptible gang of fascist hirelings, wreckers and spies who already in 1918 plotted to murder Lenin and sell Soviet lands to foreign imperialists.”",
           "text": "“Trotsky, Zinoviev, Kamenev and Bukharin—these dregs of humanity formed a contemptible gang of fascist hirelings, wreckers and spies who already in 1918 plotted to murder Lenin and sell Soviet lands to foreign imperialists.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_4_sC.mp3",
-          "studio_voice_label": "Extracts from Stalin’s Short Cou…"
+          "studio_voice_label": "Extracts from Stalin’s Short Cou…",
+          "target_stage": 3,
+          "evidential_move": "Rewrites Party History Around Executed Rivals",
+          "story_bridge": "Read Stalin's 1938 Short Course passage turning Trotsky and Bukharin into lifelong fascist spies to see how official textbooks replaced factual history."
         },
         {
           "id": "russia_lesson_3_4_source_d",
@@ -17602,7 +17789,10 @@
           "quote": "“Everywhere at school they shout praises of Stalin while queuing outside for bread gets longer and teachers whisper who vanished last night. If the NKVD ever found this notebook under my mattress, my whole family would be destroyed.”",
           "text": "“Everywhere at school they shout praises of Stalin while queuing outside for bread gets longer and teachers whisper who vanished last night. If the NKVD ever found this notebook under my mattress, my whole family would be destroyed.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_4_sD.mp3",
-          "studio_voice_label": "Moscow Student Nina Lugovskaya’s…"
+          "studio_voice_label": "Moscow Student Nina Lugovskaya’s…",
+          "target_stage": 4,
+          "evidential_move": "Exposes Private Doubt Beneath School Slogans",
+          "story_bridge": "Read Moscow teenager Nina Lugovskaya's hidden diary to discover how whispered arrests and bread queues punctured loud classroom propaganda."
         },
         {
           "id": "russia_lesson_3_4_source_e",
@@ -17626,7 +17816,10 @@
           "quote": "“Principals must ensure immediately that all school libraries withdraw textbooks containing portraits or speeches by enemies of the people Tukhachevsky, Yagoda and Bukharin, and instruct classes to paste plain paper over banned photographs.”",
           "text": "“Principals must ensure immediately that all school libraries withdraw textbooks containing portraits or speeches by enemies of the people Tukhachevsky, Yagoda and Bukharin, and instruct classes to paste plain paper over banned photographs.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_3_4_sE.mp3",
-          "studio_voice_label": "Teacher Instructions for Ink-Era…"
+          "studio_voice_label": "Teacher Instructions for Ink-Era…",
+          "target_stage": 5,
+          "evidential_move": "Orders Physical Erasure Inside School Libraries",
+          "story_bridge": "Read these 1937 teacher instructions to ink out purged generals to see how censorship, textbooks, and fear kept Stalin's dictatorship unified."
         }
       ],
       "quiz": [
@@ -19034,7 +19227,8 @@
           "image": "/images/russia_soviet_union/l13_b2_dekulakisation_1930.jpg",
           "image_alt": "Evicted peasant family standing beside bundles of household belongings in Donetsk region during Soviet dekulakisation around 1930",
           "caption": "Peasants evicted from their homesteads during dekulakisation in Donetsk around 1930—millions were stripped of property and exiled east (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[13.5]</span> To frighten hesitant villagers, Stalin launched a ruthless attack on the <strong>kulaks</strong> in December 1929, ordering them liquidated as a class. Originally meaning wealthier farmers hiring labour, the label trapped anyone owning two cows or a tin roof. Jealous neighbours and Party quotas soon condemned ordinary hardworking families.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[13.6]</span> OGPU squads smashed doors, stripped families of warm coats and shot resisters. Roughly 1.8 million people were crammed into cattle trains bound for Siberia, the Urals and Kazakhstan. Deporting Russia’s best farmers wrecked farming skills and crippled collective harvests.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[13.5]</span> To frighten hesitant villagers, Stalin launched a ruthless attack on the <strong>kulaks</strong> in December 1929, ordering them liquidated as a class. Originally meaning wealthier farmers hiring labour, the label trapped anyone owning two cows or a tin roof. Jealous neighbours and Party quotas soon condemned ordinary hardworking families.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[13.6]</span> OGPU squads smashed doors, stripped families of warm coats and shot resisters. Roughly 1.8 million people were crammed into cattle trains bound for Siberia, the Urals and Kazakhstan. Deporting Russia’s best farmers wrecked farming skills and crippled collective harvests.</p>",
+          "pair_bridge": "Stalin's liquidation order vs village anti-kulak poster"
         },
         {
           "act": 4,
@@ -19381,7 +19575,10 @@
           "image": "/images/russia_soviet_union/l13_src_a_kolkhoz_grain_transport.jpg",
           "source": "/images/russia_soviet_union/l13_src_a_kolkhoz_grain_transport.jpg",
           "caption": "Soviet state grain procurement from the 1930–1933 harvests (in million tons): state grain collection rose from 22.1m in 1930 to 22.8m in 1931, fell to 17.8m in 1932 during severe famine (including 4.2m from the Ukrainian SSR), and climbed back to 22.7m in 1933 (CC BY-SA).",
-          "desc": "Bar chart tracking official Soviet state grain procurement totals from the 1930–33 harvests, breaking down Ukraine’s share against the rest of the USSR"
+          "desc": "Bar chart tracking official Soviet state grain procurement totals from the 1930–33 harvests, breaking down Ukraine’s share against the rest of the USSR",
+          "target_stage": 1,
+          "evidential_move": "Quantifies Rising State Grain Extraction Quotas",
+          "story_bridge": "Inspect these 1930 to 1933 state grain collection totals alongside Stalin's decision to end the NEP to see how urban bread and machinery exports drove requisitioning."
         },
         {
           "id": "russia_lesson_4_1_source_b",
@@ -19405,7 +19602,10 @@
           "quote": "“Collective farm property is sacred and inviolable. Persons attempting to pilfer even a handful of collective grain from fields or trains shall be treated as enemies of the people and sentenced to execution by shooting, or in milder cases ten years in labour camps.”",
           "text": "“Collective farm property is sacred and inviolable. Persons attempting to pilfer even a handful of collective grain from fields or trains shall be treated as enemies of the people and sentenced to execution by shooting, or in milder cases ten years in labour camps.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_1_sB.mp3",
-          "studio_voice_label": "Notice Under the “Law of Five Ea…"
+          "studio_voice_label": "Notice Under the “Law of Five Ea…",
+          "target_stage": 2,
+          "evidential_move": "Protects Kolkhoz Grain Through Death Penalties",
+          "story_bridge": "Read the August 1932 decree guarding collective farm property to see how ruthlessly state quotas overruled hungry villagers inside the kolkhoz system."
         },
         {
           "id": "russia_lesson_4_1_source_c",
@@ -19429,7 +19629,10 @@
           "quote": "“Can we advance our socialist industry on the basis of tiny individual peasant farms? No! Either we go forward to large-scale collective farms equipped with tractors, or we go backward to capitalism. Therefore we must pass from restricting kulaks to eliminating the kulaks as a class.”",
           "text": "“Can we advance our socialist industry on the basis of tiny individual peasant farms? No! Either we go forward to large-scale collective farms equipped with tractors, or we go backward to capitalism. Therefore we must pass from restricting kulaks to eliminating the kulaks as a class.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_1_sC.mp3",
-          "studio_voice_label": "Stalin Explaining Forced Collect…"
+          "studio_voice_label": "Stalin Explaining Forced Collect…",
+          "target_stage": 3,
+          "evidential_move": "Frames Class Liquidation as Urgent Survival",
+          "story_bridge": "Read Stalin's December 1929 speech ordering kulaks eliminated as a class to see how ideology justified cattle-train deportations across the countryside."
         },
         {
           "id": "russia_lesson_4_1_source_d",
@@ -19453,7 +19656,10 @@
           "image": "/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg",
           "source": "/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg",
           "caption": "Ukrainian Soviet propaganda poster equating village priests and \"kulaks\" as greedy wreckers holding back kolkhoz tractors (Public Domain).",
-          "desc": "Ukrainian Soviet propaganda poster portraying priests and rich kulaks trying to block modern tractors advancing toward collective farms"
+          "desc": "Ukrainian Soviet propaganda poster portraying priests and rich kulaks trying to block modern tractors advancing toward collective farms",
+          "target_stage": 3,
+          "evidential_move": "Rallies Villagers Against Demonised Kulak Wreckers",
+          "story_bridge": "Examine this Ukrainian kolkhoz poster pairing priests and kulaks as enemies to see how Moscow divided villages during dekulakisation."
         },
         {
           "id": "russia_lesson_4_1_source_e",
@@ -19477,7 +19683,10 @@
           "quote": "“With the rest of my generation I firmly believed the ends justified the means. We took the last grain from weeping mothers and swollen children, convinced they were hiding it—until village streets fell quiet, huts stood abandoned and corpses lay frozen beside snowdrifts.”",
           "text": "“With the rest of my generation I firmly believed the ends justified the means. We took the last grain from weeping mothers and swollen children, convinced they were hiding it—until village streets fell quiet, huts stood abandoned and corpses lay frozen beside snowdrifts.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_1_sE.mp3",
-          "studio_voice_label": "Lev Kopelev Remembering Grain Re…"
+          "studio_voice_label": "Lev Kopelev Remembering Grain Re…",
+          "target_stage": 5,
+          "evidential_move": "Confesses Requisition Squad Role in Holodomor",
+          "story_bridge": "Read activist Lev Kopelev's harrowing later confession from Ukraine to witness how grain brigades enforced the deadly 1932 to 1933 famine."
         }
       ],
       "quiz": [
@@ -20448,7 +20657,8 @@
           "image": "/images/russia_soviet_union/l15_b2_moscow_metro_station_1935.jpg",
           "image_alt": "Vaulted marble platform inside Moscow’s ornate underground Metro system constructed under the Second Five-Year Plan in 1935",
           "caption": "Moscow Metro showcase station (opened 1935)—heralded worldwide as a triumph of Second Five-Year Plan engineering (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[14.5]</span> By crude output, the Five-Year Plans achieved remarkable <strong>successes</strong>. Between 1928 and 1940, Soviet coal quadrupled from 35 million to 166 million tonnes while steel soared to 18 million tonnes. Electricity output grew nearly tenfold, lifting the USSR into Europe’s second-largest industrial giant.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[14.6]</span> Iconic cities and dams sprang from bare steppe: Magnitogorsk steelworks in the Urals, Kuznetsk coal mines and the giant Dnieproges hydroelectric dam. Stalingrad tractor factories were built ready to convert fast into tanks. Putting major factories east of the Urals positioned Soviet war output safely before invasion hit in 1941.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[14.5]</span> By crude output, the Five-Year Plans achieved remarkable <strong>successes</strong>. Between 1928 and 1940, Soviet coal quadrupled from 35 million to 166 million tonnes while steel soared to 18 million tonnes. Electricity output grew nearly tenfold, lifting the USSR into Europe’s second-largest industrial giant.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[14.6]</span> Iconic cities and dams sprang from bare steppe: Magnitogorsk steelworks in the Urals, Kuznetsk coal mines and the giant Dnieproges hydroelectric dam. Stalingrad tractor factories were built ready to convert fast into tanks. Putting major factories east of the Urals positioned Soviet war output safely before invasion hit in 1941.</p>",
+          "pair_bridge": "Celebrated factory heroines vs monumental turbine engineering"
         },
         {
           "act": 4,
@@ -20805,7 +21015,10 @@
           "quote": "“It is sometimes asked whether it is possible to slow down the tempo somewhat. No, comrades, it is not possible! To slacken the tempo would mean falling behind, and those who fall behind get beaten. We are fifty or a hundred years behind the advanced countries. We must make good this distance in ten years. Either we do it, or they crush us.”",
           "text": "“It is sometimes asked whether it is possible to slow down the tempo somewhat. No, comrades, it is not possible! To slacken the tempo would mean falling behind, and those who fall behind get beaten. We are fifty or a hundred years behind the advanced countries. We must make good this distance in ten years. Either we do it, or they crush us.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_2_sA.mp3",
-          "studio_voice_label": "Joseph Stalin’s Warning to Facto…"
+          "studio_voice_label": "Joseph Stalin’s Warning to Facto…",
+          "target_stage": 1,
+          "evidential_move": "Justifies Relentless Speed Against Foreign Threat",
+          "story_bridge": "Read Stalin's February 1931 warning to factory managers to understand why fear of encirclement drove him to demand breakneck industrial catch-up."
         },
         {
           "id": "russia_lesson_4_2_source_b",
@@ -20829,7 +21042,10 @@
           "image": "/images/russia_soviet_union/l14_src_b_turksib_railway_1930.jpg",
           "source": "/images/russia_soviet_union/l14_src_b_turksib_railway_1930.jpg",
           "caption": "Tikhov’s socialist realist painting of happy female factory Stakhanovites—official art celebrated women winning production awards (Public Domain).",
-          "desc": "Socialist realist painting by Vitaly Tikhov depicting cheerful female Soviet Stakhanovite workers assembling folding cameras around sunlit workshop benches"
+          "desc": "Socialist realist painting by Vitaly Tikhov depicting cheerful female Soviet Stakhanovite workers assembling folding cameras around sunlit workshop benches",
+          "target_stage": 3,
+          "evidential_move": "Idealises Female Production Heroes in Art",
+          "story_bridge": "Inspect Tikhov's socialist realist painting celebrating happy female Stakhanovites to see how official culture projected pride over rapid 1930s industrial achievements."
         },
         {
           "id": "russia_lesson_4_2_source_c",
@@ -20853,7 +21069,10 @@
           "image": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
           "source": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
           "caption": "Installing a monumental hydroelectric turbine inside a 1930s Soviet plant—heavy machinery engineering soared alongside urgent rearmament (Public Domain).",
-          "desc": "Vast industrial workshop inside a Soviet hydroelectric engineering plant showing teams hoisting a colossal steel turbine ring during the Five-Year Plans"
+          "desc": "Vast industrial workshop inside a Soviet hydroelectric engineering plant showing teams hoisting a colossal steel turbine ring during the Five-Year Plans",
+          "target_stage": 3,
+          "evidential_move": "Showcases Monumental Scale of Hydroelectric Engineering",
+          "story_bridge": "Examine this vast 1930s riveted turbine installation to appreciate the immense heavy-engineering scale achieved across Soviet dams and steelworks."
         },
         {
           "id": "russia_lesson_4_2_source_d",
@@ -20877,7 +21096,10 @@
           "quote": "“Thousands of illiterate peasants in bark shoes poured wet concrete in forty degrees below zero without proper gloves or safety harnesses. Men slipped off high steel girders to their deaths while loudspeakers blasted triumphant music—yet somehow by 1933 four giant blast furnaces roared out iron!”",
           "text": "“Thousands of illiterate peasants in bark shoes poured wet concrete in forty degrees below zero without proper gloves or safety harnesses. Men slipped off high steel girders to their deaths while loudspeakers blasted triumphant music—yet somehow by 1933 four giant blast furnaces roared out iron!”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_2_sD.mp3",
-          "studio_voice_label": "American Volunteer John Scott De…"
+          "studio_voice_label": "American Volunteer John Scott De…",
+          "target_stage": 4,
+          "evidential_move": "Exposes Lethal Hazards Behind Blast Furnaces",
+          "story_bridge": "Read American welder John Scott's eyewitness account from Magnitogorsk to uncover the freezing safety failures concealed behind official tonnage triumphs."
         },
         {
           "id": "russia_lesson_4_2_source_e",
@@ -20901,7 +21123,10 @@
           "quote": "“When Stakhanov broke coal records with special helpers clearing his path, nobody printed that part! Next month our foreman raised textile targets by twenty-five per cent while piece rates fell—how can we feed families when one torn thread costs half a shift’s wages?”",
           "text": "“When Stakhanov broke coal records with special helpers clearing his path, nobody printed that part! Next month our foreman raised textile targets by twenty-five per cent while piece rates fell—how can we feed families when one torn thread costs half a shift’s wages?”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_2_sE.mp3",
-          "studio_voice_label": "Anonymous Factory Worker’s Lette…"
+          "studio_voice_label": "Anonymous Factory Worker’s Lette…",
+          "target_stage": 5,
+          "evidential_move": "Challenges Stakhanovite Myths With Quota Strain",
+          "story_bridge": "Read this 1936 factory worker's bitter complaint to see how staged coal records pushed unfair piece-rate targets onto ordinary shopfloors."
         }
       ],
       "quiz": [
@@ -21902,7 +22127,8 @@
             "continuity_anchor": "Throughout 1930–40, strikes remained banned and faulty work risked arrest for sabotage.",
             "prose_hash": "1d51501fd498"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[15.3]</span> Early <strong>working conditions</strong> mixed full employment with exhausting hours and strict control. High job-hopping alarmed planners, so Moscow imposed mandatory urban <strong>internal passports</strong> in December 1932. From 1938, bosses held every worker’s labour book to prevent quitting without permission.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[15.4]</span> Workplace penalties grew tougher as European war approached. Unemployment pay ended in 1930, strikes remained banned, and faulty work risked sabotage arrest. By June 1940, decrees imposed eight-hour seven-day shifts and criminal prison terms for arriving over twenty minutes late.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[15.3]</span> Early <strong>working conditions</strong> mixed full employment with exhausting hours and strict control. High job-hopping alarmed planners, so Moscow imposed mandatory urban <strong>internal passports</strong> in December 1932. From 1938, bosses held every worker’s labour book to prevent quitting without permission.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[15.4]</span> Workplace penalties grew tougher as European war approached. Unemployment pay ended in 1930, strikes remained banned, and faulty work risked sabotage arrest. By June 1940, decrees imposed eight-hour seven-day shifts and criminal prison terms for arriving over twenty minutes late.</p>",
+          "pair_bridge": "Compulsory passport control vs state-funded workers' club"
         },
         {
           "act": 3,
@@ -21953,7 +22179,8 @@
             "placement": "stage",
             "prose_hash": "2ff4605f83bb"
           },
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[15.7]</span> Despite claiming classlessness in the 1936 Constitution, Stalinism brought starkly differing experiences across <strong>social groups</strong> after Stalin attacked equal pay in 1931. At the bottom lingered powerless collective farmers, Gulag prisoners and disenfranchised former elites.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[15.8]</span> Above average labourers rose a new elite of engineers, army officers and senior Party officials (the <strong>nomenklatura</strong>). Alongside Stakhanovites, top bosses enjoyed chauffeur-driven cars, country <em>dachas</em> and Kremlin clinics. Curtained \"closed stores\" sold elites butter and silk hidden from street queues.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[15.7]</span> Despite claiming classlessness in the 1936 Constitution, Stalinism brought starkly differing experiences across <strong>social groups</strong> after Stalin attacked equal pay in 1931. At the bottom lingered powerless collective farmers, Gulag prisoners and disenfranchised former elites.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[15.8]</span> Above average labourers rose a new elite of engineers, army officers and senior Party officials (the <strong>nomenklatura</strong>). Alongside Stakhanovites, top bosses enjoyed chauffeur-driven cars, country <em>dachas</em> and Kremlin clinics. Curtained \"closed stores\" sold elites butter and silk hidden from street queues.</p>",
+          "pair_bridge": "Deported exile barracks vs overcrowded Moscow kommunalka"
         },
         {
           "act": 5,
@@ -22270,7 +22497,10 @@
           "source": "/images/russia_soviet_union/l15_src_a_internal_passport_ussr.jpg",
           "caption": "Soviet bilingual identity and residence booklet stamped by the USSR Ministry of Foreign Affairs—illustrating the strict passport and movement-control bureaucracy that grew out of Stalin’s December 1932 internal passport decree (Public Domain).",
           "desc": "Official bilingual Russian-and-French Soviet identity booklet recording holder photograph, birth date and place, marital status, last USSR residence, and Ministry of Foreign Affairs stamps",
-          "image_alt": "Open pink bilingual Russian and French Soviet identity booklet with a woman’s passport photograph, handwritten birth details from 1928 in Moldavia, and purple USSR Ministry of Foreign Affairs stamps."
+          "image_alt": "Open pink bilingual Russian and French Soviet identity booklet with a woman’s passport photograph, handwritten birth details from 1928 in Moldavia, and purple USSR Ministry of Foreign Affairs stamps.",
+          "target_stage": 2,
+          "evidential_move": "Illustrates Bureaucratic Passports Policing Worker Movement",
+          "story_bridge": "Inspect this Soviet identity booklet to trace how the December 1932 internal passport system restricted workers from leaving cities or factories freely."
         },
         {
           "id": "russia_lesson_4_3_source_b",
@@ -22294,7 +22524,10 @@
           "image": "/images/russia_soviet_union/l15_src_b_workers_club_sports_1930s.jpg",
           "source": "/images/russia_soviet_union/l15_src_b_workers_club_sports_1930s.jpg",
           "caption": "Serp i Molot (\"Hammer and Sickle\") Factory Workers’ Club in 1930s Moscow—offering cheap leisure, sports and cinema alongside exhausting shifts (Public Domain).",
-          "desc": "Modernist 1930s Moscow workers club building housing factory sports halls, cinema screenings, evening lectures and reading rooms"
+          "desc": "Modernist 1930s Moscow workers club building housing factory sports halls, cinema screenings, evening lectures and reading rooms",
+          "target_stage": 2,
+          "evidential_move": "Balances Exhausting Shifts With Monumental Leisure",
+          "story_bridge": "Examine Moscow's modernist Hammer and Sickle Workers' Club to see how state workplace amenities accompanied harsh discipline and banned strikes."
         },
         {
           "id": "russia_lesson_4_3_source_c",
@@ -22318,7 +22551,10 @@
           "image": "/images/russia_soviet_union/l14_src_a_stalingrad_tractor_1930.jpg",
           "source": "/images/russia_soviet_union/l14_src_a_stalingrad_tractor_1930.jpg",
           "caption": "Deported peasant (\"kulak\") children photographed outside a timber barrack at an isolated northern special settlement—highlighting extreme inequality among 1930s social groups (Public Domain).",
-          "desc": "Young children of deported peasant kulak families huddled outside a snow-covered wooden barrack inside a northern Soviet special settlement in the early 1930s"
+          "desc": "Young children of deported peasant kulak families huddled outside a snow-covered wooden barrack inside a northern Soviet special settlement in the early 1930s",
+          "target_stage": 4,
+          "evidential_move": "Captures Exile Deprivation at Hierarchy's Bottom",
+          "story_bridge": "Study these deported children outside an icy special settlement barrack to contrast the lowest tier of Stalin's society against elite nomenklatura dachas."
         },
         {
           "id": "russia_lesson_4_3_source_d",
@@ -22342,7 +22578,10 @@
           "quote": "“Thirty-two people shared our six-room flat and one gas ring in the hall. Everyone hung their own enamel pan on a nail by the wall with little padlocks on tea canisters, and you had to schedule five minutes in the lavatory before seven o’clock factory sirens rang.”",
           "text": "“Thirty-two people shared our six-room flat and one gas ring in the hall. Everyone hung their own enamel pan on a nail by the wall with little padlocks on tea canisters, and you had to schedule five minutes in the lavatory before seven o’clock factory sirens rang.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_3_sD.mp3",
-          "studio_voice_label": "Resident’s Account of Life Insid…"
+          "studio_voice_label": "Resident’s Account of Life Insid…",
+          "target_stage": 4,
+          "evidential_move": "Reveals Overcrowded Communal Living Behind Claims",
+          "story_bridge": "Read this Moscow kommunalka resident's account of thirty-two sharers and padlocked tea tins to compare ordinary urban crowding against closed elite stores."
         },
         {
           "id": "russia_lesson_4_3_source_e",
@@ -22366,7 +22605,10 @@
           "quote": "“Unauthorised departure by manual or clerical workers from factories and offices is hereby prohibited under penalty of two to four months’ imprisonment. Truancy without valid excuse—including lateness exceeding twenty minutes—shall be punished by corrective labour at the workplace with wage deductions up to twenty-five per cent.”",
           "text": "“Unauthorised departure by manual or clerical workers from factories and offices is hereby prohibited under penalty of two to four months’ imprisonment. Truancy without valid excuse—including lateness exceeding twenty minutes—shall be punished by corrective labour at the workplace with wage deductions up to twenty-five per cent.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_3_sE.mp3",
-          "studio_voice_label": "Supreme Soviet Work-Discipline D…"
+          "studio_voice_label": "Supreme Soviet Work-Discipline D…",
+          "target_stage": 5,
+          "evidential_move": "Criminalises Lateness Amid Pre-War Welfare Gains",
+          "story_bridge": "Balance the Metro halls and extra doctors of 1935 to 1940 against this harsh June 1940 decree criminalising lateness over twenty minutes."
         }
       ],
       "quiz": [
@@ -23363,7 +23605,8 @@
           "image": "/images/russia_soviet_union/l08_b3_womens_congress_1920s.jpg",
           "image_alt": "Soviet women studying inside a 1920s state adult class illustrating women’s widening education alongside workplace and domestic pressure",
           "caption": "Soviet women in education and training—rapidly rising female employment sat alongside unpaid housework and caring duties (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[16.3]</span> Economically, Stalinism transformed women’s <strong>employment</strong> dramatically across every city. Five-Year Plan labour shortages swept women into formerly male trades, lifting female workers from under three million to over thirteen million by 1940. Women filled 43 per cent of industrial roles and 79 per cent of doctors.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[16.4]</span> Heroines like tractor driver Pasha Angelina became national stars, yet managers still paid women less in lower-grade textile or cleaning roles. Because state laundries and crèches stayed poorly funded, working wives carried an exhausting <strong>\"double burden\"</strong>—finishing factory shifts before queuing for bread and scrubbing shared kitchens alone.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[16.3]</span> Economically, Stalinism transformed women’s <strong>employment</strong> dramatically across every city. Five-Year Plan labour shortages swept women into formerly male trades, lifting female workers from under three million to over thirteen million by 1940. Women filled 43 per cent of industrial roles and 79 per cent of doctors.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[16.4]</span> Heroines like tractor driver Pasha Angelina became national stars, yet managers still paid women less in lower-grade textile or cleaning roles. Because state laundries and crèches stayed poorly funded, working wives carried an exhausting <strong>\"double burden\"</strong>—finishing factory shifts before queuing for bread and scrubbing shared kitchens alone.</p>",
+          "pair_bridge": "Staged dormitory optimism vs exhausted mother's complaint"
         },
         {
           "act": 3,
@@ -23755,7 +23998,10 @@
           "quote": "“Because abortion harms women’s health and state welfare, abortions in hospitals and homes are strictly prohibited except where pregnancy threatens life. Divorce shall require both spouses appearing in registry court and paying fifty roubles for first divorce, rising to three hundred for the third.”",
           "text": "“Because abortion harms women’s health and state welfare, abortions in hospitals and homes are strictly prohibited except where pregnancy threatens life. Divorce shall require both spouses appearing in registry court and paying fifty roubles for first divorce, rising to three hundred for the third.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_sA.mp3",
-          "studio_voice_label": "Extracts from the Decree Protect…"
+          "studio_voice_label": "Extracts from the Decree Protect…",
+          "target_stage": 1,
+          "evidential_move": "Reverses 1920s Freedom Under Family Code",
+          "story_bridge": "Read the June 1936 decree banning most abortions and raising divorce fees to trace Stalin's Great Retreat toward traditional family life."
         },
         {
           "id": "russia_lesson_4_4_source_b",
@@ -23779,7 +24025,10 @@
           "image": "/images/russia_soviet_union/l16_src_a_motherhood_hospital_1930s.jpg",
           "source": "/images/russia_soviet_union/l16_src_a_motherhood_hospital_1930s.jpg",
           "caption": "Young Soviet women workers in a 1935 factory dormitory underneath Stalin’s banner “Cadres Decide Everything”—capturing expanding female industrial recruitment (Public Domain).",
-          "desc": "Young Soviet women workers resting in a clean 1935 factory dormitory beneath Stalin’s famous slogan Cadres Decide Everything"
+          "desc": "Young Soviet women workers resting in a clean 1935 factory dormitory beneath Stalin’s famous slogan Cadres Decide Everything",
+          "target_stage": 2,
+          "evidential_move": "Showcases Female Industrial Recruitment Under Stalin",
+          "story_bridge": "Inspect this staged 1935 women workers' dormitory photograph beneath Stalin's slogan to see how the state celebrated expanding female factory employment."
         },
         {
           "id": "russia_lesson_4_4_source_c",
@@ -23803,7 +24052,10 @@
           "quote": "“They praise us as Stakhanovite metal-lathe workers by day, yet our factory nursery still has only forty cots for three hundred mothers! After ten hours on the line I wait two hours for milk while my husband expects supper hot on the table.”",
           "text": "“They praise us as Stakhanovite metal-lathe workers by day, yet our factory nursery still has only forty cots for three hundred mothers! After ten hours on the line I wait two hours for milk while my husband expects supper hot on the table.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_sC.mp3",
-          "studio_voice_label": "Working Mother’s Complaint Print…"
+          "studio_voice_label": "Working Mother’s Complaint Print…",
+          "target_stage": 2,
+          "evidential_move": "Voices Working Mothers' Exhausting Double Burden",
+          "story_bridge": "Read this working mother's complaint in Rabotnitsa magazine to hear how scarce nursery cots and long queues trapped women in a double burden."
         },
         {
           "id": "russia_lesson_4_4_source_d",
@@ -23827,7 +24079,10 @@
           "image": "/images/russia_soviet_union/l16_src_b_hujum_unveiling_1927.jpg",
           "source": "/images/russia_soviet_union/l16_src_b_hujum_unveiling_1927.jpg",
           "caption": "Soviet Hujum unveiling rally in Uzbekistan (1927–28): early Moscow campaigns challenged traditional Central Asian patriarchy alongside cultural tension (Public Domain).",
-          "desc": "Large gathering of women and Party delegates in Uzbekistan during the Soviet Hujum campaign urging women to cast off traditional veils"
+          "desc": "Large gathering of women and Party delegates in Uzbekistan during the Soviet Hujum campaign urging women to cast off traditional veils",
+          "target_stage": 4,
+          "evidential_move": "Captures Cultural Clash During Unveiling Drives",
+          "story_bridge": "Examine this late-1920s Uzbekistan Hujum unveiling rally to see early Soviet nationality campaigns clashing with local tradition before 1930s Russification."
         },
         {
           "id": "russia_lesson_4_4_source_e",
@@ -23851,7 +24106,10 @@
           "quote": "“To prevent Japanese espionage infiltration across the Far Eastern borderlands, Sovnarkom orders immediate eviction of the entire Korean population from Far Eastern districts to South Kazakhstan, Uzbekistan and the Aral Sea—sealing empty districts closely against escape.”",
           "text": "“To prevent Japanese espionage infiltration across the Far Eastern borderlands, Sovnarkom orders immediate eviction of the entire Korean population from Far Eastern districts to South Kazakhstan, Uzbekistan and the Aral Sea—sealing empty districts closely against escape.”",
           "studio_audio": "/audio/sources/russia_soviet_union/lesson_4_4_sE.mp3",
-          "studio_voice_label": "NKVD Secret Order Deporting Sovi…"
+          "studio_voice_label": "NKVD Secret Order Deporting Sovi…",
+          "target_stage": 5,
+          "evidential_move": "Orders Wholesale Ethnic Deportation From Borderlands",
+          "story_bridge": "Read the August 1937 secret order evicting every Soviet Korean from the Far East to witness terror targeting whole border communities."
         }
       ],
       "quiz": [

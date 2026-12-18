@@ -417,7 +417,7 @@
         {
           "id": "b1",
           "label": "1. Norman Stone Transept",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.18,
           "originX": 50,
           "originY": 38,
@@ -1138,7 +1138,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "rj_l2_source_c"
+        "rj_l2_source_d"
       ],
       "title": "Purbeck Marble Tomb Effigy of King John at Worcester",
       "eyebrow": "FUNERARY MONUMENT • c1225–30",
@@ -1185,7 +1185,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "rj_l3_source_b"
+        "rj_l3_source_a"
       ],
       "title": "Wax Great Seal of King John Attached to Royal Parchment",
       "eyebrow": "CHANCERY RECORD • 1199–1216",
@@ -1197,7 +1197,7 @@
         {
           "id": "b1",
           "label": "1. Mounted Royal Authority",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.24,
           "originX": 50,
           "originY": 46,
@@ -1232,7 +1232,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "rj_l3_source_d"
+        "rj_l3_source_b"
       ],
       "title": "Corfe Castle Keep — John’s Dorset Treasury & Prison",
       "eyebrow": "ROYAL FORTRESS • 12TH–13TH CENTURY",
@@ -1326,7 +1326,7 @@
       "mode": "source_tour",
       "voice": "British Female Historian",
       "matchSourceIds": [
-        "rj_l4_source_c"
+        "rj_l4_source_b"
       ],
       "title": "Jew’s House Site, Lincoln — Stone Townhouse of Credit",
       "eyebrow": "ANGLO-JEWISH HERITAGE • c1170–1216",
@@ -1479,7 +1479,7 @@
         {
           "id": "b1",
           "label": "1. Western Eyes on Saladin",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.24,
           "originX": 20,
           "originY": 40,
@@ -1561,7 +1561,7 @@
       "mode": "source_tour",
       "voice": "British Male Historian",
       "matchSourceIds": [
-        "rj_l7_source_a"
+        "rj_l7_source_c"
       ],
       "title": "Tintern Abbey Nave Ruins — Cistercian Wool Hit by the 1193 Ransom",
       "eyebrow": "RANSOM BURDEN • 1193–94",
@@ -1808,7 +1808,7 @@
         {
           "id": "b1",
           "label": "1. Crossbowman on the Battlements",
-          "startSec": 0.0,
+          "startSec": 0,
           "scale": 1.32,
           "originX": 26,
           "originY": 54,
@@ -1826,7 +1826,7 @@
         {
           "id": "b3",
           "label": "3. Peace at Lambeth",
-          "startSec": 22.0,
+          "startSec": 22,
           "scale": 1.02,
           "originX": 50,
           "originY": 50,
