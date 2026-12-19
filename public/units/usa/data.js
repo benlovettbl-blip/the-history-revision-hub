@@ -1096,9 +1096,9 @@ window.UNIT_DATA = {
               "story_bridge": "Read this Mississippi railway and bus statute alongside the Plessy v. Ferguson precedent to see how Southern states wrote separate-but-equal rules into criminal law."
             }
           ],
-          "image": "/images/usa/maps/usa_map_l1_jim_crow_segregation_1954.svg",
-          "image_alt": "Historical GIS atlas map of the 48 contiguous United States, Canada, Mexico, Cuba, The Bahamas, and Great Lakes showing May 1954 school segregation laws across 17 mandatory de jure Jim Crow states and Washington D.C., 4 local-option states including Kansas, the Deep South Black-Belt voter disenfranchisement core, and Northern Great Migration cities facing de facto housing ghettos",
-          "caption": "Reference Map: De Jure Jim Crow segregation across 17 Southern states and Washington D.C. versus Northern and Western de facto urban housing segregation in early-1950s America (1950–1955), highlighting Topeka, Money, and Montgomery.",
+          "image": "/images/aqa_america_opportunity/l12_src_e_supreme_court_1973.jpg",
+          "image_alt": "Marble portico of the United States Supreme Court in Washington D.C. inscribed Equal Justice Under Law",
+          "caption": "United States Supreme Court Building, Washington, D.C.: Despite the inscription 'Equal Justice Under Law', the Court’s 1896 Plessy v. Ferguson ruling legitimised 'separate but equal' Jim Crow segregation across the South for 58 years.",
           "isReversed": false,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> In the early 1950s, seventeen Southern states and Washington D.C. enforced strict racial separation by law, known as **de jure segregation**. This legal system rested on the 1896 ruling of the **US Supreme Court** in <em>Plessy v. Ferguson</em>. That verdict established the constitutional doctrine of **\"separate but equal\"**, providing legal justification for segregation across public transport, schools, hospitals, and parks.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Under <em>Plessy v. Ferguson</em>, white Southern officials claimed that separate facilities still obeyed the Fourteenth Amendment, which promised equal legal protection. In reality, Black schools, clinics, and waiting rooms were run-down and starved of state tax funding. Challenging such entrenched state laws required slow, expensive legal action through the federal courts.</p>",
           "stage_hook_map": {
@@ -4705,7 +4705,27 @@ window.UNIT_DATA = {
           "caption": "Rosa Parks Arrives for Trial in Montgomery (5 December 1955): Seasoned NAACP branch secretary Rosa Parks (left) accompanied by civil rights organiser E.D. Nixon (centre) four days after refusing driver James F. Blake’s order to surrender her bus seat, as Jo Ann Robinson’s 35,000 Women’s Political Council leaflets emptied city buses.",
           "theme": "The Arrest of Rosa Parks",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On 1 December 1955 in Montgomery, Alabama, forty-two-year-old seamstress and local NAACP secretary **Rosa Parks** boarded a city bus after work. When the white front rows filled up, bus driver James F. Blake ordered Parks and three other Black riders to give up their middle seats. Parks calmly refused to move, and police arrested her under city segregation laws.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Respected across Montgomery's Black community, Parks offered an ideal test case against daily bus humiliation. That same night, Alabama State College professor **Jo Ann Robinson** and the **Women's Political Council (WPC)** mimeographed 52,000 leaflets. They urged Black residents to stage an economic boycott of city buses on Monday 5 December, sparking the **Montgomery Bus Boycott**.</p>",
-          "pair_bridge": "Police arrest docket vs grassroots boycott leaflet"
+          "pair_bridge": "Police arrest docket vs grassroots boycott leaflet",
+          "plate_tabs": [
+            {
+              "label": "Court Arrival",
+              "image": "/images/usa/kt1/usa_l03_b0_rosa_parks_ed_nixon_trial_1955.jpg",
+              "image_alt": "Rosa Parks in dark coat and white lace collar entering Montgomery court on 5 December 1955 flanked by Montgomery NAACP leader E.D. Nixon holding his fedora hat",
+              "caption": "Rosa Parks Arrives for Trial in Montgomery (5 December 1955): Seasoned NAACP branch secretary Rosa Parks (left) accompanied by civil rights organiser E.D. Nixon (centre) four days after refusing driver James F. Blake’s order to surrender her bus seat, as Jo Ann Robinson’s 35,000 Women’s Political Council leaflets emptied city buses."
+            },
+            {
+              "label": "Bus Diagram",
+              "image": "/images/usa/kt1/usa_l03_rosa_parks_bus_diagram_nara_1955.jpg",
+              "image_alt": "Official February 1956 court exhibit seating diagram of Montgomery City Bus 2857 marking Rosa Parks's seat in the middle section",
+              "caption": "Official Court Exhibit Seating Diagram (National Archives, February 1956): Marking the exact seat in the front row of the 'colored' middle section that Rosa Parks refused to surrender on 1 December 1955."
+            },
+            {
+              "label": "1956 Front Page",
+              "image": "/images/usa/kt1/usa_l03_montgomery_advertiser_31jan1956.jpg",
+              "image_alt": "Front page of The Montgomery Advertiser dated 31 January 1956 reporting the bombing of Dr Martin Luther King Jr.'s home",
+              "caption": "The Montgomery Advertiser (31 January 1956): Reporting the dynamite attack on Dr Martin Luther King Jr.’s porch — where King urged an angry crowd outside his shattered windows to stay non-violent."
+            }
+          ]
         },
         {
           "act": 2,
@@ -9443,9 +9463,9 @@ window.UNIT_DATA = {
           "sources": [],
           "theme": "The Launch of the Freedom Rides",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In May 1961, **CORE** (Congress of Racial Equality) director James Farmer organised the **Freedom Rides** to test the Supreme Court's 1960 Boynton v. Virginia ruling. That verdict had banned segregation inside interstate bus terminals, waiting rooms, and restaurants, yet Deep South towns openly ignored it. Thirteen Black and white Freedom Riders boarded two buses in Washington D.C. bound for New Orleans.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> By sitting together and using whites-only terminal cafés, the interracial team aimed to provoke a federal enforcement crisis. Minor scuffles occurred in Virginia and the Carolinas, while **SNCC** students stood ready to reinforce them. Once the buses crossed into Alabama on 14 May, local police and Klansmen prepared a deadly ambush.</p>",
-          "image": "/images/usa/maps/usa_map_l5_sit_ins_freedom_rides_1960_61.svg",
-          "image_alt": "Zoomed Eastern and Southern United States GIS atlas map showing the February 1960 Greensboro Woolworth sit-in wave, the April 1960 founding of SNCC in Raleigh, and the May 1961 CORE and SNCC Freedom Rides highway route from Washington D.C. through Richmond, Charlotte, Rock Hill, Atlanta, Anniston, Birmingham, and Montgomery to Jackson, Mississippi, culminating in the November 1961 ICC desegregation order",
-          "caption": "Reference Map: Grassroots youth direct action (1960–1961), charting the Greensboro sit-in wave, the founding of SNCC in Raleigh, and the May 1961 CORE and SNCC Freedom Rides route from Washington D.C. through Anniston, Birmingham, and Montgomery to Jackson.",
+          "image": "/images/aqa_america_opportunity/l10_b3_sit_in_or_freedom_bus.jpg",
+          "image_alt": "Freedom Riders standing beside a smoke-engulfed Greyhound bus firebombed outside Anniston, Alabama in May 1961",
+          "caption": "Firebombed Freedom Riders’ Greyhound Bus Outside Anniston, Alabama (14 May 1961): CORE activists testing Supreme Court bans on segregated interstate buses met KKK mob firebombs — forcing federal intervention.",
           "stage_hook_map": {
             "id": "usa-l5-sit-ins-freedom-rides-1960-61-map",
             "title": "Grassroots Direct Action: Sit-Ins (1960), SNCC & The Freedom Rides (May–Nov 1961)",
@@ -11265,7 +11285,27 @@ window.UNIT_DATA = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> To pressure Congress to pass civil rights legislation and demand economic freedom, six national civil rights groups united in summer 1963. Veteran labour organiser A. Philip Randolph and strategist Bayard Rustin planned the **March on Washington** for 28 August 1963. That morning, over 250,000 Black and white citizens gathered peacefully in Washington before **the Lincoln Memorial**.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Broadcast live on television across the country, folk singers and church leaders shared the platform with young SNCC chairman John Lewis. Dr King then closed the afternoon with his famous **'I Have a Dream'** speech. Calling on America to honour its founding promise of equality, King turned Kennedy's stalled civil rights bill into an urgent moral test.</p>",
           "image": "/units/usa/assets/sources/march-on-washington-crowd.jpg",
           "image_alt": "View from the steps of the Lincoln Memorial looking across an estimated 250,000 Black and white demonstrators packed along the Reflecting Pool toward the Washington Monument on 28 August 1963",
-          "caption": "The March on Washington for Jobs and Freedom (28 August 1963, NARA): Over 250,000 demonstrators gathered peacefully along the Lincoln Memorial Reflecting Pool to hear Dr Martin Luther King Jr.’s \"I Have a Dream\" address and demand federal civil rights legislation."
+          "caption": "The March on Washington for Jobs and Freedom (28 August 1963, NARA): Over 250,000 demonstrators gathered peacefully along the Lincoln Memorial Reflecting Pool to hear Dr Martin Luther King Jr.’s \"I Have a Dream\" address and demand federal civil rights legislation.",
+          "plate_tabs": [
+            {
+              "label": "Mall Crowd",
+              "image": "/units/usa/assets/sources/march-on-washington-crowd.jpg",
+              "image_alt": "View from the steps of the Lincoln Memorial looking across an estimated 250,000 Black and white demonstrators packed along the Reflecting Pool toward the Washington Monument on 28 August 1963",
+              "caption": "The March on Washington for Jobs and Freedom (28 August 1963, NARA): Over 250,000 demonstrators gathered peacefully along the Lincoln Memorial Reflecting Pool to hear Dr Martin Luther King Jr.’s \"I Have a Dream\" address and demand federal civil rights legislation."
+            },
+            {
+              "label": "March Leaders",
+              "image": "/images/usa_march_on_washington_leaders.jpg",
+              "image_alt": "Civil rights leaders marching arm-in-arm beneath signs demanding voting rights, desegregated schools, and jobs at the 1963 March on Washington",
+              "caption": "Civil Rights Leaders Marching Arm-in-Arm (28 August 1963, National Archives): Whitney Young, Roy Wilkins, A. Philip Randolph, and Walter Reuther leading marchers carrying signs for voting rights, integrated schools, and jobs."
+            },
+            {
+              "label": "1964 Act Text",
+              "image": "/images/usa/kt2/usa_gr_kt2_civil_rights_act_1964_cover.jpg",
+              "image_alt": "Engrossed first page of Public Law 88-352, the Civil Rights Act of 1964, stamped Received by the White House on 2 July 1964",
+              "caption": "Public Law 88-352 — The Civil Rights Act of 1964 (National Archives): Stamped 'The White House Jul 2 1964 Received', outlawing segregation in public accommodations and discrimination in employment."
+            }
+          ]
         },
         {
           "act": 3,
@@ -13089,7 +13129,27 @@ window.UNIT_DATA = {
           "image_alt": "Archival press photograph of Black Panther Party co-founder and Minister of Defence Huey P. Newton speaking into microphones with clenched right fist raised alongside party members",
           "caption": "Huey P. Newton (1942–1989), co-founder with Bobby Seale of the Black Panther Party for Self-Defense in Oakland, California (October 1966): Combining armed \"copwatching\" patrols against police brutality with a revolutionary Ten-Point Program demanding jobs, decent housing, and freedom for Black prisoners.",
           "isReversed": true,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In October 1966, two Black college students in Oakland, California — **Huey Newton and Bobby Seale** — founded the **Black Panther** Party for Self-Defense. Dressed in black leather jackets, black berets, and dark sunglasses, Panthers carried legal firearms alongside law books. Armed patrols followed Oakland police cars through Black districts to challenge routine police brutality.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Newton and Seale set out the aims of the Black Panther movement in their **Ten-Point Program**. Issued to demand economic justice, decent housing, education, and an end to police brutality, the document also called for fair trials before all-Black juries. When armed Panthers walked into the California State Capitol in May 1967, news cameras made them national icons.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> In October 1966, two Black college students in Oakland, California — **Huey Newton and Bobby Seale** — founded the **Black Panther** Party for Self-Defense. Dressed in black leather jackets, black berets, and dark sunglasses, Panthers carried legal firearms alongside law books. Armed patrols followed Oakland police cars through Black districts to challenge routine police brutality.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Newton and Seale set out the aims of the Black Panther movement in their **Ten-Point Program**. Issued to demand economic justice, decent housing, education, and an end to police brutality, the document also called for fair trials before all-Black juries. When armed Panthers walked into the California State Capitol in May 1967, news cameras made them national icons.</p>",
+          "plate_tabs": [
+            {
+              "label": "Huey Newton",
+              "image": "/images/usa/kt2/usa_l2_3_b2_huey_newton_black_panthers.jpg",
+              "image_alt": "Archival press photograph of Black Panther Party co-founder and Minister of Defence Huey P. Newton speaking into microphones with clenched right fist raised alongside party members",
+              "caption": "Huey P. Newton (1942–1989), co-founder with Bobby Seale of the Black Panther Party for Self-Defense in Oakland, California (October 1966): Combining armed \"copwatching\" patrols against police brutality with a revolutionary Ten-Point Program demanding jobs, decent housing, and freedom for Black prisoners."
+            },
+            {
+              "label": "Bobby Seale",
+              "image": "/images/usa/kt2/usa_l2_3_cameo_bobby_seale_panthers.jpg",
+              "image_alt": "Colour outdoor portrait of Black Panther Party co-founder and Chairman Bobby Seale",
+              "caption": "Bobby Seale, Co-Founder and Chairman of the Black Panther Party: Alongside Huey P. Newton, Seale drafted the 1966 Ten-Point Programme demanding full employment, decent housing, and an end to police brutality."
+            },
+            {
+              "label": "Oakland Rally",
+              "image": "/images/aqa_america_opportunity/l11_b4_black_panthers_rally.jpg",
+              "image_alt": "Packed auditorium crowd of 2,500 supporters attending a Black Panther Party rally",
+              "caption": "Black Panther Party Support Rally (c. 1969): Packed auditorium crowds reflected how the Panthers’ Ten-Point Programme and free community survival schemes drew thousands of urban supporters nationwide."
+            }
+          ]
         },
         {
           "act": 4,
@@ -14760,9 +14820,9 @@ window.UNIT_DATA = {
             }
           ],
           "isReversed": false,
-          "image": "/images/usa/maps/usa_map_l8_civil_rights_triumphs_urban_riots_1963_68.svg",
-          "image_alt": "Historical GIS atlas map of the 48 contiguous United States contrasting Southern civil rights campaigns (Birmingham 1963, March on Washington 1963, Freedom Summer 1964, Selma to Montgomery 1965) that won the 1964 Civil Rights Act and 1965 Voting Rights Act against 1965–1968 Northern and Western urban rebellions in Watts, Chicago, Oakland, Newark, Detroit, and Memphis",
-          "caption": "Reference Map: From Southern non-violent triumphs and federal civil rights legislation (1963–1965) to Northern and Western urban uprisings over de facto poverty and policing in Watts, Chicago, Oakland, Newark, Detroit, and Memphis (1965–1968).",
+          "image": "/images/aqa_america_opportunity/l11_src_c_detroit_1967.jpg",
+          "image_alt": "Gutted brick buildings and standing chimneys following urban unrest in 1967",
+          "caption": "Aftermath of the 1967 Detroit Urban Rebellion: Part of the 1965–68 wave of northern and western city riots sparked by Watts, exposing deep anger over police brutality, poverty, and de facto segregation outside the South.",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Five days after the 1965 Voting Rights Act passed, the urban **riots of 1965–67** erupted in **Watts**, a poor Black district of Los Angeles. On 11 August 1965, white highway patrolmen roughly arrested a young Black motorist, Marquette Frye, in front of a summer crowd. Rumours of police brutality sparked six days of arson and street clashes.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Fourteen thousand National Guardsmen entered Los Angeles to restore order after violence left **34 dead** and $40m damage alongside four thousand arrests. California had no Jim Crow signs, yet Watts exposed deep urban anger over unemployment, harsh policing, and overcrowded **slum housing** that voting laws had never touched.</p>",
           "stage_hook_map": {
             "id": "usa-l8-civil-rights-triumphs-urban-riots-map",
@@ -19078,9 +19138,9 @@ window.UNIT_DATA = {
           ],
           "isReversed": true,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Naval clashes off North Vietnam in August 1964 gave Johnson the crisis he needed to show resolve before the presidential election. On 2 August, the US destroyer **USS Maddox** was gathering electronic intelligence in the **Gulf of Tonkin** near Northern islands. Three Northern torpedo boats attacked the <em>Maddox</em>, which drove them back with deck guns and carrier jets.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Two nights later, pitch darkness and stormy sea conditions confused radar and sonar crews aboard the <em>Maddox</em> and USS Turner Joy into reporting a second torpedo attack. Commanders soon doubted any second strike had occurred during the **Gulf of Tonkin incident** of August 1964. Even so, Johnson ordered immediate retaliatory air raids against Northern coastal bases.</p>",
-          "image": "/images/usa/maps/usa_map_l10_divided_vietnam_tonkin_escalation_1954_65.svg",
-          "image_alt": "Historical GIS atlas map of Indochina (1954–1965) charting the French defeat at Dien Bien Phu, the 17th Parallel DMZ dividing North Vietnam (DRV) and South Vietnam (RVN), the Ho Chi Minh Trail through Laos and Cambodia, the August 1964 Gulf of Tonkin USS Maddox incident, Operation Rolling Thunder, and the March 1965 US Marine landing at Da Nang",
-          "caption": "Reference Map: Divided Vietnam at the 17th Parallel DMZ (1954), the Ho Chi Minh Trail jungle supply network, the August 1964 Gulf of Tonkin incident, Operation Rolling Thunder, and the March 1965 US Marine landing at Da Nang.",
+          "image": "/images/usa/kt3/usa_l10_cameo_lbj_tonkin_midnight_address_1964.jpg",
+          "image_alt": "President Lyndon B. Johnson speaking at the White House podium during his 4 August 1964 televised address on the Gulf of Tonkin",
+          "caption": "President Lyndon B. Johnson’s Gulf of Tonkin Broadcast (4 August 1964, LBJ Library): Announcing retaliatory air strikes on North Vietnam before Congress passed the blank-cheque Gulf of Tonkin Resolution three days later.",
           "stage_hook_map": {
             "id": "usa-l10-divided-vietnam-tonkin-escalation-map",
             "title": "Divided Vietnam (1954), The Ho Chi Minh Trail, Gulf of Tonkin & US Escalation (1954–65)",
@@ -21074,7 +21134,27 @@ window.UNIT_DATA = {
           "image": "/images/usa/kt3/usa_l11_b4_search_and_destroy_burning_hut_1966.jpg",
           "image_alt": "Sergeant Richard McConchie of the U.S. 1st Infantry Division standing with his M16 rifle beside a thatched Vietnamese rural building and rice store set ablaze during a Search-and-Destroy mission in Operation Crimp (14 January 1966)",
           "caption": "Search and Destroy in Practice (Operation Crimp, 14 January 1966): Sgt. Richard McConchie of the 1st Infantry Division watches flames consume a thatched village building and rice cache near Bien Hoa. Burning suspected Vietcong hamlets (\"Zippo raids\") alienated the very peasantry the US claimed to protect.",
-          "pair_bridge": "Huey airmobile assault vs Caputo's attrition memoir"
+          "pair_bridge": "Huey airmobile assault vs Caputo's attrition memoir",
+          "plate_tabs": [
+            {
+              "label": "Zippo Raid 1966",
+              "image": "/images/usa/kt3/usa_l11_b4_search_and_destroy_burning_hut_1966.jpg",
+              "image_alt": "Sergeant Richard McConchie of the U.S. 1st Infantry Division standing with his M16 rifle beside a thatched Vietnamese rural building and rice store set ablaze during a Search-and-Destroy mission in Operation Crimp (14 January 1966)",
+              "caption": "Search and Destroy in Practice (Operation Crimp, 14 January 1966): Sgt. Richard McConchie of the 1st Infantry Division watches flames consume a thatched village building and rice cache near Bien Hoa. Burning suspected Vietcong hamlets (\"Zippo raids\") alienated the very peasantry the US claimed to protect."
+            },
+            {
+              "label": "Westmoreland",
+              "image": "/images/usa/kt3/usa_l11_cameo_westmoreland_1st_cav_vietnam.jpg",
+              "image_alt": "General William C. Westmoreland standing atop a US Army jeep addressing American troops in South Vietnam",
+              "caption": "General William C. Westmoreland Addressing US Troops in Vietnam (National Archives): Architect of the war of attrition, Westmoreland judged success by enemy 'body counts' — driving destructive Search and Destroy sweeps."
+            },
+            {
+              "label": "Huey Assault",
+              "image": "/units/usa/assets/sources/huey_combat_landing_vietnam.jpg",
+              "image_alt": "US Army Bell UH-1D Huey helicopters deploying infantrymen onto a misty ridge in Vietnam",
+              "caption": "UH-1D 'Huey' Air Assault in South Vietnam: Helicopter mobility allowed US units to strike remote villages rapidly, yet Vietcong fighters melted back into the jungle once American troops withdrew."
+            }
+          ]
         }
       ],
       "primary_source": null,
@@ -25787,7 +25867,27 @@ window.UNIT_DATA = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Bitter public anger centred on **the draft system**, which conscripted over two million young American men through local Selective Service boards between 1964 and 1973. Wealthy and middle-class white students routinely escaped combat through **college student deferments**, medical notes, or National Guard places. Working-class, low-income, and Black youths consequently bore a disproportionate share of front-line jungle deaths.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> On university campuses nationwide, **the student movement** swelled into a mass protest force led by Students for a Democratic Society. Demonstrators held all-night teach-ins, marched on Washington, and staged public **draft card burning** rallies outside federal courthouses. Meanwhile, more than thirty thousand draft-age men crossed into Canada and Sweden rather than fight in Vietnam.</p>",
           "image": "/images/usa/kt4/usa_kt4_l13_b1_draft_counseling_1967.jpg",
           "image_alt": "Young draft-age American men seated around a table receiving anti-draft legal and conscientious-objector advice inside a student draft-resistance counseling office in 1967",
-          "caption": "Draft-Resistance Counseling Centre (1967): Young draft-age Americans meet with volunteer counselors beneath anti-war posters to contest Selective Service induction, seek conscientious-objector status, or plan emigration to Canada—highlighting how class-skewed college deferments made conscription a central flashpoint of anti-war opposition."
+          "caption": "Draft-Resistance Counseling Centre (1967): Young draft-age Americans meet with volunteer counselors beneath anti-war posters to contest Selective Service induction, seek conscientious-objector status, or plan emigration to Canada—highlighting how class-skewed college deferments made conscription a central flashpoint of anti-war opposition.",
+          "plate_tabs": [
+            {
+              "label": "Draft Center",
+              "image": "/images/usa/kt4/usa_kt4_l13_b1_draft_counseling_1967.jpg",
+              "image_alt": "Young draft-age American men seated around a table receiving anti-draft legal and conscientious-objector advice inside a student draft-resistance counseling office in 1967",
+              "caption": "Draft-Resistance Counseling Centre (1967): Young draft-age Americans meet with volunteer counselors beneath anti-war posters to contest Selective Service induction, seek conscientious-objector status, or plan emigration to Canada—highlighting how class-skewed college deferments made conscription a central flashpoint of anti-war opposition."
+            },
+            {
+              "label": "Muhammad Ali",
+              "image": "/images/usa/kt4/usa_kt4_l13_cameo_muhammad_ali_1967.jpg",
+              "image_alt": "1967 portrait of heavyweight boxing champion Muhammad Ali",
+              "caption": "Muhammad Ali (1967): Refusing induction into the US Army on religious and anti-war grounds, Ali was stripped of his heavyweight title — becoming the most famous voice against racial and class unfairness in the Vietnam draft."
+            },
+            {
+              "label": "Capitol Medals",
+              "image": "/images/upgraded/gcse-p3/usa_l14_s4_vvaw_throwing_medal_capitol_1971.jpg",
+              "image_alt": "Vietnam Veteran Against the War throwing combat medals onto the steps of the US Capitol in April 1971",
+              "caption": "Vietnam Veterans Against the War at the US Capitol (April 1971): Returning combat soldiers hurling their medals onto Capitol steps shattered claims that anti-war protest came only from privileged students."
+            }
+          ]
         },
         {
           "act": 3,
@@ -29941,7 +30041,27 @@ window.UNIT_DATA = {
           "image_alt": "U.S. Army Brigadier General Stan McClellan conferring across a table with two North Vietnamese Army officers in pith helmets and a Vietcong delegate in a bush hat on the Four-Party Joint Military Commission (early 1973)",
           "caption": "Implementing the Paris Peace Accords (January–February 1973): U.S. Army Brig. Gen. Stan McClellan (MACV Chief of Staff, left) meets face-to-face with North Vietnamese (PAVN) and Vietcong (PRG) delegates on the Four-Party Joint Military Commission—executing the 60-day US pullout and POW exchange while leaving communist forces embedded in place across South Vietnam.",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> On 27 January 1973 in Paris, foreign ministers from the USA, North Vietnam, South Vietnam, and the Vietcong gathered at the Majestic Hotel. Together they signed the **Paris Peace Agreement** — widely called the **Paris Peace** Accords. Its opening clauses ordered an immediate nationwide ceasefire in place, ending direct American combat across Vietnam.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Every remaining US combat soldier and military adviser had to withdraw within **60 days**, while Hanoi released 591 American **prisoners of war** from Northern prisons. Yet the treaty brought no lasting peace for Vietnamese families. Crucially, the accords left North Vietnamese communist forces embedded inside South Vietnam after US troops departed, facing Thieu's army across fragile truce lines.</p>",
-          "pair_bridge": "Hotel Majestic signing photo vs treaty withdrawal text"
+          "pair_bridge": "Hotel Majestic signing photo vs treaty withdrawal text",
+          "plate_tabs": [
+            {
+              "label": "4-Party Talks",
+              "image": "/images/usa/kt4/usa_kt4_l15_b2_four_party_commission_1973.jpg",
+              "image_alt": "U.S. Army Brigadier General Stan McClellan conferring across a table with two North Vietnamese Army officers in pith helmets and a Vietcong delegate in a bush hat on the Four-Party Joint Military Commission (early 1973)",
+              "caption": "Implementing the Paris Peace Accords (January–February 1973): U.S. Army Brig. Gen. Stan McClellan (MACV Chief of Staff, left) meets face-to-face with North Vietnamese (PAVN) and Vietcong (PRG) delegates on the Four-Party Joint Military Commission—executing the 60-day US pullout and POW exchange while leaving communist forces embedded in place across South Vietnam."
+            },
+            {
+              "label": "1973 Treaty",
+              "image": "/images/usa/kt4/usa_kt4_gr_paris_peace_treaty_1973.jpg",
+              "image_alt": "Typed copy of the January 1973 Paris Peace Accords signed along the bottom by released American prisoners of war",
+              "caption": "Agreement on Ending the War and Restoring Peace in Viet-Nam (January 1973): Copy signed by American POWs (including James Stockdale and Bud Day) upon learning the Paris Accords secured their release and US troop withdrawal."
+            },
+            {
+              "label": "Henry Kissinger",
+              "image": "/images/usa/kt4/usa_kt4_l15_cameo_henry_kissinger_1973.jpg",
+              "image_alt": "Official 1973 Department of State portrait of Henry Kissinger",
+              "caption": "Henry Kissinger (1973, US Department of State): Nixon’s National Security Advisor led years of secret Paris talks with Le Duc Tho, ending direct US ground combat while leaving 150,000 North Vietnamese troops in the South."
+            }
+          ]
         },
         {
           "act": 4,
@@ -31604,9 +31724,9 @@ window.UNIT_DATA = {
             "<span class=\"para-ref\">[1.2]</span> Commanded by **General Van Tien Dung**, North Vietnamese tank and heavy artillery divisions stormed Ban Me Thuot in the Central Highlands in March 1975. President Thieu ordered a panicked northern retreat that collapsed into **the 'Convoy of Tears'**. Fleeing soldiers and terrified civilian families came under heavy shellfire along jammed highways as ARVN defences disintegrated."
           ],
           "sources": [],
-          "image": "/images/usa/maps/usa_map_l16_peace_accords_fall_of_saigon_1972_75.svg",
-          "image_alt": "Historical GIS atlas map of Indochina (1972–1975) charting Operation Linebacker II over Hanoi and Haiphong (December 1972), the January 1973 Paris Peace Accords ceasefire-in-place leaving ~150,000 NVA troops in South Vietnam, General Van Tien Dung’s March–April 1975 NVA Spring Offensive from Ban Me Thuot, Huế, and Da Nang through Xuan Loc, and Operation Frequent Wind during the Fall of Saigon on 30 April 1975",
-          "caption": "Reference Map: From Operation Linebacker II (December 1972) and the January 1973 Paris Peace Accords to General Văn Tiến Dũng’s 1975 Spring Offensive (Ban Me Thuot, Huế, Da Nang, and Xuan Loc) and Operation Frequent Wind during the Fall of Saigon (29–30 April 1975).",
+          "image": "/images/usa/kt4/usa_kt4_l15_b3_tan_son_nhut_troop_departure_1973.jpg",
+          "image_alt": "Departing American troops climbing boarding stairs at Tan Son Nhut Air Base in Saigon in March 1973 watched by ceasefire observers",
+          "caption": "Final US Combat Troops Departing Tan Son Nhut Air Base, Saigon (March 1973): After US ground withdrawal and Congressional funding cuts, South Vietnam’s ARVN collapsed rapidly before North Vietnam’s 1975 Spring Offensive.",
           "isReversed": false,
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> By late 1974, South Vietnam's fragile economy reeled from global oil price shocks and deep US congressional aid cuts. Starved of fuel, spare parts, and artillery shells, ARVN units grew hollowed out. Confident post-Watergate Washington would not intervene as it had during the 1968 **Tet Offensive**, Hanoi planned a decisive conventional invasion for spring 1975.</p>\n<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Commanded by General Van Tien Dung, North Vietnamese tank and heavy artillery divisions stormed Ban Me Thuot in the Central Highlands in March 1975. President Thieu ordered a panicked northern retreat that collapsed into the 'Convoy of Tears'. Fleeing soldiers and terrified civilian families came under heavy shellfire along jammed highways as ARVN defences disintegrated.</p>",
           "stage_hook_map": {
