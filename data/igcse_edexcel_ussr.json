@@ -1252,7 +1252,59 @@
                 "text": "<p>The author crafts a striking, sharply ironic impression that Trotsky’s brilliance masked fatal arrogance and political isolation. Admiring phrases—“dazzled crowds”, “thunderous speeches”, and Red Army prestige—immediately collide against the blunt pivot “Yet inside quiet party committee rooms”. Damning diction such as “strangely aloof”, “contemptuous of lesser colleagues”, and “stood proudly alone” portrays a proud outsider despising the routine machinery where real power lived.</p><p>Content selection deepens this warning decisively. Highlighting whispered fears of “another Napoleon” and recalling how late he joined the Bolsheviks stresses mistrust over loyalty, while omitting his sharp economic ideas or close past partnership with Lenin. That deliberate framing leaves an unmistakable impression that Trotsky defeated himself long before Stalin struck.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about Lenin’s Death, Testament & Rival Leaders (1924).",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "Lenin’s Testament",
+                "General Secretary",
+                "Lenin Enrolment",
+                "Socialism in One Country",
+                "Permanent Revolution",
+                "Politburo",
+                "United Opposition",
+                "Factionalism"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 3"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -1279,7 +1331,59 @@
                 "text": "<p>One decisive effect of Stalin’s role as General Secretary (from 1922) was transforming quiet bureaucratic authority into overwhelming patronage power during 1924–29. Through the party secretariat, Stalin controlled appointments, transfers, and promotions across tens of thousands of local offices. During the massive Lenin Enrolment, hundreds of thousands of young, less educated workers joined the party, many owing their posts and loyalty directly to Stalin. Whenever key policy votes arrived at party congresses, packed delegations cheered Stalin and voted down veteran revolutionaries effortlessly.</p><p>A second far-reaching effect was allowing Stalin to divide and destroy rival leaders one by one. Controlling agendas, internal records, and communications meant he suppressed Lenin’s damaging Testament in 1924, painted Trotsky as an untrustworthy outsider, and used Kamenev and Zinoviev’s fears before turning against them too. By 1929, Stalin had expelled or demoted every prominent rival—including Bukharin—turning collective leadership into personal dictatorship without firing a single shot.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from Lenin’s Death, Testament & Rival Leaders (1924), prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "Lenin’s Testament",
+                "General Secretary",
+                "Lenin Enrolment",
+                "Socialism in One Country",
+                "Permanent Revolution",
+                "Politburo",
+                "United Opposition",
+                "Factionalism"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -1310,7 +1414,65 @@
                 "text": "<p>Between Lenin’s death in January 1924 and Stalin’s fiftieth birthday in December 1929, the supposedly “grey blur” defeated every famous Bolshevik rival. Judging the main reason requires weighing Trotsky’s dramatic personal errors against Stalin’s institutional machinery and the miscalculations of Kamenev, Zinoviev, and Bukharin. Assessed carefully, while Trotsky’s blunders hurt his own cause sharply, Stalin’s control of party posts and ruthless divide-and-rule tactics guaranteed victory.</p><p>First, Trotsky’s mistakes certainly alienated vital party support early. Confused by Stalin about the date, Trotsky missed Lenin’s grand funeral—leaving Stalin to act publicly as Lenin’s loyal chief mourner. Even more damaging, Trotsky stayed silent when the Central Committee suppressed Lenin’s Testament, which had urged removing Stalin. Proud, impatient, and brilliant yet aloof, he neglected committee networking and let rivals portray the Red Army commander as an ambitious threat.</p><p>Second, Stalin’s control of party posts supplied overwhelming structural power. Holding the dull-sounding post of General Secretary since 1922, Stalin appointed, transferred, and rewarded regional party secretaries nationwide. Combined with the Lenin Enrolment flooding the party with practical newcomers loyal to the secretariat, Stalin packed congresses reliably. Even brilliant speeches could not outvote thousands of bureaucrats whose careers depended directly on Stalin.</p><p>Third, rivals Kamenev, Zinoviev, and Bukharin committed catastrophic tactical errors by underestimating Stalin. Fearful of Trotsky’s fame, Kamenev and Zinoviev formed the Troika with Stalin to destroy him, only to be outmanoeuvred themselves in 1925–27. Bukharin then partnered with Stalin to back the NEP against the Left—until Stalin pivoted abruptly toward rapid industrialisation and crushed the Right Opposition in 1928–29. By championing pragmatic “Socialism in One Country”, Stalin appealed to exhausted workers craving stability.</p><p>Overall, I disagree that Trotsky’s mistakes alone were the main reason for Stalin’s triumph. Measured by timing, Trotsky’s 1924 blunders cleared the opening hurdle; yet measured by lasting political reality, Stalin’s ruthless control over party appointments and the fatal disunity of Kamenev, Zinoviev, and Bukharin made his victory by 1929 virtually unstoppable.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test the statement on Lenin’s Death, Testament & Rival Leaders (1924) using “Stalin’s control of party posts” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Stalin’s control of party posts; Rivals: Kamenev, Zinoviev, and Bukharin) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Rivals: Kamenev, Zinoviev, and Bukharin and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Lenin’s Testament",
+                "General Secretary",
+                "Lenin Enrolment",
+                "Socialism in One Country",
+                "Permanent Revolution",
+                "Politburo",
+                "United Opposition",
+                "Factionalism"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 3"
           }
         ]
       },
@@ -2458,7 +2620,58 @@
                 "text": "<p>The author conveys a chilling, deeply calculated impression of Stalin as a cold mastermind who systematically outwitted louder revolutionaries. The striking simile “like a patient chess player” paired with “quietly behind heavy doors” frames politics as deliberate strategy rather than fiery debate. Verbs such as “smiled”, “break”, and “calmly swung the party machine” expose cynical ruthlessness—treating alliances purely as disposable weapons before turning on former partners.</p><p>Content selection sharpens this dominance decisively. Contrasting rivals’ “fiery pamphlets” against Stalin’s silence leaves out grassroots policy debates such as “Socialism in One Country” or economic hardship under the NEP. The closing image—“towered unchallenged”—cements an unforgettable impression of unstoppable, calculated control triumphing over fractured idealism by 1929.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about Stalin’s Victory Over His Rivals (1924–29).",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "struggle for power",
+                "General Secretary",
+                "Lenin’s Testament",
+                "Socialism in One Country",
+                "United Opposition",
+                "emergence",
+                "Troika"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -2485,7 +2698,58 @@
                 "text": "<p>One major effect of Stalin’s slogan “Socialism in One Country” (launched in late 1924) was capturing the deep exhaustion and rising patriotism of ordinary party members. After ten brutal years of World War, civil war, and famine, millions longed for safety and recovery rather than endless foreign crusades. Stalin’s promise that the Soviet Union possessed sufficient land, people, and coal to build strong socialism alone sounded hopeful, practical, and patriotic—sharply discrediting Trotsky’s “Permanent Revolution” as reckless daydreaming inviting capitalist invasion.</p><p>A second critical effect was reshaping leadership alliances to crush the Left Opposition. Framing criticism as treason against party unity, Stalin drew moderate leader Bukharin closely beside him, portraying Trotsky, Kamenev, and Zinoviev as destructive troublemakers violating Lenin’s 1921 ban on factions. That combination won crushing majorities at party congresses, stripping Left rivals of power by 1927 and clearing the path for Stalin to pivot against Bukharin himself and dominate the Soviet Union completely by 1929.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from Stalin’s Victory Over His Rivals (1924–29), prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "struggle for power",
+                "General Secretary",
+                "Lenin’s Testament",
+                "Socialism in One Country",
+                "United Opposition",
+                "emergence",
+                "Troika"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -2516,7 +2780,64 @@
                 "text": "<p>After Lenin’s death in January 1924, Stalin held a quiet office that let him defeat every famous Bolshevik rival. Judging whether his control of the party was the single most important reason for his 1929 triumph requires weighing institutional power against lasting ideological appeal and rival miscalculation. Assessed carefully, Stalin’s party control saved him in 1924 and secured congress votes, while “Socialism in One Country” and catastrophic divisions among his rivals accelerated his victory overall.</p><p>First, Stalin’s control of the party undeniably averted immediate disaster and built loyal support. Lenin’s secret final Testament warned that Stalin had amassed “unlimited authority” and was “too rude”, urging removal as General Secretary. Because it also criticised Trotsky, Zinoviev, and Kamenev, rivals kept it hidden—saving Stalin’s priceless job so he could appoint, promote, and reward loyal regional secretaries who packed party congresses decisively.</p><p>Second, “Socialism in One Country” supplied authentic political momentum that office power alone could never buy. Exhausted by war and blockade, thousands of newly recruited workers welcomed Stalin’s promise to build strong, independent socialism inside Soviet borders. Presenting Trotsky’s “Permanent Revolution” as reckless adventurism let Stalin look calm, patriotic, and dependable—converting ordinary members through conviction as well as patronage.</p><p>Third, catastrophic divisions among Kamenev, Zinoviev, and Bukharin repeatedly handed Stalin victory. Fearful of Trotsky’s prestige, Kamenev and Zinoviev helped protect Stalin in 1924, only to break with him once Trotsky fell. Bukharin then partnered with Stalin to back the NEP and smash the Left Opposition—leaving no united force left when Stalin reversed course toward rapid industrialisation and forced Bukharin out of the Politburo in 1929.</p><p>Overall, I agree largely that Stalin’s control of the party was the most important factor across the entire struggle. Measured by both 1924 survival and lasting vote power across five years to 1929, patronage anchored his triumph—while his appealing “Socialism in One Country” slogan and rivals’ self-defeating disunity cleared every remaining obstacle. Together, office power, smart slogans, and divided opponents guaranteed Stalin’s supreme dictatorship.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test the statement on Stalin’s Victory Over His Rivals (1924–29) using “Socialism in One Country” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Socialism in One Country; Divisions among Kamenev, Zinoviev, and Bukharin) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Divisions among Kamenev, Zinoviev, and Bukharin and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "struggle for power",
+                "General Secretary",
+                "Lenin’s Testament",
+                "Socialism in One Country",
+                "United Opposition",
+                "emergence",
+                "Troika"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5"
           }
         ]
       },
@@ -3608,7 +3929,59 @@
                 "text": "<p>The author conveys a haunting, bitterly critical impression portraying collectivisation as violent destruction inflicted upon helpless village families. Sensory contrasts dominate the opening: “armed activists shouted orders” against “weeping families watched their last cow led toward the collective barn”, capturing sheer intimidation and heartbreak. Harsh verbs—“stamped”, “stripped”, and “crammed onto freezing freight trains”—depict dehumanising deportation disguised as class warfare against alleged “kulaks”.</p><p>Content selection intensifies this bleak tragedy decisively. Highlighting slaughtered livestock, burned haystacks, and “empty, starving fields” emphasises brutal human cost and peasant despair while omitting Moscow’s stated goal of exporting grain to buy modern factory machines. That disciplined focus leaves an indelible impression of cruel terror triggering ruinous famine rather than agricultural progress.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about Collectivisation, Kulaks, Kolkhoz & the Great Famine.",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "Grain crisis",
+                "Collectivisation",
+                "Kolkhoz",
+                "Dekulakisation",
+                "Motor Tractor Stations",
+                "Holodomor",
+                "Law of Spikelets",
+                "Kazakhstan famine"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -3635,7 +4008,59 @@
                 "text": "<p>One catastrophic effect of forced collectivisation and dekulakisation (1928–34) was unprecedented devastation across the Soviet countryside, peaking in the Great Famine (Holodomor) of 1932–33. Determined to crush rural resistance, NKVD squads and party activists arrested, executed, or deported roughly two million alleged kulaks to bleak Siberian settlements. Rather than surrender property, desperate farmers slaughtered over half the nation’s livestock—cattle, horses, sheep, and pigs—leaving fields unploughed and grain harvests sharply reduced. Relentless state requisitioning stripped starving villages bare, killing roughly five to seven million citizens across Ukraine, Kazakhstan, and southern Russia.</p><p>A second decisive effect was securing absolute Communist Party control over agriculture to support Stalin’s industrialisation drive. Although farm output remained stagnant for years, Kolkhoz collective farms tied peasants tightly to central quotas, internal passports, and Machine Tractor Stations. Even amid rural starvation, forced grain exports earned foreign currency to purchase Western steelworks machinery—achieving Stalin’s brutal political triumph over peasant independence at staggering human cost.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from Collectivisation, Kulaks, Kolkhoz & the Great Famine, prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "Grain crisis",
+                "Collectivisation",
+                "Kolkhoz",
+                "Dekulakisation",
+                "Motor Tractor Stations",
+                "Holodomor",
+                "Law of Spikelets",
+                "Kazakhstan famine"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -3666,7 +4091,65 @@
                 "text": "<p>In late 1929, Stalin abandoned Lenin’s cautious New Economic Policy to launch rapid forced collectivisation across Soviet villages. Judging his main motive requires weighing genuine economic modernisation goals against brutal political control over the countryside and urgent urban food supply needs. Assessed carefully, economic modernisation provided the urgent trigger, yet extending totalitarian party control over peasants and crushing kulaks proved equally fundamental.</p><p>First, economic modernisation was undeniably central to Stalin’s ambitions. Rapidly expanding factories under the First Five-Year Plan demanded foreign currency to buy Western steel presses, turbines, and engineers. Stalin believed inefficient small peasant strips could never yield huge harvests—whereas mechanised Kolkhoz farms using tractors would release surplus rural labour for booming industrial cities and guarantee steady grain exports.</p><p>Second, destroying kulaks and achieving total control of the countryside drove the campaign’s ruthless ideological fury. During the 1927–28 grain crisis, Stalin bitterly blamed better-off peasants (“kulaks”) for hoarding grain and holding socialism hostage. Collectivisation eliminated private rural ownership—the last rival power base outside Communist Party discipline. Labelling protesting farmers “enemies of the people” let the regime deport roughly two million citizens and lock surviving villagers behind internal passports and strict state oversight.</p><p>Third, securing food supply for industrial towns took brutal priority over peasant survival—culminating in the Great Famine of 1932–33. Even after livestock slaughter and bad weather slashed harvests, Stalin refused to lower requisition quotas. Armed brigades swept grain from starving Ukrainian and Kazakh cottages to keep city factory workers fed and export targets met, condemning roughly five to seven million rural people to starvation.</p><p>Overall, I agree largely that economic modernisation initiated collectivisation, because the Five-Year Plans desperately needed capital, grain, and workers. Yet judged by the terrifying violence used against kulaks and the deliberate indifference shown during the Great Famine, modernising farms was tightly fused with establishing absolute political control over the Soviet countryside. Together, hunger, deportation, and Kolkhoz discipline ended independent peasant life across the USSR while financing rapid heavy steel expansion in booming cities.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “Economic modernisation was the main reason Stalin introduced collectivisation in 1929” using “Kulaks and control of the countryside” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Kulaks and control of the countryside; The Great Famine and food supply for cities) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including The Great Famine and food supply for cities and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Grain crisis",
+                "Collectivisation",
+                "Kolkhoz",
+                "Dekulakisation",
+                "Motor Tractor Stations",
+                "Holodomor",
+                "Law of Spikelets",
+                "Kazakhstan famine"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7"
           }
         ]
       },
@@ -4786,7 +5269,58 @@
                 "text": "<p>The author crafts a powerful, sharply contrasting impression portraying Five-Year Plan construction as heroic industrial spectacle shadowed by cruelty and fear. Dramatic imagery—“towering blast furnaces”, “gleaming steel giants”, and posters that “roared heroic praise”—captures tremendous scale and propaganda energy. Yet stark physical suffering immediately undermines triumph: “freezing Siberian steppes”, “shivering volunteers wearing ragged boots”, and surviving on “watery soup”.</p><p>Content selection sharpens this critical judgement decisively. Highlighting “impossible quotas”, “sinister whispers of sabotage”, and “swift NKVD arrest” reveals relentless terror driving exhausted workers, while omitting improved technical skills or real pride felt by young builders forging a modern nation. That sharp juxtaposition leaves an unmistakable impression of industrial triumph purchased through brutal suffering and fear.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about Gosplan, Five-Year Plans & Stakhanovites (1928–41).",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "industrialisation",
+                "Gosplan",
+                "Five-Year Plans",
+                "successes and failures",
+                "Stakhanovite Movement",
+                "Magnitogorsk",
+                "Stakhanovites"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -4813,7 +5347,58 @@
                 "text": "<p>One historic effect of Gosplan and the first three Five-Year Plans (1928–41) was transforming the Soviet Union from a largely agrarian economy into Europe’s second-largest industrial power. Setting ambitious central quotas across coal, iron, steel, oil, and electricity, the state built massive new cities from scratch—including Magnitogorsk in the Urals—alongside giant hydroelectric dams and tractor factories. Boosted further by Stakhanovite propaganda urging shock workers to smash records, this surge built the heavy industrial base vital to surviving German invasion in 1941.</p><p>A second severe effect was deep imbalance, waste, and neglected consumer standards. Obsessed solely with hitting headline Gosplan figures to avoid accusations of wrecking, managers frequently turned out flawed steel, unsafe machinery, and unreliable tractors. Meanwhile, the Soviet regime poured funds into blast furnaces and tanks rather than clothing, shoes, soap, or decent flats—trapping urban workers inside freezing, overcrowded barracks despite relentless slogans promising shining socialist abundance. Still, heavy industry saved the USSR later.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from Gosplan, Five-Year Plans & Stakhanovites (1928–41), prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "industrialisation",
+                "Gosplan",
+                "Five-Year Plans",
+                "successes and failures",
+                "Stakhanovite Movement",
+                "Magnitogorsk",
+                "Stakhanovites"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -4844,7 +5429,64 @@
                 "text": "<p>Between 1928 and 1941, Stalin declared the USSR stood fifty years behind advanced nations and vowed to close that gap within a decade. Judging whether the Five-Year Plans were more success than failure depends sharply on the criterion chosen: strategic industrial survival versus human welfare and efficiency. Measured by state power and defence readiness, they succeeded dramatically; measured by workers’ living conditions and waste, their price was horrifying.</p><p>First, industrialisation and defence preparation delivered an extraordinary strategic triumph. Directed by Gosplan, three Five-Year Plans multiplied coal, pig iron, steel, oil, and electricity output across towering hubs like Magnitogorsk, Kuzbass, and the Dnieper Dam. Crucially, the Third Plan pivoted sharply toward tanks, aircraft, and factories positioned safely east of the Ural Mountains—giving the USSR the indispensable industrial spine that ultimately defeated Nazi invasion after 1941.</p><p>Second, brutal living and working conditions revealed devastating human failure. Hundreds of thousands of workers arrived at unfinished sites living inside freezing tents or shared communal flats lacking heating and plumbing. Managers imposed internal passports, draconian fines for absent minutes, and impossible quotas intensified by heroic Stakhanovite campaigns. Meanwhile, consumer essentials—shoes, clothing, furniture, and fresh food—stayed chronically scarce as heavy steel absorbed state budgets.</p><p>Third, structural inefficiency and forced labour tarnished recorded achievements deeply. Terrorised by show-trial accusations of “wrecking”, managers falsified statistics, hoarded scarce raw materials, and delivered defective machines alongside soaring accident rates. Worse, vast mega-projects like the White Sea Canal depended ruthlessly upon enslaved Gulag prisoners suffering catastrophic death rates in arctic winters.</p><p>Overall, I agree largely that the Five-Year Plans were more of a success than a failure on historical strategic grounds. Without rapid heavy industrialisation by 1941, the Soviet Union could almost certainly not have survived Hitler’s assault—yet that breathtaking survival was purchased through immense waste, terror, and terrible human misery. Measured over the full decade, heavy factories, coal mines, and steel cities enabled wartime survival—even while workers paid through hunger, overcrowding, strict penalties, and relentless quotas.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “The Five-Year Plans were more of a success than a failure between 1928 and 1941” using “Industrialisation and defence preparation” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Industrialisation and defence preparation; Living and working conditions for workers) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Living and working conditions for workers and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "industrialisation",
+                "Gosplan",
+                "Five-Year Plans",
+                "successes and failures",
+                "Stakhanovite Movement",
+                "Magnitogorsk",
+                "Stakhanovites"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9"
           }
         ]
       },
@@ -5936,7 +6578,59 @@
                 "text": "<p>The author builds a haunting, suffocating impression portraying NKVD terror as pervasive, arbitrary paranoia invading every home. Suspenseful opening imagery—“Nobody slept soundly” and “midnight boots paused outside the apartment landing”—immediately places ordinary citizens beneath constant threat. Listing trivial causes (“a careless joke”, “an old photograph”, “a jealous neighbour’s whisper”) exposes terrifying unpredictability where guilt required zero real crime.</p><p>Content selection deepens this atmosphere of helplessness decisively. Following prisoners through the “dreaded Black Maria” into “absurd confessions” and “endless icy forests inside the Gulag” highlights human destruction while omitting public propaganda rallies or loyal believers cheering purge verdicts. The striking closing metaphor—“Silence became the safest language”—seals an overwhelming impression of total fear crushing trust throughout society.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about Kirov Murder, Great Purges, Show Trials, NKVD & Gulags.",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "Sergei Kirov",
+                "Great Purges",
+                "Moscow Show Trials",
+                "Old Bolsheviks",
+                "Marshal Tukhachevsky",
+                "NKVD",
+                "Nikolai Yezhov",
+                "Gulag"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -5963,7 +6657,59 @@
                 "text": "<p>One dramatic effect of the Great Purges and Moscow Show Trials (1934–39) was cementing Stalin’s unchecked personal dictatorship through terror. Using the December 1934 murder of Leningrad leader Sergei Kirov as a pretext, Stalin staged public Show Trials where veteran Bolsheviks—including Zinoviev, Kamenev, and Bukharin—confessed under torture to absurd treason plots before facing execution. Meanwhile, NKVD chief Nikolai Yezhov enforced terrifying arrest quotas sending millions of innocent citizens into freezing Siberian Gulags, silencing even private criticism among ordinary families.</p><p>A second crippling effect was decapitating Soviet military and industrial expertise on the eve of the Second World War. Purging roughly half of the Red Army’s officer corps—including brilliant modern tactician Marshal Tukhachevsky—left terrified, inexperienced replacements terrified of independent thought. Simultaneously, losing skilled factory directors, railway planners, and scientists slowed innovation and undermined defence planning—costing the Soviet Union catastrophic casualties when Hitler launched Operation Barbarossa in June 1941. Fear silenced even private dissent.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from Kirov Murder, Great Purges, Show Trials, NKVD & Gulags, prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "Sergei Kirov",
+                "Great Purges",
+                "Moscow Show Trials",
+                "Old Bolsheviks",
+                "Marshal Tukhachevsky",
+                "NKVD",
+                "Nikolai Yezhov",
+                "Gulag"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -5994,7 +6740,65 @@
                 "text": "<p>On 1 December 1934, Leningrad party chief Sergei Kirov was shot dead—unleashing four terrifying years of NKVD arrests, Moscow Show Trials, and Gulag deportations. Judging the main cause requires distinguishing an immediate trigger from deep political paranoia and economic scapegoating. Assessed carefully, Kirov’s murder supplied the indispensable pretext, yet Stalin’s ruthless paranoia and craving for absolute personal control truly drove the Great Purges.</p><p>First, the Kirov murder directly opened legal floodgates for terror. Hours after the shooting, Stalin signed a sweeping emergency decree removing defence lawyers, banning appeals, and ordering immediate executions of accused “terrorists”. Blaming former rivals Zinoviev and Kamenev immediately turned political disagreement into capital treason, setting up the three notorious Moscow Show Trials of 1936, 1937, and 1938.</p><p>Second, Stalin’s profound paranoia and desire for total control explain why terror expanded far beyond Kirov’s circle. Shaken by peasant fury during collectivisation and murmurs at the 1934 Seventeenth Party Congress—where Kirov won strong applause—Stalin vowed to eliminate every Old Bolshevik who remembered Lenin personally, every independent Red Army general, and even suspicious NKVD chiefs themselves. Power had to answer solely to one man.</p><p>Third, economic failures and scapegoating sustained mass arrests across factories and farms. When impossible Five-Year Plan quotas caused breakdowns, shortages, and rail disasters, blaming “saboteurs” and “foreign agents” deflected public anger cleanly away from Kremlin planning. Simultaneously, swelling Gulag camps conveniently fed forced labour into harsh arctic mines, timber camps, and canals.</p><p>Overall, I disagree that the Kirov murder alone was the main cause of the Great Purges. Measured strictly by timing, it pulled the trigger in December 1934; yet measured by scale and ferocity, Stalin’s entrenched paranoia, unchecked party dictatorship, and ruthless scapegoating pushed terror down into every village, barracks, and workplace across the Soviet Union. Neither Kirov’s death nor industrial accidents alone explain millions of innocent arrests; Stalin’s determination to remove every conceivable rival ultimately fuelled terror on an unprecedented scale. That ruthless atmosphere permanently silenced internal party debate and crippled experienced Red Army leadership right before war struck Europe.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “The Kirov murder of 1934 was the main cause of the Great Purges” using “Stalin’s paranoia and desire for total control” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Stalin’s paranoia and desire for total control; Economic failures and scapegoating) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Economic failures and scapegoating and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Sergei Kirov",
+                "Great Purges",
+                "Moscow Show Trials",
+                "Old Bolsheviks",
+                "Marshal Tukhachevsky",
+                "NKVD",
+                "Nikolai Yezhov",
+                "Gulag"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11"
           }
         ]
       },
@@ -7135,7 +7939,58 @@
                 "text": "<p>The author builds a biting, darkly ironic impression portraying the Cult of Stalin as suffocating, artificial god-worship masking deliberate falsification. Towering imagery—“draped every factory wall” and “watching warmly”—evokes inescapable surveillance wrapped inside reassuring softness (“serene, fatherly smile”, “rosy-cheeked children”). Ridiculously grand titles such as “Brilliant Genius of Humanity” and “sole architect of every victorious dam, harvest, and poem” satirise absurd totalitarian flattery.</p><p>Content selection sharpens this scepticism decisively. Pairing glowing banners immediately against airbrush artists who “scrubbed disgraced comrades quietly from old photographs” reveals rewriting history as central to Stalin’s myth—while omitting genuine admiration felt by some citizens proud of industrial growth. That crisp contrast cements an unforgettable impression of staged infallibility erasing inconvenient reality.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about Cult of Stalin, Censorship & Rewriting History.",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "propaganda",
+                "censorship",
+                "official culture",
+                "socialist realism",
+                "religion",
+                "New Constitution of 1936",
+                "Cult of Stalin"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -7162,7 +8017,58 @@
                 "text": "<p>One profound effect of censorship and the Cult of Stalin was crushing free expression under rigid cultural conformity. State censor Glavlit vetted every newspaper, radio broadcast, book, and film before release, while “Socialist Realism” ordered writers and artists to depict joyful workers striving toward radiant communism. Outstanding figures such as poet Anna Akhmatova or composer Shostakovich risked arrest or silencing whenever creativity strayed beyond cheerful propaganda, replacing authentic cultural debate with monotonous official praise.</p><p>A second lasting effect was rewriting history systematically to manufacture unquestioning devotion to Stalin. Specialist editors airbrushed purged rivals—Trotsky, Kamenev, Zinoviev, and even disgraced NKVD chief Yezhov—completely out of iconic photographs and films. Official textbooks such as the 1938 <em>Short Course</em> minimised rivals’ wartime achievements while elevating Stalin as Lenin’s sole brilliant partner during 1917. Raised inside this seamless echo chamber, millions of young Soviet citizens developed sincere admiration for Stalin as an infallible “father of the nation”.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from Cult of Stalin, Censorship & Rewriting History, prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "propaganda",
+                "censorship",
+                "official culture",
+                "socialist realism",
+                "religion",
+                "New Constitution of 1936",
+                "Cult of Stalin"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -7193,7 +8099,64 @@
                 "text": "<p>Throughout the 1930s, Stalin’s regime combined relentless adoration with ferocious violence. Judging whether propaganda and the Cult of Stalin outweighed NKVD terror requires distinguishing enthusiastic consent from enforced submission. Assessed carefully, propaganda manufactured invaluable loyalty and shaped youthful belief, yet NKVD terror and the Gulags remained the indispensable ultimate foundation holding dictatorship together.</p><p>First, propaganda, censorship, and rewriting history generated powerful everyday support. Controlled strictly through Glavlit, newspapers, radio, and Socialist Realist films bombarded citizens with glowing images of Stalin alongside happy workers and heroic Stakhanovites. Airbrushed photographs and rewritten textbooks erased Trotsky and elevated Stalin as Lenin’s natural heir. Among younger generations reaping new schools and factory jobs, the Cult built authentic pride and trust rather than mere reluctant compliance.</p><p>Second, the Great Purges and Gulag camps silenced doubt with unstoppable brutality. Whenever harsh rations, housing queues, or brutal grain requisitions shattered glowing poster fantasies, NKVD midnight arrests crushed grumbling immediately. Public Show Trials terrorised old elites, while millions imprisoned inside arctic Gulags served as a stark warning to neighbours and colleagues. Nobody could risk challenging propaganda publicly without endangering their entire family.</p><p>Third, both mechanisms worked in seamless partnership. Official propaganda did not replace terror—it justified it, portraying innocent purged victims as monstrous saboteurs plotting foreign invasion. Conversely, fear forced terrified journalists, filmmakers, and teachers to churn out ever-louder praise praising Stalin’s genius purely to survive.</p><p>Overall, I disagree slightly that propaganda outweighed terror as the core guarantee of Stalin’s power. Measured by daily energy and youth enthusiasm, the Cult of Stalin mattered immensely; yet measured by crisis resilience—especially during famine and purge years—fear of the NKVD and the Gulag formed the decisive iron backbone keeping every citizen loyal. Consent built energy among loyal youths during parades and construction drives, yet lethal fear of arrest guaranteed submission whenever reality contradicted official slogans praising Stalin’s perfection. Propaganda shaped belief powerfully among young recruits, yet midnight NKVD arrests remained the iron shield crushing any lasting challenge to dictatorship.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “Propaganda and the Cult of Stalin were more important than NKVD terror in keeping Stalin in power during the 1930s” using “Censorship and rewriting history” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Censorship and rewriting history; Great Purges and Gulag camps) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Great Purges and Gulag camps and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "propaganda",
+                "censorship",
+                "official culture",
+                "socialist realism",
+                "religion",
+                "New Constitution of 1936",
+                "Cult of Stalin"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13"
           }
         ]
       },
@@ -8345,7 +9308,58 @@
                 "text": "<p>The author conveys a poignant, starkly critical impression exposing grinding urban deprivation hidden beneath empty propaganda promises. Intimate details create claustrophobia instantly: “Five cramped families”, “one dripping cold tap”, and “thin curtains” dividing bunks strip away dignity and privacy. Sensory discomfort—“winter draughts rattled cracked windowpanes” and “weary mothers” standing in “endless queues”—portrays ordinary women bearing relentless daily exhaustion.</p><p>Content selection sharpens this verdict brilliantly through closing irony. Juxtaposing “patched winter boots” and “frustratingly bare” shelves immediately against “a proud poster” announcing “gleaming palaces waiting just around the socialist corner” exposes cruel official dishonesty—while omitting new Moscow Metro stations or free clinics. That biting contrast leaves an unforgettable impression of hardship mocking utopian slogans.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about Living & Working Conditions: Towns vs Countryside.",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "living",
+                "working conditions",
+                "towns",
+                "countryside",
+                "social groups",
+                "kommunalki",
+                "internal passport"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -8372,7 +9386,58 @@
                 "text": "<p>One glaring effect of rapid industrialisation (1928–41) was catastrophic strain on urban housing and everyday living standards. Nearly thirty million rural migrants poured into booming cities such as Moscow, Leningrad, and Magnitogorsk far faster than construction crews built homes. Entire families squeezed inside single rooms of shared communal flats (<em>kommunalki</em>), queuing for communal stoves and cold taps, while real wages dipped sharply during the First Five-Year Plan and retail shops suffered persistent shortages of shoes, clothing, and fresh meat.</p><p>A second transformative effect was imposing severe workplace control paired with selective upward mobility. Determined to stop high worker turnover, the regime introduced internal passports, strict workbooks, and criminal penalties for absenteeism or arriving twenty minutes late. Yet industrialisation also opened free factory training, cheap canteen meals, and prestigious bonuses for skilled machinists or Stakhanovites—allowing loyal, ambitious newcomers to climb into respected technical careers completely closed to peasants before 1917.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from Living & Working Conditions: Towns vs Countryside, prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "living",
+                "working conditions",
+                "towns",
+                "countryside",
+                "social groups",
+                "kommunalki",
+                "internal passport"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -8403,7 +9468,64 @@
                 "text": "<p>Between the hopeful mid-1920s NEP and Germany’s June 1941 invasion, Stalin transformed Soviet towns and villages beyond recognition. Judging whether life genuinely improved requires balancing genuine welfare and employment gains against crushing urban scarcity and rural devastation. Assessed carefully, although a minority gained education and skilled jobs, life grew dramatically harsher and more precarious for most Soviet citizens.</p><p>First, urban jobs and social welfare delivered real progress for loyal newcomers. By the early 1930s, mass unemployment disappeared, while free healthcare clinics, literacy drives, subsidised factory canteens, and night colleges expanded opportunity sharply. Millions of rural youths climbed out of poverty into engineering, teaching, and skilled industrial posts—enjoying greater security once rationing eased briefly during the mid-1930s.</p><p>Second, urban housing, discipline, and terror sharply eroded daily quality of life. Booming migration packed whole families into cramped rooms of shared communal flats lacking basic privacy, heating, or clean water. Bare shop shelves forced exhausting queues for grey bread and sturdy boots, while internal passports and harsh absenteeism laws trapped workers at demanding benches beneath relentless Stakhanovite quotas and NKVD fear.</p><p>Third, collectivisation inflicted unmitigated disaster across the Soviet countryside. Compared with modest recovery under the 1920s NEP, peasants after 1929 lost independent plots, endured mass dekulakisation deportations, and suffered the cataclysmic Great Famine (1932–33) claiming roughly five to seven million lives. Treated practically as second-class citizens denied internal passports, collective farmers laboured for meagre wages while feeding urban centres first.</p><p>Overall, I strongly disagree that life improved for most people between 1924 and 1941. Measured strictly by literacy and heavy-industry jobs, undeniable gains appeared in towns; yet measured across basic comfort, food security, safety, and personal freedom—especially for the rural majority—suffering vastly outweighed improvement. Even where Soviet factories expanded modern opportunity for ambitious youths, harsh discipline, scarce food, and ruthless rural collectivisation made everyday life far harder for millions across both town and countryside. Measured honestly by human safety and living standards, Stalin’s industrial drive came at a staggering, unforgettable social cost.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “Life improved for most Soviet people in towns and countryside between 1924 and 1941” using “Collectivisation and rural living conditions” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Collectivisation and rural living conditions; Urban jobs, housing, and social welfare) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Urban jobs, housing, and social welfare and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "living",
+                "working conditions",
+                "towns",
+                "countryside",
+                "social groups",
+                "kommunalki",
+                "internal passport"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15"
           }
         ]
       },
@@ -9544,7 +10666,57 @@
                 "text": "<p>The author crafts a nuanced, sharply double-edged impression presenting Stalinist schooling as impressive modernisation harnessed to ruthless indoctrination. Vivid visual optimism—“Red neckerchiefs fluttered smartly”, “shining new brick schools”, and “mastered physics and geometry rapidly”—celebrates tangible progress replacing backward “muddy huts”. Immediately, however, the turning word “yet” shifts tone from admiration to unease.</p><p>Disciplined diction exposes total ideological conditioning: “copied loyal slogans”, “rewritten history book”, and “drilled obedience” recast bright lessons as political control. Highlighting that state duty ranked “far above family secrets or private dreams” captures chilling intrusion into private loyalty—while omitting genuine student pride or later university mobility. That balanced framing leaves a powerful impression of learning fused inseparably with loyalty.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about Education, Youth & Rewriting the Past (1924–41).",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "Young Pioneers",
+                "Komsomol",
+                "Pavlik Morozov",
+                "Short Course",
+                "rewriting history",
+                "Stalin’s dictatorship"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 17"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -9571,7 +10743,57 @@
                 "text": "<p>One transformative effect of Stalin’s education reforms during the 1930s was creating a far more literate, technically skilled workforce serving rapid industrialisation. Reversing relaxed 1920s classroom experiments, the regime enforced compulsory primary schooling, strict uniforms, formal exams, and heavy emphasis upon mathematics, physics, and engineering. Nationwide literacy jumped above 85 per cent by 1939, while expanded technical colleges supplied the engineers, doctors, teachers, and managers indispensable to running Five-Year Plan factories and surviving modern total war after 1941.</p><p>A second profound effect was deep political indoctrination moulding loyal future communists through youth groups. Through the Octobrists, Young Pioneers, and Komsomol, millions enjoyed camps, sports, and patriotic parades alongside constant ideological instruction glorifying Stalin as the nation’s infallible father. Rewritten history textbooks erased purged rivals while praising obedience above private loyalty—producing an energetic, fiercely devoted generation willing to build harsh industrial cities and sacrifice everything for the Soviet homeland across industry and war.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from Education, Youth & Rewriting the Past (1924–41), prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "Young Pioneers",
+                "Komsomol",
+                "Pavlik Morozov",
+                "Short Course",
+                "rewriting history",
+                "Stalin’s dictatorship"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -9602,7 +10824,63 @@
                 "text": "<p>Between 1924 and 1941, Soviet schools abandoned relaxed 1920s experiments for uniforms, strict exams, and intense political instruction. Judging whether raising literacy was Stalin’s main aim requires weighing basic reading campaigns against urgent industrial training and ideological loyalty. Assessed carefully, although rising literacy delivered spectacular headlines, forging skilled workers and obedient, loyal citizens were Stalin’s true overriding objectives.</p><p>First, raising literacy was genuinely vital as a practical foundation. In a vast empire where most peasants could not read in 1917, compulsory primary education and nationwide adult literacy drives lifted reading rates dramatically above 85 per cent by 1939. Yet literacy itself was never pursued purely for personal enjoyment—literate citizens could read propaganda banners, newspapers, and technical factory manuals efficiently.</p><p>Second, training skilled workers for industrialisation reshaped the entire curriculum after 1931. Rapid Five-Year Plan expansion suffered desperately from shortages of qualified engineers, doctors, metallurgists, and railway managers. Restoring strict classroom discipline, formal tests, core maths, physics, and expanded technical colleges turned Soviet education directly into an industrial recruitment pipeline powering heavy production and defence readiness.</p><p>Third, creating loyal citizens through rewritten history and youth groups anchored totalitarian survival. Teachers used approved textbooks erasing Trotsky and elevating Stalin as Lenin’s sole true heir, while millions joined the Octobrists, Young Pioneers, and Komsomol. Enjoying sports, camping, and patriotic parades alongside political lectures—and celebrating heroes like Pavlik Morozov—moulded eager young activists placing loyalty to Stalin firmly above private doubts or family ties.</p><p>Overall, I disagree that raising literacy alone was Stalin’s main aim across 1924–41. Measured strictly as an outcome, literacy gains were astonishing; yet measured by intent, basic reading served chiefly as the gateway to two deeper priorities: supplying technical experts for heavy industry and conditioning a fiercely loyal Soviet generation. Compulsory classrooms opened bright doors for millions of peasants’ children, yet every lesson simultaneously promoted strict obedience, scientific industry, and unquestioning faith in Stalin’s infallibility. Education lifted technical skills rapidly, yet served equally to build fiercely devoted citizens ready to defend the Soviet state unconditionally.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “Education policies between 1924 and 1941 mainly aimed to train loyal citizens” using “Creating loyal citizens and youth groups” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Creating loyal citizens and youth groups; Training skilled workers for industrialisation) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Training skilled workers for industrialisation and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Young Pioneers",
+                "Komsomol",
+                "Pavlik Morozov",
+                "Short Course",
+                "rewriting history",
+                "Stalin’s dictatorship"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 17"
           }
         ]
       },
@@ -10791,7 +12069,59 @@
                 "text": "<p>The author crafts a vivid, deeply sympathetic impression exposing the stark contradiction between celebrated public equality and exhausting private exhaustion. Opening with industrial energy—“clanking tractor”, “welded steel girders”, and posters “celebrating Soviet equality”—acknowledges genuine new workplace roles. Yet the sharp turning sentence—“each evening, the glowing banner vanished behind a cramped apartment door”—exposes propaganda as hollow comfort.</p><p>Sensory, mundane verbs drive home the grinding “double burden”: “queued patiently”, “washed laundry by hand inside a cold tub”, and “cooked supper alone”. Omitting positive gains like wider access to medicine or state nurseries sharpens the critique intentionally, while the blunt closing antithesis—“Legal equality arrived swiftly; fair relief at home never followed”—leaves an unforgettable impression of unfinished revolution.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about Women, Family Life, Religion & Ethnic Minorities.",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "family life",
+                "employment",
+                "political position of women",
+                "persecution of ethnic minorities",
+                "Double burden",
+                "Koreans",
+                "Great Retreat",
+                "Russification"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -10818,7 +12148,59 @@
                 "text": "<p>One striking effect of Stalin’s 1930s social policies was combining massive female employment with traditional family pressures—the notorious “double burden”. Rapid Five-Year Plan labour shortages opened engineering, teaching, medicine, and steelworks jobs to millions of women previously restricted to home or farm. However, alarms over falling birth rates and broken homes drove Stalin’s Great Retreat: the 1936 Family Code banned abortion, raised divorce fees, and glorified motherhood. Without adequate nurseries or equal male sharing of chores, exhausted women carried both full-time industry and demanding domestic duties.</p><p>A second destructive effect was aggressive suppression of religion and ethnic minority identities. Driven by communist atheism, the League of the Militant Godless demolished or closed thousands of Orthodox churches, mosques, and synagogues while arresting priests, mullahs, and rabbis. Simultaneously, strict Russification forced Russian language and Moscow-appointed leaders onto non-Russian republics, crushing national cultures in Ukraine and Central Asia and culminating in devastating Kazakh famine losses and forced deportations of suspect minority groups by the late 1930s.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from Women, Family Life, Religion & Ethnic Minorities, prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "family life",
+                "employment",
+                "political position of women",
+                "persecution of ethnic minorities",
+                "Double burden",
+                "Koreans",
+                "Great Retreat",
+                "Russification"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -10849,7 +12231,65 @@
                 "text": "<p>The 1936 Soviet Constitution proudly guaranteed equal rights for men, women, and every nationality across the USSR. Judging whether Stalin’s policies delivered genuine equality requires contrasting formal workplace slogans against daily domestic burdens, religious persecution, and brutal Russification. Assessed carefully, although women gained dramatic employment access, overall equality remained largely hollow—especially for religious believers and ethnic minorities.</p><p>First, industrialisation opened unprecedented jobs and training for women. Severe Five-Year Plan labour shortages pulled millions of women into factories, tractor stations, teaching, engineering, and medicine, lifting female literacy sharply and putting women beside men as visible economic builders. By 1937, women formed roughly 40 per cent of industrial workers and dominated the medical profession.</p><p>Second, the Great Retreat and 1936 family policy undermined female equality severely. Anxious about falling birth rates and youth crime, Stalin outlawed abortion, restricted divorce sharply, and praised traditional family mothers. Because Soviet men rarely shared chores and nurseries remained overstretched, women endured a grinding “double burden”—working ten-hour shifts before queuing for food, washing by hand, and raising children without modern appliances or senior political power.</p><p>Third, anti-religious campaigns and ruthless Russification shattered promises of ethnic equality. The League of the Militant Godless closed thousands of churches, mosques, and synagogues and persecuted clergy fiercely. Non-Russian republics suffered devastating Russification: Cyrillic script replaced local alphabets, Russian became compulsory in schools, local leaders were purged as “bourgeois nationalists”, and brutal collectivisation starved millions in Ukraine and Kazakhstan while suspect ethnic minorities faced deportation east.</p><p>Overall, I strongly disagree that Stalin’s policies brought genuine equality between 1924 and 1941. Measured purely by women entering paid professions, partial progress occurred; yet judged by real autonomy, cultural freedom, safety, and shared power, propaganda concealed deep inequality and violent repression. Though factories opened wider paid roles for women than ever before, true personal freedom, domestic fairness, and respect for minority faiths vanished under Stalin’s authoritarian state. Comparing paper rights in the 1936 Constitution against daily lived experience exposes the wide gulf between slogan and reality.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test the statement on Women, Family Life, Religion & Ethnic Minorities using “The Great Retreat and family policy” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (The Great Retreat and family policy; Religion and Russification) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Religion and Russification and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "family life",
+                "employment",
+                "political position of women",
+                "persecution of ethnic minorities",
+                "Double burden",
+                "Koreans",
+                "Great Retreat",
+                "Russification"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19"
           }
         ]
       },
@@ -11941,7 +13381,59 @@
                 "text": "<p>The author crafts a cinematic, deeply contrasting impression portraying June 1941 as catastrophic disaster colliding instantly against desperate, defiant resilience. Opening blitzkrieg imagery—“blazing dawn”, “armoured columns tore across”, and “stunned Red Army units” lacking “orders or ammunition”—captures total unpreparedness and horrifying loss, heightened by “burning wheatfields” and “endless columns of terrified refugees”.</p><p>Yet the sharp turning point “Yet even amid staggering collapse” transforms panic into heroic endurance. Concrete labour imagery—“sleepless factory crews pried giant lathes from concrete floors”—celebrates the extraordinary evacuation of industry eastward, while omitting Stalin’s own fatal pre-war purges and refusal to heed warnings. That dramatic pivot leaves an unforgettable impression of devastating early ruin sparking unbreakable wartime defiance.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about German Invasion & the Great Patriotic War (1941–42).",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "Operation Barbarossa",
+                "Nazi–Soviet Pact",
+                "Great Patriotic War",
+                "Siege of Leningrad",
+                "Ural Mountains",
+                "T-34 tank",
+                "Georgy Zhukov",
+                "Mother Russia"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 21"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -11968,7 +13460,59 @@
                 "text": "<p>One catastrophic effect of Germany’s June 1941 invasion (Operation Barbarossa) was shattering unprepared Soviet defences at horrific human cost. Stalin had ignored intelligence warnings and decimated experienced generals during the 1930s Great Purges. Within six months, Nazi forces captured over three million Soviet soldiers, occupied Ukraine’s vital grain belt and major industrial cities, encircled Leningrad inside a murderous 872-day siege, and drove within sight of Moscow before bitter winter and stubborn counter-attacks froze the frontline.</p><p>A second transformative effect was launching an extraordinary industrial evacuation and patriotic mobilisation. Heroic railway crews dismantled over 1,500 whole factories, transporting workers and heavy lathes safely east across the Ural Mountains out of Luftwaffe reach—building the arsenal of T-34 tanks and aircraft that later defeated Germany. Simultaneously, Stalin reopened Orthodox churches and invoked heroic Russian history alongside Soviet pride, uniting exhausted citizens behind total survival in the Great Patriotic War across every city and village.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from German Invasion & the Great Patriotic War (1941–42), prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "Operation Barbarossa",
+                "Nazi–Soviet Pact",
+                "Great Patriotic War",
+                "Siege of Leningrad",
+                "Ural Mountains",
+                "T-34 tank",
+                "Georgy Zhukov",
+                "Mother Russia"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -11999,7 +13543,65 @@
                 "text": "<p>In June 1941, German armies seemed unstoppable as panzers swept hundreds of miles into Soviet territory—yet by December 1941, Wehrmacht drives froze permanently short of Moscow. Judging the main reason for survival requires weighing brutal winter weather against extraordinary factory evacuation, fierce Soviet patriotism, and Nazi mistakes. Assessed carefully, winter bought indispensable time, yet moving factories east and stubborn Soviet resilience truly saved the USSR.</p><p>First, the savage winter of 1941–42 crippled unprepared German logistics. Hitler expected victory before autumn, issuing troops thin summer uniforms and neglecting winter lubricants. Heavy autumn mud followed by plunging minus-thirty temperatures jammed rifles, froze engines, and exhausted German soldiers just twenty miles from Moscow—handing General Zhukov’s winter-equipped Siberian divisions a critical opening to launch December’s counter-offensive.</p><p>Second, moving factories east of the Urals guaranteed lasting industrial survival. Facing imminent capture of Ukraine and western Russia, workers miraculously loaded over 1,500 entire plants—lathes, steel presses, and families—onto trains bound east across the Ural Mountains. Reassembled swiftly in open snow, these remote factories soon outproduced Germany in durable T-34 tanks, artillery, and aircraft safely beyond bomber range.</p><p>Third, Soviet patriotism and Hitler’s costly strategic mistakes swung morale and timing. Brutal Nazi occupation policies rallied citizens desperately behind “Mother Russia” and Stalin’s emotional wartime appeals, turning invasion into the unifying Great Patriotic War. Simultaneously, Hitler fatally delayed driving straight for Moscow by diverting vital panzers south to encircle Kyiv—costing irreplaceable dry weeks before autumn mud struck.</p><p>Overall, I disagree that winter alone was the main reason the USSR survived 1941. Weather halted Blitzkrieg dramatically outside Moscow, yet industrial evacuation, Hitler’s strategic blunder, and unyielding Soviet patriotic sacrifice actually ensured the nation lived to fight back and win. Neither cold frost nor distant geography alone stopped three million Axis troops; determined workers, relocated factories, and stubborn soldiers secured Soviet survival through unprecedented sacrifice. Pre-war Five-Year Plan steel hubs East of the Urals, angry resistance, and Hitler’s strategic delays combined to defeat Blitzkrieg outside Moscow.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “The harsh winter was the main reason the Soviet Union survived the German invasion of 1941” using “Moving factories east of the Urals” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Moving factories east of the Urals; Soviet patriotism and military mistakes by Hitler) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Soviet patriotism and military mistakes by Hitler and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Operation Barbarossa",
+                "Nazi–Soviet Pact",
+                "Great Patriotic War",
+                "Siege of Leningrad",
+                "Ural Mountains",
+                "T-34 tank",
+                "Georgy Zhukov",
+                "Mother Russia"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 21"
           }
         ]
       },
@@ -13091,7 +14693,59 @@
                 "text": "<p>The author conveys a powerful, intensely dramatic impression presenting Stalingrad as hellish endurance transforming into the war’s decisive graveyard for Germany. Claustrophobic combat imagery—“shattered brick cellars”, “blackened tractor halls”, and fighting for “a single stairwell or twisted doorway”—captures brutal attrition while “freezing ash” and “starving defenders” evoke unimaginable suffering.</p><p>Abruptly, the violent metaphor “winter jaws snapped shut” turns stubborn survival into lethal encirclement inside “a tightening ring of Soviet steel”. Content selection omits staggering Soviet civilian and military casualties to sharpen the narrative pivot—closing with the haunting verdict “grim graveyard where Hitler’s myth of victory finally died”, cementing an indelible impression of fatal German reversal.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about Stalingrad, Total War & Soviet Victory (1942–45).",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "Stalingrad",
+                "Operation Uranus",
+                "Sixth Army",
+                "Total war",
+                "Lend-Lease aid",
+                "Kursk",
+                "D-Day",
+                "Reichstag"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 23"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -13118,7 +14772,59 @@
                 "text": "<p>One transformative military effect of Stalingrad (1942–43) was turning the entire Second World War decisively against Nazi Germany. Holding shattered ruins long enough for Zhukov’s Operation Uranus to encircle General Paulus’s Sixth Army shattered German confidence and destroyed nearly 300,000 Axis troops. Combined with massive victory at Kursk (July 1943), Stalingrad pushed Wehrmacht armies into relentless retreat—carrying the Red Army westward across Poland and Czechoslovakia into Berlin in May 1945 and elevating the USSR into one of two global superpowers.</p><p>A second profound effect was reshaping Soviet society through relentless total war sacrifice. Fighting required extraordinary home-front mobilisation: millions of women worked fourteen-hour shifts welding T-34 tanks and harvesting grain while surviving brutal rationing and freezing winters. Roughly 27 million Soviet citizens died, leaving demolished cities, orphaned children, and scarred survivors—generating fierce national pride in victory alongside absolute determination never again to leave Soviet borders open to invasion. Victory forged lasting superpower resolve.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from Stalingrad, Total War & Soviet Victory (1942–45), prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "Stalingrad",
+                "Operation Uranus",
+                "Sixth Army",
+                "Total war",
+                "Lend-Lease aid",
+                "Kursk",
+                "D-Day",
+                "Reichstag"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -13149,7 +14855,65 @@
                 "text": "<p>By February 1943, the surrender of Germany’s battered Sixth Army at Stalingrad thrilled Allied capitals and stunned Berlin. Judging whether Stalingrad was the main reason the USSR defeated Germany requires separating the turning point in battle momentum from the industrial engine and Allied partnership powering victory to May 1945. Assessed carefully, Stalingrad was undeniably the decisive turning point, yet relentless total war production and Allied assistance sealed Germany’s total collapse.</p><p>First, the Battle of Stalingrad shattered Nazi invincibility permanently. Trapping roughly 300,000 Axis soldiers after months of brutal city fighting destroyed Hitler’s finest eastern army and cost vital oil ambitions in the Caucasus. Combined with Kursk five months later, Stalingrad handed strategic initiative irrevocably to the Red Army—sparking a fierce, unstoppable drive westward across Eastern Europe into the Reichstag by May 1945.</p><p>Second, total war production and women’s labour supplied the staggering firepower winning modern attrition warfare. Operating relocated Ural factories safely past Luftwaffe bombers, women, youths, and remaining men forged vast fleets of rugged T-34 tanks, Katyusha rockets, and aircraft under gruelling rationing. By 1944, Soviet industry effortlessly outbuilt Germany—replacing battlefield losses at speeds Hitler’s stretched empire simply could not match.</p><p>Third, Allied Lend-Lease aid and the Western Front accelerated collapse decisively. American Studebaker trucks, jeeps, radios, boots, and spam rations provided vital mobility enabling swift Red Army advances across vast plains. Meanwhile, Allied bombing raids crippled German fuel and aircraft factories while Italy (1943) and D-Day (1944) tore vital divisions away from the Eastern Front.</p><p>Overall, I agree largely that Stalingrad was the single greatest turning point proving Germany would lose. Yet measured across total victory by May 1945, battlefield triumph rested squarely upon ferocious Soviet total war production, immense human sacrifice, and indispensable Allied teamwork. Heroic street combat along the Volga broke Nazi momentum, yet factories and Allied trucks ensured Germany never recovered from that decisive turning point. Combined with brutal home-front sacrifice by millions of women and youths, Stalingrad launched the Soviet superpower rise dominating post-war Europe.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “Stalingrad was the main reason the Soviet Union defeated Germany by 1945” using “Total war production and women’s labour” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Total war production and women’s labour; Allied Lend-Lease aid and the Western Front) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Allied Lend-Lease aid and the Western Front and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Stalingrad",
+                "Operation Uranus",
+                "Sixth Army",
+                "Total war",
+                "Lend-Lease aid",
+                "Kursk",
+                "D-Day",
+                "Reichstag"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 23"
           }
         ]
       },
@@ -14241,7 +16005,59 @@
                 "text": "<p>The author crafts a deeply tragic, disillusioned impression contrasting immense wartime sacrifice against bitter post-war repression. Sombre opening imagery—“silent rubble”, “roofless schools”, and “blackened steelworks”—grounds victory inside exhausting ruin rather than celebration. Describing survivors “praying quietly for freer days” heightens emotional betrayal before the abrupt pivot “Instead”.</p><p>Chilling verbs document Stalin’s renewed crackdown: “tightened censorship”, “jailed returning prisoners as suspected traitors”, and “filled harsh camps anew”. Content selection highlights renewed terror while omitting genuine recovery in heavy industry, the 1949 atomic triumph, or housing repairs. The razor-sharp closing antithesis—“Victory won pride abroad; fear returned swiftly at home”—seals an indelible impression of triumphant empire crushing its own weary citizens.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about Post-War Reconstruction, Control & Stalin’s Death (1945–53).",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "Fourth Five-Year Plan",
+                "1946–47 famine",
+                "Atomic bomb",
+                "Igor Kurchatov",
+                "Zhdanovshchina",
+                "Leningrad Affair",
+                "Doctors’ Plot",
+                "5 March 1953"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -14268,7 +16084,59 @@
                 "text": "<p>One transformative effect of post-war reconstruction (1945–53) was rapidly rebuilding the USSR into a nuclear superpower at steep domestic sacrifice. Driven by the Fourth Five-Year Plan (1946–50), millions of exhausted citizens, female workers, Gulag prisoners, and dismantled German factory equipment restored coal, iron, steel, and rail output above pre-war 1940 levels. Developing the atomic bomb in August 1949 cemented global superpower status against America—yet consumer goods stayed neglected, and severe drought plus rigid quotas triggered a deadly 1946–47 famine.</p><p>A second grim effect was dashing popular hopes of post-war freedom through renewed terror and isolation. Suspicious of soldiers who had glimpsed Western living standards, Stalin shipped hundreds of thousands of repatriated prisoners straight to Siberian Gulags. Under Andrei Zhdanov, harsh censorship attacked writers, musicians, and Jewish intellectuals as “cosmopolitans”. Fresh purges like the Leningrad Affair (1949) and fabricated Doctors’ Plot (1953) paralysed even Stalin’s closest circle until his sudden stroke ended thirty years of iron rule on 5 March 1953.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from Post-War Reconstruction, Control & Stalin’s Death (1945–53), prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "Fourth Five-Year Plan",
+                "1946–47 famine",
+                "Atomic bomb",
+                "Igor Kurchatov",
+                "Zhdanovshchina",
+                "Leningrad Affair",
+                "Doctors’ Plot",
+                "5 March 1953"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -14299,7 +16167,65 @@
                 "text": "<p>When Germany surrendered in May 1945, the USSR stood simultaneously victorious and devastated—having lost roughly 27 million citizens and thousands of towns. Judging whether post-war reconstruction or renewed terror mattered more between 1945 and Stalin’s death in March 1953 requires separating external superpower strength from internal political survival. Assessed carefully, reconstruction swiftly rebuilt formidable global might, yet renewed terror and rigid censorship remained equally essential to suppressing tired expectations inside Soviet borders.</p><p>First, the Fourth Five-Year Plan and nuclear programme achieved astonishing strategic recovery. Drawing upon German reparations, exhausted civilian effort, and forced Gulag labour, steel, coal, oil, and electricity output surpassed pre-war 1940 figures by 1950. Breaking America’s nuclear monopoly in August 1949—alongside loyal communist buffers across Eastern Europe—secured unrivalled Soviet superpower status guarding borders against perceived Cold War threats.</p><p>Second, post-war censorship, Gulags, and renewed purges crushed any hope of political relaxation. Stalin feared returning veterans exposed to European prosperity might demand democracy or consumer comfort. Hundreds of thousands of repatriated prisoners entered Siberian Gulags; Zhdanov’s cultural crackdown silenced writers and scientists; antisemitic purges attacked Jewish professionals; and the 1949 Leningrad Affair plus 1953 Doctors’ Plot terrorised even senior ministers until Stalin’s final stroke.</p><p>Third, weighing both against domestic strain reveals how tightly they depended upon each other. Rebuilding heavy steel and bombs left food, housing, and clothing painfully scarce—even amid the brutal 1946–47 famine—giving weary people strong cause to resent sacrifice. Without renewed police fear suppressing whispers, reconstruction could easily have triggered unrest; conversely, without recovered industry and atomic power, terror could not secure superpower respect abroad.</p><p>Overall, I agree only partially with the statement. Measured by international prestige and military power, reconstruction between 1945 and 1953 restored Soviet strength remarkably; yet measured by internal obedience right up to Stalin’s death, renewed terror and censorship worked inseparably alongside economic recovery to preserve unchallenged dictatorship. Heavy recovery won superpower respect globally, yet fear, censorship, and forced labour remained the iron foundation preserving Stalin’s grip right to his final stroke.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “Post-war reconstruction between 1945 and 1953 restored the Soviet Union” using “Fourth Five-Year Plan and nuclear power” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Fourth Five-Year Plan and nuclear power; Post-war censorship, Gulags, and control to 1953) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Post-war censorship, Gulags, and control to 1953 and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Fourth Five-Year Plan",
+                "1946–47 famine",
+                "Atomic bomb",
+                "Igor Kurchatov",
+                "Zhdanovshchina",
+                "Leningrad Affair",
+                "Doctors’ Plot",
+                "5 March 1953"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25"
           }
         ]
       },

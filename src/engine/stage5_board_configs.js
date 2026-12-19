@@ -345,7 +345,167 @@ export function resolveBoardStructureGuide(q, unitId = '', boardConfig = null) {
     };
   }
 
-  // 2. AQA GCSE History (8145)
+  // 2. Cambridge IGCSE History (0470 / 0977 — Zero SPaG)
+  if (cfg.isCie) {
+    if (qType.includes('cie_p1_describe_4') || marks === 4) {
+      return {
+        title: 'Cambridge IGCSE Paper 1 (a) Recall & Describe [4m • 5 mins • Zero SPaG]',
+        steps: [
+          { tag: '1–4', text: 'Give 4 crisp, accurate factual points (or 2 well-developed points) directly naming dates, people, terms, or actions.' },
+        ],
+        rule: 'Pure AO1 recall (1 mark per valid point). Skip introductions, analysis, and conclusions to bank time for Parts (b) and (c).',
+      };
+    }
+    if (qType.includes('cie_p1_explain_6') || marks === 6) {
+      return {
+        title: `Cambridge IGCSE Paper 1 (b) “Explain Why…” [6m • ${q?.time_minutes || q?.targetMins || 10} mins • Zero SPaG]`,
+        steps: [
+          { tag: 'R1', text: 'Reason 1 [PEEL]: State a clear cause, support with exact historical detail, and explicitly explain HOW it led to the outcome.' },
+          { tag: 'R2', text: 'Reason 2 [PEEL]: Develop a second distinct reason in a new paragraph with the same causal link back to the question.' },
+        ],
+        rule: 'Two clearly explained causal paragraphs earn 6/6. Pure chronological storytelling caps at Level 2 (3/6).',
+      };
+    }
+    if (qType.includes('cie_p2_source_7') || marks === 7 || marks === 8) {
+      return {
+        title: `Cambridge IGCSE Paper 2 Document Enquiry [${marks}m • 14 mins • Zero SPaG]`,
+        steps: [
+          { tag: 'C', text: 'Quote specific words or details from the source(s) to answer the exact question (message, purpose, utility, or surprise).' },
+          { tag: 'P', text: 'Use provenance (who wrote it, when, for whom, and why) plus contextual knowledge to evaluate the source — never generic “biased” claims.' },
+        ],
+        rule: 'Top band requires linking source detail + author purpose/context directly to the question focus.',
+      };
+    }
+    if (qType.includes('cie_p2_hypothesis_9') || marks === 9 || marks === 12) {
+      return {
+        title: `Cambridge IGCSE Paper 2 Synoptic Hypothesis [${marks}m • ${q?.time_minutes || q?.targetMins || 20} mins • Zero SPaG]`,
+        steps: [
+          { tag: 'S+', text: 'Group and cite the sources that SUPPORT the hypothesis using brief quotes and source letters.' },
+          { tag: 'S−', text: 'Group and cite the contrasting sources that CHALLENGE the hypothesis.' },
+          { tag: 'V', text: 'Test reliability/context across the sources to deliver a reasoned judgement on how far they support the claim.' },
+        ],
+        rule: 'Cover BOTH supporting and challenging sources explicitly by letter to unlock the top band.',
+      };
+    }
+    if (qType.includes('cie_p4_account_15') || marks === 15) {
+      return {
+        title: 'Cambridge IGCSE Paper 4 (a) “Write an Account…” [15m • 20 mins • Zero SPaG]',
+        steps: [
+          { tag: '1', text: 'Opening Phase: Establish the starting events with precise names, dates, and context strictly focused on the prompt.' },
+          { tag: '2', text: 'Turning Points: Trace key developments in clear chronological order showing how each step unfolded.' },
+          { tag: '3', text: 'Outcome: Bring the account cleanly to its conclusion with rich, accurate AO1 detail throughout.' },
+        ],
+        rule: 'Tightly focused, logically sequenced AO1 narrative — avoid dumping unrelated background.',
+      };
+    }
+    if (qType.includes('cie_p4_discuss_25') || marks >= 25) {
+      return {
+        title: 'Cambridge IGCSE Paper 4 (b) “Discuss…” Extended Essay [25m • 35 mins • Zero SPaG]',
+        steps: [
+          { tag: 'F1', text: 'Facet 1: Analyse the named factor/impact in depth with precise dates, figures, and causal links.' },
+          { tag: 'F2', text: 'Facets 2–3: Weigh 2+ contrasting facets, groups, or rival factors across the period (single-facet essays cap at 15/25).' },
+          { tag: 'V', text: 'Sustained Verdict: Weigh relative significance across your facets to reach a decisive conclusion.' },
+        ],
+        rule: 'Multi-facet AO2 analysis is mandatory for Level 4/5 (16–25 marks). Zero SPaG marks.',
+      };
+    }
+    return {
+      title: `Cambridge IGCSE Paper 1 (c) “How Far Do You Agree?” [10m • ${q?.time_minutes || q?.targetMins || 14} mins • Zero SPaG]`,
+      steps: [
+        { tag: 'For', text: 'Paragraph 1 (Support): Explain why the named factor/view in the statement is strong, using precise dates and examples.' },
+        { tag: 'Ag.', text: 'Paragraph 2 (Challenge): Explain 1–2 rival reasons or counter-arguments with equally sharp evidence.' },
+        { tag: 'V', text: 'Verdict: Deliver a direct “how far” judgement weighing which side mattered more and why (do not just summarise).' },
+      ],
+      rule: 'One-sided answers cap at 6/10 — you need balanced explanation on BOTH sides plus a reasoned verdict for 9–10/10.',
+    };
+  }
+
+  // 3. Pearson Edexcel International GCSE History (4HI1 — Zero SPaG)
+  if (cfg.isIgcseEdexcel) {
+    if (qType.includes('igcse_edexcel_impression_6')) {
+      return {
+        title: 'Edexcel 4HI1 Paper 1 (a) Extract Impression [6m • 7 mins • Zero SPaG]',
+        steps: [
+          { tag: 'I', text: 'State the overall impression the author gives in one crisp opening sentence.' },
+          { tag: 'L', text: 'Support it by analysing the author’s language/tone (short quotes) AND what facts they chose to include or leave out.' },
+        ],
+        rule: 'Focus strictly on Extract A — do NOT argue with the author using own knowledge on Part (a).',
+      };
+    }
+    if (qType.includes('igcse_edexcel_effects_8')) {
+      return {
+        title: 'Edexcel 4HI1 Paper 1 (b) “Explain Two Effects…” [8m • 12 mins • Zero SPaG]',
+        steps: [
+          { tag: 'E1', text: 'Effect 1: Name a clear consequence, back it with exact factual detail, and show how it changed the situation.' },
+          { tag: 'E2', text: 'Effect 2: Explain a second distinct effect in a new paragraph with equally precise detail.' },
+        ],
+        rule: 'Two separate developed effects are required — writing only one caps the answer at 4/8.',
+      };
+    }
+    if (qType.includes('igcse_edexcel_features_6')) {
+      return {
+        title: 'Edexcel 4HI1 Paper 2A (a) “Describe Two Features…” [6m • 7 mins • Zero SPaG]',
+        steps: [
+          { tag: 'F1', text: 'Feature 1 [3m]: Identify one clear feature + develop it with specific names, dates, or statistics.' },
+          { tag: 'F2', text: 'Feature 2 [3m]: Identify a second distinct feature + support with accurate contextual detail.' },
+        ],
+        rule: 'One feature alone caps at 3/6 — keep both features sharp, factual, and directly tied to the prompt.',
+      };
+    }
+    if (qType.includes('igcse_edexcel_crossref_8')) {
+      return {
+        title: 'Edexcel 4HI1 Paper 2A (b) Cross-Referencing Sources [8m • 12 mins • Zero SPaG]',
+        steps: [
+          { tag: 'A', text: 'Support / Agreement: Quote specific claims where Source B directly backs up Source A.' },
+          { tag: 'D', text: 'Difference / Limits: Identify where Source B differs in emphasis, detail, or tone from Source A.' },
+          { tag: 'V', text: 'Extent Judgement: Conclude cleanly on “how far” Source B supports Source A.' },
+        ],
+        rule: 'You must identify BOTH agreement AND difference across the two sources to score 5–8/8.',
+      };
+    }
+    if (qType.includes('igcse_edexcel_interp_16')) {
+      return {
+        title: 'Edexcel 4HI1 Paper 2A (c) Evaluate Interpretation [16m • 25 mins • Zero SPaG]',
+        steps: [
+          { tag: 'C', text: 'Test Extract C: Explain how far Extract C’s view is supported using Source A/B details AND precise own knowledge.' },
+          { tag: 'Alt', text: 'Challenge / Counter-View: Use contrasting evidence from the sources and wider own knowledge to test its limits.' },
+          { tag: 'V', text: 'Sustained Verdict: Reach a reasoned judgement weighing the sources and your contextual knowledge.' },
+        ],
+        rule: 'Integrate BOTH provided sources/extract AND precise own knowledge throughout — zero SPaG marks on 4HI1.',
+      };
+    }
+    if (qType.includes('igcse_edexcel_compare_6')) {
+      return {
+        title: 'Edexcel 4HI1 Paper 2B (a) Similarity / Difference [6m • 7 mins • Zero SPaG]',
+        steps: [
+          { tag: 'C1', text: 'Comparison 1 [3m]: State one clear similarity/difference and prove it with specific facts from BOTH named periods.' },
+          { tag: 'C2', text: 'Comparison 2 [3m]: State a second distinct comparison supported by exact detail from BOTH periods.' },
+        ],
+        rule: 'Every comparison must cite concrete facts from BOTH dates/periods named in the stem (1 comparison caps at 3/6).',
+      };
+    }
+    if (qType.includes('igcse_edexcel_causes_8')) {
+      return {
+        title: 'Edexcel 4HI1 Paper 2B (b) “Explain Two Causes…” [8m • 12 mins • Zero SPaG]',
+        steps: [
+          { tag: 'C1', text: 'Cause 1: Explain one distinct reason why change occurred, with exact dates, people, and causal link.' },
+          { tag: 'C2', text: 'Cause 2: Develop a second separate cause in a new paragraph linking directly to the outcome.' },
+        ],
+        rule: 'One cause alone caps at 4/8 — two clearly linked causal paragraphs access Level 3/4 (6–8/8).',
+      };
+    }
+    return {
+      title: 'Edexcel 4HI1 Evaluative Essay [16m • 25 mins • Zero SPaG]',
+      steps: [
+        { tag: '1', text: 'Named Factor / Stimulus 1: Analyse the stated view with precise dates, events, and explicit causal explanation.' },
+        { tag: '2', text: 'Stimulus 2 + Own Aspect (3 Aspects Total): Weigh two further distinct factors — including at least one from independent own knowledge.' },
+        { tag: 'V', text: 'Criteria-Led Verdict: Deliver a clear judgement (“How far do you agree?”) weighing relative importance across your three aspects.' },
+      ],
+      rule: 'Three distinct aspects (2 stimulus bullets + 1 own aspect) unlock Level 4 (13–16/16). Zero SPaG marks on 4HI1.',
+    };
+  }
+
+  // 4. AQA GCSE History (8145)
   if (cfg.isAqa) {
     if (qType.includes('aqa_interp_diff_4')) {
       return {

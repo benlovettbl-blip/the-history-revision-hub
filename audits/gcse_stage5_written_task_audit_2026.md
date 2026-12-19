@@ -1,22 +1,22 @@
 # GCSE Stage-5 Written Task Audit Report (2026)
 
-- **Scope:** All **35 active GCSE units** (1639 lesson questions) + **Mock Exam Banks** (682 extra questions)
+- **Scope:** All **41 active GCSE units** (1855 lesson questions) + **Mock Exam Banks** (754 extra questions)
 - **Mode:** Strictly Read-Only Diagnostic (zero edits to `data/`, `src/`, `public/`, or PDFs)
 
 ## 1. Executive Summary
 
-- **Schema Split (`ARRAY` vs `OBJECT`):** **0 units** use `ARRAY`, while **35 units** use `OBJECT`.
-- **Stage-5 Renderer Unification:** **31 Edexcel/AQA units** and **4/4 OCR units** run on unified `stage5_exam_renderer.js` (OCR `J198` via `ancient_lesson_renderer.js`, with timers, Projector Mode, scaffolding drawers, and tiered model tabs).
+- **Schema Split (`ARRAY` vs `OBJECT`):** **0 units** use `ARRAY`, while **41 units** use `OBJECT`.
+- **Stage-5 Renderer Unification:** **37 Edexcel/AQA units** and **4/4 OCR units** run on unified `stage5_exam_renderer.js` (OCR `J198` via `ancient_lesson_renderer.js`, with timers, Projector Mode, scaffolding drawers, and tiered model tabs).
 - **Legacy Double-Renderer (`lesson.tasks`):** **0 units** carry `lesson.tasks`.
-- **Missing Pupil Scaffolding:** **6 units** lack full `scaffolding` coverage: aqa_migration_empires (0/28), cie_20c_core (0/36), cie_germany (0/36), cie_russia (0/36), cie_usa (0/36), cie_ww1 (0/36).
-- **Missing Examiner Tips:** **5 units** lack full `examiner_tip` coverage: cie_20c_core (0/36), cie_germany (0/36), cie_russia (0/36), cie_usa (0/36), cie_ww1 (0/36).
-- **Hardcoded Workbook Badge Fallback:** **5 units** omit explicit `inWorkbook` flags: cie_20c_core (0/36), cie_germany (0/36), cie_russia (0/36), cie_usa (0/36), cie_ww1 (0/36).
-- **Tariff / Command-Stem / SPaG Drift:** **6 units** have explicit tariff, SPaG, or legacy-stem flags; **3 units** are missing at least one official paper question family in `lesson.exam_practice`.
+- **Missing Pupil Scaffolding:** **0 units** lack full `scaffolding` coverage.
+- **Missing Examiner Tips:** **0 units** lack full `examiner_tip` coverage.
+- **Hardcoded Workbook Badge Fallback:** **0 units** omit explicit `inWorkbook` flags.
+- **Tariff / Command-Stem / SPaG Drift:** **0 units** have explicit tariff, SPaG, or legacy-stem flags; **3 units** are missing at least one official paper question family in `lesson.exam_practice`.
 - **Upgraded Outward Spec-Lock (Lowercase Loophole Closed):**
-  - Capitalised off-spec terms: **2 units**
-  - Off-spec parenthetical sub-constraints (e.g. `(including shell shock)`): **2 units**
-  - Lowercase off-spec historical noun phrases: **34 units**
-  - Over-narrowed sub-focus stems: **1 units**
+  - Capitalised off-spec terms: **7 units**
+  - Off-spec parenthetical sub-constraints (e.g. `(including shell shock)`): **6 units**
+  - Lowercase off-spec historical noun phrases: **40 units**
+  - Over-narrowed sub-focus stems: **5 units**
 
 ## 2. Cross-Board Uniformity Matrix
 
@@ -51,12 +51,18 @@
 | `aqa_america_opportunity` | 8145/1A/D | Shared | OBJECT | 48 | 0 | 48/48 | 48/48 | 48/48 | 0/48 | 48/48 | 4m×24, 8m×13, 12m×11 | 0 | 14 |
 | `aqa_norman_england` | 8145/2B/A | Shared | OBJECT | 39 | 0 | 39/39 | 39/39 | 39/39 | 39/39 | 39/39 | 8m×36, 16m×3 | 0 | 6 |
 | `aqa_power_people` | 8145/2A/B | Shared | OBJECT | 44 | 0 | 44/44 | 44/44 | 44/44 | 0/44 | 44/44 | 8m×40, 16m×4 | 0 | 4 |
-| `aqa_migration_empires` | 8145/2A/C | Shared | OBJECT | 28 | 0 | 0/28 | 28/28 | 28/28 | 0/28 | 28/28 | 8m×24, 20m×4 | 4 | 9 |
-| `cie_20c_core` | 0470/0977 Option B | Shared | OBJECT | 36 | 0 | 0/36 | 0/36 | 36/36 | 0/36 | 0/36 | 4m×12, 6m×11, 7m×3, 9m×2, 10m×8 | 36 | 7 |
-| `cie_germany` | 0470/0977 Depth B | Shared | OBJECT | 36 | 0 | 0/36 | 0/36 | 36/36 | 0/36 | 0/36 | 4m×12, 6m×8, 10m×8, 15m×4, 25m×4 | 36 | 7 |
-| `cie_russia` | 0470/0977 Depth C | Shared | OBJECT | 36 | 0 | 0/36 | 0/36 | 36/36 | 0/36 | 0/36 | 4m×12, 6m×12, 10m×12 | 36 | 8 |
-| `cie_usa` | 0470/0977 Depth D | Shared | OBJECT | 36 | 0 | 0/36 | 0/36 | 36/36 | 0/36 | 0/36 | 4m×12, 6m×12, 10m×12 | 36 | 7 |
-| `cie_ww1` | 0470/0977 Depth A | Shared | OBJECT | 36 | 0 | 0/36 | 0/36 | 36/36 | 0/36 | 0/36 | 4m×12, 6m×12, 10m×12 | 36 | 11 |
+| `aqa_migration_empires` | 8145/2A/C | Shared | OBJECT | 28 | 0 | 28/28 | 28/28 | 28/28 | 0/28 | 28/28 | 8m×24, 16m×4 | 0 | 9 |
+| `cie_20c_core` | 0470/0977 Option B | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 4m×12, 6m×11, 7m×3, 9m×2, 10m×8 | 0 | 7 |
+| `cie_germany` | 0470/0977 Depth B | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 4m×12, 6m×8, 10m×8, 15m×4, 25m×4 | 0 | 7 |
+| `cie_russia` | 0470/0977 Depth C | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 4m×12, 6m×12, 10m×12 | 0 | 8 |
+| `cie_usa` | 0470/0977 Depth D | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 4m×12, 6m×12, 10m×12 | 0 | 7 |
+| `cie_ww1` | 0470/0977 Depth A | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 4m×12, 6m×12, 10m×12 | 0 | 11 |
+| `igcse_edexcel_germany` | 4HI1/01 Opt 3 | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 6m×12, 8m×12, 16m×12 | 0 | 10 |
+| `igcse_edexcel_cold_war` | 4HI1/01 Opt 6 | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 6m×12, 8m×12, 16m×12 | 0 | 16 |
+| `igcse_edexcel_ussr` | 4HI1/01 Opt 5 | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 6m×12, 8m×12, 16m×12 | 0 | 9 |
+| `igcse_edexcel_usa` | 4HI1/02 Opt A4 | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 6m×12, 8m×12, 16m×12 | 0 | 10 |
+| `igcse_edexcel_medicine` | 4HI1/02 Opt B2 | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 6m×12, 8m×12, 16m×12 | 0 | 13 |
+| `igcse_edexcel_ww1` | 4HI1/02 Opt A1 | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 6m×12, 8m×12, 16m×12 | 0 | 8 |
 
 ## 3. Pearson Edexcel (`1HI0`, 15 Units)
 
@@ -260,7 +266,7 @@
   - Mock `lesson_3`: `alleged opponents` — _Give two things you can infer from Source A about how the CCP treated alleged opponents in 1951._
   - Mock `lesson_4`: `causes of success of Mao and the CCP in` — _Study Sources B and C. How useful are Sources B and C for an enquiry into the causes of success of Mao and the CCP in th_
 
-## 4. AQA GCSE History (`8145`, 9 Units)
+## 4. AQA GCSE History (`8145`, 11 Units)
 
 ### `aqa_germany` (8145/1A/B) — 51 lesson Qs | 12 mock bank Qs
 - **Lowercase Off-Spec Noun Phrases (3 questions flagged):**
@@ -378,11 +384,6 @@
   - Mock `lesson_15`: `union strikes` — _In what ways were the outcomes of the 1926 General Strike and late 20th-century trade union strikes similar?_
 
 ### `aqa_migration_empires` (8145/2A/C) — 28 lesson Qs | 16 mock bank Qs
-- **Tariff / Command-Stem / SPaG Flags (4):**
-  - `lesson_4` [20m]: **illegal_mark_tariff (20m not valid for AQA Paper 2A Thematic Study (8145/2A)); illegal_spag (20m on AQA Paper 2A Thematic Study (8145/2A) carries 0 SPaG)** — _Has war been the main factor in shaping Britain’s medieval invasions, conquests, and identity between c790 and 1453? Explain your answer wit_
-  - `lesson_8` [20m]: **illegal_mark_tariff (20m not valid for AQA Paper 2A Thematic Study (8145/2A)); illegal_spag (20m on AQA Paper 2A Thematic Study (8145/2A) carries 0 SPaG)** — _Has religion been the main factor in causing migration to and from Britain between c790 and c1800? Explain your answer with reference to rel_
-  - `lesson_12` [20m]: **illegal_mark_tariff (20m not valid for AQA Paper 2A Thematic Study (8145/2A)); illegal_spag (20m on AQA Paper 2A Thematic Study (8145/2A) carries 0 SPaG)** — _Has economic gain been the main factor in the growth of Britain’s overseas empires between c1500 and c1900? Explain your answer with referen_
-  - `lesson_16` [20m]: **illegal_mark_tariff (20m not valid for AQA Paper 2A Thematic Study (8145/2A)); illegal_spag (20m on AQA Paper 2A Thematic Study (8145/2A) carries 0 SPaG)** — _Has government been the main factor in shaping migration to and from Britain from c790 to the present day? Explain your answer with referenc_
 - **Off-Spec Parenthetical Sub-Constraints (5):**
   - `lesson_4`: `(You should use examples from across Part 1.)` — _Has war been the main factor in shaping Britain’s medieval invasions, conquests, and identity between c790 and 1453? Explain your answer wit_
   - `lesson_8`: `(You should use examples from Parts 1 and 2.)` — _Has religion been the main factor in causing migration to and from Britain between c790 and c1800? Explain your answer with reference to rel_
@@ -394,9 +395,7 @@
   - `lesson_12`: `overseas empires` — _Has economic gain been the main factor in the growth of Britain’s overseas empires between c1500 and c1900? Explain your answer with referen_
   - `lesson_14`: `migrants arriving` — _How useful is Source D (Sam King’s account) to an historian studying the experiences of Caribbean migrants arriving on Empire Windrush in 19_
   - `lesson_15`: `wider world` — _Explain the significance of the Falklands War (1982) for Britain’s relationship with the wider world and national identity._
-- **Mock Bank Diagnostics:** 2 tariff/stem flags, 4 spec-alignment hits
-  - Mock `lesson_4`: **illegal_mark_tariff (20m not valid for AQA Paper 2A Thematic Study (8145/2A))** — _Has economic wealth been the main factor shaping migration and conflict between c790 and 1453? Compare Part 1 events._
-  - Mock `lesson_16`: **illegal_mark_tariff (20m not valid for AQA Paper 2A Thematic Study (8145/2A))** — _Has war been more important than ideas and individuals in ending the British Empire and reshaping Britain’s European tie_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 4 spec-alignment hits
   - Mock `lesson_5`: `sugar slavery` — _Explain two ways in which Caribbean sugar slavery (c1627–1750) and medieval trade with France (c1154–1453) had different_
   - Mock `lesson_8`: `1760s–1850s` — _Explain two ways in which Huguenot migration (1685) and the Highland Clearances (1760s–1850s) were different._
   - Mock `lesson_11`: `trade routes` — _Explain the significance of Egypt (1869) and trade routes in driving British expansion across Africa._
@@ -457,3 +456,245 @@
   - `lesson_3_1`: `luxury loving` — _‘At Tarsus and in Alexandria in 41–40 BC, Cleopatra completely manipulated a weak and luxury-loving Mark Antony.’ How far do you agree with _
   - `lesson_3_2`: `driven entirely`, `personal passion` — _‘Antony’s relationship with Cleopatra between 41 and 35 BC was driven entirely by political and military necessity rather than personal pass_
   - `lesson_4_2`: `greatly exaggerate` — _‘The ancient sources greatly exaggerate both the scale of the fighting at Actium and Cleopatra’s cowardice during the battle.’ How far do yo_
+
+## 6. Cambridge IGCSE History (`0470`/`0977`, 5 Units)
+
+### `cie_20c_core` (0470/0977 Option B) — 36 lesson Qs | 12 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (7 questions flagged):**
+  - `lesson_5`: `ballot paper` — _Study Source C. How useful is this ballot paper to a historian studying Austrian support for the Anschluss in 1938? Explain using Source C a_
+  - `lesson_7`: `increase sharply` — _Why did tension between the USA and USSR increase sharply between Yalta and Potsdam in 1945? [6 marks]_
+  - `lesson_10`: `guerrilla tactics` — _Describe the guerrilla tactics used by the Vietcong during the Vietnam War. [4 marks]_
+  - `lesson_10`: `strongly inside` — _Why did opposition to the Vietnam War grow so strongly inside the USA by 1970? [6 marks]_
+  - `lesson_10`: `guerrilla tactics` — _‘Vietcong guerrilla tactics were the main reason the USA failed in Vietnam.’ How far do you agree with this statement? [10 marks]_
+  - `lesson_12`: `personally responsible` — _‘Gorbachev was personally responsible for the collapse of Soviet control over Eastern Europe in late 1989.’ How far do you agree? [10 marks]_
+  - `lesson_12`: `alone ended` — _Study Sources A to E. How far do these sources support the view that Soviet policy alone ended control over Eastern Europe in 1989? Use the _
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 3 spec-alignment hits
+  - Mock `lesson_5`: `ballot paper` — _Study Source C. How useful is this ballot paper to a historian studying Austrian support for the Anschluss in 1938? Expl_
+  - Mock `lesson_10`: `guerrilla tactics` — _‘Vietcong guerrilla tactics were the main reason the USA failed in Vietnam.’ How far do you agree with this statement? [_
+  - Mock `lesson_12`: `alone ended` — _Study Sources A to E. How far do these sources support the view that Soviet policy alone ended control over Eastern Euro_
+
+### `cie_germany` (0470/0977 Depth B) — 36 lesson Qs | 12 mock bank Qs
+- **Capitalised Off-Spec Terms (6):**
+  - `lesson_2`: `Belgian` — _Why did the French and Belgian occupation of the Ruhr lead to hyperinflation in 1923? [6 marks]_
+  - `lesson_3`: `Discuss` — _Discuss the extent to which the Weimar Republic truly recovered between 1924 and 1929. [25 marks]_
+  - `lesson_6`: `June` — _Describe the main events of the Night of the Long Knives in June 1934. [4 marks]_
+  - `lesson_6`: `February, August` — _Write an account of how Hitler consolidated his dictatorship between February 1933 and August 1934. [15 marks]_
+  - `lesson_7`: `Ordinary, Germans` — _‘Ordinary informers were more important than concentration camps in keeping Germans obedient.’ How far do you agree? [10 marks]_
+  - `lesson_12`: `Discuss, Germans` — _Discuss the extent to which Total War destroyed Nazi support among ordinary Germans between 1942 and 1945. [25 marks]_
+- **Lowercase Off-Spec Noun Phrases (7 questions flagged):**
+  - `lesson_1`: `distrust right` — _Why did the Weimar Republic face widespread distrust right from its birth in 1918–19? [6 marks]_
+  - `lesson_3`: `truly recovered` — _Discuss the extent to which the Weimar Republic truly recovered between 1924 and 1929. [25 marks]_
+  - `lesson_4`: `short term` — _Why did the Munich Putsch of November 1923 fail in the short term? [6 marks]_
+  - `lesson_4`: `complete disaster` — _‘The Munich Putsch was a complete disaster for the Nazi Party.’ How far do you agree? [10 marks]_
+  - `lesson_10`: `strong emphasis`, `youth organisations` — _Why did the Nazi regime place such strong emphasis on youth organisations and schools? [6 marks]_
+  - `lesson_10`: `education succeeded` — _‘The Hitler Youth and Nazi education succeeded completely in brainwashing German youth.’ How far do you agree? [10 marks]_
+  - `lesson_11`: `official unemployment` — _Why did official unemployment fall so sharply in Germany between 1933 and 1939? [6 marks]_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 5 spec-alignment hits
+  - Mock `lesson_3`: `truly recovered`, `Discuss` — _Discuss the extent to which the Weimar Republic truly recovered between 1924 and 1929. [25 marks]_
+  - Mock `lesson_4`: `complete disaster` — _‘The Munich Putsch was a complete disaster for the Nazi Party.’ How far do you agree? [10 marks]_
+  - Mock `lesson_7`: `Ordinary`, `Germans` — _‘Ordinary informers were more important than concentration camps in keeping Germans obedient.’ How far do you agree? [10_
+  - Mock `lesson_10`: `education succeeded` — _‘The Hitler Youth and Nazi education succeeded completely in brainwashing German youth.’ How far do you agree? [10 marks_
+
+### `cie_russia` (0470/0977 Depth C) — 36 lesson Qs | 12 mock bank Qs
+- **Missing Paper Question Families:** `cie_p4_account_15`, `cie_p4_discuss_25`
+- **Off-Spec Parenthetical Sub-Constraints (1):**
+  - `lesson_5`: `(March 1918)` — _Describe the main terms of the Treaty of Brest-Litovsk (March 1918). [4 marks]_
+- **Lowercase Off-Spec Noun Phrases (7 questions flagged):**
+  - `lesson_3`: `influence damage` — _Why did Rasputin’s influence damage the Tsarist regime so badly during the First World War? [6 marks]_
+  - `lesson_7`: `underestimated him` — _‘Stalin’s rivals lost the leadership struggle mainly because they underestimated him.’ How far do you agree? [10 marks]_
+  - `lesson_9`: `regime controlled`, `controlled education` — _Describe how Stalin’s regime controlled education and youth in the 1930s. [4 marks]_
+  - `lesson_10`: `force collectivisation` — _Why did Stalin force collectivisation on the Soviet countryside in 1929? [6 marks]_
+  - `lesson_10`: `total disaster` — _‘Collectivisation was a total disaster for the Soviet Union.’ How far do you agree? [10 marks]_
+  - `lesson_11`: `often produce`, `produce waste`, `poor quality`, `quality goods` — _Why did the Five-Year Plans often produce waste and poor-quality goods? [6 marks]_
+  - `lesson_12`: `labour laws` — _Why did Stalin introduce strict internal passports and labour laws in the 1930s? [6 marks]_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 2 spec-alignment hits
+  - Mock `lesson_7`: `underestimated him` — _‘Stalin’s rivals lost the leadership struggle mainly because they underestimated him.’ How far do you agree? [10 marks]_
+  - Mock `lesson_10`: `total disaster` — _‘Collectivisation was a total disaster for the Soviet Union.’ How far do you agree? [10 marks]_
+
+### `cie_usa` (0470/0977 Depth D) — 36 lesson Qs | 12 mock bank Qs
+- **Missing Paper Question Families:** `cie_p4_account_15`, `cie_p4_discuss_25`
+- **Lowercase Off-Spec Noun Phrases (7 questions flagged):**
+  - `lesson_2`: `produce cars` — _Describe how Henry Ford used the moving assembly line to produce cars. [4 marks]_
+  - `lesson_2`: `car industry` — _Why was the car industry so vital to the wider 1920s US boom? [6 marks]_
+  - `lesson_3`: `traditional industries`, `industries miss` — _Why did traditional industries miss out on the 1920s boom? [6 marks]_
+  - `lesson_4`: `experienced complete`, `complete freedom` — _‘Women in America experienced complete freedom during the 1920s.’ How far do you agree? [10 marks]_
+  - `lesson_6`: `quotas restricted`, `restricted entry` — _Describe how the 1921–24 immigration quotas restricted entry to the USA. [4 marks]_
+  - `lesson_9`: `presidential election` — _Why did President Hoover lose the 1932 presidential election by a landslide? [6 marks]_
+  - `lesson_11`: `face fierce` — _Why did Roosevelt face fierce opposition to the New Deal during 1935–1937? [6 marks]_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 1 spec-alignment hits
+  - Mock `lesson_4`: `experienced complete`, `complete freedom` — _‘Women in America experienced complete freedom during the 1920s.’ How far do you agree? [10 marks]_
+
+### `cie_ww1` (0470/0977 Depth A) — 36 lesson Qs | 12 mock bank Qs
+- **Missing Paper Question Families:** `cie_p4_account_15`, `cie_p4_discuss_25`
+- **Lowercase Off-Spec Noun Phrases (11 questions flagged):**
+  - `lesson_1`: `advance stall` — _Why did the German advance stall at the Battle of the Marne? [6 marks]_
+  - `lesson_2`: `beat attack` — _Why did defence beat attack so consistently in the trenches? [6 marks]_
+  - `lesson_2`: `weapons solved`, `trench stalemate` — _‘New weapons solved the problem of trench stalemate by 1917.’ How far do you agree? [10 marks]_
+  - `lesson_3`: `heavy casualties` — _Why did British forces suffer such heavy casualties on the first day of the Somme in 1916? [6 marks]_
+  - `lesson_3`: `nothing worthwhile` — _‘The Battle of the Somme achieved nothing worthwhile for Britain and France.’ How far do you agree? [10 marks]_
+  - `lesson_5`: `fronts outside` — _‘Other fronts outside Western Europe played only a minor part in Allied victory.’ How far do you agree? [10 marks]_
+  - `lesson_6`: `protected merchant`, `merchant shipping` — _Describe how the Allied convoy system protected merchant shipping. [4 marks]_
+  - `lesson_7`: `introduce compulsory`, `compulsory conscription` — _Why did Britain introduce compulsory conscription in 1916? [6 marks]_
+  - _...and 3 more (see JSON for full list)_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 5 spec-alignment hits
+  - Mock `lesson_2`: `weapons solved`, `trench stalemate` — _‘New weapons solved the problem of trench stalemate by 1917.’ How far do you agree? [10 marks]_
+  - Mock `lesson_3`: `nothing worthwhile` — _‘The Battle of the Somme achieved nothing worthwhile for Britain and France.’ How far do you agree? [10 marks]_
+  - Mock `lesson_5`: `fronts outside` — _‘Other fronts outside Western Europe played only a minor part in Allied victory.’ How far do you agree? [10 marks]_
+  - Mock `lesson_7`: `permanently transformed` — _‘Women’s wartime work permanently transformed women’s lives in Britain by 1918.’ How far do you agree? [10 marks]_
+
+## 7. Pearson Edexcel International GCSE (`4HI1`, 6 Units)
+
+### `igcse_edexcel_germany` (4HI1/01 Opt 3) — 36 lesson Qs | 12 mock bank Qs
+- **Capitalised Off-Spec Terms (17):**
+  - `lesson_1`: `Extract` — _What impression does the author give about the birth of the Weimar Republic in 1918–19? You must use Extract A to explain your answer. [6 ma_
+  - `lesson_2`: `Extract` — _What impression does the author give about the Treaty of Versailles in 1919? You must use Extract A to explain your answer. [6 marks]_
+  - `lesson_3`: `Extract` — _What impression does the author give about Germany’s recovery during the Stresemann era (1924–29)? You must use Extract A to explain your an_
+  - `lesson_4`: `November, Extract` — _What impression does the author give about the Munich Putsch of November 1923? You must use Extract A to explain your answer. [6 marks]_
+  - `lesson_5`: `Extract` — _What impression does the author give about the impact of the Great Depression on German voters in 1930–32? You must use Extract A to explain_
+  - `lesson_6`: `Extract` — _What impression does the author give about how the Nazis destroyed democracy after the Reichstag Fire in 1933? You must use Extract A to exp_
+- **Off-Spec Parenthetical Sub-Constraints (2):**
+  - `lesson_6`: `(June 1934)` — _Explain two effects of the Night of the Long Knives (June 1934) on Hitler’s power. [8 marks]_
+  - `lesson_6`: `(March 1933)` — _‘The Enabling Act (March 1933) was the most important step in Hitler’s creation of a dictatorship by August 1934.’ How far do you agree? Exp_
+- **Over-Narrowed Sub-Focus Stems (4):**
+  - `lesson_6`: `effects of the Night of the Long Knives   on` — _Explain two effects of the Night of the Long Knives (June 1934) on Hitler’s power. [8 marks]_
+  - `lesson_8`: `effects of the Nuremberg Laws   and Kristallnacht   on` — _Explain two effects of the Nuremberg Laws (1935) and Kristallnacht (1938) on Jewish people in Germany. [8 marks]_
+  - `lesson_11`: `effects of opposition movements inside Germany during` — _Explain two effects of opposition movements inside Germany during the Second World War. [8 marks]_
+  - `lesson_12`: `effects of Nazi occupation policies in` — _Explain two effects of Nazi occupation policies in Europe during the Second World War (1939–45). [8 marks]_
+- **Lowercase Off-Spec Noun Phrases (4 questions flagged):**
+  - `lesson_1`: `fatally flawed` — _‘The Weimar Constitution was fatally flawed from the start.’ How far do you agree? Explain your answer. [16 marks]_
+  - `lesson_3`: `experienced genuine` — _‘Germany experienced genuine economic and cultural recovery between 1924 and 1929.’ How far do you agree? Explain your answer. [16 marks]_
+  - `lesson_6`: `destroyed democracy` — _What impression does the author give about how the Nazis destroyed democracy after the Reichstag Fire in 1933? You must use Extract A to exp_
+  - `lesson_12`: `front collapsed` — _‘Bombing was the main reason the German home front collapsed by May 1945.’ How far do you agree? Explain your answer. [16 marks]_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 6 spec-alignment hits
+  - Mock `lesson_1`: `fatally flawed` — _‘The Weimar Constitution was fatally flawed from the start.’ How far do you agree? Explain your answer. [16 marks]_
+  - Mock `lesson_3`: `experienced genuine` — _‘Germany experienced genuine economic and cultural recovery between 1924 and 1929.’ How far do you agree? Explain your a_
+  - Mock `lesson_6`: `March 1933`, `March`, `August` — _‘The Enabling Act (March 1933) was the most important step in Hitler’s creation of a dictatorship by August 1934.’ How f_
+  - Mock `lesson_8`: `Jewish` — _‘The Nuremberg Laws (1935) were the main turning point in Nazi persecution of Jewish people between 1933 and 1939.’ How _
+
+### `igcse_edexcel_cold_war` (4HI1/01 Opt 6) — 36 lesson Qs | 12 mock bank Qs
+- **Capitalised Off-Spec Terms (18):**
+  - `lesson_1`: `Extract` — _What impression does the author give about the wartime alliance between the USA, Britain, and the Soviet Union in 1943? You must use Extract_
+  - `lesson_2`: `July, Extract` — _What impression does the author give about relations at the Potsdam Conference in July 1945? You must use Extract A to explain your answer. _
+  - `lesson_3`: `Extract` — _What impression does the author give about Soviet control of Eastern Europe between 1945 and 1948? You must use Extract A to explain your an_
+  - `lesson_3`: `March` — _Explain two effects of the Iron Curtain speech (March 1946) on superpower relations. [8 marks]_
+  - `lesson_4`: `Extract` — _What impression does the author give about the Marshall Plan announced by the USA in 1947? You must use Extract A to explain your answer. [6_
+  - `lesson_4`: `March` — _Explain two effects of the Truman Doctrine (March 1947) on Cold War tensions. [8 marks]_
+- **Off-Spec Parenthetical Sub-Constraints (6):**
+  - `lesson_3`: `(March 1946)` — _Explain two effects of the Iron Curtain speech (March 1946) on superpower relations. [8 marks]_
+  - `lesson_4`: `(March 1947)` — _Explain two effects of the Truman Doctrine (March 1947) on Cold War tensions. [8 marks]_
+  - `lesson_8`: `(August 1961)` — _Explain two effects of the construction of the Berlin Wall (August 1961) on superpower relations. [8 marks]_
+  - `lesson_9`: `(April 1961)` — _Explain two effects of the Bay of Pigs invasion (April 1961) on Cold War relations. [8 marks]_
+  - `lesson_10`: `(August 1968)` — _Explain two effects of the Soviet invasion of Czechoslovakia (August 1968) on the Cold War. [8 marks]_
+  - `lesson_12`: `(February 1972)` — _Explain two effects of Nixon’s visit to China (February 1972) on superpower relations. [8 marks]_
+- **Over-Narrowed Sub-Focus Stems (4):**
+  - `lesson_2`: `effects of the Yalta and Potsdam conferences on` — _Explain two effects of the Yalta and Potsdam conferences on Germany in 1945. [8 marks]_
+  - `lesson_8`: `effects of the construction of the Berlin Wall   on` — _Explain two effects of the construction of the Berlin Wall (August 1961) on superpower relations. [8 marks]_
+  - `lesson_9`: `effects of the Bay of Pigs invasion   on` — _Explain two effects of the Bay of Pigs invasion (April 1961) on Cold War relations. [8 marks]_
+  - `lesson_10`: `effects of the Soviet invasion of Czechoslovakia   on` — _Explain two effects of the Soviet invasion of Czechoslovakia (August 1968) on the Cold War. [8 marks]_
+- **Lowercase Off-Spec Noun Phrases (6 questions flagged):**
+  - `lesson_2`: `atomic bomb` — _‘The atomic bomb was the main reason relations worsened between Yalta and Potsdam in 1945.’ How far do you agree? Explain your answer. [16 m_
+  - `lesson_3`: `future invasion` — _‘Soviet satellite states were created mainly to protect the Soviet Union from future invasion.’ How far do you agree? Explain your answer. [_
+  - `lesson_6`: `coexistence genuinely`, `genuinely reduced` — _‘Khrushchev’s policy of peaceful coexistence genuinely reduced Cold War tensions in the 1950s.’ How far do you agree? Explain your answer. [_
+  - `lesson_9`: `missile deal`, `ended peacefully` — _‘The secret US missile deal was the main reason the Cuban Missile Crisis ended peacefully in 1962.’ How far do you agree? Explain your answe_
+  - `lesson_11`: `reducing superpower` — _‘The Hotline (1963) was the most important step towards reducing superpower tension between 1963 and 1968.’ How far do you agree? Explain yo_
+  - `lesson_12`: `summit signing` — _What impression does the author give about Détente and the 1972 summit signing of SALT 1? You must use Extract A to explain your answer. [6 _
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 5 spec-alignment hits
+  - Mock `lesson_2`: `atomic bomb` — _‘The atomic bomb was the main reason relations worsened between Yalta and Potsdam in 1945.’ How far do you agree? Explai_
+  - Mock `lesson_3`: `future invasion` — _‘Soviet satellite states were created mainly to protect the Soviet Union from future invasion.’ How far do you agree? Ex_
+  - Mock `lesson_6`: `coexistence genuinely`, `genuinely reduced` — _‘Khrushchev’s policy of peaceful coexistence genuinely reduced Cold War tensions in the 1950s.’ How far do you agree? Ex_
+  - Mock `lesson_9`: `missile deal`, `ended peacefully` — _‘The secret US missile deal was the main reason the Cuban Missile Crisis ended peacefully in 1962.’ How far do you agree_
+
+### `igcse_edexcel_ussr` (4HI1/01 Opt 5) — 36 lesson Qs | 12 mock bank Qs
+- **Capitalised Off-Spec Terms (12):**
+  - `lesson_1`: `Extract` — _What impression does the author give about Trotsky during the leadership struggle after 1924? You must use Extract A to explain your answer._
+  - `lesson_2`: `Extract` — _What impression does the author give about Stalin’s victory over rival leaders by 1929? You must use Extract A to explain your answer. [6 ma_
+  - `lesson_3`: `Extract` — _What impression does the author give about the impact of collectivisation on Soviet peasants? You must use Extract A to explain your answer._
+  - `lesson_4`: `Extract` — _What impression does the author give about workers during the Five-Year Plans? You must use Extract A to explain your answer. [6 marks]_
+  - `lesson_5`: `Extract` — _What impression does the author give about the Great Purges and NKVD terror during the 1930s? You must use Extract A to explain your answer._
+  - `lesson_6`: `Extract` — _What impression does the author give about the Cult of Stalin in Soviet propaganda? You must use Extract A to explain your answer. [6 marks]_
+- **Over-Narrowed Sub-Focus Stems (4):**
+  - `lesson_4`: `effects of Gosplan and the Five-Year Plans on` — _Explain two effects of Gosplan and the Five-Year Plans on Soviet industry, 1928–41. [8 marks]_
+  - `lesson_6`: `effects of censorship and the Cult of Stalin on` — _Explain two effects of censorship and the Cult of Stalin on Soviet society. [8 marks]_
+  - `lesson_10`: `effects of the German invasion of the Soviet Union in` — _Explain two effects of the German invasion of the Soviet Union in 1941. [8 marks]_
+  - `lesson_11`: `effects of total war and the victory at Stalingrad  .` — _Explain two effects of total war and the victory at Stalingrad (1942–45). [8 marks]_
+- **Lowercase Off-Spec Noun Phrases (5 questions flagged):**
+  - `lesson_7`: `daily living` — _What impression does the author give about housing and daily living conditions in Soviet towns during the 1930s? You must use Extract A to e_
+  - `lesson_8`: `youth organisations` — _What impression does the author give about education and youth organisations under Stalin? You must use Extract A to explain your answer. [6_
+  - `lesson_9`: `genuine equality` — _‘Stalin’s policies brought genuine equality to women and ethnic minorities between 1924 and 1941.’ How far do you agree? Explain your answer_
+  - `lesson_10`: `harsh winter` — _‘The harsh winter was the main reason the Soviet Union survived the German invasion of 1941.’ How far do you agree? Explain your answer. [16_
+  - `lesson_12`: `renewed repression` — _Explain two effects of post-war reconstruction and renewed repression (1945–53). [8 marks]_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 2 spec-alignment hits
+  - Mock `lesson_9`: `genuine equality` — _‘Stalin’s policies brought genuine equality to women and ethnic minorities between 1924 and 1941.’ How far do you agree?_
+  - Mock `lesson_10`: `harsh winter` — _‘The harsh winter was the main reason the Soviet Union survived the German invasion of 1941.’ How far do you agree? Expl_
+
+### `igcse_edexcel_usa` (4HI1/02 Opt A4) — 36 lesson Qs | 12 mock bank Qs
+- **Capitalised Off-Spec Terms (13):**
+  - `lesson_1`: `Extract` — _Extract C suggests that the consumer boom and credit created lasting prosperity for America in the 1920s. How far do you agree with this int_
+  - `lesson_2`: `Extract` — _Extract C suggests that mass production and the car industry brought purely positive change to American workers and society. How far do you _
+  - `lesson_3`: `Extract` — _Extract C suggests that flappers and cinema transformed women’s lives completely across the USA in the 1920s. How far do you agree with this_
+  - `lesson_4`: `Extract` — _Extract C suggests that economic decline hit farmers more severely than social barriers hit Black Americans in the 1920s. How far do you agr_
+  - `lesson_5`: `Extract` — _Extract C suggests that Prohibition failed completely and only made American society worse in the 1920s. How far do you agree with this inte_
+  - `lesson_6`: `Extract` — _Extract C suggests that immigration quotas and the Ku Klux Klan were caused mainly by fear of communism (the Red Scare). How far do you agre_
+- **Off-Spec Parenthetical Sub-Constraints (3):**
+  - `lesson_10`: `(AAA, CCC, NRA, TVA)` — _Describe two features of the Hundred Days and alphabet agencies (AAA, CCC, NRA, TVA). [6 marks]_
+  - `lesson_10`: `(AAA, CCC, NRA, TVA)` — _How far does Source B support the evidence of Source A about First New Deal alphabet agencies (AAA, CCC, NRA, TVA)? Explain your answer. [8 _
+  - `lesson_10`: `(AAA, CCC, NRA, TVA)` — _Extract C suggests that the Hundred Days and First New Deal (AAA, CCC, NRA, TVA) achieved clear success across America. How far do you agree_
+- **Lowercase Off-Spec Noun Phrases (7 questions flagged):**
+  - `lesson_1`: `lasting prosperity` — _Extract C suggests that the consumer boom and credit created lasting prosperity for America in the 1920s. How far do you agree with this int_
+  - `lesson_2`: `production inside` — _How far does Source B support the evidence of Source A about mass production inside the car industry? Explain your answer. [8 marks]_
+  - `lesson_3`: `cinema transformed` — _Extract C suggests that flappers and cinema transformed women’s lives completely across the USA in the 1920s. How far do you agree with this_
+  - `lesson_4`: `barriers hit` — _Extract C suggests that economic decline hit farmers more severely than social barriers hit Black Americans in the 1920s. How far do you agr_
+  - `lesson_7`: `reckless share`, `share speculation`, `speculation alone` — _Extract C suggests that reckless share speculation alone caused the Wall Street Crash and Depression. How far do you agree with this interpr_
+  - `lesson_10`: `alphabet agencies` — _Describe two features of the Hundred Days and alphabet agencies (AAA, CCC, NRA, TVA). [6 marks]_
+  - `lesson_10`: `alphabet agencies` — _How far does Source B support the evidence of Source A about First New Deal alphabet agencies (AAA, CCC, NRA, TVA)? Explain your answer. [8 _
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 12 spec-alignment hits
+  - Mock `lesson_1`: `lasting prosperity`, `Extract` — _Extract C suggests that the consumer boom and credit created lasting prosperity for America in the 1920s. How far do you_
+  - Mock `lesson_2`: `Extract` — _Extract C suggests that mass production and the car industry brought purely positive change to American workers and soci_
+  - Mock `lesson_3`: `cinema transformed`, `Extract` — _Extract C suggests that flappers and cinema transformed women’s lives completely across the USA in the 1920s. How far do_
+  - Mock `lesson_4`: `barriers hit`, `Extract` — _Extract C suggests that economic decline hit farmers more severely than social barriers hit Black Americans in the 1920s_
+
+### `igcse_edexcel_medicine` (4HI1/02 Opt B2) — 36 lesson Qs | 12 mock bank Qs
+- **Over-Narrowed Sub-Focus Stems (4):**
+  - `lesson_4`: `causes of the breakthroughs in` — _Explain two causes of the breakthroughs in bacteriology between 1860 and 1875. [8 marks]_
+  - `lesson_9`: `causes of improvements in` — _Explain two causes of improvements in surgery during the First World War (1914–18). [8 marks]_
+  - `lesson_11`: `causes of the mass production of penicillin during` — _Explain two causes of the mass production of penicillin during WWII. [8 marks]_
+  - `lesson_12`: `causes of the founding of the NHS in` — _Explain two causes of the founding of the NHS in 1948. [8 marks]_
+- **Lowercase Off-Spec Noun Phrases (9 questions flagged):**
+  - `lesson_3`: `slow acceptance` — _Explain two causes of the slow acceptance of John Snow’s findings after 1854. [8 marks]_
+  - `lesson_5`: `reducing surgical`, `surgical deaths` — _Explain two causes of Joseph Lister’s success reducing surgical deaths after 1865. [8 marks]_
+  - `lesson_5`: `surgery safer` — _‘Joseph Lister’s carbolic acid was the most important factor making surgery safer between 1848 and 1905.’ How far do you agree? Explain your_
+  - `lesson_6`: `infectious disease` — _Explain two ways treatments for infectious disease in 1848 were different from 1905. [6 marks]_
+  - `lesson_6`: `biggest advance` — _‘Paul Ehrlich and magic bullets were the biggest advance in medicine between 1875 and 1905.’ How far do you agree? Explain your answer. [16 _
+  - `lesson_7`: `urban health` — _‘The 1875 Public Health Act was the main reason urban health improved between 1858 and 1905.’ How far do you agree? Explain your answer. [16_
+  - `lesson_9`: `surgical breakthrough` — _‘X-rays were the most important surgical breakthrough of the First World War (1914–18).’ How far do you agree? Explain your answer. [16 mark_
+  - `lesson_10`: `advance surgery` — _‘The First World War did more to advance surgery than any peacetime decade between 1848 and 1914.’ How far do you agree? Explain your answer_
+  - _...and 1 more (see JSON for full list)_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 6 spec-alignment hits
+  - Mock `lesson_5`: `surgery safer` — _‘Joseph Lister’s carbolic acid was the most important factor making surgery safer between 1848 and 1905.’ How far do you_
+  - Mock `lesson_6`: `biggest advance` — _‘Paul Ehrlich and magic bullets were the biggest advance in medicine between 1875 and 1905.’ How far do you agree? Expla_
+  - Mock `lesson_7`: `urban health` — _‘The 1875 Public Health Act was the main reason urban health improved between 1858 and 1905.’ How far do you agree? Expl_
+  - Mock `lesson_9`: `surgical breakthrough` — _‘X-rays were the most important surgical breakthrough of the First World War (1914–18).’ How far do you agree? Explain y_
+
+### `igcse_edexcel_ww1` (4HI1/02 Opt A1) — 36 lesson Qs | 12 mock bank Qs
+- **Capitalised Off-Spec Terms (17):**
+  - `lesson_1`: `Extract` — _Extract C suggests that the alliance system alone made a major European war unavoidable by 1914. How far do you agree with this interpretati_
+  - `lesson_2`: `Extract` — _Extract C suggests that the Anglo-German naval race was the main cause of tension between the great powers before 1914. How far do you agree_
+  - `lesson_3`: `Extract` — _Extract C suggests that the Balkan crises (1908–13) caused far greater danger of European war than the Moroccan crises (1905–11). How far do_
+  - `lesson_4`: `July` — _Describe two features of the assassination at Sarajevo and the July Crisis (1914). [6 marks]_
+  - `lesson_4`: `July` — _How far does Source B support the evidence of Source A about the outbreak of war in July 1914? [8 marks]_
+  - `lesson_4`: `Extract, August` — _Extract C suggests that Germany’s blank cheque was the main reason the Sarajevo assassination exploded into world war in August 1914. How fa_
+- **Off-Spec Parenthetical Sub-Constraints (2):**
+  - `lesson_3`: `(1905 and 1911)` — _Describe two features of the Moroccan crises (1905 and 1911). [6 marks]_
+  - `lesson_10`: `(Russian withdrawal and US entry)` — _Describe two features of the 1917 turning points (Russian withdrawal and US entry). [6 marks]_
+- **Lowercase Off-Spec Noun Phrases (6 questions flagged):**
+  - `lesson_3`: `greater danger` — _Extract C suggests that the Balkan crises (1908–13) caused far greater danger of European war than the Moroccan crises (1905–11). How far do_
+  - `lesson_4`: `blank cheque`, `assassination exploded` — _Extract C suggests that Germany’s blank cheque was the main reason the Sarajevo assassination exploded into world war in August 1914. How fa_
+  - `lesson_6`: `daily trench` — _How far does Source B support the evidence of Source A about daily trench life? [8 marks]_
+  - `lesson_6`: `trench weapons`, `weapons like`, `like machine`, `machine guns`, `poison gas` — _Extract C suggests that trench weapons like machine guns and poison gas were the main reason attacks failed before 1918. How far do you agre_
+  - `lesson_7`: `careless incompetence` — _Extract C suggests that British leadership at the Somme and Passchendaele showed careless incompetence. How far do you agree with this inter_
+  - `lesson_9`: `collapsing morale` — _Extract C suggests that collapsing morale on the German home front was the main reason Germany lost the war in 1918. How far do you agree wi_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 12 spec-alignment hits
+  - Mock `lesson_1`: `Extract` — _Extract C suggests that the alliance system alone made a major European war unavoidable by 1914. How far do you agree wi_
+  - Mock `lesson_2`: `Extract` — _Extract C suggests that the Anglo-German naval race was the main cause of tension between the great powers before 1914. _
+  - Mock `lesson_3`: `greater danger`, `Extract` — _Extract C suggests that the Balkan crises (1908–13) caused far greater danger of European war than the Moroccan crises (_
+  - Mock `lesson_4`: `blank cheque`, `assassination exploded`, `Extract`, `August` — _Extract C suggests that Germany’s blank cheque was the main reason the Sarajevo assassination exploded into world war in_

@@ -313,7 +313,8 @@ function getBoardFamily(unitId, reg) {
     return 'CIE_0470_CORE';
   }
   if (/4hi1|international\s+gcse/i.test(board) || unitId.startsWith('igcse_edexcel_')) {
-    if (/02/.test(code)) return 'EDEXCEL_4HI1_P2';
+    if (/02.*A\d/i.test(code)) return 'EDEXCEL_4HI1_P2A';
+    if (/02.*B\d/i.test(code)) return 'EDEXCEL_4HI1_P2B';
     return 'EDEXCEL_4HI1_P1';
   }
   if (/OCR/i.test(board) || unitId.startsWith('ocr_')) {
@@ -412,11 +413,17 @@ const BOARD_PAPER_RULES = {
     requiredFamilies: ['igcse_edexcel_impression_6', 'igcse_edexcel_effects_8', 'igcse_edexcel_essay_16'],
     label: 'Pearson Edexcel 4HI1 Paper 1 Depth',
   },
-  EDEXCEL_4HI1_P2: {
+  EDEXCEL_4HI1_P2A: {
     legalMarks: new Set([6, 8, 16]),
     allowSpagOnMarks: new Set([]),
-    requiredFamilies: ['igcse_edexcel_features_6', 'igcse_edexcel_crossref_8', 'igcse_edexcel_interp_16', 'igcse_edexcel_compare_6', 'igcse_edexcel_causes_8', 'igcse_edexcel_essay_16'],
-    label: 'Pearson Edexcel 4HI1 Paper 2 Investigation/Breadth',
+    requiredFamilies: ['igcse_edexcel_features_6', 'igcse_edexcel_crossref_8', 'igcse_edexcel_interp_16'],
+    label: 'Pearson Edexcel 4HI1 Paper 2A Investigation',
+  },
+  EDEXCEL_4HI1_P2B: {
+    legalMarks: new Set([6, 8, 16]),
+    allowSpagOnMarks: new Set([]),
+    requiredFamilies: ['igcse_edexcel_compare_6', 'igcse_edexcel_causes_8', 'igcse_edexcel_essay_16'],
+    label: 'Pearson Edexcel 4HI1 Paper 2B Breadth',
   },
 };
 
@@ -437,6 +444,19 @@ function classifyQuestionFamily(q, boardFamily) {
   }
   if (boardFamily.startsWith('EDEXCEL_4HI1_')) {
     if (qType.startsWith('igcse_edexcel_')) return qType;
+    if (boardFamily === 'EDEXCEL_4HI1_P1') {
+      if (marks === 6) return 'igcse_edexcel_impression_6';
+      if (marks === 8) return 'igcse_edexcel_effects_8';
+      if (marks === 16) return 'igcse_edexcel_essay_16';
+    } else if (boardFamily === 'EDEXCEL_4HI1_P2A') {
+      if (marks === 6) return 'igcse_edexcel_features_6';
+      if (marks === 8) return 'igcse_edexcel_crossref_8';
+      if (marks === 16) return 'igcse_edexcel_interp_16';
+    } else if (boardFamily === 'EDEXCEL_4HI1_P2B') {
+      if (marks === 6) return 'igcse_edexcel_compare_6';
+      if (marks === 8) return 'igcse_edexcel_causes_8';
+      if (marks === 16) return 'igcse_edexcel_essay_16';
+    }
   }
 
   if (boardFamily.startsWith('OCR_')) {
@@ -696,8 +716,8 @@ function checkCommandStemAndTariff(q, boardFamily, lessonTitle) {
     flags.push(`missing_spag_label (${marks}m on ${rules.label} carries SPaG)`);
   }
 
-  // Edexcel-specific checks
-  if (boardFamily.startsWith('EDEXCEL_')) {
+  // UK Edexcel (1HI0) specific checks — exclude International GCSE 4HI1 which has its own rules below
+  if (boardFamily.startsWith('EDEXCEL_') && !boardFamily.startsWith('EDEXCEL_4HI1_')) {
     if (/\bdescribe\s+two\s+features\s+of\b/i.test(stem) && marks === 4 && boardFamily === 'EDEXCEL_P1') {
       flags.push('legacy_p1_combined_4m_stem (post-2024 P1 Q1 is 2x2m: "Describe one feature...")');
     }
@@ -728,19 +748,19 @@ function checkCommandStemAndTariff(q, boardFamily, lessonTitle) {
     }
   }
 
-  // OCR-specific checks
+  // Cambridge IGCSE (0470/0977) checks
   if (boardFamily.startsWith('CIE_0470_')) {
-    if (qType.startsWith('cie_')) return qType;
-    if (marks === 4) return 'cie_p1_describe_4';
-    if (marks === 6) return 'cie_p1_explain_6';
-    if (marks === 10) return 'cie_p1_agree_10';
-    if (marks === 7 || marks === 8) return 'cie_p2_source_7';
-    if (marks === 9 || marks === 12) return 'cie_p2_hypothesis_9';
-    if (marks === 15) return 'cie_p4_account_15';
-    if (marks === 25) return 'cie_p4_discuss_25';
+    if (/\b(?:1hi0|8145|4hi1|edexcel|aqa|spag)\b/i.test(stem)) {
+      flags.push('foreign_board_or_spag_stem_in_cie');
+    }
+    return flags;
   }
+  // Pearson Edexcel International GCSE (4HI1) checks
   if (boardFamily.startsWith('EDEXCEL_4HI1_')) {
-    if (qType.startsWith('igcse_edexcel_')) return qType;
+    if (/\b(?:0470|0977|cambridge|1hi0|8145|spag)\b/i.test(stem)) {
+      flags.push('foreign_board_or_spag_stem_in_4hi1');
+    }
+    return flags;
   }
 
   if (boardFamily.startsWith('OCR_')) {
@@ -1004,9 +1024,9 @@ function buildMarkdownReport(results, loadErrors) {
   lines.push(`- **Schema Split (\`ARRAY\` vs \`OBJECT\`):** **${arrayUnits.length} units** use \`ARRAY\`${arrayUnits.length ? ` (\`${arrayUnits.join('`, `')}\`)` : ''}, while **${results.length - arrayUnits.length} units** use \`OBJECT\`.`);
   lines.push(`- **Stage-5 Renderer Unification:** **${results.length - ocrSharedCount} Edexcel/AQA units** and **${ocrSharedCount}/4 OCR units** run on unified \`stage5_exam_renderer.js\` (OCR \`J198\` via \`ancient_lesson_renderer.js\`, with timers, Projector Mode, scaffolding drawers, and tiered model tabs).`);
   lines.push(`- **Legacy Double-Renderer (\`lesson.tasks\`):** **${tasksUnits.length} units**${tasksUnits.length ? ` (\`${tasksUnits.join('`, `')}\`)` : ''} carry \`lesson.tasks\`.`);
-  lines.push(`- **Missing Pupil Scaffolding:** **${missingScaff.length} units** lack full \`scaffolding\` coverage: ${missingScaff.join(', ')}.`);
-  lines.push(`- **Missing Examiner Tips:** **${missingTips.length} units** lack full \`examiner_tip\` coverage: ${missingTips.join(', ')}.`);
-  lines.push(`- **Hardcoded Workbook Badge Fallback:** **${hardcodedWb.length} units** omit explicit \`inWorkbook\` flags: ${hardcodedWb.join(', ')}.`);
+  lines.push(`- **Missing Pupil Scaffolding:** **${missingScaff.length} units** lack full \`scaffolding\` coverage${missingScaff.length ? `: ${missingScaff.join(', ')}` : ''}.`);
+  lines.push(`- **Missing Examiner Tips:** **${missingTips.length} units** lack full \`examiner_tip\` coverage${missingTips.length ? `: ${missingTips.join(', ')}` : ''}.`);
+  lines.push(`- **Hardcoded Workbook Badge Fallback:** **${hardcodedWb.length} units** omit explicit \`inWorkbook\` flags${hardcodedWb.length ? `: ${hardcodedWb.join(', ')}` : ''}.`);
   lines.push(`- **Tariff / Command-Stem / SPaG Drift:** **${tariffFlagUnits.length} units** have explicit tariff, SPaG, or legacy-stem flags; **${missingFamUnits.length} units** are missing at least one official paper question family in \`lesson.exam_practice\`.`);
   lines.push(`- **Upgraded Outward Spec-Lock (Lowercase Loophole Closed):**`);
   lines.push(`  - Capitalised off-spec terms: **${capUnits.length} units**`);
@@ -1030,9 +1050,11 @@ function buildMarkdownReport(results, loadErrors) {
   lines.push('');
 
   const sections = [
-    { title: '## 3. Pearson Edexcel (`1HI0`, 15 Units)', filter: (r) => r.boardFamily.startsWith('EDEXCEL_') },
-    { title: '## 4. AQA GCSE History (`8145`, 9 Units)', filter: (r) => r.boardFamily.startsWith('AQA_') },
+    { title: '## 3. Pearson Edexcel (`1HI0`, 15 Units)', filter: (r) => r.boardFamily.startsWith('EDEXCEL_') && !r.boardFamily.startsWith('EDEXCEL_4HI1_') },
+    { title: '## 4. AQA GCSE History (`8145`, 11 Units)', filter: (r) => r.boardFamily.startsWith('AQA_') },
     { title: '## 5. OCR GCSE Ancient History (`J198`, 4 Units)', filter: (r) => r.boardFamily.startsWith('OCR_') },
+    { title: '## 6. Cambridge IGCSE History (`0470`/`0977`, 5 Units)', filter: (r) => r.boardFamily.startsWith('CIE_0470_') },
+    { title: '## 7. Pearson Edexcel International GCSE (`4HI1`, 6 Units)', filter: (r) => r.boardFamily.startsWith('EDEXCEL_4HI1_') },
   ];
 
   for (const sec of sections) {

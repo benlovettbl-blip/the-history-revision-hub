@@ -456,7 +456,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l1_b1",
           "stage_num": 1,
-          "date": "1943–1972",
+          "date": "Jun 1941",
           "title": "Ideological Rivals in a Marriage of Convenience",
           "heading": "1943–1972: Ideological Rivals in a Marriage of Convenience",
           "question": "Why did capitalism and communism clash even during wartime?",
@@ -506,7 +506,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l1_b2",
           "stage_num": 2,
-          "date": "1943–1972",
+          "date": "Nov 1943",
           "title": "The Tehran Conference & Early Compromises",
           "heading": "1943–1972: The Tehran Conference & Early Compromises",
           "question": "What did Roosevelt, Churchill, and Stalin agree at Tehran in 1943?",
@@ -518,7 +518,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "Under heavy security in Iran in November 1943, Churchill, Roosevelt, and Stalin sat round one table for the first time at the Tehran Conference .",
-          "desc": "Under heavy security in Iran in November 1943, Churchill, Roosevelt, and Stalin sat round one table for the first time at the Tehran Conference .",
+          "desc": "Under heavy security in Iran in November 1943, Churchill, Roosevelt, and Stalin sat round one table for the first time at the Tehran Conference",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "312471fef8",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Under heavy security in Iran in November 1943, Churchill, Roosevelt, and Stalin sat round one table for the first time at the <strong>Tehran Conference</strong>. Roosevelt quietly sidestepped Churchill’s warnings, making winning Stalin’s trust his main goal so the powers could work together after the war. Overruling Churchill’s push for a Balkan thrust, Britain and the USA pledged to open a <strong>Second Front</strong> in France by May 1944.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Stalin welcomed direct relief for his battered armies. In turn, he vowed to fight Japan once Germany fell and backed Roosevelt’s <strong>United Nations</strong>. Western leaders also agreed the USSR could keep <strong>eastern Poland</strong> seized in 1939, while Poland took German land to the west.</p>"
@@ -526,7 +526,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l1_b3",
           "stage_num": 3,
-          "date": "1943–1972",
+          "date": "Feb 1945",
           "title": "The Yalta Conference at the Peak of Unity",
           "heading": "1943–1972: The Yalta Conference at the Peak of Unity",
           "question": "How did the Yalta Conference show brief Allied unity?",
@@ -538,7 +538,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "In February 1945, an exhausted Roosevelt and Churchill flew to Crimea for the Yalta Conference , knowing Red Army troops already held Poland.",
-          "desc": "In February 1945, an exhausted Roosevelt and Churchill flew to Crimea for the Yalta Conference , knowing Red Army troops already held Poland.",
+          "desc": "In February 1945, an exhausted Roosevelt and Churchill flew to Crimea for the Yalta Conference knowing Red Army troops already held Poland.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "dabae7f69d",
           "concept_widget": {
@@ -576,7 +576,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l1_b4",
           "stage_num": 4,
-          "date": "1943–1972",
+          "date": "Jul 1945",
           "title": "New Leaders & Clashes at Potsdam",
           "heading": "1943–1972: New Leaders & Clashes at Potsdam",
           "question": "Why did new leaders clash sharply at Potsdam in July 1945?",
@@ -588,7 +588,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "Five months later, delegates picked through bombed-out Berlin for July 1945 ’s Potsdam Conference .",
-          "desc": "Five months later, delegates picked through bombed-out Berlin for July 1945 ’s Potsdam Conference .",
+          "desc": "Five months later, delegates picked through bombed-out Berlin for July 1945’s Potsdam Conference",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "43f53c7b27",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Five months later, delegates picked through bombed-out Berlin for July <strong>1945</strong>’s <strong>Potsdam Conference</strong>. The faces around the table had changed. Roosevelt had died in April, putting blunt, anti-communist <strong>Harry S. Truman</strong> in the White House. Mid-summit, Labour leader Clement Attlee beat Churchill in Britain’s election and sat beside Truman and Stalin.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Allies confirmed the four zones, war-crimes trials, and Poland’s <strong>Oder–Neisse line</strong>, yet tempers flared fast. Truman confronted Stalin over arrests of Polish leaders and blocked heavy <strong>reparations</strong> from western Germany, fearing poverty would push Germans toward communism. Each power took payments from its own zone.</p>"
@@ -596,7 +596,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l1_b5",
           "stage_num": 5,
-          "date": "1943–1972",
+          "date": "16 Jul 1945",
           "title": "Atomic Diplomacy & The End of Trust",
           "heading": "1943–1972: Atomic Diplomacy & The End of Trust",
           "question": "What impact did atomic diplomacy have on Allied trust?",
@@ -608,7 +608,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "At dawn on 16 July 1945, on the eve of Potsdam, a blinding flash lit the New Mexico desert as US scientists tested the first atomic bomb .",
-          "desc": "At dawn on 16 July 1945, on the eve of Potsdam, a blinding flash lit the New Mexico desert as US scientists tested the first atomic bomb .",
+          "desc": "At dawn on 16 July 1945, on the eve of Potsdam, a blinding flash lit the New Mexico desert as US scientists tested the first atomic bomb",
           "connective": "This turning point reshaped superpower rivalry.",
           "prose_hash": "870c5e41cd",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> At dawn on 16 July 1945, on the eve of Potsdam, a blinding flash lit the New Mexico desert as US scientists tested the first <strong>atomic bomb</strong>. Certain America no longer needed Red Army troops against Japan, Truman casually told Stalin on 24 July of a weapon of \"<em>unusual destructive force</em>\". Poker-faced, Stalin already knew through spies inside the Manhattan Project.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Two blasts at <strong>Hiroshima</strong> on 6 August and Nagasaki on 9 August 1945 forced Japan’s surrender without Soviet help. Seeing the bombs as open threats, Stalin tightened his Eastern European buffer zone and ordered a Soviet atomic bomb, tested in 1949. The bomb poisoned <strong>US-Soviet relations</strong> and turned victory into fear.</p>"
@@ -618,7 +618,7 @@ export default {
         {
           "stage_num": 1,
           "title": "Ideological Rivals in a Marriage of Convenience",
-          "date": "1943–1972",
+          "date": "Jun 1941",
           "question": "Why did capitalism and communism clash even during wartime?",
           "questionHeading": "Why did capitalism and communism clash even during wartime?",
           "para_ref": "[1.1–1.2]",
@@ -629,7 +629,7 @@ export default {
         {
           "stage_num": 2,
           "title": "The Tehran Conference & Early Compromises",
-          "date": "1943–1972",
+          "date": "Nov 1943",
           "question": "What did Roosevelt, Churchill, and Stalin agree at Tehran in 1943?",
           "questionHeading": "What did Roosevelt, Churchill, and Stalin agree at Tehran in 1943?",
           "para_ref": "[2.1–2.2]",
@@ -640,7 +640,7 @@ export default {
         {
           "stage_num": 3,
           "title": "The Yalta Conference at the Peak of Unity",
-          "date": "1943–1972",
+          "date": "Feb 1945",
           "question": "How did the Yalta Conference show brief Allied unity?",
           "questionHeading": "How did the Yalta Conference show brief Allied unity?",
           "para_ref": "[3.1–3.2]",
@@ -651,7 +651,7 @@ export default {
         {
           "stage_num": 4,
           "title": "New Leaders & Clashes at Potsdam",
-          "date": "1943–1972",
+          "date": "Jul 1945",
           "question": "Why did new leaders clash sharply at Potsdam in July 1945?",
           "questionHeading": "Why did new leaders clash sharply at Potsdam in July 1945?",
           "para_ref": "[4.1–4.2]",
@@ -662,7 +662,7 @@ export default {
         {
           "stage_num": 5,
           "title": "Atomic Diplomacy & The End of Trust",
-          "date": "1943–1972",
+          "date": "16 Jul 1945",
           "question": "What impact did atomic diplomacy have on Allied trust?",
           "questionHeading": "What impact did atomic diplomacy have on Allied trust?",
           "para_ref": "[5.1–5.2]",
@@ -677,7 +677,7 @@ export default {
         "stages": [
           {
             "stage": 1,
-            "date": "1943–1972",
+            "date": "Jun 1941",
             "title": "Ideological Rivals in a Marriage of Convenience",
             "question": "Why did capitalism and communism clash even during wartime?",
             "actor": "Superpowers",
@@ -689,7 +689,7 @@ export default {
           },
           {
             "stage": 2,
-            "date": "1943–1972",
+            "date": "Nov 1943",
             "title": "The Tehran Conference & Early Compromises",
             "question": "What did Roosevelt, Churchill, and Stalin agree at Tehran in 1943?",
             "actor": "Superpowers",
@@ -701,7 +701,7 @@ export default {
           },
           {
             "stage": 3,
-            "date": "1943–1972",
+            "date": "Feb 1945",
             "title": "The Yalta Conference at the Peak of Unity",
             "question": "How did the Yalta Conference show brief Allied unity?",
             "actor": "Superpowers",
@@ -713,7 +713,7 @@ export default {
           },
           {
             "stage": 4,
-            "date": "1943–1972",
+            "date": "Jul 1945",
             "title": "New Leaders & Clashes at Potsdam",
             "question": "Why did new leaders clash sharply at Potsdam in July 1945?",
             "actor": "Superpowers",
@@ -725,7 +725,7 @@ export default {
           },
           {
             "stage": 5,
-            "date": "1943–1972",
+            "date": "16 Jul 1945",
             "title": "Atomic Diplomacy & The End of Trust",
             "question": "What impact did atomic diplomacy have on Allied trust?",
             "actor": "Superpowers",
@@ -1270,7 +1270,57 @@ export default {
                 "text": "<p>The author creates a sharply sceptical impression that wartime unity in 1943 was fragile, cynical, and doomed to collapse once Nazi defeat arrived. Opening with the contrast between “smiling photographs” and an “awkward marriage of convenience” dismisses diplomatic harmony as staged illusion. Emotional language deepens mutual fear: democratic powers “distrusted Stalin’s one-party dictatorship”, Churchill “watched nervously”, and Moscow nursed “years of Western hostility” over a “delayed” second front.</p><p>Content selection reinforces this bleak judgement. The extract stresses ideological friction, personal unease, and clashing wartime priorities while omitting any positive achievements or practical wartime cooperation between the leaders. Closing with “almost nothing left to bind these rival empires together” cements an overwhelming impression of temporary truce rather than lasting alliance.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about Ideology & the Tehran Conference (1943).",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "Grand Alliance",
+                "Capitalism",
+                "Communism",
+                "Second Front",
+                "Declaration on Liberated Europe",
+                "Reparations"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 3"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -1297,7 +1347,57 @@ export default {
                 "text": "<p>One major effect of clashing ideological differences between capitalism and communism was entrenched mutual distrust before the Second World War even ended. American and British leaders believed in multiparty democracy, free speech, and private enterprise, viewing Stalin’s one-party dictatorship as a brutal threat to freedom. Conversely, Soviet communists viewed capitalist empires as greedy, aggressive systems determined to crush the world’s first workers’ state. Consequently, every wartime compromise at Tehran, Yalta, and Potsdam was poisoned by suspicion rather than built upon lasting goodwill.</p><p>A second decisive effect was irreconcilable post-war aims across liberated Europe. Once Nazi defeat approached in 1945, capitalist Washington pushed for free elections, self-determination, and rebuilt open trading economies across Eastern Europe and Germany. Meanwhile, communist Moscow insisted on loyal, pro-Soviet governments to act as a protective buffer zone against future Western invasion. Because neither ideology accepted the other’s vision of security as legitimate, Germany’s collapse immediately transformed temporary wartime partners into bitter Cold War adversaries.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from Ideology & the Tehran Conference (1943), prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "Grand Alliance",
+                "Capitalism",
+                "Communism",
+                "Second Front",
+                "Declaration on Liberated Europe",
+                "Reparations"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -1328,7 +1428,63 @@ export default {
                 "text": "<p>Between 1943 and 1945, the Grand Alliance shifted rapidly from cautious wartime teamwork to open diplomatic hostility. Judging the main cause of tension requires separating deep long-term mistrust from immediate political triggers. Measured carefully, ideological differences created the permanent fault line, while wartime delays and the clash between Truman and Stalin at Potsdam detonated open rivalry.</p><p>First, clashing ideological differences guaranteed fundamental suspicion throughout the alliance. The USA and Britain championed multiparty democracy, civil liberties, and free-market capitalism, viewing Stalin’s totalitarian communist state with deep hostility. Conversely, Stalin believed Marxist doctrine predicted inevitable conflict with capitalist powers determined to destroy Soviet socialism. Because neither system trusted the other’s motives, even routine military agreements carried sinister political meanings.</p><p>Second, the Tehran Conference (November 1943) exposed widening strategic friction. Although Stalin won agreement for Operation Overlord in France, he remained bitter over years of delayed Allied landings—believing Western democracies were deliberately letting the Red Army suffer catastrophic losses. Simultaneously, Churchill worried about Soviet dominance over Poland and the Balkans once Red Army divisions swept westward across Eastern Europe. Military geography thus turned ideological suspicion into urgent territorial rivalry.</p><p>Third, the rival aims of Truman and Stalin in 1945 shattered remaining wartime goodwill. Following Roosevelt’s death in April 1945, Truman arrived at Potsdam fiercely anti-communist and confident in America’s newly tested atomic bomb. He clashed sharply with Stalin over free elections in Poland, German reparations, and the division of Berlin. Stalin, traumatised by roughly 27 million Soviet war dead, flatly refused to surrender Eastern European security to Western oversight and viewed Truman’s atomic secrecy as deliberate intimidation.</p><p>Overall, I agree largely that ideological differences were the main underlying reason for tension across 1943–45, because opposing views of freedom, trade, and security made genuine partnership impossible after Hitler fell. Yet judged by immediate escalation, Truman’s tougher posture, atomic diplomacy, and Stalin’s unyielding buffer-zone demands ultimately turned latent ideological rivalry into the Cold War across post-war Europe.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “Ideological differences were the main reason for tension between the USA and the Soviet Union between 1943 and 1945” using “The Tehran Conference (1943)” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (The Tehran Conference (1943); Rival aims of Truman and Stalin) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Rival aims of Truman and Stalin and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Grand Alliance",
+                "Capitalism",
+                "Communism",
+                "Second Front",
+                "Declaration on Liberated Europe",
+                "Reparations"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 3"
           }
         ]
       },
@@ -1487,7 +1643,7 @@ export default {
             "title": "Ideological Rivals in a Marriage of Convenience",
             "heading": "Ideological Rivals in a Marriage",
             "shortHeading": "Ideological Rivals in a Marriage",
-            "text": "When Hitler’s tanks rolled into the USSR in June 1941, Winston Churchill vowed that if Hitler invaded Hell, Britain would back the…",
+            "text": "When Hitler’s tanks rolled into the USSR in June 1941, Winston Churchill vowed that if Hitler invaded Hell, Britain would back the Devil.",
             "html": "When Hitler’s tanks rolled into the USSR in June 1941, Winston Churchill vowed that if Hitler invaded Hell, Britain would back the…",
             "spoken": "When Hitler’s tanks rolled into the USSR in June 1941, Winston Churchill vowed that if Hitler invaded Hell, Britain would back the Devil. Until then, deep ideological differences had split Britain and the USA from Moscow. Western capitalism rested on free votes, private firms, and liberty. Soviet communism meant one-party rule under Joseph Stalin with a state-run economy. Old scars lingered from Western troops fighting on the White side in the 1918 Russian Civil War and Stalin’s 1939 Nazi-Soviet Pact. Together with Pearl Harbor, Hitler’s attack forged the Grand Alliance between future superpowers. US aid helped, yet Stalin feared allies delayed a Second Front in France to bleed Moscow.",
             "spokenText": "When Hitler’s tanks rolled into the USSR in June 1941, Winston Churchill vowed that if Hitler invaded Hell, Britain would back the Devil. Until then, deep ideological differences had split Britain and the USA from Moscow. Western capitalism rested on free votes, private firms, and liberty. Soviet communism meant one-party rule under Joseph Stalin with a state-run economy. Old scars lingered from Western troops fighting on the White side in the 1918 Russian Civil War and Stalin’s 1939 Nazi-Soviet Pact. Together with Pearl Harbor, Hitler’s attack forged the Grand Alliance between future superpowers. US aid helped, yet Stalin feared allies delayed a Second Front in France to bleed Moscow.",
@@ -1505,7 +1661,7 @@ export default {
             "title": "The Tehran Conference & Early Compromises",
             "heading": "The Tehran Conference",
             "shortHeading": "The Tehran Conference",
-            "text": "Under heavy security in Iran in November 1943, Churchill, Roosevelt, and Stalin sat round one table for the first time at the…",
+            "text": "Under heavy security in Iran in November 1943, Churchill, Roosevelt, and Stalin sat round one table for the first time at the Tehran Conference",
             "html": "Under heavy security in Iran in November 1943, Churchill, Roosevelt, and Stalin sat round one table for the first time at the…",
             "spoken": "Under heavy security in Iran in November 1943, Churchill, Roosevelt, and Stalin sat round one table for the first time at the Tehran Conference. Roosevelt quietly sidestepped Churchill’s warnings, making winning Stalin’s trust his main goal so the powers could work together after the war. Overruling Churchill’s push for a Balkan thrust, Britain and the USA pledged to open a Second Front in France by May 1944. Stalin welcomed direct relief for his battered armies. In turn, he vowed to fight Japan once Germany fell and backed Roosevelt’s United Nations. Western leaders also agreed the USSR could keep eastern Poland seized in 1939, while Poland took German land to the west.",
             "spokenText": "Under heavy security in Iran in November 1943, Churchill, Roosevelt, and Stalin sat round one table for the first time at the Tehran Conference. Roosevelt quietly sidestepped Churchill’s warnings, making winning Stalin’s trust his main goal so the powers could work together after the war. Overruling Churchill’s push for a Balkan thrust, Britain and the USA pledged to open a Second Front in France by May 1944. Stalin welcomed direct relief for his battered armies. In turn, he vowed to fight Japan once Germany fell and backed Roosevelt’s United Nations. Western leaders also agreed the USSR could keep eastern Poland seized in 1939, while Poland took German land to the west.",
@@ -1541,7 +1697,7 @@ export default {
             "title": "New Leaders & Clashes at Potsdam",
             "heading": "New Leaders & Clashes at Potsdam",
             "shortHeading": "New Leaders & Clashes at Potsdam",
-            "text": "Five months later, delegates picked through bombed-out Berlin for July 1945 ’s Potsdam Conference.",
+            "text": "Five months later, delegates picked through bombed-out Berlin for July 1945’s Potsdam Conference",
             "html": "Five months later, delegates picked through bombed-out Berlin for July 1945 ’s Potsdam Conference.",
             "spoken": "Five months later, delegates picked through bombed-out Berlin for July 1945 ’s Potsdam Conference. The faces around the table had changed. Roosevelt had died in April, putting blunt, anti-communist Harry S. Truman in the White House. Mid-summit, Labour leader Clement Attlee beat Churchill in Britain’s election and sat beside Truman and Stalin. Allies confirmed the four zones, war-crimes trials, and Poland’s Oder–Neisse line, yet tempers flared fast. Truman confronted Stalin over arrests of Polish leaders and blocked heavy reparations from western Germany, fearing poverty would push Germans toward communism. Each power took payments from its own zone.",
             "spokenText": "Five months later, delegates picked through bombed-out Berlin for July 1945 ’s Potsdam Conference. The faces around the table had changed. Roosevelt had died in April, putting blunt, anti-communist Harry S. Truman in the White House. Mid-summit, Labour leader Clement Attlee beat Churchill in Britain’s election and sat beside Truman and Stalin. Allies confirmed the four zones, war-crimes trials, and Poland’s Oder–Neisse line, yet tempers flared fast. Truman confronted Stalin over arrests of Polish leaders and blocked heavy reparations from western Germany, fearing poverty would push Germans toward communism. Each power took payments from its own zone.",
@@ -1559,7 +1715,7 @@ export default {
             "title": "Atomic Diplomacy & The End of Trust",
             "heading": "Atomic Diplomacy & The End of Trust",
             "shortHeading": "Atomic Diplomacy & The End of Trust",
-            "text": "At dawn on 16 July 1945, on the eve of Potsdam, a blinding flash lit the New Mexico desert as US scientists…",
+            "text": "At dawn on 16 July 1945, on the eve of Potsdam, a blinding flash lit the New Mexico desert as US scientists tested the first atomic bomb",
             "html": "At dawn on 16 July 1945, on the eve of Potsdam, a blinding flash lit the New Mexico desert as US scientists…",
             "spoken": "At dawn on 16 July 1945, on the eve of Potsdam, a blinding flash lit the New Mexico desert as US scientists tested the first atomic bomb. Certain America no longer needed Red Army troops against Japan, Truman casually told Stalin on 24 July of a weapon of \" unusual destructive force \". Poker-faced, Stalin already knew through spies inside the Manhattan Project. Two blasts at Hiroshima on 6 August and Nagasaki on 9 August 1945 forced Japan’s surrender without Soviet help. Seeing the bombs as open threats, Stalin tightened his Eastern European buffer zone and ordered a Soviet atomic bomb, tested in 1949. The bomb poisoned US-Soviet relations and turned victory into fear.",
             "spokenText": "At dawn on 16 July 1945, on the eve of Potsdam, a blinding flash lit the New Mexico desert as US scientists tested the first atomic bomb. Certain America no longer needed Red Army troops against Japan, Truman casually told Stalin on 24 July of a weapon of \" unusual destructive force \". Poker-faced, Stalin already knew through spies inside the Manhattan Project. Two blasts at Hiroshima on 6 August and Nagasaki on 9 August 1945 forced Japan’s surrender without Soviet help. Seeing the bombs as open threats, Stalin tightened his Eastern European buffer zone and ordered a Soviet atomic bomb, tested in 1949. The bomb poisoned US-Soviet relations and turned victory into fear.",
@@ -1695,7 +1851,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "In February 1945 , as Allied armies closed in on Berlin, the Big Three met at the Yalta Conference in Soviet Crimea.",
-          "desc": "In February 1945 , as Allied armies closed in on Berlin, the Big Three met at the Yalta Conference in Soviet Crimea.",
+          "desc": "In February 1945 as Allied armies closed in on Berlin, the Big Three met at the Yalta Conference in Soviet Crimea.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "4e0933613b",
           "content": "<p><span class=\"para-ref\">[2.1]</span> In <strong>February 1945</strong>, as Allied armies closed in on Berlin, the Big Three met at the <strong>Yalta Conference</strong> in Soviet Crimea. Franklin D. Roosevelt, Winston Churchill, and Stalin needed unity to finish the war. Stalin pledged to join the war against Japan three months after Germany surrendered.</p>\n<p><span class=\"para-ref\">[2.2]</span> Together, the leaders agreed to found a new peacekeeping United Nations and split defeated Germany into four <strong>occupation zones</strong>. They also signed a pledge promising free democratic elections across liberated Europe. However, bitter tension simmered beneath the smiles over <strong>Poland</strong>: Stalin demanded friendly communist neighbours to shield Russia from future invasion.</p>"
@@ -1715,7 +1871,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "Five dramatic months separated Yalta from the Potsdam Conference in July 1945 .",
-          "desc": "Five dramatic months separated Yalta from the Potsdam Conference in July 1945 .",
+          "desc": "Five dramatic months separated Yalta from the Potsdam Conference in July 1945",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "a09b88ea9f",
           "concept_widget": {
@@ -2446,7 +2602,59 @@ export default {
                 "text": "<p>The author conveys a chilling impression that wartime cooperation collapsed completely at Potsdam into tense, confrontational rivalry. The striking opening contrast—“fragile smiles of Yalta” versus “icy hostility of Potsdam”—immediately establishes sharp decline in just “five months”. Vivid physical language shows personal friction: leaders “sat stiffly”, Truman arrived “bristling with impatience”, and “polite diplomacy crumbled into sharp accusations”.</p><p>Content selection sharpens this dramatic impression of breakdown. The extract focuses squarely on Hitler’s death removing shared purpose, America’s secret atomic test, and bitter disputes over Poland and reparations—completely omitting areas of continued agreement such as dividing Germany into four zones and confirming the United Nations. That selective focus leaves an unmistakable impression that Potsdam marked the bitter end of Allied unity.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about Yalta, Potsdam & Rival Aims of Truman and Stalin (1945).",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "Capitalism",
+                "Communism",
+                "Grand Alliance",
+                "Yalta Conference",
+                "Potsdam Conference",
+                "Occupation zones",
+                "Reparations",
+                "Atomic bomb"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -2473,7 +2681,59 @@ export default {
                 "text": "<p>One crucial effect of the Yalta and Potsdam conferences (February and July 1945) was the complete administrative partition of defeated Germany and Berlin. Allied leaders confirmed that Germany would be demilitarised, denazified, and split into four occupation zones run by the USA, Britain, France, and the USSR. Berlin itself—despite sitting deep inside the Soviet zone—was likewise divided into four sectors. Although framed as temporary post-war administration, these boundaries swiftly hardened into separate economic and political worlds dividing Europe across the Iron Curtain.</p><p>A second decisive effect was fierce economic conflict over reparations and Germany’s future. Determined to rebuild industries ruined by Nazi invasion, Stalin demanded massive reparations—10 billion dollars—and dismantled factories, railways, and machinery inside the Soviet zone. Conversely, Truman and British leaders feared a ruined Germany would spark instability or turn communist, so Potsdam allowed each occupying power to take reparations mainly from its own zone. That compromise ended coordinated four-power economic control and accelerated Germany’s lasting split.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from Yalta, Potsdam & Rival Aims of Truman and Stalin (1945), prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "Capitalism",
+                "Communism",
+                "Grand Alliance",
+                "Yalta Conference",
+                "Potsdam Conference",
+                "Occupation zones",
+                "Reparations",
+                "Atomic bomb"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -2504,7 +2764,65 @@ export default {
                 "text": "<p>Between February and July 1945, superpower relations slid rapidly from cooperative pledges at Yalta to tense standoff at Potsdam. Judging the main cause by immediate diplomatic breakdown shows that while America’s atomic bomb injected terrifying new fear, leadership changes and Soviet actions in Poland triggered the open clash.</p><p>First, the atomic bomb profoundly deepened strategic suspicion. America successfully tested the Trinity device on 16 July 1945, one day before Potsdam opened. Truman deliberately withheld technical details, casually mentioning a “new weapon of unusual destructive force” to Stalin. Soviet spies had already alerted Moscow, so Truman’s evasiveness backfired badly—convincing Stalin that Washington intended to wield atomic blackmail after defeating Japan and driving the USSR urgently toward building its own nuclear bomb by August 1949.</p><p>Second, sweeping leadership changes erased vital personal chemistry and diplomatic trust. Franklin D. Roosevelt, who had patiently balanced Stalin and Churchill, died in April 1945. Harry S. Truman arrived convinced that firmness alone worked against dictatorship. Halfway through Potsdam, Britain’s general election replaced veteran Winston Churchill with Clement Attlee, stripping the conference of shared wartime rapport built painstakingly at Tehran and Yalta.</p><p>Third, Soviet control over Poland wrecked concrete Yalta promises directly. At Yalta, Stalin agreed to broaden Poland’s provisional government and hold genuinely free elections. By July 1945, however, the Red Army occupied Poland, non-communist leaders were jailed, and a loyal communist regime controlled Warsaw. For Truman, this proved Stalin sought totalitarian expansion; for Stalin, losing Poland would expose Soviet western borders to devastating future invasion.</p><p>Overall, I disagree that the atomic bomb was the single main reason relations worsened between Yalta and Potsdam. While Hiroshima and atomic secrecy permanently poisoned future Cold War security and sparked the nuclear arms race, Hitler’s defeat removed shared wartime necessity—leaving Truman’s tougher stance and Stalin’s unyielding grip on Poland to break the Grand Alliance immediately inside Potsdam’s conference hall, leaving deep mistrust that rapidly hardened into the Cold War across Germany.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “The atomic bomb was the main reason relations worsened between Yalta and Potsdam in 1945” using “Leadership changes after Yalta” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Leadership changes after Yalta; Soviet control over Poland) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Soviet control over Poland and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Capitalism",
+                "Communism",
+                "Grand Alliance",
+                "Yalta Conference",
+                "Potsdam Conference",
+                "Occupation zones",
+                "Reparations",
+                "Atomic bomb"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5"
           }
         ]
       },
@@ -2717,7 +3035,7 @@ export default {
             "title": "Potsdam Disputes Over Germany & Poland",
             "heading": "Potsdam Disputes Over Germany",
             "shortHeading": "Potsdam Disputes Over Germany",
-            "text": "Meeting at Potsdam inside Cecilienhof Palace near Berlin, the leaders finalised four occupation zones in Germany —run by Britain, France, the USA…",
+            "text": "Meeting at Potsdam inside Cecilienhof Palace near Berlin, the leaders finalised four occupation zones in Germany —run by Britain, France, the USA,.",
             "html": "Meeting at Potsdam inside Cecilienhof Palace near Berlin, the leaders finalised four occupation zones in Germany —run by Britain, France, the USA…",
             "spoken": "Meeting at Potsdam inside Cecilienhof Palace near Berlin, the leaders finalised four occupation zones in Germany —run by Britain, France, the USA, and the USSR. Berlin itself, lying deep inside the Soviet zone, was also split into four sectors. Yet Truman and Stalin argued angrily over Germany’s economic future. Having lost twenty-seven million Soviet citizens, Stalin demanded huge industrial reparations to rebuild Russia and keep Germany weak. Truman resisted, remembering how harsh reparations after 1919 had bred Hitler’s rise. They compromised by letting each power take reparations from its own zone, while Stalin insisted on controlling Poland as a friendly buffer zone against future German invasion.",
             "spokenText": "Meeting at Potsdam inside Cecilienhof Palace near Berlin, the leaders finalised four occupation zones in Germany —run by Britain, France, the USA, and the USSR. Berlin itself, lying deep inside the Soviet zone, was also split into four sectors. Yet Truman and Stalin argued angrily over Germany’s economic future. Having lost twenty-seven million Soviet citizens, Stalin demanded huge industrial reparations to rebuild Russia and keep Germany weak. Truman resisted, remembering how harsh reparations after 1919 had bred Hitler’s rise. They compromised by letting each power take reparations from its own zone, while Stalin insisted on controlling Poland as a friendly buffer zone against future German invasion.",
@@ -2851,7 +3169,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "On 5 March 1946 , former British Prime Minister Winston Churchill stepped onto a college stage in Fulton, Missouri, with President Truman sitting.",
-          "desc": "On 5 March 1946 , former British Prime Minister Winston Churchill stepped onto a college stage in Fulton, Missouri, with President Truman sitting.",
+          "desc": "On 5 March 1946 former British Prime Minister Winston Churchill stepped onto a college stage in Fulton, Missouri, with President Truman sitting.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "e0bcb3042b",
           "content": "<p><span class=\"para-ref\">[1.1]</span> On 5 <strong>March 1946</strong>, former British Prime Minister Winston Churchill stepped onto a college stage in Fulton, Missouri, with President Truman sitting quietly behind him. Speaking to forty thousand listeners and global radio audiences, <strong>Churchill’s Iron Curtain speech</strong> sounded an urgent warning. He declared that an \"iron curtain\" had descended across Europe from Stettin on the Baltic to Trieste on the Adriatic.</p>\n<p><span class=\"para-ref\">[1.2]</span> Churchill accused Moscow of installing police governments across ancient European capitals—Warsaw, Berlin, Prague, and Budapest—and urged an Anglo-American alliance to halt Soviet power. Within days, an enraged Stalin compared Churchill to Hitler and accused him of plotting war, ending polite wartime language forever.</p>"
@@ -2871,7 +3189,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "Churchill’s warning reflected rapid Soviet expansion in Eastern Europe .",
-          "desc": "Churchill’s warning reflected rapid Soviet expansion in Eastern Europe .",
+          "desc": "Churchill’s warning reflected rapid Soviet expansion in Eastern Europe",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "f861d47f3a",
           "concept_widget": {
@@ -2958,7 +3276,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "That rebel was Marshal Josip Broz Tito of Tito’s Yugoslavia .",
-          "desc": "That rebel was Marshal Josip Broz Tito of Tito’s Yugoslavia .",
+          "desc": "That rebel was Marshal Josip Broz Tito of Tito’s Yugoslavia",
           "connective": "This turning point reshaped superpower rivalry.",
           "prose_hash": "92900e4c2c",
           "content": "<p><span class=\"para-ref\">[5.1]</span> That rebel was Marshal Josip Broz Tito of <strong>Tito’s Yugoslavia</strong>. During the Second World War, Tito’s Partisan guerrillas had defeated German occupiers largely themselves, winning huge popular backing without relying on the Red Army. As a result, Tito refused to let Soviet advisers control Yugoslav trade, foreign policy, or intelligence agencies.</p>\n<p><span class=\"para-ref\">[5.2]</span> Furious at Tito’s defiance, Stalin boasted he would \"shake my little finger and there will be no more Tito\". In June <strong>1948</strong>, Moscow expelled Yugoslavia from its international alliance, sparking an open <strong>split with Stalin</strong>. Yet Tito survived through <strong>independent communism</strong> and Western trade—while Stalin launched bloody purges across Eastern Europe to stop any \"new Titos\" emerging.</p>"
@@ -3623,7 +3941,59 @@ export default {
                 "text": "<p>The author presents a stark, condemning impression that Moscow destroyed Eastern European independence through calculated intimidation and deception. Metaphorical phrases—“vanished behind an iron curtain” and “captive capitals”—depict entire nations swallowed by an oppressive empire. Grim nouns like “rigged ballots”, “midnight arrests”, and “silenced rival newspapers” stress lawless coercion rather than popular consent.</p><p>Content selection sharpens this critical tone decisively. The writer highlights only communist intimidation, Cominform orders, and “one-sided trade deals” while omitting Soviet fears of future German invasion or genuine post-war support for land reform among poorer peasants. The blunt closing antithesis—“Stalin called it security; trapped citizens experienced total domination”—rejects Moscow’s justification outright and cements an overwhelming impression of ruthless dictatorship.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about Soviet Satellite States, Iron Curtain Speech & Cominform (1945–49).",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "Iron Curtain",
+                "Satellite states",
+                "Salami tactics",
+                "Buffer zone",
+                "Prague coup",
+                "Titoism",
+                "Coalition",
+                "Purges"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -3650,7 +4020,59 @@ export default {
                 "text": "<p>One immediate effect of Winston Churchill’s March 1946 Iron Curtain speech in Fulton, Missouri, was fierce diplomatic escalation between East and West. Stalin responded furiously in the Soviet newspaper <em>Pravda</em>, accusing Churchill of acting as a “warmonger” and comparing his call for an Anglo-American alliance to Hitler’s racial theories. Convinced Western democracies were uniting aggressively against socialism, Moscow accelerated its tightening grip across Poland, Hungary, and Romania, establishing Cominform in 1947 to enforce absolute loyalty.</p><p>A second far-reaching effect was permanently shifting Western public and official opinion away from wartime partnership. Sitting beside President Truman, Churchill declared that an “iron curtain” had descended from Stettin in the Baltic to Trieste in the Adriatic, warning that communist “police governments” threatened democracy worldwide. His vivid phrase defined Cold War geography for decades and built domestic political support inside the USA and Britain for tough containment policies soon launched under the Truman Doctrine.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from Soviet Satellite States, Iron Curtain Speech & Cominform (1945–49), prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "Iron Curtain",
+                "Satellite states",
+                "Salami tactics",
+                "Buffer zone",
+                "Prague coup",
+                "Titoism",
+                "Coalition",
+                "Purges"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -3681,7 +4103,65 @@ export default {
                 "text": "<p>Between 1945 and 1949, Moscow established loyal communist governments across Poland, East Germany, Czechoslovakia, Hungary, Romania, and Bulgaria. Judging Stalin’s main motive requires separating genuine defensive security fears from ideological ambition and economic exploitation. Measured carefully, protecting Soviet borders initiated the buffer-zone strategy, yet Cominform, Comecon, and communist ideology rapidly pushed Soviet policy far beyond simple border defence.</p><p>First, deep historical trauma made security protection an unmistakable priority. Twice within three decades, invading armies had torn through Eastern Europe into Russia, culminating in roughly 27 million Soviet deaths during the Second World War. With American atomic weapons threatening global power, Stalin viewed loyal, communist-led border states as an indispensable shield against renewed Western or German aggression—a demand reinforced starkly when he backed friendly regimes across Poland and Romania.</p><p>Second, Cominform and Comecon reveal systematic political and economic empire-building. Launched in 1947 to counter US containment, Cominform ordered foreign communist parties to obey Moscow blindly, stamp out independent socialists, and reject Marshall Aid. Comecon (1949) then locked satellite trade and industry tightly into Soviet priorities, stripping local resources cheaply to rebuild Russia rather than fostering balanced Eastern European recovery. Such tight command went well past securing neutral friendly neighbours.</p><p>Third, ideological expansion reinforced Stalin’s determination to dominate Eastern Europe. Marxist-Leninist doctrine taught that capitalist democracies were inevitably hostile and destined to clash with socialism. Expanding one-party communist states—dramatically completed by the February 1948 coup in democratic Czechoslovakia—simultaneously spread Soviet ideology and eliminated independent voices capable of uniting with Washington.</p><p>Overall, I agree only partially with the statement. Judging by origin, terrible wartime suffering made protective buffer states Stalin’s urgent starting motive. Yet judged by the ruthless reality of Cominform, Comecon, rigged elections, political police, and crushed dissent across six nations by 1949, defensive security merged inseparably with authoritarian empire-building, political terror, secret policing, and strict ideological control across the Eastern Bloc. Stalin’s empire left millions trapped behind the Iron Curtain until the late 1980s.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “Soviet satellite states were created mainly to protect the Soviet Union from future invasion” using “Cominform and Comecon” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Cominform and Comecon; Ideological expansion) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Ideological expansion and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Iron Curtain",
+                "Satellite states",
+                "Salami tactics",
+                "Buffer zone",
+                "Prague coup",
+                "Titoism",
+                "Coalition",
+                "Purges"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7"
           }
         ]
       },
@@ -3840,7 +4320,7 @@ export default {
             "title": "Churchill’s Iron Curtain Speech",
             "heading": "Churchill’s Iron Curtain Speech",
             "shortHeading": "Churchill’s Iron Curtain Speech",
-            "text": "On 5 March 1946, former British Prime Minister Winston Churchill stepped onto a college stage in Fulton, Missouri, with President Truman sitting…",
+            "text": "On 5 March 1946 former British Prime Minister Winston Churchill stepped onto a college stage in Fulton, Missouri, with President Truman sitting.",
             "html": "On 5 March 1946, former British Prime Minister Winston Churchill stepped onto a college stage in Fulton, Missouri, with President Truman sitting…",
             "spoken": "On 5 March 1946, former British Prime Minister Winston Churchill stepped onto a college stage in Fulton, Missouri, with President Truman sitting quietly behind him. Speaking to forty thousand listeners and global radio audiences, Churchill’s Iron Curtain speech sounded an urgent warning. He declared that an \"iron curtain\" had descended across Europe from Stettin on the Baltic to Trieste on the Adriatic. Churchill accused Moscow of installing police governments across ancient European capitals—Warsaw, Berlin, Prague, and Budapest—and urged an Anglo-American alliance to halt Soviet power. Within days, an enraged Stalin compared Churchill to Hitler and accused him of plotting war, ending polite wartime language forever.",
             "spokenText": "On 5 March 1946, former British Prime Minister Winston Churchill stepped onto a college stage in Fulton, Missouri, with President Truman sitting quietly behind him. Speaking to forty thousand listeners and global radio audiences, Churchill’s Iron Curtain speech sounded an urgent warning. He declared that an \"iron curtain\" had descended across Europe from Stettin on the Baltic to Trieste on the Adriatic. Churchill accused Moscow of installing police governments across ancient European capitals—Warsaw, Berlin, Prague, and Budapest—and urged an Anglo-American alliance to halt Soviet power. Within days, an enraged Stalin compared Churchill to Hitler and accused him of plotting war, ending polite wartime language forever.",
@@ -4048,7 +4528,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "On 12 March 1947 , President Truman addressed Congress to unveil the Truman Doctrine .",
-          "desc": "On 12 March 1947 , President Truman addressed Congress to unveil the Truman Doctrine .",
+          "desc": "On 12 March 1947 President Truman addressed Congress to unveil the Truman Doctrine",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "3d999e3df0",
           "content": "<p><span class=\"para-ref\">[2.1]</span> On 12 March <strong>1947</strong>, President Truman addressed Congress to unveil <strong>the Truman Doctrine</strong>. He framed the world as a stark choice between \"free peoples\" and \"totalitarian regimes\". Truman declared it must be United States policy to support free nations resisting subjugation by armed minorities or outside pressures.</p>\n<p><span class=\"para-ref\">[2.2]</span> Congress voted $400 million in emergency military and economic aid to Greece and Turkey, helping Greek royalists defeat communist rebels by 1949. More profoundly, Truman abandoned America’s traditional peacetime isolationism forever. Washington now stood committed to global <strong>US containment of communism</strong>—stopping Soviet expansion wherever it threatened.</p>"
@@ -4803,7 +5283,59 @@ export default {
                 "text": "<p>The author creates a sceptical, sharply critical impression that the Marshall Plan masked strategic power politics behind generous humanitarian relief. Opening with “claiming generous rescue” immediately injects doubt, casting America’s billions as self-interested propaganda rather than pure altruism. The blunt metaphor “unmistakable political strings” and active phrase “slam the door firmly on rising communist parties” portray aid explicitly as an anti-communist barrier.</p><p>Content selection reinforces this cynical view consistently. Emphasising “reviving capitalist markets”, France, Italy, and Stalin’s dismissal of a “clever dollar trap” highlights US geopolitical advantage while omitting the genuine recovery of ruined hospitals, homes, and diets across Western Europe. That selective framing leaves an unmistakable impression of economic dominance dressed up as charity.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about The Truman Doctrine & Marshall Plan (1947–48).",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "Containment",
+                "Truman Doctrine",
+                "Marshall Plan",
+                "Isolationism",
+                "Dollar imperialism",
+                "Cominform",
+                "Comecon",
+                "Long Telegram"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -4830,7 +5362,59 @@ export default {
                 "text": "<p>One decisive effect of the Truman Doctrine (March 1947) was committing the United States permanently to global containment rather than post-war isolationism. Responding to Britain’s inability to keep funding anti-communist forces in Greece and Turkey, Truman persuaded Congress to grant 400 million dollars and declared a worldwide struggle between freedom and totalitarian control. That sweeping promise set the pattern for US foreign policy across Europe and beyond, rapidly leading to the Marshall Plan and military alliances like NATO.</p><p>A second major effect was hardening Soviet paranoia and formalising Europe’s political division. Moscow viewed Truman’s stark “two ways of life” speech not as defensive support for democracies but as open ideological encirclement aimed at weakening Soviet security. Within months, Stalin accelerated communist takeovers across Eastern Europe, ordered satellite states to refuse US aid, and launched Cominform (1947) to lock communist parties strictly under Kremlin discipline—cementing two rival armed blocs across Europe.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from The Truman Doctrine & Marshall Plan (1947–48), prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "Containment",
+                "Truman Doctrine",
+                "Marshall Plan",
+                "Isolationism",
+                "Dollar imperialism",
+                "Cominform",
+                "Comecon",
+                "Long Telegram"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -4861,7 +5445,65 @@ export default {
                 "text": "<p>Between 1947 and 1949, US containment transformed Cold War suspicion into a permanent split across Europe. Judging whether the Marshall Plan mattered more than the Truman Doctrine requires distinguishing ideological declaration from tangible economic power. Assessed carefully, the Truman Doctrine drew the political battle line first, yet the Marshall Plan created the dramatic wealth gap and Soviet retaliation that solidified two hostile blocs.</p><p>First, the Marshall Plan delivered transformative economic recovery in Western Europe that threatened Soviet influence directly. Between 1948 and 1951, roughly 13 billion dollars rebuilt ruined railways, factories, farms, and housing across sixteen Western nations. As living standards climbed, communist support shrank sharply inside France and Italy, while western German zones boomed—creating an embarrassing contrast with struggling Soviet-controlled East Germany that Stalin could not ignore.</p><p>Second, Moscow’s fierce reaction via Cominform and Comecon entrenched economic division permanently. Branding Marshall Aid “dollar imperialism”, Stalin forbade Czechoslovakia and Poland from accepting US cash, founded Cominform (1947) to enforce strict party obedience, and launched Comecon (1949) to bind Eastern economies exclusively to Soviet trade. When Western allies merged zones and introduced the Deutschmark across Marshall-backed areas in 1948, Stalin answered with the Berlin Blockade.</p><p>Third, weighing sequence highlights the Truman Doctrine’s indispensable foundation. Announced in March 1947 with 400 million dollars for Greece and Turkey, Truman’s speech explicitly replaced US isolationism with global containment—framing the world starkly as a clash between freedom and tyranny. Without that prior ideological commitment, Congress would never have funded the vast Marshall Plan.</p><p>Overall, I agree largely that the Marshall Plan was more important in deepening practical division across Europe between 1947 and 1949. While the Truman Doctrine fired the opening rhetorical shot, Marshall dollars turned Cold War words into thriving Western prosperity, bitter Eastern exclusion, Cominform, Comecon, and the first direct superpower clash over Berlin that permanently divided Germany into two hostile rival states. Without Marshall dollars turning rivalry into visible living-standard gaps, European tensions would never have escalated so rapidly into blockade and division.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “The Marshall Plan was more important than the Truman Doctrine in deepening the Cold War between 1947 and 1949” using “Cominform and Comecon” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Cominform and Comecon; Economic recovery in Western Europe) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Economic recovery in Western Europe and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Containment",
+                "Truman Doctrine",
+                "Marshall Plan",
+                "Isolationism",
+                "Dollar imperialism",
+                "Cominform",
+                "Comecon",
+                "Long Telegram"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9"
           }
         ]
       },
@@ -5074,7 +5716,7 @@ export default {
             "title": "Soviet Retaliation: Cominform & Comecon",
             "heading": "Soviet Retaliation: Cominform",
             "shortHeading": "Soviet Retaliation: Cominform",
-            "text": "Viewing the Truman Doctrine and Marshall Aid as dangerous traps, Stalin saw a deadly risk: American inspectors would examine Soviet budgets and…",
+            "text": "Viewing the Truman Doctrine and Marshall Aid as dangerous traps, Stalin saw a deadly risk: American inspectors would examine Soviet budgets and.",
             "html": "Viewing the Truman Doctrine and Marshall Aid as dangerous traps, Stalin saw a deadly risk: American inspectors would examine Soviet budgets and…",
             "spoken": "Viewing the Truman Doctrine and Marshall Aid as dangerous traps, Stalin saw a deadly risk: American inspectors would examine Soviet budgets and lure satellites toward Western trade. Denouncing the Marshall Plan as American \"dollar imperialism\", Stalin forced Czechoslovakia and Poland to withdraw their applications immediately. Next came rapid Soviet retaliation. In September 1947, Moscow created Cominform (1947) to coordinate European communist parties, crush dissent, and encourage French and Italian workers to strike against US aid. Then in January 1949, Stalin launched Comecon (1949) —a rival economic bloc forcing satellite countries to trade mainly with the USSR.",
             "spokenText": "Viewing the Truman Doctrine and Marshall Aid as dangerous traps, Stalin saw a deadly risk: American inspectors would examine Soviet budgets and lure satellites toward Western trade. Denouncing the Marshall Plan as American \"dollar imperialism\", Stalin forced Czechoslovakia and Poland to withdraw their applications immediately. Next came rapid Soviet retaliation. In September 1947, Moscow created Cominform (1947) to coordinate European communist parties, crush dissent, and encourage French and Italian workers to strike against US aid. Then in January 1949, Stalin launched Comecon (1949) —a rival economic bloc forcing satellite countries to trade mainly with the USSR.",
@@ -5983,7 +6625,59 @@ export default {
                 "text": "<p>The author paints an overwhelmingly heroic, triumphant impression of Allied resolve defeating Soviet coercion during 1948–49. Dramatic imagery—“freezing winter fog”, “roared down”, and planes arriving “every ninety seconds”—evokes nonstop precision, courage, and endurance feeding “two million trapped West Berliners”. Positive diction (“tireless pilots”, “cheering residents”, “dazzling symbol of stubborn democratic defiance”) turns a desperate rescue mission into an iconic moral victory.</p><p>Conversely, Stalin is portrayed as a failed gambler forced to lift a “humiliated blockade”. Content selection sharpens this one-sided triumph: the extract celebrates Allied logistics while omitting the deaths of aircrew, severe rationing hardships, and the lasting split of Germany into rival armed states. That selective emphasis reinforces an unforgettable impression of peaceful Western strength triumphing over Moscow.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about The Berlin Blockade, Airlift & Formation of NATO (1948–49).",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "Deutschmark",
+                "Berlin Blockade",
+                "Berlin Airlift",
+                "Air corridors",
+                "FRG",
+                "GDR",
+                "NATO",
+                "Article 5"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -6010,7 +6704,59 @@ export default {
                 "text": "<p>One lasting effect of the Berlin Blockade and Airlift (1948–49) was the formal, permanent partition of Germany into two hostile nations. Ending all remaining hope of a reunited post-war Germany, Britain, France, and the USA united their occupation zones into the democratic Federal Republic of Germany (FRG / West Germany) in May 1949. Stalin swiftly countered in October 1949 by establishing the communist German Democratic Republic (GDR / East Germany), locking the Iron Curtain physically across Central Europe for forty years.</p><p>A second transformative effect was the creation of peacetime military alliances led by NATO. The siege proved to anxious Western governments that diplomatic containment alone could not deter Soviet pressure. In April 1949, twelve nations including the USA, Britain, France, and Canada signed the North Atlantic Treaty forming NATO—pledging an attack on one member was an attack on all. That permanent American military foothold in Europe deepened Moscow’s fear and later prompted the Soviet Warsaw Pact in 1955.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from The Berlin Blockade, Airlift & Formation of NATO (1948–49), prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "Deutschmark",
+                "Berlin Blockade",
+                "Berlin Airlift",
+                "Air corridors",
+                "FRG",
+                "GDR",
+                "NATO",
+                "Article 5"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -6041,7 +6787,65 @@ export default {
                 "text": "<p>Stalin’s failed Berlin Blockade (June 1948–May 1949) permanently reshaped European politics, alliances, and public attitudes. Judging the most important consequence by global scale and long-term military risk shows that while the division of Germany and the Airlift’s prestige mattered hugely, the formation of NATO permanently militarised the entire Cold War.</p><p>First, NATO (April 1949) turned political rivalry into a standing nuclear-backed military confrontation. Twelve nations—including the USA, Britain, France, and Canada—pledged under Article 5 that an attack on one was an attack on all. For the first time in peacetime history, America stationed troops indefinitely across Europe. Moscow interpreted NATO as aggressive encirclement, intensifying the arms race and directly provoking the rival Warsaw Pact once West Germany rearmed in 1955.</p><p>Second, the formal division of Germany locked the Iron Curtain physically across Central Europe. Ending four-power talks completely, the Western allies launched the democratic Federal Republic of Germany (FRG) in May 1949, followed by the Soviet-backed German Democratic Republic (GDR) in October. Splitting Europe’s central industrial nation created flashpoints over refugees, espionage, and West Berlin that erupted into dangerous crises again between 1958 and 1961.</p><p>Third, the prestige victory of the Berlin Airlift proved peaceful containment could succeed without triggering a Third World War. Flying roughly 2.3 million tonnes of coal, flour, and medicine into Tempelhof Airport defeated Stalin’s blockade through logistics rather than gunfire. West Berliners rallied warmly behind Western allies, transforming former wartime enemies into trusted democratic partners while handing Moscow a humiliating global propaganda setback.</p><p>Overall, I largely agree that the formation of NATO was the single most important consequence of 1948–49. Measured strictly by European borders, Germany’s partition hit daily life most vividly; yet measured by lasting global danger and superpower confrontation, NATO established the permanent armed alliance system that defined every major Cold War crisis until 1972 and beyond, locking Europe inside two rival armed nuclear camps. Its creation turned diplomatic suspicion into standing armies facing each other permanently.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “The formation of NATO (1949) was the most important consequence of the Berlin Crisis of 1948–49” using “The division of Germany into West and East” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (The division of Germany into West and East; The prestige victory of the Berlin Airlift) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including The prestige victory of the Berlin Airlift and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Deutschmark",
+                "Berlin Blockade",
+                "Berlin Airlift",
+                "Air corridors",
+                "FRG",
+                "GDR",
+                "NATO",
+                "Article 5"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11"
           }
         ]
       },
@@ -6218,7 +7022,7 @@ export default {
             "title": "The Allied Berlin Airlift Defies the Siege",
             "heading": "The Allied Berlin Airlift Defies",
             "shortHeading": "The Allied Berlin Airlift Defies",
-            "text": "President Truman faced an agonising dilemma: breaking the blockade with armoured tanks risked sparking a Third World War, yet abandoning Berlin would…",
+            "text": "President Truman faced an agonising dilemma: breaking the blockade with armoured tanks risked sparking a Third World War, yet abandoning Berlin.",
             "html": "President Truman faced an agonising dilemma: breaking the blockade with armoured tanks risked sparking a Third World War, yet abandoning Berlin would…",
             "spoken": "President Truman faced an agonising dilemma: breaking the blockade with armoured tanks risked sparking a Third World War, yet abandoning Berlin would wreck Western credibility. Truman turned to a bold third option—supplying the entire city exclusively from the sky along three agreed Allied air corridors. During the Allied Berlin Airlift (1948–1949), American and British Royal Air Force crews flew over 277,000 round-the-clock flights, delivering 2.3 million tons of coal, flour, and medicine. At peak speed, an aircraft landed at Tempelhof or Gatow every forty-five seconds. Humiliated and unwilling to fire the first shot, Stalin lifted the blockade in May 1949.",
             "spokenText": "President Truman faced an agonising dilemma: breaking the blockade with armoured tanks risked sparking a Third World War, yet abandoning Berlin would wreck Western credibility. Truman turned to a bold third option—supplying the entire city exclusively from the sky along three agreed Allied air corridors. During the Allied Berlin Airlift (1948–1949), American and British Royal Air Force crews flew over 277,000 round-the-clock flights, delivering 2.3 million tons of coal, flour, and medicine. At peak speed, an aircraft landed at Tempelhof or Gatow every forty-five seconds. Humiliated and unwilling to fire the first shot, Stalin lifted the blockade in May 1949.",
@@ -6474,7 +7278,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "Rocket science turned the skies into the Cold War’s brightest propaganda arena: the Space Race .",
-          "desc": "Rocket science turned the skies into the Cold War’s brightest propaganda arena: the Space Race .",
+          "desc": "Rocket science turned the skies into the Cold War’s brightest propaganda arena: the Space Race",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "36e9f4c9ce",
           "content": "<p><span class=\"para-ref\">[4.1]</span> Rocket science turned the skies into the Cold War’s brightest propaganda arena: the <strong>Space Race</strong>. On 4 October <strong>1957</strong>, Soviet designer Sergei Korolev launched <strong>Sputnik</strong>, a metal sphere broadcasting radio beeps every ninety-six minutes. Americans panicked because the rocket lifting Sputnik could also launch nuclear ICBMs at US cities.</p>\n<p><span class=\"para-ref\">[4.2]</span> Moscow pressed its lead relentlessly. On 12 April <strong>1961</strong>, Soviet pilot <strong>Yuri Gagarin</strong> became the first human in space aboard Vostok 1. In 1963, Valentina Tereshkova became the first woman in orbit, giving Khrushchev loud bragging rights.</p>"
@@ -7159,7 +7963,59 @@ export default {
                 "text": "<p>The author crafts a darkly ironic, deeply critical impression portraying the 1950s nuclear arms race as reckless madness dressed up as safety. Energetic diction—“raced furiously”, “deadlier”, “sleeker”, and “towering arsenals”—conveys relentless obsession between rivals. Sharp irony exposes the absurd gulf between reality and propaganda: gleaming hydrogen bombs stand beside civil-defence advice that “absurdly urged schoolchildren to duck beneath wooden desks”.</p><p>Content selection sharpens this warning decisively. Highlighting frightening missile tests and “accidental annihilation” while omitting the theory that mutual deterrence prevented direct superpower war inside Europe keeps the tone sombre and urgent. That deliberate framing leaves an unforgettable impression of escalating terror rather than secure peace.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about The Nuclear Arms Race, Khrushchev & Peaceful Coexistence.",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "Arms Race",
+                "Hydrogen bomb",
+                "Warsaw Pact",
+                "ICBM",
+                "Polaris",
+                "MAD",
+                "Sputnik",
+                "Apollo programme"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -7186,7 +8042,59 @@ export default {
                 "text": "<p>One major effect of the 1950s nuclear arms race was spiralling mistrust paired with crushing military expenditure. Once the Soviet Union ended America’s nuclear monopoly in August 1949, Washington and Moscow competed relentlessly to build hydrogen bombs (1952 and 1953), intercontinental ballistic missiles (ICBMs), and submarine-launched missiles. Launching <em>Sputnik</em> in October 1957 shocked Americans into fearing Soviet missile superiority, driving vast Pentagon budgets and aggressive espionage such as high-altitude U-2 spy flights that wrecked the 1960 Paris Summit completely.</p><p>A second, ironically stabilising effect was creating Mutually Assured Destruction (MAD) as a terrifying brake on war. Because hydrogen bombs could wipe out entire nations within minutes, neither superpower dared risk direct battlefield conflict against the other. That grim reality helped convince Soviet leader Nikita Khrushchev to champion “peaceful coexistence”—competing through economics, space achievements, and influence rather than suicidal nuclear battle—even while flashpoints like Berlin and Cuba stayed dangerously tense throughout the 1960s.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from The Nuclear Arms Race, Khrushchev & Peaceful Coexistence, prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "Arms Race",
+                "Hydrogen bomb",
+                "Warsaw Pact",
+                "ICBM",
+                "Polaris",
+                "MAD",
+                "Sputnik",
+                "Apollo programme"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -7217,7 +8125,65 @@ export default {
                 "text": "<p>Following Stalin’s death in March 1953, Nikita Khrushchev surprised the West by denouncing Stalin’s brutality and preaching “peaceful coexistence”. Judging whether this genuinely reduced Cold War tensions requires separating warmer diplomatic language from hard military and imperial actions. Examined carefully, peaceful coexistence softened superpower tone briefly without ending arms competition or Soviet control inside Eastern Europe.</p><p>First, peaceful coexistence did create brief diplomatic progress during the mid-1950s. Recognising that hydrogen weapons threatened mutual destruction, Khrushchev met Eisenhower at the 1955 Geneva Summit, agreed to withdraw Soviet troops from Austria, and visited the USA personally in 1959. Western leaders welcomed this calmer mood as a welcome relief from Stalin’s rigid hostility.</p><p>Second, the escalating nuclear arms race severely undermined genuine trust. Throughout the 1950s, both sides raced to test deadlier thermonuclear warheads, build strategic bomber fleets, and develop unstoppable ICBMs. The launch of <em>Sputnik</em> in October 1957 terrified Washington into fearing a “missile gap”, fuelling aggressive U-2 espionage flights whose May 1960 shoot-down shattered the Paris Summit completely.</p><p>Third, the Hungarian Uprising of November 1956 brutally revealed the iron ceiling on Soviet moderation. Inspired by Khrushchev’s Secret Speech condemning Stalin, Hungarian reformers led by Imre Nagy called for multiparty democracy and departure from the Warsaw Pact. Khrushchev instantly crushed the revolt with thousands of Soviet tanks and executed Nagy in 1958—proving peaceful coexistence applied strictly to avoiding nuclear war with America, never to granting freedom inside Moscow’s Eastern European bloc.</p><p>Overall, I largely disagree with the statement. Measured by public tone and limited summit contacts, Khrushchev genuinely eased frostiness briefly after 1953. Yet judged by tangible security outcomes—hydrogen bombs, missile paranoia, and bloody tanks crushing Budapest—peaceful coexistence changed Cold War style far more noticeably than Cold War substance, leaving superpower mistrust ready to explode again in Berlin and Cuba. Summit handshakes never dismantled nuclear arsenals or freed Warsaw Pact satellites, keeping global tension razor sharp as the 1960s began across Berlin and Cuba.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test the statement on The Nuclear Arms Race, Khrushchev & Peaceful Coexistence using “The nuclear arms race” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (The nuclear arms race; The Hungarian Uprising (1956)) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including The Hungarian Uprising (1956) and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Arms Race",
+                "Hydrogen bomb",
+                "Warsaw Pact",
+                "ICBM",
+                "Polaris",
+                "MAD",
+                "Sputnik",
+                "Apollo programme"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13"
           }
         ]
       },
@@ -7552,7 +8518,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l7_b1",
           "stage_num": 1,
-          "date": "1943–1972",
+          "date": "May 1955",
           "title": "Rákosi’s Terror & Khrushchev’s \"Secret Speech\"",
           "heading": "1943–1972: Rákosi’s Terror & Khrushchev’s \"Secret Speech\"",
           "question": "How did Rákosi’s rule and Khrushchev’s Secret Speech spark unrest?",
@@ -7564,7 +8530,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "Late-night knocks haunted Budapest homes after 1949 under harsh Stalinist boss Mátyás Rákosi , who bragged of being \" Stalin’s best pupil \".",
-          "desc": "Late-night knocks haunted Budapest homes after 1949 under harsh Stalinist boss Mátyás Rákosi , who bragged of being \" Stalin’s best pupil \".",
+          "desc": "Late-night knocks haunted Budapest homes after 1949 under harsh Stalinist boss Mátyás Rákosi who bragged of being \" Stalin’s best pupil \".",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "914b4843a1",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Late-night knocks haunted Budapest homes after 1949 under harsh Stalinist boss <strong>Mátyás Rákosi</strong>, who bragged of being \"<em>Stalin’s best pupil</em>\". His <strong>ÁVH</strong> secret police jailed over 380,000 people, executed thousands, silenced newspapers, and locked up Cardinal Mindszenty, while Comecon shipped Hungarian coal and goods east for low return.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Hope stirred after Stalin died in 1953, when Nikita Khrushchev shocked Communists with his February 1956 \"<strong>Secret Speech</strong>\" attacking Stalin’s terror and promising de-Stalinisation. On 23 October 1956, Budapest students marched for free votes, sparked the <strong>Hungarian Uprising</strong>, and sawed Stalin’s bronze statue down to its empty boots.</p>"
@@ -7572,7 +8538,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l7_b2",
           "stage_num": 2,
-          "date": "1943–1972",
+          "date": "Feb 1956",
           "title": "Imre Nagy’s Reforms & Leaving the Warsaw Pact",
           "heading": "1943–1972: Imre Nagy’s Reforms & Leaving the Warsaw Pact",
           "question": "Why did Imre Nagy’s Warsaw Pact withdrawal alarm Moscow?",
@@ -7592,7 +8558,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l7_b3",
           "stage_num": 3,
-          "date": "1943–1972",
+          "date": "Oct 1956",
           "title": "Operation Whirlwind: Khrushchev’s Tank Invasion",
           "heading": "1943–1972: Operation Whirlwind: Khrushchev’s Tank Invasion",
           "question": "What happened when Soviet tanks entered Budapest in 1956?",
@@ -7612,7 +8578,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l7_b4",
           "stage_num": 4,
-          "date": "1943–1972",
+          "date": "Nov 1956",
           "title": "Western Inaction, Suez & Cold War Consequences",
           "heading": "1943–1972: Western Inaction, Suez & Cold War Consequences",
           "question": "Why did Western powers fail to intervene during Hungary’s uprising?",
@@ -7624,7 +8590,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "Huddled round wireless sets in 1956, Budapest fighters listened to Radio Free Europe , trusting Western talk of rolling back communism.",
-          "desc": "Huddled round wireless sets in 1956, Budapest fighters listened to Radio Free Europe , trusting Western talk of rolling back communism.",
+          "desc": "Huddled round wireless sets in 1956, Budapest fighters listened to Radio Free Europe trusting Western talk of rolling back communism.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "d1ac6917c6",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Huddled round wireless sets in 1956, Budapest fighters listened to <strong>Radio Free Europe</strong>, trusting Western talk of rolling back communism. Rescue never arrived from the <strong>USA</strong> or Britain. Eisenhower dared not send troops inside a Warsaw Pact state and start nuclear war. At the same hour, Britain, France, and Israel invaded Egypt in the <strong>Suez Crisis</strong>, splitting NATO and stalling the UN.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Western action stopped at <strong>United Nations</strong> protests, $20 million in aid, homing 200,000 refugees, and Melbourne Olympic boycotts. Moscow kept Hungary by force, yet Western Communists quit in disgust, exposing \"<strong>peaceful coexistence</strong>\" as hollow.</p>"
@@ -7632,7 +8598,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l7_b5",
           "stage_num": 5,
-          "date": "1943–1972",
+          "date": "Late 1956",
           "title": "János Kádár’s Repression & Nagy’s Execution",
           "heading": "1943–1972: János Kádár’s Repression & Nagy’s Execution",
           "question": "How did János Kádár restore Soviet control after November 1956?",
@@ -7654,7 +8620,7 @@ export default {
         {
           "stage_num": 1,
           "title": "Rákosi’s Terror & Khrushchev’s \"Secret Speech\"",
-          "date": "1943–1972",
+          "date": "May 1955",
           "question": "How did Rákosi’s rule and Khrushchev’s Secret Speech spark unrest?",
           "questionHeading": "How did Rákosi’s rule and Khrushchev’s Secret Speech spark unrest?",
           "para_ref": "[1.1–1.2]",
@@ -7665,7 +8631,7 @@ export default {
         {
           "stage_num": 2,
           "title": "Imre Nagy’s Reforms & Leaving the Warsaw Pact",
-          "date": "1943–1972",
+          "date": "Feb 1956",
           "question": "Why did Imre Nagy’s Warsaw Pact withdrawal alarm Moscow?",
           "questionHeading": "Why did Imre Nagy’s Warsaw Pact withdrawal alarm Moscow?",
           "para_ref": "[2.1–2.2]",
@@ -7676,7 +8642,7 @@ export default {
         {
           "stage_num": 3,
           "title": "Operation Whirlwind: Khrushchev’s Tank Invasion",
-          "date": "1943–1972",
+          "date": "Oct 1956",
           "question": "What happened when Soviet tanks entered Budapest in 1956?",
           "questionHeading": "What happened when Soviet tanks entered Budapest in 1956?",
           "para_ref": "[3.1–3.2]",
@@ -7687,7 +8653,7 @@ export default {
         {
           "stage_num": 4,
           "title": "Western Inaction, Suez & Cold War Consequences",
-          "date": "1943–1972",
+          "date": "Nov 1956",
           "question": "Why did Western powers fail to intervene during Hungary’s uprising?",
           "questionHeading": "Why did Western powers fail to intervene during Hungary’s uprising?",
           "para_ref": "[4.1–4.2]",
@@ -7698,7 +8664,7 @@ export default {
         {
           "stage_num": 5,
           "title": "János Kádár’s Repression & Nagy’s Execution",
-          "date": "1943–1972",
+          "date": "Late 1956",
           "question": "How did János Kádár restore Soviet control after November 1956?",
           "questionHeading": "How did János Kádár restore Soviet control after November 1956?",
           "para_ref": "[5.1–5.2]",
@@ -7713,7 +8679,7 @@ export default {
         "stages": [
           {
             "stage": 1,
-            "date": "1943–1972",
+            "date": "May 1955",
             "title": "Rákosi’s Terror & Khrushchev’s \"Secret Speech\"",
             "question": "How did Rákosi’s rule and Khrushchev’s Secret Speech spark unrest?",
             "actor": "Superpowers",
@@ -7725,7 +8691,7 @@ export default {
           },
           {
             "stage": 2,
-            "date": "1943–1972",
+            "date": "Feb 1956",
             "title": "Imre Nagy’s Reforms & Leaving the Warsaw Pact",
             "question": "Why did Imre Nagy’s Warsaw Pact withdrawal alarm Moscow?",
             "actor": "Superpowers",
@@ -7737,7 +8703,7 @@ export default {
           },
           {
             "stage": 3,
-            "date": "1943–1972",
+            "date": "Oct 1956",
             "title": "Operation Whirlwind: Khrushchev’s Tank Invasion",
             "question": "What happened when Soviet tanks entered Budapest in 1956?",
             "actor": "Superpowers",
@@ -7749,7 +8715,7 @@ export default {
           },
           {
             "stage": 4,
-            "date": "1943–1972",
+            "date": "Nov 1956",
             "title": "Western Inaction, Suez & Cold War Consequences",
             "question": "Why did Western powers fail to intervene during Hungary’s uprising?",
             "actor": "Superpowers",
@@ -7761,7 +8727,7 @@ export default {
           },
           {
             "stage": 5,
-            "date": "1943–1972",
+            "date": "Late 1956",
             "title": "János Kádár’s Repression & Nagy’s Execution",
             "question": "How did János Kádár restore Soviet control after November 1956?",
             "actor": "Superpowers",
@@ -8302,7 +9268,58 @@ export default {
                 "text": "<p>The author crafts a moving, deeply sympathetic impression portraying Hungary’s uprising as noble, tragic defiance annihilated by ruthless imperial force. Opening phrases—“dizzying days”, “fragile freedom”, and tearing down “Stalin’s bronze statue”—establish thrilling hope immediately. Brutal sensory contrast shatters that joy: “grinding roar”, “two hundred thousand Soviet troops”, and “steel tank columns smashing barricades” depict crushing, mechanical violence.</p><p>Content selection intensifies both admiration and tragedy. Spotlighting “outgunned teenagers” fighting with “petrol bombs” and “desperate radio pleas” that received help “that never came” criticises both Soviet cruelty and silent Western passivity, while omitting Moscow’s fear of losing its Warsaw Pact flank. The eerie closing line—“crushing silence settled once more”—leaves an indelible impression of tragic defeat.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about The Warsaw Pact & Hungarian Uprising (1955–56).",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "De-Stalinisation",
+                "ÁVH",
+                "Imre Nagy",
+                "Operation Whirlwind",
+                "János Kádár",
+                "Suez Crisis",
+                "Warsaw Pact"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -8329,7 +9346,58 @@ export default {
                 "text": "<p>One major effect of the Hungarian Uprising (November 1956) was decisively strengthening Soviet authority across the newly formed Warsaw Pact (1955). When reformer Imre Nagy declared Hungary neutral and withdrew from the alliance, Khrushchev feared a chain reaction destroying Moscow’s Eastern European shield. Deploying 200,000 troops killed roughly 2,500 Hungarians, drove 200,000 refugees into Austria, installed loyal communist János Kádár, and led to Nagy’s secret execution in 1958—terrifying neighbouring states into obedience for over a decade.</p><p>A second far-reaching effect was shattering any illusion that Western powers would liberate Eastern Europe by force. Despite earlier radio broadcasts urging resistance, President Eisenhower stayed out militarily—fearful of igniting nuclear war and distracted simultaneously by the Anglo-French Suez Crisis. Protesting purely through UN resolutions revealed Washington accepted Soviet dominance east of the Iron Curtain, damaging Western moral standing among disillusioned Eastern Europeans while freezing superpower divisions rigidly across Europe into the 1960s and beyond.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from The Warsaw Pact & Hungarian Uprising (1955–56), prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "De-Stalinisation",
+                "ÁVH",
+                "Imre Nagy",
+                "Operation Whirlwind",
+                "János Kádár",
+                "Suez Crisis",
+                "Warsaw Pact"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -8360,7 +9428,64 @@ export default {
                 "text": "<p>In November 1956, Nikita Khrushchev crushed Hungary’s brief democratic revolt just months after preaching “peaceful coexistence”. Judging the main cause requires weighing Nagy’s specific security challenge against broader bloc fear and international opportunity. Assessed carefully, leaving the Warsaw Pact supplied the unmistakable trigger, yet preserving one-party communist control alongside Western distraction over Suez sealed the invasion.</p><p>First, Imre Nagy’s withdrawal from the Warsaw Pact directly threatened Soviet military security. Created only a year earlier in 1955 to counter West Germany joining NATO, the alliance anchored Moscow’s defensive ring in Central Europe. When Nagy declared Hungarian neutrality on 1 November 1956 and appealed to the United Nations, Khrushchev faced losing a vital strategic corridor right beside capitalist Austria—an unacceptable breach that hardened Soviet hardliners overnight.</p><p>Second, Khrushchev’s de-Stalinisation and broader control of Eastern Europe created deep panic inside the Kremlin. Having denounced Stalin’s purges in his February 1956 Secret Speech, Khrushchev had unintentionally sparked unrest across Poland and student riots in Budapest. If Hungary legally abandoned one-party communist rule and restored free elections, rival satellite states—plus hardline leaders like China’s Mao Zedong—would question Soviet authority immediately. Invasion served as a brutal warning to every Eastern European capital.</p><p>Third, the international reaction and Suez Crisis sharply lowered the risk of intervention. At the exact moment Soviet tanks circled Budapest, Britain, France, and Israel were attacking Egypt over the Suez Canal, publicly splitting Western unity and distracting US diplomacy. Knowing nuclear deterrence prevented Eisenhower from marching into Hungary, Khrushchev acted swiftly and decisively with minimal international penalty beyond stern UN speeches.</p><p>Overall, I largely agree with the statement. Measured strictly by timing, Nagy crossing the Warsaw Pact red line forced Moscow’s hand immediately. Yet judged by underlying political necessity, stopping multiparty democracy from unraveling Moscow’s entire satellite empire—exploiting Western distraction during Suez—made Khrushchev’s ruthless assault almost unavoidable across Budapest and frightened neighbouring satellite capitals into quiet obedience. Ultimately, Nagy’s neutralist leap crossed Moscow’s absolute military red line while exposing the hollow limits of Western support.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test the statement on The Warsaw Pact & Hungarian Uprising (1955–56) using “Khrushchev’s de-Stalinisation and control of Eastern Europe” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Khrushchev’s de-Stalinisation and control of Eastern Europe; International reaction and the Suez Crisis) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including International reaction and the Suez Crisis and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "De-Stalinisation",
+                "ÁVH",
+                "Imre Nagy",
+                "Operation Whirlwind",
+                "János Kádár",
+                "Suez Crisis",
+                "Warsaw Pact"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15"
           }
         ]
       },
@@ -8537,7 +9662,7 @@ export default {
             "title": "Imre Nagy’s Reforms & Leaving the Warsaw Pact",
             "heading": "Imre Nagy’s Reforms",
             "shortHeading": "Imre Nagy’s Reforms",
-            "text": "Hoping a trusted face would quiet Budapest’s gunfire, Khrushchev named reformer Imre Nagy Prime Minister on 24 October 1956 and pulled Soviet…",
+            "text": "Hoping a trusted face would quiet Budapest’s gunfire, Khrushchev named reformer Imre Nagy Prime Minister on 24 October 1956 and pulled Soviet.",
             "html": "Hoping a trusted face would quiet Budapest’s gunfire, Khrushchev named reformer Imre Nagy Prime Minister on 24 October 1956 and pulled Soviet…",
             "spoken": "Hoping a trusted face would quiet Budapest’s gunfire, Khrushchev named reformer Imre Nagy Prime Minister on 24 October 1956 and pulled Soviet tanks out. At first Moscow watched warily. Within days, though, Nagy swept far past mild Polish changes: he dissolved the hated ÁVH, freed prisoners, ended one-party rule, and invited non-communists into coalition free elections. Then on 1 November 1956, Nagy stepped across Moscow’s red line. Speaking on national radio, he declared Hungary would pull out of the Warsaw Pact as a neutral state like Austria, asking the United Nations to guard Hungary against Soviet attack.",
             "spokenText": "Hoping a trusted face would quiet Budapest’s gunfire, Khrushchev named reformer Imre Nagy Prime Minister on 24 October 1956 and pulled Soviet tanks out. At first Moscow watched warily. Within days, though, Nagy swept far past mild Polish changes: he dissolved the hated ÁVH, freed prisoners, ended one-party rule, and invited non-communists into coalition free elections. Then on 1 November 1956, Nagy stepped across Moscow’s red line. Speaking on national radio, he declared Hungary would pull out of the Warsaw Pact as a neutral state like Austria, asking the United Nations to guard Hungary against Soviet attack.",
@@ -8555,7 +9680,7 @@ export default {
             "title": "Operation Whirlwind: Khrushchev’s Tank Invasion",
             "heading": "Operation Whirlwind: Khrushchev’s",
             "shortHeading": "Operation Whirlwind: Khrushchev’s",
-            "text": "Khrushchev could stomach mild home reforms, yet letting Hungary leave the Warsaw Pact would split Moscow’s defensive shield across Poland, East Germany…",
+            "text": "Khrushchev could stomach mild home reforms, yet letting Hungary leave the Warsaw Pact would split Moscow’s defensive shield across Poland, East.",
             "html": "Khrushchev could stomach mild home reforms, yet letting Hungary leave the Warsaw Pact would split Moscow’s defensive shield across Poland, East Germany…",
             "spoken": "Khrushchev could stomach mild home reforms, yet letting Hungary leave the Warsaw Pact would split Moscow’s defensive shield across Poland, East Germany, and Czechoslovakia. Pressed hard by Kremlin hawks and Chinese leader Mao Zedong to hold the bloc together, Khrushchev chose iron force. Before dawn on 4 November 1956, Operation Whirlwind began the Soviet invasion of Hungary as over 1,000 tanks thundered into Budapest. Using rifles and petrol bombs thrown from rooftops, workers and students held out for two bloody weeks. Around 2,500 Hungarians and 700 Soviet troops died, while 200,000 refugees fled across snow toward Austria.",
             "spokenText": "Khrushchev could stomach mild home reforms, yet letting Hungary leave the Warsaw Pact would split Moscow’s defensive shield across Poland, East Germany, and Czechoslovakia. Pressed hard by Kremlin hawks and Chinese leader Mao Zedong to hold the bloc together, Khrushchev chose iron force. Before dawn on 4 November 1956, Operation Whirlwind began the Soviet invasion of Hungary as over 1,000 tanks thundered into Budapest. Using rifles and petrol bombs thrown from rooftops, workers and students held out for two bloody weeks. Around 2,500 Hungarians and 700 Soviet troops died, while 200,000 refugees fled across snow toward Austria.",
@@ -8695,7 +9820,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l8_b1",
           "stage_num": 1,
-          "date": "1943–1972",
+          "date": "Nov 1958",
           "title": "The East German Refugee Crisis & Brain Drain",
           "heading": "1943–1972: The East German Refugee Crisis & Brain Drain",
           "question": "Why did millions of East Germans flee through Berlin before 1961?",
@@ -8742,7 +9867,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l8_b2",
           "stage_num": 2,
-          "date": "1943–1972",
+          "date": "May 1960",
           "title": "Geneva, Camp David & The U-2 Crisis",
           "heading": "1943–1972: Geneva, Camp David & The U-2 Crisis",
           "question": "How did the 1960 U-2 crisis wreck superpower diplomacy?",
@@ -8762,7 +9887,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l8_b3",
           "stage_num": 3,
-          "date": "1943–1972",
+          "date": "Jun 1961",
           "title": "Kennedy & Khrushchev at the Vienna Summit",
           "heading": "1943–1972: Kennedy & Khrushchev at the Vienna Summit",
           "question": "What happened when Kennedy and Khrushchev met in Vienna?",
@@ -8782,7 +9907,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l8_b4",
           "stage_num": 4,
-          "date": "1943–1972",
+          "date": "13 Aug 1961",
           "title": "Construction of the Berlin Wall & Checkpoint Charlie",
           "heading": "1943–1972: Construction of the Berlin Wall & Checkpoint Charlie",
           "question": "Why did East Germany build the Berlin Wall in August 1961?",
@@ -8802,7 +9927,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l8_b5",
           "stage_num": 5,
-          "date": "1943–1972",
+          "date": "1961–63",
           "title": "Impact on Superpower Relations & Kennedy in Berlin",
           "heading": "1943–1972: Impact on Superpower Relations & Kennedy in Berlin",
           "question": "How did Kennedy respond to the Berlin Wall in 1963?",
@@ -8824,7 +9949,7 @@ export default {
         {
           "stage_num": 1,
           "title": "The East German Refugee Crisis & Brain Drain",
-          "date": "1943–1972",
+          "date": "Nov 1958",
           "question": "Why did millions of East Germans flee through Berlin before 1961?",
           "questionHeading": "Why did millions of East Germans flee through Berlin before 1961?",
           "para_ref": "[1.1–1.2]",
@@ -8835,7 +9960,7 @@ export default {
         {
           "stage_num": 2,
           "title": "Geneva, Camp David & The U-2 Crisis",
-          "date": "1943–1972",
+          "date": "May 1960",
           "question": "How did the 1960 U-2 crisis wreck superpower diplomacy?",
           "questionHeading": "How did the 1960 U-2 crisis wreck superpower diplomacy?",
           "para_ref": "[2.1–2.2]",
@@ -8846,7 +9971,7 @@ export default {
         {
           "stage_num": 3,
           "title": "Kennedy & Khrushchev at the Vienna Summit",
-          "date": "1943–1972",
+          "date": "Jun 1961",
           "question": "What happened when Kennedy and Khrushchev met in Vienna?",
           "questionHeading": "What happened when Kennedy and Khrushchev met in Vienna?",
           "para_ref": "[3.1–3.2]",
@@ -8857,7 +9982,7 @@ export default {
         {
           "stage_num": 4,
           "title": "Construction of the Berlin Wall & Checkpoint Charlie",
-          "date": "1943–1972",
+          "date": "13 Aug 1961",
           "question": "Why did East Germany build the Berlin Wall in August 1961?",
           "questionHeading": "Why did East Germany build the Berlin Wall in August 1961?",
           "para_ref": "[4.1–4.2]",
@@ -8868,7 +9993,7 @@ export default {
         {
           "stage_num": 5,
           "title": "Impact on Superpower Relations & Kennedy in Berlin",
-          "date": "1943–1972",
+          "date": "1961–63",
           "question": "How did Kennedy respond to the Berlin Wall in 1963?",
           "questionHeading": "How did Kennedy respond to the Berlin Wall in 1963?",
           "para_ref": "[5.1–5.2]",
@@ -8883,7 +10008,7 @@ export default {
         "stages": [
           {
             "stage": 1,
-            "date": "1943–1972",
+            "date": "Nov 1958",
             "title": "The East German Refugee Crisis & Brain Drain",
             "question": "Why did millions of East Germans flee through Berlin before 1961?",
             "actor": "Superpowers",
@@ -8895,7 +10020,7 @@ export default {
           },
           {
             "stage": 2,
-            "date": "1943–1972",
+            "date": "May 1960",
             "title": "Geneva, Camp David & The U-2 Crisis",
             "question": "How did the 1960 U-2 crisis wreck superpower diplomacy?",
             "actor": "Superpowers",
@@ -8907,7 +10032,7 @@ export default {
           },
           {
             "stage": 3,
-            "date": "1943–1972",
+            "date": "Jun 1961",
             "title": "Kennedy & Khrushchev at the Vienna Summit",
             "question": "What happened when Kennedy and Khrushchev met in Vienna?",
             "actor": "Superpowers",
@@ -8919,7 +10044,7 @@ export default {
           },
           {
             "stage": 4,
-            "date": "1943–1972",
+            "date": "13 Aug 1961",
             "title": "Construction of the Berlin Wall & Checkpoint Charlie",
             "question": "Why did East Germany build the Berlin Wall in August 1961?",
             "actor": "Superpowers",
@@ -8931,7 +10056,7 @@ export default {
           },
           {
             "stage": 5,
-            "date": "1943–1972",
+            "date": "1961–63",
             "title": "Impact on Superpower Relations & Kennedy in Berlin",
             "question": "How did Kennedy respond to the Berlin Wall in 1963?",
             "actor": "Superpowers",
@@ -9479,7 +10604,59 @@ export default {
                 "text": "<p>The author conveys a powerful, condemning impression that the Berlin Wall inflicted brutal human tragedy while exposing communism’s moral defeat. Violent verbs and imagery—“coiled mercilessly”, “slicing grandparents from grandchildren”, and “darkened rooftops”—evoke nightmarish shock and state violence. Describing West Berlin as a “lonely island behind concrete” intensifies isolation and claustrophobia beneath armed guards holding “orders to shoot”.</p><p>Content selection reinforces this devastating verdict. Although Khrushchev’s claim of safeguarding socialism appears briefly, the writer immediately punctures it as hollow propaganda, spotlighting citizens “chasing freedom” while omitting the Wall’s role in easing superpower war fears over West Berlin. Closing with “imprison its own citizens” and “lost the contest for hearts and minds” seals an overwhelming impression of tyrannical failure.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about Berlin Ultimatum, Vienna Summit & Berlin Wall (1958–61).",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "Brain Drain",
+                "Berlin Ultimatum",
+                "Camp David Summit",
+                "U-2 Incident",
+                "Vienna Summit",
+                "Berlin Wall",
+                "Checkpoint Charlie",
+                "Ich bin ein Berliner"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 17"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -9506,7 +10683,59 @@ export default {
                 "text": "<p>One major effect of building the Berlin Wall (13 August 1961) was ending East Germany’s disastrous “brain drain” while briefly risking direct armed conflict. Between 1949 and 1961, nearly three million East Germans—including doctors, engineers, and teachers—had escaped to prosperity through open West Berlin. Sealing the border stabilised the communist economy overnight, yet sparked an explosive standoff at Checkpoint Charlie in October 1961 where US and Soviet tanks pointed cannons yards apart until careful back-channel diplomacy pulled both sides back.</p><p>A second decisive effect was paradoxically easing long-term superpower tension over Berlin at a crushing propaganda cost to Moscow. Khrushchev abandoned his aggressive Berlin Ultimatum once East Germany stopped bleeding citizens, implicitly acknowledging Western rights in West Berlin. President Kennedy reinforced that pledge during his ecstatic June 1963 “Ich bin ein Berliner” visit. Globally, however, concrete walls, guard towers, and shot escapees humiliated communism—vividly showing free citizens had to be locked inside to keep Moscow’s bloc intact.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from Berlin Ultimatum, Vienna Summit & Berlin Wall (1958–61), prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "Brain Drain",
+                "Berlin Ultimatum",
+                "Camp David Summit",
+                "U-2 Incident",
+                "Vienna Summit",
+                "Berlin Wall",
+                "Checkpoint Charlie",
+                "Ich bin ein Berliner"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -9537,7 +10766,65 @@ export default {
                 "text": "<p>In August 1961, barbed wire and concrete permanently sealed West Berlin inside communist East Germany. Judging the main cause requires weighing chronic economic bleeding against three years of superpower brinkmanship. Assessed carefully, the East German refugee crisis was unquestionably the indispensable core reason, while the 1958 Berlin Ultimatum and 1961 Vienna Summit shaped Khrushchev’s timing and final compromise.</p><p>First, the staggering refugee crisis pushed East Germany toward literal collapse. Between 1949 and August 1961, almost three million East Germans—roughly one-sixth of the population—walked across Berlin’s open boundary seeking freedom and higher living standards. Worse, defectors were disproportionately skilled young engineers, doctors, teachers, and technicians needed to run factories and hospitals. East German leader Walter Ulbricht warned Moscow bluntly that unless West Berlin was sealed immediately, communist rule would disintegrate—handing capitalism an unbearable propaganda triumph.</p><p>Second, the 1958 Berlin Ultimatum showed Khrushchev’s wider ambition to eliminate a threatening Western showcase. Demanding NATO forces quit West Berlin within six months to turn it into a “free city”, Khrushchev sought both to humiliate Western alliances and bolster Warsaw Pact unity. When Eisenhower refused to fold and the 1960 U-2 crisis wrecked the Paris Summit, Khrushchev grew increasingly desperate for a visible win ahead of rising domestic criticism.</p><p>Third, the June 1961 Vienna Summit decided Khrushchev’s daring compromise. Believing young President John F. Kennedy appeared shaken after the Bay of Pigs disaster, Khrushchev bullied him aggressively and revived his six-month deadline. Yet Kennedy reacted firmly—boosting defence spending and insisting America would fight for West Berlin’s access, though hinting he would not start nuclear war purely over East Germany’s own border. Seizing that narrow opening, Khrushchev built the Wall instead of invading West Berlin itself.</p><p>Overall, I largely agree with the statement. Measured by survival urgency, no summit pressure mattered half as much as plugging East Germany’s lethal brain drain. While the 1958 Ultimatum and Vienna Summit dictated timing and nerve, sealing the refugee flood remained the fundamental driver behind the Berlin Wall.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “The East German refugee crisis was the main reason Khrushchev ordered the Berlin Wall to be built in 1961” using “The Berlin Ultimatum (1958)” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (The Berlin Ultimatum (1958); The Vienna Summit (1961)) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including The Vienna Summit (1961) and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Brain Drain",
+                "Berlin Ultimatum",
+                "Camp David Summit",
+                "U-2 Incident",
+                "Vienna Summit",
+                "Berlin Wall",
+                "Checkpoint Charlie",
+                "Ich bin ein Berliner"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 17"
           }
         ]
       },
@@ -9872,7 +11159,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l9_b1",
           "stage_num": 1,
-          "date": "1943–1972",
+          "date": "Apr 1961",
           "title": "The Cuban Revolution & Castro’s Shift Toward Moscow",
           "heading": "1943–1972: The Cuban Revolution & Castro’s Shift Toward Moscow",
           "question": "Why did Castro turn from Washington toward the Soviet Union?",
@@ -9884,7 +11171,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "Ninety miles off Florida, US banks and sugar firms treated Cuba as their backyard under corrupt ruler Fulgencio Batista .",
-          "desc": "Ninety miles off Florida, US banks and sugar firms treated Cuba as their backyard under corrupt ruler Fulgencio Batista .",
+          "desc": "Ninety miles off Florida, US banks and sugar firms treated Cuba as their backyard under corrupt ruler Fulgencio Batista",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "cafae70d9f",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Ninety miles off Florida, US banks and sugar firms treated Cuba as their backyard under corrupt ruler <strong>Fulgencio Batista</strong>. That ended in January 1959. Bearded rebels led by <strong>Fidel Castro</strong> and Che Guevara rode into Havana during the Cuban Revolution, ousting Batista and seizing US-owned farms and oil plants.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Needing buyers to survive, Castro built closer relations with <strong>Khrushchev</strong> and the <strong>Soviet Union</strong> in February 1960, trading sugar for Soviet oil and guns. Furious, Eisenhower cut sugar buys in July 1960 and placed a <strong>trade embargo</strong> in October. In January 1961, Washington ended ties in a formal refusal of the USA to recognise Castro’s government.</p>"
@@ -9892,7 +11179,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l9_b2",
           "stage_num": 2,
-          "date": "1943–1972",
+          "date": "14 Oct 1962",
           "title": "The Bay of Pigs Invasion & Soviet Missiles",
           "heading": "1943–1972: The Bay of Pigs Invasion & Soviet Missiles",
           "question": "What triggered Khrushchev to place Soviet missiles in Cuba?",
@@ -9912,7 +11199,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l9_b3",
           "stage_num": 3,
-          "date": "1943–1972",
+          "date": "22 Oct 1962",
           "title": "U-2 Discovery & Kennedy’s Naval Quarantine",
           "heading": "1943–1972: U-2 Discovery & Kennedy’s Naval Quarantine",
           "question": "How did Kennedy’s naval quarantine halt Soviet ships safely?",
@@ -9962,7 +11249,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l9_b4",
           "stage_num": 4,
-          "date": "1943–1972",
+          "date": "28 Oct 1962",
           "title": "The Thirteen Days Climax & Secret Turkey Deal",
           "heading": "1943–1972: The Thirteen Days Climax & Secret Turkey Deal",
           "question": "Why did the crisis end peacefully on 28 October 1962?",
@@ -9982,7 +11269,7 @@ export default {
         {
           "id": "igcse_edexcel_cold_war_l9_b5",
           "stage_num": 5,
-          "date": "1943–1972",
+          "date": "1962–63",
           "title": "The Hotline, Nuclear Treaties & Long-Term Consequences",
           "heading": "1943–1972: The Hotline, Nuclear Treaties & Long-Term Consequences",
           "question": "What new nuclear safeguards followed the Cuban Missile Crisis?",
@@ -10004,7 +11291,7 @@ export default {
         {
           "stage_num": 1,
           "title": "The Cuban Revolution & Castro’s Shift Toward Moscow",
-          "date": "1943–1972",
+          "date": "Apr 1961",
           "question": "Why did Castro turn from Washington toward the Soviet Union?",
           "questionHeading": "Why did Castro turn from Washington toward the Soviet Union?",
           "para_ref": "[1.1–1.2]",
@@ -10015,7 +11302,7 @@ export default {
         {
           "stage_num": 2,
           "title": "The Bay of Pigs Invasion & Soviet Missiles",
-          "date": "1943–1972",
+          "date": "14 Oct 1962",
           "question": "What triggered Khrushchev to place Soviet missiles in Cuba?",
           "questionHeading": "What triggered Khrushchev to place Soviet missiles in Cuba?",
           "para_ref": "[2.1–2.2]",
@@ -10026,7 +11313,7 @@ export default {
         {
           "stage_num": 3,
           "title": "U-2 Discovery & Kennedy’s Naval Quarantine",
-          "date": "1943–1972",
+          "date": "22 Oct 1962",
           "question": "How did Kennedy’s naval quarantine halt Soviet ships safely?",
           "questionHeading": "How did Kennedy’s naval quarantine halt Soviet ships safely?",
           "para_ref": "[3.1–3.2]",
@@ -10037,7 +11324,7 @@ export default {
         {
           "stage_num": 4,
           "title": "The Thirteen Days Climax & Secret Turkey Deal",
-          "date": "1943–1972",
+          "date": "28 Oct 1962",
           "question": "Why did the crisis end peacefully on 28 October 1962?",
           "questionHeading": "Why did the crisis end peacefully on 28 October 1962?",
           "para_ref": "[4.1–4.2]",
@@ -10048,7 +11335,7 @@ export default {
         {
           "stage_num": 5,
           "title": "The Hotline, Nuclear Treaties & Long-Term Consequences",
-          "date": "1943–1972",
+          "date": "1962–63",
           "question": "What new nuclear safeguards followed the Cuban Missile Crisis?",
           "questionHeading": "What new nuclear safeguards followed the Cuban Missile Crisis?",
           "para_ref": "[5.1–5.2]",
@@ -10063,7 +11350,7 @@ export default {
         "stages": [
           {
             "stage": 1,
-            "date": "1943–1972",
+            "date": "Apr 1961",
             "title": "The Cuban Revolution & Castro’s Shift Toward Moscow",
             "question": "Why did Castro turn from Washington toward the Soviet Union?",
             "actor": "Superpowers",
@@ -10075,7 +11362,7 @@ export default {
           },
           {
             "stage": 2,
-            "date": "1943–1972",
+            "date": "14 Oct 1962",
             "title": "The Bay of Pigs Invasion & Soviet Missiles",
             "question": "What triggered Khrushchev to place Soviet missiles in Cuba?",
             "actor": "Superpowers",
@@ -10087,7 +11374,7 @@ export default {
           },
           {
             "stage": 3,
-            "date": "1943–1972",
+            "date": "22 Oct 1962",
             "title": "U-2 Discovery & Kennedy’s Naval Quarantine",
             "question": "How did Kennedy’s naval quarantine halt Soviet ships safely?",
             "actor": "Superpowers",
@@ -10099,7 +11386,7 @@ export default {
           },
           {
             "stage": 4,
-            "date": "1943–1972",
+            "date": "28 Oct 1962",
             "title": "The Thirteen Days Climax & Secret Turkey Deal",
             "question": "Why did the crisis end peacefully on 28 October 1962?",
             "actor": "Superpowers",
@@ -10111,7 +11398,7 @@ export default {
           },
           {
             "stage": 5,
-            "date": "1943–1972",
+            "date": "1962–63",
             "title": "The Hotline, Nuclear Treaties & Long-Term Consequences",
             "question": "What new nuclear safeguards followed the Cuban Missile Crisis?",
             "actor": "Superpowers",
@@ -10659,7 +11946,59 @@ export default {
                 "text": "<p>The author crafts a gripping, suspenseful impression celebrating narrow human survival at the brink of nuclear disaster. Tense opening metaphors—“thirteen breathless days” and “razor’s edge of nuclear extinction”—plunge readers immediately into unbearable dread, sharpened by ordinary families stocking basements and whispering “anxious prayers”. Calling the quarantine line “an invisible ocean line” highlights how easily one reckless mistake could have ignited Armageddon.</p><p>Yet the closing tone pivots noticeably toward sober relief. Emphasising that both leaders “blinked just in time” treats Kennedy and Khrushchev fairly as rational actors recoiling from “unimaginable ruin”—while omitting Castro’s perspective or the quieter compromises that made withdrawal possible behind closed doors. That careful framing turns terrifying crisis into a hopeful catalyst for calmer superpower diplomacy.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about Castro, Bay of Pigs & Cuban Missile Crisis (1959–62).",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "Cuban Revolution",
+                "Bay of Pigs",
+                "ExComm",
+                "Naval Quarantine",
+                "Hotline",
+                "Limited Test Ban Treaty",
+                "Outer Space Treaty",
+                "Nuclear Non-Proliferation Treaty"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -10686,7 +12025,59 @@ export default {
                 "text": "<p>One transformative effect of the failed Bay of Pigs invasion (April 1961) was pushing Fidel Castro irreversibly into a tight military alliance with the Soviet Union. Knowing the CIA had armed and launched 1,400 Cuban exiles—and fearing a full-scale US military assault next—Castro publicly declared his revolution Marxist-Leninist in December 1961 and eagerly begged Moscow for heavy weapons. That panic directly opened the door for Khrushchev to deploy secret nuclear missiles just 90 miles off Florida’s coast.</p><p>A second crucial effect was severely weakening President Kennedy’s perceived resolve during a dangerous year. When Kennedy refused direct US air cover, Castro’s army shattered the exile beachhead within three days, producing a humiliating American fiasco. Observing that stumble, Khrushchev judged Kennedy hesitant and vulnerable—bullying him aggressively at the June 1961 Vienna Summit, sealing Berlin soon after, and fatally underestimating Kennedy’s willingness to impose a firm naval quarantine during October 1962. Both failures sharply escalated dangerous superpower brinkmanship.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from Castro, Bay of Pigs & Cuban Missile Crisis (1959–62), prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "Cuban Revolution",
+                "Bay of Pigs",
+                "ExComm",
+                "Naval Quarantine",
+                "Hotline",
+                "Limited Test Ban Treaty",
+                "Outer Space Treaty",
+                "Nuclear Non-Proliferation Treaty"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -10717,7 +12108,65 @@ export default {
                 "text": "<p>During thirteen terrifying days in October 1962, the USA and USSR stood closer to nuclear war than ever before or since. Judging the main reason peace held requires separating urgent crisis management from the final diplomatic trade. Assessed carefully, Kennedy’s secret Turkey missile pledge closed the deal peacefully, yet his restrained naval quarantine—and both leaders’ terror of nuclear ruin—made agreement possible.</p><p>First, the secret Turkey missile bargain gave Khrushchev an indispensable face-saving exit. On 27 October, Attorney General Robert Kennedy secretly told Soviet Ambassador Dobrynin that America would quietly remove its ageing Jupiter nuclear missiles from Turkey within months, provided Moscow stayed silent about the link. Paired with America’s public promise never to invade Cuba, Khrushchev could claim protection for Castro while removing weapons threatening Moscow—preventing angry Soviet generals from overturning his retreat.</p><p>Second, Kennedy’s naval quarantine created essential breathing space without instant war. Brushing aside military chiefs pressing immediate air strikes against Cuban missile pads, Kennedy chose a firm yet reversible blockade that stopped Soviet cargo vessels calmly. That restraint gave both capitals precious hours to study conflicting telegrams, answer Khrushchev’s calmer first letter, and keep channels open even after a US U-2 plane was shot down over Cuba.</p><p>Third, mutual dread of annihilation turned short-term survival into constructive thaw. Both leaders understood that one rogue submarine captain or panicked pilot could trigger global ruin. That chilling realisation swiftly inspired the direct Moscow–Washington Hotline (June 1963) and the Limited Test Ban Treaty (August 1963)—banning atmospheric nuclear testing and proving superpower diplomacy could step back from disaster.</p><p>Overall, I agree largely that the secret Turkey missile deal was the decisive final factor ending the crisis peacefully on 28 October 1962. Yet viewed alongside the whole thirteen days, Kennedy’s calm quarantine and both leaders’ sober refusal to launch nuclear war provided the vital bridge that enabled that secret bargain to save the world from nuclear ruin. Without both compromise and restraint, October 1962 could easily have ended in catastrophe.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “The secret US missile deal was the main reason the Cuban Missile Crisis ended peacefully in 1962” using “Kennedy’s naval quarantine” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Kennedy’s naval quarantine; The Hotline and Test Ban Treaty) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including The Hotline and Test Ban Treaty and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Cuban Revolution",
+                "Bay of Pigs",
+                "ExComm",
+                "Naval Quarantine",
+                "Hotline",
+                "Limited Test Ban Treaty",
+                "Outer Space Treaty",
+                "Nuclear Non-Proliferation Treaty"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19"
           }
         ]
       },
@@ -10894,7 +12343,7 @@ export default {
             "title": "The Bay of Pigs Invasion & Soviet Missiles",
             "heading": "The Bay of Pigs Invasion",
             "shortHeading": "The Bay of Pigs Invasion",
-            "text": "Before dawn on 17 April 1961, 1,400 CIA-trained Cuban exiles (Brigade 2506) waded ashore onto Cuba’s Bay of Pigs under a covert…",
+            "text": "Before dawn on 17 April 1961, 1,400 CIA-trained Cuban exiles (Brigade 2506) waded ashore onto Cuba’s Bay of Pigs under a covert plot inherited.",
             "html": "Before dawn on 17 April 1961, 1,400 CIA-trained Cuban exiles (Brigade 2506) waded ashore onto Cuba’s Bay of Pigs under a covert…",
             "spoken": "Before dawn on 17 April 1961, 1,400 CIA-trained Cuban exiles (Brigade 2506) waded ashore onto Cuba’s Bay of Pigs under a covert plot inherited from Eisenhower. Kennedy had hoped exiles would spark a revolt without US blame. Within 72 hours the landing collapsed: Kennedy withheld US planes, Cubans rallied behind Castro, and 20,000 troops pinned the exiles on the beach. Humiliated in Washington, Kennedy pushed Castro closer to Moscow. Declaring Cuba Communist (Marxist-Leninist) in December 1961, Castro asked for Soviet protection. In May 1962, Khrushchev secretly agreed to plant nuclear missiles on Cuba, shielding Castro while balancing US Jupiter missiles aimed from Turkey and Italy.",
             "spokenText": "Before dawn on 17 April 1961, 1,400 CIA-trained Cuban exiles (Brigade 2506) waded ashore onto Cuba’s Bay of Pigs under a covert plot inherited from Eisenhower. Kennedy had hoped exiles would spark a revolt without US blame. Within 72 hours the landing collapsed: Kennedy withheld US planes, Cubans rallied behind Castro, and 20,000 troops pinned the exiles on the beach. Humiliated in Washington, Kennedy pushed Castro closer to Moscow. Declaring Cuba Communist (Marxist-Leninist) in December 1961, Castro asked for Soviet protection. In May 1962, Khrushchev secretly agreed to plant nuclear missiles on Cuba, shielding Castro while balancing US Jupiter missiles aimed from Turkey and Italy.",
@@ -11124,7 +12573,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping rule in November 1968: the Brezhnev Doctrine .",
-          "desc": "To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping rule in November 1968: the Brezhnev Doctrine .",
+          "desc": "To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping rule in November 1968: the Brezhnev Doctrine",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "f7d4f3b321",
           "content": "<p><span class=\"para-ref\">[4.1]</span> To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping rule in November 1968: the <strong>Brezhnev Doctrine</strong>. Speaking in Warsaw, he warned that turning any socialist state toward capitalism threatened every communist nation. Moscow therefore claimed the right to intervene by military force.</p>\n<p><span class=\"para-ref\">[4.2]</span> Inside Czechoslovakia, pro-Soviet hardliner Gustáv Husák replaced Dubček in April 1969, enforcing a bleak crackdown called \"normalisation\". Censorship returned, half a million citizens lost Communist Party jobs, and student Jan Palach set himself on fire in Wenceslas Square to shake public conscience. Under the Brezhnev Doctrine, East Germany’s Erich Honecker and neighbouring regimes knew Soviet tanks guaranteed one-party survival.</p>"
@@ -11834,7 +13283,59 @@ export default {
                 "text": "<p>The author conveys a deeply poignant, outraged impression celebrating Czechoslovakia’s fleeting freedom while condemning both Soviet tyranny and Western indifference. Glowing diction—“luminous spring”, “softened by free speech”, and “human face”—casts Dubček’s reforms as humane, popular, and peaceful. By contrast, Moscow appears fearful and outdated: “ageing Kremlin rulers” unleash “half a million Warsaw Pact troops” to crush ideas rather than armies, vividly captured in “smashing typewriters and hope alike”.</p><p>Content selection sharpens this critical lens unmistakably. Emphasising unarmed citizen hope and dismissing Western response as “barely a whisper” highlights lonely betrayal while omitting Moscow’s genuine dread of NATO borders or Dubček’s promise to stay inside the Warsaw Pact. That stark framing leaves a haunting impression of idealists crushed in isolation.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about Prague Spring, Soviet Invasion & Brezhnev Doctrine (1968).",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "Alexander Dubček",
+                "Prague Spring",
+                "Socialism with a human face",
+                "Action Programme",
+                "Two Thousand Words",
+                "Warsaw Pact invasion",
+                "Brezhnev Doctrine",
+                "Normalisation"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 21"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -11861,7 +13362,59 @@ export default {
                 "text": "<p>One decisive effect of the August 1968 invasion of Czechoslovakia was formalising the Brezhnev Doctrine as Moscow’s iron rule over Eastern Europe. When Alexander Dubček refused to crush press freedom and democratic clubs, Leonid Brezhnev declared that any threat to socialism inside one Warsaw Pact nation justified armed intervention by all. Replaced by loyalist Gustáv Husák, Czechoslovakia endured two decades of harsh “normalisation”, purged teachers, and secret-police censorship—crushing hopes of “socialism with a human face” throughout the Eastern Bloc.</p><p>A second far-reaching effect was permanently fracturing world communism alongside confirming superpower restraint. Unlike 1956, communist states openly defied Moscow: China condemned Soviet “imperialism”, Romania and Yugoslavia distanced themselves fiercely, and French and Italian communist parties broke from Kremlin obedience. Yet the USA—trapped deeply in Vietnam and eyeing nuclear talks—issued only protests and cancelled a summit briefly, proving both superpowers accepted rigid European spheres and paradoxically clearing the road toward early Détente.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from Prague Spring, Soviet Invasion & Brezhnev Doctrine (1968), prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "Alexander Dubček",
+                "Prague Spring",
+                "Socialism with a human face",
+                "Action Programme",
+                "Two Thousand Words",
+                "Warsaw Pact invasion",
+                "Brezhnev Doctrine",
+                "Normalisation"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -11892,7 +13445,65 @@ export default {
                 "text": "<p>When Warsaw Pact tanks crushed Czechoslovakia’s Prague Spring in August 1968, the fallout reverberated far beyond Prague. Judging the most important consequence requires comparing long-term regional rule, human suffering inside Czechoslovakia, and wider global prestige. Assessed carefully, the Brezhnev Doctrine carried the broadest lasting weight across Eastern Europe, though normalisation and global communist splits inflicted deep damage.</p><p>First, the Brezhnev Doctrine hardened Soviet control across the entire Eastern Bloc for twenty years. Officially declaring that sovereignty remained strictly limited whenever one-party communist power faced challenge, Moscow warned every satellite leader from Warsaw to East Berlin that reform meant tanks. That doctrine instantly froze political hope across Eastern Europe and later shaped Soviet calculations whenever internal dissent surfaced anywhere inside Moscow’s sphere.</p><p>Second, “normalisation” under Gustáv Husák devastated ordinary Czechoslovak society immediately. Replacing popular reformer Alexander Dubček, Husák reversed every Prague Spring freedom within months—restoring blanket censorship, dismantling civic clubs, banning travel, and expelling half a million party members alongside teachers, journalists, and university professors forced into manual labour. For Czechs and Slovaks, daily repression was the harshest tangible outcome.</p><p>Third, splits in world communism and muted Western reaction reshaped global Cold War alignment. Outraged communist states broke sharply from Moscow: China’s Mao Zedong denounced Brezhnev’s “social imperialism”, accelerating the Sino-Soviet split that Nixon soon exploited; Yugoslavia and Romania refused to assist the invasion; and Western European communist parties distanced themselves visibly. Meanwhile, Washington—bogged down painfully in Vietnam—limited protest to angry UN speeches, quietly signalling acceptance of European borders that allowed early Détente talks to resume.</p><p>Overall, I largely agree that the Brezhnev Doctrine was the single most important consequence of 1968. Measured by domestic trauma, Husák’s normalisation hurt Czech citizens most directly; yet measured across all Warsaw Pact nations and Cold War geopolitics, enshrining the right to invade cemented Moscow’s rigid empire across Central and Eastern Europe until the late 1980s. Together with Husák’s crackdown, it extinguished peaceful reform until the final collapse of Soviet power.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “The Brezhnev Doctrine was the most important consequence of the Prague Spring of 1968” using “Normalisation under Gustáv Husák” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Normalisation under Gustáv Husák; Splits in world communism and Western reaction) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Splits in world communism and Western reaction and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Alexander Dubček",
+                "Prague Spring",
+                "Socialism with a human face",
+                "Action Programme",
+                "Two Thousand Words",
+                "Warsaw Pact invasion",
+                "Brezhnev Doctrine",
+                "Normalisation"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 21"
           }
         ]
       },
@@ -12105,7 +13716,7 @@ export default {
             "title": "The Brezhnev Doctrine & \"Normalisation\"",
             "heading": "The Brezhnev Doctrine",
             "shortHeading": "The Brezhnev Doctrine",
-            "text": "To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping rule in November 1968: the Brezhnev…",
+            "text": "To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping rule in November 1968: the Brezhnev Doctrine",
             "html": "To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping rule in November 1968: the Brezhnev…",
             "spoken": "To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping rule in November 1968: the Brezhnev Doctrine. Speaking in Warsaw, he warned that turning any socialist state toward capitalism threatened every communist nation. Moscow therefore claimed the right to intervene by military force. Inside Czechoslovakia, pro-Soviet hardliner Gustáv Husák replaced Dubček in April 1969, enforcing a bleak crackdown called \"normalisation\". Censorship returned, half a million citizens lost Communist Party jobs, and student Jan Palach set himself on fire in Wenceslas Square to shake public conscience. Under the Brezhnev Doctrine, East Germany’s Erich Honecker and neighbouring regimes knew Soviet tanks guaranteed one-party survival.",
             "spokenText": "To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping rule in November 1968: the Brezhnev Doctrine. Speaking in Warsaw, he warned that turning any socialist state toward capitalism threatened every communist nation. Moscow therefore claimed the right to intervene by military force. Inside Czechoslovakia, pro-Soviet hardliner Gustáv Husák replaced Dubček in April 1969, enforcing a bleak crackdown called \"normalisation\". Censorship returned, half a million citizens lost Communist Party jobs, and student Jan Palach set himself on fire in Wenceslas Square to shake public conscience. Under the Brezhnev Doctrine, East Germany’s Erich Honecker and neighbouring regimes knew Soviet tanks guaranteed one-party survival.",
@@ -13014,7 +14625,59 @@ export default {
                 "text": "<p>The author conveys a balanced, cautiously optimistic impression celebrating real diplomatic progress shadowed by persistent nuclear danger. Initially, calm, relief-filled imagery—“quiet telephone lines”, “hummed between Washington and Moscow”, and “atmospheric mushroom clouds vanished from peaceful skies”—contrasts constructive treaties warmly against earlier “shouting matches” and the terrifying brink of October 1962.</p><p>Yet the closing sentence introduces sober realism: “Yet beneath those inked signatures, underground nuclear silos kept multiplying quietly across both hemispheres.” Describing expansion as “quietly multiplying” implies hidden danger endured untouched. Selecting early treaties alongside continuing silos—while omitting conflicts like Vietnam or the Prague Spring—creates an unmistakable impression of welcome progress that cooled tensions without ending rivalry.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about The Thaw — Hotline, Test Ban Treaty & Non-Proliferation Treaty (1963–68).",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "Détente",
+                "Dissidents",
+                "Samizdat",
+                "Andrei Sakharov",
+                "Nuclear parity",
+                "Ostpolitik",
+                "SALT I",
+                "ABM Treaty"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 23"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -13041,7 +14704,59 @@ export default {
                 "text": "<p>One immediate effect of the Partial Test Ban Treaty (August 1963) was reducing deadly environmental fallout while creating rare diplomatic momentum between rivals. Shocked by the Cuban Missile Crisis, the USA, USSR, and Britain agreed to prohibit nuclear explosions in the atmosphere, underwater, and in outer space. Although underground testing continued, halting visible mushroom clouds reassured anxious citizens worldwide and proved superpower agreements could stick reliably even amid deep ideological distrust.</p><p>A second far-reaching effect of the Nuclear Non-Proliferation Treaty (July 1968) was containing global nuclear spread and normalising arms-control talks. Signatory nuclear states pledged never to transfer atomic weapons to non-nuclear nations, while non-nuclear countries agreed not to build them in exchange for peaceful nuclear energy aid. Despite France and China refusing initially, the treaty strengthened mutual recognition that uncontrolled nuclear danger threatened both superpowers alike—directly clearing diplomatic channels for Richard Nixon and Leonid Brezhnev’s SALT 1 summit in 1972.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from The Thaw — Hotline, Test Ban Treaty & Non-Proliferation Treaty (1963–68), prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "Détente",
+                "Dissidents",
+                "Samizdat",
+                "Andrei Sakharov",
+                "Nuclear parity",
+                "Ostpolitik",
+                "SALT I",
+                "ABM Treaty"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -13072,7 +14787,65 @@ export default {
                 "text": "<p>Between 1963 and 1968, terrifying memories of the Cuban Missile Crisis pushed Washington and Moscow toward a cautious “Thaw”. Judging the most important step requires comparing emergency accident prevention against binding weapons treaties and global reach. Measured carefully, while the Hotline transformed rapid crisis management, the Non-Proliferation and Test Ban treaties delivered deeper, broader structural curbs on nuclear danger.</p><p>First, the Hotline (June 1963) solved the terrifying problem of slow crisis communication. During October 1962, leaders had relied on sluggish encrypted cables taking hours to translate—leaving deadly room for miscalculation. Installing a permanent direct teletype link between the White House and Kremlin let presidents talk instantly during emergencies (tested constructively during the 1967 Arab-Israeli War), protecting humanity directly against accidental catastrophe.</p><p>Second, the Partial Test Ban Treaty (August 1963) achieved sweeping environmental relief and psychological momentum. Signed by the USA, USSR, and Britain—and soon over a hundred nations—it outlawed testing in the atmosphere, underwater, and outer space. While underground detonations persisted and France and China abstained, halting radioactive fallout eased intense public terror worldwide and established durable proof that treaties between Cold War enemies could be signed and obeyed.</p><p>Third, the Nuclear Non-Proliferation Treaty (July 1968) delivered the broadest long-term security framework. Recognising that unchecked weapons spread would destabilise every region, nuclear powers pledged not to share atomic bombs while non-nuclear signatories foreswore building them. That remarkable landmark—signed even amid rising tension over Vietnam and Czechoslovakia—showed superpower common interest outlasted local disputes and directly opened negotiations for SALT 1.</p><p>Overall, I disagree slightly that the Hotline alone was the single most important step of 1963–68. For sheer emergency protection, nothing rivalled instant leader-to-leader communication; yet judged by binding international law, global participation, and lasting foundation for Détente, the Test Ban and Non-Proliferation treaties carried wider historic impact across the globe during the late 1960s and early 1970s. Together with the Hotline, they proved superpower rivals could build practical guardrails even while sharp ideological disagreements persisted.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “The Hotline (1963) was the most important step towards reducing superpower tension between 1963 and 1968” using “The Partial Test Ban Treaty (1963)” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (The Partial Test Ban Treaty (1963); The Nuclear Non-Proliferation Treaty (1968)) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including The Nuclear Non-Proliferation Treaty (1968) and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Détente",
+                "Dissidents",
+                "Samizdat",
+                "Andrei Sakharov",
+                "Nuclear parity",
+                "Ostpolitik",
+                "SALT I",
+                "ABM Treaty"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 23"
           }
         ]
       },
@@ -13231,7 +15004,7 @@ export default {
             "title": "Hotline, Test Ban Treaty & Early Thaw",
             "heading": "Hotline, Test Ban Treaty",
             "shortHeading": "Hotline, Test Ban Treaty",
-            "text": "Shaken by the Cuban Missile Crisis, the USA and USSR opened a direct Hotline teletype link in June 1963 to clarify urgent…",
+            "text": "Shaken by the Cuban Missile Crisis, the USA and USSR opened a direct Hotline teletype link in June 1963 to clarify urgent misunderstandings instantly.",
             "html": "Shaken by the Cuban Missile Crisis, the USA and USSR opened a direct Hotline teletype link in June 1963 to clarify urgent…",
             "spoken": "Shaken by the Cuban Missile Crisis, the USA and USSR opened a direct Hotline teletype link in June 1963 to clarify urgent misunderstandings instantly. In August 1963, they signed the Test Ban Treaty, prohibiting atmospheric, underwater, and space nuclear explosions to cut toxic fallout. Though underground testing continued and Cold War rivalry endured, these practical agreements proved sworn enemies could still step back from catastrophe.",
             "spokenText": "Shaken by the Cuban Missile Crisis, the USA and USSR opened a direct Hotline teletype link in June 1963 to clarify urgent misunderstandings instantly. In August 1963, they signed the Test Ban Treaty, prohibiting atmospheric, underwater, and space nuclear explosions to cut toxic fallout. Though underground testing continued and Cold War rivalry endured, these practical agreements proved sworn enemies could still step back from catastrophe.",
@@ -13419,7 +15192,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "By 1970, Vietnam’s endless bills ($150 billion and 58,000 US lives) weighed heavily on Richard Nixon and Henry Kissinger in the USA .",
-          "desc": "By 1970, Vietnam’s endless bills ($150 billion and 58,000 US lives) weighed heavily on Richard Nixon and Henry Kissinger in the USA .",
+          "desc": "By 1970, Vietnam’s endless bills ($150 billion and 58,000 US lives) weighed heavily on Richard Nixon and Henry Kissinger in the USA",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "1233cefb63",
           "concept_widget": {
@@ -13469,7 +15242,7 @@ export default {
           "actor": "Superpowers",
           "tag": "COLD WAR",
           "trigger": "Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed SALT 1 , their first nuclear arms cap.",
-          "desc": "Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed SALT 1 , their first nuclear arms cap.",
+          "desc": "Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed SALT 1 their first nuclear arms cap.",
           "connective": "Tensions soon deepened further.",
           "prose_hash": "96ef19d69c",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed <strong>SALT 1</strong>, their first nuclear arms cap. Under the <strong>Anti-Ballistic Missile (ABM) Treaty</strong>, each power kept just two missile shields guarding one city and one base. A five-year deal also froze land and submarine missile launchers.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Their <strong>Basic Principles Agreement</strong> pledged peaceful ties to avoid nuclear war. Yet behind the handshakes sat a huge loophole: SALT 1 capped missile tubes, not warheads. It left <strong>MIRVs</strong>, single missiles holding many warheads, totally unchecked so warheads kept rising through the 1970s.</p>"
@@ -14194,7 +15967,59 @@ export default {
                 "text": "<p>The author builds a nuanced, realistic impression portraying 1972 Détente as a dazzling diplomatic spectacle driven by pragmatic self-interest rather than genuine warmth. Grand opening phrases—“glittering Kremlin chandeliers”, “raised champagne glasses”, and “historic break from decades of frozen hostility”—capture authentic excitement over SALT 1 and Nixon’s “astonishing trip to Beijing”, which “startled the entire globe”.</p><p>However, sharp contrast immediately strips away sentimental illusions: “Yet hopeful applause hid hard-nosed calculation.” Referring to “bruised economies” and managing “dangerous rivals” frames treaties as defensive bargains—while omitting ongoing US bombing in Vietnam or human-rights repression inside the USSR. That disciplined balance leaves an unmistakable impression of clever realpolitik temporarily thawing Cold War danger.</p>"
               }
             },
-            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge."
+            "examiner_tip": "Focus solely on Extract A: analyse tone, language choices, and content selection/omission with short quotes. Zero credit for arguing with the author using outside knowledge.",
+            "scaffolding": {
+              "acronym": "Overall Impression + Author’s Tone/Language + Content Selection • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Identify the Overall Impression",
+                  "prompt": "Open with one crisp sentence naming the overall impression Extract A gives about Détente — Nixon’s Visit to China & SALT 1 (1969–72).",
+                  "starter": "The author of Extract A gives the clear impression that..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Analyse Tone, Language & Content Selection",
+                  "prompt": "Quote 2–3 loaded words/phrases from Extract A and note what facts the author chose to highlight (or omit) to create that impression.",
+                  "starter": "This impression is reinforced by the author’s choice of language, such as \"...\", and by focusing on..."
+                }
+              ],
+              "sentence_starters": [
+                "Overall, the author of Extract A creates the impression that...",
+                "This is conveyed through loaded language such as \"...\" which implies...",
+                "Furthermore, the author strengthens this impression by selecting details about... while leaving out..."
+              ],
+              "connectives_label": "Impression & Language Connectives",
+              "connectives_bank": [
+                "Overall",
+                "This is conveyed through",
+                "Loaded words such as",
+                "Furthermore",
+                "By choosing to highlight"
+              ],
+              "vocab_bank": [
+                "Détente",
+                "Mutually Assured Destruction (MAD)",
+                "SALT 1",
+                "Anti-Ballistic Missile (ABM) Treaty",
+                "MIRV",
+                "Ostpolitik",
+                "Shanghai Communiqué",
+                "Basic Treaty"
+              ],
+              "red_flags": [
+                "Focus strictly on Extract A — Edexcel 4HI1 Paper 1 (a) awards ZERO credit for arguing with the author using outside knowledge.",
+                "Do not merely summarise what Extract A says; explain HOW language and selection create the impression."
+              ],
+              "checklist": [
+                "Stated one clear, direct overall impression in the opening line.",
+                "Quoted specific words or phrases from Extract A to analyse tone/language.",
+                "Noted what the author chose to include or omit — with zero outside-knowledge rebuttal."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25"
           },
           {
             "type": "igcse_edexcel_effects_8",
@@ -14221,7 +16046,59 @@ export default {
                 "text": "<p>One transformative effect of President Richard Nixon’s historic visit to Beijing (February 1972) was ending over two decades of bitter diplomatic freeze between the USA and Communist China. Exploiting the deep Sino-Soviet split, Nixon and Henry Kissinger met Mao Zedong and Zhou Enlai, signing the Shanghai Communiqué promising peaceful trade, cultural exchange, and normalised contact. That bold stroke dismantled America’s old assumption that communism operated as one tightly united global threat controlled entirely by Moscow.</p><p>A second crucial effect was handing Washington powerful leverage over the Soviet Union during Détente. Terrified of facing a combined American–Chinese strategic partnership across its vast, tense Asian frontier, Soviet leader Leonid Brezhnev rushed to protect ties with the White House. Barely three months after Beijing, Moscow rolled out full red-carpet honours for Nixon’s May 1972 summit—directly accelerating signature of SALT 1, the Anti-Ballistic Missile Treaty, and expanded grain-and-trade agreements easing dangerous Cold War strain.</p>"
               }
             },
-            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Explain TWO distinct effects in two separate paragraphs. A single effect, however well written, is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Effects • Exact Evidence & Impact • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "E1",
+                  "name": "First Distinct Effect (Paragraph 1)",
+                  "prompt": "State one clear effect from Détente — Nixon’s Visit to China & SALT 1 (1969–72), prove it with precise dates, names, or figures, and explain how it changed the situation.",
+                  "starter": "One major effect was..., which meant that..."
+                },
+                {
+                  "letter": "E2",
+                  "name": "Second Distinct Effect (Paragraph 2)",
+                  "prompt": "Develop a second separate consequence in a new paragraph with equally concrete factual detail and an explicit link back to the stem.",
+                  "starter": "A second significant effect was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major effect was that...",
+                "As a direct result of this, ...",
+                "A second distinct effect was..., which reshaped..."
+              ],
+              "connectives_label": "Effect & Consequence Connectives",
+              "connectives_bank": [
+                "One effect was",
+                "As a result",
+                "Consequently",
+                "This meant that",
+                "A second effect was"
+              ],
+              "vocab_bank": [
+                "Détente",
+                "Mutually Assured Destruction (MAD)",
+                "SALT 1",
+                "Anti-Ballistic Missile (ABM) Treaty",
+                "MIRV",
+                "Ostpolitik",
+                "Shanghai Communiqué",
+                "Basic Treaty"
+              ],
+              "red_flags": [
+                "Explaining only ONE effect is strictly capped at 4/8 on Edexcel 4HI1 Paper 1 (b).",
+                "Focus on consequences AFTER the event — do not drift into listing causes before it happened."
+              ],
+              "checklist": [
+                "Wrote TWO clearly separated paragraphs covering two distinct effects.",
+                "Backed each effect with specific historical names, dates, or statistics.",
+                "Explicitly showed how each event produced the stated outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -14252,7 +16129,65 @@ export default {
                 "text": "<p>Between 1969 and 1972, pragmatic diplomacy replaced stark Cold War confrontation during the dramatic dawn of Détente. Judging whether SALT 1 was the main achievement requires weighing concrete weapons treaties against broader geopolitical shifts and economic motives. Assessed carefully, SALT 1 delivered the single most tangible arms-control breakthrough, though Nixon’s visit to China transformed global strategy and pushed Moscow across the negotiating line.</p><p>First, SALT 1 (May 1972) achieved the first formal quantitative limits on superpower nuclear arsenals. Signed by Nixon and Brezhnev at the Moscow Summit, the five-year Interim Agreement froze intercontinental ballistic missile (ICBM) and submarine-launched missile numbers, while the landmark Anti-Ballistic Missile (ABM) Treaty restricted defensive shields to prevent a destabilising new arms race. Although it did not reduce existing warheads or ban multiple-warhead MIRVs, it established vital verification trust and regular superpower summits.</p><p>Second, Nixon’s visit to China (February 1972) dramatically rewired global Cold War diplomacy. Ending twenty-two years of mutual non-recognition through meetings with Mao Zedong and the Shanghai Communiqué, Washington exploited the bitter Sino-Soviet split to create “triangular diplomacy”. Terrified of isolation beside a hostile China, Brezhnev suddenly offered Washington warmer trade concessions and arms flexibility—proving Beijing reshaped the balance of power even faster than missile counts.</p><p>Third, mutual economic and political pressures explain why Détente succeeded precisely between 1969 and 1972. America desperately needed Soviet and Chinese help to extricate itself honourably from the ruinous Vietnam War amid domestic riots and rising inflation. Simultaneously, Moscow faced stagnating consumer living standards, repeated grain shortages, and expensive border troops facing China—making cheaper Western grain, technology, and slower arms spending urgently attractive.</p><p>Overall, I largely agree that SALT 1 was the main concrete achievement of 1969–72, because putting binding legal caps on nuclear launchers marked an unprecedented triumph over twenty-five years of runaway arms rivalry. Yet viewed as a complete turning point, Nixon’s bold China opening supplied the strategic masterstroke that unlocked Moscow’s signature inside the Kremlin.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) to unlock Level 4 (13–16/16), and finish with a criteria-led judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “SALT 1 (1972) was the main achievement of Détente between 1969 and 1972” using “Nixon’s visit to China (1972)” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Nixon’s visit to China (1972); Economic and political pressures behind Détente) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Economic and political pressures behind Détente and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Détente",
+                "Mutually Assured Destruction (MAD)",
+                "SALT 1",
+                "Anti-Ballistic Missile (ABM) Treaty",
+                "MIRV",
+                "Ostpolitik",
+                "Shanghai Communiqué",
+                "Basic Treaty"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25"
           }
         ]
       },

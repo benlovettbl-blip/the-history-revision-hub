@@ -8606,11 +8606,15 @@ export const renderSingleStimulus = (stim, sIdx, uidSuffix = '') => {
               ? `<span class="living-archive-voice-pill" style="font-size: 0.64rem; font-weight: 700; color: #0f766e; background: #f0fdfa; border: 1px solid #99f6e4; padding: 1px 6px; border-radius: 999px; white-space: nowrap; margin-left: 6px;">${escStimAttr(stim.studio_voice_label)}</span>`
               : '';
 
+          const customInterpBadge =
+            typeof stim === 'object' && stim?.badgeLabel
+              ? escStimAttr(stim.badgeLabel)
+              : `INTERP ${interpNum}`;
           return `
             <div class="archival-source-box flat-stimulus-card p3-pane-cell p3-pane-interp" id="${interpCardId}" data-interpretation-num="${interpNum}"${interpStudioAttr}>
               <div class="flat-stimulus-header p3-pane-header">
                 <div class="p3-pane-header-left">
-                  <span class="p3-pane-badge p3-pane-badge-interp">INTERP ${interpNum}</span>
+                  <span class="p3-pane-badge p3-pane-badge-interp">${customInterpBadge}</span>
                   <span class="p3-pane-prov" title="${escStimAttr(interpHeaderText)}">${interpHeaderText}</span>${interpVoicePill}
                 </div>
                 ${inlineAudioHtml ? `<div class="p3-pane-header-right">${inlineAudioHtml}</div>` : ''}
@@ -8710,11 +8714,15 @@ export const renderSingleStimulus = (stim, sIdx, uidSuffix = '') => {
               ? `<button type="button" class="no-print" onclick="event.stopPropagation(); window.playWrittenUtilityNote && window.playWrittenUtilityNote('${escStimAttr(stimTourMatch.id)}', this)" style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;border:1px solid #f59e0b;background:#fffbeb;color:#92400e;font-size:0.74rem;font-weight:700;cursor:pointer;white-space:nowrap;box-shadow:0 1px 2px rgba(0,0,0,0.06);" title="Listen to the Examiner's Provenance Note for this source"><i class="fa-solid fa-headphones"></i> ${escStimAttr((stimTourMatch.ctaLabel || "Examiner's Provenance Note").replace(/\s*\(\d+:\d+\)\s*$/, ''))}${fmtTourDur(stimTourMatch.durationSec)}</button>`
               : `<button type="button" class="no-print" onclick="event.stopPropagation(); window.openSourceTour && window.openSourceTour('${escStimAttr(stimTourMatch.id)}')" style="display:inline-flex;align-items:center;gap:5px;padding:4px 10px;border-radius:999px;border:1px solid #6366f1;background:#eef2ff;color:#3730a3;font-size:0.74rem;font-weight:700;cursor:pointer;white-space:nowrap;box-shadow:0 1px 2px rgba(0,0,0,0.06);" title="Launch Guided Source Tour"><i class="fa-solid fa-compass"></i> ${escStimAttr((stimTourMatch.ctaLabel || 'Audio Tour').replace(/\s*\(\d+:\d+\)\s*$/, ''))}${fmtTourDur(stimTourMatch.durationSec)}</button>`
             : '';
+          const customSourceBadge =
+            typeof stim === 'object' && stim?.badgeLabel
+              ? escStimAttr(stim.badgeLabel)
+              : `SOURCE ${srcLetter}`;
           return `
             <div class="archival-source-box flat-stimulus-card p3-pane-cell p3-pane-source" id="${sourceCardId}" data-source-letter="${srcLetter}"${paneStudioAttr}>
               <div class="flat-stimulus-header p3-pane-header">
                 <div class="p3-pane-header-left">
-                  <span class="p3-pane-badge p3-pane-badge-source">SOURCE ${srcLetter}</span>
+                  <span class="p3-pane-badge p3-pane-badge-source">${customSourceBadge}</span>
                   <span class="p3-pane-prov${provSpeechClass}" title="${escStimAttr(stimHeaderText)}">${stimHeaderText}</span>${paneVoicePill}
                 </div>
                 ${inlineAudioHtml || examTourBtnHtml ? `<div class="p3-pane-header-right" style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">${examTourBtnHtml}${inlineAudioHtml}</div>` : ''}

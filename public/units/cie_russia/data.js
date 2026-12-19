@@ -1188,7 +1188,60 @@ export default {
                 "text": "Nicholas II ruled as an absolute autocrat without an elected parliament, claiming divine right from God. He used the Okhrana secret police to spy on critics and send opponents into Siberian exile. Strict censorship controlled newspapers, books, and universities so dangerous ideas could not spread easily. Finally, loyal Cossack troops crushed protests while the Russian Orthodox Church preached obedience to the Tsar."
               }
             },
-            "model": "Nicholas II ruled as an absolute autocrat without an elected parliament, claiming divine right from God. He used the Okhrana secret police to spy on critics and send opponents into Siberian exile. Strict censorship controlled newspapers, books, and universities so dangerous ideas could not spread easily. Finally, loyal Cossack troops crushed protests while the Russian Orthodox Church preached obedience to the Tsar."
+            "model": "Nicholas II ruled as an absolute autocrat without an elected parliament, claiming divine right from God. He used the Okhrana secret police to spy on critics and send opponents into Siberian exile. Strict censorship controlled newspapers, books, and universities so dangerous ideas could not spread easily. Finally, loyal Cossack troops crushed protests while the Russian Orthodox Church preached obedience to the Tsar.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Tsarist Autocracy, Society & Opposition (1905). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Tsarist Autocracy, Society & Opposition (1905).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Autocracy",
+                "Okhrana",
+                "Mir",
+                "Russification",
+                "Pogrom",
+                "Social Revolutionaries",
+                "Bolsheviks",
+                "Mensheviks"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 3"
           },
           {
             "id": "cie_russia_l1_q2",
@@ -1215,7 +1268,60 @@ export default {
                 "text": "<p>First, deep economic hardship alienated both peasants and urban workers. Four-fifths of Russians were peasants trapped by the mir commune, heavy redemption taxes, land shortages, and periodic famines, pushing rural anger towards land seizures and the SRs. Meanwhile, rapid industrialisation crammed millions of workers into damp city barracks with eleven-hour shifts, low pay, and banned trade unions, allowing Marxist revolutionaries to recruit inside giant factories.</p>\n<p>Second, political repression and Russification angered educated Russians and minorities. Growing middle classes—doctors, lawyers, and merchants—resented having no elected parliament or free press, fuelling Liberal demands. At the same time, over half the empire’s peoples were non-Russians forced to use Russian under Russification, while Jewish communities suffered discriminatory laws and violent pogroms. This combination of rural poverty, urban misery, and political silencing left millions ready to challenge autocracy whenever the empire suffered a shock.</p>"
               }
             },
-            "model": "<p>First, deep economic hardship alienated both peasants and urban workers. Four-fifths of Russians were peasants trapped by the mir commune, heavy redemption taxes, land shortages, and periodic famines, pushing rural anger towards land seizures and the SRs. Meanwhile, rapid industrialisation crammed millions of workers into damp city barracks with eleven-hour shifts, low pay, and banned trade unions, allowing Marxist revolutionaries to recruit inside giant factories.</p>\n<p>Second, political repression and Russification angered educated Russians and minorities. Growing middle classes—doctors, lawyers, and merchants—resented having no elected parliament or free press, fuelling Liberal demands. At the same time, over half the empire’s peoples were non-Russians forced to use Russian under Russification, while Jewish communities suffered discriminatory laws and violent pogroms. This combination of rural poverty, urban misery, and political silencing left millions ready to challenge autocracy whenever the empire suffered a shock.</p>"
+            "model": "<p>First, deep economic hardship alienated both peasants and urban workers. Four-fifths of Russians were peasants trapped by the mir commune, heavy redemption taxes, land shortages, and periodic famines, pushing rural anger towards land seizures and the SRs. Meanwhile, rapid industrialisation crammed millions of workers into damp city barracks with eleven-hour shifts, low pay, and banned trade unions, allowing Marxist revolutionaries to recruit inside giant factories.</p>\n<p>Second, political repression and Russification angered educated Russians and minorities. Growing middle classes—doctors, lawyers, and merchants—resented having no elected parliament or free press, fuelling Liberal demands. At the same time, over half the empire’s peoples were non-Russians forced to use Russian under Russification, while Jewish communities suffered discriminatory laws and violent pogroms. This combination of rural poverty, urban misery, and political silencing left millions ready to challenge autocracy whenever the empire suffered a shock.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Tsarist Autocracy, Society & Opposition (1905). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Tsarist Autocracy, Society & Opposition (1905), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Autocracy",
+                "Okhrana",
+                "Mir",
+                "Russification",
+                "Pogrom",
+                "Social Revolutionaries",
+                "Bolsheviks",
+                "Mensheviks"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_russia_l1_q3",
@@ -1242,7 +1348,66 @@ export default {
                 "text": "<p>On the one hand, political opposition groups gave Russia’s anger dangerous direction. Moderate Liberals pressed for an elected parliament and free press, winning respect from doctors, lawyers, and merchants. More radically, the Social Revolutionaries built deep sympathy among land-hungry peasants and assassinated hated ministers, while Marxist Social Democrats—split since 1903 into Mensheviks and Lenin’s disciplined Bolsheviks—organised underground cells inside major factories.</p>\n<p>On the other hand, in 1905 those opposition groups were fiercely divided over goals and methods, closely watched by the Okhrana, and led largely from foreign exile. The deeper weakness came from Tsarist Russia itself. Governing a huge empire with weak railways proved impossible without reform. Four-fifths of citizens remained impoverished peasants weighed down by redemption taxes and wooden ploughs, urban workers endured eleven-hour days with illegal unions, and over half the empire faced Russification or pogroms.</p>\n<p>Overall, I mostly disagree with the statement. Opposition parties amplified discontent, yet they were too fragmented to topple Nicholas II on their own. Russia’s outdated autocracy and vast social inequalities were the true structural weaknesses waiting for a major shock to spark revolution. Four-fifths of Russians endured land hunger and redemption payments, urban workers laboured eleven-hour shifts with banned unions, and over half the empire faced Russification or pogroms. Only when war exposed those deeper cracks could divided revolutionaries turn anger into a real threat. Overall, deeper imperial weaknesses mattered far more than small divided opposition groups.</p>"
               }
             },
-            "model": "<p>On the one hand, political opposition groups gave Russia’s anger dangerous direction. Moderate Liberals pressed for an elected parliament and free press, winning respect from doctors, lawyers, and merchants. More radically, the Social Revolutionaries built deep sympathy among land-hungry peasants and assassinated hated ministers, while Marxist Social Democrats—split since 1903 into Mensheviks and Lenin’s disciplined Bolsheviks—organised underground cells inside major factories.</p>\n<p>On the other hand, in 1905 those opposition groups were fiercely divided over goals and methods, closely watched by the Okhrana, and led largely from foreign exile. The deeper weakness came from Tsarist Russia itself. Governing a huge empire with weak railways proved impossible without reform. Four-fifths of citizens remained impoverished peasants weighed down by redemption taxes and wooden ploughs, urban workers endured eleven-hour days with illegal unions, and over half the empire faced Russification or pogroms.</p>\n<p>Overall, I mostly disagree with the statement. Opposition parties amplified discontent, yet they were too fragmented to topple Nicholas II on their own. Russia’s outdated autocracy and vast social inequalities were the true structural weaknesses waiting for a major shock to spark revolution. Four-fifths of Russians endured land hunger and redemption payments, urban workers laboured eleven-hour shifts with banned unions, and over half the empire faced Russification or pogroms. Only when war exposed those deeper cracks could divided revolutionaries turn anger into a real threat. Overall, deeper imperial weaknesses mattered far more than small divided opposition groups.</p>"
+            "model": "<p>On the one hand, political opposition groups gave Russia’s anger dangerous direction. Moderate Liberals pressed for an elected parliament and free press, winning respect from doctors, lawyers, and merchants. More radically, the Social Revolutionaries built deep sympathy among land-hungry peasants and assassinated hated ministers, while Marxist Social Democrats—split since 1903 into Mensheviks and Lenin’s disciplined Bolsheviks—organised underground cells inside major factories.</p>\n<p>On the other hand, in 1905 those opposition groups were fiercely divided over goals and methods, closely watched by the Okhrana, and led largely from foreign exile. The deeper weakness came from Tsarist Russia itself. Governing a huge empire with weak railways proved impossible without reform. Four-fifths of citizens remained impoverished peasants weighed down by redemption taxes and wooden ploughs, urban workers endured eleven-hour days with illegal unions, and over half the empire faced Russification or pogroms.</p>\n<p>Overall, I mostly disagree with the statement. Opposition parties amplified discontent, yet they were too fragmented to topple Nicholas II on their own. Russia’s outdated autocracy and vast social inequalities were the true structural weaknesses waiting for a major shock to spark revolution. Four-fifths of Russians endured land hunger and redemption payments, urban workers laboured eleven-hour shifts with banned unions, and over half the empire faced Russification or pogroms. Only when war exposed those deeper cracks could divided revolutionaries turn anger into a real threat. Overall, deeper imperial weaknesses mattered far more than small divided opposition groups.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Opposition parties were the main weakness of Nicholas II”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Opposition parties were the main weakness of Nicholas II” is persuasive, using precise names, dates, and events from Tsarist Autocracy, Society & Opposition (1905) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Autocracy",
+                "Okhrana",
+                "Mir",
+                "Russification",
+                "Pogrom",
+                "Social Revolutionaries",
+                "Bolsheviks",
+                "Mensheviks"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 3"
           }
         ]
       },
@@ -1383,8 +1548,8 @@ export default {
             "role": "opener",
             "badge": "KT 1.1",
             "title": "KT 1.1: Tsarist Autocracy, Society & Opposition (1905)",
-            "heading": "Tsarist Autocracy, Society",
-            "shortHeading": "Tsarist Autocracy, Society",
+            "heading": "Tsarist Autocracy & Society",
+            "shortHeading": "Tsarist Autocracy & Society",
             "text": "In 1905, Tsar Nicholas II ruled an empire stretching across one-sixth of the globe, backed by secret police and church loyalty.",
             "html": "In 1905, Tsar Nicholas II ruled an empire stretching across one-sixth of the globe, backed by secret police and church loyalty.",
             "spoken": "In 1905, Tsar Nicholas II ruled an empire stretching across one-sixth of the globe, backed by secret police and church loyalty. Beneath the glittering court stood millions of hungry peasants, exhausted factory workers, silenced minorities, and rival revolutionaries determined to change Russia.",
@@ -1461,9 +1626,9 @@ export default {
             "spokenText": "Russia’s small but rising middle classes (doctors, lawyers, teachers, and merchants) resented having no voice in law-making under Tsarist rule in 1905. They wanted civil liberties, an elected parliament, and honest government instead of corrupt nobles. Watching Britain and France prosper strengthened their call for modern reform. Over half the empire’s subjects were ethnic minorities, including Poles, Ukrainians, Finns, Georgians, Baltic peoples, and Jews. Under Russification, officials forced schools and courts to use Russian while suppressing local languages. Jewish communities faced brutal discriminatory laws and violent state-tolerated attacks known as pogroms.",
             "paired_prose_hash": "8cb91e1d22",
             "question": "Why did middle classes and minorities resent Tsarist rule in 1905?",
-            "img": "/images/cie_russia/atlas/cie_russia_era_1_tsarist_revolution_1905_1917.svg",
-            "image": "/images/cie_russia/atlas/cie_russia_era_1_tsarist_revolution_1905_1917.svg",
-            "caption": "Reference Map: European Russia, imperial capitals, and western borderlands during the late Tsarist era, 1905–1917 (HistoryStep GIS).",
+            "img": "/images/russia_soviet_union/l02_b2_petrograd_soviet_meeting.jpg",
+            "image": "/images/russia_soviet_union/l02_b2_petrograd_soviet_meeting.jpg",
+            "caption": "Political gathering inside Petrograd reflecting middle-class, worker, and minority demands for representation (Public Domain).",
             "mode": "contain"
           },
           {
@@ -2360,7 +2525,60 @@ export default {
                 "text": "Signed by Nicholas II on the advice of Sergei Witte, the October Manifesto promised essential civil liberties including freedom of speech, assembly, and religion. It legalised political parties and trade unions for the first time. Crucially, it promised an elected parliament called the State Duma, stating no new law would take effect without Duma approval."
               }
             },
-            "model": "Signed by Nicholas II on the advice of Sergei Witte, the October Manifesto promised essential civil liberties including freedom of speech, assembly, and religion. It legalised political parties and trade unions for the first time. Crucially, it promised an elected parliament called the State Duma, stating no new law would take effect without Duma approval."
+            "model": "Signed by Nicholas II on the advice of Sergei Witte, the October Manifesto promised essential civil liberties including freedom of speech, assembly, and religion. It legalised political parties and trade unions for the first time. Crucially, it promised an elected parliament called the State Duma, stating no new law would take effect without Duma approval.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about The 1905 Revolution, October Manifesto, Dumas & Stolypin (1905–1914). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on The 1905 Revolution, October Manifesto, Dumas & Stolypin (1905–1914).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Bloody Sunday",
+                "Potemkin mutiny",
+                "St Petersburg Soviet",
+                "October Manifesto",
+                "State Duma",
+                "Fundamental Laws",
+                "Stolypin’s necktie",
+                "Kulaks"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5"
           },
           {
             "id": "cie_russia_l2_q2",
@@ -2387,7 +2605,60 @@ export default {
                 "text": "<p>First, the October Manifesto divided the Tsar’s opponents. By promising free speech, legal trade unions, and an elected State Duma, Nicholas II satisfied moderate middle-class Liberals, who withdrew support from the general strike. Left isolated, radical workers, peasants, and minorities lacked united leadership to overthrow the monarchy.</p>\n<p>Second, the armed forces remained mostly loyal despite the Potemkin mutiny. Ending the Russo-Japanese War freed thousands of troops who returned home to suppress rural unrest and crush the December 1905 Moscow uprising. With force restored and French loans stabilising finances, Nicholas issued the 1906 Fundamental Laws to reclaim supreme autocratic control. Combined with divided opposition lacking unified aims, the Tsar escaped 1905 intact, though deep resentment endured across villages and factory towns.</p>"
               }
             },
-            "model": "<p>First, the October Manifesto divided the Tsar’s opponents. By promising free speech, legal trade unions, and an elected State Duma, Nicholas II satisfied moderate middle-class Liberals, who withdrew support from the general strike. Left isolated, radical workers, peasants, and minorities lacked united leadership to overthrow the monarchy.</p>\n<p>Second, the armed forces remained mostly loyal despite the Potemkin mutiny. Ending the Russo-Japanese War freed thousands of troops who returned home to suppress rural unrest and crush the December 1905 Moscow uprising. With force restored and French loans stabilising finances, Nicholas issued the 1906 Fundamental Laws to reclaim supreme autocratic control. Combined with divided opposition lacking unified aims, the Tsar escaped 1905 intact, though deep resentment endured across villages and factory towns.</p>"
+            "model": "<p>First, the October Manifesto divided the Tsar’s opponents. By promising free speech, legal trade unions, and an elected State Duma, Nicholas II satisfied moderate middle-class Liberals, who withdrew support from the general strike. Left isolated, radical workers, peasants, and minorities lacked united leadership to overthrow the monarchy.</p>\n<p>Second, the armed forces remained mostly loyal despite the Potemkin mutiny. Ending the Russo-Japanese War freed thousands of troops who returned home to suppress rural unrest and crush the December 1905 Moscow uprising. With force restored and French loans stabilising finances, Nicholas issued the 1906 Fundamental Laws to reclaim supreme autocratic control. Combined with divided opposition lacking unified aims, the Tsar escaped 1905 intact, though deep resentment endured across villages and factory towns.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on The 1905 Revolution, October Manifesto, Dumas & Stolypin (1905–1914). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from The 1905 Revolution, October Manifesto, Dumas & Stolypin (1905–1914), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Bloody Sunday",
+                "Potemkin mutiny",
+                "St Petersburg Soviet",
+                "October Manifesto",
+                "State Duma",
+                "Fundamental Laws",
+                "Stolypin’s necktie",
+                "Kulaks"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_russia_l2_q3",
@@ -2414,7 +2685,66 @@ export default {
                 "text": "<p>On the one hand, Stolypin’s “carrot and stick” restored short-term control after 1905. Through ruthless repression—hanging over 1,100 suspects via field courts (“Stolypin’s necktie”) and using Okhrana informers—he shattered radical cells and calmed the countryside. Changing voting rules in 1907 produced conservative Third and Fourth Dumas that worked with ministers to expand schooling and modest worker insurance. Meanwhile, ending redemption debts and letting peasants leave the mir encouraged richer kulaks to invest in private farms alongside strong industrial growth.</p>\n<p>On the other hand, the reforms only masked deep weaknesses. Only a minority of peasants gained viable private farms; millions stayed trapped in overcrowding and poverty, still resentful of noble estates. After Stolypin’s assassination in 1911, reform stalled completely. Brutal shootings at the Siberian Lena Goldfields in 1912 killed over 200 striking miners, reigniting furious urban strikes costing more than two million working days by 1914.</p>\n<p>Overall, I only partly agree. Stolypin definitely stabilised the regime temporarily and improved economic output, yet harsh suppression alienated workers while failing to win lasting loyalty from most peasants—leaving Tsarism dangerously exposed when war struck in 1914. Heavy industry did expand briskly and modest schooling and insurance laws passed, yet these gains failed to win over factory workers enraged by Lena. Nicholas II entered the First World War facing deep underlying instability. Ultimately, Stolypin bought time through suppression without resolving Russia’s fundamental rural or urban grievances.</p>"
               }
             },
-            "model": "<p>On the one hand, Stolypin’s “carrot and stick” restored short-term control after 1905. Through ruthless repression—hanging over 1,100 suspects via field courts (“Stolypin’s necktie”) and using Okhrana informers—he shattered radical cells and calmed the countryside. Changing voting rules in 1907 produced conservative Third and Fourth Dumas that worked with ministers to expand schooling and modest worker insurance. Meanwhile, ending redemption debts and letting peasants leave the mir encouraged richer kulaks to invest in private farms alongside strong industrial growth.</p>\n<p>On the other hand, the reforms only masked deep weaknesses. Only a minority of peasants gained viable private farms; millions stayed trapped in overcrowding and poverty, still resentful of noble estates. After Stolypin’s assassination in 1911, reform stalled completely. Brutal shootings at the Siberian Lena Goldfields in 1912 killed over 200 striking miners, reigniting furious urban strikes costing more than two million working days by 1914.</p>\n<p>Overall, I only partly agree. Stolypin definitely stabilised the regime temporarily and improved economic output, yet harsh suppression alienated workers while failing to win lasting loyalty from most peasants—leaving Tsarism dangerously exposed when war struck in 1914. Heavy industry did expand briskly and modest schooling and insurance laws passed, yet these gains failed to win over factory workers enraged by Lena. Nicholas II entered the First World War facing deep underlying instability. Ultimately, Stolypin bought time through suppression without resolving Russia’s fundamental rural or urban grievances.</p>"
+            "model": "<p>On the one hand, Stolypin’s “carrot and stick” restored short-term control after 1905. Through ruthless repression—hanging over 1,100 suspects via field courts (“Stolypin’s necktie”) and using Okhrana informers—he shattered radical cells and calmed the countryside. Changing voting rules in 1907 produced conservative Third and Fourth Dumas that worked with ministers to expand schooling and modest worker insurance. Meanwhile, ending redemption debts and letting peasants leave the mir encouraged richer kulaks to invest in private farms alongside strong industrial growth.</p>\n<p>On the other hand, the reforms only masked deep weaknesses. Only a minority of peasants gained viable private farms; millions stayed trapped in overcrowding and poverty, still resentful of noble estates. After Stolypin’s assassination in 1911, reform stalled completely. Brutal shootings at the Siberian Lena Goldfields in 1912 killed over 200 striking miners, reigniting furious urban strikes costing more than two million working days by 1914.</p>\n<p>Overall, I only partly agree. Stolypin definitely stabilised the regime temporarily and improved economic output, yet harsh suppression alienated workers while failing to win lasting loyalty from most peasants—leaving Tsarism dangerously exposed when war struck in 1914. Heavy industry did expand briskly and modest schooling and insurance laws passed, yet these gains failed to win over factory workers enraged by Lena. Nicholas II entered the First World War facing deep underlying instability. Ultimately, Stolypin bought time through suppression without resolving Russia’s fundamental rural or urban grievances.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against the stated view on The 1905 Revolution, October Manifesto, Dumas & Stolypin (1905–1914)) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why the stated view on The 1905 Revolution, October Manifesto, Dumas & Stolypin (1905–1914) is persuasive, using precise names, dates, and events from The 1905 Revolution, October Manifesto, Dumas & Stolypin (1905–1914) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Bloody Sunday",
+                "Potemkin mutiny",
+                "St Petersburg Soviet",
+                "October Manifesto",
+                "State Duma",
+                "Fundamental Laws",
+                "Stolypin’s necktie",
+                "Kulaks"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5"
           }
         ]
       },
@@ -3503,7 +3833,60 @@ export default {
                 "text": "On 8 March 1917, freezing bread queues drove women textile workers to strike on International Women’s Day. Within days, over 200,000 workers joined a general strike demanding bread and an end to the Tsar. On 12 March, the Petrograd garrison mutinied, refused to fire on crowds, and armed the workers. Abandoned by generals and Duma leaders, Nicholas II abdicated on his train at Pskov on 15 March 1917."
               }
             },
-            "model": "On 8 March 1917, freezing bread queues drove women textile workers to strike on International Women’s Day. Within days, over 200,000 workers joined a general strike demanding bread and an end to the Tsar. On 12 March, the Petrograd garrison mutinied, refused to fire on crowds, and armed the workers. Abandoned by generals and Duma leaders, Nicholas II abdicated on his train at Pskov on 15 March 1917."
+            "model": "On 8 March 1917, freezing bread queues drove women textile workers to strike on International Women’s Day. Within days, over 200,000 workers joined a general strike demanding bread and an end to the Tsar. On 12 March, the Petrograd garrison mutinied, refused to fire on crowds, and armed the workers. Abandoned by generals and Duma leaders, Nicholas II abdicated on his train at Pskov on 15 March 1917.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about The First World War, Rasputin & the March 1917 Revolution (1914–1917). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on The First World War, Rasputin & the March 1917 Revolution (1914–1917).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Shell shortages",
+                "Transport breakdown",
+                "Inflation",
+                "Tsarina Alexandra",
+                "Grigori Rasputin",
+                "Ministerial leapfrog",
+                "International Women’s Day",
+                "Abdication"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7"
           },
           {
             "id": "cie_russia_l3_q2",
@@ -3530,7 +3913,60 @@ export default {
                 "text": "<p>First, Rasputin ruined the competence of Russia’s wartime government. Once Nicholas II left to command the front in August 1915, Tsarina Alexandra trusted Rasputin because he seemed to soothe her son’s haemophilia. Under his sway, ministers were sacked and replaced repeatedly in “ministerial leapfrog”, deepening food and transport chaos.</p>\n<p>Second, scandal destroyed elite and public loyalty to the crown. Russians already suspected German-born Alexandra of disloyalty, and anti-monarchist cartoons portrayed the royal couple as Rasputin’s puppets. Even conservative aristocrats were so horrified that they murdered Rasputin in December 1916—leaving the monarchy utterly isolated when revolution hit months later. Paired with military defeats and bread queues, Rasputin turned royal prestige into bitter mockery across Petrograd streets and army trenches alike.</p>"
               }
             },
-            "model": "<p>First, Rasputin ruined the competence of Russia’s wartime government. Once Nicholas II left to command the front in August 1915, Tsarina Alexandra trusted Rasputin because he seemed to soothe her son’s haemophilia. Under his sway, ministers were sacked and replaced repeatedly in “ministerial leapfrog”, deepening food and transport chaos.</p>\n<p>Second, scandal destroyed elite and public loyalty to the crown. Russians already suspected German-born Alexandra of disloyalty, and anti-monarchist cartoons portrayed the royal couple as Rasputin’s puppets. Even conservative aristocrats were so horrified that they murdered Rasputin in December 1916—leaving the monarchy utterly isolated when revolution hit months later. Paired with military defeats and bread queues, Rasputin turned royal prestige into bitter mockery across Petrograd streets and army trenches alike.</p>"
+            "model": "<p>First, Rasputin ruined the competence of Russia’s wartime government. Once Nicholas II left to command the front in August 1915, Tsarina Alexandra trusted Rasputin because he seemed to soothe her son’s haemophilia. Under his sway, ministers were sacked and replaced repeatedly in “ministerial leapfrog”, deepening food and transport chaos.</p>\n<p>Second, scandal destroyed elite and public loyalty to the crown. Russians already suspected German-born Alexandra of disloyalty, and anti-monarchist cartoons portrayed the royal couple as Rasputin’s puppets. Even conservative aristocrats were so horrified that they murdered Rasputin in December 1916—leaving the monarchy utterly isolated when revolution hit months later. Paired with military defeats and bread queues, Rasputin turned royal prestige into bitter mockery across Petrograd streets and army trenches alike.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on The First World War, Rasputin & the March 1917 Revolution (1914–1917). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from The First World War, Rasputin & the March 1917 Revolution (1914–1917), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Shell shortages",
+                "Transport breakdown",
+                "Inflation",
+                "Tsarina Alexandra",
+                "Grigori Rasputin",
+                "Ministerial leapfrog",
+                "International Women’s Day",
+                "Abdication"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_russia_l3_q3",
@@ -3557,7 +3993,66 @@ export default {
                 "text": "<p>On the one hand, the Petrograd garrison mutiny on 12 March 1917 was the decisive immediate cause of abdication. In 1905, Nicholas II survived precisely because troops stayed loyal enough to crush strikes and mutinies. By contrast, in March 1917 fresh peasant recruits refused orders to shoot hungry neighbours, stormed arsenals, and handed rifles to striking workers. Without loyal soldiers—or backing from generals at Pskov—autocracy collapsed immediately.</p>\n<p>On the other hand, soldiers only mutinied because deeper failures had wrecked the empire. The First World War brought devastating defeats, shell shortages, transport breakdown, severe inflation, and freezing bread queues that pushed International Women’s Day into a 200,000-strong strike. Meanwhile, Nicholas’s fatal choice to take personal command tied every defeat to him, while Alexandra and Rasputin alienated elites through “ministerial leapfrog”.</p>\n<p>Overall, I partly agree with the statement. The garrison mutiny was the decisive trigger that physically removed Nicholas II’s power, yet it was the crushing impact of the First World War—combined with Rasputin’s scandals—that destroyed the loyalty of both civilians and troops beforehand. Without those years of total-war devastation and court scandal, fresh recruits inside the Volynsky regiment would never have refused orders to fire on neighbours. Both long-term collapse and the March mutiny worked together to end Romanov rule. Both long-term wartime exhaustion and the sudden garrison mutiny combined decisively to topple Romanov autocracy in March 1917.</p>"
               }
             },
-            "model": "<p>On the one hand, the Petrograd garrison mutiny on 12 March 1917 was the decisive immediate cause of abdication. In 1905, Nicholas II survived precisely because troops stayed loyal enough to crush strikes and mutinies. By contrast, in March 1917 fresh peasant recruits refused orders to shoot hungry neighbours, stormed arsenals, and handed rifles to striking workers. Without loyal soldiers—or backing from generals at Pskov—autocracy collapsed immediately.</p>\n<p>On the other hand, soldiers only mutinied because deeper failures had wrecked the empire. The First World War brought devastating defeats, shell shortages, transport breakdown, severe inflation, and freezing bread queues that pushed International Women’s Day into a 200,000-strong strike. Meanwhile, Nicholas’s fatal choice to take personal command tied every defeat to him, while Alexandra and Rasputin alienated elites through “ministerial leapfrog”.</p>\n<p>Overall, I partly agree with the statement. The garrison mutiny was the decisive trigger that physically removed Nicholas II’s power, yet it was the crushing impact of the First World War—combined with Rasputin’s scandals—that destroyed the loyalty of both civilians and troops beforehand. Without those years of total-war devastation and court scandal, fresh recruits inside the Volynsky regiment would never have refused orders to fire on neighbours. Both long-term collapse and the March mutiny worked together to end Romanov rule. Both long-term wartime exhaustion and the sudden garrison mutiny combined decisively to topple Romanov autocracy in March 1917.</p>"
+            "model": "<p>On the one hand, the Petrograd garrison mutiny on 12 March 1917 was the decisive immediate cause of abdication. In 1905, Nicholas II survived precisely because troops stayed loyal enough to crush strikes and mutinies. By contrast, in March 1917 fresh peasant recruits refused orders to shoot hungry neighbours, stormed arsenals, and handed rifles to striking workers. Without loyal soldiers—or backing from generals at Pskov—autocracy collapsed immediately.</p>\n<p>On the other hand, soldiers only mutinied because deeper failures had wrecked the empire. The First World War brought devastating defeats, shell shortages, transport breakdown, severe inflation, and freezing bread queues that pushed International Women’s Day into a 200,000-strong strike. Meanwhile, Nicholas’s fatal choice to take personal command tied every defeat to him, while Alexandra and Rasputin alienated elites through “ministerial leapfrog”.</p>\n<p>Overall, I partly agree with the statement. The garrison mutiny was the decisive trigger that physically removed Nicholas II’s power, yet it was the crushing impact of the First World War—combined with Rasputin’s scandals—that destroyed the loyalty of both civilians and troops beforehand. Without those years of total-war devastation and court scandal, fresh recruits inside the Volynsky regiment would never have refused orders to fire on neighbours. Both long-term collapse and the March mutiny worked together to end Romanov rule. Both long-term wartime exhaustion and the sudden garrison mutiny combined decisively to topple Romanov autocracy in March 1917.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “The Petrograd garrison mutiny was the main reason Nicholas II lost his throne in March 1917”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “The Petrograd garrison mutiny was the main reason Nicholas II lost his throne in March 1917” is persuasive, using precise names, dates, and events from The First World War, Rasputin & the March 1917 Revolution (1914–1917) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Shell shortages",
+                "Transport breakdown",
+                "Inflation",
+                "Tsarina Alexandra",
+                "Grigori Rasputin",
+                "Ministerial leapfrog",
+                "International Women’s Day",
+                "Abdication"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7"
           }
         ]
       },
@@ -4646,7 +5141,60 @@ export default {
                 "text": "Published in April 1917 after his sealed-train return, Lenin’s April Theses called for an end to cooperation with the Provisional Government. He demanded an immediate end to Russia’s involvement in the First World War, confiscation of noble estates for peasants, and workers’ control of factories. Summing it up as “Peace, Bread, Land” and “All Power to the Soviets”, he urged a second revolution."
               }
             },
-            "model": "Published in April 1917 after his sealed-train return, Lenin’s April Theses called for an immediate end to cooperation with the Provisional Government. He demanded an immediate end to Russia’s involvement in the First World War, confiscation of noble estates for peasants, and workers’ control of factories. Summing it up as “Peace, Bread, Land” and “All Power to the Soviets”, he urged a second revolution."
+            "model": "Published in April 1917 after his sealed-train return, Lenin’s April Theses called for an immediate end to cooperation with the Provisional Government. He demanded an immediate end to Russia’s involvement in the First World War, confiscation of noble estates for peasants, and workers’ control of factories. Summing it up as “Peace, Bread, Land” and “All Power to the Soviets”, he urged a second revolution.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Dual Power, Provisional Government, Lenin’s April Theses & Crises (1917). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Dual Power, Provisional Government, Lenin’s April Theses & Crises (1917).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Dual Power",
+                "Provisional Government",
+                "Order No. 1",
+                "Alexander Kerensky",
+                "April Theses",
+                "July Days",
+                "Kornilov Affair",
+                "Red Guards"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9"
           },
           {
             "id": "cie_russia_l4_q2",
@@ -4673,7 +5221,60 @@ export default {
                 "text": "<p>First, its own policies on war and land alienated almost everyone. Determined to keep Allied loans, ministers continued the First World War and launched Kerensky’s failed June offensive, triggering mass desertions and deeper food shortages. Postponing land reform until an elected Constituent Assembly met infuriated impatient peasants, who seized estates anyway.</p>\n<p>Second, Dual Power crippled its authority from March 1917 onwards. Being unelected, the cabinet lacked legitimacy, while the Petrograd Soviet controlled railways and supplies. Order No. 1 instructed soldiers to obey ministers only if orders matched Soviet rulings, leaving the Provisional Government unable to stop opposition or even defend itself without Bolshevik help against Kornilov. By autumn 1917, nearly every major group—soldiers, peasants, and factory workers—saw the cabinet as weak, ineffective, and unwilling to deliver change.</p>"
               }
             },
-            "model": "<p>First, its own policies on war and land alienated almost everyone. Determined to keep Allied loans, ministers continued the First World War and launched Kerensky’s failed June offensive, triggering mass desertions and deeper food shortages. Postponing land reform until an elected Constituent Assembly met infuriated impatient peasants, who seized estates anyway.</p>\n<p>Second, Dual Power crippled its authority from March 1917 onwards. Being unelected, the cabinet lacked legitimacy, while the Petrograd Soviet controlled railways and supplies. Order No. 1 instructed soldiers to obey ministers only if orders matched Soviet rulings, leaving the Provisional Government unable to stop opposition or even defend itself without Bolshevik help against Kornilov. By autumn 1917, nearly every major group—soldiers, peasants, and factory workers—saw the cabinet as weak, ineffective, and unwilling to deliver change.</p>"
+            "model": "<p>First, its own policies on war and land alienated almost everyone. Determined to keep Allied loans, ministers continued the First World War and launched Kerensky’s failed June offensive, triggering mass desertions and deeper food shortages. Postponing land reform until an elected Constituent Assembly met infuriated impatient peasants, who seized estates anyway.</p>\n<p>Second, Dual Power crippled its authority from March 1917 onwards. Being unelected, the cabinet lacked legitimacy, while the Petrograd Soviet controlled railways and supplies. Order No. 1 instructed soldiers to obey ministers only if orders matched Soviet rulings, leaving the Provisional Government unable to stop opposition or even defend itself without Bolshevik help against Kornilov. By autumn 1917, nearly every major group—soldiers, peasants, and factory workers—saw the cabinet as weak, ineffective, and unwilling to deliver change.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Dual Power, Provisional Government, Lenin’s April Theses & Crises (1917). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Dual Power, Provisional Government, Lenin’s April Theses & Crises (1917), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Dual Power",
+                "Provisional Government",
+                "Order No. 1",
+                "Alexander Kerensky",
+                "April Theses",
+                "July Days",
+                "Kornilov Affair",
+                "Red Guards"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_russia_l4_q3",
@@ -4700,7 +5301,66 @@ export default {
                 "text": "<p>On the one hand, the Kornilov Affair in late August 1917 was the decisive turning point that revived and armed the Bolsheviks. After the failed July Days crackdown left Pravda banned, Trotsky arrested, and Lenin fleeing to Finland, the party looked beaten. When General Kornilov marched on Petrograd, Kerensky panicked, releasing Bolshevik prisoners and handing thousands of rifles to factory workers forming the Red Guards. Halting Kornilov peacefully painted Bolsheviks as defenders of the revolution and humiliated Kerensky—delivering Bolshevik majorities in both Petrograd and Moscow Soviets within weeks.</p>\n<p>On the other hand, Bolshevik popularity rested on months of deeper frustration. Under Dual Power, the unelected Provisional Government kept Russia inside a hated war, launched the disastrous June offensive, left shops short of bread, and delayed land reform. Only Lenin’s April Theses offered an uncompromising escape—promising “Peace, Bread, Land” and “All Power to the Soviets” while Mensheviks and SRs stayed tied to ministers.</p>\n<p>Overall, I agree the Kornilov Affair was the vital immediate trigger for surging Bolshevik strength and military readiness. Even so, it only worked so dramatically because continuing war and delayed land reform had already drained trust from the Provisional Government and rival socialists. Crucially, keeping the rifles distributed against Kornilov gave Bolshevik Red Guards real armed power inside Petrograd and Moscow. Political frustration turned rapidly into physical readiness for the November takeover.</p>"
               }
             },
-            "model": "<p>On the one hand, the Kornilov Affair in late August 1917 was the decisive turning point that revived and armed the Bolsheviks. After the failed July Days crackdown left Pravda banned, Trotsky arrested, and Lenin fleeing to Finland, the party looked beaten. When General Kornilov marched on Petrograd, Kerensky panicked, releasing Bolshevik prisoners and handing thousands of rifles to factory workers forming the Red Guards. Halting Kornilov peacefully painted Bolsheviks as defenders of the revolution and humiliated Kerensky—delivering Bolshevik majorities in both Petrograd and Moscow Soviets within weeks.</p>\n<p>On the other hand, Bolshevik popularity rested on months of deeper frustration. Under Dual Power, the unelected Provisional Government kept Russia inside a hated war, launched the disastrous June offensive, left shops short of bread, and delayed land reform. Only Lenin’s April Theses offered an uncompromising escape—promising “Peace, Bread, Land” and “All Power to the Soviets” while Mensheviks and SRs stayed tied to ministers.</p>\n<p>Overall, I agree the Kornilov Affair was the vital immediate trigger for surging Bolshevik strength and military readiness. Even so, it only worked so dramatically because continuing war and delayed land reform had already drained trust from the Provisional Government and rival socialists. Crucially, keeping the rifles distributed against Kornilov gave Bolshevik Red Guards real armed power inside Petrograd and Moscow. Political frustration turned rapidly into physical readiness for the November takeover.</p>"
+            "model": "<p>On the one hand, the Kornilov Affair in late August 1917 was the decisive turning point that revived and armed the Bolsheviks. After the failed July Days crackdown left Pravda banned, Trotsky arrested, and Lenin fleeing to Finland, the party looked beaten. When General Kornilov marched on Petrograd, Kerensky panicked, releasing Bolshevik prisoners and handing thousands of rifles to factory workers forming the Red Guards. Halting Kornilov peacefully painted Bolsheviks as defenders of the revolution and humiliated Kerensky—delivering Bolshevik majorities in both Petrograd and Moscow Soviets within weeks.</p>\n<p>On the other hand, Bolshevik popularity rested on months of deeper frustration. Under Dual Power, the unelected Provisional Government kept Russia inside a hated war, launched the disastrous June offensive, left shops short of bread, and delayed land reform. Only Lenin’s April Theses offered an uncompromising escape—promising “Peace, Bread, Land” and “All Power to the Soviets” while Mensheviks and SRs stayed tied to ministers.</p>\n<p>Overall, I agree the Kornilov Affair was the vital immediate trigger for surging Bolshevik strength and military readiness. Even so, it only worked so dramatically because continuing war and delayed land reform had already drained trust from the Provisional Government and rival socialists. Crucially, keeping the rifles distributed against Kornilov gave Bolshevik Red Guards real armed power inside Petrograd and Moscow. Political frustration turned rapidly into physical readiness for the November takeover.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “The Kornilov Affair was the main reason Bolshevik support surged in autumn 1917”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “The Kornilov Affair was the main reason Bolshevik support surged in autumn 1917” is persuasive, using precise names, dates, and events from Dual Power, Provisional Government, Lenin’s April Theses & Crises (1917) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Dual Power",
+                "Provisional Government",
+                "Order No. 1",
+                "Alexander Kerensky",
+                "April Theses",
+                "July Days",
+                "Kornilov Affair",
+                "Red Guards"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9"
           }
         ]
       },
@@ -5789,7 +6449,60 @@ export default {
                 "text": "Signed between Bolshevik Russia and Germany on 3 March 1918, Brest-Litovsk ended Russia’s involvement in the First World War at a brutal cost. Russia surrendered Poland, the Baltic provinces, Finland, and Ukraine. It lost roughly one-third of its population, a quarter of its farmland, over half of its industry, and massive coal and iron reserves."
               }
             },
-            "model": "Signed between Bolshevik Russia and Germany on 3 March 1918, Brest-Litovsk ended Russia’s involvement in the First World War at a brutal cost. Russia surrendered Poland, the Baltic provinces, Finland, and Ukraine. It lost roughly one-third of its population, a quarter of its farmland, over half of its industry, and massive coal and iron reserves."
+            "model": "Signed between Bolshevik Russia and Germany on 3 March 1918, Brest-Litovsk ended Russia’s involvement in the First World War at a brutal cost. Russia surrendered Poland, the Baltic provinces, Finland, and Ukraine. It lost roughly one-third of its population, a quarter of its farmland, over half of its industry, and massive coal and iron reserves.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about November 1917 Revolution, Sovnarkom & Treaty of Brest-Litovsk (1917–1918). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on November 1917 Revolution, Sovnarkom & Treaty of Brest-Litovsk (1917–1918).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Military Revolutionary Committee",
+                "Cruiser Aurora",
+                "Sovnarkom",
+                "Decree on Land",
+                "Decree on Peace",
+                "Cheka",
+                "Constituent Assembly",
+                "Treaty of Brest-Litovsk"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11"
           },
           {
             "id": "cie_russia_l5_q2",
@@ -5816,7 +6529,60 @@ export default {
                 "text": "<p>First, the election results threatened to end Bolshevik rule peacefully. Peasants voted heavily for the Social Revolutionaries, who won around 370 seats out of 707, while the Bolsheviks gained only about 175—mostly in cities and army units. Sharing power with a rival SR majority would have overturned Sovnarkom’s decrees immediately.</p>\n<p>Second, Lenin believed Soviet rule mattered more than parliamentary voting. When deputies refused to accept Sovnarkom’s supreme authority on 18 January 1918, Lenin denounced the assembly as an outdated “bourgeois” institution. Sending armed Red Guard sailors to lock the doors signalled that the Bolsheviks were determined to hold power by force rather than lose it at the ballot box. That forced closure also outraged SRs and foreign Allies, deepening political hostility that erupted into full-scale Civil War months later.</p>"
               }
             },
-            "model": "<p>First, the election results threatened to end Bolshevik rule peacefully. Peasants voted heavily for the Social Revolutionaries, who won around 370 seats out of 707, while the Bolsheviks gained only about 175—mostly in cities and army units. Sharing power with a rival SR majority would have overturned Sovnarkom’s decrees immediately.</p>\n<p>Second, Lenin believed Soviet rule mattered more than parliamentary voting. When deputies refused to accept Sovnarkom’s supreme authority on 18 January 1918, Lenin denounced the assembly as an outdated “bourgeois” institution. Sending armed Red Guard sailors to lock the doors signalled that the Bolsheviks were determined to hold power by force rather than lose it at the ballot box. That forced closure also outraged SRs and foreign Allies, deepening political hostility that erupted into full-scale Civil War months later.</p>"
+            "model": "<p>First, the election results threatened to end Bolshevik rule peacefully. Peasants voted heavily for the Social Revolutionaries, who won around 370 seats out of 707, while the Bolsheviks gained only about 175—mostly in cities and army units. Sharing power with a rival SR majority would have overturned Sovnarkom’s decrees immediately.</p>\n<p>Second, Lenin believed Soviet rule mattered more than parliamentary voting. When deputies refused to accept Sovnarkom’s supreme authority on 18 January 1918, Lenin denounced the assembly as an outdated “bourgeois” institution. Sending armed Red Guard sailors to lock the doors signalled that the Bolsheviks were determined to hold power by force rather than lose it at the ballot box. That forced closure also outraged SRs and foreign Allies, deepening political hostility that erupted into full-scale Civil War months later.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on November 1917 Revolution, Sovnarkom & Treaty of Brest-Litovsk (1917–1918). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from November 1917 Revolution, Sovnarkom & Treaty of Brest-Litovsk (1917–1918), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Military Revolutionary Committee",
+                "Cruiser Aurora",
+                "Sovnarkom",
+                "Decree on Land",
+                "Decree on Peace",
+                "Cheka",
+                "Constituent Assembly",
+                "Treaty of Brest-Litovsk"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_russia_l5_q3",
@@ -5843,7 +6609,66 @@ export default {
                 "text": "<p>On the one hand, early Sovnarkom decrees secured crucial breathing space with ordinary Russians. The Decree on Land instantly won rural approval by legalising seizures of noble estates, contrasting sharply with the Provisional Government’s delays. Urban workers welcomed the eight-hour day and factory committees, while the Decree on Peace—followed painfully by the Treaty of Brest-Litovsk—delivered the war exit soldiers demanded.</p>\n<p>On the other hand, Bolshevik rule could never have survived on popularity alone. When free elections gave the SRs roughly 370 seats against 175 Bolshevik seats, Lenin’s popularity clearly fell short of a national majority. Closing the Constituent Assembly at gunpoint on 18 January 1918, banning rival papers, and unleashing Felix Dzerzhinsky’s Cheka secret police crushed opposition before rivals could rally.</p>\n<p>Overall, I only partly agree. Decrees were vital to prevent instant mass rebellion by workers and peasants, yet force and Cheka terror were equally essential—especially once the Bolsheviks dissolved democracy and surrendered vast lands at Brest-Litovsk. Early decrees stopped starving villagers and weary soldiers rising straight away, while Cheka terror and closure of the assembly removed organised rivals. Neither weapon alone explains Bolshevik survival through spring 1918. Neither popular decrees alone nor Cheka force alone kept Lenin in office; together those popular decrees and ruthless Cheka actions blocked counter-revolution through the critical first months of Bolshevik rule across Petrograd and rural Russia.</p>"
               }
             },
-            "model": "<p>On the one hand, early Sovnarkom decrees secured crucial breathing space with ordinary Russians. The Decree on Land instantly won rural approval by legalising seizures of noble estates, contrasting sharply with the Provisional Government’s delays. Urban workers welcomed the eight-hour day and factory committees, while the Decree on Peace—followed painfully by the Treaty of Brest-Litovsk—delivered the war exit soldiers demanded.</p>\n<p>On the other hand, Bolshevik rule could never have survived on popularity alone. When free elections gave the SRs roughly 370 seats against 175 Bolshevik seats, Lenin’s popularity clearly fell short of a national majority. Closing the Constituent Assembly at gunpoint on 18 January 1918, banning rival papers, and unleashing Felix Dzerzhinsky’s Cheka secret police crushed opposition before rivals could rally.</p>\n<p>Overall, I only partly agree. Decrees were vital to prevent instant mass rebellion by workers and peasants, yet force and Cheka terror were equally essential—especially once the Bolsheviks dissolved democracy and surrendered vast lands at Brest-Litovsk. Early decrees stopped starving villagers and weary soldiers rising straight away, while Cheka terror and closure of the assembly removed organised rivals. Neither weapon alone explains Bolshevik survival through spring 1918. Neither popular decrees alone nor Cheka force alone kept Lenin in office; together those popular decrees and ruthless Cheka actions blocked counter-revolution through the critical first months of Bolshevik rule across Petrograd and rural Russia.</p>"
+            "model": "<p>On the one hand, early Sovnarkom decrees secured crucial breathing space with ordinary Russians. The Decree on Land instantly won rural approval by legalising seizures of noble estates, contrasting sharply with the Provisional Government’s delays. Urban workers welcomed the eight-hour day and factory committees, while the Decree on Peace—followed painfully by the Treaty of Brest-Litovsk—delivered the war exit soldiers demanded.</p>\n<p>On the other hand, Bolshevik rule could never have survived on popularity alone. When free elections gave the SRs roughly 370 seats against 175 Bolshevik seats, Lenin’s popularity clearly fell short of a national majority. Closing the Constituent Assembly at gunpoint on 18 January 1918, banning rival papers, and unleashing Felix Dzerzhinsky’s Cheka secret police crushed opposition before rivals could rally.</p>\n<p>Overall, I only partly agree. Decrees were vital to prevent instant mass rebellion by workers and peasants, yet force and Cheka terror were equally essential—especially once the Bolsheviks dissolved democracy and surrendered vast lands at Brest-Litovsk. Early decrees stopped starving villagers and weary soldiers rising straight away, while Cheka terror and closure of the assembly removed organised rivals. Neither weapon alone explains Bolshevik survival through spring 1918. Neither popular decrees alone nor Cheka force alone kept Lenin in office; together those popular decrees and ruthless Cheka actions blocked counter-revolution through the critical first months of Bolshevik rule across Petrograd and rural Russia.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Early Bolshevik decrees were more important than Cheka terror in keeping the Bolsheviks in power between November 1917 and March 1918”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Early Bolshevik decrees were more important than Cheka terror in keeping the Bolsheviks in power between November 1917 and March 1918” is persuasive, using precise names, dates, and events from November 1917 Revolution, Sovnarkom & Treaty of Brest-Litovsk (1917–1918) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Military Revolutionary Committee",
+                "Cruiser Aurora",
+                "Sovnarkom",
+                "Decree on Land",
+                "Decree on Peace",
+                "Cheka",
+                "Constituent Assembly",
+                "Treaty of Brest-Litovsk"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11"
           }
         ]
       },
@@ -6961,7 +7786,60 @@ export default {
                 "text": "Lenin introduced the NEP in March 1921 to revive Russia after famine and Kronstadt. It ended forced grain requisitioning, replacing it with a fixed agricultural tax so peasants could sell surplus food for profit. Small workshops and shops returned to private hands, giving rise to traders called Nepmen. However, the state kept control of heavy industry, banks, railways, and foreign trade."
               }
             },
-            "model": "Lenin introduced the NEP in March 1921 to revive Russia after famine and Kronstadt. It ended forced grain requisitioning, replacing it with a fixed agricultural tax so peasants could sell surplus food for profit. Small workshops and shops returned to private hands, giving rise to traders called Nepmen. However, the state kept control of heavy industry, banks, railways, and foreign trade."
+            "model": "Lenin introduced the NEP in March 1921 to revive Russia after famine and Kronstadt. It ended forced grain requisitioning, replacing it with a fixed agricultural tax so peasants could sell surplus food for profit. Small workshops and shops returned to private hands, giving rise to traders called Nepmen. However, the state kept control of heavy industry, banks, railways, and foreign trade.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Russian Civil War, War Communism, Kronstadt & NEP (1918–1924). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Russian Civil War, War Communism, Kronstadt & NEP (1918–1924).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Whites and Greens",
+                "Foreign intervention",
+                "Red Terror",
+                "War Communism",
+                "Grain requisitioning",
+                "Kronstadt mutiny",
+                "New Economic Policy",
+                "Nepmen"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13"
           },
           {
             "id": "cie_russia_l6_q2",
@@ -6988,7 +7866,60 @@ export default {
                 "text": "<p>First, War Communism had wrecked Russia’s economy by 1921. Forced grain requisitioning destroyed peasant incentives to grow surplus crops, factories stalled for lack of fuel, and terrible drought worsened the Volga famine that killed around five million people. Continuing requisitioning risked permanent collapse and wider peasant revolts like Tambov.</p>\n<p>Second, the March 1921 Kronstadt mutiny delivered a devastating political warning. When naval sailors—once hailed as heroes of 1917—demanded secret Soviet elections, free speech, and an end to grain squads, Lenin crushed them by force yet admitted the regime had lost trust. The NEP bought economic recovery and peasant calm while keeping one-party rule intact. This pragmatic retreat saved Bolshevik rule from economic ruin while keeping heavy industry, banks, and political authority tightly controlled.</p>"
               }
             },
-            "model": "<p>First, War Communism had wrecked Russia’s economy by 1921. Forced grain requisitioning destroyed peasant incentives to grow surplus crops, factories stalled for lack of fuel, and terrible drought worsened the Volga famine that killed around five million people. Continuing requisitioning risked permanent collapse and wider peasant revolts like Tambov.</p>\n<p>Second, the March 1921 Kronstadt mutiny delivered a devastating political warning. When naval sailors—once hailed as heroes of 1917—demanded secret Soviet elections, free speech, and an end to grain squads, Lenin crushed them by force yet admitted the regime had lost trust. The NEP bought economic recovery and peasant calm while keeping one-party rule intact. This pragmatic retreat saved Bolshevik rule from economic ruin while keeping heavy industry, banks, and political authority tightly controlled.</p>"
+            "model": "<p>First, War Communism had wrecked Russia’s economy by 1921. Forced grain requisitioning destroyed peasant incentives to grow surplus crops, factories stalled for lack of fuel, and terrible drought worsened the Volga famine that killed around five million people. Continuing requisitioning risked permanent collapse and wider peasant revolts like Tambov.</p>\n<p>Second, the March 1921 Kronstadt mutiny delivered a devastating political warning. When naval sailors—once hailed as heroes of 1917—demanded secret Soviet elections, free speech, and an end to grain squads, Lenin crushed them by force yet admitted the regime had lost trust. The NEP bought economic recovery and peasant calm while keeping one-party rule intact. This pragmatic retreat saved Bolshevik rule from economic ruin while keeping heavy industry, banks, and political authority tightly controlled.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Russian Civil War, War Communism, Kronstadt & NEP (1918–1924). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Russian Civil War, War Communism, Kronstadt & NEP (1918–1924), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Whites and Greens",
+                "Foreign intervention",
+                "Red Terror",
+                "War Communism",
+                "Grain requisitioning",
+                "Kronstadt mutiny",
+                "New Economic Policy",
+                "Nepmen"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_russia_l6_q3",
@@ -7015,7 +7946,66 @@ export default {
                 "text": "<p>On the one hand, Trotsky’s military leadership proved decisive in combat. Racing from front to front on his armoured train, he built a disciplined Red Army of five million soldiers. Pragmatically hiring former Tsarist officers—supervised by political commissars with families held hostage—supplied professional strategy, while harsh punishments curbed desertion. Combined with Cheka Red Terror silencing rear-area plots and War Communism supplying soldiers, Bolshevik forces fought with relentless unity.</p>\n<p>On the other hand, huge geographic advantages and White weaknesses handicapped the enemy from day one. The Reds occupied the central heartland containing Moscow, Petrograd, dense population, weapons factories, and radiating railway hubs. By contrast, White generals—Kolchak, Denikin, and Yudenich—attacked separately across vast fringes, mistrusted one another’s aims, alienated peasants through cruelty, and allowed Bolshevik posters to paint them as tools of unpopular foreign intervention.</p>\n<p>Overall, I only partly agree. Without Trotsky’s iron organisation, the Reds might easily have collapsed during 1919’s critical offensives. Yet Trotsky worked from a far stronger geographic base against fatally divided enemies—making Red heartland control and White disunity just as fundamental to victory. Trotsky forged a five-million-strong fighting machine that won crucial battles, yet Reds versus Whites was ultimately decided by central railways, factories, unity, and the self-inflicted failures of divided White generals. In short, Red victory reflected Trotsky’s iron organisation amplified by central geography and fatal White disunity.</p>"
               }
             },
-            "model": "<p>On the one hand, Trotsky’s military leadership proved decisive in combat. Racing from front to front on his armoured train, he built a disciplined Red Army of five million soldiers. Pragmatically hiring former Tsarist officers—supervised by political commissars with families held hostage—supplied professional strategy, while harsh punishments curbed desertion. Combined with Cheka Red Terror silencing rear-area plots and War Communism supplying soldiers, Bolshevik forces fought with relentless unity.</p>\n<p>On the other hand, huge geographic advantages and White weaknesses handicapped the enemy from day one. The Reds occupied the central heartland containing Moscow, Petrograd, dense population, weapons factories, and radiating railway hubs. By contrast, White generals—Kolchak, Denikin, and Yudenich—attacked separately across vast fringes, mistrusted one another’s aims, alienated peasants through cruelty, and allowed Bolshevik posters to paint them as tools of unpopular foreign intervention.</p>\n<p>Overall, I only partly agree. Without Trotsky’s iron organisation, the Reds might easily have collapsed during 1919’s critical offensives. Yet Trotsky worked from a far stronger geographic base against fatally divided enemies—making Red heartland control and White disunity just as fundamental to victory. Trotsky forged a five-million-strong fighting machine that won crucial battles, yet Reds versus Whites was ultimately decided by central railways, factories, unity, and the self-inflicted failures of divided White generals. In short, Red victory reflected Trotsky’s iron organisation amplified by central geography and fatal White disunity.</p>"
+            "model": "<p>On the one hand, Trotsky’s military leadership proved decisive in combat. Racing from front to front on his armoured train, he built a disciplined Red Army of five million soldiers. Pragmatically hiring former Tsarist officers—supervised by political commissars with families held hostage—supplied professional strategy, while harsh punishments curbed desertion. Combined with Cheka Red Terror silencing rear-area plots and War Communism supplying soldiers, Bolshevik forces fought with relentless unity.</p>\n<p>On the other hand, huge geographic advantages and White weaknesses handicapped the enemy from day one. The Reds occupied the central heartland containing Moscow, Petrograd, dense population, weapons factories, and radiating railway hubs. By contrast, White generals—Kolchak, Denikin, and Yudenich—attacked separately across vast fringes, mistrusted one another’s aims, alienated peasants through cruelty, and allowed Bolshevik posters to paint them as tools of unpopular foreign intervention.</p>\n<p>Overall, I only partly agree. Without Trotsky’s iron organisation, the Reds might easily have collapsed during 1919’s critical offensives. Yet Trotsky worked from a far stronger geographic base against fatally divided enemies—making Red heartland control and White disunity just as fundamental to victory. Trotsky forged a five-million-strong fighting machine that won crucial battles, yet Reds versus Whites was ultimately decided by central railways, factories, unity, and the self-inflicted failures of divided White generals. In short, Red victory reflected Trotsky’s iron organisation amplified by central geography and fatal White disunity.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against the stated view on Russian Civil War, War Communism, Kronstadt & NEP (1918–1924)) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why the stated view on Russian Civil War, War Communism, Kronstadt & NEP (1918–1924) is persuasive, using precise names, dates, and events from Russian Civil War, War Communism, Kronstadt & NEP (1918–1924) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Whites and Greens",
+                "Foreign intervention",
+                "Red Terror",
+                "War Communism",
+                "Grain requisitioning",
+                "Kronstadt mutiny",
+                "New Economic Policy",
+                "Nepmen"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13"
           }
         ]
       },
@@ -8133,7 +9123,60 @@ export default {
                 "text": "Appointed General Secretary in 1922, Stalin controlled the party’s personnel files, hiring, promotions, and transfers nationwide. Through the 1924–25 Lenin Enrolment, he flooded the party with thousands of new workers grateful to him for jobs and status. Whenever Politburo rivals challenged him at party congresses, Stalin’s loyal appointees silenced debate and guaranteed winning votes. This quiet bureaucratic grip decided votes long before speeches began at congresses."
               }
             },
-            "model": "Appointed General Secretary in 1922, Stalin controlled the party’s personnel files, hiring, promotions, and transfers nationwide. Through the 1924–25 Lenin Enrolment, he flooded the party with thousands of new workers grateful to him for jobs and status. Whenever Politburo rivals challenged him at party congresses, Stalin’s loyal appointees silenced debate and guaranteed winning votes. This quiet bureaucratic grip decided votes long before speeches began at congresses."
+            "model": "Appointed General Secretary in 1922, Stalin controlled the party’s personnel files, hiring, promotions, and transfers nationwide. Through the 1924–25 Lenin Enrolment, he flooded the party with thousands of new workers grateful to him for jobs and status. Whenever Politburo rivals challenged him at party congresses, Stalin’s loyal appointees silenced debate and guaranteed winning votes. This quiet bureaucratic grip decided votes long before speeches began at congresses.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Lenin’s Death & Stalin’s Triumph Over Trotsky and Rivals (1924–1929). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Lenin’s Death & Stalin’s Triumph Over Trotsky and Rivals (1924–1929).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Lenin’s Testament",
+                "General Secretary",
+                "Lenin Enrolment",
+                "Socialism in One Country",
+                "Permanent Revolution",
+                "Politburo",
+                "United Opposition",
+                "Factionalism"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15"
           },
           {
             "id": "cie_russia_l7_q2",
@@ -8160,7 +9203,60 @@ export default {
                 "text": "<p>First, Stalin outmanoeuvred Trotsky politically and personally. Controlling appointments as General Secretary let Stalin fill congresses with loyal voters via the Lenin Enrolment, while rivals foolishly suppressed Lenin’s Testament. By posing as chief mourner at Lenin’s funeral—which Trotsky missed—Stalin painted Trotsky as arrogant and disloyal, then joined Zinoviev and Kamenev to push him out as War Commissar.</p>\n<p>Second, Stalin’s ideology matched the mood of an exhausted nation. Many party members feared Trotsky’s Permanent Revolution meant constant foreign fighting and renewed misery. By contrast, Stalin’s Socialism in One Country offered patriotic pride and hope of building a modern USSR safely within its own borders. Combined with Trotsky’s own hesitation and failure to build alliances inside the Politburo, Stalin’s patience and popular message settled the contest decisively.</p>"
               }
             },
-            "model": "<p>First, Stalin outmanoeuvred Trotsky politically and personally. Controlling appointments as General Secretary let Stalin fill congresses with loyal voters via the Lenin Enrolment, while rivals foolishly suppressed Lenin’s Testament. By posing as chief mourner at Lenin’s funeral—which Trotsky missed—Stalin painted Trotsky as arrogant and disloyal, then joined Zinoviev and Kamenev to push him out as War Commissar.</p>\n<p>Second, Stalin’s ideology matched the mood of an exhausted nation. Many party members feared Trotsky’s Permanent Revolution meant constant foreign fighting and renewed misery. By contrast, Stalin’s Socialism in One Country offered patriotic pride and hope of building a modern USSR safely within its own borders. Combined with Trotsky’s own hesitation and failure to build alliances inside the Politburo, Stalin’s patience and popular message settled the contest decisively.</p>"
+            "model": "<p>First, Stalin outmanoeuvred Trotsky politically and personally. Controlling appointments as General Secretary let Stalin fill congresses with loyal voters via the Lenin Enrolment, while rivals foolishly suppressed Lenin’s Testament. By posing as chief mourner at Lenin’s funeral—which Trotsky missed—Stalin painted Trotsky as arrogant and disloyal, then joined Zinoviev and Kamenev to push him out as War Commissar.</p>\n<p>Second, Stalin’s ideology matched the mood of an exhausted nation. Many party members feared Trotsky’s Permanent Revolution meant constant foreign fighting and renewed misery. By contrast, Stalin’s Socialism in One Country offered patriotic pride and hope of building a modern USSR safely within its own borders. Combined with Trotsky’s own hesitation and failure to build alliances inside the Politburo, Stalin’s patience and popular message settled the contest decisively.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Lenin’s Death & Stalin’s Triumph Over Trotsky and Rivals (1924–1929). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Lenin’s Death & Stalin’s Triumph Over Trotsky and Rivals (1924–1929), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Lenin’s Testament",
+                "General Secretary",
+                "Lenin Enrolment",
+                "Socialism in One Country",
+                "Permanent Revolution",
+                "Politburo",
+                "United Opposition",
+                "Factionalism"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_russia_l7_q3",
@@ -8187,7 +9283,66 @@ export default {
                 "text": "<p>On the one hand, Stalin’s rivals handed him priceless mistakes because they seriously underestimated him. Viewing him as an unremarkable clerk, senior Bolsheviks kept Lenin’s Testament secret in 1924 to shield their own reputations. Trotsky missed Lenin’s funeral and failed to build party alliances, while Zinoviev and Kamenev helped isolate Trotsky only to be crushed next. Similarly, Bukharin backed Stalin against the Left before watching Stalin ditch the NEP and expel him in 1929.</p>\n<p>On the other hand, Stalin did not win purely by luck. He brilliantly exploited his dull-looking General Secretary desk to control hiring, promotions, and the Lenin Enrolment—guaranteeing loyal majorities at every congress. He also judged public mood far better, backing patriotic Socialism in One Country over Trotsky’s exhausting Permanent Revolution and weaponising Lenin’s 1921 ban on factions to crush the United Opposition.</p>\n<p>Overall, I only partly agree. Rival arrogance and disunity gave Stalin a golden opportunity, yet it was Stalin’s ruthless patience, patronage machine, and sharp political instincts that turned those blunders into total victory by 1929. Underestimating Stalin definitely lowered his rivals’ guard at key moments, especially regarding Lenin’s Testament. Even so, few opponents could match his relentless organisation, ideological flexibility, and ruthless sense of timing. Stalin’s triumph ultimately rested on fatal rival mistakes combined with unmatched party patronage, ideological appeal, tactical patience, and shrewd political timing across the 1920s.</p>"
               }
             },
-            "model": "<p>On the one hand, Stalin’s rivals handed him priceless mistakes because they seriously underestimated him. Viewing him as an unremarkable clerk, senior Bolsheviks kept Lenin’s Testament secret in 1924 to shield their own reputations. Trotsky missed Lenin’s funeral and failed to build party alliances, while Zinoviev and Kamenev helped isolate Trotsky only to be crushed next. Similarly, Bukharin backed Stalin against the Left before watching Stalin ditch the NEP and expel him in 1929.</p>\n<p>On the other hand, Stalin did not win purely by luck. He brilliantly exploited his dull-looking General Secretary desk to control hiring, promotions, and the Lenin Enrolment—guaranteeing loyal majorities at every congress. He also judged public mood far better, backing patriotic Socialism in One Country over Trotsky’s exhausting Permanent Revolution and weaponising Lenin’s 1921 ban on factions to crush the United Opposition.</p>\n<p>Overall, I only partly agree. Rival arrogance and disunity gave Stalin a golden opportunity, yet it was Stalin’s ruthless patience, patronage machine, and sharp political instincts that turned those blunders into total victory by 1929. Underestimating Stalin definitely lowered his rivals’ guard at key moments, especially regarding Lenin’s Testament. Even so, few opponents could match his relentless organisation, ideological flexibility, and ruthless sense of timing. Stalin’s triumph ultimately rested on fatal rival mistakes combined with unmatched party patronage, ideological appeal, tactical patience, and shrewd political timing across the 1920s.</p>"
+            "model": "<p>On the one hand, Stalin’s rivals handed him priceless mistakes because they seriously underestimated him. Viewing him as an unremarkable clerk, senior Bolsheviks kept Lenin’s Testament secret in 1924 to shield their own reputations. Trotsky missed Lenin’s funeral and failed to build party alliances, while Zinoviev and Kamenev helped isolate Trotsky only to be crushed next. Similarly, Bukharin backed Stalin against the Left before watching Stalin ditch the NEP and expel him in 1929.</p>\n<p>On the other hand, Stalin did not win purely by luck. He brilliantly exploited his dull-looking General Secretary desk to control hiring, promotions, and the Lenin Enrolment—guaranteeing loyal majorities at every congress. He also judged public mood far better, backing patriotic Socialism in One Country over Trotsky’s exhausting Permanent Revolution and weaponising Lenin’s 1921 ban on factions to crush the United Opposition.</p>\n<p>Overall, I only partly agree. Rival arrogance and disunity gave Stalin a golden opportunity, yet it was Stalin’s ruthless patience, patronage machine, and sharp political instincts that turned those blunders into total victory by 1929. Underestimating Stalin definitely lowered his rivals’ guard at key moments, especially regarding Lenin’s Testament. Even so, few opponents could match his relentless organisation, ideological flexibility, and ruthless sense of timing. Stalin’s triumph ultimately rested on fatal rival mistakes combined with unmatched party patronage, ideological appeal, tactical patience, and shrewd political timing across the 1920s.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against the stated view on Lenin’s Death & Stalin’s Triumph Over Trotsky and Rivals (1924–1929)) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why the stated view on Lenin’s Death & Stalin’s Triumph Over Trotsky and Rivals (1924–1929) is persuasive, using precise names, dates, and events from Lenin’s Death & Stalin’s Triumph Over Trotsky and Rivals (1924–1929) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Lenin’s Testament",
+                "General Secretary",
+                "Lenin Enrolment",
+                "Socialism in One Country",
+                "Permanent Revolution",
+                "Politburo",
+                "United Opposition",
+                "Factionalism"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15"
           }
         ]
       },
@@ -9276,7 +10431,60 @@ export default {
                 "text": "Staged in 1936, 1937, and 1938 before foreign journalists and filmed for propaganda, the Moscow Show Trials targeted Old Bolsheviks including Zinoviev, Kamenev, and Bukharin. Exhausted by torture and threats against their families, defendants confessed to impossible plots of sabotage, spying, and treason for Trotsky or Germany. Almost all were sentenced to death, eliminating everyone who remembered Lenin’s original leadership."
               }
             },
-            "model": "Staged in 1936, 1937, and 1938 before foreign journalists and filmed for propaganda, the Moscow Show Trials targeted Old Bolsheviks including Zinoviev, Kamenev, and Bukharin. Exhausted by torture and threats against their families, defendants confessed to impossible plots of sabotage, spying, and treason for Trotsky or Germany. Almost all were sentenced to death, eliminating everyone who remembered Lenin’s original leadership."
+            "model": "Staged in 1936, 1937, and 1938 before foreign journalists and filmed for propaganda, the Moscow Show Trials targeted Old Bolsheviks including Zinoviev, Kamenev, and Bukharin. Exhausted by torture and threats against their families, defendants confessed to impossible plots of sabotage, spying, and treason for Trotsky or Germany. Almost all were sentenced to death, eliminating everyone who remembered Lenin’s original leadership.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about The Great Purges, Show Trials, NKVD & Gulag Terror (1934–1939). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on The Great Purges, Show Trials, NKVD & Gulag Terror (1934–1939).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Sergei Kirov",
+                "Great Purges",
+                "Moscow Show Trials",
+                "Old Bolsheviks",
+                "Marshal Tukhachevsky",
+                "NKVD",
+                "Nikolai Yezhov",
+                "Gulag"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 17"
           },
           {
             "id": "cie_russia_l8_q2",
@@ -9303,7 +10511,60 @@ export default {
                 "text": "<p>First, Stalin sought absolute political safety by eliminating every real or imagined threat. Kirov’s popularity in 1934 and his December murder gave Stalin the pretext to arrest Old Bolsheviks who remembered Lenin’s Testament and to purge Marshal Tukhachevsky and roughly 35,000 Red Army officers to stop any military coup.</p>\n<p>Second, the purges served economic and scapegoating needs. Whenever Five-Year Plan targets missed or accidents hit factories, Show Trials blamed “Trotskyite wreckers” rather than Stalin’s harsh policies. Meanwhile, NKVD arrest quotas funneled millions of inmates into Siberian Gulags, supplying expendable forced labour to mine gold, fell timber, and dig giant canals. Paranoia, political consolidation, and forced economic labour fused together, driving terror far past any genuine security threat.</p>"
               }
             },
-            "model": "<p>First, Stalin sought absolute political safety by eliminating every real or imagined threat. Kirov’s popularity in 1934 and his December murder gave Stalin the pretext to arrest Old Bolsheviks who remembered Lenin’s Testament and to purge Marshal Tukhachevsky and roughly 35,000 Red Army officers to stop any military coup.</p>\n<p>Second, the purges served economic and scapegoating needs. Whenever Five-Year Plan targets missed or accidents hit factories, Show Trials blamed “Trotskyite wreckers” rather than Stalin’s harsh policies. Meanwhile, NKVD arrest quotas funneled millions of inmates into Siberian Gulags, supplying expendable forced labour to mine gold, fell timber, and dig giant canals. Paranoia, political consolidation, and forced economic labour fused together, driving terror far past any genuine security threat.</p>"
+            "model": "<p>First, Stalin sought absolute political safety by eliminating every real or imagined threat. Kirov’s popularity in 1934 and his December murder gave Stalin the pretext to arrest Old Bolsheviks who remembered Lenin’s Testament and to purge Marshal Tukhachevsky and roughly 35,000 Red Army officers to stop any military coup.</p>\n<p>Second, the purges served economic and scapegoating needs. Whenever Five-Year Plan targets missed or accidents hit factories, Show Trials blamed “Trotskyite wreckers” rather than Stalin’s harsh policies. Meanwhile, NKVD arrest quotas funneled millions of inmates into Siberian Gulags, supplying expendable forced labour to mine gold, fell timber, and dig giant canals. Paranoia, political consolidation, and forced economic labour fused together, driving terror far past any genuine security threat.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on The Great Purges, Show Trials, NKVD & Gulag Terror (1934–1939). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from The Great Purges, Show Trials, NKVD & Gulag Terror (1934–1939), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Sergei Kirov",
+                "Great Purges",
+                "Moscow Show Trials",
+                "Old Bolsheviks",
+                "Marshal Tukhachevsky",
+                "NKVD",
+                "Nikolai Yezhov",
+                "Gulag"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_russia_l8_q3",
@@ -9330,7 +10591,66 @@ export default {
                 "text": "<p>On the one hand, the Great Purges forged absolute personal power for Stalin. The Moscow Show Trials wiped out Old Bolsheviks—including Zinoviev, Kamenev, and Bukharin—who might have questioned him using Lenin’s memory. Meanwhile, Yezhov’s NKVD quotas shot over 700,000 people in 1937–38 alone and poured millions into isolated Siberian Gulags like Butugychag. Everyday paranoia kept packed suitcases beside beds, destroying organised opposition while supplying cheap forced labour for canals and mines.</p>\n<p>On the other hand, Stalin paid a crippling price in national strength. Purging three of five Marshals—including Marshal Tukhachevsky—and roughly 35,000 officers devastated Red Army leadership right before the Second World War. Replacing experts with nervous loyalists caused clumsy blunders against Finland and catastrophic losses when Hitler invaded in 1941. Arresting talented engineers, teachers, and scientists also bred inefficiency and fear of taking initiative.</p>\n<p>Overall, I partly agree: the purges unmistakably strengthened Stalin’s <em>personal</em> dictatorship by silencing society, yet severely weakened the Soviet Union’s military and professional strength when survival mattered most. Terror silenced every rival inside the Politburo, army, and workplace permanently, securing unrivalled authority for Stalin. Yet executing competent defenders left the USSR dangerously vulnerable on the eve of the Second World War. Consequently, the Great Purges forged absolute personal security for Stalin while seriously weakening Soviet military readiness and professional skill before war erupted in 1941.</p>"
               }
             },
-            "model": "<p>On the one hand, the Great Purges forged absolute personal power for Stalin. The Moscow Show Trials wiped out Old Bolsheviks—including Zinoviev, Kamenev, and Bukharin—who might have questioned him using Lenin’s memory. Meanwhile, Yezhov’s NKVD quotas shot over 700,000 people in 1937–38 alone and poured millions into isolated Siberian Gulags like Butugychag. Everyday paranoia kept packed suitcases beside beds, destroying organised opposition while supplying cheap forced labour for canals and mines.</p>\n<p>On the other hand, Stalin paid a crippling price in national strength. Purging three of five Marshals—including Marshal Tukhachevsky—and roughly 35,000 officers devastated Red Army leadership right before the Second World War. Replacing experts with nervous loyalists caused clumsy blunders against Finland and catastrophic losses when Hitler invaded in 1941. Arresting talented engineers, teachers, and scientists also bred inefficiency and fear of taking initiative.</p>\n<p>Overall, I partly agree: the purges unmistakably strengthened Stalin’s <em>personal</em> dictatorship by silencing society, yet severely weakened the Soviet Union’s military and professional strength when survival mattered most. Terror silenced every rival inside the Politburo, army, and workplace permanently, securing unrivalled authority for Stalin. Yet executing competent defenders left the USSR dangerously vulnerable on the eve of the Second World War. Consequently, the Great Purges forged absolute personal security for Stalin while seriously weakening Soviet military readiness and professional skill before war erupted in 1941.</p>"
+            "model": "<p>On the one hand, the Great Purges forged absolute personal power for Stalin. The Moscow Show Trials wiped out Old Bolsheviks—including Zinoviev, Kamenev, and Bukharin—who might have questioned him using Lenin’s memory. Meanwhile, Yezhov’s NKVD quotas shot over 700,000 people in 1937–38 alone and poured millions into isolated Siberian Gulags like Butugychag. Everyday paranoia kept packed suitcases beside beds, destroying organised opposition while supplying cheap forced labour for canals and mines.</p>\n<p>On the other hand, Stalin paid a crippling price in national strength. Purging three of five Marshals—including Marshal Tukhachevsky—and roughly 35,000 officers devastated Red Army leadership right before the Second World War. Replacing experts with nervous loyalists caused clumsy blunders against Finland and catastrophic losses when Hitler invaded in 1941. Arresting talented engineers, teachers, and scientists also bred inefficiency and fear of taking initiative.</p>\n<p>Overall, I partly agree: the purges unmistakably strengthened Stalin’s <em>personal</em> dictatorship by silencing society, yet severely weakened the Soviet Union’s military and professional strength when survival mattered most. Terror silenced every rival inside the Politburo, army, and workplace permanently, securing unrivalled authority for Stalin. Yet executing competent defenders left the USSR dangerously vulnerable on the eve of the Second World War. Consequently, the Great Purges forged absolute personal security for Stalin while seriously weakening Soviet military readiness and professional skill before war erupted in 1941.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “The Great Purges strengthened Stalin”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “The Great Purges strengthened Stalin” is persuasive, using precise names, dates, and events from The Great Purges, Show Trials, NKVD & Gulag Terror (1934–1939) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Sergei Kirov",
+                "Great Purges",
+                "Moscow Show Trials",
+                "Old Bolsheviks",
+                "Marshal Tukhachevsky",
+                "NKVD",
+                "Nikolai Yezhov",
+                "Gulag"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 17"
           }
         ]
       },
@@ -10448,7 +11768,60 @@ export default {
                 "text": "Stalin restored strict classroom discipline, uniforms, and formal exams while expanding literacy rapidly across the USSR. Censored textbooks rewrote history to shrink Trotsky and praise Stalin constantly. Outside class, children joined the red-neckerchiefed Young Pioneers (10–15) and older youths joined the Komsomol (15–28), blending fun camps and sports with party indoctrination and career opportunities. These youth bodies reinforced obedience and pride far outside ordinary classroom hours."
               }
             },
-            "model": "Stalin restored strict classroom discipline, uniforms, and formal exams while expanding literacy rapidly across the USSR. Censored textbooks rewrote history to shrink Trotsky and praise Stalin constantly. Outside class, children joined the red-neckerchiefed Young Pioneers (10–15) and older youths joined the Komsomol (15–28), blending fun camps and sports with party indoctrination and career opportunities. These youth bodies reinforced obedience and pride far outside ordinary classroom hours."
+            "model": "Stalin restored strict classroom discipline, uniforms, and formal exams while expanding literacy rapidly across the USSR. Censored textbooks rewrote history to shrink Trotsky and praise Stalin constantly. Outside class, children joined the red-neckerchiefed Young Pioneers (10–15) and older youths joined the Komsomol (15–28), blending fun camps and sports with party indoctrination and career opportunities. These youth bodies reinforced obedience and pride far outside ordinary classroom hours.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Propaganda, Censorship, Cult of Personality & 1936 Constitution (1929–1941). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Propaganda, Censorship, Cult of Personality & 1936 Constitution (1929–1941).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Cult of personality",
+                "Rewriting history",
+                "Socialist Realism",
+                "Glavlit",
+                "Young Pioneers",
+                "Komsomol",
+                "League of the Militant Godless",
+                "1936 Soviet Constitution"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19"
           },
           {
             "id": "cie_russia_l9_q2",
@@ -10475,7 +11848,60 @@ export default {
                 "text": "<p>First, the 1936 Constitution was aimed heavily at foreign propaganda. With Nazi Germany growing aggressive, Stalin wanted Britain, France, and the USA to view the USSR as a modern, respectable ally rather than a brutal police state—advertising secret ballots, free speech, and women’s equality as the “most democratic constitution in the world”.</p>\n<p>Second, it strengthened domestic legitimacy without risking real power. Promising guaranteed jobs, rest, and healthcare appealed to proud citizens rebuilding Russia. Yet in practice only Communist Party candidates could appear on ballots, and NKVD arrests peaked simultaneously—letting Stalin mask total dictatorship behind glowing democratic language. The 1936 Constitution therefore functioned as a glossy showcase—reassuring outsiders and flattering citizens without surrendering a fraction of Stalin’s one-party dictatorship.</p>"
               }
             },
-            "model": "<p>First, the 1936 Constitution was aimed heavily at foreign propaganda. With Nazi Germany growing aggressive, Stalin wanted Britain, France, and the USA to view the USSR as a modern, respectable ally rather than a brutal police state—advertising secret ballots, free speech, and women’s equality as the “most democratic constitution in the world”.</p>\n<p>Second, it strengthened domestic legitimacy without risking real power. Promising guaranteed jobs, rest, and healthcare appealed to proud citizens rebuilding Russia. Yet in practice only Communist Party candidates could appear on ballots, and NKVD arrests peaked simultaneously—letting Stalin mask total dictatorship behind glowing democratic language. The 1936 Constitution therefore functioned as a glossy showcase—reassuring outsiders and flattering citizens without surrendering a fraction of Stalin’s one-party dictatorship.</p>"
+            "model": "<p>First, the 1936 Constitution was aimed heavily at foreign propaganda. With Nazi Germany growing aggressive, Stalin wanted Britain, France, and the USA to view the USSR as a modern, respectable ally rather than a brutal police state—advertising secret ballots, free speech, and women’s equality as the “most democratic constitution in the world”.</p>\n<p>Second, it strengthened domestic legitimacy without risking real power. Promising guaranteed jobs, rest, and healthcare appealed to proud citizens rebuilding Russia. Yet in practice only Communist Party candidates could appear on ballots, and NKVD arrests peaked simultaneously—letting Stalin mask total dictatorship behind glowing democratic language. The 1936 Constitution therefore functioned as a glossy showcase—reassuring outsiders and flattering citizens without surrendering a fraction of Stalin’s one-party dictatorship.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Propaganda, Censorship, Cult of Personality & 1936 Constitution (1929–1941). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Propaganda, Censorship, Cult of Personality & 1936 Constitution (1929–1941), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Cult of personality",
+                "Rewriting history",
+                "Socialist Realism",
+                "Glavlit",
+                "Young Pioneers",
+                "Komsomol",
+                "League of the Militant Godless",
+                "1936 Soviet Constitution"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_russia_l9_q3",
@@ -10502,7 +11928,66 @@ export default {
                 "text": "<p>On the one hand, propaganda and the cult of personality created real consent rather than mere fear. Glavlit censorship, Socialist Realism art like <em>Worker and Kolkhoz Woman</em>, May Day spectacles, and rewritten textbooks painted Stalin as an infallible “Father of Nations”. Expanding literacy plus rewarding youth groups like the Young Pioneers and Komsomol turned millions of energetic young citizens into proud believers supporting Soviet modernisation.</p>\n<p>On the other hand, propaganda alone could not erase suffering or private disbelief. The 1937 census proved over half of respondents still held religious faith despite the dynamiting of Moscow’s Cathedral of Christ the Saviour. Whenever hardship broke the illusion, NKVD terror stepped in—executing Old Bolsheviks at Show Trials, shooting over 700,000 citizens in 1937–38, and burying critics inside Arctic Gulags so nobody dared challenge the party line.</p>\n<p>Overall, I only partly agree. Propaganda and terror worked as two halves of the same machine: propaganda persuaded the willing and blinded the young, while NKVD terror guaranteed obedience from everyone else—making terror the ultimate safety net behind Stalin’s cult. Positive persuasion drew genuine admiration from some citizens lifted by schooling and youth clubs, yet pervasive Glavlit censorship and NKVD terror formed the hard steel frame holding the totalitarian state together. Propaganda built loyalty among the young, yet NKVD terror and Glavlit censorship formed the essential backbone securing Stalin’s absolute totalitarian control.</p>"
               }
             },
-            "model": "<p>On the one hand, propaganda and the cult of personality created real consent rather than mere fear. Glavlit censorship, Socialist Realism art like <em>Worker and Kolkhoz Woman</em>, May Day spectacles, and rewritten textbooks painted Stalin as an infallible “Father of Nations”. Expanding literacy plus rewarding youth groups like the Young Pioneers and Komsomol turned millions of energetic young citizens into proud believers supporting Soviet modernisation.</p>\n<p>On the other hand, propaganda alone could not erase suffering or private disbelief. The 1937 census proved over half of respondents still held religious faith despite the dynamiting of Moscow’s Cathedral of Christ the Saviour. Whenever hardship broke the illusion, NKVD terror stepped in—executing Old Bolsheviks at Show Trials, shooting over 700,000 citizens in 1937–38, and burying critics inside Arctic Gulags so nobody dared challenge the party line.</p>\n<p>Overall, I only partly agree. Propaganda and terror worked as two halves of the same machine: propaganda persuaded the willing and blinded the young, while NKVD terror guaranteed obedience from everyone else—making terror the ultimate safety net behind Stalin’s cult. Positive persuasion drew genuine admiration from some citizens lifted by schooling and youth clubs, yet pervasive Glavlit censorship and NKVD terror formed the hard steel frame holding the totalitarian state together. Propaganda built loyalty among the young, yet NKVD terror and Glavlit censorship formed the essential backbone securing Stalin’s absolute totalitarian control.</p>"
+            "model": "<p>On the one hand, propaganda and the cult of personality created real consent rather than mere fear. Glavlit censorship, Socialist Realism art like <em>Worker and Kolkhoz Woman</em>, May Day spectacles, and rewritten textbooks painted Stalin as an infallible “Father of Nations”. Expanding literacy plus rewarding youth groups like the Young Pioneers and Komsomol turned millions of energetic young citizens into proud believers supporting Soviet modernisation.</p>\n<p>On the other hand, propaganda alone could not erase suffering or private disbelief. The 1937 census proved over half of respondents still held religious faith despite the dynamiting of Moscow’s Cathedral of Christ the Saviour. Whenever hardship broke the illusion, NKVD terror stepped in—executing Old Bolsheviks at Show Trials, shooting over 700,000 citizens in 1937–38, and burying critics inside Arctic Gulags so nobody dared challenge the party line.</p>\n<p>Overall, I only partly agree. Propaganda and terror worked as two halves of the same machine: propaganda persuaded the willing and blinded the young, while NKVD terror guaranteed obedience from everyone else—making terror the ultimate safety net behind Stalin’s cult. Positive persuasion drew genuine admiration from some citizens lifted by schooling and youth clubs, yet pervasive Glavlit censorship and NKVD terror formed the hard steel frame holding the totalitarian state together. Propaganda built loyalty among the young, yet NKVD terror and Glavlit censorship formed the essential backbone securing Stalin’s absolute totalitarian control.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Propaganda and the cult of personality were more effective than NKVD terror in keeping Stalin in power”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Propaganda and the cult of personality were more effective than NKVD terror in keeping Stalin in power” is persuasive, using precise names, dates, and events from Propaganda, Censorship, Cult of Personality & 1936 Constitution (1929–1941) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Cult of personality",
+                "Rewriting history",
+                "Socialist Realism",
+                "Glavlit",
+                "Young Pioneers",
+                "Komsomol",
+                "League of the Militant Godless",
+                "1936 Soviet Constitution"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19"
           }
         ]
       },
@@ -11591,7 +13076,60 @@ export default {
                 "text": "Following Stalin’s December 1929 order to liquidate the kulaks, armed urban squads and OGPU police raided villages nationwide. Even modest families owning two cows or hiring a neighbour risked being branded kulaks, losing homes, tools, and food immediately. Thousands were executed or imprisoned, while millions more were deported in freezing cattle trains to Siberia and northern forests—where hundreds of thousands died from cold, disease, and starvation."
               }
             },
-            "model": "Following Stalin’s December 1929 order to liquidate the kulaks, armed urban squads and OGPU police raided villages nationwide. Even modest families owning two cows or hiring a neighbour risked being branded kulaks, losing homes, tools, and food immediately. Thousands were executed or imprisoned, while millions more were deported in freezing cattle trains to Siberia and northern forests—where hundreds of thousands died from cold, disease, and starvation."
+            "model": "Following Stalin’s December 1929 order to liquidate the kulaks, armed urban squads and OGPU police raided villages nationwide. Even modest families owning two cows or hiring a neighbour risked being branded kulaks, losing homes, tools, and food immediately. Thousands were executed or imprisoned, while millions more were deported in freezing cattle trains to Siberia and northern forests—where hundreds of thousands died from cold, disease, and starvation.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Collectivisation, Dekulakisation & Soviet Famine / Holodomor (1928–1934). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Collectivisation, Dekulakisation & Soviet Famine / Holodomor (1928–1934).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Grain crisis",
+                "Collectivisation",
+                "Kolkhoz",
+                "Dekulakisation",
+                "Motor Tractor Stations",
+                "Holodomor",
+                "Law of Spikelets",
+                "Kazakhstan famine"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 21"
           },
           {
             "id": "cie_russia_l10_q2",
@@ -11618,7 +13156,60 @@ export default {
                 "text": "<p>First, Stalin needed reliable grain to power rapid industrialisation. During the 1927–28 grain crisis, peasants withheld crops because state prices were too low and shops lacked goods. Merging small plots into state-run kolkhoz farms let Moscow seize food directly to feed soaring city populations and export surplus grain abroad to buy modern factory machinery.</p>\n<p>Second, collectivisation fulfilled Communist political and ideological goals. Private farming and prosperous kulaks looked like capitalism surviving inside a socialist state. Eliminating independent village control crushed peasant resistance forever and freed millions of displaced villagers to labour inside new Five-Year Plan steelworks and mines. Economics and ideology merged seamlessly: Stalin squeezed grain from the countryside to finance rapid industrial modernisation regardless of rural suffering.</p>"
               }
             },
-            "model": "<p>First, Stalin needed reliable grain to power rapid industrialisation. During the 1927–28 grain crisis, peasants withheld crops because state prices were too low and shops lacked goods. Merging small plots into state-run kolkhoz farms let Moscow seize food directly to feed soaring city populations and export surplus grain abroad to buy modern factory machinery.</p>\n<p>Second, collectivisation fulfilled Communist political and ideological goals. Private farming and prosperous kulaks looked like capitalism surviving inside a socialist state. Eliminating independent village control crushed peasant resistance forever and freed millions of displaced villagers to labour inside new Five-Year Plan steelworks and mines. Economics and ideology merged seamlessly: Stalin squeezed grain from the countryside to finance rapid industrial modernisation regardless of rural suffering.</p>"
+            "model": "<p>First, Stalin needed reliable grain to power rapid industrialisation. During the 1927–28 grain crisis, peasants withheld crops because state prices were too low and shops lacked goods. Merging small plots into state-run kolkhoz farms let Moscow seize food directly to feed soaring city populations and export surplus grain abroad to buy modern factory machinery.</p>\n<p>Second, collectivisation fulfilled Communist political and ideological goals. Private farming and prosperous kulaks looked like capitalism surviving inside a socialist state. Eliminating independent village control crushed peasant resistance forever and freed millions of displaced villagers to labour inside new Five-Year Plan steelworks and mines. Economics and ideology merged seamlessly: Stalin squeezed grain from the countryside to finance rapid industrial modernisation regardless of rural suffering.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Collectivisation, Dekulakisation & Soviet Famine / Holodomor (1928–1934). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Collectivisation, Dekulakisation & Soviet Famine / Holodomor (1928–1934), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Grain crisis",
+                "Collectivisation",
+                "Kolkhoz",
+                "Dekulakisation",
+                "Motor Tractor Stations",
+                "Holodomor",
+                "Law of Spikelets",
+                "Kazakhstan famine"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_russia_l10_q3",
@@ -11645,7 +13236,66 @@ export default {
                 "text": "<p>On the one hand, collectivisation inflicted catastrophic human and agricultural destruction. Dekulakisation shot or deported Russia’s most skilled farmers to Siberia. Desperate peasant resistance wiped out nearly half the USSR’s cattle and horses by 1933. Most devastatingly, unrelenting state grain quotas, the Law of Spikelets, and sealed borders unleashed the 1932–33 man-made famine across Ukraine (the Holodomor), Kazakhstan—losing over a third of its population—and southern Russia, killing roughly four to seven million people. Harvests stayed below 1913 levels for years.</p>\n<p>On the other hand, strictly measured against Stalin’s ruthless political and industrial goals, collectivisation achieved partial success. By 1939, over 95 per cent of farmland lay inside party-controlled kolkhoz or state farms, crushing rural independence permanently. State grain procurement doubled compared with 1928, feeding booming factory cities and financing imported steel machinery while pushing millions of workers into industrial towns.</p>\n<p>Overall, I strongly agree it was a disaster for Soviet society and agriculture itself. Even though Stalin secured state grain and political obedience, modernising industry through deliberate mass starvation and destroyed herds proved a devastating, tragic failure. Although Moscow gained state grain exports and permanent control over 95 per cent of farmland, destroying nearly half of livestock and triggering millions of preventable deaths makes collectivisation a catastrophic failure in human terms. Thus, despite meeting narrow extraction targets, collectivisation stands as a catastrophic economic and humanitarian disaster.</p>"
               }
             },
-            "model": "<p>On the one hand, collectivisation inflicted catastrophic human and agricultural destruction. Dekulakisation shot or deported Russia’s most skilled farmers to Siberia. Desperate peasant resistance wiped out nearly half the USSR’s cattle and horses by 1933. Most devastatingly, unrelenting state grain quotas, the Law of Spikelets, and sealed borders unleashed the 1932–33 man-made famine across Ukraine (the Holodomor), Kazakhstan—losing over a third of its population—and southern Russia, killing roughly four to seven million people. Harvests stayed below 1913 levels for years.</p>\n<p>On the other hand, strictly measured against Stalin’s ruthless political and industrial goals, collectivisation achieved partial success. By 1939, over 95 per cent of farmland lay inside party-controlled kolkhoz or state farms, crushing rural independence permanently. State grain procurement doubled compared with 1928, feeding booming factory cities and financing imported steel machinery while pushing millions of workers into industrial towns.</p>\n<p>Overall, I strongly agree it was a disaster for Soviet society and agriculture itself. Even though Stalin secured state grain and political obedience, modernising industry through deliberate mass starvation and destroyed herds proved a devastating, tragic failure. Although Moscow gained state grain exports and permanent control over 95 per cent of farmland, destroying nearly half of livestock and triggering millions of preventable deaths makes collectivisation a catastrophic failure in human terms. Thus, despite meeting narrow extraction targets, collectivisation stands as a catastrophic economic and humanitarian disaster.</p>"
+            "model": "<p>On the one hand, collectivisation inflicted catastrophic human and agricultural destruction. Dekulakisation shot or deported Russia’s most skilled farmers to Siberia. Desperate peasant resistance wiped out nearly half the USSR’s cattle and horses by 1933. Most devastatingly, unrelenting state grain quotas, the Law of Spikelets, and sealed borders unleashed the 1932–33 man-made famine across Ukraine (the Holodomor), Kazakhstan—losing over a third of its population—and southern Russia, killing roughly four to seven million people. Harvests stayed below 1913 levels for years.</p>\n<p>On the other hand, strictly measured against Stalin’s ruthless political and industrial goals, collectivisation achieved partial success. By 1939, over 95 per cent of farmland lay inside party-controlled kolkhoz or state farms, crushing rural independence permanently. State grain procurement doubled compared with 1928, feeding booming factory cities and financing imported steel machinery while pushing millions of workers into industrial towns.</p>\n<p>Overall, I strongly agree it was a disaster for Soviet society and agriculture itself. Even though Stalin secured state grain and political obedience, modernising industry through deliberate mass starvation and destroyed herds proved a devastating, tragic failure. Although Moscow gained state grain exports and permanent control over 95 per cent of farmland, destroying nearly half of livestock and triggering millions of preventable deaths makes collectivisation a catastrophic failure in human terms. Thus, despite meeting narrow extraction targets, collectivisation stands as a catastrophic economic and humanitarian disaster.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Collectivisation was a total disaster for the Soviet Union”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Collectivisation was a total disaster for the Soviet Union” is persuasive, using precise names, dates, and events from Collectivisation, Dekulakisation & Soviet Famine / Holodomor (1928–1934) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Grain crisis",
+                "Collectivisation",
+                "Kolkhoz",
+                "Dekulakisation",
+                "Motor Tractor Stations",
+                "Holodomor",
+                "Law of Spikelets",
+                "Kazakhstan famine"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 21"
           }
         ]
       },
@@ -12763,7 +14413,60 @@ export default {
                 "text": "Directed by central planners at Gosplan from 1928 to 1932, the First Five-Year Plan aimed to industrialise the USSR rapidly to catch up with Western powers. It set ambitious production quotas for heavy industry—especially coal, iron, steel, oil, and electricity—while neglecting consumer goods like clothing. Showpiece sites such as Magnitogorsk steelworks, the Dnieproges dam, and the Belomor Canal were launched at breakneck pace using both enthusiastic workers and Gulag forced labour."
               }
             },
-            "model": "Directed by central planners at Gosplan from 1928 to 1932, the First Five-Year Plan aimed to industrialise the USSR rapidly to catch up with Western powers. It set ambitious production quotas for heavy industry—especially coal, iron, steel, oil, and electricity—while neglecting consumer goods like clothing. Showpiece sites such as Magnitogorsk steelworks, the Dnieproges dam, and the Belomor Canal were launched at breakneck pace using both enthusiastic workers and Gulag forced labour."
+            "model": "Directed by central planners at Gosplan from 1928 to 1932, the First Five-Year Plan aimed to industrialise the USSR rapidly to catch up with Western powers. It set ambitious production quotas for heavy industry—especially coal, iron, steel, oil, and electricity—while neglecting consumer goods like clothing. Showpiece sites such as Magnitogorsk steelworks, the Dnieproges dam, and the Belomor Canal were launched at breakneck pace using both enthusiastic workers and Gulag forced labour.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about The Five-Year Plans, Heavy Industry & Magnitogorsk (1928–1941). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on The Five-Year Plans, Heavy Industry & Magnitogorsk (1928–1941).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Gosplan",
+                "Heavy industry",
+                "Five-Year Plans",
+                "Magnitogorsk",
+                "Dnieproges dam",
+                "Belomor Canal",
+                "Alexei Stakhanov",
+                "Shoddy goods"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 23"
           },
           {
             "id": "cie_russia_l11_q2",
@@ -12790,7 +14493,60 @@ export default {
                 "text": "<p>First, terror distorted managers’ priorities completely. Because failing to meet Gosplan targets could bring NKVD arrest as a “wrecker”, factory directors chased sheer output numbers or weight rather than quality. As a result, plants turned out defective tractors lacking spare parts, fragile steel, and boots that fell apart quickly—often bribing suppliers or falsifying statistics to stay safe.</p>\n<p>Second, rushed central planning lacked coordination and skilled training. Millions of fresh peasant recruits had never used modern machinery before, causing frequent breakdowns and accidents. Meanwhile, shifting targets disrupted railway deliveries, leaving coal, timber, or machinery rotting outside unready building sites—while projects like the Belomor Canal wasted immense labour on a canal too shallow for major ships. Central commands achieved astonishing speed, yet fear and haste baked chronic waste, broken machinery, and scarce consumer goods into Soviet industry.</p>"
               }
             },
-            "model": "<p>First, terror distorted managers’ priorities completely. Because failing to meet Gosplan targets could bring NKVD arrest as a “wrecker”, factory directors chased sheer output numbers or weight rather than quality. As a result, plants turned out defective tractors lacking spare parts, fragile steel, and boots that fell apart quickly—often bribing suppliers or falsifying statistics to stay safe.</p>\n<p>Second, rushed central planning lacked coordination and skilled training. Millions of fresh peasant recruits had never used modern machinery before, causing frequent breakdowns and accidents. Meanwhile, shifting targets disrupted railway deliveries, leaving coal, timber, or machinery rotting outside unready building sites—while projects like the Belomor Canal wasted immense labour on a canal too shallow for major ships. Central commands achieved astonishing speed, yet fear and haste baked chronic waste, broken machinery, and scarce consumer goods into Soviet industry.</p>"
+            "model": "<p>First, terror distorted managers’ priorities completely. Because failing to meet Gosplan targets could bring NKVD arrest as a “wrecker”, factory directors chased sheer output numbers or weight rather than quality. As a result, plants turned out defective tractors lacking spare parts, fragile steel, and boots that fell apart quickly—often bribing suppliers or falsifying statistics to stay safe.</p>\n<p>Second, rushed central planning lacked coordination and skilled training. Millions of fresh peasant recruits had never used modern machinery before, causing frequent breakdowns and accidents. Meanwhile, shifting targets disrupted railway deliveries, leaving coal, timber, or machinery rotting outside unready building sites—while projects like the Belomor Canal wasted immense labour on a canal too shallow for major ships. Central commands achieved astonishing speed, yet fear and haste baked chronic waste, broken machinery, and scarce consumer goods into Soviet industry.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on The Five-Year Plans, Heavy Industry & Magnitogorsk (1928–1941). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from The Five-Year Plans, Heavy Industry & Magnitogorsk (1928–1941), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Gosplan",
+                "Heavy industry",
+                "Five-Year Plans",
+                "Magnitogorsk",
+                "Dnieproges dam",
+                "Belomor Canal",
+                "Alexei Stakhanov",
+                "Shoddy goods"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_russia_l11_q3",
@@ -12817,7 +14573,66 @@ export default {
                 "text": "<p>On the one hand, the transformation of Soviet heavy industry between 1928 and 1941 was genuinely remarkable. While capitalist economies stagnated in the Great Depression, Gosplan lifted coal from 35 to 166 million tonnes, steel from 4 to over 18 million tonnes, oil roughly threefold, and electricity nearly tenfold. Showpiece giants like Magnitogorsk east of the Urals and the Dnieproges dam gave the USSR the vital industrial fortress needed to produce T-34 tanks and survive Germany’s invasion in 1941.</p>\n<p>On the other hand, praising headline statistics hides severe economic waste and terrible human suffering. Obsession with quotas bred falsified statistics, bribed managers, shoddy machinery, and acute shortages of basic boots and clothes. Moreover, growth relied on punishing labour discipline, exhausting Stakhanovite quota hikes, and lethal Gulag toil—typified by the Belomor Canal, where thousands of inmates died digging a waterway too shallow for large modern ships.</p>\n<p>Overall, I partly agree: strictly as a crash programme creating heavy defence industry, the Five-Year Plans achieved a remarkable breakthrough. Yet judged by efficiency, everyday consumer welfare, and human cost, their success came at a brutally high price. Survival against Nazi Germany in 1941 owes hugely to 1930s Ural steel and power plants. Even so, colossal waste, shoddy everyday goods, Belomor Canal deaths, and harsh worker coercion temper any simple verdict of success. Ultimately, Stalin built a formidable heavy-defence economy at an extraordinary cost in waste, quality, and human suffering.</p>"
               }
             },
-            "model": "<p>On the one hand, the transformation of Soviet heavy industry between 1928 and 1941 was genuinely remarkable. While capitalist economies stagnated in the Great Depression, Gosplan lifted coal from 35 to 166 million tonnes, steel from 4 to over 18 million tonnes, oil roughly threefold, and electricity nearly tenfold. Showpiece giants like Magnitogorsk east of the Urals and the Dnieproges dam gave the USSR the vital industrial fortress needed to produce T-34 tanks and survive Germany’s invasion in 1941.</p>\n<p>On the other hand, praising headline statistics hides severe economic waste and terrible human suffering. Obsession with quotas bred falsified statistics, bribed managers, shoddy machinery, and acute shortages of basic boots and clothes. Moreover, growth relied on punishing labour discipline, exhausting Stakhanovite quota hikes, and lethal Gulag toil—typified by the Belomor Canal, where thousands of inmates died digging a waterway too shallow for large modern ships.</p>\n<p>Overall, I partly agree: strictly as a crash programme creating heavy defence industry, the Five-Year Plans achieved a remarkable breakthrough. Yet judged by efficiency, everyday consumer welfare, and human cost, their success came at a brutally high price. Survival against Nazi Germany in 1941 owes hugely to 1930s Ural steel and power plants. Even so, colossal waste, shoddy everyday goods, Belomor Canal deaths, and harsh worker coercion temper any simple verdict of success. Ultimately, Stalin built a formidable heavy-defence economy at an extraordinary cost in waste, quality, and human suffering.</p>"
+            "model": "<p>On the one hand, the transformation of Soviet heavy industry between 1928 and 1941 was genuinely remarkable. While capitalist economies stagnated in the Great Depression, Gosplan lifted coal from 35 to 166 million tonnes, steel from 4 to over 18 million tonnes, oil roughly threefold, and electricity nearly tenfold. Showpiece giants like Magnitogorsk east of the Urals and the Dnieproges dam gave the USSR the vital industrial fortress needed to produce T-34 tanks and survive Germany’s invasion in 1941.</p>\n<p>On the other hand, praising headline statistics hides severe economic waste and terrible human suffering. Obsession with quotas bred falsified statistics, bribed managers, shoddy machinery, and acute shortages of basic boots and clothes. Moreover, growth relied on punishing labour discipline, exhausting Stakhanovite quota hikes, and lethal Gulag toil—typified by the Belomor Canal, where thousands of inmates died digging a waterway too shallow for large modern ships.</p>\n<p>Overall, I partly agree: strictly as a crash programme creating heavy defence industry, the Five-Year Plans achieved a remarkable breakthrough. Yet judged by efficiency, everyday consumer welfare, and human cost, their success came at a brutally high price. Survival against Nazi Germany in 1941 owes hugely to 1930s Ural steel and power plants. Even so, colossal waste, shoddy everyday goods, Belomor Canal deaths, and harsh worker coercion temper any simple verdict of success. Ultimately, Stalin built a formidable heavy-defence economy at an extraordinary cost in waste, quality, and human suffering.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against the stated view on The Five-Year Plans, Heavy Industry & Magnitogorsk (1928–1941)) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why the stated view on The Five-Year Plans, Heavy Industry & Magnitogorsk (1928–1941) is persuasive, using precise names, dates, and events from The Five-Year Plans, Heavy Industry & Magnitogorsk (1928–1941) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Gosplan",
+                "Heavy industry",
+                "Five-Year Plans",
+                "Magnitogorsk",
+                "Dnieproges dam",
+                "Belomor Canal",
+                "Alexei Stakhanov",
+                "Shoddy goods"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 23"
           }
         ]
       },
@@ -13935,7 +15750,60 @@ export default {
                 "text": "Alarmed by falling birth rates and rising divorce rates, Stalin’s mid-1930s Great Retreat reversed earlier Bolshevik freedoms. The 1936 law banned abortion, made divorce far more expensive and difficult, and praised traditional motherhood with cash bonuses for large families. Because women were also needed in factories, they ended up juggling full paid work alongside cooking, queuing, and raising children."
               }
             },
-            "model": "Alarmed by falling birth rates and rising divorce rates, Stalin’s mid-1930s Great Retreat reversed earlier Bolshevik freedoms. The 1936 law banned abortion, made divorce far more expensive and difficult, and praised traditional motherhood with cash bonuses for large families. Because women were also needed in factories, they ended up juggling full paid work alongside cooking, queuing, and raising children."
+            "model": "Alarmed by falling birth rates and rising divorce rates, Stalin’s mid-1930s Great Retreat reversed earlier Bolshevik freedoms. The 1936 law banned abortion, made divorce far more expensive and difficult, and praised traditional motherhood with cash bonuses for large families. Because women were also needed in factories, they ended up juggling full paid work alongside cooking, queuing, and raising children.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Daily Life Under Stalin: Workers, Peasants, Women & Minorities (1928–1941). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Daily Life Under Stalin: Workers, Peasants, Women & Minorities (1928–1941).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Kommunalka",
+                "Rationing",
+                "Moscow Metro",
+                "Internal passports",
+                "Great Retreat",
+                "Double shift",
+                "Russification",
+                "Forced deportations"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25"
           },
           {
             "id": "cie_russia_l12_q2",
@@ -13962,7 +15830,60 @@ export default {
                 "text": "<p>First, Stalin needed to halt chaotic labour turnover harming Five-Year Plan quotas. Exhausted by cramped barracks, rationing, and dangerous shifts, workers frequently drifted between factories hunting better conditions. December 1932 internal passports restricted city residence and stamped job changes, while denying passports to peasants stopped starving villagers flooding into towns.</p>\n<p>Second, growing danger of European war pushed total state discipline. By 1940, strict decrees punished twenty minutes’ lateness with pay cuts or prison and turned quitting without permission into a crime. With compliant trade unions focused purely on production, Stalin kept Soviet mines and tank plants running at ruthless wartime speed. Strict movement and labour laws turned economic modernisation into tight police control over workers’ and peasants’ daily lives.</p>"
               }
             },
-            "model": "<p>First, Stalin needed to halt chaotic labour turnover harming Five-Year Plan quotas. Exhausted by cramped barracks, rationing, and dangerous shifts, workers frequently drifted between factories hunting better conditions. December 1932 internal passports restricted city residence and stamped job changes, while denying passports to peasants stopped starving villagers flooding into towns.</p>\n<p>Second, growing danger of European war pushed total state discipline. By 1940, strict decrees punished twenty minutes’ lateness with pay cuts or prison and turned quitting without permission into a crime. With compliant trade unions focused purely on production, Stalin kept Soviet mines and tank plants running at ruthless wartime speed. Strict movement and labour laws turned economic modernisation into tight police control over workers’ and peasants’ daily lives.</p>"
+            "model": "<p>First, Stalin needed to halt chaotic labour turnover harming Five-Year Plan quotas. Exhausted by cramped barracks, rationing, and dangerous shifts, workers frequently drifted between factories hunting better conditions. December 1932 internal passports restricted city residence and stamped job changes, while denying passports to peasants stopped starving villagers flooding into towns.</p>\n<p>Second, growing danger of European war pushed total state discipline. By 1940, strict decrees punished twenty minutes’ lateness with pay cuts or prison and turned quitting without permission into a crime. With compliant trade unions focused purely on production, Stalin kept Soviet mines and tank plants running at ruthless wartime speed. Strict movement and labour laws turned economic modernisation into tight police control over workers’ and peasants’ daily lives.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Daily Life Under Stalin: Workers, Peasants, Women & Minorities (1928–1941). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Daily Life Under Stalin: Workers, Peasants, Women & Minorities (1928–1941), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Kommunalka",
+                "Rationing",
+                "Moscow Metro",
+                "Internal passports",
+                "Great Retreat",
+                "Double shift",
+                "Russification",
+                "Forced deportations"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_russia_l12_q3",
@@ -13989,7 +15910,66 @@ export default {
                 "text": "<p>On the one hand, Stalinist modernisation delivered visible gains for certain groups—especially young urban workers. Official unemployment vanished, literacy surged past eighty per cent, free healthcare and subsidised canteens spread, and grand public landmarks like the glittering 1935 Moscow Metro and workers’ clubs built genuine pride. Meanwhile, millions of women broke into heavy industry, tractor driving, engineering, and medicine backed by state nurseries.</p>\n<p>On the other hand, everyday life worsened sharply in comfort, equality, and freedom for the majority. Urban families crammed into shared kommunalka flats or barracks under strict food rationing until 1935, while internal passports (1932) and harsh 1940 lateness laws curtailed freedom. Women endured unequal pay alongside the Great Retreat’s 1936 abortion ban and exhausting double shifts. Crucially, rural peasants faced catastrophic famine and virtual serfdom without passports, while ethnic minorities endured compulsory Russification and brutal 1937 deportations of 172,000 Soviet Koreans.</p>\n<p>Overall, I largely disagree with the statement. While Stalin brought literacy, jobs, and proud public monuments, chronic shortages, destroyed freedoms, famine, and terror meant life remained extraordinarily harsh for most Soviet citizens. A minority of loyal urban workers and skilled professionals gained real pride and mobility under Stalin. For most citizens—trapped by shortages, discipline, famine, terror, or forced deportation—everyday life stayed extraordinarily hard. On balance, genuine literacy and industrial pride cannot outweigh severe shortages, repression, famine, and terror experienced by most Soviet citizens.</p>"
               }
             },
-            "model": "<p>On the one hand, Stalinist modernisation delivered visible gains for certain groups—especially young urban workers. Official unemployment vanished, literacy surged past eighty per cent, free healthcare and subsidised canteens spread, and grand public landmarks like the glittering 1935 Moscow Metro and workers’ clubs built genuine pride. Meanwhile, millions of women broke into heavy industry, tractor driving, engineering, and medicine backed by state nurseries.</p>\n<p>On the other hand, everyday life worsened sharply in comfort, equality, and freedom for the majority. Urban families crammed into shared kommunalka flats or barracks under strict food rationing until 1935, while internal passports (1932) and harsh 1940 lateness laws curtailed freedom. Women endured unequal pay alongside the Great Retreat’s 1936 abortion ban and exhausting double shifts. Crucially, rural peasants faced catastrophic famine and virtual serfdom without passports, while ethnic minorities endured compulsory Russification and brutal 1937 deportations of 172,000 Soviet Koreans.</p>\n<p>Overall, I largely disagree with the statement. While Stalin brought literacy, jobs, and proud public monuments, chronic shortages, destroyed freedoms, famine, and terror meant life remained extraordinarily harsh for most Soviet citizens. A minority of loyal urban workers and skilled professionals gained real pride and mobility under Stalin. For most citizens—trapped by shortages, discipline, famine, terror, or forced deportation—everyday life stayed extraordinarily hard. On balance, genuine literacy and industrial pride cannot outweigh severe shortages, repression, famine, and terror experienced by most Soviet citizens.</p>"
+            "model": "<p>On the one hand, Stalinist modernisation delivered visible gains for certain groups—especially young urban workers. Official unemployment vanished, literacy surged past eighty per cent, free healthcare and subsidised canteens spread, and grand public landmarks like the glittering 1935 Moscow Metro and workers’ clubs built genuine pride. Meanwhile, millions of women broke into heavy industry, tractor driving, engineering, and medicine backed by state nurseries.</p>\n<p>On the other hand, everyday life worsened sharply in comfort, equality, and freedom for the majority. Urban families crammed into shared kommunalka flats or barracks under strict food rationing until 1935, while internal passports (1932) and harsh 1940 lateness laws curtailed freedom. Women endured unequal pay alongside the Great Retreat’s 1936 abortion ban and exhausting double shifts. Crucially, rural peasants faced catastrophic famine and virtual serfdom without passports, while ethnic minorities endured compulsory Russification and brutal 1937 deportations of 172,000 Soviet Koreans.</p>\n<p>Overall, I largely disagree with the statement. While Stalin brought literacy, jobs, and proud public monuments, chronic shortages, destroyed freedoms, famine, and terror meant life remained extraordinarily harsh for most Soviet citizens. A minority of loyal urban workers and skilled professionals gained real pride and mobility under Stalin. For most citizens—trapped by shortages, discipline, famine, terror, or forced deportation—everyday life stayed extraordinarily hard. On balance, genuine literacy and industrial pride cannot outweigh severe shortages, repression, famine, and terror experienced by most Soviet citizens.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Daily life improved for most people in the Soviet Union under Stalin during the 1930s”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Daily life improved for most people in the Soviet Union under Stalin during the 1930s” is persuasive, using precise names, dates, and events from Daily Life Under Stalin: Workers, Peasants, Women & Minorities (1928–1941) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Kommunalka",
+                "Rationing",
+                "Moscow Metro",
+                "Internal passports",
+                "Great Retreat",
+                "Double shift",
+                "Russification",
+                "Forced deportations"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25"
           }
         ]
       },

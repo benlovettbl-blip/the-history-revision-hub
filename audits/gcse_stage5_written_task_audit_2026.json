@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:12:12.458Z",
+  "generatedAt": "2026-12-19T21:27:44.571Z",
   "loadErrors": [],
   "results": [
     {
@@ -4710,15 +4710,15 @@
         "type": 28,
         "marks": 28,
         "inWorkbook": 28,
-        "workbook_badge": 0,
-        "scaffolding": 0,
+        "workbook_badge": 28,
+        "scaffolding": 28,
         "examiner_tip": 28,
         "model_tiers": 28,
         "mark_scheme": 0
       },
       "marksDistribution": {
         "8": 24,
-        "20": 4
+        "16": 4
       },
       "familiesPresent": [
         "aqa_utility_8",
@@ -4727,48 +4727,7 @@
         "aqa_factors_16"
       ],
       "missingRequiredFamilies": [],
-      "tariffAndStemFlags": [
-        {
-          "lessonId": "lesson_4",
-          "qIdx": 0,
-          "marks": 20,
-          "flags": [
-            "illegal_mark_tariff (20m not valid for AQA Paper 2A Thematic Study (8145/2A))",
-            "illegal_spag (20m on AQA Paper 2A Thematic Study (8145/2A) carries 0 SPaG)"
-          ],
-          "stem": "Has war been the main factor in shaping Britain’s medieval invasions, conquests, and identity between c790 and 1453? Explain your answer wit"
-        },
-        {
-          "lessonId": "lesson_8",
-          "qIdx": 0,
-          "marks": 20,
-          "flags": [
-            "illegal_mark_tariff (20m not valid for AQA Paper 2A Thematic Study (8145/2A))",
-            "illegal_spag (20m on AQA Paper 2A Thematic Study (8145/2A) carries 0 SPaG)"
-          ],
-          "stem": "Has religion been the main factor in causing migration to and from Britain between c790 and c1800? Explain your answer with reference to rel"
-        },
-        {
-          "lessonId": "lesson_12",
-          "qIdx": 0,
-          "marks": 20,
-          "flags": [
-            "illegal_mark_tariff (20m not valid for AQA Paper 2A Thematic Study (8145/2A))",
-            "illegal_spag (20m on AQA Paper 2A Thematic Study (8145/2A) carries 0 SPaG)"
-          ],
-          "stem": "Has economic gain been the main factor in the growth of Britain’s overseas empires between c1500 and c1900? Explain your answer with referen"
-        },
-        {
-          "lessonId": "lesson_16",
-          "qIdx": 0,
-          "marks": 20,
-          "flags": [
-            "illegal_mark_tariff (20m not valid for AQA Paper 2A Thematic Study (8145/2A))",
-            "illegal_spag (20m on AQA Paper 2A Thematic Study (8145/2A) carries 0 SPaG)"
-          ],
-          "stem": "Has government been the main factor in shaping migration to and from Britain from c790 to the present day? Explain your answer with referenc"
-        }
-      ],
+      "tariffAndStemFlags": [],
       "specIssues": {
         "capTerms": [],
         "parentheticals": [
@@ -4844,22 +4803,7 @@
       "mockBank": {
         "present": true,
         "questionCount": 16,
-        "tariffAndStemFlags": [
-          {
-            "lessonId": "lesson_4",
-            "flags": [
-              "illegal_mark_tariff (20m not valid for AQA Paper 2A Thematic Study (8145/2A))"
-            ],
-            "stem": "Has economic wealth been the main factor shaping migration and conflict between c790 and 1453? Compare Part 1 events."
-          },
-          {
-            "lessonId": "lesson_16",
-            "flags": [
-              "illegal_mark_tariff (20m not valid for AQA Paper 2A Thematic Study (8145/2A))"
-            ],
-            "stem": "Has war been more important than ideas and individuals in ending the British Empire and reshaping Britain’s European tie"
-          }
-        ],
+        "tariffAndStemFlags": [],
         "specIssuesCount": 4,
         "sampleSpecIssues": [
           {
@@ -4924,10 +4868,10 @@
       "fieldCoverage": {
         "type": 36,
         "marks": 36,
-        "inWorkbook": 0,
-        "workbook_badge": 0,
-        "scaffolding": 0,
-        "examiner_tip": 0,
+        "inWorkbook": 36,
+        "workbook_badge": 36,
+        "scaffolding": 36,
+        "examiner_tip": 36,
         "model_tiers": 36,
         "mark_scheme": 0
       },
@@ -4946,260 +4890,7 @@
         "cie_p2_source_7"
       ],
       "missingRequiredFamilies": [],
-      "tariffAndStemFlags": [
-        {
-          "lessonId": "lesson_1",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the main military terms of the Treaty of Versailles. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_1",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did the Big Three disagree over how harshly to treat Germany at the Paris Peace Conference? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_1",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Clemenceau got most of what he wanted from the Treaty of Versailles.’ How far do you agree with this statement? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_2",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "What happened during the Ruhr crisis of 1923? [4 marks]"
-        },
-        {
-          "lessonId": "lesson_2",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did the Treaty of Versailles weaken the Weimar Republic between 1919 and 1923? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_2",
-          "qIdx": 2,
-          "marks": 9,
-          "flags": "cie_p2_hypothesis_9",
-          "stem": "Study Sources A to E. How far do these sources support the view that the Treaty of Versailles could not be justified? Use the sources and yo"
-        },
-        {
-          "lessonId": "lesson_3",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the humanitarian work carried out by the League of Nations in the 1920s. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_3",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why was the absence of the USA a major weakness for the League of Nations? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_3",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘The League of Nations was mostly a success in the 1920s.’ How far do you agree with this statement? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_4",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "What was the Hoare-Laval Pact of 1935? [4 marks]"
-        },
-        {
-          "lessonId": "lesson_4",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did the Great Depression make the work of the League of Nations harder in the 1930s? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_4",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘The Manchurian crisis was the main reason the League of Nations failed in the 1930s.’ How far do you agree with this statement? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_5",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "What were Hitler’s main foreign policy aims in the 1930s? [4 marks]"
-        },
-        {
-          "lessonId": "lesson_5",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why was Hitler able to remilitarise the Rhineland in 1936 without facing opposition? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_5",
-          "qIdx": 2,
-          "marks": 7,
-          "flags": "cie_p2_source_7",
-          "stem": "Study Source C. How useful is this ballot paper to a historian studying Austrian support for the Anschluss in 1938? Explain using Source C a"
-        },
-        {
-          "lessonId": "lesson_6",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "What was agreed in the Nazi–Soviet Pact of 1939? [4 marks]"
-        },
-        {
-          "lessonId": "lesson_6",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did Stalin sign the Nazi–Soviet Pact with Hitler in 1939? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_6",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Hitler’s foreign policy was the main reason war broke out in Europe in 1939.’ How far do you agree with this statement? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_7",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "What was decided at the Yalta Conference of 1945? [4 marks]"
-        },
-        {
-          "lessonId": "lesson_7",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did tension between the USA and USSR increase sharply between Yalta and Potsdam in 1945? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_7",
-          "qIdx": 2,
-          "marks": 7,
-          "flags": "cie_p2_source_7",
-          "stem": "Study Sources A and B. How far do these two sources agree about Soviet actions in Eastern Europe? Explain using the sources and your own kno"
-        },
-        {
-          "lessonId": "lesson_8",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "What were the main consequences of the Berlin Blockade (1948–49)? [4 marks]"
-        },
-        {
-          "lessonId": "lesson_8",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did the USA introduce the Marshall Plan in 1947? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_8",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘The USSR was more to blame than the USA for starting the Cold War.’ How far do you agree with this statement? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_9",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the main events of the Bay of Pigs invasion (1961). [4 marks]"
-        },
-        {
-          "lessonId": "lesson_9",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did the USA intervene in the Korean War in 1950? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_9",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Kennedy emerged as the clear winner of the Cuban Missile Crisis.’ How far do you agree with this statement? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_10",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the guerrilla tactics used by the Vietcong during the Vietnam War. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_10",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did opposition to the Vietnam War grow so strongly inside the USA by 1970? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_10",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Vietcong guerrilla tactics were the main reason the USA failed in Vietnam.’ How far do you agree with this statement? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_11",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the reforms introduced by Alexander Dubček during the Prague Spring (1968). [4 marks]"
-        },
-        {
-          "lessonId": "lesson_11",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why was the Berlin Wall built in 1961? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_11",
-          "qIdx": 2,
-          "marks": 7,
-          "flags": "cie_p2_source_7",
-          "stem": "Study Source D. Why was this statement published in this Soviet newspaper in 1968? Explain using Source D and your own knowledge. [7 marks]"
-        },
-        {
-          "lessonId": "lesson_12",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe Gorbachev’s policies of Glasnost and Perestroika. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_12",
-          "qIdx": 1,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Gorbachev was personally responsible for the collapse of Soviet control over Eastern Europe in late 1989.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_12",
-          "qIdx": 2,
-          "marks": 9,
-          "flags": "cie_p2_hypothesis_9",
-          "stem": "Study Sources A to E. How far do these sources support the view that Soviet policy alone ended control over Eastern Europe in 1989? Use the "
-        }
-      ],
+      "tariffAndStemFlags": [],
       "specIssues": {
         "capTerms": [],
         "parentheticals": [],
@@ -5260,68 +4951,7 @@
       "mockBank": {
         "present": true,
         "questionCount": 12,
-        "tariffAndStemFlags": [
-          {
-            "lessonId": "lesson_1",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Clemenceau got most of what he wanted from the Treaty of Versailles.’ How far do you agree with this statement? [10 mar"
-          },
-          {
-            "lessonId": "lesson_2",
-            "flags": "cie_p2_hypothesis_9",
-            "stem": "Study Sources A to E. How far do these sources support the view that the Treaty of Versailles could not be justified? Us"
-          },
-          {
-            "lessonId": "lesson_3",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘The League of Nations was mostly a success in the 1920s.’ How far do you agree with this statement? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_4",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘The Manchurian crisis was the main reason the League of Nations failed in the 1930s.’ How far do you agree with this st"
-          },
-          {
-            "lessonId": "lesson_5",
-            "flags": "cie_p2_source_7",
-            "stem": "Study Source C. How useful is this ballot paper to a historian studying Austrian support for the Anschluss in 1938? Expl"
-          },
-          {
-            "lessonId": "lesson_6",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Hitler’s foreign policy was the main reason war broke out in Europe in 1939.’ How far do you agree with this statement?"
-          },
-          {
-            "lessonId": "lesson_7",
-            "flags": "cie_p2_source_7",
-            "stem": "Study Sources A and B. How far do these two sources agree about Soviet actions in Eastern Europe? Explain using the sour"
-          },
-          {
-            "lessonId": "lesson_8",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘The USSR was more to blame than the USA for starting the Cold War.’ How far do you agree with this statement? [10 marks"
-          },
-          {
-            "lessonId": "lesson_9",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Kennedy emerged as the clear winner of the Cuban Missile Crisis.’ How far do you agree with this statement? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_10",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Vietcong guerrilla tactics were the main reason the USA failed in Vietnam.’ How far do you agree with this statement? ["
-          },
-          {
-            "lessonId": "lesson_11",
-            "flags": "cie_p2_source_7",
-            "stem": "Study Source D. Why was this statement published in this Soviet newspaper in 1968? Explain using Source D and your own k"
-          },
-          {
-            "lessonId": "lesson_12",
-            "flags": "cie_p2_hypothesis_9",
-            "stem": "Study Sources A to E. How far do these sources support the view that Soviet policy alone ended control over Eastern Euro"
-          }
-        ],
+        "tariffAndStemFlags": [],
         "specIssuesCount": 3,
         "sampleSpecIssues": [
           {
@@ -5375,10 +5005,10 @@
       "fieldCoverage": {
         "type": 36,
         "marks": 36,
-        "inWorkbook": 0,
-        "workbook_badge": 0,
-        "scaffolding": 0,
-        "examiner_tip": 0,
+        "inWorkbook": 36,
+        "workbook_badge": 36,
+        "scaffolding": 36,
+        "examiner_tip": 36,
         "model_tiers": 36,
         "mark_scheme": 0
       },
@@ -5397,260 +5027,7 @@
         "cie_p4_discuss_25"
       ],
       "missingRequiredFamilies": [],
-      "tariffAndStemFlags": [
-        {
-          "lessonId": "lesson_1",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the main features of the Weimar Constitution of 1919. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_1",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did the Weimar Republic face widespread distrust right from its birth in 1918–19? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_1",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘The Weimar Constitution was the main reason the republic was weak in 1919.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_2",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the events of the Kapp Putsch of March 1920. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_2",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did the French and Belgian occupation of the Ruhr lead to hyperinflation in 1923? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_2",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Hyperinflation was a more serious threat to the Weimar Republic than political uprisings between 1919 and 1923.’ How far do you agree? [10 "
-        },
-        {
-          "lessonId": "lesson_3",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the main features of the Dawes Plan of 1924. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_3",
-          "qIdx": 1,
-          "marks": 15,
-          "flags": "cie_p4_account_15",
-          "stem": "Write an account of how Gustav Stresemann restored Germany’s economy and foreign relations between 1923 and 1929. [15 marks]"
-        },
-        {
-          "lessonId": "lesson_3",
-          "qIdx": 2,
-          "marks": 25,
-          "flags": "cie_p4_discuss_25",
-          "stem": "Discuss the extent to which the Weimar Republic truly recovered between 1924 and 1929. [25 marks]"
-        },
-        {
-          "lessonId": "lesson_4",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how Hitler reorganised the Nazi Party during the lean years of 1924–28. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_4",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did the Munich Putsch of November 1923 fail in the short term? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_4",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘The Munich Putsch was a complete disaster for the Nazi Party.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_5",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how the Great Depression affected Germany between 1929 and 1932. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_5",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did Nazi election support surge between 1929 and July 1932? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_5",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Backstairs intrigue was the most important reason Hitler became Chancellor in January 1933.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_6",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the main events of the Night of the Long Knives in June 1934. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_6",
-          "qIdx": 1,
-          "marks": 15,
-          "flags": "cie_p4_account_15",
-          "stem": "Write an account of how Hitler consolidated his dictatorship between February 1933 and August 1934. [15 marks]"
-        },
-        {
-          "lessonId": "lesson_6",
-          "qIdx": 2,
-          "marks": 25,
-          "flags": "cie_p4_discuss_25",
-          "stem": "‘The Enabling Act was more important than the Night of the Long Knives in establishing Hitler’s dictatorship.’ How far do you agree? [25 mar"
-        },
-        {
-          "lessonId": "lesson_7",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how the Gestapo controlled German citizens between 1933 and 1945. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_7",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did Hitler struggle to control Germany’s churches completely between 1933 and 1945? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_7",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Ordinary informers were more important than concentration camps in keeping Germans obedient.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_8",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the events of Kristallnacht in November 1938. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_8",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why was propaganda so effective in strengthening Nazi control during the 1930s? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_8",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Kristallnacht marked the decisive turning point in Nazi persecution of German Jews.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_9",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the activities of the Edelweiss Pirates during Nazi rule. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_9",
-          "qIdx": 1,
-          "marks": 15,
-          "flags": "cie_p4_account_15",
-          "stem": "Write an account of how opposition and resistance developed inside Nazi Germany between 1933 and 1945. [15 marks]"
-        },
-        {
-          "lessonId": "lesson_9",
-          "qIdx": 2,
-          "marks": 25,
-          "flags": "cie_p4_discuss_25",
-          "stem": "‘Opposition inside Nazi Germany was largely ineffective between 1933 and 1945.’ How far do you agree? [25 marks]"
-        },
-        {
-          "lessonId": "lesson_10",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how the Nazis changed the German school curriculum after 1933. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_10",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did the Nazi regime place such strong emphasis on youth organisations and schools? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_10",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘The Hitler Youth and Nazi education succeeded completely in brainwashing German youth.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_11",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how Nazi policies encouraged German women to have more children in the 1930s. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_11",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did official unemployment fall so sharply in Germany between 1933 and 1939? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_11",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Most German workers were better off under Nazi rule by 1939 than they had been in 1932.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_12",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how Allied area bombing affected German cities between 1943 and 1945. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_12",
-          "qIdx": 1,
-          "marks": 15,
-          "flags": "cie_p4_account_15",
-          "stem": "Write an account of how the Second World War transformed life on the German home front between 1939 and May 1945. [15 marks]"
-        },
-        {
-          "lessonId": "lesson_12",
-          "qIdx": 2,
-          "marks": 25,
-          "flags": "cie_p4_discuss_25",
-          "stem": "Discuss the extent to which Total War destroyed Nazi support among ordinary Germans between 1942 and 1945. [25 marks]"
-        }
-      ],
+      "tariffAndStemFlags": [],
       "specIssues": {
         "capTerms": [
           {
@@ -5758,68 +5135,7 @@
       "mockBank": {
         "present": true,
         "questionCount": 12,
-        "tariffAndStemFlags": [
-          {
-            "lessonId": "lesson_1",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘The Weimar Constitution was the main reason the republic was weak in 1919.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_2",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Hyperinflation was a more serious threat to the Weimar Republic than political uprisings between 1919 and 1923.’ How fa"
-          },
-          {
-            "lessonId": "lesson_3",
-            "flags": "cie_p4_discuss_25",
-            "stem": "Discuss the extent to which the Weimar Republic truly recovered between 1924 and 1929. [25 marks]"
-          },
-          {
-            "lessonId": "lesson_4",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘The Munich Putsch was a complete disaster for the Nazi Party.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_5",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Backstairs intrigue was the most important reason Hitler became Chancellor in January 1933.’ How far do you agree? [10 "
-          },
-          {
-            "lessonId": "lesson_6",
-            "flags": "cie_p4_discuss_25",
-            "stem": "‘The Enabling Act was more important than the Night of the Long Knives in establishing Hitler’s dictatorship.’ How far d"
-          },
-          {
-            "lessonId": "lesson_7",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Ordinary informers were more important than concentration camps in keeping Germans obedient.’ How far do you agree? [10"
-          },
-          {
-            "lessonId": "lesson_8",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Kristallnacht marked the decisive turning point in Nazi persecution of German Jews.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_9",
-            "flags": "cie_p4_discuss_25",
-            "stem": "‘Opposition inside Nazi Germany was largely ineffective between 1933 and 1945.’ How far do you agree? [25 marks]"
-          },
-          {
-            "lessonId": "lesson_10",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘The Hitler Youth and Nazi education succeeded completely in brainwashing German youth.’ How far do you agree? [10 marks"
-          },
-          {
-            "lessonId": "lesson_11",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Most German workers were better off under Nazi rule by 1939 than they had been in 1932.’ How far do you agree? [10 mark"
-          },
-          {
-            "lessonId": "lesson_12",
-            "flags": "cie_p4_discuss_25",
-            "stem": "Discuss the extent to which Total War destroyed Nazi support among ordinary Germans between 1942 and 1945. [25 marks]"
-          }
-        ],
+        "tariffAndStemFlags": [],
         "specIssuesCount": 5,
         "sampleSpecIssues": [
           {
@@ -5897,10 +5213,10 @@
       "fieldCoverage": {
         "type": 36,
         "marks": 36,
-        "inWorkbook": 0,
-        "workbook_badge": 0,
-        "scaffolding": 0,
-        "examiner_tip": 0,
+        "inWorkbook": 36,
+        "workbook_badge": 36,
+        "scaffolding": 36,
+        "examiner_tip": 36,
         "model_tiers": 36,
         "mark_scheme": 0
       },
@@ -5918,260 +5234,7 @@
         "cie_p4_account_15",
         "cie_p4_discuss_25"
       ],
-      "tariffAndStemFlags": [
-        {
-          "lessonId": "lesson_1",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how the Tsar controlled the Russian Empire in 1905. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_1",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why was there growing opposition to Tsarist rule in Russia by 1905? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_1",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Opposition parties were the main weakness of Nicholas II’s regime in 1905.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_2",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the main terms of the October Manifesto of 1905. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_2",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did the Tsar survive the 1905 Revolution? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_2",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Stolypin’s reforms strengthened the Tsarist regime between 1906 and 1914.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_3",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the events of the March 1917 Revolution in Petrograd. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_3",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did Rasputin’s influence damage the Tsarist regime so badly during the First World War? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_3",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘The Petrograd garrison mutiny was the main reason Nicholas II lost his throne in March 1917.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_4",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the main ideas of Lenin’s April Theses of 1917. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_4",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did the Provisional Government lose support so quickly in 1917? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_4",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘The Kornilov Affair was the main reason Bolshevik support surged in autumn 1917.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_5",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the main terms of the Treaty of Brest-Litovsk (March 1918). [4 marks]"
-        },
-        {
-          "lessonId": "lesson_5",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did Lenin close the Constituent Assembly in January 1918? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_5",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Early Bolshevik decrees were more important than Cheka terror in keeping the Bolsheviks in power between November 1917 and March 1918.’ How"
-        },
-        {
-          "lessonId": "lesson_6",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the main features of the New Economic Policy (NEP) of 1921. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_6",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did Lenin replace War Communism with the NEP in 1921? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_6",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Trotsky’s leadership of the Red Army was the main reason the Bolsheviks won the Russian Civil War.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_7",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how Stalin used his position as General Secretary to gain power. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_7",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why was Stalin able to defeat Trotsky in the leadership struggle? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_7",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Stalin’s rivals lost the leadership struggle mainly because they underestimated him.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_8",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the main features of the Moscow Show Trials (1936–1938). [4 marks]"
-        },
-        {
-          "lessonId": "lesson_8",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did Stalin launch the Great Purges in the 1930s? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_8",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘The Great Purges strengthened Stalin’s control over the Soviet Union.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_9",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how Stalin’s regime controlled education and youth in the 1930s. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_9",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did Stalin introduce the 1936 Soviet Constitution despite keeping a dictatorship? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_9",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Propaganda and the cult of personality were more effective than NKVD terror in keeping Stalin in power.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_10",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how dekulakisation affected Soviet peasants between 1929 and 1931. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_10",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did Stalin force collectivisation on the Soviet countryside in 1929? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_10",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Collectivisation was a total disaster for the Soviet Union.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_11",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the main aims and features of the First Five-Year Plan (1928–1932). [4 marks]"
-        },
-        {
-          "lessonId": "lesson_11",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did the Five-Year Plans often produce waste and poor-quality goods? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_11",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Stalin’s Five-Year Plans were a remarkable success.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_12",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how Stalin’s “Great Retreat” affected women in the 1930s. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_12",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did Stalin introduce strict internal passports and labour laws in the 1930s? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_12",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Daily life improved for most people in the Soviet Union under Stalin during the 1930s.’ How far do you agree? [10 marks]"
-        }
-      ],
+      "tariffAndStemFlags": [],
       "specIssues": {
         "capTerms": [],
         "parentheticals": [
@@ -6244,68 +5307,7 @@
       "mockBank": {
         "present": true,
         "questionCount": 12,
-        "tariffAndStemFlags": [
-          {
-            "lessonId": "lesson_1",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Opposition parties were the main weakness of Nicholas II’s regime in 1905.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_2",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Stolypin’s reforms strengthened the Tsarist regime between 1906 and 1914.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_3",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘The Petrograd garrison mutiny was the main reason Nicholas II lost his throne in March 1917.’ How far do you agree? [10"
-          },
-          {
-            "lessonId": "lesson_4",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘The Kornilov Affair was the main reason Bolshevik support surged in autumn 1917.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_5",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Early Bolshevik decrees were more important than Cheka terror in keeping the Bolsheviks in power between November 1917 "
-          },
-          {
-            "lessonId": "lesson_6",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Trotsky’s leadership of the Red Army was the main reason the Bolsheviks won the Russian Civil War.’ How far do you agre"
-          },
-          {
-            "lessonId": "lesson_7",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Stalin’s rivals lost the leadership struggle mainly because they underestimated him.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_8",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘The Great Purges strengthened Stalin’s control over the Soviet Union.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_9",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Propaganda and the cult of personality were more effective than NKVD terror in keeping Stalin in power.’ How far do you"
-          },
-          {
-            "lessonId": "lesson_10",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Collectivisation was a total disaster for the Soviet Union.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_11",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Stalin’s Five-Year Plans were a remarkable success.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_12",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Daily life improved for most people in the Soviet Union under Stalin during the 1930s.’ How far do you agree? [10 marks"
-          }
-        ],
+        "tariffAndStemFlags": [],
         "specIssuesCount": 2,
         "sampleSpecIssues": [
           {
@@ -6349,10 +5351,10 @@
       "fieldCoverage": {
         "type": 36,
         "marks": 36,
-        "inWorkbook": 0,
-        "workbook_badge": 0,
-        "scaffolding": 0,
-        "examiner_tip": 0,
+        "inWorkbook": 36,
+        "workbook_badge": 36,
+        "scaffolding": 36,
+        "examiner_tip": 36,
         "model_tiers": 36,
         "mark_scheme": 0
       },
@@ -6370,260 +5372,7 @@
         "cie_p4_account_15",
         "cie_p4_discuss_25"
       ],
-      "tariffAndStemFlags": [
-        {
-          "lessonId": "lesson_1",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how Republican policies encouraged the 1920s US economic boom. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_1",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did consumer spending grow so rapidly in the 1920s? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_1",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Republican laissez-faire policies were the main reason for the 1920s economic boom.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_2",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how Henry Ford used the moving assembly line to produce cars. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_2",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why was the car industry so vital to the wider 1920s US boom? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_2",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Henry Ford’s factories were a great deal for ordinary American workers.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_3",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the problems facing American farmers during the 1920s. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_3",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did traditional industries miss out on the 1920s boom? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_3",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Most Americans shared in the prosperity of the 1920s economic boom.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_4",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the main features of 1920s popular culture in the USA. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_4",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did the lives of some American women change during the 1920s? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_4",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Women in America experienced complete freedom during the 1920s.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_5",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how Americans broke the Prohibition laws during the 1920s. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_5",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why was Prohibition repealed in 1933? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_5",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Corrupt police were the main reason Prohibition failed in the 1920s.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_6",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how the 1921–24 immigration quotas restricted entry to the USA. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_6",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did the Ku Klux Klan revive so strongly during the 1920s? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_6",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘The Red Scare was the main cause of intolerance in 1920s America.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_7",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe what happened during the Wall Street Crash of October 1929. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_7",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did share prices collapse so suddenly in October 1929? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_7",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Speculation on the margin was the main cause of the Wall Street Crash.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_8",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how the Dust Bowl affected farmers on the Great Plains. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_8",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did the Depression create such severe poverty in American cities? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_8",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Unemployment was the worst impact of the Great Depression on ordinary Americans.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_9",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the Bonus Army march of 1932. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_9",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did President Hoover lose the 1932 presidential election by a landslide? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_9",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Hoover did nothing to tackle the Great Depression.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_10",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how Roosevelt tackled the banking crisis in March 1933. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_10",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why were the Alphabet Agencies created during the First New Deal? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_10",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘The First New Deal solved the problems facing America in 1933.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_11",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the main measures of the Second New Deal in 1935. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_11",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did Roosevelt face fierce opposition to the New Deal during 1935–1937? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_11",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘The Supreme Court posed the greatest threat to the New Deal.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_12",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how the New Deal affected African Americans and Native Americans. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_12",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did the Second World War finally end the Great Depression instead of the New Deal? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_12",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘The New Deal was a complete success.’ How far do you agree? [10 marks]"
-        }
-      ],
+      "tariffAndStemFlags": [],
       "specIssues": {
         "capTerms": [],
         "parentheticals": [],
@@ -6687,68 +5436,7 @@
       "mockBank": {
         "present": true,
         "questionCount": 12,
-        "tariffAndStemFlags": [
-          {
-            "lessonId": "lesson_1",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Republican laissez-faire policies were the main reason for the 1920s economic boom.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_2",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Henry Ford’s factories were a great deal for ordinary American workers.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_3",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Most Americans shared in the prosperity of the 1920s economic boom.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_4",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Women in America experienced complete freedom during the 1920s.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_5",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Corrupt police were the main reason Prohibition failed in the 1920s.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_6",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘The Red Scare was the main cause of intolerance in 1920s America.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_7",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Speculation on the margin was the main cause of the Wall Street Crash.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_8",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Unemployment was the worst impact of the Great Depression on ordinary Americans.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_9",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Hoover did nothing to tackle the Great Depression.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_10",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘The First New Deal solved the problems facing America in 1933.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_11",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘The Supreme Court posed the greatest threat to the New Deal.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_12",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘The New Deal was a complete success.’ How far do you agree? [10 marks]"
-          }
-        ],
+        "tariffAndStemFlags": [],
         "specIssuesCount": 1,
         "sampleSpecIssues": [
           {
@@ -6783,10 +5471,10 @@
       "fieldCoverage": {
         "type": 36,
         "marks": 36,
-        "inWorkbook": 0,
-        "workbook_badge": 0,
-        "scaffolding": 0,
-        "examiner_tip": 0,
+        "inWorkbook": 36,
+        "workbook_badge": 36,
+        "scaffolding": 36,
+        "examiner_tip": 36,
         "model_tiers": 36,
         "mark_scheme": 0
       },
@@ -6804,260 +5492,7 @@
         "cie_p4_account_15",
         "cie_p4_discuss_25"
       ],
-      "tariffAndStemFlags": [
-        {
-          "lessonId": "lesson_1",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the main features of the Schlieffen Plan. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_1",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did the German advance stall at the Battle of the Marne? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_1",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Belgian resistance was the main reason the Schlieffen Plan failed in 1914.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_2",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the main features of a Western Front trench system. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_2",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did defence beat attack so consistently in the trenches? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_2",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘New weapons solved the problem of trench stalemate by 1917.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_3",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe what happened during the Battle of Passchendaele in 1917. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_3",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did British forces suffer such heavy casualties on the first day of the Somme in 1916? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_3",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘The Battle of the Somme achieved nothing worthwhile for Britain and France.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_4",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the main terms of the Treaty of Brest-Litovsk (March 1918). [4 marks]"
-        },
-        {
-          "lessonId": "lesson_4",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did Russian morale collapse by 1917? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_4",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Military defeat was the main reason Russia left the First World War in 1918.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_5",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how imperial troops and workers contributed to the Allied war effort. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_5",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did the Gallipoli campaign fail in 1915? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_5",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Other fronts outside Western Europe played only a minor part in Allied victory.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_6",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how the Allied convoy system protected merchant shipping. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_6",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why was the British naval blockade so damaging to Germany? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_6",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Germany won the Battle of Jutland.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_7",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how DORA affected British civilians during the First World War. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_7",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did Britain introduce compulsory conscription in 1916? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_7",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Women’s wartime work permanently transformed women’s lives in Britain by 1918.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_8",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe hardships faced by German civilians during the Turnip Winter (1916–17). [4 marks]"
-        },
-        {
-          "lessonId": "lesson_8",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did trust in Kaiser Wilhelm II collapse on the German Home Front by 1918? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_8",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘The British naval blockade was the most damaging hardship on the German Home Front.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_9",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how conscientious objectors were treated in Britain during the war. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_9",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did governments rely so heavily on propaganda and censorship during the First World War? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_9",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Government propaganda was completely successful in controlling British public opinion during the war.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_10",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe what the Zimmermann Telegram offered Mexico in 1917. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_10",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did the entry of the United States boost Allied morale so strongly? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_10",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘The Zimmermann Telegram was the main reason the United States entered the war in 1917.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_11",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe how the Allied Hundred Days combined weapons to defeat Germany. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_11",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did Ludendorff’s Spring Offensive fail despite early gains? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_11",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘American reinforcements were the main reason Allied armies defeated Germany on the battlefield in 1918.’ How far do you agree? [10 marks]"
-        },
-        {
-          "lessonId": "lesson_12",
-          "qIdx": 0,
-          "marks": 4,
-          "flags": "cie_p1_describe_4",
-          "stem": "Describe the events of the Kiel Mutiny and November 1918 revolution in Germany. [4 marks]"
-        },
-        {
-          "lessonId": "lesson_12",
-          "qIdx": 1,
-          "marks": 6,
-          "flags": "cie_p1_explain_6",
-          "stem": "Why did Germany ask for an armistice in November 1918? [6 marks]"
-        },
-        {
-          "lessonId": "lesson_12",
-          "qIdx": 2,
-          "marks": 10,
-          "flags": "cie_p1_agree_10",
-          "stem": "‘Nationwide revolution was the main reason Germany signed the Armistice in November 1918.’ How far do you agree? [10 marks]"
-        }
-      ],
+      "tariffAndStemFlags": [],
       "specIssues": {
         "capTerms": [],
         "parentheticals": [],
@@ -7149,68 +5584,7 @@
       "mockBank": {
         "present": true,
         "questionCount": 12,
-        "tariffAndStemFlags": [
-          {
-            "lessonId": "lesson_1",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Belgian resistance was the main reason the Schlieffen Plan failed in 1914.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_2",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘New weapons solved the problem of trench stalemate by 1917.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_3",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘The Battle of the Somme achieved nothing worthwhile for Britain and France.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_4",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Military defeat was the main reason Russia left the First World War in 1918.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_5",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Other fronts outside Western Europe played only a minor part in Allied victory.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_6",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Germany won the Battle of Jutland.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_7",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Women’s wartime work permanently transformed women’s lives in Britain by 1918.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_8",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘The British naval blockade was the most damaging hardship on the German Home Front.’ How far do you agree? [10 marks]"
-          },
-          {
-            "lessonId": "lesson_9",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Government propaganda was completely successful in controlling British public opinion during the war.’ How far do you a"
-          },
-          {
-            "lessonId": "lesson_10",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘The Zimmermann Telegram was the main reason the United States entered the war in 1917.’ How far do you agree? [10 marks"
-          },
-          {
-            "lessonId": "lesson_11",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘American reinforcements were the main reason Allied armies defeated Germany on the battlefield in 1918.’ How far do you"
-          },
-          {
-            "lessonId": "lesson_12",
-            "flags": "cie_p1_agree_10",
-            "stem": "‘Nationwide revolution was the main reason Germany signed the Armistice in November 1918.’ How far do you agree? [10 mar"
-          }
-        ],
+        "tariffAndStemFlags": [],
         "specIssuesCount": 5,
         "sampleSpecIssues": [
           {
@@ -7263,6 +5637,1691 @@
             ],
             "narrowedSubFocus": [],
             "stem": "‘The British naval blockade was the most damaging hardship on the German Home Front.’ How far do you agree? [10 marks]"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "igcse_edexcel_germany",
+      "code": "4HI1/01 Opt 3",
+      "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
+      "boardFamily": "EDEXCEL_4HI1_P1",
+      "renderer": "stage5_exam_renderer.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "tariff_summary",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 36,
+      "fieldCoverage": {
+        "type": 36,
+        "marks": 36,
+        "inWorkbook": 36,
+        "workbook_badge": 36,
+        "scaffolding": 36,
+        "examiner_tip": 36,
+        "model_tiers": 36,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "6": 12,
+        "8": 12,
+        "16": 12
+      },
+      "familiesPresent": [
+        "igcse_edexcel_impression_6",
+        "igcse_edexcel_effects_8",
+        "igcse_edexcel_essay_16"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [
+          {
+            "lessonId": "lesson_1",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the birth of the Weimar Republic in 1918–19? You must use Extract A to explain your answer. [6 ma"
+          },
+          {
+            "lessonId": "lesson_2",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the Treaty of Versailles in 1919? You must use Extract A to explain your answer. [6 marks]"
+          },
+          {
+            "lessonId": "lesson_3",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about Germany’s recovery during the Stresemann era (1924–29)? You must use Extract A to explain your an"
+          },
+          {
+            "lessonId": "lesson_4",
+            "terms": [
+              "November",
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the Munich Putsch of November 1923? You must use Extract A to explain your answer. [6 marks]"
+          },
+          {
+            "lessonId": "lesson_5",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the impact of the Great Depression on German voters in 1930–32? You must use Extract A to explain"
+          },
+          {
+            "lessonId": "lesson_6",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about how the Nazis destroyed democracy after the Reichstag Fire in 1933? You must use Extract A to exp"
+          },
+          {
+            "lessonId": "lesson_6",
+            "terms": [
+              "June"
+            ],
+            "stem": "Explain two effects of the Night of the Long Knives (June 1934) on Hitler’s power. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_6",
+            "terms": [
+              "March",
+              "August"
+            ],
+            "stem": "‘The Enabling Act (March 1933) was the most important step in Hitler’s creation of a dictatorship by August 1934.’ How far do you agree? Exp"
+          },
+          {
+            "lessonId": "lesson_7",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the Nazi police state between 1933 and 1939? You must use Extract A to explain your answer. [6 ma"
+          },
+          {
+            "lessonId": "lesson_8",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about Nazi propaganda between 1933 and 1939? You must use Extract A to explain your answer. [6 marks]"
+          },
+          {
+            "lessonId": "lesson_8",
+            "terms": [
+              "Jewish"
+            ],
+            "stem": "Explain two effects of the Nuremberg Laws (1935) and Kristallnacht (1938) on Jewish people in Germany. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_8",
+            "terms": [
+              "Jewish"
+            ],
+            "stem": "‘The Nuremberg Laws (1935) were the main turning point in Nazi persecution of Jewish people between 1933 and 1939.’ How far do you agree? Ex"
+          },
+          {
+            "lessonId": "lesson_9",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the Hitler Youth movement in Nazi Germany? You must use Extract A to explain your answer. [6 mark"
+          },
+          {
+            "lessonId": "lesson_9",
+            "terms": [
+              "Germans"
+            ],
+            "stem": "‘Nazi youth policies successfully won over young Germans between 1933 and 1939.’ How far do you agree? Explain your answer. [16 marks]"
+          },
+          {
+            "lessonId": "lesson_10",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the lives of German workers under the Nazis (1933–39)? You must use Extract A to explain your ans"
+          },
+          {
+            "lessonId": "lesson_11",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about opposition groups inside Nazi Germany during the Second World War? You must use Extract A to expl"
+          },
+          {
+            "lessonId": "lesson_12",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about life inside Germany during the later stages of the Second World War (1942–45)? You must use Extra"
+          }
+        ],
+        "parentheticals": [
+          {
+            "lessonId": "lesson_6",
+            "items": [
+              "June 1934"
+            ],
+            "stem": "Explain two effects of the Night of the Long Knives (June 1934) on Hitler’s power. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_6",
+            "items": [
+              "March 1933"
+            ],
+            "stem": "‘The Enabling Act (March 1933) was the most important step in Hitler’s creation of a dictatorship by August 1934.’ How far do you agree? Exp"
+          }
+        ],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_1",
+            "phrases": [
+              "fatally flawed"
+            ],
+            "stem": "‘The Weimar Constitution was fatally flawed from the start.’ How far do you agree? Explain your answer. [16 marks]"
+          },
+          {
+            "lessonId": "lesson_3",
+            "phrases": [
+              "experienced genuine"
+            ],
+            "stem": "‘Germany experienced genuine economic and cultural recovery between 1924 and 1929.’ How far do you agree? Explain your answer. [16 marks]"
+          },
+          {
+            "lessonId": "lesson_6",
+            "phrases": [
+              "destroyed democracy"
+            ],
+            "stem": "What impression does the author give about how the Nazis destroyed democracy after the Reichstag Fire in 1933? You must use Extract A to exp"
+          },
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "front collapsed"
+            ],
+            "stem": "‘Bombing was the main reason the German home front collapsed by May 1945.’ How far do you agree? Explain your answer. [16 marks]"
+          }
+        ],
+        "narrowedSubFocus": [
+          {
+            "lessonId": "lesson_6",
+            "matches": [
+              "effects of the Night of the Long Knives   on"
+            ],
+            "stem": "Explain two effects of the Night of the Long Knives (June 1934) on Hitler’s power. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_8",
+            "matches": [
+              "effects of the Nuremberg Laws   and Kristallnacht   on"
+            ],
+            "stem": "Explain two effects of the Nuremberg Laws (1935) and Kristallnacht (1938) on Jewish people in Germany. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_11",
+            "matches": [
+              "effects of opposition movements inside Germany during"
+            ],
+            "stem": "Explain two effects of opposition movements inside Germany during the Second World War. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_12",
+            "matches": [
+              "effects of Nazi occupation policies in"
+            ],
+            "stem": "Explain two effects of Nazi occupation policies in Europe during the Second World War (1939–45). [8 marks]"
+          }
+        ]
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 6,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_1",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "fatally flawed"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘The Weimar Constitution was fatally flawed from the start.’ How far do you agree? Explain your answer. [16 marks]"
+          },
+          {
+            "lessonId": "lesson_3",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "experienced genuine"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘Germany experienced genuine economic and cultural recovery between 1924 and 1929.’ How far do you agree? Explain your a"
+          },
+          {
+            "lessonId": "lesson_6",
+            "capTerms": [
+              "March",
+              "August"
+            ],
+            "parentheticals": [
+              "March 1933"
+            ],
+            "lowercasePhrases": [],
+            "narrowedSubFocus": [],
+            "stem": "‘The Enabling Act (March 1933) was the most important step in Hitler’s creation of a dictatorship by August 1934.’ How f"
+          },
+          {
+            "lessonId": "lesson_8",
+            "capTerms": [
+              "Jewish"
+            ],
+            "parentheticals": [],
+            "lowercasePhrases": [],
+            "narrowedSubFocus": [],
+            "stem": "‘The Nuremberg Laws (1935) were the main turning point in Nazi persecution of Jewish people between 1933 and 1939.’ How "
+          },
+          {
+            "lessonId": "lesson_9",
+            "capTerms": [
+              "Germans"
+            ],
+            "parentheticals": [],
+            "lowercasePhrases": [],
+            "narrowedSubFocus": [],
+            "stem": "‘Nazi youth policies successfully won over young Germans between 1933 and 1939.’ How far do you agree? Explain your answ"
+          },
+          {
+            "lessonId": "lesson_12",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "front collapsed"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘Bombing was the main reason the German home front collapsed by May 1945.’ How far do you agree? Explain your answer. [1"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "igcse_edexcel_cold_war",
+      "code": "4HI1/01 Opt 6",
+      "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
+      "boardFamily": "EDEXCEL_4HI1_P1",
+      "renderer": "stage5_exam_renderer.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "tariff_summary",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 36,
+      "fieldCoverage": {
+        "type": 36,
+        "marks": 36,
+        "inWorkbook": 36,
+        "workbook_badge": 36,
+        "scaffolding": 36,
+        "examiner_tip": 36,
+        "model_tiers": 36,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "6": 12,
+        "8": 12,
+        "16": 12
+      },
+      "familiesPresent": [
+        "igcse_edexcel_impression_6",
+        "igcse_edexcel_effects_8",
+        "igcse_edexcel_essay_16"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [
+          {
+            "lessonId": "lesson_1",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the wartime alliance between the USA, Britain, and the Soviet Union in 1943? You must use Extract"
+          },
+          {
+            "lessonId": "lesson_2",
+            "terms": [
+              "July",
+              "Extract"
+            ],
+            "stem": "What impression does the author give about relations at the Potsdam Conference in July 1945? You must use Extract A to explain your answer. "
+          },
+          {
+            "lessonId": "lesson_3",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about Soviet control of Eastern Europe between 1945 and 1948? You must use Extract A to explain your an"
+          },
+          {
+            "lessonId": "lesson_3",
+            "terms": [
+              "March"
+            ],
+            "stem": "Explain two effects of the Iron Curtain speech (March 1946) on superpower relations. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_4",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the Marshall Plan announced by the USA in 1947? You must use Extract A to explain your answer. [6"
+          },
+          {
+            "lessonId": "lesson_4",
+            "terms": [
+              "March"
+            ],
+            "stem": "Explain two effects of the Truman Doctrine (March 1947) on Cold War tensions. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_5",
+            "terms": [
+              "Allied",
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the Allied Berlin Airlift of 1948–49? You must use Extract A to explain your answer. [6 marks]"
+          },
+          {
+            "lessonId": "lesson_6",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the nuclear arms race during the 1950s? You must use Extract A to explain your answer. [6 marks]"
+          },
+          {
+            "lessonId": "lesson_7",
+            "terms": [
+              "November",
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the Soviet suppression of the Hungarian Uprising in November 1956? You must use Extract A to expl"
+          },
+          {
+            "lessonId": "lesson_8",
+            "terms": [
+              "August",
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the construction of the Berlin Wall in August 1961? You must use Extract A to explain your answer"
+          },
+          {
+            "lessonId": "lesson_8",
+            "terms": [
+              "August"
+            ],
+            "stem": "Explain two effects of the construction of the Berlin Wall (August 1961) on superpower relations. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_9",
+            "terms": [
+              "October",
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the Cuban Missile Crisis during October 1962? You must use Extract A to explain your answer. [6 m"
+          },
+          {
+            "lessonId": "lesson_9",
+            "terms": [
+              "April"
+            ],
+            "stem": "Explain two effects of the Bay of Pigs invasion (April 1961) on Cold War relations. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_10",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the Prague Spring and Warsaw Pact invasion of Czechoslovakia in 1968? You must use Extract A to e"
+          },
+          {
+            "lessonId": "lesson_10",
+            "terms": [
+              "August"
+            ],
+            "stem": "Explain two effects of the Soviet invasion of Czechoslovakia (August 1968) on the Cold War. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_11",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the Thaw agreements between 1963 and 1968? You must use Extract A to explain your answer. [6 mark"
+          },
+          {
+            "lessonId": "lesson_12",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about Détente and the 1972 summit signing of SALT 1? You must use Extract A to explain your answer. [6 "
+          },
+          {
+            "lessonId": "lesson_12",
+            "terms": [
+              "February"
+            ],
+            "stem": "Explain two effects of Nixon’s visit to China (February 1972) on superpower relations. [8 marks]"
+          }
+        ],
+        "parentheticals": [
+          {
+            "lessonId": "lesson_3",
+            "items": [
+              "March 1946"
+            ],
+            "stem": "Explain two effects of the Iron Curtain speech (March 1946) on superpower relations. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_4",
+            "items": [
+              "March 1947"
+            ],
+            "stem": "Explain two effects of the Truman Doctrine (March 1947) on Cold War tensions. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_8",
+            "items": [
+              "August 1961"
+            ],
+            "stem": "Explain two effects of the construction of the Berlin Wall (August 1961) on superpower relations. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_9",
+            "items": [
+              "April 1961"
+            ],
+            "stem": "Explain two effects of the Bay of Pigs invasion (April 1961) on Cold War relations. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_10",
+            "items": [
+              "August 1968"
+            ],
+            "stem": "Explain two effects of the Soviet invasion of Czechoslovakia (August 1968) on the Cold War. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_12",
+            "items": [
+              "February 1972"
+            ],
+            "stem": "Explain two effects of Nixon’s visit to China (February 1972) on superpower relations. [8 marks]"
+          }
+        ],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_2",
+            "phrases": [
+              "atomic bomb"
+            ],
+            "stem": "‘The atomic bomb was the main reason relations worsened between Yalta and Potsdam in 1945.’ How far do you agree? Explain your answer. [16 m"
+          },
+          {
+            "lessonId": "lesson_3",
+            "phrases": [
+              "future invasion"
+            ],
+            "stem": "‘Soviet satellite states were created mainly to protect the Soviet Union from future invasion.’ How far do you agree? Explain your answer. ["
+          },
+          {
+            "lessonId": "lesson_6",
+            "phrases": [
+              "coexistence genuinely",
+              "genuinely reduced"
+            ],
+            "stem": "‘Khrushchev’s policy of peaceful coexistence genuinely reduced Cold War tensions in the 1950s.’ How far do you agree? Explain your answer. ["
+          },
+          {
+            "lessonId": "lesson_9",
+            "phrases": [
+              "missile deal",
+              "ended peacefully"
+            ],
+            "stem": "‘The secret US missile deal was the main reason the Cuban Missile Crisis ended peacefully in 1962.’ How far do you agree? Explain your answe"
+          },
+          {
+            "lessonId": "lesson_11",
+            "phrases": [
+              "reducing superpower"
+            ],
+            "stem": "‘The Hotline (1963) was the most important step towards reducing superpower tension between 1963 and 1968.’ How far do you agree? Explain yo"
+          },
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "summit signing"
+            ],
+            "stem": "What impression does the author give about Détente and the 1972 summit signing of SALT 1? You must use Extract A to explain your answer. [6 "
+          }
+        ],
+        "narrowedSubFocus": [
+          {
+            "lessonId": "lesson_2",
+            "matches": [
+              "effects of the Yalta and Potsdam conferences on"
+            ],
+            "stem": "Explain two effects of the Yalta and Potsdam conferences on Germany in 1945. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_8",
+            "matches": [
+              "effects of the construction of the Berlin Wall   on"
+            ],
+            "stem": "Explain two effects of the construction of the Berlin Wall (August 1961) on superpower relations. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_9",
+            "matches": [
+              "effects of the Bay of Pigs invasion   on"
+            ],
+            "stem": "Explain two effects of the Bay of Pigs invasion (April 1961) on Cold War relations. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_10",
+            "matches": [
+              "effects of the Soviet invasion of Czechoslovakia   on"
+            ],
+            "stem": "Explain two effects of the Soviet invasion of Czechoslovakia (August 1968) on the Cold War. [8 marks]"
+          }
+        ]
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 5,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_2",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "atomic bomb"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘The atomic bomb was the main reason relations worsened between Yalta and Potsdam in 1945.’ How far do you agree? Explai"
+          },
+          {
+            "lessonId": "lesson_3",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "future invasion"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘Soviet satellite states were created mainly to protect the Soviet Union from future invasion.’ How far do you agree? Ex"
+          },
+          {
+            "lessonId": "lesson_6",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "coexistence genuinely",
+              "genuinely reduced"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘Khrushchev’s policy of peaceful coexistence genuinely reduced Cold War tensions in the 1950s.’ How far do you agree? Ex"
+          },
+          {
+            "lessonId": "lesson_9",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "missile deal",
+              "ended peacefully"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘The secret US missile deal was the main reason the Cuban Missile Crisis ended peacefully in 1962.’ How far do you agree"
+          },
+          {
+            "lessonId": "lesson_11",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "reducing superpower"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘The Hotline (1963) was the most important step towards reducing superpower tension between 1963 and 1968.’ How far do y"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "igcse_edexcel_ussr",
+      "code": "4HI1/01 Opt 5",
+      "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
+      "boardFamily": "EDEXCEL_4HI1_P1",
+      "renderer": "stage5_exam_renderer.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "tariff_summary",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 36,
+      "fieldCoverage": {
+        "type": 36,
+        "marks": 36,
+        "inWorkbook": 36,
+        "workbook_badge": 36,
+        "scaffolding": 36,
+        "examiner_tip": 36,
+        "model_tiers": 36,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "6": 12,
+        "8": 12,
+        "16": 12
+      },
+      "familiesPresent": [
+        "igcse_edexcel_impression_6",
+        "igcse_edexcel_effects_8",
+        "igcse_edexcel_essay_16"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [
+          {
+            "lessonId": "lesson_1",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about Trotsky during the leadership struggle after 1924? You must use Extract A to explain your answer."
+          },
+          {
+            "lessonId": "lesson_2",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about Stalin’s victory over rival leaders by 1929? You must use Extract A to explain your answer. [6 ma"
+          },
+          {
+            "lessonId": "lesson_3",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the impact of collectivisation on Soviet peasants? You must use Extract A to explain your answer."
+          },
+          {
+            "lessonId": "lesson_4",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about workers during the Five-Year Plans? You must use Extract A to explain your answer. [6 marks]"
+          },
+          {
+            "lessonId": "lesson_5",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the Great Purges and NKVD terror during the 1930s? You must use Extract A to explain your answer."
+          },
+          {
+            "lessonId": "lesson_6",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the Cult of Stalin in Soviet propaganda? You must use Extract A to explain your answer. [6 marks]"
+          },
+          {
+            "lessonId": "lesson_7",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about housing and daily living conditions in Soviet towns during the 1930s? You must use Extract A to e"
+          },
+          {
+            "lessonId": "lesson_8",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about education and youth organisations under Stalin? You must use Extract A to explain your answer. [6"
+          },
+          {
+            "lessonId": "lesson_9",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about women’s lives in the Soviet Union during the 1930s? You must use Extract A to explain your answer"
+          },
+          {
+            "lessonId": "lesson_10",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about the impact of the German invasion on the USSR in 1941? You must use Extract A to explain your ans"
+          },
+          {
+            "lessonId": "lesson_11",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about Stalingrad during 1942–43? You must use Extract A to explain your answer. [6 marks]"
+          },
+          {
+            "lessonId": "lesson_12",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "What impression does the author give about post-war life and Stalin’s control between 1945 and 1953? You must use Extract A to explain your "
+          }
+        ],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_7",
+            "phrases": [
+              "daily living"
+            ],
+            "stem": "What impression does the author give about housing and daily living conditions in Soviet towns during the 1930s? You must use Extract A to e"
+          },
+          {
+            "lessonId": "lesson_8",
+            "phrases": [
+              "youth organisations"
+            ],
+            "stem": "What impression does the author give about education and youth organisations under Stalin? You must use Extract A to explain your answer. [6"
+          },
+          {
+            "lessonId": "lesson_9",
+            "phrases": [
+              "genuine equality"
+            ],
+            "stem": "‘Stalin’s policies brought genuine equality to women and ethnic minorities between 1924 and 1941.’ How far do you agree? Explain your answer"
+          },
+          {
+            "lessonId": "lesson_10",
+            "phrases": [
+              "harsh winter"
+            ],
+            "stem": "‘The harsh winter was the main reason the Soviet Union survived the German invasion of 1941.’ How far do you agree? Explain your answer. [16"
+          },
+          {
+            "lessonId": "lesson_12",
+            "phrases": [
+              "renewed repression"
+            ],
+            "stem": "Explain two effects of post-war reconstruction and renewed repression (1945–53). [8 marks]"
+          }
+        ],
+        "narrowedSubFocus": [
+          {
+            "lessonId": "lesson_4",
+            "matches": [
+              "effects of Gosplan and the Five-Year Plans on"
+            ],
+            "stem": "Explain two effects of Gosplan and the Five-Year Plans on Soviet industry, 1928–41. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_6",
+            "matches": [
+              "effects of censorship and the Cult of Stalin on"
+            ],
+            "stem": "Explain two effects of censorship and the Cult of Stalin on Soviet society. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_10",
+            "matches": [
+              "effects of the German invasion of the Soviet Union in"
+            ],
+            "stem": "Explain two effects of the German invasion of the Soviet Union in 1941. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_11",
+            "matches": [
+              "effects of total war and the victory at Stalingrad  ."
+            ],
+            "stem": "Explain two effects of total war and the victory at Stalingrad (1942–45). [8 marks]"
+          }
+        ]
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 2,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_9",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "genuine equality"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘Stalin’s policies brought genuine equality to women and ethnic minorities between 1924 and 1941.’ How far do you agree?"
+          },
+          {
+            "lessonId": "lesson_10",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "harsh winter"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘The harsh winter was the main reason the Soviet Union survived the German invasion of 1941.’ How far do you agree? Expl"
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "igcse_edexcel_usa",
+      "code": "4HI1/02 Opt A4",
+      "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
+      "boardFamily": "EDEXCEL_4HI1_P2A",
+      "renderer": "stage5_exam_renderer.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "tariff_summary",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 36,
+      "fieldCoverage": {
+        "type": 36,
+        "marks": 36,
+        "inWorkbook": 36,
+        "workbook_badge": 36,
+        "scaffolding": 36,
+        "examiner_tip": 36,
+        "model_tiers": 36,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "6": 12,
+        "8": 12,
+        "16": 12
+      },
+      "familiesPresent": [
+        "igcse_edexcel_features_6",
+        "igcse_edexcel_crossref_8",
+        "igcse_edexcel_interp_16"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [
+          {
+            "lessonId": "lesson_1",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that the consumer boom and credit created lasting prosperity for America in the 1920s. How far do you agree with this int"
+          },
+          {
+            "lessonId": "lesson_2",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that mass production and the car industry brought purely positive change to American workers and society. How far do you "
+          },
+          {
+            "lessonId": "lesson_3",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that flappers and cinema transformed women’s lives completely across the USA in the 1920s. How far do you agree with this"
+          },
+          {
+            "lessonId": "lesson_4",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that economic decline hit farmers more severely than social barriers hit Black Americans in the 1920s. How far do you agr"
+          },
+          {
+            "lessonId": "lesson_5",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that Prohibition failed completely and only made American society worse in the 1920s. How far do you agree with this inte"
+          },
+          {
+            "lessonId": "lesson_6",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that immigration quotas and the Ku Klux Klan were caused mainly by fear of communism (the Red Scare). How far do you agre"
+          },
+          {
+            "lessonId": "lesson_7",
+            "terms": [
+              "October"
+            ],
+            "stem": "How far does Source B support the evidence of Source A about the causes of the Wall Street Crash in October 1929? Explain your answer. [8 ma"
+          },
+          {
+            "lessonId": "lesson_7",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that reckless share speculation alone caused the Wall Street Crash and Depression. How far do you agree with this interpr"
+          },
+          {
+            "lessonId": "lesson_8",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that local charities and communities kept suffering under control during the Depression, 1929–33. How far do you agree wi"
+          },
+          {
+            "lessonId": "lesson_9",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that Hoover lost the 1932 election purely because of his treatment of the Bonus Marchers. How far do you agree with this "
+          },
+          {
+            "lessonId": "lesson_10",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that the Hundred Days and First New Deal (AAA, CCC, NRA, TVA) achieved clear success across America. How far do you agree"
+          },
+          {
+            "lessonId": "lesson_11",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that the WPA and Social Security Act achieved full economic recovery before 1941. How far do you agree with this interpre"
+          },
+          {
+            "lessonId": "lesson_12",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that the Supreme Court posed a greater threat to the New Deal than Huey Long, Father Coughlin, and Francis Townsend. How "
+          }
+        ],
+        "parentheticals": [
+          {
+            "lessonId": "lesson_10",
+            "items": [
+              "AAA, CCC, NRA, TVA"
+            ],
+            "stem": "Describe two features of the Hundred Days and alphabet agencies (AAA, CCC, NRA, TVA). [6 marks]"
+          },
+          {
+            "lessonId": "lesson_10",
+            "items": [
+              "AAA, CCC, NRA, TVA"
+            ],
+            "stem": "How far does Source B support the evidence of Source A about First New Deal alphabet agencies (AAA, CCC, NRA, TVA)? Explain your answer. [8 "
+          },
+          {
+            "lessonId": "lesson_10",
+            "items": [
+              "AAA, CCC, NRA, TVA"
+            ],
+            "stem": "Extract C suggests that the Hundred Days and First New Deal (AAA, CCC, NRA, TVA) achieved clear success across America. How far do you agree"
+          }
+        ],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_1",
+            "phrases": [
+              "lasting prosperity"
+            ],
+            "stem": "Extract C suggests that the consumer boom and credit created lasting prosperity for America in the 1920s. How far do you agree with this int"
+          },
+          {
+            "lessonId": "lesson_2",
+            "phrases": [
+              "production inside"
+            ],
+            "stem": "How far does Source B support the evidence of Source A about mass production inside the car industry? Explain your answer. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_3",
+            "phrases": [
+              "cinema transformed"
+            ],
+            "stem": "Extract C suggests that flappers and cinema transformed women’s lives completely across the USA in the 1920s. How far do you agree with this"
+          },
+          {
+            "lessonId": "lesson_4",
+            "phrases": [
+              "barriers hit"
+            ],
+            "stem": "Extract C suggests that economic decline hit farmers more severely than social barriers hit Black Americans in the 1920s. How far do you agr"
+          },
+          {
+            "lessonId": "lesson_7",
+            "phrases": [
+              "reckless share",
+              "share speculation",
+              "speculation alone"
+            ],
+            "stem": "Extract C suggests that reckless share speculation alone caused the Wall Street Crash and Depression. How far do you agree with this interpr"
+          },
+          {
+            "lessonId": "lesson_10",
+            "phrases": [
+              "alphabet agencies"
+            ],
+            "stem": "Describe two features of the Hundred Days and alphabet agencies (AAA, CCC, NRA, TVA). [6 marks]"
+          },
+          {
+            "lessonId": "lesson_10",
+            "phrases": [
+              "alphabet agencies"
+            ],
+            "stem": "How far does Source B support the evidence of Source A about First New Deal alphabet agencies (AAA, CCC, NRA, TVA)? Explain your answer. [8 "
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 12,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_1",
+            "capTerms": [
+              "Extract"
+            ],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "lasting prosperity"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Extract C suggests that the consumer boom and credit created lasting prosperity for America in the 1920s. How far do you"
+          },
+          {
+            "lessonId": "lesson_2",
+            "capTerms": [
+              "Extract"
+            ],
+            "parentheticals": [],
+            "lowercasePhrases": [],
+            "narrowedSubFocus": [],
+            "stem": "Extract C suggests that mass production and the car industry brought purely positive change to American workers and soci"
+          },
+          {
+            "lessonId": "lesson_3",
+            "capTerms": [
+              "Extract"
+            ],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "cinema transformed"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Extract C suggests that flappers and cinema transformed women’s lives completely across the USA in the 1920s. How far do"
+          },
+          {
+            "lessonId": "lesson_4",
+            "capTerms": [
+              "Extract"
+            ],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "barriers hit"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Extract C suggests that economic decline hit farmers more severely than social barriers hit Black Americans in the 1920s"
+          },
+          {
+            "lessonId": "lesson_5",
+            "capTerms": [
+              "Extract"
+            ],
+            "parentheticals": [],
+            "lowercasePhrases": [],
+            "narrowedSubFocus": [],
+            "stem": "Extract C suggests that Prohibition failed completely and only made American society worse in the 1920s. How far do you "
+          },
+          {
+            "lessonId": "lesson_6",
+            "capTerms": [
+              "Extract"
+            ],
+            "parentheticals": [],
+            "lowercasePhrases": [],
+            "narrowedSubFocus": [],
+            "stem": "Extract C suggests that immigration quotas and the Ku Klux Klan were caused mainly by fear of communism (the Red Scare)."
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "igcse_edexcel_medicine",
+      "code": "4HI1/02 Opt B2",
+      "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
+      "boardFamily": "EDEXCEL_4HI1_P2B",
+      "renderer": "stage5_exam_renderer.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "tariff_summary",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 36,
+      "fieldCoverage": {
+        "type": 36,
+        "marks": 36,
+        "inWorkbook": 36,
+        "workbook_badge": 36,
+        "scaffolding": 36,
+        "examiner_tip": 36,
+        "model_tiers": 36,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "6": 12,
+        "8": 12,
+        "16": 12
+      },
+      "familiesPresent": [
+        "igcse_edexcel_compare_6",
+        "igcse_edexcel_causes_8",
+        "igcse_edexcel_essay_16"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [],
+        "parentheticals": [],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_3",
+            "phrases": [
+              "slow acceptance"
+            ],
+            "stem": "Explain two causes of the slow acceptance of John Snow’s findings after 1854. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_5",
+            "phrases": [
+              "reducing surgical",
+              "surgical deaths"
+            ],
+            "stem": "Explain two causes of Joseph Lister’s success reducing surgical deaths after 1865. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_5",
+            "phrases": [
+              "surgery safer"
+            ],
+            "stem": "‘Joseph Lister’s carbolic acid was the most important factor making surgery safer between 1848 and 1905.’ How far do you agree? Explain your"
+          },
+          {
+            "lessonId": "lesson_6",
+            "phrases": [
+              "infectious disease"
+            ],
+            "stem": "Explain two ways treatments for infectious disease in 1848 were different from 1905. [6 marks]"
+          },
+          {
+            "lessonId": "lesson_6",
+            "phrases": [
+              "biggest advance"
+            ],
+            "stem": "‘Paul Ehrlich and magic bullets were the biggest advance in medicine between 1875 and 1905.’ How far do you agree? Explain your answer. [16 "
+          },
+          {
+            "lessonId": "lesson_7",
+            "phrases": [
+              "urban health"
+            ],
+            "stem": "‘The 1875 Public Health Act was the main reason urban health improved between 1858 and 1905.’ How far do you agree? Explain your answer. [16"
+          },
+          {
+            "lessonId": "lesson_9",
+            "phrases": [
+              "surgical breakthrough"
+            ],
+            "stem": "‘X-rays were the most important surgical breakthrough of the First World War (1914–18).’ How far do you agree? Explain your answer. [16 mark"
+          },
+          {
+            "lessonId": "lesson_10",
+            "phrases": [
+              "advance surgery"
+            ],
+            "stem": "‘The First World War did more to advance surgery than any peacetime decade between 1848 and 1914.’ How far do you agree? Explain your answer"
+          },
+          {
+            "lessonId": "lesson_11",
+            "phrases": [
+              "saving drug"
+            ],
+            "stem": "‘Fleming was the main reason penicillin became a life-saving drug by 1948.’ How far do you agree? Explain your answer. [16 marks]"
+          }
+        ],
+        "narrowedSubFocus": [
+          {
+            "lessonId": "lesson_4",
+            "matches": [
+              "causes of the breakthroughs in"
+            ],
+            "stem": "Explain two causes of the breakthroughs in bacteriology between 1860 and 1875. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_9",
+            "matches": [
+              "causes of improvements in"
+            ],
+            "stem": "Explain two causes of improvements in surgery during the First World War (1914–18). [8 marks]"
+          },
+          {
+            "lessonId": "lesson_11",
+            "matches": [
+              "causes of the mass production of penicillin during"
+            ],
+            "stem": "Explain two causes of the mass production of penicillin during WWII. [8 marks]"
+          },
+          {
+            "lessonId": "lesson_12",
+            "matches": [
+              "causes of the founding of the NHS in"
+            ],
+            "stem": "Explain two causes of the founding of the NHS in 1948. [8 marks]"
+          }
+        ]
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 6,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_5",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "surgery safer"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘Joseph Lister’s carbolic acid was the most important factor making surgery safer between 1848 and 1905.’ How far do you"
+          },
+          {
+            "lessonId": "lesson_6",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "biggest advance"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘Paul Ehrlich and magic bullets were the biggest advance in medicine between 1875 and 1905.’ How far do you agree? Expla"
+          },
+          {
+            "lessonId": "lesson_7",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "urban health"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘The 1875 Public Health Act was the main reason urban health improved between 1858 and 1905.’ How far do you agree? Expl"
+          },
+          {
+            "lessonId": "lesson_9",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "surgical breakthrough"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘X-rays were the most important surgical breakthrough of the First World War (1914–18).’ How far do you agree? Explain y"
+          },
+          {
+            "lessonId": "lesson_10",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "advance surgery"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘The First World War did more to advance surgery than any peacetime decade between 1848 and 1914.’ How far do you agree?"
+          },
+          {
+            "lessonId": "lesson_11",
+            "capTerms": [],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "saving drug"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "‘Fleming was the main reason penicillin became a life-saving drug by 1948.’ How far do you agree? Explain your answer. ["
+          }
+        ]
+      }
+    },
+    {
+      "unitId": "igcse_edexcel_ww1",
+      "code": "4HI1/02 Opt A1",
+      "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
+      "boardFamily": "EDEXCEL_4HI1_P2A",
+      "renderer": "stage5_exam_renderer.js",
+      "lessonCount": 12,
+      "epShape": "OBJECT",
+      "epWrapperKeys": [
+        "tariff_summary",
+        "questions"
+      ],
+      "legacyTasksLessons": 0,
+      "totalQuestions": 36,
+      "fieldCoverage": {
+        "type": 36,
+        "marks": 36,
+        "inWorkbook": 36,
+        "workbook_badge": 36,
+        "scaffolding": 36,
+        "examiner_tip": 36,
+        "model_tiers": 36,
+        "mark_scheme": 0
+      },
+      "marksDistribution": {
+        "6": 12,
+        "8": 12,
+        "16": 12
+      },
+      "familiesPresent": [
+        "igcse_edexcel_features_6",
+        "igcse_edexcel_crossref_8",
+        "igcse_edexcel_interp_16"
+      ],
+      "missingRequiredFamilies": [],
+      "tariffAndStemFlags": [],
+      "specIssues": {
+        "capTerms": [
+          {
+            "lessonId": "lesson_1",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that the alliance system alone made a major European war unavoidable by 1914. How far do you agree with this interpretati"
+          },
+          {
+            "lessonId": "lesson_2",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that the Anglo-German naval race was the main cause of tension between the great powers before 1914. How far do you agree"
+          },
+          {
+            "lessonId": "lesson_3",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that the Balkan crises (1908–13) caused far greater danger of European war than the Moroccan crises (1905–11). How far do"
+          },
+          {
+            "lessonId": "lesson_4",
+            "terms": [
+              "July"
+            ],
+            "stem": "Describe two features of the assassination at Sarajevo and the July Crisis (1914). [6 marks]"
+          },
+          {
+            "lessonId": "lesson_4",
+            "terms": [
+              "July"
+            ],
+            "stem": "How far does Source B support the evidence of Source A about the outbreak of war in July 1914? [8 marks]"
+          },
+          {
+            "lessonId": "lesson_4",
+            "terms": [
+              "Extract",
+              "August"
+            ],
+            "stem": "Extract C suggests that Germany’s blank cheque was the main reason the Sarajevo assassination exploded into world war in August 1914. How fa"
+          },
+          {
+            "lessonId": "lesson_5",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that the Battle of the Marne was the main reason the Schlieffen Plan failed in 1914. How far do you agree with this inter"
+          },
+          {
+            "lessonId": "lesson_6",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that trench weapons like machine guns and poison gas were the main reason attacks failed before 1918. How far do you agre"
+          },
+          {
+            "lessonId": "lesson_7",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that British leadership at the Somme and Passchendaele showed careless incompetence. How far do you agree with this inter"
+          },
+          {
+            "lessonId": "lesson_8",
+            "terms": [
+              "Extract",
+              "Allied"
+            ],
+            "stem": "Extract C suggests that the Allied convoy system was the decisive factor winning the war at sea in 1917–18. How far do you agree with this i"
+          },
+          {
+            "lessonId": "lesson_9",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that collapsing morale on the German home front was the main reason Germany lost the war in 1918. How far do you agree wi"
+          },
+          {
+            "lessonId": "lesson_10",
+            "terms": [
+              "Extract",
+              "April"
+            ],
+            "stem": "Extract C suggests that US entry in April 1917 was the single most important reason for the defeat of Germany in 1918. How far do you agree "
+          },
+          {
+            "lessonId": "lesson_11",
+            "terms": [
+              "Allied"
+            ],
+            "stem": "Describe two features of the 1918 Spring Offensive and Allied Hundred Days. [6 marks]"
+          },
+          {
+            "lessonId": "lesson_11",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that the Hundred Days was the main reason Germany’s 1918 Spring Offensive failed. How far do you agree with this interpre"
+          },
+          {
+            "lessonId": "lesson_12",
+            "terms": [
+              "November"
+            ],
+            "stem": "Describe two features of Germany’s collapse and the November 1918 Armistice. [6 marks]"
+          },
+          {
+            "lessonId": "lesson_12",
+            "terms": [
+              "November"
+            ],
+            "stem": "How far does Source B support the evidence of Source A about Germany’s surrender in November 1918? [8 marks]"
+          },
+          {
+            "lessonId": "lesson_12",
+            "terms": [
+              "Extract"
+            ],
+            "stem": "Extract C suggests that unrest on the home front forced Germany’s leaders to sign the Armistice in 1918. How far do you agree with this inte"
+          }
+        ],
+        "parentheticals": [
+          {
+            "lessonId": "lesson_3",
+            "items": [
+              "1905 and 1911"
+            ],
+            "stem": "Describe two features of the Moroccan crises (1905 and 1911). [6 marks]"
+          },
+          {
+            "lessonId": "lesson_10",
+            "items": [
+              "Russian withdrawal and US entry"
+            ],
+            "stem": "Describe two features of the 1917 turning points (Russian withdrawal and US entry). [6 marks]"
+          }
+        ],
+        "lowercasePhrases": [
+          {
+            "lessonId": "lesson_3",
+            "phrases": [
+              "greater danger"
+            ],
+            "stem": "Extract C suggests that the Balkan crises (1908–13) caused far greater danger of European war than the Moroccan crises (1905–11). How far do"
+          },
+          {
+            "lessonId": "lesson_4",
+            "phrases": [
+              "blank cheque",
+              "assassination exploded"
+            ],
+            "stem": "Extract C suggests that Germany’s blank cheque was the main reason the Sarajevo assassination exploded into world war in August 1914. How fa"
+          },
+          {
+            "lessonId": "lesson_6",
+            "phrases": [
+              "daily trench"
+            ],
+            "stem": "How far does Source B support the evidence of Source A about daily trench life? [8 marks]"
+          },
+          {
+            "lessonId": "lesson_6",
+            "phrases": [
+              "trench weapons",
+              "weapons like",
+              "like machine",
+              "machine guns",
+              "poison gas"
+            ],
+            "stem": "Extract C suggests that trench weapons like machine guns and poison gas were the main reason attacks failed before 1918. How far do you agre"
+          },
+          {
+            "lessonId": "lesson_7",
+            "phrases": [
+              "careless incompetence"
+            ],
+            "stem": "Extract C suggests that British leadership at the Somme and Passchendaele showed careless incompetence. How far do you agree with this inter"
+          },
+          {
+            "lessonId": "lesson_9",
+            "phrases": [
+              "collapsing morale"
+            ],
+            "stem": "Extract C suggests that collapsing morale on the German home front was the main reason Germany lost the war in 1918. How far do you agree wi"
+          }
+        ],
+        "narrowedSubFocus": []
+      },
+      "stimulusIssues": [],
+      "mockBank": {
+        "present": true,
+        "questionCount": 12,
+        "tariffAndStemFlags": [],
+        "specIssuesCount": 12,
+        "sampleSpecIssues": [
+          {
+            "lessonId": "lesson_1",
+            "capTerms": [
+              "Extract"
+            ],
+            "parentheticals": [],
+            "lowercasePhrases": [],
+            "narrowedSubFocus": [],
+            "stem": "Extract C suggests that the alliance system alone made a major European war unavoidable by 1914. How far do you agree wi"
+          },
+          {
+            "lessonId": "lesson_2",
+            "capTerms": [
+              "Extract"
+            ],
+            "parentheticals": [],
+            "lowercasePhrases": [],
+            "narrowedSubFocus": [],
+            "stem": "Extract C suggests that the Anglo-German naval race was the main cause of tension between the great powers before 1914. "
+          },
+          {
+            "lessonId": "lesson_3",
+            "capTerms": [
+              "Extract"
+            ],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "greater danger"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Extract C suggests that the Balkan crises (1908–13) caused far greater danger of European war than the Moroccan crises ("
+          },
+          {
+            "lessonId": "lesson_4",
+            "capTerms": [
+              "Extract",
+              "August"
+            ],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "blank cheque",
+              "assassination exploded"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Extract C suggests that Germany’s blank cheque was the main reason the Sarajevo assassination exploded into world war in"
+          },
+          {
+            "lessonId": "lesson_5",
+            "capTerms": [
+              "Extract"
+            ],
+            "parentheticals": [],
+            "lowercasePhrases": [],
+            "narrowedSubFocus": [],
+            "stem": "Extract C suggests that the Battle of the Marne was the main reason the Schlieffen Plan failed in 1914. How far do you a"
+          },
+          {
+            "lessonId": "lesson_6",
+            "capTerms": [
+              "Extract"
+            ],
+            "parentheticals": [],
+            "lowercasePhrases": [
+              "trench weapons",
+              "weapons like",
+              "like machine",
+              "machine guns",
+              "poison gas"
+            ],
+            "narrowedSubFocus": [],
+            "stem": "Extract C suggests that trench weapons like machine guns and poison gas were the main reason attacks failed before 1918."
           }
         ]
       }

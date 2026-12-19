@@ -1219,7 +1219,59 @@
                 "text": "<p>First, approaches to infection differed drastically between 1848 and 1875. In 1848, beliefs in miasma left surgeons wearing unwashed coats and operating with bare hands on wooden tables, making lethal sepsis routine. By 1875, building on Louis Pasteur’s Germ Theory, Joseph Lister’s carbolic acid spray sterilised hands, dressings, and instruments—slashing amputation mortality sharply from 46 per cent down toward 15 per cent.</p><p>Second, the acceptance and safety of pain relief changed markedly. In 1848, James Simpson’s newly discovered chloroform faced fierce medical fear of overdoses and religious opposition during childbirth. By 1875—following Queen Victoria’s public use in 1853 and better dosing inhalers—anaesthetics were trusted standard tools permitting calmer, more complex operations.</p>"
               }
             },
-            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Explicit Differences • Facts From BOTH Periods • 8 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Comparison 1 (Difference Across Both Periods)",
+                  "prompt": "State one clear difference and prove it using specific historical detail from BOTH named years/periods in the same paragraph.",
+                  "starter": "One clear difference between the two periods was..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Comparison 2 (Second Distinct Difference)",
+                  "prompt": "Explain a second distinct difference in a new paragraph, again pairing named examples from BOTH periods.",
+                  "starter": "A second significant difference can be seen in..."
+                }
+              ],
+              "sentence_starters": [
+                "One major way the two periods differed was in...",
+                "Whereas in the earlier year..., by contrast in the later period...",
+                "A second clear difference was..., shown by..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "Whereas",
+                "By contrast",
+                "Unlike",
+                "However",
+                "A second difference"
+              ],
+              "vocab_bank": [
+                "Anaesthetics",
+                "Chloroform",
+                "Black Period of Surgery",
+                "Antiseptic surgery",
+                "Carbolic acid",
+                "Aseptic surgery",
+                "Autoclave",
+                "Elizabeth Garrett Anderson"
+              ],
+              "red_flags": [
+                "One comparison alone is capped at 3/6 on Edexcel 4HI1 Paper 2B (a).",
+                "Every comparison MUST cite specific factual detail from BOTH named time periods."
+              ],
+              "checklist": [
+                "Explained TWO distinct differences in two short paragraphs.",
+                "Backed BOTH named periods with specific historical evidence inside each comparison.",
+                "Used clear comparative wording rather than separate summaries."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 3"
           },
           {
             "type": "igcse_edexcel_causes_8",
@@ -1246,7 +1298,59 @@
                 "text": "<p>One fundamental cause blocking medical progress in 1848 was scientific ignorance—especially loyalty to miasma theory. With microscopes still weak and Pasteur’s Germ Theory still thirteen years away, most doctors sincerely believed invisible poisoned clouds rising from rotting waste caused cholera and surgical infection. Consequently, authorities focused on scattering smells rather than identifying microbes or sterilising equipment.</p><p>A second powerful cause was deep institutional conservatism and laissez-faire attitudes. Senior doctors distrusted unproven young innovators like James Simpson, fearing deadly chloroform overdoses or religious objections citing Genesis during childbirth. At the same time, Parliament’s reluctance to spend taxes or interfere in towns kept hospitals crowded, drains filthy, and deadly sepsis unchecked—locking Britain inside high death rates until evidence forced dramatic change during the 1850s and 1860s. Consequently, ordinary patients faced brutal odds in charity wards: without accepted Germ Theory, safer dosing inhalers, or stronger laws requiring cleaner hospitals, progress stalled sharply until clinical statistics and laboratory proof overturned Victorian conservatism.</p>"
               }
             },
-            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Causes • Explicit Causal Links • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Cause 1 — Point, Evidence & Link",
+                  "prompt": "Explain one major cause from Barriers to Progress, Miasma & Simpson’s Chloroform (1847–1860) with named individuals, discoveries, laws, or events and show HOW it drove the outcome.",
+                  "starter": "One major cause was..., which led directly to..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Cause 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct cause in a new paragraph with equally concrete evidence and a closing link back to the question.",
+                  "starter": "A second key cause was..., because it enabled/forced..."
+                }
+              ],
+              "sentence_starters": [
+                "One major cause of this development was...",
+                "This was decisive because it meant that...",
+                "A second distinct cause was..., which directly triggered..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "A second cause was"
+              ],
+              "vocab_bank": [
+                "Anaesthetics",
+                "Chloroform",
+                "Black Period of Surgery",
+                "Antiseptic surgery",
+                "Carbolic acid",
+                "Aseptic surgery",
+                "Autoclave",
+                "Elizabeth Garrett Anderson"
+              ],
+              "red_flags": [
+                "Explaining only ONE cause caps an Edexcel 4HI1 Paper 2B (b) answer at 4/8.",
+                "Do not just describe what happened — explicitly connect each cause to the outcome named in the stem."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct causes.",
+                "Supported each cause with precise dates, names, and factual evidence.",
+                "Explicitly explained HOW each cause produced the outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -1277,7 +1381,65 @@
                 "text": "<p>In 1847, James Young Simpson inhaled chloroform around his Edinburgh dining table and transformed surgical pain forever. Judging whether chloroform was the main breakthrough of mid-nineteenth-century surgery requires weighing the conquest of pain against stubborn miasma beliefs and deadly surgical infection. Assessed carefully, Simpson delivered a vital step forward, yet solving pain without conquering sepsis left surgery dangerously incomplete until Lister’s antiseptics arrived.</p><p>First, chloroform undeniably smashed the age-old barrier of excruciating pain. Before 1847, operations meant frantic, screaming races against shock and blood loss. Ether (1846) irritated lungs and caught fire near gas lamps, whereas chloroform worked swiftly and smoothly. When Queen Victoria used it in 1853 during Prince Leopold’s birth, religious objections collapsed quickly—normalising calm, deliberate operations nationwide.</p><p>Second, however, miasma and other deep barriers limited what Simpson alone achieved. Doctors still lacked Germ Theory, clung fiercely to poisoned-air beliefs, and often resisted new ideas out of pride or fear of sudden overdose deaths caused by poorly measured chloroform rags. Because nobody understood bacteria, surgeons reused bloody instruments and wore stained frock coats proudly as badges of experience.</p><p>Third, rising infection deaths exposed chloroform’s tragic paradox during the “Black Period” (1850s–60s). Freed from screaming patients, surgeons attempted longer, deeper internal operations—unknowingly introducing deadly microbes straight into open tissue. Post-operation mortality climbed steeply, proving pain relief alone could never conquer surgical danger.</p><p>Overall, I only partially agree that chloroform was the main mid-century breakthrough. Measured strictly by relieving agony and enabling complex technique, Simpson’s achievement was extraordinary. Yet measured by keeping patients alive after the knife stopped, overcoming pain became genuinely life-saving only once Pasteur’s Germ Theory (1861) and Lister’s carbolic acid (1865) finally crushed surgical infection. Together, anaesthetics and antiseptics laid the real foundation of safe modern surgery. Indeed, patients arriving with simple limb fractures still faced terrifying sepsis rates even after chloroform removed the screaming agony of amputation. Queen Victoria’s public example shattered religious prejudice overnight, yet surgical survival rates truly dropped only once laboratory microbiology exposed the invisible killer lurking inside every unwashed linen bandage and wooden operating table. Viewed across 1848–1905, anaesthetics opened the operating door while antiseptics kept patients alive long enough to walk back out.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “James Simpson” using “Miasma and barriers to progress” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Miasma and barriers to progress; Chloroform and infection during surgery) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Chloroform and infection during surgery and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Anaesthetics",
+                "Chloroform",
+                "Black Period of Surgery",
+                "Antiseptic surgery",
+                "Carbolic acid",
+                "Aseptic surgery",
+                "Autoclave",
+                "Elizabeth Garrett Anderson"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 3"
           }
         ]
       },
@@ -2374,7 +2536,56 @@
                 "text": "<p>First, physical ward conditions improved dramatically between 1848 and 1875. In 1848, Victorian hospitals were often squalid, overcrowded death-traps with dirty linen and blocked drains where cross-infection thrived. Following Florence Nightingale’s 1854–56 Scutari reforms, newly designed pavilion-style hospitals by 1875 featured high ceilings, sunlit ventilation, washable tiled surfaces, and strict daily sanitation.</p><p>Second, the professionalism of nursing changed beyond recognition. In 1848, nursing lacked formal qualifications and carried a poor public reputation for drunkenness and neglect. By 1875, graduates of the Nightingale School at St Thomas’s Hospital (opened 1860)—guided by her bestselling <em>Notes on Nursing</em> (1859)—transformed nursing into a respected, trained medical career across Britain.</p>"
               }
             },
-            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Explicit Differences • Facts From BOTH Periods • 8 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Comparison 1 (Difference Across Both Periods)",
+                  "prompt": "State one clear difference and prove it using specific historical detail from BOTH named years/periods in the same paragraph.",
+                  "starter": "One clear difference between the two periods was..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Comparison 2 (Second Distinct Difference)",
+                  "prompt": "Explain a second distinct difference in a new paragraph, again pairing named examples from BOTH periods.",
+                  "starter": "A second significant difference can be seen in..."
+                }
+              ],
+              "sentence_starters": [
+                "One major way the two periods differed was in...",
+                "Whereas in the earlier year..., by contrast in the later period...",
+                "A second clear difference was..., shown by..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "Whereas",
+                "By contrast",
+                "Unlike",
+                "However",
+                "A second difference"
+              ],
+              "vocab_bank": [
+                "Hospitalism",
+                "Scutari Barrack Hospital",
+                "Coxcomb (Polar Area Chart)",
+                "Pavilion Hospital Plan",
+                "Nightingale Training School (1860)"
+              ],
+              "red_flags": [
+                "One comparison alone is capped at 3/6 on Edexcel 4HI1 Paper 2B (a).",
+                "Every comparison MUST cite specific factual detail from BOTH named time periods."
+              ],
+              "checklist": [
+                "Explained TWO distinct differences in two short paragraphs.",
+                "Backed BOTH named periods with specific historical evidence inside each comparison.",
+                "Used clear comparative wording rather than separate summaries."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5"
           },
           {
             "type": "igcse_edexcel_causes_8",
@@ -2401,7 +2612,56 @@
                 "text": "<p>One major cause pushing Parliament toward the 1848 Public Health Act was Edwin Chadwick’s compelling 1842 sanitary report. Surveying cramped industrial towns, Chadwick proved working-class life expectancy in cities like Liverpool stood far below rural areas because filth bred disease. Crucially, he appealed to taxpayers’ pockets: preventing illness through cleaner water and sewers would keep fathers working and slash rising Poor Law charity taxes.</p><p>A second immediate trigger was renewed terror over epidemic cholera returning to Britain in 1848. Unlike illnesses confined to poor alleys, cholera struck swiftly across rich and poor districts alike, sparking intense public anxiety. Combined with expanding scientific lobbying, that panic nudged a cautious laissez-faire Parliament into creating a Central Board of Health—though resistance to higher local rates kept the 1848 Act strictly voluntary until stronger laws arrived in 1875. Equally important, Chadwick framed clean streets as hard-headed economics rather than soft charity: healthier fathers kept earning wages, fewer widows depended on Poor Law relief, and ratepayers saved money long term. Yet entrenched opposition from landlords and water companies blunted the 1848 Act until repeated epidemics forced compulsory national action.</p>"
               }
             },
-            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Causes • Explicit Causal Links • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Cause 1 — Point, Evidence & Link",
+                  "prompt": "Explain one major cause from Florence Nightingale, Nursing & Chadwick’s Early Reforms (1848–1860s) with named individuals, discoveries, laws, or events and show HOW it drove the outcome.",
+                  "starter": "One major cause was..., which led directly to..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Cause 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct cause in a new paragraph with equally concrete evidence and a closing link back to the question.",
+                  "starter": "A second key cause was..., because it enabled/forced..."
+                }
+              ],
+              "sentence_starters": [
+                "One major cause of this development was...",
+                "This was decisive because it meant that...",
+                "A second distinct cause was..., which directly triggered..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "A second cause was"
+              ],
+              "vocab_bank": [
+                "Hospitalism",
+                "Scutari Barrack Hospital",
+                "Coxcomb (Polar Area Chart)",
+                "Pavilion Hospital Plan",
+                "Nightingale Training School (1860)"
+              ],
+              "red_flags": [
+                "Explaining only ONE cause caps an Edexcel 4HI1 Paper 2B (b) answer at 4/8.",
+                "Do not just describe what happened — explicitly connect each cause to the outcome named in the stem."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct causes.",
+                "Supported each cause with precise dates, names, and factual evidence.",
+                "Explicitly explained HOW each cause produced the outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -2432,7 +2692,62 @@
                 "text": "<p>Between 1848 and 1860, Britain took its first faltering steps against filthy wards and deadly epidemic streets. Judging whether Florence Nightingale achieved more than Edwin Chadwick requires distinguishing rapid hospital reform from slower, broader urban public health legislation—while recognising John Snow’s scientific breakthrough in 1854. Assessed carefully, Nightingale produced sharper immediate change inside hospitals by 1860, whereas Chadwick planted the wider policy seed that saved far more urban lives long term.</p><p>First, Florence Nightingale delivered breathtaking transformation inside hospital care and nursing. Arriving at Scutari in 1854, she organised scrubbing, clean bedding, fresh air, and nourishing food—slashing mortality sharply and becoming a celebrated national hero. Returning to Britain, she raised public funds to launch the Nightingale School of Nursing at St Thomas’s (1860) and reshaped hospital architecture around clean, sunlit pavilion wards.</p><p>Second, Edwin Chadwick reshaped how government viewed urban disease entirely. His groundbreaking 1842 report proved filthy living conditions drove sickness and drained Poor Law funds—persuading Parliament to pass the 1848 Public Health Act. Although weak local boards and taxpayer reluctance limited immediate results until 1875, Chadwick shattered the assumption that government held zero duty over citizens’ health.</p><p>Third, John Snow delivered crucial scientific proof neither Nightingale nor Chadwick understood fully. Believing miasma caused sickness, both focused on smells; Snow’s 1854 Soho pump study revealed dirty drinking water actually carried cholera—unlocking far smarter sanitary engineering later.</p><p>Overall, I agree cautiously that Nightingale had the clearer measurable impact between 1848 and 1860, because her reformed wards and trained nurses saved lives straight away while Chadwick’s 1848 Act remained voluntary. Yet across the longer century to 1948, Chadwick’s principle of state public health intervention proved equally decisive in transforming entire cities nationwide. Nightingale’s rigorous statistical diagrams—especially her famous rose chart comparing battle wounds against preventable camp fevers—persuaded sceptics far faster than dry legal pamphlets alone. Yet without Chadwick’s earlier demand for national sanitary oversight, British towns would have lacked even a flawed statutory framework linking urban poverty directly to epidemic mortality. Measured across immediate hospital survival and long-term state responsibility, each pioneer transformed a distinct front of Victorian health.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “Florence Nightingale was more important than Edwin Chadwick in improving health between 1848 and 1860” using “Florence Nightingale and nursing reform” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Florence Nightingale and nursing reform; Edwin Chadwick and the 1848 Public Health Act) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Edwin Chadwick and the 1848 Public Health Act and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Hospitalism",
+                "Scutari Barrack Hospital",
+                "Coxcomb (Polar Area Chart)",
+                "Pavilion Hospital Plan",
+                "Nightingale Training School (1860)"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5"
           }
         ]
       },
@@ -3516,7 +3831,59 @@
                 "text": "<p>First, medical understanding of cholera shifted decisively from guesswork to microbiology between 1854 and 1875. In 1854, despite John Snow brilliantly mapping deaths onto Soho’s Broad Street pump, the General Board of Health dismissed his finding and clung fiercely to miasma theory because no visible germ could be shown. By 1875, Pasteur’s 1861 Germ Theory and rising bacteriology made waterborne microbes widely accepted across European science.</p><p>Second, practical public action changed dramatically. In 1854, local officials briefly removed the Broad Street handle yet resisted costly nationwide drainage under laissez-faire politics. By 1875, after the 1858 Great Stink funded Bazalgette’s brick sewers, Parliament’s compulsory Second Public Health Act obliged councils to provide clean piped water and sewage disposal—ending London’s devastating cholera waves permanently.</p>"
               }
             },
-            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Explicit Differences • Facts From BOTH Periods • 8 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Comparison 1 (Difference Across Both Periods)",
+                  "prompt": "State one clear difference and prove it using specific historical detail from BOTH named years/periods in the same paragraph.",
+                  "starter": "One clear difference between the two periods was..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Comparison 2 (Second Distinct Difference)",
+                  "prompt": "Explain a second distinct difference in a new paragraph, again pairing named examples from BOTH periods.",
+                  "starter": "A second significant difference can be seen in..."
+                }
+              ],
+              "sentence_starters": [
+                "One major way the two periods differed was in...",
+                "Whereas in the earlier year..., by contrast in the later period...",
+                "A second clear difference was..., shown by..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "Whereas",
+                "By contrast",
+                "Unlike",
+                "However",
+                "A second difference"
+              ],
+              "vocab_bank": [
+                "Back-to-back housing",
+                "Cholera",
+                "Laissez-faire",
+                "Edwin Chadwick",
+                "1848 Public Health Act",
+                "Dirty Party",
+                "John Snow",
+                "Broad Street pump"
+              ],
+              "red_flags": [
+                "One comparison alone is capped at 3/6 on Edexcel 4HI1 Paper 2B (a).",
+                "Every comparison MUST cite specific factual detail from BOTH named time periods."
+              ],
+              "checklist": [
+                "Explained TWO distinct differences in two short paragraphs.",
+                "Backed BOTH named periods with specific historical evidence inside each comparison.",
+                "Used clear comparative wording rather than separate summaries."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7"
           },
           {
             "type": "igcse_edexcel_causes_8",
@@ -3543,7 +3910,59 @@
                 "text": "<p>One decisive cause slowing acceptance of John Snow’s 1854 discovery was the absence of microbiological proof. Snow used brilliant detective mapping—showing workers at a local brewery drinking beer stayed healthy while neighbours using the Broad Street pump died fast. Yet without Germ Theory (1861) or Robert Koch isolating cholera bacteria (1883), Snow could not show the invisible killer inside the water, leaving sceptical peers unconvinced.</p><p>A second major barrier was entrenched belief in miasma paired with economic reluctance. Powerful medical committees and reformers like Chadwick had invested reputations in fighting bad smells rather than drinking water. Moreover, private London water companies feared massive lost profits, and ratepayers resisted financing expensive city-wide pipes and sewers—delaying decisive nationwide reform until the unbearable 1858 Great Stink and Pasteur’s scientific confirmation forced Parliament to act. In addition, Snow’s careful mapping defied decades of comforting habit: accepting dirty water meant forcing wealthy Parliament and powerful private water firms to fund vast underground reconstruction. Only after Pasteur explained living microbes and the 1858 Great Stink choked Westminster did lawmakers finally embrace the engineering Snow’s evidence demanded.</p>"
               }
             },
-            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Causes • Explicit Causal Links • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Cause 1 — Point, Evidence & Link",
+                  "prompt": "Explain one major cause from Cholera, the 1848 Act & John Snow’s Broad Street Pump (1848–1854) with named individuals, discoveries, laws, or events and show HOW it drove the outcome.",
+                  "starter": "One major cause was..., which led directly to..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Cause 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct cause in a new paragraph with equally concrete evidence and a closing link back to the question.",
+                  "starter": "A second key cause was..., because it enabled/forced..."
+                }
+              ],
+              "sentence_starters": [
+                "One major cause of this development was...",
+                "This was decisive because it meant that...",
+                "A second distinct cause was..., which directly triggered..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "A second cause was"
+              ],
+              "vocab_bank": [
+                "Back-to-back housing",
+                "Cholera",
+                "Laissez-faire",
+                "Edwin Chadwick",
+                "1848 Public Health Act",
+                "Dirty Party",
+                "John Snow",
+                "Broad Street pump"
+              ],
+              "red_flags": [
+                "Explaining only ONE cause caps an Edexcel 4HI1 Paper 2B (b) answer at 4/8.",
+                "Do not just describe what happened — explicitly connect each cause to the outcome named in the stem."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct causes.",
+                "Supported each cause with precise dates, names, and factual evidence.",
+                "Explicitly explained HOW each cause produced the outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -3574,7 +3993,65 @@
                 "text": "<p>When cholera devastated Soho in August 1854, Dr John Snow mapped every fatality and convinced local guardians to remove the Broad Street pump handle. Judging whether 1854 was the main turning point between 1848 and 1875 requires weighing Snow’s pioneering deduction against Pasteur’s Germ Theory and compulsory government engineering. Assessed carefully, Snow identified the right culprit first, yet lasting victory over cholera came only when science and Parliament enforced clean water nationwide.</p><p>First, Snow’s 1854 discovery undeniably shattered the intellectual stalemate over cholera. Comparing deaths around the pump against healthy nearby brewery workers drinking beer—and tracking victims supplied by Southwark and Vauxhall river water—he assembled compelling evidence that dirty water, not foul air, carried cholera. Removing the handle saved lives immediately and launched modern public-health mapping.</p><p>Second, however, Snow’s immediate impact remained sharply restricted. Lacking Pasteur’s Germ Theory (1861) and Koch’s later isolation of the cholera microbe (1883), sceptical authorities dismissed Snow’s claim and continued promoting miasma throughout the late 1850s. Without accepted scientific proof, the weak 1848 Public Health Act lacked teeth to force reluctant councils into spending money.</p><p>Third, decisive practical conquest rested on engineering and compulsory law. The foul 1858 Great Stink finally shamed Parliament into funding Joseph Bazalgette’s monumental brick sewer system, ending London cholera epidemics cleanly after 1866. Nationally, the Second Public Health Act of 1875 compelled councils across Britain to supply pure water, inspect drains, and appoint medical officers.</p><p>Overall, I only partially agree that Snow’s 1854 discovery was the main turning point. Judged by detective brilliance and overturning old ideas, Snow stood first; yet judged by actually protecting millions of Victorian families permanently, Pasteur’s scientific confirmation and Parliament’s compulsory 1858–75 engineering proved far more decisive. Together, mapping, microbiology, and sewers conquered cholera cleanly. Historians rightly celebrate Snow’s Broad Street map as the birth of modern epidemiology: rather than arguing loosely about foul fog, he tested competing water suppliers methodically inside the same crowded streets. Even so, intellectual triumph alone could not dig eighty-three miles of brick tunnels until Parliament faced public panic and scientific consensus. Thus Snow provided the indispensable clue while engineering and legislation finished the victory over waterborne epidemics.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test the statement on Cholera, the 1848 Act & John Snow’s Broad Street Pump (1848–1854) using “John Snow and the Broad Street pump” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (John Snow and the Broad Street pump; 1848 Public Health Act and 1875 reforms) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including 1848 Public Health Act and 1875 reforms and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Back-to-back housing",
+                "Cholera",
+                "Laissez-faire",
+                "Edwin Chadwick",
+                "1848 Public Health Act",
+                "Dirty Party",
+                "John Snow",
+                "Broad Street pump"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7"
           }
         ]
       },
@@ -4674,7 +5151,56 @@
                 "text": "<p>First, the dominant scientific theory of disease overturned completely between 1860 and 1875. In 1860, mainstream doctors clung to miasma and spontaneous generation—believing filth created microbes spontaneously out of rotting matter. By 1875, Louis Pasteur’s celebrated 1861 Germ Theory experiments proved conclusively that living microscopic organisms travelling through air and water caused decay and infection.</p><p>Second, laboratory precision transformed medical discovery. In 1860, doctors possessed no reliable way to photograph, stain, or grow individual bacteria. By 1875, Robert Koch—aided by sharper German microscopes, synthetic chemical dyes, and solid culture plates—launched modern bacteriology, enabling scientists to pinpoint the exact bacterium behind each deadly disease and replace guesswork with targeted prevention.</p>"
               }
             },
-            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Explicit Differences • Facts From BOTH Periods • 8 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Comparison 1 (Difference Across Both Periods)",
+                  "prompt": "State one clear difference and prove it using specific historical detail from BOTH named years/periods in the same paragraph.",
+                  "starter": "One clear difference between the two periods was..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Comparison 2 (Second Distinct Difference)",
+                  "prompt": "Explain a second distinct difference in a new paragraph, again pairing named examples from BOTH periods.",
+                  "starter": "A second significant difference can be seen in..."
+                }
+              ],
+              "sentence_starters": [
+                "One major way the two periods differed was in...",
+                "Whereas in the earlier year..., by contrast in the later period...",
+                "A second clear difference was..., shown by..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "Whereas",
+                "By contrast",
+                "Unlike",
+                "However",
+                "A second difference"
+              ],
+              "vocab_bank": [
+                "Spontaneous Generation",
+                "Germ Theory (1861)",
+                "Agar Jelly",
+                "Aniline Dyes",
+                "Koch’s Postulates (1882)"
+              ],
+              "red_flags": [
+                "One comparison alone is capped at 3/6 on Edexcel 4HI1 Paper 2B (a).",
+                "Every comparison MUST cite specific factual detail from BOTH named time periods."
+              ],
+              "checklist": [
+                "Explained TWO distinct differences in two short paragraphs.",
+                "Backed BOTH named periods with specific historical evidence inside each comparison.",
+                "Used clear comparative wording rather than separate summaries."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9"
           },
           {
             "type": "igcse_edexcel_causes_8",
@@ -4701,7 +5227,56 @@
                 "text": "<p>One decisive cause of bacteriology’s leap between 1860 and 1875 was the inspiring partnership and fierce national rivalry of Louis Pasteur and Robert Koch. Pasteur’s swan-necked flasks demolished spontaneous generation in 1861; following Germany’s victory in the 1870–71 Franco-Prussian War, both governments poured generous prestige funds into Pasteur’s Paris institute and Koch’s Berlin laboratory—driving rapid races to identify anthrax, cholera, and tuberculosis microbes.</p><p>A second vital cause was industrial and technological progress. Advances in optical glassmaking produced higher-powered oil-immersion microscopes capable of revealing tiny bacteria clearly for the first time. Simultaneously, booming European chemical industries produced synthetic aniline dyes that stained clear bacteria bright colours, while Koch’s solid agar plates allowed pure colonies to grow cleanly—turning microbe hunting into repeatable modern laboratory science. Furthermore, Koch’s strict four-step proof rules—linking one germ consistently to one disease—turned scattered claims into disciplined laboratory certainty. Supported by universities, state prizes, and booming European dye industries, both Paris and Berlin transformed medicine from uncertain bedside guesswork into rapid, repeatable scientific discovery within barely twenty years.</p>"
               }
             },
-            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Causes • Explicit Causal Links • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Cause 1 — Point, Evidence & Link",
+                  "prompt": "Explain one major cause from Louis Pasteur’s Germ Theory & Robert Koch’s Bacteriology (1861–1883) with named individuals, discoveries, laws, or events and show HOW it drove the outcome.",
+                  "starter": "One major cause was..., which led directly to..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Cause 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct cause in a new paragraph with equally concrete evidence and a closing link back to the question.",
+                  "starter": "A second key cause was..., because it enabled/forced..."
+                }
+              ],
+              "sentence_starters": [
+                "One major cause of this development was...",
+                "This was decisive because it meant that...",
+                "A second distinct cause was..., which directly triggered..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "A second cause was"
+              ],
+              "vocab_bank": [
+                "Spontaneous Generation",
+                "Germ Theory (1861)",
+                "Agar Jelly",
+                "Aniline Dyes",
+                "Koch’s Postulates (1882)"
+              ],
+              "red_flags": [
+                "Explaining only ONE cause caps an Edexcel 4HI1 Paper 2B (b) answer at 4/8.",
+                "Do not just describe what happened — explicitly connect each cause to the outcome named in the stem."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct causes.",
+                "Supported each cause with precise dates, names, and factual evidence.",
+                "Explicitly explained HOW each cause produced the outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -4732,7 +5307,62 @@
                 "text": "<p>Louis Pasteur and Robert Koch transformed nineteenth-century medicine from blind guesswork into laboratory science. Judging who contributed more between 1860 and 1905 requires weighing Pasteur’s foundational Germ Theory and vaccines against Koch’s pinpoint bacteriology and training of future scientists. Assessed carefully, Pasteur supplied the single greatest conceptual leap, yet Koch made that leap medically actionable against humanity’s deadliest diseases.</p><p>First, Louis Pasteur’s Germ Theory (1861) laid the cornerstone for everything that followed. Using simple swan-necked flasks, he disproved spontaneous generation and convinced surgeons like Joseph Lister to apply antiseptics immediately. Later, Pasteur pioneered laboratory vaccines—protecting flocks from anthrax and famously saving a bitten boy from deadly rabies in 1885—directly proving germs could be defeated proactively.</p><p>Second, Robert Koch mastered the crucial step Pasteur’s broad theory still lacked: linking one specific bacterium to one specific human disease. Developing solid agar cultures, photographic plates, and chemical stains, Koch identified the exact microbes behind anthrax (1876), tuberculosis (1882), and cholera (1883). His rigorous “postulates” created the gold-standard scientific method adopted across universities worldwide.</p><p>Third, both pioneers relied heavily on wider technology and competition. Without improved microscopes, industrial dyes, and generous French–German rivalry funding institutes, neither giant could have moved so swiftly. Crucially, Koch trained young scientists like Paul Ehrlich—sparking chemical “magic bullets” such as Salvarsan 606 by 1909.</p><p>Overall, I agree slightly that Pasteur contributed more overall: without Germ Theory unlocking the door in 1861, Koch’s later bacteriology could never have begun. Yet judged by precision in isolating specific killers and creating repeatable lab tools, Koch ranks virtually alongside him as co-founder of modern medicine. Crucial too was how each pioneer multiplied the impact of the other: without Pasteur demolishing spontaneous generation first, Koch would have lacked a convincing starting hypothesis; equally, without Koch’s solid agar plates, staining methods, and photographic proof, sceptics in Britain might have resisted Germ Theory for another generation. Together, French theory and German bacteriological method formed the inseparable twin engine behind modern infectious-disease medicine.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “Louis Pasteur contributed more than Robert Koch to medical progress between 1860 and 1905” using “Louis Pasteur’s Germ Theory and vaccines” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Louis Pasteur’s Germ Theory and vaccines; Robert Koch’s bacteriology and technology) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Robert Koch’s bacteriology and technology and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Spontaneous Generation",
+                "Germ Theory (1861)",
+                "Agar Jelly",
+                "Aniline Dyes",
+                "Koch’s Postulates (1882)"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9"
           }
         ]
       },
@@ -5795,7 +6425,56 @@
                 "text": "<p>First, infection control evolved from complete ignorance in 1860 to disciplined aseptic surgery by 1890. In 1860, blood-stained coats were worn proudly, instruments wiped casually on aprons, and post-amputation death rates approached 46 per cent. Following Joseph Lister’s carbolic acid breakthroughs (1865–67), theatres by 1890 kept germs out completely through steam-sterilised steel tools, scrubbed tiles, boiled gowns, face masks, and thin rubber gloves.</p><p>Second, what surgeons dared attempt changed remarkably. In 1860, internal operations inside chests or abdomens stayed rare desperate gambles because sepsis killed quickly. By 1890, combining reliable anaesthetics with aseptic cleanliness allowed surgeons to save thousands safely through routine appendectomies and deep internal repairs previously thought impossible.</p>"
               }
             },
-            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Explicit Differences • Facts From BOTH Periods • 8 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Comparison 1 (Difference Across Both Periods)",
+                  "prompt": "State one clear difference and prove it using specific historical detail from BOTH named years/periods in the same paragraph.",
+                  "starter": "One clear difference between the two periods was..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Comparison 2 (Second Distinct Difference)",
+                  "prompt": "Explain a second distinct difference in a new paragraph, again pairing named examples from BOTH periods.",
+                  "starter": "A second significant difference can be seen in..."
+                }
+              ],
+              "sentence_starters": [
+                "One major way the two periods differed was in...",
+                "Whereas in the earlier year..., by contrast in the later period...",
+                "A second clear difference was..., shown by..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "Whereas",
+                "By contrast",
+                "Unlike",
+                "However",
+                "A second difference"
+              ],
+              "vocab_bank": [
+                "Chloroform (1847)",
+                "The \"Black Period\" of Surgery",
+                "Antiseptic Surgery",
+                "Aseptic Surgery",
+                "steam steriliser (1881)"
+              ],
+              "red_flags": [
+                "One comparison alone is capped at 3/6 on Edexcel 4HI1 Paper 2B (a).",
+                "Every comparison MUST cite specific factual detail from BOTH named time periods."
+              ],
+              "checklist": [
+                "Explained TWO distinct differences in two short paragraphs.",
+                "Backed BOTH named periods with specific historical evidence inside each comparison.",
+                "Used clear comparative wording rather than separate summaries."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11"
           },
           {
             "type": "igcse_edexcel_causes_8",
@@ -5822,7 +6501,56 @@
                 "text": "<p>One essential cause of Lister’s breakthrough was his open-minded study of Louis Pasteur’s Germ Theory. Unlike conservative colleagues clinging to miasma, Lister recognised the direct parallel between microbes rotting wine and microbes infecting open surgical fractures—giving him a clear scientific target instead of blaming foul smells.</p><p>A second practical cause was Lister’s methodical adoption of carbolic acid (already used to disinfect sewage in Carlisle). Starting on eleven-year-old James Greenlees’s broken leg in 1865, Lister soaked instruments, bandages, and hands in carbolic solution and later operated beneath a fine carbolic mist. Although doctors disliked its stinging smell and cracked skin, documented evidence showing mortality plunging from 46 per cent to 15 per cent eventually won widespread conversion—unlocking the aseptic revolution of the 1890s. Even though British rivals initially mocked his stinging mist and doubted invisible germs, Koch’s proof that specific bacteria caused wound infection sealed Lister’s reputation by 1878. From that turning point onward, keeping operating theatres clean became a non-negotiable rule rather than a curious experiment restricted to Glasgow.</p>"
               }
             },
-            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Causes • Explicit Causal Links • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Cause 1 — Point, Evidence & Link",
+                  "prompt": "Explain one major cause from Joseph Lister, Carbolic Acid & the Surgical Revolution (1846–1890s) with named individuals, discoveries, laws, or events and show HOW it drove the outcome.",
+                  "starter": "One major cause was..., which led directly to..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Cause 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct cause in a new paragraph with equally concrete evidence and a closing link back to the question.",
+                  "starter": "A second key cause was..., because it enabled/forced..."
+                }
+              ],
+              "sentence_starters": [
+                "One major cause of this development was...",
+                "This was decisive because it meant that...",
+                "A second distinct cause was..., which directly triggered..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "A second cause was"
+              ],
+              "vocab_bank": [
+                "Chloroform (1847)",
+                "The \"Black Period\" of Surgery",
+                "Antiseptic Surgery",
+                "Aseptic Surgery",
+                "steam steriliser (1881)"
+              ],
+              "red_flags": [
+                "Explaining only ONE cause caps an Edexcel 4HI1 Paper 2B (b) answer at 4/8.",
+                "Do not just describe what happened — explicitly connect each cause to the outcome named in the stem."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct causes.",
+                "Supported each cause with precise dates, names, and factual evidence.",
+                "Explicitly explained HOW each cause produced the outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -5853,7 +6581,62 @@
                 "text": "<p>When Joseph Lister treated a crushed boy’s leg with carbolic acid in Glasgow in 1865, surgical mortality began falling dramatically. Judging whether carbolic acid was the single most important factor making surgery safer across 1848–1905 requires weighing antisepsis against Pasteur’s science, Simpson’s anaesthetics, and aseptic theatres. Assessed carefully, Lister delivered the crucial practical turning point conquering sepsis, yet depended inseparably upon Germ Theory and anaesthetics.</p><p>First, Lister’s carbolic acid transformed surgical survival faster than any single tool of his era. Following chloroform’s introduction, longer operations had triggered soaring sepsis deaths. By killing microbes directly on wounds, hands, and instruments, Lister cut mortality from 46 per cent down to 15 per cent inside Glasgow wards—proving infection was preventable rather than inevitable.</p><p>Second, however, anaesthetics such as chloroform (1847) solved the equally essential barrier of pain and shock. Before Simpson, terrifying speed prevented delicate surgery; without pain control, even spotless antiseptic theatres could not undertake lengthy internal repairs.</p><p>Third, Lister’s work rested squarely on Pasteur’s Germ Theory (1861) and soon evolved into superior aseptic surgery by the 1890s. Surgeons hated carbolic acid’s stinging vapour and reddened hands; inspired by Lister’s core germ-free goal, German and American pioneers replaced chemical sprays with steam-sterilised instruments, washable rooms, surgical gowns, masks, and thin rubber gloves—making operating theatres truly modern.</p><p>Overall, I agree largely that Lister was the decisive practical turning point—because without defeating sepsis, anaesthetics actually made surgery deadlier temporarily. Yet lasting surgical safety between 1848 and 1905 belonged jointly to Pasteur’s science, Simpson’s pain relief, Lister’s antiseptics, and the aseptic theatres that perfected his breakthrough. Indeed, Lister’s true triumph lay not in the stinging chemical itself—which later aseptic pioneers wisely abandoned—but in proving decisively that post-operative sepsis was preventable human error rather than unavoidable fate. By linking Pasteur’s laboratory science directly to hospital dressings, Lister unlocked the modern surgical era. Seen across the entire century, Lister turned laboratory microbiology into everyday life-saving surgical discipline.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “Joseph Lister” using “Joseph Lister and carbolic acid antiseptics” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Joseph Lister and carbolic acid antiseptics; Anaesthetics and aseptic surgery) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Anaesthetics and aseptic surgery and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Chloroform (1847)",
+                "The \"Black Period\" of Surgery",
+                "Antiseptic Surgery",
+                "Aseptic Surgery",
+                "steam steriliser (1881)"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11"
           }
         ]
       },
@@ -6962,7 +7745,59 @@
                 "text": "<p>First, scientific disease prevention expanded dramatically between 1848 and 1905. In 1848, doctors relied on ineffective remedies—bleeding, purgatives, and scented pomanders—leaving only smallpox vaccination available. By 1905, building directly on Germ Theory, Pasteur’s teams developed vaccines against anthrax and rabies, while Behring and Koch produced diphtheria antitoxins saving thousands of children annually.</p><p>Second, researchers gained a clear target for internal cures. In 1848, nobody knew what caused infection inside the blood. By 1905, Paul Ehrlich—inspired by chemical stains lighting up individual bacteria—was systematically testing synthetic compounds to kill germs without harming human cells, culminating in Salvarsan 606 (1909), the world’s first targeted chemical “magic bullet”.</p>"
               }
             },
-            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Explicit Differences • Facts From BOTH Periods • 8 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Comparison 1 (Difference Across Both Periods)",
+                  "prompt": "State one clear difference and prove it using specific historical detail from BOTH named years/periods in the same paragraph.",
+                  "starter": "One clear difference between the two periods was..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Comparison 2 (Second Distinct Difference)",
+                  "prompt": "Explain a second distinct difference in a new paragraph, again pairing named examples from BOTH periods.",
+                  "starter": "A second significant difference can be seen in..."
+                }
+              ],
+              "sentence_starters": [
+                "One major way the two periods differed was in...",
+                "Whereas in the earlier year..., by contrast in the later period...",
+                "A second clear difference was..., shown by..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "Whereas",
+                "By contrast",
+                "Unlike",
+                "However",
+                "A second difference"
+              ],
+              "vocab_bank": [
+                "Germ Theory",
+                "Spontaneous generation",
+                "Swan-neck flask",
+                "Robert Koch",
+                "Agar",
+                "Paul Ehrlich",
+                "Magic bullets",
+                "Salvarsan 606"
+              ],
+              "red_flags": [
+                "One comparison alone is capped at 3/6 on Edexcel 4HI1 Paper 2B (a).",
+                "Every comparison MUST cite specific factual detail from BOTH named time periods."
+              ],
+              "checklist": [
+                "Explained TWO distinct differences in two short paragraphs.",
+                "Backed BOTH named periods with specific historical evidence inside each comparison.",
+                "Used clear comparative wording rather than separate summaries."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13"
           },
           {
             "type": "igcse_edexcel_causes_8",
@@ -6989,7 +7824,59 @@
                 "text": "<p>One essential cause of Salvarsan 606’s discovery was the breakthrough insight linking synthetic dyes to specific microbes. Trained in Robert Koch’s Berlin circle, Paul Ehrlich noticed industrial chemical dyes attached selectively to individual bacteria while leaving surrounding tissue untouched. That observation inspired his famous “magic bullet” goal: designing a chemical weapon hunting down a single microbe inside the human bloodstream safely.</p><p>A second vital cause was methodical international teamwork and strong German state funding. Working patiently over years inside a well-resourced institute, Ehrlich’s team produced over six hundred arsenic compounds testing each against syphilis. When Japanese researcher Sahachiro Hata joined the lab and carefully re-tested discarded sample 606 in 1909, it wiped out syphilis bacteria—marking humanity’s first targeted chemical cure and launching modern chemotherapy. Crucially, industrial chemistry and medical science worked hand in hand: Germany’s giant dye factories supplied both raw compounds and funding unmatched by small private clinics. When Hata carefully confirmed Salvarsan 606 killed syphilis spirochaetes inside infected tissues, researchers worldwide gained a repeatable blueprint for curing bacterial disease chemically.</p>"
               }
             },
-            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Causes • Explicit Causal Links • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Cause 1 — Point, Evidence & Link",
+                  "prompt": "Explain one major cause from Vaccines, Paul Ehrlich & Magic Bullets (1875–1909) with named individuals, discoveries, laws, or events and show HOW it drove the outcome.",
+                  "starter": "One major cause was..., which led directly to..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Cause 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct cause in a new paragraph with equally concrete evidence and a closing link back to the question.",
+                  "starter": "A second key cause was..., because it enabled/forced..."
+                }
+              ],
+              "sentence_starters": [
+                "One major cause of this development was...",
+                "This was decisive because it meant that...",
+                "A second distinct cause was..., which directly triggered..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "A second cause was"
+              ],
+              "vocab_bank": [
+                "Germ Theory",
+                "Spontaneous generation",
+                "Swan-neck flask",
+                "Robert Koch",
+                "Agar",
+                "Paul Ehrlich",
+                "Magic bullets",
+                "Salvarsan 606"
+              ],
+              "red_flags": [
+                "Explaining only ONE cause caps an Edexcel 4HI1 Paper 2B (b) answer at 4/8.",
+                "Do not just describe what happened — explicitly connect each cause to the outcome named in the stem."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct causes.",
+                "Supported each cause with precise dates, names, and factual evidence.",
+                "Explicitly explained HOW each cause produced the outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -7020,7 +7907,65 @@
                 "text": "<p>Between 1875 and 1905, medicine moved rapidly from understanding germs to preventing and attacking them directly. Judging whether Paul Ehrlich and magic bullets represented the biggest advance requires weighing targeted chemical cures against life-saving vaccines and sweeping sanitary laws. Assessed carefully, Ehrlich launched an unforgettable revolution in curing disease—yet vaccines and clean-water laws actually saved vastly more lives during those thirty years.</p><p>First, Paul Ehrlich’s magic-bullet concept undeniably changed medical ambition forever. Inspired by selective chemical stains, Ehrlich spent decades testing hundreds of compounds, culminating with Sahachiro Hata in Salvarsan 606 (1909) curing syphilis directly inside the body. Even though Salvarsan appeared just after 1905 and carried toxic arsenic risks, it proved internal infections could be hunted down chemically—paving the path toward sulphonamides and antibiotics.</p><p>Second, however, vaccines and antitoxins achieved far greater immediate survival inside 1875–1905. Pasteur’s anthrax (1881) and rabies (1885) vaccines proved germs could be defeated beforehand, while diphtheria antitoxin slashed terrifying childhood deaths across European hospitals during the 1890s. Robert Koch’s isolation of tuberculosis (1882) and cholera (1883) sharpened targeted diagnosis dramatically too.</p><p>Third, public-health reform dwarfing single clinics protected millions daily. Compulsory clean water, sewers, refuse collection, and housing standards under the 1875 Public Health Act cut typhoid, cholera, and diarrhoeal mortality steeply across Britain’s booming industrial towns.</p><p>Overall, I disagree slightly that magic bullets were the biggest advance strictly within 1875–1905. Measured by future scientific legacy, Ehrlich’s breakthrough was monumental; yet measured by lives saved inside those exact decades, vaccines, Koch’s bacteriology, and compulsory sanitary laws transformed everyday survival far more powerfully. Even inside clinics, Ehrlich’s greatest immediate legacy was methodological rather than purely clinical: teaching scientists to screen synthetic molecules methodically until a selective compound struck the microbe alone. Paired with Pasteur’s vaccines and clean municipal water, targeted chemical testing completed a remarkable leap from helpless Victorian bleeding. Ehrlich therefore inaugurated a revolutionary future of targeted cures rather than eclipsing prevention during his own lifetime.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “Paul Ehrlich and magic bullets were the biggest advance in medicine between 1875 and 1905” using “Vaccines and germ-specific research” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Vaccines and germ-specific research; Paul Ehrlich and Salvarsan 606) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Paul Ehrlich and Salvarsan 606 and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Germ Theory",
+                "Spontaneous generation",
+                "Swan-neck flask",
+                "Robert Koch",
+                "Agar",
+                "Paul Ehrlich",
+                "Magic bullets",
+                "Salvarsan 606"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13"
           }
         ]
       },
@@ -8141,7 +9086,59 @@
                 "text": "<p>First, compulsion transformed sanitary law between 1848 and 1875. Under the weak 1848 Public Health Act, towns only built drains if local taxpayers voluntarily requested a health board—meaning many booming industrial cities did nothing to keep rates low. By contrast, Disraeli’s 1875 Public Health Act forced every local authority nationwide by law to provide sewers, clean water, and waste removal.</p><p>Second, housing and city monitoring expanded sharply. In 1848, Britain possessed zero nationwide rules against shoddy slum building or poisoned food. By 1875, paired with the Artisans’ Dwellings Act enabling slum clearance, councils enforced proper building standards, paved streets, street lighting, food-safety checks, and appointed salaried Medical Officers of Health—dramatically lowering urban epidemic deaths.</p>"
               }
             },
-            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Explicit Differences • Facts From BOTH Periods • 8 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Comparison 1 (Difference Across Both Periods)",
+                  "prompt": "State one clear difference and prove it using specific historical detail from BOTH named years/periods in the same paragraph.",
+                  "starter": "One clear difference between the two periods was..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Comparison 2 (Second Distinct Difference)",
+                  "prompt": "Explain a second distinct difference in a new paragraph, again pairing named examples from BOTH periods.",
+                  "starter": "A second significant difference can be seen in..."
+                }
+              ],
+              "sentence_starters": [
+                "One major way the two periods differed was in...",
+                "Whereas in the earlier year..., by contrast in the later period...",
+                "A second clear difference was..., shown by..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "Whereas",
+                "By contrast",
+                "Unlike",
+                "However",
+                "A second difference"
+              ],
+              "vocab_bank": [
+                "Great Stink",
+                "Joseph Bazalgette",
+                "Interceptor sewers",
+                "1867 Reform Act",
+                "1875 Public Health Act",
+                "Medical Officer of Health",
+                "Artisans’ Dwellings Act",
+                "End of laissez-faire"
+              ],
+              "red_flags": [
+                "One comparison alone is capped at 3/6 on Edexcel 4HI1 Paper 2B (a).",
+                "Every comparison MUST cite specific factual detail from BOTH named time periods."
+              ],
+              "checklist": [
+                "Explained TWO distinct differences in two short paragraphs.",
+                "Backed BOTH named periods with specific historical evidence inside each comparison.",
+                "Used clear comparative wording rather than separate summaries."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15"
           },
           {
             "type": "igcse_edexcel_causes_8",
@@ -8168,7 +9165,59 @@
                 "text": "<p>One critical cause driving the 1875 Public Health Act was irresistible scientific and practical proof. By the 1870s, Pasteur’s Germ Theory (1861) had discredited miasma guesswork, while Joseph Bazalgette’s massive London intercepting sewers—built after the unbearable 1858 Great Stink—had visibly ended repeated cholera epidemics in the capital, proving public-health engineering worked.</p><p>A second transformative cause was political change after the 1867 Reform Act. Extending voting rights to roughly one million working-class town men shattered old laissez-faire apathy. Conservative leader Benjamin Disraeli championed “Sanitas sanitatum” (“health of the people”) to win vital working-class votes—driving Parliament to pass both the compulsory 1875 Public Health Act and the Artisans’ Dwellings Act tackling slum clearance nationwide. Equally vital, rising civic pride encouraged growing industrial cities like Birmingham to borrow cheap government funds building clean reservoirs, paved streets, and council housing. By tying scientific certainty directly to working-class votes and municipal authority, Parliament finally buried decades of timid voluntary health boards permanently.</p>"
               }
             },
-            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Causes • Explicit Causal Links • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Cause 1 — Point, Evidence & Link",
+                  "prompt": "Explain one major cause from Great Stink, Clean Water & the 1875 Public Health Act (1858–1905) with named individuals, discoveries, laws, or events and show HOW it drove the outcome.",
+                  "starter": "One major cause was..., which led directly to..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Cause 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct cause in a new paragraph with equally concrete evidence and a closing link back to the question.",
+                  "starter": "A second key cause was..., because it enabled/forced..."
+                }
+              ],
+              "sentence_starters": [
+                "One major cause of this development was...",
+                "This was decisive because it meant that...",
+                "A second distinct cause was..., which directly triggered..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "A second cause was"
+              ],
+              "vocab_bank": [
+                "Great Stink",
+                "Joseph Bazalgette",
+                "Interceptor sewers",
+                "1867 Reform Act",
+                "1875 Public Health Act",
+                "Medical Officer of Health",
+                "Artisans’ Dwellings Act",
+                "End of laissez-faire"
+              ],
+              "red_flags": [
+                "Explaining only ONE cause caps an Edexcel 4HI1 Paper 2B (b) answer at 4/8.",
+                "Do not just describe what happened — explicitly connect each cause to the outcome named in the stem."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct causes.",
+                "Supported each cause with precise dates, names, and factual evidence.",
+                "Explicitly explained HOW each cause produced the outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -8199,7 +9248,65 @@
                 "text": "<p>In 1875, Benjamin Disraeli’s government passed Britain’s landmark compulsory Public Health Act. Judging whether that Act alone was the main reason urban health improved across 1858–1905 requires weighing national law against scientific discovery, London engineering, and persistent slum poverty. Assessed carefully, the 1875 Act was the most sweeping practical catalyst nationwide—turning Germ Theory into enforceable daily clean water—yet relied heavily upon science and ongoing slum reform.</p><p>First, the 1875 Act transformed Britain’s entire urban map permanently. Previously, towns chose voluntarily whether to spend taxes on drains. Compelling every council to deliver pure piped water, sealed sewers, regular refuse collection, paved streets, food checks, and salaried Medical Officers slashed deadly typhoid and cholera outbreaks steeply across industrial cities.</p><p>Second, scientific breakthroughs gave politicians both proof and urgency. Pasteur’s Germ Theory (1861) and Robert Koch’s isolation of tuberculosis (1882) and cholera (1883) ended miasma doubt—convincing sceptical ratepayers that clean water genuinely saved lives. At the same time, London’s giant intercepting sewers engineered by Joseph Bazalgette after the 1858 Great Stink offered an unmistakable real-world triumph.</p><p>Third, slum clearance and housing limits exposed remaining gaps. Although the 1875 Artisans’ Dwellings Act empowered councils to clear squalid back-to-backs, high rebuilding costs left millions living inside damp, overcrowded tenements with poor nutrition—explaining why poverty-linked sickness still demanded Liberal social reforms after 1906.</p><p>Overall, I agree largely that the 1875 Public Health Act was the main practical reason urban health improved between 1858 and 1905. Science explained the enemy and Bazalgette built the blueprint, yet compulsory parliamentary law finally carried clean water and sanitation into ordinary streets across Britain. Historians also point to the 1867 Reform Act as the silent lever enabling 1875’s sweep: newly enfranchised urban workers demanded clean water and safer housing rather than tax cuts alone. Lawmakers delivered enforceable national hygiene, yet rising wages and medical science proved essential allies finishing what statutes began. Only by linking Germ Theory, democratic votes, and enforceable municipal budgets did Britain conquer repeated Victorian epidemics.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “The 1875 Public Health Act was the main reason urban health improved between 1858 and 1905” using “Clean water, sewers, and 1875 Act” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Clean water, sewers, and 1875 Act; Slum clearance and scientific discoveries) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Slum clearance and scientific discoveries and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Great Stink",
+                "Joseph Bazalgette",
+                "Interceptor sewers",
+                "1867 Reform Act",
+                "1875 Public Health Act",
+                "Medical Officer of Health",
+                "Artisans’ Dwellings Act",
+                "End of laissez-faire"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15"
           }
         ]
       },
@@ -9287,7 +10394,59 @@
                 "text": "<p>First, the focus of state responsibility widened dramatically from environment to individuals between 1875 and 1914. In 1875, compulsory laws tackled public infrastructure—pure water, sewers, and rubbish collection—yet still left working families bearing private doctor fees and starving during illness. By 1914, Liberal reforms (1906–14) stepped straight inside family life with free school meals, medical checks, and weekly old-age pensions for poorer citizens over seventy.</p><p>Second, the old laissez-faire barrier collapsed permanently. In 1875, impoverished workers losing jobs due to illness risked humiliating Poor Law workhouses. By 1914, Lloyd George’s 1911 National Insurance Act created compulsory contributory sickness and unemployment cover—guaranteeing paid sick leave, free GP consultations, and medicine for millions of insured workers across Britain.</p>"
               }
             },
-            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Explicit Differences • Facts From BOTH Periods • 8 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Comparison 1 (Difference Across Both Periods)",
+                  "prompt": "State one clear difference and prove it using specific historical detail from BOTH named years/periods in the same paragraph.",
+                  "starter": "One clear difference between the two periods was..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Comparison 2 (Second Distinct Difference)",
+                  "prompt": "Explain a second distinct difference in a new paragraph, again pairing named examples from BOTH periods.",
+                  "starter": "A second significant difference can be seen in..."
+                }
+              ],
+              "sentence_starters": [
+                "One major way the two periods differed was in...",
+                "Whereas in the earlier year..., by contrast in the later period...",
+                "A second clear difference was..., shown by..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "Whereas",
+                "By contrast",
+                "Unlike",
+                "However",
+                "A second difference"
+              ],
+              "vocab_bank": [
+                "Charles Booth",
+                "Seebohm Rowntree",
+                "Boer War fitness crisis",
+                "Liberal Social Reforms",
+                "Old Age Pensions Act",
+                "1911 National Insurance",
+                "Emergency Medical Service",
+                "Beveridge Report"
+              ],
+              "red_flags": [
+                "One comparison alone is capped at 3/6 on Edexcel 4HI1 Paper 2B (a).",
+                "Every comparison MUST cite specific factual detail from BOTH named time periods."
+              ],
+              "checklist": [
+                "Explained TWO distinct differences in two short paragraphs.",
+                "Backed BOTH named periods with specific historical evidence inside each comparison.",
+                "Used clear comparative wording rather than separate summaries."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 17"
           },
           {
             "type": "igcse_edexcel_causes_8",
@@ -9314,7 +10473,59 @@
                 "text": "<p>One decisive cause sparking the Liberal social reforms was national alarm during the Boer War (1899–1902). Army doctors rejected roughly 40 per cent of eager British volunteers as physically unfit—suffering stunted growth, bad teeth, and rickets caused by urban poverty. Fearing Britain could not defend its empire against rising rivals like Germany, leaders urgently demanded healthier children and workers.</p><p>A second compelling cause was rigorous social research by Charles Booth in London and Seebohm Rowntree in York. Both proved roughly 30 per cent of citizens lived inside severe poverty caused by low wages, illness, and old age rather than personal laziness. Combined with growing Labour Party competition for working-class votes after 1906, those findings drove David Lloyd George and Winston Churchill to pass school meals, old-age pensions (1908), and the 1911 National Insurance Act. Crucially, reforming leaders like David Lloyd George and Winston Churchill argued Britain could no longer rely on private charity during industrial downturns. Facing rising German economic strength and shocking Boer War fitness stats, Parliament broke strict laissez-faire permanently—funding school meals, pensions, and contributory sick pay through progressive taxation.</p>"
               }
             },
-            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Causes • Explicit Causal Links • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Cause 1 — Point, Evidence & Link",
+                  "prompt": "Explain one major cause from Liberal Social Reforms (1906–14) & the Origins of Welfare (1900–1942) with named individuals, discoveries, laws, or events and show HOW it drove the outcome.",
+                  "starter": "One major cause was..., which led directly to..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Cause 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct cause in a new paragraph with equally concrete evidence and a closing link back to the question.",
+                  "starter": "A second key cause was..., because it enabled/forced..."
+                }
+              ],
+              "sentence_starters": [
+                "One major cause of this development was...",
+                "This was decisive because it meant that...",
+                "A second distinct cause was..., which directly triggered..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "A second cause was"
+              ],
+              "vocab_bank": [
+                "Charles Booth",
+                "Seebohm Rowntree",
+                "Boer War fitness crisis",
+                "Liberal Social Reforms",
+                "Old Age Pensions Act",
+                "1911 National Insurance",
+                "Emergency Medical Service",
+                "Beveridge Report"
+              ],
+              "red_flags": [
+                "Explaining only ONE cause caps an Edexcel 4HI1 Paper 2B (b) answer at 4/8.",
+                "Do not just describe what happened — explicitly connect each cause to the outcome named in the stem."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct causes.",
+                "Supported each cause with precise dates, names, and factual evidence.",
+                "Explicitly explained HOW each cause produced the outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -9345,7 +10556,65 @@
                 "text": "<p>Between 1906 and 1914, Britain’s Liberal government abandoned strict laissez-faire to pass landmark health and welfare reforms. Judging whether the 1911 National Insurance Act was the most important requires weighing contributory worker cover against free school meals, medical checks, and old-age pensions. Assessed carefully, National Insurance represented the boldest structural breakthrough—yet major exclusions left earlier acts vital for protecting Britain’s poorest citizens.</p><p>First, the 1911 National Insurance Act transformed working-class security profoundly. Funded jointly by workers, employers, and taxes, it provided free GP access, medicine, and weekly sickness cash for over 13 million insured workers—shielding families from instant ruin whenever breadwinners fell ill and creating the administrative ancestor of Britain’s post-1945 welfare state.</p><p>Second, however, sharp limits stopped National Insurance from covering everyone. Unpaid housewives, children, casual labourers, and long-term unemployed people fell outside the scheme entirely—meaning the poorest families still relied on charity or hated workhouses when hospital bills arrived.</p><p>Third, school meals, medical inspections, and old-age pensions delivered life-changing support straight to vulnerable groups. Free school meals (1906) and mandatory medical checks (1907) improved children’s teeth, weight, and attendance dramatically, while 1908 old-age pensions gave over half a million poor citizens over seventy five shillings weekly—lifting immense dignity away from dreaded workhouse gates.</p><p>Overall, I agree largely that the 1911 National Insurance Act stood out as the single most ambitious structural reform, proving taxes could insure millions against illness. Yet measured by reaching helpless children and elders excluded from workplace stamps, school meals and old-age pensions proved indispensable companions shaping healthier generations across Britain. Critics from the right warned taxes would weaken thrift, while socialists complained five shillings a week barely covered rent or excluded hospital beds entirely. Nevertheless, compared against Victorian Poor Law humiliation, Britain’s 1906–14 Liberal package dismantled laissez-faire irreversibly and sketched the direct foundation for Beveridge’s 1942 welfare vision. That decisive 1906–14 precedent guided wartime planning and paved the straight road toward 1948’s National Health Service.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “The 1911 National Insurance Act was the most important Liberal social reform (1906–14)” using “School meals and old-age pensions” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (School meals and old-age pensions; National Insurance Act (1911)) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including National Insurance Act (1911) and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Charles Booth",
+                "Seebohm Rowntree",
+                "Boer War fitness crisis",
+                "Liberal Social Reforms",
+                "Old Age Pensions Act",
+                "1911 National Insurance",
+                "Emergency Medical Service",
+                "Beveridge Report"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 17"
           }
         ]
       },
@@ -10412,7 +11681,56 @@
                 "text": "<p>First, battlefield trauma technology leaped forward sharply between 1905 and 1918. In 1905, X-ray machines were fragile, slow glass setups restricted strictly to urban hospitals, leaving shrapnel detection difficult. By 1918, following Marie Curie’s pioneering units, robust mobile X-ray vans operated right behind the Western Front trenches—allowing surgeons to pinpoint deeply lodged bullets and metal fragments within minutes before operating.</p><p>Second, survival rates for shattered limbs improved dramatically. In 1905, severe compound thigh fractures commonly ended in fatal blood loss or gas gangrene. By 1918, disciplined use of the Thomas splint held shattered femurs rigidly in traction during evacuation—slashing mortality from roughly 80 per cent down to around 20 per cent alongside urgent Carrel–Dakin chemical wound washing.</p>"
               }
             },
-            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Explicit Differences • Facts From BOTH Periods • 8 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Comparison 1 (Difference Across Both Periods)",
+                  "prompt": "State one clear difference and prove it using specific historical detail from BOTH named years/periods in the same paragraph.",
+                  "starter": "One clear difference between the two periods was..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Comparison 2 (Second Distinct Difference)",
+                  "prompt": "Explain a second distinct difference in a new paragraph, again pairing named examples from BOTH periods.",
+                  "starter": "A second significant difference can be seen in..."
+                }
+              ],
+              "sentence_starters": [
+                "One major way the two periods differed was in...",
+                "Whereas in the earlier year..., by contrast in the later period...",
+                "A second clear difference was..., shown by..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "Whereas",
+                "By contrast",
+                "Unlike",
+                "However",
+                "A second difference"
+              ],
+              "vocab_bank": [
+                "Compound Fracture",
+                "Thomas Splint",
+                "Traction",
+                "Wound Debridement",
+                "Carrel-Dakin Method"
+              ],
+              "red_flags": [
+                "One comparison alone is capped at 3/6 on Edexcel 4HI1 Paper 2B (a).",
+                "Every comparison MUST cite specific factual detail from BOTH named time periods."
+              ],
+              "checklist": [
+                "Explained TWO distinct differences in two short paragraphs.",
+                "Backed BOTH named periods with specific historical evidence inside each comparison.",
+                "Used clear comparative wording rather than separate summaries."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19"
           },
           {
             "type": "igcse_edexcel_causes_8",
@@ -10439,7 +11757,56 @@
                 "text": "<p>One urgent cause accelerating surgical change during 1914–18 was the unprecedented destructiveness of industrial trench wounds. Muddy Belgian and French farmland carried deadly bacteria deep inside shrapnel tears, while high-velocity bullets shattered bones far worse than nineteenth-century muskets. Facing catastrophic losses—80 per cent dying from broken femurs initially—RAMC surgeons urgently adopted wound debridement, Carrel–Dakin irrigation, and the Thomas splint to save lives quickly.</p><p>A second essential cause was massive wartime organisation and cooperation. Unlike slow, underfunded peacetime hospitals competing for donations, armies poured vast resources into organised evacuation chains linking aid posts, Dressing Stations, and advanced Casualty Clearing Stations. Bringing hundreds of top surgeons, radiologists, and nurses together under immense pressure let breakthroughs like mobile X-rays spread rapidly nationwide once peace returned in 1918. Importantly, military discipline also enforced consistency: once senior doctors saw Thomas splints cut thigh-fracture deaths dramatically, every stretcher bearer trained to apply them immediately inside muddy forward posts. Combined with well-equipped Casualty Clearing Stations, industrial warfare paradoxically produced dramatic leaps in emergency trauma survival.</p>"
               }
             },
-            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Causes • Explicit Causal Links • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Cause 1 — Point, Evidence & Link",
+                  "prompt": "Explain one major cause from WWI Surgery: Thomas Splint, Debridement & Mobile X-Rays (1914–1918) with named individuals, discoveries, laws, or events and show HOW it drove the outcome.",
+                  "starter": "One major cause was..., which led directly to..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Cause 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct cause in a new paragraph with equally concrete evidence and a closing link back to the question.",
+                  "starter": "A second key cause was..., because it enabled/forced..."
+                }
+              ],
+              "sentence_starters": [
+                "One major cause of this development was...",
+                "This was decisive because it meant that...",
+                "A second distinct cause was..., which directly triggered..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "A second cause was"
+              ],
+              "vocab_bank": [
+                "Compound Fracture",
+                "Thomas Splint",
+                "Traction",
+                "Wound Debridement",
+                "Carrel-Dakin Method"
+              ],
+              "red_flags": [
+                "Explaining only ONE cause caps an Edexcel 4HI1 Paper 2B (b) answer at 4/8.",
+                "Do not just describe what happened — explicitly connect each cause to the outcome named in the stem."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct causes.",
+                "Supported each cause with precise dates, names, and factual evidence.",
+                "Explicitly explained HOW each cause produced the outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -10470,7 +11837,62 @@
                 "text": "<p>When First World War artillery tore through millions of soldiers, surgeons faced deadly shrapnel, shock, and shattered bones on an unimaginable scale. Judging whether mobile X-rays were the single most important breakthrough requires weighing diagnostic speed against the Thomas splint, blood transfusions, and facial plastic surgery. Assessed carefully, mobile X-rays made operations far safer and faster, yet the Thomas splint and stored blood transfusions directly saved even greater numbers of lives.</p><p>First, mobile X-rays transformed surgical accuracy behind the trenches. Fragile pre-war sets could never survive muddy roads; pioneering mobile vans—championed by Marie Curie and British RAMC units—located deep bullets, shell splinters, and bone fragments precisely inside Casualty Clearing Stations. Pinpoint imaging reduced dangerous blind probing dramatically, saving limbs and lowering infection risks.</p><p>Second, the Thomas splint delivered perhaps the most dramatic single survival leap of the war. Early in 1914, shattered thigh bones killed roughly 80 per cent of casualties through shock, internal bleeding, and agonising transport. Applied systematically from 1916, the simple iron splint stretched broken legs firmly—slashing mortality steeply down to around 20 per cent.</p><p>Third, blood transfusions and plastic surgery tackled fatal shock and lifelong trauma. Adding sodium citrate stopped blood clotting, letting armies store donated blood ahead of battles like Cambrai (1917). Meanwhile, Harold Gillies at Queen’s Hospital, Sidcup perfected tubed-pedicle skin grafts—reconstructing devastating facial wounds for thousands of recovering veterans.</p><p>Overall, I disagree slightly that mobile X-rays were the most important single advance. Measured by guiding cleaner operations, X-rays proved invaluable; yet measured strictly by immediate deaths prevented on the Western Front, the Thomas splint and stored blood transfusions saved even more lives—working alongside X-rays and plastic surgery to modernise trauma care forever. Even more telling, British surgeons still depended heavily on rapid evacuation via horse wagons, motor ambulances, and hospital trains to reach surgical tables in time. Thus X-rays shone brightest as part of a tightly linked wartime chain alongside wound debridement, blood storage, and rapid mechanical splinting. Evaluated across lives saved, mechanical immobilisation and blood storage rivalled or exceeded diagnostic imaging.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “X-rays were the most important surgical breakthrough of the First World War (1914–18)” using “X-rays and the Thomas splint” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (X-rays and the Thomas splint; Blood transfusions and plastic surgery) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Blood transfusions and plastic surgery and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Compound Fracture",
+                "Thomas Splint",
+                "Traction",
+                "Wound Debridement",
+                "Carrel-Dakin Method"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19"
           }
         ]
       },
@@ -11566,7 +12988,56 @@
                 "text": "<p>First, storage capability changed completely between 1905 and 1918. Although Landsteiner’s 1901 blood-group discovery reduced deadly rejection, transfusions in 1905 still demanded direct artery-to-vein transfer before blood clotted uselessly. By 1918, following 1914–15 discoveries that sodium citrate prevented clotting and refrigeration kept blood fresh for weeks, surgeons built true chilled blood banks ready before soldiers even arrived.</p><p>Second, wartime scale transformed blood transfusions into routine life-saving care. In 1905, only a handful of city specialists attempted transfusions. By 1918—proven decisively by Oswald Robertson’s blood depot serving wounded troops at Cambrai (November 1917)—Group O universal donor bottles moved forward straight to Casualty Clearing Stations, rescuing countless men from fatal shock.</p>"
               }
             },
-            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Explicit Differences • Facts From BOTH Periods • 8 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Comparison 1 (Difference Across Both Periods)",
+                  "prompt": "State one clear difference and prove it using specific historical detail from BOTH named years/periods in the same paragraph.",
+                  "starter": "One clear difference between the two periods was..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Comparison 2 (Second Distinct Difference)",
+                  "prompt": "Explain a second distinct difference in a new paragraph, again pairing named examples from BOTH periods.",
+                  "starter": "A second significant difference can be seen in..."
+                }
+              ],
+              "sentence_starters": [
+                "One major way the two periods differed was in...",
+                "Whereas in the earlier year..., by contrast in the later period...",
+                "A second clear difference was..., shown by..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "Whereas",
+                "By contrast",
+                "Unlike",
+                "However",
+                "A second difference"
+              ],
+              "vocab_bank": [
+                "Sodium Citrate",
+                "Blood Depot",
+                "Harvey Cushing",
+                "Harold Gillies",
+                "Tubed Pedicle"
+              ],
+              "red_flags": [
+                "One comparison alone is capped at 3/6 on Edexcel 4HI1 Paper 2B (a).",
+                "Every comparison MUST cite specific factual detail from BOTH named time periods."
+              ],
+              "checklist": [
+                "Explained TWO distinct differences in two short paragraphs.",
+                "Backed BOTH named periods with specific historical evidence inside each comparison.",
+                "Used clear comparative wording rather than separate summaries."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 21"
           },
           {
             "type": "igcse_edexcel_causes_8",
@@ -11593,7 +13064,56 @@
                 "text": "<p>One grim cause driving plastic surgery during 1914–18 was the horrific scale of facial disfigurement produced by trench warfare. Steel helmets arrived late, and men peering over muddy parapets endured high-explosive shells and shrapnel shattering jaws, noses, and cheeks—injuries survivors had rarely lived through in earlier wars before anaesthetics and antiseptics existed.</p><p>A second decisive cause was visionary teamwork supported by army funding. Dedicated surgeon Harold Gillies opened Queen’s Hospital, Sidcup solely for facial reconstruction—uniting surgeons, dental mechanics, anaesthetists, and painters. Free to experiment safely across thousands of cases, Gillies invented the “tubed pedicle” skin graft, rolling healthy flaps of living tissue gently across faces so blood kept flowing cleanly while wounds healed—laying the entire foundation of modern reconstructive surgery. Remarkably, Gillies also invited portrait artists like Henry Tonks to sketch bruised tissues carefully before cutting, blending surgical precision with artistic planning. By treating hundreds of shattered faces inside one collaborative hospital, Sidcup accelerated reconstructive techniques that would have taken reluctant peacetime wards decades to master.</p>"
               }
             },
-            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Causes • Explicit Causal Links • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Cause 1 — Point, Evidence & Link",
+                  "prompt": "Explain one major cause from WWI Blood Transfusions, Brain Surgery & Plastic Surgery (1914–1918) with named individuals, discoveries, laws, or events and show HOW it drove the outcome.",
+                  "starter": "One major cause was..., which led directly to..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Cause 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct cause in a new paragraph with equally concrete evidence and a closing link back to the question.",
+                  "starter": "A second key cause was..., because it enabled/forced..."
+                }
+              ],
+              "sentence_starters": [
+                "One major cause of this development was...",
+                "This was decisive because it meant that...",
+                "A second distinct cause was..., which directly triggered..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "A second cause was"
+              ],
+              "vocab_bank": [
+                "Sodium Citrate",
+                "Blood Depot",
+                "Harvey Cushing",
+                "Harold Gillies",
+                "Tubed Pedicle"
+              ],
+              "red_flags": [
+                "Explaining only ONE cause caps an Edexcel 4HI1 Paper 2B (b) answer at 4/8.",
+                "Do not just describe what happened — explicitly connect each cause to the outcome named in the stem."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct causes.",
+                "Supported each cause with precise dates, names, and factual evidence.",
+                "Explicitly explained HOW each cause produced the outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -11624,7 +13144,62 @@
                 "text": "<p>Between 1914 and 1918, massive industrial casualties forced military medicine forward at breathtaking speed. Judging whether the First World War advanced surgery more than any peacetime decade across 1848–1914 requires separating rapid wartime innovation from the deep scientific foundations built before 1914. Assessed carefully, war accelerated practical trauma surgery faster than any single decade—yet relied totally upon nineteenth-century peacetime discoveries.</p><p>First, the First World War delivered astonishing practical speed. Facing appalling shock, shattered limbs, and facial shrapnel, surgeons perfected mobile X-rays, the Thomas splint (slashing femur mortality from 80 per cent to 20 per cent), chilled blood banks using sodium citrate, Harvey Cushing’s magnet brain surgery, and Harold Gillies’s tubed-pedicle skin grafts at Sidcup. Army funding and shared experience spread advances across hundreds of thousands of patients inside months.</p><p>Second, however, peacetime breakthroughs before 1914 remained strictly indispensable. Without Simpson’s chloroform (1847), Pasteur’s Germ Theory (1861), Lister’s antiseptics (1865), 1890s aseptic theatres, Röntgen’s X-rays (1895), and Landsteiner’s blood groups (1901), wartime surgeons possessed zero safe tools to exploit.</p><p>Third, peacetime breakthroughs also rescued far wider everyday populations—mothers, children, and factory workers—rather than trauma victims alone, while wartime focus occasionally delayed peacetime care inside civilian hospitals.</p><p>Overall, I agree only partially—specifically comparing raw pace within a four-year window, WWI pushed surgery further than most peacetime decades. Yet judged by fundamental scientific originality enabling everything after it, the 1860s–90s peacetime era of Pasteur, Koch, and Lister stands even higher across the century. Consider the counterfactual plainly: drop a skilled 1917 surgeon into an 1848 theatre without chloroform, Pasteur’s Germ Theory, Lister’s carbolic antiseptics, or Landsteiner’s blood groups, and every bold wartime technique collapses instantly into fatal shock and gangrene. War proved an extraordinary accelerator—never an independent creator of medical science. Thus WWI acted as a fierce catalyst magnifying breakthroughs rooted deeply inside earlier peacetime laboratories. Yet without pre-war pioneers like Pasteur, Lister, and Landsteiner, even vast wartime budgets could not have conquered sepsis, shock, or fatal blood clotting.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “The First World War did more to advance surgery than any peacetime decade between 1848 and 1914” using “Blood transfusions and plastic surgery” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Blood transfusions and plastic surgery; Lister, Pasteur, and pre-war breakthroughs) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Lister, Pasteur, and pre-war breakthroughs and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Sodium Citrate",
+                "Blood Depot",
+                "Harvey Cushing",
+                "Harold Gillies",
+                "Tubed Pedicle"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 21"
           }
         ]
       },
@@ -12687,7 +14262,56 @@
                 "text": "<p>First, the power to defeat internal bacterial infection transformed completely between 1920 and 1948. In 1920, beyond Salvarsan 606 for syphilis, doctors still lacked reliable chemical cures for pneumonia, meningitis, or septic wounds—leaving trivial gardening scratches potentially fatal. By 1948, following Fleming, Florey, and Chain’s breakthrough, pure penicillin cured previously lethal infections reliably inside days.</p><p>Second, the scale of production and access changed utterly. In 1920, delicate lab remedies stayed rare and expensive. By 1948—powered by huge American and British WWII fermentation tanks—penicillin was manufactured cheaply by the billion-dose batch and distributed freely to ordinary families across Britain’s brand-new National Health Service. Moreover, whereas peacetime patients in 1920 had no protection against septic blood poisoning during routine childbirth or surgery, free post-war penicillin transformed everyday hospital safety by 1948.</p>"
               }
             },
-            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Explicit Differences • Facts From BOTH Periods • 8 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Comparison 1 (Difference Across Both Periods)",
+                  "prompt": "State one clear difference and prove it using specific historical detail from BOTH named years/periods in the same paragraph.",
+                  "starter": "One clear difference between the two periods was..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Comparison 2 (Second Distinct Difference)",
+                  "prompt": "Explain a second distinct difference in a new paragraph, again pairing named examples from BOTH periods.",
+                  "starter": "A second significant difference can be seen in..."
+                }
+              ],
+              "sentence_starters": [
+                "One major way the two periods differed was in...",
+                "Whereas in the earlier year..., by contrast in the later period...",
+                "A second clear difference was..., shown by..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "Whereas",
+                "By contrast",
+                "Unlike",
+                "However",
+                "A second difference"
+              ],
+              "vocab_bank": [
+                "Penicillin",
+                "Antibiotic",
+                "Freeze-Drying",
+                "Deep-Tank Fermentation",
+                "Antibiotic Resistance"
+              ],
+              "red_flags": [
+                "One comparison alone is capped at 3/6 on Edexcel 4HI1 Paper 2B (a).",
+                "Every comparison MUST cite specific factual detail from BOTH named time periods."
+              ],
+              "checklist": [
+                "Explained TWO distinct differences in two short paragraphs.",
+                "Backed BOTH named periods with specific historical evidence inside each comparison.",
+                "Used clear comparative wording rather than separate summaries."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 23"
           },
           {
             "type": "igcse_edexcel_causes_8",
@@ -12714,7 +14338,56 @@
                 "text": "<p>One essential cause turning Fleming’s 1928 accidental discovery into real medicine was the methodical Oxford teamwork of Howard Florey and Ernst Chain. Unlike Fleming, who lacked chemical funding to purify the unstable mould, Florey and Chain recruited biochemists—proving penicillin saved infected mice (1940) and dramatically improved policeman Albert Alexander’s deadly sepsis (1941) until limited supply ran out.</p><p>A second indispensable cause was Second World War urgency and massive US government investment. Britain’s bombed factories lacked capacity to scale complex fermentation tanks alone. Travelling to America in 1941, Florey secured sweeping government loans and cooperation from chemical firms plus corn-steep liquor breakthroughs—mass-producing millions of pure doses that saved tens of thousands of Allied troops from D-Day (1944) onward and entered civilian care rapidly by 1948. Crucially, penicillin’s wartime triumph also proved modern drug breakthroughs rarely belonged to lone geniuses inside small rooms. It united Scottish observation, Oxford biochemistry, deep US chemical engineering, and wartime state finance—forging the collaborative research-and-production blueprint behind virtually every life-saving medicine after 1945.</p>"
               }
             },
-            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Causes • Explicit Causal Links • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Cause 1 — Point, Evidence & Link",
+                  "prompt": "Explain one major cause from Penicillin: Fleming, Florey, Chain & WWII Mass Production (1928–1945) with named individuals, discoveries, laws, or events and show HOW it drove the outcome.",
+                  "starter": "One major cause was..., which led directly to..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Cause 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct cause in a new paragraph with equally concrete evidence and a closing link back to the question.",
+                  "starter": "A second key cause was..., because it enabled/forced..."
+                }
+              ],
+              "sentence_starters": [
+                "One major cause of this development was...",
+                "This was decisive because it meant that...",
+                "A second distinct cause was..., which directly triggered..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "A second cause was"
+              ],
+              "vocab_bank": [
+                "Penicillin",
+                "Antibiotic",
+                "Freeze-Drying",
+                "Deep-Tank Fermentation",
+                "Antibiotic Resistance"
+              ],
+              "red_flags": [
+                "Explaining only ONE cause caps an Edexcel 4HI1 Paper 2B (b) answer at 4/8.",
+                "Do not just describe what happened — explicitly connect each cause to the outcome named in the stem."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct causes.",
+                "Supported each cause with precise dates, names, and factual evidence.",
+                "Explicitly explained HOW each cause produced the outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -12745,7 +14418,62 @@
                 "text": "<p>When Alexander Fleming noticed mould killing bacteria on a London lab dish in 1928, he stumbled onto humanity’s first great antibiotic. Judging whether Fleming was the main reason penicillin saved millions by 1948 requires weighing chance discovery against Oxford purification, wartime demand, and industrial funding. Assessed carefully, Fleming supplied the essential lucky spark—yet Florey, Chain, and Second World War government backing truly turned penicillin into life-saving mass medicine.</p><p>First, Fleming’s sharp observation in 1928 undeniably started everything. Rather than binning a ruined St Mary’s plate, he tested the mould’s juice, named it penicillin, and published findings in 1929. However, Fleming lacked chemistry skills and funding to extract pure medicine; concluding it broke down too fast, he moved on without testing infected patients.</p><p>Second, Howard Florey and Ernst Chain performed the truly decisive scientific rescue from 1939. Rediscovering Fleming’s old paper, their Oxford team built homemade production vessels, purified usable penicillin, cured dying mice (1940), and proved astonishing human effect on Albert Alexander (1941)—demonstrating penicillin was worth massive investment.</p><p>Third, Second World War urgency and huge US government funding achieved what no university lab could ever attempt. Convinced penicillin could save wounded Allied troops, US authorities funded pharmaceutical giants using deep fermentation tanks and corn-steep liquor. By D-Day (June 1944), factories shipped enough pure doses to treat every wounded Allied soldier, cutting sepsis mortality dramatically and launching civilian antibiotic care by 1948.</p><p>Overall, I disagree clearly that Fleming was the main reason penicillin succeeded. Judged purely by initial discovery, credit belongs to Fleming; yet judged by actually curing human disease worldwide, Florey and Chain’s determination plus US wartime mass production proved vastly more decisive. Historians also stress context: in peacetime 1929, neither private firms nor British ministers saw financial incentive to purify an unstable mould juice. Only total war—when septic wounds threatened hundreds of thousands of Allied troops—unlocked the emergency public funds turning a brilliant scientific clue into humanity’s first mass antibiotic. Credit belongs overwhelmingly to collective purification, funding, and industrial scaling rather than chance discovery alone.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “Fleming was the main reason penicillin became a life-saving drug by 1948” using “Fleming’s 1928 discovery” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Fleming’s 1928 discovery; Florey, Chain, and WWII mass production) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Florey, Chain, and WWII mass production and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Penicillin",
+                "Antibiotic",
+                "Freeze-Drying",
+                "Deep-Tank Fermentation",
+                "Antibiotic Resistance"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 23"
           }
         ]
       },
@@ -13822,7 +15550,58 @@
                 "text": "<p>First, the right to medical treatment overturned completely between 1848 and 1948. In 1848, Britain clung to laissez-faire individualism: poor citizens paid steep doctor bills out of pocket, relied on patchy charity hospitals, or endured harsh Poor Law infirmaries. By 5 July 1948, the National Health Service offered universal care free at the point of need—covering hospitals, GPs, maternity care, dentists, and glasses for every man, woman, and child regardless of income.</p><p>Second, state-backed disease prevention scaled nationwide. In 1848, miasma beliefs lingered and only smallpox vaccination existed amid fatal cholera and diphtheria outbreaks. By 1948, armed with Germ Theory, antibiotics, and national immunisation campaigns—such as the 1942 diphtheria drive slashing child deaths dramatically—government actively guarded every citizen’s health from cradle to grave.</p>"
               }
             },
-            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Explain TWO explicit comparisons, citing specific historical detail from BOTH named periods. One comparison alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Explicit Differences • Facts From BOTH Periods • 8 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Comparison 1 (Difference Across Both Periods)",
+                  "prompt": "State one clear difference and prove it using specific historical detail from BOTH named years/periods in the same paragraph.",
+                  "starter": "One clear difference between the two periods was..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Comparison 2 (Second Distinct Difference)",
+                  "prompt": "Explain a second distinct difference in a new paragraph, again pairing named examples from BOTH periods.",
+                  "starter": "A second significant difference can be seen in..."
+                }
+              ],
+              "sentence_starters": [
+                "One major way the two periods differed was in...",
+                "Whereas in the earlier year..., by contrast in the later period...",
+                "A second clear difference was..., shown by..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "Whereas",
+                "By contrast",
+                "Unlike",
+                "However",
+                "A second difference"
+              ],
+              "vocab_bank": [
+                "Magic Bullet",
+                "Salvarsan 606",
+                "Prontosil",
+                "National Health Service (NHS)",
+                "Emergency Medical Service",
+                "Immunisation",
+                "NHS"
+              ],
+              "red_flags": [
+                "One comparison alone is capped at 3/6 on Edexcel 4HI1 Paper 2B (a).",
+                "Every comparison MUST cite specific factual detail from BOTH named time periods."
+              ],
+              "checklist": [
+                "Explained TWO distinct differences in two short paragraphs.",
+                "Backed BOTH named periods with specific historical evidence inside each comparison.",
+                "Used clear comparative wording rather than separate summaries."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25"
           },
           {
             "type": "igcse_edexcel_causes_8",
@@ -13849,7 +15628,58 @@
                 "text": "<p>One decisive cause behind the 1948 NHS was Second World War solidarity combined with William Beveridge’s bestselling 1942 report. Evacuation had shocked Britain by exposing poverty-linked illness among poor urban children, while shared blitz suffering built powerful demand for fair post-war reform. Selling over 600,000 copies, the Beveridge Report identified “Disease” among Five Giants requiring a universal state service—sweeping Labour into power in 1945.</p><p>A second essential cause was Health Minister Aneurin Bevan’s fierce commitment and pragmatic compromise. Many doctors inside the British Medical Association opposed joining, fearing state control and lower incomes. Refusing to surrender universal access, Bevan brought every hospital under public ownership yet calmed resistance by letting senior consultants keep private pay-beds—persuading doctors to join and opening the doors of the NHS cleanly on 5 July 1948. Crucially too, the 1945 landslide election gave Labour a huge parliamentary mandate silencing fierce conservative resistance inside both Parliament and the press. Combining Beveridge’s popular vision, wartime hospital coordination, and Bevan’s shrewd compromise on consultants’ private beds, Britain launched the world’s first free, tax-funded universal health service.</p>"
               }
             },
-            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks."
+            "examiner_tip": "Write TWO separate paragraphs explaining TWO distinct causes. One cause alone is capped at 4/8. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Developed Causes • Explicit Causal Links • 11 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "C1",
+                  "name": "Cause 1 — Point, Evidence & Link",
+                  "prompt": "Explain one major cause from Immunisation Campaigns & Founding of the NHS (1920–1948) with named individuals, discoveries, laws, or events and show HOW it drove the outcome.",
+                  "starter": "One major cause was..., which led directly to..."
+                },
+                {
+                  "letter": "C2",
+                  "name": "Cause 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct cause in a new paragraph with equally concrete evidence and a closing link back to the question.",
+                  "starter": "A second key cause was..., because it enabled/forced..."
+                }
+              ],
+              "sentence_starters": [
+                "One major cause of this development was...",
+                "This was decisive because it meant that...",
+                "A second distinct cause was..., which directly triggered..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "A second cause was"
+              ],
+              "vocab_bank": [
+                "Magic Bullet",
+                "Salvarsan 606",
+                "Prontosil",
+                "National Health Service (NHS)",
+                "Emergency Medical Service",
+                "Immunisation",
+                "NHS"
+              ],
+              "red_flags": [
+                "Explaining only ONE cause caps an Edexcel 4HI1 Paper 2B (b) answer at 4/8.",
+                "Do not just describe what happened — explicitly connect each cause to the outcome named in the stem."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct causes.",
+                "Supported each cause with precise dates, names, and factual evidence.",
+                "Explicitly explained HOW each cause produced the outcome."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_essay_16",
@@ -13880,7 +15710,64 @@
                 "text": "<p>Between 1848 and 1948, Britain travelled from voluntary sanitary advice and deadly cholera alleys to penicillin and universal free healthcare inside the NHS. Judging whether government action was the main reason requires weighing Parliament’s laws and spending against scientific discovery and two World Wars. Assessed carefully, government action proved the single most decisive factor translating knowledge into universal survival—yet depended completely upon science to discover cures and war to accelerate urgency.</p><p>First, government action transformed health from private privilege into national right. Once laissez-faire faded after the 1867 Reform Act, Disraeli’s 1875 Public Health Act compelled clean water and sewers nationwide. Liberal reforms (1906–14) added school meals, pensions, and National Insurance, while national immunisation drives and Aneurin Bevan’s 1948 NHS finally delivered free GPs, hospitals, and medicine to every British citizen.</p><p>Second, scientific breakthroughs provided the essential ideas without which government could never succeed. In 1848, Parliament spent cautiously partly because miasma guesswork dominated; only Pasteur’s Germ Theory (1861), Koch’s bacteriology, Lister’s antiseptics, Ehrlich’s magic bullets, and Florey and Chain’s purified penicillin gave governments proven tools worth funding heavily.</p><p>Third, two World Wars acted as extraordinary catalysts compressing decades of change into years. WWI drove mobile X-rays, the Thomas splint, blood banks, and plastic reconstruction; WWII forged both massive US-funded penicillin production and the Beveridge Report solidarity culminating in 1948’s NHS.</p><p>Overall, I agree largely that government action was the main factor securing widespread health improvements by 1948. Measured purely by discovery, scientists stood first; yet measured by actually putting clean water, vaccines, antibiotics, and free doctors into reach of millions, decisive government action carried progress across the finish line. Across the full century c1848–c1948, progress worked like an interlocking engine: brilliant individuals spotted clues, scientific laboratories verified causes, wars injected urgent budgets and teamwork, and elected governments scaled solutions to every street. Removing any single gear stalls the transformation that carried Britain from miasma alleys to the NHS. Seen in full perspective, elected government acted as the essential keystone scaling scientific discovery into everyday survival.</p>"
               }
             },
-            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks."
+            "examiner_tip": "Address THREE distinct aspects (both printed stimulus bullets plus one aspect of your own) with a criteria-led verdict. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "3 Distinct Aspects (2 Stimulus + 1 Own) + Criteria-Led Verdict • 24 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Aspect 1 — Named Factor / Stimulus Bullet 1",
+                  "prompt": "Test “Government action was the main reason medicine and public health improved between 1848 and 1948” using “Science: Germ Theory, magic bullets, and penicillin” with precise dates, figures, and causal explanation.",
+                  "starter": "There is strong evidence to support this statement, seen clearly through..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Aspects 2 & 3 — Stimulus Bullet 2 + Independent Own Aspect",
+                  "prompt": "Cover both stimulus bullets (Science: Germ Theory, magic bullets, and penicillin; Government action: Public Health Acts, Liberal reforms, and NHS) PLUS a third aspect from your own knowledge. Give each aspect its own focused analytical paragraph.",
+                  "starter": "However, other aspects played a vital role, including Government action: Public Health Acts, Liberal reforms, and NHS and..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Criteria-Led Final Judgement",
+                  "prompt": "Weigh your three aspects using clear criteria (e.g. underlying cause vs trigger, or short- vs long-term impact) to answer “How far do you agree?”.",
+                  "starter": "In conclusion, while the named factor was important for..., overall I agree/disagree because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a strong case supporting the statement because...",
+                "However, a rival factor that mattered equally or more was...",
+                "Weighing all three aspects together, the most decisive factor was... because..."
+              ],
+              "connectives_label": "Evaluative Connectives",
+              "connectives_bank": [
+                "Firstly",
+                "However, equally important",
+                "Furthermore, beyond this",
+                "More decisively",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Magic Bullet",
+                "Salvarsan 606",
+                "Prontosil",
+                "National Health Service (NHS)",
+                "Emergency Medical Service",
+                "Immunisation",
+                "NHS"
+              ],
+              "red_flags": [
+                "Addressing fewer than THREE distinct aspects (staying inside only the 2 stimulus bullets) prevents access to Level 4 (13–16/16).",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — focus on sharp analytical links and a criteria-led verdict."
+              ],
+              "checklist": [
+                "Analysed THREE clearly separated aspects (including independent own knowledge beyond the stimulus).",
+                "Weighed both sides of the statement rather than telling a chronological story.",
+                "Delivered a sustained, criteria-led judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25"
           }
         ]
       },

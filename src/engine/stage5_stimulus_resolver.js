@@ -258,6 +258,65 @@ export function resolveStage5QuestionStimulus({
     if (ocrBuilt) return ocrBuilt;
   }
 
+  // Pearson Edexcel 4HI1 Extract A (Paper 1 Q1) & Extract C + Sources A/B (Paper 2A Q3)
+  if (
+    q?.source_extract &&
+    typeof q.source_extract === 'object' &&
+    String(q.source_extract.text || q.source_extract.content || '').trim()
+  ) {
+    const extLabel = String(q.source_extract.label || 'Extract A').trim();
+    const extText = String(q.source_extract.text || q.source_extract.content || '').trim();
+    const isExtractC = /\bExtract\s+C\b/i.test(extLabel) || String(q?.type || '').toLowerCase().includes('interp');
+    const extLetterMatch = extLabel.match(/\bExtract\s+([A-Z])\b/i);
+    const extItem = {
+      isInterp: isExtractC,
+      interpNum: extLetterMatch ? extLetterMatch[1].toUpperCase() : 'C',
+      letter: extLetterMatch ? extLetterMatch[1].toUpperCase() : 'A',
+      badgeLabel: extLabel.toUpperCase(),
+      title: isExtractC ? 'Historical Interpretation' : 'Historical Extract',
+      provenance: isExtractC ? 'Historical Interpretation' : 'Historical Extract',
+      content: extText,
+    };
+
+    const reqSrcLetters = extractRequestedSourceLetters(q?.question || '');
+    const resolvedSupporting = reqSrcLetters
+      .map((ltr) => {
+        const lSrcs = Array.isArray(lesson?.sources) ? lesson.sources : [];
+        const idx = ltr.charCodeAt(0) - 65;
+        const cand =
+          lSrcs.find((s) =>
+            new RegExp(`^(?:\\*\\*)?Source\\s+${ltr}\\b`, 'i').test(
+              String(s?.title || s?.label || s?.id || '').trim(),
+            ),
+          ) || (idx >= 0 && idx < lSrcs.length ? lSrcs[idx] : null);
+        if (!cand) return null;
+        const rawT = String(cand.title || cand.label || '').trim();
+        return {
+          ...cand,
+          isInterp: false,
+          letter: ltr,
+          title: /^Source\s+/i.test(rawT) ? rawT : `Source ${ltr}: ${rawT}`,
+          content: cand.content || cand.text || cand.extract || cand.quote || '',
+          provenance: cand.provenance || cand.attribution || cand.citation || '',
+        };
+      })
+      .filter(Boolean);
+
+    if (resolvedSupporting.length > 0) {
+      const topHtml = renderStimulusCollection([extItem], `${qUid}_ext`);
+      const botHtml = renderStimulusCollection(resolvedSupporting, `${qUid}_srcs`);
+      return {
+        html: `${topHtml}${botHtml}`,
+        projectorHtml: formatStimulusForProjector([extItem, ...resolvedSupporting]),
+      };
+    }
+
+    return {
+      html: renderStimulusCollection([extItem], `${qUid}_ext`),
+      projectorHtml: formatStimulusForProjector([extItem]),
+    };
+  }
+
   const findSourceItemByLetter = (letter, { preferLessonSources = false, qObj = null } = {}) => {
     const L = String(letter || '').trim().toUpperCase();
     if (!L) return null;

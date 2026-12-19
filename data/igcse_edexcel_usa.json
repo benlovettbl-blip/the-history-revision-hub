@@ -1209,7 +1209,59 @@
                 "text": "<p>One clear feature of the 1920s consumer boom was the rapid spread of electrical household goods and mass entertainment. Powered by spreading electricity grids and Republican tax cuts that left more cash in wallets, factories poured out millions of radios, washing machines, refrigerators, and vacuum cleaners—transforming ordinary urban homes inside a single decade.</p><p>A second vital feature was the explosive growth of easy credit and hire-purchase schemes. Stores allowed shoppers to take goods home with a tiny down payment and pay monthly instalments later. Combined with persuasive national advertising, easy credit let average workers buy cars and appliances quickly, though it also quietly piled up household debt across America.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of The 1920s Economic Boom, Credit & Republican Policies and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Laissez-faire",
+                "Fordney-McCumber tariff",
+                "Rugged individualism",
+                "Mass advertising",
+                "Mail-order catalogues",
+                "Hire purchase credit",
+                "Consumer spending",
+                "Raw materials"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 3"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -1248,7 +1300,65 @@
                 "text": "<p>Source B strongly supports Source A on the basic mechanics of the 1920s consumer boom, yet sharply challenges Source A’s glowing judgement about its benefits. First, both sources agree clearly that hire-purchase credit transformed everyday shopping. Source A describes department stores brimming with “gleaming refrigerators and radios bought effortlessly through monthly instalments”, while Source B similarly notes families “bought shining goods on credit”—confirming consumer borrowing powered booming retail sales.</p><p>Nevertheless, the two sources differ markedly in emphasis and verdict. Source A paints an enthusiastic picture of effortless comfort and booming confidence, reflecting its upbeat 1927 business magazine audience. By contrast, Source B stresses financial fragility beneath the surface, warning that “weekly pay barely kept ahead of instalments” and exposing “rising debt and anxious merchants”.</p><p>Overall, Source B offers partial support: it confirms Source A’s factual claim about widespread credit-fuelled buying, yet strongly limits Source A’s optimistic view that prosperity felt safe or effortless for ordinary families.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Laissez-faire",
+                "Fordney-McCumber tariff",
+                "Rugged individualism",
+                "Mass advertising",
+                "Mail-order catalogues",
+                "Hire purchase credit",
+                "Consumer spending",
+                "Raw materials"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -1283,7 +1393,65 @@
                 "text": "<p>Extract C puts forward a strongly optimistic interpretation that Republican policies, booming factories, and easy credit forged “shared prosperity” across the 1920s. Weighing Extract C alongside Sources A and B and wider historical knowledge shows that while urban consumer prosperity was undeniably real, calling it shared or lasting significantly overstates the health of America’s economy.</p><p>In support of Extract C, Source A vividly highlights department stores filled with “gleaming refrigerators and radios” sold via monthly instalments. Historical evidence confirms that Republican laissez-faire policies—low taxes, Fordney–McCumber tariffs, and limited regulation—encouraged rapid expansion. Industrial output jumped sharply, radios entered over ten million homes, and hire purchase allowed middle-class families to enjoy comforts once reserved for the wealthy.</p><p>Yet Source B exposes a crucial flaw inside Extract C’s celebration, warning that “weekly pay barely kept ahead of instalments” and pointing to “rising debt”. Wider knowledge strongly reinforces this caution. Wages rose far more slowly than corporate profits, and roughly 60 per cent of American families earned too little to afford luxury appliances without borrowing heavily. Over-reliance on consumer debt left households deeply vulnerable the moment sales slowed in 1929.</p><p>Furthermore, Extract C’s phrase “shared prosperity” ignores huge struggling sectors. Overproduction and European recovery pushed farm prices down sharply, forcing hundreds of thousands of farmers off the land. Coal miners, textile workers, and many Black Americans trapped under Jim Crow segregation faced poverty and low wages throughout the decade.</p><p>Overall, I only partially agree with Extract C. Judged by visible urban living standards and modern technology, the 1920s consumer boom transformed everyday life powerfully. Yet judged by economic equality and durability, easy credit disguised dangerous household debt and uneven wealth—making prosperity far narrower and far more fragile than Extract C claims. When bank loans dried up after October 1929, that fragile structure collapsed rapidly. Evaluated across both sources and wider 1920s facts, Republican laissez-faire boosted electricity, radio, and consumer demand fast—yet weak wages, rural poverty, and mounting hire-purchase debt kept prosperity far narrower and more fragile than optimistic business pamphlets admitted.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on The 1920s Economic Boom, Credit & Republican Policies, then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: 1927 business magazine celebrating credit and Source B: 1928 economist warning of rising debt plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Laissez-faire",
+                "Fordney-McCumber tariff",
+                "Rugged individualism",
+                "Mass advertising",
+                "Mail-order catalogues",
+                "Hire purchase credit",
+                "Consumer spending",
+                "Raw materials"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 3"
           }
         ]
       },
@@ -2359,7 +2527,59 @@
                 "text": "<p>One defining feature of mass production and the car industry was Henry Ford’s moving assembly line. By breaking construction into simple, repeated tasks along a conveyor belt using standardised parts, Ford slashed Model T assembly time to 93 minutes and dropped prices from $850 to $290 by 1925—putting cars within reach of ordinary workers and inspiring rivals across America.</p><p>A second major feature was the massive ripple effect across linked industries. Car factories consumed vast shares of America’s steel, rubber, glass, leather, and petrol. Rapid car ownership also sparked highway building, roadside diners, motels, and expanding suburbs—making the car industry the single most powerful engine driving America’s 1920s boom.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Henry Ford, Mass Production & the Car Industry and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Model T car",
+                "Standardisation",
+                "Moving assembly line",
+                "Spin-off boom",
+                "Road building",
+                "Suburbs",
+                "Five-dollar day",
+                "Anti-union control"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -2398,7 +2618,65 @@
                 "text": "<p>Source B agrees with Source A on the basic pay and efficiency of Ford’s moving assembly line, yet sharply rejects Source A’s glowing claim that factory life felt empowering. Both sources confirm that Ford combined high daily wages with fast, conveyor-belt assembly. Source A praises “unskilled men” earning “five dollars daily”, while Source B similarly acknowledges that “pay looks fair” inside the fast-paced plant.</p><p>Beyond pay, however, the two accounts differ dramatically in human experience. Source A—promotional Ford publicity—presents proud workers buying their own cars and thriving under modern efficiency. Source B, written by an ordinary Detroit auto worker, reveals gruelling monotony and fear: “ten hours repeating one bolted twist until wrists ache and minds go numb”, adding that “anyone pausing loses his place immediately”.</p><p>Overall, Source B offers only limited support to Source A. It validates Ford’s headline pay structure and mechanical speed, yet exposes the exhausting human toll concealed inside cheerful company advertising.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Model T car",
+                "Standardisation",
+                "Moving assembly line",
+                "Spin-off boom",
+                "Road building",
+                "Suburbs",
+                "Five-dollar day",
+                "Anti-union control"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -2433,7 +2711,65 @@
                 "text": "<p>Extract C argues that Henry Ford’s moving assembly line brought “purely positive” progress through cheaper cars, doubled wages, and booming linked industries. Evaluated alongside Sources A and B and historical knowledge, Extract C captures the immense economic power of mass production accurately, yet seriously understates the harsh human costs inside factories and across wider society.</p><p>Supporting Extract C, Source A highlights Ford’s celebrated “five dollars daily” wage and cheap vehicles rolling swiftly off the belt. Wider evidence confirms the car industry transformed America: Model T sales soared past 15 million, boosting rubber, steel, oil, glass, and road construction while giving millions of families unprecedented travel freedom and spurring roadside towns and suburbs.</p><p>However, Source B challenges Extract C’s “purely positive” label sharply by documenting monotonous, exhausting labour—workers repeating “one bolted twist until wrists ache and minds go numb” under threat of instant dismissal. Historical knowledge reinforces this critique: Ford aggressively crushed trade union organising, shortened breaks, and used spies inside plants to enforce absolute speed and obedience, leading to high staff turnover despite strong headline pay.</p><p>In addition, wider society experienced clear downsides ignored by Extract C. Rising traffic deaths, urban congestion, and exhaust fumes crowded cities, while farmers and rural villages struggled to compete as young workers flocked toward industrial hubs. Easy hire purchase also exposed car buyers to mounting personal debt.</p><p>Overall, I agree only partially with Extract C. Measured by output, affordability, and mobility, mass production sparked an extraordinary industrial revolution. Yet measured by worker dignity, union rights, and everyday strain, the assembly line delivered sharply mixed results rather than purely positive progress. Mass production enriched shareholders and consumers alike while draining workers physically and tightening anti-union factory discipline across Michigan’s booming industrial plants. Measured alongside wider 1920s industry, Ford’s 93-minute Model T line sparked booming highway, rubber, oil, and suburban growth—yet strict anti-union spies, soaring turnover, and relentless belt speed remind historians that consumer abundance rested on exhausting human cost.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Henry Ford, Mass Production & the Car Industry, then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: Ford publicity sheet praising wages and cars and Source B: Detroit worker describing painful repetition plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Model T car",
+                "Standardisation",
+                "Moving assembly line",
+                "Spin-off boom",
+                "Road building",
+                "Suburbs",
+                "Five-dollar day",
+                "Anti-union control"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5"
           }
         ]
       },
@@ -3509,7 +3845,59 @@
                 "text": "<p>One vivid feature of 1920s cultural change was the rise of the “flapper” and expanding urban opportunities for women. Following the 19th Amendment granting women the vote in 1920, many young single women rejected strict Victorian rules—bobbing their hair, wearing shorter dresses, dancing the Charleston, and entering typing, clerical, and retail jobs—though rural and older women largely kept traditional domestic roles.</p><p>A second defining feature was the explosive growth of Hollywood cinema. By the late 1920s, Americans bought roughly 90 million cinema tickets every week, dazzled by silent icons and the arrival of sound with <em>The Jazz Singer</em> (1927). Films projected new fashions, romance, and modern independence straight into small towns across the country.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Changing Role of Women, Flappers, Jazz & Cinema and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Jazz Age",
+                "Radio",
+                "Talkies",
+                "Babe Ruth",
+                "Nineteenth Amendment",
+                "Flappers",
+                "Modern household appliances",
+                "Traditional rural views"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -3548,7 +3936,65 @@
                 "text": "<p>Source B gives only slight support to Source A, agreeing narrowly that flappers existed publicly while strongly contradicting Source A’s claim that a “bold new era of equality” reshaped American women broadly. First, both sources recognise the visible modern image of the flapper. Source A celebrates young women bobbing their hair and “dancing to jazz”, while Source B concedes that “city flappers fill cinema screens”—confirming the style captured national media attention.</p><p>However, the two sources differ drastically over how typical that freedom actually was. Source A, written for a fashionable New York magazine, generalises wealthy urban youth to imply universal liberation. By contrast, Source B—a rural farm wife’s diary—highlights unbroken traditional labour: “mothers still scrub floors, mend shirts, and milk cows before dawn”, stressing real kitchens changed far less than Hollywood screens suggested.</p><p>Overall, Source B provides very limited support to Source A: it accepts the flapper as a famous cultural symbol, yet strongly challenges Source A’s sweeping conclusion about equality for ordinary American women.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Jazz Age",
+                "Radio",
+                "Talkies",
+                "Babe Ruth",
+                "Nineteenth Amendment",
+                "Flappers",
+                "Modern household appliances",
+                "Traditional rural views"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -3583,7 +4029,65 @@
                 "text": "<p>Extract C claims that winning the vote, flapper culture, and Hollywood cinema “transformed women’s lives completely” across 1920s America. Testing this claim against Sources A and B and historical knowledge reveals dramatic shifts in urban youth culture and leisure, yet far less complete transformation in wages, politics, or rural households.</p><p>Supporting Extract C, Source A celebrates young women entering downtown offices, shedding chaperones, and embracing jazz—reflecting genuine social change. After the 19th Amendment (1920), roughly ten million women held paid jobs by 1929 (a 25 per cent rise), while booming Hollywood cinema—especially talkies after 1927—broadcast daring fashions, romance, and modern lifestyles into every city and town, inspiring wider confidence among younger single women.</p><p>Nevertheless, Source B delivers a sharp reality check directly challenging Extract C’s sweeping phrase “transformed completely”. Farm women across the Midwest still endured back-breaking traditional routines—“scrub floors, mend shirts, and milk cows before dawn”—lacking electricity, modern appliances, or spare cash for cinema tickets. Religious conservatives and older generations strongly resisted flapper fashions, seeing them as reckless immorality rather than progress.</p><p>Wider evidence also reveals sharp limits inside work and power. Most married women remained full-time homemakers, working women earned significantly less than men in the same factories or offices, and very few gained senior business or political roles. African American and immigrant women frequently remained restricted to low-paid domestic service and agricultural labour under harsh discrimination.</p><p>Overall, I only partially agree with Extract C. Flappers and cinema unquestionably reshaped visible fashion, leisure, and expectations for millions of young urban women—yet deep rural continuity, unequal pay, and racial barriers meant traditional roles survived far more stubbornly than Extract C suggests. Political representation lagged far behind social glamour throughout the 1920s, leaving real power heavily concentrated inside male hands. Balanced against wider 1920s society, Hollywood and flappers transformed visible youth leisure and clothing sharply—yet unequal wages, conservative church opposition, racial barriers facing Black women, and exhausting rural housework prove traditional gender roles persisted far longer than glossy magazines claimed.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Changing Role of Women, Flappers, Jazz & Cinema, then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: New York magazine celebrating flappers and Source B: Iowa farm wife diary stressing chores plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Jazz Age",
+                "Radio",
+                "Talkies",
+                "Babe Ruth",
+                "Nineteenth Amendment",
+                "Flappers",
+                "Modern household appliances",
+                "Traditional rural views"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7"
           }
         ]
       },
@@ -4659,7 +5163,59 @@
                 "text": "<p>One major feature of 1920s hardship was the deep agricultural depression hurting farmers. Wartime European demand vanished after 1918 while tractors boosted American output, creating huge surpluses that collapsed grain and cotton prices. Unable to repay bank mortgages, hundreds of thousands of farmers lost their land—missing the consumer boom entirely.</p><p>A second stark feature was systemic discrimination against Black Americans. Across southern states, Jim Crow laws enforced separate schools, blocked voting rights, and tolerated lynching, while sharecropping trapped families in debt. Seeking better pay, over a million Black citizens moved north in the Great Migration—only to meet segregated neighbourhoods, last-hired/first-fired jobs, and fierce hostility.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Farmers, Old Industries & Black Americans Left Behind and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Overproduction",
+                "Falling crop prices",
+                "European competition",
+                "Farm bankruptcies",
+                "Traditional coal and textiles",
+                "Unequal wealth",
+                "Sharecroppers",
+                "Reservations"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -4698,7 +5254,65 @@
                 "text": "<p>Source B substantially supports Source A’s central theme that 1920s prosperity bypassed large groups, even though the two sources describe distinct communities and different causes of hardship. Both authors agree clearly that celebrated boom riches never reached ordinary struggling citizens. Source A bitterly contrasts “riches that never reach our muddy lane” against bank foreclosure, while Source B similarly exposes exploitation—paying “double rent” and receiving lower wages “beside the same furnace”.</p><p>Nevertheless, the sources differ in location, group, and specific mechanism of suffering. Source A reflects rural agricultural collapse caused by unsold wheat surpluses and crippling debt in Kansas. By contrast, Source B shifts focus to urban industrial Chicago, revealing how racial discrimination constrained Black migrants even when factory jobs were available.</p><p>Overall, Source B strongly reinforces Source A’s wider judgement: although affecting different populations in contrasting settings, both prove that unfairness and hardship persisted sharply beneath glowing 1920s boom headlines throughout the entire decade. Placing Kansas fields beside Chicago mills proves exclusion crossed both race and region in the 1920s.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Overproduction",
+                "Falling crop prices",
+                "European competition",
+                "Farm bankruptcies",
+                "Traditional coal and textiles",
+                "Unequal wealth",
+                "Sharecroppers",
+                "Reservations"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -4733,7 +5347,65 @@
                 "text": "<p>Extract C argues that agricultural collapse made struggling farmers the single “unmistakable victim” of 1920s America, eclipsing all other social crises. Assessed against Sources A and B and wider historical knowledge, while farmers undeniably endured devastating economic decline, claiming it eclipsed the systemic barriers crushing Black Americans seriously underestimates racial injustice.</p><p>Supporting Extract C, Source A vividly documents unsold wheat rotting inside Kansas barns alongside “foreclosure notices” pinned to fences. Historical facts confirm the scale of this crisis: European farm recovery after 1918 slashed demand just as tractors increased yields, crashing wheat and cotton prices. Over six million Americans left rural farms during the decade, and Congress failed to offer effective relief.</p><p>Yet Source B challenges Extract C’s sweeping claim sharply by exposing structural racism inside northern cities. Black workers who escaped rural poverty through the Great Migration still faced “double rent for cramped rooms” and lower wages “beside the same furnace”. Wider knowledge deepens this picture dramatically: in the South, Jim Crow laws enforced segregated schools and blocked voting, while thousands endured terror and lynching from a revived Ku Klux Klan without federal protection.</p><p>Crucially, the two crises often overlapped—millions of Black sharecroppers suffered both collapsing cotton prices and racist debt traps simultaneously, giving them far fewer avenues of escape than white landowners. Furthermore, struggling coal miners and textile workers also missed the boom entirely.</p><p>Overall, I disagree with Extract C’s assertion that farmers alone eclipsed every other problem. Judged strictly by lost income and property, rural collapse was catastrophic; yet judged by combined economic hardship, legal discrimination, and physical danger, Black Americans endured equally severe—and far more deeply entrenched—injustice throughout the 1920s. Both rural distress and systemic racism exposed deep fractures hidden beneath booming urban headlines. Crucially, African American sharecroppers bore both collapsing cotton prices and racist debt traps simultaneously. Placing economic collapse beside systemic legal and violent oppression confirms that rural distress never eclipsed racial injustice—both deeply fractured 1920s America.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Farmers, Old Industries & Black Americans Left Behind, then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: Kansas farmer letter on foreclosures and Source B: Chicago Black worker on rent and wages plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Overproduction",
+                "Falling crop prices",
+                "European competition",
+                "Farm bankruptcies",
+                "Traditional coal and textiles",
+                "Unequal wealth",
+                "Sharecroppers",
+                "Reservations"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9"
           }
         ]
       },
@@ -5809,7 +6481,59 @@
                 "text": "<p>One central feature of Prohibition (1920–33) was the rapid growth of speakeasies and bootlegging networks. Although the 18th Amendment banned selling alcohol, demand stayed high—spawning tens of thousands of hidden clubs using passwords alongside illegal moonshine stills and smugglers hauling liquor over Canadian borders and coastal waters.</p><p>A second major feature was the surge in powerful organised crime and corruption. Ruthless gangs led by bosses like Al Capone in Chicago amassed vast illegal fortunes—around $60 million annually—to bribe mayors, police officers, and judges. Rival turf battles turned deadly, shocking the public in the 1929 St Valentine’s Day Massacre and eroding respect for American law.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Prohibition, Speakeasies & Organised Crime and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Eighteenth Amendment",
+                "Volstead Act",
+                "Temperance groups",
+                "Bootleggers",
+                "Speakeasies",
+                "Moonshine",
+                "Al Capone",
+                "St Valentine’s Day Massacre"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -5848,7 +6572,65 @@
                 "text": "<p>Source B sharply contradicts Source A, providing very little support for the claim that Prohibition successfully cleaned up American towns. Both sources implicitly confirm that open legal saloons vanished under the 18th Amendment—Source A remarks “saloons stand padlocked”, while Source B describes drinking hidden “behind fake flower shops”—yet their conclusions clash completely.</p><p>Source A, an upbeat 1923 Anti-Saloon League pamphlet, highlights early measurable positives: sober workers bringing “full pay packets home” and falling public drunkenness. By contrast, the 1929 Chicago editorial in Source B exposes catastrophic breakdown six years later: police turning blind eyes to speakeasies, open gangland killings by “Capone’s men”, and bribes silencing “courtroom judges”.</p><p>Overall, Source B offers minimal support to Source A. It acknowledges the closure of legal front-street bars, yet utterly rejects Source A’s optimistic verdict by revealing thriving illegal supply, violence, and deep corruption across major cities. By 1929, public confidence in federal law enforcement had suffered severe lasting damage.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Eighteenth Amendment",
+                "Volstead Act",
+                "Temperance groups",
+                "Bootleggers",
+                "Speakeasies",
+                "Moonshine",
+                "Al Capone",
+                "St Valentine’s Day Massacre"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -5883,7 +6665,65 @@
                 "text": "<p>Extract C concludes strongly that Prohibition was an “embarrassing disaster from day one” that “only made American society worse”. Evaluated with Sources A and B and wider historical knowledge, Extract C captures the scale of urban crime and corruption sharply, yet slightly overstates its case by dismissing real public-health reductions early in the decade.</p><p>Strongly supporting Extract C, Source B reveals catastrophic urban breakdown in Chicago by 1929: thriving speakeasies “behind fake flower shops”, brazen murders by “Capone’s men”, and bribes silencing “courtroom judges”. Historical evidence reinforces this verdict: Congress hired far too few Prohibition agents on low wages to stop Canadian rum-runners or inspect 30,000 New York speakeasies. Poisonous homemade moonshine killed thousands, while Al Capone’s $60 million empire climaxed in the brutal 1929 St Valentine’s Day Massacre—normalising contempt for law across ordinary society.</p><p>Yet Source A reminds historians that Prohibition did not fail uniformly or “from day one”. Its 1923 pamphlet celebrates padlocked saloons, lower public drunkenness, and families receiving full pay packets. Statistical knowledge confirms alcohol consumption fell roughly 30 per cent nationwide during the 1920s, hospital admissions for alcoholism dropped, and enforcement worked far more smoothly across rural, Protestant “dry” states than inside immigrant-rich industrial cities.</p><p>Nonetheless, by 1933 even supporters acknowledged that the cure had grown more dangerous than the disease. When the Great Depression struck, legalising alcohol promised vital tax revenue and honest jobs, accelerating repeal via the 21st Amendment.</p><p>Overall, I agree largely—though not completely—with Extract C. Judged by law enforcement and gang violence, Prohibition failed disastrously; yet small genuine drops in drinking and rural support mean it did not fail totally in every community or moment. By 1933, repeal ended a bold social experiment undermined by weak enforcement and soaring urban crime. Placing 1923 temperance optimism beside 1929 gang violence confirms why public opinion swung sharply toward the 21st Amendment: modest health gains could not justify corrupted courts, toxic moonshine deaths, and open gangster rule across major US cities.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Prohibition, Speakeasies & Organised Crime, then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: Anti-Saloon League pamphlet (1923) and Source B: Chicago editorial on Capone (1929) plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Eighteenth Amendment",
+                "Volstead Act",
+                "Temperance groups",
+                "Bootleggers",
+                "Speakeasies",
+                "Moonshine",
+                "Al Capone",
+                "St Valentine’s Day Massacre"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11"
           }
         ]
       },
@@ -6959,7 +7799,59 @@
                 "text": "<p>One stark feature of 1920s intolerance was fear of foreign radicals and strict immigration quotas. Sparked by the 1917 Russian Revolution, the Red Scare triggered Palmer Raids deporting hundreds of suspects, while the biased Sacco–Vanzetti trial (1920–27) shocked observers worldwide. Congress locked borders with the 1921 and 1924 Immigration Quota Acts, slashing southern and eastern European arrivals sharply and banning Asian immigrants.</p><p>A second powerful feature was the mass revival of the Ku Klux Klan (KKK). Reaching roughly five million members by 1925, the Klan moved beyond southern terrorism into Midwest politics—targeting Black Americans, Jews, Catholics, and immigrants with intimidation, boycotts, and cross burnings before scandals damaged leadership later in the decade.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Red Scare, Ku Klux Klan & Immigration Quotas and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Red Scare",
+                "Palmer Raids",
+                "Sacco and Vanzetti",
+                "Immigration quotas",
+                "Ku Klux Klan",
+                "Jim Crow segregation",
+                "Lynching",
+                "Monkey Trial"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -6998,7 +7890,65 @@
                 "text": "<p>Source B provides very limited support to Source A: both acknowledge fierce 1920s suspicion toward European immigrants and radicals, yet they interpret its impact in completely opposite ways. Source A warns of “foreign agitators… poisoning our peaceful towns”, while Source B describes an angry judge labelling two Italians “foreign anarchists”—confirming anti-foreign anxiety dominated public life.</p><p>However, the sources clash sharply on whether that attitude protected America. Speaking to pass the 1924 Quota Act, Source A presents restrictions as sensible defence of wages and “traditional values”. By contrast, Source B—a protest over the Sacco–Vanzetti case—condemns the exact same hostility as toxic prejudice that “corrupted justice itself”, leading to execution despite weak physical proof.</p><p>Overall, Source B barely supports Source A: it verifies the strength of anti-immigrant fear, yet rejects Source A’s view that such intolerance was justified or protective. Far from safeguarding peaceful towns, suspicion fuelled deep bitterness and global condemnation after the 1927 executions. Together they show fear of outsiders shaped both lawmaking and courtroom verdicts during the 1920s.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Red Scare",
+                "Palmer Raids",
+                "Sacco and Vanzetti",
+                "Immigration quotas",
+                "Ku Klux Klan",
+                "Jim Crow segregation",
+                "Lynching",
+                "Monkey Trial"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -7033,7 +7983,65 @@
                 "text": "<p>Extract C argues that Red Scare panic over Bolshevik plots was the main driver behind both strict immigration quotas and the revived Ku Klux Klan. Examining Sources A and B alongside historical knowledge shows that while anti-radical fear genuinely ignited hostility in 1919–20, deeper racial prejudice, religious anxiety, and economic self-interest sustained intolerance far longer across the 1920s.</p><p>Supporting Extract C, both sources expose acute fear of political outsiders. Source A backs the 1924 Quota Act by warning against “foreign agitators”, while Source B reveals courtroom bias against Sacco and Vanzetti as “foreign anarchists”. Wider facts confirm that after 1917’s Russian Revolution, domestic mail bombs and post-war strikes triggered Attorney General Palmer’s raids arresting over 6,000 suspected radicals and deporting hundreds—creating an intense climate of suspicion.</p><p>However, Extract C simplifies the KKK dangerously by linking it solely to communism. Peaking near five million members by 1925, the Klan thrived primarily on deep-rooted white supremacy against Black Americans alongside hatred of Catholics, Jews, and changing urban morals like flappers and bootleggers. Its strongest growth occurred in conservative towns fearing rapid cultural change rather than communist armies.</p><p>Likewise, Source A itself hints at a powerful non-political motive: protecting “American wages”. Facing post-war unemployment scares, workers and Congress feared millions of impoverished southern and eastern European arrivals would depress pay—driving the 1921 and 1924 Quota Acts heavily through economic protectionism as well as racial theories claiming Northern Europeans were “superior”.</p><p>Overall, I only partially agree with Extract C. The Red Scare acted as the sharp opening spark linking immigrants to dangerous plots, yet deep racial prejudice, cultural backlash, and wage protectionism truly built the lasting foundations of both the 1920s Quota Acts and the Ku Klux Klan. Those wider fears lingered fiercely throughout the decade long after 1919’s bomb scares faded. Even after 1919’s bomb scares faded, racial theories, rural hostility toward changing cities, and fierce job protectionism kept strict immigration quotas in place and sustained intense prejudice against immigrants and minorities throughout the decade.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Red Scare, Ku Klux Klan & Immigration Quotas, then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: Congressional speech backing 1924 quotas and Source B: Sacco–Vanzetti defence protest (1927) plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Red Scare",
+                "Palmer Raids",
+                "Sacco and Vanzetti",
+                "Immigration quotas",
+                "Ku Klux Klan",
+                "Jim Crow segregation",
+                "Lynching",
+                "Monkey Trial"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13"
           }
         ]
       },
@@ -8109,7 +9117,59 @@
                 "text": "<p>One key cause of the October 1929 Wall Street Crash was uncontrolled speculation “on the margin”. Believing share prices would climb forever, millions paid just 10 per cent cash deposits and borrowed the remaining 90 per cent from brokers and banks. Once company overproduction slowed sales and nervous investors sold, falling share prices forced frantic margin calls no borrower could pay.</p><p>A second devastating immediate effect was rapid collapse across banks and businesses. Over 16 million shares traded on Black Tuesday (29 October 1929), wiping out billions of dollars in wealth. Panicked savers queued outside banks demanding cash—forcing over 650 bank closures in 1929 alone and slashing factory orders immediately.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Wall Street Crash: Causes & Immediate Effects (1929) and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Overproduction",
+                "Speculation fever",
+                "Buying on the margin",
+                "Inflated share prices",
+                "Black Thursday",
+                "Black Tuesday",
+                "Panic selling",
+                "European tariff walls"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -8148,7 +9208,65 @@
                 "text": "<p>Source B offers partial, complementary support to Source A: both agree that the boom hid fatal weaknesses before October 1929, yet each identifies a completely different primary cause behind the collapse. Both confirm that appearances of unstoppable wealth concealed sudden danger—Source A describes gamblers scrambling “for the exit”, while Source B calls company profits “dangerously hollow”.</p><p>However, the two sources differ sharply in their explanations. Source A—a Wall Street broker’s memoir—focuses strictly on stock-market psychology and reckless margin speculation by ordinary buyers chasing “quick share profits”. By contrast, Source B’s Senate inquiry looks underneath Wall Street toward structural economic flaws: overproduction of “unsold radios and cars” and weak consumer spending caused by uneven wages.</p><p>Overall, Source B supports Source A partially as a deeper companion explanation rather than an identical argument: weak demand hollowed out companies first, while speculative panic finally lit the October 1929 fuse. Both flaws worked together to devastate the US economy.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Overproduction",
+                "Speculation fever",
+                "Buying on the margin",
+                "Inflated share prices",
+                "Black Thursday",
+                "Black Tuesday",
+                "Panic selling",
+                "European tariff walls"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -8183,7 +9301,65 @@
                 "text": "<p>Extract C claims that wild stock-market speculation “alone” crashed Wall Street and dragged “healthy factories” into the Great Depression. Testing this claim against Sources A and B and wider knowledge reveals that speculation clearly triggered the sudden panic of October 1929—yet deeper structural weaknesses inside industry, farming, and banking made the Depression prolonged and devastating.</p><p>Supporting Extract C, Source A vividly shows small investors borrowing recklessly to chase “quick share profits” before scrambling together for the exit. Historical evidence confirms that roughly 1.5 million Americans speculated on margin loans paying just 10 per cent cash deposits, inflating share prices far beyond true company earnings and ensuring Black Tuesday (29 October 1929) triggered catastrophic panic selling.</p><p>Crucially, however, Source B refutes Extract C’s description of “healthy factories” directly. Months before October, industries already struggled with overproduction—piling up “unsold radios and cars” because low wages prevented ordinary workers from purchasing what machines produced. Wider knowledge reinforces this flaw: farmers had endured falling prices throughout the 1920s, and rich corporations hoarded profits rather than boosting consumer demand.</p><p>Furthermore, weak banking regulations and trade mistakes amplified the crash hugely. Small local banks lent savers’ deposits straight into risky shares; when panic hit, over 650 banks collapsed in 1929 and thousands more followed, wiping out family savings permanently. The 1930 Smoot–Hawley Tariff sparked foreign retaliation, choking exports and deepening global joblessness.</p><p>Overall, I disagree that speculation “alone” caused the Great Depression. Margin speculation provided the dramatic match lighting October 1929, yet deep overproduction, rural poverty, unequal incomes, and fragile banks created the dry timber that turned a stock crash into a decade-long crisis. Without those underlying flaws across industry and farming, panic on Wall Street could never have devastated ordinary families so deeply. Viewed together, speculation clearly triggered October 1929’s sudden crash—yet chronic farm depression, weak consumer purchasing power, under-regulated local banking, and the 1930 Smoot–Hawley Tariff truly turned that crash into a devastating decade-long crisis across America.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Wall Street Crash: Causes & Immediate Effects (1929), then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: Broker memoir blaming blind borrowing and Source B: Senate inquiry on overproduction plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Overproduction",
+                "Speculation fever",
+                "Buying on the margin",
+                "Inflated share prices",
+                "Black Thursday",
+                "Black Tuesday",
+                "Panic selling",
+                "European tariff walls"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15"
           }
         ]
       },
@@ -9259,7 +10435,59 @@
                 "text": "<p>One harrowing feature of the Great Depression was mass unemployment and homelessness. By 1932, over 12 million Americans—roughly a quarter of the workforce—stood jobless with zero national unemployment insurance. Families queued hours inside charity breadlines, while evicted households hammered together cardboard and tin shanties called “Hoovervilles” inside city parks—bitterly blaming President Hoover for inaction.</p><p>A second devastating feature was the ecological disaster of the Dust Bowl across the Great Plains. Years of deep ploughing stripped protective prairie grass just as severe droughts struck Oklahoma, Kansas, and Texas. Giant black dust storms buried crops and choked livestock, driving hundreds of thousands of ruined farming families (“Okies”) west in rattling trucks hunting scarce fruit-picking wages in California.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Unemployment, Hoovervilles & the Dust Bowl and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Bank collapses",
+                "12 million unemployed",
+                "Breadlines",
+                "Hoovervilles",
+                "Hobos",
+                "Dust Bowl drought",
+                "Great Plains",
+                "Okie migration"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 17"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -9298,7 +10526,65 @@
                 "text": "<p>Source B gives only slight support to Source A: both acknowledge severe hardship requiring charitable food, yet they disagree starkly over how effectively local communities managed the crisis. Both accept families lacked essentials—Source A describes men queuing at “soup kitchens”, while Source B mentions neighbours sharing “bread freely” because “times remain sharp”.</p><p>Beyond that narrow overlap, the two sources diverge sharply in scale and political message. Source A—a 1932 Seattle social worker’s report written at the Depression’s bleakest depth—stresses crushing systemic misery inside leaking shanties of a “park Hooverville”. By contrast, Source B—a smaller-town 1931 editorial—reflects traditional conservative faith in “local charities” protecting dignity “without waiting for distant bureaucrats”.</p><p>Overall, Source B barely supports Source A: it concedes economic pain existed, yet understates the overwhelming urban poverty that soon exhausted every local charity across America by 1932. Local volunteer chests could never cope once 12 million citizens lacked wages. By late 1932, collapsing city tax revenues drained private charity completely dry.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Bank collapses",
+                "12 million unemployed",
+                "Breadlines",
+                "Hoovervilles",
+                "Hobos",
+                "Dust Bowl drought",
+                "Great Plains",
+                "Okie migration"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -9333,7 +10619,65 @@
                 "text": "<p>Extract C argues that church kitchens, local funds, and neighbourly grit “spared millions from ruin” throughout 1930–32, making federal welfare unnecessary. Assessed alongside Sources A and B and wider historical knowledge, while local charity genuinely offered vital early kindness, it proved utterly incapable of containing the crushing scale of unemployment, Hoovervilles, and Dust Bowl collapse by 1932.</p><p>Supporting Extract C briefly, Source B reflects authentic early American self-help: neighbours sharing bread so communities kept “dignity alive without waiting for distant bureaucrats”. Charitable chests and soup kitchens initially stepped forward bravely across 1930 and early 1931, reflecting President Hoover’s own faith in “rugged individualism” and voluntary relief.</p><p>Yet Source A—written one year later in 1932—exposes Extract C’s fatal flaw. As unemployment spiralled toward 12–13 million (one quarter of all workers), “rows of silent men” overwhelmed soup kitchens while evicted families filled leaking “park Hoovervilles”. Local charities depended on shrinking donations, and broke city councils could not pay teachers or relief funds once property tax collections collapsed. Hunger, illness, and school closures spread rapidly—especially hitting Black Americans, who suffered double the unemployment rate of white workers.</p><p>Moreover, Extract C ignores rural catastrophe completely. Severe droughts and dust storms across Oklahoma, Kansas, and Texas ruined entire counties, driving hundreds of thousands of “Okies” west to squalid migrant camps where local towns turned strangers away rather than offering warm aid.</p><p>Overall, I strongly disagree with Extract C. Judged by goodwill, local generosity remained admirable; yet judged by real capacity to prevent mass ruin, volunteer charity collapsed catastrophically under unprecedented economic depression—explaining directly why desperate voters demanded massive federal intervention by November 1932. Local kindness simply could not replace nationwide federal funding. Placed beside Black unemployment running twice white rates and entire Great Plains counties buried under dust storms, Source B’s small-town optimism cannot withstand 1932’s grim national evidence—explaining decisively why desperate voters demanded sweeping federal relief. Weighing provenance, factual depth, and scope together confirms why Extract C captures an important truth without telling the whole story of 1918–41 America.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Unemployment, Hoovervilles & the Dust Bowl, then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: Seattle social worker on Hoovervilles (1932) and Source B: Town editor praising local charity (1931) plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Bank collapses",
+                "12 million unemployed",
+                "Breadlines",
+                "Hoovervilles",
+                "Hobos",
+                "Dust Bowl drought",
+                "Great Plains",
+                "Okie migration"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 17"
           }
         ]
       },
@@ -10409,7 +11753,59 @@
                 "text": "<p>One dramatic feature of 1932 was the Bonus Marchers crisis. Around 20,000 jobless First World War veterans camped peacefully with families in Washington shanties, asking Congress to pay promised 1945 war bonuses early. When Congress refused, President Hoover ordered General MacArthur’s troops to clear remaining marchers using tear gas, bayonets, and fire—shattering public sympathy for Hoover overnight.</p><p>A second decisive feature was Roosevelt’s landslide victory in the November 1932 election. Campaigning energetically with warm optimism and promising a “New Deal” of active federal relief, Franklin D. Roosevelt crushed Hoover by 472 electoral votes to 59 (winning 42 of 48 states)—giving Democrats an overwhelming mandate for sweeping change.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Hoover, Bonus Marchers & the 1932 Election and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Voluntary relief",
+                "Too-little-too-late",
+                "Reconstruction Finance Corporation",
+                "Hoover Dam",
+                "Smoot-Hawley tariff",
+                "Bonus Army march",
+                "MacArthur crackdown",
+                "Landslide victory"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -10448,7 +11844,65 @@
                 "text": "<p>Source B offers balanced, partial support to Source A: both strongly agree that dispersing the Bonus Marchers fatally ruined Hoover’s public standing in 1932, yet they differ sharply over whether Hoover simply refused to act during the Depression. First, both sources highlight the decisive political blow in Washington—Source A calls “tear gas” the moment that “sealed his defeat”, while Source B plainly concedes “the Capitol clash wrecked his public image”.</p><p>Beyond that event, however, the sources clash significantly in judgement. Source A, a partisan Democratic campaign flyer, portrays Hoover as completely callous and frozen behind “rugged individualism”. By contrast, Source B—a Republican newspaper review—defends Hoover’s record by citing concrete action: building the “Hoover Dam” and launching “emergency loans” (through the Reconstruction Finance Corporation) while upholding traditional federal limits.</p><p>Overall, Source B supports Source A on the fatal impact of the Bonus March clash, yet substantially moderates Source A’s hostile verdict that Hoover did nothing at all.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Voluntary relief",
+                "Too-little-too-late",
+                "Reconstruction Finance Corporation",
+                "Hoover Dam",
+                "Smoot-Hawley tariff",
+                "Bonus Army march",
+                "MacArthur crackdown",
+                "Landslide victory"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -10483,7 +11937,65 @@
                 "text": "<p>Extract C argues that President Hoover lost the 1932 election “purely” because troops dispersed the Bonus Marchers in July 1932. Evaluated alongside Sources A and B and historical knowledge, while the burning camps undeniably delivered a devastating final blow, years of unrelenting economic misery and Franklin Roosevelt’s magnetic campaign made Hoover’s defeat virtually certain long before July.</p><p>Supporting Extract C, both Sources A and B single out the Washington clash directly. Source A stresses how “tear gas sealed his defeat”, while even sympathetic Source B admits “the Capitol clash wrecked his public image”. Film reels showing uniformed soldiers clearing desperate First World War veterans and burning family tents horrified voters nationwide, cementing Hoover’s reputation as cold and out of touch.</p><p>However, claiming this single afternoon caused defeat “purely” ignores the catastrophic backdrop from 1929 to 1932. By summer 1932, unemployment stood near 12 million, thousands of banks had collapsed wiping out family savings, and shanty towns everywhere already bore the bitter nickname “Hoovervilles”. Although Source B accurately notes Hoover built the Hoover Dam and offered emergency loans via the RFC, critics judged his relief far too slow and focused on big banks rather than hungry citizens.</p><p>Just as decisively, Extract C ignores Franklin D. Roosevelt’s extraordinary appeal. Campaigning relentlessly despite polio, FDR projected warmth, energy, and bold hope—promising direct federal action and a “New Deal” that offered exhausted Americans a clear, urgent alternative.</p><p>Overall, I disagree with “purely”. The Bonus March disaster acted as the unforgettable final symbol confirming voter anger, yet massive sustained unemployment, broken banks, Hoover’s hesitant image, and Roosevelt’s dynamic campaign truly produced the sweeping 42-state landslide of November 1932. Voters rejected three years of deep hardship rather than one tragic afternoon alone. Thus the July 1932 Bonus March acted as the final unforgiveable blow confirming long-built anger over economic collapse and cautious leadership, handing Roosevelt an overwhelming national mandate for rapid federal intervention in November 1932.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Hoover, Bonus Marchers & the 1932 Election, then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: Democratic flyer blaming tear gas and Source B: Republican review citing dams and loans plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Voluntary relief",
+                "Too-little-too-late",
+                "Reconstruction Finance Corporation",
+                "Hoover Dam",
+                "Smoot-Hawley tariff",
+                "Bonus Army march",
+                "MacArthur crackdown",
+                "Landslide victory"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19"
           }
         ]
       },
@@ -11559,7 +13071,59 @@
                 "text": "<p>One remarkable feature of the 1933 Hundred Days was decisive relief restoring public trust fast. Roosevelt immediately passed the Emergency Banking Act and used warm radio Fireside Chats so panicked citizens redeposited savings. He also launched the CCC—giving over 2.5 million young men paid outdoor forestry work—and the AAA, paying struggling farmers subsidies to trim surplus output and raise prices.</p><p>A second bold feature was national planning for recovery through the NRA and TVA. The NRA encouraged businesses displaying its Blue Eagle emblem to respect minimum wages and shorter hours, while the Tennessee Valley Authority (TVA) built massive hydroelectric dams across seven poor southern states—stopping destructive floods while bringing cheap electricity and jobs to isolated farms.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Hundred Days & First New Deal (AAA, CCC, NRA, TVA) and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Fireside chats",
+                "Bank Holiday",
+                "Emergency Banking Act",
+                "CCC",
+                "AAA",
+                "NRA",
+                "PWA",
+                "Tennessee Valley Authority"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 21"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -11598,7 +13162,65 @@
                 "text": "<p>Source B provides very limited support to Source A, confirming only that New Deal agencies reshaped rural life dramatically while clashing sharply over whether they helped poor families fairly. Source A celebrates tangible improvements delivered by the CCC and TVA—young men sending “twenty-five dollars monthly to starving mothers” and electric lights glowing inside once-dark cabins—showing genuine practical relief.</p><p>By contrast, Source B exposes painful unintended harm caused by a different First New Deal agency, the AAA. Written by a southern tenant farmer in 1934, it reveals that government subsidies went straight to “rich landowners” who then evicted “Black sharecroppers”, while destroying cotton and pigs during widespread hunger felt “mad”.</p><p>Overall, Source B gives slight support at best: it shows federal intervention touched everyday rural poverty, yet strongly challenges Source A’s positive tone by proving key policies actually worsened suffering for America’s poorest tenants. Alphabet agencies delivered uneven fairness across rural communities. Comparing both confirms First New Deal programmes delivered uneven fairness across rural states.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Fireside chats",
+                "Bank Holiday",
+                "Emergency Banking Act",
+                "CCC",
+                "AAA",
+                "NRA",
+                "PWA",
+                "Tennessee Valley Authority"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -11633,7 +13255,65 @@
                 "text": "<p>Extract C credits Roosevelt’s Hundred Days and First New Deal (AAA, CCC, NRA, TVA) with banishing panic and achieving “clear success” across America. Assessing Extract C beside Sources A and B and historical knowledge reveals an extraordinary triumph in morale and practical relief—yet deeply uneven fairness for the poorest Americans and incomplete economic recovery.</p><p>Supporting Extract C, Source A highlights remarkable practical achievements: young men in CCC camps supporting “starving mothers”, and TVA hydroelectric dams bringing power inside poor southern cabins. Wider knowledge confirms Roosevelt’s Emergency Banking Act and Fireside Chats halted bank runs instantly—restoring fragile national confidence faster than anyone expected in spring 1933. Across seven states, the TVA also controlled floods and created lasting jobs.</p><p>However, Source B directly undermines Extract C’s claim that the First New Deal “rescued farmers and workers alike”. Paying landowners to cut production under the AAA inadvertently evicted thousands of tenant farmers and Black sharecroppers, while ploughing under crops and slaughtering pigs amid urban hunger sparked moral outrage. Furthermore, NRA Blue Eagle wage codes often favoured large corporations over small shops and left enforcement uneven—prompting the Supreme Court to strike down the NRA (1935) and AAA (1936) as unconstitutional.</p><p>Finally, unemployment remained stubbornly high—hovering around 10 million in 1934–35—showing emergency alphabet agencies eased suffering far better than they ended the Great Depression outright.</p><p>Overall, I only partially agree with Extract C. Judged by restoring shattered confidence, rescuing banks, and delivering landmark regional projects like the CCC and TVA, the First New Deal succeeded boldly; yet judged by racial fairness and full employment, serious flaws demanded a more radical Second New Deal by 1935. Millions still waited desperately for permanent security and fair steady wages. Balanced against roughly 10 million still unemployed in 1934–35, the First New Deal unquestionably excelled in morale and emergency relief—yet severe unfairness for tenant farmers and Black workers forced Roosevelt toward a bolder Second New Deal. Weighing provenance, factual depth, and scope together confirms why Extract C captures an important truth without telling the whole story of 1918–41 America.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Hundred Days & First New Deal (AAA, CCC, NRA, TVA), then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: New Deal report praising CCC and TVA and Source B: Tenant farmer attacking AAA evictions plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Fireside chats",
+                "Bank Holiday",
+                "Emergency Banking Act",
+                "CCC",
+                "AAA",
+                "NRA",
+                "PWA",
+                "Tennessee Valley Authority"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 21"
           }
         ]
       },
@@ -12709,7 +14389,59 @@
                 "text": "<p>One major feature of the Second New Deal was vast direct employment through the Works Progress Administration (WPA). Rather than handing out charity, the WPA hired around eight million citizens building over 600,000 miles of road, thousands of schools, hospitals, and airports—alongside funding writers, artists, and musicians to sustain morale and skills nationwide.</p><p>A second lasting feature was the 1935 Social Security Act, which created America’s first permanent safety net for old-age pensions, unemployment insurance, and care for orphans and disabled citizens. Though agricultural and domestic workers (disproportionately Black Americans and women) were initially excluded, it marked a historic shift toward ongoing federal responsibility for recovery and security.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Second New Deal, WPA, Social Security & Recovery (1935–41) and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "1937 recession",
+                "Slow farm recovery",
+                "Indian Reorganization Act",
+                "Industrial unions",
+                "Lend-Lease",
+                "War production",
+                "Second World War",
+                "Social Security Act"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 23"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -12748,7 +14480,65 @@
                 "text": "<p>Source B provides only limited support to Source A, recognising federal spending drove activity while sharply questioning whether the Second New Deal achieved lasting recovery on its own. Source A praises landmark institutional gains that reshaped daily life: “new WPA schools and bridges” alongside “Social Security cheques” protecting elderly citizens from humiliation and poverty.</p><p>By contrast, Source B shifts focus to employment volatility and ultimate recovery. Written with hindsight in 1942, it reveals that the moment Roosevelt trimmed budgets in 1937, “millions” tumbled “back onto relief queues overnight”—arguing forcefully that peacetime New Deal agencies never restored full employment and only “wartime orders in 1940–41” finally solved mass joblessness.</p><p>Overall, Source B gives only narrow support to Source A: it accepts the Second New Deal delivered valuable buildings and lasting welfare security, yet strongly challenges any claim that it ended the Great Depression cleanly by itself. Full employment arrived only once rearmament transformed US industry. Together they separate lasting welfare reform from incomplete peacetime recovery.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "1937 recession",
+                "Slow farm recovery",
+                "Indian Reorganization Act",
+                "Industrial unions",
+                "Lend-Lease",
+                "War production",
+                "Second World War",
+                "Social Security Act"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -12783,7 +14573,65 @@
                 "text": "<p>Extract C asserts that the Second New Deal—centred on the WPA and Social Security Act—“ended America’s fear of poverty” and secured “full economic recovery” before 1941. Weighing Extract C alongside Sources A and B and historical knowledge reveals an important distinction: Roosevelt achieved historic welfare and infrastructure breakthroughs, yet failed to deliver full peacetime employment before wartime orders transformed industry.</p><p>Strongly backing Extract C’s welfare claim, Source A points accurately to “new WPA schools and bridges” and dignified “Social Security cheques”. Historical facts confirm the WPA employed eight million citizens building roads, hospitals, and airports—restoring self-respect as well as public assets—while the 1935 Social Security Act permanently ended America’s complete lack of federal old-age pensions and unemployment insurance. Combined with the 1935 Wagner Act supporting unions, the Second New Deal reshaped American government permanently.</p><p>Nevertheless, Source B exposes a critical limit inside Extract C’s claim of “full economic recovery”. When Roosevelt nervously trimmed spending in 1937, the economy slid instantly into the harsh Roosevelt Recession—throwing millions back onto relief lines and pushing joblessness back above 10 million. Even in 1939, roughly nine million Americans remained unemployed. Only soaring Allied and US defence spending—exemplified by 1941 Lend-Lease tank and aircraft contracts—finally pulled unemployment down sharply.</p><p>Furthermore, Social Security initially excluded farm labourers and domestic servants, leaving large numbers of Black Americans and women unprotected while Jim Crow barriers persisted across federal projects.</p><p>Overall, I agree only partially with Extract C. Measured by building a lasting social safety net and public infrastructure, the WPA and Social Security Act succeeded remarkably; yet measured strictly by ending mass unemployment, peacetime recovery remained incomplete until rearmament and war arrived in 1939–41. Both welfare gains and war orders mattered. Separating welfare security from full employment clarifies Roosevelt’s record: the Second New Deal built America’s permanent social safety net, yet global rearmament and 1941 defence spending ultimately delivered the decisive final push toward full recovery. Weighing provenance, factual depth, and scope together confirms why Extract C captures an important truth without telling the whole story of 1918–41 America.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Second New Deal, WPA, Social Security & Recovery (1935–41), then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: Supporter pamphlet on WPA and Social Security and Source B: Economic historian summary on 1937 slump and wartime orders plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "1937 recession",
+                "Slow farm recovery",
+                "Indian Reorganization Act",
+                "Industrial unions",
+                "Lend-Lease",
+                "War production",
+                "Second World War",
+                "Social Security Act"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 23"
           }
         ]
       },
@@ -13859,7 +15707,59 @@
                 "text": "<p>One major feature of New Deal opposition came from conservative business and constitutional bodies. The wealthy American Liberty League condemned higher taxes and regulation as “dictatorship”, while a conservative Supreme Court struck down key laws—including the NRA (1935) and AAA (1936)—sparking intense backlash when Roosevelt tried adding extra judges through his failed 1937 court-packing plan.</p><p>A second powerful feature came from charismatic populists insisting Roosevelt had not gone far enough. Louisiana Senator Huey Long championed “Share Our Wealth” grants, radio priest Father Charles Coughlin attacked bankers before tens of millions of listeners, and Dr Francis Townsend demanded $200 monthly old-age pensions—directly inspiring Roosevelt’s bold Second New Deal reforms in 1935.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Critics & Limits: Supreme Court, Long, Coughlin & Townsend and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "WPA",
+                "Wagner Act",
+                "Social Security Act",
+                "Huey Long",
+                "Father Coughlin",
+                "Schechter case",
+                "Court-packing plan",
+                "American Liberty League"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -13898,7 +15798,65 @@
                 "text": "<p>Source B shares almost no ideological agreement with Source A—even though both confirm Roosevelt faced fierce, nationwide opposition during 1935. Both reject the New Deal’s middle path: Source A complains Roosevelt’s agencies “trample state rights”, while Source B angrily accuses him of failing to relieve “ordinary elders” who starve.</p><p>Beyond opposing Roosevelt himself, the two sources collide head-on over what America actually needed. Speaking for wealthy corporate donors, Source A’s American Liberty League defends laissez-faire capitalism and praises the conservative “Supreme Court” for blocking New Deal laws that regulated business. Conversely, Source B echoes populist critics Huey Long and Francis Townsend—demanding radical wealth redistribution and $200 monthly pensions while accusing FDR of being too cosy with “wealthy bankers”.</p><p>Overall, Source B offers very little support to Source A: they prove Roosevelt caught heavy fire from both left and right simultaneously, yet represent completely opposite critiques of his presidency. That pincer pressure pushed FDR decisively toward bolder 1935 reforms.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "WPA",
+                "Wagner Act",
+                "Social Security Act",
+                "Huey Long",
+                "Father Coughlin",
+                "Schechter case",
+                "Court-packing plan",
+                "American Liberty League"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -13933,7 +15891,65 @@
                 "text": "<p>Extract C argues that the Supreme Court posed a far greater threat to Roosevelt’s New Deal than populist critics such as Huey Long, Father Coughlin, and Francis Townsend. Tested beside Sources A and B and wider historical knowledge, while judges undeniably inflicted sharper immediate legal damage, populist critics exerted huge political pressure that actively steered New Deal policy.</p><p>Strongly supporting Extract C, Source A celebrates the Supreme Court as the guardian standing “between liberty and tyranny”. Unlike rallies, the Court wielded binding constitutional power: in 1935–36, judges invalidated eleven of sixteen major New Deal measures, notably striking down the NRA in the <em>Schechter</em> (“Sick Chicken”) case and the AAA—threatening to dismantle federal recovery entirely. Worse, Roosevelt’s angry 1937 court-packing proposal alienated moderate allies and stalled further bold legislation permanently, though retiring judges eventually shifted the Court’s majority.</p><p>Nevertheless, dismissing Long, Coughlin, and Townsend as merely “noisy” underestimates their extraordinary political leverage. Source B reflects their explosive appeal—attacking “wealthy bankers” and demanding $200 monthly pensions. Huey Long amassed millions of “Share Our Wealth” supporters before his 1935 assassination, Father Coughlin commanded 30–40 million weekly radio listeners, and Francis Townsend mobilised desperate retirees nationwide. Fearing they might splinter his coalition in 1936, Roosevelt stole their thunder directly by launching the Second New Deal—especially the 1935 Social Security Act and higher wealth taxes.</p><p>By contrast, conservative corporate groups like the Liberty League won far fewer ordinary votes, leaving FDR crushing Alf Landon across 46 of 48 states in 1936.</p><p>Overall, I agree largely with Extract C on direct blocking power: only the Supreme Court could strike down laws overnight. Yet judged by lasting influence over policy shape, Huey Long, Father Coughlin, and Francis Townsend mattered immensely by driving Roosevelt toward America’s most enduring New Deal reforms—securing both elderly pensions and stronger workers’ rights. Measured alongside FDR’s crushing 46-state win in 1936 over Alf Landon, wealthy Liberty League attacks won little public loyalty—leaving judges strongest at blocking laws and populist critics strongest at shaping lasting New Deal reform.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Critics & Limits: Supreme Court, Long, Coughlin & Townsend, then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: Liberty League praising the Supreme Court and Source B: Townsend & Long populist rally speech plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "WPA",
+                "Wagner Act",
+                "Social Security Act",
+                "Huey Long",
+                "Father Coughlin",
+                "Schechter case",
+                "Court-packing plan",
+                "American Liberty League"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25"
           }
         ]
       },

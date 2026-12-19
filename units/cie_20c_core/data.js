@@ -1184,7 +1184,60 @@ export default {
                 "text": "The Treaty of Versailles limited Germany to a volunteer army of 100,000 men and banned conscription. Germany was forbidden from possessing tanks, submarines, or an air force. Its navy was restricted to six battleships and 15,000 sailors, with no heavy cruisers or modern dreadnoughts. Finally, the Rhineland bordering France was permanently demilitarised, meaning no German troops or forts were allowed inside that buffer zone."
               }
             },
-            "model": "The Treaty of Versailles limited Germany to a volunteer army of 100,000 men and banned conscription. Germany was forbidden from possessing tanks, submarines, or an air force. Its navy was restricted to six battleships and 15,000 sailors, with no heavy cruisers or modern dreadnoughts. Finally, the Rhineland bordering France was permanently demilitarised, meaning no German troops or forts were allowed inside that buffer zone."
+            "model": "The Treaty of Versailles limited Germany to a volunteer army of 100,000 men and banned conscription. Germany was forbidden from possessing tanks, submarines, or an air force. Its navy was restricted to six battleships and 15,000 sailors, with no heavy cruisers or modern dreadnoughts. Finally, the Rhineland bordering France was permanently demilitarised, meaning no German troops or forts were allowed inside that buffer zone.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about The Paris Peace Conference & Terms of Versailles (1919). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on The Paris Peace Conference & Terms of Versailles (1919).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Big Three",
+                "Fourteen Points",
+                "Self-determination",
+                "Compromise",
+                "Demilitarised",
+                "Polish Corridor",
+                "War Guilt",
+                "Reparations"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 3"
           },
           {
             "id": "cie_20c_core_l1_q2",
@@ -1211,7 +1264,60 @@ export default {
                 "text": "<p>First, geography and war losses divided Wilson and Clemenceau. France bordered Germany, had been invaded in 1870 and 1914, and suffered 1.4 million dead plus ruined farmland. As a result, Clemenceau wanted Germany permanently weakened to prevent another invasion. By contrast, the USA joined late with no fighting on its soil, so Wilson pushed his Fourteen Points and a fairer treaty that would avoid breeding future revenge.</p>\n<p>Second, British economic interests clashed with French severity. While Lloyd George promised voters he would punish Germany and wanted its navy and colonies, Germany had been Britain’s second-largest trading partner before 1914. Therefore, he opposed crushing Germany completely because a ruined German economy would hurt British exports and leave Europe vulnerable to revolution.</p>"
               }
             },
-            "model": "<p>First, geography and war losses divided Wilson and Clemenceau. France bordered Germany, had been invaded in 1870 and 1914, and suffered 1.4 million dead plus ruined farmland. As a result, Clemenceau wanted Germany permanently weakened to prevent another invasion. By contrast, the USA joined late with no fighting on its soil, so Wilson pushed his Fourteen Points and a fairer treaty that would avoid breeding future revenge.</p>\n<p>Second, British economic interests clashed with French severity. While Lloyd George promised voters he would punish Germany and wanted its navy and colonies, Germany had been Britain’s second-largest trading partner before 1914. Therefore, he opposed crushing Germany completely because a ruined German economy would hurt British exports and leave Europe vulnerable to revolution.</p>"
+            "model": "<p>First, geography and war losses divided Wilson and Clemenceau. France bordered Germany, had been invaded in 1870 and 1914, and suffered 1.4 million dead plus ruined farmland. As a result, Clemenceau wanted Germany permanently weakened to prevent another invasion. By contrast, the USA joined late with no fighting on its soil, so Wilson pushed his Fourteen Points and a fairer treaty that would avoid breeding future revenge.</p>\n<p>Second, British economic interests clashed with French severity. While Lloyd George promised voters he would punish Germany and wanted its navy and colonies, Germany had been Britain’s second-largest trading partner before 1914. Therefore, he opposed crushing Germany completely because a ruined German economy would hurt British exports and leave Europe vulnerable to revolution.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on The Paris Peace Conference & Terms of Versailles (1919). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from The Paris Peace Conference & Terms of Versailles (1919), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Big Three",
+                "Fourteen Points",
+                "Self-determination",
+                "Compromise",
+                "Demilitarised",
+                "Polish Corridor",
+                "War Guilt",
+                "Reparations"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_20c_core_l1_q3",
@@ -1238,7 +1344,66 @@ export default {
                 "text": "<p>On the one hand, Clemenceau achieved major victories that directly met French anger and material needs. France recovered Alsace-Lorraine, gained fifteen years of coal from the Saar Basin, and saw Germany lose 13 per cent of its European territory and all overseas colonies. Crucially, German military power was slashed to 100,000 volunteers with no conscription, tanks, submarines, or air force. Article 231 War Guilt also opened the way for £6.6 billion in reparations to rebuild devastated French towns and farms.</p>\n<p>On the other hand, Clemenceau missed his central long-term security goals because of Allied compromises. He had wanted to detach the Rhineland permanently as a separate buffer state and even split Germany into smaller republics. Both Wilson and Lloyd George blocked this, fearing French dominance over Europe and a fierce German revolt. Instead, France received only a temporary fifteen-year Allied occupation of the Rhineland alongside a pledge of Anglo-American protection that vanished once the US Senate refused to ratify Versailles.</p>\n<p>Overall, I only partly agree with the statement. While Clemenceau won severe punishment and short-term relief—Alsace-Lorraine, disarmament, and reparations—he failed to win permanent physical separation of Germany’s western border. That left France still facing a bigger, united neighbour harbouring bitter resentment, which is why disappointed French voters removed Clemenceau from office in 1920 and left France feeling dangerously insecure throughout the interwar years.</p>"
               }
             },
-            "model": "<p>On the one hand, Clemenceau achieved major victories that directly met French anger and material needs. France recovered Alsace-Lorraine, gained fifteen years of coal from the Saar Basin, and saw Germany lose 13 per cent of its European territory and all overseas colonies. Crucially, German military power was slashed to 100,000 volunteers with no conscription, tanks, submarines, or air force. Article 231 War Guilt also opened the way for £6.6 billion in reparations to rebuild devastated French towns and farms.</p>\n<p>On the other hand, Clemenceau missed his central long-term security goals because of Allied compromises. He had wanted to detach the Rhineland permanently as a separate buffer state and even split Germany into smaller republics. Both Wilson and Lloyd George blocked this, fearing French dominance over Europe and a fierce German revolt. Instead, France received only a temporary fifteen-year Allied occupation of the Rhineland alongside a pledge of Anglo-American protection that vanished once the US Senate refused to ratify Versailles.</p>\n<p>Overall, I only partly agree with the statement. While Clemenceau won severe punishment and short-term relief—Alsace-Lorraine, disarmament, and reparations—he failed to win permanent physical separation of Germany’s western border. That left France still facing a bigger, united neighbour harbouring bitter resentment, which is why disappointed French voters removed Clemenceau from office in 1920 and left France feeling dangerously insecure throughout the interwar years.</p>"
+            "model": "<p>On the one hand, Clemenceau achieved major victories that directly met French anger and material needs. France recovered Alsace-Lorraine, gained fifteen years of coal from the Saar Basin, and saw Germany lose 13 per cent of its European territory and all overseas colonies. Crucially, German military power was slashed to 100,000 volunteers with no conscription, tanks, submarines, or air force. Article 231 War Guilt also opened the way for £6.6 billion in reparations to rebuild devastated French towns and farms.</p>\n<p>On the other hand, Clemenceau missed his central long-term security goals because of Allied compromises. He had wanted to detach the Rhineland permanently as a separate buffer state and even split Germany into smaller republics. Both Wilson and Lloyd George blocked this, fearing French dominance over Europe and a fierce German revolt. Instead, France received only a temporary fifteen-year Allied occupation of the Rhineland alongside a pledge of Anglo-American protection that vanished once the US Senate refused to ratify Versailles.</p>\n<p>Overall, I only partly agree with the statement. While Clemenceau won severe punishment and short-term relief—Alsace-Lorraine, disarmament, and reparations—he failed to win permanent physical separation of Germany’s western border. That left France still facing a bigger, united neighbour harbouring bitter resentment, which is why disappointed French voters removed Clemenceau from office in 1920 and left France feeling dangerously insecure throughout the interwar years.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 18 mins]: Explain BOTH sides (for and against “Clemenceau got most of what he wanted from the Treaty of Versailles”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 18 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Clemenceau got most of what he wanted from the Treaty of Versailles” is persuasive, using precise names, dates, and events from The Paris Peace Conference & Terms of Versailles (1919) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Big Three",
+                "Fourteen Points",
+                "Self-determination",
+                "Compromise",
+                "Demilitarised",
+                "Polish Corridor",
+                "War Guilt",
+                "Reparations"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 3"
           }
         ]
       },
@@ -2327,7 +2492,60 @@ export default {
                 "text": "In January 1923, French and Belgian troops occupied the Ruhr, Germany’s richest industrial valley, because Germany fell behind on reparations deliveries of coal and timber. The occupying forces seized factories, mines, and railways directly. Unable to fight back militarily, the German government ordered workers to carry out passive resistance and refuse to cooperate. Berlin kept paying striking workers by printing huge amounts of paper marks, triggering severe hyperinflation."
               }
             },
-            "model": "In January 1923, French and Belgian troops occupied the Ruhr, Germany’s richest industrial valley, because Germany fell behind on reparations deliveries of coal and timber. The occupying forces seized factories, mines, and railways directly. Unable to fight back militarily, the German government ordered workers to carry out passive resistance and refuse to cooperate. Berlin kept paying striking workers by printing huge amounts of paper marks, triggering severe hyperinflation."
+            "model": "In January 1923, French and Belgian troops occupied the Ruhr, Germany’s richest industrial valley, because Germany fell behind on reparations deliveries of coal and timber. The occupying forces seized factories, mines, and railways directly. Unable to fight back militarily, the German government ordered workers to carry out passive resistance and refuse to cooperate. Berlin kept paying striking workers by printing huge amounts of paper marks, triggering severe hyperinflation.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Impact on Germany to 1923 & Fairness of the Treaty (1919–1923). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Impact on Germany to 1923 & Fairness of the Treaty (1919–1923).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Stab-in-the-back myth",
+                "Kapp Putsch",
+                "Ruhr",
+                "Passive resistance",
+                "Hyperinflation",
+                "Rentenmark",
+                "Brest-Litovsk",
+                "Justified"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5"
           },
           {
             "id": "cie_20c_core_l2_q2",
@@ -2354,7 +2572,60 @@ export default {
                 "text": "<p>First, the treaty severely damaged public trust in Germany’s new democracy. Right-wing opponents spread the stab-in-the-back myth, accusing Weimar politicians of betraying the undefeated army by signing a dictated peace. This fury fuelled violent challenges to the state, including the 1920 Kapp Putsch and over 350 political assassinations, leaving moderate leaders struggling to defend the Republic’s legitimacy among conservative judges, soldiers, and ordinary voters.</p>\n<p>Second, the treaty’s economic demands pushed Germany straight into financial collapse. When Berlin fell behind on reparations deliveries in January 1923, French and Belgian troops seized the industrial Ruhr. Ordering passive resistance, the Weimar government kept paying striking workers by printing vast quantities of paper marks. Hyperinflation rapidly wiped out middle-class savings and pensions. Consequently, millions of Germans linked democracy directly with national humiliation, poverty, and instability.</p>"
               }
             },
-            "model": "<p>First, the treaty severely damaged public trust in Germany’s new democracy. Right-wing opponents spread the stab-in-the-back myth, accusing Weimar politicians of betraying the undefeated army by signing a dictated peace. This fury fuelled violent challenges to the state, including the 1920 Kapp Putsch and over 350 political assassinations, leaving moderate leaders struggling to defend the Republic’s legitimacy among conservative judges, soldiers, and ordinary voters.</p>\n<p>Second, the treaty’s economic demands pushed Germany straight into financial collapse. When Berlin fell behind on reparations deliveries in January 1923, French and Belgian troops seized the industrial Ruhr. Ordering passive resistance, the Weimar government kept paying striking workers by printing vast quantities of paper marks. Hyperinflation rapidly wiped out middle-class savings and pensions. Consequently, millions of Germans linked democracy directly with national humiliation, poverty, and instability.</p>"
+            "model": "<p>First, the treaty severely damaged public trust in Germany’s new democracy. Right-wing opponents spread the stab-in-the-back myth, accusing Weimar politicians of betraying the undefeated army by signing a dictated peace. This fury fuelled violent challenges to the state, including the 1920 Kapp Putsch and over 350 political assassinations, leaving moderate leaders struggling to defend the Republic’s legitimacy among conservative judges, soldiers, and ordinary voters.</p>\n<p>Second, the treaty’s economic demands pushed Germany straight into financial collapse. When Berlin fell behind on reparations deliveries in January 1923, French and Belgian troops seized the industrial Ruhr. Ordering passive resistance, the Weimar government kept paying striking workers by printing vast quantities of paper marks. Hyperinflation rapidly wiped out middle-class savings and pensions. Consequently, millions of Germans linked democracy directly with national humiliation, poverty, and instability.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Impact on Germany to 1923 & Fairness of the Treaty (1919–1923). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Impact on Germany to 1923 & Fairness of the Treaty (1919–1923), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Stab-in-the-back myth",
+                "Kapp Putsch",
+                "Ruhr",
+                "Passive resistance",
+                "Hyperinflation",
+                "Rentenmark",
+                "Brest-Litovsk",
+                "Justified"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_20c_core_l2_q3",
@@ -2381,7 +2652,66 @@ export default {
                 "text": "<p>Sources A, B, and C strongly support the view that Versailles could not be justified. Source A reveals furious German resentment over a dictated peace, warning that \"vengeance for the shame of 1919\" would inevitably follow. Because it comes from a nationalist newspaper, its tone is emotional and one-sided, yet it still captures genuine public anger. Source B carries far stronger analytical weight: Keynes, an Allied Treasury economist at Paris, warned that crippling Germany’s coal and trade would spark European collapse and revolution. Source C confirms the human fallout by 1923, showing hyperinflation reducing bundles of paper marks to children’s building blocks.</p>\n<p>By contrast, Sources D and E directly challenge the claim. In Source D, French Prime Minister Poincaré defends collecting reparations as justice for French widows and ruined towns—though as France’s leader he had a clear political motive to justify invading the Ruhr. Source E offers a sharp comparative test by recalling the Treaty of Brest-Litovsk (March 1918), where Germany seized a third of Russia’s population and half its heavy industry without apology.</p>\n<p>Overall, the sources present strong criticism of Versailles’s practical impact, especially through Keynes’s economic warning and the 1923 crisis (Sources B and C). Yet Sources D and E prove that in 1919 many contemporaries held weighty grounds to judge the treaty justified given Allied devastation and Germany’s own 1918 example. Therefore, the sources only partly support the view that Versailles could not be justified.</p>"
               }
             },
-            "model": "<p>Sources A, B, and C strongly support the view that Versailles could not be justified. Source A reveals furious German resentment over a dictated peace, warning that \"vengeance for the shame of 1919\" would inevitably follow. Because it comes from a nationalist newspaper, its tone is emotional and one-sided, yet it still captures genuine public anger. Source B carries far stronger analytical weight: Keynes, an Allied Treasury economist at Paris, warned that crippling Germany’s coal and trade would spark European collapse and revolution. Source C confirms the human fallout by 1923, showing hyperinflation reducing bundles of paper marks to children’s building blocks.</p>\n<p>By contrast, Sources D and E directly challenge the claim. In Source D, French Prime Minister Poincaré defends collecting reparations as justice for French widows and ruined towns—though as France’s leader he had a clear political motive to justify invading the Ruhr. Source E offers a sharp comparative test by recalling the Treaty of Brest-Litovsk (March 1918), where Germany seized a third of Russia’s population and half its heavy industry without apology.</p>\n<p>Overall, the sources present strong criticism of Versailles’s practical impact, especially through Keynes’s economic warning and the 1923 crisis (Sources B and C). Yet Sources D and E prove that in 1919 many contemporaries held weighty grounds to judge the treaty justified given Allied devastation and Germany’s own 1918 example. Therefore, the sources only partly support the view that Versailles could not be justified.</p>"
+            "model": "<p>Sources A, B, and C strongly support the view that Versailles could not be justified. Source A reveals furious German resentment over a dictated peace, warning that \"vengeance for the shame of 1919\" would inevitably follow. Because it comes from a nationalist newspaper, its tone is emotional and one-sided, yet it still captures genuine public anger. Source B carries far stronger analytical weight: Keynes, an Allied Treasury economist at Paris, warned that crippling Germany’s coal and trade would spark European collapse and revolution. Source C confirms the human fallout by 1923, showing hyperinflation reducing bundles of paper marks to children’s building blocks.</p>\n<p>By contrast, Sources D and E directly challenge the claim. In Source D, French Prime Minister Poincaré defends collecting reparations as justice for French widows and ruined towns—though as France’s leader he had a clear political motive to justify invading the Ruhr. Source E offers a sharp comparative test by recalling the Treaty of Brest-Litovsk (March 1918), where Germany seized a third of Russia’s population and half its heavy industry without apology.</p>\n<p>Overall, the sources present strong criticism of Versailles’s practical impact, especially through Keynes’s economic warning and the 1923 crisis (Sources B and C). Yet Sources D and E prove that in 1919 many contemporaries held weighty grounds to judge the treaty justified given Allied devastation and Germany’s own 1918 example. Therefore, the sources only partly support the view that Versailles could not be justified.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 2 Q5 [9m • 20 mins]: Explicitly sort sources by letter into those that SUPPORT and those that CHALLENGE the hypothesis, quoting briefly and testing reliability/context. Zero SPaG.",
+            "scaffolding": {
+              "acronym": "Supporting Sources + Challenging Sources + Reliability/Context Verdict • 20 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S+",
+                  "name": "Group Sources Supporting the Hypothesis",
+                  "prompt": "Cite every source letter that backs the claim, anchoring each with a brief quote or concrete detail.",
+                  "starter": "On the one hand, Sources [...] support the view because..."
+                },
+                {
+                  "letter": "S−",
+                  "name": "Group Sources Challenging the Hypothesis",
+                  "prompt": "Cite the contrasting sources by letter, explaining specifically how their content undermines or qualifies the claim.",
+                  "starter": "On the other hand, Sources [...] challenge this view by showing..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Evaluate Reliability & Deliver Verdict",
+                  "prompt": "Comment briefly on the provenance/purpose of 1–2 key sources to explain which side carries stronger weight overall.",
+                  "starter": "Weighing the evidence overall, the sources only partially/strongly support the statement because..."
+                }
+              ],
+              "sentence_starters": [
+                "Several sources clearly support this hypothesis, notably Source... which states...",
+                "However, contrasting evidence in Source... challenges this view because...",
+                "Evaluating the reliability and purpose of these sources, the stronger case is that..."
+              ],
+              "connectives_label": "Cross-Source Connectives",
+              "connectives_bank": [
+                "In support",
+                "By contrast",
+                "Corroborating this",
+                "However, its purpose",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Stab-in-the-back myth",
+                "Kapp Putsch",
+                "Ruhr",
+                "Passive resistance",
+                "Hyperinflation",
+                "Rentenmark",
+                "Brest-Litovsk",
+                "Justified"
+              ],
+              "red_flags": [
+                "Only testing one side of the hypothesis caps marks — explicitly sort BOTH supporting and challenging sources.",
+                "Always cite sources by letter and back claims with short quotes rather than vague summaries."
+              ],
+              "checklist": [
+                "Grouped sources clearly into FOR and AGAINST the hypothesis by letter.",
+                "Used brief quotes or specific details from the sources.",
+                "Weighed source provenance/context to reach a reasoned final judgement."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5"
           }
         ]
       },
@@ -3470,7 +3800,60 @@ export default {
                 "text": "Fridtjof Nansen’s Refugee Commission returned over 400,000 prisoners of war home and created Nansen Passports so stateless refugees could travel and work. The League’s Health Committee tackled epidemics such as typhus, cholera, and leprosy. The International Labour Organisation campaigned to ban child labour and reduce working hours to an eight-hour day. Finally, the Slavery Commission helped free 200,000 enslaved people in Sierra Leone."
               }
             },
-            "model": "Fridtjof Nansen’s Refugee Commission returned over 400,000 prisoners of war home and created Nansen Passports so stateless refugees could travel and work. The League’s Health Committee tackled epidemics such as typhus, cholera, and leprosy. The International Labour Organisation campaigned to ban child labour and reduce working hours to an eight-hour day. Finally, the Slavery Commission helped free 200,000 enslaved people in Sierra Leone."
+            "model": "Fridtjof Nansen’s Refugee Commission returned over 400,000 prisoners of war home and created Nansen Passports so stateless refugees could travel and work. The League’s Health Committee tackled epidemics such as typhus, cholera, and leprosy. The International Labour Organisation campaigned to ban child labour and reduce working hours to an eight-hour day. Finally, the Slavery Commission helped free 200,000 enslaved people in Sierra Leone.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about League Organisation, 1920s Peacekeeping & Humanitarian Work (1920–1929). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on League Organisation, 1920s Peacekeeping & Humanitarian Work (1920–1929).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Collective security",
+                "Unanimity",
+                "Vilna",
+                "Aaland Islands",
+                "Corfu",
+                "Bulgaria",
+                "Nansen Passport",
+                "ILO"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7"
           },
           {
             "id": "cie_20c_core_l3_q2",
@@ -3497,7 +3880,60 @@ export default {
                 "text": "<p>First, the absence of the USA wrecked the League’s main weapon: economic sanctions. Because Geneva possessed no standing army, it relied on coordinated trade bans under Article 16 to pressure aggressors. Yet the USA was the world’s largest economy and remained legally free to trade with banned nations, meaning sanctions rarely crippled determined rule-breakers such as Japan or Italy during the 1930s.</p>\n<p>Second, America’s refusal stripped the League of diplomatic authority and leadership. Without US backing, Britain and France felt too financially and militarily stretched to risk confrontation alone, pushing both leaders to put narrow self-interest ahead of collective security—as shown in Vilna and Corfu. Consequently, ambitious dictators quickly realised the League lacked decisive global enforcement from day one.</p>"
               }
             },
-            "model": "<p>First, the absence of the USA wrecked the League’s main weapon: economic sanctions. Because Geneva possessed no standing army, it relied on coordinated trade bans under Article 16 to pressure aggressors. Yet the USA was the world’s largest economy and remained legally free to trade with banned nations, meaning sanctions rarely crippled determined rule-breakers such as Japan or Italy during the 1930s.</p>\n<p>Second, America’s refusal stripped the League of diplomatic authority and leadership. Without US backing, Britain and France felt too financially and militarily stretched to risk confrontation alone, pushing both leaders to put narrow self-interest ahead of collective security—as shown in Vilna and Corfu. Consequently, ambitious dictators quickly realised the League lacked decisive global enforcement from day one.</p>"
+            "model": "<p>First, the absence of the USA wrecked the League’s main weapon: economic sanctions. Because Geneva possessed no standing army, it relied on coordinated trade bans under Article 16 to pressure aggressors. Yet the USA was the world’s largest economy and remained legally free to trade with banned nations, meaning sanctions rarely crippled determined rule-breakers such as Japan or Italy during the 1930s.</p>\n<p>Second, America’s refusal stripped the League of diplomatic authority and leadership. Without US backing, Britain and France felt too financially and militarily stretched to risk confrontation alone, pushing both leaders to put narrow self-interest ahead of collective security—as shown in Vilna and Corfu. Consequently, ambitious dictators quickly realised the League lacked decisive global enforcement from day one.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on League Organisation, 1920s Peacekeeping & Humanitarian Work (1920–1929). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from League Organisation, 1920s Peacekeeping & Humanitarian Work (1920–1929), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Collective security",
+                "Unanimity",
+                "Vilna",
+                "Aaland Islands",
+                "Corfu",
+                "Bulgaria",
+                "Nansen Passport",
+                "ILO"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_20c_core_l3_q3",
@@ -3524,7 +3960,66 @@ export default {
                 "text": "<p>On the one hand, the League achieved real successes during the 1920s. In peacekeeping, it resolved the Aaland Islands dispute peacefully between Sweden and Finland (1920–21) and moved swiftly in 1925 to stop Greece invading Bulgaria, winning £45,000 in compensation. Even more impressively, its humanitarian commissions rescued over 400,000 stranded prisoners of war, issued Nansen Passports to stateless refugees, combated typhus and cholera, pushed for safer working conditions through the ILO, and freed 200,000 enslaved people in Sierra Leone.</p>\n<p>On the other hand, the League repeatedly failed whenever a major power’s interests collided with the Covenant. When Poland seized Vilna in 1920, France backed Warsaw as a buffer against Soviet Russia and refused to intervene. Worse still, in 1923 Mussolini bombarded Corfu and bypassed Geneva through the Conference of Ambassadors, forcing small Greece to pay 50 million lire. Structural flaws—no US membership, unanimity rules, and no standing army—meant the 1925 Bulgaria success worked largely because Greece was too weak to resist.</p>\n<p>Overall, I only partly agree with the statement. Measured by humanitarian aid and smaller border disputes, the 1920s League was genuinely successful and improved millions of lives. Yet its core promise—preventing aggression by stronger powers—failed at Vilna and Corfu, exposing deep weaknesses that later shattered collective security in the 1930s. Consequently, historians judge its 1920s record as genuinely mixed rather than a simple triumph.</p>"
               }
             },
-            "model": "<p>On the one hand, the League achieved real successes during the 1920s. In peacekeeping, it resolved the Aaland Islands dispute peacefully between Sweden and Finland (1920–21) and moved swiftly in 1925 to stop Greece invading Bulgaria, winning £45,000 in compensation. Even more impressively, its humanitarian commissions rescued over 400,000 stranded prisoners of war, issued Nansen Passports to stateless refugees, combated typhus and cholera, pushed for safer working conditions through the ILO, and freed 200,000 enslaved people in Sierra Leone.</p>\n<p>On the other hand, the League repeatedly failed whenever a major power’s interests collided with the Covenant. When Poland seized Vilna in 1920, France backed Warsaw as a buffer against Soviet Russia and refused to intervene. Worse still, in 1923 Mussolini bombarded Corfu and bypassed Geneva through the Conference of Ambassadors, forcing small Greece to pay 50 million lire. Structural flaws—no US membership, unanimity rules, and no standing army—meant the 1925 Bulgaria success worked largely because Greece was too weak to resist.</p>\n<p>Overall, I only partly agree with the statement. Measured by humanitarian aid and smaller border disputes, the 1920s League was genuinely successful and improved millions of lives. Yet its core promise—preventing aggression by stronger powers—failed at Vilna and Corfu, exposing deep weaknesses that later shattered collective security in the 1930s. Consequently, historians judge its 1920s record as genuinely mixed rather than a simple triumph.</p>"
+            "model": "<p>On the one hand, the League achieved real successes during the 1920s. In peacekeeping, it resolved the Aaland Islands dispute peacefully between Sweden and Finland (1920–21) and moved swiftly in 1925 to stop Greece invading Bulgaria, winning £45,000 in compensation. Even more impressively, its humanitarian commissions rescued over 400,000 stranded prisoners of war, issued Nansen Passports to stateless refugees, combated typhus and cholera, pushed for safer working conditions through the ILO, and freed 200,000 enslaved people in Sierra Leone.</p>\n<p>On the other hand, the League repeatedly failed whenever a major power’s interests collided with the Covenant. When Poland seized Vilna in 1920, France backed Warsaw as a buffer against Soviet Russia and refused to intervene. Worse still, in 1923 Mussolini bombarded Corfu and bypassed Geneva through the Conference of Ambassadors, forcing small Greece to pay 50 million lire. Structural flaws—no US membership, unanimity rules, and no standing army—meant the 1925 Bulgaria success worked largely because Greece was too weak to resist.</p>\n<p>Overall, I only partly agree with the statement. Measured by humanitarian aid and smaller border disputes, the 1920s League was genuinely successful and improved millions of lives. Yet its core promise—preventing aggression by stronger powers—failed at Vilna and Corfu, exposing deep weaknesses that later shattered collective security in the 1930s. Consequently, historians judge its 1920s record as genuinely mixed rather than a simple triumph.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 18 mins]: Explain BOTH sides (for and against “The League of Nations was mostly a success in the 1920s”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 18 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “The League of Nations was mostly a success in the 1920s” is persuasive, using precise names, dates, and events from League Organisation, 1920s Peacekeeping & Humanitarian Work (1920–1929) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Collective security",
+                "Unanimity",
+                "Vilna",
+                "Aaland Islands",
+                "Corfu",
+                "Bulgaria",
+                "Nansen Passport",
+                "ILO"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7"
           }
         ]
       },
@@ -4614,7 +5109,60 @@ export default {
                 "text": "The Hoare-Laval Pact was a secret December 1935 plan drawn up by British Foreign Secretary Samuel Hoare and French Prime Minister Pierre Laval. Behind the League of Nations’ back, they proposed handing two-thirds of Abyssinia to Mussolini to end Italy’s invasion quickly. When the plan leaked to the press, furious public outrage forced both ministers to resign. Even though it was dropped, the pact fatally damaged trust in Britain, France, and the League."
               }
             },
-            "model": "The Hoare-Laval Pact was a secret December 1935 plan drawn up by British Foreign Secretary Samuel Hoare and French Prime Minister Pierre Laval. Behind the League of Nations’ back, they proposed handing two-thirds of Abyssinia to Mussolini to end Italy’s invasion quickly. When the plan leaked to the press, furious public outrage forced both ministers to resign. Even though it was dropped, the pact fatally damaged trust in Britain, France, and the League."
+            "model": "The Hoare-Laval Pact was a secret December 1935 plan drawn up by British Foreign Secretary Samuel Hoare and French Prime Minister Pierre Laval. Behind the League of Nations’ back, they proposed handing two-thirds of Abyssinia to Mussolini to end Italy’s invasion quickly. When the plan leaked to the press, furious public outrage forced both ministers to resign. Even though it was dropped, the pact fatally damaged trust in Britain, France, and the League.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about The Great Depression, Manchuria & Abyssinia (1929–1936). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on The Great Depression, Manchuria & Abyssinia (1929–1936).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Great Depression",
+                "Manchuria",
+                "Mukden Incident",
+                "Lytton Report",
+                "Abyssinia",
+                "Suez Canal",
+                "Hoare-Laval Pact",
+                "Rome-Berlin Axis"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9"
           },
           {
             "id": "cie_20c_core_l4_q2",
@@ -4641,7 +5189,60 @@ export default {
                 "text": "<p>First, economic collapse made League members far less willing to enforce sanctions. Britain and France struggled with mass unemployment and shrinking trade, so leaders feared cutting off exports or funding costly overseas armies to punish Japan or Italy. Without firm trade bans on oil or raw materials, collective security lost its chief non-military weapon right when aggressors struck.</p>\n<p>Second, the Depression empowered aggressive, nationalist regimes that despised international cooperation. In Japan, plunging silk exports convinced army generals to seize Manchuria for land, coal, and food. Across Europe, poverty undermined fragile democracies and lifted extreme leaders like Hitler and Mussolini, who openly rejected Geneva’s peaceful Covenant and overwhelmed the League with crises it could never control.</p>"
               }
             },
-            "model": "<p>First, economic collapse made League members far less willing to enforce sanctions. Britain and France struggled with mass unemployment and shrinking trade, so leaders feared cutting off exports or funding costly overseas armies to punish Japan or Italy. Without firm trade bans on oil or raw materials, collective security lost its chief non-military weapon right when aggressors struck.</p>\n<p>Second, the Depression empowered aggressive, nationalist regimes that despised international cooperation. In Japan, plunging silk exports convinced army generals to seize Manchuria for land, coal, and food. Across Europe, poverty undermined fragile democracies and lifted extreme leaders like Hitler and Mussolini, who openly rejected Geneva’s peaceful Covenant and overwhelmed the League with crises it could never control.</p>"
+            "model": "<p>First, economic collapse made League members far less willing to enforce sanctions. Britain and France struggled with mass unemployment and shrinking trade, so leaders feared cutting off exports or funding costly overseas armies to punish Japan or Italy. Without firm trade bans on oil or raw materials, collective security lost its chief non-military weapon right when aggressors struck.</p>\n<p>Second, the Depression empowered aggressive, nationalist regimes that despised international cooperation. In Japan, plunging silk exports convinced army generals to seize Manchuria for land, coal, and food. Across Europe, poverty undermined fragile democracies and lifted extreme leaders like Hitler and Mussolini, who openly rejected Geneva’s peaceful Covenant and overwhelmed the League with crises it could never control.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on The Great Depression, Manchuria & Abyssinia (1929–1936). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from The Great Depression, Manchuria & Abyssinia (1929–1936), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Great Depression",
+                "Manchuria",
+                "Mukden Incident",
+                "Lytton Report",
+                "Abyssinia",
+                "Suez Canal",
+                "Hoare-Laval Pact",
+                "Rome-Berlin Axis"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_20c_core_l4_q3",
@@ -4668,7 +5269,66 @@ export default {
                 "text": "<p>On the one hand, the Manchurian crisis (1931–33) dealt a crippling first blow to the League. When Japan staged the Mukden Incident and occupied north-east China, the Lytton Report took a full year simply to condemn aggression. No economic sanctions were enforced because the USA still traded with Japan, and Britain and France refused war in East Asia. Japan’s walkout in 1933 proved to Hitler and Mussolini that bold expansion carried zero real penalty.</p>\n<p>On the other hand, the Abyssinian crisis (1935–36) destroyed the League even more decisively—and deeper weaknesses lay beneath both failures. Unlike distant Manchuria, Abyssinia bordered British colonies and depended on the British-run Suez Canal. Yet Britain and France refused to ban oil and secretly drafted the Hoare-Laval Pact offering Mussolini two-thirds of Abyssinia. That betrayal pushed Italy into the Rome-Berlin Axis and ended faith in collective security. Moreover, the Great Depression and America’s absence undermined every League action from 1920 onward.</p>\n<p>Overall, I only partly agree that Manchuria was the main reason. Manchuria exposed the League’s structural weakness and encouraged dictators, serving as a fatal warning sign. However, Abyssinia delivered the knockout blow because Britain and France visibly sabotaged the Covenant on Europe’s doorstep while driven by economic fear and Hitler’s growing military threat. Viewed together, Manchuria lit the fuse of distrust while Abyssinia shattered the entire League system.</p>"
               }
             },
-            "model": "<p>On the one hand, the Manchurian crisis (1931–33) dealt a crippling first blow to the League. When Japan staged the Mukden Incident and occupied north-east China, the Lytton Report took a full year simply to condemn aggression. No economic sanctions were enforced because the USA still traded with Japan, and Britain and France refused war in East Asia. Japan’s walkout in 1933 proved to Hitler and Mussolini that bold expansion carried zero real penalty.</p>\n<p>On the other hand, the Abyssinian crisis (1935–36) destroyed the League even more decisively—and deeper weaknesses lay beneath both failures. Unlike distant Manchuria, Abyssinia bordered British colonies and depended on the British-run Suez Canal. Yet Britain and France refused to ban oil and secretly drafted the Hoare-Laval Pact offering Mussolini two-thirds of Abyssinia. That betrayal pushed Italy into the Rome-Berlin Axis and ended faith in collective security. Moreover, the Great Depression and America’s absence undermined every League action from 1920 onward.</p>\n<p>Overall, I only partly agree that Manchuria was the main reason. Manchuria exposed the League’s structural weakness and encouraged dictators, serving as a fatal warning sign. However, Abyssinia delivered the knockout blow because Britain and France visibly sabotaged the Covenant on Europe’s doorstep while driven by economic fear and Hitler’s growing military threat. Viewed together, Manchuria lit the fuse of distrust while Abyssinia shattered the entire League system.</p>"
+            "model": "<p>On the one hand, the Manchurian crisis (1931–33) dealt a crippling first blow to the League. When Japan staged the Mukden Incident and occupied north-east China, the Lytton Report took a full year simply to condemn aggression. No economic sanctions were enforced because the USA still traded with Japan, and Britain and France refused war in East Asia. Japan’s walkout in 1933 proved to Hitler and Mussolini that bold expansion carried zero real penalty.</p>\n<p>On the other hand, the Abyssinian crisis (1935–36) destroyed the League even more decisively—and deeper weaknesses lay beneath both failures. Unlike distant Manchuria, Abyssinia bordered British colonies and depended on the British-run Suez Canal. Yet Britain and France refused to ban oil and secretly drafted the Hoare-Laval Pact offering Mussolini two-thirds of Abyssinia. That betrayal pushed Italy into the Rome-Berlin Axis and ended faith in collective security. Moreover, the Great Depression and America’s absence undermined every League action from 1920 onward.</p>\n<p>Overall, I only partly agree that Manchuria was the main reason. Manchuria exposed the League’s structural weakness and encouraged dictators, serving as a fatal warning sign. However, Abyssinia delivered the knockout blow because Britain and France visibly sabotaged the Covenant on Europe’s doorstep while driven by economic fear and Hitler’s growing military threat. Viewed together, Manchuria lit the fuse of distrust while Abyssinia shattered the entire League system.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 18 mins]: Explain BOTH sides (for and against “The Manchurian crisis was the main reason the League of Nations failed in the 1930s”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 18 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “The Manchurian crisis was the main reason the League of Nations failed in the 1930s” is persuasive, using precise names, dates, and events from The Great Depression, Manchuria & Abyssinia (1929–1936) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Great Depression",
+                "Manchuria",
+                "Mukden Incident",
+                "Lytton Report",
+                "Abyssinia",
+                "Suez Canal",
+                "Hoare-Laval Pact",
+                "Rome-Berlin Axis"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9"
           }
         ]
       },
@@ -5757,7 +6417,60 @@ export default {
                 "text": "Hitler pursued four main foreign policy aims. First, he wanted to overturn the Treaty of Versailles by ending reparations, rearming Germany, and reclaiming lost land. Second, he aimed to unite all German-speaking peoples inside one Greater Reich, including Austria and the Sudetenland. Third, he sought Lebensraum (living space) by conquering farmland and resources in Eastern Europe. Fourth, he was determined to destroy Soviet communism completely."
               }
             },
-            "model": "Hitler pursued four main foreign policy aims. First, he wanted to overturn the Treaty of Versailles by ending reparations, rearming Germany, and reclaiming lost land. Second, he aimed to unite all German-speaking peoples inside one Greater Reich, including Austria and the Sudetenland. Third, he sought Lebensraum (living space) by conquering farmland and resources in Eastern Europe. Fourth, he was determined to destroy Soviet communism completely."
+            "model": "Hitler pursued four main foreign policy aims. First, he wanted to overturn the Treaty of Versailles by ending reparations, rearming Germany, and reclaiming lost land. Second, he aimed to unite all German-speaking peoples inside one Greater Reich, including Austria and the Sudetenland. Third, he sought Lebensraum (living space) by conquering farmland and resources in Eastern Europe. Fourth, he was determined to destroy Soviet communism completely.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Hitler’s Aims, Rearmament, Rhineland & Anschluss (1933–1938). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Hitler’s Aims, Rearmament, Rhineland & Anschluss (1933–1938).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Lebensraum",
+                "Rearmament",
+                "Luftwaffe",
+                "Saar plebiscite",
+                "Remilitarisation",
+                "Anti-Comintern Pact",
+                "Anschluss",
+                "Guernica"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11"
           },
           {
             "id": "cie_20c_core_l5_q2",
@@ -5784,7 +6497,60 @@ export default {
                 "text": "<p>First, widespread guilt over Versailles and military weakness shaped British thinking. Influential voices like Lord Lothian argued Germany was merely walking into its \"own backgarden\", meaning British voters refused to risk another deadly war over German soil. Furthermore, Britain’s armed forces were badly underfunded after years of economic cuts, pushing London strongly toward avoiding armed confrontation in March 1936.</p>\n<p>Second, French hesitation and the Abyssinian crisis paralysed Paris. Although France possessed a much larger army than Germany’s token force, French ministers were divided during an election campaign and refused to march into the Rhineland without firm British backing. Consequently, Hitler’s risky bluff succeeded unchallenged, allowing Germany to fortify its western border permanently. That bold success convinced Hitler that the democracies lacked the nerve to stop him.</p>"
               }
             },
-            "model": "<p>First, widespread guilt over Versailles and military weakness shaped British thinking. Influential voices like Lord Lothian argued Germany was merely walking into its \"own backgarden\", meaning British voters refused to risk another deadly war over German soil. Furthermore, Britain’s armed forces were badly underfunded after years of economic cuts, pushing London strongly toward avoiding armed confrontation in March 1936.</p>\n<p>Second, French hesitation and the Abyssinian crisis paralysed Paris. Although France possessed a much larger army than Germany’s token force, French ministers were divided during an election campaign and refused to march into the Rhineland without firm British backing. Consequently, Hitler’s risky bluff succeeded unchallenged, allowing Germany to fortify its western border permanently. That bold success convinced Hitler that the democracies lacked the nerve to stop him.</p>"
+            "model": "<p>First, widespread guilt over Versailles and military weakness shaped British thinking. Influential voices like Lord Lothian argued Germany was merely walking into its \"own backgarden\", meaning British voters refused to risk another deadly war over German soil. Furthermore, Britain’s armed forces were badly underfunded after years of economic cuts, pushing London strongly toward avoiding armed confrontation in March 1936.</p>\n<p>Second, French hesitation and the Abyssinian crisis paralysed Paris. Although France possessed a much larger army than Germany’s token force, French ministers were divided during an election campaign and refused to march into the Rhineland without firm British backing. Consequently, Hitler’s risky bluff succeeded unchallenged, allowing Germany to fortify its western border permanently. That bold success convinced Hitler that the democracies lacked the nerve to stop him.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Hitler’s Aims, Rearmament, Rhineland & Anschluss (1933–1938). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Hitler’s Aims, Rearmament, Rhineland & Anschluss (1933–1938), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Lebensraum",
+                "Rearmament",
+                "Luftwaffe",
+                "Saar plebiscite",
+                "Remilitarisation",
+                "Anti-Comintern Pact",
+                "Anschluss",
+                "Guernica"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_20c_core_l5_q3",
@@ -5811,7 +6577,60 @@ export default {
                 "text": "<p>Source C is highly useful as evidence of Nazi propaganda and voter intimidation rather than genuine Austrian public opinion. Visually, the ballot heavily steers voters toward Hitler: the \"Yes\" circle is printed dramatically larger in the exact centre beside Adolf Hitler’s name, whereas the \"No\" circle is shrunk and pushed off to the side. This physical design proves the regime never intended to hold a fair, neutral election.</p>\n<p>However, Source C is unreliable as a measure of real Austrian support for Anschluss. By 10 April 1938, German soldiers had already occupied Vienna unopposed after Chancellor Schuschnigg was forced to resign and cancel his own fair plebiscite. Stormtroopers watched polling stations closely while opponents faced arrest, producing a heavily inflated 99.7 per cent result. Therefore, paired with contextual knowledge, Source C is extremely useful for exposing how Hitler faked democratic approval for conquest, even though it hides how many Austrians opposed Nazi rule.</p>"
               }
             },
-            "model": "<p>Source C is highly useful as evidence of Nazi propaganda and voter intimidation rather than genuine Austrian public opinion. Visually, the ballot heavily steers voters toward Hitler: the \"Yes\" circle is printed dramatically larger in the exact centre beside Adolf Hitler’s name, whereas the \"No\" circle is shrunk and pushed off to the side. This physical design proves the regime never intended to hold a fair, neutral election.</p>\n<p>However, Source C is unreliable as a measure of real Austrian support for Anschluss. By 10 April 1938, German soldiers had already occupied Vienna unopposed after Chancellor Schuschnigg was forced to resign and cancel his own fair plebiscite. Stormtroopers watched polling stations closely while opponents faced arrest, producing a heavily inflated 99.7 per cent result. Therefore, paired with contextual knowledge, Source C is extremely useful for exposing how Hitler faked democratic approval for conquest, even though it hides how many Austrians opposed Nazi rule.</p>"
+            "model": "<p>Source C is highly useful as evidence of Nazi propaganda and voter intimidation rather than genuine Austrian public opinion. Visually, the ballot heavily steers voters toward Hitler: the \"Yes\" circle is printed dramatically larger in the exact centre beside Adolf Hitler’s name, whereas the \"No\" circle is shrunk and pushed off to the side. This physical design proves the regime never intended to hold a fair, neutral election.</p>\n<p>However, Source C is unreliable as a measure of real Austrian support for Anschluss. By 10 April 1938, German soldiers had already occupied Vienna unopposed after Chancellor Schuschnigg was forced to resign and cancel his own fair plebiscite. Stormtroopers watched polling stations closely while opponents faced arrest, producing a heavily inflated 99.7 per cent result. Therefore, paired with contextual knowledge, Source C is extremely useful for exposing how Hitler faked democratic approval for conquest, even though it hides how many Austrians opposed Nazi rule.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 2 [7m • 14 mins]: Pair short quotes/details from Source C with specific provenance (author, date, audience, purpose) and contextual knowledge — never generic “biased” claims. Zero SPaG.",
+            "scaffolding": {
+              "acronym": "Source Details + Provenance & Purpose + Contextual Check • 14 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Anchor Every Claim in Source C",
+                  "prompt": "Quote a short phrase or pick a concrete visual detail from Source C (Staged Anschluss Plebiscite Ballot Paper (April 1938)) that directly addresses the question focus.",
+                  "starter": "Source C directly shows..., seen where it states/depicts..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Evaluate Provenance, Purpose & Context",
+                  "prompt": "Explain WHO created Source C, WHEN, and WHY (intended effect on its audience), then cross-check against your own knowledge of Hitler’s Aims, Rearmament, Rhineland & Anschluss (1933–1938).",
+                  "starter": "Because the author produced Source C at this moment in order to..., a historian must test it against..."
+                }
+              ],
+              "sentence_starters": [
+                "Source C reveals..., shown clearly by the detail \"...\"",
+                "From my contextual knowledge of Hitler’s Aims, Rearmament, Rhineland & Anschluss (1933–1938), this reflects...",
+                "Evaluating its purpose and origin, Source C was created to..., which affects its value because..."
+              ],
+              "connectives_label": "Source Analysis Connectives",
+              "connectives_bank": [
+                "This suggests",
+                "In context",
+                "Regarding purpose",
+                "However, its origin means",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Lebensraum",
+                "Rearmament",
+                "Luftwaffe",
+                "Saar plebiscite",
+                "Remilitarisation",
+                "Anti-Comintern Pact",
+                "Anschluss",
+                "Guernica"
+              ],
+              "red_flags": [
+                "Simply paraphrasing the source without analysing purpose or historical context stays in the lower bands.",
+                "Never write generic “it is biased so unreliable” — explain what its bias or purpose proves to a historian."
+              ],
+              "checklist": [
+                "Included short direct quotes or visual details from Source C.",
+                "Linked specific provenance (who, when, audience, motive) to the question.",
+                "Tested the source against precise contextual knowledge."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11"
           }
         ]
       },
@@ -6900,7 +7719,60 @@ export default {
                 "text": "Signed on 23 August 1939 in Moscow, the Nazi–Soviet Pact committed Germany and the Soviet Union publicly not to attack one another for ten years. They also agreed to boost trade in vital oil and raw materials. Crucially, a secret protocol carved Eastern Europe into spheres of influence, agreeing to invade and divide Poland between Nazi Germany and the USSR, plus giving Stalin a free hand in the Baltic states."
               }
             },
-            "model": "Signed on 23 August 1939 in Moscow, the Nazi–Soviet Pact committed Germany and the Soviet Union publicly not to attack one another for ten years. They also agreed to boost trade in vital oil and raw materials. Crucially, a secret protocol carved Eastern Europe into spheres of influence, agreeing to invade and divide Poland between Nazi Germany and the USSR, plus giving Stalin a free hand in the Baltic states."
+            "model": "Signed on 23 August 1939 in Moscow, the Nazi–Soviet Pact committed Germany and the Soviet Union publicly not to attack one another for ten years. They also agreed to boost trade in vital oil and raw materials. Crucially, a secret protocol carved Eastern Europe into spheres of influence, agreeing to invade and divide Poland between Nazi Germany and the USSR, plus giving Stalin a free hand in the Baltic states.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Appeasement, Munich, Nazi–Soviet Pact & Outbreak of War (1938–1939). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Appeasement, Munich, Nazi–Soviet Pact & Outbreak of War (1938–1939).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Appeasement",
+                "Sudetenland",
+                "Munich Agreement",
+                "Prague",
+                "Guarantee to Poland",
+                "Nazi–Soviet Pact",
+                "Two-front war",
+                "Ultimatum"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13"
           },
           {
             "id": "cie_20c_core_l6_q2",
@@ -6927,7 +7799,60 @@ export default {
                 "text": "<p>First, Stalin deeply distrusted Britain and France after the 1938 Munich Conference. Western leaders shut the USSR out of talks over Czechoslovakia, then sent low-ranking officials by slow boat to negotiate in summer 1939. Stalin suspected Britain and France secretly hoped Hitler would turn east and crush communist Russia instead of them, so he chose a deal that secured Soviet interests first.</p>\n<p>Second, the pact bought vital breathing space and border territory. Stalin’s own Great Purges had shattered the Red Army’s officer corps, leaving the USSR unready for a full German invasion in 1939. By gaining ten years of promised peace and a defensive buffer across eastern Poland, Stalin hoped to rearm and let Germany fight Britain and France first.</p>"
               }
             },
-            "model": "<p>First, Stalin deeply distrusted Britain and France after the 1938 Munich Conference. Western leaders shut the USSR out of talks over Czechoslovakia, then sent low-ranking officials by slow boat to negotiate in summer 1939. Stalin suspected Britain and France secretly hoped Hitler would turn east and crush communist Russia instead of them, so he chose a deal that secured Soviet interests first.</p>\n<p>Second, the pact bought vital breathing space and border territory. Stalin’s own Great Purges had shattered the Red Army’s officer corps, leaving the USSR unready for a full German invasion in 1939. By gaining ten years of promised peace and a defensive buffer across eastern Poland, Stalin hoped to rearm and let Germany fight Britain and France first.</p>"
+            "model": "<p>First, Stalin deeply distrusted Britain and France after the 1938 Munich Conference. Western leaders shut the USSR out of talks over Czechoslovakia, then sent low-ranking officials by slow boat to negotiate in summer 1939. Stalin suspected Britain and France secretly hoped Hitler would turn east and crush communist Russia instead of them, so he chose a deal that secured Soviet interests first.</p>\n<p>Second, the pact bought vital breathing space and border territory. Stalin’s own Great Purges had shattered the Red Army’s officer corps, leaving the USSR unready for a full German invasion in 1939. By gaining ten years of promised peace and a defensive buffer across eastern Poland, Stalin hoped to rearm and let Germany fight Britain and France first.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Appeasement, Munich, Nazi–Soviet Pact & Outbreak of War (1938–1939). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Appeasement, Munich, Nazi–Soviet Pact & Outbreak of War (1938–1939), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Appeasement",
+                "Sudetenland",
+                "Munich Agreement",
+                "Prague",
+                "Guarantee to Poland",
+                "Nazi–Soviet Pact",
+                "Two-front war",
+                "Ultimatum"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_20c_core_l6_q3",
@@ -6954,7 +7879,66 @@ export default {
                 "text": "<p>On the one hand, Hitler’s foreign policy was clearly the driving force behind war in September 1939. From Mein Kampf onward, his aims—overturning Versailles, uniting German speakers, destroying communism, and seizing Lebensraum—demanded aggressive conquest. Each move raised the stakes: open rearmament (1935), the Rhineland (1936), Anschluss (1938), seizing non-German Prague (March 1939), and finally ordering the invasion of Poland on 1 September 1939. Without Hitler’s deliberate gamble, Europe would not have plunged into war that autumn.</p>\n<p>On the other hand, several vital background causes enabled Hitler’s aggression. The Treaty of Versailles left bitter resentment that handed Hitler easy propaganda support. The League of Nations’ failures over Manchuria and Abyssinia destroyed collective security. British and French appeasement at Munich surrendered Czech defences and persuaded Hitler the Allies lacked the nerve to fight—even over Poland. Finally, Stalin’s Nazi–Soviet Pact removed Germany’s fear of a two-front war, directly triggering the September attack.</p>\n<p>Overall, I largely agree with the statement. Versailles, League failures, appeasement, and the Nazi–Soviet Pact created the conditions that made war possible and shaped its timing. Yet Hitler alone provided the relentless ambition and took the final decision to invade Poland. Other powers made serious errors trying to avoid war; Hitler actively pursued expansion that demanded it. Without Hitler’s determination to tear up peace settlements by force, those wider international weaknesses would not have ignited global conflict in 1939.</p>"
               }
             },
-            "model": "<p>On the one hand, Hitler’s foreign policy was clearly the driving force behind war in September 1939. From Mein Kampf onward, his aims—overturning Versailles, uniting German speakers, destroying communism, and seizing Lebensraum—demanded aggressive conquest. Each move raised the stakes: open rearmament (1935), the Rhineland (1936), Anschluss (1938), seizing non-German Prague (March 1939), and finally ordering the invasion of Poland on 1 September 1939. Without Hitler’s deliberate gamble, Europe would not have plunged into war that autumn.</p>\n<p>On the other hand, several vital background causes enabled Hitler’s aggression. The Treaty of Versailles left bitter resentment that handed Hitler easy propaganda support. The League of Nations’ failures over Manchuria and Abyssinia destroyed collective security. British and French appeasement at Munich surrendered Czech defences and persuaded Hitler the Allies lacked the nerve to fight—even over Poland. Finally, Stalin’s Nazi–Soviet Pact removed Germany’s fear of a two-front war, directly triggering the September attack.</p>\n<p>Overall, I largely agree with the statement. Versailles, League failures, appeasement, and the Nazi–Soviet Pact created the conditions that made war possible and shaped its timing. Yet Hitler alone provided the relentless ambition and took the final decision to invade Poland. Other powers made serious errors trying to avoid war; Hitler actively pursued expansion that demanded it. Without Hitler’s determination to tear up peace settlements by force, those wider international weaknesses would not have ignited global conflict in 1939.</p>"
+            "model": "<p>On the one hand, Hitler’s foreign policy was clearly the driving force behind war in September 1939. From Mein Kampf onward, his aims—overturning Versailles, uniting German speakers, destroying communism, and seizing Lebensraum—demanded aggressive conquest. Each move raised the stakes: open rearmament (1935), the Rhineland (1936), Anschluss (1938), seizing non-German Prague (March 1939), and finally ordering the invasion of Poland on 1 September 1939. Without Hitler’s deliberate gamble, Europe would not have plunged into war that autumn.</p>\n<p>On the other hand, several vital background causes enabled Hitler’s aggression. The Treaty of Versailles left bitter resentment that handed Hitler easy propaganda support. The League of Nations’ failures over Manchuria and Abyssinia destroyed collective security. British and French appeasement at Munich surrendered Czech defences and persuaded Hitler the Allies lacked the nerve to fight—even over Poland. Finally, Stalin’s Nazi–Soviet Pact removed Germany’s fear of a two-front war, directly triggering the September attack.</p>\n<p>Overall, I largely agree with the statement. Versailles, League failures, appeasement, and the Nazi–Soviet Pact created the conditions that made war possible and shaped its timing. Yet Hitler alone provided the relentless ambition and took the final decision to invade Poland. Other powers made serious errors trying to avoid war; Hitler actively pursued expansion that demanded it. Without Hitler’s determination to tear up peace settlements by force, those wider international weaknesses would not have ignited global conflict in 1939.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 18 mins]: Explain BOTH sides (for and against the stated view on Appeasement, Munich, Nazi–Soviet Pact & Outbreak of War (1938–1939)) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 18 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why the stated view on Appeasement, Munich, Nazi–Soviet Pact & Outbreak of War (1938–1939) is persuasive, using precise names, dates, and events from Appeasement, Munich, Nazi–Soviet Pact & Outbreak of War (1938–1939) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Appeasement",
+                "Sudetenland",
+                "Munich Agreement",
+                "Prague",
+                "Guarantee to Poland",
+                "Nazi–Soviet Pact",
+                "Two-front war",
+                "Ultimatum"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13"
           }
         ]
       },
@@ -8043,7 +9027,60 @@ export default {
                 "text": "At Yalta in February 1945, Roosevelt, Churchill, and Stalin agreed to divide defeated Germany—and Berlin—into four Allied occupation zones. They agreed to establish the United Nations to maintain future peace. Stalin promised to enter the war against Japan once Germany fell, in return for territory in Asia. Finally, they issued a declaration promising \"free elections\" in liberated Eastern Europe, though they disagreed bitterly over Poland’s future borders and government."
               }
             },
-            "model": "At Yalta in February 1945, Roosevelt, Churchill, and Stalin agreed to divide defeated Germany—and Berlin—into four Allied occupation zones. They agreed to establish the United Nations to maintain future peace. Stalin promised to enter the war against Japan once Germany fell, in return for territory in Asia. Finally, they issued a declaration promising \"free elections\" in liberated Eastern Europe, though they disagreed bitterly over Poland’s future borders and government."
+            "model": "At Yalta in February 1945, Roosevelt, Churchill, and Stalin agreed to divide defeated Germany—and Berlin—into four Allied occupation zones. They agreed to establish the United Nations to maintain future peace. Stalin promised to enter the war against Japan once Germany fell, in return for territory in Asia. Finally, they issued a declaration promising \"free elections\" in liberated Eastern Europe, though they disagreed bitterly over Poland’s future borders and government.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Wartime Conferences & Soviet Control of Eastern Europe (1945–1948). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Wartime Conferences & Soviet Control of Eastern Europe (1945–1948).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Tehran",
+                "Yalta",
+                "Potsdam",
+                "Satellite states",
+                "Salami tactics",
+                "Iron Curtain",
+                "Long Telegram",
+                "Cominform"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15"
           },
           {
             "id": "cie_20c_core_l7_q2",
@@ -8070,7 +9107,60 @@ export default {
                 "text": "<p>First, victory in Europe removed their common enemy and changed vital leaders. Once Hitler surrendered in May 1945, capitalist America and communist Russia no longer needed wartime cooperation to survive. Moreover, cooperative Roosevelt had died; Harry Truman replaced him and took a far blunter, tougher line over Stalin breaking Yalta promises of free elections across Poland and Eastern Europe.</p>\n<p>Second, the secret US atomic bomb test hardened mutual suspicion. Days before Potsdam opened, America successfully tested nuclear weapons and Truman kept technical details deliberately vague from Stalin. Stalin saw this secrecy as a direct threat to Soviet security and immediately ordered Soviet scientists to accelerate their own bomb. Consequently, Potsdam ended with deep, lasting distrust over Germany’s future and Eastern Europe.</p>"
               }
             },
-            "model": "<p>First, victory in Europe removed their common enemy and changed vital leaders. Once Hitler surrendered in May 1945, capitalist America and communist Russia no longer needed wartime cooperation to survive. Moreover, cooperative Roosevelt had died; Harry Truman replaced him and took a far blunter, tougher line over Stalin breaking Yalta promises of free elections across Poland and Eastern Europe.</p>\n<p>Second, the secret US atomic bomb test hardened mutual suspicion. Days before Potsdam opened, America successfully tested nuclear weapons and Truman kept technical details deliberately vague from Stalin. Stalin saw this secrecy as a direct threat to Soviet security and immediately ordered Soviet scientists to accelerate their own bomb. Consequently, Potsdam ended with deep, lasting distrust over Germany’s future and Eastern Europe.</p>"
+            "model": "<p>First, victory in Europe removed their common enemy and changed vital leaders. Once Hitler surrendered in May 1945, capitalist America and communist Russia no longer needed wartime cooperation to survive. Moreover, cooperative Roosevelt had died; Harry Truman replaced him and took a far blunter, tougher line over Stalin breaking Yalta promises of free elections across Poland and Eastern Europe.</p>\n<p>Second, the secret US atomic bomb test hardened mutual suspicion. Days before Potsdam opened, America successfully tested nuclear weapons and Truman kept technical details deliberately vague from Stalin. Stalin saw this secrecy as a direct threat to Soviet security and immediately ordered Soviet scientists to accelerate their own bomb. Consequently, Potsdam ended with deep, lasting distrust over Germany’s future and Eastern Europe.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Wartime Conferences & Soviet Control of Eastern Europe (1945–1948). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Wartime Conferences & Soviet Control of Eastern Europe (1945–1948), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Tehran",
+                "Yalta",
+                "Potsdam",
+                "Satellite states",
+                "Salami tactics",
+                "Iron Curtain",
+                "Long Telegram",
+                "Cominform"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_20c_core_l7_q3",
@@ -8097,7 +9187,60 @@ export default {
                 "text": "<p>Sources A and B agree on one basic fact: the Soviet Union was establishing close control over Eastern European governments in 1946. Churchill points directly to Soviet dominance over \"ancient states of Central and Eastern Europe\", and Stalin openly admits the USSR wants \"governments loyal to it\" along its western border.</p>\n<p>However, the two sources clash completely over motives and fairness. In Source A, Churchill condemns Soviet control as a sinister \"iron curtain\" erasing democracy—speaking in Missouri with President Truman beside him to rally Western firmness against communism. By contrast, Stalin in Source B justifies Soviet influence as natural self-defence, appealing to the memory of 27 million Soviet war dead. Yet his claim ignores how rigged elections and salami tactics systematically crushed independent parties across Poland, Hungary, and later Czechoslovakia (1948). Thus, while both leaders agree Soviet influence existed, their interpretations of whether it was defensive or aggressive stand totally opposed.</p>"
               }
             },
-            "model": "<p>Sources A and B agree on one basic fact: the Soviet Union was establishing close control over Eastern European governments in 1946. Churchill points directly to Soviet dominance over \"ancient states of Central and Eastern Europe\", and Stalin openly admits the USSR wants \"governments loyal to it\" along its western border.</p>\n<p>However, the two sources clash completely over motives and fairness. In Source A, Churchill condemns Soviet control as a sinister \"iron curtain\" erasing democracy—speaking in Missouri with President Truman beside him to rally Western firmness against communism. By contrast, Stalin in Source B justifies Soviet influence as natural self-defence, appealing to the memory of 27 million Soviet war dead. Yet his claim ignores how rigged elections and salami tactics systematically crushed independent parties across Poland, Hungary, and later Czechoslovakia (1948). Thus, while both leaders agree Soviet influence existed, their interpretations of whether it was defensive or aggressive stand totally opposed.</p>"
+            "model": "<p>Sources A and B agree on one basic fact: the Soviet Union was establishing close control over Eastern European governments in 1946. Churchill points directly to Soviet dominance over \"ancient states of Central and Eastern Europe\", and Stalin openly admits the USSR wants \"governments loyal to it\" along its western border.</p>\n<p>However, the two sources clash completely over motives and fairness. In Source A, Churchill condemns Soviet control as a sinister \"iron curtain\" erasing democracy—speaking in Missouri with President Truman beside him to rally Western firmness against communism. By contrast, Stalin in Source B justifies Soviet influence as natural self-defence, appealing to the memory of 27 million Soviet war dead. Yet his claim ignores how rigged elections and salami tactics systematically crushed independent parties across Poland, Hungary, and later Czechoslovakia (1948). Thus, while both leaders agree Soviet influence existed, their interpretations of whether it was defensive or aggressive stand totally opposed.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 2 [7m • 14 mins]: Pair short quotes/details from the source with specific provenance (author, date, audience, purpose) and contextual knowledge — never generic “biased” claims. Zero SPaG.",
+            "scaffolding": {
+              "acronym": "Source Details + Provenance & Purpose + Contextual Check • 14 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Anchor Every Claim in the source",
+                  "prompt": "Quote a short phrase or pick a concrete visual detail from the source that directly addresses the question focus.",
+                  "starter": "the source directly shows..., seen where it states/depicts..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Evaluate Provenance, Purpose & Context",
+                  "prompt": "Explain WHO created the source, WHEN, and WHY (intended effect on its audience), then cross-check against your own knowledge of Wartime Conferences & Soviet Control of Eastern Europe (1945–1948).",
+                  "starter": "Because the author produced the source at this moment in order to..., a historian must test it against..."
+                }
+              ],
+              "sentence_starters": [
+                "the source reveals..., shown clearly by the detail \"...\"",
+                "From my contextual knowledge of Wartime Conferences & Soviet Control of Eastern Europe (1945–1948), this reflects...",
+                "Evaluating its purpose and origin, the source was created to..., which affects its value because..."
+              ],
+              "connectives_label": "Source Analysis Connectives",
+              "connectives_bank": [
+                "This suggests",
+                "In context",
+                "Regarding purpose",
+                "However, its origin means",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Tehran",
+                "Yalta",
+                "Potsdam",
+                "Satellite states",
+                "Salami tactics",
+                "Iron Curtain",
+                "Long Telegram",
+                "Cominform"
+              ],
+              "red_flags": [
+                "Simply paraphrasing the source without analysing purpose or historical context stays in the lower bands.",
+                "Never write generic “it is biased so unreliable” — explain what its bias or purpose proves to a historian."
+              ],
+              "checklist": [
+                "Included short direct quotes or visual details from the source.",
+                "Linked specific provenance (who, when, audience, motive) to the question.",
+                "Tested the source against precise contextual knowledge."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15"
           }
         ]
       },
@@ -9186,7 +10329,60 @@ export default {
                 "text": "The Berlin Blockade permanently deepened the Cold War split. First, Germany was formally divided into capitalist West Germany (FRG) and communist East Germany (GDR) in 1949. Second, Western states united to form NATO in April 1949, committing to mutual military defence. Third, when West Germany later joined NATO in 1955, the USSR answered with the Warsaw Pact. Finally, Stalin suffered a major propaganda defeat while Western ties with West Berlin grew far stronger."
               }
             },
-            "model": "The Berlin Blockade permanently deepened the Cold War split. First, Germany was formally divided into capitalist West Germany (FRG) and communist East Germany (GDR) in 1949. Second, Western states united to form NATO in April 1949, committing to mutual military defence. Third, when West Germany later joined NATO in 1955, the USSR answered with the Warsaw Pact. Finally, Stalin suffered a major propaganda defeat while Western ties with West Berlin grew far stronger."
+            "model": "The Berlin Blockade permanently deepened the Cold War split. First, Germany was formally divided into capitalist West Germany (FRG) and communist East Germany (GDR) in 1949. Second, Western states united to form NATO in April 1949, committing to mutual military defence. Third, when West Germany later joined NATO in 1955, the USSR answered with the Warsaw Pact. Finally, Stalin suffered a major propaganda defeat while Western ties with West Berlin grew far stronger.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about US Containment, Berlin Blockade & Cold War Blame (1947–1949). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on US Containment, Berlin Blockade & Cold War Blame (1947–1949).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Truman Doctrine",
+                "Containment",
+                "Marshall Plan",
+                "Comecon",
+                "Deutschmark",
+                "Berlin Airlift",
+                "NATO",
+                "Warsaw Pact"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 17"
           },
           {
             "id": "cie_20c_core_l8_q2",
@@ -9213,7 +10409,60 @@ export default {
                 "text": "<p>First, the Marshall Plan was designed to contain communism before it spread westward. Post-war Europe faced bombed cities, severe hunger, and coal shortages—desperate conditions where communist parties gained strong support in France and Italy. By pumping $13 billion into rebuilding homes, farms, railways, and factories, Truman aimed to restore stability and stop suffering voters turning toward Moscow for answers.</p>\n<p>Second, the scheme directly protected America’s own post-war economy. US factories produced huge surpluses after 1945 and needed prosperous European buyers to avoid another slump. Because Marshall Plan dollars were mainly spent on American goods and machinery, the programme deliberately fused anti-communist containment with clear economic self-interest. In Stalin’s eyes, however, Marshall Aid looked dangerously like dollar imperialism threatening Soviet control over Eastern Europe.</p>"
               }
             },
-            "model": "<p>First, the Marshall Plan was designed to contain communism before it spread westward. Post-war Europe faced bombed cities, severe hunger, and coal shortages—desperate conditions where communist parties gained strong support in France and Italy. By pumping $13 billion into rebuilding homes, farms, railways, and factories, Truman aimed to restore stability and stop suffering voters turning toward Moscow for answers.</p>\n<p>Second, the scheme directly protected America’s own post-war economy. US factories produced huge surpluses after 1945 and needed prosperous European buyers to avoid another slump. Because Marshall Plan dollars were mainly spent on American goods and machinery, the programme deliberately fused anti-communist containment with clear economic self-interest. In Stalin’s eyes, however, Marshall Aid looked dangerously like dollar imperialism threatening Soviet control over Eastern Europe.</p>"
+            "model": "<p>First, the Marshall Plan was designed to contain communism before it spread westward. Post-war Europe faced bombed cities, severe hunger, and coal shortages—desperate conditions where communist parties gained strong support in France and Italy. By pumping $13 billion into rebuilding homes, farms, railways, and factories, Truman aimed to restore stability and stop suffering voters turning toward Moscow for answers.</p>\n<p>Second, the scheme directly protected America’s own post-war economy. US factories produced huge surpluses after 1945 and needed prosperous European buyers to avoid another slump. Because Marshall Plan dollars were mainly spent on American goods and machinery, the programme deliberately fused anti-communist containment with clear economic self-interest. In Stalin’s eyes, however, Marshall Aid looked dangerously like dollar imperialism threatening Soviet control over Eastern Europe.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on US Containment, Berlin Blockade & Cold War Blame (1947–1949). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from US Containment, Berlin Blockade & Cold War Blame (1947–1949), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Truman Doctrine",
+                "Containment",
+                "Marshall Plan",
+                "Comecon",
+                "Deutschmark",
+                "Berlin Airlift",
+                "NATO",
+                "Warsaw Pact"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_20c_core_l8_q3",
@@ -9240,7 +10489,66 @@ export default {
                 "text": "<p>On the one hand, there is a strong case that the USSR bore heavier blame for starting the Cold War. At Yalta in 1945, Stalin promised \"free elections\" in liberated Europe, yet swiftly broke that pledge. Using Red Army backing and salami tactics, Moscow built repressive satellite states across Poland, Romania, Bulgaria, and Hungary, crowned by the 1948 Czechoslovak coup. Worse still, Stalin’s 1948 Berlin Blockade deliberately cut food, coal, and power to 2.2 million civilians—an aggressive move pushing Europe right to the edge of war.</p>\n<p>On the other hand, American actions seriously deepened Soviet fear and escalated rivalry. After losing 27 million citizens in the Second World War, Stalin naturally feared a hostile western border. Yet at Potsdam, Truman kept atomic bomb details vague and used a far sharper tone than Roosevelt. Thereafter, Kennan’s Long Telegram, the Truman Doctrine’s dividing language, and the Marshall Plan’s economic reach looked to Moscow like \"dollar imperialism\" aimed at crushing communism. Unilaterally launching the Deutschmark in 1948 inside Germany triggered Stalin’s blockade directly.</p>\n<p>Overall, I only partly agree that the USSR was more to blame. Both superpowers misread the other’s defensive moves as expansionist plots. Nevertheless, Stalin’s coercive imposition of dictatorships behind the Iron Curtain and willingness to blockade Berlin created the immediate crises that hardened suspicion into permanent division, tipping slightly more blame toward Moscow.</p>"
               }
             },
-            "model": "<p>On the one hand, there is a strong case that the USSR bore heavier blame for starting the Cold War. At Yalta in 1945, Stalin promised \"free elections\" in liberated Europe, yet swiftly broke that pledge. Using Red Army backing and salami tactics, Moscow built repressive satellite states across Poland, Romania, Bulgaria, and Hungary, crowned by the 1948 Czechoslovak coup. Worse still, Stalin’s 1948 Berlin Blockade deliberately cut food, coal, and power to 2.2 million civilians—an aggressive move pushing Europe right to the edge of war.</p>\n<p>On the other hand, American actions seriously deepened Soviet fear and escalated rivalry. After losing 27 million citizens in the Second World War, Stalin naturally feared a hostile western border. Yet at Potsdam, Truman kept atomic bomb details vague and used a far sharper tone than Roosevelt. Thereafter, Kennan’s Long Telegram, the Truman Doctrine’s dividing language, and the Marshall Plan’s economic reach looked to Moscow like \"dollar imperialism\" aimed at crushing communism. Unilaterally launching the Deutschmark in 1948 inside Germany triggered Stalin’s blockade directly.</p>\n<p>Overall, I only partly agree that the USSR was more to blame. Both superpowers misread the other’s defensive moves as expansionist plots. Nevertheless, Stalin’s coercive imposition of dictatorships behind the Iron Curtain and willingness to blockade Berlin created the immediate crises that hardened suspicion into permanent division, tipping slightly more blame toward Moscow.</p>"
+            "model": "<p>On the one hand, there is a strong case that the USSR bore heavier blame for starting the Cold War. At Yalta in 1945, Stalin promised \"free elections\" in liberated Europe, yet swiftly broke that pledge. Using Red Army backing and salami tactics, Moscow built repressive satellite states across Poland, Romania, Bulgaria, and Hungary, crowned by the 1948 Czechoslovak coup. Worse still, Stalin’s 1948 Berlin Blockade deliberately cut food, coal, and power to 2.2 million civilians—an aggressive move pushing Europe right to the edge of war.</p>\n<p>On the other hand, American actions seriously deepened Soviet fear and escalated rivalry. After losing 27 million citizens in the Second World War, Stalin naturally feared a hostile western border. Yet at Potsdam, Truman kept atomic bomb details vague and used a far sharper tone than Roosevelt. Thereafter, Kennan’s Long Telegram, the Truman Doctrine’s dividing language, and the Marshall Plan’s economic reach looked to Moscow like \"dollar imperialism\" aimed at crushing communism. Unilaterally launching the Deutschmark in 1948 inside Germany triggered Stalin’s blockade directly.</p>\n<p>Overall, I only partly agree that the USSR was more to blame. Both superpowers misread the other’s defensive moves as expansionist plots. Nevertheless, Stalin’s coercive imposition of dictatorships behind the Iron Curtain and willingness to blockade Berlin created the immediate crises that hardened suspicion into permanent division, tipping slightly more blame toward Moscow.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 18 mins]: Explain BOTH sides (for and against “The USSR was more to blame than the USA for starting the Cold War”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 18 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “The USSR was more to blame than the USA for starting the Cold War” is persuasive, using precise names, dates, and events from US Containment, Berlin Blockade & Cold War Blame (1947–1949) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Truman Doctrine",
+                "Containment",
+                "Marshall Plan",
+                "Comecon",
+                "Deutschmark",
+                "Berlin Airlift",
+                "NATO",
+                "Warsaw Pact"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 17"
           }
         ]
       },
@@ -10329,7 +11637,60 @@ export default {
                 "text": "In April 1961, President Kennedy approved a CIA-organised invasion by about 1,400 anti-Castro Cuban exiles at the Bay of Pigs. Planners hoped ordinary Cubans would rise up against Castro’s communist regime. However, Kennedy refused to send direct US air support, no uprising happened, and Castro’s forces killed or captured the invaders within three days. The humiliating fiasco pushed Castro closer to the USSR and convinced Khrushchev to send missiles to protect Cuba."
               }
             },
-            "model": "In April 1961, President Kennedy approved a CIA-organised invasion by about 1,400 anti-Castro Cuban exiles at the Bay of Pigs. Planners hoped ordinary Cubans would rise up against Castro’s communist regime. However, Kennedy refused to send direct US air support, no uprising happened, and Castro’s forces killed or captured the invaders within three days. The humiliating fiasco pushed Castro closer to the USSR and convinced Khrushchev to send missiles to protect Cuba."
+            "model": "In April 1961, President Kennedy approved a CIA-organised invasion by about 1,400 anti-Castro Cuban exiles at the Bay of Pigs. Planners hoped ordinary Cubans would rise up against Castro’s communist regime. However, Kennedy refused to send direct US air support, no uprising happened, and Castro’s forces killed or captured the invaders within three days. The humiliating fiasco pushed Castro closer to the USSR and convinced Khrushchev to send missiles to protect Cuba.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about US Containment in Korea (1950–53) & Cuba (1959–62). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on US Containment in Korea (1950–53) & Cuba (1959–62).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "38th Parallel",
+                "UN intervention",
+                "MacArthur",
+                "Castro",
+                "Bay of Pigs",
+                "Quarantine",
+                "Hotline",
+                "Test Ban Treaty"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19"
           },
           {
             "id": "cie_20c_core_l9_q2",
@@ -10356,7 +11717,60 @@ export default {
                 "text": "<p>First, Washington feared communism was advancing rapidly across East Asia. Mao’s communist victory in China (1949) and the USSR’s first atomic bomb shocked American leaders badly. When communist North Korea crossed the 38th Parallel in June 1950, Truman feared that failing to resist would embolden Moscow and Beijing to topple Japan and neighbouring non-communist states next.</p>\n<p>Second, Truman seized a rare chance to enforce containment under international law. Because the USSR was boycotting the UN Security Council over China’s seat, Stalin could not cast a veto. Consequently, the USA rapidly rallied a sixteen-nation UN force to defend South Korea while avoiding the appearance of acting solely as a lone superpower. Acting swiftly under the UN banner therefore gave Truman both moral cover and military credibility at the start of the Korean War.</p>"
               }
             },
-            "model": "<p>First, Washington feared communism was advancing rapidly across East Asia. Mao’s communist victory in China (1949) and the USSR’s first atomic bomb shocked American leaders badly. When communist North Korea crossed the 38th Parallel in June 1950, Truman feared that failing to resist would embolden Moscow and Beijing to topple Japan and neighbouring non-communist states next.</p>\n<p>Second, Truman seized a rare chance to enforce containment under international law. Because the USSR was boycotting the UN Security Council over China’s seat, Stalin could not cast a veto. Consequently, the USA rapidly rallied a sixteen-nation UN force to defend South Korea while avoiding the appearance of acting solely as a lone superpower. Acting swiftly under the UN banner therefore gave Truman both moral cover and military credibility at the start of the Korean War.</p>"
+            "model": "<p>First, Washington feared communism was advancing rapidly across East Asia. Mao’s communist victory in China (1949) and the USSR’s first atomic bomb shocked American leaders badly. When communist North Korea crossed the 38th Parallel in June 1950, Truman feared that failing to resist would embolden Moscow and Beijing to topple Japan and neighbouring non-communist states next.</p>\n<p>Second, Truman seized a rare chance to enforce containment under international law. Because the USSR was boycotting the UN Security Council over China’s seat, Stalin could not cast a veto. Consequently, the USA rapidly rallied a sixteen-nation UN force to defend South Korea while avoiding the appearance of acting solely as a lone superpower. Acting swiftly under the UN banner therefore gave Truman both moral cover and military credibility at the start of the Korean War.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on US Containment in Korea (1950–53) & Cuba (1959–62). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from US Containment in Korea (1950–53) & Cuba (1959–62), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "38th Parallel",
+                "UN intervention",
+                "MacArthur",
+                "Castro",
+                "Bay of Pigs",
+                "Quarantine",
+                "Hotline",
+                "Test Ban Treaty"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_20c_core_l9_q3",
@@ -10383,7 +11797,66 @@ export default {
                 "text": "<p>On the one hand, Kennedy appeared a decisive public winner in October 1962. After his 1961 Bay of Pigs humiliation, choosing a calm naval quarantine instead of reckless air strikes kept the USA firm without triggering nuclear war. In full view of global cameras—backed by Adlai Stevenson’s dramatic U-2 photographic evidence—Khrushchev turned ships around and removed all Soviet missiles from Cuba. Kennedy’s reputation soared at home and abroad, while Khrushchev suffered deep humiliation among Soviet hardliners who helped topple him in 1964.</p>\n<p>On the other hand, calling Kennedy a total winner ignores vital American concessions. Privately, Kennedy traded away US Jupiter missiles stationed in Turkey—an older threat right on the USSR’s border that had long angered Moscow. Publicly, Washington promised never to invade Cuba again, meaning Castro’s communist regime survived permanently just ninety miles off Florida. Moreover, Khrushchev fulfilled his core defensive aim of protecting Cuba from another US-backed invasion.</p>\n<p>Overall, I only partly agree with the statement. In public propaganda terms, Kennedy clearly outscored Khrushchev because the Turkey bargain stayed secret for years. Yet measured by actual outcomes, both leaders stepped back from nuclear catastrophe through mutual compromise—creating the Moscow-Washington hotline and the 1963 Limited Test Ban Treaty—making global peace itself the biggest winner of the crisis. Thus, the real triumph of October 1962 lay in restraint and diplomacy rather than total superpower victory.</p>"
               }
             },
-            "model": "<p>On the one hand, Kennedy appeared a decisive public winner in October 1962. After his 1961 Bay of Pigs humiliation, choosing a calm naval quarantine instead of reckless air strikes kept the USA firm without triggering nuclear war. In full view of global cameras—backed by Adlai Stevenson’s dramatic U-2 photographic evidence—Khrushchev turned ships around and removed all Soviet missiles from Cuba. Kennedy’s reputation soared at home and abroad, while Khrushchev suffered deep humiliation among Soviet hardliners who helped topple him in 1964.</p>\n<p>On the other hand, calling Kennedy a total winner ignores vital American concessions. Privately, Kennedy traded away US Jupiter missiles stationed in Turkey—an older threat right on the USSR’s border that had long angered Moscow. Publicly, Washington promised never to invade Cuba again, meaning Castro’s communist regime survived permanently just ninety miles off Florida. Moreover, Khrushchev fulfilled his core defensive aim of protecting Cuba from another US-backed invasion.</p>\n<p>Overall, I only partly agree with the statement. In public propaganda terms, Kennedy clearly outscored Khrushchev because the Turkey bargain stayed secret for years. Yet measured by actual outcomes, both leaders stepped back from nuclear catastrophe through mutual compromise—creating the Moscow-Washington hotline and the 1963 Limited Test Ban Treaty—making global peace itself the biggest winner of the crisis. Thus, the real triumph of October 1962 lay in restraint and diplomacy rather than total superpower victory.</p>"
+            "model": "<p>On the one hand, Kennedy appeared a decisive public winner in October 1962. After his 1961 Bay of Pigs humiliation, choosing a calm naval quarantine instead of reckless air strikes kept the USA firm without triggering nuclear war. In full view of global cameras—backed by Adlai Stevenson’s dramatic U-2 photographic evidence—Khrushchev turned ships around and removed all Soviet missiles from Cuba. Kennedy’s reputation soared at home and abroad, while Khrushchev suffered deep humiliation among Soviet hardliners who helped topple him in 1964.</p>\n<p>On the other hand, calling Kennedy a total winner ignores vital American concessions. Privately, Kennedy traded away US Jupiter missiles stationed in Turkey—an older threat right on the USSR’s border that had long angered Moscow. Publicly, Washington promised never to invade Cuba again, meaning Castro’s communist regime survived permanently just ninety miles off Florida. Moreover, Khrushchev fulfilled his core defensive aim of protecting Cuba from another US-backed invasion.</p>\n<p>Overall, I only partly agree with the statement. In public propaganda terms, Kennedy clearly outscored Khrushchev because the Turkey bargain stayed secret for years. Yet measured by actual outcomes, both leaders stepped back from nuclear catastrophe through mutual compromise—creating the Moscow-Washington hotline and the 1963 Limited Test Ban Treaty—making global peace itself the biggest winner of the crisis. Thus, the real triumph of October 1962 lay in restraint and diplomacy rather than total superpower victory.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 18 mins]: Explain BOTH sides (for and against “Kennedy emerged as the clear winner of the Cuban Missile Crisis”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 18 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Kennedy emerged as the clear winner of the Cuban Missile Crisis” is persuasive, using precise names, dates, and events from US Containment in Korea (1950–53) & Cuba (1959–62) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "38th Parallel",
+                "UN intervention",
+                "MacArthur",
+                "Castro",
+                "Bay of Pigs",
+                "Quarantine",
+                "Hotline",
+                "Test Ban Treaty"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19"
           }
         ]
       },
@@ -11472,7 +12945,60 @@ export default {
                 "text": "The Vietcong avoided open pitched battles where US firepower dominated. Instead, they launched hit-and-run ambushes and planted deadly booby traps such as concealed pits and tripwires. Fighters hid inside vast underground networks like the Củ Chi tunnels, blending seamlessly back into local villages without uniforms. Supplies arrived continuously along the hidden jungle paths of the Ho Chi Minh Trail, often moved by reinforced bicycles."
               }
             },
-            "model": "The Vietcong avoided open pitched battles where US firepower dominated. Instead, they launched hit-and-run ambushes and planted deadly booby traps such as concealed pits and tripwires. Fighters hid inside vast underground networks like the Củ Chi tunnels, blending seamlessly back into local villages without uniforms. Supplies arrived continuously along the hidden jungle paths of the Ho Chi Minh Trail, often moved by reinforced bicycles."
+            "model": "The Vietcong avoided open pitched battles where US firepower dominated. Instead, they launched hit-and-run ambushes and planted deadly booby traps such as concealed pits and tripwires. Fighters hid inside vast underground networks like the Củ Chi tunnels, blending seamlessly back into local villages without uniforms. Supplies arrived continuously along the hidden jungle paths of the Ho Chi Minh Trail, often moved by reinforced bicycles.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about American Involvement in the Vietnam War (1955–75). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on American Involvement in the Vietnam War (1955–75).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Domino theory",
+                "Guerrilla warfare",
+                "Ho Chi Minh Trail",
+                "Agent Orange",
+                "Tet Offensive",
+                "Draft",
+                "Vietnamisation",
+                "Paris Peace Accords"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 21"
           },
           {
             "id": "cie_20c_core_l10_q2",
@@ -11499,7 +13025,60 @@ export default {
                 "text": "<p>First, uncensored television coverage destroyed public trust in official government promises. During the January 1968 Tet Offensive, Americans watched fierce fighting inside the US Embassy compound in Saigon, exposing a huge credibility gap after generals claimed victory was near. Revelations of the My Lai massacre further shattered moral support, pushing trusted news anchors like Walter Cronkite toward demanding withdrawal.</p>\n<p>Second, the draft and soaring human and financial costs fuelled fierce anger at home. War spending reached $30 billion every year while civil rights leaders like Martin Luther King Jr. highlighted that poor and Black youth died disproportionately. When National Guard soldiers shot four student protesters dead at Kent State in May 1970, domestic opposition became impossible for Washington to ignore.</p>"
               }
             },
-            "model": "<p>First, uncensored television coverage destroyed public trust in official government promises. During the January 1968 Tet Offensive, Americans watched fierce fighting inside the US Embassy compound in Saigon, exposing a huge credibility gap after generals claimed victory was near. Revelations of the My Lai massacre further shattered moral support, pushing trusted news anchors like Walter Cronkite toward demanding withdrawal.</p>\n<p>Second, the draft and soaring human and financial costs fuelled fierce anger at home. War spending reached $30 billion every year while civil rights leaders like Martin Luther King Jr. highlighted that poor and Black youth died disproportionately. When National Guard soldiers shot four student protesters dead at Kent State in May 1970, domestic opposition became impossible for Washington to ignore.</p>"
+            "model": "<p>First, uncensored television coverage destroyed public trust in official government promises. During the January 1968 Tet Offensive, Americans watched fierce fighting inside the US Embassy compound in Saigon, exposing a huge credibility gap after generals claimed victory was near. Revelations of the My Lai massacre further shattered moral support, pushing trusted news anchors like Walter Cronkite toward demanding withdrawal.</p>\n<p>Second, the draft and soaring human and financial costs fuelled fierce anger at home. War spending reached $30 billion every year while civil rights leaders like Martin Luther King Jr. highlighted that poor and Black youth died disproportionately. When National Guard soldiers shot four student protesters dead at Kent State in May 1970, domestic opposition became impossible for Washington to ignore.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on American Involvement in the Vietnam War (1955–75). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from American Involvement in the Vietnam War (1955–75), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Domino theory",
+                "Guerrilla warfare",
+                "Ho Chi Minh Trail",
+                "Agent Orange",
+                "Tet Offensive",
+                "Draft",
+                "Vietnamisation",
+                "Paris Peace Accords"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_20c_core_l10_q3",
@@ -11526,7 +13105,66 @@ export default {
                 "text": "<p>On the one hand, Vietcong guerrilla warfare made military victory extraordinarily difficult for the USA. By refusing pitched battles, blending into rural villages without uniforms, hiding inside the Củ Chi tunnels, and using booby traps, communist forces cancelled out America’s massive superiority in jets, tanks, and artillery. Supplies moved steadily down the hidden Ho Chi Minh Trail despite relentless bombing, keeping North Vietnamese and Vietcong morale unbroken through staggering casualties.</p>\n<p>On the other hand, guerrilla tactics alone did not compel the world’s richest superpower to leave. US military strategy backfired sharply: napalm, Agent Orange, and search-and-destroy raids killed innocent civilians and destroyed faith in South Vietnam’s corrupt government. Just as decisively, growing opposition inside the USA broke Washington’s political will to fight on. Uncensored TV images of the 1968 Tet Offensive and My Lai massacre, the unfair draft, Kent State shootings, and soaring $30 billion annual costs forced President Nixon into Vietnamisation and the 1973 Paris Peace Accords.</p>\n<p>Overall, I only partly agree with the statement. Vietcong guerrilla tactics were vital because they prevented a quick American victory and dragged the conflict into a bloody stalemate. Yet it was the combination of failing US tactics and collapsing political support inside America that turned stalemate into total defeat by April 1975. Thus, guerrilla resistance created the trap, while American domestic exhaustion ultimately decided the war’s final outcome.</p>"
               }
             },
-            "model": "<p>On the one hand, Vietcong guerrilla warfare made military victory extraordinarily difficult for the USA. By refusing pitched battles, blending into rural villages without uniforms, hiding inside the Củ Chi tunnels, and using booby traps, communist forces cancelled out America’s massive superiority in jets, tanks, and artillery. Supplies moved steadily down the hidden Ho Chi Minh Trail despite relentless bombing, keeping North Vietnamese and Vietcong morale unbroken through staggering casualties.</p>\n<p>On the other hand, guerrilla tactics alone did not compel the world’s richest superpower to leave. US military strategy backfired sharply: napalm, Agent Orange, and search-and-destroy raids killed innocent civilians and destroyed faith in South Vietnam’s corrupt government. Just as decisively, growing opposition inside the USA broke Washington’s political will to fight on. Uncensored TV images of the 1968 Tet Offensive and My Lai massacre, the unfair draft, Kent State shootings, and soaring $30 billion annual costs forced President Nixon into Vietnamisation and the 1973 Paris Peace Accords.</p>\n<p>Overall, I only partly agree with the statement. Vietcong guerrilla tactics were vital because they prevented a quick American victory and dragged the conflict into a bloody stalemate. Yet it was the combination of failing US tactics and collapsing political support inside America that turned stalemate into total defeat by April 1975. Thus, guerrilla resistance created the trap, while American domestic exhaustion ultimately decided the war’s final outcome.</p>"
+            "model": "<p>On the one hand, Vietcong guerrilla warfare made military victory extraordinarily difficult for the USA. By refusing pitched battles, blending into rural villages without uniforms, hiding inside the Củ Chi tunnels, and using booby traps, communist forces cancelled out America’s massive superiority in jets, tanks, and artillery. Supplies moved steadily down the hidden Ho Chi Minh Trail despite relentless bombing, keeping North Vietnamese and Vietcong morale unbroken through staggering casualties.</p>\n<p>On the other hand, guerrilla tactics alone did not compel the world’s richest superpower to leave. US military strategy backfired sharply: napalm, Agent Orange, and search-and-destroy raids killed innocent civilians and destroyed faith in South Vietnam’s corrupt government. Just as decisively, growing opposition inside the USA broke Washington’s political will to fight on. Uncensored TV images of the 1968 Tet Offensive and My Lai massacre, the unfair draft, Kent State shootings, and soaring $30 billion annual costs forced President Nixon into Vietnamisation and the 1973 Paris Peace Accords.</p>\n<p>Overall, I only partly agree with the statement. Vietcong guerrilla tactics were vital because they prevented a quick American victory and dragged the conflict into a bloody stalemate. Yet it was the combination of failing US tactics and collapsing political support inside America that turned stalemate into total defeat by April 1975. Thus, guerrilla resistance created the trap, while American domestic exhaustion ultimately decided the war’s final outcome.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 18 mins]: Explain BOTH sides (for and against “Vietcong guerrilla tactics were the main reason the USA failed in Vietnam”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 18 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Vietcong guerrilla tactics were the main reason the USA failed in Vietnam” is persuasive, using precise names, dates, and events from American Involvement in the Vietnam War (1955–75) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Domino theory",
+                "Guerrilla warfare",
+                "Ho Chi Minh Trail",
+                "Agent Orange",
+                "Tet Offensive",
+                "Draft",
+                "Vietnamisation",
+                "Paris Peace Accords"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 21"
           }
         ]
       },
@@ -12615,7 +14253,60 @@ export default {
                 "text": "Calling his programme \"socialism with a human face\", Alexander Dubček relaxed state censorship so newspapers, television, and radio could criticise government mistakes openly. He permitted greater freedom of speech and political discussion groups, loosened foreign travel restrictions, and allowed factories slightly more independence in pricing and trade. Crucially, however, he kept Czechoslovakia loyal to communism and inside the Warsaw Pact."
               }
             },
-            "model": "Calling his programme \"socialism with a human face\", Alexander Dubček relaxed state censorship so newspapers, television, and radio could criticise government mistakes openly. He permitted greater freedom of speech and political discussion groups, loosened foreign travel restrictions, and allowed factories slightly more independence in pricing and trade. Crucially, however, he kept Czechoslovakia loyal to communism and inside the Warsaw Pact."
+            "model": "Calling his programme \"socialism with a human face\", Alexander Dubček relaxed state censorship so newspapers, television, and radio could criticise government mistakes openly. He permitted greater freedom of speech and political discussion groups, loosened foreign travel restrictions, and allowed factories slightly more independence in pricing and trade. Crucially, however, he kept Czechoslovakia loyal to communism and inside the Warsaw Pact.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Hungary (1956), Berlin Wall (1961) & Czechoslovakia (1968). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Hungary (1956), Berlin Wall (1961) & Czechoslovakia (1968).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Imre Nagy",
+                "Refugee crisis",
+                "Berlin Wall",
+                "Alexander Dubček",
+                "Prague Spring",
+                "Warsaw Pact invasion",
+                "Brezhnev Doctrine",
+                "Passive resistance"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 23"
           },
           {
             "id": "cie_20c_core_l11_q2",
@@ -12642,7 +14333,60 @@ export default {
                 "text": "<p>First, East Germany faced a crippling economic brain drain that threatened survival. Between 1949 and 1961, around 2.7 million citizens escaped through West Berlin—many of them young, skilled doctors, engineers, teachers, and technicians drawn by Western wages and freedom. Unless the open city border was sealed tightly, East Germany’s communist economy risked total collapse.</p>\n<p>Second, the Wall solved Khrushchev’s diplomatic crisis without triggering nuclear war. Having failed to intimidate President Kennedy into abandoning West Berlin at the June 1961 Vienna Summit, sealing the Eastern sector stopped the humiliating refugee flow immediately while avoiding any direct attack on Western troops. Thus, the Wall kept East Germany alive at the cost of massive worldwide propaganda shame. For nearly three decades, that brutal concrete barrier stood as the sharpest symbol of the Cold War division of Europe.</p>"
               }
             },
-            "model": "<p>First, East Germany faced a crippling economic brain drain that threatened survival. Between 1949 and 1961, around 2.7 million citizens escaped through West Berlin—many of them young, skilled doctors, engineers, teachers, and technicians drawn by Western wages and freedom. Unless the open city border was sealed tightly, East Germany’s communist economy risked total collapse.</p>\n<p>Second, the Wall solved Khrushchev’s diplomatic crisis without triggering nuclear war. Having failed to intimidate President Kennedy into abandoning West Berlin at the June 1961 Vienna Summit, sealing the Eastern sector stopped the humiliating refugee flow immediately while avoiding any direct attack on Western troops. Thus, the Wall kept East Germany alive at the cost of massive worldwide propaganda shame. For nearly three decades, that brutal concrete barrier stood as the sharpest symbol of the Cold War division of Europe.</p>"
+            "model": "<p>First, East Germany faced a crippling economic brain drain that threatened survival. Between 1949 and 1961, around 2.7 million citizens escaped through West Berlin—many of them young, skilled doctors, engineers, teachers, and technicians drawn by Western wages and freedom. Unless the open city border was sealed tightly, East Germany’s communist economy risked total collapse.</p>\n<p>Second, the Wall solved Khrushchev’s diplomatic crisis without triggering nuclear war. Having failed to intimidate President Kennedy into abandoning West Berlin at the June 1961 Vienna Summit, sealing the Eastern sector stopped the humiliating refugee flow immediately while avoiding any direct attack on Western troops. Thus, the Wall kept East Germany alive at the cost of massive worldwide propaganda shame. For nearly three decades, that brutal concrete barrier stood as the sharpest symbol of the Cold War division of Europe.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Hungary (1956), Berlin Wall (1961) & Czechoslovakia (1968). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Hungary (1956), Berlin Wall (1961) & Czechoslovakia (1968), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Imre Nagy",
+                "Refugee crisis",
+                "Berlin Wall",
+                "Alexander Dubček",
+                "Prague Spring",
+                "Warsaw Pact invasion",
+                "Brezhnev Doctrine",
+                "Passive resistance"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_20c_core_l11_q3",
@@ -12669,7 +14413,60 @@ export default {
                 "text": "<p>Source D was published in Pravda, the official Soviet Communist Party newspaper, to justify the massive August 1968 Warsaw Pact invasion of Czechoslovakia and warn every other satellite state against copying reform. By describing Dubček’s Prague Spring as \"forces hostile to socialism\" threatening all allies, Moscow deliberately disguised a brutal military invasion as a shared defensive duty to protect the Eastern bloc.</p>\n<p>Its timing mattered directly. Worldwide, the invasion sparked fierce condemnation even from fellow communists such as Romania’s Nicolae Ceaușescu, while ordinary Czech citizens staged courageous peaceful protests against tanks. Printing the Brezhnev Doctrine sent an unmistakable warning to Poland, East Germany, and Hungary: no satellite state would ever be allowed to weaken single-party rule or restore free speech. Thus, the true purpose of Source D was propaganda justification and strict deterrence, concealing the reality that Soviet control rested on military force rather than popular consent. In short, Pravda masked raw imperial coercion behind lofty communist brotherhood.</p>"
               }
             },
-            "model": "<p>Source D was published in Pravda, the official Soviet Communist Party newspaper, to justify the massive August 1968 Warsaw Pact invasion of Czechoslovakia and warn every other satellite state against copying reform. By describing Dubček’s Prague Spring as \"forces hostile to socialism\" threatening all allies, Moscow deliberately disguised a brutal military invasion as a shared defensive duty to protect the Eastern bloc.</p>\n<p>Its timing mattered directly. Worldwide, the invasion sparked fierce condemnation even from fellow communists such as Romania’s Nicolae Ceaușescu, while ordinary Czech citizens staged courageous peaceful protests against tanks. Printing the Brezhnev Doctrine sent an unmistakable warning to Poland, East Germany, and Hungary: no satellite state would ever be allowed to weaken single-party rule or restore free speech. Thus, the true purpose of Source D was propaganda justification and strict deterrence, concealing the reality that Soviet control rested on military force rather than popular consent. In short, Pravda masked raw imperial coercion behind lofty communist brotherhood.</p>"
+            "model": "<p>Source D was published in Pravda, the official Soviet Communist Party newspaper, to justify the massive August 1968 Warsaw Pact invasion of Czechoslovakia and warn every other satellite state against copying reform. By describing Dubček’s Prague Spring as \"forces hostile to socialism\" threatening all allies, Moscow deliberately disguised a brutal military invasion as a shared defensive duty to protect the Eastern bloc.</p>\n<p>Its timing mattered directly. Worldwide, the invasion sparked fierce condemnation even from fellow communists such as Romania’s Nicolae Ceaușescu, while ordinary Czech citizens staged courageous peaceful protests against tanks. Printing the Brezhnev Doctrine sent an unmistakable warning to Poland, East Germany, and Hungary: no satellite state would ever be allowed to weaken single-party rule or restore free speech. Thus, the true purpose of Source D was propaganda justification and strict deterrence, concealing the reality that Soviet control rested on military force rather than popular consent. In short, Pravda masked raw imperial coercion behind lofty communist brotherhood.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 2 [7m • 14 mins]: Pair short quotes/details from Source D with specific provenance (author, date, audience, purpose) and contextual knowledge — never generic “biased” claims. Zero SPaG.",
+            "scaffolding": {
+              "acronym": "Source Details + Provenance & Purpose + Contextual Check • 14 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Anchor Every Claim in Source D",
+                  "prompt": "Quote a short phrase or pick a concrete visual detail from Source D (The Brezhnev Doctrine (Pravda, September 1968)) that directly addresses the question focus.",
+                  "starter": "Source D directly shows..., seen where it states/depicts..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Evaluate Provenance, Purpose & Context",
+                  "prompt": "Explain WHO created Source D, WHEN, and WHY (intended effect on its audience), then cross-check against your own knowledge of Hungary (1956), Berlin Wall (1961) & Czechoslovakia (1968).",
+                  "starter": "Because the author produced Source D at this moment in order to..., a historian must test it against..."
+                }
+              ],
+              "sentence_starters": [
+                "Source D reveals..., shown clearly by the detail \"...\"",
+                "From my contextual knowledge of Hungary (1956), Berlin Wall (1961) & Czechoslovakia (1968), this reflects...",
+                "Evaluating its purpose and origin, Source D was created to..., which affects its value because..."
+              ],
+              "connectives_label": "Source Analysis Connectives",
+              "connectives_bank": [
+                "This suggests",
+                "In context",
+                "Regarding purpose",
+                "However, its origin means",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Imre Nagy",
+                "Refugee crisis",
+                "Berlin Wall",
+                "Alexander Dubček",
+                "Prague Spring",
+                "Warsaw Pact invasion",
+                "Brezhnev Doctrine",
+                "Passive resistance"
+              ],
+              "red_flags": [
+                "Simply paraphrasing the source without analysing purpose or historical context stays in the lower bands.",
+                "Never write generic “it is biased so unreliable” — explain what its bias or purpose proves to a historian."
+              ],
+              "checklist": [
+                "Included short direct quotes or visual details from Source D.",
+                "Linked specific provenance (who, when, audience, motive) to the question.",
+                "Tested the source against precise contextual knowledge."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 23"
           }
         ]
       },
@@ -13758,7 +15555,60 @@ export default {
                 "text": "Mikhail Gorbachev introduced two linked reforms from 1985 to revive the USSR. Perestroika (\"restructuring\") aimed to repair the stagnant economy by reducing rigid central state control, allowing limited small private businesses, and encouraging efficiency. Glasnost (\"openness\") relaxed censorship across newspapers, books, and public debate so citizens could openly expose corruption, waste, and past abuses. Instead of saving communism, however, openness unleashed fierce criticism that weakened Soviet authority."
               }
             },
-            "model": "Mikhail Gorbachev introduced two linked reforms from 1985 to revive the USSR. Perestroika (\"restructuring\") aimed to repair the stagnant economy by reducing rigid central state control, allowing limited small private businesses, and encouraging efficiency. Glasnost (\"openness\") relaxed censorship across newspapers, books, and public debate so citizens could openly expose corruption, waste, and past abuses. Instead of saving communism, however, openness unleashed fierce criticism that weakened Soviet authority."
+            "model": "Mikhail Gorbachev introduced two linked reforms from 1985 to revive the USSR. Perestroika (\"restructuring\") aimed to repair the stagnant economy by reducing rigid central state control, allowing limited small private businesses, and encouraging efficiency. Glasnost (\"openness\") relaxed censorship across newspapers, books, and public debate so citizens could openly expose corruption, waste, and past abuses. Instead of saving communism, however, openness unleashed fierce criticism that weakened Soviet authority.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Solidarity in Poland & Collapse of Soviet Control (1980–1989). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Solidarity in Poland & Collapse of Soviet Control (1980–1989).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Solidarity",
+                "Lech Walesa",
+                "Martial law",
+                "Perestroika",
+                "Glasnost",
+                "Sinatra Doctrine",
+                "Velvet Revolution",
+                "Resurgence"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25"
           },
           {
             "id": "cie_20c_core_l12_q2",
@@ -13785,7 +15635,66 @@ export default {
                 "text": "<p>On the one hand, Gorbachev’s personal decisions directly triggered the speed and peaceful nature of 1989. Earlier Soviet leaders crushed Hungary (1956) and Czechoslovakia (1968) with tanks whenever dissent appeared. By contrast, Gorbachev launched Glasnost and Perestroika—raising expectations of freedom—and openly abandoned the Brezhnev Doctrine in favour of the \"Sinatra Doctrine.\" Once Moscow signalled Red Army troops would remain inside barracks, hardline communist regimes lost their final weapon overnight.</p>\n<p>On the other hand, Gorbachev did not act inside a vacuum. Decades of rigid central planning failure had produced chronic food shortages, crumbling factories, and bitter public anger across Eastern Europe. Outside pressure intensified that strain: President Reagan’s massive defence spending and SDI project—alongside the draining war in Afghanistan—left Moscow unable to subsidise loyal satellites forever. Most importantly, fearless people power drove change from below: Lech Walesa’s ten-million-strong Solidarity union survived martial law to win Poland’s 1989 elections, Hungary cut open its border fence, and massive Leipzig crowds forced open the Berlin Wall.</p>\n<p>Overall, I only partly agree with the statement. Deep economic rot, US arms pressure, and Solidarity made Soviet control unsustainable in the long run. Yet Gorbachev personally decided how and when it ended—choosing reform and restraint instead of bloody tank crackdowns—making him the decisive catalyst of peaceful collapse in 1989. Thus, structural decay supplied the fuel, people power lit the movement, and Gorbachev deliberately unlocked the door.</p>"
               }
             },
-            "model": "<p>On the one hand, Gorbachev’s personal decisions directly triggered the speed and peaceful nature of 1989. Earlier Soviet leaders crushed Hungary (1956) and Czechoslovakia (1968) with tanks whenever dissent appeared. By contrast, Gorbachev launched Glasnost and Perestroika—raising expectations of freedom—and openly abandoned the Brezhnev Doctrine in favour of the \"Sinatra Doctrine.\" Once Moscow signalled Red Army troops would remain inside barracks, hardline communist regimes lost their final weapon overnight.</p>\n<p>On the other hand, Gorbachev did not act inside a vacuum. Decades of rigid central planning failure had produced chronic food shortages, crumbling factories, and bitter public anger across Eastern Europe. Outside pressure intensified that strain: President Reagan’s massive defence spending and SDI project—alongside the draining war in Afghanistan—left Moscow unable to subsidise loyal satellites forever. Most importantly, fearless people power drove change from below: Lech Walesa’s ten-million-strong Solidarity union survived martial law to win Poland’s 1989 elections, Hungary cut open its border fence, and massive Leipzig crowds forced open the Berlin Wall.</p>\n<p>Overall, I only partly agree with the statement. Deep economic rot, US arms pressure, and Solidarity made Soviet control unsustainable in the long run. Yet Gorbachev personally decided how and when it ended—choosing reform and restraint instead of bloody tank crackdowns—making him the decisive catalyst of peaceful collapse in 1989. Thus, structural decay supplied the fuel, people power lit the movement, and Gorbachev deliberately unlocked the door.</p>"
+            "model": "<p>On the one hand, Gorbachev’s personal decisions directly triggered the speed and peaceful nature of 1989. Earlier Soviet leaders crushed Hungary (1956) and Czechoslovakia (1968) with tanks whenever dissent appeared. By contrast, Gorbachev launched Glasnost and Perestroika—raising expectations of freedom—and openly abandoned the Brezhnev Doctrine in favour of the \"Sinatra Doctrine.\" Once Moscow signalled Red Army troops would remain inside barracks, hardline communist regimes lost their final weapon overnight.</p>\n<p>On the other hand, Gorbachev did not act inside a vacuum. Decades of rigid central planning failure had produced chronic food shortages, crumbling factories, and bitter public anger across Eastern Europe. Outside pressure intensified that strain: President Reagan’s massive defence spending and SDI project—alongside the draining war in Afghanistan—left Moscow unable to subsidise loyal satellites forever. Most importantly, fearless people power drove change from below: Lech Walesa’s ten-million-strong Solidarity union survived martial law to win Poland’s 1989 elections, Hungary cut open its border fence, and massive Leipzig crowds forced open the Berlin Wall.</p>\n<p>Overall, I only partly agree with the statement. Deep economic rot, US arms pressure, and Solidarity made Soviet control unsustainable in the long run. Yet Gorbachev personally decided how and when it ended—choosing reform and restraint instead of bloody tank crackdowns—making him the decisive catalyst of peaceful collapse in 1989. Thus, structural decay supplied the fuel, people power lit the movement, and Gorbachev deliberately unlocked the door.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 18 mins]: Explain BOTH sides (for and against “Gorbachev was personally responsible for the collapse of Soviet control over Eastern Europe in late 1989”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 18 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Gorbachev was personally responsible for the collapse of Soviet control over Eastern Europe in late 1989” is persuasive, using precise names, dates, and events from Solidarity in Poland & Collapse of Soviet Control (1980–1989) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Solidarity",
+                "Lech Walesa",
+                "Martial law",
+                "Perestroika",
+                "Glasnost",
+                "Sinatra Doctrine",
+                "Velvet Revolution",
+                "Resurgence"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_20c_core_l12_q3",
@@ -13812,7 +15721,66 @@ export default {
                 "text": "<p>Source C strongly supports the view that Soviet policy was decisive. Speaking in October 1989, Moscow’s official foreign-ministry spokesman announced the \"Sinatra Doctrine,\" formally burying the Brezhnev Doctrine so every satellite state could choose its own road. Because it came straight from Soviet diplomats, it proves Moscow knowingly stepped back from military force. Source A reinforces how regime decisions opened the door immediately: Schabowski’s confused handwritten briefing note caused him to announce border openings \"without delay\" on 9 November 1989.</p>\n<p>Yet Sources B, D, and E clearly challenge the claim that Soviet policy worked alone. Source E reaches back to August 1980, proving ordinary Polish shipyard workers organised Solidarity independently to defy communist rule long before Gorbachev took power. Source B captures the unstoppable citizen energy at Bornholmer Street as jubilant East Berliners surged peacefully past stunned guards. Meanwhile, Source D highlights outside American pressure, showing President Reagan publicly demanding \"tear down this wall\" in 1987 alongside costly arms competition.</p>\n<p>Overall, the sources only partly support the hypothesis. Source C proves Soviet restraint removed the tank barrier that crushed Hungary and Prague in earlier decades. Yet Sources E, B, and D demonstrate that determined Polish workers, mass peaceful crowds, and Western pressure combined to topple communist regimes once Moscow stepped aside. Consequently, only a multi-causal explanation—blending Soviet withdrawal, Western pressure, and mass citizen courage—matches all five historical sources accurately and reflects how historians explain 1989.</p>"
               }
             },
-            "model": "<p>Source C strongly supports the view that Soviet policy was decisive. Speaking in October 1989, Moscow’s official foreign-ministry spokesman announced the \"Sinatra Doctrine,\" formally burying the Brezhnev Doctrine so every satellite state could choose its own road. Because it came straight from Soviet diplomats, it proves Moscow knowingly stepped back from military force. Source A reinforces how regime decisions opened the door immediately: Schabowski’s confused handwritten briefing note caused him to announce border openings \"without delay\" on 9 November 1989.</p>\n<p>Yet Sources B, D, and E clearly challenge the claim that Soviet policy worked alone. Source E reaches back to August 1980, proving ordinary Polish shipyard workers organised Solidarity independently to defy communist rule long before Gorbachev took power. Source B captures the unstoppable citizen energy at Bornholmer Street as jubilant East Berliners surged peacefully past stunned guards. Meanwhile, Source D highlights outside American pressure, showing President Reagan publicly demanding \"tear down this wall\" in 1987 alongside costly arms competition.</p>\n<p>Overall, the sources only partly support the hypothesis. Source C proves Soviet restraint removed the tank barrier that crushed Hungary and Prague in earlier decades. Yet Sources E, B, and D demonstrate that determined Polish workers, mass peaceful crowds, and Western pressure combined to topple communist regimes once Moscow stepped aside. Consequently, only a multi-causal explanation—blending Soviet withdrawal, Western pressure, and mass citizen courage—matches all five historical sources accurately and reflects how historians explain 1989.</p>"
+            "model": "<p>Source C strongly supports the view that Soviet policy was decisive. Speaking in October 1989, Moscow’s official foreign-ministry spokesman announced the \"Sinatra Doctrine,\" formally burying the Brezhnev Doctrine so every satellite state could choose its own road. Because it came straight from Soviet diplomats, it proves Moscow knowingly stepped back from military force. Source A reinforces how regime decisions opened the door immediately: Schabowski’s confused handwritten briefing note caused him to announce border openings \"without delay\" on 9 November 1989.</p>\n<p>Yet Sources B, D, and E clearly challenge the claim that Soviet policy worked alone. Source E reaches back to August 1980, proving ordinary Polish shipyard workers organised Solidarity independently to defy communist rule long before Gorbachev took power. Source B captures the unstoppable citizen energy at Bornholmer Street as jubilant East Berliners surged peacefully past stunned guards. Meanwhile, Source D highlights outside American pressure, showing President Reagan publicly demanding \"tear down this wall\" in 1987 alongside costly arms competition.</p>\n<p>Overall, the sources only partly support the hypothesis. Source C proves Soviet restraint removed the tank barrier that crushed Hungary and Prague in earlier decades. Yet Sources E, B, and D demonstrate that determined Polish workers, mass peaceful crowds, and Western pressure combined to topple communist regimes once Moscow stepped aside. Consequently, only a multi-causal explanation—blending Soviet withdrawal, Western pressure, and mass citizen courage—matches all five historical sources accurately and reflects how historians explain 1989.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 2 Q5 [9m • 20 mins]: Explicitly sort sources by letter into those that SUPPORT and those that CHALLENGE the hypothesis, quoting briefly and testing reliability/context. Zero SPaG.",
+            "scaffolding": {
+              "acronym": "Supporting Sources + Challenging Sources + Reliability/Context Verdict • 20 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "S+",
+                  "name": "Group Sources Supporting the Hypothesis",
+                  "prompt": "Cite every source letter that backs the claim, anchoring each with a brief quote or concrete detail.",
+                  "starter": "On the one hand, Sources [...] support the view because..."
+                },
+                {
+                  "letter": "S−",
+                  "name": "Group Sources Challenging the Hypothesis",
+                  "prompt": "Cite the contrasting sources by letter, explaining specifically how their content undermines or qualifies the claim.",
+                  "starter": "On the other hand, Sources [...] challenge this view by showing..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Evaluate Reliability & Deliver Verdict",
+                  "prompt": "Comment briefly on the provenance/purpose of 1–2 key sources to explain which side carries stronger weight overall.",
+                  "starter": "Weighing the evidence overall, the sources only partially/strongly support the statement because..."
+                }
+              ],
+              "sentence_starters": [
+                "Several sources clearly support this hypothesis, notably Source... which states...",
+                "However, contrasting evidence in Source... challenges this view because...",
+                "Evaluating the reliability and purpose of these sources, the stronger case is that..."
+              ],
+              "connectives_label": "Cross-Source Connectives",
+              "connectives_bank": [
+                "In support",
+                "By contrast",
+                "Corroborating this",
+                "However, its purpose",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Solidarity",
+                "Lech Walesa",
+                "Martial law",
+                "Perestroika",
+                "Glasnost",
+                "Sinatra Doctrine",
+                "Velvet Revolution",
+                "Resurgence"
+              ],
+              "red_flags": [
+                "Only testing one side of the hypothesis caps marks — explicitly sort BOTH supporting and challenging sources.",
+                "Always cite sources by letter and back claims with short quotes rather than vague summaries."
+              ],
+              "checklist": [
+                "Grouped sources clearly into FOR and AGAINST the hypothesis by letter.",
+                "Used brief quotes or specific details from the sources.",
+                "Weighed source provenance/context to reach a reasoned final judgement."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25"
           }
         ]
       },

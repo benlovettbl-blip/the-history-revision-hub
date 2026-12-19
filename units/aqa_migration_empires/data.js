@@ -1309,7 +1309,62 @@ const UNIT_DATA = {
                 "provenance": "British Museum Collection (buried c905 near Preston, Lancashire)."
               }
             ],
-            "model": "<p>Source D is highly useful because its 8,600 pieces overturn the stereotype of Vikings as mere looters. Blending Baghdad dirhams with Alfred’s pennies and Irish silver arm-rings proves Scandinavian settlers plugged northern England directly into Eurasian commerce centred on Jorvik and the Irish Sea. This matches Ohthere’s travel reports of northern furs and sea lanes. Provenance enhances reliability because physical archaeological coins buried around 905 carry zero political exaggeration from terrified monks.</p><p>Nevertheless, Source D has clear limits. Because such vast silver wealth belonged to warlords or rich merchants retreating across Lancashire after political conflict, the hoard exaggerates warrior wealth and hides the quiet farming life of ordinary Danelaw families settling across Yorkshire and Lincolnshire villages.</p>"
+            "model": "<p>Source D is highly useful because its 8,600 pieces overturn the stereotype of Vikings as mere looters. Blending Baghdad dirhams with Alfred’s pennies and Irish silver arm-rings proves Scandinavian settlers plugged northern England directly into Eurasian commerce centred on Jorvik and the Irish Sea. This matches Ohthere’s travel reports of northern furs and sea lanes. Provenance enhances reliability because physical archaeological coins buried around 905 carry zero political exaggeration from terrified monks.</p><p>Nevertheless, Source D has clear limits. Because such vast silver wealth belonged to warlords or rich merchants retreating across Lancashire after political conflict, the hoard exaggerates warrior wealth and hides the quiet farming life of ordinary Danelaw families settling across Yorkshire and Lincolnshire villages.</p>",
+            "scaffolding": {
+              "acronym": "Content + Contextual Knowledge + Specific Provenance + Judgement • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Analyse Source D Content & Own Knowledge",
+                  "prompt": "Pick 1–2 concrete details from Source D (Treaty of Alfred and Guthrum (c886)) and verify or expand them with precise own knowledge from Invasion: Vikings, Danelaw and Alfred’s Wessex (c790–954).",
+                  "starter": "Source D is useful to a historian studying this topic because it shows..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Evaluate Specific Provenance (Author, Date & Purpose)",
+                  "prompt": "Explain how the author’s position, exact date, audience, or purpose makes Source D valuable — and where it is limited or one-sided.",
+                  "starter": "Considering its provenance, the author wrote at this exact point in order to..., which makes it useful for..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Mini-Judgement on Overall Usefulness",
+                  "prompt": "Finish with one sharp sentence weighing how useful Source D is overall rather than dismissing it as “biased”.",
+                  "starter": "Overall, Source D is highly useful for showing..., though a historian would cross-check it against wider evidence to see..."
+                }
+              ],
+              "sentence_starters": [
+                "Source D is useful to a historian because its content reveals...",
+                "From my contextual knowledge of Invasion: Vikings, Danelaw and Alfred’s Wessex (c790–954), this accurately reflects...",
+                "Looking at its provenance, the author’s purpose and audience mean Source D is especially valuable for..., although..."
+              ],
+              "connectives_label": "Utility & Provenance Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at this date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Longship",
+                "Great Heathen Army",
+                "Danelaw",
+                "Burh",
+                "Jorvik",
+                "Thing"
+              ],
+              "red_flags": [
+                "Leaving out provenance (author, date, purpose) caps an AQA Paper 2A Q1 answer at Level 2.",
+                "Never dismiss a primary source as “useless because it is biased” — explain what its viewpoint reveals."
+              ],
+              "checklist": [
+                "Quoted or cited concrete details directly from Source D.",
+                "Tested the source against precise own knowledge (dates, people, laws, or figures).",
+                "Linked specific provenance directly to usefulness and closed with a clear judgement."
+              ]
+            },
+            "workbook_badge": "In Printed Workbook • Page 5 (Part 1: Conquered and Conquerors)"
           },
           {
             "q_num": "Q2",
@@ -1350,7 +1405,56 @@ const UNIT_DATA = {
             "paperCode": "AQA Paper 2A (8145/2A/C)",
             "inWorkbook": false,
             "examiner_tip": "AQA Paper 2A Q2 (8m · 10 mins): Explain both immediate short-term impact and wider long-term historical significance using precise evidence.",
-            "model": "<p>In the short term, Alfred’s survival at Athelney and decisive victory at Edington in May 878 saved the last Anglo-Saxon kingdom from falling like Northumbria and Mercia. By sponsoring Guthrum’s baptism and fixing the Watling Street frontier, Alfred replaced endless war with managed coexistence inside the Danelaw, giving English and Danish settlers equal legal protection.</p><p>In the long term, Alfred’s significance lay in building lasting state machinery. His burh network placed walled market towns within twenty miles of Wessex farms, pairing defence with silver mints and trade. Coupled with a rotated army, coastal warships, and Old English laws, these reforms created the strong royal state that let Edward the Elder and Æthelflæd win back Danelaw towns and forge one English kingdom by 954.</p>"
+            "model": "<p>In the short term, Alfred’s survival at Athelney and decisive victory at Edington in May 878 saved the last Anglo-Saxon kingdom from falling like Northumbria and Mercia. By sponsoring Guthrum’s baptism and fixing the Watling Street frontier, Alfred replaced endless war with managed coexistence inside the Danelaw, giving English and Danish settlers equal legal protection.</p><p>In the long term, Alfred’s significance lay in building lasting state machinery. His burh network placed walled market towns within twenty miles of Wessex farms, pairing defence with silver mints and trade. Coupled with a rotated army, coastal warships, and Old English laws, these reforms created the strong royal state that let Edward the Elder and Æthelflæd win back Danelaw towns and forge one English kingdom by 954.</p>",
+            "scaffolding": {
+              "acronym": "Short-Term Impact + Long-Term Legacy + Historical Judgement • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Short-Term Significance (At the Time)",
+                  "prompt": "Explain why this event or individual mattered immediately during Invasion: Vikings, Danelaw and Alfred’s Wessex (c790–954), backed by precise dates, names, and consequences.",
+                  "starter": "In the short term, this proved immediately significant because..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Long-Term Significance (Wider Legacy)",
+                  "prompt": "Trace how it reshaped Britain’s migration, empire, laws, economy, or identity over the decades or centuries that followed.",
+                  "starter": "In the longer term, its significance grew even wider because it reshaped..."
+                }
+              ],
+              "sentence_starters": [
+                "In the short term, this was immediately significant because...",
+                "More importantly in the longer term, it created a lasting turning point by...",
+                "Taken together, its overall historical significance lay in how it changed..."
+              ],
+              "connectives_label": "Significance Connectives",
+              "connectives_bank": [
+                "In the short term",
+                "As a direct consequence",
+                "Over the longer term",
+                "More broadly",
+                "Taken together"
+              ],
+              "vocab_bank": [
+                "Longship",
+                "Great Heathen Army",
+                "Danelaw",
+                "Burh",
+                "Jorvik",
+                "Thing"
+              ],
+              "red_flags": [
+                "Describing what happened without explaining WHY it mattered over time caps answers at Level 2.",
+                "Cover both immediate impact AND wider long-term legacy to unlock Level 4 (7–8/8)."
+              ],
+              "checklist": [
+                "Explained immediate short-term consequences with precise historical detail.",
+                "Explained lasting long-term impact across wider British history.",
+                "Ended with a clear sentence summarising overall significance."
+              ]
+            },
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           }
         ]
       },
@@ -2483,7 +2587,62 @@ const UNIT_DATA = {
                 "provenance": "Great Domesday Book (Surrey entries), 1783 Abraham Farley printed edition of TNA E 31/2 (Open Government Licence v3.0 / Public Domain)."
               }
             ],
-            "model": "<p>Source C is exceptionally useful for measuring both Norman state control and feudal wealth across conquered England. Comparing 1066 and 1086 values confirms English lords were replaced by Norman magnates like Archbishop Lanfranc, whose Surrey manors at Croydon and Cheam rose sharply from £12 and £8 to £27 and £14. Provenance adds huge value: sworn shire juries interviewed by William’s surveyors produced hard empirical tax evidence rather than monastic panic, printed verbatim in 1783.</p><p>Yet historians must note clear gaps. Built strictly for royal taxation in counties like Surrey, this extract skips London, omits Yorkshire’s harried villages, under-counts poor cottagers, and tells nothing of new French-English family ties or incoming Jewish financiers from Rouen.</p>"
+            "model": "<p>Source C is exceptionally useful for measuring both Norman state control and feudal wealth across conquered England. Comparing 1066 and 1086 values confirms English lords were replaced by Norman magnates like Archbishop Lanfranc, whose Surrey manors at Croydon and Cheam rose sharply from £12 and £8 to £27 and £14. Provenance adds huge value: sworn shire juries interviewed by William’s surveyors produced hard empirical tax evidence rather than monastic panic, printed verbatim in 1783.</p><p>Yet historians must note clear gaps. Built strictly for royal taxation in counties like Surrey, this extract skips London, omits Yorkshire’s harried villages, under-counts poor cottagers, and tells nothing of new French-English family ties or incoming Jewish financiers from Rouen.</p>",
+            "scaffolding": {
+              "acronym": "Content + Contextual Knowledge + Specific Provenance + Judgement • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Analyse Source C Content & Own Knowledge",
+                  "prompt": "Pick 1–2 concrete details from Source C (Orderic Vitalis on Anglo-Norman Identity (c1130)) and verify or expand them with precise own knowledge from North Sea Empire & Norman Kingdom: Cnut, Emma and 1066 (1002–1087).",
+                  "starter": "Source C is useful to a historian studying this topic because it shows..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Evaluate Specific Provenance (Author, Date & Purpose)",
+                  "prompt": "Explain how the author’s position, exact date, audience, or purpose makes Source C valuable — and where it is limited or one-sided.",
+                  "starter": "Considering its provenance, the author wrote at this exact point in order to..., which makes it useful for..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Mini-Judgement on Overall Usefulness",
+                  "prompt": "Finish with one sharp sentence weighing how useful Source C is overall rather than dismissing it as “biased”.",
+                  "starter": "Overall, Source C is highly useful for showing..., though a historian would cross-check it against wider evidence to see..."
+                }
+              ],
+              "sentence_starters": [
+                "Source C is useful to a historian because its content reveals...",
+                "From my contextual knowledge of North Sea Empire & Norman Kingdom: Cnut, Emma and 1066 (1002–1087), this accurately reflects...",
+                "Looking at its provenance, the author’s purpose and audience mean Source C is especially valuable for..., although..."
+              ],
+              "connectives_label": "Utility & Provenance Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at this date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "North Sea Empire",
+                "Danegeld",
+                "Harrying of the North",
+                "Norman Kingdom",
+                "Domesday Book",
+                "Motte-and-bailey"
+              ],
+              "red_flags": [
+                "Leaving out provenance (author, date, purpose) caps an AQA Paper 2A Q1 answer at Level 2.",
+                "Never dismiss a primary source as “useless because it is biased” — explain what its viewpoint reveals."
+              ],
+              "checklist": [
+                "Quoted or cited concrete details directly from Source C.",
+                "Tested the source against precise own knowledge (dates, people, laws, or figures).",
+                "Linked specific provenance directly to usefulness and closed with a clear judgement."
+              ]
+            },
+            "workbook_badge": "In Printed Workbook • Page 7 (Part 1: Conquered and Conquerors)"
           },
           {
             "q_num": "Q3",
@@ -2524,7 +2683,56 @@ const UNIT_DATA = {
             "paperCode": "AQA Paper 2A (8145/2A/C)",
             "inWorkbook": false,
             "examiner_tip": "AQA Paper 2A Q3 (8m · 10 mins): Compare BOTH periods side-by-side on two clear themes (causes, methods, or impacts) — never write two separate mini-essays.",
-            "model": "<p>First, the two eleventh-century conquests pulled Britain into opposite continental spheres. King Cnut anchored England inside his Scandinavian North Sea Empire alongside Denmark and Norway, guarding northern merchant shipping routes. Conversely, William I—using claims linked to Emma of Normandy—snapped Nordic ties after Stamford Bridge and pulled England into a French-speaking Norman Kingdom spanning both sides of the Channel for centuries.</p><p>Second, their impact on native elites and governance differed dramatically. Cnut ruled via continuity, marrying Æthelred’s widow Emma, respecting Wessex law, and elevating English nobles. William enforced total replacement: crushing Yorkshire in the Harrying of the North, replacing native thanes with 200 cross-Channel barons, raising 500 motte-and-bailey castles, ordering the 1086 Domesday survey, and introducing French into royal courts alongside Rouen Jewish merchants.</p>"
+            "model": "<p>First, the two eleventh-century conquests pulled Britain into opposite continental spheres. King Cnut anchored England inside his Scandinavian North Sea Empire alongside Denmark and Norway, guarding northern merchant shipping routes. Conversely, William I—using claims linked to Emma of Normandy—snapped Nordic ties after Stamford Bridge and pulled England into a French-speaking Norman Kingdom spanning both sides of the Channel for centuries.</p><p>Second, their impact on native elites and governance differed dramatically. Cnut ruled via continuity, marrying Æthelred’s widow Emma, respecting Wessex law, and elevating English nobles. William enforced total replacement: crushing Yorkshire in the Harrying of the North, replacing native thanes with 200 cross-Channel barons, raising 500 motte-and-bailey castles, ordering the 1086 Domesday survey, and introducing French into royal courts alongside Rouen Jewish merchants.</p>",
+            "scaffolding": {
+              "acronym": "Two Side-by-Side Differences • Named Evidence From BOTH Periods • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Difference (Paired Side-by-Side)",
+                  "prompt": "Identify one clear thematic difference (e.g. motives, methods, or impact) and prove it using exact facts from BOTH periods in the same paragraph.",
+                  "starter": "One clear difference between the two periods lay in..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Difference (Paired Side-by-Side)",
+                  "prompt": "Develop a second distinct difference in a new paragraph, again pairing named dates, groups, or actions from BOTH periods directly.",
+                  "starter": "A second significant difference can be seen in how both periods dealt with..."
+                }
+              ],
+              "sentence_starters": [
+                "One major way in which the two periods differed was in...",
+                "Whereas in the earlier period..., by contrast in the later period...",
+                "A second clear difference lay in the long-term impact, because..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "Whereas",
+                "By contrast",
+                "Unlike",
+                "However",
+                "Equally distinct"
+              ],
+              "vocab_bank": [
+                "North Sea Empire",
+                "Danegeld",
+                "Harrying of the North",
+                "Norman Kingdom",
+                "Domesday Book",
+                "Motte-and-bailey"
+              ],
+              "red_flags": [
+                "Never write two separate mini-essays (Period 1 then Period 2) — compare BOTH periods directly inside each paragraph.",
+                "Explaining only one similarity/difference caps answers below Level 4."
+              ],
+              "checklist": [
+                "Identified TWO distinct differences in two clear paragraphs.",
+                "Included specific historical facts from BOTH named periods inside each paragraph.",
+                "Used explicit comparative connectives rather than listing separate summaries."
+              ]
+            },
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           }
         ]
       },
@@ -3649,7 +3857,62 @@ const UNIT_DATA = {
                 "provenance": "Gerald of Wales, Expugnatio Hibernica, 1189."
               }
             ],
-            "model": "<p>Source B is highly useful chiefly for what it reveals about colonisers’ ideology and military force. Writing in 1189, Gerald points to English mail armour overcoming Irish fighters at Dublin, helping explain why Strongbow and Henry II carved out The Pale so fast. Its provenance as a courtly account by a relative of the invaders provides rare authentic insight into how elites justified taking Irish land under claims of bringing order.</p><p>However, Source B fails completely as a balanced picture of Irish society. Gerald erased flourishing Gaelic farming, towns, and monastic learning to flatter Henry II and Church reformers, so historians must compare his prejudice against native Gaelic accounts like the Annals of Loch Cé.</p>"
+            "model": "<p>Source B is highly useful chiefly for what it reveals about colonisers’ ideology and military force. Writing in 1189, Gerald points to English mail armour overcoming Irish fighters at Dublin, helping explain why Strongbow and Henry II carved out The Pale so fast. Its provenance as a courtly account by a relative of the invaders provides rare authentic insight into how elites justified taking Irish land under claims of bringing order.</p><p>However, Source B fails completely as a balanced picture of Irish society. Gerald erased flourishing Gaelic farming, towns, and monastic learning to flatter Henry II and Church reformers, so historians must compare his prejudice against native Gaelic accounts like the Annals of Loch Cé.</p>",
+            "scaffolding": {
+              "acronym": "Content + Contextual Knowledge + Specific Provenance + Judgement • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Analyse Source B Content & Own Knowledge",
+                  "prompt": "Pick 1–2 concrete details from Source B (Silver Short Cross Penny of Richard I (c1190)) and verify or expand them with precise own knowledge from The Angevin Empire, Ireland and Losses Under King John (1154–1216).",
+                  "starter": "Source B is useful to a historian studying this topic because it shows..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Evaluate Specific Provenance (Author, Date & Purpose)",
+                  "prompt": "Explain how the author’s position, exact date, audience, or purpose makes Source B valuable — and where it is limited or one-sided.",
+                  "starter": "Considering its provenance, the author wrote at this exact point in order to..., which makes it useful for..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Mini-Judgement on Overall Usefulness",
+                  "prompt": "Finish with one sharp sentence weighing how useful Source B is overall rather than dismissing it as “biased”.",
+                  "starter": "Overall, Source B is highly useful for showing..., though a historian would cross-check it against wider evidence to see..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B is useful to a historian because its content reveals...",
+                "From my contextual knowledge of The Angevin Empire, Ireland and Losses Under King John (1154–1216), this accurately reflects...",
+                "Looking at its provenance, the author’s purpose and audience mean Source B is especially valuable for..., although..."
+              ],
+              "connectives_label": "Utility & Provenance Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at this date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Angevin Empire",
+                "Feudal Vassal",
+                "The Pale",
+                "Scutage",
+                "Battle of Bouvines",
+                "Magna Carta"
+              ],
+              "red_flags": [
+                "Leaving out provenance (author, date, purpose) caps an AQA Paper 2A Q1 answer at Level 2.",
+                "Never dismiss a primary source as “useless because it is biased” — explain what its viewpoint reveals."
+              ],
+              "checklist": [
+                "Quoted or cited concrete details directly from Source B.",
+                "Tested the source against precise own knowledge (dates, people, laws, or figures).",
+                "Linked specific provenance directly to usefulness and closed with a clear judgement."
+              ]
+            },
+            "workbook_badge": "In Printed Workbook • Page 9 (Part 1: Conquered and Conquerors)"
           },
           {
             "q_num": "Q2",
@@ -3690,7 +3953,56 @@ const UNIT_DATA = {
             "paperCode": "AQA Paper 2A (8145/2A/C)",
             "inWorkbook": false,
             "examiner_tip": "AQA Paper 2A Q2 (8m · 10 mins): Explain both immediate short-term impact and wider long-term historical significance using precise evidence.",
-            "model": "<p>In the short term, King John’s military defeats—losing Château Gaillard in 1204 and shattering his grand coalition at Bouvines in 1214—wrecked the cross-Channel Angevin superpower overnight. Exhausted by repeated scutage war levies raised for failed French rescues, angry English barons rebelled and forced John to seal Magna Carta (1215), embedding legal checks on royal war taxes.</p><p>In the long term, losing Normandy reshaped European and British identity deeply. Aristocrats forced to choose one king and forfeit estates across the Channel sank deeper roots inside England, breaking French cultural dominance at court while leaving distant Gascony as a lasting flashpoint. Over the next century, England changed from a French duchy’s cash cow into a distinct island kingdom that clashed with France again in 1337.</p>"
+            "model": "<p>In the short term, King John’s military defeats—losing Château Gaillard in 1204 and shattering his grand coalition at Bouvines in 1214—wrecked the cross-Channel Angevin superpower overnight. Exhausted by repeated scutage war levies raised for failed French rescues, angry English barons rebelled and forced John to seal Magna Carta (1215), embedding legal checks on royal war taxes.</p><p>In the long term, losing Normandy reshaped European and British identity deeply. Aristocrats forced to choose one king and forfeit estates across the Channel sank deeper roots inside England, breaking French cultural dominance at court while leaving distant Gascony as a lasting flashpoint. Over the next century, England changed from a French duchy’s cash cow into a distinct island kingdom that clashed with France again in 1337.</p>",
+            "scaffolding": {
+              "acronym": "Short-Term Impact + Long-Term Legacy + Historical Judgement • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Short-Term Significance (At the Time)",
+                  "prompt": "Explain why this event or individual mattered immediately during The Angevin Empire, Ireland and Losses Under King John (1154–1216), backed by precise dates, names, and consequences.",
+                  "starter": "In the short term, this proved immediately significant because..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Long-Term Significance (Wider Legacy)",
+                  "prompt": "Trace how it reshaped Britain’s migration, empire, laws, economy, or identity over the decades or centuries that followed.",
+                  "starter": "In the longer term, its significance grew even wider because it reshaped..."
+                }
+              ],
+              "sentence_starters": [
+                "In the short term, this was immediately significant because...",
+                "More importantly in the longer term, it created a lasting turning point by...",
+                "Taken together, its overall historical significance lay in how it changed..."
+              ],
+              "connectives_label": "Significance Connectives",
+              "connectives_bank": [
+                "In the short term",
+                "As a direct consequence",
+                "Over the longer term",
+                "More broadly",
+                "Taken together"
+              ],
+              "vocab_bank": [
+                "Angevin Empire",
+                "Feudal Vassal",
+                "The Pale",
+                "Scutage",
+                "Battle of Bouvines",
+                "Magna Carta"
+              ],
+              "red_flags": [
+                "Describing what happened without explaining WHY it mattered over time caps answers at Level 2.",
+                "Cover both immediate impact AND wider long-term legacy to unlock Level 4 (7–8/8)."
+              ],
+              "checklist": [
+                "Explained immediate short-term consequences with precise historical detail.",
+                "Explained lasting long-term impact across wider British history.",
+                "Ended with a clear sentence summarising overall significance."
+              ]
+            },
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           }
         ]
       },
@@ -4753,8 +5065,7 @@ const UNIT_DATA = {
         "questions": [
           {
             "q_num": "Q4",
-            "marks": 20,
-            "spag": 4,
+            "marks": 16,
             "question_type": "aqa_factors_16_spag",
             "stem": "Has war been the main factor in shaping Britain’s medieval invasions, conquests, and identity between c790 and 1453? Explain your answer with reference to war and other factors. (You should use examples from across Part 1.)",
             "ao": "AO1 (8m) + AO2 (8m) + SPaG (4m): Weighing 7 spec factors across multiple Part 1 topics.",
@@ -4791,7 +5102,62 @@ const UNIT_DATA = {
             "paperCode": "AQA Paper 2A (8145/2A/C)",
             "inWorkbook": true,
             "examiner_tip": "AQA Paper 2A Q4 (16m + 4 SPaG · 25 mins): Weigh the named factor against 2–3 other official AQA factors across at least two chronological Parts, ending with a clear comparative judgement.",
-            "model": "<p>War was the sharpest catalyst reshaping Britain’s medieval borders and loyalties between c790 and 1453, yet economic resources and royal government ultimately turned military shocks into a lasting English identity.</p><p>Unquestionably, armed conflict redrew power repeatedly across Part 1. From Lindisfarne (793) to the 865 Great Heathen Army, Viking campaigns forced Alfred’s Wessex to fight for survival at Edington (878). In 1066, twin battles at Stamford Bridge and Hastings pulled England out of Cnut’s Scandinavian North Sea Empire into a French-speaking Norman Kingdom, pinned down by 500 castles and the Harrying of the North. Across 1169–1453, warfare first planted The Pale in Ireland, then stripped Normandy under King John at Château Gaillard (1204) and Bouvines (1214), and finally severed England’s continental empire when Joan of Arc’s revival and French royal gunpowder cannons forced troops back to Calais in 1453.</p><p>However, war rarely stood alone; economic resources consistently drove invasion and home transformation. Thin Nordic farmland pushed younger Viking sons toward Danelaw plains and Jorvik commerce, while Jewish financiers from Rouen helped bankroll Norman towns and castles after 1066. Later, guarding Cotswold wool exports to Flanders and Gascon wine ships led Edward III into the Hundred Years’ War, drawing skilled Flemish weavers who helped English ports shift from raw fleece to weaving higher-value finished woollen cloth.</p><p>Equally, government institutions and key individuals embedded wartime changes deeply into daily society. Alfred’s burh forts and shared legal terms stabilised Wessex; Emma of Normandy bridged Danish and Norman crowns diplomatically; and John’s heavy scutage taxes pushed barons to seal Magna Carta (1215). Crucially, Parliament’s 1362 Statute of Pleading made English the official language of law courts, turning anti-French war feeling into enduring island pride alongside Geoffrey Chaucer’s English verse and Henry V’s English battle letters.</p><p>Overall, war triggered the decisive turning points in 878, 1066, 1204, and 1453, yet economic trade and royal government decided how English identity grew out of defeat.</p>"
+            "model": "<p>War was the sharpest catalyst reshaping Britain’s medieval borders and loyalties between c790 and 1453, yet economic resources and royal government ultimately turned military shocks into a lasting English identity.</p><p>Unquestionably, armed conflict redrew power repeatedly across Part 1. From Lindisfarne (793) to the 865 Great Heathen Army, Viking campaigns forced Alfred’s Wessex to fight for survival at Edington (878). In 1066, twin battles at Stamford Bridge and Hastings pulled England out of Cnut’s Scandinavian North Sea Empire into a French-speaking Norman Kingdom, pinned down by 500 castles and the Harrying of the North. Across 1169–1453, warfare first planted The Pale in Ireland, then stripped Normandy under King John at Château Gaillard (1204) and Bouvines (1214), and finally severed England’s continental empire when Joan of Arc’s revival and French royal gunpowder cannons forced troops back to Calais in 1453.</p><p>However, war rarely stood alone; economic resources consistently drove invasion and home transformation. Thin Nordic farmland pushed younger Viking sons toward Danelaw plains and Jorvik commerce, while Jewish financiers from Rouen helped bankroll Norman towns and castles after 1066. Later, guarding Cotswold wool exports to Flanders and Gascon wine ships led Edward III into the Hundred Years’ War, drawing skilled Flemish weavers who helped English ports shift from raw fleece to weaving higher-value finished woollen cloth.</p><p>Equally, government institutions and key individuals embedded wartime changes deeply into daily society. Alfred’s burh forts and shared legal terms stabilised Wessex; Emma of Normandy bridged Danish and Norman crowns diplomatically; and John’s heavy scutage taxes pushed barons to seal Magna Carta (1215). Crucially, Parliament’s 1362 Statute of Pleading made English the official language of law courts, turning anti-French war feeling into enduring island pride alongside Geoffrey Chaucer’s English verse and Henry V’s English battle letters.</p><p>Overall, war triggered the decisive turning points in 878, 1066, 1204, and 1453, yet economic trade and royal government decided how English identity grew out of defeat.</p>",
+            "scaffolding": {
+              "acronym": "Named Factor + 2–3 Rival AQA Factors • Cross-Era Links • Sustained Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Paragraph 1 — Evaluate the Named Factor (war)",
+                  "prompt": "Test how strongly war drove migration, empire, or identity across multiple dates in the specified span using precise names and events.",
+                  "starter": "There is strong evidence that war was a major driver across this period, seen clearly when..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Paragraphs 2–3 — Weigh Rival AQA Factors & Interactions",
+                  "prompt": "Analyse 2 contrasting AQA factors (such as economic resources, war, government, religion, ideas, or key individuals) and show how they interacted with the named factor.",
+                  "starter": "However, war cannot be separated from [economic gain / government / war / religion / individuals], because..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Judgement (+4 SPaG)",
+                  "prompt": "Weigh which factor proved most decisive overall and WHY, using accurate specialist historical vocabulary and clean punctuation throughout for +4 SPaG.",
+                  "starter": "In conclusion, while war acted as a powerful trigger, [Factor X] proved the main factor overall because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a compelling case that war shaped developments deeply, shown by...",
+                "Crucially, however, war interlocked with other factors such as...",
+                "Overall, while war sparked key turning points, [Factor B] proved more decisive because..."
+              ],
+              "connectives_label": "Factor & Evaluation Connectives",
+              "connectives_bank": [
+                "Crucially, however",
+                "Interlocking with this",
+                "Across this period",
+                "Without this foundation",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Hundred Years’ War",
+                "Longbow",
+                "Calais",
+                "Statute of Pleading",
+                "Woollen cloth",
+                "English Identity"
+              ],
+              "red_flags": [
+                "Writing only about the named factor or only one narrow moment caps an AQA Paper 2A Q4 essay below Level 4.",
+                "This question carries +4 SPaG marks — spell specialist historical terms accurately and structure clear paragraphs."
+              ],
+              "checklist": [
+                "Evaluated war with exact dates, people, and events.",
+                "Weighed at least two other official AQA factors and explained how factors interacted.",
+                "Reached a sustained comparative verdict with accurate specialist vocabulary (+4 SPaG)."
+              ]
+            },
+            "workbook_badge": "In Printed Workbook • Page 11 (Part 1: Conquered and Conquerors)"
           }
         ]
       },
@@ -5925,7 +6291,62 @@ const UNIT_DATA = {
                 "provenance": "Plymouth Committee / Abolition Society, 1788 (Public Domain)."
               }
             ],
-            "model": "<p>Source C is exceptionally useful because it mixes verified naval measurements with insight into 1788 public protest. Its deck plans prove Liverpool traders squeezed 454 enslaved Africans under the 1788 Act (and earlier up to 609) into narrow hull shelves to boost Barbados sugar profits, matching survivors like Equiano. Provenance boosts reliability on deck sizes because Plymouth researchers copied exact Royal Navy dimensions laid before MPs.</p><p>At the same time, an historian must note its campaigning purpose and limits. Published by anti-slavery campaigners to win public outrage, this clean white engraving leaves out disease, filth, chained mutinies, and death tolls during six-week voyages—meaning it must be paired with survivors’ accounts like Equiano and ship surgeons’ logs.</p>"
+            "model": "<p>Source C is exceptionally useful because it mixes verified naval measurements with insight into 1788 public protest. Its deck plans prove Liverpool traders squeezed 454 enslaved Africans under the 1788 Act (and earlier up to 609) into narrow hull shelves to boost Barbados sugar profits, matching survivors like Equiano. Provenance boosts reliability on deck sizes because Plymouth researchers copied exact Royal Navy dimensions laid before MPs.</p><p>At the same time, an historian must note its campaigning purpose and limits. Published by anti-slavery campaigners to win public outrage, this clean white engraving leaves out disease, filth, chained mutinies, and death tolls during six-week voyages—meaning it must be paired with survivors’ accounts like Equiano and ship surgeons’ logs.</p>",
+            "scaffolding": {
+              "acronym": "Content + Contextual Knowledge + Specific Provenance + Judgement • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Analyse Source C Content & Own Knowledge",
+                  "prompt": "Pick 1–2 concrete details from Source C (Monument to Queen Nanny of the Windward Maroons, Jamaica) and verify or expand them with precise own knowledge from Sugar and the Caribbean: Piracy, John Hawkins and the Slave Trade (c1550–1750).",
+                  "starter": "Source C is useful to a historian studying this topic because it shows..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Evaluate Specific Provenance (Author, Date & Purpose)",
+                  "prompt": "Explain how the author’s position, exact date, audience, or purpose makes Source C valuable — and where it is limited or one-sided.",
+                  "starter": "Considering its provenance, the author wrote at this exact point in order to..., which makes it useful for..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Mini-Judgement on Overall Usefulness",
+                  "prompt": "Finish with one sharp sentence weighing how useful Source C is overall rather than dismissing it as “biased”.",
+                  "starter": "Overall, Source C is highly useful for showing..., though a historian would cross-check it against wider evidence to see..."
+                }
+              ],
+              "sentence_starters": [
+                "Source C is useful to a historian because its content reveals...",
+                "From my contextual knowledge of Sugar and the Caribbean: Piracy, John Hawkins and the Slave Trade (c1550–1750), this accurately reflects...",
+                "Looking at its provenance, the author’s purpose and audience mean Source C is especially valuable for..., although..."
+              ],
+              "connectives_label": "Utility & Provenance Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at this date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Privateer",
+                "John Hawkins",
+                "Barbados",
+                "Middle Passage",
+                "Royal African Company",
+                "Maroons"
+              ],
+              "red_flags": [
+                "Leaving out provenance (author, date, purpose) caps an AQA Paper 2A Q1 answer at Level 2.",
+                "Never dismiss a primary source as “useless because it is biased” — explain what its viewpoint reveals."
+              ],
+              "checklist": [
+                "Quoted or cited concrete details directly from Source C.",
+                "Tested the source against precise own knowledge (dates, people, laws, or figures).",
+                "Linked specific provenance directly to usefulness and closed with a clear judgement."
+              ]
+            },
+            "workbook_badge": "In Printed Workbook • Page 5 (Part 2: Looking West)"
           },
           {
             "q_num": "Q2",
@@ -5966,7 +6387,56 @@ const UNIT_DATA = {
             "paperCode": "AQA Paper 2A (8145/2A/C)",
             "inWorkbook": false,
             "examiner_tip": "AQA Paper 2A Q2 (8m · 10 mins): Explain both immediate short-term impact and wider long-term historical significance using precise evidence.",
-            "model": "<p>In the short term, switching Barbados and Jamaica estates from small tobacco plots to gang-worked cane sugar made Britain Europe’s richest Atlantic power. Following John Hawkins’s 1562 voyages and the 1672 Royal African Company charter, ports like London, Bristol, and especially Liverpool boomed through huge wet docks, copper-bottomed slave ships, and sugar refineries.</p><p>In the long term, Atlantic slavery transformed domestic Britain deeply. Colonial wealth backed Barclays and Heywood’s banks, Lloyd’s marine insurance, Welsh copper smelters, and early industrial canals feeding British factory growth. Socially, cheap West Indian sugar turned sweetened tea from luxury into an everyday working-class habit, nourished busy Black port communities represented by Equiano and Ignatius Sancho, and fuelled deep moral anger that ignited nationwide abolition campaigns.</p>"
+            "model": "<p>In the short term, switching Barbados and Jamaica estates from small tobacco plots to gang-worked cane sugar made Britain Europe’s richest Atlantic power. Following John Hawkins’s 1562 voyages and the 1672 Royal African Company charter, ports like London, Bristol, and especially Liverpool boomed through huge wet docks, copper-bottomed slave ships, and sugar refineries.</p><p>In the long term, Atlantic slavery transformed domestic Britain deeply. Colonial wealth backed Barclays and Heywood’s banks, Lloyd’s marine insurance, Welsh copper smelters, and early industrial canals feeding British factory growth. Socially, cheap West Indian sugar turned sweetened tea from luxury into an everyday working-class habit, nourished busy Black port communities represented by Equiano and Ignatius Sancho, and fuelled deep moral anger that ignited nationwide abolition campaigns.</p>",
+            "scaffolding": {
+              "acronym": "Short-Term Impact + Long-Term Legacy + Historical Judgement • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Short-Term Significance (At the Time)",
+                  "prompt": "Explain why this event or individual mattered immediately during Sugar and the Caribbean: Piracy, John Hawkins and the Slave Trade (c1550–1750), backed by precise dates, names, and consequences.",
+                  "starter": "In the short term, this proved immediately significant because..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Long-Term Significance (Wider Legacy)",
+                  "prompt": "Trace how it reshaped Britain’s migration, empire, laws, economy, or identity over the decades or centuries that followed.",
+                  "starter": "In the longer term, its significance grew even wider because it reshaped..."
+                }
+              ],
+              "sentence_starters": [
+                "In the short term, this was immediately significant because...",
+                "More importantly in the longer term, it created a lasting turning point by...",
+                "Taken together, its overall historical significance lay in how it changed..."
+              ],
+              "connectives_label": "Significance Connectives",
+              "connectives_bank": [
+                "In the short term",
+                "As a direct consequence",
+                "Over the longer term",
+                "More broadly",
+                "Taken together"
+              ],
+              "vocab_bank": [
+                "Privateer",
+                "John Hawkins",
+                "Barbados",
+                "Middle Passage",
+                "Royal African Company",
+                "Maroons"
+              ],
+              "red_flags": [
+                "Describing what happened without explaining WHY it mattered over time caps answers at Level 2.",
+                "Cover both immediate impact AND wider long-term legacy to unlock Level 4 (7–8/8)."
+              ],
+              "checklist": [
+                "Explained immediate short-term consequences with precise historical detail.",
+                "Explained lasting long-term impact across wider British history.",
+                "Ended with a clear sentence summarising overall significance."
+              ]
+            },
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           }
         ]
       },
@@ -7084,7 +7554,62 @@ const UNIT_DATA = {
                 "provenance": "Letter from teenage indentured servant Richard Frethorne near Jamestown, March 1623."
               }
             ],
-            "model": "<p>Source E is exceptionally useful for uncovering the hidden human price paid by poor British migrants building North America. Sent by a teenage indentured worker in March 1623, its agonised lines over starvation rations and disease match mortality figures around Jamestown, where malaria and brutal tobacco clearing killed almost half of contracted youth. Provenance adds huge value: as an uncensored private letter to his mother and father rather than London investor leaflets, Frethorne had every reason to tell the truth.</p><p>Still, historians must note clear limits of scope. Written just after the deadly 1622 Powhatan war around Chesapeake swamps, it reflects early Virginia servitude rather than peaceful family towns in New England or the harsher lifelong racial slavery later imposed on African workers.</p>"
+            "model": "<p>Source E is exceptionally useful for uncovering the hidden human price paid by poor British migrants building North America. Sent by a teenage indentured worker in March 1623, its agonised lines over starvation rations and disease match mortality figures around Jamestown, where malaria and brutal tobacco clearing killed almost half of contracted youth. Provenance adds huge value: as an uncensored private letter to his mother and father rather than London investor leaflets, Frethorne had every reason to tell the truth.</p><p>Still, historians must note clear limits of scope. Written just after the deadly 1622 Powhatan war around Chesapeake swamps, it reflects early Virginia servitude rather than peaceful family towns in New England or the harsher lifelong racial slavery later imposed on African workers.</p>",
+            "scaffolding": {
+              "acronym": "Content + Contextual Knowledge + Specific Provenance + Judgement • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Analyse Source E Content & Own Knowledge",
+                  "prompt": "Pick 1–2 concrete details from Source E (Richard Frethorne, Indentured Servant Letter from Jamestown (1623)) and verify or expand them with precise own knowledge from Colonisation in North America: Raleigh, Jamestown and the Pilgrim Fathers (1584–c1750).",
+                  "starter": "Source E is useful to a historian studying this topic because it shows..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Evaluate Specific Provenance (Author, Date & Purpose)",
+                  "prompt": "Explain how the author’s position, exact date, audience, or purpose makes Source E valuable — and where it is limited or one-sided.",
+                  "starter": "Considering its provenance, the author wrote at this exact point in order to..., which makes it useful for..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Mini-Judgement on Overall Usefulness",
+                  "prompt": "Finish with one sharp sentence weighing how useful Source E is overall rather than dismissing it as “biased”.",
+                  "starter": "Overall, Source E is highly useful for showing..., though a historian would cross-check it against wider evidence to see..."
+                }
+              ],
+              "sentence_starters": [
+                "Source E is useful to a historian because its content reveals...",
+                "From my contextual knowledge of Colonisation in North America: Raleigh, Jamestown and the Pilgrim Fathers (1584–c1750), this accurately reflects...",
+                "Looking at its provenance, the author’s purpose and audience mean Source E is especially valuable for..., although..."
+              ],
+              "connectives_label": "Utility & Provenance Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at this date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Joint-stock Company",
+                "Powhatan",
+                "Commodities",
+                "Pilgrim Fathers",
+                "Mayflower Compact",
+                "Indentured Servant"
+              ],
+              "red_flags": [
+                "Leaving out provenance (author, date, purpose) caps an AQA Paper 2A Q1 answer at Level 2.",
+                "Never dismiss a primary source as “useless because it is biased” — explain what its viewpoint reveals."
+              ],
+              "checklist": [
+                "Quoted or cited concrete details directly from Source E.",
+                "Tested the source against precise own knowledge (dates, people, laws, or figures).",
+                "Linked specific provenance directly to usefulness and closed with a clear judgement."
+              ]
+            },
+            "workbook_badge": "In Printed Workbook • Page 7 (Part 2: Looking West)"
           },
           {
             "q_num": "Q3",
@@ -7125,7 +7650,56 @@ const UNIT_DATA = {
             "paperCode": "AQA Paper 2A (8145/2A/C)",
             "inWorkbook": false,
             "examiner_tip": "AQA Paper 2A Q3 (8m · 10 mins): Compare BOTH periods side-by-side on two clear themes (causes, methods, or impacts) — never write two separate mini-essays.",
-            "model": "<p>First, both colonies followed the same grim arc in contact with Indigenous peoples: urgent reliance giving way to violent dispossession. In Virginia, Jamestown settlers survived the 1609–10 Starving Time only through Chief Powhatan’s maize gifts and Matoaka’s (Pocahontas’s) diplomacy before spreading tobacco fields ignited the 1622–44 wars. Identically in New England, Wampanoag leader Massasoit rescued Plymouth’s 1620 settlers with vital food crops before fenced Puritan cattle farms sparked frontier bloodshed.</p><p>Second, both settlements endured dreadful early deaths yet survived through practical local adaptation rather than royal gold. Virginia’s Virginia Company shifted from gold-hunting to John Rolfe’s sweet tobacco commodities worked by poor indentured servants, while Plymouth’s Mayflower Pilgrims used the Mayflower Compact to organise tidy self-governing farming towns that drew 20,000 more Puritans across the Atlantic.</p>"
+            "model": "<p>First, both colonies followed the same grim arc in contact with Indigenous peoples: urgent reliance giving way to violent dispossession. In Virginia, Jamestown settlers survived the 1609–10 Starving Time only through Chief Powhatan’s maize gifts and Matoaka’s (Pocahontas’s) diplomacy before spreading tobacco fields ignited the 1622–44 wars. Identically in New England, Wampanoag leader Massasoit rescued Plymouth’s 1620 settlers with vital food crops before fenced Puritan cattle farms sparked frontier bloodshed.</p><p>Second, both settlements endured dreadful early deaths yet survived through practical local adaptation rather than royal gold. Virginia’s Virginia Company shifted from gold-hunting to John Rolfe’s sweet tobacco commodities worked by poor indentured servants, while Plymouth’s Mayflower Pilgrims used the Mayflower Compact to organise tidy self-governing farming towns that drew 20,000 more Puritans across the Atlantic.</p>",
+            "scaffolding": {
+              "acronym": "Two Side-by-Side Similaritys • Named Evidence From BOTH Periods • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Similarity (Paired Side-by-Side)",
+                  "prompt": "Identify one clear thematic similarity (e.g. motives, methods, or impact) and prove it using exact facts from BOTH periods in the same paragraph.",
+                  "starter": "One clear similarity between the two periods lay in..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Similarity (Paired Side-by-Side)",
+                  "prompt": "Develop a second distinct similarity in a new paragraph, again pairing named dates, groups, or actions from BOTH periods directly.",
+                  "starter": "A second significant similarity can be seen in how both periods dealt with..."
+                }
+              ],
+              "sentence_starters": [
+                "One clear way in which both periods were similar was in...",
+                "Just as in the earlier period..., similarly in the later period...",
+                "A second important similarity can be seen in how both shaped..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "Just as",
+                "In the same way",
+                "Both periods",
+                "Likewise"
+              ],
+              "vocab_bank": [
+                "Joint-stock Company",
+                "Powhatan",
+                "Commodities",
+                "Pilgrim Fathers",
+                "Mayflower Compact",
+                "Indentured Servant"
+              ],
+              "red_flags": [
+                "Never write two separate mini-essays (Period 1 then Period 2) — compare BOTH periods directly inside each paragraph.",
+                "Explaining only one similarity/difference caps answers below Level 4."
+              ],
+              "checklist": [
+                "Identified TWO distinct similaritys in two clear paragraphs.",
+                "Included specific historical facts from BOTH named periods inside each paragraph.",
+                "Used explicit comparative connectives rather than listing separate summaries."
+              ]
+            },
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           }
         ]
       },
@@ -8255,7 +8829,62 @@ const UNIT_DATA = {
                 "provenance": "Proclamation by John Earl of Dunmore, Royal Governor of Virginia, November 1775 (Public Domain)."
               }
             ],
-            "model": "<p>Source D is highly useful because it reveals both Britain’s tactical desperation in 1775 and how enslaved people fought for their own freedom. Issued by Virginia’s Royal Governor just as war broke out, the notice ties military duty (\"willing to bear Arms\") to legal freedom, inspiring up to 20,000 African Americans to flee rebel masters and winning evacuation for 3,000 Black Loyalists in the 1783 Book of Negroes.</p><p>Provenance exposes key motives and limits too. Determined to weaken Patriot estates without angering pro-British planters, Dunmore excluded Loyalist-owned captives from emancipation and faced harsh disease and poverty—showing historians British military freedom was urgent tactic rather than general abolitionism.</p>"
+            "model": "<p>Source D is highly useful because it reveals both Britain’s tactical desperation in 1775 and how enslaved people fought for their own freedom. Issued by Virginia’s Royal Governor just as war broke out, the notice ties military duty (\"willing to bear Arms\") to legal freedom, inspiring up to 20,000 African Americans to flee rebel masters and winning evacuation for 3,000 Black Loyalists in the 1783 Book of Negroes.</p><p>Provenance exposes key motives and limits too. Determined to weaken Patriot estates without angering pro-British planters, Dunmore excluded Loyalist-owned captives from emancipation and faced harsh disease and poverty—showing historians British military freedom was urgent tactic rather than general abolitionism.</p>",
+            "scaffolding": {
+              "acronym": "Content + Contextual Knowledge + Specific Provenance + Judgement • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Analyse Source D Content & Own Knowledge",
+                  "prompt": "Pick 1–2 concrete details from Source D (Lord Dunmore’s Emancipation Proclamation (November 1775)) and verify or expand them with precise own knowledge from The War of Independence and Loss of the American Colonies (1754–1783).",
+                  "starter": "Source D is useful to a historian studying this topic because it shows..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Evaluate Specific Provenance (Author, Date & Purpose)",
+                  "prompt": "Explain how the author’s position, exact date, audience, or purpose makes Source D valuable — and where it is limited or one-sided.",
+                  "starter": "Considering its provenance, the author wrote at this exact point in order to..., which makes it useful for..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Mini-Judgement on Overall Usefulness",
+                  "prompt": "Finish with one sharp sentence weighing how useful Source D is overall rather than dismissing it as “biased”.",
+                  "starter": "Overall, Source D is highly useful for showing..., though a historian would cross-check it against wider evidence to see..."
+                }
+              ],
+              "sentence_starters": [
+                "Source D is useful to a historian because its content reveals...",
+                "From my contextual knowledge of The War of Independence and Loss of the American Colonies (1754–1783), this accurately reflects...",
+                "Looking at its provenance, the author’s purpose and audience mean Source D is especially valuable for..., although..."
+              ],
+              "connectives_label": "Utility & Provenance Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at this date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Stamp Act",
+                "Boston Tea Party",
+                "Common Sense",
+                "Battle of Saratoga",
+                "Black Loyalists",
+                "Treaty of Paris"
+              ],
+              "red_flags": [
+                "Leaving out provenance (author, date, purpose) caps an AQA Paper 2A Q1 answer at Level 2.",
+                "Never dismiss a primary source as “useless because it is biased” — explain what its viewpoint reveals."
+              ],
+              "checklist": [
+                "Quoted or cited concrete details directly from Source D.",
+                "Tested the source against precise own knowledge (dates, people, laws, or figures).",
+                "Linked specific provenance directly to usefulness and closed with a clear judgement."
+              ]
+            },
+            "workbook_badge": "In Printed Workbook • Page 9 (Part 2: Looking West)"
           },
           {
             "q_num": "Q2",
@@ -8296,7 +8925,56 @@ const UNIT_DATA = {
             "paperCode": "AQA Paper 2A (8145/2A/C)",
             "inWorkbook": false,
             "examiner_tip": "AQA Paper 2A Q2 (8m · 10 mins): Explain both immediate short-term impact and wider long-term historical significance using precise evidence.",
-            "model": "<p>In the short term, Cornwallis’s surrender at Yorktown and the 1783 Treaty of Paris shattered British prestige: London gave up its thirteen richest settler colonies to French-backed rebels, lost American convict ports, and evacuated 80,000 Loyalists plus 3,000 freed Black Loyalists north to Nova Scotia, Canada, and Sierra Leone.</p><p>In the long term, however, 1783 proved a decisive pivot from Britain’s First Empire toward an eastern global empire. Deprived of Georgia gaols, Britain dispatched the First Fleet to Botany Bay (1788); alarmed at weak colonial control, Westminster tightened East India Company oversight under Pitt’s 1784 India Act; and booming British cotton mills soon proved free trade with the independent United States earned far greater profits without paying costly frontier army garrisons.</p>"
+            "model": "<p>In the short term, Cornwallis’s surrender at Yorktown and the 1783 Treaty of Paris shattered British prestige: London gave up its thirteen richest settler colonies to French-backed rebels, lost American convict ports, and evacuated 80,000 Loyalists plus 3,000 freed Black Loyalists north to Nova Scotia, Canada, and Sierra Leone.</p><p>In the long term, however, 1783 proved a decisive pivot from Britain’s First Empire toward an eastern global empire. Deprived of Georgia gaols, Britain dispatched the First Fleet to Botany Bay (1788); alarmed at weak colonial control, Westminster tightened East India Company oversight under Pitt’s 1784 India Act; and booming British cotton mills soon proved free trade with the independent United States earned far greater profits without paying costly frontier army garrisons.</p>",
+            "scaffolding": {
+              "acronym": "Short-Term Impact + Long-Term Legacy + Historical Judgement • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Short-Term Significance (At the Time)",
+                  "prompt": "Explain why this event or individual mattered immediately during The War of Independence and Loss of the American Colonies (1754–1783), backed by precise dates, names, and consequences.",
+                  "starter": "In the short term, this proved immediately significant because..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Long-Term Significance (Wider Legacy)",
+                  "prompt": "Trace how it reshaped Britain’s migration, empire, laws, economy, or identity over the decades or centuries that followed.",
+                  "starter": "In the longer term, its significance grew even wider because it reshaped..."
+                }
+              ],
+              "sentence_starters": [
+                "In the short term, this was immediately significant because...",
+                "More importantly in the longer term, it created a lasting turning point by...",
+                "Taken together, its overall historical significance lay in how it changed..."
+              ],
+              "connectives_label": "Significance Connectives",
+              "connectives_bank": [
+                "In the short term",
+                "As a direct consequence",
+                "Over the longer term",
+                "More broadly",
+                "Taken together"
+              ],
+              "vocab_bank": [
+                "Stamp Act",
+                "Boston Tea Party",
+                "Common Sense",
+                "Battle of Saratoga",
+                "Black Loyalists",
+                "Treaty of Paris"
+              ],
+              "red_flags": [
+                "Describing what happened without explaining WHY it mattered over time caps answers at Level 2.",
+                "Cover both immediate impact AND wider long-term legacy to unlock Level 4 (7–8/8)."
+              ],
+              "checklist": [
+                "Explained immediate short-term consequences with precise historical detail.",
+                "Explained lasting long-term impact across wider British history.",
+                "Ended with a clear sentence summarising overall significance."
+              ]
+            },
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           }
         ]
       },
@@ -9369,8 +10047,7 @@ const UNIT_DATA = {
         "questions": [
           {
             "q_num": "Q4",
-            "marks": 20,
-            "spag": 4,
+            "marks": 16,
             "question_type": "aqa_factors_16_spag",
             "stem": "Has religion been the main factor in causing migration to and from Britain between c790 and c1800? Explain your answer with reference to religion and other factors. (You should use examples from Parts 1 and 2.)",
             "ao": "AO1 (8m) + AO2 (8m) + SPaG (4m): Cross-era thematic essay comparing >= 2 Parts.",
@@ -9407,7 +10084,62 @@ const UNIT_DATA = {
             "paperCode": "AQA Paper 2A (8145/2A/C)",
             "inWorkbook": true,
             "examiner_tip": "AQA Paper 2A Q4 (16m + 4 SPaG · 25 mins): Weigh the named factor against 2–3 other official AQA factors across at least two chronological Parts, ending with a clear comparative judgement.",
-            "model": "<p>While religion caused fierce refugee flights and ideological colonies between c790 and c1800, economic resources—often steered by government and war—acted as the primary long-term force moving people into, within, and out of Britain.</p><p>Religion unmistakably explained acute crisis movements in early modern Europe and Britain. When Louis XIV ended the Edict of Nantes in 1685, Protestant faith drove 50,000 Huguenots into England, transforming Spitalfields silk weaving and helping direct the Bank of England. Likewise, persecution of Puritan dissenters sparked the Pilgrim Fathers’ 1620 Mayflower voyage to Plymouth, while religious fear shaped James I’s 1609 Ulster Plantations, planting Scottish and English Protestants onto seized Irish farms around Derry/Londonderry.</p><p>Nevertheless, economic resources moved vastly greater numbers across both medieval and early modern centuries. In Part 1, rocky Norwegian hillsides pushed settlers toward fertile Danelaw plains after 865 and booming Jorvik commerce, just as Rouen Jewish financiers came after 1066 and Flemish weavers strengthened English woollen cloth towns during the 1300s. In Part 2, profit from Barbados cane sugar and Virginia sweet tobacco moved populations on a global scale: over three million enslaved Africans suffered the Middle Passage while tens of thousands of poor British indentured servants like Richard Frethorne signed passage contracts seeking survival. Even in the Scottish Highlands, high Yorkshire prices for Cheviot sheep drove landlords to clear crofters toward Nova Scotia far more ruthlessly than post-Culloden anger.</p><p>Finally, government policy and war frequently decided when and where economic and religious pressures moved people. William I’s 1066 conquest replaced native lords with French barons; defeat in the 1775–83 War of Independence uprooted 80,000 Loyalists and 3,000 Black Loyalists north to Canada; and Crown victory at Culloden in 1746 broke clan resistance ahead of clearances.</p><p>In judgement, religion drove iconic refugee waves like the Huguenots and Pilgrims, yet economic hunger for land, work, and commodities—backed by state force—remained the supreme engine of migration up to 1800.</p>"
+            "model": "<p>While religion caused fierce refugee flights and ideological colonies between c790 and c1800, economic resources—often steered by government and war—acted as the primary long-term force moving people into, within, and out of Britain.</p><p>Religion unmistakably explained acute crisis movements in early modern Europe and Britain. When Louis XIV ended the Edict of Nantes in 1685, Protestant faith drove 50,000 Huguenots into England, transforming Spitalfields silk weaving and helping direct the Bank of England. Likewise, persecution of Puritan dissenters sparked the Pilgrim Fathers’ 1620 Mayflower voyage to Plymouth, while religious fear shaped James I’s 1609 Ulster Plantations, planting Scottish and English Protestants onto seized Irish farms around Derry/Londonderry.</p><p>Nevertheless, economic resources moved vastly greater numbers across both medieval and early modern centuries. In Part 1, rocky Norwegian hillsides pushed settlers toward fertile Danelaw plains after 865 and booming Jorvik commerce, just as Rouen Jewish financiers came after 1066 and Flemish weavers strengthened English woollen cloth towns during the 1300s. In Part 2, profit from Barbados cane sugar and Virginia sweet tobacco moved populations on a global scale: over three million enslaved Africans suffered the Middle Passage while tens of thousands of poor British indentured servants like Richard Frethorne signed passage contracts seeking survival. Even in the Scottish Highlands, high Yorkshire prices for Cheviot sheep drove landlords to clear crofters toward Nova Scotia far more ruthlessly than post-Culloden anger.</p><p>Finally, government policy and war frequently decided when and where economic and religious pressures moved people. William I’s 1066 conquest replaced native lords with French barons; defeat in the 1775–83 War of Independence uprooted 80,000 Loyalists and 3,000 Black Loyalists north to Canada; and Crown victory at Culloden in 1746 broke clan resistance ahead of clearances.</p><p>In judgement, religion drove iconic refugee waves like the Huguenots and Pilgrims, yet economic hunger for land, work, and commodities—backed by state force—remained the supreme engine of migration up to 1800.</p>",
+            "scaffolding": {
+              "acronym": "Named Factor + 2–3 Rival AQA Factors • Cross-Era Links • Sustained Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Paragraph 1 — Evaluate the Named Factor (religion)",
+                  "prompt": "Test how strongly religion drove migration, empire, or identity across multiple dates in the specified span using precise names and events.",
+                  "starter": "There is strong evidence that religion was a major driver across this period, seen clearly when..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Paragraphs 2–3 — Weigh Rival AQA Factors & Interactions",
+                  "prompt": "Analyse 2 contrasting AQA factors (such as economic resources, war, government, religion, ideas, or key individuals) and show how they interacted with the named factor.",
+                  "starter": "However, religion cannot be separated from [economic gain / government / war / religion / individuals], because..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Judgement (+4 SPaG)",
+                  "prompt": "Weigh which factor proved most decisive overall and WHY, using accurate specialist historical vocabulary and clean punctuation throughout for +4 SPaG.",
+                  "starter": "In conclusion, while religion acted as a powerful trigger, [Factor X] proved the main factor overall because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a compelling case that religion shaped developments deeply, shown by...",
+                "Crucially, however, religion interlocked with other factors such as...",
+                "Overall, while religion sparked key turning points, [Factor B] proved more decisive because..."
+              ],
+              "connectives_label": "Factor & Evaluation Connectives",
+              "connectives_bank": [
+                "Crucially, however",
+                "Interlocking with this",
+                "Across this period",
+                "Without this foundation",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Huguenots",
+                "Edict of Nantes",
+                "Spitalfields",
+                "Ulster Plantations",
+                "Battle of Culloden",
+                "Highland Clearances"
+              ],
+              "red_flags": [
+                "Writing only about the named factor or only one narrow moment caps an AQA Paper 2A Q4 essay below Level 4.",
+                "This question carries +4 SPaG marks — spell specialist historical terms accurately and structure clear paragraphs."
+              ],
+              "checklist": [
+                "Evaluated religion with exact dates, people, and events.",
+                "Weighed at least two other official AQA factors and explained how factors interacted.",
+                "Reached a sustained comparative verdict with accurate specialist vocabulary (+4 SPaG)."
+              ]
+            },
+            "workbook_badge": "In Printed Workbook • Page 11 (Part 2: Looking West)"
           }
         ]
       },
@@ -10526,7 +11258,62 @@ const UNIT_DATA = {
                 "provenance": "India Office / British Library Foster 29 (Public Domain)."
               }
             ],
-            "model": "<p>Source B is highly useful—especially as imperial propaganda—for showing how the East India Company took power in Bengal. The 1765 Diwani scroll passing between Shah Alam II and Clive captures the exact moment a London merchant firm became tax collector over millions of Indians, bankrolling Lancashire’s rise and Chinese tea trade. Provenance makes West’s 1795 painting doubly revealing: painted in London for East India House walls after Warren Hastings’s trial, its golden throne and calm officers mask Clive’s bribes at Plassey, the 1764 Buxar victory, and the deadly 1770 Bengal Famine.</p><p>While weak as an accurate eye-witness view of 1765 diplomacy, Source B exposes exactly how British leaders wrapped armed takeover in legal respectability.</p>"
+            "model": "<p>Source B is highly useful—especially as imperial propaganda—for showing how the East India Company took power in Bengal. The 1765 Diwani scroll passing between Shah Alam II and Clive captures the exact moment a London merchant firm became tax collector over millions of Indians, bankrolling Lancashire’s rise and Chinese tea trade. Provenance makes West’s 1795 painting doubly revealing: painted in London for East India House walls after Warren Hastings’s trial, its golden throne and calm officers mask Clive’s bribes at Plassey, the 1764 Buxar victory, and the deadly 1770 Bengal Famine.</p><p>While weak as an accurate eye-witness view of 1765 diplomacy, Source B exposes exactly how British leaders wrapped armed takeover in legal respectability.</p>",
+            "scaffolding": {
+              "acronym": "Content + Contextual Knowledge + Specific Provenance + Judgement • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Analyse Source B Content & Own Knowledge",
+                  "prompt": "Pick 1–2 concrete details from Source B (Contemporary Indian Portrait of Nawab Siraj ud-Daulah (c1756)) and verify or expand them with precise own knowledge from Expansion in India: The East India Company, Robert Clive and Warren Hastings (1600–1856).",
+                  "starter": "Source B is useful to a historian studying this topic because it shows..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Evaluate Specific Provenance (Author, Date & Purpose)",
+                  "prompt": "Explain how the author’s position, exact date, audience, or purpose makes Source B valuable — and where it is limited or one-sided.",
+                  "starter": "Considering its provenance, the author wrote at this exact point in order to..., which makes it useful for..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Mini-Judgement on Overall Usefulness",
+                  "prompt": "Finish with one sharp sentence weighing how useful Source B is overall rather than dismissing it as “biased”.",
+                  "starter": "Overall, Source B is highly useful for showing..., though a historian would cross-check it against wider evidence to see..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B is useful to a historian because its content reveals...",
+                "From my contextual knowledge of Expansion in India: The East India Company, Robert Clive and Warren Hastings (1600–1856), this accurately reflects...",
+                "Looking at its provenance, the author’s purpose and audience mean Source B is especially valuable for..., although..."
+              ],
+              "connectives_label": "Utility & Provenance Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at this date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "East India Company",
+                "Sepoy",
+                "Battle of Plassey",
+                "Diwani",
+                "Nabob",
+                "Subsidiary Alliance"
+              ],
+              "red_flags": [
+                "Leaving out provenance (author, date, purpose) caps an AQA Paper 2A Q1 answer at Level 2.",
+                "Never dismiss a primary source as “useless because it is biased” — explain what its viewpoint reveals."
+              ],
+              "checklist": [
+                "Quoted or cited concrete details directly from Source B.",
+                "Tested the source against precise own knowledge (dates, people, laws, or figures).",
+                "Linked specific provenance directly to usefulness and closed with a clear judgement."
+              ]
+            },
+            "workbook_badge": "In Printed Workbook • Page 5 (Part 3: Expansion and Empire)"
           },
           {
             "q_num": "Q3",
@@ -10567,7 +11354,56 @@ const UNIT_DATA = {
             "paperCode": "AQA Paper 2A (8145/2A/C)",
             "inWorkbook": false,
             "examiner_tip": "AQA Paper 2A Q3 (8m · 10 mins): Compare BOTH periods side-by-side on two clear themes (causes, methods, or impacts) — never write two separate mini-essays.",
-            "model": "<p>First, both conquests started through private ventures before Westminster intervened to assert Crown oversight. In medieval and Stuart Ireland, Strongbow’s knights seized Leinster—prompting Henry II to land in 1171—just as London guilds later ran the 1609 Ulster Plantations. Identically in India, Robert Clive’s private East India Company seized Bengal’s Diwani in 1765 until nabob scandals and the 1770 famine forced MPs to create a Board of Control via Pitt’s 1784 India Act.</p><p>Second, both expansions combined local division with military advantage and economic extraction. Strongbow exploited Dermot MacMurrough’s feud and walled The Pale while Gerald of Wales called Irish farmers \"barbarous\"; likewise, Clive bribed Mir Jafar at Plassey and Company governors imposed Subsidiary Alliances while crushing Dhaka muslin exports for British factory gain.</p>"
+            "model": "<p>First, both conquests started through private ventures before Westminster intervened to assert Crown oversight. In medieval and Stuart Ireland, Strongbow’s knights seized Leinster—prompting Henry II to land in 1171—just as London guilds later ran the 1609 Ulster Plantations. Identically in India, Robert Clive’s private East India Company seized Bengal’s Diwani in 1765 until nabob scandals and the 1770 famine forced MPs to create a Board of Control via Pitt’s 1784 India Act.</p><p>Second, both expansions combined local division with military advantage and economic extraction. Strongbow exploited Dermot MacMurrough’s feud and walled The Pale while Gerald of Wales called Irish farmers \"barbarous\"; likewise, Clive bribed Mir Jafar at Plassey and Company governors imposed Subsidiary Alliances while crushing Dhaka muslin exports for British factory gain.</p>",
+            "scaffolding": {
+              "acronym": "Two Side-by-Side Similaritys • Named Evidence From BOTH Periods • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Similarity (Paired Side-by-Side)",
+                  "prompt": "Identify one clear thematic similarity (e.g. motives, methods, or impact) and prove it using exact facts from BOTH periods in the same paragraph.",
+                  "starter": "One clear similarity between the two periods lay in..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Similarity (Paired Side-by-Side)",
+                  "prompt": "Develop a second distinct similarity in a new paragraph, again pairing named dates, groups, or actions from BOTH periods directly.",
+                  "starter": "A second significant similarity can be seen in how both periods dealt with..."
+                }
+              ],
+              "sentence_starters": [
+                "One clear way in which both periods were similar was in...",
+                "Just as in the earlier period..., similarly in the later period...",
+                "A second important similarity can be seen in how both shaped..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "Just as",
+                "In the same way",
+                "Both periods",
+                "Likewise"
+              ],
+              "vocab_bank": [
+                "East India Company",
+                "Sepoy",
+                "Battle of Plassey",
+                "Diwani",
+                "Nabob",
+                "Subsidiary Alliance"
+              ],
+              "red_flags": [
+                "Never write two separate mini-essays (Period 1 then Period 2) — compare BOTH periods directly inside each paragraph.",
+                "Explaining only one similarity/difference caps answers below Level 4."
+              ],
+              "checklist": [
+                "Identified TWO distinct similaritys in two clear paragraphs.",
+                "Included specific historical facts from BOTH named periods inside each paragraph.",
+                "Used explicit comparative connectives rather than listing separate summaries."
+              ]
+            },
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           }
         ]
       },
@@ -11695,7 +12531,62 @@ const UNIT_DATA = {
                 "provenance": "Issued under royal Mughal seal at Azamgarh, Delhi Gazette, September 1857."
               }
             ],
-            "model": "<p>Source C is exceptionally useful because it disproves Victorian British claims that 1857 was a tiny \"Sepoy Mutiny\" sparked only by cartridge rumours. Pairing religious insults with crushing rents on landlords (echoing Dalhousie’s seizure of Oudh) and tariff damage on Indian merchants explains why civilians, Rani Lakshmibai, and troops fought side-by-side across north India. Its provenance as a genuine rebel appeal sealed in Delhi’s name provides vital Indian counterweight to biased London accounts.</p><p>At the same time, historians must handle its rallying purpose carefully. Printed in August 1857 to recruit doubtful towns and princes, it exaggerates complete Hindu–Muslim unity while passing silently over Punjab, Bombay, and Madras loyalty that helped Britain survive.</p>"
+            "model": "<p>Source C is exceptionally useful because it disproves Victorian British claims that 1857 was a tiny \"Sepoy Mutiny\" sparked only by cartridge rumours. Pairing religious insults with crushing rents on landlords (echoing Dalhousie’s seizure of Oudh) and tariff damage on Indian merchants explains why civilians, Rani Lakshmibai, and troops fought side-by-side across north India. Its provenance as a genuine rebel appeal sealed in Delhi’s name provides vital Indian counterweight to biased London accounts.</p><p>At the same time, historians must handle its rallying purpose carefully. Printed in August 1857 to recruit doubtful towns and princes, it exaggerates complete Hindu–Muslim unity while passing silently over Punjab, Bombay, and Madras loyalty that helped Britain survive.</p>",
+            "scaffolding": {
+              "acronym": "Content + Contextual Knowledge + Specific Provenance + Judgement • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Analyse Source C Content & Own Knowledge",
+                  "prompt": "Pick 1–2 concrete details from Source C (Campaign Map: Northern India — The 1857–59 Rebellion) and verify or expand them with precise own knowledge from The Indian Rebellion (1857): Causes, Impact and the British Raj (1848–1900).",
+                  "starter": "Source C is useful to a historian studying this topic because it shows..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Evaluate Specific Provenance (Author, Date & Purpose)",
+                  "prompt": "Explain how the author’s position, exact date, audience, or purpose makes Source C valuable — and where it is limited or one-sided.",
+                  "starter": "Considering its provenance, the author wrote at this exact point in order to..., which makes it useful for..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Mini-Judgement on Overall Usefulness",
+                  "prompt": "Finish with one sharp sentence weighing how useful Source C is overall rather than dismissing it as “biased”.",
+                  "starter": "Overall, Source C is highly useful for showing..., though a historian would cross-check it against wider evidence to see..."
+                }
+              ],
+              "sentence_starters": [
+                "Source C is useful to a historian because its content reveals...",
+                "From my contextual knowledge of The Indian Rebellion (1857): Causes, Impact and the British Raj (1848–1900), this accurately reflects...",
+                "Looking at its provenance, the author’s purpose and audience mean Source C is especially valuable for..., although..."
+              ],
+              "connectives_label": "Utility & Provenance Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at this date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Doctrine of Lapse",
+                "Enfield Rifle",
+                "Rani Lakshmibai",
+                "British Raj",
+                "Viceroy",
+                "Indian National Congress"
+              ],
+              "red_flags": [
+                "Leaving out provenance (author, date, purpose) caps an AQA Paper 2A Q1 answer at Level 2.",
+                "Never dismiss a primary source as “useless because it is biased” — explain what its viewpoint reveals."
+              ],
+              "checklist": [
+                "Quoted or cited concrete details directly from Source C.",
+                "Tested the source against precise own knowledge (dates, people, laws, or figures).",
+                "Linked specific provenance directly to usefulness and closed with a clear judgement."
+              ]
+            },
+            "workbook_badge": "In Printed Workbook • Page 7 (Part 3: Expansion and Empire)"
           },
           {
             "q_num": "Q2",
@@ -11736,7 +12627,56 @@ const UNIT_DATA = {
             "paperCode": "AQA Paper 2A (8145/2A/C)",
             "inWorkbook": false,
             "examiner_tip": "AQA Paper 2A Q2 (8m · 10 mins): Explain both immediate short-term impact and wider long-term historical significance using precise evidence.",
-            "model": "<p>In the short term, the 1857 Rebellion abruptly closed commercial company rule in Asia. Shaken by fierce fighting from Meerut to Jhansi, Westminster passed the 1858 Government of India Act, ending the East India Company and placing 200 million Indians directly under Crown Viceroys. Queen Victoria’s Proclamation simultaneously scrapped Dalhousie’s Doctrine of Lapse and guaranteed respect for Indian faiths, winning princely loyalty back.</p><p>In the long term, 1857 deepened colonial caution while sowing the seeds of organised independence. Britain increased white troop ratios, kept heavy cannons purely European, and laid 25,000 miles of railway to rush soldiers and export wheat. Yet sharpened racial barriers, 1877 famine failures, and frustrated exclusions pushed English-educated leaders like Dadabhai Naoroji to start the Indian National Congress in 1885—the political vehicle that eventually dismantled British rule in 1947.</p>"
+            "model": "<p>In the short term, the 1857 Rebellion abruptly closed commercial company rule in Asia. Shaken by fierce fighting from Meerut to Jhansi, Westminster passed the 1858 Government of India Act, ending the East India Company and placing 200 million Indians directly under Crown Viceroys. Queen Victoria’s Proclamation simultaneously scrapped Dalhousie’s Doctrine of Lapse and guaranteed respect for Indian faiths, winning princely loyalty back.</p><p>In the long term, 1857 deepened colonial caution while sowing the seeds of organised independence. Britain increased white troop ratios, kept heavy cannons purely European, and laid 25,000 miles of railway to rush soldiers and export wheat. Yet sharpened racial barriers, 1877 famine failures, and frustrated exclusions pushed English-educated leaders like Dadabhai Naoroji to start the Indian National Congress in 1885—the political vehicle that eventually dismantled British rule in 1947.</p>",
+            "scaffolding": {
+              "acronym": "Short-Term Impact + Long-Term Legacy + Historical Judgement • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Short-Term Significance (At the Time)",
+                  "prompt": "Explain why this event or individual mattered immediately during The Indian Rebellion (1857): Causes, Impact and the British Raj (1848–1900), backed by precise dates, names, and consequences.",
+                  "starter": "In the short term, this proved immediately significant because..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Long-Term Significance (Wider Legacy)",
+                  "prompt": "Trace how it reshaped Britain’s migration, empire, laws, economy, or identity over the decades or centuries that followed.",
+                  "starter": "In the longer term, its significance grew even wider because it reshaped..."
+                }
+              ],
+              "sentence_starters": [
+                "In the short term, this was immediately significant because...",
+                "More importantly in the longer term, it created a lasting turning point by...",
+                "Taken together, its overall historical significance lay in how it changed..."
+              ],
+              "connectives_label": "Significance Connectives",
+              "connectives_bank": [
+                "In the short term",
+                "As a direct consequence",
+                "Over the longer term",
+                "More broadly",
+                "Taken together"
+              ],
+              "vocab_bank": [
+                "Doctrine of Lapse",
+                "Enfield Rifle",
+                "Rani Lakshmibai",
+                "British Raj",
+                "Viceroy",
+                "Indian National Congress"
+              ],
+              "red_flags": [
+                "Describing what happened without explaining WHY it mattered over time caps answers at Level 2.",
+                "Cover both immediate impact AND wider long-term legacy to unlock Level 4 (7–8/8)."
+              ],
+              "checklist": [
+                "Explained immediate short-term consequences with precise historical detail.",
+                "Explained lasting long-term impact across wider British history.",
+                "Ended with a clear sentence summarising overall significance."
+              ]
+            },
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           }
         ]
       },
@@ -12864,7 +13804,62 @@ const UNIT_DATA = {
                 "provenance": "McClure’s Magazine / Graphic Advert, 1899 (Public Domain)."
               }
             ],
-            "model": "<p>Source A is exceptionally useful for exposing how Victorian business and imperial ideology fed each other in daily British life. Drawing on Rudyard Kipling’s 1899 poem \"The White Man’s Burden\" beside a naval admiral, Pears’ Soap used cleanliness as a metaphor for European white supremacy, confirming how deeply Social Darwinism shaped public views. Contextually, it explains why crowds celebrated the 1897 Jubilee and cheered the 1899 Boer War while ignoring Maxim-gun massacres at Omdurman and Rhodes’s theft in Rhodesia.</p><p>Provenance adds sharp insight plus clear limits: crafted simply to sell soap in popular magazines, it reveals triumphant Victorian public attitudes well yet ignores rising poverty among British recruits and growing outrage stirred soon after by Emily Hobhouse’s camp reports.</p>"
+            "model": "<p>Source A is exceptionally useful for exposing how Victorian business and imperial ideology fed each other in daily British life. Drawing on Rudyard Kipling’s 1899 poem \"The White Man’s Burden\" beside a naval admiral, Pears’ Soap used cleanliness as a metaphor for European white supremacy, confirming how deeply Social Darwinism shaped public views. Contextually, it explains why crowds celebrated the 1897 Jubilee and cheered the 1899 Boer War while ignoring Maxim-gun massacres at Omdurman and Rhodes’s theft in Rhodesia.</p><p>Provenance adds sharp insight plus clear limits: crafted simply to sell soap in popular magazines, it reveals triumphant Victorian public attitudes well yet ignores rising poverty among British recruits and growing outrage stirred soon after by Emily Hobhouse’s camp reports.</p>",
+            "scaffolding": {
+              "acronym": "Content + Contextual Knowledge + Specific Provenance + Judgement • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Analyse Source A Content & Own Knowledge",
+                  "prompt": "Pick 1–2 concrete details from Source A (Pears’ Soap Advertisement: \"The White Man’s Burden\" (1899)) and verify or expand them with precise own knowledge from Expansion in Africa: Scramble, Cecil Rhodes, the Boer War and Propaganda (c1800–1902).",
+                  "starter": "Source A is useful to a historian studying this topic because it shows..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Evaluate Specific Provenance (Author, Date & Purpose)",
+                  "prompt": "Explain how the author’s position, exact date, audience, or purpose makes Source A valuable — and where it is limited or one-sided.",
+                  "starter": "Considering its provenance, the author wrote at this exact point in order to..., which makes it useful for..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Mini-Judgement on Overall Usefulness",
+                  "prompt": "Finish with one sharp sentence weighing how useful Source A is overall rather than dismissing it as “biased”.",
+                  "starter": "Overall, Source A is highly useful for showing..., though a historian would cross-check it against wider evidence to see..."
+                }
+              ],
+              "sentence_starters": [
+                "Source A is useful to a historian because its content reveals...",
+                "From my contextual knowledge of Expansion in Africa: Scramble, Cecil Rhodes, the Boer War and Propaganda (c1800–1902), this accurately reflects...",
+                "Looking at its provenance, the author’s purpose and audience mean Source A is especially valuable for..., although..."
+              ],
+              "connectives_label": "Utility & Provenance Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at this date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Suez Canal",
+                "Scramble for Africa",
+                "Berlin Conference",
+                "Cecil Rhodes",
+                "Boer War",
+                "Social Darwinism"
+              ],
+              "red_flags": [
+                "Leaving out provenance (author, date, purpose) caps an AQA Paper 2A Q1 answer at Level 2.",
+                "Never dismiss a primary source as “useless because it is biased” — explain what its viewpoint reveals."
+              ],
+              "checklist": [
+                "Quoted or cited concrete details directly from Source A.",
+                "Tested the source against precise own knowledge (dates, people, laws, or figures).",
+                "Linked specific provenance directly to usefulness and closed with a clear judgement."
+              ]
+            },
+            "workbook_badge": "In Printed Workbook • Page 9 (Part 3: Expansion and Empire)"
           },
           {
             "q_num": "Q3",
@@ -12905,7 +13900,56 @@ const UNIT_DATA = {
             "paperCode": "AQA Paper 2A (8145/2A/C)",
             "inWorkbook": false,
             "examiner_tip": "AQA Paper 2A Q3 (8m · 10 mins): Compare BOTH periods side-by-side on two clear themes (causes, methods, or impacts) — never write two separate mini-essays.",
-            "model": "<p>First, both expansions blended private commercial companies and ruthless individuals with later state intervention. In India, Robert Clive’s East India Company won Bengal at Plassey (1757) and seized Diwani taxes until the 1857 Rebellion forced Crown Raj rule in 1858. Identically in Africa, mining boss Cecil Rhodes grabbed Ndebele lands via his chartered company for Kimberley diamonds and gold before Transvaal clashes pulled 450,000 British imperial troops into the 1899–1902 Boer War.</p><p>Second, both continents saw Britain pair superior industrial technology with ideological excuses while overcoming brave resistance. Sepoy muskets and post-1858 railways beat Indian fighters like Rani Lakshmibai; identically in Africa, the 1869 Suez Canal and Maxim machine guns at Omdurman overcame Zulu courage at Isandlwana, even as propaganda wrapped mining theft in missionary faith and Social Darwinist superiority.</p>"
+            "model": "<p>First, both expansions blended private commercial companies and ruthless individuals with later state intervention. In India, Robert Clive’s East India Company won Bengal at Plassey (1757) and seized Diwani taxes until the 1857 Rebellion forced Crown Raj rule in 1858. Identically in Africa, mining boss Cecil Rhodes grabbed Ndebele lands via his chartered company for Kimberley diamonds and gold before Transvaal clashes pulled 450,000 British imperial troops into the 1899–1902 Boer War.</p><p>Second, both continents saw Britain pair superior industrial technology with ideological excuses while overcoming brave resistance. Sepoy muskets and post-1858 railways beat Indian fighters like Rani Lakshmibai; identically in Africa, the 1869 Suez Canal and Maxim machine guns at Omdurman overcame Zulu courage at Isandlwana, even as propaganda wrapped mining theft in missionary faith and Social Darwinist superiority.</p>",
+            "scaffolding": {
+              "acronym": "Two Side-by-Side Similaritys • Named Evidence From BOTH Periods • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Similarity (Paired Side-by-Side)",
+                  "prompt": "Identify one clear thematic similarity (e.g. motives, methods, or impact) and prove it using exact facts from BOTH periods in the same paragraph.",
+                  "starter": "One clear similarity between the two periods lay in..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Similarity (Paired Side-by-Side)",
+                  "prompt": "Develop a second distinct similarity in a new paragraph, again pairing named dates, groups, or actions from BOTH periods directly.",
+                  "starter": "A second significant similarity can be seen in how both periods dealt with..."
+                }
+              ],
+              "sentence_starters": [
+                "One clear way in which both periods were similar was in...",
+                "Just as in the earlier period..., similarly in the later period...",
+                "A second important similarity can be seen in how both shaped..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "Just as",
+                "In the same way",
+                "Both periods",
+                "Likewise"
+              ],
+              "vocab_bank": [
+                "Suez Canal",
+                "Scramble for Africa",
+                "Berlin Conference",
+                "Cecil Rhodes",
+                "Boer War",
+                "Social Darwinism"
+              ],
+              "red_flags": [
+                "Never write two separate mini-essays (Period 1 then Period 2) — compare BOTH periods directly inside each paragraph.",
+                "Explaining only one similarity/difference caps answers below Level 4."
+              ],
+              "checklist": [
+                "Identified TWO distinct similaritys in two clear paragraphs.",
+                "Included specific historical facts from BOTH named periods inside each paragraph.",
+                "Used explicit comparative connectives rather than listing separate summaries."
+              ]
+            },
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           }
         ]
       },
@@ -13990,8 +15034,7 @@ const UNIT_DATA = {
         "questions": [
           {
             "q_num": "Q4",
-            "marks": 20,
-            "spag": 4,
+            "marks": 16,
             "question_type": "aqa_factors_16_spag",
             "stem": "Has economic gain been the main factor in the growth of Britain’s overseas empires between c1500 and c1900? Explain your answer with reference to economic gain and other factors. (You should use examples from Parts 2 and 3.)",
             "ao": "AO1 (8m) + AO2 (8m) + SPaG (4m): Cross-era essay across Parts 2 & 3 weighing all 7 factors.",
@@ -14028,7 +15071,62 @@ const UNIT_DATA = {
             "paperCode": "AQA Paper 2A (8145/2A/C)",
             "inWorkbook": true,
             "examiner_tip": "AQA Paper 2A Q4 (16m + 4 SPaG · 25 mins): Weigh the named factor against 2–3 other official AQA factors across at least two chronological Parts, ending with a clear comparative judgement.",
-            "model": "<p>Economic gain was the deep engine powering Britain’s overseas empires between c1500 and c1900, yet strategic war, government backing, factory weapons, and imperial ideas proved essential in turning commercial greed into lasting rule.</p><p>Across Parts 2 and 3, trade wealth steadily pulled merchants and settlers abroad. Following John Hawkins’s 1562 slaving voyages, English planters seized Barbados (1627) and Jamaica (1655) for profitable cane sugar alongside Virginian sweet tobacco worked by poor British indentured servants and over three million enslaved Africans—enriching Liverpool, Bristol, Barclays, and Lloyd’s of London. In Part 3, the East India Company moved from rented coastal trading forts to taxing Bengal peasants after Robert Clive won the Diwani (1765), flooding Calcutta with Lancashire cotton while tariffs crushed Dhaka muslin weavers. Identically in Africa, West African palm oil alongside South African Kimberley diamonds and Witwatersrand gold funded Cecil Rhodes’s chartered company land grabs in Rhodesia and sparked conflict with Paul Kruger’s Boers.</p><p>However, private greed could rarely hold overseas empires without government action and war. Royal licences backed Tudor privateers, the 1609 Ulster Plantations, and Pitt’s 1784 India Act after losing Thirteen Colonies in 1783 pushed Britain toward Botany Bay (1788). Crucially, strategic defence—not local Egyptian trade—drove Britain’s 1882 bombardment and occupation of Egypt to guard the 1869 Suez Canal route to India, just as European diplomatic rivalry at the 1884–85 Berlin Conference triggered the frantic Scramble for Africa.</p><p>Finally, science, religion, and ideas accelerated territorial rule. Steamships, 25,000 miles of post-1858 Indian railways, and rapid-fire Maxim machine guns crushed the 1857 Indian Rebellion and killed 11,000 Sudanese troops at Omdurman (1898). Meanwhile, Puritan faith planted Plymouth Colony (1620) and Huguenot flight enriched Spitalfields (1685), just as Victorian Social Darwinism—seen in Kipling’s verse and Pears’ Soap adverts—dressed colonial extraction as civilising duty.</p><p>In balanced verdict, European rivalry, state law, and Maxim-gun technology decided when and how Britain won territory, yet economic profit remained the relentless primary motive driving imperial expansion right up to 1900.</p>"
+            "model": "<p>Economic gain was the deep engine powering Britain’s overseas empires between c1500 and c1900, yet strategic war, government backing, factory weapons, and imperial ideas proved essential in turning commercial greed into lasting rule.</p><p>Across Parts 2 and 3, trade wealth steadily pulled merchants and settlers abroad. Following John Hawkins’s 1562 slaving voyages, English planters seized Barbados (1627) and Jamaica (1655) for profitable cane sugar alongside Virginian sweet tobacco worked by poor British indentured servants and over three million enslaved Africans—enriching Liverpool, Bristol, Barclays, and Lloyd’s of London. In Part 3, the East India Company moved from rented coastal trading forts to taxing Bengal peasants after Robert Clive won the Diwani (1765), flooding Calcutta with Lancashire cotton while tariffs crushed Dhaka muslin weavers. Identically in Africa, West African palm oil alongside South African Kimberley diamonds and Witwatersrand gold funded Cecil Rhodes’s chartered company land grabs in Rhodesia and sparked conflict with Paul Kruger’s Boers.</p><p>However, private greed could rarely hold overseas empires without government action and war. Royal licences backed Tudor privateers, the 1609 Ulster Plantations, and Pitt’s 1784 India Act after losing Thirteen Colonies in 1783 pushed Britain toward Botany Bay (1788). Crucially, strategic defence—not local Egyptian trade—drove Britain’s 1882 bombardment and occupation of Egypt to guard the 1869 Suez Canal route to India, just as European diplomatic rivalry at the 1884–85 Berlin Conference triggered the frantic Scramble for Africa.</p><p>Finally, science, religion, and ideas accelerated territorial rule. Steamships, 25,000 miles of post-1858 Indian railways, and rapid-fire Maxim machine guns crushed the 1857 Indian Rebellion and killed 11,000 Sudanese troops at Omdurman (1898). Meanwhile, Puritan faith planted Plymouth Colony (1620) and Huguenot flight enriched Spitalfields (1685), just as Victorian Social Darwinism—seen in Kipling’s verse and Pears’ Soap adverts—dressed colonial extraction as civilising duty.</p><p>In balanced verdict, European rivalry, state law, and Maxim-gun technology decided when and how Britain won territory, yet economic profit remained the relentless primary motive driving imperial expansion right up to 1900.</p>",
+            "scaffolding": {
+              "acronym": "Named Factor + 2–3 Rival AQA Factors • Cross-Era Links • Sustained Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Paragraph 1 — Evaluate the Named Factor (economic gain)",
+                  "prompt": "Test how strongly economic gain drove migration, empire, or identity across multiple dates in the specified span using precise names and events.",
+                  "starter": "There is strong evidence that economic gain was a major driver across this period, seen clearly when..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Paragraphs 2–3 — Weigh Rival AQA Factors & Interactions",
+                  "prompt": "Analyse 2 contrasting AQA factors (such as economic resources, war, government, religion, ideas, or key individuals) and show how they interacted with the named factor.",
+                  "starter": "However, economic gain cannot be separated from [economic gain / government / war / religion / individuals], because..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Judgement (+4 SPaG)",
+                  "prompt": "Weigh which factor proved most decisive overall and WHY, using accurate specialist historical vocabulary and clean punctuation throughout for +4 SPaG.",
+                  "starter": "In conclusion, while economic gain acted as a powerful trigger, [Factor X] proved the main factor overall because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a compelling case that economic gain shaped developments deeply, shown by...",
+                "Crucially, however, economic gain interlocked with other factors such as...",
+                "Overall, while economic gain sparked key turning points, [Factor B] proved more decisive because..."
+              ],
+              "connectives_label": "Factor & Evaluation Connectives",
+              "connectives_bank": [
+                "Crucially, however",
+                "Interlocking with this",
+                "Across this period",
+                "Without this foundation",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Rural-to-urban migration",
+                "Great Famine",
+                "Navvies",
+                "Pogrom",
+                "Aliens Act",
+                "Transportation"
+              ],
+              "red_flags": [
+                "Writing only about the named factor or only one narrow moment caps an AQA Paper 2A Q4 essay below Level 4.",
+                "This question carries +4 SPaG marks — spell specialist historical terms accurately and structure clear paragraphs."
+              ],
+              "checklist": [
+                "Evaluated economic gain with exact dates, people, and events.",
+                "Weighed at least two other official AQA factors and explained how factors interacted.",
+                "Reached a sustained comparative verdict with accurate specialist vocabulary (+4 SPaG)."
+              ]
+            },
+            "workbook_badge": "In Printed Workbook • Page 11 (Part 3: Expansion and Empire)"
           }
         ]
       },
@@ -15137,7 +16235,62 @@ const UNIT_DATA = {
                 "provenance": "Kwame Nkrumah, Old Polo Grounds, Accra, 6 March 1957."
               }
             ],
-            "model": "<p>Source D is exceptionally useful because it captures both Ghanaian freedom and its wider domino impact across British Africa. Spoken on 6 March 1957, Nkrumah’s call linking Ghana’s victory to \"the total liberation of Africa\" explains why Accra became a political beacon inspiring leaders from Jomo Kenyatta in Kenya to Tanzania. Contextually, Nkrumah’s Positive Action strikes met post-1956 Suez Britain too broke to fight another Mau Mau conflict, forcing Harold Macmillan to accept the \"Wind of Change\".</p><p>Provenance adds depth alongside clear limits: delivered to jubilant citizens at midnight independence, the speech highlights heroic triumph while leaving out tough compromises made with British governors after 1951 and regional disputes inside Ghana itself—so historians balance it against Whitehall papers.</p>"
+            "model": "<p>Source D is exceptionally useful because it captures both Ghanaian freedom and its wider domino impact across British Africa. Spoken on 6 March 1957, Nkrumah’s call linking Ghana’s victory to \"the total liberation of Africa\" explains why Accra became a political beacon inspiring leaders from Jomo Kenyatta in Kenya to Tanzania. Contextually, Nkrumah’s Positive Action strikes met post-1956 Suez Britain too broke to fight another Mau Mau conflict, forcing Harold Macmillan to accept the \"Wind of Change\".</p><p>Provenance adds depth alongside clear limits: delivered to jubilant citizens at midnight independence, the speech highlights heroic triumph while leaving out tough compromises made with British governors after 1951 and regional disputes inside Ghana itself—so historians balance it against Whitehall papers.</p>",
+            "scaffolding": {
+              "acronym": "Content + Contextual Knowledge + Specific Provenance + Judgement • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Analyse Source D Content & Own Knowledge",
+                  "prompt": "Pick 1–2 concrete details from Source D (Kwame Nkrumah’s Independence Midnight Speech in Accra (6 March 1957)) and verify or expand them with precise own knowledge from The End of Empire: World Wars, Suez, Gandhi, Nkrumah and Kenyatta (1914–1965).",
+                  "starter": "Source D is useful to a historian studying this topic because it shows..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Evaluate Specific Provenance (Author, Date & Purpose)",
+                  "prompt": "Explain how the author’s position, exact date, audience, or purpose makes Source D valuable — and where it is limited or one-sided.",
+                  "starter": "Considering its provenance, the author wrote at this exact point in order to..., which makes it useful for..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Mini-Judgement on Overall Usefulness",
+                  "prompt": "Finish with one sharp sentence weighing how useful Source D is overall rather than dismissing it as “biased”.",
+                  "starter": "Overall, Source D is highly useful for showing..., though a historian would cross-check it against wider evidence to see..."
+                }
+              ],
+              "sentence_starters": [
+                "Source D is useful to a historian because its content reveals...",
+                "From my contextual knowledge of The End of Empire: World Wars, Suez, Gandhi, Nkrumah and Kenyatta (1914–1965), this accurately reflects...",
+                "Looking at its provenance, the author’s purpose and audience mean Source D is especially valuable for..., although..."
+              ],
+              "connectives_label": "Utility & Provenance Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at this date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Satyagraha",
+                "Partition of India",
+                "Suez Crisis",
+                "Positive Action",
+                "Mau Mau Uprising",
+                "Wind of Change"
+              ],
+              "red_flags": [
+                "Leaving out provenance (author, date, purpose) caps an AQA Paper 2A Q1 answer at Level 2.",
+                "Never dismiss a primary source as “useless because it is biased” — explain what its viewpoint reveals."
+              ],
+              "checklist": [
+                "Quoted or cited concrete details directly from Source D.",
+                "Tested the source against precise own knowledge (dates, people, laws, or figures).",
+                "Linked specific provenance directly to usefulness and closed with a clear judgement."
+              ]
+            },
+            "workbook_badge": "In Printed Workbook • Page 5 (Part 4: Britain in the 20th Century)"
           },
           {
             "q_num": "Q2",
@@ -15178,7 +16331,56 @@ const UNIT_DATA = {
             "paperCode": "AQA Paper 2A (8145/2A/C)",
             "inWorkbook": false,
             "examiner_tip": "AQA Paper 2A Q2 (8m · 10 mins): Explain both immediate short-term impact and wider long-term historical significance using precise evidence.",
-            "model": "<p>In the short term, the November 1956 Suez Crisis broke Britain’s standing as an independent great power. Even though British paratroopers captured Port Said after Egyptian President Nasser nationalised the Suez Canal, US President Eisenhower’s refusal to support sterling forced a bitter pullout and Anthony Eden’s resignation—exposing secret British deals with Israel and France.</p><p>In the long term, Suez marked Britain’s decisive twentieth-century turning point. Unable to match Cold War superpowers financially or militarily, London accepted its global retreat could not be reversed by gunboats. Within seven years, Prime Minister Harold Macmillan handed power across most of British Africa under his \"Wind of Change\"—starting with Ghana (1957) and Kenya (1963)—and launched Britain’s historic 1961 bid to join Europe’s Common Market.</p>"
+            "model": "<p>In the short term, the November 1956 Suez Crisis broke Britain’s standing as an independent great power. Even though British paratroopers captured Port Said after Egyptian President Nasser nationalised the Suez Canal, US President Eisenhower’s refusal to support sterling forced a bitter pullout and Anthony Eden’s resignation—exposing secret British deals with Israel and France.</p><p>In the long term, Suez marked Britain’s decisive twentieth-century turning point. Unable to match Cold War superpowers financially or militarily, London accepted its global retreat could not be reversed by gunboats. Within seven years, Prime Minister Harold Macmillan handed power across most of British Africa under his \"Wind of Change\"—starting with Ghana (1957) and Kenya (1963)—and launched Britain’s historic 1961 bid to join Europe’s Common Market.</p>",
+            "scaffolding": {
+              "acronym": "Short-Term Impact + Long-Term Legacy + Historical Judgement • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Short-Term Significance (At the Time)",
+                  "prompt": "Explain why this event or individual mattered immediately during The End of Empire: World Wars, Suez, Gandhi, Nkrumah and Kenyatta (1914–1965), backed by precise dates, names, and consequences.",
+                  "starter": "In the short term, this proved immediately significant because..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Long-Term Significance (Wider Legacy)",
+                  "prompt": "Trace how it reshaped Britain’s migration, empire, laws, economy, or identity over the decades or centuries that followed.",
+                  "starter": "In the longer term, its significance grew even wider because it reshaped..."
+                }
+              ],
+              "sentence_starters": [
+                "In the short term, this was immediately significant because...",
+                "More importantly in the longer term, it created a lasting turning point by...",
+                "Taken together, its overall historical significance lay in how it changed..."
+              ],
+              "connectives_label": "Significance Connectives",
+              "connectives_bank": [
+                "In the short term",
+                "As a direct consequence",
+                "Over the longer term",
+                "More broadly",
+                "Taken together"
+              ],
+              "vocab_bank": [
+                "Satyagraha",
+                "Partition of India",
+                "Suez Crisis",
+                "Positive Action",
+                "Mau Mau Uprising",
+                "Wind of Change"
+              ],
+              "red_flags": [
+                "Describing what happened without explaining WHY it mattered over time caps answers at Level 2.",
+                "Cover both immediate impact AND wider long-term legacy to unlock Level 4 (7–8/8)."
+              ],
+              "checklist": [
+                "Explained immediate short-term consequences with precise historical detail.",
+                "Explained lasting long-term impact across wider British history.",
+                "Ended with a clear sentence summarising overall significance."
+              ]
+            },
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           }
         ]
       },
@@ -16310,7 +17512,62 @@ const UNIT_DATA = {
                 "provenance": "Sam King (later first Black Mayor of Southwark), Windrush Oral History, 1998."
               }
             ],
-            "model": "<p>Source D is exceptionally useful because it corrects claims that 1948 Windrush migrants came as unwanted outsiders. As a former RAF serviceman replying directly to job adverts in Jamaica, Sam King captures how post-war NHS and transport gaps met full rights under the 1948 British Nationality Act. His pride in rebuilding the \"Mother Country\" explains why colour-bar lodging rejections and the 1958 Notting Hill riots felt like painful betrayal to veterans.</p><p>Provenance adds depth plus clear limits: recorded in a 1998 retrospective interview by Southwark’s future first Black Mayor, Sam King gives a successful ex-serviceman’s view rather than harsher struggles faced by Caribbean nurses, factory mothers, or 1972 Ugandan Asian refugees.</p>"
+            "model": "<p>Source D is exceptionally useful because it corrects claims that 1948 Windrush migrants came as unwanted outsiders. As a former RAF serviceman replying directly to job adverts in Jamaica, Sam King captures how post-war NHS and transport gaps met full rights under the 1948 British Nationality Act. His pride in rebuilding the \"Mother Country\" explains why colour-bar lodging rejections and the 1958 Notting Hill riots felt like painful betrayal to veterans.</p><p>Provenance adds depth plus clear limits: recorded in a 1998 retrospective interview by Southwark’s future first Black Mayor, Sam King gives a successful ex-serviceman’s view rather than harsher struggles faced by Caribbean nurses, factory mothers, or 1972 Ugandan Asian refugees.</p>",
+            "scaffolding": {
+              "acronym": "Content + Contextual Knowledge + Specific Provenance + Judgement • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Analyse Source D Content & Own Knowledge",
+                  "prompt": "Pick 1–2 concrete details from Source D (Archival Photograph of General Idi Amin Dada of Uganda (1973)) and verify or expand them with precise own knowledge from Legacy of Empire: Windrush, Claudia Jones and Migration from Asia and Africa (1948–1979).",
+                  "starter": "Source D is useful to a historian studying this topic because it shows..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Evaluate Specific Provenance (Author, Date & Purpose)",
+                  "prompt": "Explain how the author’s position, exact date, audience, or purpose makes Source D valuable — and where it is limited or one-sided.",
+                  "starter": "Considering its provenance, the author wrote at this exact point in order to..., which makes it useful for..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Mini-Judgement on Overall Usefulness",
+                  "prompt": "Finish with one sharp sentence weighing how useful Source D is overall rather than dismissing it as “biased”.",
+                  "starter": "Overall, Source D is highly useful for showing..., though a historian would cross-check it against wider evidence to see..."
+                }
+              ],
+              "sentence_starters": [
+                "Source D is useful to a historian because its content reveals...",
+                "From my contextual knowledge of Legacy of Empire: Windrush, Claudia Jones and Migration from Asia and Africa (1948–1979), this accurately reflects...",
+                "Looking at its provenance, the author’s purpose and audience mean Source D is especially valuable for..., although..."
+              ],
+              "connectives_label": "Utility & Provenance Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at this date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "British Nationality Act",
+                "Empire Windrush",
+                "Claudia Jones",
+                "Bristol Bus Boycott",
+                "Idi Amin",
+                "Jayaben Desai"
+              ],
+              "red_flags": [
+                "Leaving out provenance (author, date, purpose) caps an AQA Paper 2A Q1 answer at Level 2.",
+                "Never dismiss a primary source as “useless because it is biased” — explain what its viewpoint reveals."
+              ],
+              "checklist": [
+                "Quoted or cited concrete details directly from Source D.",
+                "Tested the source against precise own knowledge (dates, people, laws, or figures).",
+                "Linked specific provenance directly to usefulness and closed with a clear judgement."
+              ]
+            },
+            "workbook_badge": "In Printed Workbook • Page 7 (Part 4: Britain in the 20th Century)"
           },
           {
             "q_num": "Q3",
@@ -16351,7 +17608,56 @@ const UNIT_DATA = {
             "paperCode": "AQA Paper 2A (8145/2A/C)",
             "inWorkbook": false,
             "examiner_tip": "AQA Paper 2A Q3 (8m · 10 mins): Compare BOTH periods side-by-side on two clear themes (causes, methods, or impacts) — never write two separate mini-essays.",
-            "model": "<p>First, both movements were driven urgently by state-backed persecution abroad, leaving families little time or choice. Deadly Tsarist pogroms drove 120,000 Jews out of Eastern Europe between 1881 and 1905, just as Idi Amin’s August 1972 decree stripped South Asians of citizenship and property inside ninety days—forcing 28,000 UK passport holders onto emergency flights to Britain.</p><p>Second, both waves faced sharp domestic hostility before proving powerful economic builders inside British cities. In Edwardian East London, newcomers met slum overcrowding and the 1905 Aliens Act barrier, yet nourished tailoring trades and charities like the Brune Street Soup Kitchen; identically in 1972, local Leicester leaders discouraged Asian entry amidst Powell-era tension, yet incoming families revived empty shops along Belgrave Road’s Golden Mile and enriched British life.</p>"
+            "model": "<p>First, both movements were driven urgently by state-backed persecution abroad, leaving families little time or choice. Deadly Tsarist pogroms drove 120,000 Jews out of Eastern Europe between 1881 and 1905, just as Idi Amin’s August 1972 decree stripped South Asians of citizenship and property inside ninety days—forcing 28,000 UK passport holders onto emergency flights to Britain.</p><p>Second, both waves faced sharp domestic hostility before proving powerful economic builders inside British cities. In Edwardian East London, newcomers met slum overcrowding and the 1905 Aliens Act barrier, yet nourished tailoring trades and charities like the Brune Street Soup Kitchen; identically in 1972, local Leicester leaders discouraged Asian entry amidst Powell-era tension, yet incoming families revived empty shops along Belgrave Road’s Golden Mile and enriched British life.</p>",
+            "scaffolding": {
+              "acronym": "Two Side-by-Side Similaritys • Named Evidence From BOTH Periods • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "First Similarity (Paired Side-by-Side)",
+                  "prompt": "Identify one clear thematic similarity (e.g. motives, methods, or impact) and prove it using exact facts from BOTH periods in the same paragraph.",
+                  "starter": "One clear similarity between the two periods lay in..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Second Similarity (Paired Side-by-Side)",
+                  "prompt": "Develop a second distinct similarity in a new paragraph, again pairing named dates, groups, or actions from BOTH periods directly.",
+                  "starter": "A second significant similarity can be seen in how both periods dealt with..."
+                }
+              ],
+              "sentence_starters": [
+                "One clear way in which both periods were similar was in...",
+                "Just as in the earlier period..., similarly in the later period...",
+                "A second important similarity can be seen in how both shaped..."
+              ],
+              "connectives_label": "Comparison Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "Just as",
+                "In the same way",
+                "Both periods",
+                "Likewise"
+              ],
+              "vocab_bank": [
+                "British Nationality Act",
+                "Empire Windrush",
+                "Claudia Jones",
+                "Bristol Bus Boycott",
+                "Idi Amin",
+                "Jayaben Desai"
+              ],
+              "red_flags": [
+                "Never write two separate mini-essays (Period 1 then Period 2) — compare BOTH periods directly inside each paragraph.",
+                "Explaining only one similarity/difference caps answers below Level 4."
+              ],
+              "checklist": [
+                "Identified TWO distinct similaritys in two clear paragraphs.",
+                "Included specific historical facts from BOTH named periods inside each paragraph.",
+                "Used explicit comparative connectives rather than listing separate summaries."
+              ]
+            },
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           }
         ]
       },
@@ -17468,7 +18774,62 @@ const UNIT_DATA = {
                 "provenance": "Adapted from Commonwealth Heads of Government Nassau Summit Debates, 1985."
               }
             ],
-            "model": "<p>Source E is exceptionally useful for showing both the democratic evolution and sharp clashes inside the post-colonial Commonwealth. Speaking at the 1985 Nassau Summit, Tanzanian President Julius Nyerere confronts lingering colonial arrogance (\"not as an old master giving orders\") over Margaret Thatcher’s refusal to apply trade sanctions against Apartheid South Africa—demonstrating how African and Asian states turned the 1949 London Declaration’s equal membership into moral leverage over Westminster, continuing the pressure that pushed South Africa out in 1961.</p><p>Provenance adds critical nuance alongside clear gaps: as an outspoken African anti-apartheid statesman lobbying Thatcher publicly, Nyerere highlights principled friction rather than quieter Commonwealth bonds—like shared legal systems, student grants, and the Commonwealth Games uniting 56 states.</p>"
+            "model": "<p>Source E is exceptionally useful for showing both the democratic evolution and sharp clashes inside the post-colonial Commonwealth. Speaking at the 1985 Nassau Summit, Tanzanian President Julius Nyerere confronts lingering colonial arrogance (\"not as an old master giving orders\") over Margaret Thatcher’s refusal to apply trade sanctions against Apartheid South Africa—demonstrating how African and Asian states turned the 1949 London Declaration’s equal membership into moral leverage over Westminster, continuing the pressure that pushed South Africa out in 1961.</p><p>Provenance adds critical nuance alongside clear gaps: as an outspoken African anti-apartheid statesman lobbying Thatcher publicly, Nyerere highlights principled friction rather than quieter Commonwealth bonds—like shared legal systems, student grants, and the Commonwealth Games uniting 56 states.</p>",
+            "scaffolding": {
+              "acronym": "Content + Contextual Knowledge + Specific Provenance + Judgement • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Analyse Source E Content & Own Knowledge",
+                  "prompt": "Pick 1–2 concrete details from Source E (Windrush Square, Brixton — Heritage Civic Plaza) and verify or expand them with precise own knowledge from Legacy of Empire: The Commonwealth and the Falklands War (1949–1999).",
+                  "starter": "Source E is useful to a historian studying this topic because it shows..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Evaluate Specific Provenance (Author, Date & Purpose)",
+                  "prompt": "Explain how the author’s position, exact date, audience, or purpose makes Source E valuable — and where it is limited or one-sided.",
+                  "starter": "Considering its provenance, the author wrote at this exact point in order to..., which makes it useful for..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Mini-Judgement on Overall Usefulness",
+                  "prompt": "Finish with one sharp sentence weighing how useful Source E is overall rather than dismissing it as “biased”.",
+                  "starter": "Overall, Source E is highly useful for showing..., though a historian would cross-check it against wider evidence to see..."
+                }
+              ],
+              "sentence_starters": [
+                "Source E is useful to a historian because its content reveals...",
+                "From my contextual knowledge of Legacy of Empire: The Commonwealth and the Falklands War (1949–1999), this accurately reflects...",
+                "Looking at its provenance, the author’s purpose and audience mean Source E is especially valuable for..., although..."
+              ],
+              "connectives_label": "Utility & Provenance Connectives",
+              "connectives_bank": [
+                "Specifically",
+                "From contextual knowledge",
+                "Regarding provenance",
+                "However, at this date",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "London Declaration",
+                "Commonwealth",
+                "Apartheid",
+                "Falklands War",
+                "General Belgrano",
+                "Hong Kong Handover"
+              ],
+              "red_flags": [
+                "Leaving out provenance (author, date, purpose) caps an AQA Paper 2A Q1 answer at Level 2.",
+                "Never dismiss a primary source as “useless because it is biased” — explain what its viewpoint reveals."
+              ],
+              "checklist": [
+                "Quoted or cited concrete details directly from Source E.",
+                "Tested the source against precise own knowledge (dates, people, laws, or figures).",
+                "Linked specific provenance directly to usefulness and closed with a clear judgement."
+              ]
+            },
+            "workbook_badge": "In Printed Workbook • Page 9 (Part 4: Britain in the 20th Century)"
           },
           {
             "q_num": "Q2",
@@ -17509,7 +18870,56 @@ const UNIT_DATA = {
             "paperCode": "AQA Paper 2A (8145/2A/C)",
             "inWorkbook": false,
             "examiner_tip": "AQA Paper 2A Q2 (8m · 10 mins): Explain both immediate short-term impact and wider long-term historical significance using precise evidence.",
-            "model": "<p>In the short term, recapturing the Falkland Islands 8,000 miles away in June 1982 gave a dramatic jolt to British pride and domestic politics. Overcoming Exocet strikes at San Carlos, debate over sinking the Belgrano, and harsh yomping marches to Stanley, Margaret Thatcher reversed dismal ratings amidst three million unemployed and 1981 riots to win a huge 1983 general election sweep.</p><p>In the long term, the war stood between nostalgic revival and realistic closure. Backed by UN Resolution 502 and US intelligence unlike 1956 Suez, victory persuaded many voters Britain had ended \"a nation in retreat\", reinforcing UK military posture alongside Washington. Yet it marked an unusual epilogue rather than renewed empire: distant garrisons strained budgets while the peaceful 1997 Hong Kong handover ended major colonial rule cleanly.</p>"
+            "model": "<p>In the short term, recapturing the Falkland Islands 8,000 miles away in June 1982 gave a dramatic jolt to British pride and domestic politics. Overcoming Exocet strikes at San Carlos, debate over sinking the Belgrano, and harsh yomping marches to Stanley, Margaret Thatcher reversed dismal ratings amidst three million unemployed and 1981 riots to win a huge 1983 general election sweep.</p><p>In the long term, the war stood between nostalgic revival and realistic closure. Backed by UN Resolution 502 and US intelligence unlike 1956 Suez, victory persuaded many voters Britain had ended \"a nation in retreat\", reinforcing UK military posture alongside Washington. Yet it marked an unusual epilogue rather than renewed empire: distant garrisons strained budgets while the peaceful 1997 Hong Kong handover ended major colonial rule cleanly.</p>",
+            "scaffolding": {
+              "acronym": "Short-Term Impact + Long-Term Legacy + Historical Judgement • 10 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Short-Term Significance (At the Time)",
+                  "prompt": "Explain why this event or individual mattered immediately during Legacy of Empire: The Commonwealth and the Falklands War (1949–1999), backed by precise dates, names, and consequences.",
+                  "starter": "In the short term, this proved immediately significant because..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Long-Term Significance (Wider Legacy)",
+                  "prompt": "Trace how it reshaped Britain’s migration, empire, laws, economy, or identity over the decades or centuries that followed.",
+                  "starter": "In the longer term, its significance grew even wider because it reshaped..."
+                }
+              ],
+              "sentence_starters": [
+                "In the short term, this was immediately significant because...",
+                "More importantly in the longer term, it created a lasting turning point by...",
+                "Taken together, its overall historical significance lay in how it changed..."
+              ],
+              "connectives_label": "Significance Connectives",
+              "connectives_bank": [
+                "In the short term",
+                "As a direct consequence",
+                "Over the longer term",
+                "More broadly",
+                "Taken together"
+              ],
+              "vocab_bank": [
+                "London Declaration",
+                "Commonwealth",
+                "Apartheid",
+                "Falklands War",
+                "General Belgrano",
+                "Hong Kong Handover"
+              ],
+              "red_flags": [
+                "Describing what happened without explaining WHY it mattered over time caps answers at Level 2.",
+                "Cover both immediate impact AND wider long-term legacy to unlock Level 4 (7–8/8)."
+              ],
+              "checklist": [
+                "Explained immediate short-term consequences with precise historical detail.",
+                "Explained lasting long-term impact across wider British history.",
+                "Ended with a clear sentence summarising overall significance."
+              ]
+            },
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           }
         ]
       },
@@ -18582,8 +19992,7 @@ const UNIT_DATA = {
         "questions": [
           {
             "q_num": "Q4",
-            "marks": 20,
-            "spag": 4,
+            "marks": 16,
             "question_type": "aqa_factors_16_spag",
             "stem": "Has government been the main factor in shaping migration to and from Britain from c790 to the present day? Explain your answer with reference to government and other factors. (Use examples from across your whole course.)",
             "ao": "AO1 (8m) + AO2 (8m) + SPaG (4m): Full synoptic essay comparing at least two (ideally three–four) historical parts.",
@@ -18620,7 +20029,62 @@ const UNIT_DATA = {
             "paperCode": "AQA Paper 2A (8145/2A/C)",
             "inWorkbook": true,
             "examiner_tip": "AQA Paper 2A Q4 (16m + 4 SPaG · 25 mins): Weigh the named factor against 2–3 other official AQA factors across at least two chronological Parts, ending with a clear comparative judgement.",
-            "model": "<p>From c790 to the present day, government acted as the main legal gatekeeper deciding where, when, and under what status people entered or left Britain—yet economic resources, war, and religion generated the massive human tides that forced governments to react.</p><p>Unquestionably, state policy launched, steered, and cut off major migrations across all four eras. In Part 1, Alfred’s Danelaw boundary channelled Danish settlement while William I’s 1066 conquest imported French barons and Rouen Jewish financiers. In Part 2, James I planted Scottish and English settlers in the 1609 Ulster Plantations, while losing America in 1783 led judges to transport 162,000 convicts to Botany Bay (1788–1868). In modern Britain, Westminster swung borders wide via the 1947 Polish Resettlement Act and 1948 British Nationality Act—bringing Windrush pioneers and later Ugandan Asians—yet repeatedly shut gates via the 1905 Aliens Act, 1962–71 Commonwealth limits, and the 2016 Brexit referendum after Blair skipped 2004 entry limits.</p><p>However, governments seldom moved people without powerful economic drivers. Thin Nordic soil turned Viking raids into the 865 Great Heathen Army and Jorvik markets; tobacco, Caribbean sugar, and wool rents fuelled indentured servitude, the slave trade of three million Africans, and Highland Clearances. Inside Victorian and modern Britain alike, factory mills, railway cuttings, NHS wards, and Lincolnshire farms pulled rural villagers, Irish Famine survivors, and Eastern Europeans wherever wages needed workers.</p><p>Finally, war and religious cruelty repeatedly sparked emergencies beyond London’s planning. Persecution pushed Pilgrim Fathers across the Atlantic (1620) and 50,000 Huguenots into Spitalfields (1685), Russian pogroms drove Whitechapel Jews (1881), Nazi terror caused the 1938 Kindertransport, and Idi Amin’s 1972 tyranny turned Uganda Railway descendants into Leicester residents.</p><p>In judgement, economic needs and violent crises of war and persecution consistently pushed migration into motion, yet British government laws decided whether movement brought welcome sanctuary, planned settlement, or closed borders.</p>"
+            "model": "<p>From c790 to the present day, government acted as the main legal gatekeeper deciding where, when, and under what status people entered or left Britain—yet economic resources, war, and religion generated the massive human tides that forced governments to react.</p><p>Unquestionably, state policy launched, steered, and cut off major migrations across all four eras. In Part 1, Alfred’s Danelaw boundary channelled Danish settlement while William I’s 1066 conquest imported French barons and Rouen Jewish financiers. In Part 2, James I planted Scottish and English settlers in the 1609 Ulster Plantations, while losing America in 1783 led judges to transport 162,000 convicts to Botany Bay (1788–1868). In modern Britain, Westminster swung borders wide via the 1947 Polish Resettlement Act and 1948 British Nationality Act—bringing Windrush pioneers and later Ugandan Asians—yet repeatedly shut gates via the 1905 Aliens Act, 1962–71 Commonwealth limits, and the 2016 Brexit referendum after Blair skipped 2004 entry limits.</p><p>However, governments seldom moved people without powerful economic drivers. Thin Nordic soil turned Viking raids into the 865 Great Heathen Army and Jorvik markets; tobacco, Caribbean sugar, and wool rents fuelled indentured servitude, the slave trade of three million Africans, and Highland Clearances. Inside Victorian and modern Britain alike, factory mills, railway cuttings, NHS wards, and Lincolnshire farms pulled rural villagers, Irish Famine survivors, and Eastern Europeans wherever wages needed workers.</p><p>Finally, war and religious cruelty repeatedly sparked emergencies beyond London’s planning. Persecution pushed Pilgrim Fathers across the Atlantic (1620) and 50,000 Huguenots into Spitalfields (1685), Russian pogroms drove Whitechapel Jews (1881), Nazi terror caused the 1938 Kindertransport, and Idi Amin’s 1972 tyranny turned Uganda Railway descendants into Leicester residents.</p><p>In judgement, economic needs and violent crises of war and persecution consistently pushed migration into motion, yet British government laws decided whether movement brought welcome sanctuary, planned settlement, or closed borders.</p>",
+            "scaffolding": {
+              "acronym": "Named Factor + 2–3 Rival AQA Factors • Cross-Era Links • Sustained Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Paragraph 1 — Evaluate the Named Factor (government)",
+                  "prompt": "Test how strongly government drove migration, empire, or identity across multiple dates in the specified span using precise names and events.",
+                  "starter": "There is strong evidence that government was a major driver across this period, seen clearly when..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Paragraphs 2–3 — Weigh Rival AQA Factors & Interactions",
+                  "prompt": "Analyse 2 contrasting AQA factors (such as economic resources, war, government, religion, ideas, or key individuals) and show how they interacted with the named factor.",
+                  "starter": "However, government cannot be separated from [economic gain / government / war / religion / individuals], because..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Judgement (+4 SPaG)",
+                  "prompt": "Weigh which factor proved most decisive overall and WHY, using accurate specialist historical vocabulary and clean punctuation throughout for +4 SPaG.",
+                  "starter": "In conclusion, while government acted as a powerful trigger, [Factor X] proved the main factor overall because..."
+                }
+              ],
+              "sentence_starters": [
+                "There is a compelling case that government shaped developments deeply, shown by...",
+                "Crucially, however, government interlocked with other factors such as...",
+                "Overall, while government sparked key turning points, [Factor B] proved more decisive because..."
+              ],
+              "connectives_label": "Factor & Evaluation Connectives",
+              "connectives_bank": [
+                "Crucially, however",
+                "Interlocking with this",
+                "Across this period",
+                "Without this foundation",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "EEC / Common Market",
+                "Maastricht Treaty",
+                "Free Movement",
+                "A8 Enlargement",
+                "Asylum Seeker",
+                "Brexit"
+              ],
+              "red_flags": [
+                "Writing only about the named factor or only one narrow moment caps an AQA Paper 2A Q4 essay below Level 4.",
+                "This question carries +4 SPaG marks — spell specialist historical terms accurately and structure clear paragraphs."
+              ],
+              "checklist": [
+                "Evaluated government with exact dates, people, and events.",
+                "Weighed at least two other official AQA factors and explained how factors interacted.",
+                "Reached a sustained comparative verdict with accurate specialist vocabulary (+4 SPaG)."
+              ]
+            },
+            "workbook_badge": "In Printed Workbook • Page 11 (Part 4: Britain in the 20th Century)"
           }
         ]
       },

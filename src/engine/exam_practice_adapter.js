@@ -578,12 +578,15 @@ function normalizeStimulusObject(item, idx = 0) {
 function resolveTopTierText(modelTiers) {
   if (!modelTiers || typeof modelTiers !== 'object') return '';
   const preferredKeys = [
+    'tier_25m',
     'tier_20m',
     'tier_16m',
     'tier_15m',
     'tier_12m',
     'tier_10m',
+    'tier_9m',
     'tier_8m',
+    'tier_7m',
     'tier_6m',
     'tier_5m',
     'tier_4m',
@@ -810,9 +813,11 @@ export function normalizeSingleExamQuestion(rawQ, qIdx = 0, ctx = {}) {
     interpretations: mergedInterps,
     stimulus: mergedStimulus,
     bullet_points: bulletPoints,
-    sourceExtract: String(
-      rawQ.sourceExtract || rawQ.source_extract || rawQ.passage_extract || '',
-    ).trim(),
+    sourceExtract:
+      rawQ.source_extract && typeof rawQ.source_extract === 'object'
+        ? String(rawQ.source_extract.text || rawQ.source_extract.content || '').trim()
+        : String(rawQ.sourceExtract || rawQ.source_extract || rawQ.passage_extract || '').trim(),
+    source_extract: rawQ.source_extract || null,
     passage_extract: String(rawQ.passage_extract || '').trim(),
     passage_label: String(rawQ.passage_label || '').trim(),
     examiner_tip: examinerTip,

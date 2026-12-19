@@ -1277,7 +1277,59 @@ export default {
                 "text": "<p>One clear feature of Europe’s pre-1914 alliance system was the formal defensive network of the Triple Alliance, uniting Germany, Austria–Hungary, and Italy from 1882. Built originally to isolate France and protect German borders against two-front war, its terms promised mutual military support if rival powers attacked a member state.</p><p>A second vital feature was the rival Triple Entente connecting Britain, France, and Russia by 1907. Starting as looser diplomatic friendships resolving colonial quarrels—the 1904 Entente Cordiale and 1907 Anglo-Russian Convention—it gradually tightened into joint naval talks and mutual suspicion, ensuring any regional dispute threatened to pull all six great powers straight into general European war.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of The Alliance System: Triple Alliance & Triple Entente (1905–14) and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Alliance System",
+                "Triple Alliance",
+                "Franco-Russian Alliance",
+                "Splendid Isolation",
+                "Entente Cordiale",
+                "Triple Entente",
+                "Encirclement",
+                "Two-front war"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 3"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -1320,7 +1372,65 @@ export default {
                 "text": "<p>Source B supports Source A only on the basic existence of strong alliance ties, while sharply rejecting Source A’s optimistic judgement that alliances prevented war. First, both sources clearly confirm that Europe’s great powers operated inside linked defensive groups before 1914. Source A highlights “loyal neighbours” standing side by side, matching Source B acknowledging ties linking “empires from Paris to Vienna”—showing mutual commitments shaped European diplomacy.</p><p>Nevertheless, the two sources differ dramatically in verdict and tone. Speaking publicly in 1908, Source A praises deterrence, claiming alliances “keep the peace” by stopping “reckless rivals from launching sudden attacks”. Writing three years later after rising crises, Source B views those identical commitments as dangerous tripwires turning “every small quarrel” into “ruinous slaughter”.</p><p>Overall, Source B provides very limited support: it accepts the factual presence of rival alliances yet overturns Source A’s reassuring conclusion about European security. Seen carefully alongside their provenance, Source A offers polished diplomatic reassurance whereas Source B captures anxious public realism watching repeated European crises deepen distrust across rival empires.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Alliance System",
+                "Triple Alliance",
+                "Franco-Russian Alliance",
+                "Splendid Isolation",
+                "Entente Cordiale",
+                "Triple Entente",
+                "Encirclement",
+                "Two-front war"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -1355,7 +1465,65 @@ export default {
                 "text": "<p>Extract C puts forward a deterministic interpretation claiming Europe’s division into the Triple Alliance and Triple Entente made general war inevitable from 1907 onward. Testing that claim against Sources A and B alongside pre-1914 evidence reveals that while alliances turned local disputes into deadly continental chains, they did not make conflict strictly unavoidable by themselves.</p><p>Supporting Extract C, Source B rightly warns that interlocking alliances turned “every small quarrel” into “ruinous slaughter”. Once Austria–Hungary attacked Serbia in July 1914, treaties and rigid military plans operated swiftly: Russian mobilisation prompted German declarations of war against Russia and France, while violating neutral Belgium pulled Britain in. Viewed alongside Germany’s Schlieffen Plan, the alliance network clearly transformed a Balkan murder into a global conflict within five weeks.</p><p>However, Source A reveals the opposite contemporary expectation—that defensive alliances deterred “reckless rivals” and kept peace. Historical facts back this nuance strongly: Europe endured four dangerous crises between 1905 and 1913—First Morocco, Bosnia, Agadir, and two Balkan Wars—without collapsing into world war. Even Britain’s Triple Entente lacked a binding treaty forcing immediate combat, proving diplomats retained real choices throughout 1907–14.</p><p>Crucially, Extract C underplays rival forces operating outside alliance parchment. Fierce imperial rivalry, the Anglo-German Dreadnought naval race, toxic Balkan nationalism aimed at Austria–Hungary, and militarist army leaders demanding swift strikes all drove distrust steadily higher. Without the Sarajevo assassination and Vienna’s harsh July ultimatum, rival alliances could have survived longer.</p><p>Overall, I only partially agree with Extract C. Alliances served as the dry fuse turning a regional spark into continental war—yet human miscalculation in July 1914, fuelled by nationalism, empire, and naval rivalry, actually lit the match. Calling war strictly unavoidable from 1907 exaggerates alliance rigidity while ignoring the choices statesmen still held. Ultimately, alliances operated like tightly stretched wires—dangerous under heavy strain, yet powerless to ignite war until reckless statesmen pulled the trigger in July 1914. Together, Morocco, Bosnia, the naval race, and Sarajevo created the exact crisis that finally broke Europe’s fragile pre-war balance.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on The Alliance System: Triple Alliance & Triple Entente (1905–14), then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: 1908 diplomat claiming alliances deterred rivals and Source B: 1911 editorial warning alliances risked spreading war plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Alliance System",
+                "Triple Alliance",
+                "Franco-Russian Alliance",
+                "Splendid Isolation",
+                "Entente Cordiale",
+                "Triple Entente",
+                "Encirclement",
+                "Two-front war"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 3"
           }
         ]
       },
@@ -2481,7 +2649,59 @@ export default {
                 "text": "<p>One decisive feature of the Anglo-German naval race was the revolutionary launch of HMS Dreadnought by Admiral Jackie Fisher in 1906. Combining ten massive twelve-inch guns, thick steel armour, and high-speed steam turbines, Dreadnought instantly rendered every earlier battleship obsolete—inadvertently giving Kaiser Wilhelm II and Admiral Tirpitz a fresh chance to catch the Royal Navy.</p><p>A second notable feature was intense domestic propaganda and surging military budgets inside both nations. Fear of Germany’s Naval Laws sparked British public panic, captured by the 1909 slogan “We want eight and we won’t wait”. Although Britain outbuilt Germany decisively—finishing 29 Dreadnoughts against Germany’s 17 by August 1914—the race poisoned Anglo-German trust permanently and pushed London closer to France and Russia.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Imperial Rivalry & the Anglo-German Naval Race (1905–14) and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Weltpolitik",
+                "German Naval Laws",
+                "Admiral Tirpitz",
+                "HMS Dreadnought",
+                "Anglo-German naval race",
+                "Rearmament",
+                "Risk Theory",
+                "Krupp"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -2524,7 +2744,65 @@ export default {
                 "text": "<p>Source B supports Source A strictly on the factual reality of rapid German naval building, while strongly disputing Source A’s claim of purely peaceful motives. First, both 1909 sources confirm Germany’s expanding battleship programme dominated European attention: Source A openly celebrates “Germany’s expanding fleet”, matching Source B’s alarm over “every new keel” of “monster battleships”.</p><p>However, the two sources collide sharply over purpose and danger. Produced by the German Navy League to defend Naval Laws, Source A presents the fleet innocently as protecting “merchant ships and rightful overseas trade”, posing “zero threat to peaceful British waters”. Speaking inside Parliament, Source B dismantles that claim geographically—asking why trade protection required heavy battleships stationed right inside the North Sea, and warning the build-up pushed “Britain closer to war”.</p><p>Overall, Source B gives limited support: both confirm the naval race’s scale, yet their sharply contrasting propaganda and security viewpoints expose total distrust dividing London and Berlin. Recognising each speaker’s immediate audience shows why identical shipyards simultaneously looked like legitimate trade protection in Berlin and an existential naval threat inside Parliament.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Weltpolitik",
+                "German Naval Laws",
+                "Admiral Tirpitz",
+                "HMS Dreadnought",
+                "Anglo-German naval race",
+                "Rearmament",
+                "Risk Theory",
+                "Krupp"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -2559,7 +2837,65 @@ export default {
                 "text": "<p>Extract C advances the forceful claim that the Anglo-German Dreadnought race was the primary driver of pre-1914 European tension. Evaluating that view alongside Sources A and B and wider evidence shows the naval race undeniably poisoned London–Berlin relations, yet cannot stand alone as the main cause across all six great powers.</p><p>Backing Extract C, Source B vividly captures how alarming German building felt in Westminster, asking why a land power built “monster battleships in the North Sea” if it posed no threat. Britain depended entirely on sea lanes for food and empire; Tirpitz’s Naval Laws struck at Britain’s vital security nerve, pushing London out of isolation into the 1904 Entente Cordiale, 1907 Russian agreement, and joint Anglo-French naval plans defending the Channel.</p><p>Still, Source A illustrates Germany’s competing framing—claiming fleets guarded “merchant ships and rightful overseas trade” under Weltpolitik prestige rather than plotting conquest. Even more crucially, own knowledge proves the naval race peaked in 1909–11 and eased slightly after 1912 once Germany shifted money back to its army, leaving Britain securely ahead at 29 Dreadnoughts to 17 by 1914.</p><p>Far more importantly, Extract C overlooks fierce continental flashpoints unrelated to ships. France still burned over losing Alsace–Lorraine; Russia and Austria–Hungary clashed violently across Bosnia and the Balkans after 1908; and Germany’s Moroccan challenges directly inflamed Franco-German hatred. Notably, naval competition never caused a single shot between Britain and Germany until Germany invaded Belgium.</p><p>Overall, I only partially agree with Extract C. The naval race was the single strongest cause pulling Britain into the Triple Entente against Germany, yet across Europe as a whole, rival alliances, imperial prestige, and explosive Balkan crises proved far more directly responsible for dragging the continent toward war in 1914. In short, Dreadnoughts poisoned the atmosphere fatally between London and Berlin without directly pulling the diplomatic trigger that lit continental conflict in August 1914. Evaluating both sides shows ships shaped British alignment strongly, while rival alliances and Balkan tensions sparked the explosion itself.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Imperial Rivalry & the Anglo-German Naval Race (1905–14), then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: 1909 German Navy League pamphlet defending fleet and Source B: 1909 British MP warning North Sea fleet threatened war plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Weltpolitik",
+                "German Naval Laws",
+                "Admiral Tirpitz",
+                "HMS Dreadnought",
+                "Anglo-German naval race",
+                "Rearmament",
+                "Risk Theory",
+                "Krupp"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5"
           }
         ]
       },
@@ -3677,7 +4013,59 @@ export default {
                 "text": "<p>One defining feature of the Moroccan crises was Kaiser Wilhelm II’s repeated use of dramatic imperial stunts to fracture Britain and France’s Entente Cordiale. Riding through Tangier in 1905 demanding Moroccan independence, Germany forced the 1906 Algeciras Conference—only to emerge humiliated when Britain, Russia, and Italy backed French influence while Austria stood virtually alone beside Berlin.</p><p>A second major feature was how the 1911 Agadir Crisis escalated diplomatic tension dangerously close to war. When Germany dispatched the gunboat Panther claiming to protect merchants, Lloyd George’s Mansion House speech warned Britain would not tolerate bullying near Atlantic trade routes. Although France gained Morocco and Germany accepted small Congo territories, the crises hardened mutual paranoia and cemented Anglo-French naval cooperation before 1914.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Moroccan Crises, Bosnian Crisis & Balkan Wars (1905–13) and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Moroccan Crises",
+                "Tangier",
+                "Algeciras",
+                "Agadir",
+                "Bosnian Crisis",
+                "Balkan Wars",
+                "Slav nationalism",
+                "Mansion House speech"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -3720,7 +4108,65 @@ export default {
                 "text": "<p>Source B agrees with Source A only on the undeniable reality of bitter Austro-Serbian tension over Bosnia, while fiercely overturning Source A’s claim that annexation created security. First, both sources highlight fierce Serbian resentment threatening Habsburg power: Source A attacks “reckless Serbian agitators”, mirroring Source B pointing directly to “a furious flame across Serbia and Russia”.</p><p>Yet the sources diverge dramatically over responsibility and consequence. Drafted inside Vienna’s Foreign Ministry in 1908, Source A justifies seizing Bosnia defensively as securing “our historic empire”. Written five years later after the bloody 1912–13 Balkan Wars, Source B accuses Austria’s “grab for Bosnia” of provoking escalating fury that now threatens “a general explosion” across Europe.</p><p>Overall, Source B offers partial, narrow support: it validates Source A’s picture of deep regional anger yet flatly contradicts Vienna’s illusion that annexing Bosnia solved instability permanently. Comparing dates reveals how swiftly the Bosnian Crisis spiralled: what Vienna initially portrayed as tidy frontier control soon ignited fierce regional rage threatening great-power peace.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Moroccan Crises",
+                "Tangier",
+                "Algeciras",
+                "Agadir",
+                "Bosnian Crisis",
+                "Balkan Wars",
+                "Slav nationalism",
+                "Mansion House speech"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -3755,7 +4201,65 @@ export default {
                 "text": "<p>Extract C argues forcefully that Balkan crises (1908–13) posed a far deadlier threat to European peace than the Moroccan crises (1905–11). Measured against Sources A and B and pre-1914 diplomacy, this interpretation holds strong merit regarding the immediate spark of war—though Morocco played a vital role hardening the rival Western alliance that expanded it globally.</p><p>Backing Extract C, Source B sharply captures the explosive spiral created after 1908: Austria’s “grab for Bosnia” infuriated both Serbia and humiliated Russia, leaving “every Balkan victory” dragging Europe closer to catastrophe. Own knowledge reinforces this completely. After Italy and Balkan leagues shattered Ottoman rule in 1912–13, Serbia doubled in size and confidence, alarming Vienna’s generals fatally. Militant nationalist groups such as the Black Hand emerged straight out of post-1908 rage, culminating directly in Sarajevo on 28 June 1914.</p><p>Source A adds important Habsburg context—exposing Vienna’s deep fear that “reckless Serbian agitators” could tear apart its multi-ethnic empire—yet confirms how uncompromisingly Austria viewed Serbia as an existential rival requiring forceful restraint. Unlike Morocco, Balkan disputes threatened the very survival of two great dynastic empires: Austria–Hungary and Russia.</p><p>Nevertheless, Extract C dismisses Morocco too casually. Tangier (1905) and Agadir (1911) pushed Germany, France, and Britain dangerously close to confrontation; Lloyd George’s fierce Mansion House warning shocked Berlin, left Germany feeling encircled after Algeciras, and cemented joint Anglo-French naval plans ensuring Britain stood committed to France’s defence by 1914.</p><p>Overall, I largely agree with Extract C. The Moroccan crises hardened Western rivalries and distrust decisively, yet the Balkan crises generated the far greater immediate danger—literally lighting the fuse between Austria, Serbia, and Russia that ignited the First World War one year after Source B’s warning. Comparing both theatres explains why Algeciras ended peacefully at a conference table whereas Sarajevo shattered Europe’s balance permanently inside barely five weeks. Both strands mattered deeply: Morocco cemented Western distrust while the Balkans created the fatal collision course between Vienna and Moscow. Assessed across Extract C, Sources A and B, and wider evidence, balanced historical judgement remains stronger than sweeping single-cause claims.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Moroccan Crises, Bosnian Crisis & Balkan Wars (1905–13), then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: 1908 Austrian memo justifying Bosnian annexation and Source B: 1913 Russian press warning Balkans risked European explosion plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Moroccan Crises",
+                "Tangier",
+                "Algeciras",
+                "Agadir",
+                "Bosnian Crisis",
+                "Balkan Wars",
+                "Slav nationalism",
+                "Mansion House speech"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7"
           }
         ]
       },
@@ -4870,7 +5374,59 @@ export default {
                 "text": "<p>One defining feature of Sarajevo was the explosive nationalist conspiracy behind Archduke Franz Ferdinand’s murder on 28 June 1914. After an earlier bomb missed the royal motorcade, wrong turns placed the Archduke’s open car directly beside nineteen-year-old Gavrilo Princip—a Bosnian Serb trained by Black Hand officers fighting Austro-Hungarian rule over Bosnia.</p><p>A second dramatic feature was the unstoppable diplomatic domino effect of the July Crisis. Securing Germany’s unconditional “blank cheque” on 5 July, Austria–Hungary issued a deliberately brutal ultimatum designed to crush Serbia. Once Austria declared war on 28 July, mobilisation timetables pulled Russia, Germany, France, Belgium, and Britain straight into global war inside just one devastating week ending 4 August 1914.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Sarajevo Assassination & the July Crisis (1914) and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Black Hand",
+                "Gavrilo Princip",
+                "July Crisis",
+                "Blank Cheque",
+                "Ultimatum",
+                "Mobilisation",
+                "Schlieffen Plan",
+                "1839 Treaty of London"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -4913,7 +5469,65 @@ export default {
                 "text": "<p>Source B supports Source A strictly on confirming close German–Austrian backing in July 1914, while completely rejecting Source A’s claim that Austria acted defensively without choice. First, both documents acknowledge Germany’s decisive support behind Vienna: Source A praises “loyal Germany” shielding Austria, matching Source B highlighting “Berlin’s blank cheque” encouraging Austrian confidence.</p><p>Nevertheless, the two sources collide totally over motive and guilt. Published as official war justification on 28 July, Source A blames “Serbia’s criminal plot” and “reckless Russian threats”, insisting Vienna had “zero choice”. Writing privately to London, Source B flips that argument—exposing Austria’s deliberate delay of “four weeks to craft an impossible ultimatum” aimed cleanly at crushing Serbia.</p><p>Overall, Source B gives minimal support: beyond confirming German backing, it dismantles Vienna’s defensive claim and exposes deliberate Austro-German escalation during the July Crisis. That contrast highlights why wartime propaganda blamed rivals immediately, while diplomatic dispatches revealed how deliberately Austria and Germany exploited Sarajevo to confront Serbia rapidly.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Black Hand",
+                "Gavrilo Princip",
+                "July Crisis",
+                "Blank Cheque",
+                "Ultimatum",
+                "Mobilisation",
+                "Schlieffen Plan",
+                "1839 Treaty of London"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -4948,7 +5562,65 @@ export default {
                 "text": "<p>Extract C claims Germany’s 5 July 1914 “blank cheque” was the decisive reason Sarajevo spiralled into global war. Evaluating this interpretation through Sources A and B alongside July Crisis diplomacy shows German encouragement was indeed indispensable—yet exaggerating it as the sole cause ignores Vienna’s determination, Russia’s mobilisation, and rigid pre-war timetables.</p><p>Strongly backing Extract C, Source B exposes how “Berlin’s blank cheque” emboldened Vienna to craft “an impossible ultimatum” after four weeks’ delay. Historical evidence confirms Austria–Hungary feared confronting Russia alone; without Kaiser Wilhelm II promising unconditional backing, cautious Austrian ministers would probably have sought diplomatic compromise just as during earlier Balkan crises. Furthermore, once Russia stirred, Germany’s military plans left virtually zero room to pause.</p><p>Yet Source A prevents reducing Vienna to a helpless puppet. Written in the heat of war justification, Austria sincerely viewed “Serbia’s criminal plot” as an intolerable attack threatening its multi-ethnic survival. Habsburg leaders themselves pushed hardest for crushing Serbia—proving Austrian agency ignited the crisis directly after 28 June.</p><p>Crucially, Extract C also underplays other powers’ actions during the final days of July. Tsar Nicholas II’s decision for full Russian mobilisation (30 July) convinced Berlin that speed meant survival, pushing Germany to activate the Schlieffen Plan invading France via neutral Belgium—the exact act honouring Britain’s 1839 Treaty of London pledge and triggering global imperial war on 4 August 1914.</p><p>Overall, I largely agree with Extract C. Germany’s blank cheque turned a Balkan crime into reckless great-power escalation by removing Austria’s fear of Russia. Yet calling it the sole reason simplifies a tangled collective failure involving Austrian ambition, Serbian nationalism, Russian mobilisation, and ruthless military timetables. Shared responsibility therefore remains the fairest historical verdict: Germany recklessly lit Austria’s boldness, yet Vienna, St Petersburg, and rigid military doctrines drove the final plunge. Evaluated fairly against both sources, Berlin’s unconditional backing mattered most immediately inside a wider collective diplomatic collapse. Assessed across Extract C, Sources A and B, and wider evidence, balanced historical judgement remains stronger than sweeping single-cause claims.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Sarajevo Assassination & the July Crisis (1914), then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: 28 July 1914 Austrian declaration blaming Serbia and Russia and Source B: August 1914 British dispatch highlighting blank cheque plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Black Hand",
+                "Gavrilo Princip",
+                "July Crisis",
+                "Blank Cheque",
+                "Ultimatum",
+                "Mobilisation",
+                "Schlieffen Plan",
+                "1839 Treaty of London"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9"
           }
         ]
       },
@@ -6036,7 +6708,59 @@ export default {
                 "text": "<p>One defining feature of the Schlieffen Plan was Germany’s bold gamble to avoid fighting a two-front war simultaneously against France and Russia. Relying on estimates that Russia’s vast army would require six weeks to mobilise, planners hurled roughly 90 per cent of early forces west to defeat France swiftly before transporting divisions east along German railways.</p><p>A second crucial feature was a sweeping wheeling attack through neutral Belgium designed to outflank fortified French frontier defences and encircle Paris from the west. Instead, unexpected Belgian resistance around Liège, Britain’s entry protecting the 1839 Treaty of London, exhausted supply lines, and the September Battle of the Marne halted Germany dead—forcing both sides into four years of trench stalemate.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Schlieffen Plan, Belgian Resistance, Marne & Stalemate (1914) and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Schlieffen Plan",
+                "Two-front war",
+                "Belgian resistance",
+                "BEF",
+                "Mobilisation",
+                "Battle of the Marne",
+                "Race to the Sea",
+                "Stalemate"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -6079,7 +6803,65 @@ export default {
                 "text": "<p>Source B offers strong partial support to Source A: both confirm Germany’s Schlieffen Plan ran out of momentum before Paris, yet each highlights a different stage of its collapse. First, both sources confirm the advance slowed decisively by September 1914. Source A emphasises “precious days” gained “before Paris”, aligning neatly with Source B conceding troops halted “along the Marne”.</p><p>However, the sources diverge sharply over main causes. Written from Belgian pride in September 1914, Source A celebrates “heroic Belgian forts” buying early breathing space. By contrast, a frustrated German officer in Source B highlights operational breakdown weeks later—citing “exhausted soldiers” who “outran food and shells” while facing “tough French attacks and Britain’s skilled riflemen”.</p><p>Overall, Source B complements rather than replaces Source A: together they prove Schlieffen failed through combined Belgian resistance, British intervention, stretched logistics, and the Allied counter-attack at the Marne. Reading both accounts side by side reconciles apparent disagreement into complementary stages—August frontier delays eroding tight schedules before September’s exhaustion broke Germany’s final push.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Schlieffen Plan",
+                "Two-front war",
+                "Belgian resistance",
+                "BEF",
+                "Mobilisation",
+                "Battle of the Marne",
+                "Race to the Sea",
+                "Stalemate"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -6114,7 +6896,65 @@ export default {
                 "text": "<p>Extract C argues that the September 1914 Battle of the Marne was the decisive factor wrecking Germany’s Schlieffen Plan. Testing that claim against Sources A and B alongside 1914 campaign evidence shows the Marne delivered the fatal military blow—yet only after several earlier flaws fatally weakened Germany’s timetable.</p><p>Strongly supporting Extract C, Source B confirms German momentum broke decisively “along the Marne” against “tough French attacks and Britain’s skilled riflemen”. Historical records back this fully: when General von Kluck wheeled east of Paris exposing his flank, French commander Joffre threw reserves into the opening gap while BEF units crossed forward—halting Germany roughly forty miles from Paris and triggering the Race to the Sea that dug permanent trenches from Switzerland to the Channel.</p><p>Yet Source A warns against ignoring August’s vital groundwork. Belgium’s tiny army fought furiously around Liège forts, costing Germany “precious days” that wrecked tight railway schedules and provoked unexpected British entry honouring Belgian neutrality. Source B reinforces deeper weakness inside Germany’s own execution—exhausted marching men who “outran food and shells” far ahead of ruined railheads.</p><p>Wider context highlights another decisive flaw missed by Extract C: Russian armies mobilised into East Prussia in ten days rather than six weeks, panicking commander von Moltke into shifting two entire army corps east right before Paris loomed. Combined with Mons delaying the right flank, the Schlieffen Plan was already severely strained before the Marne began.</p><p>Overall, I largely agree with Extract C. Judged strictly as the turning-point battle that sealed trench stalemate and killed quick German victory, the Marne stood supreme. Yet judged as the full chain of causes, Belgian resistance, British intervention, stretched supply lines, and rapid Russian mobilisation weakened Germany decisively before a single shot struck the Marne. Viewed as a connected chain, early friction bled Germany’s margin for error dry until the Marne sealed four brutal years of trench deadlock. Weighing every stage cleanly shows the Marne was the climactic break, prepared directly by Belgian courage and stretched German logistics.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Schlieffen Plan, Belgian Resistance, Marne & Stalemate (1914), then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: Belgian account praising forts delaying Germany and Source B: German officer citing exhaustion, shells, BEF & Marne plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Schlieffen Plan",
+                "Two-front war",
+                "Belgian resistance",
+                "BEF",
+                "Mobilisation",
+                "Battle of the Marne",
+                "Race to the Sea",
+                "Stalemate"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11"
           }
         ]
       },
@@ -7202,7 +8042,59 @@ export default {
                 "text": "<p>One defining feature of Western Front trench warfare was its complex three-line defensive network. Front-line, support, and reserve trenches—dug in zigzags to limit shell blasts and linked by communication paths—sat behind wide coils of barbed wire and deep concrete dugouts. Soldiers endured constant rain, rats, lice, trench foot, and psychological shell shock across bleak stretches of flooded No Man’s Land.</p><p>A second transformative feature was the overwhelming dominance of industrial killing weapons. Heavy artillery caused roughly 60 per cent of battlefield wounds, Maxim and Vickers machine guns mowed down exposed infantry at 500 rounds per minute, and chlorine, phosgene, and mustard gas added horrifying suffocation and burns—locking both sides into prolonged defensive stalemate until tanks and combined arms matured by 1918.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Trench Life, Conditions & Industrial Weapons (1914–17) and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Trench system",
+                "No-man’s-land",
+                "Trench foot",
+                "Machine gun",
+                "Heavy artillery",
+                "Poison gas",
+                "Flamethrower",
+                "Tank"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -7245,7 +8137,65 @@ export default {
                 "text": "<p>Source B closely supports Source A on the severe physical misery of trench life, yet differs sharply in emotional perspective and purpose. First, both frontline voices confirm relentless wet filth and physical strain: Source A describes mud swallowing boots “above the knee” with rats nearby, mirroring Source B’s soldiers left “cold, soaked, and broken under endless shells”.</p><p>Nevertheless, the two sources diverge markedly in tone and emphasis. Written candidly as a personal diary, Source A blends hardship with everyday endurance—highlighting men who joke “fiercely together sharing precious tea and letters from home”. Composed in 1917 as deliberate protest poetry, Source B strips away comfort, dwelling strictly on crushing fear hanging “over every grey dawn before another deadly raid”.</p><p>Overall, Source B strongly confirms Source A’s grim physical reality while presenting a far bleaker, single-sided view of soldier morale shaped by anti-war protest. Neither voice tells the full story alone, yet combining both captures the haunting blend of endurance, friendship, and crushing dread defining frontline survival.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Trench system",
+                "No-man’s-land",
+                "Trench foot",
+                "Machine gun",
+                "Heavy artillery",
+                "Poison gas",
+                "Flamethrower",
+                "Tank"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -7280,7 +8230,65 @@ export default {
                 "text": "<p>Extract C argues that industrial defensive weapons—especially machine guns and poison gas—were the main reason Allied and German attacks failed before 1918. Assessed alongside Sources A and B and Western Front evidence, firepower was indeed the bedrock of stalemate, though mud, artillery dominance, and outdated communications proved equally crippling.</p><p>Strongly supporting Extract C, rapid-fire machine guns mowing down advancing waves at 500 rounds per minute—paired with dense uncut barbed wire and chlorine or mustard gas—tipped war violently toward defence. Soldiers carrying heavy packs could barely jog across torn ground before sweeping interlocking fire pinned them down cleanly.</p><p>Still, Sources A and B expose how brutally environment and artillery reinforced weapons. Source A’s mud swallowing boots “above the knee” wasn’t mere nuisance—flooded shell craters drowned men and stalled ammunition wagons. Source B’s dread under “endless shells” points straight to heavy artillery, which caused roughly 60 per cent of all battlefield wounds while shredding ground ahead of attackers so badly forward movement crawled.</p><p>Furthermore, Extract C overlooks serious tactical and technological limits before 1918. Generals lacked portable radios, leaving cut telephone wires blinding commanders once troops crossed No Man’s Land. Early tanks debuted at the Somme (September 1916) broke down constantly, and rigid mass waves walked steadily instead of infiltrating weak spots—unlike 1918’s coordinated combined-arms tactics uniting tanks, aircraft, smoke, and creeping barrages.</p><p>Overall, I largely agree with Extract C. Machine guns, gas, and wire created a lethal killing zone making classic infantry charges futile—yet deep mud, overwhelming artillery, and slow command learning worked equally powerfully to lock Western Front armies inside brutal stalemate until 1918. Therefore, stalemate belonged not to one single weapon alone but to industrial firepower temporarily outrunning offensive mobility, protection, and battlefield communications alike. Balancing Sources A and B against wider evidence proves environment, heavy artillery, and slow tactical learning trapped armies equally beside machine guns and gas. Assessed across Extract C, Sources A and B, and wider evidence, balanced historical judgement remains stronger than sweeping single-cause claims.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Trench Life, Conditions & Industrial Weapons (1914–17), then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: 1916 diary describing mud, rats, and camaraderie and Source B: 1917 poem stressing shells, cold, and fear plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Trench system",
+                "No-man’s-land",
+                "Trench foot",
+                "Machine gun",
+                "Heavy artillery",
+                "Poison gas",
+                "Flamethrower",
+                "Tank"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13"
           }
         ]
       },
@@ -8368,7 +9376,59 @@ export default {
                 "text": "<p>One unforgettable feature of the Battle of the Somme (1916) was the shattering cost of its opening day on 1 July. Hoping a seven-day barrage of 1.7 million shells would flatten German defences, British troops advanced heavily loaded—only to hit surviving deep dugouts and uncut wire, losing 57,470 casualties including 19,240 dead inside a single morning before months of grinding attrition continued.</p><p>A second defining feature—vividly echoed at Passchendaele in 1917—was relentless attrition fought over tiny gains. Heavy bombardment wrecked Flanders drainage systems right as record rains struck, drowning men and tanks in waist-deep mud. Although Passchendaele cost roughly 250,000 Allied casualties for five miles, both battles severely wore down experienced German divisions over the long road toward 1918.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Attrition Battles: Verdun, the Somme & Passchendaele (1916–17) and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Attrition",
+                "Verdun",
+                "Erich von Falkenhayn",
+                "Sir Douglas Haig",
+                "Battle of the Somme",
+                "Creeping barrage",
+                "Passchendaele",
+                "Mass casualties"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -8411,7 +9471,65 @@ export default {
                 "text": "<p>Source B offers minimal support to Source A, confirming British bravery while harshly overturning GHQ’s optimistic verdict about the Somme’s execution. First, both sources recognise determined infantry action on 1 July: Source A commends “magnificent discipline”, aligning with Source B praising “good lads” pushing forward.</p><p>Nevertheless, the two documents collide completely in purpose, tone, and conclusion. Issued by British headquarters in November 1916 to justify vast casualties, Source A frames the offensive broadly as strategic triumph—“pinning down German reserves and relieving intense pressure around bleeding Verdun”. Writing straight after 1 July’s shock, Source B exposes tactical catastrophe on the ground: “wire uncut and German guns intact”, killing thousands “for barely a mile”.</p><p>Overall, Source B barely supports Source A: it accepts troops advanced bravely yet dismantles GHQ’s reassuring narrative by spotlighting preventable opening-day failure. Weighing distance from the front explains their clash completely: GHQ defended broad Allied pressure at Verdun while frontline troops witnessed devastating opening-day errors firsthand.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Attrition",
+                "Verdun",
+                "Erich von Falkenhayn",
+                "Sir Douglas Haig",
+                "Battle of the Somme",
+                "Creeping barrage",
+                "Passchendaele",
+                "Mass casualties"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -8446,7 +9564,65 @@ export default {
                 "text": "<p>Extract C echoes the bitter post-war “butcher” interpretation condemning Douglas Haig for senseless slaughter at the Somme and Passchendaele. Weighing Extract C against Sources A and B and broader wartime records reveals serious, costly command errors—yet judging Haig purely incompetent distorts both the fierce pressures of 1916–17 and his genuine learning by 1918.</p><p>Supporting Extract C, Source B devastatingly captures 1 July 1916’s avoidable disaster: flawed shells left “wire uncut and German guns intact”, cutting down “good lads” across bare slopes. Own knowledge backs heavy criticism of Passchendaele too—fighting on through drowning Flanders mud in autumn 1917 inflicted appalling trauma for barely five miles, while rigid persistence wore down British morale dangerously.</p><p>However, Source A supplies vital context missing from Extract C. France was bleeding dry at Verdun throughout early 1916; Britain had no choice but to launch the Somme early to relieve French collapse. Moreover, Haig fought inside brutal industrial constraints: Kitchener’s freshly raised New Army lacked training, shrapnel shells struggled against deep chalk bunkers, and cut wires stopped generals altering plans mid-attack.</p><p>Most importantly, Extract C’s claim that Haig “learned nothing” collapses under 1918 evidence. Under Haig’s backing, British forces adopted sound-ranging artillery, creeping barrages, tanks, close air support, and flexible platoon tactics—winning the Battle of Amiens and driving the unstoppable Hundred Days offensive that shattered German lines inside four months.</p><p>Overall, I only partially agree with Extract C. Haig deserves firm criticism for stubborn attrition during 1916–17, especially inside Passchendaele’s swamp. Yet dismissing him purely as a careless butcher ignores inescapable allied obligations at Verdun and the hard-won tactical mastery delivering victory in 1918. Balancing terrible Somme and Passchendaele casualties against Verdun relief and 1918 combined-arms triumph yields a far richer verdict than simple “butcher” slogans alone. Judging Haig fairly means confronting 1 July’s horrific toll directly while crediting the tactical mastery that smashed German lines in 1918. Assessed across Extract C, Sources A and B, and wider evidence, balanced historical judgement remains stronger than sweeping single-cause claims.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Attrition Battles: Verdun, the Somme & Passchendaele (1916–17), then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: 1916 GHQ report stressing relieving pressure at Verdun and Source B: 1916 corporal describing uncut wire and heavy losses plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Attrition",
+                "Verdun",
+                "Erich von Falkenhayn",
+                "Sir Douglas Haig",
+                "Battle of the Somme",
+                "Creeping barrage",
+                "Passchendaele",
+                "Mass casualties"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15"
           }
         ]
       },
@@ -9534,7 +10710,59 @@ export default {
                 "text": "<p>One defining feature of the war at sea was Britain’s strategic triumph through the Battle of Jutland (May 1916) and the North Sea blockade. Even though Germany sank more British tonnage (14 ships to 11), Kaiser Wilhelm’s High Seas Fleet avoided major surface battles afterward—allowing the Royal Navy to starve Germany of vital imports, fertiliser, and food throughout the conflict.</p><p>A second vital feature was Germany’s desperate underwater gamble using U-boats. Launching unrestricted submarine warfare in February 1917, U-boats briefly left Britain holding only six weeks of grain. Introducing the escorted convoy system—paired with depth charges and US destroyers—dramatically reversed losses, protecting crucial Atlantic food, munitions, and troop ships until November 1918.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of War at Sea: Jutland, U-Boats & the Convoy System (1914–18) and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "British naval blockade",
+                "Battle of Jutland",
+                "Strategic sea control",
+                "German U-boats",
+                "Lusitania",
+                "Unrestricted warfare",
+                "Allied convoy system",
+                "Depth charges"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 17"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -9577,7 +10805,65 @@ export default {
                 "text": "<p>Source B supports Source A strictly regarding Britain’s heavier immediate ship losses at Jutland, while flatly overturning Source A’s sweeping claim of German naval supremacy. First, both accounts acknowledge severe British damage: Source A celebrates sinking “more enemy tonnage”, lining up directly with Source B confessing “Jutland cost Britain painful ships”.</p><p>However, their strategic verdicts collide completely. Published by Germany’s Admiralty days after the battle to rally public pride, Source A spins tactical tonnage into total mastery—boasting “Germany rules the waves”. Assessing outcomes one year later, Source B spotlights long-term control: the High Seas Fleet “fled back to port”, keeping Britain’s crushing “North Sea blockade clamped tighter than ever”.</p><p>Overall, Source B gives only narrow tactical agreement while destroying Germany’s strategic propaganda claim—reflecting why historians call Jutland a German tactical score yet decisive British strategic victory. Distinguishing tactical score from strategic control resolves the apparent contradiction neatly—Germany inflicted sharp surface damage yet never broke Britain’s choking North Sea blockade.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "British naval blockade",
+                "Battle of Jutland",
+                "Strategic sea control",
+                "German U-boats",
+                "Lusitania",
+                "Unrestricted warfare",
+                "Allied convoy system",
+                "Depth charges"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -9612,7 +10898,65 @@ export default {
                 "text": "<p>Extract C credits escorted convoys alone with securing Allied victory at sea during 1917–18. Evaluating that judgement through Sources A and B alongside wider naval history reveals convoys were indispensable in averting British starvation—yet the war at sea was equally won by Jutland’s strategic grip and Britain’s crushing surface blockade.</p><p>Backing Extract C, unrestricted U-boat warfare nearly broke Britain in spring 1917, sinking over 860,000 tons during April alone until barely six weeks of grain remained. Prime Minister Lloyd George forced sceptical admirals to adopt escorted convoys backed by depth charges, aerial scouts, and incoming US destroyers. Monthly sinkings plunged rapidly, safeguarding two million American soldiers crossing safely to France in 1918.</p><p>However, Sources A and B expose the crucial second half of sea power missed by Extract C. Despite Germany’s propaganda boasting about Jutland’s tactical tally in Source A, Source B states the enduring outcome starkly: the High Seas Fleet remained bottled inside Wilhelmshaven, leaving “the North Sea blockade clamped tighter than ever”. Over four relentless years, that blockade cut Germany off from Chilean nitrates, rubber, oil, and foreign grain—wrecking ammunition output and causing widespread civilian malnutrition.</p><p>Furthermore, German U-boat aggression itself backfired politically: sinking merchant vessels helped push the United States into war in April 1917, gifting Britain vast financial loans, shipbuilding muscle, and fresh Atlantic escorts.</p><p>Overall, I only partially agree with Extract C. Convoys saved Britain from losing the war at sea in 1917, yet Jutland’s strategic outcome and the suffocating surface blockade actively broke Germany’s capacity to keep fighting into late 1918. Together, blockade, convoys, and US naval entry formed a combined triumph. Together, surface command and escorted shipping achieved complementary dominance—starving Berlin’s war economy while keeping two million fresh Allied reinforcements flowing safely toward France. Evaluating both sources reveals Extract C captures half the triumph while overlooking the choking North Sea blockade crippling Germany continuously. Assessed across Extract C, Sources A and B, and wider evidence, balanced historical judgement remains stronger than sweeping single-cause claims.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on War at Sea: Jutland, U-Boats & the Convoy System (1914–18), then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: 1916 German claim praising Jutland ship losses and Source B: 1917 summary highlighting tight North Sea blockade plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "British naval blockade",
+                "Battle of Jutland",
+                "Strategic sea control",
+                "German U-boats",
+                "Lusitania",
+                "Unrestricted warfare",
+                "Allied convoy system",
+                "Depth charges"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 17"
           }
         ]
       },
@@ -10700,7 +12044,59 @@ export default {
                 "text": "<p>One devastating feature of the German home front was catastrophic malnutrition caused by Britain’s naval blockade combined with poor harvests. Peaking during the harsh “Turnip Winter” of 1916–17, failed potato crops forced starving city families to eat animal turnips, sawdust-bulked bread, and tiny meat rations—driving an estimated 700,000+ excess civilian deaths from starvation and weakened immunity by late 1918.</p><p>A second decisive feature was collapsing social unity and surging protest. Shortages of coal, soap, clothing, and medicines exhausted ordinary families—especially women working harsh factory shifts while queuing for hours. By January 1918, roughly one million German workers struck over bread and peace, fuelling anti-war dissent led by socialists such as Rosa Luxemburg directly ahead of November’s revolution.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of German Home Front, Blockade & Turnip Winter (1916–18) and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Allied naval blockade",
+                "Turnip Winter",
+                "Ersatz food",
+                "Coal shortages",
+                "Civilian deaths",
+                "Wartime strikes",
+                "Spanish flu",
+                "Kaiser Wilhelm II"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -10743,7 +12139,65 @@ export default {
                 "text": "<p>Source B barely supports Source A, sharing only the baseline fact of food shortages while utterly refuting official claims of cheerful unity and fairness. First, both sources confirm daily rationing reshaped civilian life across 1917–18: Source A describes “brief wartime belt-tightening”, echoing Source B’s vivid hardship of “cold and hunger”.</p><p>Nevertheless, provenance drives a dramatic clash in truth and tone. Published by Germany’s Imperial Press Office in March 1917 to steady morale right after the Turnip Winter, Source A insists citizens “sacrifice gladly” under “fair rationing”. Recorded privately in January 1918, a Berlin mother exposes both deep class resentment—“rich black-marketeers bought meat easily”—and exhausted anger toward “this Kaiser’s war”.</p><p>Overall, Source B gives virtually zero support to Source A’s optimistic portrait, revealing how starkly censorship concealed crumbling home-front endurance ahead of 1918’s strikes and revolution. Placing both beside each other exposes classic home-front propaganda failure: glossy claims of fair rationing could not disguise empty kitchens and rising fury by 1918.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Allied naval blockade",
+                "Turnip Winter",
+                "Ersatz food",
+                "Coal shortages",
+                "Civilian deaths",
+                "Wartime strikes",
+                "Spanish flu",
+                "Kaiser Wilhelm II"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -10778,7 +12232,65 @@ export default {
                 "text": "<p>Extract C repeats a famous argument—echoed controversially inside Germany in late 1918—that starving civilians and crumbling home-front morale destroyed German victory rather than battlefield defeat. Testing Extract C against Sources A and B alongside 1918 military evidence shows civilian hardship was genuinely devastating, yet claiming the army remained undefeated is fundamentally untrue.</p><p>Supporting Extract C, Source B powerfully documents the agonising toll of Britain’s blockade by January 1918: “cold and hunger”, unfair “black-marketeers”, and “endless queues” eroding loyalty rapidly. Despite Source A’s soothing March 1917 propaganda praising “fair rationing” and willing sacrifice, own knowledge confirms the Turnip Winter killed hundreds of thousands, sparked million-strong January 1918 strikes, and fuelled Kiel’s November mutiny alongside Kaiser Wilhelm’s abdication.</p><p>However, military facts thoroughly refute Extract C’s opening claim. After Ludendorff’s desperate Spring Offensive bled Germany’s best divisions dry, the Allied Hundred Days offensive—combining fresh US forces, tanks, accurate artillery, and aircraft—won decisive victories from Amiens (8 August 1918, Germany’s “Black Day”) straight through the fortified Hindenburg Line. Over 385,000 German soldiers surrendered, exhausted reserves collapsed, and allies Bulgaria, Austria, and Ottoman Turkey surrendered first.</p><p>Crucially, General Ludendorff himself urged Berlin to request an immediate armistice in late September 1918—a full month BEFORE the Kiel sailors’ mutiny erupted—precisely because the German front stood visibly beaten.</p><p>Overall, I only partially agree with Extract C. The naval blockade and shattering home-front starvation destroyed Germany’s will and capacity to endure into 1919—directly fuelling revolution—yet outright Allied battlefield defeat across summer and autumn 1918 decisively broke Germany’s war effort first. Separating civilian suffering from battlefield reality keeps history accurate: blockade hunger undermined endurance deeply, yet Allied armies decisively broke Germany’s front first. Read beside Source A’s hollow propaganda and Source B’s anger, military defeat and civilian starvation clearly combined to end the Kaiser’s war. Assessed across Extract C, Sources A and B, and wider evidence, balanced historical judgement remains stronger than sweeping single-cause claims. Each factor interacted powerfully throughout 1905–18 rather than operating in isolation.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on German Home Front, Blockade & Turnip Winter (1916–18), then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: March 1917 Imperial Press claim of willing sacrifice and Source B: January 1918 Berlin mother exposing hunger & anger plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Allied naval blockade",
+                "Turnip Winter",
+                "Ersatz food",
+                "Coal shortages",
+                "Civilian deaths",
+                "Wartime strikes",
+                "Spanish flu",
+                "Kaiser Wilhelm II"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19"
           }
         ]
       },
@@ -11896,7 +13408,59 @@ export default {
                 "text": "<p>One crucial 1917 turning point was Russia’s withdrawal from the Eastern Front. Exhausted by catastrophic losses, food riots, and revolution, Russia’s Bolshevik government signed the Treaty of Brest-Litovsk in March 1918—surrendering vast western lands and allowing Germany to transfer nearly one million veterans to reinforce its desperate Western Front gamble.</p><p>A second decisive turning point was the United States entering the war on 6 April 1917. Triggered directly by Germany resuming unrestricted U-boat warfare against neutral ships and Britain intercepting the Zimmermann Telegram offering Mexico US territory, American intervention supplied massive financial credit, industrial factories, escort destroyers, and two million fresh soldiers transforming the balance of 1918 decisively.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Russian Withdrawal & US Entry into the War (1917–18) and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Bolshevik Revolution",
+                "Treaty of Brest-Litovsk",
+                "Unrestricted submarine warfare",
+                "Zimmermann Telegram",
+                "Woodrow Wilson",
+                "Doughboys",
+                "Allied morale",
+                "Manpower"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 21"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -11939,7 +13503,65 @@ export default {
                 "text": "<p>Source B supports Source A on the decisive gravity of US entry in 1917, though each document examines a distinct dimension—cause versus military consequence. First, both sources clearly confirm America threw decisive opposition directly against Berlin: Source A urges Congress to “fight now to safeguard democracy”, aligning with Source B acknowledging America’s intervention would “seal Germany’s ruin”.</p><p>Nevertheless, purpose and timing separate their focus cleanly. Speaking publicly on 2 April 1917 to persuade cautious US lawmakers, President Wilson highlights German provocations—unrestricted “submarines” and “Berlin’s secret Mexican plot” (the Zimmermann Telegram). Assessing reality privately months later, Germany’s officer ignores morality entirely—focusing coldly on raw industrial power: “two million fresh men backed by limitless wealth”, even noting troops arrived “slowly”.</p><p>Overall, Source B complements Source A solidly: together they explain both why Germany pushed America into war and why German leaders privately feared America’s unmatched strength. Read together, these perspectives illuminate both halves of the turning point: German provocation drew America in, and unmatched US resources destroyed Germany’s remaining endurance.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Bolshevik Revolution",
+                "Treaty of Brest-Litovsk",
+                "Unrestricted submarine warfare",
+                "Zimmermann Telegram",
+                "Woodrow Wilson",
+                "Doughboys",
+                "Allied morale",
+                "Manpower"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -11974,7 +13596,65 @@ export default {
                 "text": "<p>Extract C argues that United States entry in April 1917 was the single decisive factor securing Allied victory. Measured through Sources A and B alongside 1917–18 evidence, America undeniably tipped the long-term balance of manpower, finance, and morale—yet portraying Britain and France as helpless without US troops exaggerates America’s frontline share in breaking Germany.</p><p>Strongly supporting Extract C, Source B captures the quiet panic sweeping Berlin’s command: even knowing American troops travelled “slowly”, “two million fresh men backed by limitless wealth” guaranteed Germany could never outlast the Allies once spring 1918 stalled. Triggered by Germany’s U-boat gamble and Zimmermann Telegram highlighted in Source A, US entry rescued Allied credit instantly, reinforced convoy escorts against submarines, and poured 10,000 fresh doughboys daily across France by summer 1918—shattering German morale fatally.</p><p>Nevertheless, Extract C underestimates how fiercely British, French, and Empire armies endured and adapted. Before American infantry joined major battles in force during mid-1918, Britain’s Royal Navy had already locked Germany inside a suffocating four-year blockade wrecking home-front nutrition and fuel. Equally crucial, Allied commanders perfected combined-arms warfare: at Amiens and throughout the Hundred Days, British, Canadian, Australian, and French divisions captured the vast majority of German prisoners and artillery shattering the Hindenburg Line.</p><p>Even Russia’s earlier sacrifices (1914–17) mattered deeply, bleeding millions of German troops away before Brest-Litovsk finally released eastern divisions for one exhausted last roll of the dice.</p><p>Overall, I only partially agree—leaning slightly toward agreeing on ultimate psychological and economic weight. US entry guaranteed Germany could never win a prolonged war and gave exhausted Allies decisive fresh momentum; yet Britain’s naval blockade, French endurance, and hard-won Allied combined-arms breakthroughs actually delivered victory across the 1918 battlefield. Thus American intervention tipped the balance decisively in finance, ships, and morale while working alongside Britain’s blockade and unified Allied combined-arms offensives. Assessing both sources carefully shows Extract C captures America’s immense psychological weight while understating Britain and France’s relentless four-year fighting burden. Assessed across Extract C, Sources A and B, and wider evidence, balanced historical judgement remains stronger than sweeping single-cause claims.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Russian Withdrawal & US Entry into the War (1917–18), then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: April 1917 Wilson speech on U-boats & Zimmermann Telegram and Source B: Autumn 1917 German memo fearing US troops & wealth plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Bolshevik Revolution",
+                "Treaty of Brest-Litovsk",
+                "Unrestricted submarine warfare",
+                "Zimmermann Telegram",
+                "Woodrow Wilson",
+                "Doughboys",
+                "Allied morale",
+                "Manpower"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 21"
           }
         ]
       },
@@ -13062,7 +14742,59 @@ export default {
                 "text": "<p>One dramatic feature of Ludendorff’s March 1918 Spring Offensive was Germany’s final desperate gamble using eastern veterans freed by Brest-Litovsk. Deploying light stormtroopers rushing past strongpoints beneath dense fog and brief gas barrages, Germany blasted forty miles forward across old Somme ground—yet suffered catastrophic elite losses and rapidly outran horse-drawn food, shells, and reserves.</p><p>A second decisive feature was the modern combined-arms warfare powering the Allied Hundred Days (8 August–11 November 1918). Under unified Supreme Commander Marshal Foch, British, Empire, French, and US armies struck simultaneously with hundreds of tanks, precision sound-ranged artillery, wireless air spotting, and smoke—calling 8 August the “Black Day of the German Army” and cracking the formidable Hindenburg Line cleanly.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Spring Offensive & Allied Hundred Days (1918) and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Spring Offensive",
+                "Stormtroopers",
+                "Operation Michael",
+                "Second Battle of the Marne",
+                "Allied Hundred Days",
+                "Ferdinand Foch",
+                "Hindenburg Line",
+                "Chinese Labour Corps"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 23"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -13105,7 +14837,65 @@ export default {
                 "text": "<p>Source B offers clear partial support to Source A regarding Germany’s crumbling endurance across 1918, though each source depicts an opposite turning-point phase. First, both frontline witnesses reveal fading German strength: Source A concedes advancing troops stalled “from hunger and shelling” looting British rations, aligning naturally with Source B’s demoralised Germans walking out “hands raised” at Amiens.</p><p>Nevertheless, the two records diverge markedly in battlefield momentum and tactics. Recorded in April 1918 during the Spring Offensive, Source A highlights brief German breakthrough—“forty miles”—undone by exhaustion and poor supply. Composed four months later, Source B showcases overwhelming Allied combined-arms mastery—“tanks rolled under roaring aircraft while accurate guns silenced enemy batteries”.</p><p>Overall, Source B complements Source A cleanly: together they chart how Germany’s exhausted final push handed decisive initiative straight to modern Allied armies in August 1918. Tracing April to August shows momentum flipping completely: Ludendorff’s stormtroopers burned out just as unified Allied combined-arms warfare reached peak battlefield strength.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Spring Offensive",
+                "Stormtroopers",
+                "Operation Michael",
+                "Second Battle of the Marne",
+                "Allied Hundred Days",
+                "Ferdinand Foch",
+                "Hindenburg Line",
+                "Chinese Labour Corps"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -13140,7 +14930,65 @@ export default {
                 "text": "<p>Extract C credits Allied combined-arms tactics during the Hundred Days with decisively defeating Germany’s 1918 effort. Evaluating that view alongside Sources A and B and 1918 campaign records confirms combined-arms mastery delivered the fatal knockout punch—yet only after Germany’s own Spring Offensive exhausted its finest soldiers against starvation and stretched supplies.</p><p>Strongly backing Extract C, Source B captures the dazzling shift in warfare at Amiens on 8 August 1918: “tanks rolled under roaring aircraft while accurate guns silenced enemy batteries”. Unlike 1916’s rigid blind assaults, British, Empire, French, and US forces now fought flexibly under unified command (Marshal Foch), striking weak points with creeping barrages, wireless spotting, and smoke. Germany surrendered 385,000 prisoners inside barely three months as the Hindenburg Line cracked cleanly.</p><p>Still, Source A reveals Germany began collapsing internally well before Amiens struck. In April 1918, exhausted troops pushing “forty miles” halted abruptly amid “hunger and shelling”, stunned by captured British rations showing the Allied blockade hurt Germany far worse than propaganda admitted. Ludendorff’s Spring Offensive cost roughly 800,000 elite casualties Germany simply lacked manpower to replace.</p><p>Wider context underlines two further forces: arriving US doughboys swelled Allied reserves past breaking point while collapsing German allies (Bulgaria, Turkey, Austria) exposed Germany’s southern flank simultaneously.</p><p>Overall, I largely agree with Extract C. Modern combined-arms warfare decisively solved Western Front stalemate and smashed Germany militarily across autumn 1918. Yet complete explanation pairs Allied tactical brilliance with Ludendorff’s reckless Spring Offensive exhaustion, starving supply lines, and fresh American reinforcements. Paired with Germany’s starving supplies and shrinking manpower, that Allied tactical revolution transformed four years of stalemate into swift decisive victory inside barely one hundred days. Read together, Sources A and B prove Allied combined-arms mastery finished a German army already drained badly by spring overreach. Assessed across Extract C, Sources A and B, and wider evidence, balanced historical judgement remains stronger than sweeping single-cause claims. Each factor interacted powerfully throughout 1905–18 rather than operating in isolation.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Spring Offensive & Allied Hundred Days (1918), then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: April 1918 German diary showing exhaustion & ration crisis and Source B: August 1918 Canadian tank report at Amiens plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Spring Offensive",
+                "Stormtroopers",
+                "Operation Michael",
+                "Second Battle of the Marne",
+                "Allied Hundred Days",
+                "Ferdinand Foch",
+                "Hindenburg Line",
+                "Chinese Labour Corps"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 23"
           }
         ]
       },
@@ -14228,7 +16076,59 @@ export default {
                 "text": "<p>One defining feature of Germany’s sudden collapse was the Kiel Mutiny erupting in late October 1918. Refusing desperate admirals’ orders to launch a suicidal final sortie against Britain’s Grand Fleet, sailors seized warships and spread revolutionary workers’ and soldiers’ councils across Hamburg, Munich, and Berlin within days—shattering imperial authority instantly.</p><p>A second landmark feature was the rapid handover to a republic and the Armistice itself. On 9 November 1918, Kaiser Wilhelm II abdicated and fled to Holland as a German Republic formed under Friedrich Ebert. Two days later, facing harsh Allied terms requiring immediate evacuation, surrendered weapons, and interned ships, delegates signed the Armistice inside Compiègne forest—silencing Western Front guns permanently at 11 a.m. on 11 November 1918.</p>"
               }
             },
-            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks."
+            "examiner_tip": "Write TWO distinct features, each supported by specific historical detail. One feature alone is capped at 3/6. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Features + Specific Supporting Detail • 8 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "F1",
+                  "name": "Feature 1 [3 Marks]",
+                  "prompt": "Identify one clear historical feature of Kiel Mutiny, Abdication & Armistice (November 1918) and add 2–3 sentences of precise supporting detail (dates, people, laws, or figures).",
+                  "starter": "One key feature was..."
+                },
+                {
+                  "letter": "F2",
+                  "name": "Feature 2 [3 Marks]",
+                  "prompt": "Identify a second distinct feature in a new paragraph and support it with equally accurate factual detail.",
+                  "starter": "A second important feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "One key feature was..., seen clearly in...",
+                "Specifically, this involved...",
+                "A second distinct feature was..., which was characterised by..."
+              ],
+              "connectives_label": "Descriptive Connectives",
+              "connectives_bank": [
+                "One feature was",
+                "Specifically",
+                "For example",
+                "A second feature was",
+                "In addition"
+              ],
+              "vocab_bank": [
+                "Bulgaria & Ottoman collapse",
+                "Austria-Hungary",
+                "Kiel Mutiny",
+                "Nationwide revolution",
+                "Abdication",
+                "Philipp Scheidemann",
+                "Compiègne",
+                "Armistice"
+              ],
+              "red_flags": [
+                "Writing only one feature caps an Edexcel 4HI1 Paper 2A (a) answer at 3/6.",
+                "Avoid vague generalities — lock in named events, dates, laws, or figures for each feature."
+              ],
+              "checklist": [
+                "Described TWO clearly separated features.",
+                "Developed each feature with accurate, specific historical detail.",
+                "Kept it sharp (~8 mins) with zero unnecessary intro or conclusion."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25"
           },
           {
             "type": "igcse_edexcel_crossref_8",
@@ -14271,7 +16171,65 @@ export default {
                 "text": "<p>Source B supports Source A firmly on the undeniable urgency of ending the war in November 1918, while explaining surrender through contrasting lenses—revolt at home versus defeat at the front. First, both documents agree Germany faced immediate collapse: Source A insists crowds “demand bread, freedom, and peace now”, matching Source B urging leaders to “accept Allied armistice terms swiftly”.</p><p>Yet provenance explains sharp differences in cause. Issued by mutinying sailors during the Kiel uprising, Source A spotlights internal unrest—refusing “pointless slaughter at sea” while echoing “starving workers”. Authored by Germany’s own generals, Source B admits brutal battlefield failure—“our front lines cannot hold another week” before “total military collapse follows”.</p><p>Overall, Source B reinforces Source A powerfully: taken together, they show Germany surrendered in November 1918 because military defeat and domestic revolution struck simultaneously. That paired evidence cleanly refutes later myths claiming Germany’s army remained undefeated—showing domestic revolution and military defeat drove surrender side by side.</p>"
               }
             },
-            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks."
+            "examiner_tip": "Explicitly explain BOTH where Sources A and B agree AND where they differ, then give a clear overall extent judgement. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Points of Agreement + Points of Difference + Extent Verdict • 12 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Cross-Reference Agreement (Source B Supporting Source A)",
+                  "prompt": "Quote specific claims or details where Source B directly agrees with or reinforces Source A.",
+                  "starter": "Source B strongly supports Source A where both show..., as Source A notes \"...\" and Source B confirms \"...\""
+                },
+                {
+                  "letter": "2",
+                  "name": "Cross-Reference Difference (Where Source B Diverges)",
+                  "prompt": "Identify specific points where Source B contradicts, adds a different angle to, or differs in tone/emphasis from Source A.",
+                  "starter": "However, Source B differs from Source A because while Source A emphasises..., Source B suggests..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Extent Judgement (“How Far”)",
+                  "prompt": "Deliver one clear closing judgement on how far Source B supports Source A overall.",
+                  "starter": "Overall, Source B supports Source A only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Source B supports the evidence of Source A in showing that...",
+                "However, there is a clear difference in emphasis/detail because Source B...",
+                "Overall, Source B supports Source A to a limited / substantial extent because..."
+              ],
+              "connectives_label": "Cross-Referencing Connectives",
+              "connectives_bank": [
+                "Similarly",
+                "This is corroborated by",
+                "However, Source B differs",
+                "In contrast",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Bulgaria & Ottoman collapse",
+                "Austria-Hungary",
+                "Kiel Mutiny",
+                "Nationwide revolution",
+                "Abdication",
+                "Philipp Scheidemann",
+                "Compiègne",
+                "Armistice"
+              ],
+              "red_flags": [
+                "You MUST identify BOTH agreement AND difference across Sources A and B to reach Level 3 (5–8/8).",
+                "Do not summarise Source A and Source B in isolation — cross-reference them directly side-by-side."
+              ],
+              "checklist": [
+                "Quoted specific details showing agreement between Sources A and B.",
+                "Identified concrete differences in content, emphasis, or tone.",
+                "Closed with a clear judgement answering “How far does Source B support Source A?”."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "type": "igcse_edexcel_interp_16",
@@ -14306,7 +16264,65 @@ export default {
                 "text": "<p>Extract C argues that the Kiel Mutiny and spreading revolution forced German leaders into signing the 11 November 1918 Armistice. Assessed carefully against Sources A and B and autumn 1918 chronology, domestic mutiny undeniably accelerated Germany’s final collapse—yet military defeat initiated armistice negotiations weeks earlier.</p><p>Supporting Extract C, Source A vividly illuminates how fiercely anger erupted inside Kiel on 4 November 1918: refusing “pointless slaughter at sea”, sailors joined “starving workers” demanding “bread, freedom, and peace now”. Within days, revolutionary councils toppled state governments, forced Kaiser Wilhelm II to abdicate (9 November), and handed power to civilian ministers anxious to end bloodshed and contain extremist upheaval before signing at Compiègne on 11 November.</p><p>However, Source B directly disproves Extract C’s suggestion that mutiny came first. Germany’s own High Command admitted bluntly “our front lines cannot hold another week”, fearing “total military collapse”. Historical dates seal this point unmistakably: General Ludendorff demanded urgent armistice talks on 29 September 1918—over four full weeks before Kiel erupted—precisely because Allied Hundred Days assaults smashed the Hindenburg Line and captured 385,000 German soldiers.</p><p>Equally decisive, collapsing German allies Bulgaria (September), Ottoman Turkey (October), and Austria–Hungary (early November) left Germany totally isolated alongside Britain’s relentless naval blockade starving civilians and draining oil and ammo.</p><p>Overall, I only partially agree with Extract C. The Kiel Mutiny delivered the dramatic political finish—sweeping away the Kaiser and making delay impossible—yet overwhelming Allied battlefield defeat across summer and autumn 1918 was the true fundamental cause forcing Germany to sign the Armistice. Weighing military collapse beside domestic revolt refutes that myth cleanly—showing Germany signed the Armistice because battle lines broke and home-front patience ended together. Chronology proves Ludendorff initiated peace requests in late September, long before Kiel’s sailors turned inevitable defeat into sudden revolution. Assessed across Extract C, Sources A and B, and wider evidence, balanced historical judgement remains stronger than sweeping single-cause claims. Each factor interacted powerfully throughout 1905–18 rather than operating in isolation.</p>"
               }
             },
-            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks."
+            "examiner_tip": "Integrate Extract C, Sources A and B, and precise own knowledge directly, ending with a sustained judgement on how far you agree. Zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "Test Extract C + Integrate Sources A & B + Own Knowledge + Verdict • 25 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Case Supporting Extract C’s Interpretation",
+                  "prompt": "Quote Extract C’s central claim on Kiel Mutiny, Abdication & Armistice (November 1918), then test it using supporting evidence from Source A/B AND precise own knowledge.",
+                  "starter": "There is strong support for Extract C’s view that..., corroborated by Source... and contextual evidence such as..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Challenge & Counter-Evidence (Sources + Own Knowledge)",
+                  "prompt": "Cross-check Extract C against Source A: 4 November 1918 Kiel sailors’ leaflet demanding peace and Source B: Early November German High Command admitting lines broke plus your own contextual knowledge. Explain what Extract C exaggerates or overlooks.",
+                  "starter": "However, Extract C’s interpretation can be challenged because Source... and wider historical evidence show..."
+                },
+                {
+                  "letter": "3",
+                  "name": "Sustained Criteria-Led Verdict",
+                  "prompt": "Weigh the sources and your contextual knowledge to deliver a clear judgement on how far you agree with Extract C.",
+                  "starter": "In conclusion, I agree with Extract C only partially / to a large extent because..."
+                }
+              ],
+              "sentence_starters": [
+                "Extract C’s interpretation is convincing where it argues..., supported by Source... and...",
+                "However, Source... challenges this picture by revealing..., which is confirmed by own knowledge of...",
+                "Weighing Extract C against Sources A, B, and wider context, the most accurate judgement is that..."
+              ],
+              "connectives_label": "Interpretation & Evidence Connectives",
+              "connectives_bank": [
+                "Corroborated by",
+                "However, Source B challenges",
+                "From own knowledge",
+                "More convincingly",
+                "In conclusion"
+              ],
+              "vocab_bank": [
+                "Bulgaria & Ottoman collapse",
+                "Austria-Hungary",
+                "Kiel Mutiny",
+                "Nationwide revolution",
+                "Abdication",
+                "Philipp Scheidemann",
+                "Compiègne",
+                "Armistice"
+              ],
+              "red_flags": [
+                "Omitting either the provided sources (Extract C + Sources A & B) OR independent own knowledge caps marks heavily.",
+                "Zero SPaG marks on Pearson Edexcel 4HI1 — spend your energy on sharp AO3/AO4 evaluation."
+              ],
+              "checklist": [
+                "Explicitly tested Extract C’s interpretation both FOR and AGAINST.",
+                "Integrated concrete details from Sources A and B alongside precise own knowledge.",
+                "Reached a sustained overall verdict on how far you agree."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25"
           }
         ]
       },

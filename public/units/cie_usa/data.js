@@ -1084,7 +1084,60 @@ export default {
                 "text": "Throughout the 1920s, Republican presidents Harding, Coolidge, and Hoover practised laissez-faire policies, keeping rules off big business. They cut taxes heavily so wealthy owners invested profits back into factories. In 1922, the Fordney-McCumber tariff raised taxes on foreign imports to protect American manufacturers. Finally, promoting rugged individualism boosted business confidence and limited trade union interference."
               }
             },
-            "model": "Throughout the 1920s, Republican presidents Harding, Coolidge, and Hoover practised laissez-faire policies, keeping rules off big business. They cut taxes heavily so wealthy owners invested profits back into factories. In 1922, the Fordney-McCumber tariff raised taxes on foreign imports to protect American manufacturers. Finally, promoting rugged individualism boosted business confidence and limited trade union interference."
+            "model": "Throughout the 1920s, Republican presidents Harding, Coolidge, and Hoover practised laissez-faire policies, keeping rules off big business. They cut taxes heavily so wealthy owners invested profits back into factories. In 1922, the Fordney-McCumber tariff raised taxes on foreign imports to protect American manufacturers. Finally, promoting rugged individualism boosted business confidence and limited trade union interference.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Causes of the 1920s Economic Boom & Republican Policies. No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Causes of the 1920s Economic Boom & Republican Policies.",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Laissez-faire",
+                "Fordney-McCumber tariff",
+                "Rugged individualism",
+                "Mass advertising",
+                "Mail-order catalogues",
+                "Hire purchase credit",
+                "Consumer spending",
+                "Raw materials"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 3"
           },
           {
             "id": "cie_usa_l1_q2",
@@ -1111,7 +1164,60 @@ export default {
                 "text": "<p>First, powerful new marketing created constant desire for modern goods across both city and countryside. Mass advertising across giant billboards, glossy magazines, and lively radio shows persuaded shoppers that owning radios, electric fridges, and vacuum cleaners brought happy family life and modern social status. Meanwhile, thick mail-order catalogues from firms like Sears, Roebuck shipped modern clothes, tools, and even flat-pack homes straight to rural doorsteps twenty miles outside major towns, pulling farm households into the same national shopping wave.</p>\n<p>Second, hire purchase credit removed the old barrier of saving full cash beforehand. Families could buy now and pay later in small monthly instalments, funding nearly three-quarters of all cars and radios sold by 1929. Combined with rising skilled factory wages, tax cuts boosting big business confidence, and abundant domestic raw materials keeping prices low, consumer spending soared dramatically—even though it quietly piled up risky household debt if wages ever dipped.</p>"
               }
             },
-            "model": "<p>First, powerful new marketing created constant desire for modern goods across both city and countryside. Mass advertising across giant billboards, glossy magazines, and lively radio shows persuaded shoppers that owning radios, electric fridges, and vacuum cleaners brought happy family life and modern social status. Meanwhile, thick mail-order catalogues from firms like Sears, Roebuck shipped modern clothes, tools, and even flat-pack homes straight to rural doorsteps twenty miles outside major towns, pulling farm households into the same national shopping wave.</p>\n<p>Second, hire purchase credit removed the old barrier of saving full cash beforehand. Families could buy now and pay later in small monthly instalments, funding nearly three-quarters of all cars and radios sold by 1929. Combined with rising skilled factory wages, tax cuts boosting big business confidence, and abundant domestic raw materials keeping prices low, consumer spending soared dramatically—even though it quietly piled up risky household debt if wages ever dipped.</p>"
+            "model": "<p>First, powerful new marketing created constant desire for modern goods across both city and countryside. Mass advertising across giant billboards, glossy magazines, and lively radio shows persuaded shoppers that owning radios, electric fridges, and vacuum cleaners brought happy family life and modern social status. Meanwhile, thick mail-order catalogues from firms like Sears, Roebuck shipped modern clothes, tools, and even flat-pack homes straight to rural doorsteps twenty miles outside major towns, pulling farm households into the same national shopping wave.</p>\n<p>Second, hire purchase credit removed the old barrier of saving full cash beforehand. Families could buy now and pay later in small monthly instalments, funding nearly three-quarters of all cars and radios sold by 1929. Combined with rising skilled factory wages, tax cuts boosting big business confidence, and abundant domestic raw materials keeping prices low, consumer spending soared dramatically—even though it quietly piled up risky household debt if wages ever dipped.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Causes of the 1920s Economic Boom & Republican Policies. Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Causes of the 1920s Economic Boom & Republican Policies, prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Laissez-faire",
+                "Fordney-McCumber tariff",
+                "Rugged individualism",
+                "Mass advertising",
+                "Mail-order catalogues",
+                "Hire purchase credit",
+                "Consumer spending",
+                "Raw materials"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_usa_l1_q3",
@@ -1138,7 +1244,66 @@ export default {
                 "text": "<p>On the one hand, Republican laissez-faire policies unmistakably stimulated rapid industrial growth during the 1920s. Presidents Harding, Coolidge, and Hoover championed rugged individualism and avoided strict government rules, building immense big business confidence because owners trusted ministers would not raise taxes or back trade unions. Heavy income tax cuts left wealthy owners with more capital to expand plants, while the 1922 Fordney-McCumber tariff raised import taxes sharply so foreign competitors could not undercut American goods. Without such favourable policies, investors might have expanded far more cautiously after 1919.</p>\n<p>On the other hand, government policy alone could not create America’s underlying economic muscle. The First World War gave the United States a massive head start, bringing rich profits from supplying Britain and France while Europe suffered bombed towns, lost global markets, and heavy debts. Domestically, abundant raw materials—coal, iron, oil, and timber—paired with cheap new electricity kept factory costs remarkably low compared with older European steam plants. Equally vital, mass advertising, mail-order catalogues from firms like Sears, Roebuck, and hire purchase credit ignited unprecedented consumer spending by letting families fund nearly three-quarters of car and radio purchases in small monthly instalments.</p>\n<p>Overall, I only partly agree with the statement. Republican policies certainly protected and amplified the boom by rewarding investors and blocking foreign imports. Yet the deeper engine came from America’s wartime windfall, rich raw materials, cheap electric power, and credit-fuelled consumer demand—which together pushed output far beyond what tax cuts alone could ever achieve, even while quietly stacking up risky debt.</p>"
               }
             },
-            "model": "<p>On the one hand, Republican laissez-faire policies unmistakably stimulated rapid industrial growth during the 1920s. Presidents Harding, Coolidge, and Hoover championed rugged individualism and avoided strict government rules, building immense big business confidence because owners trusted ministers would not raise taxes or back trade unions. Heavy income tax cuts left wealthy owners with more capital to expand plants, while the 1922 Fordney-McCumber tariff raised import taxes sharply so foreign competitors could not undercut American goods. Without such favourable policies, investors might have expanded far more cautiously after 1919.</p>\n<p>On the other hand, government policy alone could not create America’s underlying economic muscle. The First World War gave the United States a massive head start, bringing rich profits from supplying Britain and France while Europe suffered bombed towns, lost global markets, and heavy debts. Domestically, abundant raw materials—coal, iron, oil, and timber—paired with cheap new electricity kept factory costs remarkably low compared with older European steam plants. Equally vital, mass advertising, mail-order catalogues from firms like Sears, Roebuck, and hire purchase credit ignited unprecedented consumer spending by letting families fund nearly three-quarters of car and radio purchases in small monthly instalments.</p>\n<p>Overall, I only partly agree with the statement. Republican policies certainly protected and amplified the boom by rewarding investors and blocking foreign imports. Yet the deeper engine came from America’s wartime windfall, rich raw materials, cheap electric power, and credit-fuelled consumer demand—which together pushed output far beyond what tax cuts alone could ever achieve, even while quietly stacking up risky debt.</p>"
+            "model": "<p>On the one hand, Republican laissez-faire policies unmistakably stimulated rapid industrial growth during the 1920s. Presidents Harding, Coolidge, and Hoover championed rugged individualism and avoided strict government rules, building immense big business confidence because owners trusted ministers would not raise taxes or back trade unions. Heavy income tax cuts left wealthy owners with more capital to expand plants, while the 1922 Fordney-McCumber tariff raised import taxes sharply so foreign competitors could not undercut American goods. Without such favourable policies, investors might have expanded far more cautiously after 1919.</p>\n<p>On the other hand, government policy alone could not create America’s underlying economic muscle. The First World War gave the United States a massive head start, bringing rich profits from supplying Britain and France while Europe suffered bombed towns, lost global markets, and heavy debts. Domestically, abundant raw materials—coal, iron, oil, and timber—paired with cheap new electricity kept factory costs remarkably low compared with older European steam plants. Equally vital, mass advertising, mail-order catalogues from firms like Sears, Roebuck, and hire purchase credit ignited unprecedented consumer spending by letting families fund nearly three-quarters of car and radio purchases in small monthly instalments.</p>\n<p>Overall, I only partly agree with the statement. Republican policies certainly protected and amplified the boom by rewarding investors and blocking foreign imports. Yet the deeper engine came from America’s wartime windfall, rich raw materials, cheap electric power, and credit-fuelled consumer demand—which together pushed output far beyond what tax cuts alone could ever achieve, even while quietly stacking up risky debt.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Republican laissez-faire policies were the main reason for the 1920s economic boom”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Republican laissez-faire policies were the main reason for the 1920s economic boom” is persuasive, using precise names, dates, and events from Causes of the 1920s Economic Boom & Republican Policies and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Laissez-faire",
+                "Fordney-McCumber tariff",
+                "Rugged individualism",
+                "Mass advertising",
+                "Mail-order catalogues",
+                "Hire purchase credit",
+                "Consumer spending",
+                "Raw materials"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 3"
           }
         ]
       },
@@ -1340,7 +1505,7 @@ export default {
             "paired_prose_hash": "a642990a3c",
             "question": "Why did rugged individualism boost big business confidence?",
             "img": "/images/cie_usa/atlas/cie_usa_era_1_boom_1919_1929.svg",
-            "image": "/images/cie_usa/atlas/cie_usa_era_1_boom_1919_1929.svg",
+            "image": "/images/aqa_america_opportunity/l01_b1_ford_factory_cars.jpg",
             "caption": "Reference Map: Northern industrial boom hubs contrasted with struggling farms and the Jim Crow South, 1919–1929 (HistoryStep GIS).",
             "mode": "contain"
           },
@@ -2227,7 +2392,60 @@ export default {
                 "text": "Inside Highland Park, Michigan, Ford mounted unfinished Model T chassis onto electric moving belts carrying cars past standing workers. Each worker performed one narrow task repeatedly, such as fitting a wheel or tightening a bolt. Strict standardisation meant identical black parts needed zero custom fitting. Build time plunged from twelve hours to ninety-three minutes, rolling a finished car off the line every ten seconds."
               }
             },
-            "model": "Inside Highland Park, Michigan, Ford mounted unfinished Model T chassis onto electric moving belts carrying cars past standing workers. Each worker performed one narrow task repeatedly, such as fitting a wheel or tightening a bolt. Strict standardisation meant identical black parts needed zero custom fitting. Build time plunged from twelve hours to ninety-three minutes, rolling a finished car off the line every ten seconds."
+            "model": "Inside Highland Park, Michigan, Ford mounted unfinished Model T chassis onto electric moving belts carrying cars past standing workers. Each worker performed one narrow task repeatedly, such as fitting a wheel or tightening a bolt. Strict standardisation meant identical black parts needed zero custom fitting. Build time plunged from twelve hours to ninety-three minutes, rolling a finished car off the line every ten seconds.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Henry Ford, Assembly Line & Mass Production. No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Henry Ford, Assembly Line & Mass Production.",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Model T car",
+                "Standardisation",
+                "Moving assembly line",
+                "Spin-off boom",
+                "Road building",
+                "Suburbs",
+                "Five-dollar day",
+                "Anti-union control"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5"
           },
           {
             "id": "cie_usa_l2_q2",
@@ -2254,7 +2472,60 @@ export default {
                 "text": "<p>First, the moving assembly line removed wasted motion inside Ford’s Highland Park factory. Rather than teams of craftsmen walking slowly around a single parked car collecting parts, unfinished Model T chassis glided steadily past standing workers on electric belts. Each employee repeated one narrow task—such as tightening a bolt or fitting a wheel—over and over again, allowing rapid specialisation without needing years of traditional craft training.</p>\n<p>Second, ruthless standardisation sped up every stage of production. Famous for declaring customers could have any colour as long as it was black, Ford ensured every chassis used identical interchangeable parts. Build time for a single Model T plunged from twelve hours down to just ninety-three minutes, and at peak speed a brand-new car emerged every ten seconds. Slashing prices from $850 to under $300 sold over fifteen million cars and sparked rivals in radios, fridges, and food canning to copy Ford’s system swiftly.</p>"
               }
             },
-            "model": "<p>First, the moving assembly line removed wasted motion inside Ford’s Highland Park factory. Rather than teams of craftsmen walking slowly around a single parked car collecting parts, unfinished Model T chassis glided steadily past standing workers on electric belts. Each employee repeated one narrow task—such as tightening a bolt or fitting a wheel—over and over again, allowing rapid specialisation without needing years of traditional craft training.</p>\n<p>Second, ruthless standardisation sped up every stage of production. Famous for declaring customers could have any colour as long as it was black, Ford ensured every chassis used identical interchangeable parts. Build time for a single Model T plunged from twelve hours down to just ninety-three minutes, and at peak speed a brand-new car emerged every ten seconds. Slashing prices from $850 to under $300 sold over fifteen million cars and sparked rivals in radios, fridges, and food canning to copy Ford’s system swiftly.</p>"
+            "model": "<p>First, the moving assembly line removed wasted motion inside Ford’s Highland Park factory. Rather than teams of craftsmen walking slowly around a single parked car collecting parts, unfinished Model T chassis glided steadily past standing workers on electric belts. Each employee repeated one narrow task—such as tightening a bolt or fitting a wheel—over and over again, allowing rapid specialisation without needing years of traditional craft training.</p>\n<p>Second, ruthless standardisation sped up every stage of production. Famous for declaring customers could have any colour as long as it was black, Ford ensured every chassis used identical interchangeable parts. Build time for a single Model T plunged from twelve hours down to just ninety-three minutes, and at peak speed a brand-new car emerged every ten seconds. Slashing prices from $850 to under $300 sold over fifteen million cars and sparked rivals in radios, fridges, and food canning to copy Ford’s system swiftly.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Henry Ford, Assembly Line & Mass Production. Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Henry Ford, Assembly Line & Mass Production, prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Model T car",
+                "Standardisation",
+                "Moving assembly line",
+                "Spin-off boom",
+                "Road building",
+                "Suburbs",
+                "Five-dollar day",
+                "Anti-union control"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_usa_l2_q3",
@@ -2281,7 +2552,66 @@ export default {
                 "text": "<p>On the one hand, Henry Ford undeniably offered exceptional wages and consumer freedom for ordinary American families in the 1920s. Facing high staff quits on his new belt, Ford stunned rivals in 1914 by doubling pay to the famous five-dollar day. That generous wage gave workers enough spare cash to raise living standards, escape crowded tenements via paved roads into suburbs, and even afford the under-$300 Model T cars they built themselves. Beyond Detroit, Ford’s spin-off boom created millions of steady jobs across steel, rubber, glass, oil, and highway construction.</p>\n<p>On the other hand, high wages stood versus punishing workplace discipline and lost dignity inside Highland Park. Performing one tiny motion every ten seconds on the moving assembly line turned skilled craftwork into numb, exhausting repetitive work. Strict rules forbade workers to sit, talk, whistle, or smoke during shifts, leaving employees feeling like tiny cogs in a speeding machine. Worse still, Ford fiercely resisted workers’ rights through spies and violent guards enforcing ruthless anti-union control—intimidation and beatings ensured organisers could never protect workers’ hours or safety.</p>\n<p>Overall, I only partly agree with the statement. Financially, Ford’s five-dollar day and cheaper cars transformed material comfort for loyal workers. Yet judged by workplace freedom, daily wellbeing, and union rights, life on his belt came at a steep human cost that left workers deeply controlled.</p>"
               }
             },
-            "model": "<p>On the one hand, Henry Ford undeniably offered exceptional wages and consumer freedom for ordinary American families in the 1920s. Facing high staff quits on his new belt, Ford stunned rivals in 1914 by doubling pay to the famous five-dollar day. That generous wage gave workers enough spare cash to raise living standards, escape crowded tenements via paved roads into suburbs, and even afford the under-$300 Model T cars they built themselves. Beyond Detroit, Ford’s spin-off boom created millions of steady jobs across steel, rubber, glass, oil, and highway construction.</p>\n<p>On the other hand, high wages stood versus punishing workplace discipline and lost dignity inside Highland Park. Performing one tiny motion every ten seconds on the moving assembly line turned skilled craftwork into numb, exhausting repetitive work. Strict rules forbade workers to sit, talk, whistle, or smoke during shifts, leaving employees feeling like tiny cogs in a speeding machine. Worse still, Ford fiercely resisted workers’ rights through spies and violent guards enforcing ruthless anti-union control—intimidation and beatings ensured organisers could never protect workers’ hours or safety.</p>\n<p>Overall, I only partly agree with the statement. Financially, Ford’s five-dollar day and cheaper cars transformed material comfort for loyal workers. Yet judged by workplace freedom, daily wellbeing, and union rights, life on his belt came at a steep human cost that left workers deeply controlled.</p>"
+            "model": "<p>On the one hand, Henry Ford undeniably offered exceptional wages and consumer freedom for ordinary American families in the 1920s. Facing high staff quits on his new belt, Ford stunned rivals in 1914 by doubling pay to the famous five-dollar day. That generous wage gave workers enough spare cash to raise living standards, escape crowded tenements via paved roads into suburbs, and even afford the under-$300 Model T cars they built themselves. Beyond Detroit, Ford’s spin-off boom created millions of steady jobs across steel, rubber, glass, oil, and highway construction.</p>\n<p>On the other hand, high wages stood versus punishing workplace discipline and lost dignity inside Highland Park. Performing one tiny motion every ten seconds on the moving assembly line turned skilled craftwork into numb, exhausting repetitive work. Strict rules forbade workers to sit, talk, whistle, or smoke during shifts, leaving employees feeling like tiny cogs in a speeding machine. Worse still, Ford fiercely resisted workers’ rights through spies and violent guards enforcing ruthless anti-union control—intimidation and beatings ensured organisers could never protect workers’ hours or safety.</p>\n<p>Overall, I only partly agree with the statement. Financially, Ford’s five-dollar day and cheaper cars transformed material comfort for loyal workers. Yet judged by workplace freedom, daily wellbeing, and union rights, life on his belt came at a steep human cost that left workers deeply controlled.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against the stated view on Henry Ford, Assembly Line & Mass Production) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why the stated view on Henry Ford, Assembly Line & Mass Production is persuasive, using precise names, dates, and events from Henry Ford, Assembly Line & Mass Production and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Model T car",
+                "Standardisation",
+                "Moving assembly line",
+                "Spin-off boom",
+                "Road building",
+                "Suburbs",
+                "Five-dollar day",
+                "Anti-union control"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5"
           }
         ]
       },
@@ -3370,7 +3700,60 @@ export default {
                 "text": "After wartime demand ended, European competition returned while retaliatory tariffs blocked US farm exports abroad. New tractors caused severe overproduction, driving falling crop prices that halved rural incomes. Unable to repay wartime loans, over 600,000 families suffered farm bankruptcies while rural banks collapsed. Roughly six million Americans left the countryside, including Black sharecroppers, as Republicans blocked federal price-support bills."
               }
             },
-            "model": "After wartime demand ended, European competition returned while retaliatory tariffs blocked US farm exports abroad. New tractors caused severe overproduction, driving falling crop prices that halved rural incomes. Unable to repay wartime loans, over 600,000 families suffered farm bankruptcies while rural banks collapsed. Roughly six million Americans left the countryside, including Black sharecroppers, as Republicans blocked federal price-support bills."
+            "model": "After wartime demand ended, European competition returned while retaliatory tariffs blocked US farm exports abroad. New tractors caused severe overproduction, driving falling crop prices that halved rural incomes. Unable to repay wartime loans, over 600,000 families suffered farm bankruptcies while rural banks collapsed. Roughly six million Americans left the countryside, including Black sharecroppers, as Republicans blocked federal price-support bills.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Farmers, Old Industries & Uneven Prosperity. No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Farmers, Old Industries & Uneven Prosperity.",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Overproduction",
+                "Falling crop prices",
+                "European competition",
+                "Farm bankruptcies",
+                "Traditional coal and textiles",
+                "Unequal wealth",
+                "Sharecroppers",
+                "Reservations"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7"
           },
           {
             "id": "cie_usa_l3_q2",
@@ -3397,7 +3780,60 @@ export default {
                 "text": "<p>First, severe overproduction and collapsing overseas demand crushed farm incomes straight after 1918. During the First World War, American farmers had borrowed heavily to buy land and tractors supplying hungry Allied armies. Once peace returned and European farms recovered, foreign demand dropped sharply—while retaliatory tariffs struck back against America’s 1922 Fordney-McCumber duties, blocking US wheat and cotton exports abroad. Modern tractors and fertilisers kept harvests overflowing anyway, flooding home markets and pushing crop prices steeply downward.</p>\n<p>Second, heavy wartime debts turned falling prices into total ruin for millions of rural households. Unable to cover bank loans or mortgages on collapsing earnings, thousands of small farms went bankrupt every year during the supposedly booming 1920s. Rural families frequently lacked electric power and running water, missing out almost entirely on the glittering appliances filling wealthy city shops.</p>"
               }
             },
-            "model": "<p>First, severe overproduction and collapsing overseas demand crushed farm incomes straight after 1918. During the First World War, American farmers had borrowed heavily to buy land and tractors supplying hungry Allied armies. Once peace returned and European farms recovered, foreign demand dropped sharply—while retaliatory tariffs struck back against America’s 1922 Fordney-McCumber duties, blocking US wheat and cotton exports abroad. Modern tractors and fertilisers kept harvests overflowing anyway, flooding home markets and pushing crop prices steeply downward.</p>\n<p>Second, heavy wartime debts turned falling prices into total ruin for millions of rural households. Unable to cover bank loans or mortgages on collapsing earnings, thousands of small farms went bankrupt every year during the supposedly booming 1920s. Rural families frequently lacked electric power and running water, missing out almost entirely on the glittering appliances filling wealthy city shops.</p>"
+            "model": "<p>First, severe overproduction and collapsing overseas demand crushed farm incomes straight after 1918. During the First World War, American farmers had borrowed heavily to buy land and tractors supplying hungry Allied armies. Once peace returned and European farms recovered, foreign demand dropped sharply—while retaliatory tariffs struck back against America’s 1922 Fordney-McCumber duties, blocking US wheat and cotton exports abroad. Modern tractors and fertilisers kept harvests overflowing anyway, flooding home markets and pushing crop prices steeply downward.</p>\n<p>Second, heavy wartime debts turned falling prices into total ruin for millions of rural households. Unable to cover bank loans or mortgages on collapsing earnings, thousands of small farms went bankrupt every year during the supposedly booming 1920s. Rural families frequently lacked electric power and running water, missing out almost entirely on the glittering appliances filling wealthy city shops.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Farmers, Old Industries & Uneven Prosperity. Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Farmers, Old Industries & Uneven Prosperity, prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Overproduction",
+                "Falling crop prices",
+                "European competition",
+                "Farm bankruptcies",
+                "Traditional coal and textiles",
+                "Unequal wealth",
+                "Sharecroppers",
+                "Reservations"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_usa_l3_q3",
@@ -3424,7 +3860,66 @@ export default {
                 "text": "<p>On the one hand, the 1920s boom transformed living standards for a large slice of urban, middle-class, and skilled working-class America. Driven by Henry Ford’s Model T, moving assembly lines, electricity, and mass advertising, consumer spending surged. Millions bought cars, radios, fridges, and suburban homes on hire purchase credit, enjoying rising wages, paved highways, and modern leisure unthinkable before 1914. Big business owners and shareholders saw extraordinary profits while cities glittered with skyscrapers.</p>\n<p>On the other hand, prosperity was painfully uneven and bypassed tens of millions. Across rural America, revived European competition, retaliatory tariffs, and tractor overproduction sparked falling crop prices and over 600,000 farm bankruptcies—driving six million people off the land. Older coal mines, New England textiles, railways, and shipbuilding declined starkly beside booming car towns. Worse still, stark unequal wealth left the richest five per cent taking one-third of income while two-fifths of families hovered near poverty. Racism and neglect trapped Black Americans (often sharecroppers or menial city workers), recent immigrants, and Native Americans on poor reservations in low wages and hardship even after 1924 citizenship.</p>\n<p>Overall, I mostly disagree with the statement. While the Roaring Twenties brought real prosperity to booming northern cities and wealthier investors, huge swathes of rural, traditional-industry, and minority America experienced stagnation or crisis—leaving dangerously thin domestic demand beneath the glittering boom by 1929.</p>"
               }
             },
-            "model": "<p>On the one hand, the 1920s boom transformed living standards for a large slice of urban, middle-class, and skilled working-class America. Driven by Henry Ford’s Model T, moving assembly lines, electricity, and mass advertising, consumer spending surged. Millions bought cars, radios, fridges, and suburban homes on hire purchase credit, enjoying rising wages, paved highways, and modern leisure unthinkable before 1914. Big business owners and shareholders saw extraordinary profits while cities glittered with skyscrapers.</p>\n<p>On the other hand, prosperity was painfully uneven and bypassed tens of millions. Across rural America, revived European competition, retaliatory tariffs, and tractor overproduction sparked falling crop prices and over 600,000 farm bankruptcies—driving six million people off the land. Older coal mines, New England textiles, railways, and shipbuilding declined starkly beside booming car towns. Worse still, stark unequal wealth left the richest five per cent taking one-third of income while two-fifths of families hovered near poverty. Racism and neglect trapped Black Americans (often sharecroppers or menial city workers), recent immigrants, and Native Americans on poor reservations in low wages and hardship even after 1924 citizenship.</p>\n<p>Overall, I mostly disagree with the statement. While the Roaring Twenties brought real prosperity to booming northern cities and wealthier investors, huge swathes of rural, traditional-industry, and minority America experienced stagnation or crisis—leaving dangerously thin domestic demand beneath the glittering boom by 1929.</p>"
+            "model": "<p>On the one hand, the 1920s boom transformed living standards for a large slice of urban, middle-class, and skilled working-class America. Driven by Henry Ford’s Model T, moving assembly lines, electricity, and mass advertising, consumer spending surged. Millions bought cars, radios, fridges, and suburban homes on hire purchase credit, enjoying rising wages, paved highways, and modern leisure unthinkable before 1914. Big business owners and shareholders saw extraordinary profits while cities glittered with skyscrapers.</p>\n<p>On the other hand, prosperity was painfully uneven and bypassed tens of millions. Across rural America, revived European competition, retaliatory tariffs, and tractor overproduction sparked falling crop prices and over 600,000 farm bankruptcies—driving six million people off the land. Older coal mines, New England textiles, railways, and shipbuilding declined starkly beside booming car towns. Worse still, stark unequal wealth left the richest five per cent taking one-third of income while two-fifths of families hovered near poverty. Racism and neglect trapped Black Americans (often sharecroppers or menial city workers), recent immigrants, and Native Americans on poor reservations in low wages and hardship even after 1924 citizenship.</p>\n<p>Overall, I mostly disagree with the statement. While the Roaring Twenties brought real prosperity to booming northern cities and wealthier investors, huge swathes of rural, traditional-industry, and minority America experienced stagnation or crisis—leaving dangerously thin domestic demand beneath the glittering boom by 1929.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Most Americans shared in the prosperity of the 1920s economic boom”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Most Americans shared in the prosperity of the 1920s economic boom” is persuasive, using precise names, dates, and events from Farmers, Old Industries & Uneven Prosperity and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Overproduction",
+                "Falling crop prices",
+                "European competition",
+                "Farm bankruptcies",
+                "Traditional coal and textiles",
+                "Unequal wealth",
+                "Sharecroppers",
+                "Reservations"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7"
           }
         ]
       },
@@ -4513,7 +5008,60 @@ export default {
                 "text": "The 1920s created America’s first shared national culture. Black musicians like Bessie Smith and Louis Armstrong drove the Jazz Age, broadcast into over ten million homes via cheap radio sets. Hollywood cinema sold roughly ninety million tickets weekly, revolutionised by 1927’s sound talkie The Jazz Singer. Meanwhile, sport heroes like baseball star Babe Ruth and boxer Jack Dempsey packed massive stadiums nationwide."
               }
             },
-            "model": "The 1920s created America’s first shared national culture. Black musicians like Bessie Smith and Louis Armstrong drove the Jazz Age, broadcast into over ten million homes via cheap radio sets. Hollywood cinema sold roughly ninety million tickets weekly, revolutionised by 1927’s sound talkie The Jazz Singer. Meanwhile, sport heroes like baseball star Babe Ruth and boxer Jack Dempsey packed massive stadiums nationwide."
+            "model": "The 1920s created America’s first shared national culture. Black musicians like Bessie Smith and Louis Armstrong drove the Jazz Age, broadcast into over ten million homes via cheap radio sets. Hollywood cinema sold roughly ninety million tickets weekly, revolutionised by 1927’s sound talkie The Jazz Singer. Meanwhile, sport heroes like baseball star Babe Ruth and boxer Jack Dempsey packed massive stadiums nationwide.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Roaring Twenties, Popular Culture & Changing Roles of Women. No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Roaring Twenties, Popular Culture & Changing Roles of Women.",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Jazz Age",
+                "Radio",
+                "Talkies",
+                "Babe Ruth",
+                "Nineteenth Amendment",
+                "Flappers",
+                "Modern household appliances",
+                "Traditional rural views"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9"
           },
           {
             "id": "cie_usa_l4_q2",
@@ -4540,7 +5088,60 @@ export default {
                 "text": "<p>First, legal rights and expanding paid work increased women’s independence. Winning the vote under the Nineteenth Amendment in 1920 boosted confidence, while booming offices, shops, and telephone switchboards created millions of new jobs. Earning independent wages let young single women afford stylish clothes, attend jazz halls, and live away from strict family control before marrying.</p>\n<p>Second, technology and shifting fashions loosened older social rules. Modern household appliances—electric irons, vacuum cleaners, and washing machines—cut hours of heavy chores inside electrified middle-class homes. Together with easier divorce laws, this freed stylish city flappers to cut their hair into bobs, wear shorter skirts, smoke publicly, and drive cars—shocking conservative elders.  Even everyday speech, fashions, and evening routines grew noticeably more uniform nationwide as rural and city families listened to identical broadcasts, followed identical baseball scores, and watched identical Hollywood stars.</p>"
               }
             },
-            "model": "<p>First, legal rights and expanding paid work increased women’s independence. Winning the vote under the Nineteenth Amendment in 1920 boosted confidence, while booming offices, shops, and telephone switchboards created millions of new jobs. Earning independent wages let young single women afford stylish clothes, attend jazz halls, and live away from strict family control before marrying.</p>\n<p>Second, technology and shifting fashions loosened older social rules. Modern household appliances—electric irons, vacuum cleaners, and washing machines—cut hours of heavy chores inside electrified middle-class homes. Together with easier divorce laws, this freed stylish city flappers to cut their hair into bobs, wear shorter skirts, smoke publicly, and drive cars—shocking conservative elders.  Even everyday speech, fashions, and evening routines grew noticeably more uniform nationwide as rural and city families listened to identical broadcasts, followed identical baseball scores, and watched identical Hollywood stars.</p>"
+            "model": "<p>First, legal rights and expanding paid work increased women’s independence. Winning the vote under the Nineteenth Amendment in 1920 boosted confidence, while booming offices, shops, and telephone switchboards created millions of new jobs. Earning independent wages let young single women afford stylish clothes, attend jazz halls, and live away from strict family control before marrying.</p>\n<p>Second, technology and shifting fashions loosened older social rules. Modern household appliances—electric irons, vacuum cleaners, and washing machines—cut hours of heavy chores inside electrified middle-class homes. Together with easier divorce laws, this freed stylish city flappers to cut their hair into bobs, wear shorter skirts, smoke publicly, and drive cars—shocking conservative elders.  Even everyday speech, fashions, and evening routines grew noticeably more uniform nationwide as rural and city families listened to identical broadcasts, followed identical baseball scores, and watched identical Hollywood stars.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Roaring Twenties, Popular Culture & Changing Roles of Women. Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Roaring Twenties, Popular Culture & Changing Roles of Women, prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Jazz Age",
+                "Radio",
+                "Talkies",
+                "Babe Ruth",
+                "Nineteenth Amendment",
+                "Flappers",
+                "Modern household appliances",
+                "Traditional rural views"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_usa_l4_q3",
@@ -4567,7 +5168,66 @@ export default {
                 "text": "<p>On the one hand, the 1920s brought genuine breakthroughs in independence for many urban American women. Passing the Nineteenth Amendment in 1920 finally secured women’s vote nationwide. Meanwhile, expanding offices, shops, and telephone switchboards created millions of new paid jobs, handing single women their own money to rent flats, buy cars, and choose when to marry. Inside electrified middle-class homes, modern household appliances—irons, washers, and cleaners—saved hours of gruelling labour. Stylish city flappers became bold icons, cutting short bobs, wearing knee-length skirts, smoking publicly, and dancing jazz late at night.</p>\n<p>On the other hand, magazine covers exaggerated how widely that freedom actually reached. Most American women did not live like wealthy white flappers. Across the countryside, traditional rural views fiercely condemned jazz, lipstick, and late nights, while most farm wives worked dawn-to-dusk chores without electricity, running water, or modern appliances. Even inside booming cities, working women faced stark lower wages than men doing identical work, rarely reached senior leadership posts, and were often expected to resign upon marrying. Worse still, political leadership stayed overwhelmingly male despite the 1920 vote, and Black women endured double discrimination across both race and gender.</p>\n<p>Overall, I strongly disagree with the word “complete”. While the 1920s opened exciting new freedoms for young, urban, middle-class women, traditional rural life, missing appliances, lower pay, and racial barriers meant equality remained far out of reach for the majority.</p>"
               }
             },
-            "model": "<p>On the one hand, the 1920s brought genuine breakthroughs in independence for many urban American women. Passing the Nineteenth Amendment in 1920 finally secured women’s vote nationwide. Meanwhile, expanding offices, shops, and telephone switchboards created millions of new paid jobs, handing single women their own money to rent flats, buy cars, and choose when to marry. Inside electrified middle-class homes, modern household appliances—irons, washers, and cleaners—saved hours of gruelling labour. Stylish city flappers became bold icons, cutting short bobs, wearing knee-length skirts, smoking publicly, and dancing jazz late at night.</p>\n<p>On the other hand, magazine covers exaggerated how widely that freedom actually reached. Most American women did not live like wealthy white flappers. Across the countryside, traditional rural views fiercely condemned jazz, lipstick, and late nights, while most farm wives worked dawn-to-dusk chores without electricity, running water, or modern appliances. Even inside booming cities, working women faced stark lower wages than men doing identical work, rarely reached senior leadership posts, and were often expected to resign upon marrying. Worse still, political leadership stayed overwhelmingly male despite the 1920 vote, and Black women endured double discrimination across both race and gender.</p>\n<p>Overall, I strongly disagree with the word “complete”. While the 1920s opened exciting new freedoms for young, urban, middle-class women, traditional rural life, missing appliances, lower pay, and racial barriers meant equality remained far out of reach for the majority.</p>"
+            "model": "<p>On the one hand, the 1920s brought genuine breakthroughs in independence for many urban American women. Passing the Nineteenth Amendment in 1920 finally secured women’s vote nationwide. Meanwhile, expanding offices, shops, and telephone switchboards created millions of new paid jobs, handing single women their own money to rent flats, buy cars, and choose when to marry. Inside electrified middle-class homes, modern household appliances—irons, washers, and cleaners—saved hours of gruelling labour. Stylish city flappers became bold icons, cutting short bobs, wearing knee-length skirts, smoking publicly, and dancing jazz late at night.</p>\n<p>On the other hand, magazine covers exaggerated how widely that freedom actually reached. Most American women did not live like wealthy white flappers. Across the countryside, traditional rural views fiercely condemned jazz, lipstick, and late nights, while most farm wives worked dawn-to-dusk chores without electricity, running water, or modern appliances. Even inside booming cities, working women faced stark lower wages than men doing identical work, rarely reached senior leadership posts, and were often expected to resign upon marrying. Worse still, political leadership stayed overwhelmingly male despite the 1920 vote, and Black women endured double discrimination across both race and gender.</p>\n<p>Overall, I strongly disagree with the word “complete”. While the 1920s opened exciting new freedoms for young, urban, middle-class women, traditional rural life, missing appliances, lower pay, and racial barriers meant equality remained far out of reach for the majority.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Women in America experienced complete freedom during the 1920s”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Women in America experienced complete freedom during the 1920s” is persuasive, using precise names, dates, and events from Roaring Twenties, Popular Culture & Changing Roles of Women and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Jazz Age",
+                "Radio",
+                "Talkies",
+                "Babe Ruth",
+                "Nineteenth Amendment",
+                "Flappers",
+                "Modern household appliances",
+                "Traditional rural views"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9"
           }
         ]
       },
@@ -5656,7 +6316,60 @@ export default {
                 "text": "In January 1920, the Eighteenth Amendment and Volstead Act made selling, making, or transporting alcohol illegal across the United States. Strong temperance groups like the Anti-Saloon League had long argued drink caused poverty, broken homes, and violence. Wartime anti-German feeling pushed Prohibition over the line by framing German-American beer brewers as unpatriotic. Supporters hailed it as a “Noble Experiment” meant to improve national morals and productivity."
               }
             },
-            "model": "In January 1920, the Eighteenth Amendment and Volstead Act made selling, making, or transporting alcohol illegal across the United States. Strong temperance groups like the Anti-Saloon League had long argued drink caused poverty, broken homes, and violence. Wartime anti-German feeling pushed Prohibition over the line by framing German-American beer brewers as unpatriotic. Supporters hailed it as a “Noble Experiment” meant to improve national morals and productivity."
+            "model": "In January 1920, the Eighteenth Amendment and Volstead Act made selling, making, or transporting alcohol illegal across the United States. Strong temperance groups like the Anti-Saloon League had long argued drink caused poverty, broken homes, and violence. Wartime anti-German feeling pushed Prohibition over the line by framing German-American beer brewers as unpatriotic. Supporters hailed it as a “Noble Experiment” meant to improve national morals and productivity.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Prohibition, Speakeasies & Organised Crime. No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Prohibition, Speakeasies & Organised Crime.",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Eighteenth Amendment",
+                "Volstead Act",
+                "Temperance groups",
+                "Bootleggers",
+                "Speakeasies",
+                "Moonshine",
+                "Al Capone",
+                "St Valentine’s Day Massacre"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11"
           },
           {
             "id": "cie_usa_l5_q2",
@@ -5683,7 +6396,60 @@ export default {
                 "text": "<p>First, public demand completely overwhelmed the tiny force policing the law. Congress hired far too few Prohibition agents, paying them low wages to patrol thousands of miles of coastline, border, and city streets. Ordinary citizens ignored a ban many viewed as unfair meddling, fuelling booming business inside over thirty thousand hidden New York speakeasies alone—while dangerous home-made moonshine poisoned thousands of drinkers annually.</p>\n<p>Second, immense illegal profits bred violent crime and systemic corruption. Bootleggers and rumrunners imported vast fortunes in alcohol, handing crime bosses like Al Capone millions to bribe underpaid police, city judges, and politicians to look away. With law enforcement visibly broken and rival gangs gunning each other down in events like the St Valentine’s Day Massacre, respect for the law collapsed nationwide.</p>"
               }
             },
-            "model": "<p>First, public demand completely overwhelmed the tiny force policing the law. Congress hired far too few Prohibition agents, paying them low wages to patrol thousands of miles of coastline, border, and city streets. Ordinary citizens ignored a ban many viewed as unfair meddling, fuelling booming business inside over thirty thousand hidden New York speakeasies alone—while dangerous home-made moonshine poisoned thousands of drinkers annually.</p>\n<p>Second, immense illegal profits bred violent crime and systemic corruption. Bootleggers and rumrunners imported vast fortunes in alcohol, handing crime bosses like Al Capone millions to bribe underpaid police, city judges, and politicians to look away. With law enforcement visibly broken and rival gangs gunning each other down in events like the St Valentine’s Day Massacre, respect for the law collapsed nationwide.</p>"
+            "model": "<p>First, public demand completely overwhelmed the tiny force policing the law. Congress hired far too few Prohibition agents, paying them low wages to patrol thousands of miles of coastline, border, and city streets. Ordinary citizens ignored a ban many viewed as unfair meddling, fuelling booming business inside over thirty thousand hidden New York speakeasies alone—while dangerous home-made moonshine poisoned thousands of drinkers annually.</p>\n<p>Second, immense illegal profits bred violent crime and systemic corruption. Bootleggers and rumrunners imported vast fortunes in alcohol, handing crime bosses like Al Capone millions to bribe underpaid police, city judges, and politicians to look away. With law enforcement visibly broken and rival gangs gunning each other down in events like the St Valentine’s Day Massacre, respect for the law collapsed nationwide.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Prohibition, Speakeasies & Organised Crime. Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Prohibition, Speakeasies & Organised Crime, prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Eighteenth Amendment",
+                "Volstead Act",
+                "Temperance groups",
+                "Bootleggers",
+                "Speakeasies",
+                "Moonshine",
+                "Al Capone",
+                "St Valentine’s Day Massacre"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_usa_l5_q3",
@@ -5710,7 +6476,66 @@ export default {
                 "text": "<p>On the one hand, rampant corruption crippled enforcement from top to bottom during the 1920s. Illegal alcohol created a billion-dollar black market, turning criminals like Chicago’s Al Capone into wealthy bosses earning $60 million a year. Poorly paid officers stood little chance against giant cash bribes. Across major cities, corrupt police, judges, prosecutors, and even mayors accepted payoffs to ignore speakeasies, release arrested smugglers, or warn clubs before raids. That decay destroyed public respect for the law far faster than dry propaganda could repair it.</p>\n<p>On the other hand, corruption was really a symptom of two deeper flaws baked into the Noble Experiment. First, millions of ordinary Americans flatly refused to give up alcohol, creating unstoppable demand for Canadian bootleggers, 30,000 New York speakeasies, and dangerous homemade moonshine. Second, the federal government wildly underfunded enforcement—assigning barely 1,500–3,000 agents to patrol 18,000 miles of borders and coastlines against fast cars and speedboats. Even perfectly honest agents could never have blocked supply across an unwilling continent, and brutal gang warfare like the 1929 St Valentine’s Day Massacre exposed that collapse publicly.</p>\n<p>Overall, I only partly agree with the statement. Bribery and corrupt police accelerated Prohibition’s disgrace and protected bosses like Capone. Yet massive public demand combined with impossible geography and tiny staffing meant Prohibition would have failed even without widespread corruption.  Ultimately, gang violence destroyed public support fastest, while economic desperation in 1933 sealed repeal.</p>"
               }
             },
-            "model": "<p>On the one hand, rampant corruption crippled enforcement from top to bottom during the 1920s. Illegal alcohol created a billion-dollar black market, turning criminals like Chicago’s Al Capone into wealthy bosses earning $60 million a year. Poorly paid officers stood little chance against giant cash bribes. Across major cities, corrupt police, judges, prosecutors, and even mayors accepted payoffs to ignore speakeasies, release arrested smugglers, or warn clubs before raids. That decay destroyed public respect for the law far faster than dry propaganda could repair it.</p>\n<p>On the other hand, corruption was really a symptom of two deeper flaws baked into the Noble Experiment. First, millions of ordinary Americans flatly refused to give up alcohol, creating unstoppable demand for Canadian bootleggers, 30,000 New York speakeasies, and dangerous homemade moonshine. Second, the federal government wildly underfunded enforcement—assigning barely 1,500–3,000 agents to patrol 18,000 miles of borders and coastlines against fast cars and speedboats. Even perfectly honest agents could never have blocked supply across an unwilling continent, and brutal gang warfare like the 1929 St Valentine’s Day Massacre exposed that collapse publicly.</p>\n<p>Overall, I only partly agree with the statement. Bribery and corrupt police accelerated Prohibition’s disgrace and protected bosses like Capone. Yet massive public demand combined with impossible geography and tiny staffing meant Prohibition would have failed even without widespread corruption.  Ultimately, gang violence destroyed public support fastest, while economic desperation in 1933 sealed repeal.</p>"
+            "model": "<p>On the one hand, rampant corruption crippled enforcement from top to bottom during the 1920s. Illegal alcohol created a billion-dollar black market, turning criminals like Chicago’s Al Capone into wealthy bosses earning $60 million a year. Poorly paid officers stood little chance against giant cash bribes. Across major cities, corrupt police, judges, prosecutors, and even mayors accepted payoffs to ignore speakeasies, release arrested smugglers, or warn clubs before raids. That decay destroyed public respect for the law far faster than dry propaganda could repair it.</p>\n<p>On the other hand, corruption was really a symptom of two deeper flaws baked into the Noble Experiment. First, millions of ordinary Americans flatly refused to give up alcohol, creating unstoppable demand for Canadian bootleggers, 30,000 New York speakeasies, and dangerous homemade moonshine. Second, the federal government wildly underfunded enforcement—assigning barely 1,500–3,000 agents to patrol 18,000 miles of borders and coastlines against fast cars and speedboats. Even perfectly honest agents could never have blocked supply across an unwilling continent, and brutal gang warfare like the 1929 St Valentine’s Day Massacre exposed that collapse publicly.</p>\n<p>Overall, I only partly agree with the statement. Bribery and corrupt police accelerated Prohibition’s disgrace and protected bosses like Capone. Yet massive public demand combined with impossible geography and tiny staffing meant Prohibition would have failed even without widespread corruption.  Ultimately, gang violence destroyed public support fastest, while economic desperation in 1933 sealed repeal.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Corrupt police were the main reason Prohibition failed in the 1920s”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Corrupt police were the main reason Prohibition failed in the 1920s” is persuasive, using precise names, dates, and events from Prohibition, Speakeasies & Organised Crime and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Eighteenth Amendment",
+                "Volstead Act",
+                "Temperance groups",
+                "Bootleggers",
+                "Speakeasies",
+                "Moonshine",
+                "Al Capone",
+                "St Valentine’s Day Massacre"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11"
           }
         ]
       },
@@ -6799,7 +7624,60 @@ export default {
                 "text": "Ending centuries of open borders, the 1921 Emergency Quota Act capped annual arrivals at three per cent of each nationality living in the USA in 1910. The harsher 1924 National Origins Act slashed this to two per cent using 1890 census numbers. Choosing 1890 deliberately favoured white British, German, and Scandinavian Protestants while sharply reducing Jewish, Italian, and Eastern European entry—and barring Asian immigrants completely."
               }
             },
-            "model": "Ending centuries of open borders, the 1921 Emergency Quota Act capped annual arrivals at three per cent of each nationality living in the USA in 1910. The harsher 1924 National Origins Act slashed this to two per cent using 1890 census numbers. Choosing 1890 deliberately favoured white British, German, and Scandinavian Protestants while sharply reducing Jewish, Italian, and Eastern European entry—and barring Asian immigrants completely."
+            "model": "Ending centuries of open borders, the 1921 Emergency Quota Act capped annual arrivals at three per cent of each nationality living in the USA in 1910. The harsher 1924 National Origins Act slashed this to two per cent using 1890 census numbers. Choosing 1890 deliberately favoured white British, German, and Scandinavian Protestants while sharply reducing Jewish, Italian, and Eastern European entry—and barring Asian immigrants completely.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Intolerance, Ku Klux Klan, Red Scare & Immigration Quotas. No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Intolerance, Ku Klux Klan, Red Scare & Immigration Quotas.",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Red Scare",
+                "Palmer Raids",
+                "Sacco and Vanzetti",
+                "Immigration quotas",
+                "Ku Klux Klan",
+                "Jim Crow segregation",
+                "Lynching",
+                "Monkey Trial"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13"
           },
           {
             "id": "cie_usa_l6_q2",
@@ -6826,7 +7704,60 @@ export default {
                 "text": "<p>First, fear of rapid social change and newcomers powered recruitment. Conservative white Protestants worried that jazz, flappers, Catholic and Jewish immigration, and the Great Migration north were destroying traditional America. Reborn in 1915, the Klan marketed itself as a patriotic defender of old morality and Protestant power, winning broad respectability and even marching openly down Pennsylvania Avenue in Washington D.C. in 1925.</p>\n<p>Second, local authority often shielded Klan violence rather than stopping it. Mayors, sheriffs, judges, and police officers frequently joined the Klan themselves, making fair trials rare across Jim Crow states and northern towns alike. Membership surged to roughly five million before collapsing sharply after a 1925 Indiana Klan leader was convicted of brutal murder.</p>"
               }
             },
-            "model": "<p>First, fear of rapid social change and newcomers powered recruitment. Conservative white Protestants worried that jazz, flappers, Catholic and Jewish immigration, and the Great Migration north were destroying traditional America. Reborn in 1915, the Klan marketed itself as a patriotic defender of old morality and Protestant power, winning broad respectability and even marching openly down Pennsylvania Avenue in Washington D.C. in 1925.</p>\n<p>Second, local authority often shielded Klan violence rather than stopping it. Mayors, sheriffs, judges, and police officers frequently joined the Klan themselves, making fair trials rare across Jim Crow states and northern towns alike. Membership surged to roughly five million before collapsing sharply after a 1925 Indiana Klan leader was convicted of brutal murder.</p>"
+            "model": "<p>First, fear of rapid social change and newcomers powered recruitment. Conservative white Protestants worried that jazz, flappers, Catholic and Jewish immigration, and the Great Migration north were destroying traditional America. Reborn in 1915, the Klan marketed itself as a patriotic defender of old morality and Protestant power, winning broad respectability and even marching openly down Pennsylvania Avenue in Washington D.C. in 1925.</p>\n<p>Second, local authority often shielded Klan violence rather than stopping it. Mayors, sheriffs, judges, and police officers frequently joined the Klan themselves, making fair trials rare across Jim Crow states and northern towns alike. Membership surged to roughly five million before collapsing sharply after a 1925 Indiana Klan leader was convicted of brutal murder.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Intolerance, Ku Klux Klan, Red Scare & Immigration Quotas. Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Intolerance, Ku Klux Klan, Red Scare & Immigration Quotas, prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Red Scare",
+                "Palmer Raids",
+                "Sacco and Vanzetti",
+                "Immigration quotas",
+                "Ku Klux Klan",
+                "Jim Crow segregation",
+                "Lynching",
+                "Monkey Trial"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_usa_l6_q3",
@@ -6853,7 +7784,66 @@ export default {
                 "text": "<p>On the one hand, the Red Scare sparked ferocious fear right at the start of the decade. After Russia’s 1917 Bolshevik Revolution, American strikes and 1919 bombings convinced many citizens that foreign radicals were plotting rebellion. Attorney General Palmer’s warrantless Palmer Raids swept up thousands of suspects and deported hundreds. That exact panic poisoned the Sacco and Vanzetti trial, condemning two Italian anarchists on flimsy evidence before their 1927 execution despite worldwide protests. Fear of radical newcomers also helped win votes for strict 1921–24 immigration quotas.</p>\n<p>On the other hand, racism, anti-Catholicism, antisemitism, and rural religious conservatism ran far deeper than fear of communism alone. Southern Jim Crow segregation and brutal lynching murdered hundreds of Black Americans long before 1917, pushing over a million families into the Great Migration north—where housing discrimination still awaited. Meanwhile, the Ku Klux Klan revival reached five million members backed by sheriffs and mayors across Protestant America, marching openly through Washington in 1925. Similarly, the Scopes 1925 Monkey Trial had nothing to do with Russia; it exposed traditional religion versus modern science dividing small-town and urban America.</p>\n<p>Overall, I only partly agree with the statement. The Red Scare was a major early trigger sharpening hatred against immigrants and radicals. Yet deep-rooted racism, Jim Crow violence, Klan power, and cultural anxiety over modern life were the far broader causes of intolerance across the 1920s.</p>"
               }
             },
-            "model": "<p>On the one hand, the Red Scare sparked ferocious fear right at the start of the decade. After Russia’s 1917 Bolshevik Revolution, American strikes and 1919 bombings convinced many citizens that foreign radicals were plotting rebellion. Attorney General Palmer’s warrantless Palmer Raids swept up thousands of suspects and deported hundreds. That exact panic poisoned the Sacco and Vanzetti trial, condemning two Italian anarchists on flimsy evidence before their 1927 execution despite worldwide protests. Fear of radical newcomers also helped win votes for strict 1921–24 immigration quotas.</p>\n<p>On the other hand, racism, anti-Catholicism, antisemitism, and rural religious conservatism ran far deeper than fear of communism alone. Southern Jim Crow segregation and brutal lynching murdered hundreds of Black Americans long before 1917, pushing over a million families into the Great Migration north—where housing discrimination still awaited. Meanwhile, the Ku Klux Klan revival reached five million members backed by sheriffs and mayors across Protestant America, marching openly through Washington in 1925. Similarly, the Scopes 1925 Monkey Trial had nothing to do with Russia; it exposed traditional religion versus modern science dividing small-town and urban America.</p>\n<p>Overall, I only partly agree with the statement. The Red Scare was a major early trigger sharpening hatred against immigrants and radicals. Yet deep-rooted racism, Jim Crow violence, Klan power, and cultural anxiety over modern life were the far broader causes of intolerance across the 1920s.</p>"
+            "model": "<p>On the one hand, the Red Scare sparked ferocious fear right at the start of the decade. After Russia’s 1917 Bolshevik Revolution, American strikes and 1919 bombings convinced many citizens that foreign radicals were plotting rebellion. Attorney General Palmer’s warrantless Palmer Raids swept up thousands of suspects and deported hundreds. That exact panic poisoned the Sacco and Vanzetti trial, condemning two Italian anarchists on flimsy evidence before their 1927 execution despite worldwide protests. Fear of radical newcomers also helped win votes for strict 1921–24 immigration quotas.</p>\n<p>On the other hand, racism, anti-Catholicism, antisemitism, and rural religious conservatism ran far deeper than fear of communism alone. Southern Jim Crow segregation and brutal lynching murdered hundreds of Black Americans long before 1917, pushing over a million families into the Great Migration north—where housing discrimination still awaited. Meanwhile, the Ku Klux Klan revival reached five million members backed by sheriffs and mayors across Protestant America, marching openly through Washington in 1925. Similarly, the Scopes 1925 Monkey Trial had nothing to do with Russia; it exposed traditional religion versus modern science dividing small-town and urban America.</p>\n<p>Overall, I only partly agree with the statement. The Red Scare was a major early trigger sharpening hatred against immigrants and radicals. Yet deep-rooted racism, Jim Crow violence, Klan power, and cultural anxiety over modern life were the far broader causes of intolerance across the 1920s.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “The Red Scare was the main cause of intolerance in 1920s America”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “The Red Scare was the main cause of intolerance in 1920s America” is persuasive, using precise names, dates, and events from Intolerance, Ku Klux Klan, Red Scare & Immigration Quotas and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Red Scare",
+                "Palmer Raids",
+                "Sacco and Vanzetti",
+                "Immigration quotas",
+                "Ku Klux Klan",
+                "Jim Crow segregation",
+                "Lynching",
+                "Monkey Trial"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13"
           }
         ]
       },
@@ -7942,7 +8932,60 @@ export default {
                 "text": "Panic erupted on Black Thursday, 24 October 1929, when nearly thirteen million shares were frantically dumped on Wall Street. Bankers briefly pooled funds to steady nerves, yet fear flared worse after the weekend. On Black Tuesday, 29 October 1929, sixteen million shares crashed amid unstoppable panic selling, leaving ticker tapes hours behind. Within weeks, thirty billion dollars in paper fortunes vanished and margin buyers were ruined."
               }
             },
-            "model": "Panic erupted on Black Thursday, 24 October 1929, when nearly thirteen million shares were frantically dumped on Wall Street. Bankers briefly pooled funds to steady nerves, yet fear flared worse after the weekend. On Black Tuesday, 29 October 1929, sixteen million shares crashed amid unstoppable panic selling, leaving ticker tapes hours behind. Within weeks, thirty billion dollars in paper fortunes vanished and margin buyers were ruined."
+            "model": "Panic erupted on Black Thursday, 24 October 1929, when nearly thirteen million shares were frantically dumped on Wall Street. Bankers briefly pooled funds to steady nerves, yet fear flared worse after the weekend. On Black Tuesday, 29 October 1929, sixteen million shares crashed amid unstoppable panic selling, leaving ticker tapes hours behind. Within weeks, thirty billion dollars in paper fortunes vanished and margin buyers were ruined.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Causes & Events of the Wall Street Crash (October 1929). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Causes & Events of the Wall Street Crash (October 1929).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Overproduction",
+                "Speculation fever",
+                "Buying on the margin",
+                "Inflated share prices",
+                "Black Thursday",
+                "Black Tuesday",
+                "Panic selling",
+                "European tariff walls"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15"
           },
           {
             "id": "cie_usa_l7_q2",
@@ -7969,7 +9012,60 @@ export default {
                 "text": "<p>First, speculation fever and buying on the margin created a fragile bubble. Ordinary buyers paid just ten per cent cash down and used easy loans from brokers and banks, pushing inflated share prices far above real company earnings. Because shares rested on borrowed money rather than solid profits, even a small price dip threatened instant bankruptcy and forced panicked owners to dump stocks fast to cover debts.</p>\n<p>Second, long-term economic weaknesses undercut the value behind those shares. Factory overproduction piled up unsold cars and appliances, falling farm incomes shrank rural spending, and European tariff walls blocked US exports. Once smart investors saw real profits slipping in autumn 1929 and quietly exited, fear triggered unstoppable panic selling on Black Thursday and Black Tuesday.</p>"
               }
             },
-            "model": "<p>First, speculation fever and buying on the margin created a fragile bubble. Ordinary buyers paid just ten per cent cash down and used easy loans from brokers and banks, pushing inflated share prices far above real company earnings. Because shares rested on borrowed money rather than solid profits, even a small price dip threatened instant bankruptcy and forced panicked owners to dump stocks fast to cover debts.</p>\n<p>Second, long-term economic weaknesses undercut the value behind those shares. Factory overproduction piled up unsold cars and appliances, falling farm incomes shrank rural spending, and European tariff walls blocked US exports. Once smart investors saw real profits slipping in autumn 1929 and quietly exited, fear triggered unstoppable panic selling on Black Thursday and Black Tuesday.</p>"
+            "model": "<p>First, speculation fever and buying on the margin created a fragile bubble. Ordinary buyers paid just ten per cent cash down and used easy loans from brokers and banks, pushing inflated share prices far above real company earnings. Because shares rested on borrowed money rather than solid profits, even a small price dip threatened instant bankruptcy and forced panicked owners to dump stocks fast to cover debts.</p>\n<p>Second, long-term economic weaknesses undercut the value behind those shares. Factory overproduction piled up unsold cars and appliances, falling farm incomes shrank rural spending, and European tariff walls blocked US exports. Once smart investors saw real profits slipping in autumn 1929 and quietly exited, fear triggered unstoppable panic selling on Black Thursday and Black Tuesday.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Causes & Events of the Wall Street Crash (October 1929). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Causes & Events of the Wall Street Crash (October 1929), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Overproduction",
+                "Speculation fever",
+                "Buying on the margin",
+                "Inflated share prices",
+                "Black Thursday",
+                "Black Tuesday",
+                "Panic selling",
+                "European tariff walls"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_usa_l7_q3",
@@ -7996,7 +9092,66 @@ export default {
                 "text": "<p>On the one hand, reckless speculation and buying on the margin strongly explain the violence and speed of the October 1929 crash. Ordinary savers caught speculation fever, buying shares with only ten per cent cash down and covering ninety per cent through easy loans from brokers and banks. That flood of borrowed money created dangerously inflated share prices detached from true earnings. Consequently, once confidence cracked on Black Thursday and Black Tuesday, forced margin sales unleashed unstoppable panic selling that wiped out thirty billion dollars in weeks.</p>\n<p>On the other hand, speculation alone did not create the underlying downturn. Long-term weaknesses had already eroded American prosperity before 1929. Factories suffered overproduction as wages lagged behind output, leaving warehouses stacked with unsold cars and radios. Meanwhile, falling farm incomes trapped rural families in debt, and European tariff walls retaliated against American duties by blocking overseas sales of grain and steel. Shrewd investors spotted these thinning profits by September 1929 and quietly began exiting the market.</p>\n<p>Overall, I partly agree with the statement. Deep structural flaws—overproduction, weak farm incomes, and European tariff walls—created the initial downward pressure that broke the 1920s boom. Yet buying on the margin acted as the explosive trigger, magnifying falling confidence into an instant collapse of fortunes that dragged banks and savers straight into the Great Depression.  Both forces acted together to turn market hype into lasting ruin.</p>"
               }
             },
-            "model": "<p>On the one hand, reckless speculation and buying on the margin strongly explain the violence and speed of the October 1929 crash. Ordinary savers caught speculation fever, buying shares with only ten per cent cash down and covering ninety per cent through easy loans from brokers and banks. That flood of borrowed money created dangerously inflated share prices detached from true earnings. Consequently, once confidence cracked on Black Thursday and Black Tuesday, forced margin sales unleashed unstoppable panic selling that wiped out thirty billion dollars in weeks.</p>\n<p>On the other hand, speculation alone did not create the underlying downturn. Long-term weaknesses had already eroded American prosperity before 1929. Factories suffered overproduction as wages lagged behind output, leaving warehouses stacked with unsold cars and radios. Meanwhile, falling farm incomes trapped rural families in debt, and European tariff walls retaliated against American duties by blocking overseas sales of grain and steel. Shrewd investors spotted these thinning profits by September 1929 and quietly began exiting the market.</p>\n<p>Overall, I partly agree with the statement. Deep structural flaws—overproduction, weak farm incomes, and European tariff walls—created the initial downward pressure that broke the 1920s boom. Yet buying on the margin acted as the explosive trigger, magnifying falling confidence into an instant collapse of fortunes that dragged banks and savers straight into the Great Depression.  Both forces acted together to turn market hype into lasting ruin.</p>"
+            "model": "<p>On the one hand, reckless speculation and buying on the margin strongly explain the violence and speed of the October 1929 crash. Ordinary savers caught speculation fever, buying shares with only ten per cent cash down and covering ninety per cent through easy loans from brokers and banks. That flood of borrowed money created dangerously inflated share prices detached from true earnings. Consequently, once confidence cracked on Black Thursday and Black Tuesday, forced margin sales unleashed unstoppable panic selling that wiped out thirty billion dollars in weeks.</p>\n<p>On the other hand, speculation alone did not create the underlying downturn. Long-term weaknesses had already eroded American prosperity before 1929. Factories suffered overproduction as wages lagged behind output, leaving warehouses stacked with unsold cars and radios. Meanwhile, falling farm incomes trapped rural families in debt, and European tariff walls retaliated against American duties by blocking overseas sales of grain and steel. Shrewd investors spotted these thinning profits by September 1929 and quietly began exiting the market.</p>\n<p>Overall, I partly agree with the statement. Deep structural flaws—overproduction, weak farm incomes, and European tariff walls—created the initial downward pressure that broke the 1920s boom. Yet buying on the margin acted as the explosive trigger, magnifying falling confidence into an instant collapse of fortunes that dragged banks and savers straight into the Great Depression.  Both forces acted together to turn market hype into lasting ruin.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Speculation on the margin was the main cause of the Wall Street Crash”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Speculation on the margin was the main cause of the Wall Street Crash” is persuasive, using precise names, dates, and events from Causes & Events of the Wall Street Crash (October 1929) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Overproduction",
+                "Speculation fever",
+                "Buying on the margin",
+                "Inflated share prices",
+                "Black Thursday",
+                "Black Tuesday",
+                "Panic selling",
+                "European tariff walls"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15"
           }
         ]
       },
@@ -9085,7 +10240,60 @@ export default {
                 "text": "From 1931, severe drought hit the Great Plains where 1920s deep ploughing had stripped native grass roots. Fierce winds lifted dry topsoil into suffocating “black blizzards” that darkened skies, buried tractors, and killed livestock across Oklahoma, Kansas, and Texas. Repeated crop failures led banks to foreclose on ruined farms. Consequently, nearly three million people fled westward, including “Okies” jamming Route 66 toward California migrant camps."
               }
             },
-            "model": "From 1931, severe drought hit the Great Plains where 1920s deep ploughing had stripped native grass roots. Fierce winds lifted dry topsoil into suffocating “black blizzards” that darkened skies, buried tractors, and killed livestock across Oklahoma, Kansas, and Texas. Repeated crop failures led banks to foreclose on ruined farms. Consequently, nearly three million people fled westward, including “Okies” jamming Route 66 toward California migrant camps."
+            "model": "From 1931, severe drought hit the Great Plains where 1920s deep ploughing had stripped native grass roots. Fierce winds lifted dry topsoil into suffocating “black blizzards” that darkened skies, buried tractors, and killed livestock across Oklahoma, Kansas, and Texas. Repeated crop failures led banks to foreclose on ruined farms. Consequently, nearly three million people fled westward, including “Okies” jamming Route 66 toward California migrant camps.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Human Impact of the Great Depression & Dust Bowl. No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Human Impact of the Great Depression & Dust Bowl.",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Bank collapses",
+                "12 million unemployed",
+                "Breadlines",
+                "Hoovervilles",
+                "Hobos",
+                "Dust Bowl drought",
+                "Great Plains",
+                "Okie migration"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 17"
           },
           {
             "id": "cie_usa_l8_q2",
@@ -9112,7 +10320,60 @@ export default {
                 "text": "<p>First, widespread financial collapse directly destroyed jobs and family cushions. Over 5,000 bank collapses wiped out lifetime savings because federal deposit insurance did not exist. Frightened consumers stopped buying cars, clothes, and furniture, triggering factory closures that left 12 million Americans unemployed by early 1933—roughly one in four workers, and even higher for Black urban workers.</p>\n<p>Second, America lacked a national welfare safety net to catch ruined households. Local charities quickly ran dry as freezing breadlines stretched around city blocks. Unable to pay mortgages or rent, homeless families built makeshift shanty towns called Hoovervilles while roughly two million wandering hobos rode freight trains seeking any brief labour.  Meanwhile, Black urban unemployment climbed roughly double the white rate, and married women faced fierce pressure to surrender scarce wages to male breadwinners.</p>"
               }
             },
-            "model": "<p>First, widespread financial collapse directly destroyed jobs and family cushions. Over 5,000 bank collapses wiped out lifetime savings because federal deposit insurance did not exist. Frightened consumers stopped buying cars, clothes, and furniture, triggering factory closures that left 12 million Americans unemployed by early 1933—roughly one in four workers, and even higher for Black urban workers.</p>\n<p>Second, America lacked a national welfare safety net to catch ruined households. Local charities quickly ran dry as freezing breadlines stretched around city blocks. Unable to pay mortgages or rent, homeless families built makeshift shanty towns called Hoovervilles while roughly two million wandering hobos rode freight trains seeking any brief labour.  Meanwhile, Black urban unemployment climbed roughly double the white rate, and married women faced fierce pressure to surrender scarce wages to male breadwinners.</p>"
+            "model": "<p>First, widespread financial collapse directly destroyed jobs and family cushions. Over 5,000 bank collapses wiped out lifetime savings because federal deposit insurance did not exist. Frightened consumers stopped buying cars, clothes, and furniture, triggering factory closures that left 12 million Americans unemployed by early 1933—roughly one in four workers, and even higher for Black urban workers.</p>\n<p>Second, America lacked a national welfare safety net to catch ruined households. Local charities quickly ran dry as freezing breadlines stretched around city blocks. Unable to pay mortgages or rent, homeless families built makeshift shanty towns called Hoovervilles while roughly two million wandering hobos rode freight trains seeking any brief labour.  Meanwhile, Black urban unemployment climbed roughly double the white rate, and married women faced fierce pressure to surrender scarce wages to male breadwinners.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Human Impact of the Great Depression & Dust Bowl. Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Human Impact of the Great Depression & Dust Bowl, prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Bank collapses",
+                "12 million unemployed",
+                "Breadlines",
+                "Hoovervilles",
+                "Hobos",
+                "Dust Bowl drought",
+                "Great Plains",
+                "Okie migration"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_usa_l8_q3",
@@ -9139,7 +10400,66 @@ export default {
                 "text": "<p>On the one hand, mass unemployment was unmistakably the most widespread blow of the Great Depression. By early 1933, factory closures left more than 12 million Americans jobless—one worker in four—while Black urban unemployment climbed nearly double the white rate. Losing steady wages shattered family routines, forced children out of school, pushed roughly two million hobos onto freight trains, and packed freezing breadlines run by exhausted charities.</p>\n<p>On the other hand, unemployment cannot be separated from equally brutal bank and rural disasters. Over 5,000 bank collapses caused wiped-out savings for millions of pensioners and careful workers who had kept jobs yet lost everything overnight without deposit insurance. Rising family poverty cost thousands their homes, forcing them into makeshift shanty towns called Hoovervilles. Meanwhile, across the Great Plains, Dust Bowl drought multiplied economic ruin—burying crops beneath black blizzards and forcing desperate Okie migration to hostile, overcrowded migrant camps in California.</p>\n<p>Overall, I only partly agree with the statement. Unemployment struck the broadest number of urban households every day, yet bank collapses destroyed accumulated security and the Dust Bowl erased entire rural communities. It was the deadly combination of all three shocks—without federal welfare—that made the Depression so uniquely devastating and broke American faith in laissez-faire permanently. Together, those stacked disasters broke American faith in minimal government and laissez-faire permanently across the entire United States.</p>"
               }
             },
-            "model": "<p>On the one hand, mass unemployment was unmistakably the most widespread blow of the Great Depression. By early 1933, factory closures left more than 12 million Americans jobless—one worker in four—while Black urban unemployment climbed nearly double the white rate. Losing steady wages shattered family routines, forced children out of school, pushed roughly two million hobos onto freight trains, and packed freezing breadlines run by exhausted charities.</p>\n<p>On the other hand, unemployment cannot be separated from equally brutal bank and rural disasters. Over 5,000 bank collapses caused wiped-out savings for millions of pensioners and careful workers who had kept jobs yet lost everything overnight without deposit insurance. Rising family poverty cost thousands their homes, forcing them into makeshift shanty towns called Hoovervilles. Meanwhile, across the Great Plains, Dust Bowl drought multiplied economic ruin—burying crops beneath black blizzards and forcing desperate Okie migration to hostile, overcrowded migrant camps in California.</p>\n<p>Overall, I only partly agree with the statement. Unemployment struck the broadest number of urban households every day, yet bank collapses destroyed accumulated security and the Dust Bowl erased entire rural communities. It was the deadly combination of all three shocks—without federal welfare—that made the Depression so uniquely devastating and broke American faith in laissez-faire permanently. Together, those stacked disasters broke American faith in minimal government and laissez-faire permanently across the entire United States.</p>"
+            "model": "<p>On the one hand, mass unemployment was unmistakably the most widespread blow of the Great Depression. By early 1933, factory closures left more than 12 million Americans jobless—one worker in four—while Black urban unemployment climbed nearly double the white rate. Losing steady wages shattered family routines, forced children out of school, pushed roughly two million hobos onto freight trains, and packed freezing breadlines run by exhausted charities.</p>\n<p>On the other hand, unemployment cannot be separated from equally brutal bank and rural disasters. Over 5,000 bank collapses caused wiped-out savings for millions of pensioners and careful workers who had kept jobs yet lost everything overnight without deposit insurance. Rising family poverty cost thousands their homes, forcing them into makeshift shanty towns called Hoovervilles. Meanwhile, across the Great Plains, Dust Bowl drought multiplied economic ruin—burying crops beneath black blizzards and forcing desperate Okie migration to hostile, overcrowded migrant camps in California.</p>\n<p>Overall, I only partly agree with the statement. Unemployment struck the broadest number of urban households every day, yet bank collapses destroyed accumulated security and the Dust Bowl erased entire rural communities. It was the deadly combination of all three shocks—without federal welfare—that made the Depression so uniquely devastating and broke American faith in laissez-faire permanently. Together, those stacked disasters broke American faith in minimal government and laissez-faire permanently across the entire United States.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Unemployment was the worst impact of the Great Depression on ordinary Americans”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Unemployment was the worst impact of the Great Depression on ordinary Americans” is persuasive, using precise names, dates, and events from Human Impact of the Great Depression & Dust Bowl and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Bank collapses",
+                "12 million unemployed",
+                "Breadlines",
+                "Hoovervilles",
+                "Hobos",
+                "Dust Bowl drought",
+                "Great Plains",
+                "Okie migration"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 17"
           }
         ]
       },
@@ -10228,7 +11548,60 @@ export default {
                 "text": "In summer 1932, twenty thousand unemployed First World War veterans marched peacefully to Washington D.C. demanding early payment of bonuses promised for 1945. Families built tent camps on Anacostia Flats while Congress voted down their request. When Hoover ordered one street cleared, General Douglas MacArthur attacked the entire camp with cavalry, tanks, and tear gas—burning huts, killing two veterans, and destroying Hoover’s remaining public support."
               }
             },
-            "model": "In summer 1932, twenty thousand unemployed First World War veterans marched peacefully to Washington D.C. demanding early payment of bonuses promised for 1945. Families built tent camps on Anacostia Flats while Congress voted down their request. When Hoover ordered one street cleared, General Douglas MacArthur attacked the entire camp with cavalry, tanks, and tear gas—burning huts, killing two veterans, and destroying Hoover’s remaining public support."
+            "model": "In summer 1932, twenty thousand unemployed First World War veterans marched peacefully to Washington D.C. demanding early payment of bonuses promised for 1945. Families built tent camps on Anacostia Flats while Congress voted down their request. When Hoover ordered one street cleared, General Douglas MacArthur attacked the entire camp with cavalry, tanks, and tear gas—burning huts, killing two veterans, and destroying Hoover’s remaining public support.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about President Hoover’s Response, Bonus Army & 1932 Election. No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on President Hoover’s Response, Bonus Army & 1932 Election.",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Voluntary relief",
+                "Too-little-too-late",
+                "Reconstruction Finance Corporation",
+                "Hoover Dam",
+                "Smoot-Hawley tariff",
+                "Bonus Army march",
+                "MacArthur crackdown",
+                "Landslide victory"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19"
           },
           {
             "id": "cie_usa_l9_q2",
@@ -10255,7 +11628,60 @@ export default {
                 "text": "<p>First, Hoover’s own beliefs and policies seemed painfully inadequate. Trusting rugged individualism and voluntary relief, he refused direct federal aid to starving households, leaving breadlines and Hoovervilles spreading unchecked. Even late steps like the Reconstruction Finance Corporation aided big banks before ordinary families, while the 1930 Smoot-Hawley tariff triggered retaliatory trade cuts that deepened unemployment.</p>\n<p>Second, dramatic events contrasted sharply with Franklin Roosevelt’s energy. The brutal MacArthur crackdown on unarmed Bonus Army veterans in July 1932 made Hoover look cold and out of touch. By contrast, FDR promised a bold New Deal for the forgotten man, inspiring exhausted voters to hand Democrats forty-two of forty-eight states.  Combined with Hoover’s defensive, gloomy speeches, exhausted voters eagerly turned away from Republican policy toward active Democratic experiment.</p>"
               }
             },
-            "model": "<p>First, Hoover’s own beliefs and policies seemed painfully inadequate. Trusting rugged individualism and voluntary relief, he refused direct federal aid to starving households, leaving breadlines and Hoovervilles spreading unchecked. Even late steps like the Reconstruction Finance Corporation aided big banks before ordinary families, while the 1930 Smoot-Hawley tariff triggered retaliatory trade cuts that deepened unemployment.</p>\n<p>Second, dramatic events contrasted sharply with Franklin Roosevelt’s energy. The brutal MacArthur crackdown on unarmed Bonus Army veterans in July 1932 made Hoover look cold and out of touch. By contrast, FDR promised a bold New Deal for the forgotten man, inspiring exhausted voters to hand Democrats forty-two of forty-eight states.  Combined with Hoover’s defensive, gloomy speeches, exhausted voters eagerly turned away from Republican policy toward active Democratic experiment.</p>"
+            "model": "<p>First, Hoover’s own beliefs and policies seemed painfully inadequate. Trusting rugged individualism and voluntary relief, he refused direct federal aid to starving households, leaving breadlines and Hoovervilles spreading unchecked. Even late steps like the Reconstruction Finance Corporation aided big banks before ordinary families, while the 1930 Smoot-Hawley tariff triggered retaliatory trade cuts that deepened unemployment.</p>\n<p>Second, dramatic events contrasted sharply with Franklin Roosevelt’s energy. The brutal MacArthur crackdown on unarmed Bonus Army veterans in July 1932 made Hoover look cold and out of touch. By contrast, FDR promised a bold New Deal for the forgotten man, inspiring exhausted voters to hand Democrats forty-two of forty-eight states.  Combined with Hoover’s defensive, gloomy speeches, exhausted voters eagerly turned away from Republican policy toward active Democratic experiment.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on President Hoover’s Response, Bonus Army & 1932 Election. Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from President Hoover’s Response, Bonus Army & 1932 Election, prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Voluntary relief",
+                "Too-little-too-late",
+                "Reconstruction Finance Corporation",
+                "Hoover Dam",
+                "Smoot-Hawley tariff",
+                "Bonus Army march",
+                "MacArthur crackdown",
+                "Landslide victory"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_usa_l9_q3",
@@ -10282,7 +11708,66 @@ export default {
                 "text": "<p>On the one hand, there are strong reasons why angry Americans branded Hoover’s presidency “do-nothing.” Guided by rugged individualism, he insisted recovery should rely on voluntary relief from local charities and business owners rather than direct federal welfare. That stance collapsed as unemployment surged past 12 million and breadlines overflowed. Moreover, the 1930 Smoot-Hawley tariff provoked fierce foreign retaliation that worsened export losses, while the July 1932 MacArthur crackdown burning Bonus Army tents convinced voters Hoover cared more about order than human hunger.</p>\n<p>On the other hand, claiming Hoover took zero action is historically unfair. Especially during 1931–32, he broke traditional Republican limits by creating the Reconstruction Finance Corporation, lending two billion dollars to stabilise struggling banks, railroads, and major firms. He also authorised major public works—most famously the Hoover Dam on the Colorado River—giving thousands of men paid work and laying early blueprints that Roosevelt later expanded.</p>\n<p>Overall, I mostly disagree with the literal claim that Hoover did nothing, yet agree his record was deeply unsuccessful. He took too-little-too-late actions aimed at boardrooms and banks instead of urgent household relief. Unable to abandon rugged individualism quickly enough, he allowed poverty to deepen until FDR swept to a landslide victory in November 1932.  Ultimately, Hoover broke old Republican rules far too slowly to save desperate families or rescue his presidency.</p>"
               }
             },
-            "model": "<p>On the one hand, there are strong reasons why angry Americans branded Hoover’s presidency “do-nothing.” Guided by rugged individualism, he insisted recovery should rely on voluntary relief from local charities and business owners rather than direct federal welfare. That stance collapsed as unemployment surged past 12 million and breadlines overflowed. Moreover, the 1930 Smoot-Hawley tariff provoked fierce foreign retaliation that worsened export losses, while the July 1932 MacArthur crackdown burning Bonus Army tents convinced voters Hoover cared more about order than human hunger.</p>\n<p>On the other hand, claiming Hoover took zero action is historically unfair. Especially during 1931–32, he broke traditional Republican limits by creating the Reconstruction Finance Corporation, lending two billion dollars to stabilise struggling banks, railroads, and major firms. He also authorised major public works—most famously the Hoover Dam on the Colorado River—giving thousands of men paid work and laying early blueprints that Roosevelt later expanded.</p>\n<p>Overall, I mostly disagree with the literal claim that Hoover did nothing, yet agree his record was deeply unsuccessful. He took too-little-too-late actions aimed at boardrooms and banks instead of urgent household relief. Unable to abandon rugged individualism quickly enough, he allowed poverty to deepen until FDR swept to a landslide victory in November 1932.  Ultimately, Hoover broke old Republican rules far too slowly to save desperate families or rescue his presidency.</p>"
+            "model": "<p>On the one hand, there are strong reasons why angry Americans branded Hoover’s presidency “do-nothing.” Guided by rugged individualism, he insisted recovery should rely on voluntary relief from local charities and business owners rather than direct federal welfare. That stance collapsed as unemployment surged past 12 million and breadlines overflowed. Moreover, the 1930 Smoot-Hawley tariff provoked fierce foreign retaliation that worsened export losses, while the July 1932 MacArthur crackdown burning Bonus Army tents convinced voters Hoover cared more about order than human hunger.</p>\n<p>On the other hand, claiming Hoover took zero action is historically unfair. Especially during 1931–32, he broke traditional Republican limits by creating the Reconstruction Finance Corporation, lending two billion dollars to stabilise struggling banks, railroads, and major firms. He also authorised major public works—most famously the Hoover Dam on the Colorado River—giving thousands of men paid work and laying early blueprints that Roosevelt later expanded.</p>\n<p>Overall, I mostly disagree with the literal claim that Hoover did nothing, yet agree his record was deeply unsuccessful. He took too-little-too-late actions aimed at boardrooms and banks instead of urgent household relief. Unable to abandon rugged individualism quickly enough, he allowed poverty to deepen until FDR swept to a landslide victory in November 1932.  Ultimately, Hoover broke old Republican rules far too slowly to save desperate families or rescue his presidency.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Hoover did nothing to tackle the Great Depression”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Hoover did nothing to tackle the Great Depression” is persuasive, using precise names, dates, and events from President Hoover’s Response, Bonus Army & 1932 Election and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Voluntary relief",
+                "Too-little-too-late",
+                "Reconstruction Finance Corporation",
+                "Hoover Dam",
+                "Smoot-Hawley tariff",
+                "Bonus Army march",
+                "MacArthur crackdown",
+                "Landslide victory"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19"
           }
         ]
       },
@@ -11371,7 +12856,60 @@ export default {
                 "text": "Immediately after taking office, Franklin D. Roosevelt closed every US bank for a four-day Bank Holiday to stop panic runs. Congress swiftly passed the Emergency Banking Act, allowing federal inspectors to shut weak banks and reopen only sound ones backed by government loans. On Sunday evening, FDR delivered his first calm radio fireside chat in plain English. Restored trust brought over one billion dollars flowing straight back into deposits within weeks."
               }
             },
-            "model": "Immediately after taking office, Franklin D. Roosevelt closed every US bank for a four-day Bank Holiday to stop panic runs. Congress swiftly passed the Emergency Banking Act, allowing federal inspectors to shut weak banks and reopen only sound ones backed by government loans. On Sunday evening, FDR delivered his first calm radio fireside chat in plain English. Restored trust brought over one billion dollars flowing straight back into deposits within weeks."
+            "model": "Immediately after taking office, Franklin D. Roosevelt closed every US bank for a four-day Bank Holiday to stop panic runs. Congress swiftly passed the Emergency Banking Act, allowing federal inspectors to shut weak banks and reopen only sound ones backed by government loans. On Sunday evening, FDR delivered his first calm radio fireside chat in plain English. Restored trust brought over one billion dollars flowing straight back into deposits within weeks.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Franklin D. Roosevelt, Hundred Days & First New Deal. No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Franklin D. Roosevelt, Hundred Days & First New Deal.",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Fireside chats",
+                "Bank Holiday",
+                "Emergency Banking Act",
+                "CCC",
+                "AAA",
+                "NRA",
+                "PWA",
+                "Tennessee Valley Authority"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 21"
           },
           {
             "id": "cie_usa_l10_q2",
@@ -11398,7 +12936,60 @@ export default {
                 "text": "<p>First, the Alphabet Agencies aimed to provide immediate relief and steady recovery. With 12 million unemployed, the CCC hired three million young men for park and forest work while sending wages home to families. The PWA poured billions into skilled building crews for schools, hospitals, and bridges, putting money directly back into local shops and steel plants.</p>\n<p>Second, agencies reformed broken parts of the economy so crises could not return. The AAA cut farm surpluses to lift collapsed prices, the NRA introduced fair wages, hours, and child-labour bans under the Blue Eagle badge, and the Tennessee Valley Authority built twenty-one dams to stop flooding and electrify America’s poorest valley.  Together, those coordinated agencies stopped despair from spilling into social breakdown across town and countryside.</p>"
               }
             },
-            "model": "<p>First, the Alphabet Agencies aimed to provide immediate relief and steady recovery. With 12 million unemployed, the CCC hired three million young men for park and forest work while sending wages home to families. The PWA poured billions into skilled building crews for schools, hospitals, and bridges, putting money directly back into local shops and steel plants.</p>\n<p>Second, agencies reformed broken parts of the economy so crises could not return. The AAA cut farm surpluses to lift collapsed prices, the NRA introduced fair wages, hours, and child-labour bans under the Blue Eagle badge, and the Tennessee Valley Authority built twenty-one dams to stop flooding and electrify America’s poorest valley.  Together, those coordinated agencies stopped despair from spilling into social breakdown across town and countryside.</p>"
+            "model": "<p>First, the Alphabet Agencies aimed to provide immediate relief and steady recovery. With 12 million unemployed, the CCC hired three million young men for park and forest work while sending wages home to families. The PWA poured billions into skilled building crews for schools, hospitals, and bridges, putting money directly back into local shops and steel plants.</p>\n<p>Second, agencies reformed broken parts of the economy so crises could not return. The AAA cut farm surpluses to lift collapsed prices, the NRA introduced fair wages, hours, and child-labour bans under the Blue Eagle badge, and the Tennessee Valley Authority built twenty-one dams to stop flooding and electrify America’s poorest valley.  Together, those coordinated agencies stopped despair from spilling into social breakdown across town and countryside.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Franklin D. Roosevelt, Hundred Days & First New Deal. Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Franklin D. Roosevelt, Hundred Days & First New Deal, prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Fireside chats",
+                "Bank Holiday",
+                "Emergency Banking Act",
+                "CCC",
+                "AAA",
+                "NRA",
+                "PWA",
+                "Tennessee Valley Authority"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_usa_l10_q3",
@@ -11425,7 +13016,66 @@ export default {
                 "text": "<p>On the one hand, the First New Deal achieved swift, vital relief and stopped total national collapse. Within his Hundred Days, FDR’s Bank Holiday, Emergency Banking Act, and plain-English fireside chats created restored trust that drew over a billion dollars back into sound banks. Alphabet Agencies delivered tangible aid: the CCC employed three million young men sending wages home; the PWA constructed schools, hospitals, and bridges; the NRA banned child labour under the Blue Eagle badge; and the Tennessee Valley Authority tamed deadly floods with twenty-one dams while bringing cheap electricity to seven poor states.</p>\n<p>On the other hand, serious problems endured beneath that hopeful bounce. Nearly ten million Americans remained unemployed at the end of 1934, proving temporary work had not cured the Depression. The AAA doubled farm owners’ incomes yet controversially destroyed food beside breadlines and tempted landlords to evict poor tenant sharecroppers. Meanwhile, many CCC camps stayed segregated, and NRA codes drew resentment from small businesses who felt rules favoured wealthy corporate giants.</p>\n<p>Overall, I only partly agree with the statement. The First New Deal succeeded brilliantly in halting banking panic and replacing despair with active relief, recovery, and reform. Yet it stabilised the crisis rather than solving it—making an even bolder Second New Deal essential after 1935.  Stabilising fear proved essential during 1933, yet far from sufficient for lasting prosperity.</p>"
               }
             },
-            "model": "<p>On the one hand, the First New Deal achieved swift, vital relief and stopped total national collapse. Within his Hundred Days, FDR’s Bank Holiday, Emergency Banking Act, and plain-English fireside chats created restored trust that drew over a billion dollars back into sound banks. Alphabet Agencies delivered tangible aid: the CCC employed three million young men sending wages home; the PWA constructed schools, hospitals, and bridges; the NRA banned child labour under the Blue Eagle badge; and the Tennessee Valley Authority tamed deadly floods with twenty-one dams while bringing cheap electricity to seven poor states.</p>\n<p>On the other hand, serious problems endured beneath that hopeful bounce. Nearly ten million Americans remained unemployed at the end of 1934, proving temporary work had not cured the Depression. The AAA doubled farm owners’ incomes yet controversially destroyed food beside breadlines and tempted landlords to evict poor tenant sharecroppers. Meanwhile, many CCC camps stayed segregated, and NRA codes drew resentment from small businesses who felt rules favoured wealthy corporate giants.</p>\n<p>Overall, I only partly agree with the statement. The First New Deal succeeded brilliantly in halting banking panic and replacing despair with active relief, recovery, and reform. Yet it stabilised the crisis rather than solving it—making an even bolder Second New Deal essential after 1935.  Stabilising fear proved essential during 1933, yet far from sufficient for lasting prosperity.</p>"
+            "model": "<p>On the one hand, the First New Deal achieved swift, vital relief and stopped total national collapse. Within his Hundred Days, FDR’s Bank Holiday, Emergency Banking Act, and plain-English fireside chats created restored trust that drew over a billion dollars back into sound banks. Alphabet Agencies delivered tangible aid: the CCC employed three million young men sending wages home; the PWA constructed schools, hospitals, and bridges; the NRA banned child labour under the Blue Eagle badge; and the Tennessee Valley Authority tamed deadly floods with twenty-one dams while bringing cheap electricity to seven poor states.</p>\n<p>On the other hand, serious problems endured beneath that hopeful bounce. Nearly ten million Americans remained unemployed at the end of 1934, proving temporary work had not cured the Depression. The AAA doubled farm owners’ incomes yet controversially destroyed food beside breadlines and tempted landlords to evict poor tenant sharecroppers. Meanwhile, many CCC camps stayed segregated, and NRA codes drew resentment from small businesses who felt rules favoured wealthy corporate giants.</p>\n<p>Overall, I only partly agree with the statement. The First New Deal succeeded brilliantly in halting banking panic and replacing despair with active relief, recovery, and reform. Yet it stabilised the crisis rather than solving it—making an even bolder Second New Deal essential after 1935.  Stabilising fear proved essential during 1933, yet far from sufficient for lasting prosperity.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “The First New Deal solved the problems facing America in 1933”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “The First New Deal solved the problems facing America in 1933” is persuasive, using precise names, dates, and events from Franklin D. Roosevelt, Hundred Days & First New Deal and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Fireside chats",
+                "Bank Holiday",
+                "Emergency Banking Act",
+                "CCC",
+                "AAA",
+                "NRA",
+                "PWA",
+                "Tennessee Valley Authority"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 21"
           }
         ]
       },
@@ -12514,7 +14164,60 @@ export default {
                 "text": "In 1935, Roosevelt shifted left with three landmark Second New Deal laws. First, the Works Progress Administration (WPA) hired eight million Americans building roads, airports, and schools, plus artists and writers recording local culture. Second, the Wagner Act protected trade-union rights to bargain collectively without boss retaliation. Third, the 1935 Social Security Act introduced America’s first federal old-age pensions and unemployment benefits, though excluding farmhands and domestic maids initially."
               }
             },
-            "model": "In 1935, Roosevelt shifted left with three landmark Second New Deal laws. First, the Works Progress Administration (WPA) hired eight million Americans building roads, airports, and schools, plus artists and writers recording local culture. Second, the Wagner Act protected trade-union rights to bargain collectively without boss retaliation. Third, the 1935 Social Security Act introduced America’s first federal old-age pensions and unemployment benefits, though excluding farmhands and domestic maids initially."
+            "model": "In 1935, Roosevelt shifted left with three landmark Second New Deal laws. First, the Works Progress Administration (WPA) hired eight million Americans building roads, airports, and schools, plus artists and writers recording local culture. Second, the Wagner Act protected trade-union rights to bargain collectively without boss retaliation. Third, the 1935 Social Security Act introduced America’s first federal old-age pensions and unemployment benefits, though excluding farmhands and domestic maids initially.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Second New Deal & Opposition to Roosevelt. No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Second New Deal & Opposition to Roosevelt.",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "WPA",
+                "Wagner Act",
+                "Social Security Act",
+                "Huey Long",
+                "Father Coughlin",
+                "Schechter case",
+                "Court-packing plan",
+                "Sit-down strike"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 23"
           },
           {
             "id": "cie_usa_l11_q2",
@@ -12541,7 +14244,60 @@ export default {
                 "text": "<p>First, opposition hit from both political extremes. Conservative Republicans and big business groups like the Liberty League condemned higher taxes, rising debt, and Wagner Act union power as socialist interference threatening free enterprise. Simultaneously, radical populists Huey Long (“Share Our Wealth”) and Father Coughlin drew millions of radio listeners accusing FDR of leaving banks intact and doing far too little for ordinary poor families.</p>\n<p>Second, serious constitutional clashes erupted. In the 1935 Schechter case, the Supreme Court ruled the NRA broke states’ rights, then struck down the AAA too. When Roosevelt tried adding six younger judges via his 1937 court-packing plan, even loyal Democrats rebelled against tampering with judicial independence.  That bitter constitutional clash forced Democrats to fight hard to protect landmark Second New Deal laws.</p>"
               }
             },
-            "model": "<p>First, opposition hit from both political extremes. Conservative Republicans and big business groups like the Liberty League condemned higher taxes, rising debt, and Wagner Act union power as socialist interference threatening free enterprise. Simultaneously, radical populists Huey Long (“Share Our Wealth”) and Father Coughlin drew millions of radio listeners accusing FDR of leaving banks intact and doing far too little for ordinary poor families.</p>\n<p>Second, serious constitutional clashes erupted. In the 1935 Schechter case, the Supreme Court ruled the NRA broke states’ rights, then struck down the AAA too. When Roosevelt tried adding six younger judges via his 1937 court-packing plan, even loyal Democrats rebelled against tampering with judicial independence.  That bitter constitutional clash forced Democrats to fight hard to protect landmark Second New Deal laws.</p>"
+            "model": "<p>First, opposition hit from both political extremes. Conservative Republicans and big business groups like the Liberty League condemned higher taxes, rising debt, and Wagner Act union power as socialist interference threatening free enterprise. Simultaneously, radical populists Huey Long (“Share Our Wealth”) and Father Coughlin drew millions of radio listeners accusing FDR of leaving banks intact and doing far too little for ordinary poor families.</p>\n<p>Second, serious constitutional clashes erupted. In the 1935 Schechter case, the Supreme Court ruled the NRA broke states’ rights, then struck down the AAA too. When Roosevelt tried adding six younger judges via his 1937 court-packing plan, even loyal Democrats rebelled against tampering with judicial independence.  That bitter constitutional clash forced Democrats to fight hard to protect landmark Second New Deal laws.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Second New Deal & Opposition to Roosevelt. Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Second New Deal & Opposition to Roosevelt, prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "WPA",
+                "Wagner Act",
+                "Social Security Act",
+                "Huey Long",
+                "Father Coughlin",
+                "Schechter case",
+                "Court-packing plan",
+                "Sit-down strike"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_usa_l11_q3",
@@ -12568,7 +14324,66 @@ export default {
                 "text": "<p>On the one hand, the Supreme Court posed a far more immediate legal threat than any vocal politician. Unlike speeches or rallies, binding rulings immediately killed flagship programmes. In May 1935’s unanimous Schechter case, judges scrapped the entire NRA as unconstitutional overreach; soon after, they dismantled the AAA too. Fear that conservative justices might kill the Wagner Act and 1935 Social Security Act drove FDR into his damaging 1937 court-packing plan, which united Congress against him and slowed later reforms sharply.</p>\n<p>On the other hand, fierce political opposition surrounded Roosevelt from both right and left. Conservative Republicans and big business leaders inside the Liberty League poured money into attacking rising debt, tax hikes, and sit-down strikes like Flint. Meanwhile, Louisiana Senator Huey Long’s “Share Our Wealth” clubs attracted over seven million followers demanding $5,000 family grants, while Father Coughlin blasted FDR before thirty million radio listeners—forcing Democrats leftward simply to survive.</p>\n<p>Overall, I mostly agree with the statement. Vocal rivals like Long were halted by assassination or defeated easily in the 1936 landslide, and big business lacked enough votes to stop laws. Only the Supreme Court actually overturned enacted programmes—and even though it later stopped blocking Second New Deal acts, the court-packing fight permanently weakened FDR’s grip on Congress.  Even after judges eased off, court-packing bruised FDR’s prestige heavily inside Congress after 1937.</p>"
               }
             },
-            "model": "<p>On the one hand, the Supreme Court posed a far more immediate legal threat than any vocal politician. Unlike speeches or rallies, binding rulings immediately killed flagship programmes. In May 1935’s unanimous Schechter case, judges scrapped the entire NRA as unconstitutional overreach; soon after, they dismantled the AAA too. Fear that conservative justices might kill the Wagner Act and 1935 Social Security Act drove FDR into his damaging 1937 court-packing plan, which united Congress against him and slowed later reforms sharply.</p>\n<p>On the other hand, fierce political opposition surrounded Roosevelt from both right and left. Conservative Republicans and big business leaders inside the Liberty League poured money into attacking rising debt, tax hikes, and sit-down strikes like Flint. Meanwhile, Louisiana Senator Huey Long’s “Share Our Wealth” clubs attracted over seven million followers demanding $5,000 family grants, while Father Coughlin blasted FDR before thirty million radio listeners—forcing Democrats leftward simply to survive.</p>\n<p>Overall, I mostly agree with the statement. Vocal rivals like Long were halted by assassination or defeated easily in the 1936 landslide, and big business lacked enough votes to stop laws. Only the Supreme Court actually overturned enacted programmes—and even though it later stopped blocking Second New Deal acts, the court-packing fight permanently weakened FDR’s grip on Congress.  Even after judges eased off, court-packing bruised FDR’s prestige heavily inside Congress after 1937.</p>"
+            "model": "<p>On the one hand, the Supreme Court posed a far more immediate legal threat than any vocal politician. Unlike speeches or rallies, binding rulings immediately killed flagship programmes. In May 1935’s unanimous Schechter case, judges scrapped the entire NRA as unconstitutional overreach; soon after, they dismantled the AAA too. Fear that conservative justices might kill the Wagner Act and 1935 Social Security Act drove FDR into his damaging 1937 court-packing plan, which united Congress against him and slowed later reforms sharply.</p>\n<p>On the other hand, fierce political opposition surrounded Roosevelt from both right and left. Conservative Republicans and big business leaders inside the Liberty League poured money into attacking rising debt, tax hikes, and sit-down strikes like Flint. Meanwhile, Louisiana Senator Huey Long’s “Share Our Wealth” clubs attracted over seven million followers demanding $5,000 family grants, while Father Coughlin blasted FDR before thirty million radio listeners—forcing Democrats leftward simply to survive.</p>\n<p>Overall, I mostly agree with the statement. Vocal rivals like Long were halted by assassination or defeated easily in the 1936 landslide, and big business lacked enough votes to stop laws. Only the Supreme Court actually overturned enacted programmes—and even though it later stopped blocking Second New Deal acts, the court-packing fight permanently weakened FDR’s grip on Congress.  Even after judges eased off, court-packing bruised FDR’s prestige heavily inside Congress after 1937.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “The Supreme Court posed the greatest threat to the New Deal”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “The Supreme Court posed the greatest threat to the New Deal” is persuasive, using precise names, dates, and events from Second New Deal & Opposition to Roosevelt and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "WPA",
+                "Wagner Act",
+                "Social Security Act",
+                "Huey Long",
+                "Father Coughlin",
+                "Schechter case",
+                "Court-packing plan",
+                "Sit-down strike"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 23"
           }
         ]
       },
@@ -13657,7 +15472,60 @@ export default {
                 "text": "African Americans saw mixed New Deal results: roughly 200,000 gained CCC and WPA jobs and FDR listened to advisers like Mary McLeod Bethune. However, camps remained segregated, early Social Security excluded farmhands and maids, and FDR blocked anti-lynching laws to keep southern Democratic support. Meanwhile, the 1934 Indian Reorganization Act ended forced tribal land allotment and let Native Americans revive councils and schools, though reservation poverty persisted."
               }
             },
-            "model": "African Americans saw mixed New Deal results: roughly 200,000 gained CCC and WPA jobs and FDR listened to advisers like Mary McLeod Bethune. However, camps remained segregated, early Social Security excluded farmhands and maids, and FDR blocked anti-lynching laws to keep southern Democratic support. Meanwhile, the 1934 Indian Reorganization Act ended forced tribal land allotment and let Native Americans revive councils and schools, though reservation poverty persisted."
+            "model": "African Americans saw mixed New Deal results: roughly 200,000 gained CCC and WPA jobs and FDR listened to advisers like Mary McLeod Bethune. However, camps remained segregated, early Social Security excluded farmhands and maids, and FDR blocked anti-lynching laws to keep southern Democratic support. Meanwhile, the 1934 Indian Reorganization Act ended forced tribal land allotment and let Native Americans revive councils and schools, though reservation poverty persisted.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Overall Success & Impact on US Society (1933–1941). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Overall Success & Impact on US Society (1933–1941).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "1937 recession",
+                "Slow farm recovery",
+                "Indian Reorganization Act",
+                "Industrial unions",
+                "Lend-Lease",
+                "War production",
+                "Second World War",
+                "British and French orders"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25"
           },
           {
             "id": "cie_usa_l12_q2",
@@ -13684,7 +15552,60 @@ export default {
                 "text": "<p>First, peacetime New Deal spending never reached the scale needed for total recovery. Job gains stalled whenever Roosevelt tried cutting budgets—triggering the sharp 1937 recession that pushed two million workers back out of jobs, leaving nine million still unemployed in 1939 alongside slow farm recovery.</p>\n<p>Second, global conflict unleashed unprecedented industrial demand. British orders from 1939, the March 1941 Lend-Lease Act, and huge war production poured far more money into American factories than all Alphabet Agencies combined. After Pearl Harbor pulled the United States into the Second World War in December 1941, total mobilisation absorbed idle men, women, and Black workers into round-the-clock defence plants and armed forces.  Total wartime mobilisation finally absorbed every idle factory, worker, and farm surplus across America.</p>"
               }
             },
-            "model": "<p>First, peacetime New Deal spending never reached the scale needed for total recovery. Job gains stalled whenever Roosevelt tried cutting budgets—triggering the sharp 1937 recession that pushed two million workers back out of jobs, leaving nine million still unemployed in 1939 alongside slow farm recovery.</p>\n<p>Second, global conflict unleashed unprecedented industrial demand. British orders from 1939, the March 1941 Lend-Lease Act, and huge war production poured far more money into American factories than all Alphabet Agencies combined. After Pearl Harbor pulled the United States into the Second World War in December 1941, total mobilisation absorbed idle men, women, and Black workers into round-the-clock defence plants and armed forces.  Total wartime mobilisation finally absorbed every idle factory, worker, and farm surplus across America.</p>"
+            "model": "<p>First, peacetime New Deal spending never reached the scale needed for total recovery. Job gains stalled whenever Roosevelt tried cutting budgets—triggering the sharp 1937 recession that pushed two million workers back out of jobs, leaving nine million still unemployed in 1939 alongside slow farm recovery.</p>\n<p>Second, global conflict unleashed unprecedented industrial demand. British orders from 1939, the March 1941 Lend-Lease Act, and huge war production poured far more money into American factories than all Alphabet Agencies combined. After Pearl Harbor pulled the United States into the Second World War in December 1941, total mobilisation absorbed idle men, women, and Black workers into round-the-clock defence plants and armed forces.  Total wartime mobilisation finally absorbed every idle factory, worker, and farm surplus across America.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Overall Success & Impact on US Society (1933–1941). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Overall Success & Impact on US Society (1933–1941), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "1937 recession",
+                "Slow farm recovery",
+                "Indian Reorganization Act",
+                "Industrial unions",
+                "Lend-Lease",
+                "War production",
+                "Second World War",
+                "British and French orders"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_usa_l12_q3",
@@ -13711,7 +15632,66 @@ export default {
                 "text": "<p>On the one hand, the New Deal delivered extraordinary achievements that saved American democracy from collapse. It halted bank panic instantly, lowered unemployment from twelve million in 1933 to seven million by early 1937, and built enduring infrastructure including schools, hospitals, roads, and twenty-one Tennessee Valley dams. Just as crucially, landmark reforms reshaped US society permanently: the 1935 Social Security Act launched federal pensions, the Wagner Act boosted industrial unions past eight million members, and the 1934 Indian Reorganization Act reversed forced tribal land loss while Frances Perkins entered the Cabinet.</p>\n<p>On the other hand, calling the New Deal a “complete success” ignores major economic and social failures. Job gains reversed during the sharp 1937 recession, leaving nine million Americans still unemployed in 1939 alongside slow farm recovery that trapped poor sharecroppers in poverty. Equality remained sharply uneven: women faced lower NRA wage codes, and African Americans endured segregated CCC camps, early Social Security exclusions, and FDR’s refusal to pass anti-lynching laws. Ultimately, it took 1941 Lend-Lease orders, massive war production, and entry into the Second World War to end mass unemployment completely.</p>\n<p>Overall, I only partly agree with the statement. As immediate relief and permanent social reform, the New Deal was remarkably successful, transforming how Americans expected government to protect them. As total economic recovery, however, it remained incomplete until wartime spending finished the job after 1940.</p>"
               }
             },
-            "model": "<p>On the one hand, the New Deal delivered extraordinary achievements that saved American democracy from collapse. It halted bank panic instantly, lowered unemployment from twelve million in 1933 to seven million by early 1937, and built enduring infrastructure including schools, hospitals, roads, and twenty-one Tennessee Valley dams. Just as crucially, landmark reforms reshaped US society permanently: the 1935 Social Security Act launched federal pensions, the Wagner Act boosted industrial unions past eight million members, and the 1934 Indian Reorganization Act reversed forced tribal land loss while Frances Perkins entered the Cabinet.</p>\n<p>On the other hand, calling the New Deal a “complete success” ignores major economic and social failures. Job gains reversed during the sharp 1937 recession, leaving nine million Americans still unemployed in 1939 alongside slow farm recovery that trapped poor sharecroppers in poverty. Equality remained sharply uneven: women faced lower NRA wage codes, and African Americans endured segregated CCC camps, early Social Security exclusions, and FDR’s refusal to pass anti-lynching laws. Ultimately, it took 1941 Lend-Lease orders, massive war production, and entry into the Second World War to end mass unemployment completely.</p>\n<p>Overall, I only partly agree with the statement. As immediate relief and permanent social reform, the New Deal was remarkably successful, transforming how Americans expected government to protect them. As total economic recovery, however, it remained incomplete until wartime spending finished the job after 1940.</p>"
+            "model": "<p>On the one hand, the New Deal delivered extraordinary achievements that saved American democracy from collapse. It halted bank panic instantly, lowered unemployment from twelve million in 1933 to seven million by early 1937, and built enduring infrastructure including schools, hospitals, roads, and twenty-one Tennessee Valley dams. Just as crucially, landmark reforms reshaped US society permanently: the 1935 Social Security Act launched federal pensions, the Wagner Act boosted industrial unions past eight million members, and the 1934 Indian Reorganization Act reversed forced tribal land loss while Frances Perkins entered the Cabinet.</p>\n<p>On the other hand, calling the New Deal a “complete success” ignores major economic and social failures. Job gains reversed during the sharp 1937 recession, leaving nine million Americans still unemployed in 1939 alongside slow farm recovery that trapped poor sharecroppers in poverty. Equality remained sharply uneven: women faced lower NRA wage codes, and African Americans endured segregated CCC camps, early Social Security exclusions, and FDR’s refusal to pass anti-lynching laws. Ultimately, it took 1941 Lend-Lease orders, massive war production, and entry into the Second World War to end mass unemployment completely.</p>\n<p>Overall, I only partly agree with the statement. As immediate relief and permanent social reform, the New Deal was remarkably successful, transforming how Americans expected government to protect them. As total economic recovery, however, it remained incomplete until wartime spending finished the job after 1940.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “The New Deal was a complete success”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “The New Deal was a complete success” is persuasive, using precise names, dates, and events from Overall Success & Impact on US Society (1933–1941) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "1937 recession",
+                "Slow farm recovery",
+                "Indian Reorganization Act",
+                "Industrial unions",
+                "Lend-Lease",
+                "War production",
+                "Second World War",
+                "British and French orders"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25"
           }
         ]
       },

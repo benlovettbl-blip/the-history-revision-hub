@@ -1089,7 +1089,60 @@ export default {
                 "text": "Germany designed the Schlieffen Plan to avoid fighting France and Russia simultaneously. Its strong right wing would invade neutral Belgium, sweeping west and south behind Paris to knock France out within six weeks. Planners assumed Belgium would not resist and Britain would remain neutral. Once France surrendered, railways would rush German troops eastward to defeat Russia, which Berlin assumed would take six slow weeks to mobilise."
               }
             },
-            "model": "Germany designed the Schlieffen Plan to avoid fighting France and Russia simultaneously. Its strong right wing would invade neutral Belgium, sweeping west and south behind Paris to knock France out within six weeks. Planners assumed Belgium would not resist and Britain would remain neutral. Once France surrendered, railways would rush German troops eastward to defeat Russia, which Berlin assumed would take six slow weeks to mobilise."
+            "model": "Germany designed the Schlieffen Plan to avoid fighting France and Russia simultaneously. Its strong right wing would invade neutral Belgium, sweeping west and south behind Paris to knock France out within six weeks. Planners assumed Belgium would not resist and Britain would remain neutral. Once France surrendered, railways would rush German troops eastward to defeat Russia, which Berlin assumed would take six slow weeks to mobilise.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Schlieffen Plan, Battle of the Marne & Race to the Sea (1914). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Schlieffen Plan, Battle of the Marne & Race to the Sea (1914).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Schlieffen Plan",
+                "Two-front war",
+                "Belgian resistance",
+                "BEF",
+                "Mobilisation",
+                "Battle of the Marne",
+                "Race to the Sea",
+                "Stalemate"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 3"
           },
           {
             "id": "cie_ww1_l1_q2",
@@ -1116,7 +1169,60 @@ export default {
                 "text": "<p>First, the Schlieffen Plan’s tight timetable broke down before German troops even reached Paris. Stubborn Belgian resistance around Liège and rifle fire from the BEF at Mons delayed the march, while Russia mobilised in just ten days rather than six weeks. In panic, General Moltke pulled 100,000 troops off the right wing attacking France and shipped them east by rail, fatally weakening Germany’s knockout blow.</p>\n<p>Second, rapid marching in blistering heat left exhausted German soldiers far ahead of horse-drawn food and ammunition wagons, creating a vulnerable gap between two advancing armies. Allied commanders spotted that gap and counter-attacked fiercely during the September 1914 Battle of the Marne, even ferrying French reserve soldiers forward in Paris taxis. Halted thirty miles from the capital, Germany ordered a retreat to the Aisne ridge and dug deep defensive trenches, ending hopes of quick victory.</p>"
               }
             },
-            "model": "<p>First, the Schlieffen Plan’s tight timetable broke down before German troops even reached Paris. Stubborn Belgian resistance around Liège and rifle fire from the BEF at Mons delayed the march, while Russia mobilised in just ten days rather than six weeks. In panic, General Moltke pulled 100,000 troops off the right wing attacking France and shipped them east by rail, fatally weakening Germany’s knockout blow.</p>\n<p>Second, rapid marching in blistering heat left exhausted German soldiers far ahead of horse-drawn food and ammunition wagons, creating a vulnerable gap between two advancing armies. Allied commanders spotted that gap and counter-attacked fiercely during the September 1914 Battle of the Marne, even ferrying French reserve soldiers forward in Paris taxis. Halted thirty miles from the capital, Germany ordered a retreat to the Aisne ridge and dug deep defensive trenches, ending hopes of quick victory.</p>"
+            "model": "<p>First, the Schlieffen Plan’s tight timetable broke down before German troops even reached Paris. Stubborn Belgian resistance around Liège and rifle fire from the BEF at Mons delayed the march, while Russia mobilised in just ten days rather than six weeks. In panic, General Moltke pulled 100,000 troops off the right wing attacking France and shipped them east by rail, fatally weakening Germany’s knockout blow.</p>\n<p>Second, rapid marching in blistering heat left exhausted German soldiers far ahead of horse-drawn food and ammunition wagons, creating a vulnerable gap between two advancing armies. Allied commanders spotted that gap and counter-attacked fiercely during the September 1914 Battle of the Marne, even ferrying French reserve soldiers forward in Paris taxis. Halted thirty miles from the capital, Germany ordered a retreat to the Aisne ridge and dug deep defensive trenches, ending hopes of quick victory.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Schlieffen Plan, Battle of the Marne & Race to the Sea (1914). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Schlieffen Plan, Battle of the Marne & Race to the Sea (1914), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Schlieffen Plan",
+                "Two-front war",
+                "Belgian resistance",
+                "BEF",
+                "Mobilisation",
+                "Battle of the Marne",
+                "Race to the Sea",
+                "Stalemate"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_ww1_l1_q3",
@@ -1143,7 +1249,66 @@ export default {
                 "text": "<p>On the one hand, Belgian resistance dealt the opening blow to Germany’s rigid Schlieffen Plan assumptions. Planners counted on Belgium stepping aside peacefully; instead, stubborn defenders at Liège forced German armies to drag up massive 420 mm siege guns while blowing vital bridges across the advance route. Just as importantly, invading neutral Belgium triggered Britain’s 1839 treaty pledge, bringing the trained BEF across the Channel and creating worldwide outrage that rallied Allied support.</p>\n<p>On the other hand, Belgian resistance alone cannot explain why the offensive collapsed just thirty miles outside Paris. First, Russian rapid mobilisation devastated German assumptions by striking East Prussia within ten days rather than six weeks. Panicked by fleeing landowners, General Moltke pulled 100,000 soldiers away from the decisive right wing in France and rushed them east by rail, leaving too few men to encircle Paris. Second, BEF rifle fire at Mons won further precious days for retreating French armies. Third, sheer logistical exhaustion crippled the march: blazing heat left hungry infantry far ahead of horse-drawn food and shell wagons, exposing a wide gap between two German armies exploited during the Battle of the Marne.</p>\n<p>Overall, I only partly agree with the statement. Belgian resistance started the chain reaction by destroying Germany’s timetable and pulling Britain into the conflict. Yet the decisive failure came from Russian rapid mobilisation weakening Germany’s main force combined with supply exhaustion at the Marne—turning a six-week knockout gamble into stalemate from the Swiss border to the North Sea.</p>"
               }
             },
-            "model": "<p>On the one hand, Belgian resistance dealt the opening blow to Germany’s rigid Schlieffen Plan assumptions. Planners counted on Belgium stepping aside peacefully; instead, stubborn defenders at Liège forced German armies to drag up massive 420 mm siege guns while blowing vital bridges across the advance route. Just as importantly, invading neutral Belgium triggered Britain’s 1839 treaty pledge, bringing the trained BEF across the Channel and creating worldwide outrage that rallied Allied support.</p>\n<p>On the other hand, Belgian resistance alone cannot explain why the offensive collapsed just thirty miles outside Paris. First, Russian rapid mobilisation devastated German assumptions by striking East Prussia within ten days rather than six weeks. Panicked by fleeing landowners, General Moltke pulled 100,000 soldiers away from the decisive right wing in France and rushed them east by rail, leaving too few men to encircle Paris. Second, BEF rifle fire at Mons won further precious days for retreating French armies. Third, sheer logistical exhaustion crippled the march: blazing heat left hungry infantry far ahead of horse-drawn food and shell wagons, exposing a wide gap between two German armies exploited during the Battle of the Marne.</p>\n<p>Overall, I only partly agree with the statement. Belgian resistance started the chain reaction by destroying Germany’s timetable and pulling Britain into the conflict. Yet the decisive failure came from Russian rapid mobilisation weakening Germany’s main force combined with supply exhaustion at the Marne—turning a six-week knockout gamble into stalemate from the Swiss border to the North Sea.</p>"
+            "model": "<p>On the one hand, Belgian resistance dealt the opening blow to Germany’s rigid Schlieffen Plan assumptions. Planners counted on Belgium stepping aside peacefully; instead, stubborn defenders at Liège forced German armies to drag up massive 420 mm siege guns while blowing vital bridges across the advance route. Just as importantly, invading neutral Belgium triggered Britain’s 1839 treaty pledge, bringing the trained BEF across the Channel and creating worldwide outrage that rallied Allied support.</p>\n<p>On the other hand, Belgian resistance alone cannot explain why the offensive collapsed just thirty miles outside Paris. First, Russian rapid mobilisation devastated German assumptions by striking East Prussia within ten days rather than six weeks. Panicked by fleeing landowners, General Moltke pulled 100,000 soldiers away from the decisive right wing in France and rushed them east by rail, leaving too few men to encircle Paris. Second, BEF rifle fire at Mons won further precious days for retreating French armies. Third, sheer logistical exhaustion crippled the march: blazing heat left hungry infantry far ahead of horse-drawn food and shell wagons, exposing a wide gap between two German armies exploited during the Battle of the Marne.</p>\n<p>Overall, I only partly agree with the statement. Belgian resistance started the chain reaction by destroying Germany’s timetable and pulling Britain into the conflict. Yet the decisive failure came from Russian rapid mobilisation weakening Germany’s main force combined with supply exhaustion at the Marne—turning a six-week knockout gamble into stalemate from the Swiss border to the North Sea.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Belgian resistance was the main reason the Schlieffen Plan failed in 1914”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Belgian resistance was the main reason the Schlieffen Plan failed in 1914” is persuasive, using precise names, dates, and events from Schlieffen Plan, Battle of the Marne & Race to the Sea (1914) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Schlieffen Plan",
+                "Two-front war",
+                "Belgian resistance",
+                "BEF",
+                "Mobilisation",
+                "Battle of the Marne",
+                "Race to the Sea",
+                "Stalemate"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 3"
           }
         ]
       },
@@ -2220,7 +2385,60 @@ export default {
                 "text": "Western Front trenches were dug in zig-zag patterns so exploding shells could not sweep straight down long sections. Systems comprised front-line, support, and reserve trenches linked by communication trenches. Sandbag parapets shielded defenders peering over no-man’s-land, while wooden duckboards kept boots above freezing rainwater. German lines often added deeper concrete dugouts designed to hold captured ground, whereas Allied trenches stayed shallower for launching attacks."
               }
             },
-            "model": "Western Front trenches were dug in zig-zag patterns so exploding shells could not sweep straight down long sections. Systems comprised front-line, support, and reserve trenches linked by communication trenches. Sandbag parapets shielded defenders peering over no-man’s-land, while wooden duckboards kept boots above freezing rainwater. German lines often added deeper concrete dugouts designed to hold captured ground, whereas Allied trenches stayed shallower for launching attacks."
+            "model": "Western Front trenches were dug in zig-zag patterns so exploding shells could not sweep straight down long sections. Systems comprised front-line, support, and reserve trenches linked by communication trenches. Sandbag parapets shielded defenders peering over no-man’s-land, while wooden duckboards kept boots above freezing rainwater. German lines often added deeper concrete dugouts designed to hold captured ground, whereas Allied trenches stayed shallower for launching attacks.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Trench Warfare, Daily Life & New Weapons (1914–1917). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Trench Warfare, Daily Life & New Weapons (1914–1917).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Trench system",
+                "No-man’s-land",
+                "Trench foot",
+                "Machine gun",
+                "Heavy artillery",
+                "Poison gas",
+                "Flamethrower",
+                "Tank"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5"
           },
           {
             "id": "cie_ww1_l2_q2",
@@ -2247,7 +2465,60 @@ export default {
                 "text": "<p>First, firepower heavily favoured troops sheltering behind sandbags and concrete dugouts. A single water-cooled machine gun fired roughly 500 bullets each minute, scything down infantry moving slowly across exposed no-man’s-land. Thick coils of barbed wire trapped attackers directly inside these killing zones, while zig-zag trench lines prevented raiders from firing far down captured ditches.</p>\n<p>Second, heavy artillery failed to unlock attacks despite dominating casualties. Long bombardments shattered trenches yet warned defenders exactly where assaults were coming, letting enemies shelter deep underground until firing lifted. Shells also churned farmland into waterlogged craters that slowed infantry and blocked supply wagons. Meanwhile, early tanks broke down in mud, gas shifted backward with wind, and fragile aircraft lacked reliable radios—so defence repeatedly crushed attack before 1918.</p>"
               }
             },
-            "model": "<p>First, firepower heavily favoured troops sheltering behind sandbags and concrete dugouts. A single water-cooled machine gun fired roughly 500 bullets each minute, scything down infantry moving slowly across exposed no-man’s-land. Thick coils of barbed wire trapped attackers directly inside these killing zones, while zig-zag trench lines prevented raiders from firing far down captured ditches.</p>\n<p>Second, heavy artillery failed to unlock attacks despite dominating casualties. Long bombardments shattered trenches yet warned defenders exactly where assaults were coming, letting enemies shelter deep underground until firing lifted. Shells also churned farmland into waterlogged craters that slowed infantry and blocked supply wagons. Meanwhile, early tanks broke down in mud, gas shifted backward with wind, and fragile aircraft lacked reliable radios—so defence repeatedly crushed attack before 1918.</p>"
+            "model": "<p>First, firepower heavily favoured troops sheltering behind sandbags and concrete dugouts. A single water-cooled machine gun fired roughly 500 bullets each minute, scything down infantry moving slowly across exposed no-man’s-land. Thick coils of barbed wire trapped attackers directly inside these killing zones, while zig-zag trench lines prevented raiders from firing far down captured ditches.</p>\n<p>Second, heavy artillery failed to unlock attacks despite dominating casualties. Long bombardments shattered trenches yet warned defenders exactly where assaults were coming, letting enemies shelter deep underground until firing lifted. Shells also churned farmland into waterlogged craters that slowed infantry and blocked supply wagons. Meanwhile, early tanks broke down in mud, gas shifted backward with wind, and fragile aircraft lacked reliable radios—so defence repeatedly crushed attack before 1918.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Trench Warfare, Daily Life & New Weapons (1914–1917). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Trench Warfare, Daily Life & New Weapons (1914–1917), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Trench system",
+                "No-man’s-land",
+                "Trench foot",
+                "Machine gun",
+                "Heavy artillery",
+                "Poison gas",
+                "Flamethrower",
+                "Tank"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_ww1_l2_q3",
@@ -2274,7 +2545,66 @@ export default {
                 "text": "<p>On the one hand, new weapons introduced between 1915 and 1917 laid vital groundwork for future warfare and caused acute panic. Poison gas first struck unprepared troops at Ypres in April 1915, followed by lethal phosgene and blistering mustard gas. Flamethrowers shot burning oil directly into fortified dugouts. Overhead, aircraft evolved rapidly from clumsy scouts into accurate artillery spotters and dogfighters, while Britain’s armoured tanks crushed thick barbed wire on the Somme in September 1916, hinting at how infantry could finally cross no-man’s-land safely.</p>\n<p>On the other hand, none of these inventions delivered a strategic breakthrough by 1917. Poison gas depended heavily on wind direction—often drifting back over attacking trenches—and both sides quickly issued gas masks that blunted its deadliest surprise. Flamethrowers fired only short bursts from heavy tanks carried by slow, exposed soldiers. Early Mark I tanks broke down constantly, overheated crews with engine fumes, sank deeply in flooded mud, and lacked sufficient numbers to exploit small gaps. Likewise, fragile biplanes carried tiny bomb loads without dependable ground radios. Against these flawed experiments stood devastating machine guns, deep concrete dugouts, tangled wire, and heavy artillery that shredded assaults.</p>\n<p>Overall, I strongly disagree with the statement. By 1917 new weapons had reshaped trench fighting and terrified ordinary troops, yet severe mechanical flaws prevented decisive breakthroughs. Only when armies combined improved tanks, aircraft, and creeping artillery tightly in 1918 did open movement finally return.</p>"
               }
             },
-            "model": "<p>On the one hand, new weapons introduced between 1915 and 1917 laid vital groundwork for future warfare and caused acute panic. Poison gas first struck unprepared troops at Ypres in April 1915, followed by lethal phosgene and blistering mustard gas. Flamethrowers shot burning oil directly into fortified dugouts. Overhead, aircraft evolved rapidly from clumsy scouts into accurate artillery spotters and dogfighters, while Britain’s armoured tanks crushed thick barbed wire on the Somme in September 1916, hinting at how infantry could finally cross no-man’s-land safely.</p>\n<p>On the other hand, none of these inventions delivered a strategic breakthrough by 1917. Poison gas depended heavily on wind direction—often drifting back over attacking trenches—and both sides quickly issued gas masks that blunted its deadliest surprise. Flamethrowers fired only short bursts from heavy tanks carried by slow, exposed soldiers. Early Mark I tanks broke down constantly, overheated crews with engine fumes, sank deeply in flooded mud, and lacked sufficient numbers to exploit small gaps. Likewise, fragile biplanes carried tiny bomb loads without dependable ground radios. Against these flawed experiments stood devastating machine guns, deep concrete dugouts, tangled wire, and heavy artillery that shredded assaults.</p>\n<p>Overall, I strongly disagree with the statement. By 1917 new weapons had reshaped trench fighting and terrified ordinary troops, yet severe mechanical flaws prevented decisive breakthroughs. Only when armies combined improved tanks, aircraft, and creeping artillery tightly in 1918 did open movement finally return.</p>"
+            "model": "<p>On the one hand, new weapons introduced between 1915 and 1917 laid vital groundwork for future warfare and caused acute panic. Poison gas first struck unprepared troops at Ypres in April 1915, followed by lethal phosgene and blistering mustard gas. Flamethrowers shot burning oil directly into fortified dugouts. Overhead, aircraft evolved rapidly from clumsy scouts into accurate artillery spotters and dogfighters, while Britain’s armoured tanks crushed thick barbed wire on the Somme in September 1916, hinting at how infantry could finally cross no-man’s-land safely.</p>\n<p>On the other hand, none of these inventions delivered a strategic breakthrough by 1917. Poison gas depended heavily on wind direction—often drifting back over attacking trenches—and both sides quickly issued gas masks that blunted its deadliest surprise. Flamethrowers fired only short bursts from heavy tanks carried by slow, exposed soldiers. Early Mark I tanks broke down constantly, overheated crews with engine fumes, sank deeply in flooded mud, and lacked sufficient numbers to exploit small gaps. Likewise, fragile biplanes carried tiny bomb loads without dependable ground radios. Against these flawed experiments stood devastating machine guns, deep concrete dugouts, tangled wire, and heavy artillery that shredded assaults.</p>\n<p>Overall, I strongly disagree with the statement. By 1917 new weapons had reshaped trench fighting and terrified ordinary troops, yet severe mechanical flaws prevented decisive breakthroughs. Only when armies combined improved tanks, aircraft, and creeping artillery tightly in 1918 did open movement finally return.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “New weapons solved the problem of trench stalemate by 1917”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “New weapons solved the problem of trench stalemate by 1917” is persuasive, using precise names, dates, and events from Trench Warfare, Daily Life & New Weapons (1914–1917) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Trench system",
+                "No-man’s-land",
+                "Trench foot",
+                "Machine gun",
+                "Heavy artillery",
+                "Poison gas",
+                "Flamethrower",
+                "Tank"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 5"
           }
         ]
       },
@@ -3351,7 +3681,60 @@ export default {
                 "text": "Launched by Sir Douglas Haig in July 1917, Third Ypres (Passchendaele) aimed to push Germans back from Belgian coastal U-boat bases. Allied shelling shattered drainage systems right before record autumn rain turned lowlands into deep flooded mud swallowing horses, guns, and soldiers. After gruelling months crossing wooden duckboards, Canadian troops captured the ruined ridge in November. Only five miles were gained at a combined cost exceeding half a million casualties."
               }
             },
-            "model": "Launched by Sir Douglas Haig in July 1917, Third Ypres (Passchendaele) aimed to push Germans back from Belgian coastal U-boat bases. Allied shelling shattered drainage systems right before record autumn rain turned lowlands into deep flooded mud swallowing horses, guns, and soldiers. After gruelling months crossing wooden duckboards, Canadian troops captured the ruined ridge in November. Only five miles were gained at a combined cost exceeding half a million casualties."
+            "model": "Launched by Sir Douglas Haig in July 1917, Third Ypres (Passchendaele) aimed to push Germans back from Belgian coastal U-boat bases. Allied shelling shattered drainage systems right before record autumn rain turned lowlands into deep flooded mud swallowing horses, guns, and soldiers. After gruelling months crossing wooden duckboards, Canadian troops captured the ruined ridge in November. Only five miles were gained at a combined cost exceeding half a million casualties.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Attrition",
+                "Verdun",
+                "Erich von Falkenhayn",
+                "Sir Douglas Haig",
+                "Battle of the Somme",
+                "Creeping barrage",
+                "Passchendaele",
+                "Mass casualties"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7"
           },
           {
             "id": "cie_ww1_l3_q2",
@@ -3378,7 +3761,60 @@ export default {
                 "text": "<p>First, the preliminary seven-day bombardment of 1.5 million shells failed to achieve its main goals. A high proportion of shells failed to explode or lacked the explosive power to snap thick twisted barbed wire, leaving tangled barriers intact. Meanwhile, deep German chalk dugouts shielded enemy soldiers completely from shrapnel, meaning defences stayed largely unbroken.</p>\n<p>Second, firing shells nonstop for an entire week ruined surprise completely. The moment British artillery lifted on 1 July, German machine-gunners scrambled rapidly up dugout stairs and set up weapons overlooking no-man’s-land. Ordering inexperienced volunteers loaded down with heavy packs to walk steadily across open ground—rather than advancing behind a tight creeping barrage—exposed them directly to sweeping gunfire, inflicting 57,470 British casualties including 19,240 killed before nightfall.</p>"
               }
             },
-            "model": "<p>First, the preliminary seven-day bombardment of 1.5 million shells failed to achieve its main goals. A high proportion of shells failed to explode or lacked the explosive power to snap thick twisted barbed wire, leaving tangled barriers intact. Meanwhile, deep German chalk dugouts shielded enemy soldiers completely from shrapnel, meaning defences stayed largely unbroken.</p>\n<p>Second, firing shells nonstop for an entire week ruined surprise completely. The moment British artillery lifted on 1 July, German machine-gunners scrambled rapidly up dugout stairs and set up weapons overlooking no-man’s-land. Ordering inexperienced volunteers loaded down with heavy packs to walk steadily across open ground—rather than advancing behind a tight creeping barrage—exposed them directly to sweeping gunfire, inflicting 57,470 British casualties including 19,240 killed before nightfall.</p>"
+            "model": "<p>First, the preliminary seven-day bombardment of 1.5 million shells failed to achieve its main goals. A high proportion of shells failed to explode or lacked the explosive power to snap thick twisted barbed wire, leaving tangled barriers intact. Meanwhile, deep German chalk dugouts shielded enemy soldiers completely from shrapnel, meaning defences stayed largely unbroken.</p>\n<p>Second, firing shells nonstop for an entire week ruined surprise completely. The moment British artillery lifted on 1 July, German machine-gunners scrambled rapidly up dugout stairs and set up weapons overlooking no-man’s-land. Ordering inexperienced volunteers loaded down with heavy packs to walk steadily across open ground—rather than advancing behind a tight creeping barrage—exposed them directly to sweeping gunfire, inflicting 57,470 British casualties including 19,240 killed before nightfall.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Attrition",
+                "Verdun",
+                "Erich von Falkenhayn",
+                "Sir Douglas Haig",
+                "Battle of the Somme",
+                "Creeping barrage",
+                "Passchendaele",
+                "Mass casualties"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_ww1_l3_q3",
@@ -3405,7 +3841,66 @@ export default {
                 "text": "<p>On the one hand, judging by immediate territory and horrific loss of life, it is easy to argue the Somme achieved appallingly little. On 1 July 1916 alone, Haig’s armies suffered 57,470 casualties, including 19,240 dead, after a week-long barrage failed to snap barbed wire or smash deep dugouts. By November, when snow closed the campaign, combined Allied and German casualties exceeded one million men—yet the front line crept forward barely seven miles without achieving the breakthrough promised by commanders.</p>\n<p>On the other hand, claiming the Somme achieved nothing ignores major strategic and tactical outcomes. First and foremost, launching the offensive rescued France at Verdun: Falkenhayn was forced to halt bleeding France white and shift exhausted divisions and artillery north to stem Allied pressure. Second, attrition gravely damaged Germany itself, destroying seasoned officers and veteran troops that Berlin struggled to replace. Third, Britain’s citizen army passed through a brutal learning curve, developing tighter creeping barrages, better shell fuses, and debuting armoured tanks—all indispensable building blocks for the winning Allied Hundred Days counter-offensive of 1918.</p>\n<p>Overall, I disagree with saying the Somme achieved nothing worthwhile. Its staggering human toll remains tragically real and exposed early command mistakes. Even so, keeping France fighting, weakening Germany’s veteran core, and mastering modern combined tactics gave the Allies vital long-term gains essential to eventual victory.</p>"
               }
             },
-            "model": "<p>On the one hand, judging by immediate territory and horrific loss of life, it is easy to argue the Somme achieved appallingly little. On 1 July 1916 alone, Haig’s armies suffered 57,470 casualties, including 19,240 dead, after a week-long barrage failed to snap barbed wire or smash deep dugouts. By November, when snow closed the campaign, combined Allied and German casualties exceeded one million men—yet the front line crept forward barely seven miles without achieving the breakthrough promised by commanders.</p>\n<p>On the other hand, claiming the Somme achieved nothing ignores major strategic and tactical outcomes. First and foremost, launching the offensive rescued France at Verdun: Falkenhayn was forced to halt bleeding France white and shift exhausted divisions and artillery north to stem Allied pressure. Second, attrition gravely damaged Germany itself, destroying seasoned officers and veteran troops that Berlin struggled to replace. Third, Britain’s citizen army passed through a brutal learning curve, developing tighter creeping barrages, better shell fuses, and debuting armoured tanks—all indispensable building blocks for the winning Allied Hundred Days counter-offensive of 1918.</p>\n<p>Overall, I disagree with saying the Somme achieved nothing worthwhile. Its staggering human toll remains tragically real and exposed early command mistakes. Even so, keeping France fighting, weakening Germany’s veteran core, and mastering modern combined tactics gave the Allies vital long-term gains essential to eventual victory.</p>"
+            "model": "<p>On the one hand, judging by immediate territory and horrific loss of life, it is easy to argue the Somme achieved appallingly little. On 1 July 1916 alone, Haig’s armies suffered 57,470 casualties, including 19,240 dead, after a week-long barrage failed to snap barbed wire or smash deep dugouts. By November, when snow closed the campaign, combined Allied and German casualties exceeded one million men—yet the front line crept forward barely seven miles without achieving the breakthrough promised by commanders.</p>\n<p>On the other hand, claiming the Somme achieved nothing ignores major strategic and tactical outcomes. First and foremost, launching the offensive rescued France at Verdun: Falkenhayn was forced to halt bleeding France white and shift exhausted divisions and artillery north to stem Allied pressure. Second, attrition gravely damaged Germany itself, destroying seasoned officers and veteran troops that Berlin struggled to replace. Third, Britain’s citizen army passed through a brutal learning curve, developing tighter creeping barrages, better shell fuses, and debuting armoured tanks—all indispensable building blocks for the winning Allied Hundred Days counter-offensive of 1918.</p>\n<p>Overall, I disagree with saying the Somme achieved nothing worthwhile. Its staggering human toll remains tragically real and exposed early command mistakes. Even so, keeping France fighting, weakening Germany’s veteran core, and mastering modern combined tactics gave the Allies vital long-term gains essential to eventual victory.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “The Battle of the Somme achieved nothing worthwhile for Britain and France”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “The Battle of the Somme achieved nothing worthwhile for Britain and France” is persuasive, using precise names, dates, and events from Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Attrition",
+                "Verdun",
+                "Erich von Falkenhayn",
+                "Sir Douglas Haig",
+                "Battle of the Somme",
+                "Creeping barrage",
+                "Passchendaele",
+                "Mass casualties"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 7"
           }
         ]
       },
@@ -4482,7 +4977,60 @@ export default {
                 "text": "On 3 March 1918, Lenin’s Bolshevik government signed the Treaty of Brest-Litovsk, permanently pulling Russia out of the First World War. The treaty stripped Russia of one-third of its population, rich Ukrainian farmland, major coal mines, and vast Baltic territories. Around 34% of Russia’s people and 89% of coal production fell under German control. Ending eastern war freed roughly one million German troops to move west."
               }
             },
-            "model": "On 3 March 1918, Lenin’s Bolshevik government signed the Treaty of Brest-Litovsk, permanently pulling Russia out of the First World War. The treaty stripped Russia of one-third of its population, rich Ukrainian farmland, major coal mines, and vast Baltic territories. Around 34% of Russia’s people and 89% of coal production fell under German control. Ending eastern war freed roughly one million German troops to move west."
+            "model": "On 3 March 1918, Lenin’s Bolshevik government signed the Treaty of Brest-Litovsk, permanently pulling Russia out of the First World War. The treaty stripped Russia of one-third of its population, rich Ukrainian farmland, major coal mines, and vast Baltic territories. Around 34% of Russia’s people and 89% of coal production fell under German control. Ending eastern war freed roughly one million German troops to move west.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Eastern Front, Russian Collapse & Brest-Litovsk (1914–1918). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Eastern Front, Russian Collapse & Brest-Litovsk (1914–1918).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "War of movement",
+                "Tannenberg",
+                "Masurian Lakes",
+                "Brusilov Offensive",
+                "Supply collapse",
+                "Tsarist morale",
+                "Bolsheviks",
+                "Treaty of Brest-Litovsk"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9"
           },
           {
             "id": "cie_ww1_l4_q2",
@@ -4509,7 +5057,60 @@ export default {
                 "text": "<p>First, devastating military setbacks combined with severe supply collapse broke ordinary soldiers’ willingness to fight. Early disasters at Tannenberg and the Masurian Lakes exposed terrible railways and uncoded radios, while millions of peasant conscripts lacked working rifles, winter boots, or shells. Even the bold 1916 Brusilov Offensive inflicted around one million Russian casualties, draining veteran confidence as total deaths passed 1.7 million.</p>\n<p>Second, political mistakes destroyed Tsarist authority back home. In 1915 Tsar Nicholas II personally assumed military command, linking every military defeat straight to the throne. Leaving Empress Alexandra and the deeply unpopular mystic Rasputin steering ministers alienated nobles and workers alike. As railways broke down, coal and bread vanished from freezing Petrograd queues—pushing starving civilians and mutinying regiments toward the March 1917 revolution.</p>"
               }
             },
-            "model": "<p>First, devastating military setbacks combined with severe supply collapse broke ordinary soldiers’ willingness to fight. Early disasters at Tannenberg and the Masurian Lakes exposed terrible railways and uncoded radios, while millions of peasant conscripts lacked working rifles, winter boots, or shells. Even the bold 1916 Brusilov Offensive inflicted around one million Russian casualties, draining veteran confidence as total deaths passed 1.7 million.</p>\n<p>Second, political mistakes destroyed Tsarist authority back home. In 1915 Tsar Nicholas II personally assumed military command, linking every military defeat straight to the throne. Leaving Empress Alexandra and the deeply unpopular mystic Rasputin steering ministers alienated nobles and workers alike. As railways broke down, coal and bread vanished from freezing Petrograd queues—pushing starving civilians and mutinying regiments toward the March 1917 revolution.</p>"
+            "model": "<p>First, devastating military setbacks combined with severe supply collapse broke ordinary soldiers’ willingness to fight. Early disasters at Tannenberg and the Masurian Lakes exposed terrible railways and uncoded radios, while millions of peasant conscripts lacked working rifles, winter boots, or shells. Even the bold 1916 Brusilov Offensive inflicted around one million Russian casualties, draining veteran confidence as total deaths passed 1.7 million.</p>\n<p>Second, political mistakes destroyed Tsarist authority back home. In 1915 Tsar Nicholas II personally assumed military command, linking every military defeat straight to the throne. Leaving Empress Alexandra and the deeply unpopular mystic Rasputin steering ministers alienated nobles and workers alike. As railways broke down, coal and bread vanished from freezing Petrograd queues—pushing starving civilians and mutinying regiments toward the March 1917 revolution.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Eastern Front, Russian Collapse & Brest-Litovsk (1914–1918). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Eastern Front, Russian Collapse & Brest-Litovsk (1914–1918), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "War of movement",
+                "Tannenberg",
+                "Masurian Lakes",
+                "Brusilov Offensive",
+                "Supply collapse",
+                "Tsarist morale",
+                "Bolsheviks",
+                "Treaty of Brest-Litovsk"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_ww1_l4_q3",
@@ -4536,7 +5137,66 @@ export default {
                 "text": "<p>On the one hand, crushing military defeats set Russia firmly on the road to exit. Exposed across a thousand-mile war of movement, Russia suffered shattering encirclements at Tannenberg and the Masurian Lakes in 1914 due to terrible railways, rival generals, and uncoded radios. Although Russia beat Austria-Hungary further south, German firepower repeatedly hammered poorly supplied troops. Even the bold 1916 Brusilov Offensive ended up draining around one million irreplaceable casualties, pushing total deaths beyond 1.7 million and exhausting soldier loyalty.</p>\n<p>On the other hand, internal economic collapse and political revolution actually terminated Russia’s war effort. Failing transport networks caused severe supply collapse, depriving conscripts of rifles and boots while leaving Petrograd freezing without bread or coal. Tsar Nicholas II worsened matters by taking personal command in 1915, tying every defeat to the monarchy and leaving Alexandra and Rasputin exposed to fierce anger. Bread riots toppled the Tsar in March 1917, and when the Provisional Government unwisely stayed in the war, Lenin’s Bolsheviks seized power in November promising “Peace, Bread, and Land.” Signing the crippling Treaty of Brest-Litovsk in March 1918 reflected political survival as much as German pressure.</p>\n<p>Overall, I only partly agree. Military defeat ignited exhaustion and shattered confidence, yet economic breakdown and the Bolshevik decision to secure revolution at any cost ultimately pulled Russia out of the Great War—freeing a million German troops for the Western Front.</p>"
               }
             },
-            "model": "<p>On the one hand, crushing military defeats set Russia firmly on the road to exit. Exposed across a thousand-mile war of movement, Russia suffered shattering encirclements at Tannenberg and the Masurian Lakes in 1914 due to terrible railways, rival generals, and uncoded radios. Although Russia beat Austria-Hungary further south, German firepower repeatedly hammered poorly supplied troops. Even the bold 1916 Brusilov Offensive ended up draining around one million irreplaceable casualties, pushing total deaths beyond 1.7 million and exhausting soldier loyalty.</p>\n<p>On the other hand, internal economic collapse and political revolution actually terminated Russia’s war effort. Failing transport networks caused severe supply collapse, depriving conscripts of rifles and boots while leaving Petrograd freezing without bread or coal. Tsar Nicholas II worsened matters by taking personal command in 1915, tying every defeat to the monarchy and leaving Alexandra and Rasputin exposed to fierce anger. Bread riots toppled the Tsar in March 1917, and when the Provisional Government unwisely stayed in the war, Lenin’s Bolsheviks seized power in November promising “Peace, Bread, and Land.” Signing the crippling Treaty of Brest-Litovsk in March 1918 reflected political survival as much as German pressure.</p>\n<p>Overall, I only partly agree. Military defeat ignited exhaustion and shattered confidence, yet economic breakdown and the Bolshevik decision to secure revolution at any cost ultimately pulled Russia out of the Great War—freeing a million German troops for the Western Front.</p>"
+            "model": "<p>On the one hand, crushing military defeats set Russia firmly on the road to exit. Exposed across a thousand-mile war of movement, Russia suffered shattering encirclements at Tannenberg and the Masurian Lakes in 1914 due to terrible railways, rival generals, and uncoded radios. Although Russia beat Austria-Hungary further south, German firepower repeatedly hammered poorly supplied troops. Even the bold 1916 Brusilov Offensive ended up draining around one million irreplaceable casualties, pushing total deaths beyond 1.7 million and exhausting soldier loyalty.</p>\n<p>On the other hand, internal economic collapse and political revolution actually terminated Russia’s war effort. Failing transport networks caused severe supply collapse, depriving conscripts of rifles and boots while leaving Petrograd freezing without bread or coal. Tsar Nicholas II worsened matters by taking personal command in 1915, tying every defeat to the monarchy and leaving Alexandra and Rasputin exposed to fierce anger. Bread riots toppled the Tsar in March 1917, and when the Provisional Government unwisely stayed in the war, Lenin’s Bolsheviks seized power in November promising “Peace, Bread, and Land.” Signing the crippling Treaty of Brest-Litovsk in March 1918 reflected political survival as much as German pressure.</p>\n<p>Overall, I only partly agree. Military defeat ignited exhaustion and shattered confidence, yet economic breakdown and the Bolshevik decision to secure revolution at any cost ultimately pulled Russia out of the Great War—freeing a million German troops for the Western Front.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Military defeat was the main reason Russia left the First World War in 1918”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Military defeat was the main reason Russia left the First World War in 1918” is persuasive, using precise names, dates, and events from Eastern Front, Russian Collapse & Brest-Litovsk (1914–1918) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "War of movement",
+                "Tannenberg",
+                "Masurian Lakes",
+                "Brusilov Offensive",
+                "Supply collapse",
+                "Tsarist morale",
+                "Bolsheviks",
+                "Treaty of Brest-Litovsk"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 9"
           }
         ]
       },
@@ -5613,7 +6273,60 @@ export default {
                 "text": "Empire forces supported Britain on every continent. Over 1.3 million Indian soldiers served across France, East Africa, and the Middle East, winning eleven Victoria Crosses. Canadian and ANZAC corps spearheaded crucial attacks at Gallipoli, Vimy Ridge, and Passchendaele. More than one million African porters carried heavy guns and food across roadless East Africa. Meanwhile, around 15,000 Caribbean volunteers and nearly 100,000 Chinese Labour Corps workers stacked shells and repaired vital tracks behind front lines."
               }
             },
-            "model": "Empire forces supported Britain on every continent. Over 1.3 million Indian soldiers served across France, East Africa, and the Middle East, winning eleven Victoria Crosses. Canadian and ANZAC corps spearheaded crucial attacks at Gallipoli, Vimy Ridge, and Passchendaele. More than one million African porters carried heavy guns and food across roadless East Africa. Meanwhile, around 15,000 Caribbean volunteers and nearly 100,000 Chinese Labour Corps workers stacked shells and repaired vital tracks behind front lines."
+            "model": "Empire forces supported Britain on every continent. Over 1.3 million Indian soldiers served across France, East Africa, and the Middle East, winning eleven Victoria Crosses. Canadian and ANZAC corps spearheaded crucial attacks at Gallipoli, Vimy Ridge, and Passchendaele. More than one million African porters carried heavy guns and food across roadless East Africa. Meanwhile, around 15,000 Caribbean volunteers and nearly 100,000 Chinese Labour Corps workers stacked shells and repaired vital tracks behind front lines.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Gallipoli, Middle East, Colonies & Imperial Troops (1915–1918). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Gallipoli, Middle East, Colonies & Imperial Troops (1915–1918).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Dardanelles",
+                "Gallipoli",
+                "Anzac Cove",
+                "Ottoman defence",
+                "Arab Revolt",
+                "T. E. Lawrence",
+                "German colonies",
+                "Imperial troops"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11"
           },
           {
             "id": "cie_ww1_l5_q2",
@@ -5640,7 +6353,60 @@ export default {
                 "text": "<p>First, poor planning threw away surprise before soldiers ever stepped ashore. In March 1915, hidden sea mines and cliffside forts sank three Allied battleships during the Dardanelles failure, alerting Ottoman commanders clearly that an invasion was coming. When Allied troops finally landed in April, several units struck steeper wrong beaches—including Anzac Cove—where rocky cliffs prevented easy advance.</p>\n<p>Second, determined Ottoman defence combined with harsh conditions crushed Allied endurance. Lieutenant-Colonel Mustafa Kemal rallied outnumbered defenders instantly to hold commanding high ground, pouring fire straight down onto cramped coastal trenches. Blazing summer heat, swarming flies, scarce drinking water, spreading dysentery, and freezing winter storms devastated Allied morale. Unable to break off the beaches, commanders ordered a secret evacuation by January 1916 after over 250,000 Allied casualties.</p>"
               }
             },
-            "model": "<p>First, poor planning threw away surprise before soldiers ever stepped ashore. In March 1915, hidden sea mines and cliffside forts sank three Allied battleships during the Dardanelles failure, alerting Ottoman commanders clearly that an invasion was coming. When Allied troops finally landed in April, several units struck steeper wrong beaches—including Anzac Cove—where rocky cliffs prevented easy advance.</p>\n<p>Second, determined Ottoman defence combined with harsh conditions crushed Allied endurance. Lieutenant-Colonel Mustafa Kemal rallied outnumbered defenders instantly to hold commanding high ground, pouring fire straight down onto cramped coastal trenches. Blazing summer heat, swarming flies, scarce drinking water, spreading dysentery, and freezing winter storms devastated Allied morale. Unable to break off the beaches, commanders ordered a secret evacuation by January 1916 after over 250,000 Allied casualties.</p>"
+            "model": "<p>First, poor planning threw away surprise before soldiers ever stepped ashore. In March 1915, hidden sea mines and cliffside forts sank three Allied battleships during the Dardanelles failure, alerting Ottoman commanders clearly that an invasion was coming. When Allied troops finally landed in April, several units struck steeper wrong beaches—including Anzac Cove—where rocky cliffs prevented easy advance.</p>\n<p>Second, determined Ottoman defence combined with harsh conditions crushed Allied endurance. Lieutenant-Colonel Mustafa Kemal rallied outnumbered defenders instantly to hold commanding high ground, pouring fire straight down onto cramped coastal trenches. Blazing summer heat, swarming flies, scarce drinking water, spreading dysentery, and freezing winter storms devastated Allied morale. Unable to break off the beaches, commanders ordered a secret evacuation by January 1916 after over 250,000 Allied casualties.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Gallipoli, Middle East, Colonies & Imperial Troops (1915–1918). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Gallipoli, Middle East, Colonies & Imperial Troops (1915–1918), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Dardanelles",
+                "Gallipoli",
+                "Anzac Cove",
+                "Ottoman defence",
+                "Arab Revolt",
+                "T. E. Lawrence",
+                "German colonies",
+                "Imperial troops"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_ww1_l5_q3",
@@ -5667,7 +6433,66 @@ export default {
                 "text": "<p>On the one hand, it is understandable why historians focus primarily on Western Europe. Germany concentrated its strongest armies in France and Belgium, where decisive defeat finally occurred in autumn 1918. Meanwhile, Britain’s major side-show at Gallipoli ended in humiliating evacuation by January 1916 after over 250,000 Allied casualties, failing completely to knock out Turkey early or reopen Black Sea supply lanes to struggling Russia.</p>\n<p>On the other hand, claiming other fronts played only a minor part overlooks crucial strategic pressure and global resources. Across the Middle East, British and Indian armies combined with the 1916 Arab Revolt and T. E. Lawrence’s railway raids to tie down Ottoman divisions and capture Jerusalem and Damascus, knocking Germany’s key ally out of the war by October 1918. Rapid seizure of German colonies destroyed vital enemy radio stations and harbours worldwide. Above all, the global empire fuelled the entire Allied war machine: over 1.3 million Indian soldiers served across three continents, more than one million African porters carried supplies across bushland, and Canadian, ANZAC, Caribbean, and Chinese workers bore immense sacrifices both overseas and in France itself.</p>\n<p>Overall, I strongly disagree with the statement. The Western Front delivered Germany’s final military surrender, yet global campaigns defeated Berlin’s allies and imperial troops and workers supplied the manpower without which Britain could never have survived.</p>"
               }
             },
-            "model": "<p>On the one hand, it is understandable why historians focus primarily on Western Europe. Germany concentrated its strongest armies in France and Belgium, where decisive defeat finally occurred in autumn 1918. Meanwhile, Britain’s major side-show at Gallipoli ended in humiliating evacuation by January 1916 after over 250,000 Allied casualties, failing completely to knock out Turkey early or reopen Black Sea supply lanes to struggling Russia.</p>\n<p>On the other hand, claiming other fronts played only a minor part overlooks crucial strategic pressure and global resources. Across the Middle East, British and Indian armies combined with the 1916 Arab Revolt and T. E. Lawrence’s railway raids to tie down Ottoman divisions and capture Jerusalem and Damascus, knocking Germany’s key ally out of the war by October 1918. Rapid seizure of German colonies destroyed vital enemy radio stations and harbours worldwide. Above all, the global empire fuelled the entire Allied war machine: over 1.3 million Indian soldiers served across three continents, more than one million African porters carried supplies across bushland, and Canadian, ANZAC, Caribbean, and Chinese workers bore immense sacrifices both overseas and in France itself.</p>\n<p>Overall, I strongly disagree with the statement. The Western Front delivered Germany’s final military surrender, yet global campaigns defeated Berlin’s allies and imperial troops and workers supplied the manpower without which Britain could never have survived.</p>"
+            "model": "<p>On the one hand, it is understandable why historians focus primarily on Western Europe. Germany concentrated its strongest armies in France and Belgium, where decisive defeat finally occurred in autumn 1918. Meanwhile, Britain’s major side-show at Gallipoli ended in humiliating evacuation by January 1916 after over 250,000 Allied casualties, failing completely to knock out Turkey early or reopen Black Sea supply lanes to struggling Russia.</p>\n<p>On the other hand, claiming other fronts played only a minor part overlooks crucial strategic pressure and global resources. Across the Middle East, British and Indian armies combined with the 1916 Arab Revolt and T. E. Lawrence’s railway raids to tie down Ottoman divisions and capture Jerusalem and Damascus, knocking Germany’s key ally out of the war by October 1918. Rapid seizure of German colonies destroyed vital enemy radio stations and harbours worldwide. Above all, the global empire fuelled the entire Allied war machine: over 1.3 million Indian soldiers served across three continents, more than one million African porters carried supplies across bushland, and Canadian, ANZAC, Caribbean, and Chinese workers bore immense sacrifices both overseas and in France itself.</p>\n<p>Overall, I strongly disagree with the statement. The Western Front delivered Germany’s final military surrender, yet global campaigns defeated Berlin’s allies and imperial troops and workers supplied the manpower without which Britain could never have survived.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Other fronts outside Western Europe played only a minor part in Allied victory”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Other fronts outside Western Europe played only a minor part in Allied victory” is persuasive, using precise names, dates, and events from Gallipoli, Middle East, Colonies & Imperial Troops (1915–1918) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Dardanelles",
+                "Gallipoli",
+                "Anzac Cove",
+                "Ottoman defence",
+                "Arab Revolt",
+                "T. E. Lawrence",
+                "German colonies",
+                "Imperial troops"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 11"
           }
         ]
       },
@@ -6744,7 +7569,60 @@ export default {
                 "text": "Introduced widely from May 1917 under pressure from Lloyd George, the Allied convoy system replaced vulnerable lone sailings with grouped clusters of twenty or more merchant ships. Fast Royal Navy and US destroyers guarded every flank using underwater depth charges, aided near coasts by scouting aircraft. Shipping losses plunged from over 860,000 tons in April 1917 to under 300,000 tons by autumn, safely delivering food and American soldiers."
               }
             },
-            "model": "Introduced widely from May 1917 under pressure from Lloyd George, the Allied convoy system replaced vulnerable lone sailings with grouped clusters of twenty or more merchant ships. Fast Royal Navy and US destroyers guarded every flank using underwater depth charges, aided near coasts by scouting aircraft. Shipping losses plunged from over 860,000 tons in April 1917 to under 300,000 tons by autumn, safely delivering food and American soldiers."
+            "model": "Introduced widely from May 1917 under pressure from Lloyd George, the Allied convoy system replaced vulnerable lone sailings with grouped clusters of twenty or more merchant ships. Fast Royal Navy and US destroyers guarded every flank using underwater depth charges, aided near coasts by scouting aircraft. Shipping losses plunged from over 860,000 tons in April 1917 to under 300,000 tons by autumn, safely delivering food and American soldiers.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about War at Sea: Jutland, Blockade & U-Boat Campaign (1914–1918). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on War at Sea: Jutland, Blockade & U-Boat Campaign (1914–1918).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "British naval blockade",
+                "Battle of Jutland",
+                "Strategic sea control",
+                "German U-boats",
+                "Lusitania",
+                "Unrestricted warfare",
+                "Allied convoy system",
+                "Depth charges"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13"
           },
           {
             "id": "cie_ww1_l6_q2",
@@ -6771,7 +7649,60 @@ export default {
                 "text": "<p>First, Royal Navy control over North Sea exits enabled Britain to choke off vital overseas trade completely. British cruisers intercepted even neutral vessels heading toward Germany, halting imports of wheat, meat, rubber, cotton, and chemical nitrates. Without nitrates to make agricultural fertiliser—compounded by farm horses and labourers being conscripted—German harvests fell dramatically across every war year.</p>\n<p>Second, shortages struck both military industry and civilian morale relentlessly. Factories struggled to keep soldiers supplied with sturdy boots, cloth uniforms, and explosives as raw materials dried up. At home, severe hunger peaked during the brutal Turnip Winter of 1916–1917, spreading disease, resentment, and growing strikes. Unlike brief trench battles, the silent blockade tightened continuously until Germany collapsed economically in late 1918.</p>"
               }
             },
-            "model": "<p>First, Royal Navy control over North Sea exits enabled Britain to choke off vital overseas trade completely. British cruisers intercepted even neutral vessels heading toward Germany, halting imports of wheat, meat, rubber, cotton, and chemical nitrates. Without nitrates to make agricultural fertiliser—compounded by farm horses and labourers being conscripted—German harvests fell dramatically across every war year.</p>\n<p>Second, shortages struck both military industry and civilian morale relentlessly. Factories struggled to keep soldiers supplied with sturdy boots, cloth uniforms, and explosives as raw materials dried up. At home, severe hunger peaked during the brutal Turnip Winter of 1916–1917, spreading disease, resentment, and growing strikes. Unlike brief trench battles, the silent blockade tightened continuously until Germany collapsed economically in late 1918.</p>"
+            "model": "<p>First, Royal Navy control over North Sea exits enabled Britain to choke off vital overseas trade completely. British cruisers intercepted even neutral vessels heading toward Germany, halting imports of wheat, meat, rubber, cotton, and chemical nitrates. Without nitrates to make agricultural fertiliser—compounded by farm horses and labourers being conscripted—German harvests fell dramatically across every war year.</p>\n<p>Second, shortages struck both military industry and civilian morale relentlessly. Factories struggled to keep soldiers supplied with sturdy boots, cloth uniforms, and explosives as raw materials dried up. At home, severe hunger peaked during the brutal Turnip Winter of 1916–1917, spreading disease, resentment, and growing strikes. Unlike brief trench battles, the silent blockade tightened continuously until Germany collapsed economically in late 1918.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on War at Sea: Jutland, Blockade & U-Boat Campaign (1914–1918). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from War at Sea: Jutland, Blockade & U-Boat Campaign (1914–1918), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "British naval blockade",
+                "Battle of Jutland",
+                "Strategic sea control",
+                "German U-boats",
+                "Lusitania",
+                "Unrestricted warfare",
+                "Allied convoy system",
+                "Depth charges"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_ww1_l6_q3",
@@ -6798,7 +7729,66 @@ export default {
                 "text": "<p>On the one hand, Germany held a strong case claiming a tactical victory on the scoreboard of 31 May–1 June 1916. Better shell design, armour protection, and magazine flash-door safety allowed the German High Seas Fleet to destroy 14 British vessels—including three massive battlecruisers—costing Britain 6,094 sailors dead. Germany lost only 11 ships and 2,551 men, giving Berlin’s tightly censored newspapers a dramatic short-term propaganda boast claiming mastery over the Royal Navy.</p>\n<p>On the other hand, measuring the Battle of Jutland purely by sunken ships completely misses the deeper strategic reality of total naval warfare. Germany sailed out hoping to shatter Britain’s Grand Fleet, break the North Sea seal, and lift the crippling blockade starving its civilians; instead, battered German battleships fled safely back to port and never dared sail out for another major fleet clash before mutinying at Kiel in late 1918. Meanwhile, Britain’s Grand Fleet returned to sea ready immediately, preserving unbroken control across North Sea trade lanes. That strategic sea control let Britain keep starving German homes of wheat, fats, and fertiliser nitrates while protecting Allied Atlantic convoys delivering vital food, oil, and two million fresh American troops safely to France.</p>\n<p>Overall, I strongly disagree that Germany won the Battle of Jutland. Berlin won a narrow tactical draw in gunfire and ship losses, yet Britain achieved the decisive strategic victory—keeping Germany’s fleet jailed in harbour and the deadly blockade locked tight until the November 1918 Armistice.</p>"
               }
             },
-            "model": "<p>On the one hand, Germany held a strong case claiming a tactical victory on the scoreboard of 31 May–1 June 1916. Better shell design, armour protection, and magazine flash-door safety allowed the German High Seas Fleet to destroy 14 British vessels—including three massive battlecruisers—costing Britain 6,094 sailors dead. Germany lost only 11 ships and 2,551 men, giving Berlin’s tightly censored newspapers a dramatic short-term propaganda boast claiming mastery over the Royal Navy.</p>\n<p>On the other hand, measuring the Battle of Jutland purely by sunken ships completely misses the deeper strategic reality of total naval warfare. Germany sailed out hoping to shatter Britain’s Grand Fleet, break the North Sea seal, and lift the crippling blockade starving its civilians; instead, battered German battleships fled safely back to port and never dared sail out for another major fleet clash before mutinying at Kiel in late 1918. Meanwhile, Britain’s Grand Fleet returned to sea ready immediately, preserving unbroken control across North Sea trade lanes. That strategic sea control let Britain keep starving German homes of wheat, fats, and fertiliser nitrates while protecting Allied Atlantic convoys delivering vital food, oil, and two million fresh American troops safely to France.</p>\n<p>Overall, I strongly disagree that Germany won the Battle of Jutland. Berlin won a narrow tactical draw in gunfire and ship losses, yet Britain achieved the decisive strategic victory—keeping Germany’s fleet jailed in harbour and the deadly blockade locked tight until the November 1918 Armistice.</p>"
+            "model": "<p>On the one hand, Germany held a strong case claiming a tactical victory on the scoreboard of 31 May–1 June 1916. Better shell design, armour protection, and magazine flash-door safety allowed the German High Seas Fleet to destroy 14 British vessels—including three massive battlecruisers—costing Britain 6,094 sailors dead. Germany lost only 11 ships and 2,551 men, giving Berlin’s tightly censored newspapers a dramatic short-term propaganda boast claiming mastery over the Royal Navy.</p>\n<p>On the other hand, measuring the Battle of Jutland purely by sunken ships completely misses the deeper strategic reality of total naval warfare. Germany sailed out hoping to shatter Britain’s Grand Fleet, break the North Sea seal, and lift the crippling blockade starving its civilians; instead, battered German battleships fled safely back to port and never dared sail out for another major fleet clash before mutinying at Kiel in late 1918. Meanwhile, Britain’s Grand Fleet returned to sea ready immediately, preserving unbroken control across North Sea trade lanes. That strategic sea control let Britain keep starving German homes of wheat, fats, and fertiliser nitrates while protecting Allied Atlantic convoys delivering vital food, oil, and two million fresh American troops safely to France.</p>\n<p>Overall, I strongly disagree that Germany won the Battle of Jutland. Berlin won a narrow tactical draw in gunfire and ship losses, yet Britain achieved the decisive strategic victory—keeping Germany’s fleet jailed in harbour and the deadly blockade locked tight until the November 1918 Armistice.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Germany won the Battle of Jutland”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Germany won the Battle of Jutland” is persuasive, using precise names, dates, and events from War at Sea: Jutland, Blockade & U-Boat Campaign (1914–1918) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "British naval blockade",
+                "Battle of Jutland",
+                "Strategic sea control",
+                "German U-boats",
+                "Lusitania",
+                "Unrestricted warfare",
+                "Allied convoy system",
+                "Depth charges"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 13"
           }
         ]
       },
@@ -7875,7 +8865,60 @@ export default {
                 "text": "Enacted days after war began in August 1914, the Defence of the Realm Act (DORA) gave ministers sweeping wartime powers over everyday British life. It enabled the state to take over factories, mines, and railways for war supply. It imposed strict newspaper censorship hiding battlefield defeats and heavy casualties. Civilians also faced reduced pub hours, blackout rules against German Zeppelin raids, and bans on photographing harbours or spreading rumours."
               }
             },
-            "model": "Enacted days after war began in August 1914, the Defence of the Realm Act (DORA) gave ministers sweeping wartime powers over everyday British life. It enabled the state to take over factories, mines, and railways for war supply. It imposed strict newspaper censorship hiding battlefield defeats and heavy casualties. Civilians also faced reduced pub hours, blackout rules against German Zeppelin raids, and bans on photographing harbours or spreading rumours."
+            "model": "Enacted days after war began in August 1914, the Defence of the Realm Act (DORA) gave ministers sweeping wartime powers over everyday British life. It enabled the state to take over factories, mines, and railways for war supply. It imposed strict newspaper censorship hiding battlefield defeats and heavy casualties. Civilians also faced reduced pub hours, blackout rules against German Zeppelin raids, and bans on photographing harbours or spreading rumours.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about British Home Front: DORA, Conscription & Women’s Work. No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on British Home Front: DORA, Conscription & Women’s Work.",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "DORA",
+                "Censorship",
+                "Zeppelin raids",
+                "Rationing",
+                "Pals battalions",
+                "Conscription",
+                "Shell crisis",
+                "Munitions factories"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15"
           },
           {
             "id": "cie_ww1_l7_q2",
@@ -7902,7 +8945,60 @@ export default {
                 "text": "<p>First, the sheer scale of modern attrition drained Britain’s early volunteer army far faster than expected. Terrible casualties across Ypres, Loos, and Gallipoli decimated both the small regular BEF and enthusiastic hometown Pals battalions. Planning huge 1916 offensives such as the Somme demanded continuous replacements that voluntary posters alone could no longer supply.</p>\n<p>Second, public eagerness to enlist dropped sharply during 1915 as wounded soldiers returned and families glimpsed the grim reality of trench warfare. Unfairness also bred anger: married men worried they were being pressured while fit single men stayed behind in well-paid factory jobs. Passing the Military Service Act in January 1916 compelled eligible men aged 18 to 41 to serve, giving Britain a fair, predictable supply of soldiers until armistice.</p>"
               }
             },
-            "model": "<p>First, the sheer scale of modern attrition drained Britain’s early volunteer army far faster than expected. Terrible casualties across Ypres, Loos, and Gallipoli decimated both the small regular BEF and enthusiastic hometown Pals battalions. Planning huge 1916 offensives such as the Somme demanded continuous replacements that voluntary posters alone could no longer supply.</p>\n<p>Second, public eagerness to enlist dropped sharply during 1915 as wounded soldiers returned and families glimpsed the grim reality of trench warfare. Unfairness also bred anger: married men worried they were being pressured while fit single men stayed behind in well-paid factory jobs. Passing the Military Service Act in January 1916 compelled eligible men aged 18 to 41 to serve, giving Britain a fair, predictable supply of soldiers until armistice.</p>"
+            "model": "<p>First, the sheer scale of modern attrition drained Britain’s early volunteer army far faster than expected. Terrible casualties across Ypres, Loos, and Gallipoli decimated both the small regular BEF and enthusiastic hometown Pals battalions. Planning huge 1916 offensives such as the Somme demanded continuous replacements that voluntary posters alone could no longer supply.</p>\n<p>Second, public eagerness to enlist dropped sharply during 1915 as wounded soldiers returned and families glimpsed the grim reality of trench warfare. Unfairness also bred anger: married men worried they were being pressured while fit single men stayed behind in well-paid factory jobs. Passing the Military Service Act in January 1916 compelled eligible men aged 18 to 41 to serve, giving Britain a fair, predictable supply of soldiers until armistice.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on British Home Front: DORA, Conscription & Women’s Work. Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from British Home Front: DORA, Conscription & Women’s Work, prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "DORA",
+                "Censorship",
+                "Zeppelin raids",
+                "Rationing",
+                "Pals battalions",
+                "Conscription",
+                "Shell crisis",
+                "Munitions factories"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_ww1_l7_q3",
@@ -7929,7 +9025,66 @@ export default {
                 "text": "<p>On the one hand, the Great War dramatically shattered long-standing Victorian barriers and proved women could run a modern economy. Answering Lloyd George’s appeal during the 1915 shell crisis, nearly one million women worked inside hazardous munitions factories filling heavy artillery shells despite toxic TNT fumes and explosion risks. Thousands more drove trams and buses, worked farms in the Women’s Land Army, and served bravely as nurses close behind front lines. Public respect for this indispensable service directly helped persuade Parliament to pass the February 1918 Representation of the People Act, enfranchising women aged thirty and over meeting property qualifications.</p>\n<p>On the other hand, calling this change a permanent total transformation by 1918 exaggerates how far attitudes actually shifted. Even during peak war shortages, women received noticeably lower wages than men for identical factory work. As peace approached, many unions and employers pressed women to step aside so returning male soldiers could reclaim heavy engineering and transport jobs. Most tellingly, the 1918 Act stopped well short of equal suffrage: it excluded women aged 21 to 29, denying votes to huge numbers of working-class munitionettes who had sacrificed most inside workshops until 1928.</p>\n<p>Overall, I only partly agree with the statement. Wartime work unmistakably reshaped public expectations and won a landmark first vote in 1918. Yet unequal pay, pressure back toward domestic roles, and age barriers on voting proved full transformation stayed unfinished when the guns fell silent.</p>"
               }
             },
-            "model": "<p>On the one hand, the Great War dramatically shattered long-standing Victorian barriers and proved women could run a modern economy. Answering Lloyd George’s appeal during the 1915 shell crisis, nearly one million women worked inside hazardous munitions factories filling heavy artillery shells despite toxic TNT fumes and explosion risks. Thousands more drove trams and buses, worked farms in the Women’s Land Army, and served bravely as nurses close behind front lines. Public respect for this indispensable service directly helped persuade Parliament to pass the February 1918 Representation of the People Act, enfranchising women aged thirty and over meeting property qualifications.</p>\n<p>On the other hand, calling this change a permanent total transformation by 1918 exaggerates how far attitudes actually shifted. Even during peak war shortages, women received noticeably lower wages than men for identical factory work. As peace approached, many unions and employers pressed women to step aside so returning male soldiers could reclaim heavy engineering and transport jobs. Most tellingly, the 1918 Act stopped well short of equal suffrage: it excluded women aged 21 to 29, denying votes to huge numbers of working-class munitionettes who had sacrificed most inside workshops until 1928.</p>\n<p>Overall, I only partly agree with the statement. Wartime work unmistakably reshaped public expectations and won a landmark first vote in 1918. Yet unequal pay, pressure back toward domestic roles, and age barriers on voting proved full transformation stayed unfinished when the guns fell silent.</p>"
+            "model": "<p>On the one hand, the Great War dramatically shattered long-standing Victorian barriers and proved women could run a modern economy. Answering Lloyd George’s appeal during the 1915 shell crisis, nearly one million women worked inside hazardous munitions factories filling heavy artillery shells despite toxic TNT fumes and explosion risks. Thousands more drove trams and buses, worked farms in the Women’s Land Army, and served bravely as nurses close behind front lines. Public respect for this indispensable service directly helped persuade Parliament to pass the February 1918 Representation of the People Act, enfranchising women aged thirty and over meeting property qualifications.</p>\n<p>On the other hand, calling this change a permanent total transformation by 1918 exaggerates how far attitudes actually shifted. Even during peak war shortages, women received noticeably lower wages than men for identical factory work. As peace approached, many unions and employers pressed women to step aside so returning male soldiers could reclaim heavy engineering and transport jobs. Most tellingly, the 1918 Act stopped well short of equal suffrage: it excluded women aged 21 to 29, denying votes to huge numbers of working-class munitionettes who had sacrificed most inside workshops until 1928.</p>\n<p>Overall, I only partly agree with the statement. Wartime work unmistakably reshaped public expectations and won a landmark first vote in 1918. Yet unequal pay, pressure back toward domestic roles, and age barriers on voting proved full transformation stayed unfinished when the guns fell silent.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against the stated view on British Home Front: DORA, Conscription & Women’s Work) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why the stated view on British Home Front: DORA, Conscription & Women’s Work is persuasive, using precise names, dates, and events from British Home Front: DORA, Conscription & Women’s Work and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "DORA",
+                "Censorship",
+                "Zeppelin raids",
+                "Rationing",
+                "Pals battalions",
+                "Conscription",
+                "Shell crisis",
+                "Munitions factories"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 15"
           }
         ]
       },
@@ -9006,7 +10161,60 @@ export default {
                 "text": "During the winter of 1916–1917, wet blight ruined Germany’s potato harvest while Britain’s blockade cut overseas food imports. Ordinary families survived mainly on cattle turnips made into soup, mash, bread, and bitter drink. Shops sold ersatz food substitutes including acorn coffee, sawdust bread, and nettle cloth. City rations fell near 1,000 calories daily alongside severe coal shortages that left apartments freezing and forced schools to close."
               }
             },
-            "model": "During the winter of 1916–1917, wet blight ruined Germany’s potato harvest while Britain’s blockade cut overseas food imports. Ordinary families survived mainly on cattle turnips made into soup, mash, bread, and bitter drink. Shops sold ersatz food substitutes including acorn coffee, sawdust bread, and nettle cloth. City rations fell near 1,000 calories daily alongside severe coal shortages that left apartments freezing and forced schools to close."
+            "model": "During the winter of 1916–1917, wet blight ruined Germany’s potato harvest while Britain’s blockade cut overseas food imports. Ordinary families survived mainly on cattle turnips made into soup, mash, bread, and bitter drink. Shops sold ersatz food substitutes including acorn coffee, sawdust bread, and nettle cloth. City rations fell near 1,000 calories daily alongside severe coal shortages that left apartments freezing and forced schools to close.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about German Home Front: Blockade, Turnip Winter & Hardship. No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on German Home Front: Blockade, Turnip Winter & Hardship.",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Allied naval blockade",
+                "Turnip Winter",
+                "Ersatz food",
+                "Coal shortages",
+                "Civilian deaths",
+                "Wartime strikes",
+                "Spanish flu",
+                "Kaiser Wilhelm II"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 17"
           },
           {
             "id": "cie_ww1_l8_q2",
@@ -9033,7 +10241,60 @@ export default {
                 "text": "<p>First, crippling material suffering broke ordinary civilian loyalty sharply across German cities. Britain’s unbroken blockade triggered severe food and coal shortages peaking during the freezing 1916–17 Turnip Winter, leaving urban rations near 1,000 calories daily and causing between 420,000 and 760,000 excess civilian deaths. Seeing wealthy profiteers eat black-market meat while working-class children weakened and caught deadly Spanish flu bred deep bitterness against the Kaiser’s regime.</p>\n<p>Second, dishonest leadership shattered public trust permanently. Generals Hindenburg and Ludendorff virtually took over wartime government, silencing peace campaigners and forcing censored newspapers to boast Germany stood on the edge of triumph. When exhausted soldiers wrote letters home exposing crumbling trenches and starvation—clashing flatly with official boasts—roughly one million workers staged massive January 1918 strikes demanding bread, immediate peace, and fair votes.</p>"
               }
             },
-            "model": "<p>First, crippling material suffering broke ordinary civilian loyalty sharply across German cities. Britain’s unbroken blockade triggered severe food and coal shortages peaking during the freezing 1916–17 Turnip Winter, leaving urban rations near 1,000 calories daily and causing between 420,000 and 760,000 excess civilian deaths. Seeing wealthy profiteers eat black-market meat while working-class children weakened and caught deadly Spanish flu bred deep bitterness against the Kaiser’s regime.</p>\n<p>Second, dishonest leadership shattered public trust permanently. Generals Hindenburg and Ludendorff virtually took over wartime government, silencing peace campaigners and forcing censored newspapers to boast Germany stood on the edge of triumph. When exhausted soldiers wrote letters home exposing crumbling trenches and starvation—clashing flatly with official boasts—roughly one million workers staged massive January 1918 strikes demanding bread, immediate peace, and fair votes.</p>"
+            "model": "<p>First, crippling material suffering broke ordinary civilian loyalty sharply across German cities. Britain’s unbroken blockade triggered severe food and coal shortages peaking during the freezing 1916–17 Turnip Winter, leaving urban rations near 1,000 calories daily and causing between 420,000 and 760,000 excess civilian deaths. Seeing wealthy profiteers eat black-market meat while working-class children weakened and caught deadly Spanish flu bred deep bitterness against the Kaiser’s regime.</p>\n<p>Second, dishonest leadership shattered public trust permanently. Generals Hindenburg and Ludendorff virtually took over wartime government, silencing peace campaigners and forcing censored newspapers to boast Germany stood on the edge of triumph. When exhausted soldiers wrote letters home exposing crumbling trenches and starvation—clashing flatly with official boasts—roughly one million workers staged massive January 1918 strikes demanding bread, immediate peace, and fair votes.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on German Home Front: Blockade, Turnip Winter & Hardship. Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from German Home Front: Blockade, Turnip Winter & Hardship, prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Allied naval blockade",
+                "Turnip Winter",
+                "Ersatz food",
+                "Coal shortages",
+                "Civilian deaths",
+                "Wartime strikes",
+                "Spanish flu",
+                "Kaiser Wilhelm II"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_ww1_l8_q3",
@@ -9060,7 +10321,66 @@ export default {
                 "text": "<p>On the one hand, the Allied naval blockade was unmistakably the primary cause of Germany’s crushing civilian hardship. Before 1914 Germany depended heavily on imported wheat, fats, meat, and chemical nitrates for farm fertiliser. Sealing North Sea lanes wiped out those imports, slashing domestic harvests and leaving urban rations down near 1,000 calories daily—roughly half what workers needed. Malnutrition directly fuelled between 420,000 and 760,000 excess civilian deaths across the war, fatally lowering resistance to tuberculosis, pneumonia, and rickets. Even the devastating 1916–17 Turnip Winter would have remained manageable had ships been free to bring foreign grain.</p>\n<p>On the other hand, internal wartime pressures intensified that blockade suffering enormously. Wet potato blight triggered an acute domestic harvest failure in 1916. Meanwhile, German commanders diverted miners, horses, and rail wagons to front-line artillery, triggering crippling coal shortages that froze apartments and closed schools. In summer 1918, the lethal Spanish flu pandemic swept across weakened factories, while flourishing black markets and dishonest newspaper censorship ignited fury—driving roughly one million workers onto strike in January 1918 demanding bread and immediate peace.</p>\n<p>Overall, I strongly agree with the statement. Domestic mistakes, weather failures, and Spanish flu worsened daily misery dramatically, yet the unbroken Allied naval blockade sat at the root of them all—starving Germany’s bodies, economy, and loyalty to Kaiser Wilhelm II steadily from 1914 to 1918.</p>"
               }
             },
-            "model": "<p>On the one hand, the Allied naval blockade was unmistakably the primary cause of Germany’s crushing civilian hardship. Before 1914 Germany depended heavily on imported wheat, fats, meat, and chemical nitrates for farm fertiliser. Sealing North Sea lanes wiped out those imports, slashing domestic harvests and leaving urban rations down near 1,000 calories daily—roughly half what workers needed. Malnutrition directly fuelled between 420,000 and 760,000 excess civilian deaths across the war, fatally lowering resistance to tuberculosis, pneumonia, and rickets. Even the devastating 1916–17 Turnip Winter would have remained manageable had ships been free to bring foreign grain.</p>\n<p>On the other hand, internal wartime pressures intensified that blockade suffering enormously. Wet potato blight triggered an acute domestic harvest failure in 1916. Meanwhile, German commanders diverted miners, horses, and rail wagons to front-line artillery, triggering crippling coal shortages that froze apartments and closed schools. In summer 1918, the lethal Spanish flu pandemic swept across weakened factories, while flourishing black markets and dishonest newspaper censorship ignited fury—driving roughly one million workers onto strike in January 1918 demanding bread and immediate peace.</p>\n<p>Overall, I strongly agree with the statement. Domestic mistakes, weather failures, and Spanish flu worsened daily misery dramatically, yet the unbroken Allied naval blockade sat at the root of them all—starving Germany’s bodies, economy, and loyalty to Kaiser Wilhelm II steadily from 1914 to 1918.</p>"
+            "model": "<p>On the one hand, the Allied naval blockade was unmistakably the primary cause of Germany’s crushing civilian hardship. Before 1914 Germany depended heavily on imported wheat, fats, meat, and chemical nitrates for farm fertiliser. Sealing North Sea lanes wiped out those imports, slashing domestic harvests and leaving urban rations down near 1,000 calories daily—roughly half what workers needed. Malnutrition directly fuelled between 420,000 and 760,000 excess civilian deaths across the war, fatally lowering resistance to tuberculosis, pneumonia, and rickets. Even the devastating 1916–17 Turnip Winter would have remained manageable had ships been free to bring foreign grain.</p>\n<p>On the other hand, internal wartime pressures intensified that blockade suffering enormously. Wet potato blight triggered an acute domestic harvest failure in 1916. Meanwhile, German commanders diverted miners, horses, and rail wagons to front-line artillery, triggering crippling coal shortages that froze apartments and closed schools. In summer 1918, the lethal Spanish flu pandemic swept across weakened factories, while flourishing black markets and dishonest newspaper censorship ignited fury—driving roughly one million workers onto strike in January 1918 demanding bread and immediate peace.</p>\n<p>Overall, I strongly agree with the statement. Domestic mistakes, weather failures, and Spanish flu worsened daily misery dramatically, yet the unbroken Allied naval blockade sat at the root of them all—starving Germany’s bodies, economy, and loyalty to Kaiser Wilhelm II steadily from 1914 to 1918.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “The British naval blockade was the most damaging hardship on the German Home Front”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “The British naval blockade was the most damaging hardship on the German Home Front” is persuasive, using precise names, dates, and events from German Home Front: Blockade, Turnip Winter & Hardship and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Allied naval blockade",
+                "Turnip Winter",
+                "Ersatz food",
+                "Coal shortages",
+                "Civilian deaths",
+                "Wartime strikes",
+                "Spanish flu",
+                "Kaiser Wilhelm II"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 17"
           }
         ]
       },
@@ -10137,7 +11457,60 @@ export default {
                 "text": "Approximately 16,000 British men registered as conscientious objectors after 1916 conscription. Local tribunals frequently mocked their religious, moral, or political reasons for refusing to kill. Alternativists accepted non-combat work like ambulance driving or farming. Over 6,000 absolutists refusing all war help endured brutal silent prison terms; thirty-five including the Richmond Sixteen were sent to France and sentenced to death before reprieves cut sentences to ten years’ hard labour."
               }
             },
-            "model": "Approximately 16,000 British men registered as conscientious objectors after 1916 conscription. Local tribunals frequently mocked their religious, moral, or political reasons for refusing to kill. Alternativists accepted non-combat work like ambulance driving or farming. Over 6,000 absolutists refusing all war help endured brutal silent prison terms; thirty-five including the Richmond Sixteen were sent to France and sentenced to death before reprieves cut sentences to ten years’ hard labour."
+            "model": "Approximately 16,000 British men registered as conscientious objectors after 1916 conscription. Local tribunals frequently mocked their religious, moral, or political reasons for refusing to kill. Alternativists accepted non-combat work like ambulance driving or farming. Over 6,000 absolutists refusing all war help endured brutal silent prison terms; thirty-five including the Richmond Sixteen were sent to France and sentenced to death before reprieves cut sentences to ten years’ hard labour.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Propaganda, Censorship & Conscientious Objectors. No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Propaganda, Censorship & Conscientious Objectors.",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Propaganda",
+                "Official war films",
+                "Battlefield casualties",
+                "White feathers",
+                "Anti-German hostility",
+                "Conscientious objectors",
+                "Tribunals",
+                "Absolutists"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19"
           },
           {
             "id": "cie_ww1_l9_q2",
@@ -10164,7 +11537,60 @@ export default {
                 "text": "<p>First, fighting a total industrial war required unwavering support across every home front year after year. Colourful recruiting posters, patriotic newspapers, and official war films like <em>The Battle of the Somme</em>—seen by twenty million Britons—stirred national pride, urged young men to enlist, promoted saving bonds, and demonised enemy atrocities such as the burning of Leuven library in August 1914.</p>\n<p>Second, wartime leaders feared that brutal truth would shatter fragile civilian morale during years of mass slaughter. Under DORA, official censors deleted battlefield defeats, weapon defects, and grim casualty counts while carefully checking every letter posted from France. Suppressing dissent—including silencing decorated veteran critics like Siegfried Sassoon—kept home populations working in factories, paying taxes, and supporting victory rather than staging strikes or demanding premature peace.</p>"
               }
             },
-            "model": "<p>First, fighting a total industrial war required unwavering support across every home front year after year. Colourful recruiting posters, patriotic newspapers, and official war films like <em>The Battle of the Somme</em>—seen by twenty million Britons—stirred national pride, urged young men to enlist, promoted saving bonds, and demonised enemy atrocities such as the burning of Leuven library in August 1914.</p>\n<p>Second, wartime leaders feared that brutal truth would shatter fragile civilian morale during years of mass slaughter. Under DORA, official censors deleted battlefield defeats, weapon defects, and grim casualty counts while carefully checking every letter posted from France. Suppressing dissent—including silencing decorated veteran critics like Siegfried Sassoon—kept home populations working in factories, paying taxes, and supporting victory rather than staging strikes or demanding premature peace.</p>"
+            "model": "<p>First, fighting a total industrial war required unwavering support across every home front year after year. Colourful recruiting posters, patriotic newspapers, and official war films like <em>The Battle of the Somme</em>—seen by twenty million Britons—stirred national pride, urged young men to enlist, promoted saving bonds, and demonised enemy atrocities such as the burning of Leuven library in August 1914.</p>\n<p>Second, wartime leaders feared that brutal truth would shatter fragile civilian morale during years of mass slaughter. Under DORA, official censors deleted battlefield defeats, weapon defects, and grim casualty counts while carefully checking every letter posted from France. Suppressing dissent—including silencing decorated veteran critics like Siegfried Sassoon—kept home populations working in factories, paying taxes, and supporting victory rather than staging strikes or demanding premature peace.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Propaganda, Censorship & Conscientious Objectors. Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Propaganda, Censorship & Conscientious Objectors, prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Propaganda",
+                "Official war films",
+                "Battlefield casualties",
+                "White feathers",
+                "Anti-German hostility",
+                "Conscientious objectors",
+                "Tribunals",
+                "Absolutists"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_ww1_l9_q3",
@@ -10191,7 +11617,66 @@ export default {
                 "text": "<p>On the one hand, British propaganda and censorship enjoyed remarkable success in holding majority morale steady through four terrible years of industrial war. Vibrant street posters, emotional appeals like “Women of Britain Say— Go!”, patriotic newspapers spotlighting Leuven’s burning library, and official war films seen by twenty million viewers sustained overwhelming public backing for continuing the fight. Social pressure reinforced official messages powerfully on every pavement, driving neighbours to hand out white feathers as symbols of cowardice and unleashing ugly anti-German riots that even pressured Britain’s royal family to abandon Saxe-Coburg-Gotha and adopt the name Windsor in 1917.</p>\n<p>On the other hand, calling propaganda completely successful ignores clear, brave cracks in public unity. Strict letter censorship under DORA could never stop returning wounded veterans, grieving mothers wearing black ribbons, and whispered casualty rumours from reaching hometown streets. Even more strikingly, moral opposition refused to vanish: roughly 16,000 conscientious objectors stood firm before hostile local tribunals, with over 6,000 absolutists enduring brutal silent hard-labour prisons—and the Richmond Sixteen even facing military death sentences in France before reprieves. Voices from inside the front lines also challenged official boasts directly, notably decorated officer Siegfried Sassoon’s shocking 1917 Soldier’s Declaration condemning prolonged slaughter.</p>\n<p>Overall, I only partly agree with the statement. Propaganda successfully kept Britain united enough to endure immense sacrifice and outlast starving Germany. Yet persistent dissent, returning trauma, and courageous individual protest prove official control never silenced every doubting voice across Britain.</p>"
               }
             },
-            "model": "<p>On the one hand, British propaganda and censorship enjoyed remarkable success in holding majority morale steady through four terrible years of industrial war. Vibrant street posters, emotional appeals like “Women of Britain Say— Go!”, patriotic newspapers spotlighting Leuven’s burning library, and official war films seen by twenty million viewers sustained overwhelming public backing for continuing the fight. Social pressure reinforced official messages powerfully on every pavement, driving neighbours to hand out white feathers as symbols of cowardice and unleashing ugly anti-German riots that even pressured Britain’s royal family to abandon Saxe-Coburg-Gotha and adopt the name Windsor in 1917.</p>\n<p>On the other hand, calling propaganda completely successful ignores clear, brave cracks in public unity. Strict letter censorship under DORA could never stop returning wounded veterans, grieving mothers wearing black ribbons, and whispered casualty rumours from reaching hometown streets. Even more strikingly, moral opposition refused to vanish: roughly 16,000 conscientious objectors stood firm before hostile local tribunals, with over 6,000 absolutists enduring brutal silent hard-labour prisons—and the Richmond Sixteen even facing military death sentences in France before reprieves. Voices from inside the front lines also challenged official boasts directly, notably decorated officer Siegfried Sassoon’s shocking 1917 Soldier’s Declaration condemning prolonged slaughter.</p>\n<p>Overall, I only partly agree with the statement. Propaganda successfully kept Britain united enough to endure immense sacrifice and outlast starving Germany. Yet persistent dissent, returning trauma, and courageous individual protest prove official control never silenced every doubting voice across Britain.</p>"
+            "model": "<p>On the one hand, British propaganda and censorship enjoyed remarkable success in holding majority morale steady through four terrible years of industrial war. Vibrant street posters, emotional appeals like “Women of Britain Say— Go!”, patriotic newspapers spotlighting Leuven’s burning library, and official war films seen by twenty million viewers sustained overwhelming public backing for continuing the fight. Social pressure reinforced official messages powerfully on every pavement, driving neighbours to hand out white feathers as symbols of cowardice and unleashing ugly anti-German riots that even pressured Britain’s royal family to abandon Saxe-Coburg-Gotha and adopt the name Windsor in 1917.</p>\n<p>On the other hand, calling propaganda completely successful ignores clear, brave cracks in public unity. Strict letter censorship under DORA could never stop returning wounded veterans, grieving mothers wearing black ribbons, and whispered casualty rumours from reaching hometown streets. Even more strikingly, moral opposition refused to vanish: roughly 16,000 conscientious objectors stood firm before hostile local tribunals, with over 6,000 absolutists enduring brutal silent hard-labour prisons—and the Richmond Sixteen even facing military death sentences in France before reprieves. Voices from inside the front lines also challenged official boasts directly, notably decorated officer Siegfried Sassoon’s shocking 1917 Soldier’s Declaration condemning prolonged slaughter.</p>\n<p>Overall, I only partly agree with the statement. Propaganda successfully kept Britain united enough to endure immense sacrifice and outlast starving Germany. Yet persistent dissent, returning trauma, and courageous individual protest prove official control never silenced every doubting voice across Britain.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Government propaganda was completely successful in controlling British public opinion during the war”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Government propaganda was completely successful in controlling British public opinion during the war” is persuasive, using precise names, dates, and events from Propaganda, Censorship & Conscientious Objectors and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Propaganda",
+                "Official war films",
+                "Battlefield casualties",
+                "White feathers",
+                "Anti-German hostility",
+                "Conscientious objectors",
+                "Tribunals",
+                "Absolutists"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 19"
           }
         ]
       },
@@ -11268,7 +12753,60 @@ export default {
                 "text": "In January 1917, German Foreign Minister Arthur Zimmermann sent a coded telegram to Mexico warning Germany would resume unrestricted U-boat warfare. If the United States failed to stay neutral, Zimmermann urged Mexico to attack America directly. In return, Germany promised financial backing and help recovering lost territory across Texas, New Mexico, and Arizona. Decoded by British intelligence and published in March, the note outraged Americans nationwide."
               }
             },
-            "model": "In January 1917, German Foreign Minister Arthur Zimmermann sent a coded telegram to Mexico warning Germany would resume unrestricted U-boat warfare. If the United States failed to stay neutral, Zimmermann urged Mexico to attack America directly. In return, Germany promised financial backing and help recovering lost territory across Texas, New Mexico, and Arizona. Decoded by British intelligence and published in March, the note outraged Americans nationwide."
+            "model": "In January 1917, German Foreign Minister Arthur Zimmermann sent a coded telegram to Mexico warning Germany would resume unrestricted U-boat warfare. If the United States failed to stay neutral, Zimmermann urged Mexico to attack America directly. In return, Germany promised financial backing and help recovering lost territory across Texas, New Mexico, and Arizona. Decoded by British intelligence and published in March, the note outraged Americans nationwide.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Entry of the United States (1917). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Entry of the United States (1917).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Neutrality",
+                "Trade ties",
+                "Unrestricted U-boat warfare",
+                "Zimmermann Telegram",
+                "Woodrow Wilson",
+                "Doughboys",
+                "Allied morale",
+                "Emergency loans"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 21"
           },
           {
             "id": "cie_ww1_l10_q2",
@@ -11295,7 +12833,60 @@ export default {
                 "text": "<p>First, immediate financial and naval aid rescued strained Allied supply lines months before large US armies even landed in France. Vast emergency loans prevented exhausted Britain and France running out of credit to buy vital food, steel, and shells. Simultaneously, fast American destroyers joined Royal Navy escorts guarding Atlantic convoys, driving U-boat shipping losses sharply down and guaranteeing unbroken food, oil, and raw material shipments across 1917 and 1918.</p>\n<p>Second, fresh American manpower delivered a decisive psychological turning point. Arriving at roughly 250,000 healthy, well-fed troops each month by mid-1918, over two million American Doughboys compensated squarely for Russia’s 1918 exit and revived exhausted French and British morale immediately. Seeing endless American reserves shattered German confidence that attrition could ever force Allied surrender.</p>"
               }
             },
-            "model": "<p>First, immediate financial and naval aid rescued strained Allied supply lines months before large US armies even landed in France. Vast emergency loans prevented exhausted Britain and France running out of credit to buy vital food, steel, and shells. Simultaneously, fast American destroyers joined Royal Navy escorts guarding Atlantic convoys, driving U-boat shipping losses sharply down and guaranteeing unbroken food, oil, and raw material shipments across 1917 and 1918.</p>\n<p>Second, fresh American manpower delivered a decisive psychological turning point. Arriving at roughly 250,000 healthy, well-fed troops each month by mid-1918, over two million American Doughboys compensated squarely for Russia’s 1918 exit and revived exhausted French and British morale immediately. Seeing endless American reserves shattered German confidence that attrition could ever force Allied surrender.</p>"
+            "model": "<p>First, immediate financial and naval aid rescued strained Allied supply lines months before large US armies even landed in France. Vast emergency loans prevented exhausted Britain and France running out of credit to buy vital food, steel, and shells. Simultaneously, fast American destroyers joined Royal Navy escorts guarding Atlantic convoys, driving U-boat shipping losses sharply down and guaranteeing unbroken food, oil, and raw material shipments across 1917 and 1918.</p>\n<p>Second, fresh American manpower delivered a decisive psychological turning point. Arriving at roughly 250,000 healthy, well-fed troops each month by mid-1918, over two million American Doughboys compensated squarely for Russia’s 1918 exit and revived exhausted French and British morale immediately. Seeing endless American reserves shattered German confidence that attrition could ever force Allied surrender.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Entry of the United States (1917). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Entry of the United States (1917), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Neutrality",
+                "Trade ties",
+                "Unrestricted U-boat warfare",
+                "Zimmermann Telegram",
+                "Woodrow Wilson",
+                "Doughboys",
+                "Allied morale",
+                "Emergency loans"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_ww1_l10_q3",
@@ -11322,7 +12913,66 @@ export default {
                 "text": "<p>On the one hand, the Zimmermann Telegram delivered a dramatic final shock that swung hesitant American public opinion sharply toward war. Sent in January 1917 and decoded by British intelligence before release in March, it exposed German Foreign Minister Zimmermann urging Mexico to attack the United States to recover Texas, New Mexico, and Arizona. For isolated Midwest and western citizens who felt safe from European trenches, reading a plot aimed directly at their own southern border sparked immediate fury and helped Congress vote overwhelmingly for war on 6 April 1917.</p>\n<p>On the other hand, the telegram acted more as a match striking dry tinder than the sole underlying cause. First and foremost, Germany’s 1 February 1917 decision to restart unrestricted U-boat warfare directly attacked US ships and drowned American sailors without warning—breaking prior promises and pushing Wilson to sever diplomatic ties before the telegram even appeared publicly. Behind that stood lingering outrage over 128 Americans killed on the Lusitania in May 1915. Economically too, America was far from neutral: US banks had lent roughly $2.3 billion to Britain and France versus just $27 million to Germany, tying American prosperity squarely to Allied survival.</p>\n<p>Overall, I only partly agree with the statement. The Zimmermann Telegram united outraged voters decisively behind Congress, yet unrestricted submarine attacks—reinforced by strong Allied trade ties and Lusitania anger—provided the primary trigger forcing America into the Great War.</p>"
               }
             },
-            "model": "<p>On the one hand, the Zimmermann Telegram delivered a dramatic final shock that swung hesitant American public opinion sharply toward war. Sent in January 1917 and decoded by British intelligence before release in March, it exposed German Foreign Minister Zimmermann urging Mexico to attack the United States to recover Texas, New Mexico, and Arizona. For isolated Midwest and western citizens who felt safe from European trenches, reading a plot aimed directly at their own southern border sparked immediate fury and helped Congress vote overwhelmingly for war on 6 April 1917.</p>\n<p>On the other hand, the telegram acted more as a match striking dry tinder than the sole underlying cause. First and foremost, Germany’s 1 February 1917 decision to restart unrestricted U-boat warfare directly attacked US ships and drowned American sailors without warning—breaking prior promises and pushing Wilson to sever diplomatic ties before the telegram even appeared publicly. Behind that stood lingering outrage over 128 Americans killed on the Lusitania in May 1915. Economically too, America was far from neutral: US banks had lent roughly $2.3 billion to Britain and France versus just $27 million to Germany, tying American prosperity squarely to Allied survival.</p>\n<p>Overall, I only partly agree with the statement. The Zimmermann Telegram united outraged voters decisively behind Congress, yet unrestricted submarine attacks—reinforced by strong Allied trade ties and Lusitania anger—provided the primary trigger forcing America into the Great War.</p>"
+            "model": "<p>On the one hand, the Zimmermann Telegram delivered a dramatic final shock that swung hesitant American public opinion sharply toward war. Sent in January 1917 and decoded by British intelligence before release in March, it exposed German Foreign Minister Zimmermann urging Mexico to attack the United States to recover Texas, New Mexico, and Arizona. For isolated Midwest and western citizens who felt safe from European trenches, reading a plot aimed directly at their own southern border sparked immediate fury and helped Congress vote overwhelmingly for war on 6 April 1917.</p>\n<p>On the other hand, the telegram acted more as a match striking dry tinder than the sole underlying cause. First and foremost, Germany’s 1 February 1917 decision to restart unrestricted U-boat warfare directly attacked US ships and drowned American sailors without warning—breaking prior promises and pushing Wilson to sever diplomatic ties before the telegram even appeared publicly. Behind that stood lingering outrage over 128 Americans killed on the Lusitania in May 1915. Economically too, America was far from neutral: US banks had lent roughly $2.3 billion to Britain and France versus just $27 million to Germany, tying American prosperity squarely to Allied survival.</p>\n<p>Overall, I only partly agree with the statement. The Zimmermann Telegram united outraged voters decisively behind Congress, yet unrestricted submarine attacks—reinforced by strong Allied trade ties and Lusitania anger—provided the primary trigger forcing America into the Great War.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “The Zimmermann Telegram was the main reason the United States entered the war in 1917”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “The Zimmermann Telegram was the main reason the United States entered the war in 1917” is persuasive, using precise names, dates, and events from Entry of the United States (1917) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Neutrality",
+                "Trade ties",
+                "Unrestricted U-boat warfare",
+                "Zimmermann Telegram",
+                "Woodrow Wilson",
+                "Doughboys",
+                "Allied morale",
+                "Emergency loans"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 21"
           }
         ]
       },
@@ -12399,7 +14049,60 @@ export default {
                 "text": "Launched at Amiens on 8 August 1918 under Supreme Commander Marshal Ferdinand Foch, the Allied Hundred Days mastered combined-arms warfare. Pinpoint surprise artillery replaced week-long barrages, suppressing German batteries immediately. Hundreds of faster, more reliable Mark V tanks smashed straight through barbed wire and concrete nests. Low-flying aircraft scouted positions and strafed retreating columns, while logistics crews kept roads open—forcing mass German surrenders across the Hindenburg Line."
               }
             },
-            "model": "Launched at Amiens on 8 August 1918 under Supreme Commander Marshal Ferdinand Foch, the Allied Hundred Days mastered combined-arms warfare. Pinpoint surprise artillery replaced week-long barrages, suppressing German batteries immediately. Hundreds of faster, more reliable Mark V tanks smashed straight through barbed wire and concrete nests. Low-flying aircraft scouted positions and strafed retreating columns, while logistics crews kept roads open—forcing mass German surrenders across the Hindenburg Line."
+            "model": "Launched at Amiens on 8 August 1918 under Supreme Commander Marshal Ferdinand Foch, the Allied Hundred Days mastered combined-arms warfare. Pinpoint surprise artillery replaced week-long barrages, suppressing German batteries immediately. Hundreds of faster, more reliable Mark V tanks smashed straight through barbed wire and concrete nests. Low-flying aircraft scouted positions and strafed retreating columns, while logistics crews kept roads open—forcing mass German surrenders across the Hindenburg Line.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about Ludendorff Spring Offensive & Allied Hundred Days (1918). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on Ludendorff Spring Offensive & Allied Hundred Days (1918).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Spring Offensive",
+                "Stormtroopers",
+                "Operation Michael",
+                "Second Battle of the Marne",
+                "Allied Hundred Days",
+                "Ferdinand Foch",
+                "Hindenburg Line",
+                "Chinese Labour Corps"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 23"
           },
           {
             "id": "cie_ww1_l11_q2",
@@ -12426,7 +14129,60 @@ export default {
                 "text": "<p>First, the rapid forty-mile breakthrough carried the exact logistical flaw that wrecked 1914’s Schlieffen Plan. Advancing across shattered Somme craters left exhausted German infantry far ahead of horse-drawn food wagons, clean water, and heavy supporting artillery. Worse, underfed German troops stunned by abundant captured Allied boots, corned beef, and wine broke formation repeatedly to loot supply depots instead of pressing retreating foes swiftly.</p>\n<p>Second, battlefield attrition swung fatally against Berlin by early summer. Elite stormtrooper units suffered staggering, irreplaceable casualties punching forward, draining Germany’s last sharp spearhead. Simultaneously, unified Allied command under Marshal Foch poured fresh American reinforcements into the Second Battle of the Marne in July 1918—slamming the final German advance shut and setting up the winning Hundred Days counter-offensive.</p>"
               }
             },
-            "model": "<p>First, the rapid forty-mile breakthrough carried the exact logistical flaw that wrecked 1914’s Schlieffen Plan. Advancing across shattered Somme craters left exhausted German infantry far ahead of horse-drawn food wagons, clean water, and heavy supporting artillery. Worse, underfed German troops stunned by abundant captured Allied boots, corned beef, and wine broke formation repeatedly to loot supply depots instead of pressing retreating foes swiftly.</p>\n<p>Second, battlefield attrition swung fatally against Berlin by early summer. Elite stormtrooper units suffered staggering, irreplaceable casualties punching forward, draining Germany’s last sharp spearhead. Simultaneously, unified Allied command under Marshal Foch poured fresh American reinforcements into the Second Battle of the Marne in July 1918—slamming the final German advance shut and setting up the winning Hundred Days counter-offensive.</p>"
+            "model": "<p>First, the rapid forty-mile breakthrough carried the exact logistical flaw that wrecked 1914’s Schlieffen Plan. Advancing across shattered Somme craters left exhausted German infantry far ahead of horse-drawn food wagons, clean water, and heavy supporting artillery. Worse, underfed German troops stunned by abundant captured Allied boots, corned beef, and wine broke formation repeatedly to loot supply depots instead of pressing retreating foes swiftly.</p>\n<p>Second, battlefield attrition swung fatally against Berlin by early summer. Elite stormtrooper units suffered staggering, irreplaceable casualties punching forward, draining Germany’s last sharp spearhead. Simultaneously, unified Allied command under Marshal Foch poured fresh American reinforcements into the Second Battle of the Marne in July 1918—slamming the final German advance shut and setting up the winning Hundred Days counter-offensive.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on Ludendorff Spring Offensive & Allied Hundred Days (1918). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from Ludendorff Spring Offensive & Allied Hundred Days (1918), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Spring Offensive",
+                "Stormtroopers",
+                "Operation Michael",
+                "Second Battle of the Marne",
+                "Allied Hundred Days",
+                "Ferdinand Foch",
+                "Hindenburg Line",
+                "Chinese Labour Corps"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_ww1_l11_q3",
@@ -12453,7 +14209,66 @@ export default {
                 "text": "<p>On the one hand, fresh American reinforcements dealt a decisive blow to Germany’s final battlefield gamble. Arriving healthy, well-fed, and well-equipped at roughly 250,000 soldiers each month, more than two million Doughboys offset Russia’s exit and rescued exhausted French and British lines. US forces fought fiercely to halt Ludendorff’s drive at the Second Battle of the Marne in July 1918, convincing both Berlin commanders and starving front-line soldiers that continuing a war of attrition was hopeless.</p>\n<p>On the other hand, attributing battlefield victory solely to America ignores brilliant Allied tactical evolution and Germany’s own fatal overreach. First, British, Canadian, ANZAC, and French armies had learned painfully from 1916’s Somme. Under unified Supreme Commander Marshal Foch, the Allied Hundred Days starting at Amiens combined pinpoint surprise artillery, over 500 reliable Mark V tanks, and low-flying aircraft seamlessly—crushing German resistance and breaching the mighty Hindenburg Line before mass surrenders swept enemy ranks. Backing them stood relentless logistics crews including nearly 100,000 Chinese Labour Corps workers keeping roads and shells moving smoothly. Second, Ludendorff fatally drained Germany’s own elite stormtroopers during the March 1918 gamble, leaving tired, hungry troops stranded far ahead of food and guns.</p>\n<p>Overall, I only partly agree with the statement. American troops tipped manpower and morale irreversibly against Germany, yet combined-arms Allied tactics perfected over four years—paired with German exhaustion—actually shattered the enemy army on the ground.</p>"
               }
             },
-            "model": "<p>On the one hand, fresh American reinforcements dealt a decisive blow to Germany’s final battlefield gamble. Arriving healthy, well-fed, and well-equipped at roughly 250,000 soldiers each month, more than two million Doughboys offset Russia’s exit and rescued exhausted French and British lines. US forces fought fiercely to halt Ludendorff’s drive at the Second Battle of the Marne in July 1918, convincing both Berlin commanders and starving front-line soldiers that continuing a war of attrition was hopeless.</p>\n<p>On the other hand, attributing battlefield victory solely to America ignores brilliant Allied tactical evolution and Germany’s own fatal overreach. First, British, Canadian, ANZAC, and French armies had learned painfully from 1916’s Somme. Under unified Supreme Commander Marshal Foch, the Allied Hundred Days starting at Amiens combined pinpoint surprise artillery, over 500 reliable Mark V tanks, and low-flying aircraft seamlessly—crushing German resistance and breaching the mighty Hindenburg Line before mass surrenders swept enemy ranks. Backing them stood relentless logistics crews including nearly 100,000 Chinese Labour Corps workers keeping roads and shells moving smoothly. Second, Ludendorff fatally drained Germany’s own elite stormtroopers during the March 1918 gamble, leaving tired, hungry troops stranded far ahead of food and guns.</p>\n<p>Overall, I only partly agree with the statement. American troops tipped manpower and morale irreversibly against Germany, yet combined-arms Allied tactics perfected over four years—paired with German exhaustion—actually shattered the enemy army on the ground.</p>"
+            "model": "<p>On the one hand, fresh American reinforcements dealt a decisive blow to Germany’s final battlefield gamble. Arriving healthy, well-fed, and well-equipped at roughly 250,000 soldiers each month, more than two million Doughboys offset Russia’s exit and rescued exhausted French and British lines. US forces fought fiercely to halt Ludendorff’s drive at the Second Battle of the Marne in July 1918, convincing both Berlin commanders and starving front-line soldiers that continuing a war of attrition was hopeless.</p>\n<p>On the other hand, attributing battlefield victory solely to America ignores brilliant Allied tactical evolution and Germany’s own fatal overreach. First, British, Canadian, ANZAC, and French armies had learned painfully from 1916’s Somme. Under unified Supreme Commander Marshal Foch, the Allied Hundred Days starting at Amiens combined pinpoint surprise artillery, over 500 reliable Mark V tanks, and low-flying aircraft seamlessly—crushing German resistance and breaching the mighty Hindenburg Line before mass surrenders swept enemy ranks. Backing them stood relentless logistics crews including nearly 100,000 Chinese Labour Corps workers keeping roads and shells moving smoothly. Second, Ludendorff fatally drained Germany’s own elite stormtroopers during the March 1918 gamble, leaving tired, hungry troops stranded far ahead of food and guns.</p>\n<p>Overall, I only partly agree with the statement. American troops tipped manpower and morale irreversibly against Germany, yet combined-arms Allied tactics perfected over four years—paired with German exhaustion—actually shattered the enemy army on the ground.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “American reinforcements were the main reason Allied armies defeated Germany on the battlefield in 1918”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “American reinforcements were the main reason Allied armies defeated Germany on the battlefield in 1918” is persuasive, using precise names, dates, and events from Ludendorff Spring Offensive & Allied Hundred Days (1918) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Spring Offensive",
+                "Stormtroopers",
+                "Operation Michael",
+                "Second Battle of the Marne",
+                "Allied Hundred Days",
+                "Ferdinand Foch",
+                "Hindenburg Line",
+                "Chinese Labour Corps"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 23"
           }
         ]
       },
@@ -13530,7 +15345,60 @@ export default {
                 "text": "In late October 1918, German admirals secretly ordered a final hopeless naval battle against Britain’s Grand Fleet. Sailors at Wilhelmshaven and Kiel refused to sail and put out boiler fires, igniting the Kiel Mutiny. Within days, red flags rose over Hamburg, Munich, and Berlin as workers’ and soldiers’ councils seized town halls. Losing army loyalty, Kaiser Wilhelm II abdicated on 9 November 1918 as Philipp Scheidemann proclaimed a democratic republic from the Reichstag."
               }
             },
-            "model": "In late October 1918, German admirals secretly ordered a final hopeless naval battle against Britain’s Grand Fleet. Sailors at Wilhelmshaven and Kiel refused to sail and put out boiler fires, igniting the Kiel Mutiny. Within days, red flags rose over Hamburg, Munich, and Berlin as workers’ and soldiers’ councils seized town halls. Losing army loyalty, Kaiser Wilhelm II abdicated on 9 November 1918 as Philipp Scheidemann proclaimed a democratic republic from the Reichstag."
+            "model": "In late October 1918, German admirals secretly ordered a final hopeless naval battle against Britain’s Grand Fleet. Sailors at Wilhelmshaven and Kiel refused to sail and put out boiler fires, igniting the Kiel Mutiny. Within days, red flags rose over Hamburg, Munich, and Berlin as workers’ and soldiers’ councils seized town halls. Losing army loyalty, Kaiser Wilhelm II abdicated on 9 November 1918 as Philipp Scheidemann proclaimed a democratic republic from the Reichstag.",
+            "examiner_tip": "Cambridge 0470 Paper 1 (a) [4m • 5 mins]: Pure AO1 recall — write 4 crisp, accurate factual points (or 2 developed points) about German Collapse, Kiel Mutiny & November Armistice (1918). No analysis or conclusion needed; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "4 Crisp Factual Points (or 2 Developed Points) • Pure AO1 • 5 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "1",
+                  "name": "Lead With Two Specific Factual Details",
+                  "prompt": "Name concrete terms, dates, figures, leaders, or actions directly answering the prompt on German Collapse, Kiel Mutiny & November Armistice (1918).",
+                  "starter": "First, a key detail was..."
+                },
+                {
+                  "letter": "2",
+                  "name": "Add Two Further Distinct Points (4 Marks Total)",
+                  "prompt": "Add two more precise facts without drifting into long causal explanation — keep it tight so you bank time for Parts (b) and (c).",
+                  "starter": "In addition, another key feature was..."
+                }
+              ],
+              "sentence_starters": [
+                "First, one key feature was...",
+                "Second, this involved...",
+                "In addition, another specific detail was..."
+              ],
+              "connectives_label": "Listing Connectives",
+              "connectives_bank": [
+                "First",
+                "Second",
+                "In addition",
+                "Furthermore",
+                "Specifically"
+              ],
+              "vocab_bank": [
+                "Bulgaria & Ottoman collapse",
+                "Austria-Hungary",
+                "Kiel Mutiny",
+                "Nationwide revolution",
+                "Abdication",
+                "Philipp Scheidemann",
+                "Compiègne",
+                "Armistice"
+              ],
+              "red_flags": [
+                "Do not waste exam time writing an introduction, conclusion, or causal essay — Paper 1 (a) awards 1 mark per valid factual point (max 4).",
+                "Vague general statements without specific names, dates, or figures risk scoring 1–2/4."
+              ],
+              "checklist": [
+                "Included 4 distinct, accurate factual points (or 2 well-developed points).",
+                "Named specific dates, people, policies, or terms from the lesson.",
+                "Kept it concise (~5 mins) with zero unnecessary padding."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25"
           },
           {
             "id": "cie_ww1_l12_q2",
@@ -13557,7 +15425,60 @@ export default {
                 "text": "<p>First, total military collapse left Germany with no viable route to continue fighting. After Ludendorff’s failed Spring Offensive drained elite troops, the Allied Hundred Days combined tanks, aircraft, and artillery to shatter enemy lines at Amiens and breach the mighty Hindenburg Line, triggering mass surrenders. Simultaneously, Bulgaria, the Ottoman Empire, and Austria-Hungary all surrendered by 3 November 1918, leaving Berlin totally isolated against fresh American millions.</p>\n<p>Second, Germany’s home front exploded simultaneously. Years of Allied blockade hunger, 420,000+ civilian deaths, coal shortages, and lethal Spanish flu destroyed public loyalty. When admirals ordered a suicide fleet battle, the Kiel Mutiny unleashed nationwide revolution forcing Kaiser Wilhelm II to abdicate on 9 November 1918—handing desperate civilian leaders no choice except signing the Compiègne Armistice two days later.</p>"
               }
             },
-            "model": "<p>First, total military collapse left Germany with no viable route to continue fighting. After Ludendorff’s failed Spring Offensive drained elite troops, the Allied Hundred Days combined tanks, aircraft, and artillery to shatter enemy lines at Amiens and breach the mighty Hindenburg Line, triggering mass surrenders. Simultaneously, Bulgaria, the Ottoman Empire, and Austria-Hungary all surrendered by 3 November 1918, leaving Berlin totally isolated against fresh American millions.</p>\n<p>Second, Germany’s home front exploded simultaneously. Years of Allied blockade hunger, 420,000+ civilian deaths, coal shortages, and lethal Spanish flu destroyed public loyalty. When admirals ordered a suicide fleet battle, the Kiel Mutiny unleashed nationwide revolution forcing Kaiser Wilhelm II to abdicate on 9 November 1918—handing desperate civilian leaders no choice except signing the Compiègne Armistice two days later.</p>"
+            "model": "<p>First, total military collapse left Germany with no viable route to continue fighting. After Ludendorff’s failed Spring Offensive drained elite troops, the Allied Hundred Days combined tanks, aircraft, and artillery to shatter enemy lines at Amiens and breach the mighty Hindenburg Line, triggering mass surrenders. Simultaneously, Bulgaria, the Ottoman Empire, and Austria-Hungary all surrendered by 3 November 1918, leaving Berlin totally isolated against fresh American millions.</p>\n<p>Second, Germany’s home front exploded simultaneously. Years of Allied blockade hunger, 420,000+ civilian deaths, coal shortages, and lethal Spanish flu destroyed public loyalty. When admirals ordered a suicide fleet battle, the Kiel Mutiny unleashed nationwide revolution forcing Kaiser Wilhelm II to abdicate on 9 November 1918—handing desperate civilian leaders no choice except signing the Compiègne Armistice two days later.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (b) [6m • 10 mins]: Explain TWO distinct reasons in two separate paragraphs, linking each directly back to the question on German Collapse, Kiel Mutiny & November Armistice (1918). Pure narrative caps at 3/6; zero SPaG marks.",
+            "scaffolding": {
+              "acronym": "2 Distinct Explained Reasons • Causal Link to Question • 10 mins • Zero SPaG",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "R1",
+                  "name": "Reason 1 — Point, Evidence & Causal Link",
+                  "prompt": "State your first clear cause from German Collapse, Kiel Mutiny & November Armistice (1918), prove it with exact names/dates, and explicitly show HOW it produced the outcome in the question.",
+                  "starter": "One major reason was..., which meant that..."
+                },
+                {
+                  "letter": "R2",
+                  "name": "Reason 2 — Second Separate Paragraph",
+                  "prompt": "Develop a second distinct reason with equal factual precision and an explicit closing link back to the question stem.",
+                  "starter": "A second important reason was..., leading directly to..."
+                }
+              ],
+              "sentence_starters": [
+                "One major reason why this happened was...",
+                "This was significant because it meant that...",
+                "A second distinct reason was..., which directly caused..."
+              ],
+              "connectives_label": "Causal Connectives",
+              "connectives_bank": [
+                "Because",
+                "This meant that",
+                "As a direct result",
+                "Consequently",
+                "Furthermore"
+              ],
+              "vocab_bank": [
+                "Bulgaria & Ottoman collapse",
+                "Austria-Hungary",
+                "Kiel Mutiny",
+                "Nationwide revolution",
+                "Abdication",
+                "Philipp Scheidemann",
+                "Compiègne",
+                "Armistice"
+              ],
+              "red_flags": [
+                "Storytelling without explaining WHY (pure narrative) is capped at Level 2 (3/6) on Cambridge Paper 1 (b).",
+                "Developing only one reason limits marks — always write two clear, separate paragraphs for 6/6."
+              ],
+              "checklist": [
+                "Wrote TWO separate paragraphs covering two distinct reasons.",
+                "Supported each reason with exact historical detail (dates, people, policies).",
+                "Explicitly linked each paragraph back to the outcome named in the question."
+              ]
+            },
+            "inWorkbook": false,
+            "workbook_badge": "Digital Interactive Practice • Not in Printed Workbook"
           },
           {
             "id": "cie_ww1_l12_q3",
@@ -13584,7 +15505,66 @@ export default {
                 "text": "<p>On the one hand, internal revolution unmistakably pushed Germany directly across the finishing line into peace. Driven past breaking point by Britain’s naval blockade, over 420,000 civilian deaths, freezing coal shortages, and lethal Spanish flu, German patience snapped completely when admirals ordered a hopeless suicide sea battle. The resulting Kiel Mutiny ignited nationwide workers’ and soldiers’ councils within seventy-two hours, paralysing Berlin, forcing Kaiser Wilhelm II to abdicate on 9 November 1918, and handing new civilian ministers urgent pressure to stop bloodshed immediately.</p>\n<p>On the other hand, claiming revolution alone caused Germany’s defeat repeats the false post-war myth that politicians betrayed an undefeated army. In reality, General Ludendorff had already urged seeking an armistice back in late September 1918—more than a month before the Kiel Mutiny. After Germany’s Spring Offensive exhausted elite stormtroopers, the Allied Hundred Days combined tanks, aircraft, and pinpoint artillery to smash lines at Amiens and breach the concrete Hindenburg Line amid mass surrenders. Over two million fresh American troops eliminated any hope of holding out, while Bulgaria, the Ottoman Empire, and Austria-Hungary all surrendered sequentially by 3 November, exposing Germany’s borders completely.</p>\n<p>Overall, I strongly disagree with the statement. Military defeat on the Western Front, US reinforcement, and the collapse of Germany’s allies broke the empire first. Internal revolution—fuelled by the Allied blockade—simply removed the Kaiser and accelerated signing the 11 November 1918 Armistice.</p>"
               }
             },
-            "model": "<p>On the one hand, internal revolution unmistakably pushed Germany directly across the finishing line into peace. Driven past breaking point by Britain’s naval blockade, over 420,000 civilian deaths, freezing coal shortages, and lethal Spanish flu, German patience snapped completely when admirals ordered a hopeless suicide sea battle. The resulting Kiel Mutiny ignited nationwide workers’ and soldiers’ councils within seventy-two hours, paralysing Berlin, forcing Kaiser Wilhelm II to abdicate on 9 November 1918, and handing new civilian ministers urgent pressure to stop bloodshed immediately.</p>\n<p>On the other hand, claiming revolution alone caused Germany’s defeat repeats the false post-war myth that politicians betrayed an undefeated army. In reality, General Ludendorff had already urged seeking an armistice back in late September 1918—more than a month before the Kiel Mutiny. After Germany’s Spring Offensive exhausted elite stormtroopers, the Allied Hundred Days combined tanks, aircraft, and pinpoint artillery to smash lines at Amiens and breach the concrete Hindenburg Line amid mass surrenders. Over two million fresh American troops eliminated any hope of holding out, while Bulgaria, the Ottoman Empire, and Austria-Hungary all surrendered sequentially by 3 November, exposing Germany’s borders completely.</p>\n<p>Overall, I strongly disagree with the statement. Military defeat on the Western Front, US reinforcement, and the collapse of Germany’s allies broke the empire first. Internal revolution—fuelled by the Allied blockade—simply removed the Kaiser and accelerated signing the 11 November 1918 Armistice.</p>"
+            "model": "<p>On the one hand, internal revolution unmistakably pushed Germany directly across the finishing line into peace. Driven past breaking point by Britain’s naval blockade, over 420,000 civilian deaths, freezing coal shortages, and lethal Spanish flu, German patience snapped completely when admirals ordered a hopeless suicide sea battle. The resulting Kiel Mutiny ignited nationwide workers’ and soldiers’ councils within seventy-two hours, paralysing Berlin, forcing Kaiser Wilhelm II to abdicate on 9 November 1918, and handing new civilian ministers urgent pressure to stop bloodshed immediately.</p>\n<p>On the other hand, claiming revolution alone caused Germany’s defeat repeats the false post-war myth that politicians betrayed an undefeated army. In reality, General Ludendorff had already urged seeking an armistice back in late September 1918—more than a month before the Kiel Mutiny. After Germany’s Spring Offensive exhausted elite stormtroopers, the Allied Hundred Days combined tanks, aircraft, and pinpoint artillery to smash lines at Amiens and breach the concrete Hindenburg Line amid mass surrenders. Over two million fresh American troops eliminated any hope of holding out, while Bulgaria, the Ottoman Empire, and Austria-Hungary all surrendered sequentially by 3 November, exposing Germany’s borders completely.</p>\n<p>Overall, I strongly disagree with the statement. Military defeat on the Western Front, US reinforcement, and the collapse of Germany’s allies broke the empire first. Internal revolution—fuelled by the Allied blockade—simply removed the Kaiser and accelerated signing the 11 November 1918 Armistice.</p>",
+            "examiner_tip": "Cambridge 0470 Paper 1 (c) [10m • 14 mins]: Explain BOTH sides (for and against “Nationwide revolution was the main reason Germany signed the Armistice in November 1918”) and finish with a direct “how far” judgement weighing relative importance. One-sided answers cap at 6/10; zero SPaG.",
+            "scaffolding": {
+              "acronym": "Case For Statement + Counter-Argument + Direct “How Far” Verdict • 14 mins",
+              "button_label": "Starters & Connectives",
+              "steps": [
+                {
+                  "letter": "For",
+                  "name": "Paragraph 1 — Argue FOR the Statement",
+                  "prompt": "Explain why “Nationwide revolution was the main reason Germany signed the Armistice in November 1918” is persuasive, using precise names, dates, and events from German Collapse, Kiel Mutiny & November Armistice (1918) and linking directly to the claim.",
+                  "starter": "There is strong evidence to support this statement because..."
+                },
+                {
+                  "letter": "Ag.",
+                  "name": "Paragraph 2 — Argue AGAINST / Rival Factors",
+                  "prompt": "Develop 1–2 strong counter-arguments or rival causes in a new paragraph with equally sharp historical detail.",
+                  "starter": "On the other hand, this view is limited because other factors played a decisive role, such as..."
+                },
+                {
+                  "letter": "V",
+                  "name": "Paragraph 3 — Direct Substantiated Judgement",
+                  "prompt": "State clearly HOW FAR you agree and explain WHY one side outweighed the other — do not merely repeat earlier points.",
+                  "starter": "Overall, I largely/partially agree with the statement because..., even though..."
+                }
+              ],
+              "sentence_starters": [
+                "On the one hand, there is clear evidence supporting this statement because...",
+                "On the other hand, rival factors challenged this view significantly, seen when...",
+                "Overall, I agree only up to a point / to a large extent because..."
+              ],
+              "connectives_label": "Balanced Evaluation Connectives",
+              "connectives_bank": [
+                "On the one hand",
+                "On the other hand",
+                "However",
+                "More decisively",
+                "Overall"
+              ],
+              "vocab_bank": [
+                "Bulgaria & Ottoman collapse",
+                "Austria-Hungary",
+                "Kiel Mutiny",
+                "Nationwide revolution",
+                "Abdication",
+                "Philipp Scheidemann",
+                "Compiègne",
+                "Armistice"
+              ],
+              "red_flags": [
+                "A one-sided essay is strictly capped at 6/10 on Cambridge Paper 1 (c) — always explain both sides.",
+                "A closing line that simply repeats earlier facts without weighing “how far” will miss Level 5 (9–10/10)."
+              ],
+              "checklist": [
+                "Explained arguments FOR the statement with precise historical evidence.",
+                "Explained counter-arguments or rival factors in a separate paragraph.",
+                "Finished with a direct, reasoned judgement answering “How far do you agree?”."
+              ]
+            },
+            "inWorkbook": true,
+            "workbook_badge": "In Printed Workbook • Page 25"
           }
         ]
       },
