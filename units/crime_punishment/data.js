@@ -865,7 +865,27 @@ const crimePunishmentData = {
           "isReversed": true,
           "image": "/units/ks2_crime_and_punishment/assets/anglo_saxon_escomb_stone_church.jpg",
           "image_alt": "Seventh-century stone Anglo-Saxon parish church at Escomb in County Durham",
-          "caption": "The surviving Anglo-Saxon stone church at Escomb, County Durham; trials by hot iron and boiling water took place inside consecrated churches after three days of fasting and Mass."
+          "caption": "The surviving Anglo-Saxon stone church at Escomb, County Durham; trials by hot iron and boiling water took place inside consecrated churches after three days of fasting and Mass.",
+          "plate_tabs": [
+            {
+              "label": "Escomb Church",
+              "image": "/units/ks2_crime_and_punishment/assets/anglo_saxon_escomb_stone_church.jpg",
+              "image_alt": "Seventh-century stone Anglo-Saxon parish church at Escomb in County Durham",
+              "caption": "The surviving Anglo-Saxon stone church at Escomb, County Durham; trials by hot iron and boiling water took place inside consecrated churches after three days of fasting and Mass."
+            },
+            {
+              "label": "Hot Iron Ordeal",
+              "image": "/images/crime_punishment/cinema/kt1_ordeal_hot_iron_bouts.jpg",
+              "image_alt": "Fifteenth-century painting by Dieric Bouts depicting a suspect holding a red-hot iron bar in Trial by Fire before Emperor Otto III",
+              "caption": "The Ordeal by Fire (Dieric Bouts, c. 1473, Royal Museums of Fine Arts of Belgium): Depicting a suspect clutching a red-hot iron bar before the court, trusting divine judgement to heal the burn cleanly if innocent."
+            },
+            {
+              "label": "Cold Water",
+              "image": "/units/ks2_crime_and_punishment/assets/trial_by_ordeal_medieval_manuscript.jpg",
+              "image_alt": "1584 printed woodcut illustrating the cold-water ordeal with a bound suspect lowered into a river",
+              "caption": "Cold-Water Ordeal Woodcut (Hermann Neuwaldt, Helmstadt, 1584): Showing a bound suspect lowered into blessed water; medieval courts judged those who floated guilty on the belief that pure water rejected a liar."
+            }
+          ]
         },
         {
           "act": 4,
@@ -6369,7 +6389,27 @@ const crimePunishmentData = {
           "isReversed": false,
           "image": "/images/crime_punishment/kt2_smithfield_burning_foxes_martyrs.jpg",
           "image_alt": "1548 woodcut showing Anne Askew and three fellow Protestants bound to stakes inside a crowded ring at Smithfield",
-          "caption": "Woodcut titled \"The order and maner of the burning of Anne Askew, Iohn Lacels, Iohn Adams, Nicholas Belenian... in Smithfield\" (1546); racked so severely she had to be carried on a chair, Askew refused to recant."
+          "caption": "Woodcut titled \"The order and maner of the burning of Anne Askew, Iohn Lacels, Iohn Adams, Nicholas Belenian... in Smithfield\" (1546); racked so severely she had to be carried on a chair, Askew refused to recant.",
+          "plate_tabs": [
+            {
+              "label": "Anne Askew 1546",
+              "image": "/images/crime_punishment/kt2_smithfield_burning_foxes_martyrs.jpg",
+              "image_alt": "1548 woodcut showing Anne Askew and three fellow Protestants bound to stakes inside a crowded ring at Smithfield",
+              "caption": "Woodcut titled \"The order and maner of the burning of Anne Askew, Iohn Lacels, Iohn Adams, Nicholas Belenian... in Smithfield\" (1546); racked so severely she had to be carried on a chair, Askew refused to recant."
+            },
+            {
+              "label": "Great Bible",
+              "image": "/images/crime_punishment/cinema/cp_great_bible_1539.jpg",
+              "image_alt": "Hand-coloured title page of the 1539 Great Bible showing King Henry VIII enthroned distributing Scripture to bishops and nobles",
+              "caption": "Frontispiece of the Great Bible (1539): Henry VIII enthroned beneath God handing the English Bible to Archbishop Cranmer and Thomas Cromwell, symbolising Royal Supremacy — which fused religious heresy with political treason."
+            },
+            {
+              "label": "Oxford 1555",
+              "image": "/images/crime_punishment/cinema/kt2_latimer_ridley_oxford_1555.jpg",
+              "image_alt": "Woodcut from John Foxe's Book of Martyrs depicting Bishops Hugh Latimer and Nicholas Ridley burned at the stake in Oxford in 1555",
+              "caption": "The Burning of Bishops Latimer and Ridley at Oxford, 1555 (John Foxe, Actes and Monuments): Under Catholic Queen Mary I, nearly 300 Protestants were burned for heresy as Tudor monarchs reversed official religion."
+            }
+          ]
         },
         {
           "act": 2,
@@ -14794,7 +14834,27 @@ const crimePunishmentData = {
           "image": "/units/ks2_crime_and_punishment/assets/ki_robert_peel.jpg",
           "image_alt": "Engraved portrait of Home Secretary Sir Robert Peel after Sir Thomas Lawrence",
           "caption": "Sir Robert Peel (engraving after Sir Thomas Lawrence); by dressing 1829 Metropolitan constables in civilian blue rather than army red and banning routine firearms, Peel won British consent for state policing.",
-          "pair_bridge": "1829 prevention orders vs 1898 public respect"
+          "pair_bridge": "1829 prevention orders vs 1898 public respect",
+          "plate_tabs": [
+            {
+              "label": "Sir Robert Peel",
+              "image": "/units/ks2_crime_and_punishment/assets/ki_robert_peel.jpg",
+              "image_alt": "Engraved portrait of Home Secretary Sir Robert Peel after Sir Thomas Lawrence",
+              "caption": "Sir Robert Peel (engraving after Sir Thomas Lawrence); by dressing 1829 Metropolitan constables in civilian blue rather than army red and banning routine firearms, Peel won British consent for state policing."
+            },
+            {
+              "label": "1829 Satire",
+              "image": "/images/crime_punishment/cinema/kt3_state_watchmen_1829_bm.jpg",
+              "image_alt": "May 1829 satirical hand-coloured print titled State Watchmen of 1829 depicting Wellington and Robert Peel as armed soldiers",
+              "caption": "State Watchmen of 1829 (May 1829 satirical print, British Museum): Caricaturing Wellington and 'R.P. the Orange Peel Merchant' as bayonet-bearing soldiers — capturing early public fear that Peel’s new police would crush English liberties."
+            },
+            {
+              "label": "Police Gazette",
+              "image": "/images/crime_punishment/cinema/kt3_hue_and_cry_gazette_1831.jpg",
+              "image_alt": "Front page of The Police Gazette; or, Hue and Cry dated Saturday 6 August 1831 listing descriptions of wanted suspects and stolen property",
+              "caption": "The Police Gazette; or, Hue and Cry (6 August 1831): Published by authority to circulate detailed descriptions of wanted suspects and stolen goods across London and county magistrates, modernising crime intelligence."
+            }
+          ]
         },
         {
           "act": 4,
@@ -16205,7 +16265,27 @@ const crimePunishmentData = {
           "isReversed": true,
           "image": "/images/crime_punishment/kt3_elizabeth_fry_reading_newgate.jpg",
           "image_alt": "Jerry Barrett engraving showing Quaker reformer Elizabeth Fry reading the Bible to female prisoners and children inside Newgate Prison",
-          "caption": "Engraving after Jerry Barrett of Elizabeth Fry reading Scripture to female prisoners and children at Newgate Prison (Wellcome Collection, CC BY 4.0); Fry proved humane education and useful work reformed inmates."
+          "caption": "Engraving after Jerry Barrett of Elizabeth Fry reading Scripture to female prisoners and children at Newgate Prison (Wellcome Collection, CC BY 4.0); Fry proved humane education and useful work reformed inmates.",
+          "plate_tabs": [
+            {
+              "label": "Elizabeth Fry",
+              "image": "/images/crime_punishment/kt3_elizabeth_fry_reading_newgate.jpg",
+              "image_alt": "Jerry Barrett engraving showing Quaker reformer Elizabeth Fry reading the Bible to female prisoners and children inside Newgate Prison",
+              "caption": "Engraving after Jerry Barrett of Elizabeth Fry reading Scripture to female prisoners and children at Newgate Prison (Wellcome Collection, CC BY 4.0); Fry proved humane education and useful work reformed inmates."
+            },
+            {
+              "label": "John Howard",
+              "image": "/images/crime_punishment/kt3_john_howard_portrait.jpg",
+              "image_alt": "Eighteenth-century oil portrait of prison reformer John Howard",
+              "caption": "John Howard (1726–1790, National Portrait Gallery): Appointed High Sheriff of Bedfordshire in 1773, Howard inspected gaols across Britain and published The State of the Prisons (1777), demanding paid gaolers, clean water, and separation of inmates."
+            },
+            {
+              "label": "Newgate Yard",
+              "image": "/images/crime_punishment/cinema/cp_newgate_inner_court_wellcome.jpg",
+              "image_alt": "Eighteenth-century engraving of the grim barred stone courtyard inside Newgate Prison with unsegregated prisoners",
+              "caption": "Inner Courtyard of Newgate Prison (18th-century engraving, Wellcome Collection): High barred walls enclosed damp, overcrowded yards where debtors, violent felons, women, and children mixed together before Howard and Fry’s reforms."
+            }
+          ]
         },
         {
           "act": 4,
@@ -18999,7 +19079,27 @@ const crimePunishmentData = {
           "isReversed": true,
           "image": "/images/crime_punishment/kt4_police_box_london.jpg",
           "image_alt": "Blue wooden and cast-iron Metropolitan Police Public Call Box with roof beacon standing outside Earl’s Court Underground Station",
-          "caption": "A preserved Metropolitan Police Public Call Box outside Earl’s Court Station; introduced across 1920s–30s Britain, call boxes gave beat constables and the public direct telephone contact before pocket radios."
+          "caption": "A preserved Metropolitan Police Public Call Box outside Earl’s Court Station; introduced across 1920s–30s Britain, call boxes gave beat constables and the public direct telephone contact before pocket radios.",
+          "plate_tabs": [
+            {
+              "label": "Police Box",
+              "image": "/images/crime_punishment/kt4_police_box_london.jpg",
+              "image_alt": "Blue wooden and cast-iron Metropolitan Police Public Call Box with roof beacon standing outside Earl’s Court Underground Station",
+              "caption": "A preserved Metropolitan Police Public Call Box outside Earl’s Court Station; introduced across 1920s–30s Britain, call boxes gave beat constables and the public direct telephone contact before pocket radios."
+            },
+            {
+              "label": "999 Telephone",
+              "image": "/images/crime_punishment/cinema/kt4_gpo_999_rotary_telephone.jpg",
+              "image_alt": "Classic British GPO 332 black Bakelite rotary dial telephone",
+              "caption": "British GPO 332 Bakelite Rotary Telephone: Launched in London in June 1937 as the world’s first emergency telephone number, the 999 system let citizens summon fast police patrol cars within minutes."
+            },
+            {
+              "label": "Patrol Cars",
+              "image": "/images/crime_punishment/kt4_british_police_patrol_car_modern.jpg",
+              "image_alt": "Line of modern high-visibility Metropolitan Police patrol cars with roof lightbars in London",
+              "caption": "Metropolitan Police Patrol Vehicles in Central London: Two-way radios, fast response cars, and live links to the Police National Computer (1974) transformed reactive beat policing into rapid mobile response."
+            }
+          ]
         },
         {
           "act": 4,
@@ -20333,7 +20433,27 @@ const crimePunishmentData = {
           "image": "/images/crime_punishment/kt4_ww1_conscientious_objectors_dyce_dartmoor.jpg",
           "image_alt": "Sepia group photograph of dozens of First World War Conscientious Objectors seated on broken quarry granite at Dyce Camp in October 1916",
           "caption": "Conscientious Objectors at Dyce quarry work camp near Aberdeen in October 1916; poor tents, wet granite labour, and the death of Walter Roberts sparked a parliamentary inquiry.",
-          "pair_bridge": "1916 recruitment warning vs 1917 solitary cell"
+          "pair_bridge": "1916 recruitment warning vs 1917 solitary cell",
+          "plate_tabs": [
+            {
+              "label": "Dartmoor COs",
+              "image": "/images/crime_punishment/kt4_ww1_conscientious_objectors_dyce_dartmoor.jpg",
+              "image_alt": "Sepia group photograph of dozens of First World War Conscientious Objectors seated on broken quarry granite at Dyce Camp in October 1916",
+              "caption": "Conscientious Objectors at Dyce quarry work camp near Aberdeen in October 1916; poor tents, wet granite labour, and the death of Walter Roberts sparked a parliamentary inquiry."
+            },
+            {
+              "label": "Dartmoor Walls",
+              "image": "/images/crime_punishment/cinema/cp_dartmoor_prison.jpg",
+              "image_alt": "Granite cellblocks and perimeter walls of HM Prison Dartmoor set on the misty Devon moor",
+              "caption": "HM Prison Dartmoor, Devon: Converted into a Home Office Work Centre in 1917, Dartmoor’s bleak granite blocks housed over 1,000 First World War conscientious objectors put to gruelling quarry and road labour."
+            },
+            {
+              "label": "WW2 Ambulance",
+              "image": "/images/crime_punishment/cinema/cp_friends_ambulance_ww2.jpg",
+              "image_alt": "Wartime photograph of a Second World War conscientious objector standing beside a Friends Ambulance Unit vehicle marked FAU",
+              "caption": "Second World War Conscientious Objector with Friends Ambulance Unit (FAU): Unlike 1916–18, WW2 civilian tribunals accepted far more alternative war work — including dangerous medical evacuation in the Friends Ambulance Unit."
+            }
+          ]
         },
         {
           "act": 2,
@@ -23169,7 +23289,27 @@ const crimePunishmentData = {
           "isReversed": true,
           "image": "/images/crime_punishment/kt5_whitechapel_workhouse_casual_ward.jpg",
           "image_alt": "Sir Luke Fildes 1874 oil painting Applicants for Admission to a Casual Ward showing shivering destitute men, mothers, and children queuing in a dark snowy London street",
-          "caption": "Sir Luke Fildes’s 1874 painting Applicants for Admission to a Casual Ward (Royal Holloway, Public Domain), depicting freezing families queuing outside a London workhouse casual ward as a desperate last resort."
+          "caption": "Sir Luke Fildes’s 1874 painting Applicants for Admission to a Casual Ward (Royal Holloway, Public Domain), depicting freezing families queuing outside a London workhouse casual ward as a desperate last resort.",
+          "plate_tabs": [
+            {
+              "label": "Casual Ward",
+              "image": "/images/crime_punishment/kt5_whitechapel_workhouse_casual_ward.jpg",
+              "image_alt": "Sir Luke Fildes 1874 oil painting Applicants for Admission to a Casual Ward showing shivering destitute men, mothers, and children queuing in a dark snowy London street",
+              "caption": "Sir Luke Fildes’s 1874 painting Applicants for Admission to a Casual Ward (Royal Holloway, Public Domain), depicting freezing families queuing outside a London workhouse casual ward as a desperate last resort."
+            },
+            {
+              "label": "Barnardo's Home",
+              "image": "/images/crime_punishment/cinema/kt5_barnardo_stepney_courtyard.jpg",
+              "image_alt": "Victorian photograph of orphaned and disabled boys standing in the brick courtyard of Dr Barnardo's Home at Stepney Causeway",
+              "caption": "Dr Barnardo’s Home at Stepney Causeway (Victorian archive photograph): Operating under the motto 'No Destitute Child Ever Refused Admission', Barnardo’s East End homes offered food, shelter, and trade training beyond the grim workhouse."
+            },
+            {
+              "label": "Soup Kitchen",
+              "image": "/images/crime_punishment/cinema/cp_spitalfields_soup_kitchen_1867.jpg",
+              "image_alt": "1867 Illustrated London News engraving showing crowds queuing for hot soup inside the Spitalfields Soup Kitchen",
+              "caption": "The Spitalfields Soup Kitchen (Illustrated London News, 9 March 1867): Charitable kitchens and missions battled mass East End hunger whenever winter freezes or dock slumps left thousands of casual labourers destitute."
+            }
+          ]
         },
         {
           "act": 4,
@@ -26425,7 +26565,27 @@ const crimePunishmentData = {
           "image": "/images/crime_punishment/atlas/cp_whitechapel_street_atlas.svg",
           "image_alt": "High-detail GIS street map of Whitechapel c1870 to c1900 highlighting Flower and Dean Street rookeries, Commercial Street, Brick Lane, and Leman Street Station",
           "caption": "Whitechapel Historic Environment Street Map (c1870–c1900), showing the Flower & Dean Street and Dorset Street rookeries packed between Commercial Street and Brick Lane.",
-          "pair_bridge": "Night sergeant obstacle report vs crowded street engraving"
+          "pair_bridge": "Night sergeant obstacle report vs crowded street engraving",
+          "plate_tabs": [
+            {
+              "label": "Street Atlas",
+              "image": "/images/crime_punishment/atlas/cp_whitechapel_street_atlas.svg",
+              "image_alt": "High-detail GIS street map of Whitechapel c1870 to c1900 highlighting Flower and Dean Street rookeries, Commercial Street, Brick Lane, and Leman Street Station",
+              "caption": "Whitechapel Historic Environment Street Map (c1870–c1900), showing the Flower & Dean Street and Dorset Street rookeries packed between Commercial Street and Brick Lane."
+            },
+            {
+              "label": "Leman St HQ",
+              "image": "/images/crime_punishment/cinema/kt5_leman_street_station_mepo14.jpg",
+              "image_alt": "Archival photograph of Leman Street Police Station, headquarters of Metropolitan Police H Division in Whitechapel",
+              "caption": "Leman Street Police Station, Whitechapel (Metropolitan Police archive): Headquarters of H Division, where roughly 575 officers patrolled a dense, dimly lit maze of courts, lodging houses, and over 176,000 East End residents."
+            },
+            {
+              "label": "Bull's-Eye Beat",
+              "image": "/images/crime_punishment/cinema/kt5_dore_bullseye_lantern_1872.jpg",
+              "image_alt": "1872 engraving by Gustave Doré showing Metropolitan Police constables shining a bull's-eye lantern onto homeless residents in a dark East End alley",
+              "caption": "Metropolitan Police Constables with Bull’s-Eye Lantern (Gustave Doré, London: A Pilgrimage, 1872): Narrow rookery alleys lacked gas lighting, forcing H Division beat officers to search shadowed doorways by handheld oil lantern."
+            }
+          ]
         },
         {
           "act": 5,
@@ -28057,7 +28217,27 @@ const crimePunishmentData = {
           "image": "/images/crime_punishment/kt5_illustrated_police_news_1888_whitechapel.jpg",
           "image_alt": "Sensationalist woodcut front page of The Illustrated Police News from October 1888 titled Two More Whitechapel Horrors depicting Berner Street and Mitre Square",
           "caption": "The Illustrated Police News (October 1888): \"TWO MORE WHITECHAPEL HORRORS. WHEN WILL THE MURDERER BE CAPTURED?\"—lurid woodcuts sold hundreds of thousands of copies while piling pressure and hoax letters onto CID.",
-          "pair_bridge": "Vigilance Committee petition vs hoax press letter"
+          "pair_bridge": "Vigilance Committee petition vs hoax press letter",
+          "plate_tabs": [
+            {
+              "label": "Police News",
+              "image": "/images/crime_punishment/kt5_illustrated_police_news_1888_whitechapel.jpg",
+              "image_alt": "Sensationalist woodcut front page of The Illustrated Police News from October 1888 titled Two More Whitechapel Horrors depicting Berner Street and Mitre Square",
+              "caption": "The Illustrated Police News (October 1888): \"TWO MORE WHITECHAPEL HORRORS. WHEN WILL THE MURDERER BE CAPTURED?\"—lurid woodcuts sold hundreds of thousands of copies while piling pressure and hoax letters onto CID."
+            },
+            {
+              "label": "From Hell Note",
+              "image": "/images/crime_punishment/cinema/kt5_from_hell_letter_1888.jpg",
+              "image_alt": "Archival facsimile of the October 1888 'From Hell' handwritten note sent to George Lusk of the Whitechapel Vigilance Committee",
+              "caption": "Facsimile of the 'From Hell' Letter (October 1888): Posted to George Lusk alongside half a preserved kidney, this chilling note stood out among hundreds of hoax letters that overwhelmed Scotland Yard detectives."
+            },
+            {
+              "label": "Lusk Parcel",
+              "image": "/images/crime_punishment/cinema/kt5_vigilance_committee_ipn_1888.jpg",
+              "image_alt": "1888 Illustrated Police News woodcut showing the Whitechapel Vigilance Committee inspecting the Lusk parcel with magnifying glasses",
+              "caption": "The Whitechapel Vigilance Committee Examining the Lusk Parcel (Illustrated Police News, 1888): Local businessmen led by George Lusk organised night patrols and rewards — often adding crowds and false leads that hampered police enquiries."
+            }
+          ]
         },
         {
           "act": 4,
