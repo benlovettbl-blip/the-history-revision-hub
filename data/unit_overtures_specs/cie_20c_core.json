@@ -1,0 +1,188 @@
+{
+  "unitId": "cie_20c_core",
+  "id": "cie_20c_core_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "cie_20c_core_unit_cover"
+  ],
+  "title": "The Twentieth Century: International Relations since 1919 — The Big Story",
+  "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • OPTION B CORE",
+  "image": "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
+  "credit": "Archival plates: Versailles Hall of Mirrors 1919, League Assembly Geneva 1920, Mukden 1931, Munich Conference 1938, Nazi-Soviet Pact 1939, Berlin Airlift 1948, ExComm Cuba 1962, Budapest 1956 & Brandenburg Gate Wall 1989 (Public Domain / Wikimedia Commons, verified in Master Rights Register).",
+  "coldOpenSec": 2.2,
+  "actSwellSec": 0.85,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.5,
+  "openingTitle": {
+    "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • 1919–1989",
+    "title": "International Relations since 1919",
+    "subtitle": "From Versailles and the League of Nations to the Cold War and the fall of the Berlin Wall"
+  },
+  "closingTitle": {
+    "eyebrow": "OPTION B CORE • 1919–1989",
+    "title": "Seventy years of peace treaties, brinkmanship, and shifting power",
+    "tagline": "Six Key Questions • 12 Lessons • Cambridge 0470 / 0977"
+  },
+  "scorePrompt": "Create a 75-second strictly instrumental BBC prestige historical documentary trailer score for Twentieth-Century International Relations (1919–1989). Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh synth braaams. Three-act arc in D minor: Act 1 (0:00–0:20) calm bowed cello and sparse low piano for fragile post-war diplomacy; Act 2 (0:20–0:55) taut string ostinatos and muted timpani pulse across inter-war crises and Cold War brinkmanship; Act 3 (0:55–1:15) quiet, reflective strings resolving gently onto a hopeful open chord evoking 1989.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
+    "question": "Across the entire century from 1919 to 1989, what broke peace most repeatedly: harsh treaties, weak international institutions, rival ideologies, or aggressive leadership?",
+    "tip": "Pick one turning point from the trailer—Versailles, Manchuria, Munich, Cuba, or Berlin—and defend your 60-second instinct.",
+    "bookendNote": "Day 1: lock in your starting judgement. After Lesson 12: replay this trailer and test what changed.",
+    "keyTopics": [
+      {
+        "index": 0,
+        "num": "KT 1–2",
+        "title": "Versailles & the League (1919–1936)"
+      },
+      {
+        "index": 4,
+        "num": "KT 3",
+        "title": "Collapse of Peace (1933–1939)"
+      },
+      {
+        "index": 6,
+        "num": "KT 4–6",
+        "title": "Cold War & Collapse (1945–1989)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Versailles, June 1919",
+      "eraBadge": "1919–1989",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "intrigued, unhurried British documentary narrator leaning in with quiet curiosity, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_interwar/l02_banner_versailles_crowd_1919.jpg",
+      "objectPosition": "50% 48%",
+      "startScale": 1.85,
+      "scale": 1.55,
+      "originX": 50,
+      "originY": 48,
+      "pauseAfterSec": 0.12,
+      "text": "Crowds crushed beneath the mirrors at Versailles in June 1919, watching victors sign a peace meant to end European war forever. Seven decades later, crowds stood atop a shattered wall in Berlin.",
+      "ttsText": "Crowds crushed beneath the mirrors at Versailles in June nineteen nineteen, watching victors sign a peace meant to end European war forever. Seven decades later, crowds stood atop a shattered wall in Berlin."
+    },
+    {
+      "id": "b2",
+      "label": "2. Seventy Turbulent Years",
+      "eraBadge": "INTERNATIONAL RELATIONS • 1919–1989",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, sharp British female archivist jumping in with incisive conviction, clear steady warm broadcast volume, zero whispering",
+      "image": "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
+      "objectPosition": "50% 48%",
+      "scale": 1.05,
+      "originX": 50,
+      "originY": 48,
+      "isPullBack": true,
+      "pauseAfterSec": 0.16,
+      "text": "Pull back across seventy years of Cambridge Option B: peacemaking, a failing League, Hitler’s gamble for war, superpower rivalry from Korea to Vietnam, and the sudden collapse of Soviet control in 1989.",
+      "ttsText": "Pull back across seventy years of Option B: peacemaking, a failing League, Hitler’s gamble for war, superpower rivalry from Korea to Vietnam, and the sudden collapse of Soviet control in nineteen eighty-nine."
+    },
+    {
+      "id": "b3",
+      "label": "3. Fragile Peace & The League",
+      "eraBadge": "KEY TOPICS 1–2 • 1919–1936",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "engaged, vivid British documentary narrator widening the canvas across inter-war crises, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg",
+          "label": "League Assembly, Geneva • 1920",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/aqa_conflict_interwar/l08_banner_japanese_troops_mukden_1931.jpg",
+          "label": "Manchuria Crisis • 1931",
+          "objectPosition": "50% 48%"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.65,
+      "text": "First, were the 1919 peace treaties fair, and why did the League of Nations break when Japan seized Manchuria and Italy invaded Abyssinia after the Great Depression struck?",
+      "ttsText": "First, were the nineteen nineteen peace treaties fair, and why did the League of Nations break when Japan seized Manchuria and Italy invaded Abyssinia after the Great Depression struck?"
+    },
+    {
+      "id": "b4",
+      "label": "4. Appeasement & War",
+      "eraBadge": "KEY TOPIC 3 • 1933–1939",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "measured, sharp British female archivist tracing escalation to war, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg",
+          "label": "Munich Agreement • Sept 1938",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/aqa_conflict_interwar/l12_banner_nazi_soviet_pact_1939.jpg",
+          "label": "Nazi–Soviet Pact • Aug 1939",
+          "objectPosition": "50% 48%"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.65,
+      "text": "Then Hitler tore up Versailles, Britain gambled on appeasement at Munich, and Stalin shocked the world with the Nazi–Soviet Pact—tipping Europe into war in September 1939.",
+      "ttsText": "Then Hitler tore up Versailles, Britain gambled on appeasement at Munich, and Stalin shocked the world with the Nazi–Soviet Pact—tipping Europe into war in September nineteen thirty-nine."
+    },
+    {
+      "id": "b5",
+      "label": "5. Cold War & Containment",
+      "eraBadge": "KEY TOPICS 4–5 • 1945–1975",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "tense, authoritative British documentary narrator evoking global brinkmanship, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg",
+          "label": "Berlin Airlift • 1948–49",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/aqa_cold_war/l10_banner_excomm_1962.jpg",
+          "label": "Cuban Missile Crisis • Oct 1962",
+          "objectPosition": "50% 48%"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.65,
+      "text": "After 1945, wartime allies split Europe across Berlin. America tried to contain communism in Korea, stared down Soviet missiles over Cuba, and fought a brutal decade in Vietnam.",
+      "ttsText": "After nineteen forty-five, wartime allies split Europe across Berlin. America tried to contain communism in Korea, stared down Soviet missiles over Cuba, and fought a brutal decade in Vietnam."
+    },
+    {
+      "id": "b6",
+      "label": "6. Eastern Europe Breaks Free",
+      "eraBadge": "KEY TOPIC 6 • 1956–1989",
+      "speaker": "Archivist Lens",
+      "voiceKey": "female_historian",
+      "style": "grave, resonant British female archivist building to a crisp final question, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_cold_war/l08_banner_budapest_kossuth_1956.jpg",
+      "compareImages": [
+        {
+          "image": "/images/aqa_cold_war/l08_banner_budapest_kossuth_1956.jpg",
+          "label": "Budapest Uprising • 1956",
+          "objectPosition": "50% 48%"
+        },
+        {
+          "image": "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
+          "label": "Berlin Wall Falls • Nov 1989",
+          "objectPosition": "50% 48%"
+        }
+      ],
+      "cutMode": "crossfade",
+      "pauseAfterSec": 0.35,
+      "text": "Tanks crushed Hungary in 1956 and Czechoslovakia in 1968. Yet by 1989, Solidarity, Gorbachev’s reforms, and ordinary crowds brought the Berlin Wall down. How secure was Soviet power all along?",
+      "ttsText": "Tanks crushed Hungary in nineteen fifty-six and Czechoslovakia in nineteen sixty-eight. Yet by nineteen eighty-nine, Solidarity, Gorbachev’s reforms, and ordinary crowds brought the Berlin Wall down. How secure was Soviet power all along?"
+    }
+  ]
+}

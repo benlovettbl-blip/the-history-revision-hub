@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-19  
 **Brand:** HistoryStep (`historystep.co.uk`) — Independent educational resource, not affiliated with or endorsed by Cambridge International Education (`0470`/`0977`) or Pearson Edexcel (`4HI1`).  
-**Git Push Status:** Held cleanly locally (NO `git push` performed).
+**Git Push Status:** **LIVE ON `origin/main` & LIVE-VERIFIED** (all 11 IGCSE units deployed via `34f16de31`, hotfixed & polished via `d53c6ee88`, `b48f10a9e`, `55c1a1d76`, `2b2244238`; `70` courses / `742` lessons live on `https://historystep.co.uk`).
 
 ---
 
@@ -132,8 +132,8 @@ Pilot #1 (`cie_20c_core`) proves the end-to-end automated pipeline for IGCSE bui
 
 ---
 
-## Wave 1 Summary — 5/5 COMPLETE & R2-SYNCED
-All 5 Cambridge IGCSE (`0470`/`0977`) Wave 1 units (`cie_20c_core`, `cie_germany`, `cie_russia`, `cie_usa`, `cie_ww1`) passed **13/13 Master Quality Gates**, independent Examiner Reviews, independent **5/5 Visual Inspector sign-off (25/25 proofs PASS, 0 defects)**, and **Cloudflare R2 sync (`0` failed)**. Held cleanly locally — **NO `git push` performed.**
+## Wave 1 Summary — 5/5 COMPLETE, R2-SYNCED & LIVE
+All 5 Cambridge IGCSE (`0470`/`0977`) Wave 1 units (`cie_20c_core`, `cie_germany`, `cie_russia`, `cie_usa`, `cie_ww1`) passed **13/13 Master Quality Gates**, independent Examiner Reviews, independent **5/5 Visual Inspector sign-off (25/25 proofs PASS, 0 defects)**, **Cloudflare R2 sync (`0` failed)**, and live pupil + teacher QA on `https://historystep.co.uk`.
 
 ---
 
@@ -192,5 +192,5 @@ All 5 Cambridge IGCSE (`0470`/`0977`) Wave 1 units (`cie_20c_core`, `cie_germany
 
 ---
 
-## Wave 2 Summary — 6/6 COMPLETE & R2-SYNCED
-All 6 Pearson Edexcel International GCSE (`4HI1`) Wave 2 units (`igcse_edexcel_germany`, `igcse_edexcel_cold_war`, `igcse_edexcel_ussr`, `igcse_edexcel_usa`, `igcse_edexcel_medicine`, `igcse_edexcel_ww1`) passed **13/13 Master Quality Gates (78/78)**, independent Examiner Reviews (`b4354219`), independent **5/5 Visual Inspector sign-off (30/30 proofs PASS, 0 defects)**, **108/108 R2 PDFs (`0` failed)**, and full Studio Media (`72` Cinema Quick Stories, `163` Source Tours, `6` Lyria 3.5 Overtures, `840+` MP3s). Platform totals synced to **70 courses / 742 lessons**.
+## Wave 2 Summary — 6/6 COMPLETE, R2-SYNCED & LIVE
+All 6 Pearson Edexcel International GCSE (`4HI1`) Wave 2 units (`igcse_edexcel_germany`, `igcse_edexcel_cold_war`, `igcse_edexcel_ussr`, `igcse_edexcel_usa`, `igcse_edexcel_medicine`, `igcse_edexcel_ww1`) passed **13/13 Master Quality Gates (78/78)**, independent Examiner Reviews (`b4354219`), independent **5/5 Visual Inspector sign-off (30/30 proofs PASS, 0 defects)**, **108/108 R2 PDFs (`0` failed)**, and full Studio Media (`72` Cinema Quick Stories, `163` Source Tours, `6` Lyria 3.5 Overtures, `840+` MP3s). Deployed live (`34f16de31`, `d53c6ee88`, `b48f10a9e`, `55c1a1d76`, `2b2244238`) and verified across both pupil and teacher perspectives (`70` courses / `742` lessons).

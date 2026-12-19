@@ -1,0 +1,1683 @@
+{
+  "unitId": "cie_russia",
+  "tours": [
+    {
+      "id": "cier_l01_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cier_l01_banner",
+        "cover_kt1_1917_revolution",
+        "cie_russia_lesson_1_banner"
+      ],
+      "title": "Growth of Opposition to the Tsar in Early 1917",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.1 • 1914–FEBRUARY 1917",
+      "image": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
+      "credit": "Jones, Stinton, Barricades erected along snowy Petrograd streets during the revolutionary crisis of early 1917 (Public Domain). • https://archive.org/details/russiainrevolut00jone (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene (KT 1.1)",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 40,
+          "text": "Look closely at the foreground of this historical record from 1914–FEBRUARY 1917. Barricades erected along snowy Petrograd streets during the revolutionary crisis of early 1917.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Pressure Points & Human Stakes",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 48,
+          "text": "Scan across the figures and details inside the frame. Every detail reflects the deep crisis behind our core question: Why was Tsarist Russia close to collapse by February 1917?",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Stepping Into the Enquiry",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "As you work through these five narrative stages, weigh how structural pressures, bold decisions, and ordinary people shaped Growth of Opposition to the Tsar in Early 1917.",
+          "voiceKey": "male_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_1"
+    },
+    {
+      "id": "cier_l01_b1",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "cier_l01_b1",
+        "ki_nicholas_ii"
+      ],
+      "title": "Tsar Nicholas II (1868–1918), last Emperor of Russia whose assumption of front-line military command linked Romanov autocracy to defeat",
+      "eyebrow": "KEY INDIVIDUAL CLUE • KT 1.1 • 1914–FEBRUARY 1917",
+      "image": "/images/russia_soviet_union/ki_nicholas_ii.jpg",
+      "credit": "Earnest Lipgart (1847-1932), Tsar Nicholas II (1868–1918), last Emperor of Russia whose assumption of front-line military command linked Romanov autocracy to defeat • cgfa.acropolisinc.com , [1] http://anahnu.ucoz.ru/photo/2 ( direct link ) Gamma-Rapho on Getty Images. (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with warm authority and an eye for biographical detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Identity & Role",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 34,
+          "text": "Meet Tsar Nicholas II, autocratic ruler of the Russian Empire who insisted on governing without genuine parliamentary checks.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Visual Details",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 54,
+          "text": "In August 1915, wearing military dress at Mogilev headquarters, Nicholas dismissed his generals’ warnings and made himself army commander-in-chief.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Historical Impact",
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 46,
+          "text": "That fateful choice meant every military collapse, rifle shortage, and hungry winter queue fell squarely on the Tsar’s own shoulders.",
+          "voiceKey": "female_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_1"
+    },
+    {
+      "id": "cier_l01_b2",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "cier_l01_b2",
+        "l13_b2_dekulakisation_1930"
+      ],
+      "title": "Expropriated Ukrainian peasant family beside household bundles during 1930 dekulakisation",
+      "eyebrow": "KEY INDIVIDUAL CLUE • KT 4.1 • 1928 – 1934",
+      "image": "/images/russia_soviet_union/l13_b2_dekulakisation_1930.jpg",
+      "credit": "Expropriated Ukrainian peasant family beside household bundles during 1930 dekulakisation • http://infodon.org.ua/postal/633 (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with warm authority and an eye for biographical detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Identity & Role",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 34,
+          "text": "Look closely at this displaced Ukrainian peasant family evicted beside meagre household bundles during 1930 dekulakisation.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Visual Details",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 54,
+          "text": "Notice children perched beside sacks and wooden crates—labelled class enemies simply for owning modest horses or resisting collective farms.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Historical Impact",
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 46,
+          "text": "Stalin’s campaign shattered traditional village agriculture and triggered the devastating 1932–33 famine across Soviet Ukraine and Kazakhstan.",
+          "voiceKey": "male_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_1"
+    },
+    {
+      "id": "cier_l02_banner",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "cier_l02_banner",
+        "l01_src_a_duma_february",
+        "cie_russia_l1_src_a",
+        "cie_russia_lesson_2_banner"
+      ],
+      "matchImageSubstrings": [
+        "l01_src_a_duma_february"
+      ],
+      "title": "Imperial State Duma Admission Ticket (Original Entry Pass #39)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 1.1 • 1914–FEBRUARY 1917",
+      "image": "/images/russia_soviet_union/l01_src_a_duma_february.jpg",
+      "credit": "Imperial State Duma Admission Ticket (Original Entry Pass #39) • http://www.visualrian.ru/storage/PreviewWM/1136/41/113641.jpg (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with quiet analytical precision, unpacking visual provenance and inference",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Imperial State Duma Admission Ticket (Original Entry Pass #39). Focus first on who produced it and what visual details stand out immediately.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "Created after 1905 to calm unrest, the State Duma had limited power; by November 1916 deputies like Milyukov openly attacked palace corruption.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out.",
+          "voiceKey": "female_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_2"
+    },
+    {
+      "id": "cier_l02_b2",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "cier_l02_b2",
+        "ki_trotsky",
+        "cie_russia_lesson_2_b0",
+        "cie_russia_lesson_2_b1",
+        "cie_russia_lesson_2_b2",
+        "cie_russia_lesson_2_b3",
+        "cie_russia_lesson_2_b4",
+        "cie_russia_lesson_2_block_0",
+        "cie_russia_l2_b0",
+        "cie_russia_l2_b1",
+        "cie_russia_lesson_2_block_1",
+        "cie_russia_l2_b2",
+        "cie_russia_lesson_2_block_2",
+        "cie_russia_l2_b3",
+        "cie_russia_lesson_2_block_3",
+        "cie_russia_l2_b4",
+        "cie_russia_lesson_2_block_4",
+        "cie_russia_l2_b5",
+        "cie_russia_lesson_2_plate_1",
+        "cie_russia_lesson_2_plate_2",
+        "cie_russia_lesson_2_plate_3",
+        "cie_russia_lesson_2_plate_4",
+        "cie_russia_lesson_2_plate_5"
+      ],
+      "title": "Leon Trotsky (1879–1940), War Commissar who forged the five-million-strong victorious Red Army during 1918–20",
+      "eyebrow": "KEY INDIVIDUAL CLUE • KT 2.2 • 1918 – 1921",
+      "image": "/images/russia_soviet_union/ki_trotsky.jpg",
+      "credit": "Leon Trotsky (1879–1940), War Commissar who forged the five-million-strong victorious Red Army during 1918–20 • Transferred from ru.wikipedia to Commons. (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with warm authority and an eye for biographical detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Identity & Role",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 34,
+          "text": "Look closely at Leon Trotsky, War Commissar pictured during the desperate years when he forged the Red Army out of chaos.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Visual Details",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 54,
+          "text": "Wearing plain service cap and heavy trench coat aboard his armoured headquarters train, Trotsky enforced iron discipline across 5 million troops.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Historical Impact",
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 46,
+          "text": "By pairing former tsarist officers with vigilant political commissars, he out-fought divided White generals across internal railway lines.",
+          "voiceKey": "male_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_2"
+    },
+    {
+      "id": "cier_l03_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cier_l03_banner",
+        "l01_b2_womens_day_petrograd",
+        "cie_russia_lesson_3_banner"
+      ],
+      "title": "The February Revolution, 1917",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.2 • 23 FEB–3 MAR 1917",
+      "image": "/images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg",
+      "credit": "Women textile workers and supporting crowds marching through Petrograd during International Women’s Day, February 1917 (Public Domain). • Museum of Political History of Russia (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene (KT 1.2)",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 40,
+          "text": "Look closely at the foreground of this historical record from 23 FEB–3 MAR 1917. Women textile workers and supporting crowds marching through Petrograd during International Women’s Day, February 1917.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Pressure Points & Human Stakes",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 48,
+          "text": "Scan across the figures and details inside the frame. Every detail reflects the deep crisis behind our core question: How did eight days of street protests topple three centuries of Romanov rule?",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Stepping Into the Enquiry",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "As you work through these five narrative stages, weigh how structural pressures, bold decisions, and ordinary people shaped The February Revolution, 1917.",
+          "voiceKey": "female_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_3"
+    },
+    {
+      "id": "cier_l03_b2",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "cier_l03_b2",
+        "ki_rasputin",
+        "cie_russia_l3_src_a"
+      ],
+      "title": "Grigory Rasputin (1869–1916), royal confidant whose scandal tarnished Tsarism on the eve of the February 1917 Revolution",
+      "eyebrow": "KEY INDIVIDUAL CLUE • KT 1.2 • 23 FEB–3 MAR 1917",
+      "image": "/images/russia_soviet_union/ki_rasputin.jpg",
+      "credit": "Grigory Rasputin (1869–1916), royal confidant whose scandal tarnished Tsarism on the eve of the February 1917 Revolution • [1] [2] [3] (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with warm authority and an eye for biographical detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Identity & Role",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 34,
+          "text": "Here stands Grigory Rasputin, the Siberian faith-healer whose bizarre influence inside Tsarina Alexandra’s wartime court shocked Petrograd society.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Visual Details",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 54,
+          "text": "Notice the intense gaze and dark peasant tunic that fed wild rumours of palace corruption while Nicholas stayed away at the front.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Historical Impact",
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 46,
+          "text": "Even after Russian nobles murdered Rasputin in December 1916, irreparable damage to the Romanov monarchy had already been done.",
+          "voiceKey": "male_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_3"
+    },
+    {
+      "id": "cier_l03_b3",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "cier_l03_b3",
+        "l02_src_a_order_no1_soldiers"
+      ],
+      "matchImageSubstrings": [
+        "l02_src_a_order_no1_soldiers"
+      ],
+      "title": "Mutinous Petrograd Garrison Detachment in a Requisitioned Car (March 1917)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 1.2 • 23 FEB–3 MAR 1917",
+      "image": "/images/russia_soviet_union/l02_src_a_order_no1_soldiers.jpg",
+      "credit": "Jones, Stinton, Mutinous Petrograd Garrison Detachment in a Requisitioned Car (March 1917) • https://archive.org/details/russiainrevolut00jone (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with quiet analytical precision, unpacking visual provenance and inference",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Mutinous Petrograd Garrison Detachment in a Requisitioned Car (March 1917). Focus first on who produced it and what visual details stand out immediately.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "On 27 February 1917, regiments such as the Volynsky and Preobrazhensky joined workers in capturing police stations, arsenals, and vehicles.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out.",
+          "voiceKey": "female_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_3"
+    },
+    {
+      "id": "cier_l04_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cier_l04_banner",
+        "l02_b1_provisional_govt_cabinet",
+        "cie_russia_lesson_4_banner"
+      ],
+      "title": "The Provisional Government, Dual Control & Kornilov",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.3 • MAR–SEP 1917",
+      "image": "/images/russia_soviet_union/l02_b1_provisional_govt_cabinet.jpg",
+      "credit": "Ministers of the Provisional Government led by Alexander Kerensky, which struggled to govern Russia alongside the Petrograd Soviet in 1917 (Public Domain). • Scanned copy of photoimage published in book The Birth of the Russian Democracy, N. Y. City, 1918 (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene (KT 1.3)",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 40,
+          "text": "Look closely at the foreground of this historical record from MAR–SEP 1917. Ministers of the Provisional Government led by Alexander Kerensky, which struggled to govern Russia alongside the Petrograd Soviet in 1917.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Pressure Points & Human Stakes",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 48,
+          "text": "Scan across the figures and details inside the frame. Every detail reflects the deep crisis behind our core question: Why did the Provisional Government fail to keep control between March and September 1917?",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Stepping Into the Enquiry",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "As you work through these five narrative stages, weigh how structural pressures, bold decisions, and ordinary people shaped The Provisional Government, Dual Control & Kornilov.",
+          "voiceKey": "male_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_4"
+    },
+    {
+      "id": "cier_l04_b2",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "cier_l04_b2",
+        "ki_kerensky",
+        "cie_russia_l4_src_b"
+      ],
+      "title": "Alexander Kerensky (1881–1970), War Minister and Prime Minister of the 1917 Provisional Government",
+      "eyebrow": "KEY INDIVIDUAL CLUE • KT 1.3 • MAR–SEP 1917",
+      "image": "/images/russia_soviet_union/ki_kerensky.jpg",
+      "credit": "Karl Bulla, Alexander Kerensky (1881–1970), War Minister and Prime Minister of the 1917 Provisional Government • https://shoes-web.ru/kerenskogo/2/kartinka_68/ (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with warm authority and an eye for biographical detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Identity & Role",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 34,
+          "text": "Study Alexander Kerensky, socialist lawyer who bridged both the unelected Provisional Government cabinet and the Petrograd Soviet in spring 1917.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Visual Details",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 54,
+          "text": "Wearing plain wartime tunic rather than royal braid, Kerensky rallied front-line battalions with fiery speeches before the June Offensive.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Historical Impact",
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 46,
+          "text": "Yet by continuing an exhausting war and delaying peasant land reform, Kerensky squandered his popularity within seven turbulent months.",
+          "voiceKey": "female_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_4"
+    },
+    {
+      "id": "cier_l04_b4",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cier_l04_b4",
+        "l03_b2_july_days_shooting"
+      ],
+      "title": "Lenin’s Return & the Bolshevik Seizure of Power",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.4 • APR–OCT 1917",
+      "image": "/images/russia_soviet_union/l03_b2_july_days_shooting.jpg",
+      "credit": "Viktor Bulla, Crowds diving for cover under machine-gun fire on Nevsky Prospekt during the July Days crisis in Petrograd, July 1917 (Public Domain). • Originally: David King Collection/Tate Gallery/Scala Archives TG07452 Internet: \"From Tsar to U.S.S.R.: Russia's Chaotic Year of Revolution\". Figes, Orlando. Na (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene (KT 1.4)",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 40,
+          "text": "Look closely at the foreground of this historical record from APR–OCT 1917. Crowds diving for cover under machine-gun fire on Nevsky Prospekt during the July Days crisis in Petrograd, July 1917.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Pressure Points & Human Stakes",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 48,
+          "text": "Scan across the figures and details inside the frame. Every detail reflects the deep crisis behind our core question: How did the Bolsheviks seize power so swiftly in October 1917?",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Stepping Into the Enquiry",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "As you work through these five narrative stages, weigh how structural pressures, bold decisions, and ordinary people shaped Lenin’s Return & the Bolshevik Seizure of Power.",
+          "voiceKey": "male_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_4"
+    },
+    {
+      "id": "cier_l05_b2",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "cier_l05_b2",
+        "ki_dzerzhinsky",
+        "cie_russia_lesson_5_banner"
+      ],
+      "title": "Felix Dzerzhinsky (1877–1926), founder of the Bolshevik Cheka political police from December 1917",
+      "eyebrow": "KEY INDIVIDUAL CLUE • KT 2.1 • OCT 1917 – MAR 1918",
+      "image": "/images/russia_soviet_union/ki_dzerzhinsky.jpg",
+      "credit": "Felix Dzerzhinsky (1877–1926), founder of the Bolshevik Cheka political police from December 1917 • This image was provided to Wikimedia Commons by the German Federal Archive (Deutsches Bundesarchiv) as part of a cooperation project . The German Federal Archiv (CC BY-SA 3.0 de (Commercial Use Permitted))",
+      "styleSuffix": "speaking with warm authority and an eye for biographical detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Identity & Role",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 34,
+          "text": "This is Felix Dzerzhinsky, Polish-born revolutionary chosen by Lenin in December 1917 to direct the new Cheka political police.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Visual Details",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 54,
+          "text": "His austere military collar marks the shift from revolutionary idealism to armed state security after Bolshevik electoral disappointment.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Historical Impact",
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 46,
+          "text": "Operating beyond regular law courts, Dzerzhinsky’s Cheka silenced opposition presses, arrested Kadets, and laid the template for Soviet terror.",
+          "voiceKey": "female_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_5"
+    },
+    {
+      "id": "cier_l05_b3",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cier_l05_b3",
+        "l05_b1_constituent_assembly_jan1918"
+      ],
+      "title": "Early Bolshevik Rule & Brest-Litovsk",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.1 • OCT 1917 – MAR 1918",
+      "image": "/images/russia_soviet_union/l05_b1_constituent_assembly_jan1918.jpg",
+      "credit": "Armed Red Guards standing outside the Tauride Palace in Petrograd, January 1918, before closing the Constituent Assembly (Public Domain). • Ross, Edward Alsworth: The Russian Bolshevik revolution (1921) https://archive.org/details/russianbolshevik00rossuoft (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene (KT 2.1)",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 40,
+          "text": "Look closely at the foreground of this historical record from Oct 1917 – Mar 1918. Armed Red Guards standing outside the Tauride Palace in Petrograd, January 1918, before closing the Constituent Assembly.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Pressure Points & Human Stakes",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 48,
+          "text": "Scan across the figures and details inside the frame. Every detail reflects the deep crisis behind our core question: How did Lenin secure Bolshevik power and end Russia’s First World War?",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Stepping Into the Enquiry",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "As you work through these five narrative stages, weigh how structural pressures, bold decisions, and ordinary people shaped Early Bolshevik Rule & Brest-Litovsk.",
+          "voiceKey": "male_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_5"
+    },
+    {
+      "id": "cier_l05_src_a",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "cier_l05_src_a",
+        "l04_src_b_decree_peace_land",
+        "cie_russia_l5_src_a",
+        "cie_russia_l5_src_b",
+        "cie_russia_l5_src_c",
+        "cie_russia_l5_src_d"
+      ],
+      "matchImageSubstrings": [
+        "l04_src_b_decree_peace_land"
+      ],
+      "title": "Original Izvestia Front Page Printing the “Decree on Land” Signed by Lenin (28 October 1917)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 1.4 • APR–OCT 1917",
+      "image": "/images/russia_soviet_union/l04_src_b_decree_peace_land.jpg",
+      "credit": "Izvestia, Original Izvestia Front Page Printing the “Decree on Land” Signed by Lenin (28 October 1917) • Отраслевой портал «Архивы России» (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with quiet analytical precision, unpacking visual provenance and inference",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Original Izvestia Front Page Printing the “Decree on Land” Signed by Lenin (28 October 1917). Focus first on who produced it and what visual details stand out immediately.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "Passed at the Second All-Russian Congress of Soviets alongside the Decree on Peace (26 October 1917), it borrowed the Socialist Revolutionaries’ own land programme.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out.",
+          "voiceKey": "female_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_5"
+    },
+    {
+      "id": "cier_l06_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cier_l06_banner",
+        "cover_kt2_bolsheviks_1917_24",
+        "cie_russia_lesson_6_banner"
+      ],
+      "title": "The Civil War & Bolshevik Victory",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.2 • 1918 – 1921",
+      "image": "/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg",
+      "credit": "Red Army troops marching through Kharkov in 1920 during the Russian Civil War (Public Domain). • book (источник: Сергей Александрович Морозов. Творческая фотография. М.:Изд-во «Планета», 3-е изд., 1989, ISBN 5-85250-029-1 ) (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene (KT 2.2)",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 40,
+          "text": "Look closely at the foreground of this historical record from 1918 – 1921. Red Army troops marching through Kharkov in 1920 during the Russian Civil War.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Pressure Points & Human Stakes",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 48,
+          "text": "Scan across the figures and details inside the frame. Every detail reflects the deep crisis behind our core question: Why did the Reds win the Russian Civil War against the Whites and foreign powers?",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Stepping Into the Enquiry",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "As you work through these five narrative stages, weigh how structural pressures, bold decisions, and ordinary people shaped The Civil War & Bolshevik Victory.",
+          "voiceKey": "male_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_6"
+    },
+    {
+      "id": "cier_l06_b4",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cier_l06_b4",
+        "l07_b3_kronstadt_ice_attack",
+        "cie_russia_l6_src_a",
+        "cie_russia_l6_src_b",
+        "cie_russia_l6_src_c"
+      ],
+      "title": "Red Terror, War Communism & Kronstadt",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.3 • 1918 – 1922",
+      "image": "/images/russia_soviet_union/l07_b3_kronstadt_ice_attack.jpg",
+      "credit": "Red Army troops advancing across the frozen Gulf of Finland to crush the Kronstadt naval mutiny, March 1921 (Public Domain). • https://www.marxists.org/history/ussr/events/kronstadt/index.htm (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene (KT 2.3)",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 40,
+          "text": "Look closely at the foreground of this historical record from 1918 – 1922. Red Army troops advancing across the frozen Gulf of Finland to crush the Kronstadt naval mutiny, March 1921.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Pressure Points & Human Stakes",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 48,
+          "text": "Scan across the figures and details inside the frame. Every detail reflects the deep crisis behind our core question: How did terror, War Communism and the Kronstadt Mutiny transform Soviet government by 1921?",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Stepping Into the Enquiry",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "As you work through these five narrative stages, weigh how structural pressures, bold decisions, and ordinary people shaped Red Terror, War Communism & Kronstadt.",
+          "voiceKey": "female_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_6"
+    },
+    {
+      "id": "cier_l06_b5",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cier_l06_b5",
+        "l08_b2_goelro_electrification"
+      ],
+      "title": "The NEP & Bolshevik Social Change",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.4 • 1921 – 1924",
+      "image": "/images/russia_soviet_union/l08_b2_goelro_electrification.jpg",
+      "credit": "РГАЭ, Soviet 1920 GOELRO electrification map showing power-station expansion alongside the New Economic Policy recovery (Public Domain). • https://energymuseum.ru/docs/ (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene (KT 2.4)",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 40,
+          "text": "Look closely at the foreground of this historical record from 1921 – 1924. Soviet 1920 GOELRO electrification map showing power-station expansion alongside the New Economic Policy recovery.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Pressure Points & Human Stakes",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 48,
+          "text": "Scan across the figures and details inside the frame. Every detail reflects the deep crisis behind our core question: Did Lenin’s New Economic Policy and social reforms transform or betray the revolution?",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Stepping Into the Enquiry",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "As you work through these five narrative stages, weigh how structural pressures, bold decisions, and ordinary people shaped The NEP & Bolshevik Social Change.",
+          "voiceKey": "male_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_6"
+    },
+    {
+      "id": "cier_l07_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cier_l07_banner",
+        "l09_b1_lenin_funeral_1924",
+        "cie_russia_lesson_7_banner"
+      ],
+      "title": "The Struggle for Power & Stalin’s Rise",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.1 • 1924 – 1929",
+      "image": "/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg",
+      "credit": "The documentary was produced by Searching for the Truth, but the actual images produced in 1924 or before that date., Joseph Stalin, Lev Kamenev and Mikhail Tomsky carrying Lenin’s coffin in Moscow, January 1924 (Public Domain). • Secret Life of Lenin documentary published by Searching for the Truth (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene (KT 3.1)",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 40,
+          "text": "Look closely at the foreground of this historical record from 1924 – 1929. Joseph Stalin, Lev Kamenev and Mikhail Tomsky carrying Lenin’s coffin in Moscow, January 1924.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Pressure Points & Human Stakes",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 48,
+          "text": "Scan across the figures and details inside the frame. Every detail reflects the deep crisis behind our core question: Why did Joseph Stalin outmanoeuvre all his rivals to win power by 1929?",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Stepping Into the Enquiry",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "As you work through these five narrative stages, weigh how structural pressures, bold decisions, and ordinary people shaped The Struggle for Power & Stalin’s Rise.",
+          "voiceKey": "female_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_7"
+    },
+    {
+      "id": "cier_l07_b1",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "cier_l07_b1",
+        "ki_lenin",
+        "cie_russia_l7_src_a"
+      ],
+      "title": "Vladimir Lenin (1870–1924), Bolshevik leader whose April Theses drove the October 1917 seizure of power",
+      "eyebrow": "KEY INDIVIDUAL CLUE • KT 1.4 • APR–OCT 1917",
+      "image": "/images/russia_soviet_union/ki_lenin.jpg",
+      "credit": "Vladimir Lenin (1870–1924), Bolshevik leader whose April Theses drove the October 1917 seizure of power • [1] , date attested from http://www.marxists.org/archive/lenin/photo/1920/015.htm (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with warm authority and an eye for biographical detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Identity & Role",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 34,
+          "text": "Meet Vladimir Lenin, leader of the Bolshevik Party, photographed shortly before steering the October 1917 seizure of power.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Visual Details",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 54,
+          "text": "Behind the calm suit and clipped beard lay relentless ideological discipline expressed in his April Theses demand for no support to Kerensky.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Historical Impact",
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 46,
+          "text": "By promising Peace, Bread and Land, Lenin outflanked moderate socialists and turned an urban party minority into rulers of Russia.",
+          "voiceKey": "male_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_7"
+    },
+    {
+      "id": "cier_l07_b2",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "cier_l07_b2",
+        "ki_stalin"
+      ],
+      "title": "Joseph Stalin (1878–1953), General Secretary and totalitarian dictator of the USSR by 1929",
+      "eyebrow": "KEY INDIVIDUAL CLUE • KT 3.4 • 1931 – 1941",
+      "image": "/images/russia_soviet_union/ki_stalin.jpg",
+      "credit": "Andreev, Nikolai Andreevich (1873-1932), Joseph Stalin (1878–1953), General Secretary and totalitarian dictator of the USSR by 1929 • Scanned from ISBN 0814754430 (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with warm authority and an eye for biographical detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Identity & Role",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 34,
+          "text": "Study Joseph Stalin by the mid-1930s, styled across classrooms and cinema reels as the infallible Father of Peoples.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Visual Details",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 54,
+          "text": "Behind the calm marshal tunic and attentive gaze stood the General Secretary who used party patronage to defeat every 1924 rival.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Historical Impact",
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 46,
+          "text": "By controlling textbooks, youth leagues, and Short Course history, Stalin remade Soviet memory itself around his own sole leadership.",
+          "voiceKey": "female_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_7"
+    },
+    {
+      "id": "cier_l08_b1",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "cier_l08_b1",
+        "ki_kirov",
+        "cie_russia_l8_src_a",
+        "cie_russia_lesson_8_banner"
+      ],
+      "title": "Sergei Kirov (1886–1934), popular Leningrad Communist leader whose murder opened the Great Purges",
+      "eyebrow": "KEY INDIVIDUAL CLUE • KT 3.3 • 1929 – 1941",
+      "image": "/images/russia_soviet_union/ki_kirov.jpg",
+      "credit": "Archival Contributor, Sergei Kirov (1886–1934), popular Leningrad Communist leader whose murder opened the Great Purges • Wikimedia Commons Archival Collection (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with warm authority and an eye for biographical detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Identity & Role",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 34,
+          "text": "Meet Sergei Kirov, energetic Leningrad Party boss whose warm charisma drew wider applause than Stalin at the 1934 Seventeenth Congress.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Visual Details",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 54,
+          "text": "Kirov supported easing five-year-plan hardships, making him an unintended rival symbol to impatient Moscow hardliners.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Historical Impact",
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 46,
+          "text": "When a gunman assassinated Kirov in December 1934, Stalin seized his funeral as the pretext for sweeping anti-terrorist purge decrees.",
+          "voiceKey": "male_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_8"
+    },
+    {
+      "id": "cier_l08_b2",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "cier_l08_b2",
+        "l10_b2_moscow_show_trials_1936"
+      ],
+      "matchImageSubstrings": [
+        "l10_b2_moscow_show_trials_1936"
+      ],
+      "title": "NKVD Troika Execution Order Stamped “Execute” (1937)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 3.2 • 1934 – 1939",
+      "image": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
+      "credit": "NKVD, NKVD Troika Execution Order Stamped “Execute” (1937) • Архів Управл. СБУ по Харків. обл. Слідша справа № 013938, С. 118 (Archives of the Security Service of Ukraine) (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with quiet analytical precision, unpacking visual provenance and inference",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: NKVD Troika Execution Order Stamped “Execute” (1937). Focus first on who produced it and what visual details stand out immediately.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "Stalin and Molotov personally signed hundreds of elite execution lists containing tens of thousands of names.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out.",
+          "voiceKey": "female_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_8"
+    },
+    {
+      "id": "cier_l08_b4",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "cier_l08_b4",
+        "ki_yezhov"
+      ],
+      "title": "Nikolai Yezhov (1895–1940), NKVD chief during the 1936–38 Great Terror before being purged and erased himself",
+      "eyebrow": "KEY INDIVIDUAL CLUE • KT 3.2 • 1934 – 1939",
+      "image": "/images/russia_soviet_union/ki_yezhov.jpg",
+      "credit": "Nikolai Yezhov (1895–1940), NKVD chief during the 1936–38 Great Terror before being purged and erased himself • Scanned from ISBN 9780805052947 , page 158 (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with warm authority and an eye for biographical detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Identity & Role",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 34,
+          "text": "Here stands NKVD chief Nikolai Yezhov during the height of the 1936–38 Great Terror known across Russia as the Yezhovschina.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Visual Details",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 54,
+          "text": "Notice the official state insignia on a small man whose secret police enforced arrest quotas, midnight knockings, and lethal Gulag sentences.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Historical Impact",
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 46,
+          "text": "Once Stalin blamed Yezhov for purges going too far, the feared police chief was arrested, shot in 1940, and airbrushed from state photos.",
+          "voiceKey": "male_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_8"
+    },
+    {
+      "id": "cier_l09_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cier_l09_banner",
+        "l11_b1_cult_of_stalin_parade",
+        "cie_russia_lesson_9_banner"
+      ],
+      "title": "Propaganda, Official Culture & the 1936 Constitution",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.3 • 1929 – 1941",
+      "image": "/images/russia_soviet_union/l11_b1_cult_of_stalin_parade.jpg",
+      "credit": "Главархив Москвы, Soviet women marching through Moscow in an orchestrated 1930s May Day parade glorifying state progress (Public Domain). • https://www.mos.ru/news/item/106063073/ (CC BY 4.0 (Commercial Use Permitted))",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene (KT 3.3)",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 40,
+          "text": "Look closely at the foreground of this historical record from 1929 – 1941. Soviet women marching through Moscow in an orchestrated 1930s May Day parade glorifying state progress.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Pressure Points & Human Stakes",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 48,
+          "text": "Scan across the figures and details inside the frame. Every detail reflects the deep crisis behind our core question: How did Stalin use propaganda, socialist realism, anti-religious persecution and the 1936 Constitution to control hearts and minds?",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Stepping Into the Enquiry",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "As you work through these five narrative stages, weigh how structural pressures, bold decisions, and ordinary people shaped Propaganda, Official Culture & the 1936 Constitution.",
+          "voiceKey": "female_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_9"
+    },
+    {
+      "id": "cier_l09_b3",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cier_l09_b3",
+        "l12_b1_soviet_schoolroom_1930s",
+        "cie_russia_l9_src_a",
+        "cie_russia_l9_src_b",
+        "cie_russia_l9_src_c",
+        "cie_russia_l9_src_e"
+      ],
+      "title": "Education, Youth & Rewriting the Past",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.4 • 1931 – 1941",
+      "image": "/images/russia_soviet_union/l12_b1_soviet_schoolroom_1930s.jpg",
+      "credit": "Eleazar Langman, A young pupil in Kazakhstan writing Stalin’s name on a classroom chalkboard in 1934 as schools blended mass literacy with political devotion (Public Domain). • http://club.foto.ru/guide/event.php?event_id=2886 , http://www.mamm-mdf.ru/exhibitions/eleazar-langman/ (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene (KT 3.4)",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 40,
+          "text": "Look closely at the foreground of this historical record from 1931 – 1941. A young pupil in Kazakhstan writing Stalin’s name on a classroom chalkboard in 1934 as schools blended mass literacy with political devotion.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Pressure Points & Human Stakes",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 48,
+          "text": "Scan across the figures and details inside the frame. Every detail reflects the deep crisis behind our core question: How did Stalin’s dictatorship reshape schools, youth movements and Soviet history itself by 1941?",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Stepping Into the Enquiry",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "As you work through these five narrative stages, weigh how structural pressures, bold decisions, and ordinary people shaped Education, Youth & Rewriting the Past.",
+          "voiceKey": "male_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_9"
+    },
+    {
+      "id": "cier_l09_b5",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "cier_l09_b5",
+        "l11_src_b_palace_of_soviets_plan"
+      ],
+      "matchImageSubstrings": [
+        "l11_src_b_palace_of_soviets_plan"
+      ],
+      "title": "Planned Architectural Model of the Palace of Soviets (1930s)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 3.3 • 1929 – 1941",
+      "image": "/images/russia_soviet_union/l11_src_b_palace_of_soviets_plan.jpg",
+      "credit": "Archival Contributor, Planned Architectural Model of the Palace of Soviets (1930s) • Wikimedia Commons Archival Collection (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with quiet analytical precision, unpacking visual provenance and inference",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Planned Architectural Model of the Palace of Soviets (1930s). Focus first on who produced it and what visual details stand out immediately.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "Even though structural steel rusted and the tower was never built, the design summed up Stalin’s grandiose 1930s Moscow vision.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out.",
+          "voiceKey": "female_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_9"
+    },
+    {
+      "id": "cier_l10_b1",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cier_l10_b1",
+        "l13_b1_kolkhoz_tractors_1930s",
+        "cie_russia_l10_src_a",
+        "cie_russia_lesson_10_banner"
+      ],
+      "title": "Collectivisation, Kulaks & the Famine in Ukraine",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.1 • 1928 – 1934",
+      "image": "/images/russia_soviet_union/l13_b1_kolkhoz_tractors_1930s.jpg",
+      "credit": "Vladimir Krikhatsky, Vladimir Krikhatsky’s 1930s painting The First Tractor—depicting state propaganda’s promise of rural mechanisation while peasants lost private farms (Public Domain). • Wikimedia Commons Archival Collection (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene (KT 4.1)",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 40,
+          "text": "Look closely at the foreground of this historical record from 1928 – 1934. Vladimir Krikhatsky’s 1930s painting The First Tractor—depicting state propaganda’s promise of rural mechanisation while peasants lost private farms.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Pressure Points & Human Stakes",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 48,
+          "text": "Scan across the figures and details inside the frame. Every detail reflects the deep crisis behind our core question: Why did Stalin destroy private peasant farming, and at what human cost?",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Stepping Into the Enquiry",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "As you work through these five narrative stages, weigh how structural pressures, bold decisions, and ordinary people shaped Collectivisation, Kulaks & the Famine in Ukraine.",
+          "voiceKey": "male_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_10"
+    },
+    {
+      "id": "cier_l10_b2",
+      "mode": "cameo_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "cier_l10_b2",
+        "l13_b2_dekulakisation_1930"
+      ],
+      "title": "Expropriated Ukrainian peasant family beside household bundles during 1930 dekulakisation",
+      "eyebrow": "KEY INDIVIDUAL CLUE • KT 4.1 • 1928 – 1934",
+      "image": "/images/russia_soviet_union/l13_b2_dekulakisation_1930.jpg",
+      "credit": "Expropriated Ukrainian peasant family beside household bundles during 1930 dekulakisation • http://infodon.org.ua/postal/633 (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with warm authority and an eye for biographical detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Identity & Role",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 34,
+          "text": "Look closely at this displaced Ukrainian peasant family evicted beside meagre household bundles during 1930 dekulakisation.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Visual Details",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 54,
+          "text": "Notice children perched beside sacks and wooden crates—labelled class enemies simply for owning modest horses or resisting collective farms.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Historical Impact",
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 46,
+          "text": "Stalin’s campaign shattered traditional village agriculture and triggered the devastating 1932–33 famine across Soviet Ukraine and Kazakhstan.",
+          "voiceKey": "female_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_10"
+    },
+    {
+      "id": "cier_l10_b3",
+      "mode": "source_tour",
+      "voiceKey": "male_historian",
+      "matchSourceIds": [
+        "cier_l10_b3",
+        "l14_src_a_stalingrad_tractor_1930"
+      ],
+      "matchImageSubstrings": [
+        "l14_src_a_stalingrad_tractor_1930"
+      ],
+      "title": "Children Outside a Snowy “Special Settlement” Exile Barrack (Early 1930s)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 4.3 • 1928 – 1941",
+      "image": "/images/russia_soviet_union/l14_src_a_stalingrad_tractor_1930.jpg",
+      "credit": "Children Outside a Snowy “Special Settlement” Exile Barrack (Early 1930s) • http://s226.photobucket.com/user/CorporateLie/media/1692029E.jpeg.html (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with quiet analytical precision, unpacking visual provenance and inference",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Children Outside a Snowy “Special Settlement” Exile Barrack (Early 1930s). Focus first on who produced it and what visual details stand out immediately.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "Compare Source B’s urban worker palace against Source C’s exile barracks—both existed simultaneously inside Stalin’s 1930s USSR.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out.",
+          "voiceKey": "male_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_10"
+    },
+    {
+      "id": "cier_l11_banner",
+      "mode": "source_tour",
+      "voiceKey": "female_historian",
+      "matchSourceIds": [
+        "cier_l11_banner",
+        "cover_kt4_economy_society",
+        "cie_russia_lesson_11_banner"
+      ],
+      "matchImageSubstrings": [
+        "cover_kt4_economy_society"
+      ],
+      "title": "Soviet Five-Year Plan Hydroelectric Turbine Construction (1930s)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • KT 4.2 • 1928 – 1941",
+      "image": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
+      "credit": "РГАЭ, Soviet Five-Year Plan Hydroelectric Turbine Construction (1930s) • http://energymuseum.ru/docs/ (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with quiet analytical precision, unpacking visual provenance and inference",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Soviet Five-Year Plan Hydroelectric Turbine Construction (1930s). Focus first on who produced it and what visual details stand out immediately.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "Foreign visitors like American engineers hired at Magnitogorsk were genuinely amazed by the pace of giant steel and turbine works.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out.",
+          "voiceKey": "female_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_11"
+    },
+    {
+      "id": "cier_l11_b2",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cier_l11_b2",
+        "l14_b2_dnieproges_hydro_dam",
+        "cie_russia_l11_src_b"
+      ],
+      "title": "Industrialisation, Five-Year Plans & Stakhanovites",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.2 • 1928 – 1941",
+      "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
+      "credit": "Archival Contributor, Workers pouring concrete along the colossal Dnieproges hydroelectric dam under construction, 1932—showpiece of Stalin’s First Five-Year Plan (Public Domain). • Wikimedia Commons Archival Collection (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene (KT 4.2)",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 40,
+          "text": "Look closely at the foreground of this historical record from 1928 – 1941. Workers pouring concrete along the colossal Dnieproges hydroelectric dam under construction, 1932—showpiece of Stalin’s First Five-Year Plan.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Pressure Points & Human Stakes",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 48,
+          "text": "Scan across the figures and details inside the frame. Every detail reflects the deep crisis behind our core question: How far did Stalin’s Five-Year Plans transform the USSR into an industrial superpower by 1941?",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Stepping Into the Enquiry",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "As you work through these five narrative stages, weigh how structural pressures, bold decisions, and ordinary people shaped Industrialisation, Five-Year Plans & Stakhanovites.",
+          "voiceKey": "male_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_11"
+    },
+    {
+      "id": "cier_l11_b4",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cier_l11_b4",
+        "l08_b2_goelro_electrification"
+      ],
+      "title": "The NEP & Bolshevik Social Change",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.4 • 1921 – 1924",
+      "image": "/images/russia_soviet_union/l08_b2_goelro_electrification.jpg",
+      "credit": "РГАЭ, Soviet 1920 GOELRO electrification map showing power-station expansion alongside the New Economic Policy recovery (Public Domain). • https://energymuseum.ru/docs/ (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene (KT 2.4)",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 40,
+          "text": "Look closely at the foreground of this historical record from 1921 – 1924. Soviet 1920 GOELRO electrification map showing power-station expansion alongside the New Economic Policy recovery.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Pressure Points & Human Stakes",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 48,
+          "text": "Scan across the figures and details inside the frame. Every detail reflects the deep crisis behind our core question: Did Lenin’s New Economic Policy and social reforms transform or betray the revolution?",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Stepping Into the Enquiry",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "As you work through these five narrative stages, weigh how structural pressures, bold decisions, and ordinary people shaped The NEP & Bolshevik Social Change.",
+          "voiceKey": "female_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_11"
+    },
+    {
+      "id": "cier_l12_banner",
+      "mode": "cameo_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Portrait Clue",
+      "matchSourceIds": [
+        "cier_l12_banner",
+        "l15_b2_moscow_metro_station_1935",
+        "cie_russia_lesson_12_banner"
+      ],
+      "title": "Moscow’s ornate Kievskaya Metro station opened in the 1930s alongside cramped communal living",
+      "eyebrow": "KEY INDIVIDUAL CLUE • KT 4.3 • 1928 – 1941",
+      "image": "/images/russia_soviet_union/l15_b2_moscow_metro_station_1935.jpg",
+      "credit": "Moscow’s ornate Kievskaya Metro station opened in the 1930s alongside cramped communal living • gallery.world-traveller.org . First uploaded by Worldtraveller . (CC BY-SA 3.0 (Commercial Use Permitted))",
+      "styleSuffix": "speaking with warm authority and an eye for biographical detail",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Identity & Role",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 34,
+          "text": "Step down inside Moscow’s ornate 1935 Metro palaces, gleaming with chandeliers and marble pillars built for ordinary commuters.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Visual Details",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 54,
+          "text": "Stalinist planners poured immense pride into showcase stations, hospitals, and factory clubs to prove socialism’s modern brilliance.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Historical Impact",
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 46,
+          "text": "Yet climb back up the escalators and urban families squeezed into one-room communal kitchens while rural peasants lacked passports altogether.",
+          "voiceKey": "male_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_12"
+    },
+    {
+      "id": "cier_l12_b1",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cier_l12_b1",
+        "l15_b1_urban_barracks_magnitogorsk",
+        "cie_russia_l12_src_a",
+        "cie_russia_l12_src_b",
+        "cie_russia_l12_src_c"
+      ],
+      "title": "Living & Working Conditions: Towns vs Countryside",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.3 • 1928 – 1941",
+      "image": "/images/russia_soviet_union/l15_b1_urban_barracks_magnitogorsk.jpg",
+      "credit": "Archival Contributor, Everyday urban Moscow life along the Moskva River beneath the elite House on the Embankment, 1930s—sharp inequality separated senior officials from overcrowded flats (Public Domain). • LJ community ru_sovarch [1] (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene (KT 4.3)",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 40,
+          "text": "Look closely at the foreground of this historical record from 1928 – 1941. Everyday urban Moscow life along the Moskva River beneath the elite House on the Embankment, 1930s—sharp inequality separated senior officials from overcrowded flats.",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Pressure Points & Human Stakes",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 48,
+          "text": "Scan across the figures and details inside the frame. Every detail reflects the deep crisis behind our core question: Did living and working conditions improve or worsen for different social groups between 1928 and 1941?",
+          "voiceKey": "female_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Stepping Into the Enquiry",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "As you work through these five narrative stages, weigh how structural pressures, bold decisions, and ordinary people shaped Living & Working Conditions: Towns vs Countryside.",
+          "voiceKey": "female_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_12"
+    },
+    {
+      "id": "cier_l12_b3",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "cier_l12_b3",
+        "l16_b1_soviet_women_factory_1930s"
+      ],
+      "title": "Women, Family Life & Ethnic Persecution",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.4 • 1928 – 1941",
+      "image": "/images/russia_soviet_union/l16_b1_soviet_women_factory_1930s.jpg",
+      "credit": "Ivan Shagin, Stalin meeting famous female agricultural Stakhanovites Maria Demchenko and Pasha Angelina, 1935—women filled factory and farm roles yet remained rare at the top of politics (Public Domain). • RIA Novosti archive, image #377427, http://visualrian.ru/ru/site/gallery/#377427 6x9 film / 6х9 негатив (CC BY-SA 3.0 (Commercial Use Permitted))",
+      "styleSuffix": "speaking with vivid documentary immediacy and measured historical gravitas",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene (KT 4.4)",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 40,
+          "text": "Look closely at the foreground of this historical record from 1928 – 1941. Stalin meeting famous female agricultural Stakhanovites Maria Demchenko and Pasha Angelina, 1935—women filled factory and farm roles yet remained rare at the top of politics.",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b2",
+          "label": "2. Pressure Points & Human Stakes",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 48,
+          "text": "Scan across the figures and details inside the frame. Every detail reflects the deep crisis behind our core question: Why did Stalin retreat to traditional family life while expanding women’s work and persecuting ethnic minorities by 1941?",
+          "voiceKey": "male_historian"
+        },
+        {
+          "id": "b3",
+          "label": "3. Stepping Into the Enquiry",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "As you work through these five narrative stages, weigh how structural pressures, bold decisions, and ordinary people shaped Women, Family Life & Ethnic Persecution.",
+          "voiceKey": "male_historian"
+        }
+      ],
+      "unitId": "cie_russia",
+      "lessonId": "lesson_12"
+    }
+  ]
+}

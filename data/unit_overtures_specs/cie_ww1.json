@@ -1,0 +1,132 @@
+{
+  "unitId": "cie_ww1",
+  "id": "cie_ww1_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "cie_ww1_unit_cover"
+  ],
+  "title": "The First World War, 1914–18 — The Big Story",
+  "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • DEPTH STUDY A",
+  "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
+  "credit": "Archival plates: Battle of the Marne 1914, Somme near Ginchy 1916, Anzac Cove 1915, Ministry of Munitions 1917, Amiens tank 1918 & Compiègne Armistice 1918 (Public Domain / IWM, verified in Master Rights Register).",
+  "coldOpenSec": 2.2,
+  "actSwellSec": 0.85,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.5,
+  "openingTitle": {
+    "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • 1914–1918",
+    "title": "The First World War, 1914–18",
+    "subtitle": "From the failed Schlieffen Plan and global attrition to the 11 November 1918 Armistice"
+  },
+  "closingTitle": {
+    "eyebrow": "DEPTH STUDY A • 1914–1918",
+    "title": "Four years of mud, global endurance, and the silence at Compiègne",
+    "tagline": "Four Focus Points • 12 Lessons • Cambridge 0470 / 0977"
+  },
+  "scorePrompt": "Create a 75-second strictly instrumental BBC prestige historical documentary trailer score for the First World War (1914–1918). Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh synth braaams. Three-act arc: Act 1 (0:00–0:20) steady restrained timpani pulse and low muted brass evoking August 1914 mobilisation marching into autumn stalemate; Act 2 (0:20–0:55) solemn mournful solo cello and soft strings evoking mud, gas, global sacrifice, and home-front hunger; Act 3 (0:55–1:15) quiet rising orchestral swell resolving onto a deeply dignified, reflective major-tinted silence evoking 11 a.m. on 11 November 1918.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
+    "question": "Across 1914–1918, did battlefield breakthroughs or home-front endurance matter more in forcing Germany’s surrender?",
+    "tip": "Pick one turning point—the Marne 1914, the Somme 1916, convoys 1917, US entry 1917, or Amiens August 1918—and defend your instinct.",
+    "bookendNote": "Day 1: lock in your starting judgement. After Lesson 12: replay this trailer and test what changed.",
+    "keyTopics": [
+      { "index": 0, "num": "Focus 1", "title": "Western Front Stalemate (1914–1917)" },
+      { "index": 3, "num": "Focus 2–3", "title": "Global, Sea & Home Fronts (1914–1918)" },
+      { "index": 9, "num": "Focus 4", "title": "US Entry & 1918 Armistice (1917–1918)" }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. 1914: The Broken Gamble",
+      "eraBadge": "1914",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "female_historian",
+      "style": "poised, grave British documentary narrator setting an urgent historic scene, steady broadcast volume",
+      "image": "/images/aqa_conflict_ww1/l05_banner_battle_marne_1914.jpg",
+      "objectPosition": "50% 35%",
+      "startScale": 1.5,
+      "scale": 1.24,
+      "originX": 50,
+      "originY": 40,
+      "text": "August 1914. Germany promised victory over France in six weeks before turning east. Belgian defiance, British riflemen, and fast Russian railways broke that gamble on the Marne—locking Europe into trenches from Switzerland to the North Sea."
+    },
+    {
+      "id": "b2",
+      "label": "2. Mud, Wire & Attrition (1916–17)",
+      "eraBadge": "1916–1917",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "solemn, restrained British documentary narrator honouring mass sacrifice, steady broadcast volume",
+      "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
+      "objectPosition": "50% 35%",
+      "startScale": 1.48,
+      "scale": 1.22,
+      "originX": 50,
+      "originY": 40,
+      "text": "Machine guns, barbed wire, and heavy artillery crushed open attacks. Verdun, the Somme, and Passchendaele swallowed over two million casualties for tiny scraps of shattered mud."
+    },
+    {
+      "id": "b3",
+      "label": "3. A Truly Global War",
+      "eraBadge": "1915–1918",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "female_historian",
+      "style": "warm, authoritative British documentary narrator widening the canvas globally, steady broadcast volume",
+      "image": "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg",
+      "objectPosition": "50% 35%",
+      "startScale": 1.5,
+      "scale": 1.22,
+      "originX": 50,
+      "originY": 40,
+      "text": "Fighting spread far beyond northern France. Across Gallipoli, Russia, the Middle East, East Africa, and grey Atlantic lanes, millions of Indian, African, Canadian, ANZAC, and Caribbean troops and workers carried the Allied cause."
+    },
+    {
+      "id": "b4",
+      "label": "4. Home Front Endurance",
+      "eraBadge": "1914–1918",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "clear, empathetic British documentary narrator conveying quiet civilian strain, steady broadcast volume",
+      "image": "/images/great_war_part2/gw2_l4_b1_ministry_of_munitions_shells_q30013.jpg",
+      "objectPosition": "50% 35%",
+      "startScale": 1.48,
+      "scale": 1.22,
+      "originX": 50,
+      "originY": 40,
+      "text": "Total war dragged every kitchen into the conflict. British women forged shells under DORA, while Britain’s naval blockade forced starving German families through the brutal Turnip Winter."
+    },
+    {
+      "id": "b5",
+      "label": "5. 1918: Turning the Tide",
+      "eraBadge": "1917–1918",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "female_historian",
+      "style": "taut, crisp British documentary narrator marking decisive momentum, steady broadcast volume",
+      "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
+      "objectPosition": "50% 35%",
+      "startScale": 1.5,
+      "scale": 1.22,
+      "originX": 50,
+      "originY": 40,
+      "text": "After U-boats and the Zimmermann Telegram drew America into war in 1917, Ludendorff gambled one last offensive. Then Marshal Foch combined tanks, planes, and pinpoint guns to smash the Hindenburg Line."
+    },
+    {
+      "id": "b6",
+      "label": "6. Eleventh Hour Silence (Nov 1918)",
+      "eraBadge": "11 NOV 1918",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "hushed, deeply dignified British documentary narrator closing in reflective stillness, steady broadcast volume",
+      "image": "/images/aqa_conflict_ww1/l12_b5_compiegne_armistice_1918.jpg",
+      "objectPosition": "50% 35%",
+      "startScale": 1.46,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 40,
+      "text": "Germany’s allies surrendered, sailors mutinied at Kiel, and the Kaiser fled into exile. At eleven o’clock on 11 November 1918, inside a forest carriage at Compiègne, the guns finally fell silent."
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "unitId": "cie_germany",
+  "id": "cie_germany_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "cie_germany_unit_cover"
+  ],
+  "title": "Germany, 1918–45 — The Big Story",
+  "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • DEPTH STUDY B",
+  "image": "/images/aqa_germany/l02_banner_berlin_revolution_1918.jpg",
+  "credit": "Archival plates: Berlin Revolution 1918, Ruhr Occupation 1923, Berlin Bank Run 1931, Reichstag Fire 1933, Aachen Synagogue 1938 & Reichstag Ruins 1945 (Public Domain / Bundesarchiv CC BY-SA 3.0 DE, verified in Master Rights Register).",
+  "coldOpenSec": 2.2,
+  "actSwellSec": 0.85,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.5,
+  "openingTitle": {
+    "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • 1918–1945",
+    "title": "Germany, 1918–45",
+    "subtitle": "From the birth of the Weimar Republic to dictatorship, persecution, Total War, and ruin"
+  },
+  "closingTitle": {
+    "eyebrow": "DEPTH STUDY B • 1918–1945",
+    "title": "How a fragile democracy collapsed into tyranny—and ended in total defeat",
+    "tagline": "Four Focus Points • 12 Lessons • Cambridge 0470 / 0977"
+  },
+  "scorePrompt": "Create a 75-second strictly instrumental BBC prestige historical documentary trailer score for Weimar and Nazi Germany (1918–1945). Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh synth braaams. Three-act arc in C minor: Act 1 (0:00–0:20) sombre solo cello and sparse piano reflecting post-1918 exhaustion and fragile Weimar hope; Act 2 (0:20–0:55) low brooding strings and taut measured pulse evoking crisis, dictatorship, and solemn gravity; Act 3 (0:55–1:15) quiet, mournful strings resolving onto a hushed solemn chord for May 1945.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
+    "question": "Across the entire period 1918–1945, what proved more decisive in shaping Germany’s fate: structural weaknesses in Weimar, the Great Depression, Nazi terror and propaganda, or the Second World War?",
+    "tip": "Pick one turning point from the trailer—1919 Versailles, 1923 Ruhr, 1929 Crash, 1933 Enabling Act, or 1943 Total War—and defend your 60-second instinct.",
+    "bookendNote": "Day 1: lock in your starting judgement. After Lesson 12: replay this trailer and test what changed.",
+    "keyTopics": [
+      {
+        "index": 0,
+        "num": "Focus 1",
+        "title": "Weimar Republic (1918–1929)"
+      },
+      {
+        "index": 3,
+        "num": "Focus 2",
+        "title": "Rise of Hitler (1919–1934)"
+      },
+      {
+        "index": 6,
+        "num": "Focus 3–4",
+        "title": "Nazi Rule & War (1933–1945)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Revolution in Berlin (1918)",
+      "eraBadge": "1918–1945",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "measured, atmospheric British documentary narrator with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_germany/l02_banner_berlin_revolution_1918.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.55,
+      "scale": 1.25,
+      "originX": 50,
+      "originY": 45,
+      "text": "November 1918. With the Kaiser gone and the Great War lost, crowds fill Berlin to launch the Weimar Republic—one of the most democratic states in Europe, born inside national defeat."
+    },
+    {
+      "id": "b2",
+      "label": "2. Versailles, Ruhr & Ruin (1923)",
+      "eraBadge": "1919–1929",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "female_historian",
+      "style": "clear, poised British documentary narrator conveying rising tension and historical precision, steady broadcast volume",
+      "image": "/images/aqa_germany/l03_banner_ruhr_occupation_dortmund_1923.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.5,
+      "scale": 1.22,
+      "originX": 50,
+      "originY": 45,
+      "text": "Versailles anger, street uprisings, the French invasion of the Ruhr, and hyperinflation nearly tore the republic apart—before Gustav Stresemann bought five fragile Golden Twenties years."
+    },
+    {
+      "id": "b3",
+      "label": "3. Depression & Chancellery (1929–33)",
+      "eraBadge": "1929–1933",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "grave, analytical British documentary narrator building quiet suspense, steady broadcast volume",
+      "image": "/images/aqa_germany/l05_banner_berlin_bank_run_1931.jpg",
+      "objectPosition": "50% 40%",
+      "startScale": 1.48,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 40,
+      "text": "When Wall Street crashed in 1929, six million lost their jobs and banks shut their doors. Fear and backstairs deals opened the Chancellery to Adolf Hitler in January 1933."
+    },
+    {
+      "id": "b4",
+      "label": "4. Terror & Persecution (1933–39)",
+      "eraBadge": "1933–1939",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "female_historian",
+      "style": "quietly solemn, restrained British documentary narrator showing deep moral gravity and dignity, steady broadcast volume",
+      "image": "/images/aqa_germany/l11_banner_aachen_synagogue_1938.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.45,
+      "scale": 1.18,
+      "originX": 50,
+      "originY": 45,
+      "text": "Within months, democracy died beneath the Enabling Act and SS terror. Propaganda captured radios and schools, while Jews and minorities suffered boycotts, racist laws, and burning synagogues."
+    },
+    {
+      "id": "b5",
+      "label": "5. Conscience & Total War (1939–45)",
+      "eraBadge": "1939–1945",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "solemn, deeply respectful British documentary narrator, steady clear broadcast volume",
+      "image": "/images/aqa_germany/l12_banner_august_landmesser_1936.jpg",
+      "objectPosition": "50% 35%",
+      "startScale": 1.45,
+      "scale": 1.22,
+      "originX": 50,
+      "originY": 35,
+      "text": "Inside a dictatorship built on fear, lone dissenters—from dockyard workers to the White Rose and July Plotters—took terrifying risks as Total War pulled millions into bombing, forced labour, and genocide."
+    },
+    {
+      "id": "b6",
+      "label": "6. May 1945: Total Collapse",
+      "eraBadge": "1945",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "female_historian",
+      "style": "quiet, reflective, solemn British documentary narrator finishing on a resonant open question",
+      "image": "/images/interwar_ww2/l04_b5_reichstag_ruins_1945.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.38,
+      "scale": 1.12,
+      "originX": 50,
+      "originY": 45,
+      "text": "Twelve years after promising a thousand-year Reich, Hitler’s regime ended in May 1945 beneath the gutted Reichstag. How did ordinary Germans let it happen—and how did they live inside it?"
+    }
+  ]
+}
