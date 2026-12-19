@@ -243,6 +243,7 @@ function renderDirectoryViewHTML() {
               ? `${matchCount} ${matchCount === 1 ? 'Q' : 'Qs'} →`
               : `${matchCount} × ${tf} →`;
 
+          const cleanLessonCode = String(l.lessonCode || '').replace(/:\s*$/, '').trim();
           return `
             <button
               type="button"
@@ -252,7 +253,7 @@ function renderDirectoryViewHTML() {
             >
               <div class="met-lesson-row-main">
                 <div class="met-lesson-row-title">
-                  <span class="met-lesson-code-inline">${escapeHtml(l.lessonCode)}:</span>${escapeHtml(l.cleanTitle)}
+                  <span class="met-lesson-code-inline">${escapeHtml(cleanLessonCode)}:</span>${escapeHtml(l.cleanTitle)}
                 </div>
               </div>
               <span class="met-lesson-qbadge">${escapeHtml(badgeText)}</span>
@@ -261,11 +262,12 @@ function renderDirectoryViewHTML() {
         })
         .join('');
 
+      const cleanKtTitle = String(kt.ktTitle || '').replace(/^KT\s*\d+\s*[:–—-]\s*/i, '').trim();
       return `
         <section class="met-kt-card" aria-label="${escapeHtml(kt.ktLabel)}">
           <div class="met-kt-header">
             <span class="met-kt-badge">${escapeHtml(kt.ktBadge)}</span>
-            <span class="met-kt-title">${escapeHtml(kt.ktTitle)}</span>
+            <span class="met-kt-title">${escapeHtml(cleanKtTitle)}</span>
           </div>
           <div class="met-lesson-list">
             ${rowsHtml}
@@ -696,11 +698,15 @@ function renderStimulusBlockHTML(q) {
     String(q.unitId || '').startsWith('cie_') ||
     String(q.type || '').startsWith('cie_') ||
     String(q.family || '').startsWith('cie_');
+  const isIgcseEdexcelBullets =
+    String(q.unitId || '').startsWith('igcse_edexcel_') ||
+    String(q.type || '').startsWith('igcse_edexcel_') ||
+    String(q.family || '').startsWith('igcse_edexcel_');
 
   const bulletsHtml = hasBullets
     ? `
       <div>
-        <div style="font-size:0.75rem;font-weight:800;margin-bottom:4px;opacity:0.85;">${isAqaBullets ? 'Explain your answer with reference to BOTH bullet points:' : isCieBullets ? 'In your answer you should consider:' : 'You may use the following in your answer:'}</div>
+        <div style="font-size:0.75rem;font-weight:800;margin-bottom:4px;opacity:0.85;">${isAqaBullets ? 'Explain your answer with reference to BOTH bullet points:' : isCieBullets ? 'In your answer you should consider:' : isIgcseEdexcelBullets ? 'You may use the following in your answer:' : 'You may use the following in your answer:'}</div>
         <ul class="met-stimulus-bullets">
           ${q.stimulusBullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('')}
         </ul>

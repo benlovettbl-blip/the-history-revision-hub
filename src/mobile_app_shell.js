@@ -382,6 +382,7 @@ function resolveModalStageFromDashFilter(rawMode) {
   if (m === 'aqa-gcse') return 'aqa';
   if (m === 'ocr-ancient') return 'ocr';
   if (m === 'cie-igcse') return 'cie';
+  if (m === 'igcse-edexcel' || m === 'edexcel-igcse') return 'igcse_edexcel';
   if (m === 'gcse' || m === 'p1' || m === 'p2' || m === 'p3') return 'edexcel';
   if (m === 'gcse-all') return 'gcse';
   if (m === 'ks3' || m.startsWith('ks3-') || m.startsWith('y')) return 'ks3';
@@ -2026,7 +2027,13 @@ export function openPinUnitsModal(options = {}) {
   };
   const hasCieInCatalogue = CANONICAL_COURSES.some(
     (c) =>
-      (c.id.startsWith('cie_') || c.id.startsWith('igcse_edexcel_')) &&
+      c.id.startsWith('cie_') &&
+      isUnitAllowedForSchool(c.id) &&
+      isUnitPresentInCatalogue(c.id),
+  );
+  const hasEdexcelIgcseInCatalogue = CANONICAL_COURSES.some(
+    (c) =>
+      c.id.startsWith('igcse_edexcel_') &&
       isUnitAllowedForSchool(c.id) &&
       isUnitPresentInCatalogue(c.id),
   );
@@ -2073,6 +2080,7 @@ export function openPinUnitsModal(options = {}) {
               <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="aqa">AQA GCSE</button>
               <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="ocr">OCR Ancient</button>
               ${hasCieInCatalogue ? `<button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="cie">Cambridge IGCSE</button>` : ''}
+              ${hasEdexcelIgcseInCatalogue ? `<button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="igcse_edexcel">Edexcel 4HI1</button>` : ''}
               <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="ks3">KS3</button>
               <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="ks2">KS2</button>
               <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="ks1">KS1</button>

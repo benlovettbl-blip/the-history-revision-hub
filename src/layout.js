@@ -156,9 +156,17 @@ export function refreshSidebarUnits() {
     const cieIgcseUnits = getOrderedUnits([
       'cie_20c_core',
       'cie_germany',
-  'cie_russia',
-  'cie_usa',
-  'cie_ww1',
+      'cie_russia',
+      'cie_usa',
+      'cie_ww1',
+    ]);
+    const igcseEdexcelUnits = getOrderedUnits([
+      'igcse_edexcel_germany',
+      'igcse_edexcel_cold_war',
+      'igcse_edexcel_ussr',
+      'igcse_edexcel_usa',
+      'igcse_edexcel_medicine',
+      'igcse_edexcel_ww1',
     ]);
     const ks1Units = getOrderedUnits([
       'ks1_great_fire_of_london',
@@ -227,6 +235,9 @@ export function refreshSidebarUnits() {
     }
     if (cieIgcseUnits.length > 0) {
       renderAccordionGroup('Cambridge IGCSE (0470/0977)', cieIgcseUnits, false);
+    }
+    if (igcseEdexcelUnits.length > 0) {
+      renderAccordionGroup('Edexcel IGCSE (4HI1)', igcseEdexcelUnits, false);
     }
     if (ks3Units.length > 0) {
       renderAccordionGroup('Key Stage 3 (KS3)', ks3Units, false);

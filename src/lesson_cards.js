@@ -577,7 +577,11 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
       ];
     } else if (
       currentUnitId === 'weimar_nazi_germany' ||
-      (currentUnitData && currentUnitData.title && currentUnitData.title.includes('Weimar'))
+      (!String(currentUnitId || '').startsWith('igcse_') &&
+        !String(currentUnitId || '').startsWith('cie_') &&
+        currentUnitData &&
+        currentUnitData.title &&
+        currentUnitData.title.includes('Weimar'))
     ) {
       periods = [
         {
@@ -661,7 +665,11 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
       ];
     } else if (
       currentUnitId === 'russia_soviet_union' ||
-      (currentUnitData && currentUnitData.title && currentUnitData.title.includes('Soviet Union'))
+      (!String(currentUnitId || '').startsWith('igcse_') &&
+        !String(currentUnitId || '').startsWith('cie_') &&
+        currentUnitData &&
+        currentUnitData.title &&
+        currentUnitData.title.includes('Soviet Union'))
     ) {
       periods = [
         {
@@ -703,7 +711,11 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
       ];
     } else if (
       currentUnitId === 'eee' ||
-      (currentUnitData && currentUnitData.title && currentUnitData.title.includes('Elizabeth'))
+      (!String(currentUnitId || '').startsWith('igcse_') &&
+        !String(currentUnitId || '').startsWith('cie_') &&
+        currentUnitData &&
+        currentUnitData.title &&
+        currentUnitData.title.includes('Elizabeth'))
     ) {
       periods = [
         {
@@ -938,7 +950,11 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
       ];
     } else if (
       currentUnitId === 'gcse_cold_war' ||
-      (currentUnitData && currentUnitData.title && currentUnitData.title.includes('Superpower'))
+      (!String(currentUnitId || '').startsWith('igcse_') &&
+        !String(currentUnitId || '').startsWith('cie_') &&
+        currentUnitData &&
+        currentUnitData.title &&
+        currentUnitData.title.includes('Superpower'))
     ) {
       periods = [
         {

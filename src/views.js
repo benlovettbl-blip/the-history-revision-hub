@@ -27,7 +27,7 @@ import { renderUnitVideoLibraryHTML } from './engine/video_utils.js';
 import { renderUnitHomeTabHTML, hydrateUnitHomeCoverTour } from './engine/home_renderer.js';
 import { UNITS_WITH_OVERTURES, SOLEMN_ATROCITY_UNITS } from './engine/source_tour_engine.js';
 import { isPeopleStudioV2Unit } from './people_v2_data.js';
-import { getAssetUrl } from './engine/assets.js';
+import { getAssetUrl, resolvePdfUrl } from './engine/assets.js';
 import {
   renderHeroCurricularLaunchpad,
   renderStickyUnitResourceBar,
@@ -4603,12 +4603,26 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
   `;
 
   mocks.forEach((mock, idx) => {
+    const resolveMockLink = (raw) => {
+      if (!raw) return '';
+      const s = String(raw).trim();
+      if (s.startsWith('/pdfs/') || s.startsWith('pdfs/')) {
+        return resolvePdfUrl(s.startsWith('/') ? s : `/${s}`);
+      }
+      return s;
+    };
     const paperUrl = mock.url || `${mock.id}.html`;
-    const fullPaperUrl = paperUrl.startsWith('/') ? paperUrl : `/units/${unitId}/${paperUrl}`;
+    const fullPaperUrl = resolveMockLink(
+      paperUrl.startsWith('/') || /^https?:\/\//i.test(paperUrl)
+        ? paperUrl
+        : `/units/${unitId}/${paperUrl}`,
+    );
 
     const hasMs = Boolean(
       mock.has_mark_scheme ||
       mock.mark_scheme_url ||
+      mock.markscheme_url ||
+      mock.mark_scheme_pdf_url ||
       unitId === 'weimar_nazi_germany' ||
       unitId === 'russia_soviet_union' ||
       unitId === 'maos_china' ||
@@ -4629,14 +4643,22 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     );
     const msFileName =
       mock.mark_scheme_url || mock.markscheme_url || `${paperUrl.replace(/\.html$/, '')}_mark_scheme.html`;
-    const fullMsUrl = msFileName.startsWith('/') ? msFileName : `/units/${unitId}/${msFileName}`;
+    const fullMsUrl = resolveMockLink(
+      msFileName.startsWith('/') || /^https?:\/\//i.test(msFileName)
+        ? msFileName
+        : `/units/${unitId}/${msFileName}`,
+    );
     const fullMsPdfUrl = mock.mark_scheme_pdf_url
-      ? mock.mark_scheme_pdf_url.startsWith('/')
-        ? mock.mark_scheme_pdf_url
-        : `/pdfs/mocks/${unitId}/${mock.mark_scheme_pdf_url}`
+      ? resolveMockLink(
+          mock.mark_scheme_pdf_url.startsWith('/') || /^https?:\/\//i.test(mock.mark_scheme_pdf_url)
+            ? mock.mark_scheme_pdf_url
+            : `/pdfs/mocks/${unitId}/${mock.mark_scheme_pdf_url}`,
+        )
       : fullMsUrl;
-    const paperPdfUrl = mock.paper_pdf_url || '';
-    const modelAnswersPdfUrl = mock.model_answers_pdf_url || '';
+    const paperPdfUrl = resolveMockLink(mock.paper_pdf_url || '');
+    const modelAnswersPdfUrl = resolveMockLink(mock.model_answers_pdf_url || '');
+    const isPdfPaper = /\.pdf(\?|$)/i.test(fullPaperUrl) && !paperPdfUrl;
+    const isPdfMs = /\.pdf(\?|$)/i.test(fullMsUrl) && fullMsUrl === fullMsPdfUrl;
 
     const hasSeparateBooklets =
       unitId === 'weimar_nazi_germany' ||
@@ -4720,6 +4742,14 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
           `
               : `
             <!-- Question Paper Actions: Interactive Simulator & Authentic A4 Paper -->
+            ${
+              isPdfPaper
+                ? `
+            <a href="${fullPaperUrl}" target="_blank" rel="noopener" style="text-align: center; text-decoration: none; background: #000000; color: #ffffff; border: 2px solid #000000; padding: 9px 10px; border-radius: 4px; font-size: 0.8rem; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 6px; transition: all 0.15s ease;" onmouseover="this.style.background='#27272a';" onmouseout="this.style.background='#000000';" title="Open printable A4 Exam Paper PDF">
+              <i class="fa-solid fa-file-pdf" style="color: #f87171;"></i> Open Printable Exam Paper PDF
+            </a>
+            `
+                : `
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px;">
               <a href="${fullPaperUrl}" target="_blank" style="text-align: center; text-decoration: none; background: #000000; color: #ffffff; border: 2px solid #000000; padding: 9px 6px; border-radius: 4px; font-size: 0.8rem; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 5px; transition: all 0.15s ease;" onmouseover="this.style.background='#27272a';" onmouseout="this.style.background='#000000';" title="Open interactive exam simulator with timer">
                 <i class="fa-solid fa-laptop"></i> Interactive
@@ -4728,6 +4758,8 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
                 <i class="fa-solid ${paperPdfUrl ? 'fa-file-pdf' : 'fa-file-lines'}" style="color: #dc2626;"></i> ${paperPdfUrl ? 'Exam Paper PDF' : 'Paper View'}
               </a>
             </div>
+            `
+            }
             ${
               modelAnswersPdfUrl
                 ? `
@@ -4753,7 +4785,13 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
           <!-- Mark Scheme Actions (Staff Mode Only) -->
           ${
             hasMs && isStaffModeActive()
-              ? `
+              ? isPdfMs
+                ? `
+            <a href="${fullMsPdfUrl}" target="_blank" rel="noopener" style="text-align: center; text-decoration: none; background: #ecfdf5; color: #065f46; border: 1.5px solid #059669; padding: 8px 10px; border-radius: 4px; font-size: 0.78rem; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 6px; transition: all 0.15s ease;" title="Staff Only: Open printable A4 Mark Scheme PDF">
+              <i class="fa-solid fa-file-pdf" style="color: #059669;"></i> Printable Mark Scheme PDF
+            </a>
+          `
+                : `
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6px;">
               <a href="${fullMsUrl}" target="_blank" style="text-align: center; text-decoration: none; background: #ecfdf5; color: #065f46; border: 1.5px solid #059669; padding: 8px 6px; border-radius: 4px; font-size: 0.76rem; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 4px; transition: all 0.15s ease;" title="Staff Only: Open interactive mark scheme with model answers">
                 <i class="fa-solid fa-lock-open"></i> Interactive MS
