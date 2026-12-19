@@ -421,7 +421,6 @@
   /* Strip legacy top-level header clutter while keeping unified Aa Display & Access popover usable on mobile */
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #header-overlay-toggle,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-overlay-toggle,
-  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-header-staff-toggle,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-header-staff-auth,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #header-theme-toggle,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-typing-mode-active-pill,
@@ -574,7 +573,7 @@
     flex-shrink: 0 !important;
   }
 
-  body.hh-mobile-pupil-mode:not(.staff-mode-active) .header-tool-btn:not(.hh-da-row-btn) .btn-text {
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) .header-tool-btn:not(.hh-da-row-btn):not(.hh-teacher-mode-toggle) .btn-text {
     display: none !important;
   }
 
@@ -4230,7 +4229,16 @@ body:not(.staff-mode-active) .hh-teacher-only-item {
   color: #ffffff;
 }
 
-@media (max-width: 932px) {
+@media (min-width: 740px) and (max-width: 932px) {
+  .hh-teacher-mode-toggle {
+    padding: 6px 10px !important;
+    font-size: 0.78rem !important;
+    gap: 5px !important;
+    flex-shrink: 0 !important;
+  }
+}
+
+@media (max-width: 739px) {
   .hh-teacher-mode-toggle,
   #btn-header-staff-toggle {
     display: none !important;

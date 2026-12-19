@@ -226,7 +226,7 @@ export function syncStaffUiState() {
   const paramsNow =
     typeof window !== 'undefined' ? new URLSearchParams(window.location.search || '') : null;
   const isLockedPupilSession =
-    (typeof window !== 'undefined' && window.innerWidth < 933) ||
+    (typeof window !== 'undefined' && window.innerWidth < 740) ||
     Boolean(
       paramsNow &&
         (paramsNow.get('locked') === 'true' ||
@@ -374,9 +374,9 @@ export function syncStaffUiState() {
 
 if (typeof window !== 'undefined' && !window.__hhStaffResizeBound) {
   window.__hhStaffResizeBound = true;
-  let lastWasDesktop = window.innerWidth >= 933;
+  let lastWasDesktop = window.innerWidth >= 740;
   window.addEventListener('resize', () => {
-    const nowDesktop = window.innerWidth >= 933;
+    const nowDesktop = window.innerWidth >= 740;
     if (nowDesktop !== lastWasDesktop) {
       lastWasDesktop = nowDesktop;
       syncStaffUiState();
