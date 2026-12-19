@@ -32957,15 +32957,18 @@
           "commercial_use_permitted": true
         },
         {
-          "asset_path": "/images/ks3_sbe/sbe_l5_b3_dadabhai_naoroji_portrait.jpg",
-          "artifact_title": "Portrait of Dadabhai Naoroji MP at Age Sixty-Six (The Strand Magazine)",
-          "date": "December 1892",
-          "creator": "The Strand Magazine (Vol. 4, No. 24, p. 587)",
-          "repository": "Internet Archive / Wikimedia Commons",
-          "accession_id": "File:The_Strand_Magazine_vol._4,_no._24,_pg._587_-_Age_66.png",
-          "source_url": "https://commons.wikimedia.org/wiki/File:The_Strand_Magazine_vol._4,_no._24,_pg._587_-_Age_66.png",
-          "rights_status": "Public Domain (Published December 1892)",
-          "commercial_use_permitted": true
+          "asset_path": "/images/dadabhai_naoroji.jpg",
+          "artifact_title": "Portrait of Dadabhai Naoroji, First Indian Member of the British Parliament (1892)",
+          "date": "c. 1892",
+          "creator": "Photographic Studio Portrait",
+          "repository": "National Portrait Gallery, London",
+          "accession_id": "NPG x132800",
+          "source_url": "https://www.npg.org.uk/collections/search/portrait/mw115082/Dadabhai-Naoroji",
+          "rights_status": "Public Domain (Created c. 1892 / Term Expired — CDPA 1988)",
+          "commercial_use_permitted": true,
+          "lesson_num": 5,
+          "lesson_title": "Who truly benefited from the British Empire?",
+          "source_id": "Plate 5.4 / Key Individual"
         },
         {
           "asset_path": "/images/ks3_sbe/sbe_l5_s2_punch_capital_and_labour_1843.jpg",
@@ -33275,6 +33278,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com",
           "asset_path": "/images/second_british_empire/maps/sbe_enq4_africa_partition_mono.svg"
+        },
+        {
+          "lesson_num": 6,
+          "lesson_title": "Key Individual: Mahatma Gandhi",
+          "source_id": "key_individual.mahatma_gandhi",
+          "artifact_title": "Studio portrait photograph of Mahatma Gandhi in London (1931)",
+          "date": "1931",
+          "creator": "Elliott & Fry",
+          "repository": "Wikimedia Commons (File:Mahatma-Gandhi, studio, 1931.jpg)",
+          "accession_id": "File:Mahatma-Gandhi, studio, 1931.jpg",
+          "rights_status": "Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg",
+          "asset_path": "/images/aqa_migration_empires/ki_mahatma_gandhi_1931.jpg"
         }
       ],
       "total_sources": 92,
@@ -40799,6 +40816,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Rhiwiauuchaf_Farm_Romano-British_Milestone_in_the_British_Museum.jpg",
           "asset_path": "/images/ks2_romans/museum/museum_06_rhiwiau_roman_milestone.jpg"
+        },
+        {
+          "lesson_num": 4,
+          "lesson_title": "Key Individual: Emperor Hadrian",
+          "source_id": "key_individual.emperor_hadrian",
+          "artifact_title": "Marble portrait bust of Roman Emperor Hadrian (British Museum, London)",
+          "date": "c. AD 117–138 (Roman sculpture)",
+          "creator": "Orangeaurochs (Photographer) / Roman Imperial Workshop",
+          "repository": "The British Museum, London / Wikimedia Commons",
+          "accession_id": "Commons: Bust of Emperor Hadrian, British Museum, London (6267077491).jpg",
+          "rights_status": "CC BY 2.0 (Commercial Use Permitted with Attribution)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Bust_of_Emperor_Hadrian,_British_Museum,_London_(6267077491).jpg",
+          "asset_path": "/units/ks2_romans/assets/ki_emperor_hadrian_bust.jpg"
         }
       ],
       "key_stage": "Key Stage 2",
@@ -41791,6 +41822,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene32_Halley_comet.jpg",
           "asset_path": "/images/ks2_anglo_saxons_vikings/museum/museum_06_bayeux_halleys_comet_1066.jpg"
+        },
+        {
+          "lesson_num": 2,
+          "lesson_title": "Key Individual: The Venerable Bede",
+          "source_id": "key_individual.venerable_bede",
+          "artifact_title": "Illuminated manuscript miniature of the Venerable Bede writing (British Library, Yates Thompson MS 26, f.2r)",
+          "date": "Late 12th century",
+          "creator": "English monastic illuminator",
+          "repository": "British Library, London / Wikimedia Commons",
+          "accession_id": "BL Yates Thompson MS 26, f.2r",
+          "rights_status": "Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:BL_Yates_Thompson_MS_26_f.2r_(cropped_centre).png",
+          "asset_path": "/images/callsigns/the-venerable-bede.jpg"
         }
       ],
       "key_stage": "Key Stage 2",
@@ -43440,6 +43485,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://www.metmuseum.org/art/collection/search/548831",
           "asset_path": "/images/ks2_ancient_egypt/museum/museum_06_tutankhamun_floral_collar_met_cc0.jpg"
+        },
+        {
+          "lesson_num": 2,
+          "lesson_title": "Key Individual: Pharaoh Khufu & Architect Imhotep",
+          "source_id": "key_individual.khufu_imhotep",
+          "artifact_title": "Bronze statuette of Imhotep, donated by Padisu (Metropolitan Museum of Art, 30.8.84)",
+          "date": "664–30 BC (Late Period–Ptolemaic Period)",
+          "creator": "Ancient Egyptian sculptor (The Metropolitan Museum of Art Open Access)",
+          "repository": "The Metropolitan Museum of Art, New York / Wikimedia Commons",
+          "accession_id": "MET 30.8.84 / DP164134",
+          "rights_status": "CC0 1.0 (Public Domain Dedication — Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Imhotep,_donated_by_Padisu_MET_DP164134_(cropped).jpg",
+          "asset_path": "/images/callsigns/imhotep-of-memphis.jpg"
         }
       ],
       "total_sources": 59,
@@ -75310,12 +75369,12 @@
         {
           "id": "callsign_imhotep-of-memphis",
           "title": "Imhotep of Memphis — Imhotep, donated by Padisu MET DP164134 (cropped)",
-          "creator": "Historical Archive",
+          "creator": "The Metropolitan Museum of Art Open Access",
           "date": "664–30 B.C. Period: Late Period–Ptolemaic Period",
           "archive": "Wikimedia Commons",
           "catalogue_id": "File:Imhotep, donated by Padisu MET DP164134 (cropped).jpg",
-          "url": "https://commons.wikimedia.org/",
-          "rights_tier": "Public Domain",
+          "url": "https://commons.wikimedia.org/wiki/File:Imhotep,_donated_by_Padisu_MET_DP164134_(cropped).jpg",
+          "rights_tier": "CC0",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/imhotep-of-memphis.jpg"
         },
@@ -95513,7 +95572,7 @@
         },
         {
           "lesson_num": 0,
-          "lesson_title": "lesson_5.source_B, key_individual.ki_mary_prince",
+          "lesson_title": "lesson_5.source_B",
           "source_id": "lesson_5.source_B",
           "artifact_title": "Title page of The History of Mary Prince, A West Indian Slave (1831)",
           "date": "1831",
@@ -96747,15 +96806,15 @@
           "lesson_num": 0,
           "lesson_title": "key_individual.ki_alfred",
           "source_id": "key_individual.ki_alfred",
-          "artifact_title": "Hamo Thornycroft Bronze Statue of King Alfred the Great Raising His Sword in Winchester",
+          "artifact_title": "Hamo Thornycroft Bronze Statue of King Alfred the Great in Winchester (clean portrait view)",
           "date": "2013-11-23 (Statue unveiled 1901)",
           "creator": "Hamo Thornycroft (Sculptor, 1901) / Peter Trimming (Photographer)",
-          "repository": "Wikimedia Commons / Geograph Britain and Ireland",
+          "repository": "Wikimedia Commons / Winchester City Council (Freedom of Panorama CDPA s.62)",
           "accession_id": "Geograph 3761142 / File:King Alfred the Great - geograph.org.uk - 3761142.jpg",
           "rights_status": "CC BY-SA 2.0 & UK Freedom of Panorama CDPA s.62 (Commercial Use Permitted)",
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:King_Alfred_the_Great_-_geograph.org.uk_-_3761142.jpg",
-          "asset_path": "/images/aqa_migration_empires/ki_alfred_the_great.jpg"
+          "asset_path": "/units/ks2_crime_and_punishment/assets/ki_alfred_the_great.jpg"
         },
         {
           "lesson_num": 0,
@@ -96789,7 +96848,7 @@
           "lesson_num": 0,
           "lesson_title": "key_individual.ki_john",
           "source_id": "key_individual.ki_john",
-          "artifact_title": "Purbeck Marble Tomb Effigy of King John in Worcester Cathedral Choir",
+          "artifact_title": "Portrait head detail from the tomb effigy of King John, Worcester Cathedral",
           "date": "c. 1230s (Geograph photograph)",
           "creator": "Royal Sculptors of Henry III / Geograph UK Contributor",
           "repository": "Worcester Cathedral / Historic England Listed Building 1389920",
@@ -96797,7 +96856,7 @@
           "rights_status": "CC BY-SA 2.0 (Geograph / UK CDPA 1988 s.62 Freedom of Panorama)",
           "commercial_use_permitted": true,
           "source_url": "https://historicengland.org.uk/listing/the-list/list-entry/1389920",
-          "asset_path": "/images/aqa_migration_empires/ki_king_john.jpg"
+          "asset_path": "/images/ks3_med7/med7_l4_cameo_king_john_portrait.jpg"
         },
         {
           "lesson_num": 0,
@@ -96926,18 +96985,18 @@
           "asset_path": "/images/aqa_migration_empires/ki_cecil_rhodes.jpg"
         },
         {
-          "lesson_num": 0,
+          "lesson_num": 12,
           "lesson_title": "key_individual.ki_naoroji",
           "source_id": "key_individual.ki_naoroji",
-          "artifact_title": "Portrait of Dadabhai Naoroji MP at Age Sixty-Six (The Strand Magazine)",
-          "date": "December 1892",
-          "creator": "The Strand Magazine (Vol. 4, No. 24, p. 587)",
-          "repository": "Internet Archive / Wikimedia Commons",
-          "accession_id": "File:The_Strand_Magazine_vol._4,_no._24,_pg._587_-_Age_66.png",
-          "rights_status": "Public Domain (Published December 1892)",
+          "artifact_title": "Portrait of Dadabhai Naoroji, First Indian Member of the British Parliament (1892)",
+          "date": "c. 1892",
+          "creator": "Photographic Studio Portrait",
+          "repository": "National Portrait Gallery, London",
+          "accession_id": "NPG x132800",
+          "rights_status": "Public Domain (Created c. 1892 / Term Expired — CDPA 1988)",
           "commercial_use_permitted": true,
-          "source_url": "https://commons.wikimedia.org/wiki/File:The_Strand_Magazine_vol._4,_no._24,_pg._587_-_Age_66.png",
-          "asset_path": "/images/aqa_migration_empires/ki_dadabhai_naoroji.jpg"
+          "source_url": "https://www.npg.org.uk/collections/search/portrait/mw115082/Dadabhai-Naoroji",
+          "asset_path": "/images/dadabhai_naoroji.jpg"
         },
         {
           "lesson_num": 0,
@@ -97106,6 +97165,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
           "asset_path": "/images/aqa_migration_empires/atlas/era4_britain_20c.svg"
+        },
+        {
+          "lesson_num": 13,
+          "lesson_title": "key_individual.ki_gandhi",
+          "source_id": "key_individual.ki_gandhi_portrait",
+          "artifact_title": "Studio portrait photograph of Mahatma Gandhi in London (1931)",
+          "date": "1931",
+          "creator": "Elliott & Fry",
+          "repository": "Wikimedia Commons (File:Mahatma-Gandhi, studio, 1931.jpg)",
+          "accession_id": "File:Mahatma-Gandhi, studio, 1931.jpg",
+          "rights_status": "Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg",
+          "asset_path": "/images/aqa_migration_empires/ki_mahatma_gandhi_1931.jpg"
         }
       ]
     },

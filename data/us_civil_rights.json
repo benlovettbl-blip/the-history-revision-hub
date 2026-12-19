@@ -389,86 +389,96 @@
     {
       "name": "Thurgood Marshall (1908–1993)",
       "role": "NAACP Chief Counsel",
-      "portrait": "/units/usa/assets/sources/portraits/thurgood_marshall.jpg",
-      "summary": "Led the NAACP legal campaign against segregated schools, winning Brown v. Board in 1954 before later becoming the first Black Supreme Court Justice."
+      "summary": "Led the NAACP legal campaign against segregated schools, winning Brown v. Board in 1954 before later becoming the first Black Supreme Court Justice.",
+      "image": "/units/usa/assets/sources/portraits/thurgood_marshall.jpg",
+      "image_position": "center 20%"
     },
     {
       "name": "Mamie Till-Mobley (1921–2003)",
       "role": "Mother & Activist",
-      "portrait": "",
-      "summary": "Insisted on an open-casket funeral for her fourteen-year-old son Emmett Till in September 1955, forcing America to confront racial terror."
+      "summary": "Insisted on an open-casket funeral for her fourteen-year-old son Emmett Till in September 1955, forcing America to confront racial terror.",
+      "image": null
     },
     {
       "name": "Rosa Parks (1913–2005)",
       "role": "NAACP Activist & Seamstress",
-      "portrait": "/units/usa/assets/sources/portraits/rosa_parks.jpg",
-      "summary": "Trained Montgomery NAACP secretary whose arrest on 1 December 1955 sparked the 381-day bus boycott."
+      "summary": "Trained Montgomery NAACP secretary whose arrest on 1 December 1955 sparked the 381-day bus boycott.",
+      "image": "/images/aqa_america_opportunity/ki_rosa_parks.jpg",
+      "image_position": "center 20%"
     },
     {
       "name": "Martin Luther King Jr. (1929–1968)",
       "role": "MIA & SCLC Leader",
-      "portrait": "/units/usa/assets/sources/portraits/mlk.jpg",
-      "summary": "Twenty-six-year-old Montgomery Baptist minister elected MIA spokesman who championed disciplined non-violent protest."
+      "summary": "Twenty-six-year-old Montgomery Baptist minister elected MIA spokesman who championed disciplined non-violent protest.",
+      "image": "/images/aqa_america_opportunity/ki_martin_luther_king.jpg",
+      "image_position": "center 20%"
     },
     {
       "name": "Ella Baker (1903–1986)",
       "role": "SNCC Mentor & Organiser",
-      "portrait": "/images/usa/kt2/usa_l2_1_b1_ella_baker_sncc.jpg",
-      "summary": "Veteran civil rights strategist who guided students in forming SNCC in 1960, championing grassroots group leadership."
+      "summary": "Veteran civil rights strategist who guided students in forming SNCC in 1960, championing grassroots group leadership.",
+      "image": "/images/usa/kt2/usa_l2_1_b1_ella_baker_sncc.jpg",
+      "image_position": "center 20%"
     },
     {
       "name": "Diane Nash (b. 1938)",
       "role": "Nashville & SNCC Leader",
-      "portrait": "",
-      "summary": "Led the 1960 Nashville sit-ins to victory and kept the 1961 Freedom Rides rolling after the Anniston firebombing."
+      "summary": "Led the 1960 Nashville sit-ins to victory and kept the 1961 Freedom Rides rolling after the Anniston firebombing.",
+      "image": null
     },
     {
       "name": "Fred Shuttlesworth (1922–2011)",
       "role": "Birmingham Pastor & ACMHR Leader",
-      "portrait": "",
-      "summary": "Survived church and home bombings in Birmingham before inviting SCLC into the decisive 1963 Project C campaign."
+      "summary": "Survived church and home bombings in Birmingham before inviting SCLC into the decisive 1963 Project C campaign.",
+      "image": null
     },
     {
       "name": "Lyndon B. Johnson (1908–1973)",
       "role": "US President (1963–1969)",
-      "portrait": "/units/usa/assets/sources/portraits/johnson.jpg",
-      "summary": "Texan president who broke an 83-day Southern Senate filibuster to sign the landmark Civil Rights Act on 2 July 1964."
+      "summary": "Texan president who broke an 83-day Southern Senate filibuster to sign the landmark Civil Rights Act on 2 July 1964.",
+      "image": "/images/aqa_conflict_asia/ki_lyndon_b_johnson.jpg",
+      "image_position": "center 20%"
     },
     {
       "name": "Fannie Lou Hamer (1917–1977)",
       "role": "MFDP Vice-Chair & Organiser",
-      "portrait": "",
-      "summary": "Mississippi sharecropper beaten in jail whose August 1964 televised testimony exposed voter terror across the Deep South."
+      "summary": "Mississippi sharecropper beaten in jail whose August 1964 televised testimony exposed voter terror across the Deep South.",
+      "image": "/images/aqa_america_opportunity/ki_fannie_lou_hamer.jpg",
+      "image_position": "center 20%"
     },
     {
       "name": "John Lewis (1940–2020)",
       "role": "SNCC Chairman & Congressman",
-      "portrait": "/images/usa/kt2/usa_l2_1_cameo_john_lewis_1964.jpg",
-      "summary": "Freedom Rider and SNCC chair beaten unconscious while leading marchers across Selma’s Edmund Pettus Bridge on Bloody Sunday."
+      "summary": "Freedom Rider and SNCC chair beaten unconscious while leading marchers across Selma’s Edmund Pettus Bridge on Bloody Sunday.",
+      "image": "/images/usa/kt2/usa_l2_1_cameo_john_lewis_1964.jpg",
+      "image_position": "center 20%"
     },
     {
       "name": "Malcolm X (1925–1965)",
       "role": "Human Rights & Black Pride Leader",
-      "portrait": "/units/usa/assets/sources/portraits/malcolm_x.jpg",
-      "summary": "Powerful northern speaker who championed Black self-defence, pride, and global human rights until his February 1965 assassination."
+      "summary": "Powerful northern speaker who championed Black self-defence, pride, and global human rights until his February 1965 assassination.",
+      "image": "/images/aqa_america_opportunity/ki_malcolm_x.jpg",
+      "image_position": "center 20%"
     },
     {
       "name": "Stokely Carmichael (1941–1998)",
       "role": "SNCC Chairman & Black Power Leader",
-      "portrait": "/units/usa/assets/sources/portraits/stokely_carmichael.jpg",
-      "summary": "Led SNCC away from slow appeals in June 1966, coining \"Black Power\" for Black political control and cultural dignity."
+      "summary": "Led SNCC away from slow appeals in June 1966, coining \"Black Power\" for Black political control and cultural dignity.",
+      "image": "/units/usa/assets/sources/portraits/stokely_carmichael.jpg",
+      "image_position": "center 20%"
     },
     {
       "name": "Claudia Jones (1915–1964)",
       "role": "Journalist & Carnival Founder",
-      "portrait": "/images/post_war_britain/claudia_jones_portrait.jpg",
-      "summary": "Trinidad-born activist deported from the US in 1955 who founded London’s West Indian Gazette and the 1959 Caribbean Carnival."
+      "summary": "Trinidad-born activist deported from the US in 1955 who founded London’s West Indian Gazette and the 1959 Caribbean Carnival.",
+      "image": "/images/aqa_power_people/ki_claudia_jones.jpg",
+      "image_position": "center 20%"
     },
     {
       "name": "Paul Stephenson (b. 1937)",
       "role": "Bristol Bus Boycott Leader",
-      "portrait": "",
-      "summary": "Black British youth worker who exposed Bristol Omnibus’s colour bar in April 1963 and led the four-month boycott to victory."
+      "summary": "Black British youth worker who exposed Bristol Omnibus’s colour bar in April 1963 and led the four-month boycott to victory.",
+      "image": null
     }
   ],
   "teacher_guidance_overview": {

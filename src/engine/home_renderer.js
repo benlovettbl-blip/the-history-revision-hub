@@ -709,17 +709,21 @@ export function renderSidebar() {
       const individualsLink = document.createElement('a');
       individualsLink.className = 'lesson-link';
       individualsLink.innerHTML =
-        '<i class="fa-solid fa-id-card" style="color: #facc15; margin-right: 8px;"></i> Key Individuals & Organisations';
+        '<i class="fa-solid fa-users" style="color: #facc15; margin-right: 8px;"></i> People &amp; Groups';
       individualsLink.href = '#';
       individualsLink.style.marginTop = '8px';
       individualsLink.addEventListener('click', async (e) => {
         e.preventDefault();
         document.querySelectorAll('.lesson-link').forEach((l) => l.classList.remove('active'));
         individualsLink.classList.add('active');
-        const { initKeyIndividualsTask } = await import('../key_individuals.js');
+        if (typeof window.switchView === 'function') {
+          window.switchView('individuals', 'usa');
+          return;
+        }
+        const { renderPeopleStudioV2 } = await import('../people_studio_v2.js');
         const contentArea = document.getElementById('content-area');
         contentArea.innerHTML = '';
-        initKeyIndividualsTask(contentArea, unitData.key_individuals);
+        renderPeopleStudioV2(contentArea, unitData, 'usa');
         (document.getElementById('content-area') || window).scrollTo({ top: 0, behavior: 'smooth' });
       });
       navContainer.appendChild(individualsLink);

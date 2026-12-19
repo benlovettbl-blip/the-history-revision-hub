@@ -327,7 +327,9 @@ window.UNIT_DATA = {
         "Defiantly condemned racist newspaper caricatures (‘the Black man and his party’) at his September 1848 Old Bailey trial before transportation to Tasmania, where he won trade-union reforms."
       ],
       "significance": "Demonstrates powerful working-class solidarity electing a Black leader in 1848 alongside fierce establishment press racism used to discredit democratic protest.",
-      "exam_distinction": "Combine William Cuffay, Irish Chartist Feargus O’Connor, and 1892 MP Dadabhai Naoroji to prove migrants shaped nineteenth-century British politics."
+      "exam_distinction": "Combine William Cuffay, Irish Chartist Feargus O’Connor, and 1892 MP Dadabhai Naoroji to prove migrants shaped nineteenth-century British politics.",
+      "image": "/images/aqa_power_people/ki_william_cuffay.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "mary_seacole",
@@ -387,7 +389,9 @@ window.UNIT_DATA = {
         "Organised the televised indoor 1959 Caribbean Carnival at St Pancras Town Hall (‘A people’s art is the genesis of their freedom’), laying the cultural foundation for Notting Hill Carnival."
       ],
       "significance": "Forged a united pan-Caribbean political identity across Britain and demonstrated how journalism and joyful cultural pride could answer racist violence.",
-      "exam_distinction": "Distinguish Claudia Jones’s January 1959 indoor hall Carnival from Rhaune Laslett and Russ Henderson’s September 1966 outdoor Notting Hill street parade."
+      "exam_distinction": "Distinguish Claudia Jones’s January 1959 indoor hall Carnival from Rhaune Laslett and Russ Henderson’s September 1966 outdoor Notting Hill street parade.",
+      "image": "/images/aqa_power_people/ki_claudia_jones.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "paul_stephenson",
@@ -447,7 +451,9 @@ window.UNIT_DATA = {
         "Transformed British trade-union attitudes after earlier neglect in 1974 Leicester, rallying local postal workers, Yorkshire miners, and 20,000 unionists onto a July 1977 solidarity march."
       ],
       "significance": "Overturned stereotypes of South Asian migrant women as passive workers and forged lasting anti-racist solidarity inside the British trade-union movement.",
-      "exam_distinction": "Contrast union indifference during Leicester’s 1974 Imperial Typewriters strike with mass TUC solidarity behind Jayaben Desai at Grunwick in 1976–78."
+      "exam_distinction": "Contrast union indifference during Leicester’s 1974 Imperial Typewriters strike with mass TUC solidarity behind Jayaben Desai at Grunwick in 1976–78.",
+      "image": "/images/aqa_migration_empires/ki_jayaben_desai.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "org_notting_hill_housing_trust",

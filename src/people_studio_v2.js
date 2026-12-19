@@ -1,0 +1,1229 @@
+/**
+ * People Studio v2 — Universal Cast & Recall Studio
+ *
+ * Powers all 61 KS2, KS3, GCSE & iGCSE units (leaving `ks1_*` on its dedicated
+ * infant renderer). Zero edits to `data/*.json`; reuses all existing portraits,
+ * 268 Studio Portrait Audio tours, and 78 KS2 Read Aloud MP3s.
+ */
+
+import './people_studio_v2.css';
+import { getAssetUrl } from './engine/assets.js';
+import {
+  getPortraitAudioForPerson,
+  isSolemnTour,
+  isUnitSourceToursLoaded,
+  preloadUnitSourceTours,
+} from './engine/source_tour_engine.js';
+import {
+  getExtensionsForPersonSync,
+  preloadExtensionIndex,
+  renderInlineExtensionPillHTML,
+} from './extension_registry.js';
+import { extractKs2ShortHook } from './utils/ks2_mode.js';
+import {
+  CURATED_COMPARE_PAIRS,
+  getPeopleUnitStage,
+  getQuickPeekData,
+  isSolemnPeopleUnit,
+  mapIndividualsToLessons,
+  shortenGroupLabel,
+} from './people_v2_data.js';
+
+function esc(val) {
+  return String(val ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function fmtRich(val) {
+  return esc(val)
+    .replace(/\s*-&gt;\s*/g, ' &rarr; ')
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[^a-zA-Z0-9*])\*([^*\n<]+)\*(?=[^*]|$)/g, '$1<em>$2</em>');
+}
+
+function jsStr(val) {
+  return String(val ?? '')
+    .replace(/\\/g, '\\\\')
+    .replace(/'/g, "\\'")
+    .replace(/"/g, '&quot;')
+    .replace(/\r?\n/g, ' ');
+}
+
+function resolveImg(person) {
+  const raw = String(person?.image_url || person?.image || '').trim();
+  if (!raw || raw === '/') return '';
+  if (person?.image_url) return person.image_url;
+  return typeof getAssetUrl === 'function' ? getAssetUrl(raw) : raw;
+}
+
+function isLogoImage(person, imgSrc) {
+  if (person?.image_fit === 'logo' || person?.image_fit === 'contain') return true;
+  return /\.svg(?:$|\?)/i.test(String(imgSrc || ''));
+}
+
+function isOrgEntity(person) {
+  return /^org/i.test(String(person?.entity_type || person?.entityType || person?.type || '').trim());
+}
+
+function initialsOf(name) {
+  const cleaned = String(name || '')
+    .replace(/\([^)]*\)/g, ' ')
+    .replace(/\b(King|Queen|Duke|Earl|Archbishop|Pope|Sir|Lady|Lord|President|General|Admiral|Dr\.?|Prof\.?)\b/gi, ' ')
+    .trim();
+  const parts = cleaned.split(/[\s&/,-]+/).filter((w) => /^[A-Za-zÀ-ÿ]/.test(w));
+  if (!parts.length) return 'H';
+  if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+  return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+}
+
+function shuffle(arr) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+function attachLightDismissFallback(dialog) {
+  if (!dialog || 'closedBy' in HTMLDialogElement.prototype) return;
+  const outside = (e) => {
+    const r = dialog.getBoundingClientRect();
+    return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+  };
+  let pressedOutside = false;
+  dialog.addEventListener('pointerdown', (e) => {
+    pressedOutside = outside(e);
+  });
+  dialog.addEventListener('pointerup', (e) => {
+    if (pressedOutside && outside(e)) dialog.close();
+  });
+}
+
+function matchPersonByName(individuals, nameNeedle) {
+  const needle = String(nameNeedle || '').trim().toLowerCase();
+  if (!needle) return null;
+  return (
+    individuals.find((p) => String(p?.name || '').trim().toLowerCase() === needle) ||
+    individuals.find((p) =>
+      (Array.isArray(p?.aliases) ? p.aliases : []).some(
+        (a) => String(a || '').trim().toLowerCase() === needle,
+      ),
+    ) ||
+    individuals.find((p) => String(p?.name || '').toLowerCase().includes(needle)) ||
+    null
+  );
+}
+
+// KS2 Pre-Recorded Studio Read Aloud MP3 Manifest (78 tracks on R2)
+let ks2AudioPromise = null;
+let ks2AudioMap = null;
+let activeKs2Audio = null;
+let activeKs2Btn = null;
+
+function normKs2AudioName(raw) {
+  return String(raw || '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/\*([^*\n]+)\*/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .toLowerCase();
+}
+
+function loadKs2AudioManifest() {
+  if (ks2AudioMap) return Promise.resolve(ks2AudioMap);
+  if (!ks2AudioPromise && typeof fetch === 'function') {
+    ks2AudioPromise = fetch(getAssetUrl('/data/ks2_card_audio_manifest.json'))
+      .then((res) => (res.ok ? res.json() : null))
+      .then((json) => {
+        ks2AudioMap = json?.cards || {};
+        return ks2AudioMap;
+      })
+      .catch(() => {
+        ks2AudioMap = {};
+        return ks2AudioMap;
+      });
+  }
+  return ks2AudioPromise || Promise.resolve({});
+}
+
+function findKs2AudioEntry(unitId, personName) {
+  if (!ks2AudioMap) return null;
+  const normName = normKs2AudioName(personName);
+  const cleanUnit = String(unitId || '').trim().toLowerCase();
+  if (cleanUnit && ks2AudioMap[`${cleanUnit}::${normName}`]) {
+    return ks2AudioMap[`${cleanUnit}::${normName}`];
+  }
+  const suffix = `::${normName}`;
+  const matchKey = Object.keys(ks2AudioMap).find((k) => k.endsWith(suffix));
+  return matchKey ? ks2AudioMap[matchKey] : null;
+}
+
+function resetKs2Btn(btn) {
+  if (!btn) return;
+  btn.classList.remove('is-playing');
+  btn.innerHTML = '<i class="fa-solid fa-volume-high" aria-hidden="true"></i><span>Read Aloud</span>';
+}
+
+function stopOtherAudio() {
+  if (typeof window === 'undefined') return;
+  try {
+    if (window.speechSynthesis?.speaking) window.speechSynthesis.cancel();
+  } catch {}
+  if (typeof document !== 'undefined') {
+    document.querySelectorAll('audio').forEach((el) => {
+      if (!el.paused) {
+        try {
+          el.pause();
+        } catch {}
+      }
+    });
+  }
+  for (const k of ['currentNarrativeAudio', '_activeStudioAudio', '__hrhCurrentAudio', '__hrhActiveTourAudio']) {
+    const a = window[k];
+    if (a && typeof a.pause === 'function') {
+      try {
+        a.pause();
+      } catch {}
+    }
+  }
+}
+
+function playKs2CardAudio(unitId, personName, btnEl) {
+  const wasSame = activeKs2Btn && btnEl && activeKs2Btn === btnEl && activeKs2Audio && !activeKs2Audio.paused;
+  if (activeKs2Audio) {
+    try {
+      activeKs2Audio.pause();
+    } catch {}
+    activeKs2Audio = null;
+  }
+  if (activeKs2Btn) {
+    resetKs2Btn(activeKs2Btn);
+    activeKs2Btn = null;
+  }
+  if (wasSame) return;
+
+  const entry = findKs2AudioEntry(unitId, personName);
+  if (!entry?.audio) return;
+
+  stopOtherAudio();
+  const audio = new Audio(getAssetUrl(entry.audio));
+  activeKs2Audio = audio;
+  activeKs2Btn = btnEl || null;
+  window.__hrhCurrentAudio = audio;
+
+  if (btnEl) {
+    btnEl.classList.add('is-playing');
+    btnEl.innerHTML = '<i class="fa-solid fa-stop" aria-hidden="true"></i><span>Stop</span>';
+  }
+
+  const cleanup = () => {
+    if (activeKs2Audio === audio) activeKs2Audio = null;
+    if (activeKs2Btn === btnEl) {
+      resetKs2Btn(btnEl);
+      activeKs2Btn = null;
+    }
+    if (window.__hrhCurrentAudio === audio) window.__hrhCurrentAudio = null;
+  };
+  audio.addEventListener('ended', cleanup);
+  audio.addEventListener('pause', cleanup);
+  audio.addEventListener('error', cleanup);
+  audio.play().catch(cleanup);
+}
+
+export function renderPeopleStudioV2(container, unitData, unitId) {
+  if (!container) return;
+  const individuals = Array.isArray(unitData?.key_individuals)
+    ? unitData.key_individuals
+    : Array.isArray(unitData?.biographies)
+      ? unitData.biographies
+      : [];
+  const lessons = Array.isArray(unitData?.lessons)
+    ? unitData.lessons
+    : Array.isArray(unitData?.subtopics)
+      ? unitData.subtopics
+      : [];
+  const unitTitle = String(unitData?.title || 'This Topic')
+    .replace(/^KS[123]\s*:\s*/i, '')
+    .replace(/^Paper\s+\d+\s*:\s*/i, '')
+    .replace(/\s*\([^)]*\)\s*/g, ' ')
+    .replace(/\s*:\s*\d{3,4}[–-]\d{3,4}.*$/, '')
+    .replace(/\s*[—–-]\s*Struggle for the Kingdom of England$/i, '')
+    .trim();
+
+  const stage = getPeopleUnitStage(unitId);
+  const isKs2 = stage === 'ks2';
+  const isSolemn = isSolemnPeopleUnit(unitId);
+
+  if (individuals.length === 0) {
+    container.innerHTML = `
+      <div class="ps2-shell">
+        <p style="color:#475569;">No key people are listed for this unit yet.</p>
+      </div>
+    `;
+    return;
+  }
+
+  const { lessonFilters, personLessonMap } = mapIndividualsToLessons(individuals, lessons);
+  const enriched = individuals.map((raw, idx) => {
+    const person = { ...raw, unitId };
+    const peek = getQuickPeekData(person, unitId);
+    const lessonNums = personLessonMap.get(raw) || [];
+    const imgSrc = resolveImg(person);
+    const logoFit = isLogoImage(person, imgSrc);
+    const org = isOrgEntity(person);
+    const groupKey = raw.group ? String(raw.group).trim() : '';
+    const groupShort = groupKey ? shortenGroupLabel(groupKey) : '';
+    const objPos = String(person.image_position || 'center 20%').replace(/\bcentre\b/gi, 'center');
+    const searchBlob = [
+      raw.name,
+      peek.shortName,
+      peek.shortRole,
+      groupKey,
+      groupShort,
+      ...(Array.isArray(raw.aliases) ? raw.aliases : []),
+      ...peek.bullets,
+    ]
+      .filter(Boolean)
+      .join(' ')
+      .toLowerCase();
+
+    return {
+      idx,
+      raw: person,
+      peek,
+      lessonNums,
+      imgSrc,
+      logoFit,
+      org,
+      groupKey,
+      groupShort,
+      objPos,
+      searchBlob,
+    };
+  });
+
+  const orgCount = enriched.filter((e) => e.org).length;
+  const hasOrgs = orgCount > 0;
+  const personCount = enriched.length - orgCount;
+
+  // Build unique group/era filters if unit defines >= 2 explicit groups
+  const groupOrder = [];
+  const groupCounts = new Map();
+  enriched.forEach((e) => {
+    if (!e.groupKey) return;
+    if (!groupCounts.has(e.groupKey)) {
+      groupOrder.push(e.groupKey);
+      groupCounts.set(e.groupKey, { key: e.groupKey, label: e.groupShort || e.groupKey, count: 0 });
+    }
+    groupCounts.get(e.groupKey).count++;
+  });
+  const useGroupFilters = groupOrder.length >= 2;
+  const useLessonDropdown = !useGroupFilters && lessons.length > 8;
+  const showSearch = enriched.length >= 12;
+
+  const curatedPairs = !isSolemn
+    ? (CURATED_COMPARE_PAIRS[String(unitId || '').toLowerCase()] || [])
+        .map((pair) => {
+          const aObj = enriched.find((e) => e.raw.name === pair.a) || enriched.find((e) => e.raw === matchPersonByName(individuals, pair.a));
+          const bObj = enriched.find((e) => e.raw.name === pair.b) || enriched.find((e) => e.raw === matchPersonByName(individuals, pair.b));
+          if (!aObj || !bObj) return null;
+          return { ...pair, aIdx: aObj.idx, bIdx: bObj.idx };
+        })
+        .filter(Boolean)
+    : [];
+
+  const quizRoundSize = Math.min(10, enriched.length);
+  const pickQuizOrder = () => shuffle(enriched.map((e) => e.idx)).slice(0, quizRoundSize);
+
+  const uiState = {
+    mode: 'cast', // 'cast' | 'quiz' | 'compare'
+    groupFilter: 'all',
+    lessonFilter: 'all',
+    typeFilter: 'all', // 'all' | 'person' | 'organisation'
+    searchQuery: '',
+    compareA: curatedPairs[0]?.aIdx ?? 0,
+    compareB: curatedPairs[0]?.bIdx ?? Math.min(1, enriched.length - 1),
+    quizOrder: pickQuizOrder(),
+    quizPos: 0,
+    quizScore: 0,
+    quizAnswered: 0,
+    quizStreak: 0,
+    quizBestStreak: 0,
+    quizAlwaysShowPortraits: isKs2, // KS2 sees portraits by default; KS3/GCSE/iGCSE start hidden
+    quizHintShown: false,
+    quizSelectedIdx: null,
+    quizCurrentOptions: [],
+    quizMissed: [],
+  };
+
+  const prepareQuizOptions = () => {
+    const targetIdx = uiState.quizOrder[uiState.quizPos];
+    if (targetIdx === undefined) {
+      uiState.quizCurrentOptions = [];
+      return;
+    }
+    const targetItem = enriched[targetIdx];
+    const sameType = enriched.filter((e) => e.idx !== targetIdx && e.org === targetItem.org).map((e) => e.idx);
+    const otherType = enriched.filter((e) => e.idx !== targetIdx && e.org !== targetItem.org).map((e) => e.idx);
+    const pool = sameType.length >= 3 ? sameType : [...sameType, ...otherType];
+    const distractors = shuffle(pool).slice(0, 3);
+    uiState.quizCurrentOptions = shuffle([targetIdx, ...distractors]);
+    uiState.quizSelectedIdx = null;
+    uiState.quizHintShown = false;
+  };
+  prepareQuizOptions();
+
+  // Stage-calibrated header copy
+  const eyebrowText = isSolemn
+    ? 'Archival Witnesses &bull; KS3 History'
+    : isKs2
+      ? 'People in the Story &bull; KS2 History'
+      : stage === 'igcse'
+        ? 'Key People &bull; iGCSE History'
+        : stage === 'gcse'
+          ? 'Key People &bull; GCSE History'
+          : 'Key People &bull; KS3 History';
+
+  const headingText = isSolemn
+    ? 'Witnesses & Historical Figures'
+    : `People of ${unitTitle}`;
+
+  const subtitleText = isSolemn
+    ? 'Real testimonies, resisters, rescuers, and historical figures from this study. Select any record to read full notes or listen to archival context.'
+    : isKs2
+      ? `Meet the ${enriched.length} real people and groups from this topic, tap Read Aloud to listen, or try Who Am I?`
+      : `Meet the ${enriched.length} key ${hasOrgs ? 'figures and groups' : 'figures'}, test yourself with Who Am I?, or compare rivals side-by-side so you never mix them up.`;
+
+  const tabsHtml = isSolemn
+    ? ''
+    : `
+      <div class="ps2-mode-tabs" role="tablist" aria-label="Key People modes">
+        <button type="button" class="ps2-mode-tab active" role="tab" aria-selected="true" data-ps2-mode="cast">
+          <i class="fa-solid fa-users" aria-hidden="true"></i>
+          <span>${isKs2 ? 'Meet Everyone' : 'Meet the Cast'}</span>
+        </button>
+        <button type="button" class="ps2-mode-tab" role="tab" aria-selected="false" data-ps2-mode="quiz">
+          <i class="fa-solid fa-circle-question" aria-hidden="true"></i>
+          <span>Who Am I?</span>
+          <span class="ps2-tab-badge">Quiz</span>
+        </button>
+        <button type="button" class="ps2-mode-tab" role="tab" aria-selected="false" data-ps2-mode="compare">
+          <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+          <span>Compare Two</span>
+          <span class="ps2-tab-badge amber">${isKs2 ? 'Compare' : 'Rivals'}</span>
+        </button>
+      </div>
+    `;
+
+  container.innerHTML = '';
+  const shell = document.createElement('section');
+  shell.className = 'ps2-shell fade-in';
+  shell.innerHTML = `
+    <header class="ps2-header">
+      <div>
+        <div class="ps2-eyebrow${isSolemn ? ' is-solemn' : ''}">${eyebrowText}</div>
+        <h1 class="ps2-title">${esc(headingText)}</h1>
+        <p class="ps2-subtitle">${esc(subtitleText)}</p>
+      </div>
+      ${tabsHtml}
+    </header>
+    <div id="ps2-stage"></div>
+    <dialog id="ps2-detail-dialog" class="ps2-dialog" closedby="any" aria-labelledby="ps2-dialog-title">
+      <div id="ps2-dialog-content"></div>
+    </dialog>
+  `;
+  container.appendChild(shell);
+
+  const stageEl = shell.querySelector('#ps2-stage');
+  const dialogEl = shell.querySelector('#ps2-detail-dialog');
+  const dialogContentEl = shell.querySelector('#ps2-dialog-content');
+  attachLightDismissFallback(dialogEl);
+
+  const renderListenButton = (item, compact = true) => {
+    const tour = getPortraitAudioForPerson(item.raw, unitId);
+    if (!tour) return '';
+    const solemn = isSolemn || isSolemnTour(tour, unitId);
+    const label = solemn ? 'Context' : compact ? 'Listen' : 'Portrait Audio';
+    const title = `Listen to ${esc(item.peek.shortName)} (${label})`;
+    return `<button type="button" class="ps2-listen-pill no-print" data-action="open-source-tour" data-tour-id="${esc(tour.id || '')}" onclick="event.stopPropagation();" title="${title}" aria-label="${title}"><i class="fa-solid fa-headphones" aria-hidden="true"></i><span>${label}</span></button>`;
+  };
+
+  const renderSidePill = (side) => {
+    const tone = String(side?.tone || 'blue').replace(/[^a-z]/g, '');
+    return `<span class="ps2-side-pill is-${tone}">${esc(side?.label || 'Key Figure')}</span>`;
+  };
+
+  const renderKs2AudioBtn = (item) => {
+    if (!isKs2) return '';
+    const entry = findKs2AudioEntry(unitId, item.raw.name);
+    if (!entry?.audio) return '';
+    return `<button type="button" class="ps2-read-aloud-btn no-print" data-ps2-ks2-audio="${item.idx}"><i class="fa-solid fa-volume-high" aria-hidden="true"></i><span>Read Aloud</span></button>`;
+  };
+
+  const openDetailModal = (item) => {
+    const tour = getPortraitAudioForPerson(item.raw, unitId);
+    const hasKs2Audio = isKs2 && Boolean(findKs2AudioEntry(unitId, item.raw.name)?.audio);
+    const speakName = item.peek.shortName.replace(/\([^)]*\)/g, '').trim();
+    const origBullets = Array.isArray(item.raw.achievements)
+      ? item.raw.achievements
+      : Array.isArray(item.raw.strategic_actions)
+        ? item.raw.strategic_actions
+        : item.raw.actions
+          ? [item.raw.actions]
+          : [];
+    const exts = !isKs2 ? getExtensionsForPersonSync(unitId, item.raw.name) : [];
+    const extHtml = exts.length > 0 ? exts.map((ext) => renderInlineExtensionPillHTML(ext, 'dossier')).join('') : '';
+
+    const rawQuotes = item.raw.quotes || item.raw.quote;
+    const quotesHtml = rawQuotes
+      ? `<div class="ps2-fact-box purple">
+           <span class="ps2-fact-label">Primary Quote</span>
+           ${
+             Array.isArray(rawQuotes)
+               ? rawQuotes.map((q) => `&ldquo;${fmtRich(q)}&rdquo;`).join('<br><br>')
+               : `&ldquo;${fmtRich(rawQuotes)}&rdquo;`
+           }
+           ${item.raw.citation ? `<div style="margin-top:5px; font-style:normal; font-size:0.78rem; color:#64748b; font-weight:600;">&mdash; ${esc(item.raw.citation)}</div>` : ''}
+         </div>`
+      : '';
+
+    const pipelineHtml =
+      !isKs2 && Array.isArray(item.raw.pipeline_steps) && item.raw.pipeline_steps.length > 0
+        ? `<div class="ps2-dialog-pipeline">
+             <span class="ps2-fact-label" style="color:#0f172a; margin-bottom:2px;">${esc(item.raw.pipeline_title || 'Key Pipeline')}</span>
+             ${item.raw.pipeline_subtitle ? `<div style="font-size:0.75rem; color:#64748b; font-weight:600;">${esc(item.raw.pipeline_subtitle)}</div>` : ''}
+             <div class="ps2-dialog-pipeline-grid">
+               ${item.raw.pipeline_steps
+                 .map(
+                   (step, sIdx) => `
+                 <div class="ps2-pipeline-step" style="border-top-color:${esc(step.accent || '#1d4ed8')};">
+                   <span style="font-size:0.65rem; font-weight:800; color:#475569; text-transform:uppercase;">Stage ${esc(step.stage || sIdx + 1)}${step.distance ? ` &middot; ${esc(step.distance)}` : ''}</span>
+                   <strong>${esc(step.label || '')}</strong>
+                   ${step.detail ? `<span>${esc(step.detail)}</span>` : ''}
+                 </div>`,
+                 )
+                 .join('')}
+             </div>
+           </div>`
+        : '';
+
+    const distinctionBoxHtml = item.raw.key_distinction
+      ? `<div class="ps2-fact-box amber">
+           <span class="ps2-fact-label">${isKs2 ? 'Cool Clue to Spot' : stage === 'gcse' || stage === 'igcse' ? 'Key Exam Distinction' : 'Don’t Confuse'}</span>
+           ${fmtRich(isKs2 ? extractKs2ShortHook(item.raw.key_distinction, 1, 28) : item.raw.key_distinction)}
+         </div>`
+      : '';
+
+    const limitationsBoxHtml =
+      !isKs2 && item.raw.limitations
+        ? `<div class="ps2-fact-box rose">
+             <span class="ps2-fact-label">Limitations &amp; Constraints</span>
+             ${fmtRich(item.raw.limitations)}
+           </div>`
+        : '';
+
+    dialogContentEl.innerHTML = `
+      <div class="ps2-dialog-hero">
+        ${
+          item.imgSrc
+            ? `<div class="ps2-dialog-thumb${item.logoFit ? ' is-logo' : ''}"><img src="${esc(item.imgSrc)}" alt="${esc(item.peek.shortName)}" style="object-position:${esc(item.objPos)};" /></div>`
+            : `<div class="ps2-dialog-thumb"><div class="ps2-monogram">${initialsOf(item.peek.shortName)}</div></div>`
+        }
+        <div class="ps2-dialog-heading-wrap">
+          <div class="ps2-chip-cluster">
+            ${renderSidePill(item.peek.side)}
+            ${item.lessonNums.slice(0, 4).map((n) => `<span class="ps2-lesson-tag">Lesson ${n}</span>`).join('')}
+          </div>
+          <h1 id="ps2-dialog-title" class="ps2-dialog-title">${esc(item.peek.shortName)}</h1>
+          <div class="ps2-dialog-role">${esc(item.peek.shortRole)}${item.peek.lifespan && !/\(\d{4}(?:\s*[–-]\s*\d{4})?\)/.test(item.peek.shortRole) ? ` &bull; ${esc(item.peek.lifespan)}` : ''}</div>
+          <div class="ps2-dialog-audio-row">
+            <button type="button" class="ps2-btn-secondary" onclick="window.speakVocabWord && window.speakVocabWord('${jsStr(speakName)}', this);">
+              <i class="fa-solid fa-volume-high" aria-hidden="true"></i>
+              <span>Say Name</span>
+            </button>
+            ${
+              hasKs2Audio
+                ? `<button type="button" class="ps2-read-aloud-btn" id="ps2-dialog-ks2-audio">
+                     <i class="fa-solid fa-volume-high" aria-hidden="true"></i>
+                     <span>Read Aloud</span>
+                   </button>`
+                : ''
+            }
+            ${
+              tour
+                ? `<button type="button" class="ps2-btn-primary" data-action="open-source-tour" data-tour-id="${esc(tour.id || '')}" onclick="this.closest('dialog')?.close();">
+                     <i class="fa-solid fa-headphones" aria-hidden="true"></i>
+                     <span>${isSolemn ? 'Archival Context' : 'Portrait Audio'}</span>
+                   </button>`
+                : ''
+            }
+            ${extHtml}
+          </div>
+        </div>
+        <form method="dialog" class="ps2-dialog-close-form">
+          <button type="submit" class="ps2-dialog-close" aria-label="Close details">&times;</button>
+        </form>
+      </div>
+      <div class="ps2-dialog-body">
+        <p style="margin:0; font-size:0.94rem; line-height:1.52; color:#1e293b;">${fmtRich(item.peek.peek)}</p>
+        <div class="ps2-dialog-fact-grid">
+          <div class="ps2-fact-box">
+            <span class="ps2-fact-label">${item.org ? 'Origins &amp; Purpose' : isKs2 ? 'Who they were' : 'What they wanted'}</span>
+            ${fmtRich(item.peek.wanted)}
+          </div>
+          <div class="ps2-fact-box amber">
+            <span class="ps2-fact-label">${isKs2 ? 'Why they mattered' : 'Key turning point'}</span>
+            ${fmtRich(item.peek.keyMove)}
+          </div>
+        </div>
+        ${distinctionBoxHtml}
+        ${limitationsBoxHtml}
+        ${pipelineHtml}
+        ${quotesHtml}
+        <details class="ps2-dialog-details">
+          <summary>
+            <span>${isKs2 ? 'More facts about this card' : 'Full background notes'}</span>
+            <i class="fa-solid fa-chevron-down" aria-hidden="true" style="font-size:0.75rem; color:#64748b;"></i>
+          </summary>
+          <div class="ps2-dialog-details-body">
+            ${item.raw.origins ? `<p><strong>Background:</strong> ${fmtRich(item.raw.origins)}</p>` : ''}
+            ${item.raw.bio && item.raw.bio !== item.raw.significance ? `<p><strong>Overview:</strong> ${fmtRich(item.raw.bio)}</p>` : ''}
+            ${item.raw.significance ? `<p><strong>Why they mattered:</strong> ${fmtRich(item.raw.significance)}</p>` : ''}
+            ${origBullets.length > 0 ? `<ul>${origBullets.map((b) => `<li>${fmtRich(b)}</li>`).join('')}</ul>` : ''}
+          </div>
+        </details>
+      </div>
+    `;
+
+    const dlgKs2Btn = dialogContentEl.querySelector('#ps2-dialog-ks2-audio');
+    if (dlgKs2Btn) {
+      dlgKs2Btn.addEventListener('click', () => playKs2CardAudio(unitId, item.raw.name, dlgKs2Btn));
+    }
+    if (extHtml) {
+      dialogContentEl.querySelectorAll('[data-action="open-extension-sheet"]').forEach((btn) => {
+        btn.addEventListener('click', () => dialogEl.close());
+      });
+    }
+
+    if (typeof dialogEl.showModal === 'function') {
+      dialogEl.showModal();
+    } else {
+      dialogEl.setAttribute('open', 'open');
+    }
+  };
+
+  const getFilteredItems = () => {
+    const q = uiState.searchQuery.trim().toLowerCase();
+    return enriched.filter((item) => {
+      if (uiState.typeFilter !== 'all') {
+        if (uiState.typeFilter === 'organisation' && !item.org) return false;
+        if (uiState.typeFilter === 'person' && item.org) return false;
+      }
+      if (useGroupFilters && uiState.groupFilter !== 'all' && item.groupKey !== uiState.groupFilter) {
+        return false;
+      }
+      if (!useGroupFilters && uiState.lessonFilter !== 'all' && !item.lessonNums.includes(uiState.lessonFilter)) {
+        return false;
+      }
+      if (q && !item.searchBlob.includes(q)) return false;
+      return true;
+    });
+  };
+
+  const renderCastMode = () => {
+    const visible = getFilteredItems();
+
+    const searchHtml = showSearch
+      ? `<div class="ps2-search-wrap">
+           <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+           <input type="search" class="ps2-search-input" id="ps2-search-input" value="${esc(uiState.searchQuery)}" placeholder="Search by name, role, or topic…" aria-label="Search key people" />
+         </div>`
+      : '';
+
+    const lessonSelectHtml = useLessonDropdown
+      ? `<select class="ps2-lesson-select" id="ps2-lesson-select" aria-label="Filter by lesson">
+           <option value="all" ${uiState.lessonFilter === 'all' ? 'selected' : ''}>All Lessons (${enriched.length})</option>
+           ${lessonFilters
+             .filter((lf) => lf.count > 0)
+             .map(
+               (lf) =>
+                 `<option value="${lf.index}" ${uiState.lessonFilter === lf.index ? 'selected' : ''}>${esc(lf.shortLabel)} (${lf.count})</option>`,
+             )
+             .join('')}
+         </select>`
+      : '';
+
+    const typeToggleHtml = hasOrgs
+      ? `<div class="ps2-type-pills" role="group" aria-label="Filter people or groups">
+           <button type="button" class="ps2-type-pill${uiState.typeFilter === 'all' ? ' active' : ''}" data-ps2-type="all">All (${enriched.length})</button>
+           <button type="button" class="ps2-type-pill${uiState.typeFilter === 'person' ? ' active' : ''}" data-ps2-type="person">People (${personCount})</button>
+           <button type="button" class="ps2-type-pill${uiState.typeFilter === 'organisation' ? ' active' : ''}" data-ps2-type="organisation">${isKs2 ? 'Groups' : 'Groups'} (${orgCount})</button>
+         </div>`
+      : '';
+
+    const toolbarHtml =
+      searchHtml || lessonSelectHtml || typeToggleHtml
+        ? `<div class="ps2-toolbar">${searchHtml}${lessonSelectHtml}${typeToggleHtml}</div>`
+        : '';
+
+    let pillBarHtml = '';
+    if (useGroupFilters) {
+      pillBarHtml = `
+        <div class="ps2-filter-bar" role="group" aria-label="Filter by era or topic">
+          <button type="button" class="ps2-filter-pill${uiState.groupFilter === 'all' ? ' active' : ''}" data-ps2-group="all">
+            <span>All</span><span class="ps2-filter-count">${enriched.length}</span>
+          </button>
+          ${groupOrder
+            .map((gk) => {
+              const meta = groupCounts.get(gk);
+              return `<button type="button" class="ps2-filter-pill${uiState.groupFilter === gk ? ' active' : ''}" data-ps2-group="${esc(gk)}">
+                <span>${esc(meta.label)}</span><span class="ps2-filter-count">${meta.count}</span>
+              </button>`;
+            })
+            .join('')}
+        </div>
+      `;
+    } else if (!useLessonDropdown && lessonFilters.some((lf) => lf.count > 0)) {
+      pillBarHtml = `
+        <div class="ps2-filter-bar" role="group" aria-label="Filter people by lesson">
+          <button type="button" class="ps2-filter-pill${uiState.lessonFilter === 'all' ? ' active' : ''}" data-ps2-filter="all">
+            <span>All</span><span class="ps2-filter-count">${enriched.length}</span>
+          </button>
+          ${lessonFilters
+            .filter((lf) => lf.count > 0)
+            .map(
+              (lf) => `
+            <button type="button" class="ps2-filter-pill${uiState.lessonFilter === lf.index ? ' active' : ''}" data-ps2-filter="${lf.index}">
+              <span>${esc(lf.shortLabel)}</span><span class="ps2-filter-count">${lf.count}</span>
+            </button>`,
+            )
+            .join('')}
+        </div>
+      `;
+    }
+
+    const activeFiltering =
+      uiState.searchQuery.trim() !== '' ||
+      uiState.typeFilter !== 'all' ||
+      uiState.groupFilter !== 'all' ||
+      uiState.lessonFilter !== 'all';
+
+    const resultsMetaHtml = activeFiltering
+      ? `<div class="ps2-results-meta">Showing ${visible.length} of ${enriched.length}</div>`
+      : '';
+
+    const cardsHtml =
+      visible.length === 0
+        ? `<div class="ps2-empty">
+             <p style="margin:0 0 12px 0; font-weight:700; color:#0f172a;">No matching people found</p>
+             <button type="button" class="ps2-btn-primary" id="ps2-reset-filters">Reset filters</button>
+           </div>`
+        : `<div class="ps2-grid">${visible
+            .map((item) => {
+              const aliases = Array.isArray(item.raw.aliases) ? item.raw.aliases.join('|') : '';
+              const speakName = item.peek.shortName.replace(/\([^)]*\)/g, '').trim();
+              const lessonTag =
+                item.lessonNums.length > 0 && item.lessonNums.length <= 3
+                  ? item.lessonNums.map((n) => `L${n}`).join('·')
+                  : '';
+              const portraitHtml = item.imgSrc
+                ? `<div class="ps2-portrait${item.logoFit ? ' is-logo' : ''}">
+                     ${item.logoFit ? '' : `<div class="ps2-portrait-ambient" style="background-image:url('${esc(item.imgSrc)}');"></div>`}
+                     <img src="${esc(item.imgSrc)}" alt="${esc(item.peek.shortName)}" loading="lazy" style="object-position:${esc(item.objPos)};"
+                       onload="if(!this.parentElement.classList.contains('is-logo') && this.naturalHeight > this.naturalWidth * 1.15){ this.parentElement.classList.add('is-tall'); }" />
+                     <div class="ps2-portrait-top">
+                       <div class="ps2-chip-cluster">
+                         ${lessonTag ? `<span class="ps2-lesson-tag">${esc(lessonTag)}</span>` : ''}
+                         ${renderSidePill(item.peek.side)}
+                       </div>
+                       ${renderListenButton(item, true)}
+                     </div>
+                   </div>`
+                : `<div class="ps2-portrait">
+                     <div class="ps2-monogram">${initialsOf(item.peek.shortName)}</div>
+                     <div class="ps2-portrait-top">
+                       <div class="ps2-chip-cluster">
+                         ${lessonTag ? `<span class="ps2-lesson-tag">${esc(lessonTag)}</span>` : ''}
+                         ${renderSidePill(item.peek.side)}
+                       </div>
+                       ${renderListenButton(item, true)}
+                     </div>
+                   </div>`;
+
+              const ks2AudioBtn = renderKs2AudioBtn(item);
+              const ks2ClueHtml =
+                isKs2 && item.raw.key_distinction
+                  ? `<div class="ps2-ks2-clue"><strong>Cool clue:</strong> ${fmtRich(extractKs2ShortHook(item.raw.key_distinction, 1, 18))}</div>`
+                  : '';
+
+              const showDate =
+                item.peek.lifespan && !/\(\d{4}(?:\s*[–-]\s*\d{4})?\)/.test(item.peek.shortRole);
+
+              return `
+                <article class="ps2-card" data-person-idx="${item.idx}" data-agent-name="${esc(item.raw.name)}" data-agent-aliases="${esc(aliases)}">
+                  ${portraitHtml}
+                  <div class="ps2-card-body">
+                    <div class="ps2-card-head">
+                      <h3 class="ps2-card-name">${esc(item.peek.shortName)}</h3>
+                      <button type="button" class="ps2-say-btn no-print" onclick="event.stopPropagation(); window.speakVocabWord && window.speakVocabWord('${jsStr(speakName)}', this);" title="Hear name spoken aloud" aria-label="Pronounce ${esc(item.peek.shortName)}">
+                        <i class="fa-solid fa-volume-high" aria-hidden="true"></i>
+                      </button>
+                    </div>
+                    <div class="ps2-card-meta">
+                      <strong>${esc(item.peek.shortRole)}</strong>${showDate ? ` &middot; ${esc(item.peek.lifespan)}` : ''}
+                    </div>
+                    ${
+                      item.peek.bullets.length > 0
+                        ? `<ul class="ps2-card-bullets">${item.peek.bullets.map((b) => `<li>${fmtRich(b)}</li>`).join('')}</ul>`
+                        : `<p style="margin:0; font-size:0.85rem; color:#1e293b; line-height:1.45;">${fmtRich(item.peek.peek)}</p>`
+                    }
+                    ${ks2ClueHtml}
+                  </div>
+                  <div class="ps2-card-footer${isSolemn && !ks2AudioBtn ? ' is-single' : ''}">
+                    ${
+                      ks2AudioBtn
+                        ? ks2AudioBtn
+                        : !isSolemn
+                          ? `<button type="button" class="ps2-btn-secondary" data-ps2-compare="${item.idx}">
+                               <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+                               <span>Compare</span>
+                             </button>`
+                          : ''
+                    }
+                    <button type="button" class="ps2-btn-primary" data-ps2-detail="${item.idx}">
+                      <span>Read more</span>
+                      <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </article>
+              `;
+            })
+            .join('')}</div>`;
+
+    const focusWasSearch = document.activeElement?.id === 'ps2-search-input';
+    const caretPos = focusWasSearch ? document.activeElement.selectionStart : null;
+
+    stageEl.innerHTML = `${toolbarHtml}${pillBarHtml}${resultsMetaHtml}${cardsHtml}`;
+
+    const searchEl = stageEl.querySelector('#ps2-search-input');
+    if (searchEl) {
+      if (focusWasSearch) {
+        searchEl.focus();
+        if (typeof caretPos === 'number') searchEl.setSelectionRange(caretPos, caretPos);
+      }
+      searchEl.addEventListener('input', (e) => {
+        uiState.searchQuery = e.target.value;
+        renderCastMode();
+      });
+    }
+
+    stageEl.querySelector('#ps2-lesson-select')?.addEventListener('change', (e) => {
+      const val = e.target.value;
+      uiState.lessonFilter = val === 'all' ? 'all' : Number(val);
+      renderCastMode();
+    });
+
+    stageEl.querySelectorAll('[data-ps2-type]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        uiState.typeFilter = btn.dataset.ps2Type || 'all';
+        renderCastMode();
+      });
+    });
+
+    stageEl.querySelectorAll('[data-ps2-group]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        uiState.groupFilter = btn.dataset.ps2Group || 'all';
+        renderCastMode();
+      });
+    });
+
+    stageEl.querySelectorAll('[data-ps2-filter]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const val = btn.dataset.ps2Filter;
+        uiState.lessonFilter = val === 'all' ? 'all' : Number(val);
+        renderCastMode();
+      });
+    });
+
+    stageEl.querySelector('#ps2-reset-filters')?.addEventListener('click', () => {
+      uiState.searchQuery = '';
+      uiState.typeFilter = 'all';
+      uiState.groupFilter = 'all';
+      uiState.lessonFilter = 'all';
+      renderCastMode();
+    });
+
+    stageEl.querySelectorAll('[data-ps2-detail]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const idx = Number(btn.dataset.ps2Detail);
+        if (enriched[idx]) openDetailModal(enriched[idx]);
+      });
+    });
+
+    stageEl.querySelectorAll('[data-ps2-ks2-audio]').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const item = enriched[Number(btn.dataset.ps2Ks2Audio)];
+        if (item) playKs2CardAudio(unitId, item.raw.name, btn);
+      });
+    });
+
+    stageEl.querySelectorAll('[data-ps2-compare]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const idx = Number(btn.dataset.ps2Compare);
+        const matchingPair = curatedPairs.find((p) => p.aIdx === idx || p.bIdx === idx);
+        if (matchingPair) {
+          uiState.compareA = matchingPair.aIdx;
+          uiState.compareB = matchingPair.bIdx;
+        } else {
+          uiState.compareA = idx;
+          uiState.compareB = enriched.find((e) => e.idx !== idx)?.idx ?? idx;
+        }
+        switchMode('compare');
+      });
+    });
+  };
+
+  const renderQuizMode = () => {
+    if (isSolemn) {
+      renderCastMode();
+      return;
+    }
+    const done = uiState.quizPos >= uiState.quizOrder.length;
+    if (done) {
+      const pct = Math.round((uiState.quizScore / Math.max(1, uiState.quizOrder.length)) * 100);
+      stageEl.innerHTML = `
+        <div class="ps2-quiz-shell">
+          <div class="ps2-quiz-summary">
+            <div class="ps2-eyebrow" style="margin-bottom:6px;">Round Complete</div>
+            <div class="ps2-quiz-score-big">${uiState.quizScore} / ${uiState.quizOrder.length}</div>
+            <p style="margin:0 0 18px 0; color:#475569; font-size:0.98rem;">
+              ${pct}% accuracy &bull; Best streak: ${uiState.quizBestStreak}
+            </p>
+            ${
+              uiState.quizMissed.length > 0
+                ? `<div style="max-width:480px; margin:0 auto 20px auto; text-align:left; background:#fffbeb; border:1px solid #fde68a; border-radius:10px; padding:12px 14px;">
+                     <strong style="display:block; font-size:0.78rem; text-transform:uppercase; letter-spacing:0.05em; color:#92400e; margin-bottom:6px;">Worth a second look</strong>
+                     <ul style="margin:0; padding-left:18px; font-size:0.86rem; color:#78350f;">
+                       ${uiState.quizMissed.map((mIdx) => `<li><strong>${esc(enriched[mIdx].peek.shortName)}</strong> — ${esc(enriched[mIdx].peek.shortRole)}</li>`).join('')}
+                     </ul>
+                   </div>`
+                : `<p style="color:#15803d; font-weight:700; margin:0 0 20px 0;">Clean sweep — you nailed every clue in this round!</p>`
+            }
+            <div style="display:inline-flex; gap:10px; flex-wrap:wrap; justify-content:center;">
+              <button type="button" class="ps2-btn-primary" id="ps2-quiz-restart" style="padding:10px 18px; font-size:0.88rem;">
+                <i class="fa-solid fa-rotate-right" aria-hidden="true"></i> Play Again
+              </button>
+              <button type="button" class="ps2-btn-secondary" id="ps2-quiz-to-cast" style="padding:10px 18px; font-size:0.88rem;">
+                Back to Cast
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+      stageEl.querySelector('#ps2-quiz-restart')?.addEventListener('click', () => {
+        uiState.quizOrder = pickQuizOrder();
+        uiState.quizPos = 0;
+        uiState.quizScore = 0;
+        uiState.quizAnswered = 0;
+        uiState.quizStreak = 0;
+        uiState.quizBestStreak = 0;
+        uiState.quizMissed = [];
+        prepareQuizOptions();
+        renderQuizMode();
+      });
+      stageEl.querySelector('#ps2-quiz-to-cast')?.addEventListener('click', () => switchMode('cast'));
+      return;
+    }
+
+    const targetIdx = uiState.quizOrder[uiState.quizPos];
+    const target = enriched[targetIdx];
+    const answered = uiState.quizSelectedIdx !== null;
+    const isCorrect = answered && uiState.quizSelectedIdx === targetIdx;
+    const blurPortrait = !uiState.quizAlwaysShowPortraits && !uiState.quizHintShown && !answered;
+
+    stageEl.innerHTML = `
+      <div class="ps2-quiz-shell">
+        <div class="ps2-quiz-hud">
+          <div class="ps2-quiz-stats">
+            <span>Question ${uiState.quizPos + 1} of ${uiState.quizOrder.length}</span>
+            <span>Score: ${uiState.quizScore}/${uiState.quizAnswered}</span>
+            <span class="ps2-streak-pill">Streak: ${uiState.quizStreak}</span>
+          </div>
+          <label class="ps2-hard-toggle">
+            <input type="checkbox" id="ps2-always-show-portraits" ${uiState.quizAlwaysShowPortraits ? 'checked' : ''} />
+            <span>Always show portraits</span>
+          </label>
+        </div>
+
+        <div class="ps2-quiz-card">
+          <div class="ps2-quiz-img-wrap${blurPortrait ? ' is-blurred' : ''}">
+            ${
+              target.imgSrc
+                ? `<img src="${esc(target.imgSrc)}" alt="${blurPortrait ? 'Mystery historical figure' : esc(target.peek.shortName)}" style="object-position:${esc(target.objPos)};${target.logoFit ? 'object-fit:contain;background:#fff;padding:14px;box-sizing:border-box;' : ''}" />`
+                : `<div class="ps2-monogram">${initialsOf(target.peek.shortName)}</div>`
+            }
+            ${
+              blurPortrait
+                ? `<div class="ps2-quiz-mystery">
+                     <i class="fa-solid fa-question" aria-hidden="true"></i>
+                     <span>Portrait hidden</span>
+                     <button type="button" class="ps2-quiz-peek-btn" id="ps2-quiz-peek-portrait">
+                       <i class="fa-solid fa-eye" aria-hidden="true"></i>
+                       <span>Peek Portrait Hint</span>
+                     </button>
+                   </div>`
+                : ''
+            }
+          </div>
+          <div>
+            <div class="ps2-quiz-q-eyebrow">
+              <span>Who Am I?</span>
+              ${target.lessonNums.length > 0 ? `<span class="ps2-lesson-tag">Lesson ${target.lessonNums[0]}</span>` : target.groupShort ? `<span class="ps2-lesson-tag">${esc(target.groupShort)}</span>` : ''}
+            </div>
+            <h2 class="ps2-quiz-clue">&ldquo;${esc(target.peek.whoClue)}&rdquo;</h2>
+            <div class="ps2-quiz-options">
+              ${uiState.quizCurrentOptions
+                .map((optIdx) => {
+                  const optItem = enriched[optIdx];
+                  let cls = 'ps2-quiz-opt';
+                  if (answered) {
+                    if (optIdx === targetIdx) cls += ' is-correct';
+                    else if (optIdx === uiState.quizSelectedIdx) cls += ' is-wrong';
+                  }
+                  return `<button type="button" class="${cls}" data-ps2-opt="${optIdx}" ${answered ? 'disabled' : ''}>${esc(optItem.peek.shortName)}</button>`;
+                })
+                .join('')}
+            </div>
+            ${
+              answered
+                ? `<div class="ps2-quiz-feedback ${isCorrect ? 'ok' : 'miss'}">
+                     <span><strong>${isCorrect ? 'Spot on!' : `That’s ${esc(target.peek.shortName)}.`}</strong> ${esc(target.peek.shortRole)}.</span>
+                     <button type="button" class="ps2-btn-primary" id="ps2-quiz-next">
+                       <span>${uiState.quizPos + 1 >= uiState.quizOrder.length ? 'See Results' : 'Next Person'}</span>
+                       <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                     </button>
+                   </div>`
+                : ''
+            }
+          </div>
+        </div>
+      </div>
+    `;
+
+    stageEl.querySelector('#ps2-always-show-portraits')?.addEventListener('change', (e) => {
+      uiState.quizAlwaysShowPortraits = Boolean(e.target.checked);
+      renderQuizMode();
+    });
+
+    stageEl.querySelector('#ps2-quiz-peek-portrait')?.addEventListener('click', () => {
+      uiState.quizHintShown = true;
+      renderQuizMode();
+    });
+
+    stageEl.querySelectorAll('[data-ps2-opt]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (uiState.quizSelectedIdx !== null) return;
+        const chosen = Number(btn.dataset.ps2Opt);
+        uiState.quizSelectedIdx = chosen;
+        uiState.quizAnswered++;
+        if (chosen === targetIdx) {
+          uiState.quizScore++;
+          uiState.quizStreak++;
+          if (uiState.quizStreak > uiState.quizBestStreak) uiState.quizBestStreak = uiState.quizStreak;
+        } else {
+          uiState.quizStreak = 0;
+          if (!uiState.quizMissed.includes(targetIdx)) uiState.quizMissed.push(targetIdx);
+        }
+        renderQuizMode();
+      });
+    });
+
+    stageEl.querySelector('#ps2-quiz-next')?.addEventListener('click', () => {
+      uiState.quizPos++;
+      prepareQuizOptions();
+      renderQuizMode();
+    });
+  };
+
+  const renderCompareMode = () => {
+    if (isSolemn) {
+      renderCastMode();
+      return;
+    }
+    const itemA = enriched[uiState.compareA] || enriched[0];
+    const itemB = enriched[uiState.compareB] || enriched[Math.min(1, enriched.length - 1)];
+
+    const activePair = curatedPairs.find(
+      (p) =>
+        (p.aIdx === itemA.idx && p.bIdx === itemB.idx) ||
+        (p.aIdx === itemB.idx && p.bIdx === itemA.idx),
+    );
+
+    const takeawayBadge = activePair ? activePair.badge : isKs2 ? 'Spot the Difference' : 'Quick Contrast';
+    const takeawayText = activePair
+      ? activePair.takeaway
+      : `${itemA.peek.shortName} (${itemA.peek.side.label}): ${itemA.peek.keyMove} Meanwhile, ${itemB.peek.shortName} (${itemB.peek.side.label}): ${itemB.peek.keyMove}`;
+
+    const renderCol = (item) => {
+      const tour = getPortraitAudioForPerson(item.raw, unitId);
+      const showDate =
+        item.peek.lifespan && !/\(\d{4}(?:\s*[–-]\s*\d{4})?\)/.test(item.peek.shortRole);
+      return `
+        <article class="ps2-compare-col">
+          <div class="ps2-compare-hero">
+            ${
+              item.imgSrc
+                ? `<div class="ps2-compare-thumb${item.logoFit ? ' is-logo' : ''}"><img src="${esc(item.imgSrc)}" alt="${esc(item.peek.shortName)}" style="object-position:${esc(item.objPos)};" /></div>`
+                : `<div class="ps2-compare-thumb"><div class="ps2-monogram" style="font-size:1.5rem;">${initialsOf(item.peek.shortName)}</div></div>`
+            }
+            <div style="flex:1; min-width:0;">
+              <div class="ps2-chip-cluster">
+                ${renderSidePill(item.peek.side)}
+                ${item.lessonNums.slice(0, 2).map((n) => `<span class="ps2-lesson-tag">L${n}</span>`).join('')}
+              </div>
+              <h3 class="ps2-compare-name">${esc(item.peek.shortName)}</h3>
+              ${showDate ? `<div class="ps2-compare-dates">${esc(item.peek.lifespan)}</div>` : ''}
+              ${tour ? `<div style="margin-top:6px;">${renderListenButton(item, false)}</div>` : ''}
+            </div>
+          </div>
+          <div class="ps2-compare-rows">
+            <div class="ps2-compare-row">
+              <span class="ps2-compare-row-label">Role</span>
+              <div class="ps2-compare-row-val"><strong>${esc(item.peek.shortRole)}</strong></div>
+            </div>
+            <div class="ps2-compare-row">
+              <span class="ps2-compare-row-label">${item.org ? 'Origins &amp; Purpose' : isKs2 ? 'Who they were' : 'What they wanted'}</span>
+              <div class="ps2-compare-row-val">${fmtRich(item.peek.wanted)}</div>
+            </div>
+            <div class="ps2-compare-row">
+              <span class="ps2-compare-row-label">${isKs2 ? 'Why they mattered' : 'Key turning point'}</span>
+              <div class="ps2-compare-row-val">${fmtRich(item.peek.keyMove)}</div>
+            </div>
+          </div>
+        </article>
+      `;
+    };
+
+    const optionsHtml = (selectedIdx) =>
+      enriched
+        .map(
+          (item) =>
+            `<option value="${item.idx}" ${item.idx === selectedIdx ? 'selected' : ''}>${esc(item.peek.shortName)}</option>`,
+        )
+        .join('');
+
+    stageEl.innerHTML = `
+      ${
+        curatedPairs.length > 0
+          ? `<div class="ps2-compare-pairs" role="group" aria-label="Commonly confused pairs">
+               <span class="ps2-pair-label">Quick pairs:</span>
+               ${curatedPairs
+                 .map(
+                   (p, i) => `
+                 <button type="button" class="ps2-pair-chip${activePair === p ? ' active' : ''}" data-ps2-pair="${i}">
+                   ${esc(p.label)}
+                 </button>`,
+                 )
+                 .join('')}
+             </div>`
+          : ''
+      }
+      <div class="ps2-compare-pickers">
+        <select class="ps2-compare-select" id="ps2-pick-a" aria-label="First person to compare">${optionsHtml(itemA.idx)}</select>
+        <span class="ps2-vs-badge" aria-hidden="true">VS</span>
+        <select class="ps2-compare-select" id="ps2-pick-b" aria-label="Second person to compare">${optionsHtml(itemB.idx)}</select>
+      </div>
+      <div class="ps2-compare-takeaway">
+        <span class="ps2-compare-takeaway-badge">${esc(takeawayBadge)}</span>
+        <p>${esc(takeawayText)}</p>
+      </div>
+      <div class="ps2-compare-grid">
+        ${renderCol(itemA)}
+        ${renderCol(itemB)}
+      </div>
+    `;
+
+    stageEl.querySelectorAll('[data-ps2-pair]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const pair = curatedPairs[Number(btn.dataset.ps2Pair)];
+        if (!pair) return;
+        uiState.compareA = pair.aIdx;
+        uiState.compareB = pair.bIdx;
+        renderCompareMode();
+      });
+    });
+
+    stageEl.querySelector('#ps2-pick-a')?.addEventListener('change', (e) => {
+      uiState.compareA = Number(e.target.value);
+      renderCompareMode();
+    });
+
+    stageEl.querySelector('#ps2-pick-b')?.addEventListener('change', (e) => {
+      uiState.compareB = Number(e.target.value);
+      renderCompareMode();
+    });
+  };
+
+  const renderActiveMode = () => {
+    shell.querySelectorAll('[data-ps2-mode]').forEach((btn) => {
+      const isActive = btn.dataset.ps2Mode === uiState.mode;
+      btn.classList.toggle('active', isActive);
+      btn.setAttribute('aria-selected', String(isActive));
+    });
+    if (uiState.mode === 'quiz' && !isSolemn) renderQuizMode();
+    else if (uiState.mode === 'compare' && !isSolemn) renderCompareMode();
+    else renderCastMode();
+  };
+
+  const switchMode = (nextMode) => {
+    if (isSolemn && nextMode !== 'cast') return;
+    uiState.mode = nextMode;
+    renderActiveMode();
+  };
+
+  shell.querySelectorAll('[data-ps2-mode]').forEach((btn) => {
+    btn.addEventListener('click', () => switchMode(btn.dataset.ps2Mode));
+  });
+
+  window.focusPeopleStudioV2Card = (personName) => {
+    uiState.mode = 'cast';
+    uiState.searchQuery = '';
+    uiState.typeFilter = 'all';
+    uiState.groupFilter = 'all';
+    uiState.lessonFilter = 'all';
+    renderActiveMode();
+    const target = matchPersonByName(individuals, personName);
+    if (!target) return;
+    const targetCard = Array.from(stageEl.querySelectorAll('.ps2-card')).find(
+      (el) => (el.dataset.agentName || '').toLowerCase() === String(target.name || '').toLowerCase(),
+    );
+    if (targetCard) {
+      targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      targetCard.classList.add('ps2-highlight-ring');
+      setTimeout(() => targetCard.classList.remove('ps2-highlight-ring'), 2600);
+    }
+  };
+
+  renderActiveMode();
+
+  // Hydrate Portrait Audio badges, Go Deeper extensions, and KS2 Read Aloud MP3s without blocking first paint
+  if (unitId && !isUnitSourceToursLoaded(unitId)) {
+    preloadUnitSourceTours(unitId).then((loaded) => {
+      if (loaded && shell.isConnected) renderActiveMode();
+    });
+  }
+  if (!isKs2) {
+    preloadExtensionIndex().catch(() => {});
+  } else if (!ks2AudioMap) {
+    loadKs2AudioManifest().then(() => {
+      if (shell.isConnected && uiState.mode === 'cast') renderCastMode();
+    });
+  }
+}

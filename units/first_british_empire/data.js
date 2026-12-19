@@ -13267,7 +13267,9 @@ export default {
         "Organised Nanny Town’s communal mountain farms, abeng lookout networks, and guerrilla ambushes against colonial militias.",
         "Forced King George II’s empire to recognise Maroon independence by treaty in 1739, eighty-plus years before parliamentary abolition."
       ],
-      "key_distinction": "Jamaica’s only female National Hero—proving enslaved Africans won freedom for themselves long before Westminster voted for abolition."
+      "key_distinction": "Jamaica’s only female National Hero—proving enslaved Africans won freedom for themselves long before Westminster voted for abolition.",
+      "image": "/images/aqa_migration_empires/ki_queen_nanny.jpg",
+      "image_position": "center 25%"
     },
     {
       "entity_type": "person",

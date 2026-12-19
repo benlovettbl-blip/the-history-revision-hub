@@ -6097,8 +6097,8 @@
       "name": "The Venerable Bede",
       "lifespan": "c. AD 673 – AD 735",
       "role": "Northumbrian Monk, Scientist & \"Father of English History\" at Jarrow Monastery",
-      "image": "/units/ks2_anglo_saxons_vikings/assets/st_pauls_church_jarrow_bede.jpg",
-      "image_position": "center 42%",
+      "image": "/images/callsigns/the-venerable-bede.jpg",
+      "image_position": "center 25%",
       "origins": "Entered the twin Northumbrian monastery of Wearmouth-Jarrow at age seven and spent his whole life praying, teaching, studying astronomy and tides, and writing inside one of Europe's finest libraries.",
       "significance": "Completed his History of the English Church and People in AD 731 — our richest written primary source for Anglo-Saxon migration, kingdoms, and Christian conversion — and popularised counting historical years using Anno Domini (\"AD\").",
       "achievements": [

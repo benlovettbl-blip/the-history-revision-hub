@@ -171,7 +171,8 @@ const UNIT_DATA = {
       "category": "Part 1",
       "role": "Defender of Wessex & Danelaw Treaty Maker",
       "significance": "Halted the Great Heathen Army at Edington (878), built the burh defence network, and negotiated the Watling Street frontier.",
-      "portrait": "/images/aqa_migration_empires/ki_alfred_the_great.jpg"
+      "image": "/units/ks2_crime_and_punishment/assets/ki_alfred_the_great.jpg",
+      "image_position": "center 22%"
     },
     {
       "id": "ki_cnut_emma",
@@ -180,7 +181,8 @@ const UNIT_DATA = {
       "category": "Part 1",
       "role": "Co-Architects of the North Sea Empire",
       "significance": "Emma bridged Anglo-Saxon, Danish, and Norman royal houses while Cnut ruled England, Denmark, and Norway peacefully across the North Sea.",
-      "portrait": "/images/aqa_migration_empires/ki_king_cnut_emma.jpg"
+      "image": "/images/aqa_migration_empires/ki_king_cnut_emma.jpg",
+      "image_position": "center 28%"
     },
     {
       "id": "ki_henry_ii",
@@ -189,7 +191,8 @@ const UNIT_DATA = {
       "category": "Part 1",
       "role": "Founders of the Angevin Empire",
       "significance": "Forged a cross-Channel domain from the Scottish borders and Dublin Pale to the Pyrenees, before feuds weakened Plantagenet control.",
-      "portrait": "/images/aqa_migration_empires/ki_eleanor_aquitaine.jpg"
+      "image": "/images/aqa_migration_empires/ki_eleanor_aquitaine.jpg",
+      "image_position": "center 22%"
     },
     {
       "id": "ki_aoife",
@@ -198,7 +201,8 @@ const UNIT_DATA = {
       "category": "Part 1",
       "role": "Leinster Royal Heiress in 1170 Invasion of Ireland",
       "significance": "Daughter of exiled Irish king Dermot MacMurrough whose marriage alliance to Strongbow anchored Anglo-Norman settlement in Leinster.",
-      "portrait": "/images/aqa_migration_empires/l03_b3_strongbow_aoife_maclise.jpg"
+      "image": "/images/aqa_migration_empires/l03_b3_strongbow_aoife_maclise.jpg",
+      "image_position": "center 18%"
     },
     {
       "id": "ki_john",
@@ -207,7 +211,8 @@ const UNIT_DATA = {
       "category": "Part 1",
       "role": "Monarch Who Lost Normandy and Sealed Magna Carta",
       "significance": "Military defeats in Normandy (1204) and at Bouvines (1214) cut off French feudal estates and focused barons on English government.",
-      "portrait": "/images/aqa_migration_empires/ki_king_john.jpg"
+      "image": "/images/ks3_med7/med7_l4_cameo_king_john_portrait.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "ki_henry_v",
@@ -216,7 +221,8 @@ const UNIT_DATA = {
       "category": "Part 1",
       "role": "Agincourt Victor & English-Language Monarch",
       "significance": "Won Agincourt (1415), became French heir in 1420, and pioneered royal English correspondence during the Hundred Years’ War.",
-      "portrait": "/images/aqa_migration_empires/ki_henry_v.jpg"
+      "image": "/images/aqa_migration_empires/ki_henry_v.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "ki_joan",
@@ -225,7 +231,8 @@ const UNIT_DATA = {
       "category": "Part 1",
       "role": "French Peasant Leader Who Turned the Hundred Years’ War",
       "significance": "Relieved besieged Orléans in 1429, sparking French royal revival that stripped England of Gascony by 1453.",
-      "portrait": "/images/aqa_migration_empires/l04_s2_joan_of_arc_orleans.jpg"
+      "image": "/images/aqa_migration_empires/l04_s2_joan_of_arc_orleans.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "ki_hawkins",
@@ -234,7 +241,8 @@ const UNIT_DATA = {
       "category": "Part 2",
       "role": "Elizabethan Privateer & Slave Trade Pioneer",
       "significance": "Backed by Elizabeth I, seized West African captives from 1562 onward to sell into the Spanish Caribbean, launching English slave trafficking.",
-      "portrait": "/images/aqa_migration_empires/ki_john_hawkins.jpg"
+      "image": "/images/aqa_migration_empires/ki_john_hawkins.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "ki_equiano",
@@ -243,7 +251,8 @@ const UNIT_DATA = {
       "category": "Part 2",
       "role": "Formerly Enslaved Sailor, Author & Abolitionist",
       "significance": "Exposed Middle Passage horrors and Black London civic life in his 1789 autobiography, transforming British opposition to slavery.",
-      "portrait": "/images/aqa_migration_empires/ki_olaudah_equiano.jpg"
+      "image": "/images/aqa_migration_empires/ki_olaudah_equiano.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "ki_queen_nanny",
@@ -252,7 +261,8 @@ const UNIT_DATA = {
       "category": "Part 2",
       "role": "Military & Spiritual Leader of Windward Maroons",
       "significance": "Defended free Blue Mountain towns in Jamaica through guerrilla warfare until British governors signed the 1739–40 peace treaty.",
-      "portrait": "/images/aqa_migration_empires/ki_queen_nanny.jpg"
+      "image": "/images/aqa_migration_empires/ki_queen_nanny.jpg",
+      "image_position": "center 25%"
     },
     {
       "id": "ki_mary_prince",
@@ -261,7 +271,7 @@ const UNIT_DATA = {
       "category": "Part 2",
       "role": "Autobiographer Exposing Caribbean Sugar & Salt Slavery",
       "significance": "Her 1831 London narrative became the first account published in Britain by a Black woman born into slavery, attacking British sugar habits.",
-      "portrait": "/images/aqa_migration_empires/l05_s2_mary_prince_cover_1831.jpg"
+      "image": null
     },
     {
       "id": "ki_matoaka",
@@ -270,7 +280,8 @@ const UNIT_DATA = {
       "category": "Part 2",
       "role": "Powhatan Envoy Between Indigenous Virginia & Jamestown",
       "significance": "Helped sustain early Jamestown trade and brokered Anglo-Powhatan diplomacy before travelling to Jacobean London in 1616.",
-      "portrait": "/images/aqa_migration_empires/l06_s1_pocahontas_engraving_1616.jpg"
+      "image": "/images/aqa_migration_empires/l06_s1_pocahontas_engraving_1616.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "ki_raleigh",
@@ -279,7 +290,8 @@ const UNIT_DATA = {
       "category": "Part 2",
       "role": "Elizabethan Courtier & Colonisation Promoter",
       "significance": "Named Virginia and funded the 1585–87 Roanoke voyages, proving individual courtiers needed merchant companies to hold colonies.",
-      "portrait": "/images/aqa_migration_empires/ki_walter_raleigh.jpg"
+      "image": "/images/aqa_migration_empires/ki_walter_raleigh.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "ki_washington",
@@ -288,7 +300,8 @@ const UNIT_DATA = {
       "category": "Part 2",
       "role": "Continental Army Commander & First US President",
       "significance": "Kept rebel resistance alive from 1775 to the 1781 Franco-American victory at Yorktown, ending Britain’s Thirteen Colonies.",
-      "portrait": "/images/aqa_migration_empires/ki_george_washington.jpg"
+      "image": "/images/aqa_migration_empires/ki_george_washington.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "ki_clive",
@@ -297,7 +310,8 @@ const UNIT_DATA = {
       "category": "Part 3",
       "role": "East India Company Commander & Bengal Victor",
       "significance": "Won Plassey (1757) and secured the 1765 Diwani tax grant, turning the East India Company from merchant trader into subcontinent ruler.",
-      "portrait": "/images/aqa_migration_empires/ki_robert_clive.jpg"
+      "image": "/images/aqa_migration_empires/ki_robert_clive.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "ki_hastings",
@@ -306,7 +320,8 @@ const UNIT_DATA = {
       "category": "Part 3",
       "role": "First Governor-General of Bengal",
       "significance": "Overhauled Company courts and tariffs after 1773 before facing Edmund Burke’s seven-year parliamentary impeachment trial.",
-      "portrait": "/images/aqa_migration_empires/l09_b5_warren_hastings_portrait.jpg"
+      "image": "/images/aqa_migration_empires/l09_b5_warren_hastings_portrait.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "ki_lakshmibai",
@@ -315,7 +330,8 @@ const UNIT_DATA = {
       "category": "Part 3",
       "role": "Queen & Resistance Leader of the 1857 Rebellion",
       "significance": "Defied Dalhousie’s Doctrine of Lapse and led troops on horseback during 1857–58, becoming an enduring icon of anti-colonial resistance.",
-      "portrait": "/images/aqa_migration_empires/ki_rani_lakshmibai.jpg"
+      "image": "/images/aqa_migration_empires/ki_rani_lakshmibai.jpg",
+      "image_position": "center 18%"
     },
     {
       "id": "ki_rhodes",
@@ -324,7 +340,8 @@ const UNIT_DATA = {
       "category": "Part 3",
       "role": "Diamond Monopolist & Southern African Expansionist",
       "significance": "Exploited Kimberley diamonds and Ndebele lands while dreaming of a Cape-to-Cairo empire, helping trigger the 1899 Boer War.",
-      "portrait": "/images/aqa_migration_empires/ki_cecil_rhodes.jpg"
+      "image": "/images/aqa_migration_empires/ki_cecil_rhodes.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "ki_hobhouse",
@@ -333,7 +350,8 @@ const UNIT_DATA = {
       "category": "Part 3",
       "role": "Humanitarian Investigator of Boer War Camps",
       "significance": "Exposed starvation and typhoid killing thousands of women and children in Bloemfontein camps in 1901, shaking Victorian imperial confidence.",
-      "portrait": "/images/aqa_migration_empires/l11_s5_emily_hobhouse_bloemfontein.jpg"
+      "image": "/images/aqa_migration_empires/l11_s5_emily_hobhouse_bloemfontein.jpg",
+      "image_position": "center 22%"
     },
     {
       "id": "ki_naoroji",
@@ -342,7 +360,8 @@ const UNIT_DATA = {
       "category": "Part 3",
       "role": "Indian Economist, Congress Co-Founder & First Asian MP",
       "significance": "Elected to Westminster in 1892 while documenting how Raj taxation drained Indian wealth and fuelled Victorian famines.",
-      "portrait": "/images/aqa_migration_empires/ki_dadabhai_naoroji.jpg"
+      "image": "/images/dadabhai_naoroji.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "ki_zangwill",
@@ -351,7 +370,8 @@ const UNIT_DATA = {
       "category": "Part 3",
       "role": "Whitechapel Author & Defender of Immigrant Cities",
       "significance": "Born to Eastern European Jewish parents, celebrated London’s diverse urban culture while opposing the exclusionary 1905 Aliens Act.",
-      "portrait": "/images/aqa_migration_empires/ki_israel_zangwill.jpg"
+      "image": "/images/aqa_migration_empires/ki_israel_zangwill.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "ki_gandhi",
@@ -360,7 +380,8 @@ const UNIT_DATA = {
       "category": "Part 4",
       "role": "Architect of Non-Violent Indian Independence",
       "significance": "Led boycotts, homespun cloth campaigns, and the 1930 Salt March, convincing Britain by 1947 that colonial rule could no longer hold.",
-      "portrait": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg"
+      "image": "/images/aqa_migration_empires/ki_mahatma_gandhi_1931.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "ki_nkrumah_kenyatta",
@@ -369,7 +390,8 @@ const UNIT_DATA = {
       "category": "Part 4",
       "role": "African Independence Leaders (Ghana 1957 & Kenya 1963)",
       "significance": "Both moved from British colonial imprisonment to lead post-Suez African decolonisation across West and East Africa.",
-      "portrait": "/images/aqa_migration_empires/l13_b5_kwame_nkrumah_ghana.jpg"
+      "image": "/images/aqa_migration_empires/l13_b5_kwame_nkrumah_ghana.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "ki_claudia_jones",
@@ -378,7 +400,8 @@ const UNIT_DATA = {
       "category": "Part 4",
       "role": "Journalist & Founder of London’s Caribbean Carnival",
       "significance": "Founded the West Indian Gazette in Brixton (1958) and launched Carnival (1959) to counter racist violence after the Windrush arrival.",
-      "portrait": "/images/aqa_migration_empires/ki_claudia_jones.jpg"
+      "image": "/images/aqa_migration_empires/ki_claudia_jones.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "ki_jayaben_desai",
@@ -387,7 +410,8 @@ const UNIT_DATA = {
       "category": "Part 4",
       "role": "Ugandan-Asian Striker Leading the 1976–78 Grunwick Dispute",
       "significance": "Rallied migrant women workers and nationwide trade unions against racism and low pay, shaping workplace civil rights in Britain.",
-      "portrait": "/images/aqa_migration_empires/ki_jayaben_desai.jpg"
+      "image": "/images/aqa_migration_empires/ki_jayaben_desai.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "ki_thatcher",
@@ -396,7 +420,8 @@ const UNIT_DATA = {
       "category": "Part 4",
       "role": "Prime Minister During the 1982 Falklands War & Apartheid Rows",
       "significance": "Sent the 1982 Task Force to recapture the Falklands while clashing with Commonwealth nations over South African sanctions and Bruges EU debates.",
-      "portrait": "/images/aqa_migration_empires/ki_margaret_thatcher.jpg"
+      "image": "/images/aqa_migration_empires/ki_margaret_thatcher.jpg",
+      "image_position": "center 20%"
     }
   ],
   "lessons": [

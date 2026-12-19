@@ -459,14 +459,15 @@
       "role": "Leader of the 1976–78 \"Strikers in Saris\" Grunwick Dispute",
       "lifespan": "1933–2010",
       "entity_type": "person",
-      "image": null,
+      "image": "/images/aqa_migration_empires/ki_jayaben_desai.jpg",
       "achievements": [
         "Born in Gujarat and expelled from Uganda in 1967, worked long film-processing shifts at Grunwick in Willesden, North London.",
         "Led South Asian women workers walking out in August 1976 over compulsory overtime, miserable pay, and workplace dignity.",
         "Rallied 20,000 supportive Yorkshire miners and postmen to her picket gates before staging a nine-day TUC hunger strike."
       ],
       "significance": "Reshaped white male British trade unions by placing Asian working women at the forefront of collective workplace rights.",
-      "exam_distinction": "Balance the 1978–79 Winter of Discontent narrative with Desai’s courageous human-dignity struggle at Grunwick."
+      "exam_distinction": "Balance the 1978–79 Winter of Discontent narrative with Desai’s courageous human-dignity struggle at Grunwick.",
+      "image_position": "center 20%"
     },
     {
       "id": "aqa_pp_ki_thatcher",

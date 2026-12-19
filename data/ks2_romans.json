@@ -6061,8 +6061,8 @@
       "name": "Julius Caesar",
       "lifespan": "100 BC – 44 BC",
       "role": "Roman General Who Led the First Expeditions to Britain (55 & 54 BC)",
-      "image": "/units/ks2_romans/assets/celtic_gold_stater_coin.jpg",
-      "image_position": "center 30%",
+      "image": "/images/ocr_ancient/cleo_caesar_tusculum.jpg",
+      "image_position": "center 20%",
       "origins": "Ambitious Roman general who conquered Gaul (modern France) and looked across the English Channel towards southern Britain.",
       "significance": "Led two reconnaissance expeditions to Kent in 55 BC and 54 BC and wrote the earliest surviving eyewitness account of Iron Age British tribes and war chariots.",
       "achievements": [
@@ -6109,8 +6109,8 @@
       "name": "Emperor Hadrian",
       "lifespan": "AD 76 – AD 138",
       "role": "Roman Emperor Who Ordered the 73-Mile Northern Frontier Wall (AD 122)",
-      "image": "/units/ks2_romans/assets/hadrians_wall_housesteads_crags.jpg",
-      "image_position": "center 42%",
+      "image": "/units/ks2_romans/assets/ki_emperor_hadrian_bust.jpg",
+      "image_position": "center 22%",
       "origins": "Widely travelled Roman Emperor who toured the frontiers of his vast empire in person rather than staying in Rome.",
       "significance": "Visited Britain in AD 122 and ordered Roman legionaries to build a 73-mile (80-Roman-mile) stone frontier wall from the River Tyne to the Solway Firth.",
       "achievements": [

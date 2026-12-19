@@ -72,7 +72,7 @@
       "lifespan": "1819 – 1901",
       "role": "Queen of the United Kingdom (1837–1901) & Empress of India (from 1876)",
       "image": "/images/ks3_sbe/sbe_l3_b4_queen_victoria_empress_bassano.jpg",
-      "image_position": "centre 18%",
+      "image_position": "center 18%",
       "origins": "Constitutional monarch whose sixty-three-year reign spanned the height of Britain’s industrial, naval, and territorial dominance across a quarter of the globe.",
       "significance": "Inaugurated the 1851 Great Exhibition celebrating Britain as the \"Workshop of the World\", assumed direct Crown sovereignty over India after the 1857 Rebellion, and was proclaimed Empress of India (Kaisar-i-Hind) in 1876.",
       "achievements": [
@@ -104,7 +104,7 @@
       "lifespan": "1812 – 1860",
       "role": "Governor-General of India (1848–1856)",
       "image": "/images/ks3_sbe/sbe_l3_b0_lord_dalhousie_watson_gordon.jpg",
-      "image_position": "centre 18%",
+      "image_position": "center 18%",
       "origins": "Aggressive Scottish moderniser and East India Company Governor-General who combined railway and telegraph construction with sweeping territorial annexations.",
       "significance": "Enforced the controversial \"Doctrine of Lapse\"—seizing Hindu princely states lacking a biological male heir—and annexed wealthy Awadh in 1856, directly provoking the 1857 Indian Rebellion.",
       "achievements": [
@@ -122,7 +122,7 @@
       "lifespan": "1828 – 1858",
       "role": "Sovereign Queen of Jhansi & Commander in the 1857 Indian Rebellion",
       "image": "/images/ks3_sbe/sbe_l3_cameo_rani_lakshmibai_equestrian.jpg",
-      "image_position": "centre 18%",
+      "image_position": "center 18%",
       "origins": "Twenty-two-year-old Maratha queen whose principality of Jhansi in central India was annexed by Lord Dalhousie under the Doctrine of Lapse after her husband died leaving an adopted son.",
       "significance": "Emerged alongside Mughal Emperor Bahadur Shah II as the most celebrated military commander of the 1857–58 Uprising, leading rebel cavalry from horseback until her death in battle at Gwalior in June 1858.",
       "achievements": [
@@ -140,7 +140,7 @@
       "lifespan": "c. 1826 – 1884",
       "role": "King of the Zulu Kingdom (1873–1879)",
       "image": "/images/cetshwayo_king_of_zulus.jpg",
-      "image_position": "centre 28%",
+      "image_position": "center 28%",
       "origins": "Ruler of the sovereign Zulu Kingdom in southern Africa who resisted British confederation demands when imperial troops invaded Zululand in January 1879.",
       "significance": "His disciplined regiments inflicted one of the heaviest defeats ever suffered by a modern British colonial army at the Battle of Isandlwana (1879), before heavier British artillery and rapid-fire rifles overwhelmed Ulundi.",
       "achievements": [
@@ -157,7 +157,7 @@
       "lifespan": "1865 – 1936",
       "role": "Bombay-Born British Author & Poet of High Imperialism",
       "image": "/images/ks3_sbe/sbe_l4_b3_rudyard_kipling_portrait.jpg",
-      "image_position": "centre 20%",
+      "image_position": "center 20%",
       "origins": "Influential Victorian writer and poet whose stories and verse celebrated British soldiers and administrators across the Empire.",
       "significance": "Published \"The White Man’s Burden\" in February 1899, exemplifying the paternalistic racial ideology that disguised violent colonial conquest and raw-material extraction as a moral \"civilising mission\".",
       "achievements": [
@@ -171,7 +171,7 @@
       "lifespan": "1853 – 1902",
       "role": "De Beers Diamond Magnate & Prime Minister of the Cape Colony (1890–1896)",
       "image": "/images/ks3_sbe/sbe_l4_cameo_cecil_rhodes_portrait.jpg",
-      "image_position": "centre 18%",
+      "image_position": "center 18%",
       "origins": "Ruthless British mining financier who monopolised Kimberley diamond production and used his Chartered British South Africa Company to annex vast tracts of southern Africa.",
       "significance": "Championed an unbroken \"Cape to Cairo\" strip of British territory—immortalised in Punch’s 1892 \"Rhodes Colossus\" cartoon—illustrating how private corporate plunder and imperial expansion worked hand in hand.",
       "achievements": [
@@ -187,8 +187,8 @@
       ],
       "lifespan": "1825 – 1917",
       "role": "Indian Economist, Nationalist Leader & First Asian British MP (1892)",
-      "image": "/images/ks3_sbe/sbe_l5_b3_dadabhai_naoroji_portrait.jpg",
-      "image_position": "centre 18%",
+      "image": "/images/dadabhai_naoroji.jpg",
+      "image_position": "center 18%",
       "origins": "Bombay scholar, co-founder of the Indian National Congress, and Liberal MP for Finsbury Central who used official British trade and tax records to critique the Raj.",
       "significance": "Formulated the landmark \"Drain of Wealth\" thesis (from 1867), proving that Britain extracted millions of pounds in Indian peasant taxes annually to pay London salaries, pensions, and wars—leaving India vulnerable to devastating famines such as 1876–78.",
       "achievements": [
@@ -203,7 +203,7 @@
       "lifespan": "1873 – 1924",
       "role": "Investigative Journalist & Co-Founder of the Congo Reform Association",
       "image": "/images/ks3_sbe/sbe_ki8_ed_morel_portrait.jpg",
-      "image_position": "centre 18%",
+      "image_position": "center 18%",
       "origins": "Shipping clerk at Antwerp docks who noticed vessels arriving from King Leopold II’s Congo Free State packed with valuable rubber and ivory, yet sailing back carrying only rifles, ammunition, and chains.",
       "significance": "Exposed the state-backed forced-labour terror, hostage-taking, and mutilations in Leopold II’s Congo Free State, leading twentieth-century Europe’s first mass international human-rights campaign.",
       "achievements": [
@@ -220,8 +220,8 @@
       ],
       "lifespan": "1869 – 1948",
       "role": "Leader of the Indian Independence Movement & Pioneer of Non-Violent Protest",
-      "image": "/images/aqa_migration_empires/l13_banner_gandhi_salt_march_1930.jpg",
-      "image_position": "centre 22%",
+      "image": "/images/aqa_migration_empires/ki_mahatma_gandhi_1931.jpg",
+      "image_position": "center 20%",
       "origins": "Trained as a lawyer in London and shaped by civil rights campaigning in South Africa before returning to India in 1915 to transform the Indian National Congress into a mass movement.",
       "significance": "Used peaceful non-cooperation and the 1930 Salt March to expose the moral and economic injustice of British rule, uniting millions across caste and religious lines.",
       "achievements": [
@@ -238,7 +238,7 @@
       "lifespan": "1909 – 1972",
       "role": "First Prime Minister & President of Independent Ghana (1957)",
       "image": "/images/aqa_migration_empires/l13_b5_kwame_nkrumah_ghana.jpg",
-      "image_position": "centre 20%",
+      "image_position": "center 20%",
       "origins": "Educated in the United States and London, where he helped organise the 1945 Pan-African Congress in Manchester before returning to lead mass strikes and positive-action campaigns in the Gold Coast.",
       "significance": "Led Ghana to independence in March 1957 as the first Black African colony south of the Sahara to win freedom from European rule, inspiring liberation movements across the continent.",
       "achievements": [
@@ -255,7 +255,7 @@
       "lifespan": "c. 1897 – 1978",
       "role": "Kenyan Nationalist Leader & First Prime Minister of Kenya (1963)",
       "image": "/images/aqa_migration_empires/l13_s3_jomo_kenyatta_kenya.jpg",
-      "image_position": "centre 20%",
+      "image_position": "center 20%",
       "origins": "Spokesman for Kikuyu land rights in London during the 1930s and co-organiser of the 1945 Manchester Pan-African Congress before returning to lead the Kenya African Union.",
       "significance": "Imprisoned for nearly nine years during the brutal 1952–1960 Kenya Emergency before emerging to lead Kenya to independence in December 1963.",
       "achievements": [
@@ -7049,9 +7049,9 @@
           "heading": "Dadabhai Naoroji & The \"Drain of Wealth\" Theory (1867–1901)",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Indian scholar <strong>Dadabhai Naoroji</strong> turned Britain’s own tax records against the Raj. From 1867 onward, the Bombay teacher proved his <strong>Drain of Wealth</strong> thesis in books and speeches. He showed that Britain shifted millions of pounds in Indian taxes to London each year without fair return.</p>\n<p class=\"prose-p\">Peasant taxes even paid for British imperial wars and pensions spent by retired officials in England. That steady drain starved India of money for schools and local trade. In 1892, Finsbury voters in London elected Naoroji as Britain’s first Indian MP.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Indian scholar <strong>Dadabhai Naoroji</strong> turned Britain’s own tax records against the Raj. From 1867 onward, the Bombay teacher proved his <strong>Drain of Wealth</strong> thesis in books and speeches. He showed that Britain shifted millions of pounds in Indian taxes to London each year without fair return.</p>\n<p class=\"prose-p\">Peasant taxes even paid for British imperial wars and pensions spent by retired officials in England. That steady drain starved India of money for schools and local trade. In 1892, Finsbury voters in London elected Naoroji as Britain’s first Indian MP.</p>",
-          "image": "/images/ks3_sbe/sbe_l5_b3_dadabhai_naoroji_portrait.jpg",
-          "caption": "Dadabhai Naoroji at Age Sixty-Six Upon His Election as MP for Finsbury Central (The Strand Magazine, December 1892): Britain’s first Indian MP used official colonial tax records to prove how the 'Drain of Wealth' siphoned millions of pounds annually from India to London.",
-          "image_alt": "1892 wood-engraved portrait from The Strand Magazine showing Indian economist and Westminster MP Dadabhai Naoroji at age sixty-six wearing round spectacles, a full white beard, and a dark buttoned coat"
+          "image": "/images/dadabhai_naoroji.jpg",
+          "caption": "Portrait of Dadabhai Naoroji (1892, National Portrait Gallery): Britain’s first Indian MP used official colonial tax records to prove how the 'Drain of Wealth' siphoned millions of pounds annually from India to London.",
+          "image_alt": "1892 studio portrait photograph of Dadabhai Naoroji, Britain’s first Indian MP, wearing dark Parsi headgear, round spectacles, a white beard, and a high-collared dark coat"
         },
         {
           "theme_heading": "The 1911 Delhi Durbar and Swadeshi Resistance (1905–1914)",

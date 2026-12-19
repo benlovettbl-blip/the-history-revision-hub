@@ -6312,8 +6312,8 @@ window.UNIT_DATA = {
       "name": "Al-Razi & Al-Zahrawi (9th–10th Century AD)",
       "lifespan": "Al-Razi (AD 865–925) & Al-Zahrawi (AD 936–1013)",
       "role": "Chief Baghdad Hospital Physician & Pioneering Surgeon of Al-Andalus",
-      "image": "/units/ks2_early_islamic_baghdad/assets/al_zahrawi_surgical_tools_page.jpg",
-      "image_position": "center 40%",
+      "image": "/images/aqa_health_people/l02_s1_rhazes_al_razi.jpg",
+      "image_position": "center 25%",
       "origins": "Al-Razi (Rhazes) directed major bimaristan hospitals in Rayy and Baghdad, while al-Zahrawi (Albucasis) practised surgery near Córdoba in Islamic Spain.",
       "significance": "Transformed medieval medicine from superstition into careful clinical observation, hygienic hospital care, and illustrated surgical training.",
       "achievements": [

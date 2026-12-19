@@ -23,6 +23,7 @@ import { highlightGlossaryInProse } from './disciplinary_glossary.js';
 import { isKs2UnitId, extractKs2ShortHook } from '../utils/ks2_mode.js';
 import { getExtensionsForPersonSync, renderInlineExtensionPillHTML } from '../extension_registry.js';
 import { getPortraitAudioForPerson, isSolemnTour } from './source_tour_engine.js';
+import { isPeopleStudioV2Unit, getQuickPeekData } from '../people_v2_data.js';
 
 // Singleton registry shared across Vite code-split chunks (main + lesson-engine)
 const DOSSIER_ENTITY_REGISTRY =
@@ -466,14 +467,17 @@ function buildUnitDossierMatchers(unitData, unitId = 'unit') {
 function renderInlineDossierChipHtml(surfaceLabel, entity) {
   const isOrg = entity.isOrg;
   const isKs2 = isKs2UnitId(entity.unitId);
+  const isV2 = isPeopleStudioV2Unit(entity.unitId);
   const chipClass = isOrg
-    ? 'key-individual-inline-link dossier-chip-org no-print'
-    : 'key-individual-inline-link dossier-chip-person no-print';
-  const chipIcon = isOrg ? 'fa-landmark' : 'fa-id-card-clip';
+    ? `key-individual-inline-link dossier-chip-org${isV2 ? ' ki-chip-v2' : ''} no-print`
+    : `key-individual-inline-link dossier-chip-person${isV2 ? ' ki-chip-v2' : ''} no-print`;
+  const chipIcon = isOrg ? 'fa-landmark' : isV2 ? 'fa-user' : 'fa-id-card-clip';
   const safeRegKey = escapeHtml(entity.registryKey);
   const safeJumpName = escapeHtml(entity.jumpName || entity.displayName);
   const safeTitle = escapeHtml(
-    `${entity.displayName}${entity.role ? ' — ' + entity.role : ''} (Click for Dossier Summary)`,
+    isV2
+      ? `${entity.displayName} — tap for a quick who’s-who`
+      : `${entity.displayName}${entity.role ? ' — ' + entity.role : ''} (Click for Dossier Summary)`,
   );
   const hoverAttr = isKs2
     ? `aria-label="Tap to meet ${safeJumpName}"`
@@ -860,6 +864,7 @@ export function initDossierPopover() {
       .replace(/'/g, "\\'");
 
     if (isKs2Dossier) {
+      popover.classList.remove('is-cast-peek-v2');
       // Bite-sized KS2 Trading Card Popover (~25–35 words max — zero 3-bullet wall, zero repetition)
       const shortWho = extractKs2ShortHook(summaryRaw, 1, 22);
       const firstAction = Array.isArray(rawActions) && rawActions.length > 0
@@ -931,6 +936,71 @@ export function initDossierPopover() {
       positionPopover(chipEl);
       return;
     }
+
+    if (isPeopleStudioV2Unit(entity.unitId)) {
+      popover.classList.add('is-cast-peek-v2');
+      const peek = getQuickPeekData(entity, entity.unitId);
+      const sideTone = String(peek.side?.tone || 'blue').replace(/[^a-z]/g, '');
+      const portraitTour = getPortraitAudioForPerson(entity, entity.unitId);
+      const listenBtnHtml = portraitTour
+        ? (() => {
+            const solemn = isSolemnTour(portraitTour, entity.unitId);
+            const audioLabel = solemn ? 'Archival Context' : 'Listen';
+            const audioTitle = solemn
+              ? `Listen to archival context for ${escapeHtml(peek.shortName)}`
+              : `Listen to short portrait audio for ${escapeHtml(peek.shortName)}`;
+            return `<button type="button" class="ki-portrait-audio-btn is-compact${solemn ? ' is-solemn' : ''} cast-peek-audio-btn no-print" data-action="open-source-tour" data-tour-id="${escapeHtml(portraitTour.id || '')}" onclick="window.hideDossierPopover && window.hideDossierPopover();" title="${audioTitle}" aria-label="${audioTitle}"><i class="fa-solid fa-headphones" aria-hidden="true"></i><span>${audioLabel}</span></button>`;
+          })()
+        : '';
+      const v2Exts = getExtensionsForPersonSync(entity.unitId, entity.displayName);
+      const v2ExtHtml =
+        v2Exts.length > 0
+          ? v2Exts.map((ext) => renderInlineExtensionPillHTML(ext, 'dossier')).join('')
+          : '';
+      const sayBtnHtml = safeSpeakName
+        ? `<button type="button" class="cast-peek-say-btn no-print" onclick="event.stopPropagation(); window.speakVocabWord && window.speakVocabWord('${safeSpeakName}', this);" title="Hear name spoken aloud" aria-label="Pronounce ${escapeHtml(peek.shortName)}"><i class="fa-solid fa-volume-high" aria-hidden="true"></i><span>Say Name</span></button>`
+        : '';
+
+      popover.innerHTML = `
+        <div class="cast-peek-header">
+          ${thumbHtml ? thumbHtml.replace('dossier-pop-thumb', 'cast-peek-thumb') : ''}
+          <div class="cast-peek-meta">
+            <div class="cast-peek-badge-row">
+              <span class="cast-peek-side is-${sideTone}">${escapeHtml(peek.side?.label || 'Key Figure')}</span>
+              ${peek.lifespan ? `<span class="cast-peek-dates">${escapeHtml(peek.lifespan)}</span>` : ''}
+            </div>
+            <h4 class="cast-peek-title">${escapeHtml(peek.shortName)}</h4>
+            ${peek.shortRole ? `<div class="cast-peek-role">${escapeHtml(peek.shortRole)}</div>` : ''}
+          </div>
+          <button type="button" class="dossier-pop-close" onclick="window.hideDossierPopover && window.hideDossierPopover();" aria-label="Close quick bio">&times;</button>
+        </div>
+        <div class="cast-peek-body">
+          <p class="cast-peek-text">${fmtDossierRichText(peek.peek)}</p>
+        </div>
+        <div class="cast-peek-footer">
+          <div class="cast-peek-actions">
+            ${sayBtnHtml}
+            ${listenBtnHtml}
+            ${v2ExtHtml}
+          </div>
+          <button type="button" class="cast-peek-link-btn" onclick="window.hideDossierPopover && window.hideDossierPopover(); if(window.jumpToKeyIndividual){window.jumpToKeyIndividual('${safeJsJump}');}">
+            <span>All Key People &rarr;</span>
+          </button>
+        </div>
+      `;
+      if (v2ExtHtml) {
+        popover.querySelectorAll('[data-action="open-extension-sheet"]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            hideDossierPopover();
+          });
+        });
+      }
+      popover.classList.add('visible');
+      positionPopover(chipEl);
+      return;
+    }
+
+    popover.classList.remove('is-cast-peek-v2');
 
     const summaryHtml = summaryRaw
       ? `<div class="dossier-pop-summary">${fmtDossierRichText(summaryRaw)}</div>`

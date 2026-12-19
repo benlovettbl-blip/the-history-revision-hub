@@ -26,6 +26,7 @@ import { renderUnitSynopsis } from './unit_synopses.js';
 import { renderUnitVideoLibraryHTML } from './engine/video_utils.js';
 import { renderUnitHomeTabHTML, hydrateUnitHomeCoverTour } from './engine/home_renderer.js';
 import { UNITS_WITH_OVERTURES, SOLEMN_ATROCITY_UNITS } from './engine/source_tour_engine.js';
+import { isPeopleStudioV2Unit } from './people_v2_data.js';
 import { getAssetUrl } from './engine/assets.js';
 import {
   renderHeroCurricularLaunchpad,
@@ -2516,6 +2517,13 @@ export function renderIndividualsView() {
         <button type="button" class="btn-pedagogy-primary" onclick="if(window.returnToSavedOrigin){window.returnToSavedOrigin('${unitId || ''}');}else if(window.switchView){window.switchView('lessons', '${unitId || ''}');}">${returnBtnLabel}</button>
       </div>
     `;
+    return;
+  }
+
+  if (isPeopleStudioV2Unit(unitId)) {
+    import('./people_studio_v2.js').then(({ renderPeopleStudioV2 }) => {
+      renderPeopleStudioV2(container, data, unitId);
+    });
     return;
   }
 

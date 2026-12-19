@@ -23,6 +23,7 @@ import { isStaffModeActive, getUnitCatalogEntry } from './data/unit_resources_ca
 import { getUnitRelicCollection, isMuseumExcludedUnit } from './data/unit_relics.js';
 import { getStepIntoForUnit } from './data/step_into_catalog.js';
 import { getUnitCabinetProgress } from './engine/museum_archive.js';
+import { isPeopleStudioV2Unit, isSolemnPeopleUnit } from './people_v2_data.js';
 import { isKs2PortalSession, hasOnlyKs2PinnedUnits } from './utils/ks2_mode.js';
 import {
   isUnitAllowedForSchool,
@@ -1238,7 +1239,18 @@ export function updateBreadcrumbs(customTrail = null) {
               .startsWith('org'),
           ),
       );
-      currentSectionLabel = hasOrgs ? 'Key Individuals & Organisations' : 'Key Individuals';
+      const isKs2Ind = String(unitId || '').toLowerCase().startsWith('ks2_');
+      currentSectionLabel = isSolemnPeopleUnit(unitId)
+        ? 'Witnesses & Figures'
+        : isKs2Ind
+          ? 'People in the Story'
+          : isPeopleStudioV2Unit(unitId)
+            ? hasOrgs
+              ? 'People & Groups'
+              : 'Key People'
+            : hasOrgs
+              ? 'Key Individuals & Organisations'
+              : 'Key Individuals';
     }
     else if (viewName === 'reading' || viewName === 'guided-reading') currentSectionLabel = 'Literary Companion';
     else if (viewName === 'marking' || viewName === 'answers') currentSectionLabel = 'Self-Checking Marking Bank';
@@ -3485,9 +3497,13 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     navReading.style.display = 'none';
   }
 
-  // Key Individuals & Organisations Dossier Gallery (shown in Learn across KS2, KS3 & GCSE whenever unit defines key_individuals)
+  // Key People v2 (KS2 stays under Learn as "People in the Story"; solemn units stay under Learn as "Witnesses & Figures";
+  // all KS3, GCSE & iGCSE units sit cleanly in Revise & Recall / Exam Practice).
   const unitAgents = Array.isArray(unitData.key_individuals) ? unitData.key_individuals : [];
   const hasAgentsGallery = unitAgents.length > 0;
+  const isPeopleV2 = isPeopleStudioV2Unit(unitId);
+  const isSolemnUnit = isSolemnPeopleUnit(unitId);
+  const moveToRevise = isPeopleV2 && !isKs2Active && !isSolemnUnit;
   if (navIndividuals && hasAgentsGallery) {
     const hasOrgDossiers = unitAgents.some((p) =>
       /^org/i.test(String(p?.entity_type || p?.entityType || p?.type || '').trim()),
@@ -3497,11 +3513,31 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     delete navIndividuals.dataset.action;
     navIndividuals.dataset.view = 'individuals';
     navIndividuals.dataset.unit = unitId;
-    navIndividuals.innerHTML = isKs2Active
-      ? '<i class="fa-solid fa-users" style="color: #0d9488;"></i><span>People in the Story</span>'
-      : hasOrgDossiers
-        ? '<i class="fa-solid fa-users-rectangle" style="color: #0d9488;"></i><span>People &amp; Organisations</span>'
-        : '<i class="fa-solid fa-user-tie" style="color: #0d9488;"></i><span>Key Individuals</span>';
+    navIndividuals.innerHTML = isSolemnUnit
+      ? '<i class="fa-solid fa-user-shield" style="color: #94a3b8;"></i><span>Witnesses &amp; Figures</span>'
+      : isKs2Active
+        ? '<i class="fa-solid fa-users" style="color: #0d9488;"></i><span>People in the Story</span>'
+        : isPeopleV2
+          ? hasOrgDossiers
+            ? '<i class="fa-solid fa-users-rectangle" style="color: #0d9488;"></i><span>People &amp; Groups</span>'
+            : '<i class="fa-solid fa-users" style="color: #0d9488;"></i><span>Key People</span>'
+          : hasOrgDossiers
+            ? '<i class="fa-solid fa-users-rectangle" style="color: #0d9488;"></i><span>People &amp; Organisations</span>'
+            : '<i class="fa-solid fa-user-tie" style="color: #0d9488;"></i><span>Key Individuals</span>';
+    if (moveToRevise) {
+      const reviseAnchor =
+        document.getElementById('nav-timeline') ||
+        document.getElementById('nav-interactive') ||
+        document.getElementById('sidebar-unit-group-revise');
+      if (reviseAnchor && reviseAnchor.parentElement && reviseAnchor.nextElementSibling !== navIndividuals) {
+        reviseAnchor.insertAdjacentElement('afterend', navIndividuals);
+      }
+    } else {
+      const learnAnchor = document.getElementById('nav-unit-infographics') || document.getElementById('sidebar-unit-group-learn');
+      if (learnAnchor && learnAnchor.parentElement && learnAnchor.nextElementSibling !== navIndividuals) {
+        learnAnchor.insertAdjacentElement('afterend', navIndividuals);
+      }
+    }
     navIndividuals.onclick = (e) => {
       if (e) e.stopPropagation();
       saveUnitReturnOrigin();

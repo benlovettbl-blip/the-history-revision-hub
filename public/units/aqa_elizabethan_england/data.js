@@ -361,7 +361,9 @@ const unitData = {
         "Organised coastal Algonquian resistance before English governor Ralph Lane murdered him during a fake 1586 peace parley."
       ],
       "significance": "Proves Roanoke’s failure was not a mysterious vanishing act, but the consequence of aggressive English diplomacy toward Indigenous hosts.",
-      "exam_distinction": "Include Secotan agency to explain why 1585–90 Roanoke expeditions could not sustain peaceful survival."
+      "exam_distinction": "Include Secotan agency to explain why 1585–90 Roanoke expeditions could not sustain peaceful survival.",
+      "image": "/images/chief_wingina.jpg",
+      "image_position": "center 22%"
     },
     {
       "id": "aqa_elizabethan_england_ki_edmund_campion",

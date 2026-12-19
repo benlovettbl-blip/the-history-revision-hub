@@ -1270,13 +1270,18 @@ export async function jumpToKeyIndividual(personName) {
   }
 
   setTimeout(() => {
+    if (typeof window.focusPeopleStudioV2Card === 'function' && document.querySelector('.ps2-shell')) {
+      window.focusPeopleStudioV2Card(cleanTarget);
+      return;
+    }
+
     const allPill = document.querySelector('.agent-filter-pill[data-filter="all"]');
     if (allPill && !allPill.classList.contains('active')) {
       allPill.click();
     }
 
     const needle = cleanTarget.toLowerCase();
-    const cards = document.querySelectorAll('.person-card');
+    const cards = document.querySelectorAll('.person-card, .ps2-card');
     let targetCard = null;
 
     // Pass 1: exact name or exact alias match
@@ -1318,12 +1323,13 @@ export async function jumpToKeyIndividual(personName) {
 
     if (targetCard) {
       targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      targetCard.classList.add('agent-highlight-ring');
-      if (targetCard.dataset.hasBack === 'true') {
+      const ringCls = targetCard.classList.contains('ps2-card') ? 'ps2-highlight-ring' : 'agent-highlight-ring';
+      targetCard.classList.add(ringCls);
+      if (targetCard.classList.contains('person-card') && targetCard.dataset.hasBack === 'true') {
         targetCard.classList.add('flipped');
       }
       setTimeout(() => {
-        targetCard.classList.remove('agent-highlight-ring');
+        targetCard.classList.remove(ringCls);
       }, 2800);
     }
   }, 140);
