@@ -1153,13 +1153,66 @@ dialog.ps2-dialog::backdrop {
   margin: 4px 0;
 }
 
-/* Mode 3: Compare Two ("Don't Mix Them Up") */
+/* Mode 3: Compare Two (Curated Pairs Only) */
+.ps2-compare-deck {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 12px 14px 14px 14px;
+  margin-bottom: 14px;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+.ps2-compare-deck-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.ps2-compare-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ps2-compare-nav-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #334155;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 0.72rem;
+  transition: all 0.15s ease;
+}
+
+.ps2-compare-nav-btn:hover {
+  border-color: #d97706;
+  background: #fffbeb;
+  color: #92400e;
+}
+
+.ps2-compare-count {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #475569;
+  min-width: 38px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
 .ps2-compare-pairs {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 8px;
-  margin-bottom: 14px;
 }
 
 .ps2-pair-label {
@@ -1168,7 +1221,6 @@ dialog.ps2-dialog::backdrop {
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: #64748b;
-  margin-right: 4px;
 }
 
 .ps2-pair-chip {
@@ -1176,9 +1228,9 @@ dialog.ps2-dialog::backdrop {
   background: #ffffff;
   color: #334155;
   font-family: inherit;
-  font-size: 0.8rem;
+  font-size: 0.83rem;
   font-weight: 700;
-  padding: 6px 12px;
+  padding: 7px 14px;
   border-radius: 999px;
   cursor: pointer;
   transition: all 0.15s ease;
@@ -1194,27 +1246,7 @@ dialog.ps2-dialog::backdrop {
   border-color: #d97706;
   background: #d97706;
   color: #ffffff;
-}
-
-.ps2-compare-pickers {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  gap: 12px;
-  align-items: center;
-  margin-bottom: 16px;
-}
-
-.ps2-compare-select {
-  width: 100%;
-  font-family: inherit;
-  font-size: 16px;
-  font-weight: 700;
-  color: #0f172a;
-  background: #ffffff;
-  border: 1.5px solid #cbd5e1;
-  border-radius: 10px;
-  padding: 10px 12px;
-  min-height: 44px;
+  box-shadow: 0 3px 10px rgba(217, 119, 6, 0.25);
 }
 
 .ps2-vs-badge {
@@ -1223,16 +1255,16 @@ dialog.ps2-dialog::backdrop {
   border-radius: 50%;
   background: #0f172a;
   color: #fbbf24;
-  font-size: 0.78rem;
+  font-size: 0.85rem;
   font-weight: 900;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  letter-spacing: 0.04em;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
 }
 
 .ps2-compare-takeaway {
-  margin-bottom: 12px;
+  margin-bottom: 14px;
   padding: 12px 16px;
   background: #fffbeb;
   border: 1px solid #fde68a;
@@ -1260,8 +1292,16 @@ dialog.ps2-dialog::backdrop {
 
 .ps2-compare-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 14px;
+  align-items: stretch;
+}
+
+.ps2-compare-vs-col {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 48px;
 }
 
 .ps2-compare-col {
@@ -1332,6 +1372,34 @@ dialog.ps2-dialog::backdrop {
   display: flex;
   flex-direction: column;
   gap: 12px;
+  flex: 1;
+}
+
+.ps2-compare-col-footer {
+  padding: 10px 16px 12px 16px;
+  border-top: 1px solid #f1f5f9;
+  background: #f8fafc;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.ps2-compare-profile-link {
+  border: none;
+  background: transparent;
+  color: #1d4ed8;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 2px;
+  cursor: pointer;
+}
+
+.ps2-compare-profile-link:hover {
+  color: #1e3a8a;
+  text-decoration: underline;
 }
 
 .ps2-compare-row {
@@ -1433,17 +1501,22 @@ dialog.ps2-dialog::backdrop {
     grid-template-columns: 1fr;
   }
 
-  .ps2-compare-pickers {
-    grid-template-columns: 1fr;
-    gap: 8px;
-  }
-
-  .ps2-vs-badge {
-    justify-self: center;
-  }
-
   .ps2-compare-grid {
     grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .ps2-compare-vs-col {
+    padding-top: 0;
+  }
+
+  .ps2-compare-deck {
+    padding: 12px;
+  }
+
+  .ps2-pair-chip {
+    font-size: 0.78rem;
+    padding: 6px 11px;
   }
 
   .ps2-dialog-hero {

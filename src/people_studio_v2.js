@@ -353,11 +353,18 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
         .map((pair) => {
           const aObj = enriched.find((e) => e.raw.name === pair.a) || enriched.find((e) => e.raw === matchPersonByName(individuals, pair.a));
           const bObj = enriched.find((e) => e.raw.name === pair.b) || enriched.find((e) => e.raw === matchPersonByName(individuals, pair.b));
-          if (!aObj || !bObj) return null;
+          if (!aObj || !bObj || aObj.idx === bObj.idx) return null;
           return { ...pair, aIdx: aObj.idx, bIdx: bObj.idx };
         })
         .filter(Boolean)
     : [];
+
+  const hasCompare = !isSolemn && curatedPairs.length > 0;
+  const personToPairIdx = new Map();
+  curatedPairs.forEach((pair, pairIdx) => {
+    if (!personToPairIdx.has(pair.aIdx)) personToPairIdx.set(pair.aIdx, pairIdx);
+    if (!personToPairIdx.has(pair.bIdx)) personToPairIdx.set(pair.bIdx, pairIdx);
+  });
 
   const quizRoundSize = Math.min(10, enriched.length);
   const pickQuizOrder = () => shuffle(enriched.map((e) => e.idx)).slice(0, quizRoundSize);
@@ -368,8 +375,7 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
     lessonFilter: 'all',
     typeFilter: 'all', // 'all' | 'person' | 'organisation'
     searchQuery: '',
-    compareA: curatedPairs[0]?.aIdx ?? 0,
-    compareB: curatedPairs[0]?.bIdx ?? Math.min(1, enriched.length - 1),
+    comparePairIdx: 0,
     quizOrder: pickQuizOrder(),
     quizPos: 0,
     quizScore: 0,
@@ -418,8 +424,10 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
   const subtitleText = isSolemn
     ? 'Real testimonies, resisters, rescuers, and historical figures from this study. Select any record to read full notes or listen to archival context.'
     : isKs2
-      ? `Explore ${enriched.length} key ${hasOrgs ? 'people and groups' : 'people'} from this topic, tap Read Aloud to listen, or try Who Am I?`
-      : `Explore ${enriched.length} key ${hasOrgs ? 'figures and groups' : 'figures'} from this topic, test yourself with Who Am I?, or compare rivals side-by-side so you never mix them up.`;
+      ? `Explore ${enriched.length} key ${hasOrgs ? 'people and groups' : 'people'} from this topic, tap Read Aloud to listen${hasCompare ? ', try Who Am I?, or compare key pairs side-by-side.' : ', or try Who Am I?'}`
+      : hasCompare
+        ? `Explore ${enriched.length} key ${hasOrgs ? 'figures and groups' : 'figures'} from this topic, test yourself with Who Am I?, or compare key pairs side-by-side so you never mix them up.`
+        : `Explore ${enriched.length} key ${hasOrgs ? 'figures and groups' : 'figures'} from this topic, or test yourself with Who Am I?`;
 
   const tabsHtml = isSolemn
     ? ''
@@ -434,11 +442,15 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
           <span>Who Am I?</span>
           <span class="ps2-tab-badge">Quiz</span>
         </button>
-        <button type="button" class="ps2-mode-tab" role="tab" aria-selected="false" data-ps2-mode="compare">
-          <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
-          <span>Compare Two</span>
-          <span class="ps2-tab-badge amber">${isKs2 ? 'Compare' : 'Rivals'}</span>
-        </button>
+        ${
+          hasCompare
+            ? `<button type="button" class="ps2-mode-tab" role="tab" aria-selected="false" data-ps2-mode="compare">
+                 <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+                 <span>Compare Two</span>
+                 <span class="ps2-tab-badge amber">Pairs</span>
+               </button>`
+            : ''
+        }
       </div>
     `;
 
@@ -778,6 +790,8 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
                    </div>`;
 
               const ks2AudioBtn = renderKs2AudioBtn(item);
+              const pairedIdx = hasCompare ? personToPairIdx.get(item.idx) : undefined;
+              const showCompareBtn = !ks2AudioBtn && pairedIdx !== undefined;
               const ks2ClueHtml =
                 isKs2 && item.raw.key_distinction
                   ? `<div class="ps2-ks2-clue"><strong>Cool clue:</strong> ${fmtRich(firstSentence(item.raw.key_distinction, 36))}</div>`
@@ -806,12 +820,12 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
                     }
                     ${ks2ClueHtml}
                   </div>
-                  <div class="ps2-card-footer${isSolemn && !ks2AudioBtn ? ' is-single' : ''}">
+                  <div class="ps2-card-footer${!ks2AudioBtn && !showCompareBtn ? ' is-single' : ''}">
                     ${
                       ks2AudioBtn
                         ? ks2AudioBtn
-                        : !isSolemn
-                          ? `<button type="button" class="ps2-btn-secondary" data-ps2-compare="${item.idx}">
+                        : showCompareBtn
+                          ? `<button type="button" class="ps2-btn-secondary" data-ps2-compare="${item.idx}" title="Compare: ${esc(curatedPairs[pairedIdx].label)}">
                                <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
                                <span>Compare</span>
                              </button>`
@@ -898,14 +912,9 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
     stageEl.querySelectorAll('[data-ps2-compare]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const idx = Number(btn.dataset.ps2Compare);
-        const matchingPair = curatedPairs.find((p) => p.aIdx === idx || p.bIdx === idx);
-        if (matchingPair) {
-          uiState.compareA = matchingPair.aIdx;
-          uiState.compareB = matchingPair.bIdx;
-        } else {
-          uiState.compareA = idx;
-          uiState.compareB = enriched.find((e) => e.idx !== idx)?.idx ?? idx;
-        }
+        const pairIdx = personToPairIdx.get(idx);
+        if (pairIdx === undefined) return;
+        uiState.comparePairIdx = pairIdx;
         switchMode('compare');
       });
     });
@@ -1074,23 +1083,20 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
   };
 
   const renderCompareMode = () => {
-    if (isSolemn) {
+    if (!hasCompare) {
       renderCastMode();
       return;
     }
-    const itemA = enriched[uiState.compareA] || enriched[0];
-    const itemB = enriched[uiState.compareB] || enriched[Math.min(1, enriched.length - 1)];
-
-    const activePair = curatedPairs.find(
-      (p) =>
-        (p.aIdx === itemA.idx && p.bIdx === itemB.idx) ||
-        (p.aIdx === itemB.idx && p.bIdx === itemA.idx),
-    );
-
-    const takeawayBadge = activePair ? activePair.badge : isKs2 ? 'Spot the Difference' : 'Quick Contrast';
-    const takeawayText = activePair
-      ? activePair.takeaway
-      : `${itemA.peek.shortName} (${itemA.peek.side.label}): ${itemA.peek.keyMove} Meanwhile, ${itemB.peek.shortName} (${itemB.peek.side.label}): ${itemB.peek.keyMove}`;
+    const safeIdx =
+      ((uiState.comparePairIdx % curatedPairs.length) + curatedPairs.length) % curatedPairs.length;
+    uiState.comparePairIdx = safeIdx;
+    const activePair = curatedPairs[safeIdx];
+    const itemA = enriched[activePair.aIdx];
+    const itemB = enriched[activePair.bIdx];
+    if (!itemA || !itemB) {
+      renderCastMode();
+      return;
+    }
 
     const renderCol = (item) => {
       const tour = getPortraitAudioForPerson(item.raw, unitId);
@@ -1128,67 +1134,80 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
               <div class="ps2-compare-row-val">${fmtRich(item.peek.keyMove)}</div>
             </div>
           </div>
+          <div class="ps2-compare-col-footer">
+            <button type="button" class="ps2-compare-profile-link" data-ps2-compare-detail="${item.idx}">
+              <span>Read full profile</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+          </div>
         </article>
       `;
     };
 
-    const optionsHtml = (selectedIdx) =>
-      enriched
-        .map(
-          (item) =>
-            `<option value="${item.idx}" ${item.idx === selectedIdx ? 'selected' : ''}>${esc(item.peek.shortName)}</option>`,
-        )
-        .join('');
-
     stageEl.innerHTML = `
-      ${
-        curatedPairs.length > 0
-          ? `<div class="ps2-compare-pairs" role="group" aria-label="Commonly confused pairs">
-               <span class="ps2-pair-label">Quick pairs:</span>
-               ${curatedPairs
-                 .map(
-                   (p, i) => `
-                 <button type="button" class="ps2-pair-chip${activePair === p ? ' active' : ''}" data-ps2-pair="${i}">
-                   ${esc(p.label)}
-                 </button>`,
-                 )
-                 .join('')}
-             </div>`
-          : ''
-      }
-      <div class="ps2-compare-pickers">
-        <select class="ps2-compare-select" id="ps2-pick-a" aria-label="First person to compare">${optionsHtml(itemA.idx)}</select>
-        <span class="ps2-vs-badge" aria-hidden="true">VS</span>
-        <select class="ps2-compare-select" id="ps2-pick-b" aria-label="Second person to compare">${optionsHtml(itemB.idx)}</select>
+      <div class="ps2-compare-deck">
+        <div class="ps2-compare-deck-head">
+          <span class="ps2-pair-label">${isKs2 ? 'Choose a pair to compare' : 'Key comparisons'}</span>
+          ${
+            curatedPairs.length > 1
+              ? `<div class="ps2-compare-nav" role="group" aria-label="Switch comparison pair">
+                   <button type="button" class="ps2-compare-nav-btn" id="ps2-pair-prev" aria-label="Previous pair">
+                     <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+                   </button>
+                   <span class="ps2-compare-count" aria-live="polite">${safeIdx + 1} / ${curatedPairs.length}</span>
+                   <button type="button" class="ps2-compare-nav-btn" id="ps2-pair-next" aria-label="Next pair">
+                     <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+                   </button>
+                 </div>`
+              : ''
+          }
+        </div>
+        <div class="ps2-compare-pairs" role="group" aria-label="Curated historical comparisons">
+          ${curatedPairs
+            .map(
+              (p, i) => `
+            <button type="button" class="ps2-pair-chip${i === safeIdx ? ' active' : ''}" data-ps2-pair="${i}" aria-pressed="${i === safeIdx ? 'true' : 'false'}">
+              ${esc(p.label)}
+            </button>`,
+            )
+            .join('')}
+        </div>
       </div>
       <div class="ps2-compare-takeaway">
-        <span class="ps2-compare-takeaway-badge">${esc(takeawayBadge)}</span>
-        <p>${esc(takeawayText)}</p>
+        <span class="ps2-compare-takeaway-badge">${esc(activePair.badge)}</span>
+        <p>${esc(activePair.takeaway)}</p>
       </div>
       <div class="ps2-compare-grid">
         ${renderCol(itemA)}
+        <div class="ps2-compare-vs-col" aria-hidden="true">
+          <span class="ps2-vs-badge"><i class="fa-solid fa-scale-balanced"></i></span>
+        </div>
         ${renderCol(itemB)}
       </div>
     `;
 
     stageEl.querySelectorAll('[data-ps2-pair]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const pair = curatedPairs[Number(btn.dataset.ps2Pair)];
-        if (!pair) return;
-        uiState.compareA = pair.aIdx;
-        uiState.compareB = pair.bIdx;
+        uiState.comparePairIdx = Number(btn.dataset.ps2Pair);
         renderCompareMode();
       });
     });
 
-    stageEl.querySelector('#ps2-pick-a')?.addEventListener('change', (e) => {
-      uiState.compareA = Number(e.target.value);
+    stageEl.querySelector('#ps2-pair-prev')?.addEventListener('click', () => {
+      uiState.comparePairIdx = (safeIdx - 1 + curatedPairs.length) % curatedPairs.length;
       renderCompareMode();
     });
 
-    stageEl.querySelector('#ps2-pick-b')?.addEventListener('change', (e) => {
-      uiState.compareB = Number(e.target.value);
+    stageEl.querySelector('#ps2-pair-next')?.addEventListener('click', () => {
+      uiState.comparePairIdx = (safeIdx + 1) % curatedPairs.length;
       renderCompareMode();
+    });
+
+    stageEl.querySelectorAll('[data-ps2-compare-detail]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const idx = Number(btn.dataset.ps2CompareDetail);
+        if (enriched[idx]) openDetailModal(enriched[idx]);
+      });
     });
   };
 
@@ -1199,12 +1218,13 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
       btn.setAttribute('aria-selected', String(isActive));
     });
     if (uiState.mode === 'quiz' && !isSolemn) renderQuizMode();
-    else if (uiState.mode === 'compare' && !isSolemn) renderCompareMode();
+    else if (uiState.mode === 'compare' && hasCompare) renderCompareMode();
     else renderCastMode();
   };
 
   const switchMode = (nextMode) => {
     if (isSolemn && nextMode !== 'cast') return;
+    if (nextMode === 'compare' && !hasCompare) return;
     uiState.mode = nextMode;
     renderActiveMode();
   };

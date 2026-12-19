@@ -1210,6 +1210,1329 @@ export const CURATED_COMPARE_PAIRS = {
         'Cort invented puddling and rolling to mass-produce wrought iron in Hampshire; Watt perfected the efficient steam engine powering factories, mines, and railways.',
     },
   ],
+
+  american_west: [
+    {
+      label: 'Sitting Bull vs Crazy Horse',
+      badge: 'Lakota Resistance · 1876',
+      a: 'Sitting Bull (Tȟatȟáŋka Íyotake)',
+      b: 'Crazy Horse (Tȟašúŋke Witkó)',
+      takeaway:
+        'Sitting Bull was the Hunkpapa holy man and spiritual leader uniting the Plains alliance; Crazy Horse was the brilliant Oglala war leader who led decisive attacks at Rosebud and Little Bighorn.',
+    },
+    {
+      label: 'Sitting Bull vs Custer',
+      badge: 'Little Bighorn · 1876',
+      a: 'Sitting Bull (Tȟatȟáŋka Íyotake)',
+      b: 'Lt-Col. George Armstrong Custer',
+      takeaway:
+        'Sitting Bull rallied Lakota, Northern Cheyenne, and Arapaho defenders to protect the Black Hills; Custer ignored scouts and split his 7th Cavalry into a fatal defeat at the Greasy Grass.',
+    },
+    {
+      label: 'Red Cloud vs Black Kettle',
+      badge: 'Two Plains Strategies · 1860s',
+      a: 'Red Cloud (Maȟpíya Lúta)',
+      b: 'Black Kettle (Mo’ôhtávêheto’o)',
+      takeaway:
+        'Red Cloud waged successful war along the Bozeman Trail to force the 1868 Fort Laramie Treaty; Black Kettle pursued peace treaties with US officials yet saw his village attacked at Sand Creek and Washita.',
+    },
+    {
+      label: 'McCoy vs Iliff',
+      badge: 'Cow Towns vs Open Range',
+      a: 'Joseph G. McCoy',
+      b: 'John Wesley Iliff',
+      takeaway:
+        'McCoy built the first major Kansas cow town at Abilene linked to the railway; Iliff proved cattle could survive Northern Plains winters year-round on open-range ranches in Colorado.',
+    },
+  ],
+
+  aqa_america_opportunity: [
+    {
+      label: 'Hoover vs Roosevelt',
+      badge: 'Depression & New Deal · 1929–33',
+      a: 'Herbert Hoover',
+      b: 'Franklin D. Roosevelt',
+      takeaway:
+        'Hoover trusted "rugged individualism" and limited government intervention during the Depression; Roosevelt launched the sweeping New Deal to deliver relief, recovery, and reform.',
+    },
+    {
+      label: 'Roosevelt vs Huey Long',
+      badge: 'New Deal vs Radical Critics',
+      a: 'Franklin D. Roosevelt',
+      b: 'Huey Long',
+      takeaway:
+        'Roosevelt tried to rescue capitalism through regulated reforms and jobs agencies; Louisiana Senator Huey Long argued the New Deal did not go far enough and campaigned to "Share Our Wealth".',
+    },
+    {
+      label: 'Martin Luther King Jr. vs Malcolm X',
+      badge: 'Two Civil Rights Visions · 1960s',
+      a: 'Dr Martin Luther King Jr.',
+      b: 'Malcolm X',
+      takeaway:
+        'MLK pressed for racial integration through non-violent protest and federal laws; Malcolm X challenged gradualism by championing Black pride, independence, and self-defence.',
+    },
+    {
+      label: 'Rosa Parks vs Fannie Lou Hamer',
+      badge: 'Grassroots Organisers · 1955–64',
+      a: 'Rosa Parks',
+      b: 'Fannie Lou Hamer',
+      takeaway:
+        'Parks sparked the year-long Montgomery Bus Boycott as a disciplined NAACP strategist; Hamer rallied Mississippi sharecroppers for voting rights and challenged segregation at the 1964 Democratic Convention.',
+    },
+  ],
+
+  aqa_cold_war: [
+    {
+      label: 'Truman vs Stalin',
+      badge: 'Origins of the Cold War · 1945–53',
+      a: 'Harry S. Truman',
+      b: 'Joseph Stalin',
+      takeaway:
+        'Truman backed containment, the Marshall Plan, and NATO to stop communist expansion; Stalin secured a buffer zone of loyal Soviet-controlled states across Eastern Europe.',
+    },
+    {
+      label: 'Kennedy vs Khrushchev',
+      badge: 'Berlin & Cuba · 1961–62',
+      a: 'John F. Kennedy',
+      b: 'Nikita Khrushchev',
+      takeaway:
+        'Faced off over the Berlin Wall and Soviet missiles in Cuba before choosing negotiation, a direct hotline, and the 1963 Test Ban Treaty to step back from nuclear war.',
+    },
+    {
+      label: 'Nagy vs Dubček',
+      badge: 'Hungary 1956 vs Prague 1968',
+      a: 'Imre Nagy',
+      b: 'Alexander Dubček',
+      takeaway:
+        'Nagy tried to pull Hungary out of the Warsaw Pact and was executed after Soviet tanks crushed the 1956 uprising; Dubček sought "socialism with a human face" inside the bloc before Warsaw Pact troops ended the Prague Spring.',
+    },
+    {
+      label: 'Gagarin vs Katherine Johnson',
+      badge: 'The Space Race · 1960s',
+      a: 'Yuri Gagarin',
+      b: 'Katherine Johnson',
+      takeaway:
+        'Soviet cosmonaut Gagarin became the first human in space in 1961; NASA mathematician Johnson calculated the orbital trajectories that carried US astronauts safely into orbit and to the Moon.',
+    },
+  ],
+
+  aqa_conflict_asia: [
+    {
+      label: 'Kim Il Sung vs Syngman Rhee',
+      badge: 'Divided Korea · 1948–53',
+      a: 'Kim Il Sung',
+      b: 'Syngman Rhee',
+      takeaway:
+        'Both leaders wanted to reunite Korea under their own rule — Kim led Soviet-backed communist North Korea while Rhee led US-backed anti-communist South Korea.',
+    },
+    {
+      label: 'Truman vs MacArthur',
+      badge: 'Limited War vs Escalation · 1950–51',
+      a: 'President Harry S. Truman',
+      b: 'General Douglas MacArthur',
+      takeaway:
+        'Truman wanted a limited Korean War to prevent a direct clash with China or the USSR; MacArthur pushed publicly for total victory and nuclear escalation until Truman dismissed him in 1951.',
+    },
+    {
+      label: 'Ho Chi Minh vs Ngo Dinh Diem',
+      badge: 'Divided Vietnam · 1955–63',
+      a: 'Ho Chi Minh',
+      b: 'President Ngo Dinh Diem',
+      takeaway:
+        'Ho Chi Minh led communist North Vietnam with strong anti-colonial appeal; US-backed Diem ruled South Vietnam through authoritarian policies that deepened Buddhist and rural opposition.',
+    },
+    {
+      label: 'General Giap vs Westmoreland',
+      badge: 'Guerrilla War vs Attrition · 1964–68',
+      a: 'General Vo Nguyen Giap',
+      b: 'General William Westmoreland',
+      takeaway:
+        'Giap used flexible guerrilla tactics, tunnels, and long-term endurance to outlast a superpower; Westmoreland relied on search-and-destroy missions and heavy firepower to measure enemy losses.',
+    },
+  ],
+
+  aqa_conflict_interwar: [
+    {
+      label: 'Wilson vs Clemenceau',
+      badge: 'Treaty of Versailles · 1919',
+      a: 'Woodrow Wilson',
+      b: 'Georges Clemenceau',
+      takeaway:
+        'Wilson pushed his Fourteen Points and League of Nations to build a fair, lasting peace; Clemenceau demanded harsh reparations and border security to stop Germany attacking France again.',
+    },
+    {
+      label: 'Stresemann vs Briand',
+      badge: 'Locarno Diplomacy · 1925–28',
+      a: 'Gustav Stresemann',
+      b: 'Aristide Briand',
+      takeaway:
+        'Former wartime rivals who led the 1925 Locarno Treaties and Kellogg-Briand Pact, temporarily easing Franco-German tensions and bringing Germany into the League of Nations.',
+    },
+    {
+      label: 'Haile Selassie vs Mussolini',
+      badge: 'Abyssinian Crisis · 1935–36',
+      a: 'Emperor Haile Selassie I',
+      b: 'Benito Mussolini',
+      takeaway:
+        'Mussolini invaded Abyssinia to build a fascist empire with modern weapons and poison gas; Emperor Haile Selassie appealed directly to the League of Nations, exposing its failure to stop aggression.',
+    },
+    {
+      label: 'Chamberlain vs Churchill',
+      badge: 'Appeasement Debate · 1937–39',
+      a: 'Neville Chamberlain',
+      b: 'Winston Churchill',
+      takeaway:
+        'Chamberlain signed the 1938 Munich Agreement hoping to avoid another world war while Britain rearmed; Churchill warned that appeasing Hitler would only encourage further aggression.',
+    },
+  ],
+
+  aqa_conflict_ww1: [
+    {
+      label: 'Tirpitz vs Fisher',
+      badge: 'Anglo-German Naval Race',
+      a: 'Grand Admiral Alfred von Tirpitz',
+      b: 'Admiral Sir John "Jackie" Fisher',
+      takeaway:
+        'Tirpitz expanded Germany’s High Seas Fleet to challenge British sea power; Fisher answered by launching HMS Dreadnought (1906), sparking an expensive battleship arms race.',
+    },
+    {
+      label: 'Franz Ferdinand vs Princip',
+      badge: 'Sarajevo · June 1914',
+      a: 'Archduke Franz Ferdinand',
+      b: 'Gavrilo Princip',
+      takeaway:
+        'Franz Ferdinand was heir to the Austro-Hungarian Empire touring Sarajevo; Bosnian Serb nationalist Princip assassinated him on 28 June 1914, triggering the July Crisis and world war.',
+    },
+    {
+      label: 'Haig vs Sassoon',
+      badge: 'High Command vs Trench Protest',
+      a: 'Field Marshal Sir Douglas Haig',
+      b: 'Captain Siegfried Sassoon MC',
+      takeaway:
+        'Haig commanded massive British offensives on the Western Front believing attrition would break Germany; decorated officer Sassoon risked court-martial to protest the war’s human cost.',
+    },
+    {
+      label: 'Ludendorff vs Foch',
+      badge: 'Final Offensives · 1918',
+      a: 'General Erich Ludendorff',
+      b: 'Marshal Ferdinand Foch',
+      takeaway:
+        'Ludendorff gambled everything on Germany’s Spring Offensive of 1918 before exhausting his army; Allied Supreme Commander Foch coordinated the Hundred Days counter-offensive that forced the Armistice.',
+    },
+  ],
+
+  aqa_migration_empires: [
+    {
+      label: 'Henry V vs Joan of Arc',
+      badge: 'Hundred Years’ War · 1415–31',
+      a: 'King Henry V',
+      b: 'Joan of Arc',
+      takeaway:
+        'Henry V won Agincourt (1415) and brought English armies deep into France; Joan of Arc rallied French morale at Orléans (1429) and helped turn the war decisively against England.',
+    },
+    {
+      label: 'Hawkins vs Equiano',
+      badge: 'Slave Trade vs Abolition',
+      a: 'Sir John Hawkins',
+      b: 'Olaudah Equiano',
+      takeaway:
+        'Hawkins pioneered early English involvement in the transatlantic slave trade in the 1560s; formerly enslaved author Equiano exposed its brutality to help build the British abolition movement.',
+    },
+    {
+      label: 'Clive vs Rani Lakshmibai',
+      badge: 'Company Rule vs 1857 Rebellion',
+      a: 'Robert Clive',
+      b: 'Rani Lakshmibai of Jhansi',
+      takeaway:
+        'Clive secured East India Company dominance over Bengal at Plassey (1757); a century later, Queen Lakshmibai led fierce armed resistance in the 1857 Rebellion against British expansion.',
+    },
+    {
+      label: 'Rhodes vs Gandhi',
+      badge: 'Imperialism vs Independence',
+      a: 'Cecil Rhodes',
+      b: 'Mahatma Gandhi',
+      takeaway:
+        'Rhodes promoted aggressive British expansion across southern Africa through mining monopolies and colonial politics; Gandhi championed non-violent civil disobedience to win Indian independence.',
+    },
+  ],
+
+  aqa_power_people: [
+    {
+      label: 'King John vs Langton',
+      badge: 'Magna Carta · 1215',
+      a: 'King John (John Lackland)',
+      b: 'Archbishop Stephen Langton',
+      takeaway:
+        'King John abused royal justice and taxes to fund wars in France; Archbishop Langton helped steer the rebellious barons toward the 1215 Magna Carta limiting royal power by law.',
+    },
+    {
+      label: 'Charles I vs Cromwell',
+      badge: 'Crown vs Parliament · 1642–49',
+      a: 'King Charles I',
+      b: 'Oliver Cromwell',
+      takeaway:
+        'Charles I defended the Divine Right of Kings and ruled without Parliament; Cromwell built the disciplined New Model Army that defeated the Royalists and later led the English Commonwealth.',
+    },
+    {
+      label: 'Cromwell vs Lilburne',
+      badge: 'Army Command vs Levellers · 1647',
+      a: 'Oliver Cromwell',
+      b: 'John Lilburne ("Freeborn John")',
+      takeaway:
+        'Both fought against Charles I, but split over what should replace monarchy: Cromwell wanted order led by property owners, while Leveller John Lilburne demanded wider votes and legal equality.',
+    },
+    {
+      label: 'Lovett vs Cobden',
+      badge: 'Chartists vs Middle-Class Reform',
+      a: 'William Lovett',
+      b: 'Richard Cobden MP',
+      takeaway:
+        'Working-class Chartist Lovett drafted the 1838 People’s Charter demanding universal male suffrage; middle-class manufacturer Cobden led the Anti-Corn Law League focused on free trade and cheaper bread.',
+    },
+  ],
+
+  migrants_britain: [
+    {
+      label: 'Flemish ‘Strangers’ vs Huguenots',
+      badge: 'Protestant Refugee Waves',
+      a: 'Flemish & Walloon ‘Strangers’ of Sandwich & Canterbury',
+      b: 'Huguenot Refugees of Spitalfields & Soho',
+      takeaway:
+        'Both fled religious persecution in Europe and strengthened English crafts: the ‘Strangers’ transformed Kent weaving and market gardening in the 1560s, while French Huguenots boosted silk-weaving and banking after 1685.',
+    },
+    {
+      label: 'Sancho vs Equiano',
+      badge: 'Georgian Black Londoners',
+      a: 'Ignatius Sancho',
+      b: 'Olaudah Equiano (Gustavus Vassa)',
+      takeaway:
+        'Sancho became a respected Westminster grocer, writer, and Britain’s first recorded Black voter; Equiano published a bestselling autobiography and campaigned tirelessly across Britain against the slave trade.',
+    },
+    {
+      label: 'Claudia Jones vs Paul Stephenson',
+      badge: 'Post-War Anti-Racism · 1958–63',
+      a: 'Claudia Jones',
+      b: 'Paul Stephenson OBE',
+      takeaway:
+        'Jones founded the West Indian Gazette and Notting Hill’s Caribbean Carnival to unite communities after the 1958 riots; Stephenson led the 1963 Bristol Bus Boycott that helped end workplace colour bars.',
+    },
+    {
+      label: 'Mangrove Nine vs Jayaben Desai',
+      badge: 'Courtroom & Workplace Campaigns · 1970s',
+      a: 'Frank Crichlow, Altheia Jones-LeCointe & Darcus Howe',
+      b: 'Jayaben Desai',
+      takeaway:
+        'The Mangrove Nine defeated police harassment charges at the Old Bailey (1970), exposing institutional bias; Jayaben Desai led East African Asian women workers during the landmark 1976–78 Grunwick strike.',
+    },
+  ],
+
+  ocr_alexander: [
+    {
+      label: 'Philip II vs Alexander',
+      badge: 'Father & Son · Macedon',
+      a: 'King Philip II of Macedon',
+      b: 'Alexander III of Macedon ("Alexander the Great")',
+      takeaway:
+        'Philip II forged the sarissa phalanx and united Greece through diplomacy and force; Alexander inherited his father’s battle-tested army and used it to conquer the Persian Empire.',
+    },
+    {
+      label: 'Alexander vs Darius III',
+      badge: 'Fall of Persia · 334–330 BC',
+      a: 'Alexander III of Macedon ("Alexander the Great")',
+      b: 'King Darius III of Persia',
+      takeaway:
+        'Alexander led aggressive shock cavalry charges in person at Issus and Gaugamela; Darius III relied on vast imperial armies and retreated when his centre collapsed, losing his empire and throne.',
+    },
+    {
+      label: 'Alexander vs Cleitus',
+      badge: 'Persian Customs vs Macedonian Loyalty',
+      a: 'Alexander III of Macedon ("Alexander the Great")',
+      b: 'Cleitus the Black',
+      takeaway:
+        'Alexander adopted Persian court dress and praised his own achievements to rule a vast empire; veteran commander Cleitus defended old Macedonian equality and was killed in a drunken rage in 328 BC.',
+    },
+    {
+      label: 'Alexander vs Porus',
+      badge: 'Battle of the Hydaspes · 326 BC',
+      a: 'Alexander III of Macedon ("Alexander the Great")',
+      b: 'King Porus of Paurava',
+      takeaway:
+        'Alexander outflanked Porus across a monsoon-swollen river to win a costly victory; impressed by the Indian king’s courage against overwhelming odds, Alexander restored Porus to rule as an ally.',
+    },
+  ],
+
+  ocr_cleopatra: [
+    {
+      label: 'Cleopatra vs Ptolemy XIII',
+      badge: 'Alexandrian Civil War · 48–47 BC',
+      a: 'Queen Cleopatra VII Thea Philopator',
+      b: 'King Ptolemy XIII & His Regency Council (Pothinus, Achillas, Theodotus)',
+      takeaway:
+        'Co-rulers split into civil war: Ptolemy XIII’s court advisers tried to win Rome’s favour by killing Pompey, while Cleopatra outmanoeuvred them by winning Julius Caesar’s direct backing.',
+    },
+    {
+      label: 'Julius Caesar vs Mark Antony',
+      badge: 'Cleopatra’s Two Roman Allies',
+      a: 'Gaius Julius Caesar',
+      b: 'Marcus Antonius (Mark Antony)',
+      takeaway:
+        'Caesar restored Cleopatra to Egypt’s throne and kept her alliance centred in Rome until his murder in 44 BC; Mark Antony partnered with her openly in the East, turning Roman opinion against them both.',
+    },
+    {
+      label: 'Cleopatra vs Octavia',
+      badge: 'Rival Wives & Roman Propaganda',
+      a: 'Queen Cleopatra VII Thea Philopator',
+      b: 'Octavia Minor',
+      takeaway:
+        'Octavian’s propaganda cast his sister Octavia as the loyal, modest Roman wife wronged by Antony — portraying Egyptian Queen Cleopatra as a dangerous foreign ruler threatening Rome itself.',
+    },
+    {
+      label: 'Mark Antony vs Octavian',
+      badge: 'Battle of Actium · 31 BC',
+      a: 'Marcus Antonius (Mark Antony)',
+      b: 'Gaius Julius Caesar Octavianus (Octavian / Augustus)',
+      takeaway:
+        'Mark Antony relied on eastern wealth, Cleopatra’s fleet, and his battlefield reputation; Octavian weaponised propaganda, Senate loyalty, and Agrippa’s naval skill to win the final civil war.',
+    },
+  ],
+
+  ocr_foundations_of_rome: [
+    {
+      label: 'Romulus vs Numa Pompilius',
+      badge: 'Warrior Founder vs Peace King',
+      a: 'Romulus',
+      b: 'Numa Pompilius of Cures',
+      takeaway:
+        'Tradition credited Romulus with founding Rome through warfare, walls, and the Senate; his Sabine successor Numa built Rome’s religious calendar, priesthoods, and lasting traditions of peace.',
+    },
+    {
+      label: 'Servius Tullius vs Tarquin the Proud',
+      badge: 'Reformer vs Tyrant King',
+      a: 'Servius Tullius (Etruscan Mastarna)',
+      b: "Lucius Tarquinius Superbus ('Tarquin the Proud')",
+      takeaway:
+        'Servius Tullius organised the Roman census and citizen assembly to share civic duties; Tarquin seized power without Senate approval and ruled by fear as Rome’s final king.',
+    },
+    {
+      label: 'Tarquin the Proud vs Brutus',
+      badge: 'Birth of the Republic · 509 BC',
+      a: "Lucius Tarquinius Superbus ('Tarquin the Proud')",
+      b: 'Lucius Junius Brutus',
+      takeaway:
+        'Tarquin symbolised unchecked royal tyranny; after the outrage against Lucretia, Brutus rallied Romans to expel the kings and swear never to tolerate a monarch again.',
+    },
+    {
+      label: 'Sicinius Vellutus vs Appius Claudius',
+      badge: 'Plebeian Secession & Rights',
+      a: 'Lucius Sicinius Vellutus',
+      b: 'Verginia, Lucius Icilius and Appius Claudius',
+      takeaway:
+        'Sicinius led the 494 BC plebeian walkout that won the Tribunes of the Plebs to defend ordinary citizens; decades later, patrician Decemvir Appius Claudius abused his power until a second secession restored plebeian protections.',
+    },
+  ],
+
+  ocr_persian_empire: [
+    {
+      label: 'Cyrus II vs Croesus',
+      badge: 'Conquest of Lydia · c. 546 BC',
+      a: 'Cyrus II ("Cyrus the Great")',
+      b: 'King Croesus of Lydia',
+      takeaway:
+        'Croesus ruled wealthy Lydia and misread the Delphic oracle before attacking Persia; Cyrus outmanoeuvred his cavalry at Sardis and absorbed Asia Minor into the growing Persian Empire.',
+    },
+    {
+      label: 'Cyrus II vs Cambyses II',
+      badge: 'Empire Founder vs Egypt Conqueror',
+      a: 'Cyrus II ("Cyrus the Great")',
+      b: 'Cambyses II',
+      takeaway:
+        'Cyrus built the Achaemenid Empire across Media, Lydia, and Babylon using respected local customs; his son Cambyses expanded it further by conquering Egypt, though Greek writers portrayed him far more harshly.',
+    },
+    {
+      label: 'Darius I vs Miltiades',
+      badge: 'Battle of Marathon · 490 BC',
+      a: 'Darius I ("Darius the Great")',
+      b: 'Miltiades the Younger',
+      takeaway:
+        'Darius I sent a seaborne punitive expedition to punish Athens for backing the Ionian Revolt; Athenian general Miltiades used a double-envelopment charge on Marathon’s plain to halt the Persians.',
+    },
+    {
+      label: 'Xerxes I vs Leonidas & Themistocles',
+      badge: 'Thermopylae & Salamis · 480 BC',
+      a: 'Xerxes I ("King of Kings")',
+      b: 'King Leonidas of Sparta and Themistocles of Athens',
+      takeaway:
+        'Xerxes launched a vast land-and-sea invasion of mainland Greece; Leonidas delayed his army at Thermopylae’s narrow pass while Themistocles trapped the Persian navy in the straits of Salamis.',
+    },
+  ],
+
+  richard_and_john: [
+    {
+      label: 'Richard I vs King John',
+      badge: 'Exam Classic · Two Angevin Brothers',
+      a: 'King Richard I (‘Lionheart’)',
+      b: 'King John (‘Lackland’)',
+      takeaway:
+        'Richard won fame as a crusader and kept Normandy intact while ruling from abroad; John stayed in England yet lost Normandy, clashed with the Pope, and faced rebellion over Magna Carta.',
+    },
+    {
+      label: 'Richard I vs Saladin',
+      badge: 'Third Crusade · 1191–92',
+      a: 'King Richard I (‘Lionheart’)',
+      b: 'Sultan Saladin (Salah al-Din Yusuf)',
+      takeaway:
+        'Two respected military rivals who fought to a stalemate across the Holy Land — signing the 1192 Treaty of Jaffa, leaving Jerusalem under Muslim rule with guaranteed access for Christian pilgrims.',
+    },
+    {
+      label: 'King John vs Philip II',
+      badge: 'Loss of Normandy · 1202–04',
+      a: 'King John (‘Lackland’)',
+      b: 'King Philip II Augustus of France',
+      takeaway:
+        'John alienated key barons across his French lands through harsh justice and the fate of Arthur of Brittany; patient Capetian king Philip II exploited those mistakes to capture Château Gaillard and Normandy.',
+    },
+    {
+      label: 'King John vs Stephen Langton',
+      badge: 'Interdict & Magna Carta · 1207–15',
+      a: 'King John (‘Lackland’)',
+      b: 'Archbishop Stephen Langton',
+      takeaway:
+        'John refused to accept Langton as Archbishop of Canterbury, sparking a six-year Papal Interdict; once reconciled, Langton helped shape the 1215 Magna Carta limiting royal abuses.',
+    },
+  ],
+
+  warfare_british_society: [
+    {
+      label: 'Edward I vs William Wallace',
+      badge: 'Longbows vs Schiltrons · 1298',
+      a: 'King Edward I',
+      b: 'Sir William Wallace',
+      takeaway:
+        'Wallace used dense pike schiltrons to defeat English cavalry at Stirling Bridge (1297); Edward I adapted at Falkirk (1298) by massing Welsh longbows to tear gaps through the static Scottish squares.',
+    },
+    {
+      label: 'Raglan vs Cardwell',
+      badge: 'Crimean Failings vs Army Reform',
+      a: 'Field Marshal Lord Raglan',
+      b: 'Edward Cardwell, 1st Viscount Cardwell',
+      takeaway:
+        'Raglan’s Crimean command exposed confused orders and aristocratic promotion by purchase; War Secretary Cardwell reformed the army in 1868–74 by ending commission sales and professionalising regiments.',
+    },
+    {
+      label: 'Russell vs Fenton',
+      badge: 'War Reporting vs Photography · 1854–56',
+      a: 'Sir William Howard Russell',
+      b: 'Roger Fenton',
+      takeaway:
+        'Times reporter Russell shocked the British public with stark written accounts of neglect in Crimea; pioneer photographer Fenton captured careful, staged images avoiding graphic battlefield suffering.',
+    },
+    {
+      label: 'Wilkinson vs Mickey & Doris Davis',
+      badge: 'State vs Grassroots Blitz Shelters',
+      a: 'Ellen Wilkinson MP ("The Shelter Queen")',
+      b: 'Mickey & Doris Davis',
+      takeaway:
+        'Minister Wilkinson rolled out Morrison shelters and improved official London protection; Stepney organisers Mickey and Doris Davis improvised safe, fair community life inside East End underground shelters.',
+    },
+  ],
+
+  australia: [
+    {
+      label: 'Cook vs Tupaia',
+      badge: 'Two Pacific Navigators · 1768–70',
+      a: 'Captain James Cook',
+      b: 'Tupaia',
+      takeaway:
+        'Cook led HMS Endeavour using British charts and instruments to claim eastern Australia for the Crown; Raʻiātean navigator Tupaia guided the voyage with deep Polynesian star-and-swell knowledge and mapped over 70 Pacific islands.',
+    },
+    {
+      label: 'Phillip vs Bennelong',
+      badge: 'First Fleet Diplomacy · 1788–92',
+      a: 'Governor Arthur Phillip',
+      b: 'Woollarawarre Bennelong',
+      takeaway:
+        'Phillip established the first British colony at Sydney Cove under orders to keep peaceful contact; Wangal leader Bennelong navigated both worlds to protect Eora interests and even sailed to Britain.',
+    },
+    {
+      label: 'Bennelong vs Pemulwuy',
+      badge: 'Negotiation vs Frontier Resistance',
+      a: 'Woollarawarre Bennelong',
+      b: 'Pemulwuy',
+      takeaway:
+        'Bennelong chose diplomacy and cultural exchange with the British settlement; Bidjigal leader Pemulwuy waged twelve years of guerrilla resistance against farms seized from Eora Country.',
+    },
+    {
+      label: 'Ballarat League vs APA (1938)',
+      badge: 'Two Campaigns for Rights',
+      a: 'Ballarat Reform League (Eureka Stockade)',
+      b: 'Aborigines Progressive Association (1938 Day of Mourning)',
+      takeaway:
+        'Gold miners at Eureka (1854) demanded voting rights and fair licences for settlers; over eighty years later, the APA protested exclusion from citizenship on the 1938 Day of Mourning.',
+    },
+  ],
+
+  first_british_empire: [
+    {
+      label: 'Jahangir vs Thomas Roe',
+      badge: 'Mughal Empire vs English Envoys · 1615',
+      a: 'Emperor Jahangir (Nur-ud-din Muhammad Salim)',
+      b: 'Sir Thomas Roe',
+      takeaway:
+        'Jahangir ruled one of the world’s wealthiest empires from a magnificent court; English ambassador Thomas Roe had to negotiate respectfully for limited trading rights at Surat.',
+    },
+    {
+      label: 'Siraj ud-Daulah vs Clive',
+      badge: 'Bengal & Plassey · 1756–57',
+      a: 'Nawab Siraj ud-Daulah',
+      b: 'Robert Clive (1st Baron Clive)',
+      takeaway:
+        'Young Nawab Siraj ud-Daulah tried to stop the East India Company fortifying Calcutta without permission; Clive struck secret deals with rivals to win Plassey (1757) and seize Bengal’s wealth.',
+    },
+    {
+      label: 'George III vs Jefferson & Washington',
+      badge: 'American Revolution · 1775–83',
+      a: 'King George III',
+      b: 'Thomas Jefferson & George Washington',
+      takeaway:
+        'George III backed Parliament’s right to tax and govern the thirteen American colonies; Jefferson penned the 1776 Declaration of Independence while Washington led the Continental Army to victory.',
+    },
+    {
+      label: 'Equiano vs Clarkson & Wilberforce',
+      badge: 'Abolition Campaigners · 1787–1807',
+      a: 'Olaudah Equiano (Gustavus Vassa)',
+      b: 'Thomas Clarkson & William Wilberforce',
+      takeaway:
+        'Formerly enslaved author Equiano spoke from lived experience to sway British readers; Clarkson gathered nationwide evidence while Wilberforce pushed abolition bills through Parliament.',
+    },
+  ],
+
+  medieval_world_connected: [
+    {
+      label: 'Lubna vs Al-Biruni',
+      badge: 'Centres of Medieval Learning',
+      a: 'Lubna of Córdoba',
+      b: 'Al-Biruni',
+      takeaway:
+        'Lubna directed the vast royal library of Muslim Spain and copied mathematical works in Córdoba; Al-Biruni measured Earth’s circumference and wrote richly about India’s science and cultures.',
+    },
+    {
+      label: 'Richard I vs Saladin',
+      badge: 'Third Crusade · 1191–92',
+      a: 'King Richard I',
+      b: 'Saladin (Salah al-Din)',
+      takeaway:
+        'Rival commanders who balanced warfare with diplomacy across the Levant, agreeing the 1192 truce that kept Jerusalem under Muslim rule while opening pilgrimage routes to Christians.',
+    },
+    {
+      label: 'Sundiata vs Mansa Musa',
+      badge: 'Building the Mali Empire',
+      a: 'Sundiata Keita',
+      b: 'Mansa Musa',
+      takeaway:
+        'Sundiata founded the Mali Empire in the 1230s by uniting West African kingdoms and trade routes; Mansa Musa later showcased Mali’s gold wealth and turned Timbuktu into a centre of scholarship.',
+    },
+    {
+      label: 'Ibn Battuta vs Al-Idrisi',
+      badge: 'Mapping the Medieval World',
+      a: 'Ibn Battuta',
+      b: 'Muhammad al-Idrisi',
+      takeaway:
+        'Al-Idrisi compiled interviews and charts in Sicily to produce one of the most accurate medieval world maps (1154); Ibn Battuta travelled over 70,000 miles in person across Afro-Eurasia to record daily life.',
+    },
+  ],
+
+  post_war_britain: [
+    {
+      label: 'Fawcett vs Pankhurst',
+      badge: 'Suffragists vs Suffragettes',
+      a: 'Dame Millicent Garrett Fawcett',
+      b: 'Emmeline Pankhurst',
+      takeaway:
+        'Fawcett led peaceful petitions, marches, and lobbying through the NUWSS; Pankhurst’s WSPU turned to militant direct action under the slogan "Deeds not words".',
+    },
+    {
+      label: 'Beveridge vs Bevan',
+      badge: 'Welfare Report vs Building the NHS',
+      a: 'Sir William Beveridge',
+      b: 'Aneurin \'Nye\' Bevan',
+      takeaway:
+        'Economist Beveridge mapped out the 1942 blueprint to fight the "Five Giants" of poverty; Labour minister Bevan faced fierce doctors’ opposition to launch the free National Health Service in 1948.',
+    },
+    {
+      label: 'Claudia Jones vs Paul Stephenson',
+      badge: 'Community vs Boycott · 1958–63',
+      a: 'Claudia Jones',
+      b: 'Paul Stephenson OBE',
+      takeaway:
+        'Jones built cultural pride and political solidarity through London’s Caribbean Carnival and newspaper; Stephenson organised the 1963 Bristol Bus Boycott to overturn a racist hiring bar.',
+    },
+    {
+      label: 'Barbara Castle vs Jayaben Desai',
+      badge: 'Parliament Law vs Picket Line · 1970s',
+      a: 'Barbara Castle MP',
+      b: 'Jayaben Desai',
+      takeaway:
+        'Cabinet minister Castle used Parliament to pass the 1970 Equal Pay Act; striker Jayaben Desai led migrant women on the Grunwick picket line to win dignity and union rights at work.',
+    },
+  ],
+
+  second_british_empire: [
+    {
+      label: 'Dalhousie vs Rani Lakshmibai',
+      badge: 'Annexation vs 1857 Rebellion',
+      a: 'Lord Dalhousie',
+      b: 'Rani Lakshmibai of Jhansi',
+      takeaway:
+        'Dalhousie used the Doctrine of Lapse to annex Indian princely states like Jhansi into British rule; Rani Lakshmibai defied that takeover and became a fearless commander in the 1857 Rebellion.',
+    },
+    {
+      label: 'Rhodes vs Cetshwayo',
+      badge: 'Imperial Expansion vs Zulu Resistance',
+      a: 'Cecil Rhodes',
+      b: 'King Cetshwayo kaMpande',
+      takeaway:
+        'Mining magnate Rhodes pushed British expansion across southern Africa for diamonds and land; Zulu king Cetshwayo defended his kingdom’s independence, defeating British troops at Isandlwana (1879).',
+    },
+    {
+      label: 'Kipling vs Naoroji',
+      badge: 'Imperial Ideology vs Economic Critique',
+      a: 'Rudyard Kipling',
+      b: 'Dadabhai Naoroji',
+      takeaway:
+        'Kipling celebrated empire as a heroic duty in poems like "The White Man’s Burden"; Britain’s first Asian MP, Naoroji, used economic statistics to expose how colonial rule drained wealth from India.',
+    },
+    {
+      label: 'Gandhi vs Nkrumah',
+      badge: 'Pathways to Independence',
+      a: 'Mahatma Gandhi',
+      b: 'Kwame Nkrumah',
+      takeaway:
+        'Gandhi mobilised mass non-violent protest to end British rule in India (1947); Nkrumah combined boycotts, strikes, and Pan-African politics to lead Ghana to independence in 1957.',
+    },
+  ],
+
+  water_and_sanitation: [
+    {
+      label: 'Harington vs Myddelton',
+      badge: 'Early Water Innovations · 1596–1613',
+      a: 'Sir John Harington',
+      b: 'Sir Hugh Myddelton',
+      takeaway:
+        'Harington designed an early flushing toilet for Queen Elizabeth I, though it stayed rare; Myddelton engineered the 38-mile New River canal to bring fresh drinking water directly into London.',
+    },
+    {
+      label: 'Chadwick vs John Snow',
+      badge: 'Miasma Report vs Waterborne Proof',
+      a: 'Edwin Chadwick',
+      b: 'Dr John Snow',
+      takeaway:
+        'Chadwick urged cleaner streets in his 1842 report while blaming disease on bad air (miasma); Dr Snow mapped Soho deaths in 1854 to prove cholera spread through polluted drinking water.',
+    },
+    {
+      label: 'Bazalgette vs Pasteur',
+      badge: 'London Sewers vs Germ Theory',
+      a: 'Sir Joseph Bazalgette',
+      b: 'Louis Pasteur',
+      takeaway:
+        'Engineer Bazalgette built London’s huge interceptor sewers after the 1858 Great Stink to stop waste poisoning the Thames; chemist Pasteur proved in 1861 that microscopic germs cause decay and disease.',
+    },
+  ],
+
+  ks2_ancient_egypt: [
+    {
+      label: 'Narmer vs Khufu & Imhotep',
+      badge: 'Uniting Egypt & Building Pyramids',
+      a: 'King Narmer (c. 3100 BC)',
+      b: 'Pharaoh Khufu & Architect Imhotep (c. 2670–2560 BC)',
+      takeaway:
+        'King Narmer brought Upper and Lower Egypt together as one kingdom; hundreds of years later, Imhotep and Pharaoh Khufu built stone pyramids that still tower over Egypt today.',
+    },
+    {
+      label: 'Hatshepsut vs Ramesses II',
+      badge: 'Trade Ruler vs Warrior Builder',
+      a: 'Pharaoh Hatshepsut (c. 1507–1458 BC)',
+      b: 'Pharaoh Ramesses II (c. 1303–1213 BC)',
+      takeaway:
+        'Hatshepsut focused on peaceful trade voyages and grand temples as a powerful female pharaoh; Ramesses II ruled for 66 years, fought at Kadesh, and carved giant statues across Egypt.',
+    },
+    {
+      label: 'Tutankhamun vs Cleopatra VII',
+      badge: 'Boy-Pharaoh vs Final Queen',
+      a: 'Pharaoh Tutankhamun (c. 1341–1323 BC)',
+      b: 'Queen Cleopatra VII (69–30 BC)',
+      takeaway:
+        'Tutankhamun died young around 1323 BC and is famous for his untouched tomb packed with treasure; Cleopatra VII ruled over 1,300 years later as the very last pharaoh of Ancient Egypt.',
+    },
+  ],
+
+  ks2_ancient_greece: [
+    {
+      label: 'Pericles vs Leonidas & Themistocles',
+      badge: 'Golden Age vs Persian Wars',
+      a: 'Pericles of Athens (c. 495–429 BC)',
+      b: 'King Leonidas & Themistocles (480 BC)',
+      takeaway:
+        'Leonidas and Themistocles worked together to stop the huge Persian invasion in 480 BC; later, Pericles helped Athens rebuild with democracy, plays, and the Parthenon temple.',
+    },
+    {
+      label: 'Socrates vs Aristotle',
+      badge: 'Two Greek Thinkers',
+      a: 'Socrates (c. 470–399 BC)',
+      b: 'Aristotle (384–322 BC)',
+      takeaway:
+        'Socrates loved asking tricky questions in the marketplace to make people think carefully; Aristotle sorted plants, animals, and science into careful lists at his school in Athens.',
+    },
+    {
+      label: 'Aristotle vs Alexander the Great',
+      badge: 'Teacher and Famous Student',
+      a: 'Aristotle (384–322 BC)',
+      b: 'Alexander the Great (356–323 BC)',
+      takeaway:
+        'Aristotle was the wise teacher who taught young Prince Alexander about science and Greek stories; Alexander grew up to lead an army across three continents without losing a single battle.',
+    },
+  ],
+
+  ks2_anglo_saxons_vikings: [
+    {
+      label: 'Alfred vs Aethelflaed',
+      badge: 'Father and Daughter Defenders',
+      a: 'King Alfred the Great',
+      b: 'Aethelflaed, Lady of the Mercians',
+      takeaway:
+        'King Alfred defended Wessex by building walled towns called burhs and starting schools; his daughter Aethelflaed protected Mercia by building forts and winning back Viking lands.',
+    },
+    {
+      label: 'Athelstan vs Cnut & Emma',
+      badge: 'First King of England vs North Sea Rulers',
+      a: 'King Athelstan',
+      b: 'King Cnut & Queen Emma',
+      takeaway:
+        'Athelstan became the first Anglo-Saxon king to rule all of England in AD 927; nearly a century later, Danish King Cnut and Queen Emma brought England, Denmark, and Norway under one peaceful empire.',
+    },
+    {
+      label: 'Raedwald vs Bede',
+      badge: 'Treasure Clues vs Written History',
+      a: 'King Raedwald of East Anglia & Edith Pretty',
+      b: 'The Venerable Bede',
+      takeaway:
+        'We know about King Raedwald from amazing buried clues like the Sutton Hoo helmet; we know about early England from monk Bede, who carefully wrote down history books in his monastery.',
+    },
+  ],
+
+  ks2_crime_and_punishment: [
+    {
+      label: 'Alfred vs Henry II',
+      badge: 'Early Laws vs Travelling Judges',
+      a: 'King Alfred the Great (AD 849–899)',
+      b: 'King Henry II (AD 1133–1189)',
+      takeaway:
+        'Alfred wrote down Old English laws so rules were clearer for everyone; nearly 300 years later, Henry II sent travelling judges across England and helped start fair trial by jury.',
+    },
+    {
+      label: 'Elizabeth Fry vs Robert Peel',
+      badge: 'Better Prisons vs First Police',
+      a: 'Elizabeth Fry (1780–1845)',
+      b: 'Sir Robert Peel (1788–1850)',
+      takeaway:
+        'Elizabeth Fry visited crowded jails to bring warmth, lessons, and kinder rules for women prisoners; Sir Robert Peel created London’s first full-time police force in 1829 to stop crime.',
+    },
+    {
+      label: 'Robert Peel vs Alec Jeffreys',
+      badge: '1829 Police vs Modern DNA Science',
+      a: 'Sir Robert Peel (1788–1850)',
+      b: 'Professor Sir Alec Jeffreys (b. 1950)',
+      takeaway:
+        'Peel changed policing by putting trained officers on Britain’s streets; scientist Sir Alec Jeffreys changed detective work in 1984 by inventing DNA fingerprinting to match clues fairly.',
+    },
+  ],
+
+  ks2_early_islamic_baghdad: [
+    {
+      label: 'Al-Mansur vs Harun al-Rashid',
+      badge: 'Building Baghdad vs Golden Age Court',
+      a: "Caliph Abu Ja'far al-Mansur (AD 714–775)",
+      b: 'Caliph Harun al-Rashid & Queen Zubayda (c. AD 766–831)',
+      takeaway:
+        'Caliph al-Mansur planned and built the famous Round City of Baghdad; Harun al-Rashid and Queen Zubayda turned it into a sparkling centre of books, hospitals, and world trade.',
+    },
+    {
+      label: 'Al-Khwarizmi vs Ibn al-Haytham',
+      badge: 'Maths Pioneer vs Science Experimenter',
+      a: 'Muhammad ibn Musa al-Khwarizmi (c. AD 780–850)',
+      b: 'Ibn al-Haytham (Alhazen, c. AD 965–1040)',
+      takeaway:
+        'Al-Khwarizmi helped invent algebra and step-by-step problem solving at the House of Wisdom; Ibn al-Haytham tested ideas about light with careful experiments to find out how eyes see.',
+    },
+    {
+      label: 'Fatima & Mariam vs Al-Razi & Al-Zahrawi',
+      badge: 'Stars & Learning vs Early Medicine',
+      a: 'Fatima al-Fihri & Mariam al-Asturlabi (9th–10th Century AD)',
+      b: 'Al-Razi & Al-Zahrawi (9th–10th Century AD)',
+      takeaway:
+        'Fatima founded a lasting university and Mariam crafted brass star-measuring astrolabes; Al-Razi and Al-Zahrawi improved hospitals and invented surgical tools still remembered today.',
+    },
+  ],
+
+  ks2_kingdom_of_benin: [
+    {
+      label: 'Oba Ewuare vs Oba Esigie',
+      badge: 'City Builder vs Trade Diplomat',
+      a: 'Oba Ewuare the Great (r. c. AD 1440–1473)',
+      b: 'Oba Esigie (r. c. AD 1504–1550)',
+      takeaway:
+        'Oba Ewuare rebuilt Benin City with grand gates and massive protective earthworks; Oba Esigie grew Benin’s wealth through skilled diplomacy and trade with Portuguese visitors.',
+    },
+    {
+      label: 'Queen Mother Idia vs Oba Esigie',
+      badge: 'Royal Adviser and Son',
+      a: 'Queen Mother (Iyoba) Idia (c. AD 1500–1550)',
+      b: 'Oba Esigie (r. c. AD 1504–1550)',
+      takeaway:
+        'Iyoba Idia gave wise advice and helped support her son’s armies during tough battles; Oba Esigie honoured her by creating the famous title of Queen Mother in Benin.',
+    },
+    {
+      label: 'Oba Ovonramwen vs Oba Ewuare II',
+      badge: '1897 Invasion vs Living Heritage Today',
+      a: 'Oba Ovonramwen Nogbaisi (r. AD 1888–1914)',
+      b: 'Oba Ewuare II and Living Edo Restitution Champions (2016–Present)',
+      takeaway:
+        'Oba Ovonramwen tried to protect Benin’s freedom before British troops attacked and took its treasures in 1897; today, Oba Ewuare II leads Edo people celebrating living culture and welcoming treasures home.',
+    },
+  ],
+
+  ks2_local_history_detective: [
+    {
+      label: 'Domesday Book vs William Roy',
+      badge: 'Medieval Lists vs Accurate Maps',
+      a: 'King William I and the 1086 Domesday Commissioners',
+      b: 'Major-General William Roy (1726–1790)',
+      takeaway:
+        'The 1086 Domesday writers listed every village, farm, and mill in words; centuries later, surveyor William Roy measured distances carefully to start accurate Ordnance Survey maps.',
+    },
+    {
+      label: 'William Farr vs Octavia Hill',
+      badge: 'Counting People vs Saving Places',
+      a: 'Dr William Farr (1807–1883)',
+      b: 'Octavia Hill (1838–1912)',
+      takeaway:
+        'Dr Farr used census numbers to spot where people needed healthier homes; Octavia Hill helped found the National Trust so historic buildings and green spaces stayed open for everyone.',
+    },
+    {
+      label: 'Fabian Ware vs Community Archivists',
+      badge: 'War Memorials vs Local Memories',
+      a: 'Major-General Sir Fabian Ware (1869–1949)',
+      b: 'Community Archivists and Oral Historians (1947–Present)',
+      takeaway:
+        'Sir Fabian Ware made sure every fallen soldier received an equal, lasting headstone; local archivists today keep old photos, school logbooks, and voice recordings safe for future generations.',
+    },
+  ],
+
+  ks2_maya_civilisation: [
+    {
+      label: 'Pakal vs Lady Six Sky',
+      badge: 'Classic Maya Rulers',
+      a: "King K'inich Janaab' Pakal of Palenque (AD 603–683)",
+      b: 'Lady Six Sky & Royal Maya Queens (7th–8th Century AD)',
+      takeaway:
+        'King Pakal ruled Palenque for 68 years and built towering stone temples; powerful royal queens like Lady Six Sky led cities, kept royal families strong, and guided important ceremonies.',
+    },
+    {
+      label: "Pakal vs Jasaw Chan K'awiil I",
+      badge: 'Two Great Pyramid Cities',
+      a: "King K'inich Janaab' Pakal of Palenque (AD 603–683)",
+      b: "Jasaw Chan K'awiil I of Tikal (r. AD 682–734)",
+      takeaway:
+        'Pakal made Palenque famous for intricate carvings and his Temple of the Inscriptions; Jasaw Chan K’awiil I restored Tikal’s power and built huge pyramids around its Great Plaza.',
+    },
+    {
+      label: 'Maya Scribes vs Living Maya Today',
+      badge: 'Ancient Writing & Living Culture',
+      a: 'Classic Maya Scribes & Astronomers (c. AD 300–900)',
+      b: 'Living Maya Weavers, Farmers & Scholars Today',
+      takeaway:
+        'Ancient scribes painted picture-glyph books and tracked the stars using the number zero; millions of Maya people today still speak Mayan languages, weave bright cloth, and study their history.',
+    },
+  ],
+
+  ks2_romans: [
+    {
+      label: 'Julius Caesar vs Claudius',
+      badge: 'First Visits vs Full Invasion',
+      a: 'Julius Caesar',
+      b: 'Emperor Claudius',
+      takeaway:
+        'Julius Caesar sailed to Britain in 55 and 54 BC but left without conquering it; nearly 100 years later, Emperor Claudius sent a massive army and made southern Britain part of Rome’s empire.',
+    },
+    {
+      label: 'Claudius vs Boudicca',
+      badge: 'Roman Invasion vs Iceni Rebellion',
+      a: 'Emperor Claudius',
+      b: 'Queen Boudicca',
+      takeaway:
+        'Emperor Claudius wanted Roman towns, roads, and taxes across Britain; Iceni Queen Boudicca led a fierce rebellion to fight back against unfair Roman rule.',
+    },
+    {
+      label: 'Claudia Severa vs Regina & Barates',
+      badge: 'Everyday Life on Hadrian’s Wall',
+      a: 'Claudia Severa',
+      b: 'Regina & Barates of Palmyra',
+      takeaway:
+        'Claudia Severa wrote a warm birthday party invitation on a thin wooden tablet at Vindolanda; Regina and Syrian merchant Barates show how families from across the Roman Empire made homes in Britain.',
+    },
+  ],
+
+  ks2_stone_to_iron_age: [
+    {
+      label: 'Star Carr vs Skara Brae',
+      badge: 'Hunter-Gatherers vs First Farmers',
+      a: 'The Star Carr Hunter-Gatherers (c. 9000 BC)',
+      b: 'The Skara Brae Villagers (c. 3100–2500 BC)',
+      takeaway:
+        'Star Carr families built lakeside camps and hunted wild animals with flint tools; thousands of years later, Skara Brae villagers farmed crops and built sturdy stone homes with built-in beds.',
+    },
+    {
+      label: 'Amesbury Archer vs Must Farm',
+      badge: 'Early vs Late Bronze Age',
+      a: 'The Amesbury Archer (c. 2300 BC)',
+      b: 'The Must Farm Families (c. 900 BC)',
+      takeaway:
+        'The Amesbury Archer travelled from the Alps with rare copper and gold metalworking skills; centuries later, Must Farm families lived in busy wooden stilt houses packed with woven cloth and bronze tools.',
+    },
+    {
+      label: 'Skara Brae vs Iron Age Chieftains',
+      badge: 'Stone Villages vs Iron Hillforts',
+      a: 'The Skara Brae Villagers (c. 3100–2500 BC)',
+      b: 'Iron Age Celtic Craftworkers & Chieftains (c. 400 BC–AD 43)',
+      takeaway:
+        'Neolithic villagers at Skara Brae lived peacefully in small stone houses without tall walls; late Iron Age tribes forged tough iron tools, minted coins, and guarded busy hilltop forts.',
+    },
+  ],
+
+  ks2_victorian_britain: [
+    {
+      label: 'Lord Shaftesbury vs Dr Barnardo',
+      badge: 'Changing Laws vs Opening Homes',
+      a: 'Anthony Ashley-Cooper, 7th Earl of Shaftesbury (1801–1885)',
+      b: 'Dr Thomas John Barnardo (1845–1905)',
+      takeaway:
+        'Lord Shaftesbury fought in Parliament to pass laws stopping young children working in mines and chimneys; Dr Barnardo opened free schools and safe homes directly on London’s streets.',
+    },
+    {
+      label: 'Brunel vs Ada Lovelace',
+      badge: 'Giant Railways vs Early Computing',
+      a: 'Isambard Kingdom Brunel (1806–1859)',
+      b: 'Ada Lovelace (1815–1852)',
+      takeaway:
+        'Brunel shaped Victorian travel with huge bridges, tunnels, railways, and iron steamships; mathematician Ada Lovelace imagined the future by writing the world’s first computer algorithm.',
+    },
+    {
+      label: 'Queen Victoria vs Mary Seacole',
+      badge: 'Royal Palace vs Frontline Nurse',
+      a: 'Queen Victoria (1819–1901)',
+      b: 'Mary Seacole (1805–1881)',
+      takeaway:
+        'Queen Victoria ruled over 63 years of fast change from Britain’s palaces; Jamaican-Scottish nurse Mary Seacole travelled all the way to the Crimea to care for sick and wounded soldiers herself.',
+    },
+  ],
+
+  ks2_ww2: [
+    {
+      label: 'Chamberlain vs Churchill',
+      badge: 'Two Wartime Prime Ministers',
+      a: 'Neville Chamberlain',
+      b: 'Winston Churchill',
+      takeaway:
+        'Neville Chamberlain hoped talking could prevent war before Britain had to fight in 1939; Winston Churchill became Prime Minister in 1940 and rallied the country through its darkest moments.',
+    },
+    {
+      label: 'Churchill vs Hitler',
+      badge: 'Britain vs Nazi Germany',
+      a: 'Winston Churchill',
+      b: 'Adolf Hitler',
+      takeaway:
+        'Hitler was the dictator of Nazi Germany who started World War II in Europe; Churchill led democratic Britain in standing firm and working with allies to defeat him.',
+    },
+    {
+      label: 'Nicholas Winton vs Chadwick & Warriner',
+      badge: 'Kindertransport Rescue Team',
+      a: 'Sir Nicholas Winton',
+      b: 'Trevor Chadwick & Doreen Warriner',
+      takeaway:
+        'Nicholas Winton arranged homes, papers, and trains from London to bring 669 children safely to Britain; Trevor Chadwick and Doreen Warriner stayed in Prague itself to put the children onto those trains.',
+    },
+    {
+      label: 'Princess Elizabeth vs Maureen Dunlop',
+      badge: 'Women Serving in Wartime Britain',
+      a: 'Princess Elizabeth',
+      b: 'Maureen Dunlop',
+      takeaway:
+        'Both women stepped forward to help win the war: Princess Elizabeth trained to drive and fix heavy army trucks, while pilot Maureen Dunlop flew Spitfires and bombers between factories and airfields.',
+    },
+  ],
+
+  cie_20c_core: [
+    {
+      label: 'Wilson vs Clemenceau',
+      badge: 'Treaty of Versailles · 1919',
+      a: 'Woodrow Wilson',
+      b: 'Georges Clemenceau',
+      takeaway:
+        'Wilson pushed his Fourteen Points and the League of Nations to build lasting peace; Clemenceau demanded strict security and heavy reparations to stop Germany invading France again.',
+    },
+    {
+      label: 'Chamberlain vs Churchill',
+      badge: 'Appeasement Debate · 1937–39',
+      a: 'Neville Chamberlain',
+      b: 'Winston Churchill',
+      takeaway:
+        'Chamberlain pursued appeasement at Munich (1938) hoping to buy peace and rearm; Churchill warned Hitler could not be satisfied and led Britain from May 1940.',
+    },
+    {
+      label: 'Truman vs Stalin',
+      badge: 'Origins of the Cold War · 1945–53',
+      a: 'Harry S. Truman',
+      b: 'Joseph Stalin',
+      takeaway:
+        'Truman promoted containment, the Truman Doctrine, and the Marshall Plan; Stalin consolidated a Soviet sphere of influence across Eastern Europe as a defensive buffer.',
+    },
+    {
+      label: 'Nagy vs Dubček',
+      badge: 'Hungary 1956 vs Prague 1968',
+      a: 'Imre Nagy',
+      b: 'Alexander Dubček',
+      takeaway:
+        'Nagy tried to take Hungary out of the Warsaw Pact in 1956 before Soviet tanks crushed the revolt; Dubček pursued reforms inside communism before Warsaw Pact troops ended the Prague Spring.',
+    },
+  ],
+
+  cie_germany: [
+    {
+      label: 'Ebert vs Luxemburg',
+      badge: 'Weimar vs Spartacists · 1919',
+      a: 'Friedrich Ebert',
+      b: 'Rosa Luxemburg',
+      takeaway:
+        'Ebert backed a parliamentary republic and used the Freikorps to restore order; Spartacist co-founder Luxemburg pushed for a radical workers’ revolution and was murdered in January 1919.',
+    },
+    {
+      label: 'Stresemann vs Brüning',
+      badge: 'Recovery vs Depression · 1923–32',
+      a: 'Gustav Stresemann',
+      b: 'Heinrich Brüning',
+      takeaway:
+        'Stresemann stabilised Weimar with the Rentenmark, Dawes Plan, and Locarno Treaties; Brüning cut welfare and relied on Article 48 decrees during the Great Depression.',
+    },
+    {
+      label: 'Hindenburg vs Hitler',
+      badge: 'Conservative Elite vs Nazi Takeover',
+      a: 'Paul von Hindenburg',
+      b: 'Adolf Hitler',
+      takeaway:
+        'Monarchist President Hindenburg underestimated Hitler and appointed him Chancellor in January 1933; once Hindenburg died in 1934, Hitler merged both offices into absolute dictatorship.',
+    },
+    {
+      label: 'Sophie Scholl vs Stauffenberg',
+      badge: 'Forms of Resistance · 1943–44',
+      a: 'Sophie Scholl',
+      b: 'Claus von Stauffenberg',
+      takeaway:
+        'Student Sophie Scholl spread non-violent White Rose leaflets exposing Nazi crimes; Army Colonel Stauffenberg planted a bomb in July 1944 trying to assassinate Hitler and end the war.',
+    },
+  ],
+
+  cie_russia: [
+    {
+      label: 'Nicholas II vs Kerensky',
+      badge: '1917 · Tsar vs Provisional Govt',
+      a: 'Tsar Nicholas II',
+      b: 'Alexander Kerensky',
+      takeaway:
+        'Nicholas II’s centuries-old autocracy fell in the February Revolution of 1917; Kerensky’s Provisional Government refused to leave World War I and steadily lost support to the Bolsheviks.',
+    },
+    {
+      label: 'Kerensky vs Lenin',
+      badge: 'Dual Power & October 1917',
+      a: 'Alexander Kerensky',
+      b: 'Vladimir Lenin',
+      takeaway:
+        'Kerensky delayed land reform and kept fighting Germany; Lenin promised "Peace, Bread, Land" and "All Power to the Soviets" to seize control in October 1917.',
+    },
+    {
+      label: 'Trotsky vs Stalin',
+      badge: 'Leadership Struggle · 1924–28',
+      a: 'Leon Trotsky',
+      b: 'Joseph Stalin',
+      takeaway:
+        'Trotsky backed Permanent Revolution and relied on his fame as Red Army chief; Stalin used his post as General Secretary to pack the Party with loyalists and champion "Socialism in One Country".',
+    },
+    {
+      label: 'Bukharin vs Stalin',
+      badge: 'NEP vs Rapid Industrialisation',
+      a: 'Nikolai Bukharin',
+      b: 'Joseph Stalin',
+      takeaway:
+        'Bukharin defended Lenin’s gradual New Economic Policy and peasant market incentives; Stalin broke with him after 1928 to force collectivisation and rapid Five-Year Plans.',
+    },
+  ],
+
+  cie_usa: [
+    {
+      label: 'Hoover vs Roosevelt',
+      badge: 'Depression & New Deal · 1929–33',
+      a: 'Herbert Hoover',
+      b: 'Franklin D. Roosevelt',
+      takeaway:
+        'Hoover preferred limited federal aid and voluntary business action during the Depression; Roosevelt launched the New Deal to create jobs, regulate banks, and expand federal relief.',
+    },
+    {
+      label: 'Roosevelt vs Huey Long',
+      badge: 'New Deal vs Radical Critics',
+      a: 'Franklin D. Roosevelt',
+      b: 'Huey Long',
+      takeaway:
+        'Roosevelt tried to fix the existing US economy through reform laws; Louisiana Senator Huey Long campaigned for far steeper wealth taxes under his "Share Our Wealth" programme.',
+    },
+    {
+      label: 'Perkins vs Bethune',
+      badge: 'Shaping the New Deal · 1933–45',
+      a: 'Frances Perkins',
+      b: 'Mary McLeod Bethune',
+      takeaway:
+        'As the first female US Cabinet secretary, Perkins helped design Social Security and labour protections; educator Bethune led the informal "Black Cabinet" to push New Deal jobs toward African Americans.',
+    },
+  ],
+
+  cie_ww1: [
+    {
+      label: 'Haig vs Sassoon',
+      badge: 'Command vs Anti-War Protest',
+      a: 'Sir Douglas Haig',
+      b: 'Siegfried Sassoon',
+      takeaway:
+        'Commander-in-Chief Haig maintained that grinding Western Front offensives would wear Germany down; decorated officer and poet Sassoon publicly denounced the war’s mounting human cost.',
+    },
+    {
+      label: 'Ludendorff vs Foch',
+      badge: 'Decisive Campaigns of 1918',
+      a: 'Erich Ludendorff',
+      b: 'Marshal Ferdinand Foch',
+      takeaway:
+        'Ludendorff drove Germany’s all-out Spring Offensive of 1918 before his armies ran short of men and supplies; Supreme Allied Commander Foch led the unified Hundred Days counter-attack to victory.',
+    },
+    {
+      label: 'Lloyd George vs Wilson',
+      badge: 'Wartime Leadership & Peacemaking',
+      a: 'David Lloyd George',
+      b: 'Woodrow Wilson',
+      takeaway:
+        'Lloyd George sought British security, imperial gains, and enough German recovery to keep trading; Wilson campaigned for his Fourteen Points and a League of Nations to prevent future wars.',
+    },
+  ],
+
+  igcse_edexcel_cold_war: [
+    {
+      label: 'Truman vs Stalin',
+      badge: 'Origins of the Cold War · 1945–53',
+      a: 'Harry S. Truman',
+      b: 'Joseph Stalin',
+      takeaway:
+        'Truman pushed containment, the Marshall Plan, and Western alliances; Stalin tightened Soviet control across Eastern Europe to guard against future invasion.',
+    },
+    {
+      label: 'Kennedy vs Khrushchev',
+      badge: 'Berlin Wall & Cuba · 1961–62',
+      a: 'John F. Kennedy',
+      b: 'Nikita Khrushchev',
+      takeaway:
+        'Clashed at Vienna, Berlin, and during the 13-day Cuban Missile Crisis before setting up the Hotline and Test Ban Treaty to lower nuclear risk.',
+    },
+    {
+      label: 'Dubček vs Brezhnev',
+      badge: 'Prague Spring & Brezhnev Doctrine · 1968',
+      a: 'Alexander Dubček',
+      b: 'Leonid Brezhnev',
+      takeaway:
+        'Dubček introduced cautious freedoms during Czechoslovakia’s Prague Spring; Brezhnev sent Warsaw Pact forces in August 1968 and declared the right to intervene in any satellite state.',
+    },
+    {
+      label: 'Nixon vs Mao',
+      badge: 'Détente & China · 1972',
+      a: 'Richard Nixon',
+      b: 'Mao Zedong',
+      takeaway:
+        'Once bitter ideological foes, US President Nixon and Chairman Mao met in Beijing in 1972 to exploit the Sino-Soviet split and reshape Cold War diplomacy.',
+    },
+  ],
+
+  igcse_edexcel_germany: [
+    {
+      label: 'Ebert vs Luxemburg',
+      badge: 'Weimar vs Spartacists · 1919',
+      a: 'Friedrich Ebert',
+      b: 'Rosa Luxemburg',
+      takeaway:
+        'Ebert defended a parliamentary republic using the Freikorps to crush uprisings; Spartacist leader Luxemburg demanded a socialist revolution and was killed in January 1919.',
+    },
+    {
+      label: 'Stresemann vs Brüning',
+      badge: 'Recovery vs Depression · 1923–32',
+      a: 'Gustav Stresemann',
+      b: 'Heinrich Brüning',
+      takeaway:
+        'Stresemann restored Weimar’s economy and foreign standing through Dawes, Locarno, and the League; Brüning oversaw harsh austerity cuts and rule by Article 48 during the slump.',
+    },
+    {
+      label: 'Hindenburg vs Hitler',
+      badge: 'Conservative Elite vs Nazi Takeover',
+      a: 'Paul von Hindenburg',
+      b: 'Adolf Hitler',
+      takeaway:
+        'Hindenburg believed he could restrain Hitler by naming him Chancellor in January 1933; within eighteen months, Hitler dismantled Weimar democracy and seized total power.',
+    },
+    {
+      label: 'Sophie Scholl vs Stauffenberg',
+      badge: 'Student vs Military Resistance',
+      a: 'Sophie Scholl',
+      b: 'Claus von Stauffenberg',
+      takeaway:
+        'Sophie Scholl led non-violent White Rose student leaflets calling Germans to reject Nazism; Colonel Stauffenberg mounted the July 1944 bomb plot inside Hitler’s headquarters.',
+    },
+  ],
+
+  igcse_edexcel_ussr: [
+    {
+      label: 'Lenin vs Stalin',
+      badge: 'NEP vs Command Economy',
+      a: 'Vladimir Lenin',
+      b: 'Joseph Stalin',
+      takeaway:
+        'Lenin led the 1917 Revolution and stabilised Russia with the mixed-economy NEP (1921); Stalin replaced it with forced collectivisation, rapid Five-Year Plans, and mass terror.',
+    },
+    {
+      label: 'Trotsky vs Stalin',
+      badge: 'Leadership Struggle · 1924–28',
+      a: 'Leon Trotsky',
+      b: 'Joseph Stalin',
+      takeaway:
+        'Trotsky championed "Permanent Revolution" abroad; Stalin used control over Party appointments to defeat his rivals and push "Socialism in One Country".',
+    },
+    {
+      label: 'Bukharin vs Stalin',
+      badge: 'Right Opposition vs Collectivisation',
+      a: 'Nikolai Bukharin',
+      b: 'Joseph Stalin',
+      takeaway:
+        'Bukharin favoured gradual growth through the NEP and keeping peasant markets intact; Stalin ousted him in 1929 to drive breakneck industrialisation and state-controlled farms.',
+    },
+    {
+      label: 'Stakhanov vs Akhmatova',
+      badge: 'Propaganda Hero vs Witness',
+      a: 'Alexei Stakhanov',
+      b: 'Anna Akhmatova',
+      takeaway:
+        'Miner Stakhanov was celebrated by Soviet propaganda as a record-breaking socialist hero; poet Akhmatova endured censorship and wrote secretly about the human grief of the Great Terror.',
+    },
+  ],
 };
 
 function findCuratedProfile(entity, unitId) {
