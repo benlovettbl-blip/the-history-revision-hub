@@ -13,6 +13,7 @@
  */
 
 import { resolveAudioUrl as resolveCdnAudioUrl } from './assets.js';
+import { tryConfigureIosPlaybackSession } from './ios_audio_unlock.js';
 
 const ESC_MAP = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 const esc = (val) => String(val ?? '').replace(/[&<>"']/g, (ch) => ESC_MAP[ch]);
@@ -208,6 +209,8 @@ export class StepIntoEngine {
     };
 
     this._audio = null;
+    this._audioEl = null;
+    this._audioRunId = 0;
     this._firedCues = new Set();
     this._preloadedUrls = new Set();
     this._timers = new Set();
@@ -701,6 +704,7 @@ export class StepIntoEngine {
   destroy() {
     this._clearTimers();
     this.stopAudio();
+    this._audioEl = null;
     if (this._resizeObserver) {
       this._resizeObserver.disconnect();
       this._resizeObserver = null;
@@ -1315,18 +1319,25 @@ export class StepIntoEngine {
     }
   }
 
-  stopAudio() {
-    if (this._audio) {
-      this._audio.ontimeupdate = null;
-      this._audio.onended = null;
-      this._audio.onerror = null;
-      try {
-        this._audio.pause();
-        this._audio.removeAttribute('src');
-        this._audio.load();
-      } catch (_) {}
-      this._audio = null;
+  _getAudioEl() {
+    if (!this._audioEl && typeof Audio !== 'undefined') {
+      this._audioEl = new Audio();
+      this._audioEl.preload = 'auto';
     }
+    return this._audioEl;
+  }
+
+  stopAudio() {
+    this._audioRunId += 1;
+    if (this._audioEl) {
+      this._audioEl.ontimeupdate = null;
+      this._audioEl.onended = null;
+      this._audioEl.onerror = null;
+      try {
+        this._audioEl.pause();
+      } catch (_) {}
+    }
+    this._audio = null;
   }
 
   togglePlay() {
@@ -1377,12 +1388,21 @@ export class StepIntoEngine {
     }
 
     const cues = this.getBeatCues(stand, beat);
-    const audio = new Audio(resolveCdnAudioUrl(beat.audioSrc));
+    tryConfigureIosPlaybackSession();
+    const audio = this._getAudioEl();
+    if (!audio) {
+      this.fallbackAdvance();
+      return;
+    }
+    const runId = ++this._audioRunId;
+    audio.ontimeupdate = null;
+    audio.onended = null;
+    audio.onerror = null;
     audio.preload = 'auto';
     this._audio = audio;
 
     audio.ontimeupdate = () => {
-      if (this._audio !== audio || !this.state.playing) return;
+      if (this._audioRunId !== runId || this._audio !== audio || !this.state.playing) return;
       const dur = Number.isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 0;
       if (dur <= 0) return;
       const pct = (audio.currentTime / dur) * 100;
@@ -1403,25 +1423,26 @@ export class StepIntoEngine {
     };
 
     audio.onended = () => {
-      if (this._audio !== audio) return;
+      if (this._audioRunId !== runId || this._audio !== audio) return;
       this._audio = null;
       if (!this.state.playing) return;
       this.advanceAuto();
     };
 
     audio.onerror = () => {
-      if (this._audio !== audio) return;
+      if (this._audioRunId !== runId || this._audio !== audio) return;
       this._audio = null;
       if (this.state.playing) this.fallbackAdvance();
     };
 
+    audio.src = resolveCdnAudioUrl(beat.audioSrc);
     const p = audio.play();
     if (p && typeof p.catch === 'function') {
-      p.catch(() => {
-        if (this._audio !== audio) return;
-        this._audio = null;
+      p.catch((err) => {
+        if (this._audioRunId !== runId || this._audio !== audio) return;
+        if (err && err.name === 'AbortError') return;
         this.state.playing = false;
-        this.state.paused = false;
+        this.state.paused = true;
         this.updateCaptionsAndControls();
       });
     }

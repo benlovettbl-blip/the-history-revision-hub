@@ -5,11 +5,22 @@
  * 2. Resumes any registered WebAudio contexts on the first user pointer/touch/key gesture.
  */
 
+const SILENT_WAV_DATA_URI =
+  'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA';
+
 const registeredContexts = new Set();
 let unlockedOnce = false;
 let initialized = false;
 
-function tryConfigureIosPlaybackSession() {
+export function isIosOrAppleWebKit() {
+  if (typeof navigator === 'undefined') return false;
+  const ua = navigator.userAgent || '';
+  if (/iPad|iPhone|iPod/i.test(ua)) return true;
+  if (navigator.platform === 'MacIntel' && (navigator.maxTouchPoints || 0) > 1) return true;
+  return /Safari/i.test(ua) && !/Chrome|CriOS|FxiOS|Edg|OPR|Android/i.test(ua);
+}
+
+export function tryConfigureIosPlaybackSession() {
   try {
     if (
       typeof navigator !== 'undefined' &&
@@ -19,6 +30,63 @@ function tryConfigureIosPlaybackSession() {
       navigator.audioSession.type = 'playback';
     }
   } catch (e) {}
+}
+
+/**
+ * Unlock a specific HTMLAudioElement synchronously inside a user tap/click gesture
+ * so iOS Safari allows later async or setTimeout-delayed .play() / src swaps on it.
+ */
+export function primeAudioElementForIos(audioEl, shouldPauseAfterPrime = null) {
+  tryConfigureIosPlaybackSession();
+  if (!audioEl || audioEl.__hhIosUnlocked) return;
+  audioEl.__hhIosUnlocked = true;
+
+  const hasSrc = Boolean(audioEl.getAttribute('src'));
+  const prevMuted = Boolean(audioEl.muted);
+  if (!hasSrc) {
+    audioEl.src = SILENT_WAV_DATA_URI;
+    audioEl.muted = true;
+    const p = audioEl.play();
+    if (p && typeof p.then === 'function') {
+      p.then(() => {
+        if (audioEl.src === SILENT_WAV_DATA_URI) {
+          try {
+            audioEl.pause();
+          } catch (_) {}
+        }
+        audioEl.muted = prevMuted;
+      }).catch(() => {
+        audioEl.muted = prevMuted;
+        audioEl.__hhIosUnlocked = false;
+      });
+    } else {
+      audioEl.muted = prevMuted;
+    }
+    return;
+  }
+
+  if (audioEl.paused) {
+    audioEl.muted = true;
+    const p = audioEl.play();
+    if (p && typeof p.then === 'function') {
+      p.then(() => {
+        const shouldPause =
+          typeof shouldPauseAfterPrime === 'function' ? Boolean(shouldPauseAfterPrime()) : true;
+        if (shouldPause) {
+          try {
+            audioEl.pause();
+            audioEl.currentTime = 0;
+          } catch (_) {}
+        }
+        audioEl.muted = prevMuted;
+      }).catch(() => {
+        audioEl.muted = prevMuted;
+        audioEl.__hhIosUnlocked = false;
+      });
+    } else {
+      audioEl.muted = prevMuted;
+    }
+  }
 }
 
 export function registerAudioContext(ctx) {

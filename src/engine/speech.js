@@ -6,9 +6,20 @@
  */
 
 import { resolveAudioUrl } from './assets.js';
+import { isIosOrAppleWebKit, tryConfigureIosPlaybackSession } from './ios_audio_unlock.js';
 
 let activeUtterance = null;
+let sharedStudioAudioEl = null;
+let studioAudioSessionId = 0;
 let activeStudioAudio = null;
+
+function getSharedStudioAudioEl() {
+  if (!sharedStudioAudioEl && typeof Audio !== 'undefined') {
+    sharedStudioAudioEl = new Audio();
+    sharedStudioAudioEl.preload = 'auto';
+  }
+  return sharedStudioAudioEl;
+}
 let activeStudioVoiceLabel = '';
 let studioTimelineSpans = [];
 let activeButton = null;
@@ -229,7 +240,7 @@ function triggerAutoAdvanceFromButton(finishedBtn, wasNarrative) {
     if (document.body.contains(nextBtn)) {
       readAloudText(nextBtn);
     }
-  }, 320);
+  }, 120);
 }
 
 /**
@@ -1114,12 +1125,13 @@ export function resetActiveSpeech() {
     clearInterval(softwareTickerTimer);
     softwareTickerTimer = null;
   }
+  studioAudioSessionId += 1;
   if (activeStudioAudio) {
     try {
       activeStudioAudio.onended = null;
       activeStudioAudio.onerror = null;
+      activeStudioAudio.onloadedmetadata = null;
       activeStudioAudio.pause();
-      activeStudioAudio.removeAttribute('src');
     } catch (e) {}
     activeStudioAudio = null;
   }
@@ -1196,12 +1208,13 @@ export function cancelSpeech() {
   }
   activeUtterance = null;
   window._activeSpeechUtterance = null;
+  studioAudioSessionId += 1;
   if (activeStudioAudio) {
     try {
       activeStudioAudio.onended = null;
       activeStudioAudio.onerror = null;
+      activeStudioAudio.onloadedmetadata = null;
       activeStudioAudio.pause();
-      activeStudioAudio.removeAttribute('src');
     } catch (e) {}
     activeStudioAudio = null;
   }
@@ -1366,17 +1379,25 @@ function startUtterance(textToSpeak, charOffset, initialSpan) {
     resetActiveSpeech();
   };
 
-  // Chromium keep-alive heartbeat: prevents speech from cutting out after 15 seconds
-  if (speechHeartbeat) clearInterval(speechHeartbeat);
-  speechHeartbeat = setInterval(() => {
-    if (!window.speechSynthesis || !window.speechSynthesis.speaking) {
-      clearInterval(speechHeartbeat);
-      speechHeartbeat = null;
-    } else if (!isPaused) {
-      window.speechSynthesis.pause();
-      window.speechSynthesis.resume();
-    }
-  }, 10000);
+  // Chromium keep-alive heartbeat: prevents speech from cutting out after 15 seconds.
+  // Never run pause()/resume() on iOS/Safari WebKit where it stalls or kills speech at ~10s.
+  if (speechHeartbeat) {
+    clearInterval(speechHeartbeat);
+    speechHeartbeat = null;
+  }
+  const ua = typeof navigator !== 'undefined' ? navigator.userAgent || '' : '';
+  const needsChromiumHeartbeat = !isIosOrAppleWebKit() && /Chrome|Chromium|Edg/i.test(ua);
+  if (needsChromiumHeartbeat) {
+    speechHeartbeat = setInterval(() => {
+      if (!window.speechSynthesis || !window.speechSynthesis.speaking) {
+        clearInterval(speechHeartbeat);
+        speechHeartbeat = null;
+      } else if (!isPaused) {
+        window.speechSynthesis.pause();
+        window.speechSynthesis.resume();
+      }
+    }, 10000);
+  }
 
   // Software WPM Ticker Fallback
   // If the browser/OS voice fails to fire hardware boundary events for > 1.2s,
@@ -1520,8 +1541,23 @@ function buildStudioSpanTimeline(spans, blockTimings = null, knownDuration = 0) 
  * & word highlighting, falling back transparently to browser SpeechSynthesis if unvoiced.
  */
 function startStudioAudioWithFallback(studioSrc, spokenText, spans, voiceLabel = 'Studio Historian') {
-  const audio = new Audio();
+  tryConfigureIosPlaybackSession();
+  const audio = getSharedStudioAudioEl();
+  if (!audio) {
+    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+      startUtterance(spokenText, 0, spans[0]);
+    } else {
+      resetActiveSpeech();
+    }
+    return;
+  }
+
+  const sessionId = ++studioAudioSessionId;
+  audio.onended = null;
+  audio.onerror = null;
+  audio.onloadedmetadata = null;
   audio.preload = 'auto';
+  audio.__hhIosUnlocked = true;
   activeStudioAudio = audio;
   activeStudioVoiceLabel = voiceLabel || 'Studio Historian';
   let loadedBlockTimings = null;
@@ -1535,7 +1571,7 @@ function startStudioAudioWithFallback(studioSrc, spokenText, spans, voiceLabel =
     const unitId = decodeURIComponent(pathMatch[2]);
     const blockKey = decodeURIComponent(pathMatch[3]);
     fetchAudioTimings(category, unitId).then((allTimings) => {
-      if (activeStudioAudio !== audio || !allTimings || !allTimings[blockKey]) return;
+      if (studioAudioSessionId !== sessionId || activeStudioAudio !== audio || !allTimings || !allTimings[blockKey]) return;
       loadedBlockTimings = allTimings[blockKey];
       studioTimelineSpans = buildStudioSpanTimeline(
         spans,
@@ -1546,7 +1582,7 @@ function startStudioAudioWithFallback(studioSrc, spokenText, spans, voiceLabel =
   }
 
   const fallbackToBrowserTts = () => {
-    if (activeStudioAudio !== audio) return;
+    if (studioAudioSessionId !== sessionId || activeStudioAudio !== audio) return;
     if (softwareTickerTimer) {
       clearInterval(softwareTickerTimer);
       softwareTickerTimer = null;
@@ -1554,8 +1590,8 @@ function startStudioAudioWithFallback(studioSrc, spokenText, spans, voiceLabel =
     try {
       audio.onended = null;
       audio.onerror = null;
+      audio.onloadedmetadata = null;
       audio.pause();
-      audio.removeAttribute('src');
     } catch (e) {}
     activeStudioAudio = null;
     activeStudioVoiceLabel = '';
@@ -1566,14 +1602,14 @@ function startStudioAudioWithFallback(studioSrc, spokenText, spans, voiceLabel =
 
   audio.onerror = fallbackToBrowserTts;
   audio.onloadedmetadata = () => {
-    if (activeStudioAudio !== audio) return;
+    if (studioAudioSessionId !== sessionId || activeStudioAudio !== audio) return;
     audio.playbackRate = currentSpeechRate;
     if ('preservesPitch' in audio) audio.preservesPitch = true;
     studioTimelineSpans = buildStudioSpanTimeline(spans, loadedBlockTimings, audio.duration);
     syncMediaSessionPosition();
   };
   audio.onended = () => {
-    if (activeStudioAudio !== audio) return;
+    if (studioAudioSessionId !== sessionId || activeStudioAudio !== audio) return;
     const finishedBtn = activeButton;
     const wasNarrative = activeStartedInNarrativeFlow;
     resetActiveSpeech();
@@ -1588,7 +1624,7 @@ function startStudioAudioWithFallback(studioSrc, spokenText, spans, voiceLabel =
 
   if (softwareTickerTimer) clearInterval(softwareTickerTimer);
   softwareTickerTimer = setInterval(() => {
-    if (!activeStudioAudio || activeStudioAudio !== audio || isPaused) return;
+    if (studioAudioSessionId !== sessionId || !activeStudioAudio || activeStudioAudio !== audio || isPaused) return;
     const t = audio.currentTime;
     const dur = audio.duration;
     if (!dur || !isFinite(dur) || dur <= 0) return;
@@ -1625,7 +1661,19 @@ function startStudioAudioWithFallback(studioSrc, spokenText, spans, voiceLabel =
   audio.playbackRate = currentSpeechRate;
   if ('preservesPitch' in audio) audio.preservesPitch = true;
   audio.play().catch((err) => {
+    if (studioAudioSessionId !== sessionId || activeStudioAudio !== audio) return;
     if (err && err.name === 'AbortError') return;
+    if (err && err.name === 'NotAllowedError') {
+      isPaused = true;
+      if (activeButton) {
+        activeButton.classList.add('reading-paused');
+        activeButton.innerHTML = '<i class="fa-solid fa-play"></i>';
+        activeButton.title = 'Resume Reading';
+      }
+      updateFloatingAudioPlayerState();
+      syncMediaSessionState('paused');
+      return;
+    }
     fallbackToBrowserTts();
   });
 }

@@ -8,6 +8,7 @@
  */
 
 import { getAssetUrl, resolveAudioUrl } from './engine/assets.js';
+import { tryConfigureIosPlaybackSession } from './engine/ios_audio_unlock.js';
 import { getNormalizedExamQuestions, hasLessonExamPractice } from './engine/exam_practice_adapter.js';
 import { resolveBoardStructureGuide } from './engine/stage5_board_configs.js';
 
@@ -48,10 +49,20 @@ const mobileCarouselState = {
   sheet: null,
   unitId: '',
   audio: null,
+  audioEl: null,
+  playToken: 0,
   playAllActive: false,
   isPlaying: false,
   testMeMode: false,
 };
+
+function getMobileCarouselAudioEl() {
+  if (!mobileCarouselState.audioEl && typeof Audio !== 'undefined') {
+    mobileCarouselState.audioEl = new Audio();
+    mobileCarouselState.audioEl.preload = 'auto';
+  }
+  return mobileCarouselState.audioEl;
+}
 
 let desktopTestMeMode = false;
 
@@ -603,12 +614,13 @@ function buildMobileStorySlides(sheet, unitId) {
 }
 
 function stopMobileCarouselAudio() {
+  mobileCarouselState.playToken += 1;
   if (mobileCarouselState.audio) {
     try {
       mobileCarouselState.audio.onended = null;
       mobileCarouselState.audio.onerror = null;
+      mobileCarouselState.audio.onloadedmetadata = null;
       mobileCarouselState.audio.pause();
-      mobileCarouselState.audio.removeAttribute('src');
     } catch (e) {}
     mobileCarouselState.audio = null;
   }
@@ -654,11 +666,13 @@ function playMobileCarouselCurrentSlide(autoContinueAll = false) {
     window.cancelSpeech();
   }
 
-  // Stop existing clip cleanly before starting next
+  // Stop existing clip cleanly before starting next (keep reusable audioEl unlocked on iOS)
+  const token = ++mobileCarouselState.playToken;
   if (mobileCarouselState.audio) {
     try {
       mobileCarouselState.audio.onended = null;
       mobileCarouselState.audio.onerror = null;
+      mobileCarouselState.audio.onloadedmetadata = null;
       mobileCarouselState.audio.pause();
     } catch (e) {}
     mobileCarouselState.audio = null;
@@ -711,7 +725,15 @@ function playMobileCarouselCurrentSlide(autoContinueAll = false) {
     }
   };
 
-  const audio = new Audio();
+  tryConfigureIosPlaybackSession();
+  const audio = getMobileCarouselAudioEl();
+  if (!audio) {
+    fallbackTts();
+    return;
+  }
+  audio.onended = null;
+  audio.onerror = null;
+  audio.onloadedmetadata = null;
   audio.preload = 'auto';
   mobileCarouselState.audio = audio;
   const preferredRate =
@@ -721,15 +743,16 @@ function playMobileCarouselCurrentSlide(autoContinueAll = false) {
     1.0;
 
   audio.onloadedmetadata = () => {
+    if (mobileCarouselState.playToken !== token || mobileCarouselState.audio !== audio) return;
     audio.playbackRate = preferredRate;
     if ('preservesPitch' in audio) audio.preservesPitch = true;
   };
   audio.onended = () => {
-    if (mobileCarouselState.audio !== audio) return;
+    if (mobileCarouselState.playToken !== token || mobileCarouselState.audio !== audio) return;
     onClipComplete();
   };
   audio.onerror = () => {
-    if (mobileCarouselState.audio !== audio) return;
+    if (mobileCarouselState.playToken !== token || mobileCarouselState.audio !== audio) return;
     mobileCarouselState.audio = null;
     fallbackTts();
   };
@@ -756,7 +779,12 @@ function playMobileCarouselCurrentSlide(autoContinueAll = false) {
   audio.playbackRate = preferredRate;
   if ('preservesPitch' in audio) audio.preservesPitch = true;
   audio.play().catch((err) => {
+    if (mobileCarouselState.playToken !== token || mobileCarouselState.audio !== audio) return;
     if (err && err.name === 'AbortError') return;
+    if (err && err.name === 'NotAllowedError') {
+      stopMobileCarouselAudio();
+      return;
+    }
     fallbackTts();
   });
 }

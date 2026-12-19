@@ -11,9 +11,20 @@
 
 import './aqa_historic_environment.css';
 import { resolveAudioUrl, resolvePdfUrl } from './engine/assets.js';
+import { tryConfigureIosPlaybackSession } from './engine/ios_audio_unlock.js';
 
 const siteCache = new Map();
+let sharedHeAudioEl = null;
+let heAudioToken = 0;
 let activeAudioEl = null;
+
+function getSharedHeAudioEl() {
+  if (!sharedHeAudioEl && typeof Audio !== 'undefined') {
+    sharedHeAudioEl = new Audio();
+    sharedHeAudioEl.preload = 'auto';
+  }
+  return sharedHeAudioEl;
+}
 
 function esc(val) {
   return String(val ?? '')
@@ -32,6 +43,7 @@ function formatAudioTime(sec) {
 }
 
 function stopGuideAudio() {
+  heAudioToken += 1;
   if (activeAudioEl) {
     try {
       activeAudioEl.onended = null;
@@ -40,6 +52,7 @@ function stopGuideAudio() {
       activeAudioEl.onloadedmetadata = null;
       activeAudioEl.pause();
       activeAudioEl.currentTime = 0;
+      delete activeAudioEl.dataset.heRole;
     } catch (e) {}
     activeAudioEl = null;
   }
@@ -52,18 +65,32 @@ function playGuideVoice({ audioUrl, onEnd, onError }) {
     if (typeof onEnd === 'function') onEnd();
     return;
   }
-  const audio = new Audio(resolveAudioUrl(audioUrl));
+  tryConfigureIosPlaybackSession();
+  const audio = getSharedHeAudioEl();
+  if (!audio) {
+    if (typeof onError === 'function') onError('Audio clip is unavailable for this stop.');
+    if (typeof onEnd === 'function') onEnd();
+    return;
+  }
+  const token = ++heAudioToken;
+  delete audio.dataset.heRole;
+  audio.playbackRate = 1;
   activeAudioEl = audio;
   audio.onended = () => {
+    if (heAudioToken !== token) return;
     activeAudioEl = null;
     if (typeof onEnd === 'function') onEnd();
   };
   audio.onerror = () => {
+    if (heAudioToken !== token) return;
     activeAudioEl = null;
     if (typeof onError === 'function') onError('Audio could not be streamed offline. Read the card notes below.');
     if (typeof onEnd === 'function') onEnd();
   };
-  audio.play().catch(() => {
+  audio.src = resolveAudioUrl(audioUrl);
+  audio.play().catch((err) => {
+    if (heAudioToken !== token) return;
+    if (err && err.name === 'AbortError') return;
     activeAudioEl = null;
     if (typeof onError === 'function') onError('Tap Play again to enable audio playback.');
     if (typeof onEnd === 'function') onEnd();
@@ -1218,12 +1245,21 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     studioState.masterNotice = '';
     studioState.masterOpen = true;
 
-    const audio = new Audio(resolveAudioUrl(guide.audioUrl));
+    tryConfigureIosPlaybackSession();
+    const audio = getSharedHeAudioEl();
+    if (!audio) {
+      studioState.masterPlaying = false;
+      studioState.masterNotice = 'Audio guide is unavailable on this device.';
+      render();
+      return;
+    }
+    const token = ++heAudioToken;
     audio.dataset.heRole = 'master';
     audio.playbackRate = studioState.masterRate || 1;
     activeAudioEl = audio;
 
     audio.onloadedmetadata = () => {
+      if (heAudioToken !== token) return;
       studioState.masterDuration = Number(audio.duration) || 0;
       if (studioState.masterCurrentTime > 0 && studioState.masterCurrentTime < studioState.masterDuration) {
         try {
@@ -1233,6 +1269,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
       updateMasterScrubberDom();
     };
     audio.ontimeupdate = () => {
+      if (heAudioToken !== token) return;
       studioState.masterCurrentTime = Number(audio.currentTime) || 0;
       if (!studioState.masterDuration && audio.duration) {
         studioState.masterDuration = Number(audio.duration) || 0;
@@ -1240,22 +1277,30 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
       updateMasterScrubberDom();
     };
     audio.onended = () => {
+      if (heAudioToken !== token) return;
       studioState.masterPlaying = false;
       studioState.masterCurrentTime = 0;
+      delete audio.dataset.heRole;
       activeAudioEl = null;
       render();
     };
     audio.onerror = () => {
+      if (heAudioToken !== token) return;
       studioState.masterPlaying = false;
+      delete audio.dataset.heRole;
       activeAudioEl = null;
       studioState.masterNotice = 'Audio guide could not be streamed offline — open the full transcript below.';
       render();
     };
 
+    audio.src = resolveAudioUrl(guide.audioUrl);
     studioState.masterPlaying = true;
     render();
-    audio.play().catch(() => {
+    audio.play().catch((err) => {
+      if (heAudioToken !== token) return;
+      if (err && err.name === 'AbortError') return;
       studioState.masterPlaying = false;
+      delete audio.dataset.heRole;
       activeAudioEl = null;
       studioState.masterNotice = 'Tap Play again to start the Museum Audio Guide.';
       render();

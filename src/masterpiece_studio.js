@@ -19,6 +19,10 @@ import {
 } from './data/lesson_masterpiece_map.js';
 import { getAssetUrl } from './engine/assets.js';
 import {
+  primeAudioElementForIos,
+  tryConfigureIosPlaybackSession,
+} from './engine/ios_audio_unlock.js';
+import {
   recordGalleryCuratorStamp,
   hasGalleryCuratorStamp,
 } from './engine/museum_archive.js';
@@ -3740,14 +3744,23 @@ export async function openProjectorMode(targetItemOrId) {
         if (headingEl) headingEl.textContent = tour.painterTrack.name;
         if (subheadEl) subheadEl.textContent = tour.painterTrack.caption || tour.painterTrack.dates || '';
         dialog.classList.add('has-started');
-        const goPainter = () => {
-          if (activeTrackMode !== 'painter') return;
-          applyBeat(0, 0);
-          pauseOtherPageAudio(audio);
-          audio.play().catch(() => {});
-        };
-        if (imgEl.complete) goPainter();
-        else imgEl.addEventListener('load', goPainter, { once: true });
+        tryConfigureIosPlaybackSession();
+        applyBeat(0, 0);
+        pauseOtherPageAudio(audio);
+        audio.play().catch(() => {});
+        if (!imgEl.complete) {
+          imgEl.addEventListener(
+            'load',
+            () => {
+              if (activeTrackMode === 'painter') {
+                applyBeat(currentBeatIdx >= 0 ? currentBeatIdx : 0, audio.currentTime || 0, {
+                  instant: true,
+                });
+              }
+            },
+            { once: true },
+          );
+        }
       } else {
         if (painterBtn) {
           painterBtn.classList.remove('is-on');
@@ -4062,6 +4075,7 @@ export async function openProjectorMode(targetItemOrId) {
         if (dareEl) {
           dareEl.textContent = dist <= (dare.radius || 16) ? `🎯 ${dare.hitText}` : `👀 ${dare.missText}`;
         }
+        primeAudioElementForIos(audio, () => !dialog.classList.contains('has-started'));
         setTimeout(() => {
           if (audio && audio.paused && activeTrackMode === 'main') startOrToggle();
         }, 1250);

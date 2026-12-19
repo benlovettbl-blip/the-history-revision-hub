@@ -13,6 +13,11 @@
  */
 
 import { getAssetUrl } from './assets.js';
+import {
+  isIosOrAppleWebKit,
+  registerAudioContext,
+  tryConfigureIosPlaybackSession,
+} from './ios_audio_unlock.js';
 
 export const UNITS_WITH_SOURCE_TOURS = new Set([
   'medieval_england',
@@ -2270,6 +2275,7 @@ export function openSourceTour(tourId) {
     }
     try {
       scoreAudioCtx = new AudioCtx();
+      registerAudioContext(scoreAudioCtx);
       const srcNode = scoreAudioCtx.createMediaElementSource(scoreAudio);
       scoreGainNode = scoreAudioCtx.createGain();
       const initVal = musicEnabled ? computeScoreTargetVol(audio.currentTime || 0) : 0;
@@ -3471,6 +3477,7 @@ export function openSourceTour(tourId) {
     });
 
   const playBothStems = () => {
+    tryConfigureIosPlaybackSession();
     const myToken = ++playAttemptToken;
     pauseAllOtherPageAudio(audio, scoreAudio);
     cancelWatchHoldTimer();
@@ -3492,7 +3499,10 @@ export function openSourceTour(tourId) {
         startDuckLoop();
       }
     };
+    // On iOS/Safari WebKit, always call .play() synchronously inside the tap gesture
+    // because preload="auto" is ignored until .play() runs.
     const needsColdSync =
+      !isIosOrAppleWebKit() &&
       scoreAudio &&
       musicEnabled &&
       audio.currentTime < 0.25 &&
