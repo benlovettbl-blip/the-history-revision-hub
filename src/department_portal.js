@@ -1118,7 +1118,7 @@ export async function renderDepartmentPortal(targetTab = 'tracker') {
           <button type="button" onclick="window.switchPortalTab('sequence')" class="btn btn-outline-primary" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; border: 1.5px solid #1e3a8a; color: #1e3a8a; background: #fff; cursor: pointer; transition: all 0.15s ease;" onmouseover="this.style.background='#eff6ff'" onmouseout="this.style.background='#fff'">
             <i class="fa-solid fa-table-columns"></i> All-Through Sequence (KS2–Y11)
           </button>
-          <a href="/pdfs/history_marking_and_feedback_policy_v2.pdf" target="_blank" class="btn btn-outline-primary" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; border: 1.5px solid #0284c7; color: #0284c7; background: #fff; transition: all 0.15s ease;" onmouseover="this.style.background='#f0f9ff'" onmouseout="this.style.background='#fff'">
+          <a href="${resolvePdfUrl('/pdfs/history_marking_and_feedback_policy_v2.pdf')}" target="_blank" class="btn btn-outline-primary" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; border: 1.5px solid #0284c7; color: #0284c7; background: #fff; transition: all 0.15s ease;" onmouseover="this.style.background='#f0f9ff'" onmouseout="this.style.background='#fff'">
             <i class="fa-solid fa-file-signature"></i> Marking Policy (PDF)
           </a>
           <a href="/history_revision_hub_guidance/Guide_03_Reprographics_and_Print_Handbook.pdf" target="_blank" class="btn btn-outline-primary" style="display: inline-flex; align-items: center; gap: 6px; padding: 7px 14px; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; border: 1.5px solid #059669; color: #059669; background: #fff; transition: all 0.15s ease;" onmouseover="this.style.background='#ecfdf5'" onmouseout="this.style.background='#fff'">
@@ -2091,14 +2091,14 @@ function renderCurriculumTab(container) {
           </p>
         </div>
         <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-          <a href="/pdfs/whole_school_curriculum_overview.pdf" target="_blank" class="btn btn-sm" style="padding: 7px 12px; background: #0f172a; color: #fff; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.78rem;">
+          <a href="${resolvePdfUrl('/pdfs/whole_school_curriculum_overview.pdf')}" target="_blank" class="btn btn-sm" style="padding: 7px 12px; background: #0f172a; color: #fff; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.78rem;">
             <i class="fa-solid fa-file-pdf"></i> Whole School Overview
           </a>
-          <a href="/pdfs/year_7_sow.pdf" target="_blank" class="btn btn-sm" style="padding: 7px 12px; background: #1b365d; color: #fff; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.78rem;">Year 7 SOW</a>
-          <a href="/pdfs/year_8_sow.pdf" target="_blank" class="btn btn-sm" style="padding: 7px 12px; background: #1b4332; color: #fff; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.78rem;">Year 8 SOW</a>
-          <a href="/pdfs/year_9_sow.pdf" target="_blank" class="btn btn-sm" style="padding: 7px 12px; background: #4c1d95; color: #fff; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.78rem;">Year 9 SOW</a>
-          <a href="/pdfs/year_10_sow.pdf" target="_blank" class="btn btn-sm" style="padding: 7px 12px; background: #7c2d12; color: #fff; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.78rem;">Year 10 SOW</a>
-          <a href="/pdfs/year_11_sow.pdf" target="_blank" class="btn btn-sm" style="padding: 7px 12px; background: #1e1b4b; color: #fff; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.78rem;">Year 11 SOW</a>
+          <a href="${resolvePdfUrl('/pdfs/year_7_sow.pdf')}" target="_blank" class="btn btn-sm" style="padding: 7px 12px; background: #1b365d; color: #fff; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.78rem;">Year 7 SOW</a>
+          <a href="${resolvePdfUrl('/pdfs/year_8_sow.pdf')}" target="_blank" class="btn btn-sm" style="padding: 7px 12px; background: #1b4332; color: #fff; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.78rem;">Year 8 SOW</a>
+          <a href="${resolvePdfUrl('/pdfs/year_9_sow.pdf')}" target="_blank" class="btn btn-sm" style="padding: 7px 12px; background: #4c1d95; color: #fff; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.78rem;">Year 9 SOW</a>
+          <a href="${resolvePdfUrl('/pdfs/year_10_sow.pdf')}" target="_blank" class="btn btn-sm" style="padding: 7px 12px; background: #7c2d12; color: #fff; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.78rem;">Year 10 SOW</a>
+          <a href="${resolvePdfUrl('/pdfs/year_11_sow.pdf')}" target="_blank" class="btn btn-sm" style="padding: 7px 12px; background: #1e1b4b; color: #fff; border-radius: 6px; text-decoration: none; font-weight: 700; font-size: 0.78rem;">Year 11 SOW</a>
         </div>
       </div>
 

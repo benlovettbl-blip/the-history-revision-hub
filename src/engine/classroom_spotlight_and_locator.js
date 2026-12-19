@@ -221,6 +221,20 @@ function resolveWorkbookPdfForLesson(unitId, tbLoc) {
   return wb.htmlUrl || '';
 }
 
+function resolveLocatorPdfHref(rawUrl, pageNum = null) {
+  if (!rawUrl) return '';
+  const url = String(rawUrl).trim();
+  if (!url) return '';
+  const hashIdx = url.indexOf('#');
+  const base = hashIdx >= 0 ? url.slice(0, hashIdx) : url;
+  const existingHash = hashIdx >= 0 ? url.slice(hashIdx) : '';
+  const resolved = /^\/?pdfs\//i.test(base) ? resolvePdfUrl(base) : base;
+  if (pageNum && /\.pdf(\?|$)/i.test(resolved)) {
+    return `${resolved}#page=${pageNum}`;
+  }
+  return existingHash ? `${resolved}${existingHash}` : resolved;
+}
+
 export function renderClassroomDeskResourcesMenuItemsHTML({
   unitId,
   lesson,
@@ -247,18 +261,17 @@ export function renderClassroomDeskResourcesMenuItemsHTML({
       `<button type="button" class="hh-menu-item" onclick="if(window.openDigitalTextbookReader){window.openDigitalTextbookReader('${tbLoc.unitId}', '${tbLoc.ktId}', ${tbLoc.spreadIndex}, ${tbLoc.page});}else if(window.switchView){window.switchView('reader', '${tbLoc.unitId}:${tbLoc.ktId}:${tbLoc.spreadIndex}:${tbLoc.page}');}" title="Open Interactive 2-Page Flipbook Textbook directly at ${escHtml(tbLoc.pageLabel)}"><i class="fa-solid fa-book-open" style="color: #0284c7;"></i> <span>Textbook Flipbook (${escHtml(tbLoc.pageLabel)})</span></button>`,
     );
     if (tbLoc.pdfUrl) {
+      const tbPdfHref = resolveLocatorPdfHref(tbLoc.pdfUrl, tbLoc.page);
       items.push(
-        `<a href="${tbLoc.pdfUrl}#page=${tbLoc.page}" target="_blank" rel="noopener" class="hh-menu-item" title="Open Printable Textbook PDF at ${escHtml(tbLoc.pageLabel)}"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>Textbook PDF (${escHtml(tbLoc.pageLabel)})</span></a>`,
+        `<a href="${escHtml(tbPdfHref)}" target="_blank" rel="noopener" class="hh-menu-item" title="Open Printable Textbook PDF at ${escHtml(tbLoc.pageLabel)}"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>Textbook PDF (${escHtml(tbLoc.pageLabel)})</span></a>`,
       );
     }
   }
 
   const wbHref =
     wbUrl && wbAnchor
-      ? wbUrl.endsWith('.pdf')
-        ? `${wbUrl}#page=${wbAnchor.page}`
-        : wbUrl
-      : wbUrl;
+      ? resolveLocatorPdfHref(wbUrl, /\.pdf(\?|#|$)/i.test(wbUrl) ? wbAnchor.page : null)
+      : resolveLocatorPdfHref(wbUrl);
 
   if (!isKs2) {
     const hePack = resolveAqaHistoricEnvironmentPackInfo(unitId, lesson, safeIdx);
@@ -277,7 +290,7 @@ export function renderClassroomDeskResourcesMenuItemsHTML({
           : 4);
       const pgLabel = `${inferredPgCount}p PDF`;
       items.push(
-        `<a href="${escHtml(wbTaskAnchor.lessonPdf)}" target="_blank" rel="noopener" class="hh-menu-item" title="Open printable ${inferredPgCount}-page Lesson Workbook (${escHtml(wbAnchor.shortLabel)})"><i class="fa-solid fa-pen-to-square" style="color: #d97706;"></i> <span>Workbook: ${escHtml(wbAnchor.shortLabel)} (${pgLabel})</span></a>`,
+        `<a href="${escHtml(resolveLocatorPdfHref(wbTaskAnchor.lessonPdf))}" target="_blank" rel="noopener" class="hh-menu-item" title="Open printable ${inferredPgCount}-page Lesson Workbook (${escHtml(wbAnchor.shortLabel)})"><i class="fa-solid fa-pen-to-square" style="color: #d97706;"></i> <span>Workbook: ${escHtml(wbAnchor.shortLabel)} (${pgLabel})</span></a>`,
       );
     }
 
@@ -326,10 +339,8 @@ export function renderClassroomDeskLocatorHTML({
 
   const wbHref =
     wbUrl && wbAnchor
-      ? wbUrl.endsWith('.pdf')
-        ? `${wbUrl}#page=${wbAnchor.page}`
-        : wbUrl
-      : wbUrl;
+      ? resolveLocatorPdfHref(wbUrl, /\.pdf(\?|#|$)/i.test(wbUrl) ? wbAnchor.page : null)
+      : resolveLocatorPdfHref(wbUrl);
 
   if (inlineHero) {
     const quietLinks = [];
@@ -343,7 +354,9 @@ export function renderClassroomDeskLocatorHTML({
       );
     }
     const hePack = resolveAqaHistoricEnvironmentPackInfo(unitId, lesson, safeIdx);
-    const quietWbHref = hePack ? resolvePdfUrl(hePack.packUrl) : wbAnchor && (wbTaskAnchor?.lessonPdf || wbHref);
+    const quietWbHref = hePack
+      ? resolvePdfUrl(hePack.packUrl)
+      : wbAnchor && (wbTaskAnchor?.lessonPdf ? resolveLocatorPdfHref(wbTaskAnchor.lessonPdf) : wbHref);
     if (!isKs2 && (hePack || wbAnchor) && quietWbHref) {
       const compactWbLabel = hePack
         ? `AQA ${hePack.year} Pack (8p)`

@@ -9,6 +9,7 @@
 
 import { DISCIPLINARY_STRANDS, YEAR_GROUPS_PROGRESSION } from './disciplinary_skills_data.js';
 import { MASTER_DISCIPLINARY_STRANDS, getVerticalProgression } from './curriculum_strands.js';
+import { resolvePdfUrl } from './engine/assets.js';
 
 // Colour palette per year group (header accent)
 const YEAR_COLOURS = {
@@ -149,7 +150,7 @@ export async function renderCurriculumMap() {
           </p>
         </div>
         <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;">
-          <a href="/pdfs/curriculum_overview_tabular.pdf" target="_blank"
+          <a href="${resolvePdfUrl('/pdfs/curriculum_overview_tabular.pdf')}" target="_blank"
              style="display:inline-flex; align-items:center; gap:8px; padding:9px 16px;
                     background:var(--primary, #1e3a8a); color:#fff; border-radius:8px; text-decoration:none;
                     font-weight:600; font-size:0.85rem; box-shadow:0 2px 6px rgba(0,0,0,0.1); transition:all 0.2s;"
@@ -157,7 +158,7 @@ export async function renderCurriculumMap() {
              onmouseout="this.style.opacity='1'; this.style.transform='translateY(0)'">
             <i class="fa-solid fa-table"></i> Tabular Overview (PDF)
           </a>
-          <a href="/pdfs/whole_school_curriculum_overview.pdf" target="_blank"
+          <a href="${resolvePdfUrl('/pdfs/whole_school_curriculum_overview.pdf')}" target="_blank"
              style="display:inline-flex; align-items:center; gap:8px; padding:9px 16px;
                     background:#1b365d; color:#fff; border-radius:8px; text-decoration:none;
                     font-weight:600; font-size:0.85rem; box-shadow:0 2px 6px rgba(0,0,0,0.1); transition:all 0.2s;"
@@ -165,7 +166,7 @@ export async function renderCurriculumMap() {
              onmouseout="this.style.opacity='1'; this.style.transform='translateY(0)'">
             <i class="fa-solid fa-book-open"></i> Full SOW (PDF)
           </a>
-          <a href="/pdfs/pedagogy/01_high_challenge_shared_reading_and_the_decoded_classroom.pdf" target="_blank"
+          <a href="${resolvePdfUrl('/pdfs/pedagogy/01_high_challenge_shared_reading_and_the_decoded_classroom.pdf')}" target="_blank"
              style="display:inline-flex; align-items:center; gap:8px; padding:9px 16px;
                     background:#0f766e; color:#fff; border-radius:8px; text-decoration:none;
                     font-weight:600; font-size:0.85rem; box-shadow:0 2px 6px rgba(0,0,0,0.1); transition:all 0.2s; border:1px solid #14b8a6;"
@@ -174,7 +175,7 @@ export async function renderCurriculumMap() {
              title="Pedagogical Research Dossier 01: High-Challenge Shared Reading &amp; The Decoded Classroom (PDF)">
             <i class="fa-solid fa-graduation-cap"></i> Pedagogy Dossier 01 (PDF)
           </a>
-          <a href="/pdfs/history_marking_and_feedback_policy_v2.pdf" target="_blank"
+          <a href="${resolvePdfUrl('/pdfs/history_marking_and_feedback_policy_v2.pdf')}" target="_blank"
              style="display:inline-flex; align-items:center; gap:8px; padding:9px 16px;
                     background:#1e293b; color:#fff; border-radius:8px; text-decoration:none;
                     font-weight:600; font-size:0.85rem; box-shadow:0 2px 6px rgba(0,0,0,0.1); transition:all 0.2s; border:1px solid #475569;"
@@ -270,7 +271,7 @@ function buildUnitCardElement(unit, colours, customBadgeText = null, isKs2Unit =
 
   const ks2UnitSowLink =
     isKs2Unit && !isRevision
-      ? `<a href="/pdfs/${unit.uid}_scheme_of_work.pdf" target="_blank" rel="noopener"
+      ? `<a href="${resolvePdfUrl(`/pdfs/${unit.uid}_scheme_of_work.pdf`)}" target="_blank" rel="noopener"
            style="font-size:0.71rem; font-weight:700; color:#0369a1; background:#f0f9ff; border:1px solid #bae6fd; padding:2px 8px; border-radius:6px; text-decoration:none; display:inline-flex; align-items:center; gap:4px; white-space:nowrap;"
            title="Open Walk-In Primary Teacher Guide &amp; SOW (PDF)">
            <i class="fa-solid fa-file-pdf"></i> Walk-In SOW
@@ -468,7 +469,7 @@ export async function renderSequenceView(targetBody = null) {
       'border-radius:12px; overflow:hidden; box-shadow:0 2px 12px rgba(0,0,0,0.1);';
 
     const safeYearName = yearGroup.year.toLowerCase().replace(/\s+/g, '_');
-    const sowPdfUrl = `/pdfs/${safeYearName}_sow.pdf`;
+    const sowPdfUrl = resolvePdfUrl(`/pdfs/${safeYearName}_sow.pdf`);
     section.innerHTML = `
       <div style="background:${colours.bg}; color:#fff; padding:14px 20px; border-bottom:3px solid ${colours.accent}; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px;">
         <div>
@@ -988,7 +989,7 @@ function renderPedagogyView() {
               </div>
             </div>
             <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-              <a href="/pdfs/pedagogy/01_high_challenge_shared_reading_and_the_decoded_classroom.pdf" target="_blank"
+              <a href="${resolvePdfUrl('/pdfs/pedagogy/01_high_challenge_shared_reading_and_the_decoded_classroom.pdf')}" target="_blank"
                  style="display: inline-flex; align-items: center; gap: 8px; background: #1b365d; color: #ffffff; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 0.88rem; box-shadow: 0 2px 6px rgba(27,54,93,0.3);">
                 <i class="fa-solid fa-file-pdf"></i> Download Dossier 01 (PDF)
               </a>
