@@ -1,6 +1,6 @@
 import { getAssetUrl } from './engine/assets.js';
 import { isStaffModeActive } from './data/unit_resources_catalog.js';
-import { LITERARY_FURTHER_READING } from './data/literary_further_reading.js';
+import { LITERARY_FURTHER_READING, buildBookshopUkUrl } from './data/literary_further_reading.js';
 import {
   isReadingStoryCreditedLocally,
   recordLiteraryCompanionXp,
@@ -13,6 +13,7 @@ import QRCode from 'qrcode';
 import {
   readAloudContainer,
   cancelSpeech,
+  pauseSpeechIfPlaying,
   getSpeechRate,
   setSpeechRate,
 } from './engine/speech.js';
@@ -83,26 +84,191 @@ export function cancelReadingSpeech() {
   }
 }
 
+let activeVocabUtterance = null;
+let vocabSpeakDelayTimer = null;
+let vocabFallbackTimer = null;
+let vocabCleanupTimer = null;
+let activeVocabBtn = null;
+let vocabVoicesPrimed = false;
+
+function primeVocabVoices() {
+  if (vocabVoicesPrimed || typeof window === 'undefined' || !('speechSynthesis' in window)) return;
+  vocabVoicesPrimed = true;
+  try {
+    window.speechSynthesis.getVoices();
+    if (typeof window.speechSynthesis.addEventListener === 'function') {
+      window.speechSynthesis.addEventListener('voiceschanged', () => {
+        try {
+          window.speechSynthesis.getVoices();
+        } catch (_) {}
+      });
+    }
+  } catch (_) {}
+}
+
+function clearVocabSpeechTimers() {
+  if (vocabSpeakDelayTimer) {
+    clearTimeout(vocabSpeakDelayTimer);
+    vocabSpeakDelayTimer = null;
+  }
+  if (vocabFallbackTimer) {
+    clearTimeout(vocabFallbackTimer);
+    vocabFallbackTimer = null;
+  }
+  if (vocabCleanupTimer) {
+    clearTimeout(vocabCleanupTimer);
+    vocabCleanupTimer = null;
+  }
+}
+
+function finishVocabButtonState(btnEl) {
+  clearVocabSpeechTimers();
+  if (btnEl) btnEl.classList.remove('is-speaking');
+  if (activeVocabBtn && activeVocabBtn !== btnEl) {
+    activeVocabBtn.classList.remove('is-speaking');
+  }
+  activeVocabBtn = null;
+  activeVocabUtterance = null;
+}
+
+function pickLocalUkVoice(voices) {
+  if (!Array.isArray(voices) || voices.length === 0) return null;
+  const isLocalGb = (v) =>
+    /en[-_]GB/i.test(v.lang || '') && v.localService !== false && !/espeak/i.test(v.name || '');
+  return (
+    voices.find((v) => isLocalGb(v) && /natural|neural|google|serena|daniel|kate|oliver/i.test(v.name || '')) ||
+    voices.find((v) => isLocalGb(v) && !/desktop|hazel|david|zira|george|susan/i.test(v.name || '')) ||
+    voices.find((v) => isLocalGb(v)) ||
+    null
+  );
+}
+
+function pickOnlineUkVoice(voices) {
+  if (!Array.isArray(voices) || voices.length === 0) return null;
+  return (
+    voices.find(
+      (v) =>
+        /en[-_]GB/i.test(v.lang || '') &&
+        v.localService === false &&
+        /natural|sonia|ryan|google|serena/i.test(v.name || ''),
+    ) ||
+    voices.find((v) => /en[-_]GB/i.test(v.lang || '') && v.localService === false) ||
+    null
+  );
+}
+
 function speakVocabularyTerm(termText, btnEl) {
-  if (typeof window === 'undefined' || !window.speechSynthesis || !termText) return;
+  if (typeof window === 'undefined' || !('speechSynthesis' in window) || !termText) return;
+  const cleanTerm = String(termText).trim();
+  if (!cleanTerm) return;
+
+  primeVocabVoices();
+  clearVocabSpeechTimers();
+  if (activeVocabBtn) {
+    activeVocabBtn.classList.remove('is-speaking');
+  }
+
+  try {
+    pauseSpeechIfPlaying();
+  } catch (_) {}
+
   try {
     window.speechSynthesis.cancel();
-    const utter = new SpeechSynthesisUtterance(String(termText).trim());
-    utter.lang = 'en-GB';
-    utter.rate = 0.88;
-    const voices = window.speechSynthesis.getVoices() || [];
-    const ukVoice =
-      voices.find((v) => /en[-_]GB/i.test(v.lang) && /natural|sonia|ryan|google|serena/i.test(v.name)) ||
-      voices.find((v) => /en[-_]GB/i.test(v.lang));
-    if (ukVoice) utter.voice = ukVoice;
-    if (btnEl) {
-      btnEl.classList.add('is-speaking');
-      const reset = () => btnEl.classList.remove('is-speaking');
-      utter.onend = reset;
-      utter.onerror = reset;
+    if (window.speechSynthesis.paused) {
+      window.speechSynthesis.resume();
     }
-    window.speechSynthesis.speak(utter);
   } catch (_) {}
+
+  if (btnEl) {
+    btnEl.classList.add('is-speaking');
+    activeVocabBtn = btnEl;
+  }
+
+  const runSpeakAttempt = (allowOnline) => {
+    try {
+      const voices = window.speechSynthesis.getVoices() || [];
+      const localGb = pickLocalUkVoice(voices);
+      const onlineGb = allowOnline ? pickOnlineUkVoice(voices) : null;
+      const chosenVoice = allowOnline ? localGb || onlineGb : localGb;
+
+      const utter = new SpeechSynthesisUtterance(cleanTerm);
+      utter.lang = 'en-GB';
+      utter.rate = 0.88;
+      if (chosenVoice) utter.voice = chosenVoice;
+
+      activeVocabUtterance = utter;
+      let started = false;
+      let retried = false;
+
+      const retryWithLocalFallback = () => {
+        if (retried || activeVocabUtterance !== utter) return;
+        retried = true;
+        if (vocabFallbackTimer) {
+          clearTimeout(vocabFallbackTimer);
+          vocabFallbackTimer = null;
+        }
+        try {
+          window.speechSynthesis.cancel();
+          if (window.speechSynthesis.paused) window.speechSynthesis.resume();
+        } catch (_) {}
+        const fallbackVoices = window.speechSynthesis.getVoices() || [];
+        const fallbackVoice = pickLocalUkVoice(fallbackVoices);
+        const fbUtter = new SpeechSynthesisUtterance(cleanTerm);
+        fbUtter.lang = 'en-GB';
+        fbUtter.rate = 0.88;
+        if (fallbackVoice) fbUtter.voice = fallbackVoice;
+        activeVocabUtterance = fbUtter;
+        fbUtter.onend = () => {
+          if (activeVocabUtterance === fbUtter) finishVocabButtonState(btnEl);
+        };
+        fbUtter.onerror = () => {
+          if (activeVocabUtterance === fbUtter) finishVocabButtonState(btnEl);
+        };
+        window.speechSynthesis.speak(fbUtter);
+      };
+
+      utter.onstart = () => {
+        started = true;
+        if (vocabFallbackTimer) {
+          clearTimeout(vocabFallbackTimer);
+          vocabFallbackTimer = null;
+        }
+      };
+      utter.onend = () => {
+        if (activeVocabUtterance === utter) finishVocabButtonState(btnEl);
+      };
+      utter.onerror = () => {
+        if (activeVocabUtterance !== utter) return;
+        if (allowOnline && chosenVoice && chosenVoice.localService === false) {
+          retryWithLocalFallback();
+        } else {
+          finishVocabButtonState(btnEl);
+        }
+      };
+
+      window.speechSynthesis.speak(utter);
+
+      if (allowOnline && chosenVoice && chosenVoice.localService === false) {
+        vocabFallbackTimer = setTimeout(() => {
+          vocabFallbackTimer = null;
+          if (!started && activeVocabUtterance === utter) {
+            retryWithLocalFallback();
+          }
+        }, 750);
+      }
+
+      vocabCleanupTimer = setTimeout(() => {
+        if (activeVocabBtn === btnEl) finishVocabButtonState(btnEl);
+      }, 4000);
+    } catch (_) {
+      finishVocabButtonState(btnEl);
+    }
+  };
+
+  vocabSpeakDelayTimer = setTimeout(() => {
+    vocabSpeakDelayTimer = null;
+    runSpeakAttempt(true);
+  }, 60);
 }
 
 export function ensureGuidedReadingStyles() {
@@ -140,7 +306,7 @@ export function ensureGuidedReadingStyles() {
       border-radius: 12px;
       box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
       border: 1.5px solid #cbd5e1;
-      overflow: hidden;
+      overflow: clip;
     }
     .reading-v3-header {
       padding: 16px 24px 13px 24px;
@@ -293,6 +459,14 @@ export function ensureGuidedReadingStyles() {
       padding: 8px 11px;
       font-size: 0.8rem;
       color: #334155;
+      max-width: 68ch;
+      width: 100%;
+    }
+    .reading-main-col.is-wide .reading-provenance-drawer {
+      max-width: 75ch;
+    }
+    .reading-main-col.is-plain-open .reading-provenance-drawer {
+      max-width: 100%;
     }
     .reading-provenance-drawer > summary {
       list-style: none;
@@ -351,7 +525,7 @@ export function ensureGuidedReadingStyles() {
     }
     .audio-docked-bar {
       position: sticky;
-      top: 56px;
+      top: 12px;
       z-index: 25;
       background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
       color: #ffffff;
@@ -601,6 +775,44 @@ export function ensureGuidedReadingStyles() {
     .reading-go-further-drawer[open] .go-further-chevron {
       transform: rotate(180deg);
     }
+    .go-further-book-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed #fde68a;
+    }
+    .go-further-book-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-decoration: none;
+      padding: 4px 9px;
+      border-radius: 6px;
+      border: 1px solid #fcd34d;
+      background: #fffbeb;
+      color: #78350f;
+      line-height: 1.2;
+      transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+    }
+    .go-further-book-link:hover {
+      background: #fef3c7;
+      border-color: #d97706;
+      color: #451a03;
+    }
+    .go-further-book-link.is-author {
+      background: #f1f5f9;
+      border-color: #cbd5e1;
+      color: #1e3a8a;
+    }
+    .go-further-book-link.is-author:hover {
+      background: #e0f2fe;
+      border-color: #60a5fa;
+      color: #1e3a8a;
+    }
     .reading-extract-body {
       font-family: 'Lora', Georgia, Cambria, serif;
       font-size: 1.17rem;
@@ -707,7 +919,6 @@ export function ensureGuidedReadingStyles() {
       .reading-comfort-toolbar,
       .reading-story-check-card,
       .reading-go-further-drawer,
-      .reading-staff-cold-call,
       .reading-optional-quiz-bar,
       .parent-guide-details,
       .no-print-reading {
@@ -1366,24 +1577,6 @@ function renderStoryCheckHTML(storyCheck, unitId, lessonIndex, noun) {
   `;
 }
 
-function renderStaffColdCallHTML(coldCall) {
-  if (!coldCall || !coldCall.question || !isStaffModeActive()) return '';
-  return `
-    <div class="reading-staff-cold-call" style="margin-top: 18px; background: #fff7ed; border: 1.5px solid #fdba74; border-left: 5px solid #ea580c; border-radius: 10px; padding: 14px 18px;">
-      <div style="display: flex; align-items: center; gap: 8px; font-size: 0.76rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.7px; color: #9a3412; margin-bottom: 5px;">
-        <i class="fa-solid fa-chalkboard-user"></i>
-        <span>Staff Only · 15-Second Next-Lesson Cold-Call Check (Zero Marking)</span>
-      </div>
-      <div style="font-size: 0.92rem; font-weight: 700; color: #0f172a; margin-bottom: 4px;">
-        Ask the class aloud: "${coldCall.question}"
-      </div>
-      <div style="font-size: 0.85rem; color: #7c2d12;">
-        <strong>Listen for:</strong> ${coldCall.answer}
-      </div>
-    </div>
-  `;
-}
-
 function renderBottomPracticeSectionHTML(readingData, unitId, lessonIndex, actualQuizCount = 20) {
   const quizTargetId = readingData.lesson_id || lessonIndex;
   const qCount = Number(actualQuizCount) > 0 ? Number(actualQuizCount) : 15;
@@ -1477,17 +1670,31 @@ function renderGoFurtherDrawerHTML(readingData, unitId, isUpperKs3) {
                   ${books
                     .map(
                       (bk) => `
-                    <div style="background: #ffffff; border: 1px solid #fde68a; border-radius: 8px; padding: 10px 13px;">
-                      <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 3px; flex-wrap: wrap;">
-                        <strong style="font-size: 0.88rem; color: #0f172a;">${bk.title}</strong>
-                        <span style="font-size: 0.68rem; font-weight: 800; color: #92400e; background: #fef3c7; padding: 1px 7px; border-radius: 999px;">${bk.kind}</span>
+                    <div style="background: #ffffff; border: 1px solid #fde68a; border-radius: 8px; padding: 11px 13px; display: flex; flex-direction: column; justify-content: space-between; gap: 6px;">
+                      <div>
+                        <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-bottom: 3px; flex-wrap: wrap;">
+                          <strong style="font-size: 0.88rem; color: #0f172a;">${escapeReadingHtml(bk.title)}</strong>
+                          <span style="font-size: 0.68rem; font-weight: 800; color: #92400e; background: #fef3c7; padding: 1px 7px; border-radius: 999px;">${escapeReadingHtml(bk.kind)}</span>
+                        </div>
+                        <div style="font-size: 0.78rem; font-weight: 700; color: #475569; margin-bottom: 4px;">by ${escapeReadingHtml(bk.author)}</div>
+                        <div style="font-size: 0.81rem; color: #334155; line-height: 1.42;">${escapeReadingHtml(bk.pitch)}</div>
                       </div>
-                      <div style="font-size: 0.78rem; font-weight: 700; color: #475569; margin-bottom: 4px;">by ${bk.author}</div>
-                      <div style="font-size: 0.81rem; color: #334155; line-height: 1.42;">${bk.pitch}</div>
+                      <div class="go-further-book-links">
+                        ${
+                          bk.authorUrl
+                            ? `<a href="${escapeReadingHtml(bk.authorUrl)}" target="_blank" rel="noopener noreferrer" class="go-further-book-link is-author"><i class="fa-solid fa-globe" aria-hidden="true"></i><span>${escapeReadingHtml(bk.authorLinkLabel || 'Author website')}</span><i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.62rem; opacity: 0.8;" aria-hidden="true"></i></a>`
+                            : ''
+                        }
+                        <a href="${escapeReadingHtml(buildBookshopUkUrl(bk))}" target="_blank" rel="noopener noreferrer" class="go-further-book-link"><i class="fa-solid fa-book-open" aria-hidden="true"></i><span>View on Bookshop.org UK</span><i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.62rem; opacity: 0.8;" aria-hidden="true"></i></a>
+                      </div>
                     </div>
                   `
                     )
                     .join('')}
+                </div>
+                <div style="margin-top: 9px; font-size: 0.77rem; color: #78350f; display: flex; align-items: flex-start; gap: 6px; line-height: 1.4;">
+                  <i class="fa-solid fa-building-columns" style="color: #b45309; margin-top: 2px; flex-shrink: 0;" aria-hidden="true"></i>
+                  <span><strong>Library tip:</strong> Most of these titles can be borrowed free from your school or local library (including via BorrowBox or Libby).</span>
                 </div>
               </div>`
             : ''
@@ -2081,36 +2288,53 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
             ${buildModeHelperHTML(comfort.readMode, comfort.turnsSwapped)}
           </div>
 
-          <!-- Two-Zone v3 Magazine Reading Spread (Left: Warm Lora Reading Sheet · Right: Visual + Word Whispers) -->
+          <!-- Two-Zone v3 Magazine Reading Spread (Left: Warm Lora Reading Sheet + Context · Right: Visual + Word Whispers) -->
           <div id="reading-v3-spread" class="reading-v3-spread">
 
-            <div id="extract-comfort-sheet" class="reading-extract-sheet ${isUpperKs3 ? 'is-upper-ks3 ' : ''}${comfort.readMode === 'shared' ? 'mode-shared ' : ''}${comfort.turnsSwapped ? 'turns-swapped ' : ''}${comfort.size === 'large' ? 'sheet-wide ' : ''}${comfort.tint === 'cream' ? 'tint-cream' : comfort.tint === 'sage' ? 'tint-sage' : ''}">
-              <div class="reading-extract-columns">
-                <div>
-                  <div class="reading-col-pill no-print-reading">
-                    <span style="font-size: 0.72rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.6px; color: #1e3a8a; background: #dbeafe; padding: 2px 9px; border-radius: 999px;">
-                      Original Text
-                    </span>
+            <div id="reading-main-col" class="reading-main-col${comfort.size === 'large' ? ' is-wide' : ''}" style="min-width: 0; display: flex; flex-direction: column; gap: 12px;">
+              <div id="extract-comfort-sheet" class="reading-extract-sheet ${isUpperKs3 ? 'is-upper-ks3 ' : ''}${comfort.readMode === 'shared' ? 'mode-shared ' : ''}${comfort.turnsSwapped ? 'turns-swapped ' : ''}${comfort.size === 'large' ? 'sheet-wide ' : ''}${comfort.tint === 'cream' ? 'tint-cream' : comfort.tint === 'sage' ? 'tint-sage' : ''}">
+                <div class="reading-extract-columns">
+                  <div>
+                    <div class="reading-col-pill no-print-reading">
+                      <span style="font-size: 0.72rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.6px; color: #1e3a8a; background: #dbeafe; padding: 2px 9px; border-radius: 999px;">
+                        Original Text
+                      </span>
+                    </div>
+                    <div id="extract-body-container" class="reading-extract-body ${comfort.font === 'sans' ? 'font-sans' : ''} ${comfort.size === 'large' ? 'size-large' : ''}">
+                      ${formatExtractBlocksHTML(bodyExtractOnly)}
+                    </div>
                   </div>
-                  <div id="extract-body-container" class="reading-extract-body ${comfort.font === 'sans' ? 'font-sans' : ''} ${comfort.size === 'large' ? 'size-large' : ''}">
-                    ${formatExtractBlocksHTML(bodyExtractOnly)}
-                  </div>
+                  ${
+                    hasPlainEnglish
+                      ? `<div id="extract-plain-english-panel" class="no-print-reading">
+                          <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1.5px solid #cbd5e1;">
+                            <span style="font-size: 0.72rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.6px; color: #3730a3; background: #e0e7ff; padding: 2px 9px; border-radius: 999px;">
+                              Plain English Meaning
+                            </span>
+                          </div>
+                          <div id="extract-plain-english-body" class="reading-extract-body ${comfort.font === 'sans' ? 'font-sans' : ''} ${comfort.size === 'large' ? 'size-large' : ''}">
+                            ${formatExtractBlocksHTML(plainEnglishText)}
+                          </div>
+                        </div>`
+                      : ''
+                  }
                 </div>
-                ${
-                  hasPlainEnglish
-                    ? `<div id="extract-plain-english-panel" class="no-print-reading">
-                        <div style="display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1.5px solid #cbd5e1;">
-                          <span style="font-size: 0.72rem; font-weight: 900; text-transform: uppercase; letter-spacing: 0.6px; color: #3730a3; background: #e0e7ff; padding: 2px 9px; border-radius: 999px;">
-                            Plain English Meaning
-                          </span>
-                        </div>
-                        <div id="extract-plain-english-body" class="reading-extract-body ${comfort.font === 'sans' ? 'font-sans' : ''} ${comfort.size === 'large' ? 'size-large' : ''}">
-                          ${formatExtractBlocksHTML(plainEnglishText)}
-                        </div>
-                      </div>`
-                    : ''
-                }
               </div>
+
+              ${
+                readingData.author_context || provNote
+                  ? `<details class="reading-provenance-drawer no-print-reading">
+                      <summary>
+                        <span><i class="fa-solid fa-scroll" style="margin-right: 5px; color: #2563eb;"></i>Historical Context &amp; Provenance</span>
+                        <i class="fa-solid fa-chevron-down prov-chevron" style="font-size: 0.7rem; color: #64748b; transition: transform 0.15s ease;"></i>
+                      </summary>
+                      <div style="margin-top: 7px; padding-top: 7px; border-top: 1px dashed #cbd5e1; line-height: 1.46;">
+                        ${readingData.author_context ? `<p style="margin: 0 0 6px 0;">${readingData.author_context}</p>` : ''}
+                        <div style="font-size: 0.75rem; color: #475569;"><strong style="color:${prov.color};">Source Note:</strong> ${provNote}</div>
+                      </div>
+                    </details>`
+                  : ''
+              }
             </div>
 
             <aside class="reading-margin-rail">
@@ -2129,21 +2353,6 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
               </div>
 
               ${wordWhispersHtml}
-
-              ${
-                readingData.author_context || provNote
-                  ? `<details class="reading-provenance-drawer no-print-reading">
-                      <summary>
-                        <span><i class="fa-solid fa-scroll" style="margin-right: 5px; color: #2563eb;"></i>Historical Context &amp; Provenance</span>
-                        <i class="fa-solid fa-chevron-down prov-chevron" style="font-size: 0.7rem; color: #64748b; transition: transform 0.15s ease;"></i>
-                      </summary>
-                      <div style="margin-top: 7px; padding-top: 7px; border-top: 1px dashed #cbd5e1; line-height: 1.46;">
-                        ${readingData.author_context ? `<p style="margin: 0 0 6px 0;">${readingData.author_context}</p>` : ''}
-                        <div style="font-size: 0.75rem; color: #475569;"><strong style="color:${prov.color};">Source Note:</strong> ${provNote}</div>
-                      </div>
-                    </details>`
-                  : ''
-              }
             </aside>
 
           </div>
@@ -2225,9 +2434,6 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
 
           <!-- Optional Collapsed Stretch & Library Recommendations -->
           ${renderGoFurtherDrawerHTML(readingData, unitId, isUpperKs3)}
-
-          <!-- Staff-Only 15-Second Monday Cold-Call Check -->
-          ${renderStaffColdCallHTML(readingData.monday_cold_call)}
 
           <!-- Optional Lesson Quiz Bar -->
           ${(() => {
@@ -2314,11 +2520,13 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
 
     // Wire 1-Tap Plain English Side-by-Side Toggle
     const plainToggleBtn = target.querySelector('#btn-toggle-plain-english');
+    const mainColEl = target.querySelector('#reading-main-col');
 
     if (plainToggleBtn && sheetEl) {
       plainToggleBtn.onclick = () => {
         const isOpen = sheetEl.classList.toggle('plain-english-open');
         if (spreadEl) spreadEl.classList.toggle('is-plain-open', isOpen);
+        if (mainColEl) mainColEl.classList.toggle('is-plain-open', isOpen);
         plainToggleBtn.classList.toggle('is-active', isOpen);
         plainToggleBtn.setAttribute('aria-pressed', isOpen ? 'true' : 'false');
         const lbl = plainToggleBtn.querySelector('#plain-english-btn-label');
@@ -2366,6 +2574,7 @@ export function initGuidedReadingTask(container, guidedReadingData, globalState 
         if (bodyEl) bodyEl.classList.toggle('size-large', isLarge);
         if (plainBodyEl) plainBodyEl.classList.toggle('size-large', isLarge);
         if (sheetEl) sheetEl.classList.toggle('sheet-wide', isLarge);
+        if (mainColEl) mainColEl.classList.toggle('is-wide', isLarge);
         sizeBtn.style.background = isLarge ? '#1e3a8a' : '#f8fafc';
         sizeBtn.style.color = isLarge ? '#ffffff' : '#1e293b';
         sizeBtn.style.borderColor = isLarge ? '#1e3a8a' : '#cbd5e1';

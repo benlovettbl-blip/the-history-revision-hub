@@ -19,6 +19,8 @@ export const LITERARY_FURTHER_READING = {
       author: 'Michelle Paver',
       kind: 'Historical Adventure',
       pitch: 'Set 6,000 years ago in ancient European forests, twelve-year-old Torak survives by tracking, flint-knapping, and travelling with a wolf cub.',
+      authorUrl: 'https://michellepaver.com/',
+      authorLinkLabel: 'Author website',
     },
   ],
   ks2_ancient_egypt: [
@@ -27,12 +29,16 @@ export const LITERARY_FURTHER_READING = {
       author: 'Emma Carroll',
       kind: 'Historical Fiction',
       pitch: 'When Lilian discovers an ancient jar in 1922 London, she races to Egypt right as Howard Carter uncovers Tutankhamun’s tomb.',
+      authorUrl: 'https://www.faber.co.uk/author/emma-carroll/',
+      authorLinkLabel: 'Faber author page',
     },
     {
       title: 'Egyptian Myths',
       author: 'Jean Menzies',
       kind: 'Myth & Non-Fiction',
       pitch: 'Accessible retellings of the stories of Ra, Isis, Osiris, and Anubis alongside the real archaeology behind them.',
+      authorUrl: 'https://www.jeanmenzies.com/',
+      authorLinkLabel: 'Author website',
     },
   ],
   ks2_ancient_greece: [
@@ -41,12 +47,16 @@ export const LITERARY_FURTHER_READING = {
       author: 'Geraldine McCaughrean',
       kind: 'Classic Myth',
       pitch: 'Lively read-aloud retellings of Odysseus, Athena, Theseus, and the Trojan Horse.',
+      authorUrl: 'https://www.geraldinemccaughrean.co.uk/',
+      authorLinkLabel: 'Author website',
     },
     {
       title: 'Who Let the Gods Out?',
       author: 'Maz Evans',
       kind: 'Humorous Fiction',
       pitch: 'Elliot accidentally releases a constellation-born Greek goddess into modern Wiltshire—funny, fast-paced, and packed with myth.',
+      authorUrl: 'https://maz.world/',
+      authorLinkLabel: 'Author website',
     },
   ],
   ks2_romans: [
@@ -55,6 +65,8 @@ export const LITERARY_FURTHER_READING = {
       author: 'Caroline Lawrence',
       kind: 'Roman Mystery',
       pitch: 'Flavia Gemina and three friends solve mysteries around Rome’s busy port city—rich in daily Roman street life.',
+      authorUrl: 'https://carolinelawrence.com/',
+      authorLinkLabel: 'Author website',
     },
     {
       title: 'The Eagle of the Ninth',
@@ -69,6 +81,8 @@ export const LITERARY_FURTHER_READING = {
       author: 'Michael Morpurgo (reteller)',
       kind: 'Epic Retelling',
       pitch: 'A dramatic, read-aloud retelling of the Old English monster-slaying poem chanted in Anglo-Saxon mead halls.',
+      authorUrl: 'https://www.michaelmorpurgo.com/',
+      authorLinkLabel: 'Author website',
     },
     {
       title: 'Anglo-Saxon Boy',
@@ -83,12 +97,16 @@ export const LITERARY_FURTHER_READING = {
       author: 'Saviour Pirotta',
       kind: 'Historical Adventure',
       pitch: 'Twelve-year-old Jabir searches the Round City of Baghdad to clear his name in the bustling markets of AD 765.',
+      authorUrl: 'https://saviourpirotta.com/',
+      authorLinkLabel: 'Author website',
     },
     {
       title: 'One Thousand and One Nights',
       author: 'Geraldine McCaughrean (reteller)',
       kind: 'Classic Folk Tales',
       pitch: 'Famous sea voyages and Baghdad street tales including Sinbad the Sailor, woven for reading aloud.',
+      authorUrl: 'https://www.geraldinemccaughrean.co.uk/',
+      authorLinkLabel: 'Author website',
     },
   ],
   ks2_maya_civilisation: [
@@ -125,6 +143,8 @@ export const LITERARY_FURTHER_READING = {
       author: 'Berlie Doherty',
       kind: 'True-Inspired Fiction',
       pitch: 'Based on the real boy who inspired Dr Barnardo—Jim Jarvis escapes a Victorian workhouse and fights to survive in London.',
+      authorUrl: 'https://berliedoherty.com/',
+      authorLinkLabel: 'Author website',
     },
     {
       title: 'Oliver Twist (Young Readers Edition)',
@@ -173,6 +193,8 @@ export const LITERARY_FURTHER_READING = {
       author: 'Emma Carroll',
       kind: 'Wartime Mystery',
       pitch: 'Evacuated to the Devon coast after a London air raid, Olive tries to decode a secret wartime message.',
+      authorUrl: 'https://www.faber.co.uk/author/emma-carroll/',
+      authorLinkLabel: 'Faber author page',
     },
   ],
 
@@ -197,12 +219,16 @@ export const LITERARY_FURTHER_READING = {
       author: 'Kevin Crossley-Holland',
       kind: 'Historical Fiction',
       pitch: 'Thirteen-year-old Arthur de Caldicot grows up in a medieval border manor around 1199—rich in village and castle life.',
+      authorUrl: 'https://kevincrossley-holland.com/',
+      authorLinkLabel: 'Author website',
     },
     {
       title: 'The Time Traveller’s Guide to Medieval England',
       author: 'Ian Mortimer',
       kind: 'Social History',
       pitch: 'What medieval towns smelled, tasted, and sounded like in the fourteenth century—vivid, concrete, and accessible.',
+      authorUrl: 'https://www.ianmortimer.com/',
+      authorLinkLabel: 'Author website',
     },
   ],
   monarchy_religion_power: [
@@ -217,6 +243,8 @@ export const LITERARY_FURTHER_READING = {
       author: 'Miranda Kaufmann',
       kind: 'Narrative Non-Fiction',
       pitch: 'Ten real biographies—from John Blanke the royal trumpeter to Diego the circumnavigator—revealing forgotten lives in Tudor England.',
+      authorUrl: 'https://www.mirandakaufmann.com/',
+      authorLinkLabel: 'Author website',
     },
   ],
   first_british_empire: [
@@ -225,6 +253,8 @@ export const LITERARY_FURTHER_READING = {
       author: 'Catherine Johnson',
       kind: 'Historical Fiction',
       pitch: 'Enslaved boy Nathaniel is brought from Jamaica to Georgian London in 1783 and discovers the fight for abolition.',
+      authorUrl: 'https://catherinejohnson.co.uk/',
+      authorLinkLabel: 'Author website',
     },
     {
       title: 'The Interesting Narrative of the Life of Olaudah Equiano',
@@ -245,6 +275,8 @@ export const LITERARY_FURTHER_READING = {
       author: 'Philip Pullman',
       kind: 'Victorian Mystery',
       pitch: 'Set along Victorian London’s fog-bound docks and opium warehouses, Sally Lockhart unravels a deadly imperial secret.',
+      authorUrl: 'https://www.philip-pullman.com/',
+      authorLinkLabel: 'Author website',
     },
   ],
   second_british_empire: [
@@ -281,6 +313,8 @@ export const LITERARY_FURTHER_READING = {
       author: 'Michael Morpurgo',
       kind: 'Historical Novel',
       pitch: 'Devon brothers Tommo and Charlie leave quiet farm fields for the Western Front in 1914–1918.',
+      authorUrl: 'https://www.michaelmorpurgo.com/',
+      authorLinkLabel: 'Author website',
     },
     {
       title: 'All Quiet on the Western Front',
@@ -295,6 +329,8 @@ export const LITERARY_FURTHER_READING = {
       author: 'Michael Morpurgo',
       kind: 'Historical Novel',
       pitch: 'Farm horse Joey is sold to the British cavalry in 1914 and witnesses the Somme, mud, and barbed wire from both sides.',
+      authorUrl: 'https://www.michaelmorpurgo.com/',
+      authorLinkLabel: 'Author website',
     },
     {
       title: 'The Penguin Book of First World War Poetry',
@@ -309,6 +345,8 @@ export const LITERARY_FURTHER_READING = {
       author: 'Anne Frank',
       kind: 'Eyewitness Diary',
       pitch: 'Anne Frank’s own voice from the Secret Annex in Amsterdam (1942–1944)—sharp, honest, and deeply human.',
+      authorUrl: 'https://www.annefrank.org/en/anne-frank/diary/',
+      authorLinkLabel: 'Anne Frank House',
     },
     {
       title: 'Night',
@@ -323,6 +361,8 @@ export const LITERARY_FURTHER_READING = {
       author: 'Jennifer A. Nielsen',
       kind: 'Historical Fiction',
       pitch: 'Twelve-year-old Gerta wakes up on 13 August 1961 to find the Berlin Wall dividing her family across the city.',
+      authorUrl: 'https://jennielsen.com/',
+      authorLinkLabel: 'Author website',
     },
     {
       title: 'Animal Farm',
@@ -337,12 +377,16 @@ export const LITERARY_FURTHER_READING = {
       author: 'Benjamin Zephaniah',
       kind: 'Historical Fiction',
       pitch: 'Young Leonard leaves Jamaica for Southampton in 1958 and navigates cold British streets, school, and resilience.',
+      authorUrl: 'https://benjaminzephaniah.com/',
+      authorLinkLabel: 'Author website',
     },
     {
       title: 'Small Island',
       author: 'Andrea Levy',
       kind: 'Modern Classic',
       pitch: 'Four intertwined voices—from RAF pilots to London landladies—capture post-war Britain in 1948.',
+      authorUrl: 'https://andrealevy.co.uk/',
+      authorLinkLabel: 'Author website',
     },
   ],
   age_of_revolutions: [
@@ -379,6 +423,8 @@ export const LITERARY_FURTHER_READING = {
       author: 'Peter Frankopan',
       kind: 'Illustrated Non-Fiction',
       pitch: 'Sweeping journey across caravans, ocean ports, and scholarly cities connecting medieval Asia, Africa, and Europe.',
+      authorUrl: 'https://www.peterfrankopan.com/',
+      authorLinkLabel: 'Author website',
     },
     {
       title: 'Travels of Ibn Battuta (Retold for Young Readers)',
@@ -387,4 +433,34 @@ export const LITERARY_FURTHER_READING = {
       pitch: 'Follows the fourteen-century Tangier traveller across Cairo, Mali, Kilwa, India, and China.',
     },
   ],
+  us_civil_rights: [
+    {
+      title: 'Brown Girl Dreaming',
+      author: 'Jacqueline Woodson',
+      kind: 'Verse Memoir',
+      pitch: 'Told in vivid, accessible poems, Jacqueline grows up between 1960s South Carolina and Brooklyn as the Civil Rights Movement reshapes everyday life.',
+      authorUrl: 'https://jacquelinewoodson.com/',
+      authorLinkLabel: 'Author website',
+    },
+    {
+      title: 'Claudette Colvin: Twice Toward Justice',
+      author: 'Phillip Hoose',
+      kind: 'Narrative Non-Fiction',
+      pitch: 'The gripping true story of the fifteen-year-old Montgomery schoolgirl who refused to give up her bus seat nine months before Rosa Parks.',
+    },
+  ],
 };
+
+function cleanSearchSegment(text) {
+  return String(text || '')
+    .replace(/\([^)]*\)/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+export function buildBookshopUkUrl(book) {
+  const title = cleanSearchSegment(book?.title);
+  const author = cleanSearchSegment(book?.author);
+  const query = [title, author].filter(Boolean).join(' ');
+  return `https://uk.bookshop.org/search?keywords=${encodeURIComponent(query)}`;
+}

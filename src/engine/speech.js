@@ -27,6 +27,7 @@ let lastHardwareBoundaryTime = 0;
 
 let currentSpeechRate = 1.0;
 let currentVoiceGender = 'female'; // 'female' | 'male'
+let activeContainerToggleCallback = null;
 let customActiveResetCallback = null;
 let autoPlayOverride = null; // null = auto (true on mobile <933px narrative), boolean = user override
 let activeStartedInNarrativeFlow = false;
@@ -105,6 +106,49 @@ export function startFullLessonPodcast() {
  */
 export function pauseAndDockSpeechForInteractive() {
   cancelSpeech();
+}
+
+/**
+ * Pause currently playing narration (Studio MP3 or browser SpeechSynthesis) without resetting position.
+ */
+export function pauseSpeechIfPlaying() {
+  if (activeStudioAudio && !activeStudioAudio.paused) {
+    if (activeContainerToggleCallback) {
+      activeContainerToggleCallback();
+      return;
+    }
+    try {
+      activeStudioAudio.pause();
+    } catch (_) {}
+    isPaused = true;
+    if (activeButton) {
+      activeButton.classList.add('reading-paused');
+      activeButton.innerHTML = '<i class="fa-solid fa-play"></i>';
+      activeButton.title = 'Resume Reading';
+    }
+    updateFloatingAudioPlayerState();
+    syncMediaSessionState('paused');
+    syncMediaSessionPosition();
+    return;
+  }
+
+  if (typeof window !== 'undefined' && window.speechSynthesis?.speaking && !isPaused) {
+    if (activeContainerToggleCallback) {
+      activeContainerToggleCallback();
+      return;
+    }
+    try {
+      window.speechSynthesis.pause();
+    } catch (_) {}
+    isPaused = true;
+    if (activeButton) {
+      activeButton.classList.add('reading-paused');
+      activeButton.innerHTML = '<i class="fa-solid fa-play"></i>';
+      activeButton.title = 'Resume Reading';
+    }
+    updateFloatingAudioPlayerState();
+    syncMediaSessionState('paused');
+  }
 }
 
 if (typeof window !== 'undefined') {
@@ -666,6 +710,13 @@ export function setSpeechRate(rate) {
           opt.classList.remove('active');
         }
       });
+      document.querySelectorAll('.reading-speed-group .speed-pill').forEach((pill) => {
+        const pillRate = parseFloat(pill.dataset.rate);
+        const isMatch = !isNaN(pillRate) && Math.abs(pillRate - currentSpeechRate) < 0.05;
+        pill.classList.toggle('active-speed', isMatch);
+        pill.style.background = isMatch ? '#3b82f6' : 'transparent';
+        pill.style.color = isMatch ? '#ffffff' : '#94a3b8';
+      });
     }
 
     // If currently speaking via Studio Audio, adjust playbackRate immediately with pitch preservation
@@ -902,6 +953,7 @@ function updateFloatingAudioPlayerState() {
     speedBtn.title = `Playback speed: ${currentSpeechRate}x (Click to cycle 0.85x, 1x, 1.15x)`;
   }
   if (autoPlayBtn) {
+    autoPlayBtn.style.display = activeStartedInNarrativeFlow ? '' : 'none';
     const autoOn = isSpeechAutoPlayEnabled(activeStartedInNarrativeFlow || true);
     autoPlayBtn.classList.toggle('is-active', autoOn);
     autoPlayBtn.setAttribute('aria-pressed', autoOn ? 'true' : 'false');
@@ -911,10 +963,9 @@ function updateFloatingAudioPlayerState() {
   }
   if (voiceBtn) {
     if (activeStudioAudio) {
-      voiceBtn.innerHTML = '<i class="fa-solid fa-microphone-lines"></i> <span class="sfp-voice-text">Studio AI</span>';
-      voiceBtn.title = 'Studio British Historian Narration';
-      voiceBtn.style.opacity = '0.92';
+      voiceBtn.style.display = 'none';
     } else {
+      voiceBtn.style.display = '';
       voiceBtn.style.opacity = '1';
       const isMale = currentVoiceGender === 'male';
       voiceBtn.innerHTML = isMale ? '<i class="fa-solid fa-mars"></i> <span class="sfp-voice-text">UK ♂</span>' : '<i class="fa-solid fa-venus"></i> <span class="sfp-voice-text">UK ♀</span>';
@@ -962,7 +1013,7 @@ function showFloatingAudioPlayer() {
 
     floatingAudioPlayerEl.querySelector('#sfp-speed-btn')?.addEventListener('click', (e) => {
       e.stopPropagation();
-      const speeds = [1.0, 1.25, 1.5, 0.85];
+      const speeds = activeContainerToggleCallback ? [0.85, 1.0, 1.15] : [0.85, 1.0, 1.15, 1.25];
       const curIdx = speeds.findIndex((s) => Math.abs(s - currentSpeechRate) < 0.05);
       const nextIdx = (curIdx + 1) % speeds.length;
       setSpeechRate(speeds[nextIdx]);
@@ -978,7 +1029,10 @@ function showFloatingAudioPlayer() {
 
     floatingAudioPlayerEl.querySelector('#sfp-pause-btn')?.addEventListener('click', (e) => {
       e.stopPropagation();
-      if (activeButton) {
+      if (activeContainerToggleCallback) {
+        activeContainerToggleCallback();
+        updateFloatingAudioPlayerState();
+      } else if (activeButton) {
         readAloudText(activeButton);
         updateFloatingAudioPlayerState();
       }
@@ -1103,6 +1157,7 @@ export function resetActiveSpeech() {
       activeButton = null;
     }
   }
+  activeContainerToggleCallback = null;
 
   if (activeStopBtn) {
     activeStopBtn.style.display = 'none';
@@ -1807,6 +1862,7 @@ export function readAloudContainer(textEl, options = {}) {
 
   // 2. Start a fresh reading session on this container
   cancelSpeech();
+  activeStartedInNarrativeFlow = false;
 
   const { spokenText, spans } = prepareHighlightableText(textEl);
   if (!spokenText || spans.length === 0) {
@@ -1845,10 +1901,12 @@ export function readAloudContainer(textEl, options = {}) {
   activeStopBtn = stopBtn || null;
   activeChunk = textEl;
 
+  activeContainerToggleCallback = () => readAloudContainer(textEl, options);
+
   customActiveResetCallback = () => {
     if (playBtn) {
       playBtn.classList.remove('reading-active', 'reading-paused');
-      playBtn.innerHTML = '<i class="fa-solid fa-play" id="play-icon"></i> <span id="play-btn-text">Listen: Read Aloud</span>';
+      playBtn.innerHTML = '<i class="fa-solid fa-play" id="play-icon"></i> <span id="play-btn-text">Listen Aloud</span>';
     }
     if (stopBtn) stopBtn.style.display = 'none';
     if (statusEl) statusEl.textContent = 'Ready to read aloud';

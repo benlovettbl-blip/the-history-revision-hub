@@ -766,7 +766,7 @@ details.lesson-tasks-accordion[open] > summary .accordion-arrow {
   flex-direction: column;
   min-width: 0;
   max-width: 100%;
-  overflow-x: hidden;
+  overflow-x: clip;
   background: var(
     --bg-canvas-gradient,
     linear-gradient(-45deg, #dbe4ef, #edf3fa, #e2e8f0, #d9e3f0, #eef4f9)
@@ -10620,8 +10620,8 @@ details.spotlight-drawer[open] summary i.fa-chevron-down {
   cursor: pointer;
   transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
   color: var(--text-muted, #64748b);
-  min-width: 38px;
-  max-width: 240px;
+  min-width: 230px;
+  max-width: 300px;
   flex-shrink: 1;
   user-select: none;
   margin: 0 4px;
@@ -10710,13 +10710,9 @@ details.spotlight-drawer[open] summary i.fa-chevron-down {
 /* Laptop, Tablet & Mobile Responsiveness for Header Search & Breadcrumbs */
 @media (max-width: 1540px) {
   .header-search-bar {
-    min-width: 112px;
-    max-width: 155px;
-    padding: 5px 10px;
-  }
-
-  .header-search-bar .search-kbd-shortcut {
-    display: none;
+    min-width: 205px;
+    max-width: 265px;
+    padding: 6px 12px;
   }
 
   .header-accessibility-bar {
@@ -10733,8 +10729,9 @@ details.spotlight-drawer[open] summary i.fa-chevron-down {
 
 @media (max-width: 1200px) {
   .header-search-bar {
-    max-width: 125px;
-    padding: 5px 9px;
+    min-width: 155px;
+    max-width: 195px;
+    padding: 5px 10px;
   }
 
   .header-search-bar .search-kbd-shortcut {
