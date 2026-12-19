@@ -1277,7 +1277,7 @@ const PAPER_BLUEPRINTS = {
       {
         id: 'cie_p1c',
         qNum: 'Paper 1 (c)',
-        marksLabel: '10m · 18 mins',
+        marksLabel: '10m · 14 mins',
         stem: 'How far do you agree with this statement?',
         formula: 'Balanced FOR + AGAINST explanations + substantiated judgement weighing extent (AO1+AO2).',
         families: ['cie_p1_agree_10'],
@@ -1659,6 +1659,8 @@ function getCourseBoardKey(unitId) {
   const id = String(unitId || '').toLowerCase();
   if (id.startsWith('aqa_')) return 'aqa';
   if (id.startsWith('ocr_')) return 'ocr';
+  if (id.startsWith('cie_')) return 'cie';
+  if (id.startsWith('igcse_edexcel_')) return 'igcse_edexcel';
   return 'edexcel';
 }
 

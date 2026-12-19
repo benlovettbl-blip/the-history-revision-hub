@@ -3177,7 +3177,70 @@ window.setHubExamClockMinutes = function (mins, label) {
 
 function getHubTimingStrategyRows(unitId) {
   let rows = [];
-  if (unitId === 'cme_new' || unitId === 'american_west' || unitId === 'gcse_cold_war' || unitId === 'cold_war') {
+  if (String(unitId || '').startsWith('cie_')) {
+    const isCore = unitId === 'cie_20c_core';
+    rows = [
+      {
+        tariff: '4 Marks (0 SPaG)',
+        type: 'Paper 1 (a): Describe / What were…? (AO1)',
+        totalTime: '5 mins',
+        planSplit: '<strong>1 min</strong> recall 4 accurate facts or 2 developed points',
+        writeSplit: '<strong>4 mins</strong> concise factual sentences directly answering the prompt',
+        actionMins: 5,
+        actionLabel: '4-Mark Describe (5m)',
+      },
+      {
+        tariff: '6 Marks (0 SPaG)',
+        type: 'Paper 1 (b): Why did…? (AO1 + AO2)',
+        totalTime: '10 mins',
+        planSplit: '<strong>2 mins</strong> pick 2 distinct causal reasons',
+        writeSplit: '<strong>8 mins</strong> 2 explained paragraphs with explicit causal links',
+        actionMins: 10,
+        actionLabel: '6-Mark Explain (10m)',
+      },
+      {
+        tariff: '10 Marks (0 SPaG)',
+        type: 'Paper 1 (c): How far do you agree…? (AO1 + AO2)',
+        totalTime: '14 mins',
+        planSplit: '<strong>2 mins</strong> plan both sides + judgement',
+        writeSplit: '<strong>12 mins</strong> balanced FOR + AGAINST paragraphs + substantiated verdict',
+        actionMins: 14,
+        actionLabel: '10-Mark Agree (14m)',
+      },
+      ...(isCore
+        ? [
+            {
+              tariff: '7–9 Marks (0 SPaG)',
+              type: 'Paper 2 Q1–Q5: Document Analysis & Hypothesis (AO3)',
+              totalTime: '15–22 mins',
+              planSplit: '<strong>3 mins</strong> read provenance, purpose & cross-references',
+              writeSplit: '<strong>12–19 mins</strong> quote details + evaluate context (test ALL sources on Q5)',
+              actionMins: 18,
+              actionLabel: 'Paper 2 Source Q (18m)',
+            },
+          ]
+        : [
+            {
+              tariff: '15 Marks (0 SPaG)',
+              type: 'Paper 4 (a): Write an account of… (AO1)',
+              totalTime: '20 mins',
+              planSplit: '<strong>3 mins</strong> sequence 3 analytical phases chronologically',
+              writeSplit: '<strong>17 mins</strong> focused analytical narrative with precise dates & facts',
+              actionMins: 20,
+              actionLabel: 'Paper 4 (a) Account (20m)',
+            },
+            {
+              tariff: '25 Marks (0 SPaG)',
+              type: 'Paper 4 (b): Discuss the extent / impact… (AO2)',
+              totalTime: '35 mins',
+              planSplit: '<strong>5 mins</strong> balance named factor vs wider facets + verdict',
+              writeSplit: '<strong>30 mins</strong> 4+ analytical paragraphs with sustained judgement',
+              actionMins: 35,
+              actionLabel: 'Paper 4 (b) Discuss (35m)',
+            },
+          ]),
+    ];
+  } else if (unitId === 'cme_new' || unitId === 'american_west' || unitId === 'gcse_cold_war' || unitId === 'cold_war') {
     rows = [
       {
         tariff: '4 Marks (×2)',
@@ -3955,6 +4018,68 @@ function renderOfficialPastPapers(container, unitId) {
     return;
   }
 
+  if (String(unitId || '').startsWith('cie_')) {
+    const cieMetaMap = {
+      cie_20c_core: {
+        code: '0470/0977 Option B',
+        name: 'Cambridge IGCSE Core Content Option B: International Relations, 1919–c.1989',
+        hint: 'Paper 1 (2h, 60m) assesses 2 Core Option B + 1 Depth Study (4m/6m/10m). Paper 2 (1h 45m, 40m) tests 5 Document Questions on a rotating topic (June 2027 Eastern Europe, Nov 2027 Versailles, June 2028 Hitler’s Foreign Policy). Zero SPaG marks.',
+      },
+      cie_germany: {
+        code: '0470/0977 Depth B',
+        name: 'Cambridge IGCSE Depth Study B: Germany, 1918–45',
+        hint: 'Assessed in Paper 1 Section B (20m: 4m/6m/10m) and Paper 4 (60 mins, 40m: 15m Write an account + 25m Discuss). Zero SPaG marks.',
+      },
+      cie_russia: {
+        code: '0470/0977 Depth C',
+        name: 'Cambridge IGCSE Depth Study C: Russia, 1905–41',
+        hint: 'Assessed in Paper 1 Section B (20m: 4m/6m/10m) and Paper 4 (60 mins, 40m: 15m Write an account + 25m Discuss). Zero SPaG marks.',
+      },
+      cie_usa: {
+        code: '0470/0977 Depth D',
+        name: 'Cambridge IGCSE Depth Study D: The United States, 1919–41',
+        hint: 'Assessed in Paper 1 Section B (20m: 4m/6m/10m) and Paper 4 (60 mins, 40m: 15m Write an account + 25m Discuss). Zero SPaG marks.',
+      },
+      cie_ww1: {
+        code: '0470/0977 Depth A',
+        name: 'Cambridge IGCSE Depth Study A: The First World War, 1914–18',
+        hint: 'Assessed in Paper 1 Section B (20m: 4m/6m/10m) and Paper 4 (60 mins, 40m: 15m Write an account + 25m Discuss). Zero SPaG marks.',
+      },
+    };
+    const cieMeta = cieMetaMap[unitId] || cieMetaMap.cie_20c_core;
+    const ciePastPapersUrl =
+      'https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-igcse-history-0470/past-papers/';
+    container.innerHTML = `
+      <div style="background: #ffffff; border: 2px solid #000000; border-radius: 4px; padding: 26px 28px; margin-bottom: 24px;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 14px; border-bottom: 2px solid #000000; padding-bottom: 16px; margin-bottom: 18px;">
+          <div>
+            <div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; color: #000000;">
+              External Awarding-Body Portal &bull; ${cieMeta.code}
+            </div>
+            <h2 style="margin: 4px 0 6px 0; font-size: 1.45rem; font-weight: 900; font-family: 'Outfit', sans-serif; color: #000000;">
+              Cambridge IGCSE (0470/0977) Past Papers Portal
+            </h2>
+            <p style="margin: 0; font-size: 0.9rem; color: #374151; max-width: 820px; line-height: 1.5;">
+              Official Cambridge IGCSE History (0470/0977) question papers, inserts, and mark schemes are published directly by Cambridge International Education. Independent Practice Papers above are authored by HistoryStep and are not affiliated with or endorsed by Cambridge International Education.
+            </p>
+          </div>
+          <div>
+            <span style="display: inline-block; background: #000000; color: #ffffff; padding: 6px 14px; border-radius: 3px; font-weight: 800; font-size: 0.8rem; letter-spacing: 0.5px;">
+              CODE: ${cieMeta.code}
+            </span>
+          </div>
+        </div>
+        <div style="background: #f8fafc; border: 1.5px solid #000000; border-radius: 4px; padding: 18px 20px; margin-bottom: 20px; font-size: 0.85rem; color: #1f2937;">
+          <strong>${cieMeta.name}:</strong> ${cieMeta.hint}
+        </div>
+        <a href="${ciePastPapersUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration: none; background: #000000; color: #ffffff; border: 2px solid #000000; padding: 11px 18px; border-radius: 4px; font-size: 0.86rem; font-weight: 800; display: inline-flex; align-items: center; gap: 8px;">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> Open Cambridge IGCSE Past Papers (0470)
+        </a>
+      </div>
+    `;
+    return;
+  }
+
   const portalMeta = PEARSON_PORTAL_UNITS[unitId];
   const pastPapersPortalUrl =
     'https://qualifications.pearson.com/en/support/support-topics/exams/past-papers.html';
@@ -4246,19 +4371,41 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     defaultMarks = '45 Marks (0 SPaG)';
     pacingSummary =
       'Depth Study Duration: 45 mins &bull; Q11 (5m) &bull; Q12 (5m) &bull; Q13 (5m) &bull; Q14 (10m) &bull; Q15* (20m)';
+  } else if (unitId === 'cie_20c_core') {
+    specTitle = 'Cambridge IGCSE History (0470/0977) — Core Option B: International Relations, 1919–c.1989';
+    specPaperRef = 'CIE 0470/0977';
+    defaultTime = '2 Hours';
+    defaultMarks = '60m (P1) / 40m (P2) · 0 SPaG';
+    pacingSummary =
+      'Paper 1 (2h): 2 Core + 1 Depth (4m/6m/10m) &bull; Paper 2 (1h 45m): 5 Document Qs (40m) &bull; Zero SPaG';
+  } else if (String(unitId || '').startsWith('cie_')) {
+    const cieTitles = {
+      cie_germany: 'Cambridge IGCSE History (0470/0977) — Depth Study B: Germany, 1918–45',
+      cie_russia: 'Cambridge IGCSE History (0470/0977) — Depth Study C: Russia, 1905–41',
+      cie_usa: 'Cambridge IGCSE History (0470/0977) — Depth Study D: The United States, 1919–41',
+      cie_ww1: 'Cambridge IGCSE History (0470/0977) — Depth Study A: The First World War, 1914–18',
+    };
+    specTitle = cieTitles[unitId] || 'Cambridge IGCSE History (0470/0977) Depth Study';
+    specPaperRef = 'CIE 0470/0977 Depth';
+    defaultTime = '60 Minutes';
+    defaultMarks = '40m (P4) / 20m (P1 Sec B) · 0 SPaG';
+    pacingSummary =
+      'Paper 4 (60m): (a) 15m Account (20m) + (b) 25m Discuss (35m) &bull; Paper 1 Sec B: 4m/6m/10m &bull; Zero SPaG';
   }
 
-  const defaultMins = defaultTime.includes('45')
-    ? 45
-    : defaultTime.includes('55')
-      ? 55
-      : defaultTime.includes('60')
-        ? 60
-        : defaultTime.includes('65')
-          ? 65
-          : defaultTime.includes('30') || defaultTime.includes('90')
-            ? 90
-            : 80;
+  const defaultMins = defaultTime.includes('2 Hours')
+    ? 120
+    : defaultTime.includes('45')
+      ? 45
+      : defaultTime.includes('55')
+        ? 55
+        : defaultTime.includes('60')
+          ? 60
+          : defaultTime.includes('65')
+            ? 65
+            : defaultTime.includes('30') || defaultTime.includes('90')
+              ? 90
+              : 80;
   if (window.hubExamTimerState && window.hubExamTimerState.interval) {
     clearInterval(window.hubExamTimerState.interval);
   }
@@ -4276,17 +4423,19 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
       : 'Return to Unit Overview';
 
   const formattedDefaultClock =
-    defaultMins === 45
-      ? '45:00'
-      : defaultMins === 55
-        ? '55:00'
-        : defaultMins === 60
-          ? '01:00:00'
-          : defaultMins === 65
-            ? '01:05:00'
-            : defaultMins === 90
-              ? '01:30:00'
-              : '01:20:00';
+    defaultMins === 120
+      ? '02:00:00'
+      : defaultMins === 45
+        ? '45:00'
+        : defaultMins === 55
+          ? '55:00'
+          : defaultMins === 60
+            ? '01:00:00'
+            : defaultMins === 65
+              ? '01:05:00'
+              : defaultMins === 90
+                ? '01:30:00'
+                : '01:20:00';
 
   let html = `
     <!-- Collapsible On-Demand Invigilator Exam Hall Clock -->
@@ -4339,7 +4488,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
           <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; flex-wrap: wrap; gap: 8px;">
             <div>
               <div style="font-size: 0.78rem; font-weight: 800; color: #38bdf8; text-transform: uppercase; letter-spacing: 0.8px;">
-                ⏱ ${String(unitId || '').startsWith('aqa_') ? 'AQA GCSE History (8145)' : String(unitId || '').startsWith('ocr_') ? 'OCR Ancient History (J198)' : 'Pearson GCSE History'} &bull; Exam Timing Strategy &amp; Pacing Matrix
+                ⏱ ${String(unitId || '').startsWith('aqa_') ? 'AQA GCSE History (8145)' : String(unitId || '').startsWith('ocr_') ? 'OCR Ancient History (J198)' : String(unitId || '').startsWith('cie_') ? 'Cambridge IGCSE History (0470/0977)' : 'Pearson GCSE History'} &bull; Exam Timing Strategy &amp; Pacing Matrix
               </div>
               <div style="font-size: 0.78rem; color: #d1d5db; margin-top: 2px;">
                 <strong>The Golden Rule:</strong> 1 Mark &asymp; 1.25 Minutes. Protect your marks by adhering strictly to the recommended planning vs. writing splits below.
@@ -4355,7 +4504,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
               <thead>
                 <tr style="background: #111827; color: #93c5fd; border-bottom: 1px solid #374151; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.5px;">
                   <th style="padding: 8px 12px;">Tariff</th>
-                  <th style="padding: 8px 12px;">${String(unitId || '').startsWith('aqa_') ? 'Question Type (AQA Specification)' : String(unitId || '').startsWith('ocr_') ? 'Question Type (OCR J198 Specification)' : 'Question Type (Edexcel Specification)'}</th>
+                  <th style="padding: 8px 12px;">${String(unitId || '').startsWith('aqa_') ? 'Question Type (AQA Specification)' : String(unitId || '').startsWith('ocr_') ? 'Question Type (OCR J198 Specification)' : String(unitId || '').startsWith('cie_') ? 'Question Type (Cambridge IGCSE 0470/0977)' : 'Question Type (Edexcel Specification)'}</th>
                   <th style="padding: 8px 12px;">Total Time</th>
                   <th style="padding: 8px 12px;">Planning &amp; Prep Split</th>
                   <th style="padding: 8px 12px;">Writing &amp; Evidence Split</th>
@@ -4393,7 +4542,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
           </div>
         </div>
         <p style="margin: 0; font-size: 0.84rem; color: #334155; max-width: 900px; line-height: 1.45;">
-          Original Hub exam-style practice papers featuring full source booklets, question papers, and teacher mark schemes calibrated for timed classroom mock conditions and A4 printing. Independent educational publisher — not affiliated with or endorsed by Pearson Education Ltd, AQA, or OCR.
+          Original Hub exam-style practice papers featuring full source booklets, question papers, and teacher mark schemes calibrated for timed classroom mock conditions and A4 printing. Independent educational publisher — not affiliated with or endorsed by Pearson Education Ltd, AQA, OCR, or Cambridge International Education.
         </p>
       </div>
 
@@ -4403,7 +4552,7 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
           <i class="fa-solid fa-graduation-cap"></i> Mock Papers &amp; Mark Schemes
         </button>
         <button id="tab-btn-official-past-papers" class="btn" style="background: #ffffff; color: #000000; border: 2px solid #000000; border-bottom: none; padding: 9px 14px; border-radius: 4px 4px 0 0; font-weight: 700; cursor: pointer; font-size: 0.84rem; display: flex; align-items: center; gap: 7px; white-space: nowrap;">
-          <i class="fa-solid fa-arrow-up-right-from-square"></i> ${String(unitId || '').startsWith('aqa_') ? 'AQA Past Papers Portal' : String(unitId || '').startsWith('ocr_') ? 'OCR Past Papers Portal' : 'Pearson Past Papers Portal'}
+          <i class="fa-solid fa-arrow-up-right-from-square"></i> ${String(unitId || '').startsWith('aqa_') ? 'AQA Past Papers Portal' : String(unitId || '').startsWith('ocr_') ? 'OCR Past Papers Portal' : String(unitId || '').startsWith('cie_') ? 'Cambridge IGCSE Past Papers Portal' : 'Pearson Past Papers Portal'}
         </button>
         ${
           ['edexcel_medicine', 'eee', 'cme_new', 'weimar_nazi_germany', 'usa'].includes(unitId)

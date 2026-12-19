@@ -282,6 +282,42 @@ export const GCSE_EXAM_COURSES = [
     optionCode: 'P1 60m + P2 40m (0 SPaG)',
     examBoard: 'CIE_0470',
   },
+  {
+    id: 'cie_germany',
+    pillLabel: 'Germany 1918–45 (CIE)',
+    shortTitle: 'Germany, 1918–45',
+    fullTitle: 'Depth Study B: Germany, 1918–45',
+    paperLabel: 'CIE 0470/0977 · Depth Study B (P1 & P4)',
+    optionCode: 'P1 Sec B 20m + P4 40m (0 SPaG)',
+    examBoard: 'CIE_0470',
+  },
+  {
+    id: 'cie_russia',
+    pillLabel: 'Russia 1905–41 (CIE)',
+    shortTitle: 'Russia, 1905–41',
+    fullTitle: 'Depth Study C: Russia, 1905–41',
+    paperLabel: 'CIE 0470/0977 · Depth Study C (P1 & P4)',
+    optionCode: 'P1 Sec B 20m + P4 40m (0 SPaG)',
+    examBoard: 'CIE_0470',
+  },
+  {
+    id: 'cie_usa',
+    pillLabel: 'USA 1919–41 (CIE)',
+    shortTitle: 'The United States, 1919–41',
+    fullTitle: 'Depth Study D: The United States, 1919–41',
+    paperLabel: 'CIE 0470/0977 · Depth Study D (P1 & P4)',
+    optionCode: 'P1 Sec B 20m + P4 40m (0 SPaG)',
+    examBoard: 'CIE_0470',
+  },
+  {
+    id: 'cie_ww1',
+    pillLabel: 'First World War (CIE)',
+    shortTitle: 'The First World War, 1914–18',
+    fullTitle: 'Depth Study A: The First World War, 1914–18',
+    paperLabel: 'CIE 0470/0977 · Depth Study A (P1 & P4)',
+    optionCode: 'P1 Sec B 20m + P4 40m (0 SPaG)',
+    examBoard: 'CIE_0470',
+  },
 ];
 
 export const TARIFF_FILTERS = [
@@ -295,6 +331,7 @@ export const TARIFF_FILTERS = [
   { key: '15m', label: '15m' },
   { key: '16m', label: '16m' },
   { key: '20m', label: '20m' },
+  { key: '25m', label: '25m' },
 ];
 
 const GCSE_COURSE_MAP = new Map(GCSE_EXAM_COURSES.map((c) => [c.id, c]));
@@ -382,6 +419,38 @@ const CANONICAL_KT_TITLES = {
     KT1: 'Early Settlement of the West, c1835–c1862',
     KT2: 'Development of the Plains, c1862–c1876',
     KT3: 'Later Developments in the West, c1876–c1895',
+  },
+  cie_20c_core: {
+    KT1: 'Peace Treaties After World War One, 1919–23',
+    KT2: 'The League of Nations, 1920–39',
+    KT3: 'The Collapse of International Peace, 1933–39',
+    KT4: 'Origins of the Cold War, 1945–49',
+    KT5: 'US Containment of Communism, 1950–75',
+    KT6: 'Soviet Control Over Eastern Europe, 1948–89',
+  },
+  cie_germany: {
+    KT1: 'Focus 1: Weimar Republic (1918–29)',
+    KT2: 'Focus 2: Hitler’s Rise to Power (1919–33)',
+    KT3: 'Focus 3: Nazi Control & Dictatorship (1933–39)',
+    KT4: 'Focus 4: Life in Nazi Germany & WWII (1933–45)',
+  },
+  cie_russia: {
+    KT1: 'Focus 1: Tsarist Collapse & 1917 Revolutions (1905–17)',
+    KT2: 'Focus 2: Bolshevik Consolidation & Civil War (1917–24)',
+    KT3: 'Focus 3: Stalin’s Rise & Totalitarian State (1924–39)',
+    KT4: 'Focus 4: Economic Transformation & Life (1928–41)',
+  },
+  cie_usa: {
+    KT1: 'Focus 1: Economic Boom in the 1920s (1919–29)',
+    KT2: 'Focus 2: Society, Prohibition & Intolerance (1919–29)',
+    KT3: 'Focus 3: Wall Street Crash & Great Depression (1929–33)',
+    KT4: 'Focus 4: Roosevelt & the New Deal (1933–41)',
+  },
+  cie_ww1: {
+    KT1: 'Focus 1: Western Front Stalemate (1914–17)',
+    KT2: 'Focus 2: Other Fronts & Global War (1914–18)',
+    KT3: 'Focus 3: Home Fronts & Propaganda (1914–18)',
+    KT4: 'Focus 4: US Entry, 1918 Offensive & Armistice (1917–18)',
   },
   gcse_cold_war: {
     KT1: 'Origins of the Cold War, 1941–58',
@@ -630,7 +699,7 @@ export function normalizeExamTariff(qObj = {}) {
         spagMarks: 0,
         tariffKey: '6m',
         badgeLabel: '6m Explain (AO1/AO2)',
-        minsSuggested: 8,
+        minsSuggested: 10,
         family: 'cie_p1_explain_6',
       };
     }
@@ -641,7 +710,7 @@ export function normalizeExamTariff(qObj = {}) {
         spagMarks: 0,
         tariffKey: '10m',
         badgeLabel: '10m How Far Do You Agree?',
-        minsSuggested: 13,
+        minsSuggested: 14,
         family: 'cie_p1_agree_10',
       };
     }

@@ -398,13 +398,40 @@ function renderImpartialityToolkitHTML(toolkit) {
 }
 
 function renderDeliveryPlanCardsHTML(dp, isThematic = false) {
-  if (!dp) {
-    return `
-      <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px 18px; margin-bottom: 22px; font-size: 0.85rem; color: #475569;">
-        <strong>2-Lesson Sequence (2 &times; 50 mins):</strong> Lesson 1 covers Do Now retrieval, Narrative Stages 1–3, and Verso ${isThematic ? 'Enquiry Roadmap' : 'Chronological Spine'} notes; Lesson 2 completes Stages 4–5, Primary Sources A–E, and the Recto Extended Writing / Exam Practice task.
-      </div>
-    `;
-  }
+  const hasStructuredLessons =
+    dp &&
+    typeof dp === 'object' &&
+    ((dp.lesson_1 && Array.isArray(dp.lesson_1.phases) && dp.lesson_1.phases.length > 0) ||
+      (dp.lesson_2 && Array.isArray(dp.lesson_2.phases) && dp.lesson_2.phases.length > 0));
+
+  const normalizedDp = hasStructuredLessons
+    ? dp
+    : {
+        format:
+          typeof dp === 'string' && dp.trim()
+            ? dp.trim()
+            : dp && typeof dp === 'object' && dp.format
+              ? dp.format
+              : '2 × 50 mins',
+        lesson_1: {
+          title: 'Lesson 1 (50 mins): Knowledge & Narrative Spine',
+          phases: [
+            { time: '5m', label: 'Do Now Retrieval', instruction: 'Spaced prior-knowledge starter recalling the previous lesson and earlier unit anchors.' },
+            { time: '20m', label: 'Narrative Exposition', instruction: 'Work through Stages 1–5 with Studio audio read-aloud and inline glossary checks.' },
+            { time: '15m', label: isThematic ? 'Enquiry Roadmap' : 'Verso Chronological Spine', instruction: 'Record concise dates, key terms, and causal links on the left-hand workbook page.' },
+            { time: '10m', label: 'Class Discussion Check', instruction: 'Targeted oral check addressing misconceptions before closing Lesson 1.' },
+          ],
+        },
+        lesson_2: {
+          title: 'Lesson 2 (50 mins): Sources & Exam Practice',
+          phases: [
+            { time: '8m', label: 'Quick Story Recall', instruction: '6-card Visual Story Sheet recap and 60-second Quick Check.' },
+            { time: '17m', label: 'Primary Sources A–E', instruction: 'Interrogate rotated Layer 3 archival sources with concise model answers and Class Discussion prompts.' },
+            { time: '20m', label: 'Timed Exam Practice', instruction: 'Complete Recto workbook writing and compare against calibrated model answers.' },
+            { time: '5m', label: 'Plenary Recall', instruction: 'Rapid-fire retrieval or Hot Seat recap locking in key facts and dates.' },
+          ],
+        },
+      };
 
   const renderLessonCard = (lObj, fallbackLabel, accentColor, badgeBg, badgeText) => {
     if (!lObj || !Array.isArray(lObj.phases) || lObj.phases.length === 0) return '';
@@ -447,13 +474,13 @@ function renderDeliveryPlanCardsHTML(dp, isThematic = false) {
     `;
   };
 
-  const card1 = renderLessonCard(dp.lesson_1, 'Lesson 1 (50 mins)', '#1e3a8a', '#dbeafe', '#1e40af');
-  const card2 = renderLessonCard(dp.lesson_2, 'Lesson 2 (50 mins)', '#0f766e', '#ccfbf1', '#115e59');
+  const card1 = renderLessonCard(normalizedDp.lesson_1, 'Lesson 1 (50 mins)', '#1e3a8a', '#dbeafe', '#1e40af');
+  const card2 = renderLessonCard(normalizedDp.lesson_2, 'Lesson 2 (50 mins)', '#0f766e', '#ccfbf1', '#115e59');
 
   return `
     <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin: 0 0 10px 0;">
       <h3 style="font-size: 0.98rem; font-weight: 800; color: #0f172a; margin: 0;">
-        Recommended 2-Lesson Delivery Plan ${dp.format ? `<span style="font-weight: 600; color: #64748b; font-size: 0.84rem;">&bull; ${escHtml(dp.format)}</span>` : '<span style="font-weight: 600; color: #64748b; font-size: 0.84rem;">&bull; 2 &times; 50 mins</span>'}
+        Recommended 2-Lesson Delivery Plan ${normalizedDp.format ? `<span style="font-weight: 600; color: #64748b; font-size: 0.84rem;">&bull; ${escHtml(normalizedDp.format)}</span>` : '<span style="font-weight: 600; color: #64748b; font-size: 0.84rem;">&bull; 2 &times; 50 mins</span>'}
       </h3>
     </div>
     <div style="display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 22px;">
@@ -737,7 +764,7 @@ function renderWorkbookAndExamKeyHTML(lesson, isGcse, unitId = '') {
 
   return `
     <div style="background: #f0fdf4; border: 1.5px solid #bbf7d0; border-left: 5px solid #16a34a; border-radius: 6px; padding: 13px 18px; margin-bottom: 18px; font-size: 0.85rem; color: #14532d;">
-      <strong>Pupil Workbook &amp; Written Assessment Crib:</strong> Marks both the <strong>Verso ${spineHeadingLabel}</strong> (left-hand page) and the <strong>Recto ${isGcse ? 'Edexcel GCSE Exam Practice' : 'Extended Historical Writing'}</strong> tasks (right-hand page).
+      <strong>Pupil Workbook &amp; Written Assessment Crib:</strong> Marks both the <strong>Verso ${spineHeadingLabel}</strong> (left-hand page) and the <strong>Recto ${isGcse ? (String(canonicalId || '').startsWith('cie_') ? 'Cambridge IGCSE (0470/0977) Exam Practice' : String(canonicalId || '').startsWith('aqa_') ? 'AQA 8145 GCSE Exam Practice' : String(canonicalId || '').startsWith('ocr_') ? 'OCR J198 Exam Practice' : 'Edexcel GCSE Exam Practice') : 'Extended Historical Writing'}</strong> tasks (right-hand page).
     </div>
 
     <h3 style="font-size: 0.96rem; font-weight: 800; color: #0f172a; margin: 0 0 10px 0; display: flex; align-items: center; gap: 8px;">
@@ -1071,9 +1098,12 @@ export async function openUnifiedTeacherGuidance(lessonId, lessonIndex, unitId, 
   const catEntry = getUnitCatalogEntry(canonicalId);
   const isOcr = canonicalId.startsWith('ocr_');
   const isAqa = canonicalId.startsWith('aqa_');
-  const cohortBadge = isGcse ? 'GCSE Teacher Companion' : 'KS3 Teacher Companion';
+  const isCie = canonicalId.startsWith('cie_');
+  const cohortBadge = isGcse ? (isCie ? 'IGCSE Teacher Companion' : 'GCSE Teacher Companion') : 'KS3 Teacher Companion';
   const cohortSubtitle = isGcse
-    ? `${isOcr ? 'OCR GCSE Ancient History' : isAqa ? 'AQA GCSE History (8145)' : 'Pearson Edexcel'} • ${getCanonicalGcsePaperCode(canonicalId)} • ${meta.lessonLabel}`
+    ? isCie
+      ? `Cambridge IGCSE History (0470/0977) • ${meta.lessonLabel}`
+      : `${isOcr ? 'OCR GCSE Ancient History' : isAqa ? 'AQA GCSE History (8145)' : 'Pearson Edexcel'} • ${getCanonicalGcsePaperCode(canonicalId)} • ${meta.lessonLabel}`
     : `${unitData?.year_group || 'Key Stage 3 History'} • ${meta.lessonLabel}`;
 
   const safeguardingHtml = renderSafeguardingCalloutHTML(tn);
@@ -1108,11 +1138,13 @@ export async function openUnifiedTeacherGuidance(lessonId, lessonIndex, unitId, 
     lesson?.skill ||
     tn.unitOverview?.disciplinary_threads ||
     (isGcse
-      ? isOcr
-        ? 'OCR J198 AO1 Historical Knowledge, AO2 Second-Order Analysis & AO3 Ancient Source Evaluation.'
-        : isAqa
-          ? 'AQA 8145 AO1 Historical Knowledge, AO2 Second-Order Explanation & AO3/AO4 Source Evaluation.'
-          : 'Edexcel AO1/AO2 Causal Explanation, AO3 Source Evidential Scrutiny & Substantiated Judgement.'
+      ? isCie
+        ? 'Cambridge IGCSE 0470/0977 AO1 Factual Recall, AO2 Causal Explanation & Evaluation, and AO3 Document Scrutiny (Zero SPaG).'
+        : isOcr
+          ? 'OCR J198 AO1 Historical Knowledge, AO2 Second-Order Analysis & AO3 Ancient Source Evaluation.'
+          : isAqa
+            ? 'AQA 8145 AO1 Historical Knowledge, AO2 Second-Order Explanation & AO3/AO4 Source Evaluation.'
+            : 'Edexcel AO1/AO2 Causal Explanation, AO3 Source Evidential Scrutiny & Substantiated Judgement.'
       : 'Historical Enquiry (Sources A–E), Chronological Sequencing, Causation & Historical Interpretations.');
 
   ['ks2WorksheetModalOverlay', 'ks2TeacherGuidanceModalOverlay', 'unifiedTeacherGuidanceModalOverlay'].forEach(
@@ -1203,7 +1235,7 @@ export async function openUnifiedTeacherGuidance(lessonId, lessonIndex, unitId, 
             <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 15px 18px;">
               <h4 style="margin: 0 0 7px 0; font-size: 0.87rem; font-weight: 800; color: #0f172a; display: flex; align-items: center; gap: 8px;">
                 <i class="fa-solid fa-landmark" style="color: #2563eb;"></i>
-                <span>${isGcse ? (isOcr ? 'OCR J198 Specification &amp; Exam Focus' : isAqa ? 'AQA 8145 Specification &amp; Exam Focus' : 'Edexcel Specification &amp; Exam Focus') : 'National Curriculum &amp; Enquiry Focus'}</span>
+                <span>${isGcse ? (isCie ? 'Cambridge IGCSE (0470/0977) Specification &amp; Exam Focus' : isOcr ? 'OCR J198 Specification &amp; Exam Focus' : isAqa ? 'AQA 8145 Specification &amp; Exam Focus' : 'Edexcel Specification &amp; Exam Focus') : 'National Curriculum &amp; Enquiry Focus'}</span>
               </h4>
               <div style="font-size: 0.84rem; color: #334155; line-height: 1.58;">
                 ${formatRichText(tn.curriculum_link || lesson?.specification_anchor || catEntry?.specSubtitle || unitData?.title || '')}

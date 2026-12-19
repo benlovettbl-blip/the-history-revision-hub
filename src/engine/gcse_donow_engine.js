@@ -586,7 +586,7 @@ export function getSavedDoNowMode() {
   if (typeof window !== 'undefined' && window.currentDoNowMode) {
     return window.currentDoNowMode;
   }
-  return resolveDefaultDoNowViewMode() === 'solo' ? 'current' : 'previous';
+  return 'previous';
 }
 
 /**
@@ -1835,8 +1835,9 @@ export function renderGcseDoNowPanelHTML({
   const isKs3Effective = isKs2Effective ? false : (isKs3 !== null ? Boolean(isKs3) : isKs3Unit(activeUnit, currentUnitId));
   const usesFiveDefault = isKs2Effective || isKs3Effective;
   const initialViewMode = resolveDefaultDoNowViewMode();
-  // Classroom Board defaults strictly to 'previous' (spaced retrieval); Solo Quiz defaults to 'current' (This Lesson)
-  const activeMode = initialViewMode === 'solo' ? 'current' : 'previous';
+  // Always default to 'previous' (Prior Knowledge on Lesson 1 / Last Lesson on Lessons 2+) in BOTH Board & Solo modes
+  // so Do Now never self-tests content pupils have not been taught yet.
+  const activeMode = 'previous';
   const currentTarget = getSelectedRetrievalTarget(isKs3Effective);
   const activeCount = usesFiveDefault ? 5 : 10;
 
@@ -2201,15 +2202,12 @@ export function initGcseDoNowEngine(currentLesson, activeUnit, db, isKs3 = null,
     if (rowsContainer) rowsContainer.style.display = cleanView === 'board' ? 'flex' : 'none';
 
     // When switching between Solo Quiz and Classroom Board without an explicit scope override,
-    // align scope cleanly: Solo Quiz -> 'current' (This Lesson), Classroom Board -> 'previous' (Last Lesson)
+    // keep spaced retrieval ('previous') as the safe default across both modes (zero self-testing).
     if (persistManual && typeof window.switchGcseDoNowMode === 'function') {
-      const desiredDefaultScope = cleanView === 'solo' ? 'current' : 'previous';
       const curScope = window.currentDoNowMode || (panel.getAttribute('data-active-mode') || '');
-      if (!curScope || curScope === 'previous' || curScope === 'current') {
-        if (curScope !== desiredDefaultScope) {
-          window.switchGcseDoNowMode(desiredDefaultScope);
-          window.currentDoNowMode = null;
-        }
+      if (!curScope) {
+        window.switchGcseDoNowMode('previous');
+        window.currentDoNowMode = null;
       }
     }
   };

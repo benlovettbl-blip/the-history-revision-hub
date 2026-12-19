@@ -793,6 +793,15 @@ export const TEXTBOOK_CATALOG = {
         period: '1919–1936',
         htmlUrl: '/units/cie_20c_core/textbook_KT1.html',
         pdfUrl: '/pdfs/cie_20c_core_textbook_KT1.pdf',
+        spreads: [
+          { index: 0, pages: [1], label: 'Front Cover', subtitle: 'Overview & Canonical TOC', isCover: true },
+          { index: 1, pages: [2, 3], label: 'Dossier & Spine', subtitle: 'Key Actors & Chronological Turning Points' },
+          { index: 2, pages: [4, 5], label: 'Enquiry 01', subtitle: 'Paris Peace Conference & Versailles (1919)' },
+          { index: 3, pages: [6, 7], label: 'Enquiry 02', subtitle: 'Impact & Fairness of Versailles (1919–23)' },
+          { index: 4, pages: [8, 9], label: 'Enquiry 03', subtitle: 'League of Nations in the 1920s' },
+          { index: 5, pages: [10, 11], label: 'Enquiry 04', subtitle: 'Collapse of the League (1931–36)' },
+          { index: 6, pages: [12], label: 'Back Cover', subtitle: '20-Question Retrieval Quiz', isBackCover: true },
+        ],
       },
       KT2: {
         id: 'KT2',
@@ -801,6 +810,15 @@ export const TEXTBOOK_CATALOG = {
         period: '1933–1949',
         htmlUrl: '/units/cie_20c_core/textbook_KT2.html',
         pdfUrl: '/pdfs/cie_20c_core_textbook_KT2.pdf',
+        spreads: [
+          { index: 0, pages: [1], label: 'Front Cover', subtitle: 'Overview & Canonical TOC', isCover: true },
+          { index: 1, pages: [2, 3], label: 'Dossier & Spine', subtitle: 'Key Actors & Chronological Turning Points' },
+          { index: 2, pages: [4, 5], label: 'Enquiry 01', subtitle: 'Hitler’s Foreign Policy (1933–38)' },
+          { index: 3, pages: [6, 7], label: 'Enquiry 02', subtitle: 'Appeasement & Outbreak of War (1938–39)' },
+          { index: 4, pages: [8, 9], label: 'Enquiry 03', subtitle: 'Yalta, Potsdam & Soviet Control (1945–47)' },
+          { index: 5, pages: [10, 11], label: 'Enquiry 04', subtitle: 'Truman Doctrine, Marshall Plan & Berlin (1947–49)' },
+          { index: 6, pages: [12], label: 'Back Cover', subtitle: '20-Question Retrieval Quiz', isBackCover: true },
+        ],
       },
       KT3: {
         id: 'KT3',
@@ -809,6 +827,15 @@ export const TEXTBOOK_CATALOG = {
         period: '1950–1989',
         htmlUrl: '/units/cie_20c_core/textbook_KT3.html',
         pdfUrl: '/pdfs/cie_20c_core_textbook_KT3.pdf',
+        spreads: [
+          { index: 0, pages: [1], label: 'Front Cover', subtitle: 'Overview & Canonical TOC', isCover: true },
+          { index: 1, pages: [2, 3], label: 'Dossier & Spine', subtitle: 'Key Actors & Chronological Turning Points' },
+          { index: 2, pages: [4, 5], label: 'Enquiry 01', subtitle: 'Korean War (1950–53)' },
+          { index: 3, pages: [6, 7], label: 'Enquiry 02', subtitle: 'Cuban Missile Crisis (1959–62)' },
+          { index: 4, pages: [8, 9], label: 'Enquiry 03', subtitle: 'Vietnam War (1954–75)' },
+          { index: 5, pages: [10, 11], label: 'Enquiry 04', subtitle: 'Eastern Europe & Fall of the Wall (1956–89)' },
+          { index: 6, pages: [12], label: 'Back Cover', subtitle: '20-Question Retrieval Quiz', isBackCover: true },
+        ],
       },
     },
   },
@@ -820,30 +847,9 @@ export const TEXTBOOK_CATALOG = {
     badgeColor: '#991b1b',
     lessonPageType: 'gcse_kt_4',
     keyTopics: {
-      KT1: {
-        id: 'KT1',
-        title: 'Booklet 1: Weimar Republic (1918–1929)',
-        shortTitle: 'Booklet 1: 1918–1929 (12p)',
-        period: '1918–1929',
-        htmlUrl: '/units/cie_germany/textbook_KT1.html',
-        pdfUrl: '/pdfs/cie_germany_textbook_KT1.pdf',
-      },
-      KT2: {
-        id: 'KT2',
-        title: 'Booklet 2: Hitler’s Rise & Police State (1919–1939)',
-        shortTitle: 'Booklet 2: 1919–1939 (12p)',
-        period: '1919–1939',
-        htmlUrl: '/units/cie_germany/textbook_KT2.html',
-        pdfUrl: '/pdfs/cie_germany_textbook_KT2.pdf',
-      },
-      KT3: {
-        id: 'KT3',
-        title: 'Booklet 3: Daily Life, Persecution & WWII (1933–1945)',
-        shortTitle: 'Booklet 3: 1933–1945 (12p)',
-        period: '1933–1945',
-        htmlUrl: '/units/cie_germany/textbook_KT3.html',
-        pdfUrl: '/pdfs/cie_germany_textbook_KT3.pdf',
-      },
+      KT1: makeGcseFourEnquiryKtEdition('cie_germany', 'KT1', 'Booklet 1: 1918–1929 (12p)', 'Booklet 1: Weimar Republic (1918–1929)', '1918–1929', ['Collapse & Weimar Constitution', 'Treaty of Versailles & 1923 Crisis', 'Stresemann Recovery Era', 'Weimar Culture & Fragility']),
+      KT2: makeGcseFourEnquiryKtEdition('cie_germany', 'KT2', 'Booklet 2: 1919–1939 (12p)', 'Booklet 2: Hitler’s Rise & Police State (1919–1939)', '1919–1939', ['Early Nazi Party & Munich Putsch', 'Depression & Rise to Power', 'Night of the Long Knives & Fuhrer', 'Police State & Propaganda']),
+      KT3: makeGcseFourEnquiryKtEdition('cie_germany', 'KT3', 'Booklet 3: 1933–1945 (12p)', 'Booklet 3: Daily Life, Persecution & WWII (1933–1945)', '1933–1945', ['Workers, Women & Youth', 'Persecution & Nuremberg Laws', 'Opposition & Resistance', 'World War Two & Defeat']),
     },
   },
 
@@ -854,30 +860,9 @@ export const TEXTBOOK_CATALOG = {
     badgeColor: '#b91c1c',
     lessonPageType: 'gcse_kt_4',
     keyTopics: {
-      KT1: {
-        id: 'KT1',
-        title: 'Booklet 1: Tsarist Collapse & 1917 Upheaval (1905–1917)',
-        shortTitle: 'Booklet 1: 1905–1917 (12p)',
-        period: '1905–1917',
-        htmlUrl: '/units/cie_russia/textbook_KT1.html',
-        pdfUrl: '/pdfs/cie_russia_textbook_KT1.pdf',
-      },
-      KT2: {
-        id: 'KT2',
-        title: 'Booklet 2: Bolsheviks, Civil War & Stalin’s Terror (1917–1939)',
-        shortTitle: 'Booklet 2: 1917–1939 (12p)',
-        period: '1917–1939',
-        htmlUrl: '/units/cie_russia/textbook_KT2.html',
-        pdfUrl: '/pdfs/cie_russia_textbook_KT2.pdf',
-      },
-      KT3: {
-        id: 'KT3',
-        title: 'Booklet 3: Cult, Economy & Life Under Stalin (1928–1941)',
-        shortTitle: 'Booklet 3: 1928–1941 (12p)',
-        period: '1928–1941',
-        htmlUrl: '/units/cie_russia/textbook_KT3.html',
-        pdfUrl: '/pdfs/cie_russia_textbook_KT3.pdf',
-      },
+      KT1: makeGcseFourEnquiryKtEdition('cie_russia', 'KT1', 'Booklet 1: 1905–1917 (12p)', 'Booklet 1: Tsarist Collapse & 1917 Upheaval (1905–1917)', '1905–1917', ['Tsarist Autocracy & 1905 Revolution', 'Stolypin & Pre-War Reform', 'World War One & Collapse', '1917 Revolutions']),
+      KT2: makeGcseFourEnquiryKtEdition('cie_russia', 'KT2', 'Booklet 2: 1917–1939 (12p)', 'Booklet 2: Bolsheviks, Civil War & Stalin’s Terror (1917–1939)', '1917–1939', ['Bolshevik Takeover & Civil War', 'War Communism & NEP', 'Stalin’s Rise to Power', 'Purges & the Great Terror']),
+      KT3: makeGcseFourEnquiryKtEdition('cie_russia', 'KT3', 'Booklet 3: 1928–1941 (12p)', 'Booklet 3: Cult, Economy & Life Under Stalin (1928–1941)', '1928–1941', ['Cult of Personality & Control', 'Collectivisation & Famine', 'Five-Year Plans & Industry', 'Daily Life & Women (1928–41)']),
     },
   },
 
@@ -888,30 +873,9 @@ export const TEXTBOOK_CATALOG = {
     badgeColor: '#1e3a8a',
     lessonPageType: 'gcse_kt_4',
     keyTopics: {
-      KT1: {
-        id: 'KT1',
-        title: 'Booklet 1: Boom, Mass Production & Roaring Culture (1919–1929)',
-        shortTitle: 'Booklet 1: 1919–1929 (12p)',
-        period: '1919–1929',
-        htmlUrl: '/units/cie_usa/textbook_KT1.html',
-        pdfUrl: '/pdfs/cie_usa_textbook_KT1.pdf',
-      },
-      KT2: {
-        id: 'KT2',
-        title: 'Booklet 2: Prohibition, Intolerance & the Crash (1919–1936)',
-        shortTitle: 'Booklet 2: 1919–1936 (12p)',
-        period: '1919–1936',
-        htmlUrl: '/units/cie_usa/textbook_KT2.html',
-        pdfUrl: '/pdfs/cie_usa_textbook_KT2.pdf',
-      },
-      KT3: {
-        id: 'KT3',
-        title: 'Booklet 3: Hoover, FDR & the New Deal Legacy (1932–1941)',
-        shortTitle: 'Booklet 3: 1932–1941 (12p)',
-        period: '1932–1941',
-        htmlUrl: '/units/cie_usa/textbook_KT3.html',
-        pdfUrl: '/pdfs/cie_usa_textbook_KT3.pdf',
-      },
+      KT1: makeGcseFourEnquiryKtEdition('cie_usa', 'KT1', 'Booklet 1: 1919–1929 (12p)', 'Booklet 1: Boom, Mass Production & Roaring Culture (1919–1929)', '1919–1929', ['Causes of the Economic Boom', 'Ford & Mass Production', 'Those Left Behind', 'Roaring Twenties Culture']),
+      KT2: makeGcseFourEnquiryKtEdition('cie_usa', 'KT2', 'Booklet 2: 1919–1936 (12p)', 'Booklet 2: Prohibition, Intolerance & the Crash (1919–1936)', '1919–1936', ['Prohibition & Gangsters', 'Immigration, Red Scare & KKK', 'Wall Street Crash (1929)', 'Great Depression & Hoover']),
+      KT3: makeGcseFourEnquiryKtEdition('cie_usa', 'KT3', 'Booklet 3: 1932–1941 (12p)', 'Booklet 3: Hoover, FDR & the New Deal Legacy (1932–1941)', '1932–1941', ['1932 Election & First Hundred Days', 'Alphabet Agencies & Second New Deal', 'Opposition to the New Deal', 'Success & Legacy by 1941']),
     },
   },
 
@@ -922,30 +886,9 @@ export const TEXTBOOK_CATALOG = {
     badgeColor: '#7f1d1d',
     lessonPageType: 'gcse_kt_4',
     keyTopics: {
-      KT1: {
-        id: 'KT1',
-        title: 'Booklet 1: Western Front & Eastern Collapse (1914–1918)',
-        shortTitle: 'Booklet 1: Western & East (12p)',
-        period: '1914–1918',
-        htmlUrl: '/units/cie_ww1/textbook_KT1.html',
-        pdfUrl: '/pdfs/cie_ww1_textbook_KT1.pdf',
-      },
-      KT2: {
-        id: 'KT2',
-        title: 'Booklet 2: Global War, Sea & Home Fronts (1914–1918)',
-        shortTitle: 'Booklet 2: Global & Home (12p)',
-        period: '1914–1918',
-        htmlUrl: '/units/cie_ww1/textbook_KT2.html',
-        pdfUrl: '/pdfs/cie_ww1_textbook_KT2.pdf',
-      },
-      KT3: {
-        id: 'KT3',
-        title: 'Booklet 3: Propaganda, US Entry & Armistice (1914–1918)',
-        shortTitle: 'Booklet 3: 1917–1918 Endgame (12p)',
-        period: '1914–1918',
-        htmlUrl: '/units/cie_ww1/textbook_KT3.html',
-        pdfUrl: '/pdfs/cie_ww1_textbook_KT3.pdf',
-      },
+      KT1: makeGcseFourEnquiryKtEdition('cie_ww1', 'KT1', 'Booklet 1: Western & East (12p)', 'Booklet 1: Western Front & Eastern Collapse (1914–1918)', '1914–1918', ['Schlieffen Plan & Marne (1914)', 'Trench Warfare & New Weapons', 'Verdun, Somme & Passchendaele', 'Eastern Front & Brest-Litovsk']),
+      KT2: makeGcseFourEnquiryKtEdition('cie_ww1', 'KT2', 'Booklet 2: Global & Home (12p)', 'Booklet 2: Global War, Sea & Home Fronts (1914–1918)', '1914–1918', ['Gallipoli & Global Fronts', 'War at Sea: Jutland & U-Boats', 'British Home Front & DORA', 'German Home Front & Hunger']),
+      KT3: makeGcseFourEnquiryKtEdition('cie_ww1', 'KT3', 'Booklet 3: 1917–1918 Endgame (12p)', 'Booklet 3: Propaganda, US Entry & Armistice (1914–1918)', '1914–1918', ['Propaganda & Conscientious Objectors', 'US Entry (1917)', 'Spring Offensive & Hundred Days', 'Kiel Mutiny & Armistice (1918)']),
     },
   },
 
@@ -2541,6 +2484,17 @@ export async function renderDigitalReaderView(param, targetContainer = null) {
 
   const unitConfig = TEXTBOOK_CATALOG[initialUnit];
   const ktData = unitConfig.keyTopics[initialKT];
+  if (!Array.isArray(ktData.spreads) || ktData.spreads.length === 0) {
+    ktData.spreads = [
+      { index: 0, pages: [1], label: 'Front Cover', subtitle: 'Overview & Canonical TOC', isCover: true },
+      { index: 1, pages: [2, 3], label: 'Dossier & Spine', subtitle: 'Key Actors & Chronological Turning Points' },
+      { index: 2, pages: [4, 5], label: 'Enquiry 01', subtitle: 'Lesson 1' },
+      { index: 3, pages: [6, 7], label: 'Enquiry 02', subtitle: 'Lesson 2' },
+      { index: 4, pages: [8, 9], label: 'Enquiry 03', subtitle: 'Lesson 3' },
+      { index: 5, pages: [10, 11], label: 'Enquiry 04', subtitle: 'Lesson 4' },
+      { index: 6, pages: [12], label: 'Back Cover', subtitle: '20-Question Retrieval Quiz', isBackCover: true },
+    ];
+  }
   const clampedSpread = Math.max(0, Math.min(ktData.spreads.length - 1, initialSpread));
 
   currentReader.unitId = initialUnit;
