@@ -8,14 +8,15 @@
 ## Progress Summary
 - **Baseline (19 Dec 2026, `1e5a89b58`):** `77 / 192` exhibits (`9` full `6/6` wings + `23` `1/6` wings)
 - **After Wave 1 (19 Dec 2026, `b7eb2ce23`):** `117 / 192` exhibits (`17` full `6/6` wings + `15` `1/6` wings; 100% Gemini Studio Voices, 0 Edge fallback, 121/121 R2 verified)
-- **After Wave 2 (19 Dec 2026):** `157 / 192` exhibits (`25` full `6/6` wings + `7` `1/6` wings; 100% Gemini Studio Voices, 0 Edge fallback, 161/161 R2 verified)
-- **Remaining:** `35` exhibits across `7` KS2 units (`5` per unit)
+- **After Wave 2 (19 Dec 2026, `05ff41377`):** `157 / 192` exhibits (`25` full `6/6` wings + `7` `1/6` wings; 100% Gemini Studio Voices, 0 Edge fallback, 161/161 R2 verified)
+- **After Wave 3 — FINAL COMPLETE (19 Dec 2026):** **`192 / 192` exhibits (`100%`, `32 / 32` full `6/6` wings; 100% Gemini Studio Voices, `0` Edge fallback, `192 / 192` exhibits + `196 / 196` `museum_tours` files R2 verified with `0` missing MP3s)**
+- **Remaining:** **`0` exhibits — 3-wave relay 100% COMPLETE & CLOSED OUT**
 
 | Wave | Status | Scope | Exhibits | Target Cumulative | Commit / Chat |
 | :--- | :---: | :--- | :---: | :---: | :--- |
 | **Relay Wave 1** | ✅ DONE | 8 KS3 Units (`medieval_england` → `age_of_revolutions`) | `40` | `117 / 192` | `b7eb2ce23` · 19 Dec 2026 · [Wave 1 Chat](conversation://6209d402-c4a4-4b33-aeff-a6f7efca5e9e) (`gemini-4-neon-xhigh`) |
-| **Relay Wave 2** | ✅ DONE | 3 KS3 Units + `the_shoah` (Solemn) + 4 KS2 Units | `40` | `157 / 192` | 19 Dec 2026 · [Wave 2 Chat](conversation://8e41c91b-63b2-40ab-861d-4423c01841db) |
-| **Relay Wave 3** | 🟡 IN PROGRESS | Final 7 KS2 Units | `35` | **`192 / 192 (100%)`** | *Auto-launched by Wave 2* |
+| **Relay Wave 2** | ✅ DONE | 3 KS3 Units + `the_shoah` (Solemn) + 4 KS2 Units | `40` | `157 / 192` | `05ff41377` · 19 Dec 2026 · [Wave 2 Chat](conversation://8e41c91b-63b2-40ab-861d-4423c01841db) |
+| **Relay Wave 3** | ✅ DONE | Final 7 KS2 Units (incl. solemn `ks2lhd_05`) | `35` | **`192 / 192 (100%)`** | 19 Dec 2026 · [Wave 3 Chat](conversation://0f96cbef-211b-4911-a58c-b132aae8f5d2) · **RELAY CLOSED OUT** |
 
 ---
 

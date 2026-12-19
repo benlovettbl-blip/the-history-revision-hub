@@ -8372,6 +8372,1950 @@
           "spokenText": "Long after imperial soldiers sailed away in A D four hundred and ten, straight routes, lettering, and counting marks stayed woven into Britain."
         }
       ]
+    },
+    {
+      "id": "ks2asv_01",
+      "unitId": "ks2_anglo_saxons_vikings",
+      "title": "Silver-Gilt Square-Headed Brooch (Isle of Wight)",
+      "keyStage": "KS2",
+      "voiceKey": "ks2_storyteller_male",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_anglo_saxons_vikings/museum/museum_01_isle_of_wight_square_brooch.jpg",
+      "styleSuffix": "speaking warmly, curiously, and clearly for 7 to 11 year olds uncovering clever metalwork hidden in an early English grave",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Staring Eyes & Sideways Masks",
+          "scale": 2.35,
+          "originX": 46,
+          "originY": 69,
+          "spotlight": {
+            "xPct": 46,
+            "yPct": 69,
+            "rxPct": 14,
+            "ryPct": 10,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Wide eyes stare straight out from the lower diamond, while sideways masks hide inside both round cheeks! Why does this clasp curve high like a bridge?"
+        },
+        {
+          "id": "b2",
+          "label": "Space for Thick Homespun Cloth",
+          "scale": 2.3,
+          "originX": 48,
+          "originY": 38,
+          "text": "Rough woven fabric needed room beneath its pin, so that raised bow held thick shoulder folds snugly without bending precious metal."
+        },
+        {
+          "id": "b3",
+          "label": "Worn Bright Along the Rim",
+          "scale": 2.35,
+          "originX": 46,
+          "originY": 18,
+          "text": "Along the top rim, pale metal peeks where thin gold rubbed against clothing fifteen centuries ago, proving daily wear."
+        },
+        {
+          "id": "b4",
+          "label": "What Rich Burials Leave Out",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Wealthy tombs preserve shining finery, leaving poorer farming families’ everyday fasteners mostly unseen."
+        }
+      ]
+    },
+    {
+      "id": "ks2asv_02",
+      "unitId": "ks2_anglo_saxons_vikings",
+      "title": "The Franks Casket (Carved Whalebone Box)",
+      "keyStage": "KS2",
+      "voiceKey": "ks2_storyteller_female",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_anglo_saxons_vikings/museum/museum_02_franks_casket_front_panel.jpg",
+      "styleSuffix": "speaking warmly, vividly, and clearly for 7 to 11 year olds decoding a riddling Anglo-Saxon treasure box",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Where the Metal Clasp Sat",
+          "scale": 2.35,
+          "originX": 50,
+          "originY": 39,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 39,
+            "rxPct": 12,
+            "ryPct": 10,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "A jagged oval hole gapes along this ivory-coloured rim where somebody pried off a metal clasp. What giant sea creature supplied these flat boards?"
+        },
+        {
+          "id": "b2",
+          "label": "A Sea-Riddle Along the Edge",
+          "scale": 2.3,
+          "originX": 50,
+          "originY": 74,
+          "text": "Angular letters marching across the base tell a riddle: ocean waves washed a stranded whale onto shingle, yielding smooth, tough plates for guarding treasures."
+        },
+        {
+          "id": "b3",
+          "label": "Two Worlds Side by Side",
+          "scale": 2.35,
+          "originX": 72,
+          "originY": 54,
+          "text": "Beneath that twelve-rayed star, three gift-bearers stride under boxed letters spelling Magi, paired beside an older myth of a captive metalworker.",
+          "spokenText": "Beneath that twelve-rayed star, three gift-bearers stride under boxed letters spelling Mah-jee, paired beside an older myth of a captive metalworker."
+        },
+        {
+          "id": "b4",
+          "label": "Surviving Far From Home",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Kept in France for centuries before reaching London, it never names its original abbey or royal hall."
+        }
+      ]
+    },
+    {
+      "id": "ks2asv_03",
+      "unitId": "ks2_anglo_saxons_vikings",
+      "title": "Söderala Gilt-Bronze Viking Ship Weathervane",
+      "keyStage": "KS2",
+      "voiceKey": "rev_male_northern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_anglo_saxons_vikings/museum/museum_03_soderala_ship_weathervane.jpg",
+      "styleSuffix": "speaking warmly, briskly, and clearly with a friendly Northern English voice for 7 to 11 year olds exploring clever Viking seamanship",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Perched Cast Creature",
+          "scale": 2.4,
+          "originX": 73,
+          "originY": 16,
+          "spotlight": {
+            "xPct": 73,
+            "yPct": 16,
+            "rxPct": 12,
+            "ryPct": 13,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Perched high on this gleaming corner, a small four-legged creature opens its jaws toward empty air! Why punch neat pinholes along the sweeping lower rim?"
+        },
+        {
+          "id": "b2",
+          "label": "Reading Breezes From the Stern",
+          "scale": 2.35,
+          "originX": 66,
+          "originY": 66,
+          "text": "When sea gusts snapped cloth strips knotted through those openings, a helmsman aft judged the breeze angle without leaving the rudder."
+        },
+        {
+          "id": "b3",
+          "label": "Openwork Built for Gales",
+          "scale": 2.25,
+          "originX": 48,
+          "originY": 56,
+          "text": "Cut-out serpent coils let fierce North Sea storms rush straight through instead of snapping the wooden bow bracket."
+        },
+        {
+          "id": "b4",
+          "label": "Saved on a Swedish Spire",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Made around AD 1025 and later saved atop a Swedish church spire, it reveals clever Norse engineering at sea.",
+          "spokenText": "Made around A D ten twenty-five and later saved atop a Swedish church spire, it reveals clever Norse engineering at sea."
+        }
+      ]
+    },
+    {
+      "id": "ks2asv_05",
+      "unitId": "ks2_anglo_saxons_vikings",
+      "title": "Viking Carved Animal-Bone Ice Skates",
+      "keyStage": "KS2",
+      "voiceKey": "rev_female_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/ks2_anglo_saxons_vikings/museum/museum_05_viking_bone_ice_skates.jpg",
+      "styleSuffix": "speaking brightly, warmly, and crisply for 7 to 11 year olds discovering zero-waste Viking winter travel",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Tiny Ladder-Like Cuts",
+          "scale": 2.35,
+          "originX": 44,
+          "originY": 46,
+          "spotlight": {
+            "xPct": 44,
+            "yPct": 46,
+            "rxPct": 10,
+            "ryPct": 16,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Dozens of crisp cross-cuts scar these recycled animal legs like miniature ladder rungs. Why roughen the upper side while polishing underneath?"
+        },
+        {
+          "id": "b2",
+          "label": "Grip & Ankle Cords",
+          "scale": 2.35,
+          "originX": 34,
+          "originY": 69,
+          "text": "Those little grooves gripped damp footwear so your heel stayed steady, while neat pinholes near each knuckle held cords around your ankles."
+        },
+        {
+          "id": "b3",
+          "label": "Punting Over Iced Waterways",
+          "scale": 2.25,
+          "originX": 66,
+          "originY": 54,
+          "text": "Without curved steel edges for turning, a skater kept both feet straight and punted swiftly over iced waterways using a spiked stick."
+        },
+        {
+          "id": "b4",
+          "label": "From Sweden to York",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Found in Sweden yet matching pairs dug up in York, these runners turned harsh winters into fast market highways."
+        }
+      ]
+    },
+    {
+      "id": "ks2asv_06",
+      "unitId": "ks2_anglo_saxons_vikings",
+      "title": "Bayeux Tapestry Scene: Halley’s Comet Over England (1066)",
+      "keyStage": "KS2",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_anglo_saxons_vikings/museum/museum_06_bayeux_halleys_comet_1066.jpg",
+      "styleSuffix": "speaking warmly, steadily, and clearly for 7 to 11 year olds acting as history detectives spotting hidden Norman bias",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Blazing Sky Visitor",
+          "scale": 2.4,
+          "originX": 85,
+          "originY": 11,
+          "spotlight": {
+            "xPct": 85,
+            "yPct": 11,
+            "rxPct": 14,
+            "ryPct": 9,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Long orange tongues trail from a stitched fireball high in the top corner. Why did five medieval figures freeze mid-step and jab fingers skyward?"
+        },
+        {
+          "id": "b2",
+          "label": "Seven April Nights in 1066",
+          "scale": 2.25,
+          "originX": 33,
+          "originY": 44,
+          "text": "For seven April nights in 1066, bright skies alarmed crowds who feared a glowing omen meant trouble for newly crowned King Harold.",
+          "spokenText": "For seven April nights in ten sixty-six, bright skies alarmed crowds who feared a glowing omen meant trouble for newly crowned King Harold."
+        },
+        {
+          "id": "b3",
+          "label": "Empty Hulls Waiting Below",
+          "scale": 2.35,
+          "originX": 82,
+          "originY": 90,
+          "text": "Drop down into the bottom margin: pale boat hulls wait like dark shadows directly beneath their feet."
+        },
+        {
+          "id": "b4",
+          "label": "Who Paid the Needleworkers?",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Because Norman victors paid for this seventy-metre cloth, those quiet vessels make William’s conquest look written in heaven."
+        }
+      ]
+    },
+    {
+      "id": "ks2baghdad_01",
+      "unitId": "ks2_early_islamic_baghdad",
+      "title": "Carved Abbasid Stucco Wall Panel from Samarra",
+      "keyStage": "KS2",
+      "voiceKey": "ks2_storyteller_female",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_early_islamic_baghdad/museum/museum_01_samarra_stucco_panel.jpg",
+      "styleSuffix": "speaking warmly, vividly, and clearly for 7 to 11 year olds imagining cool shaded walls in Golden Age Iraq",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Deep Shadows in Soft Relief",
+          "scale": 2.35,
+          "originX": 46,
+          "originY": 66,
+          "spotlight": {
+            "xPct": 46,
+            "yPct": 66,
+            "rxPct": 16,
+            "ryPct": 18,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Crisp dimples and waffle-cut teardrops throw pitch-black shadows across this fractured cream slab. How could builders shape such intricate walls without heavy quarries?"
+        },
+        {
+          "id": "b2",
+          "label": "Slicing Before the Coat Dried",
+          "scale": 2.35,
+          "originX": 45,
+          "originY": 32,
+          "text": "Instead of chiselling granite, ninth-century plasterers spread damp powder over humble mud walls and sliced bold curls before the coat hardened dry."
+        },
+        {
+          "id": "b3",
+          "label": "Zigzags Along the Lower Strip",
+          "scale": 2.3,
+          "originX": 50,
+          "originY": 90,
+          "text": "Neat zigzags along the base hid joins between sections, turning harsh desert glare into cool, dappled indoor lace."
+        },
+        {
+          "id": "b4",
+          "label": "Royal Halls vs Mud Cottages",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Grand royal halls preserved rich slabs like this, while simpler riverside cottages melted quietly back into earth."
+        }
+      ]
+    },
+    {
+      "id": "ks2baghdad_02",
+      "unitId": "ks2_early_islamic_baghdad",
+      "title": "Silver- and Copper-Inlaid Bronze Inkwell (Dawāt)",
+      "keyStage": "KS2",
+      "voiceKey": "rev_male_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_early_islamic_baghdad/museum/museum_02_inlaid_bronze_inkwell_walters.jpg",
+      "styleSuffix": "speaking warmly, crisply, and engagingly for 7 to 11 year olds exploring portable writing gear from the Islamic Golden Age",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Hinged Side Ring",
+          "scale": 2.4,
+          "originX": 19,
+          "originY": 71,
+          "spotlight": {
+            "xPct": 19,
+            "yPct": 71,
+            "rxPct": 11,
+            "ryPct": 12,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Shorter than a coffee mug, this sturdy metal cylinder hides a hinged ring bolted to its flank! Why fasten a strap-ring onto a tiny pot?"
+        },
+        {
+          "id": "b2",
+          "label": "Twist Off the Fluted Dome",
+          "scale": 2.35,
+          "originX": 50,
+          "originY": 26,
+          "text": "Twist off that fluted cap and its owner dipped a reed pen into dark liquid kept from spilling along busy streets."
+        },
+        {
+          "id": "b3",
+          "label": "Wishes Hammered in Metal",
+          "scale": 2.4,
+          "originX": 50,
+          "originY": 46,
+          "text": "Around AD 1200, master smith Muhammad al-Harawi inlaid gleaming words wishing the writer joy, grace, and good fortune.",
+          "spokenText": "Around A D twelve hundred, master smith Moo-hahm-mad al-Hah-rah-wee inlaid gleaming words wishing the writer joy, grace, and good fortune."
+        },
+        {
+          "id": "b4",
+          "label": "Luxury Gear vs Student Pots",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Such jewelled gear belonged to wealthy officials, whereas young students carried humble clay jars that rarely survived."
+        }
+      ]
+    },
+    {
+      "id": "ks2baghdad_03",
+      "unitId": "ks2_early_islamic_baghdad",
+      "title": "Early Islamic Blown-Glass Alembic (al-Inbīq)",
+      "keyStage": "KS2",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_early_islamic_baghdad/museum/museum_03_islamic_glass_alembic_met_cc0.jpg",
+      "styleSuffix": "speaking warmly, thoughtfully, and clearly for 7 to 11 year olds discovering early Islamic laboratory science",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Thin as an Eggshell",
+          "scale": 2.35,
+          "originX": 25,
+          "originY": 56,
+          "spotlight": {
+            "xPct": 25,
+            "yPct": 56,
+            "rxPct": 20,
+            "ryPct": 10,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Thin as an eggshell and barely a handspan across, this sea-tinted tube tapers almost like a hummingbird’s bill! What clever laboratory trick ran through it?"
+        },
+        {
+          "id": "b2",
+          "label": "Catching Rising Vapour",
+          "scale": 2.35,
+          "originX": 74,
+          "originY": 46,
+          "text": "Flip that hollow bell mouth-down above warmed rose petals: invisible vapour drifted upward, chilled against the roof, and gathered into clean liquid drops."
+        },
+        {
+          "id": "b3",
+          "label": "From Arabic to English Science",
+          "scale": 2.25,
+          "originX": 54,
+          "originY": 45,
+          "text": "Called al-inbīq in Arabic, blown equipment like this helped physicians such as al-Razi brew soothing syrups and eye washes.",
+          "spokenText": "Called al-in-beek in Arabic, blown equipment like this helped physicians such as al-Rah-zee brew soothing syrups and eye washes."
+        },
+        {
+          "id": "b4",
+          "label": "Empty Vessel, Missing Recipe",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Yet empty laboratory pieces never whisper which fragrant blossom or healing recipe once trickled along that narrow spout."
+        }
+      ]
+    },
+    {
+      "id": "ks2baghdad_04",
+      "unitId": "ks2_early_islamic_baghdad",
+      "title": "Silk Road Unglazed Clay Canteen (Pilgrim Flask)",
+      "keyStage": "KS2",
+      "voiceKey": "rev_female_scottish_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_early_islamic_baghdad/museum/museum_04_silk_road_canteen_flask_met_cc0.jpg",
+      "styleSuffix": "speaking with warm, lively Scottish clarity for 7 to 11 year olds uncovering clever Silk Road desert cooling science",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Rough Dry Grit by Design",
+          "scale": 2.35,
+          "originX": 53,
+          "originY": 38,
+          "spotlight": {
+            "xPct": 53,
+            "yPct": 38,
+            "rxPct": 20,
+            "ryPct": 12,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "No shiny waterproof coat seals this dusty buff pot—touch it and your fingers would feel rough dry grit! Why skip glossy glaze on purpose?"
+        },
+        {
+          "id": "b2",
+          "label": "Slung Onto Leather Cords",
+          "scale": 2.35,
+          "originX": 33,
+          "originY": 34,
+          "text": "Threaded onto leather cords by those curved top grips, this drum-shaped bottle bounced across burning trade routes where warm drink turned stale fast."
+        },
+        {
+          "id": "b3",
+          "label": "Sweating Cool in Dry Heat",
+          "scale": 2.25,
+          "originX": 50,
+          "originY": 64,
+          "text": "Microscopic pores let specks of moisture seep gently outward; as hot breezes dried its skin, liquid hidden within stayed refreshingly cool."
+        },
+        {
+          "id": "b4",
+          "label": "Unlabelled Traveller",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Without painted words or dates underneath, we cannot trace which merchant carried this clever travel cooler."
+        }
+      ]
+    },
+    {
+      "id": "ks2baghdad_05",
+      "unitId": "ks2_early_islamic_baghdad",
+      "title": "Abbasid Golden Lustre Bowl with Banner & Peacocks",
+      "keyStage": "KS2",
+      "voiceKey": "ks2_storyteller_male",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/ks2_early_islamic_baghdad/museum/museum_05_abbasid_lustre_bowl_baghdad_cma_cc0.jpg",
+      "styleSuffix": "speaking warmly, enthusiastically, and clearly for 7 to 11 year olds unveiling the smoky kiln secret behind golden Iraqi pottery",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Gleaming Like Beaten Gold",
+          "scale": 2.35,
+          "originX": 52,
+          "originY": 52,
+          "spotlight": {
+            "xPct": 52,
+            "yPct": 52,
+            "rxPct": 15,
+            "ryPct": 16,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Bold staring eyes lock onto yours from inside this dish, gleaming almost like beaten treasure! Yet pick it up and you hold humble river earth."
+        },
+        {
+          "id": "b2",
+          "label": "Metallic Paint on Pale Tin",
+          "scale": 2.35,
+          "originX": 55,
+          "originY": 28,
+          "text": "Lacking fine white Chinese porcelain around AD 950, Iraqi workshops coated dishes in pale tin before brushing metallic oxides over those patterned plumes.",
+          "spokenText": "Lacking fine white Chinese porcelain around A D nine fifty, Iraqi workshops coated dishes in pale tin before brushing metallic oxides over those patterned plumes."
+        },
+        {
+          "id": "b3",
+          "label": "A Smoky Second Firing",
+          "scale": 2.3,
+          "originX": 35,
+          "originY": 56,
+          "text": "A smoky second firing starved the oven of air, locking an iridescent metallic sheen onto this cheerful tall-staffed companion."
+        },
+        {
+          "id": "b4",
+          "label": "Prized & Mended at Home",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Mended hairline fractures reveal how fiercely families treasured lively dining art long before makers signed their work."
+        }
+      ]
+    },
+    {
+      "id": "ks2maya_01",
+      "unitId": "ks2_maya_civilisation",
+      "title": "Carved Limestone Bridge-Spouted Jar",
+      "keyStage": "KS2",
+      "voiceKey": "ks2_storyteller_male",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_maya_civilisation/museum/museum_01_limestone_spouted_jar_met_cc0.jpg",
+      "styleSuffix": "speaking warmly, curiously, and clearly for 7 to 11 year olds marvelling at patient early Maya stone-grinding skill",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Hollow Chimney of Rock",
+          "scale": 2.35,
+          "originX": 22,
+          "originY": 44,
+          "spotlight": {
+            "xPct": 22,
+            "yPct": 44,
+            "rxPct": 11,
+            "ryPct": 24,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Tap this glossy brown vessel and you hear cold rock, not clay! How did early sculptors hollow that upright tube from one solid block?"
+        },
+        {
+          "id": "b2",
+          "label": "Abrasive Sand & Obsidian Flakes",
+          "scale": 2.3,
+          "originX": 54,
+          "originY": 38,
+          "text": "Working two thousand years ago with zero steel blades, craftspeople rubbed wet grit and volcanic glass chips against hard rock for weeks."
+        },
+        {
+          "id": "b3",
+          "label": "Stacked Faces & Curled Relief",
+          "scale": 2.3,
+          "originX": 58,
+          "originY": 62,
+          "text": "Tiny faces climb the outer spine while bold curls ripple across the belly, ready for sacred liquids at early palace gatherings."
+        },
+        {
+          "id": "b4",
+          "label": "Unrecorded Rainforest Origin",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Without an excavation record, nobody knows whether frothy chocolate or cool water once flowed through its narrow lip."
+        }
+      ]
+    },
+    {
+      "id": "ks2maya_02",
+      "unitId": "ks2_maya_civilisation",
+      "title": "Carved Wooden Royal Mirror-Bearer",
+      "keyStage": "KS2",
+      "voiceKey": "rev_female_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_maya_civilisation/museum/museum_02_wooden_mirror_bearer_met_cc0.jpg",
+      "styleSuffix": "speaking warmly, crisply, and vividly for 7 to 11 year olds discovering a rare painted Maya timber survivor",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Smooth Crimson vs Split Timber",
+          "scale": 2.35,
+          "originX": 50,
+          "originY": 41,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 41,
+            "rxPct": 34,
+            "ryPct": 11,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Deep reddish paint still gleams across this kneeling servant’s right sleeve, while vertical cracks split his opposite limb. Why keep both elbows poised straight ahead?"
+        },
+        {
+          "id": "b2",
+          "label": "Sheltered From Jungle Rain",
+          "scale": 2.35,
+          "originX": 50,
+          "originY": 23,
+          "text": "Humid tropical downpours rotted almost every palace beam and throne, yet dry rock shelter kept this mineral-coated hardwood intact for fifteen centuries."
+        },
+        {
+          "id": "b3",
+          "label": "Court Jewellery & Missing Disc",
+          "scale": 2.3,
+          "originX": 50,
+          "originY": 67,
+          "text": "Dressed in a knotted sash and face pendant, his outstretched wrists propped up a shiny mineral disc reflecting a royal court."
+        },
+        {
+          "id": "b4",
+          "label": "A Silent Nameless Courtier",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Because no writing marks his timber back, historians cannot name which ancient king once gazed into his hands."
+        }
+      ]
+    },
+    {
+      "id": "ks2maya_03",
+      "unitId": "ks2_maya_civilisation",
+      "title": "Carved Limestone Calendar & Queens Panel (La Corona Panel 6)",
+      "keyStage": "KS2",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_maya_civilisation/museum/museum_03_la_corona_glyph_panel_pd.jpg",
+      "styleSuffix": "speaking warmly, clearly, and thoughtfully for 7 to 11 year olds reading exact Maya calendar carvings and heritage protection",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Calendar Locked in Rock",
+          "scale": 2.35,
+          "originX": 59,
+          "originY": 18,
+          "spotlight": {
+            "xPct": 59,
+            "yPct": 18,
+            "rxPct": 14,
+            "ryPct": 14,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Tight clusters of picture signs pack the upper margin above two palace lintels. How can experts pin this carving to one exact summer day?"
+        },
+        {
+          "id": "b2",
+          "label": "Two Dynastic Women Face to Face",
+          "scale": 2.25,
+          "originX": 48,
+          "originY": 52,
+          "text": "Long Count dates match the eighteenth of August, AD 731, celebrating noble women who travelled between jungle kingdoms to cement lasting peace alliances.",
+          "spokenText": "Long Count dates match the eighteenth of August, A D seven thirty-one, celebrating noble women who travelled between jungle kingdoms to cement lasting peace alliances."
+        },
+        {
+          "id": "b3",
+          "label": "Sawn Out Before Scholars Arrived",
+          "scale": 2.2,
+          "originX": 82,
+          "originY": 56,
+          "text": "Sixteenth-century fires destroyed nearly all bark books, yet 1960s smugglers sawed slabs like this off Guatemalan temples before archaeologists mapped them.",
+          "spokenText": "Sixteenth-century fires destroyed nearly all bark books, yet nineteen-sixties smugglers sawed slabs like this off Guatemalan temples before archaeologists mapped them."
+        },
+        {
+          "id": "b4",
+          "label": "Protecting Heritage Today",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Strict heritage treaties now shield ancient monuments so future generations can read them right where they belong."
+        }
+      ]
+    },
+    {
+      "id": "ks2maya_04",
+      "unitId": "ks2_maya_civilisation",
+      "title": "Carved Stone Feline-Head Ballgame Hacha",
+      "keyStage": "KS2",
+      "voiceKey": "rev_male_northern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_maya_civilisation/museum/museum_04_feline_ballgame_hacha_met_cc0.jpg",
+      "styleSuffix": "speaking warmly, energetically, and clearly with a friendly Northern English voice for 7 to 11 year olds bringing ancient Maya ballcourts to life",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "An Empty Gleaming Socket",
+          "scale": 2.35,
+          "originX": 44,
+          "originY": 33,
+          "spotlight": {
+            "xPct": 44,
+            "yPct": 33,
+            "rxPct": 11,
+            "ryPct": 11,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "A deep circular dip stares out where bright shell or polished jade once sparkled! Why slice this fierce spotted predator thin as a chopping blade?"
+        },
+        {
+          "id": "b2",
+          "label": "Heavy Stone vs Fast Play",
+          "scale": 2.3,
+          "originX": 65,
+          "originY": 78,
+          "text": "Athletes chasing a dense rubber ball bounced shots off hips and elbows, never hands. Solid granite versions proved too heavy for rapid sprints."
+        },
+        {
+          "id": "b3",
+          "label": "Tied & Mounted Beside the Court",
+          "scale": 2.35,
+          "originX": 23,
+          "originY": 30,
+          "text": "That little drilled hole and lower notch likely anchored proud trophies beside stadium benches while lighter wooden twins went into play."
+        },
+        {
+          "id": "b4",
+          "label": "Echoes of Cheering Crowds",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Without written rulebooks left beside it, this fierce emblem echoes cheering crowds while hiding the final score."
+        }
+      ]
+    },
+    {
+      "id": "ks2maya_06",
+      "unitId": "ks2_maya_civilisation",
+      "title": "Maya Plumbate Ceramic Frog Trade Vessel",
+      "keyStage": "KS2",
+      "voiceKey": "ks2_storyteller_female",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_maya_civilisation/museum/museum_06_plumbate_frog_vessel_lacma_pd.jpg",
+      "styleSuffix": "speaking warmly, brightly, and clearly for 7 to 11 year olds busting the myth that the Maya civilisation vanished",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Metallic Shine Without Metal",
+          "scale": 2.35,
+          "originX": 78,
+          "originY": 40,
+          "spotlight": {
+            "xPct": 78,
+            "yPct": 40,
+            "rxPct": 18,
+            "ryPct": 15,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Lifting its snout toward the sky, this glossy creature fools visitors into thinking they see cast copper! Yet zero metal went into its finish."
+        },
+        {
+          "id": "b2",
+          "label": "Iron-Rich Coastal Mud",
+          "scale": 2.35,
+          "originX": 55,
+          "originY": 37,
+          "text": "By baking iron-rich riverbank earth at scorching heat, Pacific potters fused a glassy natural sheen right around those dimpled shoulder spots."
+        },
+        {
+          "id": "b3",
+          "label": "Canoe Trade After AD 900",
+          "scale": 2.25,
+          "originX": 78,
+          "originY": 62,
+          "text": "Heralding welcome downpours, gleaming amphibians travelled hundreds of miles by dugout canoe well after southern stone cities grew quiet.",
+          "spokenText": "Heralding welcome downpours, gleaming amphibians travelled hundreds of miles by dugout canoe well after southern stone cities grew quiet."
+        },
+        {
+          "id": "b4",
+          "label": "A Living Heritage Today",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Far from disappearing, vibrant ingenuity connects Postclassic artisans straight to over seven million Maya people alive today."
+        }
+      ]
+    },
+    {
+      "id": "ks2benin_01",
+      "unitId": "ks2_kingdom_of_benin",
+      "title": "Cast Brass Elephant-Head Hip Pendant",
+      "keyStage": "KS2",
+      "voiceKey": "ks2_storyteller_male",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_kingdom_of_benin/museum/museum_01_elephant_hip_pendant_markk.jpg",
+      "styleSuffix": "speaking warmly, respectfully, and engagingly for 7 to 11 year olds decoding Edo symbolism and a historic 2022 return to Nigeria",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Surprise at the Tip",
+          "scale": 2.45,
+          "originX": 66,
+          "originY": 88,
+          "spotlight": {
+            "xPct": 67,
+            "yPct": 89,
+            "rxPct": 11,
+            "ryPct": 10,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Follow the ridged snout down until it curves sideways: instead of nostrils, tiny fingers clasp a metal ring! Why join beast and person?"
+        },
+        {
+          "id": "b2",
+          "label": "Power Guided by Wisdom",
+          "scale": 2.3,
+          "originX": 50,
+          "originY": 38,
+          "text": "In southern Nigeria’s dense woodland, wild bulls meant unmatched might, yet Benin’s leaders taught that real authority pairs muscle with smart judgement."
+        },
+        {
+          "id": "b3",
+          "label": "Carried at Royal Ceremonies",
+          "scale": 2.3,
+          "originX": 50,
+          "originY": 14,
+          "text": "Twin fluted horns loop atop a sturdy plaque worn over woven waist cloth by noble chiefs in the seventeenth and eighteenth centuries."
+        },
+        {
+          "id": "b4",
+          "label": "Taken in 1897, Returned in 2022",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Seized during Britain’s 1897 invasion and held in Hamburg for decades, Germany formally returned ownership to Nigeria in 2022.",
+          "spokenText": "Seized during Britain’s eighteen ninety-seven invasion and held in Hamburg for decades, Germany formally returned ownership to Nigeria in twenty twenty-two."
+        }
+      ]
+    },
+    {
+      "id": "ks2benin_03",
+      "unitId": "ks2_kingdom_of_benin",
+      "title": "Hollow-Cast Brass Leopard Aquamanile",
+      "keyStage": "KS2",
+      "voiceKey": "rev_female_scottish_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_kingdom_of_benin/museum/museum_03_leopard_aquamanile_berlin.jpg",
+      "styleSuffix": "speaking with warm, admiring Scottish clarity for 7 to 11 year olds marvelling at Benin’s watertight lost-wax engineering",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Hidden Door Between the Ears",
+          "scale": 2.45,
+          "originX": 30,
+          "originY": 14,
+          "spotlight": {
+            "xPct": 30,
+            "yPct": 13,
+            "rxPct": 10,
+            "ryPct": 8,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Right between those neatly grooved ears hides a tiny metal flap on a miniature hinge! Why build a secret hatch atop a fierce royal cat?"
+        },
+        {
+          "id": "b2",
+          "label": "Zero Leaks Under Extreme Heat",
+          "scale": 2.3,
+          "originX": 54,
+          "originY": 44,
+          "text": "Casting a solid statue is hard enough, yet royal founders wrapped clay in punched wax so molten metal cooled totally watertight."
+        },
+        {
+          "id": "b3",
+          "label": "Tipping Forward at Court",
+          "scale": 2.35,
+          "originX": 20,
+          "originY": 28,
+          "text": "Tilt those bared fangs gently forward at seventeenth-century ceremonies, and a clear ribbon splashed straight from its nose onto royal fingers."
+        },
+        {
+          "id": "b4",
+          "label": "Roaring Bellows Beyond the Glass",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Flawless metalwork shows supreme mastery, even if quiet glass hides the roaring charcoal furnaces and apprentices behind it."
+        }
+      ]
+    },
+    {
+      "id": "ks2benin_04",
+      "unitId": "ks2_kingdom_of_benin",
+      "title": "Queen Mother (Iyoba) Sacred Altar Tableau",
+      "keyStage": "KS2",
+      "voiceKey": "ks2_storyteller_female",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_kingdom_of_benin/museum/museum_04_iyoba_altar_tableau_met.jpg",
+      "styleSuffix": "speaking warmly, proudly, and clearly for 7 to 11 year olds celebrating powerful royal women in the Kingdom of Benin",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Standing Tallest in the Centre",
+          "scale": 2.4,
+          "originX": 50,
+          "originY": 35,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 35,
+            "rxPct": 13,
+            "ryPct": 16,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Notice who towers over everyone on this heavy bronze stage: a dignified woman wearing tall netted beads! Why grant her own palace outside Benin City?"
+        },
+        {
+          "id": "b2",
+          "label": "Inspired by Wise Idia",
+          "scale": 2.3,
+          "originX": 30,
+          "originY": 52,
+          "text": "Ever since Idia guided King Esigie around 1504, Benin’s Queen Mother ranked among top chiefs, surrounded by loyal female attendants.",
+          "spokenText": "Ever since Ee-dee-ah guided King Eh-see-gee-eh around fifteen oh four, Benin’s Queen Mother ranked among top chiefs, surrounded by loyal female attendants."
+        },
+        {
+          "id": "b3",
+          "label": "Woven Plinth & Sacred Emblem",
+          "scale": 2.3,
+          "originX": 50,
+          "originY": 78,
+          "text": "Interlocking plaits and a bold horned head decorate the rectangular plinth below, guarding offerings placed inside that square central slot."
+        },
+        {
+          "id": "b4",
+          "label": "Voices European Travellers Missed",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Rare female court scenes show authority European male visitors seldom witnessed, though village farmers still remain outside the frame."
+        }
+      ]
+    },
+    {
+      "id": "ks2benin_05",
+      "unitId": "ks2_kingdom_of_benin",
+      "title": "Cast Brass Bracelet With Portuguese Heads and Mudfish",
+      "keyStage": "KS2",
+      "voiceKey": "rev_male_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_kingdom_of_benin/museum/museum_05_portuguese_mudfish_bracelet_met.jpg",
+      "styleSuffix": "speaking warmly, crisply, and curiously for 7 to 11 year olds decoding how Benin viewed European ocean merchants",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Beards & Flat Caps in Relief",
+          "scale": 2.4,
+          "originX": 49,
+          "originY": 51,
+          "spotlight": {
+            "xPct": 49,
+            "yPct": 51,
+            "rxPct": 11,
+            "ryPct": 15,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Long-haired strangers wearing flat caps stare off this heavy band between rows of tiny hammered dots. Who sailed over deep waters to Benin’s coast?"
+        },
+        {
+          "id": "b2",
+          "label": "A Fish That Walks Both Worlds",
+          "scale": 2.4,
+          "originX": 59,
+          "originY": 51,
+          "text": "Right next door coils a river creature able to breathe out of water, honoured by Edo tradition as a link between land and sea."
+        },
+        {
+          "id": "b3",
+          "label": "Melted Rings From Distant Ships",
+          "scale": 2.25,
+          "originX": 25,
+          "originY": 55,
+          "text": "After 1485, arriving ships traded beads and stacks of horseshoe metal rings that skilled local workshops melted into royal artworks.",
+          "spokenText": "After fourteen eighty-five, arriving ships traded beads and stacks of horseshoe metal rings that skilled local workshops melted into royal artworks."
+        },
+        {
+          "id": "b4",
+          "label": "Told Through Edo Eyes",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Blending foreign merchants beside sacred emblems shows Benin’s artists stayed firmly in charge of their own visual language."
+        }
+      ]
+    },
+    {
+      "id": "ks2benin_06",
+      "unitId": "ks2_kingdom_of_benin",
+      "title": "Carved Wooden Ancestral Rattle Staff (Ukhurhe)",
+      "keyStage": "KS2",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_kingdom_of_benin/museum/museum_06_wooden_rattle_staff_ukhure_cma.jpg",
+      "styleSuffix": "speaking warmly, respectfully, and steadily for 7 to 11 year olds honouring living Edo craftsmanship after 1897",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Sound Hidden Inside Timber",
+          "scale": 2.4,
+          "originX": 48,
+          "originY": 33,
+          "spotlight": {
+            "xPct": 48,
+            "yPct": 33,
+            "rxPct": 9,
+            "ryPct": 14,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Pale powdery lines highlight bold woven grooves halfway up this tall dark pole. Shake it gently and a hidden timber clapper knocks inside!"
+        },
+        {
+          "id": "b2",
+          "label": "Crowned Figures & Coastal Shells",
+          "scale": 2.4,
+          "originX": 48,
+          "originY": 66,
+          "text": "Three crowned figures climb its slender shaft past a necklace of sea shells, known in Edo as an ukhurhe.",
+          "spokenText": "Three crowned figures climb its slender shaft past a necklace of sea shells, known in Eh-doh as an oo-koo-reh."
+        },
+        {
+          "id": "b3",
+          "label": "Rebuilding Craft After 1897",
+          "scale": 2.4,
+          "originX": 47,
+          "originY": 16,
+          "text": "Even after British troops seized palace treasures in 1897, Benin’s woodcarvers and brass-casters rebuilt their workshops, and the monarchy returned in 1914.",
+          "spokenText": "Even after British troops seized palace treasures in eighteen ninety-seven, Benin’s woodcarvers and brass-casters rebuilt their workshops, and the monarchy returned in nineteen fourteen."
+        },
+        {
+          "id": "b4",
+          "label": "Living Guilds in Benin City",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Though overseas records do not name the family who held this pole, Benin’s skilled craft guilds still carve proudly today."
+        }
+      ]
+    },
+    {
+      "id": "ks2cp_01",
+      "unitId": "ks2_crime_and_punishment",
+      "title": "Romano-British Bronze Finger-Ring Key",
+      "keyStage": "KS2",
+      "voiceKey": "ks2_storyteller_female",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/ks2_crime_and_punishment/museum/museum_01_roman_ring_key.jpg",
+      "styleSuffix": "speaking warmly, curiously, and brightly for 7 to 11 year olds discovering clever Roman home security",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Strange Cutout on a Band",
+          "scale": 2.35,
+          "originX": 48,
+          "originY": 64,
+          "spotlight": {
+            "xPct": 48,
+            "yPct": 64,
+            "rxPct": 22,
+            "ryPct": 14,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Slip this dull metal band onto your finger and a stiff bell-shaped blade sticks sideways! Why wear an awkward notch every day?"
+        },
+        {
+          "id": "b2",
+          "label": "No Zips, No Uniformed Police",
+          "scale": 2.3,
+          "originX": 48,
+          "originY": 24,
+          "text": "Loose tunics had zero sewn compartments, and bustling provincial streets lacked patrolling constables, so slipping security onto your hand beat carrying loose pouches."
+        },
+        {
+          "id": "b3",
+          "label": "Opening a Home Treasure Box",
+          "scale": 2.25,
+          "originX": 48,
+          "originY": 62,
+          "text": "Pushing that flat cutout inside a timber chest lifted hidden tumbler pins, safeguarding household earnings whenever owners visited public baths."
+        },
+        {
+          "id": "b4",
+          "label": "Only Metal Survived the Soil",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Because the oak box rotted centuries ago, this Somerset detectorist find keeps its owner’s prized secrets forever locked away."
+        }
+      ]
+    },
+    {
+      "id": "ks2cp_02",
+      "unitId": "ks2_crime_and_punishment",
+      "title": "King Æthelwulf’s Gold Oath & Royal Ring",
+      "keyStage": "KS2",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/ks2_crime_and_punishment/museum/museum_02_aethelwulf_gold_ring.jpg",
+      "styleSuffix": "speaking warmly, steadily, and clearly for 7 to 11 year olds decoding an Anglo-Saxon king’s golden badge of trust",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Peacocks Facing a Sacred Tree",
+          "scale": 2.35,
+          "originX": 50,
+          "originY": 38,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 38,
+            "rxPct": 28,
+            "ryPct": 16,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Shaped like a steep church gable, glowing beaten metal rises around black-stained wings and a central medallion! Whose proud signature wraps underneath?"
+        },
+        {
+          "id": "b2",
+          "label": "A Ninth-Century Royal Name",
+          "scale": 2.35,
+          "originX": 54,
+          "originY": 77,
+          "text": "Thick capitals stand out against dark silver paste, spelling Æthelwulf Rex — ruler of ninth-century Wessex.",
+          "spokenText": "Thick capitals stand out against dark silver paste, spelling Ath-el-wulf Rex, ruler of ninth-century Wessex."
+        },
+        {
+          "id": "b3",
+          "label": "Authority Inside the Shire Court",
+          "scale": 2.25,
+          "originX": 50,
+          "originY": 55,
+          "text": "When justice relied on community tithing groups and sworn promises, flashing a monarch’s personal gift proved a lord spoke with royal backing."
+        },
+        {
+          "id": "b4",
+          "label": "Dropped Along a Muddy Lane",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Spotted in muddy soil near Laverstock in 1780, it never reveals whether the ruler or a trusted follower lost it.",
+          "spokenText": "Spotted in muddy soil near Lah-ver-stock in seventeen eighty, it never reveals whether the ruler or a trusted follower lost it."
+        }
+      ]
+    },
+    {
+      "id": "ks2cp_03",
+      "unitId": "ks2_crime_and_punishment",
+      "title": "Medieval Lead Seal Matrix (“William son of James”)",
+      "keyStage": "KS2",
+      "voiceKey": "rev_female_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_crime_and_punishment/museum/museum_03_medieval_lead_seal_matrix.jpg",
+      "styleSuffix": "speaking brightly, warmly, and crisply for 7 to 11 year olds cracking a medieval mirror-writing puzzle",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Why Every Letter Faces Wrong",
+          "scale": 2.35,
+          "originX": 30,
+          "originY": 38,
+          "spotlight": {
+            "xPct": 30,
+            "yPct": 38,
+            "rxPct": 16,
+            "ryPct": 18,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Try reading the rim of this battered button-sized metal circle and every single letter flips the wrong way! Did a thirteenth-century carver blunder?"
+        },
+        {
+          "id": "b2",
+          "label": "Reversed Into Soft Melted Wax",
+          "scale": 2.35,
+          "originX": 52,
+          "originY": 54,
+          "text": "No mistake at all: jabbing cold metal into soft hot drips reversed the script cleanly, proving an agreement remained completely untampered."
+        },
+        {
+          "id": "b3",
+          "label": "Hung Right From a Belt",
+          "scale": 2.3,
+          "originX": 53,
+          "originY": 20,
+          "text": "Most villagers could not sign with quill pens, so this Norfolk owner threaded cord through that snapped top loop to carry his identity everywhere."
+        },
+        {
+          "id": "b4",
+          "label": "Missing Parchment Deals",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Without surviving parchment sheets beside it, this split disc guards his name yet hides what deal he witnessed."
+        }
+      ]
+    },
+    {
+      "id": "ks2cp_05",
+      "unitId": "ks2_crime_and_punishment",
+      "title": "Georgian Constables’ Crowned Tipstaves",
+      "keyStage": "KS2",
+      "voiceKey": "ks2_storyteller_male",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_crime_and_punishment/museum/museum_05_georgian_tipstaves_bedford.jpg",
+      "styleSuffix": "speaking warmly, energetically, and clearly for 7 to 11 year olds uncovering secret compartments in Georgian policing batons",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Secret Crowns in Everyday Coats",
+          "scale": 2.35,
+          "originX": 38,
+          "originY": 34,
+          "spotlight": {
+            "xPct": 38,
+            "yPct": 34,
+            "rxPct": 14,
+            "ryPct": 16,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Painted deep navy and crowned with gleaming emblems, each short club fits easily up a winter sleeve! Why hide your badge until trouble erupts?"
+        },
+        {
+          "id": "b2",
+          "label": "Unpaid Watchmen Before 1829",
+          "scale": 2.3,
+          "originX": 74,
+          "originY": 44,
+          "text": "Long before blue helmets patrolled town lanes, local watchmen wore ordinary wool jackets, flashing miniature emblems to warn highwaymen they challenged royal law."
+        },
+        {
+          "id": "b3",
+          "label": "A Hollow Metal Scroll Case",
+          "scale": 2.4,
+          "originX": 65,
+          "originY": 36,
+          "text": "Unscrew those sculpted metal caps on numbers three and four, and hollow barrels kept rolled paper arrest orders dry inside."
+        },
+        {
+          "id": "b4",
+          "label": "Brave Badges on Lonely Lanes",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Polished handles show official authority clearly, yet cannot tell us how often lone country officers found themselves outnumbered."
+        }
+      ]
+    },
+    {
+      "id": "ks2cp_06",
+      "unitId": "ks2_crime_and_punishment",
+      "title": "Alphonse Bertillon’s 1894 Police Measurement & Mugshot Card",
+      "keyStage": "KS2",
+      "voiceKey": "rev_female_scottish_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_crime_and_punishment/museum/museum_06_bertillon_measurement_card_1894.jpg",
+      "styleSuffix": "speaking with warm, crisp Scottish detective energy for 7 to 11 year olds decoding how modern mugshots began",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Two Angles, One Inventor",
+          "scale": 2.3,
+          "originX": 49,
+          "originY": 51,
+          "spotlight": {
+            "xPct": 28,
+            "yPct": 51,
+            "rxPct": 16,
+            "ryPct": 20,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "This bearded Frenchman staring straight ahead and then sideways is no caught burglar! He is the inventor testing his own camera in 1894.",
+          "spokenText": "This bearded Frenchman staring straight ahead and then sideways is no caught burglar! He is the inventor testing his own camera in eighteen ninety-four."
+        },
+        {
+          "id": "b2",
+          "label": "Handwritten Lighting Notes",
+          "scale": 2.35,
+          "originX": 52,
+          "originY": 13,
+          "text": "Pencil scribbles across the margin log grey clouds and lens settings as he perfected paired portraits detectives still capture today."
+        },
+        {
+          "id": "b3",
+          "label": "Blank Boxes for Ears & Foreheads",
+          "scale": 2.35,
+          "originX": 50,
+          "originY": 88,
+          "text": "Notice every dotted line below remains completely empty: this trial sheet prepared calliper grids before Scotland Yard chose fingerprints in 1901.",
+          "spokenText": "Notice every dotted line below remains completely empty: this trial sheet prepared calliper grids before Scotland Yard chose fingerprints in nineteen oh one."
+        },
+        {
+          "id": "b4",
+          "label": "Clean Test vs Busy Stations",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "A neat studio trial looks effortless, hiding how easily hurried officers mismeasured tricky ears inside crowded stations."
+        }
+      ]
+    },
+    {
+      "id": "ks2vic_01",
+      "unitId": "ks2_victorian_britain",
+      "title": "Silver Open-Faced Pocket Watch, Chain & Winding Key",
+      "keyStage": "KS2",
+      "voiceKey": "rev_male_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_victorian_britain/museum/museum_01_silver_pocket_watch_chain.jpg",
+      "styleSuffix": "speaking warmly, briskly, and clearly for 7 to 11 year olds explaining how fast Victorian trains invented national time",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Dangling Brass Key",
+          "scale": 2.4,
+          "originX": 49,
+          "originY": 46,
+          "spotlight": {
+            "xPct": 49,
+            "yPct": 46,
+            "rxPct": 12,
+            "ryPct": 11,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Hanging halfway down this bright metal loop dangles a miniature opener no bigger than your thumbnail! Without batteries, how did Victorian travellers keep clocks ticking?"
+        },
+        {
+          "id": "b2",
+          "label": "Ending Local Sun-Time",
+          "scale": 2.35,
+          "originX": 35,
+          "originY": 81,
+          "text": "Before 1840s locomotives roared west, Bristol noon struck ten minutes after London, turning clashing town dials into deadly timetable chaos.",
+          "spokenText": "Before eighteen-forties locomotives roared west, Bristol noon struck ten minutes after London, turning clashing town dials into deadly timetable chaos."
+        },
+        {
+          "id": "b3",
+          "label": "Clipped Tight to a Waistcoat",
+          "scale": 2.3,
+          "originX": 60,
+          "originY": 27,
+          "text": "Wound tight each evening and anchored by that straight crossbar through a buttonhole, precision pocket gears put every station onto shared minutes."
+        },
+        {
+          "id": "b4",
+          "label": "From Midlands to New Zealand",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Tested in 1872 yet now resting in Auckland, no ledger reveals whose waistcoat carried it halfway around Earth.",
+          "spokenText": "Tested in eighteen seventy-two yet now resting in Auckland, no ledger reveals whose waistcoat carried it halfway around Earth."
+        }
+      ]
+    },
+    {
+      "id": "ks2vic_02",
+      "unitId": "ks2_victorian_britain",
+      "title": "Lancashire Wooden Flying Shuttle & Spun Cotton Weft",
+      "keyStage": "KS2",
+      "voiceKey": "rev_male_northern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_victorian_britain/museum/museum_02_lancashire_flying_shuttle.jpg",
+      "styleSuffix": "speaking with warm, grounded Northern English clarity for 7 to 11 year olds bringing a deafening Victorian Burnley cotton mill to life",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Pointed Cones on Hardwood",
+          "scale": 2.35,
+          "originX": 68,
+          "originY": 23,
+          "spotlight": {
+            "xPct": 68,
+            "yPct": 23,
+            "rxPct": 16,
+            "ryPct": 8,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Capped with gleaming metal spikes, this polished hardwood weighs nearly as much as a mallet! Imagine dozens firing back and forth faster than blinking."
+        },
+        {
+          "id": "b2",
+          "label": "Roaring Clatter in Burnley",
+          "scale": 2.25,
+          "originX": 35,
+          "originY": 23,
+          "text": "Noise thundered inside weaving sheds, so workers learned lip-reading while feeding fresh bobbins as pale yarn streamed through that side eyelet."
+        },
+        {
+          "id": "b3",
+          "label": "Global Fibre, Daily Hazard",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 50,
+          "text": "Raw fibre arrived from overseas plantations to weave cheap textiles, yet any loose bobbin could launch timber off its track at painful speed."
+        },
+        {
+          "id": "b4",
+          "label": "Preserved on a Real Frame",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Resting quietly at Burnley’s 1894 mill museum, this late-Victorian tool echoes generations of young hands dodging flying timber.",
+          "spokenText": "Resting quietly at Burnley’s eighteen ninety-four mill museum, this late-Victorian tool echoes generations of young hands dodging flying timber."
+        }
+      ]
+    },
+    {
+      "id": "ks2vic_03",
+      "unitId": "ks2_victorian_britain",
+      "title": "Birmingham Workhouse Three-Pence Copper Token",
+      "keyStage": "KS2",
+      "voiceKey": "ks2_storyteller_male",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/ks2_victorian_britain/museum/museum_03_birmingham_workhouse_token.jpg",
+      "styleSuffix": "speaking warmly, thoughtfully, and clearly for 7 to 11 year olds comparing Georgian poor relief with Victorian workhouses",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Heavier Than Modern Pocket Change",
+          "scale": 2.35,
+          "originX": 33,
+          "originY": 48,
+          "spotlight": {
+            "xPct": 33,
+            "yPct": 48,
+            "rxPct": 16,
+            "ryPct": 18,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Weighing seventy-two grams beside that ruler, this chunky bronze disc feels heavy as an egg! Why stamp a civic building instead of a king?"
+        },
+        {
+          "id": "b2",
+          "label": "Eighty Discs Equal One Pound",
+          "scale": 2.35,
+          "originX": 74,
+          "originY": 50,
+          "text": "Flip over to read the weathered shield promising a paper pound note for eighty discs, solving Britain’s wartime shortage of everyday small change."
+        },
+        {
+          "id": "b3",
+          "label": "Before the Harsh 1834 Shift",
+          "scale": 2.25,
+          "originX": 33,
+          "originY": 75,
+          "text": "Twenty-one years before strict Victorian laws shut struggling parents inside grim institutions, local officials still handed out home relief."
+        },
+        {
+          "id": "b4",
+          "label": "Far From the Midlands",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Unearthed over ninety miles east in Cambridgeshire soil, this tarnished piece never tells whose worn coat pocket dropped it."
+        }
+      ]
+    },
+    {
+      "id": "ks2vic_05",
+      "unitId": "ks2_victorian_britain",
+      "title": "Victorian Stereoscope Viewers & Twin-Photo Cards",
+      "keyStage": "KS2",
+      "voiceKey": "rev_female_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/ks2_victorian_britain/museum/museum_05_victorian_stereoscope_cards.jpg",
+      "styleSuffix": "speaking brightly, warmly, and playfully for 7 to 11 year olds explaining Victorian 3D virtual reality",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Double Pictures on Every Slip",
+          "scale": 2.3,
+          "originX": 56,
+          "originY": 74,
+          "spotlight": {
+            "xPct": 56,
+            "yPct": 74,
+            "rxPct": 28,
+            "ryPct": 16,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Five paper slips fan out below, yet none carries a solo snapshot — every single rectangle prints double! Why waste film snapping identical places twice?"
+        },
+        {
+          "id": "b2",
+          "label": "Two Lenses Trick Your Brain",
+          "scale": 2.35,
+          "originX": 36,
+          "originY": 35,
+          "text": "Special double cameras stood eye-width apart; press that curved silver shield to your forehead and your mind merges flat paper into startling depth."
+        },
+        {
+          "id": "b3",
+          "label": "A Craze Across Europe",
+          "scale": 2.3,
+          "originX": 74,
+          "originY": 24,
+          "text": "Flip up the mahogany flap beside it to bounce room daylight onto scenes spanning stone castles and desert travellers."
+        },
+        {
+          "id": "b4",
+          "label": "Virtual Travel From a Parlour",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Kept in Bremerhaven, this set proves nineteenth-century armchair travel gripped families right across Europe as well as Britain."
+        }
+      ]
+    },
+    {
+      "id": "ks2vic_06",
+      "unitId": "ks2_victorian_britain",
+      "title": "Victorian Cast-Iron Box Flat Iron with Cloth Handle",
+      "keyStage": "KS2",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_victorian_britain/museum/museum_06_victorian_box_flat_iron.jpg",
+      "styleSuffix": "speaking warmly, vividly, and empathetically for 7 to 11 year olds feeling the real weight and heat of Victorian washday",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Frayed Cloth Against Blistering Metal",
+          "scale": 2.35,
+          "originX": 48,
+          "originY": 36,
+          "spotlight": {
+            "xPct": 48,
+            "yPct": 36,
+            "rxPct": 22,
+            "ryPct": 22,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Coarse dark padding wraps tightly over this curved grip, pinned with clumsy white stitches over purple scraps. Why bundle layers around solid metal?"
+        },
+        {
+          "id": "b2",
+          "label": "A Red-Hot Brick Inside",
+          "scale": 2.4,
+          "originX": 49,
+          "originY": 74,
+          "text": "Lift that little swivelled bolt at the back and tongs slid a glowing hearth-heated lump inside, keeping ash off crisp white collars."
+        },
+        {
+          "id": "b3",
+          "label": "Heavy Work in Every Home",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 62,
+          "text": "Weighing like a house brick, pressing sheets drained scullery maids in grand mansions and tired working mothers in cramped cottages alike."
+        },
+        {
+          "id": "b4",
+          "label": "Silent Stitched Craft",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Bearing only factory initials, this hand-mended pad never tells whose sore palms it guarded week after week."
+        }
+      ]
+    },
+    {
+      "id": "ks2lhd_01",
+      "unitId": "ks2_local_history_detective",
+      "title": "Jesse Ramsden’s Three-Foot Great Theodolite",
+      "keyStage": "KS2",
+      "voiceKey": "ks2_storyteller_male",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_local_history_detective/museum/museum_01_ramsden_great_theodolite.jpg",
+      "styleSuffix": "speaking warmly, enthusiastically, and clearly for 7 to 11 year olds admiring how 1791 surveyors mapped Britain hilltop by hilltop",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Metre-Wide Wheel of Metal",
+          "scale": 2.3,
+          "originX": 52,
+          "originY": 68,
+          "spotlight": {
+            "xPct": 52,
+            "yPct": 68,
+            "rxPct": 34,
+            "ryPct": 16,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Twelve tapered spokes fan across a rim nearly a metre wide, ringed by upright magnifying tubes! Imagine lugging ninety kilograms up muddy British hills."
+        },
+        {
+          "id": "b2",
+          "label": "Sighting Church Spires Miles Away",
+          "scale": 2.35,
+          "originX": 50,
+          "originY": 27,
+          "text": "Peering through that slanting eyepiece from Hounslow Heath outward, skilled teams locked onto distant towers and beacons across whole counties."
+        },
+        {
+          "id": "b3",
+          "label": "Invisible Triangles Across Britain",
+          "scale": 2.3,
+          "originX": 70,
+          "originY": 72,
+          "text": "By linking hundreds of tiny hair-thin angles into giant triangles, mapmakers drew the country’s earliest dependable local charts."
+        },
+        {
+          "id": "b4",
+          "label": "Angles Without Place-Name Clues",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Precision geometry reveals every road bend accurately, yet cannot tell whether a village name came from Saxon or Viking settlers."
+        }
+      ]
+    },
+    {
+      "id": "ks2lhd_02",
+      "unitId": "ks2_local_history_detective",
+      "title": "Cast-Lead Sun Fire Office Insurance Mark",
+      "keyStage": "KS2",
+      "voiceKey": "rev_male_northern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_local_history_detective/museum/museum_02_sun_fire_office_mark.jpg",
+      "styleSuffix": "speaking with warm, friendly Northern English enthusiasm for 7 to 11 year olds hunting real clues above British high-street shops",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Watching Face in Hexham",
+          "scale": 2.35,
+          "originX": 49,
+          "originY": 46,
+          "spotlight": {
+            "xPct": 49,
+            "yPct": 46,
+            "rxPct": 16,
+            "ryPct": 17,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "High above Hexham pavement, a pale painted face beams from rough mortar with straight and wavy rays! Why nail heavy metal outdoors?"
+        },
+        {
+          "id": "b2",
+          "label": "Checking Policy Digits Fast",
+          "scale": 2.4,
+          "originX": 50,
+          "originY": 63,
+          "text": "When sparks threatened timber roofs after 1710, rival squads raced down lanes squinting up at six raised digits before unrolling hoses.",
+          "spokenText": "When sparks threatened timber roofs after seventeen ten, rival squads raced down lanes squinting up at six raised digits before unrolling hoses."
+        },
+        {
+          "id": "b3",
+          "label": "Clues Hiding on Your Own Street",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 52,
+          "text": "Next time you walk past old Georgian townhouses, tilt your chin upward: surviving badges still whisper which owners could afford protection."
+        },
+        {
+          "id": "b4",
+          "label": "What One Wall Leaves Unsaid",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "A single lead badge proves a household paid its fee, yet stays silent about poorer neighbours living unprotected next door."
+        }
+      ]
+    },
+    {
+      "id": "ks2lhd_04",
+      "unitId": "ks2_local_history_detective",
+      "title": "John Wilkinson Ironmaster Copper Halfpenny Token",
+      "keyStage": "KS2",
+      "voiceKey": "rev_female_scottish_gb",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/ks2_local_history_detective/museum/museum_04_john_wilkinson_conder_token.jpg",
+      "styleSuffix": "speaking with warm, sharp Scottish detective energy for 7 to 11 year olds questioning why a factory owner stamped his own coins",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Wigged Boss, Not a Monarch",
+          "scale": 2.35,
+          "originX": 25,
+          "originY": 50,
+          "spotlight": {
+            "xPct": 25,
+            "yPct": 50,
+            "rxPct": 20,
+            "ryPct": 34,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "A powdered wig and proud profile fill this palm-sized disc, using a classic Latin letter I for John! Why mint your own face like royalty?"
+        },
+        {
+          "id": "b2",
+          "label": "Bending Beside the Giant Beam",
+          "scale": 2.35,
+          "originX": 78,
+          "originY": 56,
+          "text": "Turn over to watch a crouched smith gripping white-hot metal with long tongs beneath an enormous pivoted beam inside a glowing brick furnace."
+        },
+        {
+          "id": "b3",
+          "label": "Pocket Change & Clever Advertising",
+          "scale": 2.25,
+          "originX": 75,
+          "originY": 86,
+          "text": "With Royal Mint pennies scarce, industrialists struck sturdy Conder discs that bought bread and rent while advertising booming West Midlands foundries."
+        },
+        {
+          "id": "b4",
+          "label": "Pride vs Twelve-Hour Heat",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Crisp engraving celebrates proud engineering, leaving out the blistering soot and danger endured during exhausting twelve-hour shifts."
+        }
+      ]
+    },
+    {
+      "id": "ks2lhd_05",
+      "unitId": "ks2_local_history_detective",
+      "title": "Returned Wooden Battlefield Cross (Durham Light Infantry)",
+      "keyStage": "KS2",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "backdropStyle": "solemn_dark",
+      "image": "/images/ks2_local_history_detective/museum/museum_05_durham_battlefield_wooden_cross.jpg",
+      "styleSuffix": "speaking quietly, warmly, and with gentle solemn respect suitable for 7 to 11 year olds honouring remembrance without graphic detail",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Carved Timber · November 1916",
+          "scale": 2.25,
+          "originX": 54,
+          "originY": 22,
+          "pauseAfterSec": 1.6,
+          "text": "Old grey timber stands quietly beneath tall cathedral arches, cut for three local battalions who died on the fifth and sixth of November, 1916.",
+          "spokenText": "Old grey timber stands quietly beneath tall cathedral arches, cut for three local battalions who died on the fifth and sixth of November, nineteen sixteen."
+        },
+        {
+          "id": "b2",
+          "label": "Words From Fellow Comrades",
+          "scale": 2.25,
+          "originX": 58,
+          "originY": 75,
+          "pauseAfterSec": 1.8,
+          "text": "Along the lower step, simple painted words record who raised it: friends who fought beside them and promised to keep their memory green."
+        },
+        {
+          "id": "b3",
+          "label": "Brought Home From France",
+          "scale": 2.2,
+          "originX": 54,
+          "originY": 67,
+          "pauseAfterSec": 1.7,
+          "text": "When permanent uniform memorials were raised in wartime cemeteries during the 1920s, surviving wooden crosses travelled safely back to English parishes.",
+          "spokenText": "When permanent uniform memorials were raised in wartime cemeteries during the nineteen twenties, surviving wooden crosses travelled safely back to English parishes."
+        },
+        {
+          "id": "b4",
+          "label": "Every Name Has a Story",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 1.4,
+          "text": "Pairing memorials with local records helps communities remember real neighbours, families, and trades."
+        }
+      ]
+    },
+    {
+      "id": "ks2lhd_06",
+      "unitId": "ks2_local_history_detective",
+      "title": "Early Kodak Box Brownie Snapshot Camera",
+      "keyStage": "KS2",
+      "voiceKey": "ks2_storyteller_female",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_local_history_detective/museum/museum_06_kodak_box_brownie_camera.jpg",
+      "styleSuffix": "speaking warmly, brightly, and clearly for 7 to 11 year olds connecting family cameras to living memory and oral history",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Two Tiny Peepholes, Zero Screen",
+          "scale": 2.35,
+          "originX": 38,
+          "originY": 37,
+          "spotlight": {
+            "xPct": 38,
+            "yPct": 37,
+            "rxPct": 12,
+            "ryPct": 16,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "No battery, no preview screen, and two miniature glass dots stacked down one corner! How did families frame pictures inside this cardboard cube?"
+        },
+        {
+          "id": "b2",
+          "label": "Click the Lever, Wind the Roll",
+          "scale": 2.35,
+          "originX": 24,
+          "originY": 77,
+          "text": "Hold it at waist height, glance straight into the tiny top glass, click once, then twist that shiny side key to roll film forward."
+        },
+        {
+          "id": "b3",
+          "label": "Saving Everyday Street Life",
+          "scale": 2.25,
+          "originX": 50,
+          "originY": 57,
+          "text": "For a few shillings, ordinary kitchens captured milk floats, playground skipping games, and seaside picnics that official council minutes left unrecorded."
+        },
+        {
+          "id": "b4",
+          "label": "Pictures Need Spoken Memories",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Yet even crisp prints need grandparents’ spoken stories or pencilled notes on the back to name smiling faces."
+        }
+      ]
     }
   ]
 }

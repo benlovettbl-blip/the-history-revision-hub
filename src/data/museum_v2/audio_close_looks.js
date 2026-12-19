@@ -9203,5 +9203,2133 @@ export const MUSEUM_V2_AUDIO_CLOSE_LOOKS = {
         "text": "Long after imperial soldiers sailed away in AD 410, straight routes, lettering, and counting marks stayed woven into Britain."
       }
     ]
+  },
+  "ks2asv_01": {
+    "audio": "/audio/museum_tours/ks2asv_01.mp3?v=8b2b01d6",
+    "durationSec": 42.19,
+    "voiceLabel": "KS2 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Staring Eyes & Sideways Masks",
+        "startSec": 0,
+        "endSec": 12.08,
+        "scale": 2.35,
+        "originX": 46,
+        "originY": 69,
+        "spotlight": {
+          "xPct": 46,
+          "yPct": 69,
+          "rxPct": 14,
+          "ryPct": 10,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Wide eyes stare straight out from the lower diamond, while sideways masks hide inside both round cheeks! Why does this clasp curve high like a bridge?"
+      },
+      {
+        "id": "b2",
+        "label": "Space for Thick Homespun Cloth",
+        "startSec": 12.83,
+        "endSec": 23.48,
+        "scale": 2.3,
+        "originX": 48,
+        "originY": 38,
+        "spotlight": null,
+        "text": "Rough woven fabric needed room beneath its pin, so that raised bow held thick shoulder folds snugly without bending precious metal."
+      },
+      {
+        "id": "b3",
+        "label": "Worn Bright Along the Rim",
+        "startSec": 24.23,
+        "endSec": 33.08,
+        "scale": 2.35,
+        "originX": 46,
+        "originY": 18,
+        "spotlight": null,
+        "text": "Along the top rim, pale metal peeks where thin gold rubbed against clothing fifteen centuries ago, proving daily wear."
+      },
+      {
+        "id": "b4",
+        "label": "What Rich Burials Leave Out",
+        "startSec": 33.83,
+        "endSec": 41.69,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Wealthy tombs preserve shining finery, leaving poorer farming families’ everyday fasteners mostly unseen."
+      }
+    ]
+  },
+  "ks2asv_02": {
+    "audio": "/audio/museum_tours/ks2asv_02.mp3?v=b26b55f2",
+    "durationSec": 45.21,
+    "voiceLabel": "KS2 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Where the Metal Clasp Sat",
+        "startSec": 0,
+        "endSec": 11.51,
+        "scale": 2.35,
+        "originX": 50,
+        "originY": 39,
+        "spotlight": {
+          "xPct": 50,
+          "yPct": 39,
+          "rxPct": 12,
+          "ryPct": 10,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "A jagged oval hole gapes along this ivory-coloured rim where somebody pried off a metal clasp. What giant sea creature supplied these flat boards?"
+      },
+      {
+        "id": "b2",
+        "label": "A Sea-Riddle Along the Edge",
+        "startSec": 12.26,
+        "endSec": 25.33,
+        "scale": 2.3,
+        "originX": 50,
+        "originY": 74,
+        "spotlight": null,
+        "text": "Angular letters marching across the base tell a riddle: ocean waves washed a stranded whale onto shingle, yielding smooth, tough plates for guarding treasures."
+      },
+      {
+        "id": "b3",
+        "label": "Two Worlds Side by Side",
+        "startSec": 26.08,
+        "endSec": 37.24,
+        "scale": 2.35,
+        "originX": 72,
+        "originY": 54,
+        "spotlight": null,
+        "text": "Beneath that twelve-rayed star, three gift-bearers stride under boxed letters spelling Magi, paired beside an older myth of a captive metalworker."
+      },
+      {
+        "id": "b4",
+        "label": "Surviving Far From Home",
+        "startSec": 37.99,
+        "endSec": 44.71,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Kept in France for centuries before reaching London, it never names its original abbey or royal hall."
+      }
+    ]
+  },
+  "ks2asv_03": {
+    "audio": "/audio/museum_tours/ks2asv_03.mp3?v=904020f9",
+    "durationSec": 37.1,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "A Perched Cast Creature",
+        "startSec": 0,
+        "endSec": 10.82,
+        "scale": 2.4,
+        "originX": 73,
+        "originY": 16,
+        "spotlight": {
+          "xPct": 73,
+          "yPct": 16,
+          "rxPct": 12,
+          "ryPct": 13,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Perched high on this gleaming corner, a small four-legged creature opens its jaws toward empty air! Why punch neat pinholes along the sweeping lower rim?"
+      },
+      {
+        "id": "b2",
+        "label": "Reading Breezes From the Stern",
+        "startSec": 11.57,
+        "endSec": 19.03,
+        "scale": 2.35,
+        "originX": 66,
+        "originY": 66,
+        "spotlight": null,
+        "text": "When sea gusts snapped cloth strips knotted through those openings, a helmsman aft judged the breeze angle without leaving the rudder."
+      },
+      {
+        "id": "b3",
+        "label": "Openwork Built for Gales",
+        "startSec": 19.78,
+        "endSec": 26.85,
+        "scale": 2.25,
+        "originX": 48,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Cut-out serpent coils let fierce North Sea storms rush straight through instead of snapping the wooden bow bracket."
+      },
+      {
+        "id": "b4",
+        "label": "Saved on a Swedish Spire",
+        "startSec": 27.6,
+        "endSec": 36.6,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Made around AD 1025 and later saved atop a Swedish church spire, it reveals clever Norse engineering at sea."
+      }
+    ]
+  },
+  "ks2asv_05": {
+    "audio": "/audio/museum_tours/ks2asv_05.mp3?v=3a3620b0",
+    "durationSec": 36.6,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Tiny Ladder-Like Cuts",
+        "startSec": 0,
+        "endSec": 9.26,
+        "scale": 2.35,
+        "originX": 44,
+        "originY": 46,
+        "spotlight": {
+          "xPct": 44,
+          "yPct": 46,
+          "rxPct": 10,
+          "ryPct": 16,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Dozens of crisp cross-cuts scar these recycled animal legs like miniature ladder rungs. Why roughen the upper side while polishing underneath?"
+      },
+      {
+        "id": "b2",
+        "label": "Grip & Ankle Cords",
+        "startSec": 10.01,
+        "endSec": 18.23,
+        "scale": 2.35,
+        "originX": 34,
+        "originY": 69,
+        "spotlight": null,
+        "text": "Those little grooves gripped damp footwear so your heel stayed steady, while neat pinholes near each knuckle held cords around your ankles."
+      },
+      {
+        "id": "b3",
+        "label": "Punting Over Iced Waterways",
+        "startSec": 18.98,
+        "endSec": 27.72,
+        "scale": 2.25,
+        "originX": 66,
+        "originY": 54,
+        "spotlight": null,
+        "text": "Without curved steel edges for turning, a skater kept both feet straight and punted swiftly over iced waterways using a spiked stick."
+      },
+      {
+        "id": "b4",
+        "label": "From Sweden to York",
+        "startSec": 28.47,
+        "endSec": 36.1,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Found in Sweden yet matching pairs dug up in York, these runners turned harsh winters into fast market highways."
+      }
+    ]
+  },
+  "ks2asv_06": {
+    "audio": "/audio/museum_tours/ks2asv_06.mp3?v=59d5f59b",
+    "durationSec": 44.05,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "A Blazing Sky Visitor",
+        "startSec": 0,
+        "endSec": 12.74,
+        "scale": 2.4,
+        "originX": 85,
+        "originY": 11,
+        "spotlight": {
+          "xPct": 85,
+          "yPct": 11,
+          "rxPct": 14,
+          "ryPct": 9,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Long orange tongues trail from a stitched fireball high in the top corner. Why did five medieval figures freeze mid-step and jab fingers skyward?"
+      },
+      {
+        "id": "b2",
+        "label": "Seven April Nights in 1066",
+        "startSec": 13.49,
+        "endSec": 24.19,
+        "scale": 2.25,
+        "originX": 33,
+        "originY": 44,
+        "spotlight": null,
+        "text": "For seven April nights in 1066, bright skies alarmed crowds who feared a glowing omen meant trouble for newly crowned King Harold."
+      },
+      {
+        "id": "b3",
+        "label": "Empty Hulls Waiting Below",
+        "startSec": 24.94,
+        "endSec": 33.09,
+        "scale": 2.35,
+        "originX": 82,
+        "originY": 90,
+        "spotlight": null,
+        "text": "Drop down into the bottom margin: pale boat hulls wait like dark shadows directly beneath their feet."
+      },
+      {
+        "id": "b4",
+        "label": "Who Paid the Needleworkers?",
+        "startSec": 33.84,
+        "endSec": 43.55,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Because Norman victors paid for this seventy-metre cloth, those quiet vessels make William’s conquest look written in heaven."
+      }
+    ]
+  },
+  "ks2baghdad_01": {
+    "audio": "/audio/museum_tours/ks2baghdad_01.mp3?v=dc045844",
+    "durationSec": 43.75,
+    "voiceLabel": "KS2 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Deep Shadows in Soft Relief",
+        "startSec": 0,
+        "endSec": 12.02,
+        "scale": 2.35,
+        "originX": 46,
+        "originY": 66,
+        "spotlight": {
+          "xPct": 46,
+          "yPct": 66,
+          "rxPct": 16,
+          "ryPct": 18,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Crisp dimples and waffle-cut teardrops throw pitch-black shadows across this fractured cream slab. How could builders shape such intricate walls without heavy quarries?"
+      },
+      {
+        "id": "b2",
+        "label": "Slicing Before the Coat Dried",
+        "startSec": 12.77,
+        "endSec": 24.09,
+        "scale": 2.35,
+        "originX": 45,
+        "originY": 32,
+        "spotlight": null,
+        "text": "Instead of chiselling granite, ninth-century plasterers spread damp powder over humble mud walls and sliced bold curls before the coat hardened dry."
+      },
+      {
+        "id": "b3",
+        "label": "Zigzags Along the Lower Strip",
+        "startSec": 24.84,
+        "endSec": 33.56,
+        "scale": 2.3,
+        "originX": 50,
+        "originY": 90,
+        "spotlight": null,
+        "text": "Neat zigzags along the base hid joins between sections, turning harsh desert glare into cool, dappled indoor lace."
+      },
+      {
+        "id": "b4",
+        "label": "Royal Halls vs Mud Cottages",
+        "startSec": 34.31,
+        "endSec": 43.25,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Grand royal halls preserved rich slabs like this, while simpler riverside cottages melted quietly back into earth."
+      }
+    ]
+  },
+  "ks2baghdad_02": {
+    "audio": "/audio/museum_tours/ks2baghdad_02.mp3?v=bb6db184",
+    "durationSec": 35,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "A Hinged Side Ring",
+        "startSec": 0,
+        "endSec": 8.64,
+        "scale": 2.4,
+        "originX": 19,
+        "originY": 71,
+        "spotlight": {
+          "xPct": 19,
+          "yPct": 71,
+          "rxPct": 11,
+          "ryPct": 12,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Shorter than a coffee mug, this sturdy metal cylinder hides a hinged ring bolted to its flank! Why fasten a strap-ring onto a tiny pot?"
+      },
+      {
+        "id": "b2",
+        "label": "Twist Off the Fluted Dome",
+        "startSec": 9.39,
+        "endSec": 16.41,
+        "scale": 2.35,
+        "originX": 50,
+        "originY": 26,
+        "spotlight": null,
+        "text": "Twist off that fluted cap and its owner dipped a reed pen into dark liquid kept from spilling along busy streets."
+      },
+      {
+        "id": "b3",
+        "label": "Wishes Hammered in Metal",
+        "startSec": 17.16,
+        "endSec": 26.67,
+        "scale": 2.4,
+        "originX": 50,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Around AD 1200, master smith Muhammad al-Harawi inlaid gleaming words wishing the writer joy, grace, and good fortune."
+      },
+      {
+        "id": "b4",
+        "label": "Luxury Gear vs Student Pots",
+        "startSec": 27.42,
+        "endSec": 34.5,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Such jewelled gear belonged to wealthy officials, whereas young students carried humble clay jars that rarely survived."
+      }
+    ]
+  },
+  "ks2baghdad_03": {
+    "audio": "/audio/museum_tours/ks2baghdad_03.mp3?v=d8fc285e",
+    "durationSec": 47.6,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Thin as an Eggshell",
+        "startSec": 0,
+        "endSec": 12.11,
+        "scale": 2.35,
+        "originX": 25,
+        "originY": 56,
+        "spotlight": {
+          "xPct": 25,
+          "yPct": 56,
+          "rxPct": 20,
+          "ryPct": 10,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Thin as an eggshell and barely a handspan across, this sea-tinted tube tapers almost like a hummingbird’s bill! What clever laboratory trick ran through it?"
+      },
+      {
+        "id": "b2",
+        "label": "Catching Rising Vapour",
+        "startSec": 12.86,
+        "endSec": 26.49,
+        "scale": 2.35,
+        "originX": 74,
+        "originY": 46,
+        "spotlight": null,
+        "text": "Flip that hollow bell mouth-down above warmed rose petals: invisible vapour drifted upward, chilled against the roof, and gathered into clean liquid drops."
+      },
+      {
+        "id": "b3",
+        "label": "From Arabic to English Science",
+        "startSec": 27.24,
+        "endSec": 36.73,
+        "scale": 2.25,
+        "originX": 54,
+        "originY": 45,
+        "spotlight": null,
+        "text": "Called al-inbīq in Arabic, blown equipment like this helped physicians such as al-Razi brew soothing syrups and eye washes."
+      },
+      {
+        "id": "b4",
+        "label": "Empty Vessel, Missing Recipe",
+        "startSec": 37.48,
+        "endSec": 47.1,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Yet empty laboratory pieces never whisper which fragrant blossom or healing recipe once trickled along that narrow spout."
+      }
+    ]
+  },
+  "ks2baghdad_04": {
+    "audio": "/audio/museum_tours/ks2baghdad_04.mp3?v=6412635a",
+    "durationSec": 41.02,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Rough Dry Grit by Design",
+        "startSec": 0,
+        "endSec": 10.98,
+        "scale": 2.35,
+        "originX": 53,
+        "originY": 38,
+        "spotlight": {
+          "xPct": 53,
+          "yPct": 38,
+          "rxPct": 20,
+          "ryPct": 12,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "No shiny waterproof coat seals this dusty buff pot—touch it and your fingers would feel rough dry grit! Why skip glossy glaze on purpose?"
+      },
+      {
+        "id": "b2",
+        "label": "Slung Onto Leather Cords",
+        "startSec": 11.73,
+        "endSec": 21.23,
+        "scale": 2.35,
+        "originX": 33,
+        "originY": 34,
+        "spotlight": null,
+        "text": "Threaded onto leather cords by those curved top grips, this drum-shaped bottle bounced across burning trade routes where warm drink turned stale fast."
+      },
+      {
+        "id": "b3",
+        "label": "Sweating Cool in Dry Heat",
+        "startSec": 21.98,
+        "endSec": 32.79,
+        "scale": 2.25,
+        "originX": 50,
+        "originY": 64,
+        "spotlight": null,
+        "text": "Microscopic pores let specks of moisture seep gently outward; as hot breezes dried its skin, liquid hidden within stayed refreshingly cool."
+      },
+      {
+        "id": "b4",
+        "label": "Unlabelled Traveller",
+        "startSec": 33.54,
+        "endSec": 40.52,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Without painted words or dates underneath, we cannot trace which merchant carried this clever travel cooler."
+      }
+    ]
+  },
+  "ks2baghdad_05": {
+    "audio": "/audio/museum_tours/ks2baghdad_05.mp3?v=41fa260b",
+    "durationSec": 43.19,
+    "voiceLabel": "KS2 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Gleaming Like Beaten Gold",
+        "startSec": 0,
+        "endSec": 10.25,
+        "scale": 2.35,
+        "originX": 52,
+        "originY": 52,
+        "spotlight": {
+          "xPct": 52,
+          "yPct": 52,
+          "rxPct": 15,
+          "ryPct": 16,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Bold staring eyes lock onto yours from inside this dish, gleaming almost like beaten treasure! Yet pick it up and you hold humble river earth."
+      },
+      {
+        "id": "b2",
+        "label": "Metallic Paint on Pale Tin",
+        "startSec": 11,
+        "endSec": 22.89,
+        "scale": 2.35,
+        "originX": 55,
+        "originY": 28,
+        "spotlight": null,
+        "text": "Lacking fine white Chinese porcelain around AD 950, Iraqi workshops coated dishes in pale tin before brushing metallic oxides over those patterned plumes."
+      },
+      {
+        "id": "b3",
+        "label": "A Smoky Second Firing",
+        "startSec": 23.64,
+        "endSec": 33.34,
+        "scale": 2.3,
+        "originX": 35,
+        "originY": 56,
+        "spotlight": null,
+        "text": "A smoky second firing starved the oven of air, locking an iridescent metallic sheen onto this cheerful tall-staffed companion."
+      },
+      {
+        "id": "b4",
+        "label": "Prized & Mended at Home",
+        "startSec": 34.09,
+        "endSec": 42.69,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Mended hairline fractures reveal how fiercely families treasured lively dining art long before makers signed their work."
+      }
+    ]
+  },
+  "ks2maya_01": {
+    "audio": "/audio/museum_tours/ks2maya_01.mp3?v=3e76c556",
+    "durationSec": 42.4,
+    "voiceLabel": "KS2 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "A Hollow Chimney of Rock",
+        "startSec": 0,
+        "endSec": 11.25,
+        "scale": 2.35,
+        "originX": 22,
+        "originY": 44,
+        "spotlight": {
+          "xPct": 22,
+          "yPct": 44,
+          "rxPct": 11,
+          "ryPct": 24,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Tap this glossy brown vessel and you hear cold rock, not clay! How did early sculptors hollow that upright tube from one solid block?"
+      },
+      {
+        "id": "b2",
+        "label": "Abrasive Sand & Obsidian Flakes",
+        "startSec": 12,
+        "endSec": 23.31,
+        "scale": 2.3,
+        "originX": 54,
+        "originY": 38,
+        "spotlight": null,
+        "text": "Working two thousand years ago with zero steel blades, craftspeople rubbed wet grit and volcanic glass chips against hard rock for weeks."
+      },
+      {
+        "id": "b3",
+        "label": "Stacked Faces & Curled Relief",
+        "startSec": 24.06,
+        "endSec": 33.45,
+        "scale": 2.3,
+        "originX": 58,
+        "originY": 62,
+        "spotlight": null,
+        "text": "Tiny faces climb the outer spine while bold curls ripple across the belly, ready for sacred liquids at early palace gatherings."
+      },
+      {
+        "id": "b4",
+        "label": "Unrecorded Rainforest Origin",
+        "startSec": 34.2,
+        "endSec": 41.9,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Without an excavation record, nobody knows whether frothy chocolate or cool water once flowed through its narrow lip."
+      }
+    ]
+  },
+  "ks2maya_02": {
+    "audio": "/audio/museum_tours/ks2maya_02.mp3?v=24dae859",
+    "durationSec": 41.83,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Smooth Crimson vs Split Timber",
+        "startSec": 0,
+        "endSec": 11.15,
+        "scale": 2.35,
+        "originX": 50,
+        "originY": 41,
+        "spotlight": {
+          "xPct": 50,
+          "yPct": 41,
+          "rxPct": 34,
+          "ryPct": 11,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Deep reddish paint still gleams across this kneeling servant’s right sleeve, while vertical cracks split his opposite limb. Why keep both elbows poised straight ahead?"
+      },
+      {
+        "id": "b2",
+        "label": "Sheltered From Jungle Rain",
+        "startSec": 11.9,
+        "endSec": 23.45,
+        "scale": 2.35,
+        "originX": 50,
+        "originY": 23,
+        "spotlight": null,
+        "text": "Humid tropical downpours rotted almost every palace beam and throne, yet dry rock shelter kept this mineral-coated hardwood intact for fifteen centuries."
+      },
+      {
+        "id": "b3",
+        "label": "Court Jewellery & Missing Disc",
+        "startSec": 24.2,
+        "endSec": 33.36,
+        "scale": 2.3,
+        "originX": 50,
+        "originY": 67,
+        "spotlight": null,
+        "text": "Dressed in a knotted sash and face pendant, his outstretched wrists propped up a shiny mineral disc reflecting a royal court."
+      },
+      {
+        "id": "b4",
+        "label": "A Silent Nameless Courtier",
+        "startSec": 34.11,
+        "endSec": 41.33,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Because no writing marks his timber back, historians cannot name which ancient king once gazed into his hands."
+      }
+    ]
+  },
+  "ks2maya_03": {
+    "audio": "/audio/museum_tours/ks2maya_03.mp3?v=9503ec68",
+    "durationSec": 46.54,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "A Calendar Locked in Rock",
+        "startSec": 0,
+        "endSec": 12.09,
+        "scale": 2.35,
+        "originX": 59,
+        "originY": 18,
+        "spotlight": {
+          "xPct": 59,
+          "yPct": 18,
+          "rxPct": 14,
+          "ryPct": 14,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Tight clusters of picture signs pack the upper margin above two palace lintels. How can experts pin this carving to one exact summer day?"
+      },
+      {
+        "id": "b2",
+        "label": "Two Dynastic Women Face to Face",
+        "startSec": 12.84,
+        "endSec": 25.04,
+        "scale": 2.25,
+        "originX": 48,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Long Count dates match the eighteenth of August, AD 731, celebrating noble women who travelled between jungle kingdoms to cement lasting peace alliances."
+      },
+      {
+        "id": "b3",
+        "label": "Sawn Out Before Scholars Arrived",
+        "startSec": 25.79,
+        "endSec": 37.49,
+        "scale": 2.2,
+        "originX": 82,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Sixteenth-century fires destroyed nearly all bark books, yet 1960s smugglers sawed slabs like this off Guatemalan temples before archaeologists mapped them."
+      },
+      {
+        "id": "b4",
+        "label": "Protecting Heritage Today",
+        "startSec": 38.24,
+        "endSec": 46.04,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Strict heritage treaties now shield ancient monuments so future generations can read them right where they belong."
+      }
+    ]
+  },
+  "ks2maya_04": {
+    "audio": "/audio/museum_tours/ks2maya_04.mp3?v=b1f70965",
+    "durationSec": 40.08,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "An Empty Gleaming Socket",
+        "startSec": 0,
+        "endSec": 10.83,
+        "scale": 2.35,
+        "originX": 44,
+        "originY": 33,
+        "spotlight": {
+          "xPct": 44,
+          "yPct": 33,
+          "rxPct": 11,
+          "ryPct": 11,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "A deep circular dip stares out where bright shell or polished jade once sparkled! Why slice this fierce spotted predator thin as a chopping blade?"
+      },
+      {
+        "id": "b2",
+        "label": "Heavy Stone vs Fast Play",
+        "startSec": 11.58,
+        "endSec": 21.46,
+        "scale": 2.3,
+        "originX": 65,
+        "originY": 78,
+        "spotlight": null,
+        "text": "Athletes chasing a dense rubber ball bounced shots off hips and elbows, never hands. Solid granite versions proved too heavy for rapid sprints."
+      },
+      {
+        "id": "b3",
+        "label": "Tied & Mounted Beside the Court",
+        "startSec": 22.21,
+        "endSec": 31.4,
+        "scale": 2.35,
+        "originX": 23,
+        "originY": 30,
+        "spotlight": null,
+        "text": "That little drilled hole and lower notch likely anchored proud trophies beside stadium benches while lighter wooden twins went into play."
+      },
+      {
+        "id": "b4",
+        "label": "Echoes of Cheering Crowds",
+        "startSec": 32.15,
+        "endSec": 39.58,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Without written rulebooks left beside it, this fierce emblem echoes cheering crowds while hiding the final score."
+      }
+    ]
+  },
+  "ks2maya_06": {
+    "audio": "/audio/museum_tours/ks2maya_06.mp3?v=cfa4ada1",
+    "durationSec": 43.11,
+    "voiceLabel": "KS2 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Metallic Shine Without Metal",
+        "startSec": 0,
+        "endSec": 10.33,
+        "scale": 2.35,
+        "originX": 78,
+        "originY": 40,
+        "spotlight": {
+          "xPct": 78,
+          "yPct": 40,
+          "rxPct": 18,
+          "ryPct": 15,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Lifting its snout toward the sky, this glossy creature fools visitors into thinking they see cast copper! Yet zero metal went into its finish."
+      },
+      {
+        "id": "b2",
+        "label": "Iron-Rich Coastal Mud",
+        "startSec": 11.08,
+        "endSec": 21.27,
+        "scale": 2.35,
+        "originX": 55,
+        "originY": 37,
+        "spotlight": null,
+        "text": "By baking iron-rich riverbank earth at scorching heat, Pacific potters fused a glassy natural sheen right around those dimpled shoulder spots."
+      },
+      {
+        "id": "b3",
+        "label": "Canoe Trade After AD 900",
+        "startSec": 22.02,
+        "endSec": 31.92,
+        "scale": 2.25,
+        "originX": 78,
+        "originY": 62,
+        "spotlight": null,
+        "text": "Heralding welcome downpours, gleaming amphibians travelled hundreds of miles by dugout canoe well after southern stone cities grew quiet."
+      },
+      {
+        "id": "b4",
+        "label": "A Living Heritage Today",
+        "startSec": 32.67,
+        "endSec": 42.61,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Far from disappearing, vibrant ingenuity connects Postclassic artisans straight to over seven million Maya people alive today."
+      }
+    ]
+  },
+  "ks2benin_01": {
+    "audio": "/audio/museum_tours/ks2benin_01.mp3?v=a5ca0d85",
+    "durationSec": 47.63,
+    "voiceLabel": "KS2 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "A Surprise at the Tip",
+        "startSec": 0,
+        "endSec": 11.75,
+        "scale": 2.45,
+        "originX": 66,
+        "originY": 88,
+        "spotlight": {
+          "xPct": 67,
+          "yPct": 89,
+          "rxPct": 11,
+          "ryPct": 10,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Follow the ridged snout down until it curves sideways: instead of nostrils, tiny fingers clasp a metal ring! Why join beast and person?"
+      },
+      {
+        "id": "b2",
+        "label": "Power Guided by Wisdom",
+        "startSec": 12.5,
+        "endSec": 24.2,
+        "scale": 2.3,
+        "originX": 50,
+        "originY": 38,
+        "spotlight": null,
+        "text": "In southern Nigeria’s dense woodland, wild bulls meant unmatched might, yet Benin’s leaders taught that real authority pairs muscle with smart judgement."
+      },
+      {
+        "id": "b3",
+        "label": "Carried at Royal Ceremonies",
+        "startSec": 24.95,
+        "endSec": 35.6,
+        "scale": 2.3,
+        "originX": 50,
+        "originY": 14,
+        "spotlight": null,
+        "text": "Twin fluted horns loop atop a sturdy plaque worn over woven waist cloth by noble chiefs in the seventeenth and eighteenth centuries."
+      },
+      {
+        "id": "b4",
+        "label": "Taken in 1897, Returned in 2022",
+        "startSec": 36.35,
+        "endSec": 47.13,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Seized during Britain’s 1897 invasion and held in Hamburg for decades, Germany formally returned ownership to Nigeria in 2022."
+      }
+    ]
+  },
+  "ks2benin_03": {
+    "audio": "/audio/museum_tours/ks2benin_03.mp3?v=e0846b66",
+    "durationSec": 40.09,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "A Hidden Door Between the Ears",
+        "startSec": 0,
+        "endSec": 10.5,
+        "scale": 2.45,
+        "originX": 30,
+        "originY": 14,
+        "spotlight": {
+          "xPct": 30,
+          "yPct": 13,
+          "rxPct": 10,
+          "ryPct": 8,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Right between those neatly grooved ears hides a tiny metal flap on a miniature hinge! Why build a secret hatch atop a fierce royal cat?"
+      },
+      {
+        "id": "b2",
+        "label": "Zero Leaks Under Extreme Heat",
+        "startSec": 11.25,
+        "endSec": 20.11,
+        "scale": 2.3,
+        "originX": 54,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Casting a solid statue is hard enough, yet royal founders wrapped clay in punched wax so molten metal cooled totally watertight."
+      },
+      {
+        "id": "b3",
+        "label": "Tipping Forward at Court",
+        "startSec": 20.86,
+        "endSec": 30.21,
+        "scale": 2.35,
+        "originX": 20,
+        "originY": 28,
+        "spotlight": null,
+        "text": "Tilt those bared fangs gently forward at seventeenth-century ceremonies, and a clear ribbon splashed straight from its nose onto royal fingers."
+      },
+      {
+        "id": "b4",
+        "label": "Roaring Bellows Beyond the Glass",
+        "startSec": 30.96,
+        "endSec": 39.59,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Flawless metalwork shows supreme mastery, even if quiet glass hides the roaring charcoal furnaces and apprentices behind it."
+      }
+    ]
+  },
+  "ks2benin_04": {
+    "audio": "/audio/museum_tours/ks2benin_04.mp3?v=2f353c85",
+    "durationSec": 44.89,
+    "voiceLabel": "KS2 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Standing Tallest in the Centre",
+        "startSec": 0,
+        "endSec": 12.7,
+        "scale": 2.4,
+        "originX": 50,
+        "originY": 35,
+        "spotlight": {
+          "xPct": 50,
+          "yPct": 35,
+          "rxPct": 13,
+          "ryPct": 16,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Notice who towers over everyone on this heavy bronze stage: a dignified woman wearing tall netted beads! Why grant her own palace outside Benin City?"
+      },
+      {
+        "id": "b2",
+        "label": "Inspired by Wise Idia",
+        "startSec": 13.45,
+        "endSec": 23.51,
+        "scale": 2.3,
+        "originX": 30,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Ever since Idia guided King Esigie around 1504, Benin’s Queen Mother ranked among top chiefs, surrounded by loyal female attendants."
+      },
+      {
+        "id": "b3",
+        "label": "Woven Plinth & Sacred Emblem",
+        "startSec": 24.26,
+        "endSec": 34.19,
+        "scale": 2.3,
+        "originX": 50,
+        "originY": 78,
+        "spotlight": null,
+        "text": "Interlocking plaits and a bold horned head decorate the rectangular plinth below, guarding offerings placed inside that square central slot."
+      },
+      {
+        "id": "b4",
+        "label": "Voices European Travellers Missed",
+        "startSec": 34.94,
+        "endSec": 44.39,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Rare female court scenes show authority European male visitors seldom witnessed, though village farmers still remain outside the frame."
+      }
+    ]
+  },
+  "ks2benin_05": {
+    "audio": "/audio/museum_tours/ks2benin_05.mp3?v=de80d705",
+    "durationSec": 35.65,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Beards & Flat Caps in Relief",
+        "startSec": 0,
+        "endSec": 9.37,
+        "scale": 2.4,
+        "originX": 49,
+        "originY": 51,
+        "spotlight": {
+          "xPct": 49,
+          "yPct": 51,
+          "rxPct": 11,
+          "ryPct": 15,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Long-haired strangers wearing flat caps stare off this heavy band between rows of tiny hammered dots. Who sailed over deep waters to Benin’s coast?"
+      },
+      {
+        "id": "b2",
+        "label": "A Fish That Walks Both Worlds",
+        "startSec": 10.12,
+        "endSec": 18.23,
+        "scale": 2.4,
+        "originX": 59,
+        "originY": 51,
+        "spotlight": null,
+        "text": "Right next door coils a river creature able to breathe out of water, honoured by Edo tradition as a link between land and sea."
+      },
+      {
+        "id": "b3",
+        "label": "Melted Rings From Distant Ships",
+        "startSec": 18.98,
+        "endSec": 27.59,
+        "scale": 2.25,
+        "originX": 25,
+        "originY": 55,
+        "spotlight": null,
+        "text": "After 1485, arriving ships traded beads and stacks of horseshoe metal rings that skilled local workshops melted into royal artworks."
+      },
+      {
+        "id": "b4",
+        "label": "Told Through Edo Eyes",
+        "startSec": 28.34,
+        "endSec": 35.15,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Blending foreign merchants beside sacred emblems shows Benin’s artists stayed firmly in charge of their own visual language."
+      }
+    ]
+  },
+  "ks2benin_06": {
+    "audio": "/audio/museum_tours/ks2benin_06.mp3?v=24530be7",
+    "durationSec": 46.36,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "A Sound Hidden Inside Timber",
+        "startSec": 0,
+        "endSec": 13.08,
+        "scale": 2.4,
+        "originX": 48,
+        "originY": 33,
+        "spotlight": {
+          "xPct": 48,
+          "yPct": 33,
+          "rxPct": 9,
+          "ryPct": 14,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Pale powdery lines highlight bold woven grooves halfway up this tall dark pole. Shake it gently and a hidden timber clapper knocks inside!"
+      },
+      {
+        "id": "b2",
+        "label": "Crowned Figures & Coastal Shells",
+        "startSec": 13.83,
+        "endSec": 22.51,
+        "scale": 2.4,
+        "originX": 48,
+        "originY": 66,
+        "spotlight": null,
+        "text": "Three crowned figures climb its slender shaft past a necklace of sea shells, known in Edo as an ukhurhe."
+      },
+      {
+        "id": "b3",
+        "label": "Rebuilding Craft After 1897",
+        "startSec": 23.26,
+        "endSec": 35.47,
+        "scale": 2.4,
+        "originX": 47,
+        "originY": 16,
+        "spotlight": null,
+        "text": "Even after British troops seized palace treasures in 1897, Benin’s woodcarvers and brass-casters rebuilt their workshops, and the monarchy returned in 1914."
+      },
+      {
+        "id": "b4",
+        "label": "Living Guilds in Benin City",
+        "startSec": 36.22,
+        "endSec": 45.86,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Though overseas records do not name the family who held this pole, Benin’s skilled craft guilds still carve proudly today."
+      }
+    ]
+  },
+  "ks2cp_01": {
+    "audio": "/audio/museum_tours/ks2cp_01.mp3?v=1e59d764",
+    "durationSec": 43.17,
+    "voiceLabel": "KS2 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "A Strange Cutout on a Band",
+        "startSec": 0,
+        "endSec": 10.3,
+        "scale": 2.35,
+        "originX": 48,
+        "originY": 64,
+        "spotlight": {
+          "xPct": 48,
+          "yPct": 64,
+          "rxPct": 22,
+          "ryPct": 14,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Slip this dull metal band onto your finger and a stiff bell-shaped blade sticks sideways! Why wear an awkward notch every day?"
+      },
+      {
+        "id": "b2",
+        "label": "No Zips, No Uniformed Police",
+        "startSec": 11.05,
+        "endSec": 22.67,
+        "scale": 2.3,
+        "originX": 48,
+        "originY": 24,
+        "spotlight": null,
+        "text": "Loose tunics had zero sewn compartments, and bustling provincial streets lacked patrolling constables, so slipping security onto your hand beat carrying loose pouches."
+      },
+      {
+        "id": "b3",
+        "label": "Opening a Home Treasure Box",
+        "startSec": 23.42,
+        "endSec": 33.03,
+        "scale": 2.25,
+        "originX": 48,
+        "originY": 62,
+        "spotlight": null,
+        "text": "Pushing that flat cutout inside a timber chest lifted hidden tumbler pins, safeguarding household earnings whenever owners visited public baths."
+      },
+      {
+        "id": "b4",
+        "label": "Only Metal Survived the Soil",
+        "startSec": 33.78,
+        "endSec": 42.67,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Because the oak box rotted centuries ago, this Somerset detectorist find keeps its owner’s prized secrets forever locked away."
+      }
+    ]
+  },
+  "ks2cp_02": {
+    "audio": "/audio/museum_tours/ks2cp_02.mp3?v=129f8b05",
+    "durationSec": 46.43,
+    "voiceLabel": "British Male Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Peacocks Facing a Sacred Tree",
+        "startSec": 0,
+        "endSec": 12.47,
+        "scale": 2.35,
+        "originX": 50,
+        "originY": 38,
+        "spotlight": {
+          "xPct": 50,
+          "yPct": 38,
+          "rxPct": 28,
+          "ryPct": 16,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Shaped like a steep church gable, glowing beaten metal rises around black-stained wings and a central medallion! Whose proud signature wraps underneath?"
+      },
+      {
+        "id": "b2",
+        "label": "A Ninth-Century Royal Name",
+        "startSec": 13.22,
+        "endSec": 23.05,
+        "scale": 2.35,
+        "originX": 54,
+        "originY": 77,
+        "spotlight": null,
+        "text": "Thick capitals stand out against dark silver paste, spelling Æthelwulf Rex — ruler of ninth-century Wessex."
+      },
+      {
+        "id": "b3",
+        "label": "Authority Inside the Shire Court",
+        "startSec": 23.8,
+        "endSec": 35.52,
+        "scale": 2.25,
+        "originX": 50,
+        "originY": 55,
+        "spotlight": null,
+        "text": "When justice relied on community tithing groups and sworn promises, flashing a monarch’s personal gift proved a lord spoke with royal backing."
+      },
+      {
+        "id": "b4",
+        "label": "Dropped Along a Muddy Lane",
+        "startSec": 36.27,
+        "endSec": 45.93,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Spotted in muddy soil near Laverstock in 1780, it never reveals whether the ruler or a trusted follower lost it."
+      }
+    ]
+  },
+  "ks2cp_03": {
+    "audio": "/audio/museum_tours/ks2cp_03.mp3?v=5c6ee7a3",
+    "durationSec": 39.01,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Why Every Letter Faces Wrong",
+        "startSec": 0,
+        "endSec": 9.63,
+        "scale": 2.35,
+        "originX": 30,
+        "originY": 38,
+        "spotlight": {
+          "xPct": 30,
+          "yPct": 38,
+          "rxPct": 16,
+          "ryPct": 18,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Try reading the rim of this battered button-sized metal circle and every single letter flips the wrong way! Did a thirteenth-century carver blunder?"
+      },
+      {
+        "id": "b2",
+        "label": "Reversed Into Soft Melted Wax",
+        "startSec": 10.38,
+        "endSec": 20.32,
+        "scale": 2.35,
+        "originX": 52,
+        "originY": 54,
+        "spotlight": null,
+        "text": "No mistake at all: jabbing cold metal into soft hot drips reversed the script cleanly, proving an agreement remained completely untampered."
+      },
+      {
+        "id": "b3",
+        "label": "Hung Right From a Belt",
+        "startSec": 21.07,
+        "endSec": 30.1,
+        "scale": 2.3,
+        "originX": 53,
+        "originY": 20,
+        "spotlight": null,
+        "text": "Most villagers could not sign with quill pens, so this Norfolk owner threaded cord through that snapped top loop to carry his identity everywhere."
+      },
+      {
+        "id": "b4",
+        "label": "Missing Parchment Deals",
+        "startSec": 30.85,
+        "endSec": 38.51,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Without surviving parchment sheets beside it, this split disc guards his name yet hides what deal he witnessed."
+      }
+    ]
+  },
+  "ks2cp_05": {
+    "audio": "/audio/museum_tours/ks2cp_05.mp3?v=cf653b03",
+    "durationSec": 42.9,
+    "voiceLabel": "KS2 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Secret Crowns in Everyday Coats",
+        "startSec": 0,
+        "endSec": 11.6,
+        "scale": 2.35,
+        "originX": 38,
+        "originY": 34,
+        "spotlight": {
+          "xPct": 38,
+          "yPct": 34,
+          "rxPct": 14,
+          "ryPct": 16,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Painted deep navy and crowned with gleaming emblems, each short club fits easily up a winter sleeve! Why hide your badge until trouble erupts?"
+      },
+      {
+        "id": "b2",
+        "label": "Unpaid Watchmen Before 1829",
+        "startSec": 12.35,
+        "endSec": 23.91,
+        "scale": 2.3,
+        "originX": 74,
+        "originY": 44,
+        "spotlight": null,
+        "text": "Long before blue helmets patrolled town lanes, local watchmen wore ordinary wool jackets, flashing miniature emblems to warn highwaymen they challenged royal law."
+      },
+      {
+        "id": "b3",
+        "label": "A Hollow Metal Scroll Case",
+        "startSec": 24.66,
+        "endSec": 32.91,
+        "scale": 2.4,
+        "originX": 65,
+        "originY": 36,
+        "spotlight": null,
+        "text": "Unscrew those sculpted metal caps on numbers three and four, and hollow barrels kept rolled paper arrest orders dry inside."
+      },
+      {
+        "id": "b4",
+        "label": "Brave Badges on Lonely Lanes",
+        "startSec": 33.66,
+        "endSec": 42.4,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Polished handles show official authority clearly, yet cannot tell us how often lone country officers found themselves outnumbered."
+      }
+    ]
+  },
+  "ks2cp_06": {
+    "audio": "/audio/museum_tours/ks2cp_06.mp3?v=6a5f0bc6",
+    "durationSec": 42.62,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Two Angles, One Inventor",
+        "startSec": 0,
+        "endSec": 10.47,
+        "scale": 2.3,
+        "originX": 49,
+        "originY": 51,
+        "spotlight": {
+          "xPct": 28,
+          "yPct": 51,
+          "rxPct": 16,
+          "ryPct": 20,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "This bearded Frenchman staring straight ahead and then sideways is no caught burglar! He is the inventor testing his own camera in 1894."
+      },
+      {
+        "id": "b2",
+        "label": "Handwritten Lighting Notes",
+        "startSec": 11.22,
+        "endSec": 21.22,
+        "scale": 2.35,
+        "originX": 52,
+        "originY": 13,
+        "spotlight": null,
+        "text": "Pencil scribbles across the margin log grey clouds and lens settings as he perfected paired portraits detectives still capture today."
+      },
+      {
+        "id": "b3",
+        "label": "Blank Boxes for Ears & Foreheads",
+        "startSec": 21.97,
+        "endSec": 32.6,
+        "scale": 2.35,
+        "originX": 50,
+        "originY": 88,
+        "spotlight": null,
+        "text": "Notice every dotted line below remains completely empty: this trial sheet prepared calliper grids before Scotland Yard chose fingerprints in 1901."
+      },
+      {
+        "id": "b4",
+        "label": "Clean Test vs Busy Stations",
+        "startSec": 33.35,
+        "endSec": 42.12,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "A neat studio trial looks effortless, hiding how easily hurried officers mismeasured tricky ears inside crowded stations."
+      }
+    ]
+  },
+  "ks2vic_01": {
+    "audio": "/audio/museum_tours/ks2vic_01.mp3?v=fe1f9714",
+    "durationSec": 37.55,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "A Dangling Brass Key",
+        "startSec": 0,
+        "endSec": 9.83,
+        "scale": 2.4,
+        "originX": 49,
+        "originY": 46,
+        "spotlight": {
+          "xPct": 49,
+          "yPct": 46,
+          "rxPct": 12,
+          "ryPct": 11,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Hanging halfway down this bright metal loop dangles a miniature opener no bigger than your thumbnail! Without batteries, how did Victorian travellers keep clocks ticking?"
+      },
+      {
+        "id": "b2",
+        "label": "Ending Local Sun-Time",
+        "startSec": 10.58,
+        "endSec": 20.31,
+        "scale": 2.35,
+        "originX": 35,
+        "originY": 81,
+        "spotlight": null,
+        "text": "Before 1840s locomotives roared west, Bristol noon struck ten minutes after London, turning clashing town dials into deadly timetable chaos."
+      },
+      {
+        "id": "b3",
+        "label": "Clipped Tight to a Waistcoat",
+        "startSec": 21.06,
+        "endSec": 28.79,
+        "scale": 2.3,
+        "originX": 60,
+        "originY": 27,
+        "spotlight": null,
+        "text": "Wound tight each evening and anchored by that straight crossbar through a buttonhole, precision pocket gears put every station onto shared minutes."
+      },
+      {
+        "id": "b4",
+        "label": "From Midlands to New Zealand",
+        "startSec": 29.54,
+        "endSec": 37.05,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Tested in 1872 yet now resting in Auckland, no ledger reveals whose waistcoat carried it halfway around Earth."
+      }
+    ]
+  },
+  "ks2vic_02": {
+    "audio": "/audio/museum_tours/ks2vic_02.mp3?v=59a92941",
+    "durationSec": 41.1,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Pointed Cones on Hardwood",
+        "startSec": 0,
+        "endSec": 9.72,
+        "scale": 2.35,
+        "originX": 68,
+        "originY": 23,
+        "spotlight": {
+          "xPct": 68,
+          "yPct": 23,
+          "rxPct": 16,
+          "ryPct": 8,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Capped with gleaming metal spikes, this polished hardwood weighs nearly as much as a mallet! Imagine dozens firing back and forth faster than blinking."
+      },
+      {
+        "id": "b2",
+        "label": "Roaring Clatter in Burnley",
+        "startSec": 10.47,
+        "endSec": 19.94,
+        "scale": 2.25,
+        "originX": 35,
+        "originY": 23,
+        "spotlight": null,
+        "text": "Noise thundered inside weaving sheds, so workers learned lip-reading while feeding fresh bobbins as pale yarn streamed through that side eyelet."
+      },
+      {
+        "id": "b3",
+        "label": "Global Fibre, Daily Hazard",
+        "startSec": 20.69,
+        "endSec": 30.3,
+        "scale": 2.2,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Raw fibre arrived from overseas plantations to weave cheap textiles, yet any loose bobbin could launch timber off its track at painful speed."
+      },
+      {
+        "id": "b4",
+        "label": "Preserved on a Real Frame",
+        "startSec": 31.05,
+        "endSec": 40.6,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Resting quietly at Burnley’s 1894 mill museum, this late-Victorian tool echoes generations of young hands dodging flying timber."
+      }
+    ]
+  },
+  "ks2vic_03": {
+    "audio": "/audio/museum_tours/ks2vic_03.mp3?v=9cfb56d7",
+    "durationSec": 41.13,
+    "voiceLabel": "KS2 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Heavier Than Modern Pocket Change",
+        "startSec": 0,
+        "endSec": 10.36,
+        "scale": 2.35,
+        "originX": 33,
+        "originY": 48,
+        "spotlight": {
+          "xPct": 33,
+          "yPct": 48,
+          "rxPct": 16,
+          "ryPct": 18,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Weighing seventy-two grams beside that ruler, this chunky bronze disc feels heavy as an egg! Why stamp a civic building instead of a king?"
+      },
+      {
+        "id": "b2",
+        "label": "Eighty Discs Equal One Pound",
+        "startSec": 11.11,
+        "endSec": 20.51,
+        "scale": 2.35,
+        "originX": 74,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Flip over to read the weathered shield promising a paper pound note for eighty discs, solving Britain’s wartime shortage of everyday small change."
+      },
+      {
+        "id": "b3",
+        "label": "Before the Harsh 1834 Shift",
+        "startSec": 21.26,
+        "endSec": 30.97,
+        "scale": 2.25,
+        "originX": 33,
+        "originY": 75,
+        "spotlight": null,
+        "text": "Twenty-one years before strict Victorian laws shut struggling parents inside grim institutions, local officials still handed out home relief."
+      },
+      {
+        "id": "b4",
+        "label": "Far From the Midlands",
+        "startSec": 31.72,
+        "endSec": 40.63,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Unearthed over ninety miles east in Cambridgeshire soil, this tarnished piece never tells whose worn coat pocket dropped it."
+      }
+    ]
+  },
+  "ks2vic_05": {
+    "audio": "/audio/museum_tours/ks2vic_05.mp3?v=e92db6cc",
+    "durationSec": 38.53,
+    "voiceLabel": "Modern British Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Double Pictures on Every Slip",
+        "startSec": 0,
+        "endSec": 10.6,
+        "scale": 2.3,
+        "originX": 56,
+        "originY": 74,
+        "spotlight": {
+          "xPct": 56,
+          "yPct": 74,
+          "rxPct": 28,
+          "ryPct": 16,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Five paper slips fan out below, yet none carries a solo snapshot — every single rectangle prints double! Why waste film snapping identical places twice?"
+      },
+      {
+        "id": "b2",
+        "label": "Two Lenses Trick Your Brain",
+        "startSec": 11.35,
+        "endSec": 22.08,
+        "scale": 2.35,
+        "originX": 36,
+        "originY": 35,
+        "spotlight": null,
+        "text": "Special double cameras stood eye-width apart; press that curved silver shield to your forehead and your mind merges flat paper into startling depth."
+      },
+      {
+        "id": "b3",
+        "label": "A Craze Across Europe",
+        "startSec": 22.83,
+        "endSec": 30.35,
+        "scale": 2.3,
+        "originX": 74,
+        "originY": 24,
+        "spotlight": null,
+        "text": "Flip up the mahogany flap beside it to bounce room daylight onto scenes spanning stone castles and desert travellers."
+      },
+      {
+        "id": "b4",
+        "label": "Virtual Travel From a Parlour",
+        "startSec": 31.1,
+        "endSec": 38.03,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Kept in Bremerhaven, this set proves nineteenth-century armchair travel gripped families right across Europe as well as Britain."
+      }
+    ]
+  },
+  "ks2vic_06": {
+    "audio": "/audio/museum_tours/ks2vic_06.mp3?v=99c1f185",
+    "durationSec": 45.91,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Frayed Cloth Against Blistering Metal",
+        "startSec": 0,
+        "endSec": 12.73,
+        "scale": 2.35,
+        "originX": 48,
+        "originY": 36,
+        "spotlight": {
+          "xPct": 48,
+          "yPct": 36,
+          "rxPct": 22,
+          "ryPct": 22,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Coarse dark padding wraps tightly over this curved grip, pinned with clumsy white stitches over purple scraps. Why bundle layers around solid metal?"
+      },
+      {
+        "id": "b2",
+        "label": "A Red-Hot Brick Inside",
+        "startSec": 13.48,
+        "endSec": 24.26,
+        "scale": 2.4,
+        "originX": 49,
+        "originY": 74,
+        "spotlight": null,
+        "text": "Lift that little swivelled bolt at the back and tongs slid a glowing hearth-heated lump inside, keeping ash off crisp white collars."
+      },
+      {
+        "id": "b3",
+        "label": "Heavy Work in Every Home",
+        "startSec": 25.01,
+        "endSec": 35.39,
+        "scale": 2.2,
+        "originX": 50,
+        "originY": 62,
+        "spotlight": null,
+        "text": "Weighing like a house brick, pressing sheets drained scullery maids in grand mansions and tired working mothers in cramped cottages alike."
+      },
+      {
+        "id": "b4",
+        "label": "Silent Stitched Craft",
+        "startSec": 36.14,
+        "endSec": 45.41,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Bearing only factory initials, this hand-mended pad never tells whose sore palms it guarded week after week."
+      }
+    ]
+  },
+  "ks2lhd_01": {
+    "audio": "/audio/museum_tours/ks2lhd_01.mp3?v=22e9d37d",
+    "durationSec": 45.08,
+    "voiceLabel": "KS2 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "A Metre-Wide Wheel of Metal",
+        "startSec": 0,
+        "endSec": 12.06,
+        "scale": 2.3,
+        "originX": 52,
+        "originY": 68,
+        "spotlight": {
+          "xPct": 52,
+          "yPct": 68,
+          "rxPct": 34,
+          "ryPct": 16,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "Twelve tapered spokes fan across a rim nearly a metre wide, ringed by upright magnifying tubes! Imagine lugging ninety kilograms up muddy British hills."
+      },
+      {
+        "id": "b2",
+        "label": "Sighting Church Spires Miles Away",
+        "startSec": 12.81,
+        "endSec": 22.96,
+        "scale": 2.35,
+        "originX": 50,
+        "originY": 27,
+        "spotlight": null,
+        "text": "Peering through that slanting eyepiece from Hounslow Heath outward, skilled teams locked onto distant towers and beacons across whole counties."
+      },
+      {
+        "id": "b3",
+        "label": "Invisible Triangles Across Britain",
+        "startSec": 23.71,
+        "endSec": 34.23,
+        "scale": 2.3,
+        "originX": 70,
+        "originY": 72,
+        "spotlight": null,
+        "text": "By linking hundreds of tiny hair-thin angles into giant triangles, mapmakers drew the country’s earliest dependable local charts."
+      },
+      {
+        "id": "b4",
+        "label": "Angles Without Place-Name Clues",
+        "startSec": 34.98,
+        "endSec": 44.58,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Precision geometry reveals every road bend accurately, yet cannot tell whether a village name came from Saxon or Viking settlers."
+      }
+    ]
+  },
+  "ks2lhd_02": {
+    "audio": "/audio/museum_tours/ks2lhd_02.mp3?v=0d6ed82d",
+    "durationSec": 39.24,
+    "voiceLabel": "Northern English Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "A Watching Face in Hexham",
+        "startSec": 0,
+        "endSec": 9.91,
+        "scale": 2.35,
+        "originX": 49,
+        "originY": 46,
+        "spotlight": {
+          "xPct": 49,
+          "yPct": 46,
+          "rxPct": 16,
+          "ryPct": 17,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "High above Hexham pavement, a pale painted face beams from rough mortar with straight and wavy rays! Why nail heavy metal outdoors?"
+      },
+      {
+        "id": "b2",
+        "label": "Checking Policy Digits Fast",
+        "startSec": 10.66,
+        "endSec": 19.97,
+        "scale": 2.4,
+        "originX": 50,
+        "originY": 63,
+        "spotlight": null,
+        "text": "When sparks threatened timber roofs after 1710, rival squads raced down lanes squinting up at six raised digits before unrolling hoses."
+      },
+      {
+        "id": "b3",
+        "label": "Clues Hiding on Your Own Street",
+        "startSec": 20.72,
+        "endSec": 30.22,
+        "scale": 2.2,
+        "originX": 50,
+        "originY": 52,
+        "spotlight": null,
+        "text": "Next time you walk past old Georgian townhouses, tilt your chin upward: surviving badges still whisper which owners could afford protection."
+      },
+      {
+        "id": "b4",
+        "label": "What One Wall Leaves Unsaid",
+        "startSec": 30.97,
+        "endSec": 38.74,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "A single lead badge proves a household paid its fee, yet stays silent about poorer neighbours living unprotected next door."
+      }
+    ]
+  },
+  "ks2lhd_04": {
+    "audio": "/audio/museum_tours/ks2lhd_04.mp3?v=b4cfd2c5",
+    "durationSec": 42.42,
+    "voiceLabel": "Scottish Historian",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "parchment_blend",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "A Wigged Boss, Not a Monarch",
+        "startSec": 0,
+        "endSec": 10.3,
+        "scale": 2.35,
+        "originX": 25,
+        "originY": 50,
+        "spotlight": {
+          "xPct": 25,
+          "yPct": 50,
+          "rxPct": 20,
+          "ryPct": 34,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "A powdered wig and proud profile fill this palm-sized disc, using a classic Latin letter I for John! Why mint your own face like royalty?"
+      },
+      {
+        "id": "b2",
+        "label": "Bending Beside the Giant Beam",
+        "startSec": 11.05,
+        "endSec": 21.33,
+        "scale": 2.35,
+        "originX": 78,
+        "originY": 56,
+        "spotlight": null,
+        "text": "Turn over to watch a crouched smith gripping white-hot metal with long tongs beneath an enormous pivoted beam inside a glowing brick furnace."
+      },
+      {
+        "id": "b3",
+        "label": "Pocket Change & Clever Advertising",
+        "startSec": 22.08,
+        "endSec": 31.98,
+        "scale": 2.25,
+        "originX": 75,
+        "originY": 86,
+        "spotlight": null,
+        "text": "With Royal Mint pennies scarce, industrialists struck sturdy Conder discs that bought bread and rent while advertising booming West Midlands foundries."
+      },
+      {
+        "id": "b4",
+        "label": "Pride vs Twelve-Hour Heat",
+        "startSec": 32.73,
+        "endSec": 41.92,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Crisp engraving celebrates proud engineering, leaving out the blistering soot and danger endured during exhausting twelve-hour shifts."
+      }
+    ]
+  },
+  "ks2lhd_05": {
+    "audio": "/audio/museum_tours/ks2lhd_05.mp3?v=27483951",
+    "durationSec": 49.94,
+    "voiceLabel": "British Female Historian",
+    "engine": "gemini_studio",
+    "tone": "solemn",
+    "backdropStyle": "solemn_dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Carved Timber · November 1916",
+        "startSec": 0,
+        "endSec": 12.75,
+        "scale": 2.25,
+        "originX": 54,
+        "originY": 22,
+        "spotlight": null,
+        "text": "Old grey timber stands quietly beneath tall cathedral arches, cut for three local battalions who died on the fifth and sixth of November, 1916."
+      },
+      {
+        "id": "b2",
+        "label": "Words From Fellow Comrades",
+        "startSec": 14.35,
+        "endSec": 24.74,
+        "scale": 2.25,
+        "originX": 58,
+        "originY": 75,
+        "spotlight": null,
+        "text": "Along the lower step, simple painted words record who raised it: friends who fought beside them and promised to keep their memory green."
+      },
+      {
+        "id": "b3",
+        "label": "Brought Home From France",
+        "startSec": 26.54,
+        "endSec": 38.78,
+        "scale": 2.2,
+        "originX": 54,
+        "originY": 67,
+        "spotlight": null,
+        "text": "When permanent uniform memorials were raised in wartime cemeteries during the 1920s, surviving wooden crosses travelled safely back to English parishes."
+      },
+      {
+        "id": "b4",
+        "label": "Every Name Has a Story",
+        "startSec": 40.48,
+        "endSec": 48.54,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Pairing memorials with local records helps communities remember real neighbours, families, and trades."
+      }
+    ]
+  },
+  "ks2lhd_06": {
+    "audio": "/audio/museum_tours/ks2lhd_06.mp3?v=92707b70",
+    "durationSec": 42.27,
+    "voiceLabel": "KS2 Storyteller",
+    "engine": "gemini_studio",
+    "tone": "standard",
+    "backdropStyle": "dark",
+    "beats": [
+      {
+        "id": "b1",
+        "label": "Two Tiny Peepholes, Zero Screen",
+        "startSec": 0,
+        "endSec": 10.09,
+        "scale": 2.35,
+        "originX": 38,
+        "originY": 37,
+        "spotlight": {
+          "xPct": 38,
+          "yPct": 37,
+          "rxPct": 12,
+          "ryPct": 16,
+          "delaySec": 1,
+          "holdSec": 3.4
+        },
+        "text": "No battery, no preview screen, and two miniature glass dots stacked down one corner! How did families frame pictures inside this cardboard cube?"
+      },
+      {
+        "id": "b2",
+        "label": "Click the Lever, Wind the Roll",
+        "startSec": 10.84,
+        "endSec": 21.09,
+        "scale": 2.35,
+        "originX": 24,
+        "originY": 77,
+        "spotlight": null,
+        "text": "Hold it at waist height, glance straight into the tiny top glass, click once, then twist that shiny side key to roll film forward."
+      },
+      {
+        "id": "b3",
+        "label": "Saving Everyday Street Life",
+        "startSec": 21.84,
+        "endSec": 33.03,
+        "scale": 2.25,
+        "originX": 50,
+        "originY": 57,
+        "spotlight": null,
+        "text": "For a few shillings, ordinary kitchens captured milk floats, playground skipping games, and seaside picnics that official council minutes left unrecorded."
+      },
+      {
+        "id": "b4",
+        "label": "Pictures Need Spoken Memories",
+        "startSec": 33.78,
+        "endSec": 41.77,
+        "scale": 1,
+        "originX": 50,
+        "originY": 50,
+        "spotlight": null,
+        "text": "Yet even crisp prints need grandparents’ spoken stories or pencilled notes on the back to name smiling faces."
+      }
+    ]
   }
 };
