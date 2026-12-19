@@ -1,0 +1,310 @@
+{
+  "unit_id": "cie_ww1",
+  "unit_overview": {
+    "curriculum_focus": "Full Cambridge IGCSE History (0470/0977 Depth Study A) coverage across all four Focus Points (1914–1918) for 2027–2029.",
+    "disciplinary_threads": "Cause & consequence, narrative sequencing (Paper 4a 15m), multi-facet evaluation (Paper 1c 10m & Paper 4b 25m), and critical primary source analysis.",
+    "non_specialist_summary": "Twelve structured 2-session lessons calibrated against Cambridge 0470/0977 Paper 1 Sec B and Paper 4 tariffs with strictly zero SPaG marks."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "Focus 1.1: Schlieffen Plan assumptions, Belgian resistance, BEF, and Russian rapid mobilisation; Battle of the Marne, retreat to the Aisne, and Race to the Sea; Stalemate from the Swiss border to the North Sea by late 1914. (Cambridge IGCSE 0470/0977 Depth Study A — Zero SPaG marks)",
+      "discussion_question": "Why did the German Schlieffen Plan fail to win a quick victory in 1914?",
+      "discussion_guidance": "Explain why the Schlieffen Plan failed in 1914 and how the Marne and Race to the Sea created stalemate. Spec Anchor: Focus 1.1: Schlieffen Plan assumptions, Belgian resistance, BEF, and Russian rapid mobilisation; Battle of the Marne, retreat to the Aisne, and Race to the Sea; Stalemate from the Swiss border to the North Sea by late 1914.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did the German Schlieffen Plan fail to win a quick victory in 1914?",
+      "safeguarding_impartiality": "Teach Verdun, the Somme, Passchendaele, poison gas, Gallipoli, and German blockade starvation with solemn dignity and authentic ordinary soldier, colonial, female, and civilian voices.",
+      "source_context": {
+        "Source A": "Over 230,000 ancient books and manuscripts were destroyed when German troops burned parts of Leuven in August 1914. Class Discussion: How did images like Source A help Britain recruit volunteers after August 1914?",
+        "Source B": "Hundreds of thousands rushed to volunteer believing the war would finish before Christmas 1914. Class Discussion: What hopes or pressures led ordinary young men to line up in flat caps so quickly?",
+        "Source C": "King Albert I rejected Germany’s ultimatum demanding free passage through neutral Belgium. Class Discussion: Why did Germany underestimate the determination of a small neutral nation?",
+        "Source D": "Moltke suffered a nervous collapse days after ordering the retreat to the Aisne and was replaced by Erich von Falkenhayn. Class Discussion: Compare Source D with Source C: how did early delays turn into strategic defeat?",
+        "Source E": "By November 1914, over 400 miles of zig-zag earthworks stretched across northern France and Belgium. Class Discussion: Why did soldiers expect trenches to be temporary at first?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "Focus 1.2: Trench system design, no-man’s-land, mud, rats, lice, and trench foot; Machine guns, barbed wire, heavy artillery, and defence beating attack; New weapons: poison gas, tanks, flamethrowers, aircraft, and limited breakthroughs. (Cambridge IGCSE 0470/0977 Depth Study A — Zero SPaG marks)",
+      "discussion_question": "Why did defence beat attack so consistently in Western Front trenches?",
+      "discussion_guidance": "Describe trench design and daily hardship, and explain why new weapons still gave limited breakthroughs before 1918. Spec Anchor: Focus 1.2: Trench system design, no-man’s-land, mud, rats, lice, and trench foot; Machine guns, barbed wire, heavy artillery, and defence beating attack; New weapons: poison gas, tanks, flamethrowers, aircraft, and limited breakthroughs.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did defence beat attack so consistently in Western Front trenches?",
+      "safeguarding_impartiality": "Teach Verdun, the Somme, Passchendaele, poison gas, Gallipoli, and German blockade starvation with solemn dignity and authentic ordinary soldier, colonial, female, and civilian voices.",
+      "source_context": {
+        "Source A": "Officers inspected feet daily and issued whale-oil grease plus dry spare socks whenever supplies arrived. Class Discussion: Why did letters home sometimes hide the worst misery from families?",
+        "Source B": "Britain suffered tens of thousands of mustard-gas casualties after its introduction at Ypres in July 1917. Class Discussion: Why do historians treat nursing diaries alongside generals’ battle reports?",
+        "Source C": "Shrapnel shells often failed to snap heavy twisted wire before an assault. Class Discussion: Why could heavy artillery bombardment not reliably solve the wire problem?",
+        "Source D": "Only 18 of 49 Mark I tanks deployed on 15 September 1916 reached their planned starting line. Class Discussion: Would Haig be right to build hundreds more tanks despite Source D’s problems?",
+        "Source E": "Allied forces soon copied poison gas, turning it into a brutal weapon used by both sides. Class Discussion: Compare Source E with Source B: how did gas change the experience of war?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "Focus 1.3: Verdun (1916): Falkenhayn’s plan to bleed France white and French defence; Battle of the Somme (1916): Haig, creeping barrage, mass casualties, and tanks; Passchendaele (1917): Third Ypres, flooded mud, attrition, and exhaustion. (Cambridge IGCSE 0470/0977 Depth Study A — Zero SPaG marks)",
+      "discussion_question": "How costly were the great battles of attrition in 1916 and 1917?",
+      "discussion_guidance": "Compare the aims, tactics, human cost, and outcomes of Verdun (1916), the Somme (1916), and Passchendaele (1917). Spec Anchor: Focus 1.3: Verdun (1916): Falkenhayn’s plan to bleed France white and French defence; Battle of the Somme (1916): Haig, creeping barrage, mass casualties, and tanks; Passchendaele (1917): Third Ypres, flooded mud, attrition, and exhaustion.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How costly were the great battles of attrition in 1916 and 1917?",
+      "safeguarding_impartiality": "Teach Verdun, the Somme, Passchendaele, poison gas, Gallipoli, and German blockade starvation with solemn dignity and authentic ordinary soldier, colonial, female, and civilian voices.",
+      "source_context": {
+        "Source A": "Over 75% of the entire French army fought at Verdun during 1916. Class Discussion: Why did Falkenhayn miscalculate France’s willingness to bleed for Verdun?",
+        "Source B": "Shellfire smashed Flanders drainage ditches before the heaviest rains in thirty years struck. Class Discussion: Should Haig have called off Passchendaele once heavy autumn rain began?",
+        "Source C": "Critics later accused Haig of stubbornly repeating deadly frontal assaults. Class Discussion: Is it fair to judge Haig only by the 57,470 casualties on 1 July 1916?",
+        "Source D": "Designed by Edwin Lutyens, the arch stands visible for miles across former farmland. Class Discussion: How do modern memorials shape how we remember 1916 differently from military maps?",
+        "Source E": "Whole hometown streets lost dozens of sons in the same Pals battalion within minutes. Class Discussion: Compare Source E with Source C: how does a soldier’s morning contrast with a general’s diary?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "Focus 2.1: War of movement: Tannenberg, Masurian Lakes, and early Russian disasters; Brusilov Offensive (1916), supply collapse, and declining Tsarist morale; 1917 Russian Revolution and March 1918 Treaty of Brest-Litovsk. (Cambridge IGCSE 0470/0977 Depth Study A — Zero SPaG marks)",
+      "discussion_question": "Why did Russia collapse out of the First World War by March 1918?",
+      "discussion_guidance": "Explain how defeats, supply collapse, and revolution knocked Russia out of the war through the 1918 Treaty of Brest-Litovsk. Spec Anchor: Focus 2.1: War of movement: Tannenberg, Masurian Lakes, and early Russian disasters; Brusilov Offensive (1916), supply collapse, and declining Tsarist morale; 1917 Russian Revolution and March 1918 Treaty of Brest-Litovsk.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did Russia collapse out of the First World War by March 1918?",
+      "safeguarding_impartiality": "Teach Verdun, the Somme, Passchendaele, poison gas, Gallipoli, and German blockade starvation with solemn dignity and authentic ordinary soldier, colonial, female, and civilian voices.",
+      "source_context": {
+        "Source A": "Rival Russian generals Samsonov and Rennenkampf failed to coordinate support during the encirclement. Class Discussion: Compare Eastern Front open sweeps with fixed trenches in northern France.",
+        "Source B": "Nearly one-third of Russian recruits lacked working rifles during severe 1915 shortages. Class Discussion: Why did supply collapse hit Russia much harder than Britain or Germany?",
+        "Source C": "International Women’s Day marches on 23 February (8 March new calendar) ignited the uprising. Class Discussion: How did battlefield failure connect directly with protest on Petrograd streets?",
+        "Source D": "Germany demanded harsh terms knowing Russia’s army had virtually stopped fighting. Class Discussion: Did Lenin have any realistic choice besides signing Brest-Litovsk?",
+        "Source E": "Britain and France later cited Brest-Litovsk when imposing harsh terms on defeated Germany. Class Discussion: Which loss mattered more in 1918: Russian wheat or freed German soldiers?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "Focus 2.2: Gallipoli campaign (1915): Dardanelles failure, Anzac Cove, and Ottoman defence; Middle East, Arab Revolt, T. E. Lawrence, and fighting across German colonies; Contribution of Indian, African, Canadian, ANZAC, and Caribbean troops and workers. (Cambridge IGCSE 0470/0977 Depth Study A — Zero SPaG marks)",
+      "discussion_question": "How did Gallipoli, the Middle East, and imperial troops widen the Great War?",
+      "discussion_guidance": "Explain why Gallipoli failed, outline Middle Eastern and colonial campaigns, and assess imperial troops’ contributions. Spec Anchor: Focus 2.2: Gallipoli campaign (1915): Dardanelles failure, Anzac Cove, and Ottoman defence; Middle East, Arab Revolt, T. E. Lawrence, and fighting across German colonies; Contribution of Indian, African, Canadian, ANZAC, and Caribbean troops and workers.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did Gallipoli, the Middle East, and imperial troops widen the Great War?",
+      "safeguarding_impartiality": "Teach Verdun, the Somme, Passchendaele, poison gas, Gallipoli, and German blockade starvation with solemn dignity and authentic ordinary soldier, colonial, female, and civilian voices.",
+      "source_context": {
+        "Source A": "More than 11,000 Australian and New Zealand soldiers died during the eight-month campaign. Class Discussion: Why did Gallipoli shape Australian and New Zealand national memory so powerfully?",
+        "Source B": "Kemal later led Turkey’s War of Independence and became known as Atatürk. Class Discussion: Compare Source B with Source A: why do historians study Ottoman accounts alongside ANZAC diaries?",
+        "Source C": "Over 74,000 Indian soldiers died fighting for Britain across all fronts during the war. Class Discussion: Why were soldiers’ letters carefully censored by officers before posting home?",
+        "Source D": "Approximately 100,000 African carriers died during the East African campaign alone. Class Discussion: How does Source D widen our picture of who fought the Great War?",
+        "Source E": "Arab fighters later felt betrayed when secret Britain–France deals carved up the Middle East. Class Discussion: Why were guerrilla tactics better suited to desert warfare than trench charges?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "Focus 2.3: British naval blockade starving Germany of food, fuel, and raw materials; Battle of Jutland (1916): tactical draw versus strategic British sea control; German U-boats, Lusitania, unrestricted warfare, and Allied convoy system. (Cambridge IGCSE 0470/0977 Depth Study A — Zero SPaG marks)",
+      "discussion_question": "Why did British sea control matter more than winning the Battle of Jutland?",
+      "discussion_guidance": "Weigh the British naval blockade, Battle of Jutland, U-boat threats, Lusitania sinking, and convoy system. Spec Anchor: Focus 2.3: British naval blockade starving Germany of food, fuel, and raw materials; Battle of Jutland (1916): tactical draw versus strategic British sea control; German U-boats, Lusitania, unrestricted warfare, and Allied convoy system.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did British sea control matter more than winning the Battle of Jutland?",
+      "safeguarding_impartiality": "Teach Verdun, the Somme, Passchendaele, poison gas, Gallipoli, and German blockade starvation with solemn dignity and authentic ordinary soldier, colonial, female, and civilian voices.",
+      "source_context": {
+        "Source A": "Weak magazine flash protection caused British battlecruisers Queen Mary, Indefatigable, and Invincible to blow up rapidly. Class Discussion: Why did British sailors feel angry at newspapers calling Jutland a defeat?",
+        "Source B": "A famous US journalist quipped that “the German fleet assaulted its jailer, then went back to jail.” Class Discussion: Which matters more in a long war of attrition: ship counts or controlling trade lanes?",
+        "Source C": "The ship also quietly carried rifle cartridges inside its cargo hold. Class Discussion: Did carrying ammunition justify torpedoing a passenger ship without warning?",
+        "Source D": "Lloyd George personally pressed reluctant admirals to try escorted convoys. Class Discussion: Why were some senior admirals slow to adopt convoys at first?",
+        "Source E": "Two months later, the United States declared war on Germany on 6 April 1917. Class Discussion: Why did Germany’s naval gamble prove one of the war’s biggest blunders?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "Focus 3.1: DORA controls, censorship, rationing, food queues, and Zeppelin raids; Recruitment, Pals battalions, 1916 conscription, and shell crisis; Women in munitions factories, transport, farming, nursing, and 1918 vote. (Cambridge IGCSE 0470/0977 Depth Study A — Zero SPaG marks)",
+      "discussion_question": "How deeply did total war reshape daily life on the British Home Front?",
+      "discussion_guidance": "Explain how DORA, conscription, rationing, and women’s war work kept Britain fighting from 1914 to 1918. Spec Anchor: Focus 3.1: DORA controls, censorship, rationing, food queues, and Zeppelin raids; Recruitment, Pals battalions, 1916 conscription, and shell crisis; Women in munitions factories, transport, farming, nursing, and 1918 vote.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How deeply did total war reshape daily life on the British Home Front?",
+      "safeguarding_impartiality": "Teach Verdun, the Somme, Passchendaele, poison gas, Gallipoli, and German blockade starvation with solemn dignity and authentic ordinary soldier, colonial, female, and civilian voices.",
+      "source_context": {
+        "Source A": "Over 600 British women died from munitions explosions and TNT poisoning during the war. Class Discussion: Why did employers still pay women far less than men for identical shell-making jobs?",
+        "Source B": "Compulsory rationing began with sugar in January 1918 before extending to meat, butter, and jam. Class Discussion: Why did fair rationing protect British morale far better than leaving prices to rise freely?",
+        "Source C": "Critics complained DORA restricted free speech, though most citizens accepted measures as vital for victory. Class Discussion: Which DORA rule do you think ordinary people resented most?",
+        "Source D": "By 1918, British factories produced more shells each week than they had in all of 1914. Class Discussion: Compare Source D with Source A: how did ministers and factory workers rely on each other?",
+        "Source E": "The same Act finally gave the vote to all working-class men aged 21 and over. Class Discussion: Was the 1918 vote won mainly by war work or decades of pre-war suffragette protest?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "Focus 3.2: Allied naval blockade cutting imports and causing severe civilian hunger; Turnip Winter (1916–17), ersatz food, coal shortages, and civilian deaths; Wartime strikes, Spanish flu, and crumbling trust in Kaiser Wilhelm II. (Cambridge IGCSE 0470/0977 Depth Study A — Zero SPaG marks)",
+      "discussion_question": "How severely did the Allied blockade break the German Home Front?",
+      "discussion_guidance": "Explain how the Allied blockade, Turnip Winter, strikes, and Spanish flu undermined German endurance by 1918. Spec Anchor: Focus 3.2: Allied naval blockade cutting imports and causing severe civilian hunger; Turnip Winter (1916–17), ersatz food, coal shortages, and civilian deaths; Wartime strikes, Spanish flu, and crumbling trust in Kaiser Wilhelm II.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How severely did the Allied blockade break the German Home Front?",
+      "safeguarding_impartiality": "Teach Verdun, the Somme, Passchendaele, poison gas, Gallipoli, and German blockade starvation with solemn dignity and authentic ordinary soldier, colonial, female, and civilian voices.",
+      "source_context": {
+        "Source A": "Rations dropped to roughly 1,000 calories per day in urban centres—below starvation thresholds. Class Discussion: Why did German rationing fail far worse than British rationing in 1918?",
+        "Source B": "Severe malnutrition weakened German civilians across every year of the 1914–1918 war. Class Discussion: Should historians count blockade deaths as casualties of war?",
+        "Source C": "Police and troops crushed the strikes harshly, drafting ringleaders straight to front-line trenches. Class Discussion: Compare Source C with Source A: how did kitchen hunger turn into political protest?",
+        "Source D": "Hindenburg and Ludendorff blamed politicians later through the false “stab-in-the-back” myth. Class Discussion: Why did censoring bad news eventually backfire worse than telling honest truths?",
+        "Source E": "Wealthy citizens bypassed low rations through illegal rural black-market trading. Class Discussion: How did the sight of black-market wealth sharpen anger inside working-class towns?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "Focus 3.3: Posters, newspapers, official war films, and censoring battlefield casualties; Patriotic pressure, white feathers, and anti-German hostility at home; Conscientious objectors, tribunals, prison, and resistance to military service. (Cambridge IGCSE 0470/0977 Depth Study A — Zero SPaG marks)",
+      "discussion_question": "How did governments control public opinion and punish war dissent?",
+      "discussion_guidance": "Explain how propaganda, censorship, and social pressure shaped attitudes, and describe the treatment of conscientious objectors. Spec Anchor: Focus 3.3: Posters, newspapers, official war films, and censoring battlefield casualties; Patriotic pressure, white feathers, and anti-German hostility at home; Conscientious objectors, tribunals, prison, and resistance to military service.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did governments control public opinion and punish war dissent?",
+      "safeguarding_impartiality": "Teach Verdun, the Somme, Passchendaele, poison gas, Gallipoli, and German blockade starvation with solemn dignity and authentic ordinary soldier, colonial, female, and civilian voices.",
+      "source_context": {
+        "Source A": "Sixteen men were sent to Boulogne, France, where refusing orders carried the death penalty. Class Discussion: Does it take courage to refuse to fight when an entire nation calls you a coward?",
+        "Source B": "Men denied exemption were automatically handed over to the army where refusing orders became court-martial crime. Class Discussion: Compare Source B with Source A: why did governments fear letting objectors walk free?",
+        "Source C": "Nearly twenty million Britons—almost half the population—watched the film within weeks. Class Discussion: Why did some scenes in the film turn out to be staged behind front lines?",
+        "Source D": "King George V later issued small silver lapel badges so discharged wounded men could avoid harassment. Class Discussion: Why did some civilians feel entitled to police young men’s choices on the street?",
+        "Source E": "Rather than court-martialling him publicly, officials declared Sassoon suffering from shell shock. Class Discussion: Why was silencing a decorated officer harder for censors than jailing a pacifist?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "Focus 4.1: Unrestricted U-boat warfare, Lusitania outrage, and American trade ties; Zimmermann Telegram urging Mexico to attack the United States; Fresh American troops, loans, ships, and vital boost to Allied morale. (Cambridge IGCSE 0470/0977 Depth Study A — Zero SPaG marks)",
+      "discussion_question": "Why did the United States join the First World War in April 1917?",
+      "discussion_guidance": "Explain why America abandoned neutrality in April 1917 and evaluate the military and financial boost US entry gave the Allies. Spec Anchor: Focus 4.1: Unrestricted U-boat warfare, Lusitania outrage, and American trade ties; Zimmermann Telegram urging Mexico to attack the United States; Fresh American troops, loans, ships, and vital boost to Allied morale.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did the United States join the First World War in April 1917?",
+      "safeguarding_impartiality": "Teach Verdun, the Somme, Passchendaele, poison gas, Gallipoli, and German blockade starvation with solemn dignity and authentic ordinary soldier, colonial, female, and civilian voices.",
+      "source_context": {
+        "Source A": "Mexico swiftly declined Zimmermann’s unrealistic offer, lacking weapons and strength to fight the USA. Class Discussion: Why did Zimmermann foolishly admit sending the telegram publicly?",
+        "Source B": "Senate passed the war resolution 82–6 and the House 373–50 four days later. Class Discussion: Compare Source B with US trade ties: were moral ideals or economic interests stronger?",
+        "Source C": "US troops fought key engagements at Château-Thierry, Belleau Wood, and the Meuse-Argonne. Class Discussion: Why did US arrival feel just as frightening to German soldiers as to Allied joy?",
+        "Source D": "Germany received only around $27 million in US loans during the same period. Class Discussion: Was America ever truly neutral before April 1917?",
+        "Source E": "US production supplied food, lorries, horses, and steel on scales Germany could never match. Class Discussion: Compare Source E with Source C: how did supply abundance affect both armies?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "Focus 4.2: German gamble using eastern troops after Russia left the war; Early breakthroughs halted by exhausted supplies and American reinforcements; Allied Hundred Days counter-offensive combining tanks, aircraft, and artillery. (Cambridge IGCSE 0470/0977 Depth Study A — Zero SPaG marks)",
+      "discussion_question": "How did the war swing from near-German victory to Allied triumph in 1918?",
+      "discussion_guidance": "Explain why Ludendorff’s Spring Offensive stalled and how Allied combined-arms tactics won the Hundred Days. Spec Anchor: Focus 4.2: German gamble using eastern troops after Russia left the war; Early breakthroughs halted by exhausted supplies and American reinforcements; Allied Hundred Days counter-offensive combining tanks, aircraft, and artillery.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did the war swing from near-German victory to Allied triumph in 1918?",
+      "safeguarding_impartiality": "Teach Verdun, the Somme, Passchendaele, poison gas, Gallipoli, and German blockade starvation with solemn dignity and authentic ordinary soldier, colonial, female, and civilian voices.",
+      "source_context": {
+        "Source A": "Over 15,000 German soldiers surrendered on the very first day of the Battle of Amiens. Class Discussion: Compare Amiens (1918) with the first day of the Somme (1916): what had the Allies learned?",
+        "Source B": "Stormtrooper units suffered massive casualties that Germany could no longer replace. Class Discussion: Why did German leaders underestimate how worn out their own troops were?",
+        "Source C": "Britain and France recruited workers largely from Shandong province; thousands died from shells, mines, and flu. Class Discussion: Why do textbooks often forget logistics workers when explaining 1918 victory?",
+        "Source D": "Unified command placed British, French, and US armies under one coordinated strategy in spring 1918. Class Discussion: Why was appointing a single Supreme Commander so important in 1918?",
+        "Source E": "Over 500 Allied tanks assaulted German lines together on 8 August 1918. Class Discussion: Compare Source E with early 1916 tank reports: how important was learning from failure?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "Focus 4.3: Allied collapse of Bulgaria, Ottomans, and Austria-Hungary by autumn 1918; Kiel Mutiny, nationwide revolution, and abdication of Kaiser Wilhelm II; 11 November 1918 Armistice signed at Compiègne ending the First World War. (Cambridge IGCSE 0470/0977 Depth Study A — Zero SPaG marks)",
+      "discussion_question": "Why did Germany finally sign the Armistice on 11 November 1918?",
+      "discussion_guidance": "Explain the chain of collapses across Germany’s allies, the Kiel Mutiny, the Kaiser’s abdication, and the 11 November 1918 Armistice. Spec Anchor: Focus 4.3: Allied collapse of Bulgaria, Ottomans, and Austria-Hungary by autumn 1918; Kiel Mutiny, nationwide revolution, and abdication of Kaiser Wilhelm II; 11 November 1918 Armistice signed at Compiègne ending the First World War.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did Germany finally sign the Armistice on 11 November 1918?",
+      "safeguarding_impartiality": "Teach Verdun, the Somme, Passchendaele, poison gas, Gallipoli, and German blockade starvation with solemn dignity and authentic ordinary soldier, colonial, female, and civilian voices.",
+      "source_context": {
+        "Source A": "Civilian Social Democrat Friedrich Ebert immediately took charge as temporary head of government. Class Discussion: Why did generals step aside quietly to let civilian politicians sign the Armistice?",
+        "Source B": "Red sailors’ councils spread nationwide by railway within seventy-two hours. Class Discussion: Compare Source B with Russian soldiers joining 1917 protests: what similarities appear?",
+        "Source C": "Sadly, soldiers continued dying right up until 10:59 a.m. on 11 November 1918. Class Discussion: Why does Source C remind us to honour silence on Remembrance Day?",
+        "Source D": "Notice Germany signed an armistice (ceasefire), though harsh terms practically ensured total defeat. Class Discussion: Did Allied generals act wisely forcing harsh immediate military surrender?",
+        "Source E": "Germany signed the Armistice on 11 November 1918 facing uncertainty over final Allied peace terms. Class Discussion: Compare Source E with Source C: how did peace feel different across victorious and defeated nations?"
+      }
+    }
+  }
+}

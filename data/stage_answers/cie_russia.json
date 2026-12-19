@@ -1,0 +1,1290 @@
+{
+  "unit_id": "cie_russia",
+  "plain_english_verified": true,
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "prose_hash": "0feb0cdd25",
+        "prose_fp": "80087a2f",
+        "question_hash": "867bf551e6",
+        "passage": [
+          {
+            "hint": "Nicholas II & Tsarist",
+            "bullet": "In 1905, Tsar Nicholas II enforced Tsarist autocracy across Russia without an elected parliament."
+          },
+          {
+            "hint": "1894–1905",
+            "bullet": "He believed God had chosen him to rule, refusing to share power with ministers or voters."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Across a vast empire of frozen tundra, steppes, and slow dirt roads, weak railways made governing hard."
+          }
+        ],
+        "answer_summary": "Nicholas II ruled without a parliament, enforcing obedience through the Okhrana, censorship, Cossacks, and Siberian exile."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "5c621ba918",
+        "prose_fp": "fc4d9322",
+        "question_hash": "972ef2af8e",
+        "passage": [
+          {
+            "hint": "Peasants & the Countryside",
+            "bullet": "Around four-fifths of Russia’s population were peasants living in crowded villages run by the mir commune."
+          },
+          {
+            "hint": "1900–1905",
+            "bullet": "Although serfdom had ended in 1861, freed families still paid heavy redemption taxes for small, scattered strips"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Most still farmed with wooden ploughs and suffered periodic famines."
+          }
+        ],
+        "answer_summary": "Over eighty per cent of Russians were peasants trapped by land shortages, redemption payments, outdated tools, and famine."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "4f44252618",
+        "prose_fp": "321239f5",
+        "question_hash": "83af494fab",
+        "passage": [
+          {
+            "hint": "Industrial Workers & City",
+            "bullet": "Late-nineteenth-century ministers expanded mines, railways, and steelworks to catch up with Western Europe."
+          },
+          {
+            "hint": "1890–1905",
+            "bullet": "Millions of peasants crowded into fast-growing industrial towns such as St Petersburg and Moscow."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Inside giant metal plants like Putilov, industrial workers laboured eleven hours a day for tiny wages under harsh"
+          }
+        ],
+        "answer_summary": "Urban workers endured eleven-hour shifts, banned unions, low pay, and overcrowded barracks, turning big factories into centres of protest."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "42e5a79577",
+        "prose_fp": "0454fadb",
+        "question_hash": "839c488734",
+        "passage": [
+          {
+            "hint": "Middle Classes & Ethnic",
+            "bullet": "Russia’s small but rising middle classes resented having no voice in law-making under Tsarist rule in 1905."
+          },
+          {
+            "hint": "1894–1905",
+            "bullet": "They wanted civil liberties, an elected parliament, and honest government instead of corrupt nobles."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Watching Britain and France prosper strengthened their call for modern reform."
+          }
+        ],
+        "answer_summary": "Middle classes demanded a parliament, while non-Russian peoples suffered Russification and Jewish communities endured pogroms."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "d54d66cb46",
+        "prose_fp": "90103b8f",
+        "question_hash": "7994353521",
+        "passage": [
+          {
+            "hint": "Liberals, SRs, Mensheviks &",
+            "bullet": "Moderate Liberals wanted peaceful change, giving Russia a parliament without revolution."
+          },
+          {
+            "hint": "1898–1905",
+            "bullet": "By contrast, the Social Revolutionaries looked to the countryside, demanding landlords’ estates be handed to peasants."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Radical SR groups even carried out political assassinations against hated ministers."
+          }
+        ],
+        "answer_summary": "Liberals sought reform, SRs backed peasant land seizures, Mensheviks favoured a mass party, and Lenin’s Bolsheviks plotted a disciplined takeover."
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "prose_hash": "ebc7dfb1a8",
+        "prose_fp": "3fa116a5",
+        "question_hash": "a1bddd29f5",
+        "passage": [
+          {
+            "hint": "Russo-Japanese War & Bloody",
+            "bullet": "In 1904, Nicholas II hoped a short, victorious war against Japan would unite Russia."
+          },
+          {
+            "hint": "1904–Jan 1905",
+            "bullet": "Instead, modern Japanese forces crushed Russia’s army and sank its Baltic fleet at Tsushima."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Wartime shortages drove up food prices in St Petersburg and exposed how badly the Tsar’s ministers ran"
+          }
+        ],
+        "answer_summary": "Defeat in the Russo-Japanese War and the Bloody Sunday shooting of peaceful petitioners destroyed ordinary Russians’ faith in the Tsar."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "0a40ee4f1c",
+        "prose_fp": "5222cdcd",
+        "question_hash": "478fae4b53",
+        "passage": [
+          {
+            "hint": "The 1905 Revolution &",
+            "bullet": "After Bloody Sunday, waves of strikes swept factories, railways, and universities."
+          },
+          {
+            "hint": "Feb–Oct 1905",
+            "bullet": "Peasants seized noble estates and burned tax offices, while national minorities demanded independence."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "In June 1905, sailors aboard the battleship Potemkin mutinied in the Black Sea, proving the armed forces were"
+          }
+        ],
+        "answer_summary": "Peasant seizures, the Potemkin mutiny, a national general strike, and the St Petersburg Soviet brought the empire to a standstill."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "e7dee6c1a9",
+        "prose_fp": "a25e1d18",
+        "question_hash": "b8996e69ea",
+        "passage": [
+          {
+            "hint": "The October Manifesto &",
+            "bullet": "Advised by Sergei Witte, Nicholas II signed the October Manifesto in October 1905."
+          },
+          {
+            "hint": "Oct 1905–Apr 1906",
+            "bullet": "It promised civil liberties and an elected parliament called the State Duma."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "This promise satisfied moderate Liberals and split them away from angry workers."
+          }
+        ],
+        "answer_summary": "The October Manifesto won over Liberals with a Duma, while the 1906 Fundamental Laws restored the Tsar’s supreme power."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "70f8129ba9",
+        "prose_fp": "efafba21",
+        "question_hash": "19be8279cd",
+        "passage": [
+          {
+            "hint": "The Four Dumas &",
+            "bullet": "Nicholas dissolved the First and Second Dumas within months because deputies demanded land reform and real authority."
+          },
+          {
+            "hint": "1906–1911",
+            "bullet": "Between 1906 and 1911, Prime Minister Pyotr Stolypin rewrote Russia’s voting rules so wealthy nobles dominated the Third"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Even so, those conservative parliaments passed modest improvements in schooling and worker insurance."
+          }
+        ],
+        "answer_summary": "Stolypin rigged Duma voting, enforced suppression hanging over 1,100 rebels, and backed private farms for loyal kulaks."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "76cd4b0059",
+        "prose_fp": "4dd3781e",
+        "question_hash": "76476b2d4d",
+        "passage": [
+          {
+            "hint": "Lena Goldfields & Russia",
+            "bullet": "In 1911, a revolutionary gunman assassinated Stolypin at a Kyiv opera house, ending Russia’s boldest reform push."
+          },
+          {
+            "hint": "1911–1914",
+            "bullet": "Although heavy industry grew quickly and harvests improved for several years, most peasants remained too poor to afford"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "In April 1912, troops shot dead over 200 striking Siberian miners at the Lena Goldfields massacre."
+          }
+        ],
+        "answer_summary": "After Stolypin’s 1911 murder, the 1912 Lena Goldfields massacre sparked a surging wave of urban strikes right up to 1914."
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "prose_hash": "fc21dcb808",
+        "prose_fp": "c9959960",
+        "question_hash": "9d10a04dfb",
+        "passage": [
+          {
+            "hint": "Military Defeats & Economic",
+            "bullet": "Russia entered the First World War poorly equipped against Germany’s modern army."
+          },
+          {
+            "hint": "1914–1916",
+            "bullet": "Catastrophic defeats at Tannenberg and the Masurian Lakes killed or captured hundreds of thousands of troops within weeks."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "By 1915, severe shell shortages and missing boots forced unarmed recruits to wait behind the line to pick"
+          }
+        ],
+        "answer_summary": "Early defeats, shell shortages, collapsing railways, runaway inflation, and empty bread shops pushed soldiers and families past breaking point."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "8171ca89fa",
+        "prose_fp": "d936a506",
+        "question_hash": "73c3f29573",
+        "passage": [
+          {
+            "hint": "Nicholas at the Front",
+            "bullet": "In August 1915, Nicholas II made a fatal mistake by taking personal command of the army"
+          },
+          {
+            "hint": "Aug 1915–Dec 1916",
+            "bullet": "From then on, citizens blamed the Tsar directly for every battlefield retreat and casualty."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Meanwhile, he left governing Petrograd to his German-born wife, Tsarina Alexandra, whom suspicious Russians distrusted as a possible"
+          }
+        ],
+        "answer_summary": "Commanding the army linked Nicholas to defeat, while Alexandra and Rasputin ruined government trust through “ministerial leapfrog”."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "8e2bf01854",
+        "prose_fp": "8eaf105c",
+        "question_hash": "800080f5ef",
+        "passage": [
+          {
+            "hint": "International Women’s Day &",
+            "bullet": "The winter of 1916–17 brought bitter minus-twenty temperatures, silent factories lacking coal, and hours-long bread queues across Petrograd."
+          },
+          {
+            "hint": "8 Mar 1917",
+            "bullet": "On 8 March 1917, angry textile workers marked International Women’s Day by walking out of mills and demanding"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Within two days, over 200,000 strikers swarmed Nevsky Prospekt singing revolutionary songs."
+          }
+        ],
+        "answer_summary": "Women textile workers sparked a 200,000-strong general strike across Petrograd, turning bread anger into anti-Tsarist revolution."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "78d5dff1d9",
+        "prose_fp": "8325da52",
+        "question_hash": "0c59688e0a",
+        "passage": [
+          {
+            "hint": "The Petrograd Garrison Mutiny",
+            "bullet": "On 11 March, some soldiers opened fire, killing dozens of protesters in cold snow."
+          },
+          {
+            "hint": "12 Mar 1917",
+            "bullet": "Yet the Petrograd garrison consisted mostly of fresh peasant recruits who hated the war and sympathised with starving"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Overnight, soldiers in the Volynsky regiment refused to shoot their own people again."
+          }
+        ],
+        "answer_summary": "Fresh peasant recruits refused to fire on hungry crowds, armed factory workers, and left the Tsar defenceless inside Petrograd."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "4f0951eb7b",
+        "prose_fp": "f04b18db",
+        "question_hash": "9d68c0a598",
+        "passage": [
+          {
+            "hint": "The Abdication of Nicholas",
+            "bullet": "Trying to return by train to Petrograd, Nicholas found rebellious railway workers blocking the tracks at Pskov."
+          },
+          {
+            "hint": "15 Mar 1917",
+            "bullet": "Senior generals who had stayed loyal in 1905 now telegraphed urging him to step down to save Russia’s"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Duma politicians warned that no one left in the empire would fight for the crown."
+          }
+        ],
+        "answer_summary": "Blocked on his train at Pskov and abandoned by generals, Nicholas II abdicated on 15 March 1917, ending Romanov autocracy."
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "prose_hash": "e264b7d1c6",
+        "prose_fp": "4666f27b",
+        "question_hash": "7ec691e1eb",
+        "passage": [
+          {
+            "hint": "Dual Power & Order",
+            "bullet": "After Nicholas II abdicated, two rival bodies shared authority in Petrograd, a clumsy arrangement called Dual Power."
+          },
+          {
+            "hint": "Mar 1917",
+            "bullet": "Former Duma politicians formed the temporary Provisional Government to prepare elections for a Constituent Assembly."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Yet it was unelected and quickly granted free speech and freed political prisoners, helping its own critics organise."
+          }
+        ],
+        "answer_summary": "The unelected Provisional Government had responsibility without full control, while Soviet Order No. 1 handed military obedience to elected councils."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "3fb67d5c8f",
+        "prose_fp": "7626698a",
+        "question_hash": "21b2e7cbff",
+        "passage": [
+          {
+            "hint": "Continuing the War &",
+            "bullet": "Provisional Government ministers insisted on war continuation because Britain and France demanded Russia honour Allied loans."
+          },
+          {
+            "hint": "Mar–Jun 1917",
+            "bullet": "In June 1917, War Minister Alexander Kerensky launched a fresh offensive that collapsed with massive casualties."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Soldiers deserted in droves, tearing up railway carriages to go home."
+          }
+        ],
+        "answer_summary": "War continuation through the failed June offensive and land delays drove soldiers, peasants, and workers away from the government."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "061850e54e",
+        "prose_fp": "759ac52b",
+        "question_hash": "627673c8a3",
+        "passage": [
+          {
+            "hint": "Lenin’s Return &",
+            "bullet": "Germany helped exiled Bolshevik leader Vladimir Lenin return through Europe in a sealed train, hoping he would disrupt"
+          },
+          {
+            "hint": "Apr 1917",
+            "bullet": "Arriving in Petrograd in April 1917, Lenin shocked even his own followers by publishing his radical April Theses."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Unlike Mensheviks and SRs who cooperated with ministers, Lenin demanded an immediate second revolution transferring “ All Power"
+          }
+        ],
+        "answer_summary": "Lenin refused cooperation with the Provisional Government and promised “Peace, Bread, Land” plus “All Power to the Soviets”."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "93859487d6",
+        "prose_fp": "9035a8b8",
+        "question_hash": "e2d48b87e0",
+        "passage": [
+          {
+            "hint": "The July Days Setback",
+            "bullet": "After Kerensky’s failed June offensive, furious sailors, soldiers, and workers staged three days of armed demonstrations in Petrograd"
+          },
+          {
+            "hint": "Jul 1917",
+            "bullet": "Rioters demanded the Soviet seize power immediately, but Lenin hesitated, judging the timing premature before countrywide support existed."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Loyal troops quickly dispersed the crowds, leaving hundreds dead or wounded."
+          }
+        ],
+        "answer_summary": "Failed July demonstrations led to crackdowns on Pravda, Trotsky’s arrest, and Lenin fleeing to Finland disguised."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "5811eb5e00",
+        "prose_fp": "fd6f0b72",
+        "question_hash": "8530bd62e1",
+        "passage": [
+          {
+            "hint": "The Kornilov Affair &",
+            "bullet": "In late August 1917, army commander General Kornilov marched troops toward Petrograd aiming to crush the Soviet"
+          },
+          {
+            "hint": "Aug–Sep 1917",
+            "bullet": "Desperate to defend the capital, Kerensky freed jailed Bolsheviks and issued thousands of rifles to factory workers forming"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Railway workers sabotaged Kornilov’s tracks while Bolshevik agitators persuaded his soldiers to stand down without firing a shot."
+          }
+        ],
+        "answer_summary": "Surging Bolshevik support and arming Red Guards against Kornilov humiliated Kerensky and won Soviet majorities."
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "prose_hash": "4176622b55",
+        "prose_fp": "a4ee566e",
+        "question_hash": "17eef08a69",
+        "passage": [
+          {
+            "hint": "Trotsky, the MRC &",
+            "bullet": "Convinced the Provisional Government was weak, Lenin urged an immediate coup, while Leon Trotsky planned every detail"
+          },
+          {
+            "hint": "Oct–Nov 1917",
+            "bullet": "On the night of 6–7 November 1917, disciplined Red Guards quietly seized Petrograd’s bridges, railway stations, telephone exchanges"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Next evening, the cruiser Aurora fired a blank shot and Red Guards stormed the Winter Palace, defended mostly"
+          }
+        ],
+        "answer_summary": "Trotsky’s MRC captured key communications overnight before storming the weakly defended Winter Palace on 7 November 1917."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "6850516a1f",
+        "prose_fp": "f02ae27d",
+        "question_hash": "9c9311326a",
+        "passage": [
+          {
+            "hint": "Sovnarkom, Early Decrees &",
+            "bullet": "Lenin formed a new Bolshevik cabinet called Sovnarkom, ruling by decree without waiting for elections."
+          },
+          {
+            "hint": "Nov–Dec 1917",
+            "bullet": "Early decrees fulfilled his slogans."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "The Decree on Land legalised peasant seizures of noble estates."
+          }
+        ],
+        "answer_summary": "Sovnarkom passed popular land, peace, and workers’ decrees while the new Cheka secret police silenced political rivals."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "7330a89f96",
+        "prose_fp": "d534666a",
+        "question_hash": "da8e704332",
+        "passage": [
+          {
+            "hint": "Closing the Constituent Assembly",
+            "bullet": "Promised free elections for Russia’s Constituent Assembly finally went ahead in November 1917."
+          },
+          {
+            "hint": "Jan 1918",
+            "bullet": "Peasants voted overwhelmingly for the Social Revolutionaries, giving the SRs around 370 seats out of 707."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "By contrast, the Bolsheviks won only about 175 seats, mostly in industrial towns and army units."
+          }
+        ],
+        "answer_summary": "When SRs won a clear majority, Lenin forced the closure of the Constituent Assembly after just one day."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "5b235115a2",
+        "prose_fp": "b186cb0b",
+        "question_hash": "be8fe98b30",
+        "passage": [
+          {
+            "hint": "The Treaty of Brest-Litovsk",
+            "bullet": "Keeping his peace promise proved agonising."
+          },
+          {
+            "hint": "Mar 1918",
+            "bullet": "Germany demanded huge territories in exchange for ending the war, and Trotsky stalled talks hoping revolution would break"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "When German armies resumed advancing unchecked, Lenin forced his furious comrades to sign the Treaty of Brest-Litovsk"
+          }
+        ],
+        "answer_summary": "Brest-Litovsk surrendered huge western lands, grain, coal, and people—yet bought Lenin breathing space to survive."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "2dac4dad39",
+        "prose_fp": "064eb862",
+        "question_hash": "852608c390",
+        "passage": [
+          {
+            "hint": "Opposition & the Capital",
+            "bullet": "Humiliating terms at Brest-Litovsk outraged patriotic army officers, monarchists, Liberals, and even former Left SR allies, who resigned"
+          },
+          {
+            "hint": "Spring 1918",
+            "bullet": "Western Allies felt betrayed after Russia left the war against Germany and worried about their unpaid wartime loans."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Fearing German troops were too close to Petrograd, Lenin moved the capital inland to Moscow inside the walled"
+          }
+        ],
+        "answer_summary": "Anger over Brest-Litovsk and the closed assembly united domestic and foreign foes as Lenin relocated Russia’s capital to Moscow."
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "prose_hash": "da1ade00d5",
+        "prose_fp": "08a7cfce",
+        "question_hash": "84701f6d26",
+        "passage": [
+          {
+            "hint": "Reds, Whites, Greens &",
+            "bullet": "In the Civil War of mid-1918, Reds versus Whites and Greens tore Russia apart."
+          },
+          {
+            "hint": "1918–1920",
+            "bullet": "Anti-Bolshevik White officers attacked from Siberia, Ukraine, and Estonia."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Independent peasant Green armies fought both sides to protect their villages."
+          }
+        ],
+        "answer_summary": "In Reds versus Whites, united Reds held Moscow and railways while divided Whites mistreated peasants and relied on foreign aid."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "6411e8829f",
+        "prose_fp": "5fe723da",
+        "question_hash": "c24a444157",
+        "passage": [
+          {
+            "hint": "Trotsky’s Red Army &",
+            "bullet": "Leon Trotsky forged an iron-disciplined Red Army of five million troops."
+          },
+          {
+            "hint": "1918–1920",
+            "bullet": "Living aboard an armoured train, he raced from front to front."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "He brought back former Tsarist officers for skill, placing political commissars beside them and holding their families hostage"
+          }
+        ],
+        "answer_summary": "Trotsky built a disciplined Red Army from an armoured train while Cheka Red Terror crushed internal dissent and executed the Romanovs."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "c3666700c8",
+        "prose_fp": "dbbc3999",
+        "question_hash": "6731b11a9c",
+        "passage": [
+          {
+            "hint": "War Communism, Grain Requisitioning",
+            "bullet": "To win the war, Lenin introduced War Communism: the state seized all large factories, banned private trade, imposed"
+          },
+          {
+            "hint": "1918–1921",
+            "bullet": "Armed Cheka squads carried out forced grain requisitioning, stripping peasant barns to feed cities and the Red Army."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Furious peasants responded by planting only enough crops to feed themselves, refusing to hand over surplus grain."
+          }
+        ],
+        "answer_summary": "War Communism seized factories and grain, destroying peasant incentives and worsening the 1921 famine that killed around five million people."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "34f06aa0c4",
+        "prose_fp": "9ba3c8a0",
+        "question_hash": "a5f3e9c874",
+        "passage": [
+          {
+            "hint": "The Kronstadt Mutiny",
+            "bullet": "In March 1921, sailors at the island naval fortress of Kronstadt, once hailed as the “pride and glory”"
+          },
+          {
+            "hint": "Mar 1921",
+            "bullet": "They demanded free speech, secret Soviet elections without Communist monopoly, an end to grain requisitioning, and fairer peasant"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Trotsky ordered Red Army units to attack across the frozen Gulf of Finland ice, crushing the rebellion"
+          }
+        ],
+        "answer_summary": "When loyal Kronstadt sailors demanded freer Soviets and less grain terror, Trotsky crushed them—yet Lenin realised he had to retreat."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "9170e7f7f7",
+        "prose_fp": "c6f2f6d3",
+        "question_hash": "80a4cb42d4",
+        "passage": [
+          {
+            "hint": "The New Economic Policy",
+            "bullet": "At the March 1921 Party Congress, Lenin introduced the New Economic Policy, describing it as “one step backwards"
+          },
+          {
+            "hint": "1921–1924",
+            "bullet": "Grain requisitioning ended; peasants paid a fixed tax and could sell spare grain for profit."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Small shops, workshops, and private traders called Nepmen reopened markets, though the state kept coal, steel, railways"
+          }
+        ],
+        "answer_summary": "The NEP brought partial recovery in markets and harvests while keeping heavy industry Communist; the USSR formed in 1922."
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "prose_hash": "b853837b5a",
+        "prose_fp": "75607201",
+        "question_hash": "a974c89adb",
+        "passage": [
+          {
+            "hint": "Lenin’s Testament &",
+            "bullet": "Before his death in January 1924, Lenin wrote a private letter, Lenin’s Testament, warning that Stalin had gathered"
+          },
+          {
+            "hint": "1922–Jan 1924",
+            "bullet": "Yet because the letter also criticised Trotsky, Zinoviev, Kamenev, and Bukharin, rival leaders agreed not to publish it"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Stalin swiftly posed as Lenin’s closest disciple."
+          }
+        ],
+        "answer_summary": "Rivals kept Lenin’s Testament secret to shield themselves, while Stalin posed as chief mourner at Lenin’s funeral as Trotsky missed it."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "9a037334d5",
+        "prose_fp": "d27f1166",
+        "question_hash": "c71c0299d0",
+        "passage": [
+          {
+            "hint": "Stalin’s Power as General",
+            "bullet": "Ambitious rivals mocked Stalin as a dull bureaucrat, overlooking his appointment in 1922 as General Secretary"
+          },
+          {
+            "hint": "1922–1926",
+            "bullet": "That role gave him control over hiring, promoting, transferring, and expelling party officials across every city and republic"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Through the “Lenin Enrolment”, Stalin flooded the party with thousands of young, poorly educated workers grateful to him"
+          }
+        ],
+        "answer_summary": "As General Secretary, Stalin packed party congresses with loyal appointees who owed their careers to him, guaranteeing majorities."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "c9413a54a8",
+        "prose_fp": "7bdaafd9",
+        "question_hash": "7e24b4eaba",
+        "passage": [
+          {
+            "hint": "Socialism in One Country",
+            "bullet": "Trotsky championed Permanent Revolution, arguing the USSR could only survive if Communism spread quickly across wealthy industrial Europe."
+          },
+          {
+            "hint": "1924–1927",
+            "bullet": "Exhausted after years of world war, civil war, and famine, many Russians feared Trotsky’s ideas meant endless foreign"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Stalin offered a rival slogan, Socialism in One Country versus Permanent Revolution."
+          }
+        ],
+        "answer_summary": "Exhausted Soviets backed Socialism in One Country versus Trotsky’s risky Permanent Revolution."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "98c50db0a2",
+        "prose_fp": "82733d33",
+        "question_hash": "73b1df029f",
+        "passage": [
+          {
+            "hint": "Defeating Trotsky, Zinoviev &",
+            "bullet": "First, Stalin allied with Left rivals Lev Kamenev and Grigory Zinoviev to attack Trotsky as a “Menshevik” newcomer"
+          },
+          {
+            "hint": "1924–1927",
+            "bullet": "By 1925, Trotsky lost his post as War Commissar, stripping away any chance of using the Red Army"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Once Trotsky was weakened, Stalin immediately switched sides to join Right leader Nikolai Bukharin, backing the NEP"
+          }
+        ],
+        "answer_summary": "Stalin first teamed with Zinoviev and Kamenev against Trotsky, then joined Bukharin to expel the entire Left Opposition by 1927."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "33eb2237d2",
+        "prose_fp": "c8a186ac",
+        "question_hash": "a46d9f39c8",
+        "passage": [
+          {
+            "hint": "Removing Bukharin & Total",
+            "bullet": "With the Left defeated, Stalin suddenly flipped again in 1928."
+          },
+          {
+            "hint": "1928–1929",
+            "bullet": "Pointing to falling grain deliveries and threats of foreign war, he abandoned the NEP and demanded rapid collectivisation"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Nikolai Bukharin and his Right allies protested furiously that peasants would be crushed."
+          }
+        ],
+        "answer_summary": "Flipping against the NEP let Stalin expel Bukharin, exile Trotsky, and dominate the Politburo by 1929."
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "prose_hash": "3e7d3e6260",
+        "prose_fp": "728b8759",
+        "question_hash": "89cb114230",
+        "passage": [
+          {
+            "hint": "Kirov’s Assassination &",
+            "bullet": "By 1934, Stalin’s harsh policies had bred quiet resentment even inside the Communist Party."
+          },
+          {
+            "hint": "Dec 1934–1936",
+            "bullet": "At the Seventeenth Party Congress, popular Leningrad leader Sergei Kirov reportedly received more approval votes than Stalin."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "On 1 December 1934, a lone gunman shot Kirov dead outside his office."
+          }
+        ],
+        "answer_summary": "Kirov’s December 1934 assassination handed Stalin the excuse to blame imaginary plots and launch sweeping Great Purges."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "6984dc62dd",
+        "prose_fp": "7a78f2bd",
+        "question_hash": "9f17e08080",
+        "passage": [
+          {
+            "hint": "Moscow Show Trials &",
+            "bullet": "Stalin staged three Moscow Show Trials in 1936, 1937, and 1938."
+          },
+          {
+            "hint": "1936–1938",
+            "bullet": "Former Lenin-era comrades faced foreign journalists."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "They confessed to false plots of treason, sabotage, and spying for Trotsky or Nazi Germany."
+          }
+        ],
+        "answer_summary": "Staged trials forced the removal of Old Bolsheviks including Zinoviev, Kamenev, and Bukharin."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "2d7554b70c",
+        "prose_fp": "cdcac4d5",
+        "question_hash": "8f490629f3",
+        "passage": [
+          {
+            "hint": "Purge of the Red",
+            "bullet": "Terrified that army officers might stage a coup, Stalin purged the armed forces in 1937–38."
+          },
+          {
+            "hint": "1937–1938",
+            "bullet": "Brilliant commander Marshal Tukhachevsky was tortured into signing a blood-stained confession and shot alongside top generals."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Three of the USSR’s five Marshals, nearly all naval admirals, and roughly 35,000 officers were arrested, imprisoned"
+          }
+        ],
+        "answer_summary": "Executing Marshal Tukhachevsky and purging roughly 35,000 officers left the Red Army dangerously inexperienced before WWII."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "adfa2c48ae",
+        "prose_fp": "517cc9ed",
+        "question_hash": "b3d628e4a8",
+        "passage": [
+          {
+            "hint": "Yezhov, NKVD Arrests &",
+            "bullet": "Under ruthless chief Nikolai Yezhov, the NKVD enforced fixed regional arrest quotas, detaining thousands whether guilty or innocent."
+          },
+          {
+            "hint": "1936–1939",
+            "bullet": "Citizens dreaded the midnight knock on apartment doors."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Neighbours, teachers, engineers, and factory clerks were arrested merely for telling a joke or meeting a foreigner."
+          }
+        ],
+        "answer_summary": "Yezhov’s NKVD enforced arrest quotas that shot over 700,000 people in 1937–38 and filled daily life with paranoia and informers."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "0b5fc58686",
+        "prose_fp": "46a8fb34",
+        "question_hash": "7cdcd8bb2a",
+        "passage": [
+          {
+            "hint": "Forced Labour Inside",
+            "bullet": "Victims sentenced to ten or twenty years vanished into the Gulag, a vast network of forced-labour camps sprawling"
+          },
+          {
+            "hint": "1930–1941",
+            "bullet": "Guarded by barbed wire, watchtowers, and sub-zero wilderness, inmates dug gold, felled timber, mined coal, and built canals"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Starvation rations, rotting clothing, cruel guards, and brutal frostbite turned camps into slow death sentences for immense numbers"
+          }
+        ],
+        "answer_summary": "Millions endured starvation, arctic cold, and lethal toil digging mines and canals inside Siberia’s Gulag network."
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "prose_hash": "12ece896fe",
+        "prose_fp": "f46610a0",
+        "question_hash": "c6aaa625db",
+        "passage": [
+          {
+            "hint": "The Cult of Personality",
+            "bullet": "Every day, Soviet citizens saw Stalin hailed as the “Sun of Humanity”, “Great Architect”, and “Father of Nations”."
+          },
+          {
+            "hint": "1929–1941",
+            "bullet": "Giant portraits draped factories, cities like Stalingrad bore his name, and parades erupted in timed applause, nobody dared"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "This deliberate cult of personality turned a cautious leader into an infallible hero."
+          }
+        ],
+        "answer_summary": "Non-stop praise, giant portraits, rewritten textbooks, and airbrushed photos turned Stalin into an all-wise, unchallengeable legend."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "65a7aa6aa1",
+        "prose_fp": "4f911a27",
+        "question_hash": "403b11de40",
+        "passage": [
+          {
+            "hint": "Socialist Realism & Censorship",
+            "bullet": "The state banned experimental 1920s modern art and enforced one compulsory style: Socialist Realism."
+          },
+          {
+            "hint": "1932–1941",
+            "bullet": "Books, films, and posters had to be simple and cheerful."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "They showed smiling peasants, heroic factory workers, and Stalin guiding them all."
+          }
+        ],
+        "answer_summary": "Socialist Realism and Glavlit censorship forced optimistic art while Shostakovich and Akhmatova lived in fear."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "0b706ef748",
+        "prose_fp": "0c96f54b",
+        "question_hash": "b1a426369a",
+        "passage": [
+          {
+            "hint": "Schools, Young Pioneers &",
+            "bullet": "Stalin reversed relaxed 1920s classroom freedom, restoring strict discipline, uniforms, formal exams, and daily praise of the leader."
+          },
+          {
+            "hint": "1929–1941",
+            "bullet": "Literacy soared past eighty per cent across the USSR, yet textbooks taught strictly Stalinist history and praised loyalty"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Outside class, children joined the Young Pioneers wearing red neckerchiefs for camping, sports, and singing patriotic songs."
+          }
+        ],
+        "answer_summary": "Strict schools expanded literacy while Young Pioneers and Komsomol trained youths in obedience, energy, and party loyalty."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "bcd2d4292b",
+        "prose_fp": "caf295d4",
+        "question_hash": "35d40a8eaa",
+        "passage": [
+          {
+            "hint": "Attacking Religion &",
+            "bullet": "Communism rejected religion as an “opium” distracting workers from revolution, so Stalin launched brutal campaigns against the Russian"
+          },
+          {
+            "hint": "1929–1941",
+            "bullet": "Militants from the League of the Militant Godless smashed bells, confiscated treasures, closed thousands of places of worship"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "In December 1931, engineers famously dynamited Moscow’s huge Cathedral of Christ the Saviour to make space"
+          }
+        ],
+        "answer_summary": "Thousands of churches, mosques, and synagogues were shut or blasted, though over half of citizens still quietly kept religious faith."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "d917d64ec3",
+        "prose_fp": "66a32e53",
+        "question_hash": "ca90fdb290",
+        "passage": [
+          {
+            "hint": "The 1936 Soviet Constitution",
+            "bullet": "In December 1936, Stalin unveiled the 1936 Soviet Constitution, staging democratic promises versus a harsh one-party dictatorship."
+          },
+          {
+            "hint": "Dec 1936",
+            "bullet": "On paper it promised free speech, free press, religious freedom, secret ballots, equal rights for women and ethnic"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Reality mocked every promise."
+          }
+        ],
+        "answer_summary": "The 1936 Constitution offered democratic promises versus one-party dictatorship and peak NKVD terror."
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "prose_hash": "748290550f",
+        "prose_fp": "7de58d33",
+        "question_hash": "2df0523e40",
+        "passage": [
+          {
+            "hint": "Why Stalin Forced Collectivisation",
+            "bullet": "By 1927–28, sharp grain crises alarmed Stalin, pushing him into collectivisation by 1929."
+          },
+          {
+            "hint": "1927–1929",
+            "bullet": "Peasants refused to sell grain at low state prices when shops lacked tools and clothes to buy."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Stalin feared hungry industrial cities would stall his Five-Year Plans, and believed exporting grain abroad was the only"
+          }
+        ],
+        "answer_summary": "Grain crises, feeding cities, buying foreign machinery, and crushing private farming drove kolkhoz farms."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "c635216ed8",
+        "prose_fp": "7deaff05",
+        "question_hash": "a579d6c5c0",
+        "passage": [
+          {
+            "hint": "Dekulakisation & Terror",
+            "bullet": "In December 1929, Stalin vowed to destroy the kulaks as a class."
+          },
+          {
+            "hint": "1929–1931",
+            "bullet": "Armed squads of urban workers and OGPU police marched into villages enforcing dekulakisation."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Anyone labelled a rich peasant, even families owning merely two cows or hiring a neighbour, had land, homes"
+          }
+        ],
+        "answer_summary": "Armed squads evicted, shot, or deported millions labelled “kulaks” to Siberia, destroying rural leadership and farming skill."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "b80672ae6f",
+        "prose_fp": "eb8626d5",
+        "question_hash": "91f580ce5c",
+        "passage": [
+          {
+            "hint": "Kolkhoz Collective Farms &",
+            "bullet": "Forced into huge kolkhoz farms, peasants lost control of their own land, horses, and harvest."
+          },
+          {
+            "hint": "1929–1932",
+            "bullet": "Party managers took crops straight for the state at rock-bottom prices, leaving villagers paid pitiful “workday” shares only"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Tractors promised by Moscow remained scarce, while Motor Tractor Stations charged heavy grain fees."
+          }
+        ],
+        "answer_summary": "Outraged peasants fought back and slaughtered nearly half the USSR’s livestock rather than hand animals over to kolkhoz bosses."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "ca2630ab0d",
+        "prose_fp": "66ee7f66",
+        "question_hash": "847e49bcec",
+        "passage": [
+          {
+            "hint": "The Holodomor & Catastrophic",
+            "bullet": "Poor harvests followed chaos and lost horses, yet Stalin refused to cut state grain quotas."
+          },
+          {
+            "hint": "1932–1933",
+            "bullet": "Armed brigades searched huts with iron rods, confiscating even seed grain and hidden crumbs."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "A terrible famine swept southern Russia, the Volga, Kazakhstan, and above all Ukraine."
+          }
+        ],
+        "answer_summary": "Unrelenting grain seizures and sealed borders caused catastrophic famine across Ukraine, Kazakhstan, and southern Russia."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "093b5291e0",
+        "prose_fp": "d16e317c",
+        "question_hash": "3eafe7fd35",
+        "passage": [
+          {
+            "hint": "Collectivisation’s Economic & Human",
+            "bullet": "Stalin ruthlessly crushed peasant independence forever."
+          },
+          {
+            "hint": "1934–1941",
+            "bullet": "By 1939, over 95 per cent of Soviet farmland lay inside collective or state farms under firm party"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "State grain procurement doubled compared with 1928, feeding urban workers and funding foreign machinery, while millions of displaced"
+          }
+        ],
+        "answer_summary": "Collectivisation boosted state grain exports and city labour—at the horrific price of millions dead, ruined herds, and lasting low yields."
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "prose_hash": "5c74e8077f",
+        "prose_fp": "e60cf513",
+        "question_hash": "48216ed1b3",
+        "passage": [
+          {
+            "hint": "Gosplan & the Three",
+            "bullet": "Stalin warned that unless the USSR modernised in ten years, hostile capitalist nations would crush it."
+          },
+          {
+            "hint": "1928–1941",
+            "bullet": "Central planners at Gosplan set staggering five-year targets for every mine, railway, and factory, focusing first on heavy"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "The First Five-Year Plan focused on coal, iron, steel, oil, and electricity."
+          }
+        ],
+        "answer_summary": "Gosplan drove three Five-Year Plans multiplying coal, steel, oil, and electricity before shifting sharply to tanks and defence after 1938."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "01024758d3",
+        "prose_fp": "94c99c9c",
+        "question_hash": "b1f77ad061",
+        "passage": [
+          {
+            "hint": "Showpiece Projects: Magnitogorsk &",
+            "bullet": "East of the Ural Mountains, safely distant from foreign borders, workers built Magnitogorsk from bare frozen steppe"
+          },
+          {
+            "hint": "1929–1937",
+            "bullet": "Foreign engineers from America and Germany helped design giant blast furnaces, while young volunteers laboured through biting minus-thirty"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Across Ukraine’s Dnieper River, the soaring Dnieproges dam became Europe’s largest hydroelectric power station, lighting factories and towns"
+          }
+        ],
+        "answer_summary": "Magnitogorsk forged steel far beyond invaders’ reach while Dnieproges dam powered entire Soviet industrial regions."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "83ff91932d",
+        "prose_fp": "a9c313d2",
+        "question_hash": "488f4c7aa0",
+        "passage": [
+          {
+            "hint": "Belomor Canal &",
+            "bullet": "Dug in just twenty months using picks, wheelbarrows, and bare hands, the Belomor Canal used tens of thousands"
+          },
+          {
+            "hint": "1931–1936",
+            "bullet": "Over 12,000–25,000 inmates died from freezing exhaustion, yet ironically the canal proved too shallow for modern naval ships"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "For free workers, propaganda championed coal miner Alexei Stakhanov, who supposedly mined 102 tonnes of coal in one"
+          }
+        ],
+        "answer_summary": "Forced Gulag labour dug the shallow Belomor Canal while Stakhanovite propaganda pushed ordinary workers to exhausting quotas."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "50aea04fd9",
+        "prose_fp": "f50a34e8",
+        "question_hash": "cf937413ae",
+        "passage": [
+          {
+            "hint": "Achievements in Output &",
+            "bullet": "Even adjusting for exaggerated figures, Soviet heavy industry soared astonishingly."
+          },
+          {
+            "hint": "1928–1941",
+            "bullet": "From 1928 to 1940, coal rose from 35 million to 166 million tonnes, and steel topped 18 million"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Oil tripled and electricity grew tenfold, while the West faced Depression."
+          }
+        ],
+        "answer_summary": "Coal, steel, oil, and electricity multiplied dramatically, giving the USSR the defence base needed to survive Germany’s 1941 invasion."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "2daa8f3879",
+        "prose_fp": "1f81c494",
+        "question_hash": "f01645f21b",
+        "passage": [
+          {
+            "hint": "Waste, Shoddy Goods &",
+            "bullet": "Output and defence versus waste defined the plans."
+          },
+          {
+            "hint": "1928–1941",
+            "bullet": "Fearing arrest as “wreckers” if they missed quotas, managers chased raw numbers over quality."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Factories churned out shoddy goods, tractors breaking down on day one, fragile steel plates, leaky shoes, and oversized"
+          }
+        ],
+        "answer_summary": "Defence versus waste: fear of missing quotas bred fake figures, shoddy goods, and harsh worker cost."
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "prose_hash": "4fb39d4e98",
+        "prose_fp": "4cd46d3c",
+        "question_hash": "207d50a672",
+        "passage": [
+          {
+            "hint": "Workers’ Housing, Rationing &",
+            "bullet": "Rapid industrialisation poured millions of newcomers into cities faster than flats could be built."
+          },
+          {
+            "hint": "1928–1941",
+            "bullet": "Families crowded into cramped kommunalka communal apartments sharing one kitchen and toilet, or slept inside wooden barracks without"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Bread, meat, and butter faced strict rationing until 1935, leaving long queues for scarce everyday goods."
+          }
+        ],
+        "answer_summary": "Workers endured crowded communal flats, rationing, and queues—yet shared pride in the glittering Moscow Metro and zero official unemployment."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "c530ec8775",
+        "prose_fp": "bed3c491",
+        "question_hash": "7bf626ca24",
+        "passage": [
+          {
+            "hint": "Internal Passports & Harsh",
+            "bullet": "To stop exhausted workers drifting from harsh plants to better ones, Stalin introduced internal passports in December 1932."
+          },
+          {
+            "hint": "1932–1941",
+            "bullet": "City dwellers needed official stamps to move towns or take a new job, while collective farm peasants received"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Strict discipline tightened brutally as war neared."
+          }
+        ],
+        "answer_summary": "Internal passports and strict discipline jailed workers for lateness or quitting jobs without permission."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "0bbd58e2db",
+        "prose_fp": "e9f20a0a",
+        "question_hash": "d4c4e202d8",
+        "passage": [
+          {
+            "hint": "Women: Factory Work &",
+            "bullet": "Millions of women flooded into heavy industry, driving tractors, laying bricks, and qualifying as engineers and doctors"
+          },
+          {
+            "hint": "1928–1941",
+            "bullet": "State childcare, maternity care, and equal education opened careers unthinkable under the Tsar, though unequal pay persisted"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Alarmed by falling birth rates and rising divorce, Stalin reversed 1920s freedoms in the mid-1930s, a shift called"
+          }
+        ],
+        "answer_summary": "Women won careers, doctors’ posts, and childcare, yet endured unequal pay, the Great Retreat on abortion/divorce, and tiring double shifts."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "e1973784e7",
+        "prose_fp": "033e2232",
+        "question_hash": "af07837570",
+        "passage": [
+          {
+            "hint": "Russification & Ethnic Minority",
+            "bullet": "Stalin reversed early Bolshevik policy with repression and Russification."
+          },
+          {
+            "hint": "1930–1941",
+            "bullet": "From 1938, Russian became compulsory in every school, and Cyrillic replaced Latin or Arabic scripts."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Local poets, teachers, and leaders celebrating national identity were purged."
+          }
+        ],
+        "answer_summary": "Stalin enforced Russification, repression of local leaders, and forced deportation of 172,000 Koreans in 1937."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "ae5a401529",
+        "prose_fp": "29dd7add",
+        "question_hash": "c84c9cd6fc",
+        "passage": [
+          {
+            "hint": "From Tsar Nicholas II",
+            "bullet": "Comparing 1905 Russia with the 1941 USSR reveals stunning transformation."
+          },
+          {
+            "hint": "1905–1941",
+            "bullet": "A rural land of wooden ploughs had become a literate industrial power."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "It built giant dams, steel cities, planes, and hospitals, opening medicine to women."
+          }
+        ],
+        "answer_summary": "By 1941 the USSR was literate and industrialised, yet autocracy, secret police, exile, and Russification had returned far more ruthlessly."
+      }
+    ]
+  }
+}

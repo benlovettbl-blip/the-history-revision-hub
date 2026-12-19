@@ -273,6 +273,15 @@ export const GCSE_EXAM_COURSES = [
     optionCode: '40m (0 SPaG · 60 mins)',
     examBoard: 'AQA_8145',
   },
+  {
+    id: 'cie_20c_core',
+    pillLabel: '20th C. Core (CIE)',
+    shortTitle: '20th Century International Relations, 1919–89',
+    fullTitle: '20th Century International Relations, 1919–1989',
+    paperLabel: 'CIE 0470/0977 · Core Option B (P1 & P2)',
+    optionCode: 'P1 60m + P2 40m (0 SPaG)',
+    examBoard: 'CIE_0470',
+  },
 ];
 
 export const TARIFF_FILTERS = [
@@ -600,6 +609,87 @@ export function normalizeExamTariff(qObj = {}) {
   const hasSpag =
     Boolean(qObj.spagMarks || qObj.spag_marks || qObj.spag) ||
     /spag|16\s*\+\s*4|20\s*\+\s*5/.test(combined);
+
+  // Cambridge IGCSE (0470/0977) Question Families (zero SPaG; checked before OCR fallbacks)
+  if (rawType.startsWith('cie_')) {
+    if (rawType.includes('describe_4') || parsedNum === 4) {
+      return {
+        marks: 4,
+        rawMarks: 4,
+        spagMarks: 0,
+        tariffKey: '4m',
+        badgeLabel: '4m Describe (AO1)',
+        minsSuggested: 5,
+        family: 'cie_p1_describe_4',
+      };
+    }
+    if (rawType.includes('explain_6') || parsedNum === 6) {
+      return {
+        marks: 6,
+        rawMarks: 6,
+        spagMarks: 0,
+        tariffKey: '6m',
+        badgeLabel: '6m Explain (AO1/AO2)',
+        minsSuggested: 8,
+        family: 'cie_p1_explain_6',
+      };
+    }
+    if (rawType.includes('agree_10') || parsedNum === 10) {
+      return {
+        marks: 10,
+        rawMarks: 10,
+        spagMarks: 0,
+        tariffKey: '10m',
+        badgeLabel: '10m How Far Do You Agree?',
+        minsSuggested: 13,
+        family: 'cie_p1_agree_10',
+      };
+    }
+    if (rawType.includes('source_7') || parsedNum === 7) {
+      return {
+        marks: 7,
+        rawMarks: 7,
+        spagMarks: 0,
+        tariffKey: '7m',
+        badgeLabel: '7m Source Enquiry (Paper 2)',
+        minsSuggested: 11,
+        family: 'cie_p2_source_7',
+      };
+    }
+    if (rawType.includes('hypothesis_9') || parsedNum === 9) {
+      return {
+        marks: 9,
+        rawMarks: 9,
+        spagMarks: 0,
+        tariffKey: '9m',
+        badgeLabel: '9m Sources Hypothesis (Paper 2)',
+        minsSuggested: 14,
+        family: 'cie_p2_hypothesis_9',
+      };
+    }
+    if (rawType.includes('account_15') || parsedNum === 15) {
+      return {
+        marks: 15,
+        rawMarks: 15,
+        spagMarks: 0,
+        tariffKey: '15m',
+        badgeLabel: '15m Write an Account (Paper 4)',
+        minsSuggested: 20,
+        family: 'cie_p4_account_15',
+      };
+    }
+    if (rawType.includes('discuss_25') || parsedNum === 25) {
+      return {
+        marks: 25,
+        rawMarks: 25,
+        spagMarks: 0,
+        tariffKey: '25m',
+        badgeLabel: '25m Discuss Extent / Impact (Paper 4)',
+        minsSuggested: 35,
+        family: 'cie_p4_discuss_25',
+      };
+    }
+  }
 
   // OCR J198 20-mark Essay (Period Study +5 SPaG OR Depth Study Set-Sources Essay)
   if (

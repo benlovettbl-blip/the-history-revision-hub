@@ -1,0 +1,1041 @@
+{
+  "unitId": "cie_ww1",
+  "schemaVersion": 2,
+  "optionCode": "0470/0977 Depth Study A",
+  "paperType": "Cambridge IGCSE Depth Study",
+  "paperLabel": "Paper 1 Sec B (20m: 4/6/10m) & Paper 4 (40m: 15m Account + 25m Discussion) • Zero SPaG",
+  "courseTitle": "The First World War, 1914–18",
+  "examDateBoundary": "1914–11 November 1918 (Syllabus 2027–2029)",
+  "disclaimer": "Independent educational resource aligned to Cambridge IGCSE History (0470/0977) — not endorsed by Cambridge International Education.",
+  "contextBoundaryNote": "Depth Study A covers 1914 to the 11 November 1918 Armistice strictly (zero 1919 Treaty of Versailles detail). Zero SPaG marks apply on Paper 1 and Paper 4.",
+  "root": {
+    "id": "cie_ww1",
+    "tier": 0,
+    "label": "First World War, 1914–18",
+    "subLabel": "CIE 0470/0977 Depth Study A",
+    "dateChip": "1914–1918",
+    "gloss": "How did a promised six-week war become four years of global attrition—and why did Germany finally ask for an armistice on 11 November 1918?",
+    "children": [
+      {
+        "id": "f1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#0f766e",
+        "label": "F1: Why did the war on the Western Front bec",
+        "dateChip": "1914–1917",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Why did the",
+        "gloss": "Focus 1: Why did the war on the Western Front become stalemated? (1914–1917) — 1.1 Schlieffen Plan, Battle of the Marne & Race to the Sea (1914): Schlieffen Plan assumptions, Belgian resistance, BEF, and Russian rapid mobilisation; Battle of the Marne, retreat to the Aisne, and Race to the Sea; Stalemate from the Swiss border to the North Sea by late 1914 | 1.2 Trench Warfare, Daily Life & New Weapons (1914–1917): Trench system design, no-man’s-land, mud, rats, lice, and trench foot; Machine guns, barbed wire, heavy artillery, and defence beating attack; New weapons: poison gas, tanks, flamethrowers, aircraft, and limited breakthroughs | 1.3 Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917): Verdun (1916): Falkenhayn’s plan to bleed France white and French defence; Battle of the Somme (1916): Haig, creeping barrage, mass casualties, and tanks; Passchendaele (1917): Third Ypres, flooded mud, attrition, and exhaustion",
+        "children": [
+          {
+            "id": "f1_t1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "Schlieffen Plan, Battle of the Marne & R",
+            "dateChip": "1905–1914–Sept–Nov 1914",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Schlieffen Plan",
+            "q2Chain": "Explain cause -> event -> consequence across KT 1.1: Schlieffen Plan, Battle of the Marne & Race to the Sea (1914)",
+            "gloss": "1.1 Schlieffen Plan, Battle of the Marne & Race to the Sea (1914): Schlieffen Plan assumptions, Belgian resistance, BEF, and Russian rapid mobilisation; Battle of the Marne, retreat to the Aisne, and Race to the Sea; Stalemate from the Swiss border to the North Sea by late 1914",
+            "children": [
+              {
+                "id": "f1_t1_p1",
+                "tier": 3,
+                "label": "Schlieffen Plan assumptions",
+                "dateChip": "1905–1914",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Schlieffen Plan",
+                "gloss": "Schlieffen Plan assumptions, Belgian resistance, BEF, and Russian rapid mobilisation",
+                "children": [
+                  {
+                    "id": "f1_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Schlieffen Plan Assumptions",
+                    "dateChip": "1905–1914",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "German General Staff",
+                    "gloss": "The Schlieffen Plan gambled on sweeping through Belgium to defeat France in six weeks before Russia could mobilise. (Schlieffen Plan assumptions, Belgian resistance, BEF, and Russian rapid mobilisation)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t1_p2",
+                "tier": 3,
+                "label": "Battle of the Marne",
+                "dateChip": "August 1914",
+                "lessonIndex": 0,
+                "stageIndex": 1,
+                "searchTerm": "Battle of",
+                "gloss": "Battle of the Marne, retreat to the Aisne, and Race to the Sea",
+                "children": [
+                  {
+                    "id": "f1_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Belgian Resistance & the BEF",
+                    "dateChip": "August 1914",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "Belgium & the BEF",
+                    "gloss": "Belgian resistance at Liège and fast rifle fire by the BEF at Mons slowed the German timetable. (Battle of the Marne, retreat to the Aisne, and Race to the Sea)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t1_p3",
+                "tier": 3,
+                "label": "Stalemate from the Swiss border to the Nor",
+                "dateChip": "August 1914",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Stalemate from",
+                "gloss": "Stalemate from the Swiss border to the North Sea by late 1914",
+                "children": [
+                  {
+                    "id": "f1_t1_p3_ev",
+                    "tier": 4,
+                    "label": "Russian Rapid Mobilisation",
+                    "dateChip": "August 1914",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Russian Army",
+                    "gloss": "Russian rapid mobilisation struck East Prussia in ten days, forcing Germany to divert troops away from France. (Stalemate from the Swiss border to the North Sea by late 1914)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f1_t2",
+            "code": "1.2",
+            "tier": 2,
+            "label": "Trench Warfare, Daily Life & New Weapons",
+            "dateChip": "1914–1917–1916–1917",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Trench system",
+            "q2Chain": "Explain cause -> event -> consequence across KT 1.2: Trench Warfare, Daily Life & New Weapons (1914–1917)",
+            "gloss": "1.2 Trench Warfare, Daily Life & New Weapons (1914–1917): Trench system design, no-man’s-land, mud, rats, lice, and trench foot; Machine guns, barbed wire, heavy artillery, and defence beating attack; New weapons: poison gas, tanks, flamethrowers, aircraft, and limited breakthroughs",
+            "children": [
+              {
+                "id": "f1_t2_p1",
+                "tier": 3,
+                "label": "Trench system design",
+                "dateChip": "1914–1917",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Trench system",
+                "gloss": "Trench system design, no-man’s-land, mud, rats, lice, and trench foot",
+                "children": [
+                  {
+                    "id": "f1_t2_p1_ev",
+                    "tier": 4,
+                    "label": "Trench System Design & No-Man’s-Land",
+                    "dateChip": "1914–1917",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "Trench Engineers",
+                    "gloss": "Zig-zag trench systems with sandbags, duckboards, and dugouts faced deadly barbed wire across no-man’s-land. (Trench system design, no-man’s-land, mud, rats, lice, and trench foot)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t2_p2",
+                "tier": 3,
+                "label": "Machine guns",
+                "dateChip": "1914–1917",
+                "lessonIndex": 1,
+                "stageIndex": 1,
+                "searchTerm": "Machine guns",
+                "gloss": "Machine guns, barbed wire, heavy artillery, and defence beating attack",
+                "children": [
+                  {
+                    "id": "f1_t2_p2_ev",
+                    "tier": 4,
+                    "label": "Mud, Rats, Lice & Trench Foot",
+                    "dateChip": "1914–1917",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Front-Line Soldiers",
+                    "gloss": "Deep mud, rats, lice, freezing rain, and trench foot tormented soldiers across every season in the trenches. (Machine guns, barbed wire, heavy artillery, and defence beating attack)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t2_p3",
+                "tier": 3,
+                "label": "New weapons",
+                "dateChip": "1914–1917",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "New weapons",
+                "gloss": "New weapons: poison gas, tanks, flamethrowers, aircraft, and limited breakthroughs",
+                "children": [
+                  {
+                    "id": "f1_t2_p3_ev",
+                    "tier": 4,
+                    "label": "Machine Guns, Wire & Heavy Artillery",
+                    "dateChip": "1914–1917",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Defensive Crews",
+                    "gloss": "Machine guns, barbed wire, and heavy artillery ensured defence beat attack across no-man’s-land. (New weapons: poison gas, tanks, flamethrowers, aircraft, and limited breakthroughs)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f1_t3",
+            "code": "1.3",
+            "tier": 2,
+            "label": "Battles of Attrition: Verdun, the Somme ",
+            "dateChip": "Feb–Dec 1916–1916–1917",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Attrition",
+            "q2Chain": "Explain cause -> event -> consequence across KT 1.3: Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917)",
+            "gloss": "1.3 Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917): Verdun (1916): Falkenhayn’s plan to bleed France white and French defence; Battle of the Somme (1916): Haig, creeping barrage, mass casualties, and tanks; Passchendaele (1917): Third Ypres, flooded mud, attrition, and exhaustion",
+            "children": [
+              {
+                "id": "f1_t3_p1",
+                "tier": 3,
+                "label": "Verdun (1916)",
+                "dateChip": "Feb–Dec 1916",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Verdun (1916)",
+                "gloss": "Verdun (1916): Falkenhayn’s plan to bleed France white and French defence",
+                "children": [
+                  {
+                    "id": "f1_t3_p1_ev",
+                    "tier": 4,
+                    "label": "Verdun: Bleeding France White",
+                    "dateChip": "Feb–Dec 1916",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "France & Germany",
+                    "gloss": "Falkenhayn aimed to bleed France white at Verdun, yet stubborn French defence cost over 700,000 casualties on both sides. (Verdun (1916): Falkenhayn’s plan to bleed France white and French defence)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t3_p2",
+                "tier": 3,
+                "label": "Battle of the Somme (1916)",
+                "dateChip": "July 1916",
+                "lessonIndex": 2,
+                "stageIndex": 1,
+                "searchTerm": "Battle of",
+                "gloss": "Battle of the Somme (1916): Haig, creeping barrage, mass casualties, and tanks",
+                "children": [
+                  {
+                    "id": "f1_t3_p2_ev",
+                    "tier": 4,
+                    "label": "The Battle of the Somme: Haig & First ",
+                    "dateChip": "July 1916",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "Sir Douglas Haig",
+                    "gloss": "Haig’s preliminary barrage failed to cut wire or destroy deep bunkers, causing 57,470 British casualties on 1 July 1916. (Battle of the Somme (1916): Haig, creeping barrage, mass casualties, and tanks)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t3_p3",
+                "tier": 3,
+                "label": "Passchendaele (1917)",
+                "dateChip": "July–Nov 1916",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Passchendaele (1917)",
+                "gloss": "Passchendaele (1917): Third Ypres, flooded mud, attrition, and exhaustion",
+                "children": [
+                  {
+                    "id": "f1_t3_p3_ev",
+                    "tier": 4,
+                    "label": "Creeping Barrage, Tanks & Somme Verdic",
+                    "dateChip": "July–Nov 1916",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "Allied Gunners",
+                    "gloss": "The creeping barrage and debut tanks aided limited Somme gains, saving Verdun at the cost of over one million casualties. (Passchendaele (1917): Third Ypres, flooded mud, attrition, and exhaustion)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "left",
+        "color": "#b45309",
+        "label": "F2: How important were the other fronts & gl",
+        "dateChip": "1914–1918",
+        "lessonIndex": 3,
+        "stageIndex": 0,
+        "searchTerm": "How important were",
+        "gloss": "Focus 2: How important were the other fronts & global war? (1914–1918) — 2.1 Eastern Front, Russian Collapse & Brest-Litovsk (1914–1918): War of movement: Tannenberg, Masurian Lakes, and early Russian disasters; Brusilov Offensive (1916), supply collapse, and declining Tsarist morale; 1917 Russian Revolution and March 1918 Treaty of Brest-Litovsk | 2.2 Gallipoli, Middle East, Colonies & Imperial Troops (1915–1918): Gallipoli campaign (1915): Dardanelles failure, Anzac Cove, and Ottoman defence; Middle East, Arab Revolt, T. E. Lawrence, and fighting across German colonies; Contribution of Indian, African, Canadian, ANZAC, and Caribbean troops and workers | 2.3 War at Sea: Jutland, Blockade & U-Boat Campaign (1914–1918): British naval blockade starving Germany of food, fuel, and raw materials; Battle of Jutland (1916): tactical draw versus strategic British sea control; German U-boats, Lusitania, unrestricted warfare, and Allied convoy system",
+        "children": [
+          {
+            "id": "f2_t1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "Eastern Front, Russian Collapse & Brest-",
+            "dateChip": "1914–1915–March 1918",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "War of movement",
+            "q2Chain": "Explain cause -> event -> consequence across KT 2.1: Eastern Front, Russian Collapse & Brest-Litovsk (1914–1918)",
+            "gloss": "2.1 Eastern Front, Russian Collapse & Brest-Litovsk (1914–1918): War of movement: Tannenberg, Masurian Lakes, and early Russian disasters; Brusilov Offensive (1916), supply collapse, and declining Tsarist morale; 1917 Russian Revolution and March 1918 Treaty of Brest-Litovsk",
+            "children": [
+              {
+                "id": "f2_t1_p1",
+                "tier": 3,
+                "label": "War of movement",
+                "dateChip": "1914–1915",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "War of",
+                "gloss": "War of movement: Tannenberg, Masurian Lakes, and early Russian disasters",
+                "children": [
+                  {
+                    "id": "f2_t1_p1_ev",
+                    "tier": 4,
+                    "label": "War of Movement: Tannenberg & Masurian",
+                    "dateChip": "1914–1915",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Russia vs Germany",
+                    "gloss": "Poor railways and uncoded radios led to early Russian disasters at Tannenberg and the Masurian Lakes in 1914. (War of movement: Tannenberg, Masurian Lakes, and early Russian disasters)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t1_p2",
+                "tier": 3,
+                "label": "Brusilov Offensive (1916)",
+                "dateChip": "1915–1916",
+                "lessonIndex": 3,
+                "stageIndex": 1,
+                "searchTerm": "Brusilov Offensive",
+                "gloss": "Brusilov Offensive (1916), supply collapse, and declining Tsarist morale",
+                "children": [
+                  {
+                    "id": "f2_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Supply Collapse & the Brusilov Offensi",
+                    "dateChip": "1915–1916",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Tsar Nicholas II",
+                    "gloss": "Despite the bold 1916 Brusilov Offensive, severe supply collapse and taking personal command ruined Tsar Nicholas II’s standing. (Brusilov Offensive (1916), supply collapse, and declining Tsarist morale)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t1_p3",
+                "tier": 3,
+                "label": "1917 Russian Revolution and March 1918 Tre",
+                "dateChip": "1916–1917",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "1917 Russian",
+                "gloss": "1917 Russian Revolution and March 1918 Treaty of Brest-Litovsk",
+                "children": [
+                  {
+                    "id": "f2_t1_p3_ev",
+                    "tier": 4,
+                    "label": "Declining Tsarist Morale",
+                    "dateChip": "1916–1917",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "Russian Soldiers",
+                    "gloss": "Heavy losses, soaring food prices, and anger at Tsarist rule crushed morale across Russian trenches and cities. (1917 Russian Revolution and March 1918 Treaty of Brest-Litovsk)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f2_t2",
+            "code": "2.2",
+            "tier": 2,
+            "label": "Gallipoli, Middle East, Colonies & Imper",
+            "dateChip": "Feb–April 1915–1914–1918",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Dardanelles",
+            "q2Chain": "Explain cause -> event -> consequence across KT 2.2: Gallipoli, Middle East, Colonies & Imperial Troops (1915–1918)",
+            "gloss": "2.2 Gallipoli, Middle East, Colonies & Imperial Troops (1915–1918): Gallipoli campaign (1915): Dardanelles failure, Anzac Cove, and Ottoman defence; Middle East, Arab Revolt, T. E. Lawrence, and fighting across German colonies; Contribution of Indian, African, Canadian, ANZAC, and Caribbean troops and workers",
+            "children": [
+              {
+                "id": "f2_t2_p1",
+                "tier": 3,
+                "label": "Gallipoli campaign (1915)",
+                "dateChip": "Feb–April 1915",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Gallipoli campaign",
+                "gloss": "Gallipoli campaign (1915): Dardanelles failure, Anzac Cove, and Ottoman defence",
+                "children": [
+                  {
+                    "id": "f2_t2_p1_ev",
+                    "tier": 4,
+                    "label": "Dardanelles Failure & Anzac Cove",
+                    "dateChip": "Feb–April 1915",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Allies & Ottomans",
+                    "gloss": "Minefields caused Dardanelles failure before troops landed on exposed cliffs at Anzac Cove against determined Ottoman defence. (Gallipoli campaign (1915): Dardanelles failure, Anzac Cove, and Ottoman defence)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t2_p2",
+                "tier": 3,
+                "label": "Middle East",
+                "dateChip": "1915–Jan 1916",
+                "lessonIndex": 4,
+                "stageIndex": 1,
+                "searchTerm": "Middle East",
+                "gloss": "Middle East, Arab Revolt, T. E. Lawrence, and fighting across German colonies",
+                "children": [
+                  {
+                    "id": "f2_t2_p2_ev",
+                    "tier": 4,
+                    "label": "Ottoman Defence & Evacuation",
+                    "dateChip": "1915–Jan 1916",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "ANZAC & Ottoman Troops",
+                    "gloss": "Strong Ottoman defence, disease, and heat trapped invaders, forcing Allied evacuation by January 1916 after massive losses. (Middle East, Arab Revolt, T. E. Lawrence, and fighting across German colonies)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t2_p3",
+                "tier": 3,
+                "label": "Contribution of Indian",
+                "dateChip": "1916–1918",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Contribution of",
+                "gloss": "Contribution of Indian, African, Canadian, ANZAC, and Caribbean troops and workers",
+                "children": [
+                  {
+                    "id": "f2_t2_p3_ev",
+                    "tier": 4,
+                    "label": "Middle East, Arab Revolt & T. E. Lawre",
+                    "dateChip": "1916–1918",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "Arab & Allied Forces",
+                    "gloss": "The Arab Revolt, T. E. Lawrence, and Allied armies dismantled Ottoman control across the Middle East by late 1918. (Contribution of Indian, African, Canadian, ANZAC, and Caribbean troops and workers)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f2_t3",
+            "code": "2.3",
+            "tier": 2,
+            "label": "War at Sea: Jutland, Blockade & U-Boat C",
+            "dateChip": "1914–1918–1917–1918",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "British naval blockade",
+            "q2Chain": "Explain cause -> event -> consequence across KT 2.3: War at Sea: Jutland, Blockade & U-Boat Campaign (1914–1918)",
+            "gloss": "2.3 War at Sea: Jutland, Blockade & U-Boat Campaign (1914–1918): British naval blockade starving Germany of food, fuel, and raw materials; Battle of Jutland (1916): tactical draw versus strategic British sea control; German U-boats, Lusitania, unrestricted warfare, and Allied convoy system",
+            "children": [
+              {
+                "id": "f2_t3_p1",
+                "tier": 3,
+                "label": "British naval blockade starving Germany of",
+                "dateChip": "1914–1918",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "British naval",
+                "gloss": "British naval blockade starving Germany of food, fuel, and raw materials",
+                "children": [
+                  {
+                    "id": "f2_t3_p1_ev",
+                    "tier": 4,
+                    "label": "The British Naval Blockade",
+                    "dateChip": "1914–1918",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Royal Navy",
+                    "gloss": "The British naval blockade cut German imports of food, fuel, and raw materials, causing deep civilian hunger by 1916. (British naval blockade starving Germany of food, fuel, and raw materials)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t3_p2",
+                "tier": 3,
+                "label": "Battle of Jutland (1916)",
+                "dateChip": "May–June 1916",
+                "lessonIndex": 5,
+                "stageIndex": 1,
+                "searchTerm": "Battle of",
+                "gloss": "Battle of Jutland (1916): tactical draw versus strategic British sea control",
+                "children": [
+                  {
+                    "id": "f2_t3_p2_ev",
+                    "tier": 4,
+                    "label": "Battle of Jutland: Tactical Draw vs St",
+                    "dateChip": "May–June 1916",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Grand Fleet vs High Seas Fleet",
+                    "gloss": "Despite losing more ships in a tactical draw, Britain kept Germany’s fleet trapped in port—preserving strategic sea control. (Battle of Jutland (1916): tactical draw versus strategic British sea control)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t3_p3",
+                "tier": 3,
+                "label": "German U-boats",
+                "dateChip": "1915",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "German U-boats",
+                "gloss": "German U-boats, Lusitania, unrestricted warfare, and Allied convoy system",
+                "children": [
+                  {
+                    "id": "f2_t3_p3_ev",
+                    "tier": 4,
+                    "label": "German U-Boats & Sinking of the Lusita",
+                    "dateChip": "1915",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "German U-Boats",
+                    "gloss": "Sinking the Lusitania in May 1915 killed 1,198 civilians including 128 Americans, sparking fierce US outrage. (German U-boats, Lusitania, unrestricted warfare, and Allied convoy system)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "right",
+        "color": "#b91c1c",
+        "label": "F3: How important were the home fronts? (191",
+        "dateChip": "1914–1918",
+        "lessonIndex": 6,
+        "stageIndex": 0,
+        "searchTerm": "How important were",
+        "gloss": "Focus 3: How important were the home fronts? (1914–1918) — 3.1 British Home Front: DORA, Conscription & Women’s Work: DORA controls, censorship, rationing, food queues, and Zeppelin raids; Recruitment, Pals battalions, 1916 conscription, and shell crisis; Women in munitions factories, transport, farming, nursing, and 1918 vote | 3.2 German Home Front: Blockade, Turnip Winter & Hardship: Allied naval blockade cutting imports and causing severe civilian hunger; Turnip Winter (1916–17), ersatz food, coal shortages, and civilian deaths; Wartime strikes, Spanish flu, and crumbling trust in Kaiser Wilhelm II | 3.3 Propaganda, Censorship & Conscientious Objectors: Posters, newspapers, official war films, and censoring battlefield casualties; Patriotic pressure, white feathers, and anti-German hostility at home; Conscientious objectors, tribunals, prison, and resistance to military service",
+        "children": [
+          {
+            "id": "f3_t1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "British Home Front: DORA, Conscription &",
+            "dateChip": "1914–1918–1915–1918",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "DORA",
+            "q2Chain": "Explain cause -> event -> consequence across KT 3.1: British Home Front: DORA, Conscription & Women’s Work",
+            "gloss": "3.1 British Home Front: DORA, Conscription & Women’s Work: DORA controls, censorship, rationing, food queues, and Zeppelin raids; Recruitment, Pals battalions, 1916 conscription, and shell crisis; Women in munitions factories, transport, farming, nursing, and 1918 vote",
+            "children": [
+              {
+                "id": "f3_t1_p1",
+                "tier": 3,
+                "label": "DORA controls",
+                "dateChip": "1914–1918",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "DORA controls",
+                "gloss": "DORA controls, censorship, rationing, food queues, and Zeppelin raids",
+                "children": [
+                  {
+                    "id": "f3_t1_p1_ev",
+                    "tier": 4,
+                    "label": "DORA Controls, Censorship & Zeppelin R",
+                    "dateChip": "1914–1918",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "British Government",
+                    "gloss": "DORA controls gave ministers power over factories, pub hours, censorship, and blackout defences during Zeppelin raids. (DORA controls, censorship, rationing, food queues, and Zeppelin raids)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t1_p2",
+                "tier": 3,
+                "label": "Recruitment",
+                "dateChip": "1917–1918",
+                "lessonIndex": 6,
+                "stageIndex": 1,
+                "searchTerm": "Recruitment",
+                "gloss": "Recruitment, Pals battalions, 1916 conscription, and shell crisis",
+                "children": [
+                  {
+                    "id": "f3_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Food Queues & Compulsory Rationing",
+                    "dateChip": "1917–1918",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "British Civilians",
+                    "gloss": "Soaring prices and long food queues forced Britain into compulsory 1918 rationing, preventing mass starvation. (Recruitment, Pals battalions, 1916 conscription, and shell crisis)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t1_p3",
+                "tier": 3,
+                "label": "Women in munitions factories",
+                "dateChip": "1914–1916",
+                "lessonIndex": 6,
+                "stageIndex": 2,
+                "searchTerm": "Women in",
+                "gloss": "Women in munitions factories, transport, farming, nursing, and 1918 vote",
+                "children": [
+                  {
+                    "id": "f3_t1_p3_ev",
+                    "tier": 4,
+                    "label": "Recruitment, Pals Battalions & 1916 Co",
+                    "dateChip": "1914–1916",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "Parliament & Volunteers",
+                    "gloss": "Heavy casualties among voluntary Pals battalions forced Britain to introduce compulsory 1916 conscription. (Women in munitions factories, transport, farming, nursing, and 1918 vote)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f3_t2",
+            "code": "3.2",
+            "tier": 2,
+            "label": "German Home Front: Blockade, Turnip Wint",
+            "dateChip": "1914–1918–1917–1918",
+            "lessonIndex": 7,
+            "stageIndex": 0,
+            "searchTerm": "Allied naval blockade",
+            "q2Chain": "Explain cause -> event -> consequence across KT 3.2: German Home Front: Blockade, Turnip Winter & Hardship",
+            "gloss": "3.2 German Home Front: Blockade, Turnip Winter & Hardship: Allied naval blockade cutting imports and causing severe civilian hunger; Turnip Winter (1916–17), ersatz food, coal shortages, and civilian deaths; Wartime strikes, Spanish flu, and crumbling trust in Kaiser Wilhelm II",
+            "children": [
+              {
+                "id": "f3_t2_p1",
+                "tier": 3,
+                "label": "Allied naval blockade cutting imports and",
+                "dateChip": "1914–1918",
+                "lessonIndex": 7,
+                "stageIndex": 0,
+                "searchTerm": "Allied naval",
+                "gloss": "Allied naval blockade cutting imports and causing severe civilian hunger",
+                "children": [
+                  {
+                    "id": "f3_t2_p1_ev",
+                    "tier": 4,
+                    "label": "Allied Naval Blockade & Severe Civilia",
+                    "dateChip": "1914–1918",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "German Civilians",
+                    "gloss": "The Allied naval blockade cut imports of food and fertiliser, causing severe civilian hunger and thriving black markets. (Allied naval blockade cutting imports and causing severe civilian hunger)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t2_p2",
+                "tier": 3,
+                "label": "Turnip Winter (1916–17)",
+                "dateChip": "1916–1917",
+                "lessonIndex": 7,
+                "stageIndex": 1,
+                "searchTerm": "Turnip Winter",
+                "gloss": "Turnip Winter (1916–17), ersatz food, coal shortages, and civilian deaths",
+                "children": [
+                  {
+                    "id": "f3_t2_p2_ev",
+                    "tier": 4,
+                    "label": "The Turnip Winter & Ersatz Food",
+                    "dateChip": "1916–1917",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "German Families",
+                    "gloss": "Failed potato harvests forced the Turnip Winter (1916–17), feeding freezing civilians cattle turnips and ersatz food. (Turnip Winter (1916–17), ersatz food, coal shortages, and civilian deaths)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t2_p3",
+                "tier": 3,
+                "label": "Wartime strikes",
+                "dateChip": "1916–1918",
+                "lessonIndex": 7,
+                "stageIndex": 2,
+                "searchTerm": "Wartime strikes",
+                "gloss": "Wartime strikes, Spanish flu, and crumbling trust in Kaiser Wilhelm II",
+                "children": [
+                  {
+                    "id": "f3_t2_p3_ev",
+                    "tier": 4,
+                    "label": "Coal Shortages & Rising Civilian Death",
+                    "dateChip": "1916–1918",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "Elderly & Children",
+                    "gloss": "Coal shortages left homes freezing while malnutrition drove over 420,000 excess German civilian deaths. (Wartime strikes, Spanish flu, and crumbling trust in Kaiser Wilhelm II)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f3_t3",
+            "code": "3.3",
+            "tier": 2,
+            "label": "Propaganda, Censorship & Conscientious O",
+            "dateChip": "1914–1918–1916–1918",
+            "lessonIndex": 8,
+            "stageIndex": 0,
+            "searchTerm": "Propaganda",
+            "q2Chain": "Explain cause -> event -> consequence across KT 3.3: Propaganda, Censorship & Conscientious Objectors",
+            "gloss": "3.3 Propaganda, Censorship & Conscientious Objectors: Posters, newspapers, official war films, and censoring battlefield casualties; Patriotic pressure, white feathers, and anti-German hostility at home; Conscientious objectors, tribunals, prison, and resistance to military service",
+            "children": [
+              {
+                "id": "f3_t3_p1",
+                "tier": 3,
+                "label": "Posters",
+                "dateChip": "1914–1918",
+                "lessonIndex": 8,
+                "stageIndex": 0,
+                "searchTerm": "Posters",
+                "gloss": "Posters, newspapers, official war films, and censoring battlefield casualties",
+                "children": [
+                  {
+                    "id": "f3_t3_p1_ev",
+                    "tier": 4,
+                    "label": "Posters, Newspapers & Official War Fil",
+                    "dateChip": "1914–1918",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "Propaganda Offices",
+                    "gloss": "Posters, newspapers, and official war films rallied patriotism and demonised Germany to sustain public support. (Posters, newspapers, official war films, and censoring battlefield casualties)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t3_p2",
+                "tier": 3,
+                "label": "Patriotic pressure",
+                "dateChip": "1914–1918",
+                "lessonIndex": 8,
+                "stageIndex": 1,
+                "searchTerm": "Patriotic pressure",
+                "gloss": "Patriotic pressure, white feathers, and anti-German hostility at home",
+                "children": [
+                  {
+                    "id": "f3_t3_p2_ev",
+                    "tier": 4,
+                    "label": "Censoring Battlefield Casualties",
+                    "dateChip": "1914–1918",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "Military Censors",
+                    "gloss": "Officials censored battlefield casualties, checked soldiers’ letters, and hid failures to protect fragile civilian morale. (Patriotic pressure, white feathers, and anti-German hostility at home)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t3_p3",
+                "tier": 3,
+                "label": "Conscientious objectors",
+                "dateChip": "1914–1918",
+                "lessonIndex": 8,
+                "stageIndex": 2,
+                "searchTerm": "Conscientious objectors",
+                "gloss": "Conscientious objectors, tribunals, prison, and resistance to military service",
+                "children": [
+                  {
+                    "id": "f3_t3_p3_ev",
+                    "tier": 4,
+                    "label": "White Feathers & Anti-German Hostility",
+                    "dateChip": "1914–1918",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "searchTerm": "Civilians at Home",
+                    "gloss": "White feathers shamed men out of uniform while anti-German hostility targeted shops, immigrants, and even royal names. (Conscientious objectors, tribunals, prison, and resistance to military service)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#4338ca",
+        "label": "F4: Why did Germany ask for an armistice in ",
+        "dateChip": "1917–1918",
+        "lessonIndex": 9,
+        "stageIndex": 0,
+        "searchTerm": "Why did Germany",
+        "gloss": "Focus 4: Why did Germany ask for an armistice in 1918? (1917–1918) — 4.1 Entry of the United States (1917): Unrestricted U-boat warfare, Lusitania outrage, and American trade ties; Zimmermann Telegram urging Mexico to attack the United States; Fresh American troops, loans, ships, and vital boost to Allied morale | 4.2 Ludendorff Spring Offensive & Allied Hundred Days (1918): German gamble using eastern troops after Russia left the war; Early breakthroughs halted by exhausted supplies and American reinforcements; Allied Hundred Days counter-offensive combining tanks, aircraft, and artillery | 4.3 German Collapse, Kiel Mutiny & November Armistice (1918): Allied collapse of Bulgaria, Ottomans, and Austria-Hungary by autumn 1918; Kiel Mutiny, nationwide revolution, and abdication of Kaiser Wilhelm II; 11 November 1918 Armistice signed at Compiègne ending the First World War",
+        "children": [
+          {
+            "id": "f4_t1",
+            "code": "4.1",
+            "tier": 2,
+            "label": "Entry of the United States (1917)",
+            "dateChip": "1914–1917–1917–1918",
+            "lessonIndex": 9,
+            "stageIndex": 0,
+            "searchTerm": "Neutrality",
+            "q2Chain": "Explain cause -> event -> consequence across KT 4.1: Entry of the United States (1917)",
+            "gloss": "4.1 Entry of the United States (1917): Unrestricted U-boat warfare, Lusitania outrage, and American trade ties; Zimmermann Telegram urging Mexico to attack the United States; Fresh American troops, loans, ships, and vital boost to Allied morale",
+            "children": [
+              {
+                "id": "f4_t1_p1",
+                "tier": 3,
+                "label": "Unrestricted U-boat warfare",
+                "dateChip": "1914–1917",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "searchTerm": "Unrestricted U-boat",
+                "gloss": "Unrestricted U-boat warfare, Lusitania outrage, and American trade ties",
+                "children": [
+                  {
+                    "id": "f4_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Neutrality, Lusitania Outrage & Trade ",
+                    "dateChip": "1914–1917",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "Woodrow Wilson",
+                    "gloss": "Billions in Allied trade ties and lingering Lusitania outrage leaned neutral America steadily toward Britain and France. (Unrestricted U-boat warfare, Lusitania outrage, and American trade ties)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t1_p2",
+                "tier": 3,
+                "label": "Zimmermann Telegram urging Mexico to attac",
+                "dateChip": "Feb–March 1917",
+                "lessonIndex": 9,
+                "stageIndex": 1,
+                "searchTerm": "Zimmermann Telegram",
+                "gloss": "Zimmermann Telegram urging Mexico to attack the United States",
+                "children": [
+                  {
+                    "id": "f4_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Unrestricted U-Boat Warfare Returns",
+                    "dateChip": "Feb–March 1917",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "German U-Boats",
+                    "gloss": "Restarting unrestricted U-boat warfare in February 1917 sank US ships without warning, shattering Wilson’s neutrality. (Zimmermann Telegram urging Mexico to attack the United States)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t1_p3",
+                "tier": 3,
+                "label": "Fresh American troops",
+                "dateChip": "Jan–March 1917",
+                "lessonIndex": 9,
+                "stageIndex": 2,
+                "searchTerm": "Fresh American",
+                "gloss": "Fresh American troops, loans, ships, and vital boost to Allied morale",
+                "children": [
+                  {
+                    "id": "f4_t1_p3_ev",
+                    "tier": 4,
+                    "label": "The Zimmermann Telegram",
+                    "dateChip": "Jan–March 1917",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "Arthur Zimmermann",
+                    "gloss": "The Zimmermann Telegram urged Mexico to attack the United States for lost land, turning hesitant Americans furious. (Fresh American troops, loans, ships, and vital boost to Allied morale)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f4_t2",
+            "code": "4.2",
+            "tier": 2,
+            "label": "Ludendorff Spring Offensive & Allied Hun",
+            "dateChip": "March 1918–Sept–Oct 1918",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "searchTerm": "Spring Offensive",
+            "q2Chain": "Explain cause -> event -> consequence across KT 4.2: Ludendorff Spring Offensive & Allied Hundred Days (1918)",
+            "gloss": "4.2 Ludendorff Spring Offensive & Allied Hundred Days (1918): German gamble using eastern troops after Russia left the war; Early breakthroughs halted by exhausted supplies and American reinforcements; Allied Hundred Days counter-offensive combining tanks, aircraft, and artillery",
+            "children": [
+              {
+                "id": "f4_t2_p1",
+                "tier": 3,
+                "label": "German gamble using eastern troops after R",
+                "dateChip": "March 1918",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "German gamble",
+                "gloss": "German gamble using eastern troops after Russia left the war",
+                "children": [
+                  {
+                    "id": "f4_t2_p1_ev",
+                    "tier": 4,
+                    "label": "Germany’s Gamble Using Eastern Troops",
+                    "dateChip": "March 1918",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "Erich Ludendorff",
+                    "gloss": "Using freed eastern troops after Brest-Litovsk, Ludendorff’s March 1918 gamble struck rapidly with stormtroopers. (German gamble using eastern troops after Russia left the war)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t2_p2",
+                "tier": 3,
+                "label": "Early breakthroughs halted by exhausted su",
+                "dateChip": "March–June 1918",
+                "lessonIndex": 10,
+                "stageIndex": 1,
+                "searchTerm": "Early breakthroughs",
+                "gloss": "Early breakthroughs halted by exhausted supplies and American reinforcements",
+                "children": [
+                  {
+                    "id": "f4_t2_p2_ev",
+                    "tier": 4,
+                    "label": "Early Breakthroughs & Overstretched Bu",
+                    "dateChip": "March–June 1918",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "searchTerm": "German Stormtroopers",
+                    "gloss": "Operation Michael gained forty miles yet stretched German troops across devastated ground far ahead of supplies. (Early breakthroughs halted by exhausted supplies and American reinforcements)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t2_p3",
+                "tier": 3,
+                "label": "Allied Hundred Days counter-offensive comb",
+                "dateChip": "June–July 1918",
+                "lessonIndex": 10,
+                "stageIndex": 2,
+                "searchTerm": "Allied Hundred",
+                "gloss": "Allied Hundred Days counter-offensive combining tanks, aircraft, and artillery",
+                "children": [
+                  {
+                    "id": "f4_t2_p3_ev",
+                    "tier": 4,
+                    "label": "Exhausted Supplies & American Reinforc",
+                    "dateChip": "June–July 1918",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "Foch & US Forces",
+                    "gloss": "Exhausted supplies, elite losses, and fresh American reinforcements halted Germany at the Second Battle of the Marne. (Allied Hundred Days counter-offensive combining tanks, aircraft, and artillery)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f4_t3",
+            "code": "4.3",
+            "tier": 2,
+            "label": "German Collapse, Kiel Mutiny & November ",
+            "dateChip": "Sept–Nov 1918–November 1918",
+            "lessonIndex": 11,
+            "stageIndex": 0,
+            "searchTerm": "Bulgaria & Ottoman collapse",
+            "q2Chain": "Explain cause -> event -> consequence across KT 4.3: German Collapse, Kiel Mutiny & November Armistice (1918)",
+            "gloss": "4.3 German Collapse, Kiel Mutiny & November Armistice (1918): Allied collapse of Bulgaria, Ottomans, and Austria-Hungary by autumn 1918; Kiel Mutiny, nationwide revolution, and abdication of Kaiser Wilhelm II; 11 November 1918 Armistice signed at Compiègne ending the First World War",
+            "children": [
+              {
+                "id": "f4_t3_p1",
+                "tier": 3,
+                "label": "Allied collapse of Bulgaria",
+                "dateChip": "Sept–Nov 1918",
+                "lessonIndex": 11,
+                "stageIndex": 0,
+                "searchTerm": "Allied collapse",
+                "gloss": "Allied collapse of Bulgaria, Ottomans, and Austria-Hungary by autumn 1918",
+                "children": [
+                  {
+                    "id": "f4_t3_p1_ev",
+                    "tier": 4,
+                    "label": "Collapse of Bulgaria, Ottomans & Austr",
+                    "dateChip": "Sept–Nov 1918",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "Central Powers",
+                    "gloss": "Bulgaria, the Ottoman Empire, and Austria-Hungary all surrendered by 3 November 1918, leaving Germany totally alone. (Allied collapse of Bulgaria, Ottomans, and Austria-Hungary by autumn 1918)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t3_p2",
+                "tier": 3,
+                "label": "Kiel Mutiny",
+                "dateChip": "Late Oct–Nov 1918",
+                "lessonIndex": 11,
+                "stageIndex": 1,
+                "searchTerm": "Kiel Mutiny",
+                "gloss": "Kiel Mutiny, nationwide revolution, and abdication of Kaiser Wilhelm II",
+                "children": [
+                  {
+                    "id": "f4_t3_p2_ev",
+                    "tier": 4,
+                    "label": "The Kiel Mutiny & Nationwide Revolutio",
+                    "dateChip": "Late Oct–Nov 1918",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "German Sailors & Workers",
+                    "gloss": "Refusing a final hopeless sea battle, the Kiel Mutiny ignited nationwide revolution across German ports and cities. (Kiel Mutiny, nationwide revolution, and abdication of Kaiser Wilhelm II)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t3_p3",
+                "tier": 3,
+                "label": "11 November 1918 Armistice signed at Compi",
+                "dateChip": "9 November 1918",
+                "lessonIndex": 11,
+                "stageIndex": 2,
+                "searchTerm": "11 November",
+                "gloss": "11 November 1918 Armistice signed at Compiègne ending the First World War",
+                "children": [
+                  {
+                    "id": "f4_t3_p3_ev",
+                    "tier": 4,
+                    "label": "Abdication of Kaiser Wilhelm II",
+                    "dateChip": "9 November 1918",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "Kaiser Wilhelm II",
+                    "gloss": "Losing army and public loyalty, Kaiser Wilhelm II abdicated on 9 November 1918 as Berlin proclaimed a republic. (11 November 1918 Armistice signed at Compiègne ending the First World War)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

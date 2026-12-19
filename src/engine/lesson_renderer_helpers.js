@@ -106,6 +106,9 @@ export const AQA_GCSE_CANONICAL_UNITS = [
 export const CIE_IGCSE_CANONICAL_UNITS = [
   'cie_20c_core',
   'cie_germany',
+  'cie_russia',
+  'cie_usa',
+  'cie_ww1',
 ];
 export const EDEXCEL_IGCSE_CANONICAL_UNITS = [];
 

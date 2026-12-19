@@ -1609,6 +1609,91 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
   // =========================================================================
+  // cie_russia (Cambridge IGCSE 0470/0977 Depth Study C: Russia, 1905–41)
+  // =========================================================================
+  cie_russia: {
+    lesson_1: { cardImage: "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg" },
+    lesson_2: { cardImage: "/images/russia_soviet_union/l01_src_a_duma_february.jpg", cardPosition: "center 35%" },
+    lesson_3: { cardImage: "/images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg" },
+    lesson_4: { cardImage: "/images/russia_soviet_union/l02_b1_provisional_govt_cabinet.jpg" },
+    lesson_5: { cardImage: "/images/russia_soviet_union/l04_b2_aurora_cruiser.jpg", cardPosition: "center 35%" },
+    lesson_6: { cardImage: "/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg" },
+    lesson_7: { cardImage: "/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg" },
+    lesson_8: { cardImage: "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg" },
+    lesson_9: { cardImage: "/images/russia_soviet_union/l11_b1_cult_of_stalin_parade.jpg" },
+    lesson_10: { cardImage: "/images/russia_soviet_union/l15_b3_torgsin_bread_queue_1930s.jpg", cardPosition: "center 35%" },
+    lesson_11: { cardImage: "/images/russia_soviet_union/cover_kt4_economy_society.jpg", cardPosition: "center 30%" },
+    lesson_12: { cardImage: "/images/russia_soviet_union/l15_b2_moscow_metro_station_1935.jpg", cardPosition: "center 35%" },
+  },
+  // =========================================================================
+  // cie_usa (Cambridge IGCSE 0470/0977 Depth Study D: The United States, 1919–41)
+  // =========================================================================
+  cie_usa: {
+    lesson_1: { cardImage: "/images/aqa_america_opportunity/l01_b3_wall_street_1920s.jpg" },
+    lesson_2: { cardImage: "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg" },
+    lesson_3: { cardImage: "/images/aqa_america_opportunity/l01_src_d_textile_mill_workers.jpg" },
+    lesson_4: { cardImage: "/images/aqa_america_opportunity/l02_b1_jazz_singer_cinema_1927.jpg" },
+    lesson_5: { cardImage: "/images/aqa_america_opportunity/l03_banner_pouring_liquor_prohibition.jpg" },
+    lesson_6: { cardImage: "/images/aqa_america_opportunity/l04_banner_ellis_island_immigrants.jpg", cardPosition: "center 35%" },
+    lesson_7: { cardImage: "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg" },
+    lesson_8: { cardImage: "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg", cardPosition: "center 25%" },
+    lesson_9: { cardImage: "/images/aqa_america_opportunity/l05_ex_fdr_campaign_1932.jpg" },
+    lesson_10: { cardImage: "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg", cardPosition: "center 25%" },
+    lesson_11: { cardImage: "/images/aqa_america_opportunity/l06_src_c_wpa_poster.jpg", cardPosition: "center 25%" },
+    lesson_12: { cardImage: "/images/aqa_america_opportunity/l08_src_c_lend_lease_cargo.jpg" },
+  },
+  // =========================================================================
+  // cie_ww1 (Cambridge IGCSE 0470/0977 Depth Study A: The First World War, 1914–18)
+  // =========================================================================
+  cie_ww1: {
+    lesson_1: { cardImage: "/images/aqa_conflict_ww1/l05_banner_battle_marne_1914.jpg", cardPosition: "center 30%" },
+    lesson_2: { cardImage: "/images/aqa_conflict_ww1/l06_banner_aerial_trenches_loos_1917.jpg", cardPosition: "center 40%" },
+    lesson_3: { cardImage: "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg", cardPosition: "center 35%" },
+    lesson_4: { cardImage: "/images/aqa_conflict_ww1/l08_b2_eastern_front_tannenberg_1914.jpg", cardPosition: "center 25%" },
+    lesson_5: { cardImage: "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg", cardPosition: "center 35%" },
+    lesson_6: { cardImage: "/images/aqa_conflict_ww1/l08_b4_battle_of_jutland_1916.jpg", cardPosition: "center 35%" },
+    lesson_7: { cardImage: "/images/great_war_part2/gw2_l4_b1_ministry_of_munitions_shells_q30013.jpg", cardPosition: "center 30%" },
+    lesson_8: { cardImage: "/images/aqa_conflict_ww1/ki_kaiser_wilhelm_ii.jpg", cardPosition: "center 20%" },
+    lesson_9: { cardImage: "/images/great_war_part2/gw2_l1_b4_women_of_britain_say_go_1915.jpg", cardPosition: "center 15%" },
+    lesson_10: { cardImage: "/images/aqa_conflict_ww1/l09_banner_us_doughboys_france_1918.jpg", cardPosition: "center 25%" },
+    lesson_11: { cardImage: "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg", cardPosition: "center 35%" },
+    lesson_12: { cardImage: "/images/aqa_conflict_ww1/l12_banner_kiel_mutiny_1918.jpg", cardPosition: "center 25%" },
+  },
+  // =========================================================================
+  // cie_germany (Cambridge IGCSE 0470/0977 Depth Study B: Germany, 1918–45)
+  // =========================================================================
+  cie_germany: {
+    lesson_1: { cardImage: "/images/aqa_germany/l02_banner_berlin_revolution_1918.jpg" },
+    lesson_2: { cardImage: "/images/aqa_germany/l03_banner_ruhr_occupation_dortmund_1923.jpg" },
+    lesson_3: { cardImage: "/images/aqa_germany/l04_banner_locarno_treaties_1925.jpg" },
+    lesson_4: { cardImage: "/images/aqa_germany/l03_b5_munich_putsch_marienplatz_1923.jpg" },
+    lesson_5: { cardImage: "/images/aqa_germany/l05_banner_berlin_bank_run_1931.jpg" },
+    lesson_6: { cardImage: "/images/aqa_germany/l08_banner_reichstag_fire_chamber_1933.jpg" },
+    lesson_7: { cardImage: "/images/aqa_germany/l12_b1_himmler_heydrich_1938.jpg" },
+    lesson_8: { cardImage: "/images/aqa_germany/l11_banner_aachen_synagogue_1938.jpg" },
+    lesson_9: { cardImage: "/images/aqa_germany/l12_banner_august_landmesser_1936.jpg" },
+    lesson_10: { cardImage: "/images/aqa_germany/l10_banner_hitler_youth_nuremberg_1935.jpg" },
+    lesson_11: { cardImage: "/images/aqa_germany/l09_banner_kdf_ship_passengers_1934.jpg" },
+    lesson_12: { cardImage: "/images/aqa_germany/l09_b5_allied_bombing_dresden_1945.jpg", cardPosition: "center 40%" },
+  },
+  // =========================================================================
+  // cie_20c_core (Cambridge IGCSE 0470/0977 Option B Core: 1919–c.1989)
+  // =========================================================================
+  cie_20c_core: {
+    lesson_1: { cardImage: "/images/aqa_conflict_interwar/l01_banner_big_four_paris_1919.jpg" },
+    lesson_2: { cardImage: "/images/aqa_conflict_interwar/l03_b1_german_protest_versailles_1919.jpg" },
+    lesson_3: { cardImage: "/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg" },
+    lesson_4: { cardImage: "/images/aqa_conflict_interwar/l08_banner_japanese_troops_mukden_1931.jpg" },
+    lesson_5: { cardImage: "/images/aqa_conflict_interwar/l09_banner_nuremberg_rearmament_1936.jpg" },
+    lesson_6: { cardImage: "/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg" },
+    lesson_7: { cardImage: "/images/aqa_cold_war/l01_banner_yalta_conference_1945.jpg" },
+    lesson_8: { cardImage: "/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg" },
+    lesson_9: { cardImage: "/images/aqa_cold_war/l10_banner_excomm_1962.jpg" },
+    lesson_10: { cardImage: "/images/aqa_conflict_asia/l08_banner_tet_hue_marines_1968.jpg" },
+    lesson_11: { cardImage: "/images/aqa_cold_war/l08_banner_budapest_kossuth_1956.jpg" },
+    lesson_12: { cardImage: "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg" },
+  },
+  // =========================================================================
   // aqa_cold_war (AQA Paper 1B: 1945–1972)
   // =========================================================================
   aqa_cold_war: {

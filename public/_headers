@@ -108,6 +108,21 @@
 /aqa-gcse-norman-england-1066-1100*
   Cache-Control: no-cache, must-revalidate, max-age=0
 
+/cambridge-igcse-20th-century-core-1919-1989*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/cambridge-igcse-germany-1918-1945*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/cambridge-igcse-russia-1905-1941*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/cambridge-igcse-usa-1919-1941*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
+/cambridge-igcse-first-world-war-1914-1918*
+  Cache-Control: no-cache, must-revalidate, max-age=0
+
 /reading/*
   Cache-Control: no-cache, must-revalidate, max-age=0
 

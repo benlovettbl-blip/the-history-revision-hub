@@ -1,0 +1,4558 @@
+{
+  "unitId": "cie_russia",
+  "version": 1,
+  "lessons": [
+    {
+      "lessonId": "lesson_1",
+      "num": "01",
+      "shortTitle": "Tsarist Autocracy, Society & Opposition (1905)",
+      "takeaway": "Nicholas II ruled a vast, divided empire through absolute autocracy, the Okhrana, and Russification—breeding deep anger across peasants, workers, minorities, and rival opposition groups.",
+      "cover": {
+        "title": "Why Was Tsarist Russia So Divided in 1905?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did one Tsar control one-sixth of the Earth while four rival groups plotted change?",
+        "hookSub": "Press Play to step inside 1905 Russia from village mir to Putilov steelworks.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Revolutionary crowds outside the Petrograd Arsenal, 1917 (Public Domain).",
+        "image": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Empire 1905",
+          "date": "1905",
+          "top": {
+            "kicker": "ABSOLUTE RULE",
+            "title": "Tsar & Okhrana",
+            "sub": "No parliament, **strict censorship**",
+            "tone": "blue"
+          },
+          "connector": "vs",
+          "bottom": {
+            "kicker": "DIVIDED SOCIETY",
+            "title": "Anger Below",
+            "sub": "Peasants, workers **& minorities**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Countryside",
+          "date": "1905",
+          "kicker": "RURAL POVERTY",
+          "num": "4/5 Peasants",
+          "sub": "Bound by **mir & taxes**",
+          "tone": "gold",
+          "bullets": [
+            "Wooden ploughs **& famine**",
+            "Heavy **redemption debts**",
+            "Land hunger **grew sharply**"
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Cities",
+          "date": "1890–1905",
+          "kicker": "FACTORIES",
+          "num": "11-Hour Shifts",
+          "sub": "Inside giant **metal plants**",
+          "tone": "red",
+          "bullets": [
+            "Trade unions **were illegal**",
+            "Crowded, damp **barracks**",
+            "Pamphlets spread **fast**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Opposition",
+          "date": "1903–1905",
+          "kicker": "FOUR RIVALS",
+          "num": "Split",
+          "sub": "Different plans **to change Russia**",
+          "actions": [
+            {
+              "label": "PEASANT BASE",
+              "title": "SRs & Liberals",
+              "sub": "Land seizures **vs parliament**",
+              "tone": "gold"
+            },
+            {
+              "label": "MARXISTS",
+              "title": "Mensheviks vs Bolsheviks",
+              "sub": "Mass party **vs Lenin’s cell**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Pressure Builds",
+          "date": "1905",
+          "rows": [
+            {
+              "label": "CONTROL",
+              "title": "Autocracy",
+              "sub": "Okhrana & Cossacks",
+              "tone": "blue"
+            },
+            {
+              "label": "HARDSHIP",
+              "title": "Poverty",
+              "sub": "Farms & city shifts",
+              "tone": "gold"
+            },
+            {
+              "label": "RESISTANCE",
+              "title": "4 Groups",
+              "sub": "Divided revolutionaries",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "1905 Verdict",
+          "date": "1905",
+          "cards": [
+            {
+              "kicker": "BRITTLENESS",
+              "title": "Weak Roads",
+              "sub": "Vast empire hard to rule",
+              "tone": "blue"
+            },
+            {
+              "kicker": "GRIEVANCE",
+              "title": "Russification",
+              "sub": "Half were non-Russian",
+              "tone": "gold"
+            },
+            {
+              "kicker": "NEXT SPARK",
+              "title": "War Awaits",
+              "sub": "Japan tests the throne",
+              "tone": "red"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Empire Under Strain",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
+          "caption": "Revolutionary unrest outside the Petrograd Arsenal (Public Domain).",
+          "sourceTag": "RUSSIA · 1905",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 10.17,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "In 1905, Tsar Nicholas II ruled an empire stretching across frozen tundra and endless steppes. Beneath the palace glitter, anger was building everywhere."
+        },
+        {
+          "id": "b1",
+          "label": "2. Autocracy & Okhrana",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l01_src_a_duma_february.jpg",
+          "caption": "Official pass to Russia’s State Duma, created only after 1905 unrest.",
+          "sourceTag": "AUTOCRACY",
+          "sourceMeta": "Imperial Document · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 10.17,
+          "durSec": 11.64,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Nicholas governed without an elected parliament. The Okhrana secret police spied on critics, censored newspapers, and sent opponents to Siberia. Loyal Cossack cavalry broke street protests."
+        },
+        {
+          "id": "b2",
+          "label": "3. Peasants & the Mir",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/l13_b2_dekulakisation_1930.jpg",
+          "caption": "Village peasant families facing harsh rural conditions in eastern Europe.",
+          "sourceTag": "COUNTRYSIDE",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 21.81,
+          "durSec": 12.57,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Four-fifths of Russians were peasants ruled by the village mir commune. Wooden ploughs, shrinking plots, and heavy redemption taxes trapped families in poverty and periodic famine."
+        },
+        {
+          "id": "b3",
+          "label": "4. City Factory Hardship",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l01_scene_strikes_pitylov.jpg",
+          "caption": "Street barricades and artillery during urban unrest in Russia’s capital.",
+          "sourceTag": "WORKERS",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 34.38,
+          "durSec": 12.73,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "In fast-growing industrial cities like St Petersburg, workers endured eleven-hour shifts inside giant metalworks like Putilov. Unions were illegal, barracks stayed damp, and revolutionary leaflets spread rapidly."
+        },
+        {
+          "id": "b4",
+          "label": "5. Minorities & Empire Map",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/cie_russia/atlas/cie_russia_era_1_tsarist_revolution_1905_1917.svg",
+          "caption": "Map of European Russia, capitals, and western borderlands, 1905–1917.",
+          "sourceTag": "EMPIRES & RIGHTS",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 47.11,
+          "durSec": 12.57,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Over half the Tsar’s subjects were non-Russians, including Poles, Ukrainians, Finns, and Jews. Russification forced Russian schooling while violent pogroms terrorised Jewish communities."
+        },
+        {
+          "id": "b5",
+          "label": "6. Four Rival Opponents",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l02_b2_petrograd_soviet_meeting.jpg",
+          "caption": "Political assembly meeting inside Petrograd’s crowded hall.",
+          "sourceTag": "OPPOSITION",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 59.68,
+          "durSec": 12.55,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Moderate Liberals wanted a peaceful parliament. Social Revolutionaries demanded noble land for peasants. Meanwhile, Marxists split in 1903 into broad Mensheviks and Lenin’s disciplined Bolsheviks."
+        },
+        {
+          "id": "b6",
+          "label": "7. Why Rule Seemed Solid",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/l01_b1_tsarist_ww1_front.jpg",
+          "caption": "Imperial Russian soldiers standing together in uniform.",
+          "sourceTag": "LOYALTY & FORCE",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 72.23,
+          "durSec": 11.17,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Despite widespread hatred, opposition groups stayed divided and closely watched by spies. As long as soldiers obeyed orders, Nicholas II seemed safe on his throne."
+        },
+        {
+          "id": "b7",
+          "label": "8. Cracks Beneath Peace",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l13_b2_dekulakisation_1930.jpg",
+          "caption": "Three pressures undermining Tsarist stability in 1905.",
+          "sourceTag": "SYNTHESIS",
+          "sourceMeta": "1905",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 83.4,
+          "durSec": 10.88,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Combine rural hunger, exhausted factory towns, and angry non-Russian minorities. Autocracy looked unshakeable on the outside yet rested on deep cracks inside.",
+          "compareImages": [
+            {
+              "src": "/images/russia_soviet_union/l13_b2_dekulakisation_1930.jpg",
+              "label": "RURAL DEBT",
+              "sub": "Mir & tiny plots",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/russia_soviet_union/l01_scene_strikes_pitylov.jpg",
+              "label": "CITY ANGER",
+              "sub": "11-hour shifts",
+              "tone": "red"
+            },
+            {
+              "src": "/images/cie_russia/atlas/cie_russia_era_1_tsarist_revolution_1905_1917.svg",
+              "label": "RUSSIFICATION",
+              "sub": "Minority resentment",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Waiting for a Spark",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
+          "caption": "Russia’s grievances soon erupted into open revolution.",
+          "sourceTag": "VERDICT",
+          "sourceMeta": "1905",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 94.28,
+          "durSec": 9.99,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Nicholas II refused to share power or fix the economy. One humiliating defeat in war would test how fragile Tsarist loyalty really was."
+        },
+        {
+          "id": "b9",
+          "label": "10. Check Your Recall",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
+          "caption": "Ready for the 60-second Quick Check on Focus 1.1.",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Focus 1.1",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 104.27,
+          "durSec": 9.88,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "That is 1905 Tsarist Russia in three minutes. Next, try the Quick Check to lock in the Okhrana, mir, and four opposition groups."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What was the Tsar’s secret police force called?",
+          "opts": [
+            "The Okhrana",
+            "The Cheka",
+            "The NKVD"
+          ],
+          "ans": 0,
+          "fb": "The Okhrana spied on critics and sent opponents into Siberian exile."
+        },
+        {
+          "q": "Which party wanted to give noble estates straight to peasants?",
+          "opts": [
+            "Liberals",
+            "Social Revolutionaries",
+            "Octobrists"
+          ],
+          "ans": 1,
+          "fb": "SRs targeted the huge peasant majority across rural Russia."
+        },
+        {
+          "q": "What policy forced non-Russian subjects to use the Russian language?",
+          "opts": [
+            "Collectivisation",
+            "War Communism",
+            "Russification"
+          ],
+          "ans": 2,
+          "fb": "Russification alienated Poles, Ukrainians, Finns, and Baltic peoples."
+        }
+      ],
+      "audio": "/audio/visual_sheets/cie_russia/l01_cinema.mp3?v=ecff973e",
+      "durationSec": 114.1
+    },
+    {
+      "lessonId": "lesson_2",
+      "num": "02",
+      "shortTitle": "1905 Revolution, Dumas & Stolypin (1905–14)",
+      "takeaway": "Defeat by Japan and Bloody Sunday sparked the 1905 Revolution; the October Manifesto saved the Tsar, while Stolypin mixed harsh suppression with land reforms until Lena reignited strikes.",
+      "cover": {
+        "title": "How Did Tsar Nicholas II Survive the 1905 Revolution?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did Bloody Sunday nearly topple the Tsar—and did Stolypin really fix Russia by 1914?",
+        "hookSub": "Press Play to trace 1905 strikes, the Duma, and Stolypin’s carrot and stick.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Original 1906 State Duma admission ticket No. 39 (Public Domain).",
+        "image": "/images/russia_soviet_union/l01_src_a_duma_february.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "1905 Crisis",
+          "date": "Jan–Oct 1905",
+          "top": {
+            "kicker": "TRIGGER",
+            "title": "Bloody Sunday",
+            "sub": "Japan defeat **+ palace shooting**",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "RESPONSE",
+            "title": "October Manifesto",
+            "sub": "Duma promise **split Liberals**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Fundamental Laws",
+          "date": "Apr 1906",
+          "kicker": "POWER CLAWED BACK",
+          "num": "Supreme",
+          "sub": "Tsar kept **autocratic veto**",
+          "tone": "red",
+          "bullets": [
+            "Dissolved **1st & 2nd Dumas**",
+            "Kept control **of army**",
+            "Rigged **1907 vote law**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Stolypin",
+          "date": "1906–1911",
+          "kicker": "CARROT & STICK",
+          "num": "1,100+",
+          "sub": "Suspects hanged **by field courts**",
+          "actions": [
+            {
+              "label": "STICK",
+              "title": "Stolypin’s Necktie",
+              "sub": "Swift **suppression of rebels**",
+              "tone": "red"
+            },
+            {
+              "label": "CARROT",
+              "title": "Kulak Farms",
+              "sub": "Leave mir **for private land**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Lena Massacre",
+          "date": "Apr 1912",
+          "kicker": "STRIKES RETURN",
+          "num": "200+ Dead",
+          "sub": "Siberian miners **shot unarmed**",
+          "tone": "red",
+          "bullets": [
+            "Stolypin killed **in 1911**",
+            "2m days lost **by 1914**",
+            "Peace remained **surface-deep**"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "1905–1914 Arc",
+          "date": "1905–14",
+          "rows": [
+            {
+              "label": "1905",
+              "title": "Manifesto",
+              "sub": "Split Liberals & strikers",
+              "tone": "blue"
+            },
+            {
+              "label": "1906–11",
+              "title": "Stolypin",
+              "sub": "Necktie & kulak reform",
+              "tone": "gold"
+            },
+            {
+              "label": "1912–14",
+              "title": "Lena Shock",
+              "sub": "Strikes surged back",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "1914 Verdict",
+          "date": "1914",
+          "cards": [
+            {
+              "kicker": "SURVIVED",
+              "title": "Army Stayed Loyal",
+              "sub": "Unlike March 1917",
+              "tone": "blue"
+            },
+            {
+              "kicker": "LIMITED",
+              "title": "Shallow Duma",
+              "sub": "Nobles ruled voting",
+              "tone": "gold"
+            },
+            {
+              "kicker": "DANGER",
+              "title": "Unrest Alive",
+              "sub": "War waited to strike",
+              "tone": "red"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Promise on Paper",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l01_src_a_duma_february.jpg",
+          "caption": "State Duma admission ticket No. 39, dated 12 June 1906.",
+          "sourceTag": "DUMA · 1906",
+          "sourceMeta": "Archival Ticket · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 10.11,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "In 1905, Russia’s Tsar survived revolution by promising an elected parliament called the Duma. Yet this ticket hints how tightly the regime controlled freedom."
+        },
+        {
+          "id": "b1",
+          "label": "2. War & Bloody Sunday",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l01_b1_tsarist_ww1_front.jpg",
+          "caption": "Imperial soldiers—military humiliation shattered trust in Tsarism.",
+          "sourceTag": "JAN 1905",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 10.11,
+          "durSec": 14.19,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Defeat against Japan humiliated Nicholas II in 1904. On 22 January 1905, troops fired on Father Gapon’s peaceful march outside the Winter Palace. Bloody Sunday broke centuries of trust in the Tsar."
+        },
+        {
+          "id": "b2",
+          "label": "3. Strikes & October Manifesto",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/l02_b2_petrograd_soviet_meeting.jpg",
+          "caption": "Crowded assembly hall mirroring the St Petersburg Soviet.",
+          "sourceTag": "OCT 1905",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 24.3,
+          "durSec": 12.91,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Mutiny aboard the Potemkin and a crippling general strike led by the St Petersburg Soviet froze the empire. Signing the October Manifesto, Nicholas promised civil rights and a Duma—winning over moderate Liberals."
+        },
+        {
+          "id": "b3",
+          "label": "4. Fundamental Laws",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l01_scene_strikes_pitylov.jpg",
+          "caption": "Barricades in the capital after revolution turned to crackdown.",
+          "sourceTag": "APR 1906",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 37.21,
+          "durSec": 13.54,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Once loyal soldiers returned from Japan, Nicholas crushed the Moscow uprising. His April 1906 Fundamental Laws restated supreme autocratic power, letting him dismiss the First and Second Dumas quickly."
+        },
+        {
+          "id": "b4",
+          "label": "5. Stolypin’s Carrot & Stick",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/cie_russia/atlas/cie_russia_era_1_tsarist_revolution_1905_1917.svg",
+          "caption": "Map stretching across European Russia to Siberian exile routes.",
+          "sourceTag": "1906–1911",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 50.75,
+          "durSec": 13.76,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Prime Minister Pyotr Stolypin hanged over 1,100 suspects with harsh suppression nicknamed Stolypin’s necktie. At the same time, he encouraged wealthier kulaks to leave the mir and buy private farms."
+        },
+        {
+          "id": "b5",
+          "label": "6. Lena Goldfields Shock",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l13_b2_dekulakisation_1930.jpg",
+          "caption": "Rural poverty persisted despite Stolypin’s reforms.",
+          "sourceTag": "1911–1914",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 64.51,
+          "durSec": 15.91,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Stolypin was assassinated in 1911, ending his boldest reforms. In April 1912, troops shot dead over 200 striking Siberian miners at Lena Goldfields, igniting furious urban strikes right up to 1914."
+        },
+        {
+          "id": "b6",
+          "label": "7. Compare 1905 vs 1914",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
+          "caption": "Street unrest remained close to boiling point.",
+          "sourceTag": "FRAGILE CALM",
+          "sourceMeta": "1905–1914",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 80.42,
+          "durSec": 11.66,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Heavy industry grew fast between 1906 and 1914, yet most peasants stayed too poor for private land. Peace rested on force, not genuine consent."
+        },
+        {
+          "id": "b7",
+          "label": "8. Why Tsarism Survived",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l01_b1_tsarist_ww1_front.jpg",
+          "caption": "Three pillars that bought Nicholas II nine more years.",
+          "sourceTag": "SYNTHESIS",
+          "sourceMeta": "1905–1914",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 92.08,
+          "durSec": 10.72,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Measure survival clearly. Loyal troops, the October Manifesto, and Stolypin’s toughness saved Nicholas in 1905. Yet Lena showed old anger remained alive.",
+          "compareImages": [
+            {
+              "src": "/images/russia_soviet_union/l01_src_a_duma_february.jpg",
+              "label": "MANIFESTO",
+              "sub": "Split Liberals",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/russia_soviet_union/l01_scene_strikes_pitylov.jpg",
+              "label": "SUPPRESSION",
+              "sub": "Necktie & troops",
+              "tone": "red"
+            },
+            {
+              "src": "/images/cie_russia/atlas/cie_russia_era_1_tsarist_revolution_1905_1917.svg",
+              "label": "LENA 1912",
+              "sub": "Unrest returned",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Ready for 1914?",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/l01_src_a_duma_february.jpg",
+          "caption": "Stolypin bought breathing space—not permanent safety.",
+          "sourceTag": "VERDICT",
+          "sourceMeta": "1914",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 102.8,
+          "durSec": 8.52,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Tsarist Russia survived 1905 because soldiers stayed loyal. Next, the First World War would shatter that loyalty forever."
+        },
+        {
+          "id": "b9",
+          "label": "10. Check Your Recall",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l01_src_a_duma_february.jpg",
+          "caption": "Complete the Quick Check on 1905–1914.",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Focus 1.2",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 111.32,
+          "durSec": 7.02,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Keep the carrot and stick paired in your exam answers. Try the Quick Check now before moving into 1917."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which April 1906 decree clawed back the Tsar’s supreme power?",
+          "opts": [
+            "October Manifesto",
+            "Fundamental Laws",
+            "April Theses"
+          ],
+          "ans": 1,
+          "fb": "Article 4 restated supreme autocratic power over the new Duma."
+        },
+        {
+          "q": "What class of richer peasant did Stolypin aim to create?",
+          "opts": [
+            "Kulaks",
+            "Nepmen",
+            "Cossacks"
+          ],
+          "ans": 0,
+          "fb": "Prosperous private farmers were meant to defend property and the Tsar."
+        },
+        {
+          "q": "Where did troops shoot over 200 striking miners in April 1912?",
+          "opts": [
+            "Kronstadt",
+            "Putilov",
+            "Lena Goldfields"
+          ],
+          "ans": 2,
+          "fb": "The Siberian massacre sparked rising strikes up to 1914."
+        }
+      ],
+      "audio": "/audio/visual_sheets/cie_russia/l02_cinema.mp3?v=f85ea813",
+      "durationSec": 118.3
+    },
+    {
+      "lessonId": "lesson_3",
+      "num": "03",
+      "shortTitle": "WWI, Rasputin & March 1917 Revolution",
+      "takeaway": "WWI defeats, transport collapse, Rasputin’s scandals, and International Women’s Day strikes ignited the Petrograd garrison mutiny, forcing Nicholas II to abdicate on 15 March 1917.",
+      "cover": {
+        "title": "Why Did Romanov Rule Collapse in March 1917?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did women marching for bread end 300 years of Romanov rule in one week?",
+        "hookSub": "Press Play to trace shell shortages, Rasputin, mutiny, and abdication at Pskov.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Crowds marching through Petrograd during the March 1917 Revolution (Public Domain).",
+        "image": "/images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "War Shock",
+          "date": "1914–1917",
+          "top": {
+            "kicker": "TOTAL WAR",
+            "title": "Defeat & Hunger",
+            "sub": "Shell shortages **& bread queues**",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "MARCH 1917",
+            "title": "Abdication",
+            "sub": "300 years of **Romanovs ended**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Rasputin Scandal",
+          "date": "1915–1916",
+          "kicker": "COURT CRISIS",
+          "num": "Leapfrog",
+          "sub": "Ministers sacked **constantly**",
+          "tone": "gold",
+          "bullets": [
+            "Nicholas at **front (1915)**",
+            "German-born **Alexandra distrusted**",
+            "Nobles killed **Rasputin (Dec 1916)**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "March Week",
+          "date": "8–15 Mar 1917",
+          "kicker": "PETROGRAD",
+          "num": "200,000+",
+          "sub": "Workers struck **after Women’s Day**",
+          "actions": [
+            {
+              "label": "12 MAR",
+              "title": "Garrison Mutiny",
+              "sub": "Soldiers refused **to shoot crowds**",
+              "tone": "red"
+            },
+            {
+              "label": "15 MAR",
+              "title": "Pskov Train",
+              "sub": "Generals backed **abdication**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Collapse Chain",
+          "date": "1914–17",
+          "rows": [
+            {
+              "label": "1914–16",
+              "title": "WWI Ruin",
+              "sub": "Shells, rail & inflation",
+              "tone": "gold"
+            },
+            {
+              "label": "1915–16",
+              "title": "Rasputin",
+              "sub": "Crown lost noble respect",
+              "tone": "blue"
+            },
+            {
+              "label": "MAR 1917",
+              "title": "Mutiny",
+              "sub": "Army switched sides",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "1917 Verdict",
+          "date": "15 Mar 1917",
+          "cards": [
+            {
+              "kicker": "NO BACKING",
+              "title": "All Deserted",
+              "sub": "Workers, nobles & generals",
+              "tone": "red"
+            },
+            {
+              "kicker": "DIFFERENCE",
+              "title": "Unlike 1905",
+              "sub": "Garrison joined crowd",
+              "tone": "blue"
+            },
+            {
+              "kicker": "VACUUM",
+              "title": "Dual Power",
+              "sub": "Duma vs Soviet next",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Women’s Day March",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg",
+          "caption": "Petrograd streets packed during the March 1917 Revolution.",
+          "sourceTag": "MAR 1917",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 12.25,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "On 8 March 1917, angry women textile workers marched through freezing Petrograd demanding bread and peace. Within one week, three centuries of Romanov rule collapsed."
+        },
+        {
+          "id": "b1",
+          "label": "2. War Ruins the Army",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l01_b1_tsarist_ww1_front.jpg",
+          "caption": "Exhausted Russian troops struggling to hold the front in 1917.",
+          "sourceTag": "1914–1916",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 12.25,
+          "durSec": 12.74,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Early defeats at Tannenberg devastated Russia’s army. Shell shortages left unarmed recruits waiting for fallen comrades’ rifles. Railways stalled, grain rotted, and inflation turned bread into a luxury."
+        },
+        {
+          "id": "b2",
+          "label": "3. Rasputin & the Court",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/l01_src_b_rasputin_cartoon.jpg",
+          "caption": "1916 caricature showing Rasputin towering over Nicholas II and Alexandra.",
+          "sourceTag": "SCANDAL · 1916",
+          "sourceMeta": "Anti-Monarchist Leaflet · Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 24.99,
+          "durSec": 14.34,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "When Nicholas took personal command at the front in 1915, every retreat landed on his shoulders. In Petrograd, German-born Alexandra relied on Rasputin, replacing competent ministers in chaotic leapfrog."
+        },
+        {
+          "id": "b3",
+          "label": "4. Petrograd Ignites",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l02_src_a_order_no1_soldiers.jpg",
+          "caption": "Motorcar commandeered by Petrograd revolutionaries, March 1917.",
+          "sourceTag": "8–11 MAR 1917",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 39.33,
+          "durSec": 11.67,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "After International Women’s Day, over 200,000 workers filled Nevsky Prospekt chanting Down with the Tsar! Nicholas ignored urgent Duma warnings and ordered troops to open fire."
+        },
+        {
+          "id": "b4",
+          "label": "5. The Garrison Mutiny",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
+          "caption": "Armed workers and mutinous troops at the Petrograd Arsenal.",
+          "sourceTag": "12 MAR 1917",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 51,
+          "durSec": 12.59,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Unlike 1905, fresh peasant recruits refused to shoot starving neighbours. On 12 March, the Petrograd garrison mutinied, armed factory workers, and left the Tsar defenceless in his own capital."
+        },
+        {
+          "id": "b5",
+          "label": "6. Abdication at Pskov",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l01_b3_tsar_abdication_train.jpg",
+          "caption": "Former Tsar Nicholas II with his family following abdication in 1917.",
+          "sourceTag": "15 MAR 1917",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 63.59,
+          "durSec": 12.83,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Railway workers halted the royal train at Pskov. Senior generals advised stepping down to save the war. On 15 March 1917, Nicholas II abdicated without a single battle to save him."
+        },
+        {
+          "id": "b6",
+          "label": "7. Compare 1905 vs 1917",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/cie_russia/atlas/cie_russia_era_1_tsarist_revolution_1905_1917.svg",
+          "caption": "Distance and rail collapse isolated Petrograd from army support.",
+          "sourceTag": "TURNING POINT",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 76.42,
+          "durSec": 11.35,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "In 1905, the army stayed loyal and the Tsar escaped. In 1917, total war destroyed both civilian food supply and army obedience simultaneously."
+        },
+        {
+          "id": "b7",
+          "label": "8. Why Autocracy Fell",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l01_b1_tsarist_ww1_front.jpg",
+          "caption": "War, court scandal, and mutiny fused in March 1917.",
+          "sourceTag": "SYNTHESIS",
+          "sourceMeta": "1914–1917",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 87.77,
+          "durSec": 10.86,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Balance all three causes. The garrison mutiny struck the fatal blow—yet total war and Rasputin had already destroyed every pillar beneath Nicholas II.",
+          "compareImages": [
+            {
+              "src": "/images/russia_soviet_union/l01_b1_tsarist_ww1_front.jpg",
+              "label": "WWI DEFEAT",
+              "sub": "Shells & inflation",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/russia_soviet_union/l01_src_b_rasputin_cartoon.jpg",
+              "label": "RASPUTIN",
+              "sub": "Lost noble trust",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
+              "label": "MUTINY",
+              "sub": "Army switched sides",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. End of the Romanovs",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg",
+          "caption": "Focus 1 closes with Russia searching for new leadership.",
+          "sourceTag": "VERDICT",
+          "sourceMeta": "Mar 1917",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 98.63,
+          "durSec": 11.31,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Three centuries of Romanov rule ended in days. Now two rival bodies stepped awkwardly into the empty space: the Provisional Government and the Petrograd Soviet."
+        },
+        {
+          "id": "b9",
+          "label": "10. Check Your Recall",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l01_b2_womens_day_petrograd.jpg",
+          "caption": "Test yourself on Focus 1.3.",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Focus 1.3",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 109.94,
+          "durSec": 7.65,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "You have finished Focus 1. Try the Quick Check now on Rasputin, Women’s Day, and Pskov."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What event sparked the March 1917 Petrograd strikes?",
+          "opts": [
+            "International Women’s Day",
+            "Lena Goldfields strike",
+            "October Manifesto"
+          ],
+          "ans": 0,
+          "fb": "Women textile workers walked out on 8 March 1917 for bread and peace."
+        },
+        {
+          "q": "Where did Nicholas II sign his abdication on 15 March 1917?",
+          "opts": [
+            "Winter Palace",
+            "Pskov",
+            "Moscow"
+          ],
+          "ans": 1,
+          "fb": "Rebellious rail workers halted his train at Pskov."
+        },
+        {
+          "q": "Why was March 1917 different from 1905?",
+          "opts": [
+            "No workers struck",
+            "Japan invaded",
+            "The Petrograd garrison mutinied"
+          ],
+          "ans": 2,
+          "fb": "Soldiers refused orders and armed workers instead of saving the Tsar."
+        }
+      ],
+      "audio": "/audio/visual_sheets/cie_russia/l03_cinema.mp3?v=0543e530",
+      "durationSec": 117.6
+    },
+    {
+      "lessonId": "lesson_4",
+      "num": "04",
+      "shortTitle": "Dual Power, April Theses & Kornilov (1917)",
+      "takeaway": "Dual Power, war continuation, and land delays weakened the Provisional Government—while Lenin’s April Theses and the Kornilov Affair armed surging Bolshevik Red Guards.",
+      "cover": {
+        "title": "Why Did the Provisional Government Collapse in 1917?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did Lenin turn a tiny exiled party into armed rulers of Petrograd in seven months?",
+        "hookSub": "Press Play to trace Dual Power, April Theses, July Days, and Kornilov.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Ministers of Russia’s Provisional Government, 1917 (Public Domain).",
+        "image": "/images/russia_soviet_union/l02_b1_provisional_govt_cabinet.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Dual Power",
+          "date": "Mar 1917",
+          "top": {
+            "kicker": "UNELECTED",
+            "title": "Provisional Govt",
+            "sub": "Responsibility **without real army**",
+            "tone": "blue"
+          },
+          "connector": "vs",
+          "bottom": {
+            "kicker": "ELECTED",
+            "title": "Petrograd Soviet",
+            "sub": "Order No. 1 **controlled troops**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "April Theses",
+          "date": "Apr 1917",
+          "kicker": "LENIN’S SLOGAN",
+          "num": "3 Words",
+          "sub": "Peace, **Bread, Land**",
+          "tone": "red",
+          "bullets": [
+            "Refused **working with ministers**",
+            "All Power **to the Soviets**",
+            "Stood apart **from rivals**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Summer Swings",
+          "date": "Jul–Aug 1917",
+          "kicker": "TURNING POINT",
+          "num": "Arming",
+          "sub": "Bolsheviks rose **from near ruin**",
+          "actions": [
+            {
+              "label": "JULY DAYS",
+              "title": "Crackdown",
+              "sub": "Pravda shut; **Lenin fled**",
+              "tone": "gold"
+            },
+            {
+              "label": "KORNILOV",
+              "title": "Rifles Handed Out",
+              "sub": "Red Guards **saved Petrograd**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Path to Power",
+          "date": "1917",
+          "rows": [
+            {
+              "label": "MAR–JUN",
+              "title": "War & Land",
+              "sub": "June offensive failed",
+              "tone": "gold"
+            },
+            {
+              "label": "APR 1917",
+              "title": "April Theses",
+              "sub": "Clear simple promise",
+              "tone": "blue"
+            },
+            {
+              "label": "AUG 1917",
+              "title": "Kornilov",
+              "sub": "Bolsheviks armed & surged",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Autumn 1917",
+          "date": "Sep 1917",
+          "cards": [
+            {
+              "kicker": "WEAKENED",
+              "title": "Kerensky",
+              "sub": "Lost army & city trust",
+              "tone": "gold"
+            },
+            {
+              "kicker": "ARMED",
+              "title": "Red Guards",
+              "sub": "Kept rifles post-Kornilov",
+              "tone": "red"
+            },
+            {
+              "kicker": "MAJORITY",
+              "title": "Two Soviets",
+              "sub": "Petrograd & Moscow won",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Unelected Cabinet",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l02_b1_provisional_govt_cabinet.jpg",
+          "caption": "Russia’s Provisional Government cabinet in 1917.",
+          "sourceTag": "DUAL POWER",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 9.86,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Joy after the Tsar fell vanished quickly. An unelected Provisional Government tried to run Russia while sharing Petrograd with a far stronger rival."
+        },
+        {
+          "id": "b1",
+          "label": "2. Order No. 1",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l02_b2_petrograd_soviet_meeting.jpg",
+          "caption": "Session of the Petrograd Soviet representing workers and soldiers.",
+          "sourceTag": "MAR 1917",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 9.86,
+          "durSec": 12.11,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "The Petrograd Soviet controlled railways, post offices, and garrison troops. Its Order No. 1 told soldiers to obey ministers only when matching Soviet orders, crippling government authority."
+        },
+        {
+          "id": "b2",
+          "label": "3. War & Land Delays",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l02_src_b_kerensky_front.jpg",
+          "caption": "Le Miroir cover showing War Minister Kerensky inspecting troops, July 1917.",
+          "sourceTag": "JUN 1917",
+          "sourceMeta": "Le Miroir · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 21.97,
+          "durSec": 11.21,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Ministers insisted on war continuation to keep Allied loans from Britain and France. Kerensky’s June offensive collapsed, troops deserted, and peasants seized estates rather than wait for land laws."
+        },
+        {
+          "id": "b3",
+          "label": "4. Lenin’s April Theses",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l03_b1_lenin_finland_station.jpg",
+          "caption": "Lenin in Stockholm in April 1917 returning from exile to Petrograd.",
+          "sourceTag": "APR 1917",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 33.18,
+          "durSec": 13.78,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Germany sent Vladimir Lenin home in a sealed train. His April Theses demanded All Power to the Soviets and summed up Russia’s desires in three unforgettable words: Peace, Bread, Land."
+        },
+        {
+          "id": "b4",
+          "label": "5. July Days Setback",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l03_b2_july_days_shooting.jpg",
+          "caption": "Crowds fleeing along Nevsky Prospekt during the July Days, 1917.",
+          "sourceTag": "JUL 1917",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 46.96,
+          "durSec": 9.19,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Premature riots in the July Days nearly ruined the Bolsheviks. Troops cleared streets, Kerensky banned Pravda, Trotsky was jailed, and Lenin fled disguised into Finland."
+        },
+        {
+          "id": "b5",
+          "label": "6. Kornilov Arms Red Guards",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l03_b3_red_guards_factory.jpg",
+          "caption": "Armed Red Guards of Petrograd’s Vulkan factory, October 1917.",
+          "sourceTag": "AUG 1917",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 56.15,
+          "durSec": 14.6,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "When General Kornilov marched on Petrograd in August, Kerensky panicked and armed Bolshevik Red Guards. Rail workers stopped Kornilov without fighting, leaving surging Bolsheviks popular, armed, and dominating two Soviets."
+        },
+        {
+          "id": "b6",
+          "label": "7. Compare Slogans vs War",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l02_src_a_order_no1_soldiers.jpg",
+          "caption": "Armed workers stayed ready across Petrograd.",
+          "sourceTag": "MOMENTUM",
+          "sourceMeta": "Autumn 1917",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 70.75,
+          "durSec": 8.81,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Mensheviks and SRs stayed tied to unpopular ministers fighting a losing war. Only Lenin offered a clean, urgent break from hunger and trenches."
+        },
+        {
+          "id": "b7",
+          "label": "8. Why Bolsheviks Surged",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l03_b1_lenin_finland_station.jpg",
+          "caption": "Three factors lifting Bolsheviks from exile to majority.",
+          "sourceTag": "SYNTHESIS",
+          "sourceMeta": "1917",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 79.57,
+          "durSec": 7.55,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Weigh the mix. War misery created the anger, Lenin gave the slogan, and Kornilov handed over the rifles.",
+          "compareImages": [
+            {
+              "src": "/images/russia_soviet_union/l02_src_b_kerensky_front.jpg",
+              "label": "WAR FAILURE",
+              "sub": "June offensive flop",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/russia_soviet_union/l03_b1_lenin_finland_station.jpg",
+              "label": "APRIL THESES",
+              "sub": "Peace, Bread, Land",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/russia_soviet_union/l03_b3_red_guards_factory.jpg",
+              "label": "KORNILOV",
+              "sub": "Red Guards armed",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Ready to Seize Power",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l02_b1_provisional_govt_cabinet.jpg",
+          "caption": "Petrograd awaited a second revolution.",
+          "sourceTag": "VERDICT",
+          "sourceMeta": "Oct 1917",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 87.12,
+          "durSec": 8.36,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "With Kerensky humiliated and Red Guards still armed, the Provisional Government was hanging by a thread. Lenin now pressed for an immediate takeover."
+        },
+        {
+          "id": "b9",
+          "label": "10. Check Your Recall",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l02_b1_provisional_govt_cabinet.jpg",
+          "caption": "Test Focus 2.1 with the Quick Check.",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Focus 2.1",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 95.48,
+          "durSec": 7.54,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Remember Dual Power, April Theses, and Kornilov in sequence. Complete the Quick Check now."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What did Soviet Order No. 1 tell soldiers to do?",
+          "opts": [
+            "Obey ministers only if Soviet agreed",
+            "March immediately on Berlin",
+            "Elect the Tsar back"
+          ],
+          "ans": 0,
+          "fb": "Order No. 1 stripped the Provisional Government of real military command."
+        },
+        {
+          "q": "Which three-word slogan summed up Lenin’s April Theses?",
+          "opts": [
+            "Work, Order, Faith",
+            "Peace, Bread, Land",
+            "Steel, Grain, Coal"
+          ],
+          "ans": 1,
+          "fb": "It addressed soldiers, hungry towns, and landless peasants directly."
+        },
+        {
+          "q": "Who inadvertently armed the Bolshevik Red Guards in August 1917?",
+          "opts": [
+            "Nicholas II",
+            "General Kornilov directly",
+            "Alexander Kerensky"
+          ],
+          "ans": 2,
+          "fb": "Kerensky handed workers rifles to defend Petrograd against Kornilov."
+        }
+      ],
+      "audio": "/audio/visual_sheets/cie_russia/l04_cinema.mp3?v=b530a78b",
+      "durationSec": 103
+    },
+    {
+      "lessonId": "lesson_5",
+      "num": "05",
+      "shortTitle": "November 1917, Sovnarkom & Brest-Litovsk",
+      "takeaway": "Trotsky’s MRC captured Petrograd in November 1917; Sovnarkom paired popular decrees with Cheka terror, closure of the Constituent Assembly, and the harsh Treaty of Brest-Litovsk.",
+      "cover": {
+        "title": "How Did the Bolsheviks Seize and Hold Power (1917–18)?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did Lenin trade away Ukraine and shut down Russia’s elected assembly in months?",
+        "hookSub": "Press Play to follow the Aurora, Sovnarkom decrees, Cheka, and Brest-Litovsk.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Russian cruiser Aurora—signal ship of November 1917 (Public Domain).",
+        "image": "/images/russia_soviet_union/l04_b2_aurora_cruiser.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Night Coup",
+          "date": "6–7 Nov 1917",
+          "top": {
+            "kicker": "PLANNING",
+            "title": "Trotsky’s MRC",
+            "sub": "Bridges & banks **taken quietly**",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "WINTER PALACE",
+            "title": "Few Defenders",
+            "sub": "Kerensky fled; **minimal blood**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Two Weapons",
+          "date": "Nov–Dec 1917",
+          "kicker": "SOVNARKOM",
+          "num": "Decrees + Terror",
+          "sub": "Hope and fear **side by side**",
+          "actions": [
+            {
+              "label": "POPULAR",
+              "title": "Land & Peace",
+              "sub": "Won rural **& worker relief**",
+              "tone": "gold"
+            },
+            {
+              "label": "REPRESSIVE",
+              "title": "Cheka Police",
+              "sub": "Hunted rivals **under Dzerzhinsky**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "One-Party Grip",
+          "date": "Jan–Mar 1918",
+          "kicker": "TWO SHOCKS",
+          "num": "1 Day",
+          "sub": "Constituent Assembly **locked shut**",
+          "tone": "red",
+          "bullets": [
+            "SRs won **370 vs 175 seats**",
+            "Brest-Litovsk **lost 1/3 people**",
+            "Capital moved **to Moscow**"
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Consolidation",
+          "date": "1917–18",
+          "rows": [
+            {
+              "label": "NOV 1917",
+              "title": "MRC Seizure",
+              "sub": "Key points taken fast",
+              "tone": "blue"
+            },
+            {
+              "label": "DEC 1917",
+              "title": "Decrees & Cheka",
+              "sub": "Reward & repress",
+              "tone": "gold"
+            },
+            {
+              "label": "MAR 1918",
+              "title": "Brest-Litovsk",
+              "sub": "Harsh peace for survival",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Spring 1918",
+          "date": "Mar 1918",
+          "cards": [
+            {
+              "kicker": "DICTATORSHIP",
+              "title": "No Free Votes",
+              "sub": "Assembly forced closed",
+              "tone": "red"
+            },
+            {
+              "kicker": "EXPENSIVE",
+              "title": "Lost Ukraine",
+              "sub": "Coal, grain & land gone",
+              "tone": "gold"
+            },
+            {
+              "kicker": "CIVIL WAR",
+              "title": "Rivals Gather",
+              "sub": "Whites rose on borders",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Signal From the Neva",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l04_b2_aurora_cruiser.jpg",
+          "caption": "Russian cruiser Aurora, whose blank shot signalled the palace assault.",
+          "sourceTag": "NOV 1917",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 11.68,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "On the night of 6 November 1917, the cruiser Aurora fired a blank cannon shot. Within hours, a handful of disciplined Red Guards toppled Russia’s government."
+        },
+        {
+          "id": "b1",
+          "label": "2. Trotsky’s Precision Coup",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l04_b3_winter_palace_aftermath.jpg",
+          "caption": "Defenders of the Winter Palace, November 1917.",
+          "sourceTag": "6–7 NOV 1917",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 11.68,
+          "durSec": 15.22,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Leon Trotsky’s Military Revolutionary Committee quietly seized bridges, stations, telephones, and banks overnight. Kerensky fled in a borrowed car, leaving cadets and a women’s battalion almost alone defending the Winter Palace."
+        },
+        {
+          "id": "b2",
+          "label": "3. Decrees & Cheka Terror",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l04_src_b_decree_peace_land.jpg",
+          "caption": "Front-page Decree on Land published in Izvestia, November 1917.",
+          "sourceTag": "NOV–DEC 1917",
+          "sourceMeta": "Izvestia · Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 26.89,
+          "durSec": 12.41,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Lenin’s new Sovnarkom cabinet issued immediate decrees on land, peace, and eight-hour shifts. Simultaneously, Felix Dzerzhinsky launched the Cheka secret police to crush rivals and censor newspapers."
+        },
+        {
+          "id": "b3",
+          "label": "4. Assembly Forced Closed",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l05_b1_constituent_assembly_jan1918.jpg",
+          "caption": "Red Guard sailors who closed the Constituent Assembly, January 1918.",
+          "sourceTag": "18 JAN 1918",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 39.3,
+          "durSec": 14.07,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Free elections gave the Social Revolutionaries around 370 seats against just 175 for the Bolsheviks. Refusing to hand over power, Lenin sent armed sailors to force the assembly’s closure after one day."
+        },
+        {
+          "id": "b4",
+          "label": "5. Treaty of Brest-Litovsk",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l05_b2_brest_litovsk_signing.jpg",
+          "caption": "German and Soviet delegates negotiating peace at Brest-Litovsk.",
+          "sourceTag": "3 MAR 1918",
+          "sourceMeta": "Bundesarchiv · Public Domain · CC BY-SA 3.0",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 53.37,
+          "durSec": 10.37,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "To keep his peace pledge, Lenin signed the brutal Treaty of Brest-Litovsk with Germany. Russia surrendered a third of its population, a quarter of its farmland, and over half its industry."
+        },
+        {
+          "id": "b5",
+          "label": "6. Capital Moves Inland",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l05_src_a_brest_map_1918.png",
+          "caption": "1918 map highlighting territories lost under Brest-Litovsk.",
+          "sourceTag": "SPRING 1918",
+          "sourceMeta": "Historical Map · Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 63.74,
+          "durSec": 11.92,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Fearing German armies stood too close to Petrograd, Lenin moved Russia’s capital inland to Moscow’s walled Kremlin. Outraged patriots, Liberals, and foreign Allies now prepared to fight."
+        },
+        {
+          "id": "b6",
+          "label": "7. Protesting Lost Votes",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l05_src_b_chernov_sr_poster.jpg",
+          "caption": "Nevsky Prospekt march supporting the Constituent Assembly, Jan 1918.",
+          "sourceTag": "DISSENT",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 75.66,
+          "durSec": 9.3,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Not everyone welcomed Bolshevik rule. Crowds marched peacefully for the elected assembly before troops broke them up—proving force backed Sovnarkom right from the start."
+        },
+        {
+          "id": "b7",
+          "label": "8. Decrees Plus Force",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l04_src_b_decree_peace_land.jpg",
+          "caption": "Three steps securing one-party Bolshevik rule.",
+          "sourceTag": "SYNTHESIS",
+          "sourceMeta": "1917–1918",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 84.96,
+          "durSec": 9.49,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Measure survival clearly. Popular decrees bought urgent tolerance, while Cheka terror and closure stopped democratic rivals replacing Lenin.",
+          "compareImages": [
+            {
+              "src": "/images/russia_soviet_union/l04_src_b_decree_peace_land.jpg",
+              "label": "DECREES",
+              "sub": "Land & peace",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/russia_soviet_union/l05_b1_constituent_assembly_jan1918.jpg",
+              "label": "CLOSURE",
+              "sub": "Assembly locked",
+              "tone": "red"
+            },
+            {
+              "src": "/images/russia_soviet_union/l05_src_a_brest_map_1918.png",
+              "label": "PEACE COST",
+              "sub": "Ukraine lost",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Brink of Civil War",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l04_b2_aurora_cruiser.jpg",
+          "caption": "Angry rivals gathered across Russia’s outer fringes.",
+          "sourceTag": "VERDICT",
+          "sourceMeta": "Spring 1918",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 94.45,
+          "durSec": 8.52,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Brest-Litovsk bought Lenin peace with Germany—but ignited brutal civil war across Russia itself. Survival was about to demand merciless sacrifice."
+        },
+        {
+          "id": "b9",
+          "label": "10. Check Your Recall",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l04_b2_aurora_cruiser.jpg",
+          "caption": "Lock in Focus 2.2 with the Quick Check.",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Focus 2.2",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 102.97,
+          "durSec": 9.39,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Remember MRC planning, Sovnarkom decrees, Cheka, and Brest-Litovsk. Answer the Quick Check questions now."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Who led the Military Revolutionary Committee planning November 1917?",
+          "opts": [
+            "Leon Trotsky",
+            "Joseph Stalin",
+            "Alexander Kerensky"
+          ],
+          "ans": 0,
+          "fb": "Trotsky planned the quiet overnight seizure of Petrograd."
+        },
+        {
+          "q": "Who led the new Cheka secret police?",
+          "opts": [
+            "Sergei Kirov",
+            "Felix Dzerzhinsky",
+            "Nikolai Yezhov"
+          ],
+          "ans": 1,
+          "fb": "Dzerzhinsky built the Cheka in December 1917 to hunt opponents."
+        },
+        {
+          "q": "How long did the Constituent Assembly meet before closure?",
+          "opts": [
+            "Six months",
+            "One full year",
+            "Just one day"
+          ],
+          "ans": 2,
+          "fb": "Armed sailors locked out SR-majority deputies on 18 January 1918."
+        }
+      ],
+      "audio": "/audio/visual_sheets/cie_russia/l05_cinema.mp3?v=a3ecce34",
+      "durationSec": 112.4
+    },
+    {
+      "lessonId": "lesson_6",
+      "num": "06",
+      "shortTitle": "Civil War, War Communism, Kronstadt & NEP",
+      "takeaway": "United Reds defeated divided Whites via Trotsky’s Red Army and Red Terror—before devastating 1921 famine and Kronstadt pushed Lenin from War Communism to the NEP.",
+      "cover": {
+        "title": "How Did the Reds Win the Civil War—and Why the NEP?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did Lenin survive brutal civil war, only to retreat halfway back to capitalism in 1921?",
+        "hookSub": "Press Play to trace Trotsky’s train, famine, Kronstadt, and birth of the USSR.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Red Army parade in Kharkiv, 1920 (Public Domain).",
+        "image": "/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Reds vs Whites",
+          "date": "1918–1920",
+          "top": {
+            "kicker": "UNITED REDS",
+            "title": "Heartland Control",
+            "sub": "Moscow, **factories & rail**",
+            "tone": "red"
+          },
+          "connector": "vs",
+          "bottom": {
+            "kicker": "DIVIDED WHITES",
+            "title": "Scattered Generals",
+            "sub": "Abused peasants **& foreign aid**",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "War Communism",
+          "date": "1918–1921",
+          "kicker": "HARSH COST",
+          "num": "5 Million",
+          "sub": "Died in **1921 Volga famine**",
+          "tone": "red",
+          "bullets": [
+            "Forced **grain requisitioning**",
+            "Factories **nationalised**",
+            "Peasants cut **planting sharply**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "1921 Pivot",
+          "date": "Mar 1921",
+          "kicker": "KRONSTADT → NEP",
+          "num": "Retreat",
+          "sub": "Loyal sailors shook Lenin",
+          "actions": [
+            {
+              "label": "MUTINY",
+              "title": "Kronstadt",
+              "sub": "Demanded **freer Soviets**",
+              "tone": "red"
+            },
+            {
+              "label": "COMPROMISE",
+              "title": "New Economic Policy",
+              "sub": "Fixed tax **+ spare grain sales**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "1918–1924",
+          "date": "1918–24",
+          "rows": [
+            {
+              "label": "1918–20",
+              "title": "Victory",
+              "sub": "Trotsky & Red Terror",
+              "tone": "red"
+            },
+            {
+              "label": "1921",
+              "title": "Famine & Shock",
+              "sub": "5m dead; Kronstadt",
+              "tone": "gold"
+            },
+            {
+              "label": "1921–24",
+              "title": "NEP & USSR",
+              "sub": "Partial recovery; USSR 1922",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "1924 Verdict",
+          "date": "Jan 1924",
+          "cards": [
+            {
+              "kicker": "SURVIVED",
+              "title": "Red State",
+              "sub": "USSR founded Dec 1922",
+              "tone": "red"
+            },
+            {
+              "kicker": "ECONOMY",
+              "title": "Partial Recovery",
+              "sub": "Nepmen revived trade",
+              "tone": "gold"
+            },
+            {
+              "kicker": "POLITICS",
+              "title": "Tighter Grip",
+              "sub": "Factions banned (1921)",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. War for Survival",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg",
+          "caption": "Red Army troops parading in Kharkiv, 1920.",
+          "sourceTag": "CIVIL WAR",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 16.99,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Between 1918 and 1921, civil war tore Russia apart. Reds versus Whites, peasant Greens, and foreign troops inflicted terrible suffering before one state emerged."
+        },
+        {
+          "id": "b1",
+          "label": "2. Trotsky’s Armoured Train",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l06_b2_trotsky_armoured_train.jpg",
+          "caption": "Armoured Civil War railway train bound for Tsaritsyn, 1919.",
+          "sourceTag": "1918–1920",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 16.99,
+          "durSec": 17.46,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "United Reds held Moscow, Petrograd, factories, and railway hubs. Leon Trotsky forged a five-million-strong Red Army from an armoured train, pairing ex-Tsarist officers with watchful commissars."
+        },
+        {
+          "id": "b2",
+          "label": "3. Cheka Red Terror",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l07_b1_cheka_lubyanka_1919.jpg",
+          "caption": "Early Cheka sentencing decree from the Red Terror period.",
+          "sourceTag": "RED TERROR",
+          "sourceMeta": "Archival Decree · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 34.45,
+          "durSec": 14.3,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "After an attack wounded Lenin in August 1918, the Cheka unleashed the Red Terror. Tens of thousands died without trial; local Bolsheviks shot the former Tsar and his family at Ekaterinburg."
+        },
+        {
+          "id": "b3",
+          "label": "4. War Communism & Famine",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l07_b2_war_communism_requisition.jpg",
+          "caption": "Patients during the 1921 Volga famine documented by Fridtjof Nansen.",
+          "sourceTag": "1921 FAMINE",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 48.75,
+          "durSec": 17.8,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "War Communism seized factories and forced grain requisitioning from peasants. Villagers stopped growing surplus food. Combined with drought, the 1921 Volga famine claimed roughly five million lives."
+        },
+        {
+          "id": "b4",
+          "label": "5. Kronstadt Mutiny",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l07_b3_kronstadt_ice_attack.jpg",
+          "caption": "Red Army assault across frozen Gulf of Finland ice, March 1921.",
+          "sourceTag": "MAR 1921",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 66.55,
+          "durSec": 15.66,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "In March 1921, loyal Kronstadt sailors demanded freer Soviets and an end to grain squads. Trotsky crushed them across frozen ice, yet Lenin knew War Communism had failed."
+        },
+        {
+          "id": "b5",
+          "label": "6. NEP & Birth of USSR",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l08_b2_goelro_electrification.jpg",
+          "caption": "Early 1920s GOELRO electrification plan supporting recovery.",
+          "sourceTag": "1921–1924",
+          "sourceMeta": "Archival Poster · Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 82.21,
+          "durSec": 20.04,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Lenin’s New Economic Policy replaced requisitioning with a fixed tax and let Nepmen run small shops. Markets brought partial recovery while factions stayed banned. The USSR formed in December 1922."
+        },
+        {
+          "id": "b6",
+          "label": "7. Propaganda Divided Sides",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l06_src_a_bolshevik_poster_vrangel.jpg",
+          "caption": "Dmitry Moor 1920 Red Army recruitment poster.",
+          "sourceTag": "PROPAGANDA",
+          "sourceMeta": "Poster · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 102.25,
+          "durSec": 11.52,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Bolshevik posters painted Whites as puppets of foreign invaders. Divided White generals fighting apart never matched Red unity or supply lines."
+        },
+        {
+          "id": "b7",
+          "label": "8. From Terror to Retreat",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l06_b2_trotsky_armoured_train.jpg",
+          "caption": "Three decisive turns between 1918 and 1922.",
+          "sourceTag": "SYNTHESIS",
+          "sourceMeta": "1918–1924",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 113.77,
+          "durSec": 10.53,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Weigh force against compromise. Iron discipline won the Civil War, yet flexibility saved the economy afterwards.",
+          "compareImages": [
+            {
+              "src": "/images/russia_soviet_union/l06_b2_trotsky_armoured_train.jpg",
+              "label": "HEARTLAND",
+              "sub": "Reds beat Whites",
+              "tone": "red"
+            },
+            {
+              "src": "/images/russia_soviet_union/l07_b3_kronstadt_ice_attack.jpg",
+              "label": "KRONSTADT",
+              "sub": "Loyalists rebelled",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/russia_soviet_union/l08_b2_goelro_electrification.jpg",
+              "label": "NEP",
+              "sub": "Partial recovery",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Lenin’s Death Looms",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg",
+          "caption": "Focus 2 closes as Lenin died in January 1924.",
+          "sourceTag": "VERDICT",
+          "sourceMeta": "Jan 1924",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 124.3,
+          "durSec": 14.02,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "When Vladimir Lenin died in January 1924, Russia was recovering—but one party held every lever. Now began the struggle to rule that dictatorship."
+        },
+        {
+          "id": "b9",
+          "label": "10. Check Your Recall",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg",
+          "caption": "Complete the Quick Check for Focus 2.3.",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Focus 2.3",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 138.32,
+          "durSec": 10.05,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "You have finished Focus 2. Test your memory on Whites, Kronstadt, and the NEP."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Roughly how many people died in the 1921–22 Volga famine?",
+          "opts": [
+            "Around five million",
+            "Under 50,000",
+            "Twenty-five million"
+          ],
+          "ans": 0,
+          "fb": "Drought, war ruin, and grain requisitioning devastated the Volga."
+        },
+        {
+          "q": "Which mutiny shocked Lenin into abandoning War Communism?",
+          "opts": [
+            "Potemkin mutiny",
+            "Kronstadt mutiny",
+            "Lena strike"
+          ],
+          "ans": 1,
+          "fb": "Loyal sailors demanded freer Soviets in March 1921."
+        },
+        {
+          "q": "Who ran small private shops under Lenin’s NEP?",
+          "opts": [
+            "Kulaks",
+            "Cossacks",
+            "Nepmen"
+          ],
+          "ans": 2,
+          "fb": "Heavy industry, banks, and railways stayed strictly state-owned."
+        }
+      ],
+      "audio": "/audio/visual_sheets/cie_russia/l06_cinema.mp3?v=44e81ba0",
+      "durationSec": 148.4
+    },
+    {
+      "lessonId": "lesson_7",
+      "num": "07",
+      "shortTitle": "Lenin’s Death & Stalin’s Triumph (1924–29)",
+      "takeaway": "By suppressing Lenin’s Testament, controlling party jobs as General Secretary, and backing Socialism in One Country, Stalin outmanoeuvred Trotsky, Zinoviev, Kamenev, and Bukharin to dominate the Politburo.",
+      "cover": {
+        "title": "How Did Stalin Beat Trotsky and Every Rival by 1929?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did a quiet bureaucrat defeat the Red Army hero who won the Civil War?",
+        "hookSub": "Press Play to trace Lenin’s Testament, patronage, and divided Politburo rivals.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Stalin, Kamenev, and Tomsky carrying Lenin’s coffin, January 1924 (Public Domain).",
+        "image": "/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Two Rivals",
+          "date": "1924",
+          "top": {
+            "kicker": "TROTSKY",
+            "title": "Permanent Revolution",
+            "sub": "Feared as **endless foreign war**",
+            "tone": "blue"
+          },
+          "connector": "vs",
+          "bottom": {
+            "kicker": "STALIN",
+            "title": "Socialism in One Country",
+            "sub": "Patriotic **hope & stability**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Quiet Weapon",
+          "date": "1922–1927",
+          "kicker": "GENERAL SECRETARY",
+          "num": "Patronage",
+          "sub": "Controlled **hiring & Congress votes**",
+          "tone": "gold",
+          "bullets": [
+            "Hid **Lenin’s Testament**",
+            "Lenin Enrolment **packed party**",
+            "Banned **factions (1921)**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Divide & Rule",
+          "date": "1925–1929",
+          "kicker": "POLITBURO",
+          "num": "4 Rivals Out",
+          "sub": "One group crushed at a time",
+          "actions": [
+            {
+              "label": "1925–27",
+              "title": "Left Crushed",
+              "sub": "Trotsky, **Zinoviev, Kamenev**",
+              "tone": "red"
+            },
+            {
+              "label": "1928–29",
+              "title": "Right Out",
+              "sub": "Bukharin **expelled over NEP**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Climb to Top",
+          "date": "1924–29",
+          "rows": [
+            {
+              "label": "1924",
+              "title": "Funeral Trick",
+              "sub": "Trotsky missed day",
+              "tone": "gold"
+            },
+            {
+              "label": "1925–27",
+              "title": "Left Gone",
+              "sub": "Faction ban used",
+              "tone": "blue"
+            },
+            {
+              "label": "1929",
+              "title": "Sole Rule",
+              "sub": "Trotsky exiled abroad",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "1929 Verdict",
+          "date": "Dec 1929",
+          "cards": [
+            {
+              "kicker": "MISTAKES",
+              "title": "Underestimated",
+              "sub": "Rivals hid Testament",
+              "tone": "gold"
+            },
+            {
+              "kicker": "SKILL",
+              "title": "Jobs & Slogans",
+              "sub": "Votes beat brilliance",
+              "tone": "red"
+            },
+            {
+              "kicker": "RESULT",
+              "title": "Politburo Won",
+              "sub": "Total power awaited",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Carrying Lenin’s Coffin",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg",
+          "caption": "Stalin (left), Kamenev, and Tomsky carrying Lenin’s coffin, January 1924.",
+          "sourceTag": "JAN 1924",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 12.18,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "When Vladimir Lenin died in January 1924, everyone expected Leon Trotsky to lead the Soviet Union. Instead, Joseph Stalin stood front and centre while Trotsky missed the funeral."
+        },
+        {
+          "id": "b1",
+          "label": "2. Lenin’s Hidden Warning",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l09_src_a_stalin_lenin_gorki.jpg",
+          "caption": "Stalin sitting beside Lenin at Gorki, September 1922.",
+          "sourceTag": "TESTAMENT",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 12.18,
+          "durSec": 10.93,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Lenin’s private Testament warned comrades to remove Stalin from power. Because it criticised Trotsky, Zinoviev, Kamenev, and Bukharin too, rivals agreed to keep the letter secret."
+        },
+        {
+          "id": "b2",
+          "label": "3. General Secretary Power",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/ki_stalin.jpg",
+          "caption": "Portrait drawing of Stalin as General Secretary, May 1922.",
+          "sourceTag": "PATRONAGE",
+          "sourceMeta": "Isaak/Andreev Drawing · Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 23.11,
+          "durSec": 13.36,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Mocked as a dull clerk, Stalin quietly controlled hiring, promotions, and party files as General Secretary. The Lenin Enrolment filled congresses with grateful young workers who voted Stalin every time."
+        },
+        {
+          "id": "b3",
+          "label": "4. Clash of Slogans",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l09_b3_trotsky_opposition_1927.jpg",
+          "caption": "Leon Trotsky greeting troops with Mikhail Kalinin.",
+          "sourceTag": "1924–1927",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 36.47,
+          "durSec": 13.01,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Exhausted Soviets feared Trotsky’s Permanent Revolution meant endless foreign wars. Stalin’s Socialism in One Country promised proud stability building socialism safely inside the USSR."
+        },
+        {
+          "id": "b4",
+          "label": "5. Isolating the Left",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/l09_b2_politburo_rivals_1920s.jpg",
+          "caption": "Top Soviet leaders gathered in Moscow, November 1925.",
+          "sourceTag": "1925–1927",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 49.48,
+          "durSec": 12.19,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Teaming with Zinoviev and Kamenev, Stalin pushed Trotsky out as War Commissar in 1925. Then he switched sides to Bukharin, outmanoeuvring all three Left rivals under Lenin’s faction ban."
+        },
+        {
+          "id": "b5",
+          "label": "6. Crushing Bukharin",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/ki_bukharin.jpg",
+          "caption": "Portrait drawing of Nikolai Bukharin by Isaak Brodsky, 1920.",
+          "sourceTag": "1928–1929",
+          "sourceMeta": "Archival Drawing · Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 61.67,
+          "durSec": 12.71,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "In 1928, grain crises let Stalin dump the NEP and attack Bukharin’s Right wing. By December 1929, Trotsky was exiled and Stalin stood unchallenged to dominate the Politburo."
+        },
+        {
+          "id": "b6",
+          "label": "7. Votes Over Oratory",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/l09_src_a_stalin_lenin_gorki.jpg",
+          "caption": "Images like Gorki cemented Stalin as Lenin’s loyal heir.",
+          "sourceTag": "IMAGE",
+          "sourceMeta": "1924–1929",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 74.38,
+          "durSec": 10.61,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Trotsky gave brilliant speeches; Stalin built loyal committees. Inside a one-party dictatorship, controlling appointments beat fame every single time."
+        },
+        {
+          "id": "b7",
+          "label": "8. Step-by-Step Knockout",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l09_b3_trotsky_opposition_1927.jpg",
+          "caption": "Three moves handing Stalin absolute leadership.",
+          "sourceTag": "SYNTHESIS",
+          "sourceMeta": "1924–1929",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 84.99,
+          "durSec": 10.37,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Weigh both sides. Rivals underestimated him fatally—yet Stalin’s patience, patronage, and timing turned every mistake into absolute power.",
+          "compareImages": [
+            {
+              "src": "/images/russia_soviet_union/l09_src_a_stalin_lenin_gorki.jpg",
+              "label": "TESTAMENT",
+              "sub": "Warning kept secret",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/russia_soviet_union/l09_b3_trotsky_opposition_1927.jpg",
+              "label": "IDEOLOGY",
+              "sub": "One Country won",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/russia_soviet_union/l09_b2_politburo_rivals_1920s.jpg",
+              "label": "ALLIANCES",
+              "sub": "Rivals split & fell",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Sole Ruler by 1929",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg",
+          "caption": "The stage was set for collectivisation and terror.",
+          "sourceTag": "VERDICT",
+          "sourceMeta": "Dec 1929",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 95.36,
+          "durSec": 10.64,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "In five short years, every Lenin-era competitor was sidelined or exiled. Soon Stalin turned absolute power against the Soviet people themselves."
+        },
+        {
+          "id": "b9",
+          "label": "10. Check Your Recall",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l09_b1_lenin_funeral_1924.jpg",
+          "caption": "Try the Focus 3.1 Quick Check.",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Focus 3.1",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 106,
+          "durSec": 7.25,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Lock in Testament, General Secretary, and Socialism in One Country. Answer the Quick Check now."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which party job gave Stalin control over promotions and votes?",
+          "opts": [
+            "General Secretary",
+            "War Commissar",
+            "Foreign Minister"
+          ],
+          "ans": 0,
+          "fb": "Appointed in 1922, Stalin packed congresses with loyal officials."
+        },
+        {
+          "q": "What slogan defeated Trotsky’s Permanent Revolution?",
+          "opts": [
+            "Peace, Bread, Land",
+            "Socialism in One Country",
+            "Back to the NEP"
+          ],
+          "ans": 1,
+          "fb": "Tired citizens preferred stability inside Soviet borders."
+        },
+        {
+          "q": "Which leader defended the NEP before Stalin ousted him in 1929?",
+          "opts": [
+            "Sergei Kirov",
+            "Lev Kamenev",
+            "Nikolai Bukharin"
+          ],
+          "ans": 2,
+          "fb": "Stalin switched away from the NEP once Left rivals were defeated."
+        }
+      ],
+      "audio": "/audio/visual_sheets/cie_russia/l07_cinema.mp3?v=d72dd05f",
+      "durationSec": 113.3
+    },
+    {
+      "lessonId": "lesson_8",
+      "num": "08",
+      "shortTitle": "Great Purges, Show Trials, NKVD & Gulags",
+      "takeaway": "After Kirov’s 1934 murder, Stalin’s Great Purges removed Old Bolsheviks in Show Trials, shattered Red Army leadership, unleashed Yezhov’s NKVD mass executions, and filled Arctic Gulags.",
+      "cover": {
+        "title": "How Did Stalin’s Great Purges Silence the USSR?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did Stalin execute Lenin’s comrades, his own generals, and over 700,000 citizens?",
+        "hookSub": "Press Play to examine Show Trials, NKVD quotas, and Siberian Gulag maps.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Molotov, Stalin, and Voroshilov, June 1937—peak terror era (Public Domain).",
+        "image": "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Peak Terror",
+          "date": "1934–1939",
+          "top": {
+            "kicker": "SPARK",
+            "title": "Kirov Murdered",
+            "sub": "1 Dec 1934 **pretext for purges**",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "1937–38",
+            "title": "NKVD Quotas",
+            "sub": "700,000+ **mass executions**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Old Bolsheviks",
+          "date": "1936–1938",
+          "kicker": "SHOW TRIALS",
+          "num": "3 Trials",
+          "sub": "Removal of **Lenin’s comrades**",
+          "tone": "red",
+          "bullets": [
+            "Zinoviev, **Kamenev, Bukharin**",
+            "Torture & **family threats**",
+            "Blamed fake **“wreckers”**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Army & Gulag",
+          "date": "1937–1939",
+          "kicker": "TWO TARGETS",
+          "num": "35,000",
+          "sub": "Red Army officers **purged**",
+          "actions": [
+            {
+              "label": "MILITARY",
+              "title": "3 of 5 Marshals",
+              "sub": "Tukhachevsky **shot in 1937**",
+              "tone": "red"
+            },
+            {
+              "label": "SIBERIA",
+              "title": "Gulag System",
+              "sub": "Forced toil **in Arctic frost**",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Terror Web",
+          "date": "1934–39",
+          "rows": [
+            {
+              "label": "1936–38",
+              "title": "Show Trials",
+              "sub": "Old rivals erased",
+              "tone": "gold"
+            },
+            {
+              "label": "1937–38",
+              "title": "NKVD Quotas",
+              "sub": "700k+ executed",
+              "tone": "red"
+            },
+            {
+              "label": "1930–41",
+              "title": "Gulags",
+              "sub": "Mines, timber & canals",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "1939 Verdict",
+          "date": "1939",
+          "cards": [
+            {
+              "kicker": "STALIN SAFE",
+              "title": "Total Silence",
+              "sub": "Zero open dissent left",
+              "tone": "red"
+            },
+            {
+              "kicker": "ARMY WEAK",
+              "title": "Huge Risk",
+              "sub": "Veterans gone pre-1941",
+              "tone": "gold"
+            },
+            {
+              "kicker": "HUMAN COST",
+              "title": "Immense Grief",
+              "sub": "Families torn apart",
+              "tone": "blue"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Age of Terror",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg",
+          "caption": "Molotov, Stalin, and Voroshilov in June 1937 during peak terror.",
+          "sourceTag": "1934–1939",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 12.66,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Between 1936 and 1938, suspicion poisoned every Soviet kitchen and factory. Nobody felt safe from the midnight knock on the door."
+        },
+        {
+          "id": "b1",
+          "label": "2. Kirov’s Murder",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l10_b1_kirov_funeral_1934.jpg",
+          "caption": "Leningrad party leadership—Kirov’s 1934 murder triggered mass terror.",
+          "sourceTag": "DEC 1934",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 12.66,
+          "durSec": 17.3,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "In December 1934, popular Leningrad leader Sergei Kirov was shot dead. Stalin instantly blamed a Trotskyite plot and passed emergency laws for swift arrests and executions without appeal."
+        },
+        {
+          "id": "b2",
+          "label": "3. Show Trials & Sentences",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
+          "caption": "NKVD troika death sentence protocol, November 1937.",
+          "sourceTag": "1936–1938",
+          "sourceMeta": "Archival Document · Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 29.96,
+          "durSec": 19.43,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Three Moscow Show Trials forced the removal of Old Bolsheviks including Zinoviev, Kamenev, and Bukharin. Broken by beatings and family threats, innocent veterans confessed to false plots before execution."
+        },
+        {
+          "id": "b3",
+          "label": "4. Purge of the Red Army",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l10_scene_tukhachevsky_1930s.jpg",
+          "caption": "First five Soviet Marshals, 1935—three were later executed.",
+          "sourceTag": "1937–1938",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 49.39,
+          "durSec": 16.78,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Fearing a coup, Stalin purged Marshal Tukhachevsky and roughly 35,000 officers. Three of five Marshals died, stripping the Red Army of skilled leaders before war struck in 1941."
+        },
+        {
+          "id": "b4",
+          "label": "5. Yezhov & Erased History",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/l10_src_a_yezhov_erased_before.jpg",
+          "caption": "Unedited Volga Dam photo of Stalin and NKVD chief Nikolai Yezhov, 1937.",
+          "sourceTag": "NKVD · 1937",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 66.17,
+          "durSec": 18.73,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Under Nikolai Yezhov, NKVD arrest quotas triggered mass executions shooting over 700,000 people in two years. Stalin then scapegoated Yezhov, shot him, and airbrushed him out of official photographs."
+        },
+        {
+          "id": "b5",
+          "label": "6. Siberian Gulag Map",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l10_b3_gulag_work_camp.jpg",
+          "caption": "Layout map of Butugychag Gulag forced-labour camp in Magadan, Siberia.",
+          "sourceTag": "GULAG SYSTEM",
+          "sourceMeta": "Camp Map · CC BY-SA 4.0",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 84.89,
+          "durSec": 17.38,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Millions who survived execution vanished into Siberian Gulags like Butugychag. Freezing cold, starvation soup, and crude picks turned gold mines, timber yards, and canals into slow death sentences."
+        },
+        {
+          "id": "b6",
+          "label": "7. Silence Across Cities",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/cie_russia/atlas/cie_russia_era_3_stalin_plans_terror_1928_1941.svg",
+          "caption": "Map of Gulag networks across Siberia and northern Russia.",
+          "sourceTag": "SCALE",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 102.28,
+          "durSec": 12.6,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Terrified families kept packed suitcases beside front doors and burned old letters. One careless joke could send a neighbour away for twenty years."
+        },
+        {
+          "id": "b7",
+          "label": "8. Power Bought in Fear",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
+          "caption": "Three overlapping mechanisms of the Great Purges.",
+          "sourceTag": "SYNTHESIS",
+          "sourceMeta": "1934–1939",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 114.88,
+          "durSec": 10.35,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Weigh the paradox. Terror made Stalin personally untouchable, yet severely weakened Soviet defence and expertise.",
+          "compareImages": [
+            {
+              "src": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
+              "label": "TRIALS",
+              "sub": "Old Bolsheviks removed",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/russia_soviet_union/l10_scene_tukhachevsky_1930s.jpg",
+              "label": "ARMY PURGE",
+              "sub": "35k officers lost",
+              "tone": "red"
+            },
+            {
+              "src": "/images/russia_soviet_union/l10_b3_gulag_work_camp.jpg",
+              "label": "GULAGS",
+              "sub": "Forced Arctic labour",
+              "tone": "blue"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Devastating Cost",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg",
+          "caption": "Total silence hid deep national vulnerability.",
+          "sourceTag": "VERDICT",
+          "sourceMeta": "1939",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 125.23,
+          "durSec": 13.28,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "By 1939, every rival voice had vanished. The country stood utterly obedient—and dangerously stripped of experienced commanders."
+        },
+        {
+          "id": "b9",
+          "label": "10. Check Your Recall",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg",
+          "caption": "Test Focus 3.2 carefully.",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Focus 3.2",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 138.51,
+          "durSec": 9.68,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Remember Kirov, Show Trials, Tukhachevsky, Yezhov, and Gulags. Complete the Quick Check now."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Whose December 1934 murder sparked the Great Purges?",
+          "opts": [
+            "Sergei Kirov",
+            "Leon Trotsky",
+            "Alexei Stakhanov"
+          ],
+          "ans": 0,
+          "fb": "Kirov’s death gave Stalin the pretext for emergency terror laws."
+        },
+        {
+          "q": "Who led the NKVD during the peak 1937–38 mass executions?",
+          "opts": [
+            "Felix Dzerzhinsky",
+            "Nikolai Yezhov",
+            "Sergei Witte"
+          ],
+          "ans": 1,
+          "fb": "Over 700,000 were shot under Yezhov’s quotas before Stalin executed him too."
+        },
+        {
+          "q": "What was the network of Siberian forced-labour camps called?",
+          "opts": [
+            "The Mir",
+            "The Kolkhoz",
+            "The Gulag"
+          ],
+          "ans": 2,
+          "fb": "Camps spread across freezing Siberia and the far north."
+        }
+      ],
+      "audio": "/audio/visual_sheets/cie_russia/l08_cinema.mp3?v=cf6952c1",
+      "durationSec": 148.2
+    },
+    {
+      "lessonId": "lesson_9",
+      "num": "09",
+      "shortTitle": "Propaganda, Youth & 1936 Constitution",
+      "takeaway": "Stalin balanced terror with a godlike Cult of Personality, Socialist Realism, Young Pioneers, anti-religious drives, and a 1936 Constitution staging democratic promises versus one-party dictatorship.",
+      "cover": {
+        "title": "How Did Stalin Control Minds, Youth & Culture?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did a ruthless dictator write a glowing 1936 Constitution full of fake freedoms?",
+        "hookSub": "Press Play to inspect parades, censored art, blown-up cathedrals, and youth camps.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Women marching in the 1939 May Day parade, Red Square (Public Domain).",
+        "image": "/images/russia_soviet_union/l11_b1_cult_of_stalin_parade.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Two Faces",
+          "date": "1929–1941",
+          "top": {
+            "kicker": "ON PAPER",
+            "title": "1936 Constitution",
+            "sub": "Free speech **& secret ballots**",
+            "tone": "blue"
+          },
+          "connector": "vs",
+          "bottom": {
+            "kicker": "REALITY",
+            "title": "One-Party Rule",
+            "sub": "NKVD terror **& zero choice**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Cult & Art",
+          "date": "1932–1941",
+          "kicker": "SOCIALIST REALISM",
+          "num": "Glavlit",
+          "sub": "Optimistic art **& erased photos**",
+          "tone": "gold",
+          "bullets": [
+            "Stalin as **“Father of Nations”**",
+            "Textbooks shrank **Trotsky’s role**",
+            "Shostakovich worked **in fear**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Youth & Faith",
+          "date": "1929–1941",
+          "kicker": "SHAPING MINDS",
+          "num": "80%+",
+          "sub": "Literacy climbed **across USSR**",
+          "actions": [
+            {
+              "label": "YOUTH",
+              "title": "Pioneers & Komsomol",
+              "sub": "Fun camps **+ party loyalty**",
+              "tone": "blue"
+            },
+            {
+              "label": "RELIGION",
+              "title": "Churches Smashed",
+              "sub": "Half still kept **private faith**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Total Control",
+          "date": "1929–41",
+          "rows": [
+            {
+              "label": "PROPAGANDA",
+              "title": "Cult of Stalin",
+              "sub": "May Day & films",
+              "tone": "gold"
+            },
+            {
+              "label": "YOUTH",
+              "title": "Pioneers",
+              "sub": "Schools & Komsomol",
+              "tone": "blue"
+            },
+            {
+              "label": "ILLUSION",
+              "title": "1936 Charter",
+              "sub": "Masked dictatorship",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "1941 Verdict",
+          "date": "1941",
+          "cards": [
+            {
+              "kicker": "WINNING YOUTH",
+              "title": "Real Pride",
+              "sub": "Literacy & clubs worked",
+              "tone": "blue"
+            },
+            {
+              "kicker": "LIMITS",
+              "title": "1937 Census",
+              "sub": "Faith endured privately",
+              "tone": "gold"
+            },
+            {
+              "kicker": "BACKBONE",
+              "title": "Terror Stayed",
+              "sub": "Censorship backed force",
+              "tone": "red"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. May Day Spectacle",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l11_b1_cult_of_stalin_parade.jpg",
+          "caption": "1939 May Day parade on Red Square, Moscow.",
+          "sourceTag": "PROPAGANDA",
+          "sourceMeta": "Archival Photo · Public Domain · CC BY 4.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 8.56,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Terror alone never built Stalin’s state. Parades, posters, and films flooded daily life with a dazzling cult of personality."
+        },
+        {
+          "id": "b1",
+          "label": "2. Cult & Rewriting History",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l10_src_b_yezhov_erased_after.jpg",
+          "caption": "Supreme Soviet delegates celebrating unanimously in 1938.",
+          "sourceTag": "CULT OF STALIN",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 8.56,
+          "durSec": 11.66,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Cities like Stalingrad bore Stalin’s name, and nobody dared stop clapping first. Censors rewrote textbooks to shrink Trotsky while praising Stalin as Lenin’s wise partner."
+        },
+        {
+          "id": "b2",
+          "label": "3. Socialist Realism",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/l11_b2_worker_kolkhoz_woman_1937.jpg",
+          "caption": "Vera Mukhina’s 1937 sculpture Worker and Kolkhoz Woman in Moscow.",
+          "sourceTag": "CULTURE",
+          "sourceMeta": "CC BY-SA 4.0",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 20.23,
+          "durSec": 12.18,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Glavlit censored every book, play, and song. Mandatory Socialist Realism celebrated smiling peasants and steel heroes, keeping artists like Shostakovich and Akhmatova in constant fear."
+        },
+        {
+          "id": "b3",
+          "label": "4. Schools & Young Pioneers",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l12_b1_soviet_schoolroom_1930s.jpg",
+          "caption": "Children inside a Kazakh schoolroom in 1934.",
+          "sourceTag": "YOUTH · 1934",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 32.41,
+          "durSec": 11.72,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Strict schools pushed literacy past eighty per cent across the USSR. Outside class, Young Pioneers aged ten to fifteen and Komsomol teens blended fun camps with Stalinist loyalty."
+        },
+        {
+          "id": "b4",
+          "label": "5. Attack on Religion",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/l11_b3_cathedral_christ_saviour_demolished.jpg",
+          "caption": "Demolition of Moscow’s Cathedral of Christ the Saviour, 5 December 1931.",
+          "sourceTag": "DEC 1931",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 44.13,
+          "durSec": 13.48,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Militants closed churches, mosques, and synagogues, dynamiting Moscow’s huge Cathedral of Christ the Saviour in 1931. Yet over half of citizens bravely declared religious faith in the 1937 census."
+        },
+        {
+          "id": "b5",
+          "label": "6. Paper Democracy (1936)",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l11_src_b_palace_of_soviets_plan.jpg",
+          "caption": "Grand plan for the unbuilt Palace of the Soviets.",
+          "sourceTag": "1936 CHARTER",
+          "sourceMeta": "Architectural Plan · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 57.61,
+          "durSec": 13.3,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "The 1936 Soviet Constitution promised free speech and secret ballots—democratic promises versus one-party dictatorship. Only Communist candidates could stand, reassuring foreigners while NKVD arrests peaked."
+        },
+        {
+          "id": "b6",
+          "label": "7. Warm Father Image",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/l12_src_a_stalin_children_mamlakat.jpg",
+          "caption": "Staged 1935 photograph of Stalin with his daughter Svetlana.",
+          "sourceTag": "IMAGE",
+          "sourceMeta": "Official Photo · Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 70.91,
+          "durSec": 10.6,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Official photos softened Stalin into a kindly father hugging children. That warm image helped win trust even while terror raged silently behind closed doors."
+        },
+        {
+          "id": "b7",
+          "label": "8. Persuasion vs Fear",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l12_b1_soviet_schoolroom_1930s.jpg",
+          "caption": "Three tools shaping hearts and silence.",
+          "sourceTag": "SYNTHESIS",
+          "sourceMeta": "1929–1941",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 81.51,
+          "durSec": 8.54,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Balance persuasion and fear. Schools and youth clubs built real pride, yet Glavlit and NKVD kept silent obedience absolute.",
+          "compareImages": [
+            {
+              "src": "/images/russia_soviet_union/l12_b1_soviet_schoolroom_1930s.jpg",
+              "label": "SCHOOLS",
+              "sub": "80%+ literacy",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/russia_soviet_union/l11_b3_cathedral_christ_saviour_demolished.jpg",
+              "label": "ANTI-FAITH",
+              "sub": "Churches smashed",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/russia_soviet_union/l11_src_b_palace_of_soviets_plan.jpg",
+              "label": "1936 CHARTER",
+              "sub": "Masked terror",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Illusion Unmasked",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_northern_gb",
+          "image": "/images/russia_soviet_union/l11_b1_cult_of_stalin_parade.jpg",
+          "caption": "Focus 3 closes with total control over minds and politics.",
+          "sourceTag": "VERDICT",
+          "sourceMeta": "1941 · CC BY 4.0",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 90.05,
+          "durSec": 7.36,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Stalin never relied on terror alone. Next, see how his economic gamble shattered the Soviet countryside."
+        },
+        {
+          "id": "b9",
+          "label": "10. Check Your Recall",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l11_b1_cult_of_stalin_parade.jpg",
+          "caption": "Complete the Focus 3.3 Quick Check.",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Focus 3.3 · CC BY 4.0",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 97.41,
+          "durSec": 7.4,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Keep Socialist Realism, Pioneers, and the 1936 Constitution clear. Try the Quick Check now."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What compulsory style forced optimistic Soviet art?",
+          "opts": [
+            "Socialist Realism",
+            "Abstract Modernism",
+            "Impressionism"
+          ],
+          "ans": 0,
+          "fb": "Dark truth was banned by Glavlit censors."
+        },
+        {
+          "q": "Which famous Moscow cathedral was dynamited in December 1931?",
+          "opts": [
+            "St Basil’s Cathedral",
+            "Cathedral of Christ the Saviour",
+            "Winter Palace Chapel"
+          ],
+          "ans": 1,
+          "fb": "Stalin planned a giant Palace of the Soviets on its site."
+        },
+        {
+          "q": "Why were 1936 Constitution elections fake?",
+          "opts": [
+            "No paper existed",
+            "Women could not vote",
+            "Only Communist candidates stood"
+          ],
+          "ans": 2,
+          "fb": "Voters had zero choice against one-party dictatorship."
+        }
+      ],
+      "audio": "/audio/visual_sheets/cie_russia/l09_cinema.mp3?v=de23fea9",
+      "durationSec": 104.8
+    },
+    {
+      "lessonId": "lesson_10",
+      "num": "10",
+      "shortTitle": "Collectivisation, Dekulakisation & Holodomor",
+      "takeaway": "Grain crises drove Stalin to force kolkhoz farms, deport kulaks, and trigger catastrophic man-made famine across Ukraine (Holodomor), Kazakhstan, and southern Russia.",
+      "cover": {
+        "title": "What Was the Human Cost of Collectivisation?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did millions starve in the USSR’s richest farmland during 1932–33?",
+        "hookSub": "Press Play to understand dekulakisation, lost livestock, and the Holodomor.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Crowds during the 1932 Ukraine famine (Public Domain).",
+        "image": "/images/russia_soviet_union/l15_b3_torgsin_bread_queue_1930s.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Stalin’s Gamble",
+          "date": "1928–1934",
+          "top": {
+            "kicker": "AIM",
+            "title": "Grain & Machinery",
+            "sub": "Feed cities **& buy tractors**",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "RESULT",
+            "title": "Man-Made Famine",
+            "sub": "4–7 million **died (1932–33)**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Dekulakisation",
+          "date": "1929–1931",
+          "kicker": "RURAL WAR",
+          "num": "Siberia",
+          "sub": "Skilled farmers **evicted or shot**",
+          "tone": "red",
+          "bullets": [
+            "Even 2 cows **marked “kulak”**",
+            "Deported on **cattle trains**",
+            "Nearly half **livestock destroyed**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "1932–33 Famine",
+          "date": "1932–1933",
+          "kicker": "THREE REGIONS",
+          "num": "Catastrophe",
+          "sub": "Relentless grain quotas",
+          "actions": [
+            {
+              "label": "UKRAINE",
+              "title": "Holodomor",
+              "sub": "Borders sealed; **seed grain taken**",
+              "tone": "red"
+            },
+            {
+              "label": "KAZAKHSTAN",
+              "title": "Over 1/3 Lost",
+              "sub": "Nomadic herds **wiped out**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Rural Tragedy",
+          "date": "1928–39",
+          "rows": [
+            {
+              "label": "1929–30",
+              "title": "Dekulakisation",
+              "sub": "Farmers removed",
+              "tone": "gold"
+            },
+            {
+              "label": "1930–32",
+              "title": "Resistance",
+              "sub": "Herds slaughtered",
+              "tone": "blue"
+            },
+            {
+              "label": "1932–33",
+              "title": "Holodomor",
+              "sub": "Millions starved",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "1939 Verdict",
+          "date": "1939",
+          "cards": [
+            {
+              "kicker": "STATE WON",
+              "title": "95%+ Kolkhoz",
+              "sub": "Grain exports doubled",
+              "tone": "blue"
+            },
+            {
+              "kicker": "FARM FAILURE",
+              "title": "Low Yields",
+              "sub": "Beat 1913 late 1930s",
+              "tone": "gold"
+            },
+            {
+              "kicker": "TRAGEDY",
+              "title": "Huge Loss",
+              "sub": "Unforgiving human cost",
+              "tone": "red"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Hunger Amid Harvests",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l15_b3_torgsin_bread_queue_1930s.jpg",
+          "caption": "Crowds gathered during the devastating 1932 Ukraine famine.",
+          "sourceTag": "1932–1933",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 16.9,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Between 1929 and 1933, Stalin shattered centuries of village farming. What posters hailed as progress brought catastrophic famine across Ukraine and Kazakhstan."
+        },
+        {
+          "id": "b1",
+          "label": "2. Why Collectivise?",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l13_b1_kolkhoz_tractors_1930s.jpg",
+          "caption": "The First Tractor (1929)—official art promising collective plenty.",
+          "sourceTag": "1928–1929",
+          "sourceMeta": "Painting · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 16.9,
+          "durSec": 18.77,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "After 1927–28 grain crises, Stalin needed food for growing cities and exports to buy foreign machinery. He merged tiny family plots into giant state-run kolkhoz collective farms."
+        },
+        {
+          "id": "b2",
+          "label": "3. Dekulakisation Raids",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l13_b2_dekulakisation_1930.jpg",
+          "caption": "Evicted peasant family in the Donetsk region, early 1930s.",
+          "sourceTag": "1929–1931",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 35.66,
+          "durSec": 17.82,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Vowing to destroy kulaks as a class, armed squads and OGPU police seized land and homes. Millions labelled kulaks were shot, jailed, or sent on freezing cattle trains to Siberia."
+        },
+        {
+          "id": "b3",
+          "label": "4. Resistance & Lost Herds",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l14_src_a_stalingrad_tractor_1930.jpg",
+          "caption": "Children of deported peasant families in northern Russia, 1930.",
+          "sourceTag": "RESISTANCE",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 53.48,
+          "durSec": 17.2,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Women bravely led bab’i bunty protests against forced kolkhozes. Rather than hand animals over, desperate families destroyed livestock—nearly halving Soviet cattle and horses by 1933."
+        },
+        {
+          "id": "b4",
+          "label": "5. Holodomor in Ukraine",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l13_b3_holodomor_kharkiv_1933.jpg",
+          "caption": "Starving victims in Kharkiv, Ukraine, 1933—the Holodomor.",
+          "sourceTag": "HOLODOMOR · 1933",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 70.68,
+          "durSec": 18.65,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Even after chaos cut harvests, Stalin refused to lower quotas. Armed brigades seized seed grain while guards sealed Ukrainian borders. Roughly four to seven million died across Ukraine, Kazakhstan, and southern Russia."
+        },
+        {
+          "id": "b5",
+          "label": "6. Control Over Grain",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/cie_russia/atlas/cie_russia_era_3_stalin_plans_terror_1928_1941.svg",
+          "caption": "Map marking collectivisation famine zones and deportation routes.",
+          "sourceTag": "1934–1939",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 89.33,
+          "durSec": 19.89,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "By 1939, over 95 per cent of farmland lay inside kolkhozes and state grain doubled. Yet harvests stayed below 1913 levels for years—bought directly with immense human suffering."
+        },
+        {
+          "id": "b6",
+          "label": "7. Propaganda vs Reality",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg",
+          "caption": "Ukrainian collectivisation poster attacking priests and kulaks.",
+          "sourceTag": "PROPAGANDA",
+          "sourceMeta": "Poster · Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 109.22,
+          "durSec": 11.32,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Posters turned villagers against neighbours, blaming kulaks for every shortage. In truth, ruthless Moscow quotas drove the tragedy."
+        },
+        {
+          "id": "b7",
+          "label": "8. Balance Sheet of 1933",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l13_b1_kolkhoz_tractors_1930s.jpg",
+          "caption": "Three stages from grain crisis to catastrophic famine.",
+          "sourceTag": "SYNTHESIS",
+          "sourceMeta": "1928–1934",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 120.54,
+          "durSec": 10.6,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Keep both truths firmly in view. Moscow gained control and grain exports, while millions paid with their lives.",
+          "compareImages": [
+            {
+              "src": "/images/russia_soviet_union/l13_b1_kolkhoz_tractors_1930s.jpg",
+              "label": "AIM",
+              "sub": "Tractors & grain",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/russia_soviet_union/l13_b2_dekulakisation_1930.jpg",
+              "label": "DEKULAKISATION",
+              "sub": "Farmers deported",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/russia_soviet_union/l13_b3_holodomor_kharkiv_1933.jpg",
+              "label": "HOLODOMOR",
+              "sub": "Millions starved",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Paying for Steel",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l15_b3_torgsin_bread_queue_1930s.jpg",
+          "caption": "Exported grain paid straight for Five-Year Plan factories.",
+          "sourceTag": "VERDICT",
+          "sourceMeta": "1934",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 131.14,
+          "durSec": 13.7,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Grain squeezed from starving villages financed foreign machines for Soviet steelworks. Next, inspect Stalin’s Five-Year Plans themselves."
+        },
+        {
+          "id": "b9",
+          "label": "10. Check Your Recall",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l15_b3_torgsin_bread_queue_1930s.jpg",
+          "caption": "Complete the Quick Check for Focus 4.1.",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Focus 4.1",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 144.84,
+          "durSec": 9.38,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Honour the human facts accurately in every exam paragraph. Try the Quick Check now."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What name remembers the catastrophic 1932–33 famine in Ukraine?",
+          "opts": [
+            "The Holodomor",
+            "The Great Retreat",
+            "War Communism"
+          ],
+          "ans": 0,
+          "fb": "Armed brigades took even seed grain while borders stayed sealed."
+        },
+        {
+          "q": "Which Central Asian republic lost over one-third of its population?",
+          "opts": [
+            "Latvia",
+            "Kazakhstan",
+            "Finland"
+          ],
+          "ans": 1,
+          "fb": "Forced settlement wiped out nomadic herds across the steppe."
+        },
+        {
+          "q": "What share of Soviet farmland was collectivised by 1939?",
+          "opts": [
+            "20 per cent",
+            "50 per cent",
+            "Over 95 per cent"
+          ],
+          "ans": 2,
+          "fb": "Independent peasant farming was permanently crushed."
+        }
+      ],
+      "audio": "/audio/visual_sheets/cie_russia/l10_cinema.mp3?v=e492e542",
+      "durationSec": 154.2
+    },
+    {
+      "lessonId": "lesson_11",
+      "num": "11",
+      "shortTitle": "Five-Year Plans & Magnitogorsk (1928–41)",
+      "takeaway": "Gosplan’s Five-Year Plans multiplied coal, steel, oil, and Ural defence giants like Magnitogorsk—paired with shoddy goods, Belomor Canal deaths, and harsh worker quotas.",
+      "cover": {
+        "title": "How Successful Were Stalin’s Five-Year Plans?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did the USSR build giant dams and steel cities in ten years—and at what hidden price?",
+        "hookSub": "Press Play to inspect Magnitogorsk, Dnieproges, Belomor, and Stakhanov.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Water turbine construction at Dnieproges dam, 1932 (Public Domain).",
+        "image": "/images/russia_soviet_union/cover_kt4_economy_society.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Output Surge",
+          "date": "1928–1940",
+          "top": {
+            "kicker": "HEAVY INDUSTRY",
+            "title": "Coal & Steel Boom",
+            "sub": "Coal **35→166m tonnes**",
+            "tone": "blue"
+          },
+          "connector": "vs",
+          "bottom": {
+            "kicker": "HIDDEN COST",
+            "title": "Waste & Terror",
+            "sub": "Shoddy goods **& Gulag toil**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Showpieces",
+          "date": "1929–1937",
+          "kicker": "GOSPLAN GIANTS",
+          "num": "Ural Fortress",
+          "sub": "Built far from **foreign borders**",
+          "tone": "gold",
+          "bullets": [
+            "**Magnitogorsk** steel city",
+            "**Dnieproges** power dam",
+            "Turksib **railway link**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Human Pressure",
+          "date": "1931–1936",
+          "kicker": "TWO DRIVERS",
+          "num": "102t Shift",
+          "sub": "Stakhanov **staged record**",
+          "actions": [
+            {
+              "label": "FORCED LABOUR",
+              "title": "Belomor Canal",
+              "sub": "Too shallow **for big ships**",
+              "tone": "red"
+            },
+            {
+              "label": "PROPAGANDA",
+              "title": "Stakhanovites",
+              "sub": "Target hikes **angered peers**",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "Plans Balance",
+          "date": "1928–41",
+          "rows": [
+            {
+              "label": "OUTPUT",
+              "title": "Giant Growth",
+              "sub": "Steel topped 18m t",
+              "tone": "blue"
+            },
+            {
+              "label": "QUALITY",
+              "title": "Shoddy Goods",
+              "sub": "Chased raw weight",
+              "tone": "gold"
+            },
+            {
+              "label": "COST",
+              "title": "Hardship",
+              "sub": "Belomor & low pay",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "1941 Verdict",
+          "date": "1941",
+          "cards": [
+            {
+              "kicker": "DEFENCE",
+              "title": "Ready for War",
+              "sub": "Ural plants saved USSR",
+              "tone": "blue"
+            },
+            {
+              "kicker": "WASTE",
+              "title": "Fake Records",
+              "sub": "Scared bosses lied",
+              "tone": "gold"
+            },
+            {
+              "kicker": "PRICE",
+              "title": "Severe Cost",
+              "sub": "Missing shoes & lives",
+              "tone": "red"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Dnieproges Power",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
+          "caption": "Water turbine construction at Dnieproges hydroelectric dam, 1932.",
+          "sourceTag": "FIVE-YEAR PLANS",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 11.62,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Warning hostile powers would crush a backward USSR, Stalin launched three Five-Year Plans. Steel, coal, oil, and electricity surged at astonishing speed."
+        },
+        {
+          "id": "b1",
+          "label": "2. Magnitogorsk Steel City",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
+          "caption": "1931 builder’s badge awarded at Magnitogorsk steelworks.",
+          "sourceTag": "1928–1932",
+          "sourceMeta": "Soviet Badge · Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 11.62,
+          "durSec": 12.75,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Gosplan focused the First Plan on heavy industry instead of shoes or coats. East of the Urals, workers raised Magnitogorsk from frozen steppe into a giant steel city."
+        },
+        {
+          "id": "b2",
+          "label": "3. Dnieproges Dam",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
+          "caption": "The towering Dnieproges hydroelectric dam across the Dnieper River.",
+          "sourceTag": "1932–1937",
+          "sourceMeta": "CC BY-SA 3.0",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 24.37,
+          "durSec": 10.22,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Across Ukraine’s Dnieper River, Dnieproges became Europe’s largest hydroelectric dam. Together with railways like Turksib, it powered factories while Western Europe suffered the Great Depression."
+        },
+        {
+          "id": "b3",
+          "label": "4. Belomor Canal Tragedy",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l14_b3_belomor_canal_gulag.jpg",
+          "caption": "OGPU chiefs supervising the White Sea–Baltic (Belomor) Canal, 1932.",
+          "sourceTag": "FORCED LABOUR",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 34.59,
+          "durSec": 12.31,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Gulag prisoners dug the Belomor Canal in twenty months with picks and wheelbarrows. Thousands died from freezing toil—yet the finished canal proved too shallow for big ships."
+        },
+        {
+          "id": "b4",
+          "label": "5. Stakhanovites & Quotas",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/ki_stakhanov.jpg",
+          "caption": "Alexei Stakhanov demonstrating coal cutting to fellow miners.",
+          "sourceTag": "1935 DRIVE",
+          "sourceMeta": "Press Photo · Public Domain",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 46.9,
+          "durSec": 11.68,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Propaganda hailed miner Alexei Stakhanov for supposedly cutting 102 tonnes in one shift. Stakhanovites won medals and flats, yet frantic target-raising angered exhausted coworkers."
+        },
+        {
+          "id": "b5",
+          "label": "6. Output vs Shoddy Goods",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l14_src_b_turksib_railway_1930.jpg",
+          "caption": "Portrait of a Soviet Stakhanovite factory worker, 1930s.",
+          "sourceTag": "1928–1941",
+          "sourceMeta": "Painting · Public Domain",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 58.58,
+          "durSec": 13.75,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "By 1940, coal reached 166 million tonnes and steel topped 18 million—crucial defence output versus waste. Fearing arrest as wreckers, managers faked figures and turned out shoddy goods."
+        },
+        {
+          "id": "b6",
+          "label": "7. Energy Backbone",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l08_b2_goelro_electrification.jpg",
+          "caption": "Regional electrification map powering southern Soviet industry.",
+          "sourceTag": "INFRASTRUCTURE",
+          "sourceMeta": "Poster · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 72.33,
+          "durSec": 9.14,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "The Third Plan shifted urgently toward tanks and aircraft after 1938. Ural steelworks proved vital when Nazi Germany invaded in June 1941."
+        },
+        {
+          "id": "b7",
+          "label": "8. Triumph or Waste?",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
+          "caption": "Three sides of Stalin’s industrial drive.",
+          "sourceTag": "SYNTHESIS",
+          "sourceMeta": "1928–1941",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 81.47,
+          "durSec": 9.97,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Always weigh both halves. Heavy defence industry soared remarkably, yet waste, missing consumer items, and human suffering ran just as high.",
+          "compareImages": [
+            {
+              "src": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
+              "label": "OUTPUT",
+              "sub": "Coal & steel soared",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/russia_soviet_union/l14_b3_belomor_canal_gulag.jpg",
+              "label": "BELOMOR",
+              "sub": "Deadly forced labour",
+              "tone": "red"
+            },
+            {
+              "src": "/images/russia_soviet_union/l14_src_b_turksib_railway_1930.jpg",
+              "label": "QUALITY",
+              "sub": "Shoddy rush jobs",
+              "tone": "gold"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Defence Base Ready",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
+          "caption": "Industrial strength prepared Russia for June 1941.",
+          "sourceTag": "VERDICT",
+          "sourceMeta": "1941",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 91.43,
+          "durSec": 8.04,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "The Five-Year Plans transformed the USSR into an industrial giant. Next, step inside the flats and queues of everyday Soviet life."
+        },
+        {
+          "id": "b9",
+          "label": "10. Check Your Recall",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
+          "caption": "Test Focus 4.2 with the Quick Check.",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Focus 4.2",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 99.47,
+          "durSec": 8.13,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Keep Magnitogorsk, Dnieproges, Belomor, and Stakhanov crisp in memory. Try the Quick Check now."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which central agency set targets for the Five-Year Plans?",
+          "opts": [
+            "Gosplan",
+            "Glavlit",
+            "NKVD"
+          ],
+          "ans": 0,
+          "fb": "Gosplan controlled national production quotas for coal, steel, and oil."
+        },
+        {
+          "q": "What major flaw crippled the deadly Belomor Canal?",
+          "opts": [
+            "It ran dry in July",
+            "It was too shallow for big ships",
+            "It crossed Poland"
+          ],
+          "ans": 1,
+          "fb": "Thousands of Gulag inmates died for limited cargo value."
+        },
+        {
+          "q": "Why did managers often turn out shoddy goods?",
+          "opts": [
+            "Strict unions demanded speed",
+            "Consumers sued factories",
+            "Fear of arrest as “wreckers”"
+          ],
+          "ans": 2,
+          "fb": "Raw numbers and weight protected bosses far more than quality."
+        }
+      ],
+      "audio": "/audio/visual_sheets/cie_russia/l11_cinema.mp3?v=15f1141b",
+      "durationSec": 107.6
+    },
+    {
+      "lessonId": "lesson_12",
+      "num": "12",
+      "shortTitle": "Daily Life Under Stalin (1928–41)",
+      "takeaway": "Moscow Metro pride, literacy, and women’s industrial careers collided with kommunalka crowding, internal passports, the Great Retreat, Russification, and 1937 Korean deportations.",
+      "cover": {
+        "title": "Did Daily Life Improve Under Stalin (1928–1941)?",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How could sparkling marble Metro stations exist above cramped rooms and forced deportations?",
+        "hookSub": "Press Play to weigh workers, women, minorities, and 1905 versus 1941.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Kievskaya station on the Moscow Metro (CC BY-SA 3.0).",
+        "image": "/images/russia_soviet_union/l15_b2_moscow_metro_station_1935.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "Daily Contradictions",
+          "date": "1928–1941",
+          "top": {
+            "kicker": "GAINS",
+            "title": "Metro, Jobs & Literacy",
+            "sub": "Doctors, clubs **& 80%+ literacy**",
+            "tone": "blue"
+          },
+          "connector": "vs",
+          "bottom": {
+            "kicker": "HARDSHIP",
+            "title": "Passports & Crowding",
+            "sub": "Kommunalka, **queues & terror**",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "hero_bullets",
+          "badge": "Women’s Double Shift",
+          "date": "1928–1941",
+          "kicker": "GREAT RETREAT",
+          "num": "40%+",
+          "sub": "Of factory workers **were women**",
+          "tone": "gold",
+          "bullets": [
+            "State **childcare & medicine**",
+            "1936 **abortion ban**",
+            "Unequal pay **& home work**"
+          ]
+        },
+        {
+          "type": "hero_actions",
+          "badge": "Minorities",
+          "date": "1930–1941",
+          "kicker": "REPRESSION",
+          "num": "172,000",
+          "sub": "Soviet Koreans **deported (1937)**",
+          "actions": [
+            {
+              "label": "1938 LAW",
+              "title": "Russification",
+              "sub": "Compulsory **Russian & Cyrillic**",
+              "tone": "blue"
+            },
+            {
+              "label": "FAR EAST",
+              "title": "Forced Removal",
+              "sub": "Sent to **Central Asian steppe**",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "strip3",
+          "badge": "1905 vs 1941",
+          "date": "36 Years",
+          "rows": [
+            {
+              "label": "CHANGED",
+              "title": "Industry & Schools",
+              "sub": "Modern dams & literacy",
+              "tone": "blue"
+            },
+            {
+              "label": "MIXED",
+              "title": "Women & Metro",
+              "sub": "Pride vs double shift",
+              "tone": "gold"
+            },
+            {
+              "label": "WORSE",
+              "title": "Autocracy & Terror",
+              "sub": "NKVD eclipsed Okhrana",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "type": "verdict3",
+          "badge": "Course Verdict",
+          "date": "1905–1941",
+          "cards": [
+            {
+              "kicker": "MODERNISED",
+              "title": "Superpower",
+              "sub": "Literate, urban, industrial",
+              "tone": "blue"
+            },
+            {
+              "kicker": "OPPRESSED",
+              "title": "Lost Freedom",
+              "sub": "Passports & Gulags",
+              "tone": "red"
+            },
+            {
+              "kicker": "CONTINUITY",
+              "title": "New Autocracy",
+              "sub": "Harsher than the Tsar",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Palaces Underground",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l15_b2_moscow_metro_station_1935.jpg",
+          "caption": "Ornate Kievskaya station on the Moscow Metro.",
+          "sourceTag": "MOSCOW · 1935",
+          "sourceMeta": "CC BY-SA 3.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 10.64,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Opened in 1935, the glittering Moscow Metro sparkled with chandeliers and mosaics. Above ground, daily life looked sharply different."
+        },
+        {
+          "id": "b1",
+          "label": "2. Crowds & Queues",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l15_b1_urban_barracks_magnitogorsk.jpg",
+          "caption": "Moscow residents doing laundry along the river, early 1930s.",
+          "sourceTag": "CITY LIFE",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 10.64,
+          "durSec": 12.95,
+          "isPullBack": false,
+          "scale": 1.48,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Families squeezed into kommunalka communal flats sharing one kitchen and toilet. Food stayed rationed until 1935, though free healthcare, clubs, and jobs offered modest pride."
+        },
+        {
+          "id": "b2",
+          "label": "3. Internal Passports",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l15_src_b_workers_club_sports_1930s.jpg",
+          "caption": "Serp i Molot factory workers’ club in Moscow, 1930s.",
+          "sourceTag": "DISCIPLINE",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 23.59,
+          "durSec": 12.82,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "December 1932 internal passports restricted moving towns while trapping peasants on kolkhozes without passports. By 1940, strict discipline punished twenty minutes’ lateness with pay cuts or prison."
+        },
+        {
+          "id": "b3",
+          "label": "4. Women & Great Retreat",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l16_b1_soviet_women_factory_1930s.jpg",
+          "caption": "Stalin with farm leaders Maria Demchenko and Pasha Angelina, 1936.",
+          "sourceTag": "DOUBLE SHIFT",
+          "sourceMeta": "Archival Photo · Public Domain · CC BY-SA 3.0",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 36.41,
+          "durSec": 13.65,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Women entered engineering and medicine backed by state childcare. Yet Stalin’s Great Retreat banned abortion in 1936, rewarded motherhood, kept unequal pay, and left women juggling double shifts."
+        },
+        {
+          "id": "b4",
+          "label": "5. Minorities & Deportation",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l16_b3_soviet_ethnic_deportation_1937.jpg",
+          "caption": "Flour bazaar in Aulie-Ata, Central Asia—destination for deported groups.",
+          "sourceTag": "1937–1938",
+          "sourceMeta": "Archival Photo · Public Domain · CC BY-SA 4.0",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 50.06,
+          "durSec": 13.51,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Repression revived Tsarist Russification with compulsory Russian and Cyrillic script from 1938. In 1937, Stalin forcibly deported roughly 172,000 Soviet Koreans onto barren Central Asian steppes."
+        },
+        {
+          "id": "b5",
+          "label": "6. 1905 vs 1941 Literacy",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l08_b3_womens_congress_1920s.jpg",
+          "caption": "Rural Soviet adults learning to read inside a 1930s classroom.",
+          "sourceTag": "TRANSFORMATION",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 63.57,
+          "durSec": 13.1,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Compared with 1905 Russia, the 1941 USSR was urban, literate, and industrial. Yet autocracy, secret police, exile, and Russification had returned on a vastly deadlier scale."
+        },
+        {
+          "id": "b6",
+          "label": "7. Women’s Dormitory Reality",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l16_src_a_motherhood_hospital_1930s.jpg",
+          "caption": "Dormitory of female construction workers at Ural aluminium plant, 1935.",
+          "sourceTag": "ORDINARY LIFE",
+          "sourceMeta": "Archival Photo · Public Domain",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 76.67,
+          "durSec": 9.14,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Shared metal-bed dormitories captured both sides of Stalinism at once. Genuine independence and careers stood beside tight hardship and zero privacy."
+        },
+        {
+          "id": "b7",
+          "label": "8. Change vs Continuity",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l15_b1_urban_barracks_magnitogorsk.jpg",
+          "caption": "Three pillars across 1905–1941.",
+          "sourceTag": "SYNTHESIS",
+          "sourceMeta": "1905–1941",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 85.81,
+          "durSec": 9.17,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Measure thirty-six years side by side. Literacy and industry surged ahead—yet freedom vanished beneath a far harsher state.",
+          "compareImages": [
+            {
+              "src": "/images/russia_soviet_union/l08_b3_womens_congress_1920s.jpg",
+              "label": "LITERACY",
+              "sub": "80%+ educated",
+              "tone": "blue"
+            },
+            {
+              "src": "/images/russia_soviet_union/l16_b1_soviet_women_factory_1930s.jpg",
+              "label": "WOMEN",
+              "sub": "Careers + double shift",
+              "tone": "gold"
+            },
+            {
+              "src": "/images/russia_soviet_union/l16_b3_soviet_ethnic_deportation_1937.jpg",
+              "label": "MINORITIES",
+              "sub": "1937 deportations",
+              "tone": "red"
+            }
+          ]
+        },
+        {
+          "id": "b8",
+          "label": "9. Depth Study C Complete",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l15_b2_moscow_metro_station_1935.jpg",
+          "caption": "Russia, 1905–41 completed.",
+          "sourceTag": "VERDICT",
+          "sourceMeta": "1905–1941 · CC BY-SA 3.0",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 94.98,
+          "durSec": 9.61,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "From Nicholas II to Joseph Stalin, Russia transformed its economy while recreating absolute rule. You now hold the complete story for Paper 1 and Paper 4."
+        },
+        {
+          "id": "b9",
+          "label": "10. Check Your Recall",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_scottish_gb",
+          "image": "/images/russia_soviet_union/l15_b2_moscow_metro_station_1935.jpg",
+          "caption": "Final Quick Check for Depth Study C.",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Focus 4.3 · CC BY-SA 3.0",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 104.59,
+          "durSec": 8.93,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Finish with this quick three-question recall check—and practise balancing achievements against human cost in your essays."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What 1932 document trapped kolkhoz peasants inside villages?",
+          "opts": [
+            "Internal passports",
+            "Duma tickets",
+            "NEP licences"
+          ],
+          "ans": 0,
+          "fb": "Peasants were denied internal passports needed to move towns."
+        },
+        {
+          "q": "What did Stalin outlaw in 1936 during the Great Retreat?",
+          "opts": [
+            "Factory shifts",
+            "Abortion",
+            "State nurseries"
+          ],
+          "ans": 1,
+          "fb": "Divorce also grew costly while motherhood won cash bonuses."
+        },
+        {
+          "q": "Which minority saw ~172,000 people deported to Central Asia in 1937?",
+          "opts": [
+            "Crimean Tatars",
+            "Siberian Cossacks",
+            "Soviet Koreans"
+          ],
+          "ans": 2,
+          "fb": "Entire borderland communities were removed without trial."
+        }
+      ],
+      "audio": "/audio/visual_sheets/cie_russia/l12_cinema.mp3?v=875b47bb",
+      "durationSec": 113.5
+    }
+  ]
+}

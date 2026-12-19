@@ -986,7 +986,7 @@ async function buildUnitHtml(cfg) {
     </div>
 
     <footer class="ftr">
-      <span>${/aqa/i.test(cfg.seriesKicker || '') ? `HistoryStep · Independent Publication for AQA GCSE (Not Endorsed by AQA)` : /edexcel|gcse/i.test(cfg.seriesKicker || '') ? `HistoryStep · Independent Publication for Pearson Edexcel GCSE (Not Endorsed by Pearson)` : `HistoryStep · ${esc(cfg.coverTitle)} (${esc(cfg.period)}) · Classroom Textbook`}</span>
+      <span>${/cambridge|0470|0977/i.test(cfg.seriesKicker || '') ? `HistoryStep · Independent Publication for Cambridge IGCSE (Not Endorsed by Cambridge International)` : /4hi1|international gcse/i.test(cfg.seriesKicker || '') ? `HistoryStep · Independent Publication for Edexcel International GCSE (Not Endorsed by Pearson)` : /aqa/i.test(cfg.seriesKicker || '') ? `HistoryStep · Independent Publication for AQA GCSE (Not Endorsed by AQA)` : /edexcel|gcse/i.test(cfg.seriesKicker || '') ? `HistoryStep · Independent Publication for Pearson Edexcel GCSE (Not Endorsed by Pearson)` : `HistoryStep · ${esc(cfg.coverTitle)} (${esc(cfg.period)}) · Classroom Textbook`}</span>
       <span class="pg">Page 1 / ${totalPages}</span>
     </footer>
   </section>`;

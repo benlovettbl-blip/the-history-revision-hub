@@ -1,0 +1,163 @@
+{
+  "id": "cie_0470_russia",
+  "code": "0470/0977 Depth C",
+  "examBoard": "Cambridge IGCSE History (0470/0977)",
+  "paper": "Depth Study C: Russia, 1905–41",
+  "paperType": "Cambridge IGCSE Depth Study",
+  "title": "Hub IGCSE History Topic Checklist (Aligned to Cambridge 0470/0977)",
+  "subtitle": "Depth Study C: Russia, 1905–41",
+  "shortTitle": "Russia, 1905–41 (CIE)",
+  "syllabus_cycle": "2027–2029",
+  "non_endorsement_notice": "Independent educational resource aligned to Cambridge IGCSE History (0470/0977) — not endorsed by Cambridge International Education.",
+  "exam_structure": {
+    "paper_code": "0470/11–13 (Sec B) & 0470/41–43 (Paper 4)",
+    "paper_name": "Paper 1 Section B Depth Study & Paper 4 Alternative to Coursework",
+    "total_marks": 60,
+    "duration_minutes": 100,
+    "weighting": "Paper 1 Sec B: 20m (4/6/10m) | Paper 4: 30% (1h, 40m: 15m account + 25m discussion) | Zero SPaG",
+    "overview": "Paper 1 Depth Study: (a) 4m, (b) 6m, (c) 10m. Paper 4 Alternative to Coursework: (a) 15m Write an account (AO1), (b) 25m Discuss the impact/extent/importance (AO2 multi-facet)."
+  },
+  "stats": {
+    "sectionsCount": 4,
+    "topicsCount": 12,
+    "pointsCount": 36
+  },
+  "sections": [
+    {
+      "id": "kt-1",
+      "keyTopicNumber": 1,
+      "title": "Focus 1: Why did the Tsarist regime collapse in 1917? (1905–1917)",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1.1 Tsarist Autocracy, Society & Opposition (1905)",
+          "points": [
+            "Nicholas II, Tsarist autocracy, the Okhrana, censorship, and weaknesses of the Russian Empire",
+            "Peasants, industrial workers, middle classes, and ethnic minorities across Russia",
+            "Opposition groups: Social Revolutionaries (SRs), Mensheviks, Bolsheviks, and Liberals"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "1.2 The 1905 Revolution, October Manifesto, Dumas & Stolypin (1905–1914)",
+          "points": [
+            "Defeat in the Russo-Japanese War, Bloody Sunday (January 1905), and the 1905 Revolution",
+            "October Manifesto, Fundamental Laws, and limited power of the four Dumas",
+            "Stolypin’s reforms, land changes, suppression, and the Lena Goldfields massacre (1912)"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "1.3 The First World War, Rasputin & the March 1917 Revolution (1914–1917)",
+          "points": [
+            "Military defeats, shell shortages, transport breakdown, inflation, and food queues",
+            "Nicholas II taking command at the front, Tsarina Alexandra, and Rasputin’s influence",
+            "International Women’s Day strikes, Petrograd garrison mutiny, and abdication of Nicholas II"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-2",
+      "keyTopicNumber": 2,
+      "title": "Focus 2: How did the Bolsheviks gain and consolidate power? (1917–1924)",
+      "topics": [
+        {
+          "number": 1,
+          "title": "2.1 Dual Power, Provisional Government, Lenin’s April Theses & Crises (1917)",
+          "points": [
+            "Dual Power between the Provisional Government, Petrograd Soviet, and Order No. 1",
+            "War continuation, land delays, Lenin’s April Theses, and Peace, Bread, Land",
+            "July Days, the Kornilov Affair, and surging Bolshevik arming of Red Guards"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2.2 November 1917 Revolution, Sovnarkom & Treaty of Brest-Litovsk (1917–1918)",
+          "points": [
+            "Trotsky, the Military Revolutionary Committee (MRC), and seizure of Petrograd",
+            "Sovnarkom, early Bolshevik decrees on land, peace, and workers’ control, and Cheka terror",
+            "Closure of the Constituent Assembly (January 1918) and the Treaty of Brest-Litovsk"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "2.3 Russian Civil War, War Communism, Kronstadt & NEP (1918–1924)",
+          "points": [
+            "Reds versus Whites and Greens, foreign intervention, Red Army, Trotsky, and Red Terror",
+            "War Communism, grain requisitioning, famine, and the 1921 Kronstadt mutiny",
+            "The New Economic Policy (NEP), nepmen, partial recovery, and creation of the USSR (1922)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-3",
+      "keyTopicNumber": 3,
+      "title": "Focus 3: How did Stalin gain and hold on to power? (1924–1941)",
+      "topics": [
+        {
+          "number": 1,
+          "title": "3.1 Lenin’s Death & Stalin’s Triumph Over Trotsky and Rivals (1924–1929)",
+          "points": [
+            "Lenin’s Testament, his funeral, and Stalin’s role as General Secretary of the Communist Party",
+            "Socialism in One Country versus Trotsky’s Permanent Revolution",
+            "Outmanoeuvring Zinoviev, Kamenev, Trotsky, and Bukharin to dominate the Politburo"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "3.2 The Great Purges, Show Trials, NKVD & Gulag Terror (1934–1939)",
+          "points": [
+            "Assassination of Kirov (1934), Moscow Show Trials, and removal of Old Bolsheviks",
+            "Purge of the Red Army, Yezhov, NKVD arrests, mass executions, and suspicion",
+            "Forced labour inside the Gulag camp system across Siberia and the far north"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3.3 Propaganda, Censorship, Cult of Personality & 1936 Constitution (1929–1941)",
+          "points": [
+            "Cult of personality, rewriting history, erased photographs, and Socialist Realism",
+            "Control of schools, Young Pioneers, Komsomol, religion, and the Russian Orthodox Church",
+            "The 1936 Soviet Constitution: democratic promises versus one-party dictatorship"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-4",
+      "keyTopicNumber": 4,
+      "title": "Focus 4: What was the impact of Stalin’s economic policies? (1928–1941)",
+      "topics": [
+        {
+          "number": 1,
+          "title": "4.1 Collectivisation, Dekulakisation & Soviet Famine / Holodomor (1928–1934)",
+          "points": [
+            "Reasons for collectivisation: grain crises, feeding cities, and funding machinery",
+            "Dekulakisation, kolkhoz collective farms, peasant resistance, and destroyed livestock",
+            "Catastrophic famine across Ukraine (Holodomor), Kazakhstan, and southern Russia"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "4.2 The Five-Year Plans, Heavy Industry & Magnitogorsk (1928–1941)",
+          "points": [
+            "Gosplan, targets of the First, Second, and Third Five-Year Plans for coal, steel, and oil",
+            "Showpiece projects: Magnitogorsk, Dnieproges dam, Belomor Canal, and Stakhanovites",
+            "Achievements in output and defence versus waste, shoddy goods, and human cost"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "4.3 Daily Life Under Stalin: Workers, Peasants, Women & Minorities (1928–1941)",
+          "points": [
+            "Workers’ housing, rationing, internal passports, strict discipline, and Moscow Metro pride",
+            "Impact on women: factory work, childcare, Great Retreat, motherhood, and unequal pay",
+            "Russification, repression, and forced deportation of ethnic minorities across the USSR"
+          ]
+        }
+      ]
+    }
+  ]
+}

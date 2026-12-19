@@ -53,6 +53,7 @@ const STRICT_EXAM_STEM_UNITS = new Set([
   'ocr_alexander',
   'ocr_foundations_of_rome',
   'ocr_cleopatra',
+  'cie_20c_core',
 ]);
 const examArgs = [path.join(__dirname, 'audit_exam_question_spec_lock.cjs')];
 if (unitId) examArgs.push(unitId);

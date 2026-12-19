@@ -68,6 +68,11 @@ import { AQA_POWER_PEOPLE_CORNERS } from './arena_corners/aqa_power_people.js';
 import { AQA_MIGRATION_EMPIRES_CORNERS } from './arena_corners/aqa_migration_empires.js';
 import { AQA_ELIZABETHAN_ENGLAND_CORNERS } from './arena_corners/aqa_elizabethan_england.js';
 import { AQA_NORMAN_ENGLAND_CORNERS } from './arena_corners/aqa_norman_england.js';
+import { CIE_20C_CORE_CORNERS } from './arena_corners/cie_20c_core.js';
+import { CIE_GERMANY_CORNERS } from './arena_corners/cie_germany.js';
+import { CIE_RUSSIA_CORNERS } from './arena_corners/cie_russia.js';
+import { CIE_USA_CORNERS } from './arena_corners/cie_usa.js';
+import { CIE_WW1_CORNERS } from './arena_corners/cie_ww1.js';
 
 export const ARENA_CORNERS_REGISTRY = {
   cme_new: CME_NEW_CORNERS,
@@ -125,6 +130,11 @@ export const ARENA_CORNERS_REGISTRY = {
   aqa_migration_empires: AQA_MIGRATION_EMPIRES_CORNERS,
   aqa_elizabethan_england: AQA_ELIZABETHAN_ENGLAND_CORNERS,
   aqa_norman_england: AQA_NORMAN_ENGLAND_CORNERS,
+  cie_20c_core: CIE_20C_CORE_CORNERS,
+  cie_germany: CIE_GERMANY_CORNERS,
+  cie_russia: CIE_RUSSIA_CORNERS,
+  cie_usa: CIE_USA_CORNERS,
+  cie_ww1: CIE_WW1_CORNERS,
 };
 
 /**

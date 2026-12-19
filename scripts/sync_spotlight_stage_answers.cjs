@@ -90,6 +90,7 @@ const CANONICAL_UNITS = [
   'aqa_elizabethan_england',
   'aqa_norman_england',
   'aqa_america_opportunity',
+  'cie_20c_core',
 ];
 
 function stripHtmlNormalized(html) {

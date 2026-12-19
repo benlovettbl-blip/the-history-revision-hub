@@ -82,6 +82,11 @@ export const OCR_RETRIEVAL_UNITS = [
   { id: 'aqa_migration_empires', label: 'AQA Migration & Empires', title: 'AQA Paper 2A: Britain — Migration, Empires and the People, c790–Present', bg: '#eff6ff', border: '#93c5fd', text: '#1d4ed8' },
   { id: 'aqa_elizabethan_england', label: 'AQA Elizabeth', title: 'AQA Paper 2B: Elizabethan England, c1568–1603', bg: '#fdf2f4', border: '#fbcfe8', text: '#6b1d2f' },
   { id: 'aqa_norman_england', label: 'AQA Norman', title: 'AQA Paper 2B: Norman England, c1066–c1100', bg: '#eff6ff', border: '#bfdbfe', text: '#1e3a8a' },
+  { id: 'cie_20c_core', label: 'CIE 20th C. Core', title: 'Cambridge IGCSE Option B: International Relations, 1919–1989', bg: '#f0fdfa', border: '#99f6e4', text: '#0f766e' },
+  { id: 'cie_germany', label: 'CIE Germany 1918–45', title: 'Cambridge IGCSE Depth Study B: Germany, 1918–45', bg: '#fef2f2', border: '#fecaca', text: '#991b1b' },
+  { id: 'cie_russia', label: 'CIE Russia 1905–41', title: 'Cambridge IGCSE Depth Study C: Russia, 1905–41', bg: '#fef2f2', border: '#fca5a5', text: '#b91c1c' },
+  { id: 'cie_usa', label: 'CIE USA 1919–41', title: 'Cambridge IGCSE Depth Study D: The United States, 1919–41', bg: '#eff6ff', border: '#93c5fd', text: '#1e3a8a' },
+  { id: 'cie_ww1', label: 'CIE WW1 1914–18', title: 'Cambridge IGCSE Depth Study A: The First World War, 1914–18', bg: '#fef2f2', border: '#fca5a5', text: '#7f1d1d' },
 ];
 
 export const ALL_RETRIEVAL_UNITS = [...GCSE_RETRIEVAL_UNITS, ...OCR_RETRIEVAL_UNITS, ...KS3_RETRIEVAL_UNITS];

@@ -34,12 +34,20 @@ async function runMobileAudit() {
   });
 
   await new Promise((resolve) => {
+    let done = false;
+    const finish = () => { if (!done) { done = true; resolve(); } };
     viteProcess.stdout.on('data', (d) => {
-      if (d.toString().includes('ready in') || d.toString().includes('Local:')) {
-        resolve();
-      }
+      if (d.toString().includes('ready in') || d.toString().includes('Local:')) finish();
     });
-    setTimeout(resolve, 3000);
+    const http = require('http');
+    const started = Date.now();
+    const poll = () => {
+      if (done) return;
+      if (Date.now() - started > 20000) return finish();
+      const req = http.get('http://127.0.0.1:3005/', (res) => { res.resume(); finish(); });
+      req.on('error', () => setTimeout(poll, 400));
+    };
+    setTimeout(poll, 800);
   });
 
   const BASE_URL = 'http://localhost:3005';
@@ -83,8 +91,8 @@ async function runMobileAudit() {
         });
 
         await page.goto(`${BASE_URL}${route.path}`, {
-          waitUntil: 'networkidle0',
-          timeout: 20000
+          waitUntil: 'networkidle2',
+          timeout: 35000
         });
 
         await new Promise((r) => setTimeout(r, 600));

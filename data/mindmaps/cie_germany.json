@@ -1,0 +1,1041 @@
+{
+  "unitId": "cie_germany",
+  "schemaVersion": 2,
+  "optionCode": "0470/0977 Depth Study B",
+  "paperType": "Cambridge IGCSE Depth Study",
+  "paperLabel": "Paper 1 Sec B (20m: 4/6/10m) & Paper 4 (40m: 15m Account + 25m Discussion) • Zero SPaG",
+  "courseTitle": "Germany, 1918–45",
+  "examDateBoundary": "1918–1945 (Syllabus 2027–2029)",
+  "disclaimer": "Independent educational resource aligned to Cambridge IGCSE History (0470/0977) — not endorsed by Cambridge International Education.",
+  "contextBoundaryNote": "Depth Study B covers 1918–1945 only (zero pre-1918 Kaiser narrative). Zero SPaG marks apply on Paper 1 and Paper 4.",
+  "root": {
+    "id": "cie_germany",
+    "tier": 0,
+    "label": "Germany, 1918–45",
+    "subLabel": "CIE 0470/0977 Depth Study B",
+    "dateChip": "1918–1945",
+    "gloss": "How did Germany move from fragile Weimar democracy to Nazi dictatorship, persecution, and total defeat in 1945?",
+    "children": [
+      {
+        "id": "f1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#0f766e",
+        "label": "F1: Was the Weimar Republic doomed from the ",
+        "dateChip": "1918–1929",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Was the Weimar",
+        "gloss": "Focus 1: Was the Weimar Republic doomed from the start? (1918–1929) — 1.1 Defeat in 1918, German Revolution & Weimar Constitution: Impact of the First World War, naval blockade, Kiel Mutiny, abdication of Kaiser Wilhelm II, and the Armistice; Friedrich Ebert, stab-in-the-back myth (Dolchstoßlegende), and the new republic; Weimar Constitution: President, Article 48, proportional representation, Reichstag, and coalition governments | 1.2 Versailles, Uprisings, Ruhr Crisis & Hyperinflation (1919–1923): Terms and impact of the Treaty of Versailles: Diktat, war guilt, reparations, and territorial losses; Left- and right-wing threats: Spartacist Uprising, Freikorps, Kapp Putsch, and political assassinations; 1923 occupation of the Ruhr, passive resistance, and hyperinflation | 1.3 Stresemann’s Recovery, Foreign Policy & Weimar Culture (1923–1929): Gustav Stresemann, Rentenmark, Dawes Plan, and Young Plan economic recovery; Locarno Pact, League of Nations membership, Kellogg-Briand Pact, and foreign loans; Golden twenties Weimar culture, Bauhaus, cinema, nightlife, and underlying weaknesses",
+        "children": [
+          {
+            "id": "f1_t1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "Defeat in 1918, German Revolution & Weim",
+            "dateChip": "1916–Oct 1918–1919–1920",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Naval blockade",
+            "q2Chain": "Explain cause -> event -> consequence across KT 1.1: Defeat in 1918, German Revolution & Weimar Constitution",
+            "gloss": "1.1 Defeat in 1918, German Revolution & Weimar Constitution: Impact of the First World War, naval blockade, Kiel Mutiny, abdication of Kaiser Wilhelm II, and the Armistice; Friedrich Ebert, stab-in-the-back myth (Dolchstoßlegende), and the new republic; Weimar Constitution: President, Article 48, proportional representation, Reichstag, and coalition governments",
+            "children": [
+              {
+                "id": "f1_t1_p1",
+                "tier": 3,
+                "label": "Impact of the First World War",
+                "dateChip": "1916–Oct 1918",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Impact of",
+                "gloss": "Impact of the First World War, naval blockade, Kiel Mutiny, abdication of Kaiser Wilhelm II, and the Armistice",
+                "children": [
+                  {
+                    "id": "f1_t1_p1_ev",
+                    "tier": 4,
+                    "label": "War Exhaustion & the Naval Blockade",
+                    "dateChip": "1916–Oct 1918",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "German People",
+                    "gloss": "Allied naval blockade and two million dead left Germany starving, bankrupt, and defeated by October 1918. (Impact of the First World War, naval blockade, Kiel Mutiny, abdication of Kaiser Wilhelm II, and the Armistice)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t1_p2",
+                "tier": 3,
+                "label": "Friedrich Ebert",
+                "dateChip": "Nov 1918",
+                "lessonIndex": 0,
+                "stageIndex": 1,
+                "searchTerm": "Friedrich Ebert",
+                "gloss": "Friedrich Ebert, stab-in-the-back myth (Dolchstoßlegende), and the new republic",
+                "children": [
+                  {
+                    "id": "f1_t1_p2_ev",
+                    "tier": 4,
+                    "label": "The Kiel Mutiny & German Revolution",
+                    "dateChip": "Nov 1918",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "Kiel Sailors",
+                    "gloss": "Sailors’ revolt spread across Germany, forcing Kaiser Wilhelm II to abdicate on 9 November 1918. (Friedrich Ebert, stab-in-the-back myth (Dolchstoßlegende), and the new republic)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t1_p3",
+                "tier": 3,
+                "label": "Weimar Constitution",
+                "dateChip": "11 Nov 1918",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Weimar Constitution",
+                "gloss": "Weimar Constitution: President, Article 48, proportional representation, Reichstag, and coalition governments",
+                "children": [
+                  {
+                    "id": "f1_t1_p3_ev",
+                    "tier": 4,
+                    "label": "Ebert, the Armistice & the Stab-in-the",
+                    "dateChip": "11 Nov 1918",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Friedrich Ebert",
+                    "gloss": "Ebert ended the war with the Armistice, allowing right-wing generals to spread the false stab-in-the-back myth. (Weimar Constitution: President, Article 48, proportional representation, Reichstag, and coalition governments)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f1_t2",
+            "code": "1.2",
+            "tier": 2,
+            "label": "Versailles, Uprisings, Ruhr Crisis & Hyp",
+            "dateChip": "28 Jun 1919–Autumn 1923",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Diktat",
+            "q2Chain": "Explain cause -> event -> consequence across KT 1.2: Versailles, Uprisings, Ruhr Crisis & Hyperinflation (1919–1923)",
+            "gloss": "1.2 Versailles, Uprisings, Ruhr Crisis & Hyperinflation (1919–1923): Terms and impact of the Treaty of Versailles: Diktat, war guilt, reparations, and territorial losses; Left- and right-wing threats: Spartacist Uprising, Freikorps, Kapp Putsch, and political assassinations; 1923 occupation of the Ruhr, passive resistance, and hyperinflation",
+            "children": [
+              {
+                "id": "f1_t2_p1",
+                "tier": 3,
+                "label": "Terms and impact of the Treaty of Versaill",
+                "dateChip": "28 Jun 1919",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Terms and",
+                "gloss": "Terms and impact of the Treaty of Versailles: Diktat, war guilt, reparations, and territorial losses",
+                "children": [
+                  {
+                    "id": "f1_t2_p1_ev",
+                    "tier": 4,
+                    "label": "Terms & Anger of the Treaty of Versail",
+                    "dateChip": "28 Jun 1919",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "Allied Powers",
+                    "gloss": "War guilt, £6.6 billion reparations, 13% land lost, and 100,000-man army fuelled fierce German resentment. (Terms and impact of the Treaty of Versailles: Diktat, war guilt, reparations, and territorial losses)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t2_p2",
+                "tier": 3,
+                "label": "Left- and right-wing threats",
+                "dateChip": "Jan 1919",
+                "lessonIndex": 1,
+                "stageIndex": 1,
+                "searchTerm": "Left- and",
+                "gloss": "Left- and right-wing threats: Spartacist Uprising, Freikorps, Kapp Putsch, and political assassinations",
+                "children": [
+                  {
+                    "id": "f1_t2_p2_ev",
+                    "tier": 4,
+                    "label": "The Spartacist Uprising & the Freikorp",
+                    "dateChip": "Jan 1919",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Spartacists & Freikorps",
+                    "gloss": "Ebert hired anti-democratic Freikorps ex-soldiers to crush the communist Spartacist Uprising. (Left- and right-wing threats: Spartacist Uprising, Freikorps, Kapp Putsch, and political assassinations)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t2_p3",
+                "tier": 3,
+                "label": "1923 occupation of the Ruhr",
+                "dateChip": "1920–1922",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "1923 occupation",
+                "gloss": "1923 occupation of the Ruhr, passive resistance, and hyperinflation",
+                "children": [
+                  {
+                    "id": "f1_t2_p3_ev",
+                    "tier": 4,
+                    "label": "The Kapp Putsch & Political Assassinat",
+                    "dateChip": "1920–1922",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Wolfgang Kapp",
+                    "gloss": "Workers defeated the Kapp Putsch, but right-wing threats continued through assassinations and biased judges. (1923 occupation of the Ruhr, passive resistance, and hyperinflation)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f1_t3",
+            "code": "1.3",
+            "tier": 2,
+            "label": "Stresemann’s Recovery, Foreign Policy & ",
+            "dateChip": "1923–1924–1925–1929",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Rentenmark",
+            "q2Chain": "Explain cause -> event -> consequence across KT 1.3: Stresemann’s Recovery, Foreign Policy & Weimar Culture (1923–1929)",
+            "gloss": "1.3 Stresemann’s Recovery, Foreign Policy & Weimar Culture (1923–1929): Gustav Stresemann, Rentenmark, Dawes Plan, and Young Plan economic recovery; Locarno Pact, League of Nations membership, Kellogg-Briand Pact, and foreign loans; Golden twenties Weimar culture, Bauhaus, cinema, nightlife, and underlying weaknesses",
+            "children": [
+              {
+                "id": "f1_t3_p1",
+                "tier": 3,
+                "label": "Gustav Stresemann",
+                "dateChip": "1923–1924",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Gustav Stresemann",
+                "gloss": "Gustav Stresemann, Rentenmark, Dawes Plan, and Young Plan economic recovery",
+                "children": [
+                  {
+                    "id": "f1_t3_p1_ev",
+                    "tier": 4,
+                    "label": "Stresemann, the Rentenmark & the Dawes",
+                    "dateChip": "1923–1924",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Gustav Stresemann",
+                    "gloss": "New currency ended hyperinflation; 1924 Dawes Plan brought US loans and pulled France from the Ruhr. (Gustav Stresemann, Rentenmark, Dawes Plan, and Young Plan economic recovery)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t3_p2",
+                "tier": 3,
+                "label": "Locarno Pact",
+                "dateChip": "1925–1929",
+                "lessonIndex": 2,
+                "stageIndex": 1,
+                "searchTerm": "Locarno Pact",
+                "gloss": "Locarno Pact, League of Nations membership, Kellogg-Briand Pact, and foreign loans",
+                "children": [
+                  {
+                    "id": "f1_t3_p2_ev",
+                    "tier": 4,
+                    "label": "Locarno, the League & Kellogg-Briand",
+                    "dateChip": "1925–1929",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "Stresemann & Briand",
+                    "gloss": "Locarno, 1926 League entry, Kellogg-Briand, and Young Plan economic recovery restored Germany’s standing. (Locarno Pact, League of Nations membership, Kellogg-Briand Pact, and foreign loans)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t3_p3",
+                "tier": 3,
+                "label": "Golden twenties Weimar culture",
+                "dateChip": "1924–1929",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Golden twenties",
+                "gloss": "Golden twenties Weimar culture, Bauhaus, cinema, nightlife, and underlying weaknesses",
+                "children": [
+                  {
+                    "id": "f1_t3_p3_ev",
+                    "tier": 4,
+                    "label": "Golden Twenties Weimar Culture",
+                    "dateChip": "1924–1929",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "Bauhaus & Artists",
+                    "gloss": "Free expression fuelled Bauhaus architecture, bold cinema like Metropolis, and lively Berlin nightlife. (Golden twenties Weimar culture, Bauhaus, cinema, nightlife, and underlying weaknesses)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "left",
+        "color": "#b45309",
+        "label": "F2: Why was Hitler able to dominate Germany ",
+        "dateChip": "1919–1934",
+        "lessonIndex": 3,
+        "stageIndex": 0,
+        "searchTerm": "Why was Hitler",
+        "gloss": "Focus 2: Why was Hitler able to dominate Germany by 1934? (1919–1934) — 2.1 Early Nazi Party, Munich Putsch & Lean Years (1919–1929): Origins of the German Workers’ Party (DAP) and NSDAP, Adolf Hitler, and the 25-Point Programme; Formation of the SA, the November 1923 Munich Putsch, trial, and Mein Kampf; Reorganisation during the lean years, Bamberg Conference, SS creation, and low 1928 vote | 2.2 Great Depression, Propaganda & Rise to Chancellor (1929–1933): Wall Street Crash, recall of US loans, six million unemployed, and collapse of coalitions; Joseph Goebbels, Nazi propaganda, Hitler’s oratory, SA violence, and fear of communism; Brüning, von Papen, von Schleicher, Hindenburg, backstairs intrigue, and January 1933 appointment | 2.3 Consolidation of Dictatorship (1933–1934): Reichstag Fire, emergency decree, March 1933 election, and the Enabling Act; Gleichschaltung: banning trade unions, banning political parties, and ending local parliaments; Night of the Long Knives against Ernst Röhm and the SA, death of Hindenburg, and oath as Führer",
+        "children": [
+          {
+            "id": "f2_t1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "Early Nazi Party, Munich Putsch & Lean Y",
+            "dateChip": "1919–1921–1924–1928",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "DAP",
+            "q2Chain": "Explain cause -> event -> consequence across KT 2.1: Early Nazi Party, Munich Putsch & Lean Years (1919–1929)",
+            "gloss": "2.1 Early Nazi Party, Munich Putsch & Lean Years (1919–1929): Origins of the German Workers’ Party (DAP) and NSDAP, Adolf Hitler, and the 25-Point Programme; Formation of the SA, the November 1923 Munich Putsch, trial, and Mein Kampf; Reorganisation during the lean years, Bamberg Conference, SS creation, and low 1928 vote",
+            "children": [
+              {
+                "id": "f2_t1_p1",
+                "tier": 3,
+                "label": "Origins of the German Workers’ Party (DAP)",
+                "dateChip": "1919–1921",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Origins of",
+                "gloss": "Origins of the German Workers’ Party (DAP) and NSDAP, Adolf Hitler, and the 25-Point Programme",
+                "children": [
+                  {
+                    "id": "f2_t1_p1_ev",
+                    "tier": 4,
+                    "label": "From DAP to NSDAP & the 25-Point Progr",
+                    "dateChip": "1919–1921",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Adolf Hitler",
+                    "gloss": "Hitler turned Drexler’s tiny Munich group into the NSDAP around nationalist and antisemitic 25 Points. (Origins of the German Workers’ Party (DAP) and NSDAP, Adolf Hitler, and the 25-Point Programme)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t1_p2",
+                "tier": 3,
+                "label": "Formation of the SA",
+                "dateChip": "1921–1923",
+                "lessonIndex": 3,
+                "stageIndex": 1,
+                "searchTerm": "Formation of",
+                "gloss": "Formation of the SA, the November 1923 Munich Putsch, trial, and Mein Kampf",
+                "children": [
+                  {
+                    "id": "f2_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Formation of the SA (Brownshirts)",
+                    "dateChip": "1921–1923",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Ernst Röhm & SA",
+                    "gloss": "Ex-soldiers in the SA protected Nazi rallies, attacked rivals, and swelled membership during 1923. (Formation of the SA, the November 1923 Munich Putsch, trial, and Mein Kampf)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t1_p3",
+                "tier": 3,
+                "label": "Reorganisation during the lean years",
+                "dateChip": "8–9 Nov 1923",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "Reorganisation during",
+                "gloss": "Reorganisation during the lean years, Bamberg Conference, SS creation, and low 1928 vote",
+                "children": [
+                  {
+                    "id": "f2_t1_p3_ev",
+                    "tier": 4,
+                    "label": "The November 1923 Munich Putsch",
+                    "dateChip": "8–9 Nov 1923",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "Hitler & Ludendorff",
+                    "gloss": "Police opened fire on 9 November 1923, crushing the putsch after Bavarian leaders betrayed Hitler. (Reorganisation during the lean years, Bamberg Conference, SS creation, and low 1928 vote)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f2_t2",
+            "code": "2.2",
+            "tier": 2,
+            "label": "Great Depression, Propaganda & Rise to C",
+            "dateChip": "Oct 1929–1932–Jan 1933",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Wall Street Crash",
+            "q2Chain": "Explain cause -> event -> consequence across KT 2.2: Great Depression, Propaganda & Rise to Chancellor (1929–1933)",
+            "gloss": "2.2 Great Depression, Propaganda & Rise to Chancellor (1929–1933): Wall Street Crash, recall of US loans, six million unemployed, and collapse of coalitions; Joseph Goebbels, Nazi propaganda, Hitler’s oratory, SA violence, and fear of communism; Brüning, von Papen, von Schleicher, Hindenburg, backstairs intrigue, and January 1933 appointment",
+            "children": [
+              {
+                "id": "f2_t2_p1",
+                "tier": 3,
+                "label": "Wall Street Crash",
+                "dateChip": "Oct 1929–1932",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Wall Street",
+                "gloss": "Wall Street Crash, recall of US loans, six million unemployed, and collapse of coalitions",
+                "children": [
+                  {
+                    "id": "f2_t2_p1_ev",
+                    "tier": 4,
+                    "label": "Wall Street Crash & Six Million Unempl",
+                    "dateChip": "Oct 1929–1932",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Global Depression",
+                    "gloss": "Recalled US loans crashed German banks, left six million jobless, and tore democratic coalitions apart. (Wall Street Crash, recall of US loans, six million unemployed, and collapse of coalitions)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t2_p2",
+                "tier": 3,
+                "label": "Joseph Goebbels",
+                "dateChip": "1930–1932",
+                "lessonIndex": 4,
+                "stageIndex": 1,
+                "searchTerm": "Joseph Goebbels",
+                "gloss": "Joseph Goebbels, Nazi propaganda, Hitler’s oratory, SA violence, and fear of communism",
+                "children": [
+                  {
+                    "id": "f2_t2_p2_ev",
+                    "tier": 4,
+                    "label": "Goebbels, Nazi Propaganda & Hitler’s O",
+                    "dateChip": "1930–1932",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Hitler & Goebbels",
+                    "gloss": "Modern posters, aeroplane rallies, and emotional oratory pushed the Nazis to 230 seats in July 1932. (Joseph Goebbels, Nazi propaganda, Hitler’s oratory, SA violence, and fear of communism)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t2_p3",
+                "tier": 3,
+                "label": "Brüning",
+                "dateChip": "1930–1932",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Brüning",
+                "gloss": "Brüning, von Papen, von Schleicher, Hindenburg, backstairs intrigue, and January 1933 appointment",
+                "children": [
+                  {
+                    "id": "f2_t2_p3_ev",
+                    "tier": 4,
+                    "label": "SA Violence & Fear of Communism",
+                    "dateChip": "1930–1932",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "SA & Elites",
+                    "gloss": "Rising KPD communist votes fuelled fear of communism among factory owners, farmers, and middle-class savers. (Brüning, von Papen, von Schleicher, Hindenburg, backstairs intrigue, and January 1933 appointment)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f2_t3",
+            "code": "2.3",
+            "tier": 2,
+            "label": "Consolidation of Dictatorship (1933–1934",
+            "dateChip": "27 Feb–5 Mar 1933–Aug 1934",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Reichstag Fire",
+            "q2Chain": "Explain cause -> event -> consequence across KT 2.3: Consolidation of Dictatorship (1933–1934)",
+            "gloss": "2.3 Consolidation of Dictatorship (1933–1934): Reichstag Fire, emergency decree, March 1933 election, and the Enabling Act; Gleichschaltung: banning trade unions, banning political parties, and ending local parliaments; Night of the Long Knives against Ernst Röhm and the SA, death of Hindenburg, and oath as Führer",
+            "children": [
+              {
+                "id": "f2_t3_p1",
+                "tier": 3,
+                "label": "Reichstag Fire",
+                "dateChip": "27 Feb–5 Mar 1933",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Reichstag Fire",
+                "gloss": "Reichstag Fire, emergency decree, March 1933 election, and the Enabling Act",
+                "children": [
+                  {
+                    "id": "f2_t3_p1_ev",
+                    "tier": 4,
+                    "label": "The Reichstag Fire, Emergency Decree &",
+                    "dateChip": "27 Feb–5 Mar 1933",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Hitler & Göring",
+                    "gloss": "Hitler blamed communists for the Reichstag Fire and used the emergency decree to arrest rivals before voting. (Reichstag Fire, emergency decree, March 1933 election, and the Enabling Act)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t3_p2",
+                "tier": 3,
+                "label": "Gleichschaltung",
+                "dateChip": "23 Mar 1933",
+                "lessonIndex": 5,
+                "stageIndex": 1,
+                "searchTerm": "Gleichschaltung",
+                "gloss": "Gleichschaltung: banning trade unions, banning political parties, and ending local parliaments",
+                "children": [
+                  {
+                    "id": "f2_t3_p2_ev",
+                    "tier": 4,
+                    "label": "The Enabling Act Kills Democracy",
+                    "dateChip": "23 Mar 1933",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Reichstag Deputies",
+                    "gloss": "Passed under SA intimidation, the Enabling Act gave Hitler legal power to make laws without parliament. (Gleichschaltung: banning trade unions, banning political parties, and ending local parliaments)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t3_p3",
+                "tier": 3,
+                "label": "Night of the Long Knives against Ernst Röh",
+                "dateChip": "Apr–Jul 1933",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Night of",
+                "gloss": "Night of the Long Knives against Ernst Röhm and the SA, death of Hindenburg, and oath as Führer",
+                "children": [
+                  {
+                    "id": "f2_t3_p3_ev",
+                    "tier": 4,
+                    "label": "Gleichschaltung: Unions, Parties & Loc",
+                    "dateChip": "Apr–Jul 1933",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Nazi State",
+                    "gloss": "Gleichschaltung banned unions, rival parties, and state parliaments, jailing opponents in early camps like Dachau. (Night of the Long Knives against Ernst Röhm and the SA, death of Hindenburg, and oath as Führer)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "right",
+        "color": "#b91c1c",
+        "label": "F3: How effectively did the Nazis control Ge",
+        "dateChip": "1933–1945",
+        "lessonIndex": 6,
+        "stageIndex": 0,
+        "searchTerm": "How effectively did",
+        "gloss": "Focus 3: How effectively did the Nazis control Germany, 1933–45? — 3.1 The Police State, Courts & Churches: Heinrich Himmler, the SS, Gestapo secret police, block wardens, and informers; Concentration camps such as Dachau, People’s Court, and Roland Freisler; Concordat with the Catholic Church, Reich Church, Confessional Church, and Martin Niemöller | 3.2 Propaganda, Censorship & Persecution of Jews and Minorities: Joseph Goebbels, Ministry of Enlightenment and Propaganda, rallies, radio, press, and book burnings; Escalation of antisemitism: 1933 boycott, 1935 Nuremberg Laws, and Kristallnacht (November 1938); Persecution of Roma, disabled people, homosexuals, and the Holocaust (Final Solution) | 3.3 Opposition, Non-Conformity & Resistance (1933–1945): Youth opposition: Edelweiss Pirates, Swing Youth, and passive non-conformity; Moral and student resistance: Bishop Galen, Dietrich Bonhoeffer, Sophie Scholl, and the White Rose; Military resistance: Kreisau Circle, Claus von Stauffenberg, and the July 1944 Bomb Plot",
+        "children": [
+          {
+            "id": "f3_t1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "The Police State, Courts & Churches",
+            "dateChip": "1933–1939–1933–1941",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "Heinrich Himmler",
+            "q2Chain": "Explain cause -> event -> consequence across KT 3.1: The Police State, Courts & Churches",
+            "gloss": "3.1 The Police State, Courts & Churches: Heinrich Himmler, the SS, Gestapo secret police, block wardens, and informers; Concentration camps such as Dachau, People’s Court, and Roland Freisler; Concordat with the Catholic Church, Reich Church, Confessional Church, and Martin Niemöller",
+            "children": [
+              {
+                "id": "f3_t1_p1",
+                "tier": 3,
+                "label": "Heinrich Himmler",
+                "dateChip": "1933–1939",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "Heinrich Himmler",
+                "gloss": "Heinrich Himmler, the SS, Gestapo secret police, block wardens, and informers",
+                "children": [
+                  {
+                    "id": "f3_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Himmler, the SS & the Gestapo",
+                    "dateChip": "1933–1939",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "Himmler & Heydrich",
+                    "gloss": "Himmler’s SS and plain-clothes Gestapo secret police arrested Germans without trial under protective custody. (Heinrich Himmler, the SS, Gestapo secret police, block wardens, and informers)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t1_p2",
+                "tier": 3,
+                "label": "Concentration camps such as Dachau",
+                "dateChip": "1933–1945",
+                "lessonIndex": 6,
+                "stageIndex": 1,
+                "searchTerm": "Concentration camps",
+                "gloss": "Concentration camps such as Dachau, People’s Court, and Roland Freisler",
+                "children": [
+                  {
+                    "id": "f3_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Block Wardens & Ordinary Informers",
+                    "dateChip": "1933–1945",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "Block Wardens",
+                    "gloss": "With few full-time agents, the Gestapo relied on street block wardens and citizen informers to spot dissent. (Concentration camps such as Dachau, People’s Court, and Roland Freisler)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t1_p3",
+                "tier": 3,
+                "label": "Concordat with the Catholic Church",
+                "dateChip": "1933–1945",
+                "lessonIndex": 6,
+                "stageIndex": 2,
+                "searchTerm": "Concordat with",
+                "gloss": "Concordat with the Catholic Church, Reich Church, Confessional Church, and Martin Niemöller",
+                "children": [
+                  {
+                    "id": "f3_t1_p3_ev",
+                    "tier": 4,
+                    "label": "Concentration Camps, People’s Court & ",
+                    "dateChip": "1933–1945",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "Roland Freisler",
+                    "gloss": "Dachau silenced political prisoners while Freisler’s People’s Court handed out thousands of political death sentences. (Concordat with the Catholic Church, Reich Church, Confessional Church, and Martin Niemöller)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f3_t2",
+            "code": "3.2",
+            "tier": 2,
+            "label": "Propaganda, Censorship & Persecution of ",
+            "dateChip": "1933–1939–1941–1945",
+            "lessonIndex": 7,
+            "stageIndex": 0,
+            "searchTerm": "Ministry of Enlightenment and Propaganda",
+            "q2Chain": "Explain cause -> event -> consequence across KT 3.2: Propaganda, Censorship & Persecution of Jews and Minorities",
+            "gloss": "3.2 Propaganda, Censorship & Persecution of Jews and Minorities: Joseph Goebbels, Ministry of Enlightenment and Propaganda, rallies, radio, press, and book burnings; Escalation of antisemitism: 1933 boycott, 1935 Nuremberg Laws, and Kristallnacht (November 1938); Persecution of Roma, disabled people, homosexuals, and the Holocaust (Final Solution)",
+            "children": [
+              {
+                "id": "f3_t2_p1",
+                "tier": 3,
+                "label": "Joseph Goebbels",
+                "dateChip": "1933–1939",
+                "lessonIndex": 7,
+                "stageIndex": 0,
+                "searchTerm": "Joseph Goebbels",
+                "gloss": "Joseph Goebbels, Ministry of Enlightenment and Propaganda, rallies, radio, press, and book burnings",
+                "children": [
+                  {
+                    "id": "f3_t2_p1_ev",
+                    "tier": 4,
+                    "label": "Goebbels, Rallies, Radio, Press & Book",
+                    "dateChip": "1933–1939",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "Joseph Goebbels",
+                    "gloss": "Goebbels controlled newspapers, banned books, staged huge rallies, and filled homes with cheap state radios. (Joseph Goebbels, Ministry of Enlightenment and Propaganda, rallies, radio, press, and book burnings)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t2_p2",
+                "tier": 3,
+                "label": "Escalation of antisemitism",
+                "dateChip": "1933–1935",
+                "lessonIndex": 7,
+                "stageIndex": 1,
+                "searchTerm": "Escalation of",
+                "gloss": "Escalation of antisemitism: 1933 boycott, 1935 Nuremberg Laws, and Kristallnacht (November 1938)",
+                "children": [
+                  {
+                    "id": "f3_t2_p2_ev",
+                    "tier": 4,
+                    "label": "The 1933 Boycott & 1935 Nuremberg Laws",
+                    "dateChip": "1933–1935",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "Nazi Regime",
+                    "gloss": "The escalation of antisemitism ran from the 1933 boycott to the 1935 Nuremberg Laws. (Escalation of antisemitism: 1933 boycott, 1935 Nuremberg Laws, and Kristallnacht (November 1938))"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t2_p3",
+                "tier": 3,
+                "label": "Persecution of Roma",
+                "dateChip": "9–10 Nov 1938",
+                "lessonIndex": 7,
+                "stageIndex": 2,
+                "searchTerm": "Persecution of",
+                "gloss": "Persecution of Roma, disabled people, homosexuals, and the Holocaust (Final Solution)",
+                "children": [
+                  {
+                    "id": "f3_t2_p3_ev",
+                    "tier": 4,
+                    "label": "Kristallnacht (Night of Broken Glass)",
+                    "dateChip": "9–10 Nov 1938",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "SA & SS Mobs",
+                    "gloss": "Synagogues burned, shops were wrecked, nearly 100 murdered, and 30,000 Jewish men jailed in concentration camps. (Persecution of Roma, disabled people, homosexuals, and the Holocaust (Final Solution))"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f3_t3",
+            "code": "3.3",
+            "tier": 2,
+            "label": "Opposition, Non-Conformity & Resistance ",
+            "dateChip": "1934–1944–20 Jul 1944",
+            "lessonIndex": 8,
+            "stageIndex": 0,
+            "searchTerm": "Edelweiss Pirates",
+            "q2Chain": "Explain cause -> event -> consequence across KT 3.3: Opposition, Non-Conformity & Resistance (1933–1945)",
+            "gloss": "3.3 Opposition, Non-Conformity & Resistance (1933–1945): Youth opposition: Edelweiss Pirates, Swing Youth, and passive non-conformity; Moral and student resistance: Bishop Galen, Dietrich Bonhoeffer, Sophie Scholl, and the White Rose; Military resistance: Kreisau Circle, Claus von Stauffenberg, and the July 1944 Bomb Plot",
+            "children": [
+              {
+                "id": "f3_t3_p1",
+                "tier": 3,
+                "label": "Youth opposition",
+                "dateChip": "1934–1944",
+                "lessonIndex": 8,
+                "stageIndex": 0,
+                "searchTerm": "Youth opposition",
+                "gloss": "Youth opposition: Edelweiss Pirates, Swing Youth, and passive non-conformity",
+                "children": [
+                  {
+                    "id": "f3_t3_p1_ev",
+                    "tier": 4,
+                    "label": "Edelweiss Pirates & Swing Youth",
+                    "dateChip": "1934–1944",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "Youth Groups",
+                    "gloss": "Edelweiss Pirates mocked Hitler Youth patrols while Swing Youth danced to banned jazz in quiet defiance. (Youth opposition: Edelweiss Pirates, Swing Youth, and passive non-conformity)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t3_p2",
+                "tier": 3,
+                "label": "Moral and student resistance",
+                "dateChip": "1935–1945",
+                "lessonIndex": 8,
+                "stageIndex": 1,
+                "searchTerm": "Moral and",
+                "gloss": "Moral and student resistance: Bishop Galen, Dietrich Bonhoeffer, Sophie Scholl, and the White Rose",
+                "children": [
+                  {
+                    "id": "f3_t3_p2_ev",
+                    "tier": 4,
+                    "label": "Bishop Galen & Dietrich Bonhoeffer",
+                    "dateChip": "1935–1945",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "Galen & Bonhoeffer",
+                    "gloss": "Moral resistance from Galen slowed T4 killings; Bonhoeffer joined plots against Hitler and died in 1945. (Moral and student resistance: Bishop Galen, Dietrich Bonhoeffer, Sophie Scholl, and the White Rose)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t3_p3",
+                "tier": 3,
+                "label": "Military resistance",
+                "dateChip": "1942–1943",
+                "lessonIndex": 8,
+                "stageIndex": 2,
+                "searchTerm": "Military resistance",
+                "gloss": "Military resistance: Kreisau Circle, Claus von Stauffenberg, and the July 1944 Bomb Plot",
+                "children": [
+                  {
+                    "id": "f3_t3_p3_ev",
+                    "tier": 4,
+                    "label": "Sophie Scholl & the White Rose",
+                    "dateChip": "1942–1943",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "searchTerm": "Sophie Scholl",
+                    "gloss": "Students printed leaflets exposing war crimes and calling for sabotage; Sophie and Hans Scholl were executed in 1943. (Military resistance: Kreisau Circle, Claus von Stauffenberg, and the July 1944 Bomb Plot)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#4338ca",
+        "label": "F4: What was it like to live in Nazi Germany",
+        "dateChip": "1933–1945",
+        "lessonIndex": 9,
+        "stageIndex": 0,
+        "searchTerm": "What was it",
+        "gloss": "Focus 4: What was it like to live in Nazi Germany? (1933–1945) — 4.1 Youth, Hitler Youth & Nazi Education: Hitler Youth (HJ), League of German Maidens (BDM), indoctrination, and 1939 compulsion; School curriculum control: eugenics, Nazi history, mathematics, and physical fitness; Teachers’ League, Adolf Hitler Schools, and tensions between enthusiasm and resentment | 4.2 Women, Workers & Living Standards (1933–1939): Policies towards women: Kinder, Küche, Kirche, marriage loans, Mother’s Cross, and labour shortages; Reducing unemployment: RAD, autobahns, conscription, rearmament, and invisible unemployment; German Labour Front (DAF), Strength Through Joy (KdF), Beauty of Labour, and wages versus prices | 4.3 Impact of the Second World War (1939–1945): Rationing, shortages, black market, evacuations, and shifting wartime civilian morale; Albert Speer, Total War mobilisation, women in war factories, and forced foreign labour; Allied area bombing (Hamburg, Dresden), final defeat, and collapse in May 1945",
+        "children": [
+          {
+            "id": "f4_t1",
+            "code": "4.1",
+            "tier": 2,
+            "label": "Youth, Hitler Youth & Nazi Education",
+            "dateChip": "1933–1939–1936–1944",
+            "lessonIndex": 9,
+            "stageIndex": 0,
+            "searchTerm": "Hitler Youth (HJ)",
+            "q2Chain": "Explain cause -> event -> consequence across KT 4.1: Youth, Hitler Youth & Nazi Education",
+            "gloss": "4.1 Youth, Hitler Youth & Nazi Education: Hitler Youth (HJ), League of German Maidens (BDM), indoctrination, and 1939 compulsion; School curriculum control: eugenics, Nazi history, mathematics, and physical fitness; Teachers’ League, Adolf Hitler Schools, and tensions between enthusiasm and resentment",
+            "children": [
+              {
+                "id": "f4_t1_p1",
+                "tier": 3,
+                "label": "Hitler Youth (HJ)",
+                "dateChip": "1933–1939",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "searchTerm": "Hitler Youth",
+                "gloss": "Hitler Youth (HJ), League of German Maidens (BDM), indoctrination, and 1939 compulsion",
+                "children": [
+                  {
+                    "id": "f4_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Hitler Youth (HJ) & League of German M",
+                    "dateChip": "1933–1939",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "Baldur von Schirach",
+                    "gloss": "HJ drilled boys for warfare while BDM prepared girls for motherhood, blending fun camps with indoctrination. (Hitler Youth (HJ), League of German Maidens (BDM), indoctrination, and 1939 compulsion)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t1_p2",
+                "tier": 3,
+                "label": "School curriculum control",
+                "dateChip": "1936–1939",
+                "lessonIndex": 9,
+                "stageIndex": 1,
+                "searchTerm": "School curriculum",
+                "gloss": "School curriculum control: eugenics, Nazi history, mathematics, and physical fitness",
+                "children": [
+                  {
+                    "id": "f4_t1_p2_ev",
+                    "tier": 4,
+                    "label": "1939 Compulsion & Growing Tensions",
+                    "dateChip": "1936–1939",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "German Families",
+                    "gloss": "Compulsion pushed membership to eight million yet sparked boredom, absenteeism, and youth resentment. (School curriculum control: eugenics, Nazi history, mathematics, and physical fitness)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t1_p3",
+                "tier": 3,
+                "label": "Teachers’ League",
+                "dateChip": "1933–1945",
+                "lessonIndex": 9,
+                "stageIndex": 2,
+                "searchTerm": "Teachers’ League",
+                "gloss": "Teachers’ League, Adolf Hitler Schools, and tensions between enthusiasm and resentment",
+                "children": [
+                  {
+                    "id": "f4_t1_p3_ev",
+                    "tier": 4,
+                    "label": "Curriculum Control: Eugenics, History ",
+                    "dateChip": "1933–1945",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "Ministry of Education",
+                    "gloss": "Eugenics, biased history, military maths, and heavy PE rewrote normal schooling around Nazi ideology. (Teachers’ League, Adolf Hitler Schools, and tensions between enthusiasm and resentment)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f4_t2",
+            "code": "4.2",
+            "tier": 2,
+            "label": "Women, Workers & Living Standards (1933–",
+            "dateChip": "1933–1939–1933–1939",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "searchTerm": "Kinder, Küche, Kirche",
+            "q2Chain": "Explain cause -> event -> consequence across KT 4.2: Women, Workers & Living Standards (1933–1939)",
+            "gloss": "4.2 Women, Workers & Living Standards (1933–1939): Policies towards women: Kinder, Küche, Kirche, marriage loans, Mother’s Cross, and labour shortages; Reducing unemployment: RAD, autobahns, conscription, rearmament, and invisible unemployment; German Labour Front (DAF), Strength Through Joy (KdF), Beauty of Labour, and wages versus prices",
+            "children": [
+              {
+                "id": "f4_t2_p1",
+                "tier": 3,
+                "label": "Policies towards women",
+                "dateChip": "1933–1939",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "Policies towards",
+                "gloss": "Policies towards women: Kinder, Küche, Kirche, marriage loans, Mother’s Cross, and labour shortages",
+                "children": [
+                  {
+                    "id": "f4_t2_p1_ev",
+                    "tier": 4,
+                    "label": "Women: Kinder, Küche, Kirche & Marriag",
+                    "dateChip": "1933–1939",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "German Women",
+                    "gloss": "Loans and Mother’s Cross medals rewarded motherhood, yet 1937–39 labour shortages pulled women back into work. (Policies towards women: Kinder, Küche, Kirche, marriage loans, Mother’s Cross, and labour shortages)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t2_p2",
+                "tier": 3,
+                "label": "Reducing unemployment",
+                "dateChip": "1933–1939",
+                "lessonIndex": 10,
+                "stageIndex": 1,
+                "searchTerm": "Reducing unemployment",
+                "gloss": "Reducing unemployment: RAD, autobahns, conscription, rearmament, and invisible unemployment",
+                "children": [
+                  {
+                    "id": "f4_t2_p2_ev",
+                    "tier": 4,
+                    "label": "Reducing Unemployment: RAD, Autobahns ",
+                    "dateChip": "1933–1939",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "searchTerm": "RAD & Industry",
+                    "gloss": "RAD, autobahns, 1935 conscription, and massive rearmament slashed official unemployment below 500,000. (Reducing unemployment: RAD, autobahns, conscription, rearmament, and invisible unemployment)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t2_p3",
+                "tier": 3,
+                "label": "German Labour Front (DAF)",
+                "dateChip": "1933–1939",
+                "lessonIndex": 10,
+                "stageIndex": 2,
+                "searchTerm": "German Labour",
+                "gloss": "German Labour Front (DAF), Strength Through Joy (KdF), Beauty of Labour, and wages versus prices",
+                "children": [
+                  {
+                    "id": "f4_t2_p3_ev",
+                    "tier": 4,
+                    "label": "Invisible Unemployment Behind the Figu",
+                    "dateChip": "1933–1939",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "Statisticians",
+                    "gloss": "Jews, married women, part-time workers, prisoners, and RAD men were erased from official jobless totals. (German Labour Front (DAF), Strength Through Joy (KdF), Beauty of Labour, and wages versus prices)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f4_t3",
+            "code": "4.3",
+            "tier": 2,
+            "label": "Impact of the Second World War (1939–194",
+            "dateChip": "1939–1942–Apr–May 1945",
+            "lessonIndex": 11,
+            "stageIndex": 0,
+            "searchTerm": "Rationing",
+            "q2Chain": "Explain cause -> event -> consequence across KT 4.3: Impact of the Second World War (1939–1945)",
+            "gloss": "4.3 Impact of the Second World War (1939–1945): Rationing, shortages, black market, evacuations, and shifting wartime civilian morale; Albert Speer, Total War mobilisation, women in war factories, and forced foreign labour; Allied area bombing (Hamburg, Dresden), final defeat, and collapse in May 1945",
+            "children": [
+              {
+                "id": "f4_t3_p1",
+                "tier": 3,
+                "label": "Rationing",
+                "dateChip": "1939–1942",
+                "lessonIndex": 11,
+                "stageIndex": 0,
+                "searchTerm": "Rationing",
+                "gloss": "Rationing, shortages, black market, evacuations, and shifting wartime civilian morale",
+                "children": [
+                  {
+                    "id": "f4_t3_p1_ev",
+                    "tier": 4,
+                    "label": "Rationing, Black Market, Evacuations &",
+                    "dateChip": "1939–1942",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "German Civilians",
+                    "gloss": "Early victory cheer faded fast as rationing, black-market bartering, and child evacuations reshaped family life. (Rationing, shortages, black market, evacuations, and shifting wartime civilian morale)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t3_p2",
+                "tier": 3,
+                "label": "Albert Speer",
+                "dateChip": "1942–1944",
+                "lessonIndex": 11,
+                "stageIndex": 1,
+                "searchTerm": "Albert Speer",
+                "gloss": "Albert Speer, Total War mobilisation, women in war factories, and forced foreign labour",
+                "children": [
+                  {
+                    "id": "f4_t3_p2_ev",
+                    "tier": 4,
+                    "label": "Albert Speer & Total War Mobilisation",
+                    "dateChip": "1942–1944",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "Albert Speer",
+                    "gloss": "Speer shut non-essential businesses and drove 60-hour weeks, tripling weapons output even under air raids. (Albert Speer, Total War mobilisation, women in war factories, and forced foreign labour)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t3_p3",
+                "tier": 3,
+                "label": "Allied area bombing (Hamburg",
+                "dateChip": "1942–1945",
+                "lessonIndex": 11,
+                "stageIndex": 2,
+                "searchTerm": "Allied area",
+                "gloss": "Allied area bombing (Hamburg, Dresden), final defeat, and collapse in May 1945",
+                "children": [
+                  {
+                    "id": "f4_t3_p3_ev",
+                    "tier": 4,
+                    "label": "Women in War Factories & Forced Foreig",
+                    "dateChip": "1942–1945",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "Workers & Captives",
+                    "gloss": "German women filled munitions lines while over seven million enslaved foreign labourers powered war farms and mines. (Allied area bombing (Hamburg, Dresden), final defeat, and collapse in May 1945)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_10_sA": {
+      "hash": "847d9e29a2f14abc",
+      "bytes": 51788,
+      "voiceKey": "male_historian",
+      "badge": "Roosevelt’s First Fireside Chat…",
+      "updatedAt": "2026-12-19T13:26:00.368Z"
+    },
+    "lesson_10_sC": {
+      "hash": "dfd51857d2a19b0a",
+      "bytes": 32012,
+      "voiceKey": "male_historian",
+      "badge": "NRA Blue Eagle Emblem (1933)",
+      "updatedAt": "2026-12-19T13:26:00.649Z"
+    },
+    "lesson_10_sE": {
+      "hash": "61c3977e0aa59144",
+      "bytes": 52748,
+      "voiceKey": "male_historian",
+      "badge": "Tennessee Valley Farmer on Elect…",
+      "updatedAt": "2026-12-19T13:26:00.960Z"
+    },
+    "lesson_11_sA": {
+      "hash": "f6ce9c0d1d27dc6a",
+      "bytes": 60716,
+      "voiceKey": "male_historian",
+      "badge": "Huey Long’s “Share Our Wealth” A…",
+      "updatedAt": "2026-12-19T13:26:01.584Z"
+    },
+    "lesson_11_sC": {
+      "hash": "36d6034ce3b48643",
+      "bytes": 44012,
+      "voiceKey": "male_historian",
+      "badge": "Supreme Court Ruling on the Sche…",
+      "updatedAt": "2026-12-19T13:26:01.842Z"
+    },
+    "lesson_11_sE": {
+      "hash": "8cdd206eca55d55b",
+      "bytes": 56300,
+      "voiceKey": "male_historian",
+      "badge": "Flint Sit-Down Striker on the Wa…",
+      "updatedAt": "2026-12-19T13:26:02.148Z"
+    },
+    "lesson_12_sA": {
+      "hash": "aca594da27bd95c3",
+      "bytes": 52076,
+      "voiceKey": "male_historian",
+      "badge": "Mary McLeod Bethune on Black New…",
+      "updatedAt": "2026-12-19T13:26:02.882Z"
+    },
+    "lesson_12_sC": {
+      "hash": "0df216a4f1f80f15",
+      "bytes": 48332,
+      "voiceKey": "male_historian",
+      "badge": "Navajo Council Member on the Ind…",
+      "updatedAt": "2026-12-19T13:26:03.119Z"
+    },
+    "lesson_12_sE": {
+      "hash": "06e1141fed958e30",
+      "bytes": 54956,
+      "voiceKey": "male_historian",
+      "badge": "Roosevelt’s “Arsenal of Democrac…",
+      "updatedAt": "2026-12-19T13:26:03.374Z"
+    },
+    "lesson_4_sA": {
+      "hash": "6c4eb45f787a6516",
+      "bytes": 32684,
+      "voiceKey": "female_historian",
+      "badge": "Charleston Dancers Outside the U…",
+      "updatedAt": "2026-12-19T13:26:04.820Z"
+    },
+    "lesson_4_sB": {
+      "hash": "59e96c396dbd847f",
+      "bytes": 61964,
+      "voiceKey": "female_historian",
+      "badge": "Young Chicago Typist on Flapper…",
+      "updatedAt": "2026-12-19T13:26:05.227Z"
+    },
+    "lesson_4_sC": {
+      "hash": "dac8760c25877669",
+      "bytes": 58700,
+      "voiceKey": "female_historian",
+      "badge": "Small-Town Farm Woman on Househo…",
+      "updatedAt": "2026-12-19T13:26:05.525Z"
+    },
+    "lesson_4_sD": {
+      "hash": "88c0855291812cad",
+      "bytes": 32588,
+      "voiceKey": "female_historian",
+      "badge": "Silent Movie Theatre Marquee (1920s)",
+      "updatedAt": "2026-12-19T13:26:05.770Z"
+    },
+    "lesson_5_sB": {
+      "hash": "3dd15d0830558f15",
+      "bytes": 47468,
+      "voiceKey": "female_historian",
+      "badge": "Chicago Resident’s Letter on Bri…",
+      "updatedAt": "2026-12-19T13:26:06.023Z"
+    },
+    "lesson_5_sD": {
+      "hash": "307c37d5eea263e1",
+      "bytes": 58988,
+      "voiceKey": "female_historian",
+      "badge": "Woman Campaigning for Repeal (1932)",
+      "updatedAt": "2026-12-19T13:26:06.293Z"
+    },
+    "lesson_6_sB": {
+      "hash": "cfe610ea93d1cbd8",
+      "bytes": 65996,
+      "voiceKey": "female_historian",
+      "badge": "Vanzetti’s Last Statement Before…",
+      "updatedAt": "2026-12-19T13:26:06.572Z"
+    },
+    "lesson_6_sD": {
+      "hash": "46d916fbe4213bf1",
+      "bytes": 49676,
+      "voiceKey": "female_historian",
+      "badge": "Protest Against the 1924 Immigra…",
+      "updatedAt": "2026-12-19T13:26:06.827Z"
+    },
+    "lesson_1_sB": {
+      "hash": "37d15c36d744c028",
+      "bytes": 59468,
+      "voiceKey": "female_historian",
+      "badge": "Midwestern Homemaker on Buying o…",
+      "updatedAt": "2026-12-19T13:26:08.267Z"
+    },
+    "lesson_1_sD": {
+      "hash": "124d120071cc1150",
+      "bytes": 50348,
+      "voiceKey": "female_historian",
+      "badge": "Rural Wife Receiving the Sears…",
+      "updatedAt": "2026-12-19T13:26:08.527Z"
+    },
+    "lesson_2_sB": {
+      "hash": "85a1b7203141b4d7",
+      "bytes": 62828,
+      "voiceKey": "female_historian",
+      "badge": "Henry Ford’s Justification for t…",
+      "updatedAt": "2026-12-19T13:26:08.802Z"
+    },
+    "lesson_2_sC": {
+      "hash": "efb8d0a9702a1bb8",
+      "bytes": 43628,
+      "voiceKey": "female_historian",
+      "badge": "Suburban Mother on Owning a Fami…",
+      "updatedAt": "2026-12-19T13:26:09.047Z"
+    },
+    "lesson_2_sD": {
+      "hash": "c8f2f0dec92e60b0",
+      "bytes": 66956,
+      "voiceKey": "female_historian",
+      "badge": "Motor Industry Share of US Raw M…",
+      "updatedAt": "2026-12-19T13:26:09.356Z"
+    },
+    "lesson_3_sB": {
+      "hash": "6ffd926062fc8007",
+      "bytes": 51116,
+      "voiceKey": "female_historian",
+      "badge": "Appalachian Coal Miner’s Account…",
+      "updatedAt": "2026-12-19T13:26:09.625Z"
+    },
+    "lesson_3_sC": {
+      "hash": "4dfd9e6ad331b46f",
+      "bytes": 40268,
+      "voiceKey": "female_historian",
+      "badge": "Rural Farm Woman’s Laundry Chore…",
+      "updatedAt": "2026-12-19T13:26:09.871Z"
+    },
+    "lesson_3_sD": {
+      "hash": "44be9131acdcd085",
+      "bytes": 47468,
+      "voiceKey": "female_historian",
+      "badge": "Zitkala-Sa’s Warning on Reservat…",
+      "updatedAt": "2026-12-19T13:26:10.141Z"
+    },
+    "lesson_6_sA": {
+      "hash": "d6c0450f5c82462d",
+      "bytes": 31628,
+      "voiceKey": "male_historian",
+      "badge": "Bartolomeo Vanzetti & Nicola Sac…",
+      "updatedAt": "2026-12-19T13:26:10.838Z"
+    },
+    "lesson_6_sC": {
+      "hash": "b706919cb40c6094",
+      "bytes": 49868,
+      "voiceKey": "male_historian",
+      "badge": "Black Migrant’s Letter From Chic…",
+      "updatedAt": "2026-12-19T13:26:11.105Z"
+    },
+    "lesson_6_sE": {
+      "hash": "b5455566a48d2dbc",
+      "bytes": 52652,
+      "voiceKey": "male_historian",
+      "badge": "Clarence Darrow & Bryan Clash at…",
+      "updatedAt": "2026-12-19T13:26:11.399Z"
+    },
+    "lesson_7_sA": {
+      "hash": "f648898eeeafe541",
+      "bytes": 45644,
+      "voiceKey": "male_historian",
+      "badge": "New York Secretary’s Diary on Ma…",
+      "updatedAt": "2026-12-19T13:26:11.983Z"
+    },
+    "lesson_7_sC": {
+      "hash": "1bf9d9222582c4ea",
+      "bytes": 43628,
+      "voiceKey": "male_historian",
+      "badge": "Trading Floor Clerk on Black Tue…",
+      "updatedAt": "2026-12-19T13:26:12.229Z"
+    },
+    "lesson_7_sE": {
+      "hash": "89df75b90a2511d0",
+      "bytes": 34316,
+      "voiceKey": "male_historian",
+      "badge": "Commerce Secretary & President H…",
+      "updatedAt": "2026-12-19T13:26:12.462Z"
+    },
+    "lesson_8_sC": {
+      "hash": "af9fa01ea1629a68",
+      "bytes": 51500,
+      "voiceKey": "male_historian",
+      "badge": "Black Sharecropper in Mississipp…",
+      "updatedAt": "2026-12-19T13:26:13.155Z"
+    },
+    "lesson_8_sE": {
+      "hash": "001d74a6746e05d1",
+      "bytes": 65996,
+      "voiceKey": "male_historian",
+      "badge": "Relief Bureau Survey of Unemploy…",
+      "updatedAt": "2026-12-19T13:26:13.470Z"
+    },
+    "lesson_9_sA": {
+      "hash": "3c095591251e6b5a",
+      "bytes": 51212,
+      "voiceKey": "male_historian",
+      "badge": "Hoover’s Defence of Rugged Indiv…",
+      "updatedAt": "2026-12-19T13:26:14.033Z"
+    },
+    "lesson_9_sC": {
+      "hash": "633ee42df4f16924",
+      "bytes": 54476,
+      "voiceKey": "male_historian",
+      "badge": "Economists’ Open Letter on Smoot…",
+      "updatedAt": "2026-12-19T13:26:14.281Z"
+    },
+    "lesson_9_sE": {
+      "hash": "c368ee11196f7619",
+      "bytes": 33836,
+      "voiceKey": "male_historian",
+      "badge": "Crowds Outside the American Unio…",
+      "updatedAt": "2026-12-19T13:26:14.515Z"
+    },
+    "lesson_3_sA": {
+      "hash": "9466a8c51296bbee",
+      "bytes": 49292,
+      "voiceKey": "male_historian",
+      "badge": "Iowa Wheat Farmer’s Letter on Fa…",
+      "updatedAt": "2026-12-19T13:26:16.020Z"
+    },
+    "lesson_3_sE": {
+      "hash": "bc969a8b6087fa3c",
+      "bytes": 54572,
+      "voiceKey": "male_historian",
+      "badge": "US Income Distribution Summary (…",
+      "updatedAt": "2026-12-19T13:26:16.286Z"
+    },
+    "lesson_4_sE": {
+      "hash": "5c5eb813136401fa",
+      "bytes": 30668,
+      "voiceKey": "male_historian",
+      "badge": "April 1924 Radio Broadcast Listi…",
+      "updatedAt": "2026-12-19T13:26:16.819Z"
+    },
+    "lesson_5_sA": {
+      "hash": "c577ee0d30d1cd2a",
+      "bytes": 31244,
+      "voiceKey": "male_historian",
+      "badge": "Seized Moonshine Still (1921)",
+      "updatedAt": "2026-12-19T13:26:17.396Z"
+    },
+    "lesson_5_sC": {
+      "hash": "3a0378ee6793d275",
+      "bytes": 23564,
+      "voiceKey": "male_historian",
+      "badge": "Al Capone Police Mugshot & Recor…",
+      "updatedAt": "2026-12-19T13:26:17.638Z"
+    },
+    "lesson_5_sE": {
+      "hash": "b4e9ae366c0423ea",
+      "bytes": 25772,
+      "voiceKey": "male_historian",
+      "badge": "Chicago Police Raid on the Krazy…",
+      "updatedAt": "2026-12-19T13:26:17.878Z"
+    },
+    "lesson_1_sA": {
+      "hash": "a396d155c30d71fc",
+      "bytes": 54572,
+      "voiceKey": "male_historian",
+      "badge": "President Coolidge’s Speech to N…",
+      "updatedAt": "2026-12-19T13:26:18.556Z"
+    },
+    "lesson_1_sC": {
+      "hash": "af5d34de55829482",
+      "bytes": 47180,
+      "voiceKey": "male_historian",
+      "badge": "Fordney-McCumber Tariff Act Rati…",
+      "updatedAt": "2026-12-19T13:26:18.829Z"
+    },
+    "lesson_1_sE": {
+      "hash": "a83dea4c0db72e07",
+      "bytes": 50348,
+      "voiceKey": "male_historian",
+      "badge": "Sears (1922)",
+      "updatedAt": "2026-12-19T13:26:19.064Z"
+    },
+    "lesson_2_sA": {
+      "hash": "3dafa988ecd5b106",
+      "bytes": 54956,
+      "voiceKey": "male_historian",
+      "badge": "Ford Worker’s Complaint About th…",
+      "updatedAt": "2026-12-19T13:26:19.728Z"
+    },
+    "lesson_2_sE": {
+      "hash": "b944034eb0063fb7",
+      "bytes": 39308,
+      "voiceKey": "male_historian",
+      "badge": "Model T Advertising Campaign (1920)",
+      "updatedAt": "2026-12-19T13:26:20.010Z"
+    },
+    "lesson_7_sB": {
+      "hash": "0fded50d45fd7cd9",
+      "bytes": 55532,
+      "voiceKey": "female_historian",
+      "badge": "Economist Warning Against Overpr…",
+      "updatedAt": "2026-12-19T13:28:05.153Z"
+    },
+    "lesson_7_sD": {
+      "hash": "7fac605093ee2060",
+      "bytes": 48140,
+      "voiceKey": "female_historian",
+      "badge": "Small-Town Widow Losing Bank Dep…",
+      "updatedAt": "2026-12-19T13:28:05.403Z"
+    },
+    "lesson_8_sA": {
+      "hash": "406129f8bd5b20b7",
+      "bytes": 53132,
+      "voiceKey": "female_historian",
+      "badge": "Mother in a Chicago Breadline (1932)",
+      "updatedAt": "2026-12-19T13:28:05.676Z"
+    },
+    "lesson_8_sB": {
+      "hash": "cd75fa564d2e5cd1",
+      "bytes": 49292,
+      "voiceKey": "female_historian",
+      "badge": "Oklahoma Tenant Farmer Leaving o…",
+      "updatedAt": "2026-12-19T13:28:05.938Z"
+    },
+    "lesson_8_sD": {
+      "hash": "c0214d36bae8cb5c",
+      "bytes": 38732,
+      "voiceKey": "female_historian",
+      "badge": "1935 Archival Photograph of Dust…",
+      "updatedAt": "2026-12-19T13:28:06.165Z"
+    },
+    "lesson_9_sB": {
+      "hash": "7bc516309e7e1f3c",
+      "bytes": 51692,
+      "voiceKey": "female_historian",
+      "badge": "First World War Veteran at Anaco…",
+      "updatedAt": "2026-12-19T13:28:06.404Z"
+    },
+    "lesson_9_sD": {
+      "hash": "43e97666d8ee918e",
+      "bytes": 58124,
+      "voiceKey": "female_historian",
+      "badge": "Democratic Voter Leaving a 1932…",
+      "updatedAt": "2026-12-19T13:28:06.674Z"
+    },
+    "lesson_10_sB": {
+      "hash": "99f975a1e69339f8",
+      "bytes": 51404,
+      "voiceKey": "female_historian",
+      "badge": "CCC Recruit Writing Home to Ohio…",
+      "updatedAt": "2026-12-19T13:28:06.938Z"
+    },
+    "lesson_10_sD": {
+      "hash": "57e6a226cd8fe14e",
+      "bytes": 46412,
+      "voiceKey": "female_historian",
+      "badge": "Sharecropper Family on the AAA (…",
+      "updatedAt": "2026-12-19T13:28:10.243Z"
+    },
+    "lesson_11_sB": {
+      "hash": "975e3c982c78370b",
+      "bytes": 53420,
+      "voiceKey": "female_historian",
+      "badge": "American Liberty League Critique…",
+      "updatedAt": "2026-12-19T13:28:10.526Z"
+    },
+    "lesson_11_sD": {
+      "hash": "156320e3af02a210",
+      "bytes": 35948,
+      "voiceKey": "female_historian",
+      "badge": "Retired Widow Receiving Early So…",
+      "updatedAt": "2026-12-19T13:28:10.751Z"
+    },
+    "lesson_12_sB": {
+      "hash": "79898b939335c00b",
+      "bytes": 43532,
+      "voiceKey": "female_historian",
+      "badge": "Female Office Worker on Lower NR…",
+      "updatedAt": "2026-12-19T13:28:10.992Z"
+    },
+    "lesson_12_sD": {
+      "hash": "3aa43d8c778465f7",
+      "bytes": 83852,
+      "voiceKey": "female_historian",
+      "badge": "US Unemployment Statistics",
+      "updatedAt": "2026-12-19T13:28:11.280Z"
+    }
+  }
+}

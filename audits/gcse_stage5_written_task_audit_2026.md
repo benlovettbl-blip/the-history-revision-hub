@@ -1,21 +1,21 @@
 # GCSE Stage-5 Written Task Audit Report (2026)
 
-- **Scope:** All **28 active GCSE units** (1395 lesson questions) + **Mock Exam Banks** (594 extra questions)
+- **Scope:** All **35 active GCSE units** (1639 lesson questions) + **Mock Exam Banks** (682 extra questions)
 - **Mode:** Strictly Read-Only Diagnostic (zero edits to `data/`, `src/`, `public/`, or PDFs)
 
 ## 1. Executive Summary
 
-- **Schema Split (`ARRAY` vs `OBJECT`):** **0 units** use `ARRAY`, while **28 units** use `OBJECT`.
-- **Stage-5 Renderer Unification:** **24 Edexcel/AQA units** and **4/4 OCR units** run on unified `stage5_exam_renderer.js` (OCR `J198` via `ancient_lesson_renderer.js`, with timers, Projector Mode, scaffolding drawers, and tiered model tabs).
+- **Schema Split (`ARRAY` vs `OBJECT`):** **0 units** use `ARRAY`, while **35 units** use `OBJECT`.
+- **Stage-5 Renderer Unification:** **31 Edexcel/AQA units** and **4/4 OCR units** run on unified `stage5_exam_renderer.js` (OCR `J198` via `ancient_lesson_renderer.js`, with timers, Projector Mode, scaffolding drawers, and tiered model tabs).
 - **Legacy Double-Renderer (`lesson.tasks`):** **0 units** carry `lesson.tasks`.
-- **Missing Pupil Scaffolding:** **0 units** lack full `scaffolding` coverage: .
-- **Missing Examiner Tips:** **0 units** lack full `examiner_tip` coverage: .
-- **Hardcoded Workbook Badge Fallback:** **0 units** omit explicit `inWorkbook` flags: .
-- **Tariff / Command-Stem / SPaG Drift:** **0 units** have explicit tariff, SPaG, or legacy-stem flags; **0 units** are missing at least one official paper question family in `lesson.exam_practice`.
+- **Missing Pupil Scaffolding:** **6 units** lack full `scaffolding` coverage: aqa_migration_empires (0/28), cie_20c_core (0/36), cie_germany (0/36), cie_russia (0/36), cie_usa (0/36), cie_ww1 (0/36).
+- **Missing Examiner Tips:** **5 units** lack full `examiner_tip` coverage: cie_20c_core (0/36), cie_germany (0/36), cie_russia (0/36), cie_usa (0/36), cie_ww1 (0/36).
+- **Hardcoded Workbook Badge Fallback:** **5 units** omit explicit `inWorkbook` flags: cie_20c_core (0/36), cie_germany (0/36), cie_russia (0/36), cie_usa (0/36), cie_ww1 (0/36).
+- **Tariff / Command-Stem / SPaG Drift:** **6 units** have explicit tariff, SPaG, or legacy-stem flags; **3 units** are missing at least one official paper question family in `lesson.exam_practice`.
 - **Upgraded Outward Spec-Lock (Lowercase Loophole Closed):**
-  - Capitalised off-spec terms: **1 units**
-  - Off-spec parenthetical sub-constraints (e.g. `(including shell shock)`): **0 units**
-  - Lowercase off-spec historical noun phrases: **27 units**
+  - Capitalised off-spec terms: **2 units**
+  - Off-spec parenthetical sub-constraints (e.g. `(including shell shock)`): **2 units**
+  - Lowercase off-spec historical noun phrases: **34 units**
   - Over-narrowed sub-focus stems: **1 units**
 
 ## 2. Cross-Board Uniformity Matrix
@@ -45,11 +45,18 @@
 | `aqa_conflict_interwar` | 8145/1B/B | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 4m×12, 8m×6, 12m×6, 16m×12 | 0 | 7 |
 | `aqa_conflict_ww1` | 8145/1B/A | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 4m×12, 8m×6, 12m×6, 16m×12 | 0 | 8 |
 | `aqa_cold_war` | 8145/1B/C | Shared | OBJECT | 33 | 0 | 33/33 | 33/33 | 33/33 | 0/33 | 33/33 | 4m×6, 8m×10, 12m×5, 16m×12 | 0 | 1 |
+| `aqa_conflict_asia` | 8145/1B/D | Shared | OBJECT | 36 | 0 | 36/36 | 36/36 | 36/36 | 0/36 | 36/36 | 4m×12, 8m×11, 12m×9, 16m×4 | 0 | 8 |
 | `aqa_health_people` | 8145/2A/A | Shared | OBJECT | 34 | 0 | 34/34 | 34/34 | 34/34 | 0/34 | 34/34 | 8m×29, 16m×5 | 0 | 2 |
 | `aqa_elizabethan_england` | 8145/2B/C | Shared | OBJECT | 35 | 0 | 35/35 | 35/35 | 35/35 | 35/35 | 35/35 | 8m×32, 16m×3 | 0 | 3 |
 | `aqa_america_opportunity` | 8145/1A/D | Shared | OBJECT | 48 | 0 | 48/48 | 48/48 | 48/48 | 0/48 | 48/48 | 4m×24, 8m×13, 12m×11 | 0 | 14 |
 | `aqa_norman_england` | 8145/2B/A | Shared | OBJECT | 39 | 0 | 39/39 | 39/39 | 39/39 | 39/39 | 39/39 | 8m×36, 16m×3 | 0 | 6 |
 | `aqa_power_people` | 8145/2A/B | Shared | OBJECT | 44 | 0 | 44/44 | 44/44 | 44/44 | 0/44 | 44/44 | 8m×40, 16m×4 | 0 | 4 |
+| `aqa_migration_empires` | 8145/2A/C | Shared | OBJECT | 28 | 0 | 0/28 | 28/28 | 28/28 | 0/28 | 28/28 | 8m×24, 20m×4 | 4 | 9 |
+| `cie_20c_core` | 0470/0977 Option B | Shared | OBJECT | 36 | 0 | 0/36 | 0/36 | 36/36 | 0/36 | 0/36 | 4m×12, 6m×11, 7m×3, 9m×2, 10m×8 | 36 | 7 |
+| `cie_germany` | 0470/0977 Depth B | Shared | OBJECT | 36 | 0 | 0/36 | 0/36 | 36/36 | 0/36 | 0/36 | 4m×12, 6m×8, 10m×8, 15m×4, 25m×4 | 36 | 7 |
+| `cie_russia` | 0470/0977 Depth C | Shared | OBJECT | 36 | 0 | 0/36 | 0/36 | 36/36 | 0/36 | 0/36 | 4m×12, 6m×12, 10m×12 | 36 | 8 |
+| `cie_usa` | 0470/0977 Depth D | Shared | OBJECT | 36 | 0 | 0/36 | 0/36 | 36/36 | 0/36 | 0/36 | 4m×12, 6m×12, 10m×12 | 36 | 7 |
+| `cie_ww1` | 0470/0977 Depth A | Shared | OBJECT | 36 | 0 | 0/36 | 0/36 | 36/36 | 0/36 | 0/36 | 4m×12, 6m×12, 10m×12 | 36 | 11 |
 
 ## 3. Pearson Edexcel (`1HI0`, 15 Units)
 
@@ -297,6 +304,19 @@
   - Mock `lesson_6`: `involvement there` — _"The rise of the Vietcong in South Vietnam was the main reason for growing US involvement there between 1954 and 1963." _
   - Mock `lesson_7`: `technological advances`, `spaceflight intensified` — _Write an account of how technological advances in weapons and spaceflight intensified Cold War rivalry between 1949 and _
 
+### `aqa_conflict_asia` (8145/1B/D) — 36 lesson Qs | 12 mock bank Qs
+- **Lowercase Off-Spec Noun Phrases (8 questions flagged):**
+  - `lesson_2`: `defensive line` — _Source A suggests UN troops struggled to hold their defensive line in August 1950. How do you know? Explain your answer using Source A and y_
+  - `lesson_5`: `stop communism`, `communism spreading` — _Source B supports American involvement in Indochina to stop communism spreading. How do you know? Explain your answer using Source B and you_
+  - `lesson_7`: `massive aerial`, `aerial firepower` — _Source A shows the USA relied on massive aerial firepower in Vietnam. How do you know? [4 marks]_
+  - `lesson_8`: `moral choices`, `blind unavoidable`, `unavoidable panic` — _Source D shows that American soldiers at My Lai faced moral choices rather than acting under blind unavoidable panic. How do you know? [4 ma_
+  - `lesson_9`: `superpower diplomacy` — _Source B supports the view that President Nixon used Cold War superpower diplomacy to strengthen America’s position in Vietnam by 1972. How _
+  - `lesson_10`: `class citizens`, `citizens united`, `united behind`, `behind anti` — _Source B opposes the claim that American working-class citizens united behind anti-war student protests in 1970–1972. How do you know? [4 ma_
+  - `lesson_11`: `anti saigon`, `saigon negotiators`, `negotiators saw` — _Source D supports the view that Vietnamese anti-Saigon negotiators saw the 1973 Paris Peace Accords as a victory for Vietnamese independence_
+  - `lesson_12`: `overwhelming aerial`, `aerial firepower` — _Source A shows the USA relied on overwhelming aerial firepower that struggled to defeat North Vietnam. How do you know? [4 marks]_
+- **Mock Bank Diagnostics:** 0 tariff/stem flags, 1 spec-alignment hits
+  - Mock `lesson_6`: `incident escalated` — _Write an account of how the 1963 Buddhist Crisis and the 1964 Gulf of Tonkin incident escalated US involvement in Vietna_
+
 ### `aqa_health_people` (8145/2A/A) — 34 lesson Qs | 16 mock bank Qs
 - **Lowercase Off-Spec Noun Phrases (2 questions flagged):**
   - `lesson_7`: `medical thinking` — _Q1. How useful is Source A to a historian studying changes in eighteenth-century medical thinking? Explain your answer using Source A and yo_
@@ -356,6 +376,31 @@
   - Mock `lesson_7`: `radicalism inside` — _Explain the significance of political radicalism inside the New Model Army during the Civil War era (1647–1649)._
   - Mock `lesson_9`: `parliamentary democracy` — _Explain the significance of radical protest before 1832 for the Great Reform Act and parliamentary democracy in Britain._
   - Mock `lesson_15`: `union strikes` — _In what ways were the outcomes of the 1926 General Strike and late 20th-century trade union strikes similar?_
+
+### `aqa_migration_empires` (8145/2A/C) — 28 lesson Qs | 16 mock bank Qs
+- **Tariff / Command-Stem / SPaG Flags (4):**
+  - `lesson_4` [20m]: **illegal_mark_tariff (20m not valid for AQA Paper 2A Thematic Study (8145/2A)); illegal_spag (20m on AQA Paper 2A Thematic Study (8145/2A) carries 0 SPaG)** — _Has war been the main factor in shaping Britain’s medieval invasions, conquests, and identity between c790 and 1453? Explain your answer wit_
+  - `lesson_8` [20m]: **illegal_mark_tariff (20m not valid for AQA Paper 2A Thematic Study (8145/2A)); illegal_spag (20m on AQA Paper 2A Thematic Study (8145/2A) carries 0 SPaG)** — _Has religion been the main factor in causing migration to and from Britain between c790 and c1800? Explain your answer with reference to rel_
+  - `lesson_12` [20m]: **illegal_mark_tariff (20m not valid for AQA Paper 2A Thematic Study (8145/2A)); illegal_spag (20m on AQA Paper 2A Thematic Study (8145/2A) carries 0 SPaG)** — _Has economic gain been the main factor in the growth of Britain’s overseas empires between c1500 and c1900? Explain your answer with referen_
+  - `lesson_16` [20m]: **illegal_mark_tariff (20m not valid for AQA Paper 2A Thematic Study (8145/2A)); illegal_spag (20m on AQA Paper 2A Thematic Study (8145/2A) carries 0 SPaG)** — _Has government been the main factor in shaping migration to and from Britain from c790 to the present day? Explain your answer with referenc_
+- **Off-Spec Parenthetical Sub-Constraints (5):**
+  - `lesson_4`: `(You should use examples from across Part 1.)` — _Has war been the main factor in shaping Britain’s medieval invasions, conquests, and identity between c790 and 1453? Explain your answer wit_
+  - `lesson_8`: `(You should use examples from Parts 1 and 2.)` — _Has religion been the main factor in causing migration to and from Britain between c790 and c1800? Explain your answer with reference to rel_
+  - `lesson_9`: `(1169–c1660)` — _Explain two ways in which British rule in India under the East India Company (1757–1856) and earlier English rule in Ireland (1169–c1660) we_
+  - `lesson_12`: `(You should use examples from Parts 2 and 3.)` — _Has economic gain been the main factor in the growth of Britain’s overseas empires between c1500 and c1900? Explain your answer with referen_
+  - `lesson_16`: `(Use examples from across your whole course.)` — _Has government been the main factor in shaping migration to and from Britain from c790 to the present day? Explain your answer with referenc_
+- **Lowercase Off-Spec Noun Phrases (4 questions flagged):**
+  - `lesson_5`: `sugar plantations` — _Explain the significance of the slave trade and sugar plantations in the economic and social development of Britain._
+  - `lesson_12`: `overseas empires` — _Has economic gain been the main factor in the growth of Britain’s overseas empires between c1500 and c1900? Explain your answer with referen_
+  - `lesson_14`: `migrants arriving` — _How useful is Source D (Sam King’s account) to an historian studying the experiences of Caribbean migrants arriving on Empire Windrush in 19_
+  - `lesson_15`: `wider world` — _Explain the significance of the Falklands War (1982) for Britain’s relationship with the wider world and national identity._
+- **Mock Bank Diagnostics:** 2 tariff/stem flags, 4 spec-alignment hits
+  - Mock `lesson_4`: **illegal_mark_tariff (20m not valid for AQA Paper 2A Thematic Study (8145/2A))** — _Has economic wealth been the main factor shaping migration and conflict between c790 and 1453? Compare Part 1 events._
+  - Mock `lesson_16`: **illegal_mark_tariff (20m not valid for AQA Paper 2A Thematic Study (8145/2A))** — _Has war been more important than ideas and individuals in ending the British Empire and reshaping Britain’s European tie_
+  - Mock `lesson_5`: `sugar slavery` — _Explain two ways in which Caribbean sugar slavery (c1627–1750) and medieval trade with France (c1154–1453) had different_
+  - Mock `lesson_8`: `1760s–1850s` — _Explain two ways in which Huguenot migration (1685) and the Highland Clearances (1760s–1850s) were different._
+  - Mock `lesson_11`: `trade routes` — _Explain the significance of Egypt (1869) and trade routes in driving British expansion across Africa._
+  - Mock `lesson_14`: `grassroots civil`, `civil rights` — _Explain the significance of Empire Windrush (1948) and grassroots civil rights protests in shaping modern Britain._
 
 ## 5. OCR GCSE Ancient History (`J198`, 4 Units)
 

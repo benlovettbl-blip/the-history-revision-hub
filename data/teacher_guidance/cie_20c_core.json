@@ -1,0 +1,310 @@
+{
+  "unit_id": "cie_20c_core",
+  "unit_overview": {
+    "curriculum_focus": "Full Cambridge IGCSE History (0470/0977) Option B Core coverage across Key Topics 1–6 (1919–c.1989) for the 2027–2029 examination cycle.",
+    "disciplinary_threads": "Cause & consequence, international diplomacy, source utility/reliability/cross-referencing (Paper 2), and balanced \"How far do you agree?\" evaluation (Paper 1c).",
+    "non_specialist_summary": "Twelve structured 2-session lessons calibrated against Cambridge 0470/0977 command words (4m/6m/10m Paper 1 Core and 7m/9m Paper 2 source skills) with strictly zero SPaG marks."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "KT1.1: Aims and motives of the Big Three; compromises; main terms of the Treaty of Versailles. (Cambridge IGCSE 0470/0977 Option B Core — Zero SPaG marks)",
+      "discussion_question": "Why did the Big Three compromise when drawing up the Treaty of Versailles?",
+      "discussion_guidance": "Explain the motives of the Big Three, why they had to compromise, and the main terms of the Treaty of Versailles. Spec Anchor: KT1.1: Aims and motives of the Big Three; compromises; main terms of the Treaty of Versailles.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks come strictly from historical knowledge, causal explanation, evaluation, and source analysis."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10-mark questions.",
+          "correction": "One-sided explanations are capped below the top level; students must explain both sides and add a supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did the Big Three compromise when drawing up the Treaty of Versailles?",
+      "safeguarding_impartiality": "Present contested international episodes (Versailles, Cold War blame, Vietnam, Eastern Europe) through multiple documented perspectives without partisan bias or dictator roleplay.",
+      "source_context": {
+        "Source A": "Wilson’s idealism raised hopes across Germany for a moderate peace. Class Discussion: Why did France feel Wilson’s points gave it too little protection against Germany?",
+        "Source B": "France had been invaded by Germany in both 1870 and 1914. Class Discussion: Does Source B prove Clemenceau was unreasonable or simply cautious?",
+        "Source C": "British politicians campaigned immediately after the Armistice. Class Discussion: How did Lloyd George try to satisfy British voters and protect European trade?",
+        "Source D": "Germany was summoned only to sign the finished treaty text. Class Discussion: Why did choosing the Hall of Mirrors carry special symbolic sting for both France and Germany?",
+        "Source E": "Many Germans believed Russia, Austria-Hungary, and Britain shared blame for 1914. Class Discussion: Was forcing Germany to sign Article 231 more damaging politically than the money itself?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "KT1.2: Political, economic, and social impact on Germany to 1923 (Ruhr crisis, hyperinflation); contemporary arguments on whether Versailles could be justified. (Cambridge IGCSE 0470/0977 Option B Core — Zero SPaG marks)",
+      "discussion_question": "Could the Treaty of Versailles be justified given its impact on Germany up to 1923?",
+      "discussion_guidance": "Analyse the political, economic, and social impact of Versailles on Germany to 1923 and evaluate whether it was fair. Spec Anchor: KT1.2: Political, economic, and social impact on Germany to 1923 (Ruhr crisis, hyperinflation); contemporary arguments on whether Versailles could be justified.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks come strictly from historical knowledge, causal explanation, evaluation, and source analysis."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10-mark questions.",
+          "correction": "One-sided explanations are capped below the top level; students must explain both sides and add a supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Could the Treaty of Versailles be justified given its impact on Germany up to 1923?",
+      "safeguarding_impartiality": "Present contested international episodes (Versailles, Cold War blame, Vietnam, Eastern Europe) through multiple documented perspectives without partisan bias or dictator roleplay.",
+      "source_context": {
+        "Source A": "Many Germans expected a moderate settlement based on Wilson’s Fourteen Points. Class Discussion: How did newspapers like this weaken moderate politicians in the new Weimar Republic?",
+        "Source B": "Keynes’s book became a bestseller in Britain and the USA. Class Discussion: Did the 1923 Ruhr crisis and hyperinflation prove Keynes right?",
+        "Source C": "By November 1923, one US dollar exchanged for over four trillion marks. Class Discussion: Why did hyperinflation leave a deeper political scar than simply losing a single year’s wages?",
+        "Source D": "France depended on German coal and cash repayments to repair war damage. Class Discussion: How would a British diplomat and a German steelworker react differently to Poincaré’s argument?",
+        "Source E": "Under Brest-Litovsk, Russia lost 34% of its population and 54% of its industry. Class Discussion: Should historians judge Versailles by Germany’s own 1918 standards or by Wilson’s Fourteen Points?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "KT2.1: Organisation, membership, weaknesses (USA absence); peacekeeping in Vilna, Aaland Islands, Corfu, Bulgaria; humanitarian work (refugees, health, working conditions, slavery). (Cambridge IGCSE 0470/0977 Option B Core — Zero SPaG marks)",
+      "discussion_question": "How successful was the League of Nations in peacekeeping and humanitarian work during the 1920s?",
+      "discussion_guidance": "Explain the League’s structure and weaknesses, evaluate its 1920s peacekeeping disputes, and assess its humanitarian work. Spec Anchor: KT2.1: Organisation, membership, weaknesses (USA absence); peacekeeping in Vilna, Aaland Islands, Corfu, Bulgaria; humanitarian work (refugees, health, working conditions, slavery).",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks come strictly from historical knowledge, causal explanation, evaluation, and source analysis."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10-mark questions.",
+          "correction": "One-sided explanations are capped below the top level; students must explain both sides and add a supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How successful was the League of Nations in peacekeeping and humanitarian work during the 1920s?",
+      "safeguarding_impartiality": "Present contested international episodes (Versailles, Cold War blame, Vietnam, Eastern Europe) through multiple documented perspectives without partisan bias or dictator roleplay.",
+      "source_context": {
+        "Source A": "The US Senate refused to ratify Versailles in November 1919. Class Discussion: Why did the USA’s absence hurt economic sanctions far more than military peacekeeping?",
+        "Source B": "Mussolini forced Greece to pay 50 million lire two years earlier. Class Discussion: Did Bulgaria actually prove the League could deter major powers?",
+        "Source C": "The League had no standing military force to compel obedience. Class Discussion: Would Article 16 have worked better if the USA had joined in 1920?",
+        "Source D": "Over 450,000 Nansen Passports were eventually issued. Class Discussion: Should historians judge the League harshly solely on peacekeeping, or weigh its humanitarian work equally?",
+        "Source E": "Polish forces held Vilna throughout the interwar years. Class Discussion: How did self-interest weaken collective security from the League’s very first year?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "KT2.2: Impact of the Great Depression; causes, events, and consequences of the Manchurian crisis (1931–33) and Abyssinian crisis (1935–36). (Cambridge IGCSE 0470/0977 Option B Core — Zero SPaG marks)",
+      "discussion_question": "Why did the League of Nations collapse under the crises of the 1930s?",
+      "discussion_guidance": "Explain how the Great Depression weakened the League and analyse the causes, events, and consequences of Manchuria and Abyssinia. Spec Anchor: KT2.2: Impact of the Great Depression; causes, events, and consequences of the Manchurian crisis (1931–33) and Abyssinian crisis (1935–36).",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks come strictly from historical knowledge, causal explanation, evaluation, and source analysis."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10-mark questions.",
+          "correction": "One-sided explanations are capped below the top level; students must explain both sides and add a supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did the League of Nations collapse under the crises of the 1930s?",
+      "safeguarding_impartiality": "Present contested international episodes (Versailles, Cold War blame, Vietnam, Eastern Europe) through multiple documented perspectives without partisan bias or dictator roleplay.",
+      "source_context": {
+        "Source A": "Japan ignored the 42–1 Assembly vote and kept Manchuria. Class Discussion: Why did British cartoonists blame Geneva diplomats as much as Japanese generals?",
+        "Source B": "Italian fascists shouted during his speech before delegates sat silently. Class Discussion: How prophetic did Haile Selassie’s words look just three years later in 1939?",
+        "Source C": "British ships kept the Suez Canal open to Italian troop transports throughout 1935. Class Discussion: Did Britain’s cautious policy actually succeed in keeping Mussolini away from Hitler?",
+        "Source D": "Japan ignored the report and left the League in March 1933. Class Discussion: Does a truthful report count as a success if nobody enforces it?",
+        "Source E": "Only weeks earlier Britain’s government had won an election promising to back the League. Class Discussion: Why did secret deals destroy public trust faster than slow committees?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "KT3.1: Long-term consequences of Versailles and League failures; Hitler’s aims (overturning Versailles, Lebensraum, uniting Germans, ending communism); rearmament, Saar plebiscite, Rhineland, Anschluss. (Cambridge IGCSE 0470/0977 Option B Core — Zero SPaG marks)",
+      "discussion_question": "Why did Britain and France fail to stop Hitler overturning Versailles between 1933 and 1938?",
+      "discussion_guidance": "Explain Hitler’s foreign policy aims and analyse how rearmament, the Saar, the Rhineland, and Anschluss dismantled Versailles. Spec Anchor: KT3.1: Long-term consequences of Versailles and League failures; Hitler’s aims (overturning Versailles, Lebensraum, uniting Germans, ending communism); rearmament, Saar plebiscite, Rhineland, Anschluss.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks come strictly from historical knowledge, causal explanation, evaluation, and source analysis."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10-mark questions.",
+          "correction": "One-sided explanations are capped below the top level; students must explain both sides and add a supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did Britain and France fail to stop Hitler overturning Versailles between 1933 and 1938?",
+      "safeguarding_impartiality": "Present contested international episodes (Versailles, Cold War blame, Vietnam, Eastern Europe) through multiple documented perspectives without partisan bias or dictator roleplay.",
+      "source_context": {
+        "Source A": "In March 1936 Germany violated both Versailles and Locarno. Class Discussion: Why did many British voters in 1936 feel sympathetic to Germany entering the Rhineland?",
+        "Source B": "German troops carried sealed orders to withdraw if opposed. Class Discussion: Could stopping Hitler in March 1936 have prevented the Second World War?",
+        "Source C": "Official Nazi figures claimed 99.7% voted Yes. Class Discussion: Why did Hitler bother staging a vote at all after soldiers had already taken Vienna?",
+        "Source D": "Western leaders often underestimated how literally Hitler meant his book. Class Discussion: Should European statesmen have predicted war earlier from Mein Kampf?",
+        "Source E": "Britain also faced military weakness and fear of another Somme. Class Discussion: How did sympathy for Germany blind Britain to Hitler’s wider aims?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "KT3.2: Sudetenland crisis, Munich Agreement, arguments for/against appeasement; invasion of Czechoslovakia (1939), Nazi–Soviet Pact, invasion of Poland, British and French declarations of war. (Cambridge IGCSE 0470/0977 Option B Core — Zero SPaG marks)",
+      "discussion_question": "Was appeasement justified, and why did war break out in September 1939?",
+      "discussion_guidance": "Evaluate appeasement and the Munich Agreement, explain the Nazi–Soviet Pact, and analyse responsibility for war in September 1939. Spec Anchor: KT3.2: Sudetenland crisis, Munich Agreement, arguments for/against appeasement; invasion of Czechoslovakia (1939), Nazi–Soviet Pact, invasion of Poland, British and French declarations of war.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks come strictly from historical knowledge, causal explanation, evaluation, and source analysis."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10-mark questions.",
+          "correction": "One-sided explanations are capped below the top level; students must explain both sides and add a supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Was appeasement justified, and why did war break out in September 1939?",
+      "safeguarding_impartiality": "Present contested international episodes (Versailles, Cold War blame, Vietnam, Eastern Europe) through multiple documented perspectives without partisan bias or dictator roleplay.",
+      "source_context": {
+        "Source A": "Churchill was a backbench MP opposing Chamberlain’s cabinet policy. Class Discussion: Was Churchill right about Hitler in 1938, or unfair to Chamberlain’s military worries?",
+        "Source B": "Hitler and Stalin had spent years denouncing each other’s ideologies. Class Discussion: Did the cartoonist predict Operation Barbarossa less than two years later?",
+        "Source C": "Czechoslovakia was excluded from the Munich talks over its own border. Class Discussion: Why did American cartoonists criticise Britain and France while the USA itself stayed neutral?",
+        "Source D": "Between September 1938 and September 1939, British fighter output soared. Class Discussion: Does military unreadiness excuse sacrificing democratic Czechoslovakia?",
+        "Source E": "Chamberlain told listeners \"everything that I have worked for has crashed into ruins.\" Class Discussion: Why did Hitler gamble so confidently that Britain would refuse to fight for Poland?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "KT4.1: Breakdown of US–Soviet alliance across Tehran, Yalta, and Potsdam conferences; Soviet expansion in Eastern Europe, satellite states, Iron Curtain. (Cambridge IGCSE 0470/0977 Option B Core — Zero SPaG marks)",
+      "discussion_question": "Why did the US–Soviet alliance collapse as the USSR took control of Eastern Europe?",
+      "discussion_guidance": "Explain why the US–Soviet alliance broke down across Tehran, Yalta, and Potsdam and how the USSR controlled Eastern Europe by 1948. Spec Anchor: KT4.1: Breakdown of US–Soviet alliance across Tehran, Yalta, and Potsdam conferences; Soviet expansion in Eastern Europe, satellite states, Iron Curtain.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks come strictly from historical knowledge, causal explanation, evaluation, and source analysis."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10-mark questions.",
+          "correction": "One-sided explanations are capped below the top level; students must explain both sides and add a supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did the US–Soviet alliance collapse as the USSR took control of Eastern Europe?",
+      "safeguarding_impartiality": "Present contested international episodes (Versailles, Cold War blame, Vietnam, Eastern Europe) through multiple documented perspectives without partisan bias or dictator roleplay.",
+      "source_context": {
+        "Source A": "President Truman sat applauding behind Churchill during the speech. Class Discussion: Why did Stalin call Churchill’s speech an act of hostility toward the USSR?",
+        "Source B": "The USSR lost around 27 million people during the Second World War. Class Discussion: Does Source B justify rigging elections and arresting democratic leaders?",
+        "Source C": "The 8,000-word telegram transformed Truman’s foreign policy. Class Discussion: Could Kennan’s warnings have become a self-fulfilling prophecy?",
+        "Source D": "Western observers complained elections violated Yalta’s pledge of free votes. Class Discussion: Why did Stalin insist on holding staged elections instead of openly banning voting?",
+        "Source E": "Stalin already knew about the bomb via Soviet spies. Class Discussion: How did the atomic bomb change bargaining power inside the Grand Alliance?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "KT4.2: US reaction to Soviet expansion — containment, Truman Doctrine, Marshall Plan; Berlin Blockade and Airlift (1948–49), division of Germany, NATO, Warsaw Pact; weighing Cold War blame. (Cambridge IGCSE 0470/0977 Option B Core — Zero SPaG marks)",
+      "discussion_question": "Who was more to blame for starting the Cold War: the USA or the USSR?",
+      "discussion_guidance": "Explain the Truman Doctrine, Marshall Plan, Berlin Blockade, and NATO/Warsaw Pact, and evaluate who was more to blame for the Cold War. Spec Anchor: KT4.2: US reaction to Soviet expansion — containment, Truman Doctrine, Marshall Plan; Berlin Blockade and Airlift (1948–49), division of Germany, NATO, Warsaw Pact; weighing Cold War blame.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks come strictly from historical knowledge, causal explanation, evaluation, and source analysis."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10-mark questions.",
+          "correction": "One-sided explanations are capped below the top level; students must explain both sides and add a supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Who was more to blame for starting the Cold War: the USA or the USSR?",
+      "safeguarding_impartiality": "Present contested international episodes (Versailles, Cold War blame, Vietnam, Eastern Europe) through multiple documented perspectives without partisan bias or dictator roleplay.",
+      "source_context": {
+        "Source A": "Truman requested $400 million for Greece and Turkey. Class Discussion: Did Truman exaggerate the threat to persuade a cautious Congress to spend money?",
+        "Source B": "Many Americans hoped to retreat into isolationism after 1945. Class Discussion: Why did the Truman Doctrine still win huge support inside Congress?",
+        "Source C": "Over $13 billion rebuilt Western Europe’s factories and railways. Class Discussion: Why did Stalin see the Marshall Plan as an economic weapon against Moscow?",
+        "Source D": "Moscow banned Czechoslovakia and Poland from attending Marshall talks. Class Discussion: Was the Marshall Plan pure generosity, clever self-interest, or both?",
+        "Source E": "Over 2.3 million tons of supplies kept West Berlin alive for 324 days. Class Discussion: Why didn’t Stalin simply order Soviet fighters to shoot the transport planes down?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "KT5.1: Korea (1950–53): North Korean invasion, US/UN intervention, MacArthur, outcome; Cuba (1959–62): Castro, Bay of Pigs, Soviet missiles, Kennedy’s blockade, aftermath. (Cambridge IGCSE 0470/0977 Option B Core — Zero SPaG marks)",
+      "discussion_question": "How effectively did the USA contain communism in Korea and Cuba?",
+      "discussion_guidance": "Explain US/UN intervention in Korea and the Cuban Missile Crisis, and evaluate how effectively America contained communism. Spec Anchor: KT5.1: Korea (1950–53): North Korean invasion, US/UN intervention, MacArthur, outcome; Cuba (1959–62): Castro, Bay of Pigs, Soviet missiles, Kennedy’s blockade, aftermath.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks come strictly from historical knowledge, causal explanation, evaluation, and source analysis."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10-mark questions.",
+          "correction": "One-sided explanations are capped below the top level; students must explain both sides and add a supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How effectively did the USA contain communism in Korea and Cuba?",
+      "safeguarding_impartiality": "Present contested international episodes (Versailles, Cold War blame, Vietnam, Eastern Europe) through multiple documented perspectives without partisan bias or dictator roleplay.",
+      "source_context": {
+        "Source A": "Inchon briefly looked like total victory before China entered the war. Class Discussion: Why did pushing past the 38th Parallel turn containment into a costly gamble?",
+        "Source B": "MacArthur had been wildly popular in the USA before his dismissal. Class Discussion: Was Truman courageous or overly cautious in refusing to widen the Korean War?",
+        "Source C": "Stevenson challenged Soviet envoy Zorin to answer \"yes or no\" while refusing to wait for translation. Class Discussion: How did public evidence help Kennedy keep the crisis from exploding into air strikes?",
+        "Source D": "A second, tougher letter adding the Turkey missiles demand arrived the next morning. Class Discussion: How does Source D challenge the stereotype of Khrushchev as reckless?",
+        "Source E": "Fighting swung across the peninsula four separate times. Class Discussion: Should Americans call Korea a containment success given the human toll on Koreans?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "KT5.2: Reasons for US involvement in Vietnam including domino theory; guerrilla warfare tactics vs US technology; growing opposition in the USA; reasons for withdrawal. (Cambridge IGCSE 0470/0977 Option B Core — Zero SPaG marks)",
+      "discussion_question": "Why was the world’s strongest superpower unable to defeat communist forces in Vietnam?",
+      "discussion_guidance": "Explain US involvement and the domino theory, compare guerrilla vs US technology, and analyse anti-war opposition and US withdrawal. Spec Anchor: KT5.2: Reasons for US involvement in Vietnam including domino theory; guerrilla warfare tactics vs US technology; growing opposition in the USA; reasons for withdrawal.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks come strictly from historical knowledge, causal explanation, evaluation, and source analysis."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10-mark questions.",
+          "correction": "One-sided explanations are capped below the top level; students must explain both sides and add a supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why was the world’s strongest superpower unable to defeat communist forces in Vietnam?",
+      "safeguarding_impartiality": "Present contested international episodes (Versailles, Cold War blame, Vietnam, Eastern Europe) through multiple documented perspectives without partisan bias or dictator roleplay.",
+      "source_context": {
+        "Source A": "France was losing the Battle of Dien Bien Phu as Eisenhower spoke. Class Discussion: Did Asian history after 1975 prove the domino theory completely right or wrong?",
+        "Source B": "Over 2 million tons of supplies travelled south along the Trail. Class Discussion: Why did US planners underestimate low-tech supply lines?",
+        "Source C": "Days later Johnson announced he would not seek re-election. Class Discussion: Why was television more dangerous to US war support than newspapers had been in 1945?",
+        "Source D": "Nguyễn Thị Bình served as Foreign Minister of the Provisional Revolutionary Government. Class Discussion: Why do Western textbooks often overlook Vietnamese perspectives on why America lost?",
+        "Source E": "By 1967 war spending soared past $25 billion annually. Class Discussion: Why did linking civil rights to the draft widen anti-war protests beyond college campuses?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "KT6.1: Opposition in Hungary (1956) under Imre Nagy, Soviet invasion, comparison with Czechoslovakia (1968); refugee crisis and Berlin Wall (1961); Alexander Dubcek, Prague Spring, Brezhnev Doctrine, Warsaw Pact invasion. (Cambridge IGCSE 0470/0977 Option B Core — Zero SPaG marks)",
+      "discussion_question": "How did the USSR crush challenges to its control in Hungary, Berlin, and Czechoslovakia?",
+      "discussion_guidance": "Explain the causes and crushing of Hungary (1956) and the Prague Spring (1968), compare both crises, and explain why the Berlin Wall was built. Spec Anchor: KT6.1: Opposition in Hungary (1956) under Imre Nagy, Soviet invasion, comparison with Czechoslovakia (1968); refugee crisis and Berlin Wall (1961); Alexander Dubcek, Prague Spring, Brezhnev Doctrine, Warsaw Pact invasion.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks come strictly from historical knowledge, causal explanation, evaluation, and source analysis."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10-mark questions.",
+          "correction": "One-sided explanations are capped below the top level; students must explain both sides and add a supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did the USSR crush challenges to its control in Hungary, Berlin, and Czechoslovakia?",
+      "safeguarding_impartiality": "Present contested international episodes (Versailles, Cold War blame, Vietnam, Eastern Europe) through multiple documented perspectives without partisan bias or dictator roleplay.",
+      "source_context": {
+        "Source A": "Thousands waved the holed flag across Budapest during October 1956. Class Discussion: What single image captured anti-Soviet anger in Prague twelve years later?",
+        "Source B": "Schumann was just nineteen when he leaped into West Berlin. Class Discussion: Why did Khrushchev still consider building the Wall necessary despite the bad publicity?",
+        "Source C": "Around 100 civilians died in Czechoslovakia compared with 2,500+ in Hungary. Class Discussion: Did peaceful protest prove wiser—or simply expose Soviet brutality even more clearly?",
+        "Source D": "Romania’s Nicolae Ceaușescu publicly condemned the invasion. Class Discussion: How did the Brezhnev Doctrine trap Eastern Europe for the next twenty years?",
+        "Source E": "Nagy was arrested later and executed in June 1958. Class Discussion: Why did the Suez Crisis make Western intervention in Hungary even less likely?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "KT6.2: Solidarity in Poland under Lech Walesa, suppression, resurgence; Gorbachev, Glasnost, Perestroika, ending Brezhnev Doctrine, fall of Berlin Wall, collapse of Soviet control. (Cambridge IGCSE 0470/0977 Option B Core — Zero SPaG marks)",
+      "discussion_question": "How far was Gorbachev personally responsible for the collapse of Soviet control in Eastern Europe?",
+      "discussion_guidance": "Explain the significance of Solidarity in Poland and Gorbachev’s reforms, and evaluate responsibility for the 1989 collapse. Spec Anchor: KT6.2: Solidarity in Poland under Lech Walesa, suppression, resurgence; Gorbachev, Glasnost, Perestroika, ending Brezhnev Doctrine, fall of Berlin Wall, collapse of Soviet control.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks come strictly from historical knowledge, causal explanation, evaluation, and source analysis."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10-mark questions.",
+          "correction": "One-sided explanations are capped below the top level; students must explain both sides and add a supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How far was Gorbachev personally responsible for the collapse of Soviet control in Eastern Europe?",
+      "safeguarding_impartiality": "Present contested international episodes (Versailles, Cold War blame, Vietnam, Eastern Europe) through multiple documented perspectives without partisan bias or dictator roleplay.",
+      "source_context": {
+        "Source A": "By midnight, East German guards opened Bornholmer Street barrier rather than shoot. Class Discussion: Would the Wall still have fallen within weeks even without Schabowski’s press conference slip?",
+        "Source B": "No orders arrived from Moscow to fire on the crowd. Class Discussion: Why didn’t East German security chiefs do what Hungary’s rulers or Mao’s generals did?",
+        "Source C": "Within sixteen days, the Berlin Wall fell. Class Discussion: Did Gorbachev intend communist regimes to collapse completely, or simply reform?",
+        "Source D": "Two years later, crowds tore the Wall down themselves. Class Discussion: How much credit should Reagan get for the 1989 collapse compared with Gorbachev and Solidarity?",
+        "Source E": "Ten million Poles quickly joined Solidarity. Class Discussion: How did Polish workers succeed where Hungary (1956) and Prague (1968) failed?"
+      }
+    }
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "unit_id": "cie_russia",
+  "unit_overview": {
+    "curriculum_focus": "Full Cambridge IGCSE History (0470/0977 Depth Study C) coverage across all four Focus Points (1905–1941) for 2027–2029.",
+    "disciplinary_threads": "Cause & consequence, narrative sequencing (Paper 4a 15m), multi-facet evaluation (Paper 1c 10m & Paper 4b 25m), and critical primary source analysis.",
+    "non_specialist_summary": "Twelve structured 2-session lessons calibrated against Cambridge 0470/0977 Paper 1 Sec B and Paper 4 tariffs with strictly zero SPaG marks."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "Focus 1.1: Nicholas II, Tsarist autocracy, the Okhrana, censorship, and weaknesses of the Russian Empire; Peasants, industrial workers, middle classes, and ethnic minorities across Russia; Opposition groups: Social Revolutionaries (SRs), Mensheviks, Bolsheviks, and Liberals. (Cambridge IGCSE 0470/0977 Depth Study C — Zero SPaG marks)",
+      "discussion_question": "Why was Tsarist Russia so difficult to govern and so deeply divided in 1905?",
+      "discussion_guidance": "Explain how Tsarist autocracy controlled the Russian Empire and compare the grievances of Russian society and opposition groups in 1905. Spec Anchor: Focus 1.1: Nicholas II, Tsarist autocracy, the Okhrana, censorship, and weaknesses of the Russian Empire; Peasants, industrial workers, middle classes, and ethnic minorities across Russia; Opposition groups: Social Revolutionaries (SRs), Mensheviks, Bolsheviks, and Liberals.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why was Tsarist Russia so difficult to govern and so deeply divided in 1905?",
+      "safeguarding_impartiality": "Teach the 1921 Volga famine, Dekulakisation, the 1932–33 Holodomor and Kazakhstan famine, the Great Purges, and Gulags with solemn dignity and authentic victim/ordinary-citizen voices.",
+      "source_context": {
+        "Source A": "Nicholas II had resisted granting any elected assembly until the 1905 Revolution forced his hand. Class Discussion: Why did creating a tightly regulated Duma fail to silence deeper anger inside the empire?",
+        "Source B": "Over 80 per cent of the Russian population lived in rural villages tied to the mir commune. Class Discussion: How did the Social Revolutionaries try to turn this rural desperation into revolutionary support?",
+        "Source C": "Giant Russian metalworks brought thousands of young workers together inside a single compound. Class Discussion: Why were Russia’s big factories easier for revolutionaries to organise than scattered peasant villages?",
+        "Source D": "The 1903 split happened while both factions were living in exile to escape the Okhrana. Class Discussion: Under a police state like Tsarist Russia, which party structure seems better suited to survive?",
+        "Source E": "More than half the Russian Empire’s population belonged to non-Russian ethnic groups. Class Discussion: Why did Russification weaken rather than strengthen Tsar Nicholas II’s long-term grip on power?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "Focus 1.2: Defeat in the Russo-Japanese War, Bloody Sunday (January 1905), and the 1905 Revolution; October Manifesto, Fundamental Laws, and limited power of the four Dumas; Stolypin’s reforms, land changes, suppression, and the Lena Goldfields massacre (1912). (Cambridge IGCSE 0470/0977 Depth Study C — Zero SPaG marks)",
+      "discussion_question": "How did Tsar Nicholas II survive the 1905 Revolution—and was Russia genuinely stronger by 1914?",
+      "discussion_guidance": "Explain the causes and survival of the 1905 Revolution and assess the success of the Dumas and Stolypin’s reforms up to 1914. Spec Anchor: Focus 1.2: Defeat in the Russo-Japanese War, Bloody Sunday (January 1905), and the 1905 Revolution; October Manifesto, Fundamental Laws, and limited power of the four Dumas; Stolypin’s reforms, land changes, suppression, and the Lena Goldfields massacre (1912).",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did Tsar Nicholas II survive the 1905 Revolution—and was Russia genuinely stronger by 1914?",
+      "safeguarding_impartiality": "Teach the 1921 Volga famine, Dekulakisation, the 1932–33 Holodomor and Kazakhstan famine, the Great Purges, and Gulags with solemn dignity and authentic victim/ordinary-citizen voices.",
+      "source_context": {
+        "Source A": "Imperial guards shot into the unarmed crowd, killing well over a hundred men, women, and children. Class Discussion: Why did firing on loyal, praying marchers cause far greater political damage than fighting armed rebels?",
+        "Source B": "Within six months, the Fundamental Laws stripped away much of the Duma’s promised authority. Class Discussion: Was the October Manifesto a genuine step toward democracy or a desperate stalling tactic?",
+        "Source C": "The Fundamental Laws also allowed the Tsar to dismiss the Duma and rule by emergency decree. Class Discussion: Why did publishing Article 4 destroy trust between the Tsar and moderate Liberals?",
+        "Source D": "Only around ten to fifteen per cent of peasant land had been fully consolidated before 1914. Class Discussion: Why did many poorer peasants distrust Stolypin’s private-farm scheme?",
+        "Source E": "Major industrial strikes jumped sharply in 1912, 1913, and early 1914. Class Discussion: If the First World War had never happened, do you think Tsarist Russia would have survived?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "Focus 1.3: Military defeats, shell shortages, transport breakdown, inflation, and food queues; Nicholas II taking command at the front, Tsarina Alexandra, and Rasputin’s influence; International Women’s Day strikes, Petrograd garrison mutiny, and abdication of Nicholas II. (Cambridge IGCSE 0470/0977 Depth Study C — Zero SPaG marks)",
+      "discussion_question": "Why did the First World War destroy three hundred years of Romanov rule in March 1917?",
+      "discussion_guidance": "Explain how the First World War, Rasputin’s influence, and the Petrograd strikes combined to force Nicholas II’s abdication in March 1917. Spec Anchor: Focus 1.3: Military defeats, shell shortages, transport breakdown, inflation, and food queues; Nicholas II taking command at the front, Tsarina Alexandra, and Rasputin’s influence; International Women’s Day strikes, Petrograd garrison mutiny, and abdication of Nicholas II.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did the First World War destroy three hundred years of Romanov rule in March 1917?",
+      "safeguarding_impartiality": "Teach the 1921 Volga famine, Dekulakisation, the 1932–33 Holodomor and Kazakhstan famine, the Great Purges, and Gulags with solemn dignity and authentic victim/ordinary-citizen voices.",
+      "source_context": {
+        "Source A": "Rasputin’s influence over ministerial appointments scandalised nobles, officers, and ordinary Russians alike. Class Discussion: Why did leaflets like this make even conservative supporters abandon Nicholas II before 1917?",
+        "Source B": "Inflation multiplied food prices several times over while wages lagged far behind. Class Discussion: Why did women textile workers spark a revolution that male politicians had failed to begin?",
+        "Source C": "By 1917, over 1.7 million Russian soldiers were dead and millions more wounded or captured. Class Discussion: Why did Nicholas II’s personal decision to command the army in 1915 make these letters fatal to him?",
+        "Source D": "Nicholas reportedly remarked dismissively that “fat Rodzianko” was writing nonsense again. Class Discussion: What does Nicholas II’s refusal to heed Rodzianko tell us about why autocracy fell?",
+        "Source E": "Within days, power split uneasily between the Provisional Government and the Petrograd Soviet. Class Discussion: Compare Source E with Source D: how honest was the Tsar about why he abdicated?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "Focus 2.1: Dual Power between the Provisional Government, Petrograd Soviet, and Order No. 1; War continuation, land delays, Lenin’s April Theses, and Peace, Bread, Land; July Days, the Kornilov Affair, and surging Bolshevik arming of Red Guards. (Cambridge IGCSE 0470/0977 Depth Study C — Zero SPaG marks)",
+      "discussion_question": "Why did the Provisional Government lose support so rapidly between March and October 1917?",
+      "discussion_guidance": "Explain why Dual Power weakened the Provisional Government and trace how Lenin’s April Theses and the Kornilov Affair boosted the Bolsheviks in 1917. Spec Anchor: Focus 2.1: Dual Power between the Provisional Government, Petrograd Soviet, and Order No. 1; War continuation, land delays, Lenin’s April Theses, and Peace, Bread, Land; July Days, the Kornilov Affair, and surging Bolshevik arming of Red Guards.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did the Provisional Government lose support so rapidly between March and October 1917?",
+      "safeguarding_impartiality": "Teach the 1921 Volga famine, Dekulakisation, the 1932–33 Holodomor and Kazakhstan famine, the Great Purges, and Gulags with solemn dignity and authentic victim/ordinary-citizen voices.",
+      "source_context": {
+        "Source A": "Soldiers immediately elected committees in every regiment to watch over officers. Class Discussion: Could any wartime government survive without guaranteed obedience from its own army?",
+        "Source B": "Back in reality, Kerensky’s June 1917 offensive collapsed quickly with widespread desertion. Class Discussion: How did the view of Kerensky in Allied newspapers differ from the view of exhausted Russian soldiers?",
+        "Source C": "Even several senior Bolsheviks first thought Lenin’s demands were wildly unrealistic. Class Discussion: Why did simple three-word slogans often defeat complex government explanations in 1917?",
+        "Source D": "Millions of soldiers deserted the front in summer 1917 to claim a share of village land. Class Discussion: How did waiting for “proper legal elections” backfire disastrously on the Provisional Government?",
+        "Source E": "Bolshevik membership jumped dramatically in Petrograd and Moscow during September 1917. Class Discussion: Was Kornilov’s march or Kerensky’s decision to arm the Red Guards the bigger mistake?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "Focus 2.2: Trotsky, the Military Revolutionary Committee (MRC), and seizure of Petrograd; Sovnarkom, early Bolshevik decrees on land, peace, and workers’ control, and Cheka terror; Closure of the Constituent Assembly (January 1918) and the Treaty of Brest-Litovsk. (Cambridge IGCSE 0470/0977 Depth Study C — Zero SPaG marks)",
+      "discussion_question": "How did the Bolsheviks seize power in November 1917—and tighten their grip by March 1918?",
+      "discussion_guidance": "Explain how the Bolsheviks seized Petrograd in November 1917 and consolidated one-party rule through Sovnarkom, early decrees, the Cheka, and Brest-Litovsk. Spec Anchor: Focus 2.2: Trotsky, the Military Revolutionary Committee (MRC), and seizure of Petrograd; Sovnarkom, early Bolshevik decrees on land, peace, and workers’ control, and Cheka terror; Closure of the Constituent Assembly (January 1918) and the Treaty of Brest-Litovsk.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did the Bolsheviks seize power in November 1917—and tighten their grip by March 1918?",
+      "safeguarding_impartiality": "Teach the 1921 Volga famine, Dekulakisation, the 1932–33 Holodomor and Kazakhstan famine, the Great Purges, and Gulags with solemn dignity and authentic victim/ordinary-citizen voices.",
+      "source_context": {
+        "Source A": "In practice, Bolshevik land policy borrowed heavily from their rivals, the Social Revolutionaries. Class Discussion: How did the Decree on Land contrast with the Provisional Government’s cautious delays?",
+        "Source B": "Losing Ukraine alone cost Russia a massive share of its grain harvest and coal mines. Class Discussion: Why did Lenin argue that signing such a devastating map was still smarter than fighting on?",
+        "Source C": "Lenin handled political strategy while Trotsky organised the Military Revolutionary Committee. Class Discussion: Could the November 1917 seizure of power have succeeded without Trotsky’s detailed planning?",
+        "Source D": "Bolshevik troops fired on parts of the January 1918 demonstration supporting the assembly. Class Discussion: Why did closing an assembly where peasants voted SR weaken Lenin’s claim to represent “the people”?",
+        "Source E": "Losing Ukraine cost Soviet Russia vast harvests, coal mines, and railways. Class Discussion: Compare Source E with Source A: why did Lenin’s peace feel like relief to Moscow but betrayal to Ukraine?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "Focus 2.3: Reds versus Whites and Greens, foreign intervention, Red Army, Trotsky, and Red Terror; War Communism, grain requisitioning, famine, and the 1921 Kronstadt mutiny; The New Economic Policy (NEP), nepmen, partial recovery, and creation of the USSR (1922). (Cambridge IGCSE 0470/0977 Depth Study C — Zero SPaG marks)",
+      "discussion_question": "How did the Reds win the Civil War and replace War Communism with the NEP?",
+      "discussion_guidance": "Explain why the Reds won the Russian Civil War, evaluate War Communism and the Kronstadt mutiny, and assess the impact of the NEP and creation of the USSR. Spec Anchor: Focus 2.3: Reds versus Whites and Greens, foreign intervention, Red Army, Trotsky, and Red Terror; War Communism, grain requisitioning, famine, and the 1921 Kronstadt mutiny; The New Economic Policy (NEP), nepmen, partial recovery, and creation of the USSR (1922).",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did the Reds win the Civil War and replace War Communism with the NEP?",
+      "safeguarding_impartiality": "Teach the 1921 Volga famine, Dekulakisation, the 1932–33 Holodomor and Kazakhstan famine, the Great Purges, and Gulags with solemn dignity and authentic victim/ordinary-citizen voices.",
+      "source_context": {
+        "Source A": "Bolshevik agitprop trains carried posters like this along railway lines across central Russia. Class Discussion: Why was Bolshevik propaganda far more effective at uniting supporters than White messages?",
+        "Source B": "White armies carried out devastating antisemitic pogroms during the Civil War. Class Discussion: Why did brutal hate propaganda and violence against peasants undermine White hopes of broad support?",
+        "Source C": "Roughly five million people died during the 1921–22 famine despite foreign relief efforts. Class Discussion: How did images like Source C influence Lenin’s decision to abandon War Communism?",
+        "Source D": "Many sailors came from peasant families angry at grain squads starving their home villages. Class Discussion: Compare Kronstadt’s demands with Lenin’s 1917 slogans—who had stayed closer to the original ideals?",
+        "Source E": "Some staunch Bolsheviks resented wealthy Nepmen and feared capitalism was creeping back. Class Discussion: Did the NEP represent a true change in Bolshevik politics, or merely a temporary economic pause?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "Focus 3.1: Lenin’s Testament, his funeral, and Stalin’s role as General Secretary of the Communist Party; Socialism in One Country versus Trotsky’s Permanent Revolution; Outmanoeuvring Zinoviev, Kamenev, Trotsky, and Bukharin to dominate the Politburo. (Cambridge IGCSE 0470/0977 Depth Study C — Zero SPaG marks)",
+      "discussion_question": "How did Joseph Stalin outmanoeuvre Leon Trotsky and every rival to rule the USSR by 1929?",
+      "discussion_guidance": "Explain how Stalin defeated Trotsky, Zinoviev, Kamenev, and Bukharin through his role as General Secretary, ideology, and tactical alliances. Spec Anchor: Focus 3.1: Lenin’s Testament, his funeral, and Stalin’s role as General Secretary of the Communist Party; Socialism in One Country versus Trotsky’s Permanent Revolution; Outmanoeuvring Zinoviev, Kamenev, Trotsky, and Bukharin to dominate the Politburo.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did Joseph Stalin outmanoeuvre Leon Trotsky and every rival to rule the USSR by 1929?",
+      "safeguarding_impartiality": "Teach the 1921 Volga famine, Dekulakisation, the 1932–33 Holodomor and Kazakhstan famine, the Great Purges, and Gulags with solemn dignity and authentic victim/ordinary-citizen voices.",
+      "source_context": {
+        "Source A": "In reality, Lenin had deeply offended Stalin and demanded his removal months later. Class Discussion: How powerful was visual image-building in winning over poorly educated new party members?",
+        "Source B": "Because Lenin also criticised Trotsky, Zinoviev, and Kamenev, the Politburo kept the note secret. Class Discussion: Why did senior Bolsheviks fail to act on Lenin’s clearest warning while they still could?",
+        "Source C": "Over 240,000 workers joined the party during the Lenin Enrolment, mostly loyal to Stalin’s machine. Class Discussion: Why did Trotsky’s superior intellect actually hurt him when addressing ordinary delegates?",
+        "Source D": "Stalin quickly stripped Bukharin of his posts; years later, Bukharin was executed in the 1938 Show Trial. Class Discussion: Looking ahead to the 1930s famine, how accurate did Bukharin’s warning prove?",
+        "Source E": "Within a year of winning the power struggle, Stalin abandoned the NEP and launched collectivisation. Class Discussion: Why did urban party delegates decide Stalin’s victory while rural peasants had almost no voice?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "Focus 3.2: Assassination of Kirov (1934), Moscow Show Trials, and removal of Old Bolsheviks; Purge of the Red Army, Yezhov, NKVD arrests, mass executions, and suspicion; Forced labour inside the Gulag camp system across Siberia and the far north. (Cambridge IGCSE 0470/0977 Depth Study C — Zero SPaG marks)",
+      "discussion_question": "Why did Stalin launch the Great Purges, NKVD terror, and the Siberian Gulags?",
+      "discussion_guidance": "Explain the causes, methods, and devastating human and military impact of the Great Purges, Show Trials, NKVD terror, and Gulag system. Spec Anchor: Focus 3.2: Assassination of Kirov (1934), Moscow Show Trials, and removal of Old Bolsheviks; Purge of the Red Army, Yezhov, NKVD arrests, mass executions, and suspicion; Forced labour inside the Gulag camp system across Siberia and the far north.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did Stalin launch the Great Purges, NKVD terror, and the Siberian Gulags?",
+      "safeguarding_impartiality": "Teach the 1921 Volga famine, Dekulakisation, the 1932–33 Holodomor and Kazakhstan famine, the Great Purges, and Gulags with solemn dignity and authentic victim/ordinary-citizen voices.",
+      "source_context": {
+        "Source A": "Notice also the Moscow–Volga Canal behind them, itself dug using huge Gulag forced labour. Class Discussion: What does erasing fallen leaders from photographs tell us about trusting official Soviet records?",
+        "Source B": "Bukharin was shot days later, refusing to admit one specific claim: that he had plotted to kill Lenin. Class Discussion: Why did Stalin insist on public confessions rather than quietly shooting rivals in prison?",
+        "Source C": "Even relatives of “enemies of the people” frequently lost jobs, homes, or university places. Class Discussion: Why did fear of speaking honestly isolate neighbours from one another during 1937–38?",
+        "Source D": "Camp administrators tied extra bread slices strictly to meeting impossible daily digging quotas. Class Discussion: Were the Gulags mainly meant to punish political crime, or to supply free labour for Stalin’s plans?",
+        "Source E": "Local NKVD bosses even begged Moscow for permission to raise their execution quotas higher. Class Discussion: How does Source E challenge Stalin’s public claim that the NKVD was merely fighting foreign spies?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "Focus 3.3: Cult of personality, rewriting history, erased photographs, and Socialist Realism; Control of schools, Young Pioneers, Komsomol, religion, and the Russian Orthodox Church; The 1936 Soviet Constitution: democratic promises versus one-party dictatorship. (Cambridge IGCSE 0470/0977 Depth Study C — Zero SPaG marks)",
+      "discussion_question": "How did Stalin use propaganda, youth groups, and the 1936 Constitution for control?",
+      "discussion_guidance": "Explain how propaganda, Socialist Realism, education, anti-religious campaigns, and the 1936 Constitution reinforced Stalin’s totalitarian grip. Spec Anchor: Focus 3.3: Cult of personality, rewriting history, erased photographs, and Socialist Realism; Control of schools, Young Pioneers, Komsomol, religion, and the Russian Orthodox Church; The 1936 Soviet Constitution: democratic promises versus one-party dictatorship.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did Stalin use propaganda, youth groups, and the 1936 Constitution for control?",
+      "safeguarding_impartiality": "Teach the 1921 Volga famine, Dekulakisation, the 1932–33 Holodomor and Kazakhstan famine, the Great Purges, and Gulags with solemn dignity and authentic victim/ordinary-citizen voices.",
+      "source_context": {
+        "Source A": "By 1939, literacy across the Soviet Union jumped above eighty per cent, a remarkable social gain. Class Discussion: Why did Stalin value educated citizens while tightly censoring what they were allowed to read?",
+        "Source B": "Thousands of rural villagers bravely hid icons and kept praying secretly despite official harassment. Class Discussion: Why did the 1937 census reveal Stalin’s war on faith had not worked as completely as posters claimed?",
+        "Source C": "Images of Stalin hugging schoolchildren appeared on classroom walls across the USSR. Class Discussion: Compare Source C with the NKVD death sentence in Lesson 8: why did Stalin need both terror and warmth?",
+        "Source D": "Stalin later suppressed the embarrassing 1937 census results and executed several census officials. Class Discussion: Why is quiet private survival a form of resistance inside a totalitarian state?",
+        "Source E": "Only top-performing or well-connected Pioneers earned trips to prestigious camps like Artek. Class Discussion: How did rewarding fun and opportunity make indoctrination far more effective than lectures alone?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "Focus 4.1: Reasons for collectivisation: grain crises, feeding cities, and funding machinery; Dekulakisation, kolkhoz collective farms, peasant resistance, and destroyed livestock; Catastrophic famine across Ukraine (Holodomor), Kazakhstan, and southern Russia. (Cambridge IGCSE 0470/0977 Depth Study C — Zero SPaG marks)",
+      "discussion_question": "Why did Stalin force collectivisation on the countryside—and what was its catastrophic human cost?",
+      "discussion_guidance": "Explain why Stalin introduced collectivisation and assess the tragic social and economic consequences of dekulakisation and the 1932–33 famine. Spec Anchor: Focus 4.1: Reasons for collectivisation: grain crises, feeding cities, and funding machinery; Dekulakisation, kolkhoz collective farms, peasant resistance, and destroyed livestock; Catastrophic famine across Ukraine (Holodomor), Kazakhstan, and southern Russia.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did Stalin force collectivisation on the countryside—and what was its catastrophic human cost?",
+      "safeguarding_impartiality": "Teach the 1921 Volga famine, Dekulakisation, the 1932–33 Holodomor and Kazakhstan famine, the Great Purges, and Gulags with solemn dignity and authentic victim/ordinary-citizen voices.",
+      "source_context": {
+        "Source A": "In practice, anyone refusing collectivisation risked being labelled a “kulak” enemy. Class Discussion: Why did propaganda paint resistance as sabotage by greedy kulaks rather than real rural fear?",
+        "Source B": "The infamous “Law of Spikelets” punished hungry villagers with ten years in camps or death for picking fallen wheat. Class Discussion: Why is the Holodomor regarded by historians as fundamentally different from an ordinary natural drought?",
+        "Source C": "Soviet officials fiercely denounced Jones as a liar, yet history proved his eyewitness dispatches accurate. Class Discussion: How did censorship make hiding a massive famine inside Europe possible in 1933?",
+        "Source D": "Kazakhstan suffered one of the highest death rates per head of population anywhere in the USSR. Class Discussion: Why do historians look beyond Russia and Ukraine to include Kazakhstan when studying collectivisation?",
+        "Source E": "Peasants temporarily rushed out of kolkhozes in spring 1930 until grain taxes forced them back inside. Class Discussion: Compare Source E with Source B: how honest was Stalin about who ordered the brutal pace?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "Focus 4.2: Gosplan, targets of the First, Second, and Third Five-Year Plans for coal, steel, and oil; Showpiece projects: Magnitogorsk, Dnieproges dam, Belomor Canal, and Stakhanovites; Achievements in output and defence versus waste, shoddy goods, and human cost. (Cambridge IGCSE 0470/0977 Depth Study C — Zero SPaG marks)",
+      "discussion_question": "How successful were Stalin’s Five-Year Plans in turning the USSR into an industrial giant?",
+      "discussion_guidance": "Explain the aims and targets of the three Five-Year Plans and evaluate industrial achievements against waste, shoddy production, and human cost. Spec Anchor: Focus 4.2: Gosplan, targets of the First, Second, and Third Five-Year Plans for coal, steel, and oil; Showpiece projects: Magnitogorsk, Dnieproges dam, Belomor Canal, and Stakhanovites; Achievements in output and defence versus waste, shoddy goods, and human cost.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How successful were Stalin’s Five-Year Plans in turning the USSR into an industrial giant?",
+      "safeguarding_impartiality": "Teach the 1921 Volga famine, Dekulakisation, the 1932–33 Holodomor and Kazakhstan famine, the Great Purges, and Gulags with solemn dignity and authentic victim/ordinary-citizen voices.",
+      "source_context": {
+        "Source A": "Ten years and four months after this speech, Nazi Germany invaded the Soviet Union in June 1941. Class Discussion: How prophetic does Stalin’s 1931 warning look from the viewpoint of June 1941?",
+        "Source B": "Many ordinary miners resented Stakhanovites because rising targets cut pay when quotas were missed. Class Discussion: Why did the regime celebrate Stakhanov with medals, flats, and cash bonuses rather than equal pay?",
+        "Source C": "Hundreds of foreign workers travelled to the USSR during the Western Great Depression seeking jobs. Class Discussion: Why is an independent foreign engineer’s diary especially valuable alongside Soviet posters?",
+        "Source D": "One famous factory joke noted a nail plant hitting its weight quota by making one giant useless nail. Class Discussion: Does booming steel production count as true success if ordinary families still lack sturdy shoes?",
+        "Source E": "Even conservative Western historians lowered Stalin’s figures slightly and still confirmed extraordinary growth. Class Discussion: Which matters most when judging the Five-Year Plans: raw output totals, product quality, or human cost?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "Focus 4.3: Workers’ housing, rationing, internal passports, strict discipline, and Moscow Metro pride; Impact on women: factory work, childcare, Great Retreat, motherhood, and unequal pay; Russification, repression, and forced deportation of ethnic minorities across the USSR. (Cambridge IGCSE 0470/0977 Depth Study C — Zero SPaG marks)",
+      "discussion_question": "Did Stalin’s rule improve or worsen everyday life for workers, peasants, women, and ethnic minorities?",
+      "discussion_guidance": "Evaluate how living standards, labour laws, women’s roles, and minority policies changed everyday life for different groups under Stalin (1928–1941). Spec Anchor: Focus 4.3: Workers’ housing, rationing, internal passports, strict discipline, and Moscow Metro pride; Impact on women: factory work, childcare, Great Retreat, motherhood, and unequal pay; Russification, repression, and forced deportation of ethnic minorities across the USSR.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Did Stalin’s rule improve or worsen everyday life for workers, peasants, women, and ethnic minorities?",
+      "safeguarding_impartiality": "Teach the 1921 Volga famine, Dekulakisation, the 1932–33 Holodomor and Kazakhstan famine, the Great Purges, and Gulags with solemn dignity and authentic victim/ordinary-citizen voices.",
+      "source_context": {
+        "Source A": "By 1939, women formed over forty per cent of Russia’s industrial workforce. Class Discussion: Did factory jobs genuinely liberate Soviet women, or simply add paid labour on top of domestic work?",
+        "Source B": "Hundreds of Central Asian women were murdered in conservative backlashes during the late 1920s. Class Discussion: How does Source B illustrate the tension between Soviet modernisation and respect for minority cultures?",
+        "Source C": "Workers’ clubs doubled as venues for evening lectures praising Stalin and the Five-Year Plans. Class Discussion: Why do historians look at clubs and Metro stations alongside ration queues to judge life fairly?",
+        "Source D": "The state briefly invited public feedback on the 1936 draft law—then ignored widespread protests anyway. Class Discussion: What does ignoring women’s letters reveal about how Stalin treated women’s interests?",
+        "Source E": "Roughly 172,000 Koreans were forcibly deported in autumn 1937; thousands died during the brutal journey. Class Discussion: How did Stalin’s 1937 deportation resemble—and go even further than—Tsarist Russification?"
+      }
+    }
+  }
+}

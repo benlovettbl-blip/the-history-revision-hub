@@ -42,6 +42,11 @@ const COURSE_GROUPS = [
     label: 'OCR GCSE Ancient (J198)',
     filter: (c) => c.group === 'gcse' && String(c.badge || '').startsWith('OCR'),
   },
+  {
+    key: 'cie',
+    label: 'Cambridge IGCSE (0470/0977)',
+    filter: (c) => c.group === 'gcse' && String(c.badge || '').startsWith('CIE'),
+  },
 ];
 
 function escHtml(str) {

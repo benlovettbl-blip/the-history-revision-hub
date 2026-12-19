@@ -58,6 +58,10 @@ export const EXAMINER_CAP_ENABLED_UNITS = new Set([
   // OCR J198 Paper 1/2 Sec C/D: Depth Study (45m, 0 SPaG)
   'ocr_alexander',
   'ocr_cleopatra',
+
+  // Cambridge IGCSE (0470/0977) Core Option B & Depth Studies (0 SPaG)
+  'cie_20c_core',
+  'cie_germany',
 ]);
 
 // Backward-compatible alias for pilot callers

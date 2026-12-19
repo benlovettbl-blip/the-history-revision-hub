@@ -1768,6 +1768,556 @@ export const WORKBOOK_PAGE_MAP = {
       "lessonPdf": "/pdfs/australia/australia_lesson_05_workbook.pdf"
     }
   },
+  "cie_20c_core": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Cambridge 0470 20th Century Core Workbook (32p)",
+      "unitId": "cie_20c_core",
+      "lessonIndex": 0,
+      "lessonPdf": "/pdfs/cie_20c_core/cie_20c_core_lesson_01_workbook.pdf"
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Cambridge 0470 20th Century Core Workbook (32p)",
+      "unitId": "cie_20c_core",
+      "lessonIndex": 1,
+      "lessonPdf": "/pdfs/cie_20c_core/cie_20c_core_lesson_02_workbook.pdf"
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Cambridge 0470 20th Century Core Workbook (32p)",
+      "unitId": "cie_20c_core",
+      "lessonIndex": 2,
+      "lessonPdf": "/pdfs/cie_20c_core/cie_20c_core_lesson_03_workbook.pdf"
+    },
+    "lesson_4": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Cambridge 0470 20th Century Core Workbook (32p)",
+      "unitId": "cie_20c_core",
+      "lessonIndex": 3,
+      "lessonPdf": "/pdfs/cie_20c_core/cie_20c_core_lesson_04_workbook.pdf"
+    },
+    "lesson_5": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Cambridge 0470 20th Century Core Workbook (32p)",
+      "unitId": "cie_20c_core",
+      "lessonIndex": 4,
+      "lessonPdf": "/pdfs/cie_20c_core/cie_20c_core_lesson_05_workbook.pdf"
+    },
+    "lesson_6": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Cambridge 0470 20th Century Core Workbook (32p)",
+      "unitId": "cie_20c_core",
+      "lessonIndex": 5,
+      "lessonPdf": "/pdfs/cie_20c_core/cie_20c_core_lesson_06_workbook.pdf"
+    },
+    "lesson_7": {
+      "page": 14,
+      "endPage": 15,
+      "spread": "pp. 14–15",
+      "booklet": "Cambridge 0470 20th Century Core Workbook (32p)",
+      "unitId": "cie_20c_core",
+      "lessonIndex": 6,
+      "lessonPdf": "/pdfs/cie_20c_core/cie_20c_core_lesson_07_workbook.pdf"
+    },
+    "lesson_8": {
+      "page": 16,
+      "endPage": 17,
+      "spread": "pp. 16–17",
+      "booklet": "Cambridge 0470 20th Century Core Workbook (32p)",
+      "unitId": "cie_20c_core",
+      "lessonIndex": 7,
+      "lessonPdf": "/pdfs/cie_20c_core/cie_20c_core_lesson_08_workbook.pdf"
+    },
+    "lesson_9": {
+      "page": 18,
+      "endPage": 19,
+      "spread": "pp. 18–19",
+      "booklet": "Cambridge 0470 20th Century Core Workbook (32p)",
+      "unitId": "cie_20c_core",
+      "lessonIndex": 8,
+      "lessonPdf": "/pdfs/cie_20c_core/cie_20c_core_lesson_09_workbook.pdf"
+    },
+    "lesson_10": {
+      "page": 20,
+      "endPage": 21,
+      "spread": "pp. 20–21",
+      "booklet": "Cambridge 0470 20th Century Core Workbook (32p)",
+      "unitId": "cie_20c_core",
+      "lessonIndex": 9,
+      "lessonPdf": "/pdfs/cie_20c_core/cie_20c_core_lesson_10_workbook.pdf"
+    },
+    "lesson_11": {
+      "page": 22,
+      "endPage": 23,
+      "spread": "pp. 22–23",
+      "booklet": "Cambridge 0470 20th Century Core Workbook (32p)",
+      "unitId": "cie_20c_core",
+      "lessonIndex": 10,
+      "lessonPdf": "/pdfs/cie_20c_core/cie_20c_core_lesson_11_workbook.pdf"
+    },
+    "lesson_12": {
+      "page": 24,
+      "endPage": 25,
+      "spread": "pp. 24–25",
+      "booklet": "Cambridge 0470 20th Century Core Workbook (32p)",
+      "unitId": "cie_20c_core",
+      "lessonIndex": 11,
+      "lessonPdf": "/pdfs/cie_20c_core/cie_20c_core_lesson_12_workbook.pdf"
+    }
+  },
+  "cie_germany": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Cambridge 0470 Germany 1918–45 Workbook (32p)",
+      "unitId": "cie_germany",
+      "lessonIndex": 0,
+      "lessonPdf": "/pdfs/cie_germany/cie_germany_lesson_01_workbook.pdf"
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Cambridge 0470 Germany 1918–45 Workbook (32p)",
+      "unitId": "cie_germany",
+      "lessonIndex": 1,
+      "lessonPdf": "/pdfs/cie_germany/cie_germany_lesson_02_workbook.pdf"
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Cambridge 0470 Germany 1918–45 Workbook (32p)",
+      "unitId": "cie_germany",
+      "lessonIndex": 2,
+      "lessonPdf": "/pdfs/cie_germany/cie_germany_lesson_03_workbook.pdf"
+    },
+    "lesson_4": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Cambridge 0470 Germany 1918–45 Workbook (32p)",
+      "unitId": "cie_germany",
+      "lessonIndex": 3,
+      "lessonPdf": "/pdfs/cie_germany/cie_germany_lesson_04_workbook.pdf"
+    },
+    "lesson_5": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Cambridge 0470 Germany 1918–45 Workbook (32p)",
+      "unitId": "cie_germany",
+      "lessonIndex": 4,
+      "lessonPdf": "/pdfs/cie_germany/cie_germany_lesson_05_workbook.pdf"
+    },
+    "lesson_6": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Cambridge 0470 Germany 1918–45 Workbook (32p)",
+      "unitId": "cie_germany",
+      "lessonIndex": 5,
+      "lessonPdf": "/pdfs/cie_germany/cie_germany_lesson_06_workbook.pdf"
+    },
+    "lesson_7": {
+      "page": 14,
+      "endPage": 15,
+      "spread": "pp. 14–15",
+      "booklet": "Cambridge 0470 Germany 1918–45 Workbook (32p)",
+      "unitId": "cie_germany",
+      "lessonIndex": 6,
+      "lessonPdf": "/pdfs/cie_germany/cie_germany_lesson_07_workbook.pdf"
+    },
+    "lesson_8": {
+      "page": 16,
+      "endPage": 17,
+      "spread": "pp. 16–17",
+      "booklet": "Cambridge 0470 Germany 1918–45 Workbook (32p)",
+      "unitId": "cie_germany",
+      "lessonIndex": 7,
+      "lessonPdf": "/pdfs/cie_germany/cie_germany_lesson_08_workbook.pdf"
+    },
+    "lesson_9": {
+      "page": 18,
+      "endPage": 19,
+      "spread": "pp. 18–19",
+      "booklet": "Cambridge 0470 Germany 1918–45 Workbook (32p)",
+      "unitId": "cie_germany",
+      "lessonIndex": 8,
+      "lessonPdf": "/pdfs/cie_germany/cie_germany_lesson_09_workbook.pdf"
+    },
+    "lesson_10": {
+      "page": 20,
+      "endPage": 21,
+      "spread": "pp. 20–21",
+      "booklet": "Cambridge 0470 Germany 1918–45 Workbook (32p)",
+      "unitId": "cie_germany",
+      "lessonIndex": 9,
+      "lessonPdf": "/pdfs/cie_germany/cie_germany_lesson_10_workbook.pdf"
+    },
+    "lesson_11": {
+      "page": 22,
+      "endPage": 23,
+      "spread": "pp. 22–23",
+      "booklet": "Cambridge 0470 Germany 1918–45 Workbook (32p)",
+      "unitId": "cie_germany",
+      "lessonIndex": 10,
+      "lessonPdf": "/pdfs/cie_germany/cie_germany_lesson_11_workbook.pdf"
+    },
+    "lesson_12": {
+      "page": 24,
+      "endPage": 25,
+      "spread": "pp. 24–25",
+      "booklet": "Cambridge 0470 Germany 1918–45 Workbook (32p)",
+      "unitId": "cie_germany",
+      "lessonIndex": 11,
+      "lessonPdf": "/pdfs/cie_germany/cie_germany_lesson_12_workbook.pdf"
+    }
+  },
+  "cie_russia": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Cambridge 0470 Russia 1905–41 Workbook (32p)",
+      "unitId": "cie_russia",
+      "lessonIndex": 0,
+      "lessonPdf": "/pdfs/cie_russia/cie_russia_lesson_01_workbook.pdf"
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Cambridge 0470 Russia 1905–41 Workbook (32p)",
+      "unitId": "cie_russia",
+      "lessonIndex": 1,
+      "lessonPdf": "/pdfs/cie_russia/cie_russia_lesson_02_workbook.pdf"
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Cambridge 0470 Russia 1905–41 Workbook (32p)",
+      "unitId": "cie_russia",
+      "lessonIndex": 2,
+      "lessonPdf": "/pdfs/cie_russia/cie_russia_lesson_03_workbook.pdf"
+    },
+    "lesson_4": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Cambridge 0470 Russia 1905–41 Workbook (32p)",
+      "unitId": "cie_russia",
+      "lessonIndex": 3,
+      "lessonPdf": "/pdfs/cie_russia/cie_russia_lesson_04_workbook.pdf"
+    },
+    "lesson_5": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Cambridge 0470 Russia 1905–41 Workbook (32p)",
+      "unitId": "cie_russia",
+      "lessonIndex": 4,
+      "lessonPdf": "/pdfs/cie_russia/cie_russia_lesson_05_workbook.pdf"
+    },
+    "lesson_6": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Cambridge 0470 Russia 1905–41 Workbook (32p)",
+      "unitId": "cie_russia",
+      "lessonIndex": 5,
+      "lessonPdf": "/pdfs/cie_russia/cie_russia_lesson_06_workbook.pdf"
+    },
+    "lesson_7": {
+      "page": 14,
+      "endPage": 15,
+      "spread": "pp. 14–15",
+      "booklet": "Cambridge 0470 Russia 1905–41 Workbook (32p)",
+      "unitId": "cie_russia",
+      "lessonIndex": 6,
+      "lessonPdf": "/pdfs/cie_russia/cie_russia_lesson_07_workbook.pdf"
+    },
+    "lesson_8": {
+      "page": 16,
+      "endPage": 17,
+      "spread": "pp. 16–17",
+      "booklet": "Cambridge 0470 Russia 1905–41 Workbook (32p)",
+      "unitId": "cie_russia",
+      "lessonIndex": 7,
+      "lessonPdf": "/pdfs/cie_russia/cie_russia_lesson_08_workbook.pdf"
+    },
+    "lesson_9": {
+      "page": 18,
+      "endPage": 19,
+      "spread": "pp. 18–19",
+      "booklet": "Cambridge 0470 Russia 1905–41 Workbook (32p)",
+      "unitId": "cie_russia",
+      "lessonIndex": 8,
+      "lessonPdf": "/pdfs/cie_russia/cie_russia_lesson_09_workbook.pdf"
+    },
+    "lesson_10": {
+      "page": 20,
+      "endPage": 21,
+      "spread": "pp. 20–21",
+      "booklet": "Cambridge 0470 Russia 1905–41 Workbook (32p)",
+      "unitId": "cie_russia",
+      "lessonIndex": 9,
+      "lessonPdf": "/pdfs/cie_russia/cie_russia_lesson_10_workbook.pdf"
+    },
+    "lesson_11": {
+      "page": 22,
+      "endPage": 23,
+      "spread": "pp. 22–23",
+      "booklet": "Cambridge 0470 Russia 1905–41 Workbook (32p)",
+      "unitId": "cie_russia",
+      "lessonIndex": 10,
+      "lessonPdf": "/pdfs/cie_russia/cie_russia_lesson_11_workbook.pdf"
+    },
+    "lesson_12": {
+      "page": 24,
+      "endPage": 25,
+      "spread": "pp. 24–25",
+      "booklet": "Cambridge 0470 Russia 1905–41 Workbook (32p)",
+      "unitId": "cie_russia",
+      "lessonIndex": 11,
+      "lessonPdf": "/pdfs/cie_russia/cie_russia_lesson_12_workbook.pdf"
+    }
+  },
+  "cie_usa": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Cambridge 0470 The USA 1919–41 Workbook (32p)",
+      "unitId": "cie_usa",
+      "lessonIndex": 0,
+      "lessonPdf": "/pdfs/cie_usa/cie_usa_lesson_01_workbook.pdf"
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Cambridge 0470 The USA 1919–41 Workbook (32p)",
+      "unitId": "cie_usa",
+      "lessonIndex": 1,
+      "lessonPdf": "/pdfs/cie_usa/cie_usa_lesson_02_workbook.pdf"
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Cambridge 0470 The USA 1919–41 Workbook (32p)",
+      "unitId": "cie_usa",
+      "lessonIndex": 2,
+      "lessonPdf": "/pdfs/cie_usa/cie_usa_lesson_03_workbook.pdf"
+    },
+    "lesson_4": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Cambridge 0470 The USA 1919–41 Workbook (32p)",
+      "unitId": "cie_usa",
+      "lessonIndex": 3,
+      "lessonPdf": "/pdfs/cie_usa/cie_usa_lesson_04_workbook.pdf"
+    },
+    "lesson_5": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Cambridge 0470 The USA 1919–41 Workbook (32p)",
+      "unitId": "cie_usa",
+      "lessonIndex": 4,
+      "lessonPdf": "/pdfs/cie_usa/cie_usa_lesson_05_workbook.pdf"
+    },
+    "lesson_6": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Cambridge 0470 The USA 1919–41 Workbook (32p)",
+      "unitId": "cie_usa",
+      "lessonIndex": 5,
+      "lessonPdf": "/pdfs/cie_usa/cie_usa_lesson_06_workbook.pdf"
+    },
+    "lesson_7": {
+      "page": 14,
+      "endPage": 15,
+      "spread": "pp. 14–15",
+      "booklet": "Cambridge 0470 The USA 1919–41 Workbook (32p)",
+      "unitId": "cie_usa",
+      "lessonIndex": 6,
+      "lessonPdf": "/pdfs/cie_usa/cie_usa_lesson_07_workbook.pdf"
+    },
+    "lesson_8": {
+      "page": 16,
+      "endPage": 17,
+      "spread": "pp. 16–17",
+      "booklet": "Cambridge 0470 The USA 1919–41 Workbook (32p)",
+      "unitId": "cie_usa",
+      "lessonIndex": 7,
+      "lessonPdf": "/pdfs/cie_usa/cie_usa_lesson_08_workbook.pdf"
+    },
+    "lesson_9": {
+      "page": 18,
+      "endPage": 19,
+      "spread": "pp. 18–19",
+      "booklet": "Cambridge 0470 The USA 1919–41 Workbook (32p)",
+      "unitId": "cie_usa",
+      "lessonIndex": 8,
+      "lessonPdf": "/pdfs/cie_usa/cie_usa_lesson_09_workbook.pdf"
+    },
+    "lesson_10": {
+      "page": 20,
+      "endPage": 21,
+      "spread": "pp. 20–21",
+      "booklet": "Cambridge 0470 The USA 1919–41 Workbook (32p)",
+      "unitId": "cie_usa",
+      "lessonIndex": 9,
+      "lessonPdf": "/pdfs/cie_usa/cie_usa_lesson_10_workbook.pdf"
+    },
+    "lesson_11": {
+      "page": 22,
+      "endPage": 23,
+      "spread": "pp. 22–23",
+      "booklet": "Cambridge 0470 The USA 1919–41 Workbook (32p)",
+      "unitId": "cie_usa",
+      "lessonIndex": 10,
+      "lessonPdf": "/pdfs/cie_usa/cie_usa_lesson_11_workbook.pdf"
+    },
+    "lesson_12": {
+      "page": 24,
+      "endPage": 25,
+      "spread": "pp. 24–25",
+      "booklet": "Cambridge 0470 The USA 1919–41 Workbook (32p)",
+      "unitId": "cie_usa",
+      "lessonIndex": 11,
+      "lessonPdf": "/pdfs/cie_usa/cie_usa_lesson_12_workbook.pdf"
+    }
+  },
+  "cie_ww1": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Cambridge 0470 The First World War 1914–18 Workbook (32p)",
+      "unitId": "cie_ww1",
+      "lessonIndex": 0,
+      "lessonPdf": "/pdfs/cie_ww1/cie_ww1_lesson_01_workbook.pdf"
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Cambridge 0470 The First World War 1914–18 Workbook (32p)",
+      "unitId": "cie_ww1",
+      "lessonIndex": 1,
+      "lessonPdf": "/pdfs/cie_ww1/cie_ww1_lesson_02_workbook.pdf"
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Cambridge 0470 The First World War 1914–18 Workbook (32p)",
+      "unitId": "cie_ww1",
+      "lessonIndex": 2,
+      "lessonPdf": "/pdfs/cie_ww1/cie_ww1_lesson_03_workbook.pdf"
+    },
+    "lesson_4": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Cambridge 0470 The First World War 1914–18 Workbook (32p)",
+      "unitId": "cie_ww1",
+      "lessonIndex": 3,
+      "lessonPdf": "/pdfs/cie_ww1/cie_ww1_lesson_04_workbook.pdf"
+    },
+    "lesson_5": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Cambridge 0470 The First World War 1914–18 Workbook (32p)",
+      "unitId": "cie_ww1",
+      "lessonIndex": 4,
+      "lessonPdf": "/pdfs/cie_ww1/cie_ww1_lesson_05_workbook.pdf"
+    },
+    "lesson_6": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Cambridge 0470 The First World War 1914–18 Workbook (32p)",
+      "unitId": "cie_ww1",
+      "lessonIndex": 5,
+      "lessonPdf": "/pdfs/cie_ww1/cie_ww1_lesson_06_workbook.pdf"
+    },
+    "lesson_7": {
+      "page": 14,
+      "endPage": 15,
+      "spread": "pp. 14–15",
+      "booklet": "Cambridge 0470 The First World War 1914–18 Workbook (32p)",
+      "unitId": "cie_ww1",
+      "lessonIndex": 6,
+      "lessonPdf": "/pdfs/cie_ww1/cie_ww1_lesson_07_workbook.pdf"
+    },
+    "lesson_8": {
+      "page": 16,
+      "endPage": 17,
+      "spread": "pp. 16–17",
+      "booklet": "Cambridge 0470 The First World War 1914–18 Workbook (32p)",
+      "unitId": "cie_ww1",
+      "lessonIndex": 7,
+      "lessonPdf": "/pdfs/cie_ww1/cie_ww1_lesson_08_workbook.pdf"
+    },
+    "lesson_9": {
+      "page": 18,
+      "endPage": 19,
+      "spread": "pp. 18–19",
+      "booklet": "Cambridge 0470 The First World War 1914–18 Workbook (32p)",
+      "unitId": "cie_ww1",
+      "lessonIndex": 8,
+      "lessonPdf": "/pdfs/cie_ww1/cie_ww1_lesson_09_workbook.pdf"
+    },
+    "lesson_10": {
+      "page": 20,
+      "endPage": 21,
+      "spread": "pp. 20–21",
+      "booklet": "Cambridge 0470 The First World War 1914–18 Workbook (32p)",
+      "unitId": "cie_ww1",
+      "lessonIndex": 9,
+      "lessonPdf": "/pdfs/cie_ww1/cie_ww1_lesson_10_workbook.pdf"
+    },
+    "lesson_11": {
+      "page": 22,
+      "endPage": 23,
+      "spread": "pp. 22–23",
+      "booklet": "Cambridge 0470 The First World War 1914–18 Workbook (32p)",
+      "unitId": "cie_ww1",
+      "lessonIndex": 10,
+      "lessonPdf": "/pdfs/cie_ww1/cie_ww1_lesson_11_workbook.pdf"
+    },
+    "lesson_12": {
+      "page": 24,
+      "endPage": 25,
+      "spread": "pp. 24–25",
+      "booklet": "Cambridge 0470 The First World War 1914–18 Workbook (32p)",
+      "unitId": "cie_ww1",
+      "lessonIndex": 11,
+      "lessonPdf": "/pdfs/cie_ww1/cie_ww1_lesson_12_workbook.pdf"
+    }
+  },
   "cme_new": {
     "lesson_1": {
       "page": 2,

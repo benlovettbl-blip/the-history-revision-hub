@@ -76,6 +76,40 @@ export function ensureAqaMockBank(unitId) {
   return p;
 }
 
+// Cambridge IGCSE (0470/0977) unseen mock banks are lazy-loaded per unit.
+const cieBankPromises = new Map();
+
+export function ensureCieMockBank(unitId) {
+  const uid = String(unitId || '');
+  if (!uid.startsWith('cie_')) return Promise.resolve(UNIT_LESSON_MOCK_QUESTIONS);
+  if (cieBankPromises.has(uid)) return cieBankPromises.get(uid);
+  let loader = null;
+  if (uid === 'cie_20c_core') {
+    loader = () => import('./mock_exam_bank_cie_20c_core.js').then((m) => m.MOCK_BANK_CIE_20C_CORE);
+  } else if (uid === 'cie_germany') {
+    loader = () => import('./mock_exam_bank_cie_germany.js').then((m) => m.MOCK_BANK_CIE_GERMANY);
+  } else if (uid === 'cie_russia') {
+    loader = () => import('./mock_exam_bank_cie_russia.js').then((m) => m.MOCK_BANK_CIE_RUSSIA);
+  } else if (uid === 'cie_usa') {
+    loader = () => import('./mock_exam_bank_cie_usa.js').then((m) => m.MOCK_BANK_CIE_USA);
+  } else if (uid === 'cie_ww1') {
+    loader = () => import('./mock_exam_bank_cie_ww1.js').then((m) => m.MOCK_BANK_CIE_WW1);
+  }
+  if (!loader) return Promise.resolve(UNIT_LESSON_MOCK_QUESTIONS);
+  const p = loader()
+    .then((bank) => {
+      if (bank) Object.assign(UNIT_LESSON_MOCK_QUESTIONS, bank);
+      return UNIT_LESSON_MOCK_QUESTIONS;
+    })
+    .catch((err) => {
+      cieBankPromises.delete(uid);
+      console.warn('CIE mock bank failed to load', uid, err);
+      return UNIT_LESSON_MOCK_QUESTIONS;
+    });
+  cieBankPromises.set(uid, p);
+  return p;
+}
+
 // OCR J198 (Ancient History) unseen bank is lazy-loaded so it never sits in the main bundle.
 let ocrBankLoaded = false;
 let ocrBankPromise = null;
@@ -106,6 +140,7 @@ export function getLessonMockQuestions(unitId, lessonId) {
   // Kick off the lazy OCR / AQA load in the background; later lesson views pick it up.
   if (!ocrBankLoaded && String(unitId).startsWith('ocr_')) ensureOcrMockBank();
   if (String(unitId).startsWith('aqa_') && !UNIT_LESSON_MOCK_QUESTIONS[unitId]) ensureAqaMockBank(unitId);
+  if (String(unitId).startsWith('cie_') && !UNIT_LESSON_MOCK_QUESTIONS[unitId]) ensureCieMockBank(unitId);
   const unitMap = UNIT_LESSON_MOCK_QUESTIONS[unitId];
   if (!unitMap) return [];
   return unitMap[lessonId] || [];

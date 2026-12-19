@@ -34,6 +34,7 @@ const CANONICAL_UNITS = [
   'aqa_migration_empires',
   'aqa_norman_england',
   'australia',
+  'cie_20c_core',
   'cme_new',
   'cold_war',
   'crime_punishment',

@@ -1,0 +1,28 @@
+{
+  "id": "edexcel_4hi1_cold_war",
+  "code": "4HI1/01 Opt 6",
+  "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
+  "paper": "Paper 1: Depth Studies — Option 6",
+  "paperType": "Edexcel IGCSE Depth Study",
+  "title": "Hub IGCSE History Topic Checklist (Aligned to Pearson Edexcel 4HI1)",
+  "subtitle": "Option 6: A world divided: superpower relations, 1943–72",
+  "shortTitle": "Superpower Relations, 1943–72 (4HI1)",
+  "syllabus_cycle": "2027–2029",
+  "non_endorsement_notice": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
+  "exam_structure": {
+    "paper_code": "4HI1/01",
+    "paper_name": "Paper 1: Depth Studies (2 options, 30 marks each)",
+    "total_marks": 60,
+    "duration_minutes": 90,
+    "weighting": "50% of total International GCSE | Zero SPaG marks",
+    "overview": "Per option: (a) 6m Extract impression, (b) 8m Explain two effects, (c) 16m Essay 'How far do you agree?'."
+  },
+  "stats": { "sectionsCount": 5, "topicsCount": 5, "pointsCount": 13 },
+  "sections": [
+    { "id": "kt-1", "keyTopicNumber": 1, "title": "1. Reasons for the Cold War", "topics": [{ "number": 1, "title": "1.1 Ideology and wartime conferences", "points": ["Ideological differences between capitalism and communism", "Tehran, Yalta, and Potsdam conferences and rival aims of Truman and Stalin"] }] },
+    { "id": "kt-2", "keyTopicNumber": 2, "title": "2. Early developments in the Cold War, 1945–49", "topics": [{ "number": 1, "title": "2.1 Eastern Europe, containment, and Berlin", "points": ["Soviet satellite states, Iron Curtain speech, Cominform, and Comecon", "Truman Doctrine, Marshall Plan, Berlin Blockade, Airlift, and NATO"] }] },
+    { "id": "kt-3", "keyTopicNumber": 3, "title": "3. The Cold War in the 1950s", "topics": [{ "number": 1, "title": "3.1 Arms race, Warsaw Pact, and Hungary", "points": ["Nuclear arms race, Khrushchev, and peaceful coexistence", "Warsaw Pact and Hungarian Uprising (1956)"] }] },
+    { "id": "kt-4", "keyTopicNumber": 4, "title": "4. Three crises: Berlin, Cuba, and Czechoslovakia", "topics": [{ "number": 1, "title": "4.1 Crises, 1958–68", "points": ["Berlin Ultimatum, Vienna Summit, and Berlin Wall (1961)", "Castro, Bay of Pigs, and Cuban Missile Crisis (1962)", "Prague Spring (1968), Soviet invasion, and Brezhnev Doctrine"] }] },
+    { "id": "kt-5", "keyTopicNumber": 5, "title": "5. The Thaw and moves towards Detente, 1963–72", "topics": [{ "number": 1, "title": "5.1 Thaw and Detente", "points": ["Hotline, Test Ban Treaty, and Non-Proliferation Treaty", "SALT 1 (1972) and Nixon’s visit to China"] }] }
+  ]
+}

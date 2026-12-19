@@ -117,6 +117,64 @@ export function getStage5BoardConfig(unitId = '', unitData = null, opts = {}) {
     };
   }
 
+  if (boardId === 'CIE_0470') {
+    return {
+      boardId,
+      isKs3: false,
+      isGCSE: true,
+      isOcr: false,
+      isOcrDepth: false,
+      isOcrPeriod: false,
+      isAqa: false,
+      isCie: true,
+      isEdexcel: false,
+      isPaper3: false,
+      accentColor: '#0f766e',
+      accentSoftBg: '#f0fdfa',
+      accentSoftBorder: '#99f6e4',
+      iconClass: 'fa-globe',
+      heading: 'Stage 5: Written & Exam Practice',
+      subtitle: `Cambridge IGCSE (0470/0977) • ${paperCode} • Select any question for sources, planning, timers & tiered models`,
+      bulletHeading: 'In your answer you should consider:',
+      showBulletOwnKnowledgeNote: false,
+      features: {
+        greenQuoteHighlight: false,
+        aoBreakdownToggle: false,
+        periodStudyPassageRuleBanner: false,
+        reductiveTrapDetector: false,
+      },
+    };
+  }
+
+  if (boardId === 'EDEXCEL_4HI1') {
+    return {
+      boardId,
+      isKs3: false,
+      isGCSE: true,
+      isOcr: false,
+      isOcrDepth: false,
+      isOcrPeriod: false,
+      isAqa: false,
+      isIgcseEdexcel: true,
+      isEdexcel: false,
+      isPaper3: false,
+      accentColor: '#0369a1',
+      accentSoftBg: '#f0f9ff',
+      accentSoftBorder: '#bae6fd',
+      iconClass: 'fa-graduation-cap',
+      heading: 'Stage 5: Written & Exam Practice',
+      subtitle: `Pearson Edexcel International GCSE (4HI1) • ${paperCode} • Select any question for sources, planning, timers & tiered models`,
+      bulletHeading: 'You may use the following in your answer:',
+      showBulletOwnKnowledgeNote: true,
+      features: {
+        greenQuoteHighlight: false,
+        aoBreakdownToggle: false,
+        periodStudyPassageRuleBanner: false,
+        reductiveTrapDetector: false,
+      },
+    };
+  }
+
   if (isAqa) {
     return {
       boardId,

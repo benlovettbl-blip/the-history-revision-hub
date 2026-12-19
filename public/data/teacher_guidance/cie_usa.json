@@ -1,0 +1,310 @@
+{
+  "unit_id": "cie_usa",
+  "unit_overview": {
+    "curriculum_focus": "Full Cambridge IGCSE History (0470/0977 Depth Study D) coverage across all four Focus Points (1919–1941) for 2027–2029.",
+    "disciplinary_threads": "Cause & consequence, narrative sequencing (Paper 4a 15m), multi-facet evaluation (Paper 1c 10m & Paper 4b 25m), and critical primary source analysis.",
+    "non_specialist_summary": "Twelve structured 2-session lessons calibrated against Cambridge 0470/0977 Paper 1 Sec B and Paper 4 tariffs with strictly zero SPaG marks."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "Focus 1.1: First World War boost, rich raw materials, tariffs, and Republican laissez-faire policies; Tax cuts, Fordney-McCumber tariff, rugged individualism, and big business confidence; Mass advertising, hire purchase credit, mail-order catalogues, and consumer spending. (Cambridge IGCSE 0470/0977 Depth Study D — Zero SPaG marks)",
+      "discussion_question": "Why did the American economy boom so rapidly during the 1920s?",
+      "discussion_guidance": "Explain how the First World War, Republican policies, tariffs, advertising, and easy credit fuelled the 1920s US economic boom. Spec Anchor: Focus 1.1: First World War boost, rich raw materials, tariffs, and Republican laissez-faire policies; Tax cuts, Fordney-McCumber tariff, rugged individualism, and big business confidence; Mass advertising, hire purchase credit, mail-order catalogues, and consumer spending.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did the American economy boom so rapidly during the 1920s?",
+      "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
+      "source_context": {
+        "Source A": "Coolidge cut federal taxes sharply and rarely regulated stock speculation. Class Discussion: Why did voters in 1924 and 1928 strongly support laissez-faire presidents?",
+        "Source B": "By 1929, roughly 75 per cent of cars and 60 per cent of furniture were bought on credit. Class Discussion: What risk did hire purchase create if a breadwinner suddenly lost his job?",
+        "Source C": "Farmers suffered falling overseas sales throughout the 1920s. Class Discussion: Who benefited most from high tariffs: factory owners or cotton farmers?",
+        "Source D": "Millions of families kept thick Sears and Montgomery Ward catalogues beside the kitchen table. Class Discussion: Compare Source D with Source B: how did catalogues and credit reinforce each other?",
+        "Source E": "Stock trading and retail sales soared throughout the decade until October 1929. Class Discussion: Why did booming Wall Street confidence encourage ordinary savers to ignore financial risks?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "Focus 1.2: Henry Ford, the Model T car, moving assembly line, and standardisation; Spin-off boom in steel, rubber, glass, oil, road building, and suburbs; Five-dollar day wages versus repetitive work, strict rules, and anti-union control. (Cambridge IGCSE 0470/0977 Depth Study D — Zero SPaG marks)",
+      "discussion_question": "How did Henry Ford’s moving assembly line transform American industry and society?",
+      "discussion_guidance": "Explain how Ford’s assembly line drove a spin-off economic boom and weigh his five-dollar wage against harsh factory discipline. Spec Anchor: Focus 1.2: Henry Ford, the Model T car, moving assembly line, and standardisation; Spin-off boom in steel, rubber, glass, oil, road building, and suburbs; Five-dollar day wages versus repetitive work, strict rules, and anti-union control.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did Henry Ford’s moving assembly line transform American industry and society?",
+      "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
+      "source_context": {
+        "Source A": "Ford employed a private “Service Department” led by Harry Bennett to intimidate union activists. Class Discussion: Would you have traded freedom and comfort for Henry Ford’s five-dollar daily wage?",
+        "Source B": "Ford also lowered hours to eight per day so workers had energy and leisure to spend wages. Class Discussion: Did Ford double pay out of kindness, or smart business calculation?",
+        "Source C": "By 1929, over 26 million motor vehicles were registered on US roads. Class Discussion: Why did the Model T transform society as dramatically as the factory economy?",
+        "Source D": "Highway building also fuelled demand for concrete, gravel, and heavy trucks. Class Discussion: If car sales suddenly stalled, what would happen to all those linked industries?",
+        "Source E": "Rival firm General Motors soon surpassed Ford by offering varied colours and annual styles. Class Discussion: How did repeating one tiny job affect workers’ pride compared with traditional craftwork?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "Focus 1.3: Overproduction, falling crop prices, European competition, and farm bankruptcies; Decline of traditional coal, textiles, railways, and shipbuilding industries; Unequal wealth, low wages for Black Americans, immigrants, and Native Americans. (Cambridge IGCSE 0470/0977 Depth Study D — Zero SPaG marks)",
+      "discussion_question": "Who missed out on the 1920s American boom—and why did poverty deepen?",
+      "discussion_guidance": "Explain why farmers, older industries, and marginalised communities missed out on the 1920s US economic boom. Spec Anchor: Focus 1.3: Overproduction, falling crop prices, European competition, and farm bankruptcies; Decline of traditional coal, textiles, railways, and shipbuilding industries; Unequal wealth, low wages for Black Americans, immigrants, and Native Americans.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Who missed out on the 1920s American boom—and why did poverty deepen?",
+      "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
+      "source_context": {
+        "Source A": "Many banks foreclosed on family farms across Iowa, Kansas, and Oklahoma. Class Discussion: Why did Republican presidents refuse to buy up spare grain to help struggling farmers?",
+        "Source B": "Bituminous coal wages tumbled throughout the 1920s, sparking violent Appalachian strikes. Class Discussion: Why do textbooks sometimes exaggerate the 1920s boom when studying northern car cities alone?",
+        "Source C": "Most southern farms and rural homes lacked grid electricity throughout the 1920s. Class Discussion: Compare Source C with Ford’s moving assembly line: why did prosperity spread so unevenly?",
+        "Source D": "The 1928 Meriam Report later confirmed shocking poverty and disease rates across reservations. Class Discussion: Why is including Zitkala-Sa’s voice vital when evaluating “How far did America boom?”",
+        "Source E": "The wealthiest 5 per cent earned roughly one-third of all American income. Class Discussion: Link Source E back to Lesson 1: why did unequal wealth weaken the entire economy by 1929?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "Focus 2.1: Jazz Age, radio, Hollywood cinema, talkies, sport heroes, and Babe Ruth; 1920 women’s vote, flappers, jobs, freedom, and modern household appliances; Limits of change: traditional rural views and lower wages for working women. (Cambridge IGCSE 0470/0977 Depth Study D — Zero SPaG marks)",
+      "discussion_question": "How far did popular culture and women’s lives change in the 1920s?",
+      "discussion_guidance": "Explain the rise of 1920s popular culture and assess how far women’s lives genuinely changed between 1919 and 1929. Spec Anchor: Focus 2.1: Jazz Age, radio, Hollywood cinema, talkies, sport heroes, and Babe Ruth; 1920 women’s vote, flappers, jobs, freedom, and modern household appliances; Limits of change: traditional rural views and lower wages for working women.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How far did popular culture and women’s lives change in the 1920s?",
+      "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
+      "source_context": {
+        "Source A": "Jazz clubs and dance crazes spread rapidly through northern cities via radio and records. Class Discussion: Why did traditional rural parents view dances like the Charleston with suspicion?",
+        "Source B": "The number of women in paid jobs grew roughly 25 per cent across the decade. Class Discussion: Compare Source B with Source C: who gained the biggest share of 1920s freedom?",
+        "Source C": "Fewer than one in ten US farms had electricity by 1929. Class Discussion: Why must historians weigh rural women alongside city flappers when answering “How far did women’s lives change?”",
+        "Source D": "By 1929, sound talkies quickly replaced silent films inside major theatres. Class Discussion: How did Hollywood movies help fuel mass advertising and consumer spending?",
+        "Source E": "Over 600 licensed radio stations operated nationwide by 1924. Class Discussion: Why did older conservative groups sometimes fear radio and cinema together?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "Focus 2.2: Eighteenth Amendment, Volstead Act, temperance groups, and wartime anti-German feeling; Bootleggers, speakeasies, moonshine, corrupt police, and failure of Prohibition agents; Al Capone, gang warfare, St Valentine’s Day Massacre, and 1933 repeal. (Cambridge IGCSE 0470/0977 Depth Study D — Zero SPaG marks)",
+      "discussion_question": "Why did Prohibition fail so badly—and how did it fuel organised crime?",
+      "discussion_guidance": "Explain why Prohibition was introduced in 1920, why enforcement failed, and how gangsters profited before its 1933 repeal. Spec Anchor: Focus 2.2: Eighteenth Amendment, Volstead Act, temperance groups, and wartime anti-German feeling; Bootleggers, speakeasies, moonshine, corrupt police, and failure of Prohibition agents; Al Capone, gang warfare, St Valentine’s Day Massacre, and 1933 repeal.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did Prohibition fail so badly—and how did it fuel organised crime?",
+      "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
+      "source_context": {
+        "Source A": "Many moonshiners diluted spirits dangerously, poisoning thousands during the 1920s. Class Discussion: Why did banning alcohol turn millions of law-abiding Americans into everyday lawbreakers?",
+        "Source B": "Over 500 gang-related murders occurred in Chicago during the 1920s. Class Discussion: Did Prohibition cause less harm or more harm than legal alcohol before 1920?",
+        "Source C": "Capone was sent to prison in 1931 owing huge unpaid income taxes. Class Discussion: Why did ordinary newspaper readers sometimes treat Capone like a celebrity?",
+        "Source D": "Pauline Sabin’s women’s repeal group recruited over a million members. Class Discussion: How did the Great Depression finish off Prohibition once and for all?",
+        "Source E": "Many raided clubs simply paid fines and reopened inside a week. Class Discussion: Compare Source E with Source B: which gives a more reliable picture of Prohibition?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "Focus 2.3: Red Scare, Palmer Raids, Sacco and Vanzetti trial, and 1921–24 immigration quotas; Ku Klux Klan revival, Jim Crow segregation, lynching, and Great Migration north; Monkey Trial (Scopes 1925): traditional religion versus modern science. (Cambridge IGCSE 0470/0977 Depth Study D — Zero SPaG marks)",
+      "discussion_question": "Why did racism, fear, and intolerance surge across 1920s America?",
+      "discussion_guidance": "Explain the causes and impact of the Red Scare, immigration quotas, KKK revival, Jim Crow violence, and the 1925 Scopes Monkey Trial. Spec Anchor: Focus 2.3: Red Scare, Palmer Raids, Sacco and Vanzetti trial, and 1921–24 immigration quotas; Ku Klux Klan revival, Jim Crow segregation, lynching, and Great Migration north; Monkey Trial (Scopes 1925): traditional religion versus modern science.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did racism, fear, and intolerance surge across 1920s America?",
+      "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
+      "source_context": {
+        "Source A": "Massachusetts officially acknowledged the trial’s unfairness fifty years later in 1977. Class Discussion: What does executing two men on weak proof tell us about civil rights during a panic?",
+        "Source B": "Huge solidarity protests swept London, Paris, Rome, and New York. Class Discussion: Compare Source B with the 1919 Red Scare cartoon: how did fear shape public opinion?",
+        "Source C": "Over one million Black Americans moved north between 1915 and 1930. Class Discussion: Why did moving north bring partial freedom rather than full equality?",
+        "Source D": "Japanese and other Asian immigration was blocked completely under the same law. Class Discussion: Compare Source D with Source A’s funnel cartoon: how differently did insiders and newcomers view quotas?",
+        "Source E": "Tennessee’s anti-evolution law remained formally on the books until 1967. Class Discussion: Why did modern city reporters mock rural believers, and how did that deepen divides?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "Focus 3.1: Long-term weaknesses: overproduction, falling farm incomes, and European tariff walls; Speculation fever, buying on the margin, easy loans, and inflated share prices; Black Thursday, Black Tuesday, panic selling, and instant collapse of fortunes. (Cambridge IGCSE 0470/0977 Depth Study D — Zero SPaG marks)",
+      "discussion_question": "Why did the booming Wall Street stock market crash so suddenly in October 1929?",
+      "discussion_guidance": "Explain the long-term weaknesses, speculation fever, and October 1929 panic selling behind the Wall Street Crash. Spec Anchor: Focus 3.1: Long-term weaknesses: overproduction, falling farm incomes, and European tariff walls; Speculation fever, buying on the margin, easy loans, and inflated share prices; Black Thursday, Black Tuesday, panic selling, and instant collapse of fortunes.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did the booming Wall Street stock market crash so suddenly in October 1929?",
+      "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
+      "source_context": {
+        "Source A": "Many middle-income Americans treated shares like guaranteed savings accounts. Class Discussion: Why did optimism make warning signs so easy for ordinary buyers to ignore?",
+        "Source B": "Almost 42 per cent of US families lived below modest comfort levels in 1929. Class Discussion: Could higher wages or lower tariffs have prevented the crash?",
+        "Source C": "By midday on Black Tuesday, prices of giants like General Electric had plunged sharply. Class Discussion: Compare Black Thursday with Black Tuesday: why could bankers not stop the second wave?",
+        "Source D": "Federal deposit insurance did not exist until 1933. Class Discussion: Why did bank failures spread fear far faster than falling share prices alone?",
+        "Source E": "Hoover had famously declared in 1928 that America stood near ending poverty. Class Discussion: Was it fair for angry voters to blame Hoover personally for a crash caused across the whole 1920s?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "Focus 3.2: Bank collapses, wiped-out savings, factory closures, and 12 million unemployed; Breadlines, shanty towns called Hoovervilles, hobos, and rising family poverty; Dust Bowl drought across the Great Plains and Okie migration to California. (Cambridge IGCSE 0470/0977 Depth Study D — Zero SPaG marks)",
+      "discussion_question": "How severely did the Great Depression and Dust Bowl devastate ordinary Americans?",
+      "discussion_guidance": "Explain the human toll of bank failures, mass unemployment, Hoovervilles, the Dust Bowl, and Okie migration. Spec Anchor: Focus 3.2: Bank collapses, wiped-out savings, factory closures, and 12 million unemployed; Breadlines, shanty towns called Hoovervilles, hobos, and rising family poverty; Dust Bowl drought across the Great Plains and Okie migration to California.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How severely did the Great Depression and Dust Bowl devastate ordinary Americans?",
+      "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
+      "source_context": {
+        "Source A": "Many cities ran out of local charity funds by late 1931. Class Discussion: Why did Americans resist asking for charity before 1929?",
+        "Source B": "Over 300,000 migrants entered California during the 1930s. Class Discussion: Why did existing Californian workers often resent arriving Okie families?",
+        "Source C": "Southern relief committees frequently gave smaller rations to Black households. Class Discussion: Compare Source C with Source B: how did race reshape experiences of rural poverty?",
+        "Source D": "Photographer Dorothea Lange documented migrant camps to spur federal relief. Class Discussion: Why did photographs like Source D shift public support towards stronger government action?",
+        "Source E": "Industrial cities like Detroit and Cleveland saw joblessness exceed forty per cent. Class Discussion: Which figure do you think frightened ordinary citizens most: job losses or bank closures?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "Focus 3.3: Hoover’s rugged individualism, voluntary relief, and too-little-too-late actions; Reconstruction Finance Corporation, Hoover Dam, and Smoot-Hawley tariff backlash; Bonus Army march (1932), MacArthur crackdown, and FDR’s landslide victory. (Cambridge IGCSE 0470/0977 Depth Study D — Zero SPaG marks)",
+      "discussion_question": "Why did President Hoover’s response fail to stop the Depression or save him in 1932?",
+      "discussion_guidance": "Assess Hoover’s response to the Depression, the Bonus Army crackdown, and why FDR won a landslide in 1932. Spec Anchor: Focus 3.3: Hoover’s rugged individualism, voluntary relief, and too-little-too-late actions; Reconstruction Finance Corporation, Hoover Dam, and Smoot-Hawley tariff backlash; Bonus Army march (1932), MacArthur crackdown, and FDR’s landslide victory.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did President Hoover’s response fail to stop the Depression or save him in 1932?",
+      "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
+      "source_context": {
+        "Source A": "Hoover believed Congress should protect balanced budgets rather than borrow heavily for welfare. Class Discussion: Compare Hoover’s stance with modern government responses to economic crises.",
+        "Source B": "Many newspapers printed dramatic photographs of burning veteran tents against the Capitol dome. Class Discussion: Why did General MacArthur push past Hoover’s direct order to stop at the river bridge?",
+        "Source C": "Global trade fell dramatically between 1929 and 1933 after foreign nations struck back. Class Discussion: Why might politicians back high tariffs even when economists warn against them?",
+        "Source D": "Roosevelt’s campaign song was “Happy Days Are Here Again.” Class Discussion: Did voters pick FDR for a fixed blueprint or simply because they rejected Hoover?",
+        "Source E": "Democratic critics accused Hoover of rescuing boardrooms while ignoring breadlines. Class Discussion: Was Hoover’s RFC completely worthless, or simply mis-timed and poorly explained?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "Focus 4.1: FDR’s fireside chats, Bank Holiday, Emergency Banking Act, and restored trust; Alphabet Agencies: CCC, AAA, NRA, PWA, and Tennessee Valley Authority (TVA); Relief, recovery, and reform aims helping millions find temporary work. (Cambridge IGCSE 0470/0977 Depth Study D — Zero SPaG marks)",
+      "discussion_question": "How did Roosevelt’s Hundred Days and First New Deal restore hope in 1933?",
+      "discussion_guidance": "Explain how FDR’s Hundred Days, banking laws, and Alphabet Agencies delivered relief, recovery, and reform. Spec Anchor: Focus 4.1: FDR’s fireside chats, Bank Holiday, Emergency Banking Act, and restored trust; Alphabet Agencies: CCC, AAA, NRA, PWA, and Tennessee Valley Authority (TVA); Relief, recovery, and reform aims helping millions find temporary work.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did Roosevelt’s Hundred Days and First New Deal restore hope in 1933?",
+      "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
+      "source_context": {
+        "Source A": "Over sixty million Americans listened around living-room radios. Class Discussion: How did radio transform the link between US presidents and ordinary citizens?",
+        "Source B": "Most CCC camps remained racially segregated despite enrolling over 250,000 Black youths. Class Discussion: Why did critics call the CCC one of the most popular New Deal agencies?",
+        "Source C": "Some small employers complained codes favoured wealthy big corporations. Class Discussion: Why did many firms drop Blue Eagle badges once enforcement weakened?",
+        "Source D": "Roughly 200,000 tenant farmers lost cabins and plots during the 1930s. Class Discussion: Should historians judge the AAA a success because farm prices doubled?",
+        "Source E": "Before the TVA, nine out of ten rural homes in the valley had zero electricity. Class Discussion: Compare Source E with Source D: why did New Deal results vary so sharply by region?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "Focus 4.2: WPA, Wagner Act trade-union rights, and 1935 Social Security Act pensions; Opposition from Republicans, big business, Huey Long, and Father Coughlin; Supreme Court clashes, Schechter case, and FDR’s failed court-packing plan. (Cambridge IGCSE 0470/0977 Depth Study D — Zero SPaG marks)",
+      "discussion_question": "Why did the Second New Deal trigger fierce opposition from business, demagogues, and the Supreme Court?",
+      "discussion_guidance": "Explain the Second New Deal reforms and analyse opposition from critics, big business, and the Supreme Court. Spec Anchor: Focus 4.2: WPA, Wagner Act trade-union rights, and 1935 Social Security Act pensions; Opposition from Republicans, big business, Huey Long, and Father Coughlin; Supreme Court clashes, Schechter case, and FDR’s failed court-packing plan.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did the Second New Deal trigger fierce opposition from business, demagogues, and the Supreme Court?",
+      "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
+      "source_context": {
+        "Source A": "Over seven million Americans joined Share Our Wealth clubs before Long’s assassination. Class Discussion: Were Long’s proposals realistic mathematics or brilliant populist slogans?",
+        "Source B": "Despite Liberty League attacks, FDR swept 46 of 48 states in November 1936. Class Discussion: Could any part of the business critique about federal debt still carry merit?",
+        "Source C": "The Schechter brothers ran a tiny Brooklyn poultry business accused of selling an unhealthy chicken. Class Discussion: Why did a unanimous 9–0 ruling undercut FDR’s later complaint about “old conservative judges”?",
+        "Source D": "Crucial gaps persisted: domestic workers and farm labourers—disproportionately Black and female—were excluded initially. Class Discussion: Why did Southern Democrats insist farmhands and maids stay outside early Social Security?",
+        "Source E": "After 44 days, General Motors recognised the United Auto Workers—spurring union rolls past eight million. Class Discussion: Compare Source E with Source B: why did bosses and workers see the same Wagner Act so differently?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "Focus 4.3: Job gains versus ongoing unemployment, 1937 recession, and slow farm recovery; Mixed impact on women, African Americans, Native Americans, and industrial unions; Lend-Lease, war production, and Second World War finally ending the Depression. (Cambridge IGCSE 0470/0977 Depth Study D — Zero SPaG marks)",
+      "discussion_question": "How successful was the New Deal before war production ended the Depression in 1941?",
+      "discussion_guidance": "Evaluate the overall success and limits of the New Deal alongside the decisive impact of Lend-Lease and war production up to 1941. Spec Anchor: Focus 4.3: Job gains versus ongoing unemployment, 1937 recession, and slow farm recovery; Mixed impact on women, African Americans, Native Americans, and industrial unions; Lend-Lease, war production, and Second World War finally ending the Depression.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How successful was the New Deal before war production ended the Depression in 1941?",
+      "safeguarding_impartiality": "Teach Jim Crow segregation, lynching, the revived KKK, antisemitic rhetoric (Father Coughlin), and Depression poverty with solemn historical dignity and authentic marginalised voices.",
+      "source_context": {
+        "Source A": "Over seventy per cent of northern Black voters backed FDR by 1936. Class Discussion: Were Black voters praising full equality or choosing the lesser of two evils?",
+        "Source B": "Women gained roughly 25 per cent of WPA clerical roles yet few top building positions. Class Discussion: Contrast Source B with Frances Perkins’s seat in the Cabinet: which reflects daily life better?",
+        "Source C": "Roughly two-thirds of tribes voted to accept the Act; several, including the Navajo, voted no over herd reductions. Class Discussion: Why did stopping land loss matter so deeply to tribal survival?",
+        "Source D": "The 1937 recession briefly reversed four years of steady job recovery. Class Discussion: Why does historians’ verdict depend on whether you judge “relief” or “full recovery”?",
+        "Source E": "Congress passed the Lend-Lease Act less than three months later in March 1941. Class Discussion: Could Roosevelt have spent as massively on peacetime relief as Congress allowed for war?"
+      }
+    }
+  }
+}

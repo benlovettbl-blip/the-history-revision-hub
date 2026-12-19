@@ -222,7 +222,7 @@ function getYearStageBadge(unitId) {
   )
     return 'Key Stage 3';
   if (
-    /^(?:aqa|ocr|edexcel|eduqas|igcse|gcse)_/i.test(id) ||
+    /^(?:aqa|ocr|cie|edexcel|eduqas|igcse|gcse)_/i.test(id) ||
     [
       'crime_punishment',
       'edexcel_medicine',

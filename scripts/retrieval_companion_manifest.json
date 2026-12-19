@@ -331,6 +331,111 @@
       "minQuestionPt": 9.8,
       "minAnswerPt": 9.8
     },
+    "cie_20c_core": {
+      "unit": "cie_20c_core",
+      "variant": "main",
+      "stage": "gcse",
+      "title": "The Twentieth Century: International Relations since 1919",
+      "pdf": "pdfs/cie_20c_core_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/cie_20c_core_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/cie_20c_core/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/cie_20c_core/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
+      "lessons": 12,
+      "questions": 142,
+      "throwbacks": 22,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
+    },
+    "cie_germany": {
+      "unit": "cie_germany",
+      "variant": "main",
+      "stage": "gcse",
+      "title": "Germany, 1918–45",
+      "pdf": "pdfs/cie_germany_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/cie_germany_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/cie_germany/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/cie_germany/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
+      "lessons": 12,
+      "questions": 142,
+      "throwbacks": 22,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
+    },
+    "cie_russia": {
+      "unit": "cie_russia",
+      "variant": "main",
+      "stage": "gcse",
+      "title": "Russia, 1905–41",
+      "pdf": "pdfs/cie_russia_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/cie_russia_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/cie_russia/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/cie_russia/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
+      "lessons": 12,
+      "questions": 142,
+      "throwbacks": 22,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
+    },
+    "cie_usa": {
+      "unit": "cie_usa",
+      "variant": "main",
+      "stage": "gcse",
+      "title": "The United States, 1919–41",
+      "pdf": "pdfs/cie_usa_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/cie_usa_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/cie_usa/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/cie_usa/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
+      "lessons": 12,
+      "questions": 142,
+      "throwbacks": 22,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
+    },
+    "cie_ww1": {
+      "unit": "cie_ww1",
+      "variant": "main",
+      "stage": "gcse",
+      "title": "The First World War, 1914–18",
+      "pdf": "pdfs/cie_ww1_retrieval_companion.pdf",
+      "answerKeyPdf": "pdfs/cie_ww1_retrieval_answer_key.pdf",
+      "html": [
+        "public/units/cie_ww1/quiz_pack.html"
+      ],
+      "answerKeyWebHtml": "public/units/cie_ww1/retrieval_answers.html",
+      "pages": 16,
+      "answerKeyPages": 6,
+      "lessons": 12,
+      "questions": 142,
+      "throwbacks": 22,
+      "schemaQuestions": 0,
+      "answerBankLessonsPerPage": 2,
+      "minQuestionPt": 10.4,
+      "minAnswerPt": 9.8
+    },
     "cme_new": {
       "unit": "cme_new",
       "variant": "main",
@@ -1373,5 +1478,5 @@
       "minAnswerPt": 9.8
     }
   },
-  "generatedAt": "2026-12-16T13:36:01.754Z"
+  "generatedAt": "2026-12-19T13:43:13.655Z"
 }

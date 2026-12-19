@@ -1,0 +1,423 @@
+{
+  "unitId": "cie_germany",
+  "optionCode": "0470/0977 Depth Study B",
+  "paperLabel": "Paper 1 Sec B (20m: 4/6/10m) & Paper 4 (40m: 15m Account + 25m Discussion) • Zero SPaG",
+  "courseTitle": "Germany, 1918–45",
+  "examDateBoundary": "1918–1945 (Syllabus 2027–2029)",
+  "disclaimer": "Independent educational resource aligned to Cambridge IGCSE History (0470/0977) — not endorsed by Cambridge International Education.",
+  "nonExaminedContextNote": "Zero SPaG marks are awarded on Cambridge IGCSE History (0470/0977) Papers 1, 2, or 4.",
+  "rescueTop10": [
+    {
+      "year": "1918",
+      "event": "Kiel Mutiny & Armistice",
+      "significance": "Kaiser abdicated 9 Nov; Ebert signed Armistice 11 Nov amid stab-in-the-back myth."
+    },
+    {
+      "year": "1919",
+      "event": "Weimar Constitution & Versailles",
+      "significance": "Proportional voting + Article 48; Diktat, Art. 231, £6.6bn reparations."
+    },
+    {
+      "year": "1923",
+      "event": "Ruhr Crisis & Hyperinflation",
+      "significance": "Passive resistance & printing money wiped out middle-class savings."
+    },
+    {
+      "year": "1924–29",
+      "event": "Stresemann’s Recovery",
+      "significance": "Rentenmark, Dawes Plan, Locarno, League entry (1926), Young Plan."
+    },
+    {
+      "year": "1929–32",
+      "event": "Great Depression",
+      "significance": "Recalled US loans left 6 million unemployed; Nazis hit 230 seats (July 1932)."
+    },
+    {
+      "year": "Jan 1933",
+      "event": "Hitler Appointed Chancellor",
+      "significance": "Von Papen’s backstairs intrigue won Hindenburg’s approval legally."
+    },
+    {
+      "year": "1933–34",
+      "event": "Enabling Act & Long Knives",
+      "significance": "Gleichschaltung crushed rivals; Röhm purged; personal Führer oath Aug 1934."
+    },
+    {
+      "year": "1935–38",
+      "event": "Nuremberg Laws & Kristallnacht",
+      "significance": "Escalating antisemitism from stripped citizenship to violence & camps."
+    },
+    {
+      "year": "1942–44",
+      "event": "Wannsee & Total War",
+      "significance": "Final Solution murdered 6 million Jews; Speer & 7m+ forced labourers ran war economy."
+    },
+    {
+      "year": "May 1945",
+      "event": "Defeat & Collapse",
+      "significance": "Hamburg/Dresden bombing, Hitler dead 30 Apr, unconditional surrender 8 May 1945."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt-1",
+      "number": 1,
+      "title": "Focus 1: Was the Weimar Republic doomed from the start? (1918–1929)",
+      "dateFence": "1918–1929",
+      "outsideFenceWarning": "Keep answers strictly inside 1918–1929. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f1_1",
+          "code": "1.1",
+          "title": "Defeat in 1918, German Revolution & Weimar Constitution",
+          "dateFence": "1918–1929",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "f1_1_a1",
+              "title": "Impact of the First World War, naval blockade, Kiel Muti",
+              "detail": "Impact of the First World War, naval blockade, Kiel Mutiny, abdication of Kaiser Wilhelm II, and the Armistice"
+            },
+            {
+              "id": "f1_1_a2",
+              "title": "Friedrich Ebert, stab-in-the-back myth (Dolchstoßlegende",
+              "detail": "Friedrich Ebert, stab-in-the-back myth (Dolchstoßlegende), and the new republic"
+            },
+            {
+              "id": "f1_1_a3",
+              "title": "Weimar Constitution: President, Article 48, proportional",
+              "detail": "Weimar Constitution: President, Article 48, proportional representation, Reichstag, and coalition governments"
+            }
+          ]
+        },
+        {
+          "id": "f1_2",
+          "code": "1.2",
+          "title": "Versailles, Uprisings, Ruhr Crisis & Hyperinflation (1919–1923)",
+          "dateFence": "1918–1929",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            1
+          ],
+          "anchors": [
+            {
+              "id": "f1_2_a1",
+              "title": "Terms and impact of the Treaty of Versailles: Diktat, wa",
+              "detail": "Terms and impact of the Treaty of Versailles: Diktat, war guilt, reparations, and territorial losses"
+            },
+            {
+              "id": "f1_2_a2",
+              "title": "Left- and right-wing threats: Spartacist Uprising, Freik",
+              "detail": "Left- and right-wing threats: Spartacist Uprising, Freikorps, Kapp Putsch, and political assassinations"
+            },
+            {
+              "id": "f1_2_a3",
+              "title": "1923 occupation of the Ruhr, passive resistance, and hyp",
+              "detail": "1923 occupation of the Ruhr, passive resistance, and hyperinflation"
+            }
+          ]
+        },
+        {
+          "id": "f1_3",
+          "code": "1.3",
+          "title": "Stresemann’s Recovery, Foreign Policy & Weimar Culture (1923–1929)",
+          "dateFence": "1918–1929",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "f1_3_a1",
+              "title": "Gustav Stresemann, Rentenmark, Dawes Plan, and Young Pla",
+              "detail": "Gustav Stresemann, Rentenmark, Dawes Plan, and Young Plan economic recovery"
+            },
+            {
+              "id": "f1_3_a2",
+              "title": "Locarno Pact, League of Nations membership, Kellogg-Bria",
+              "detail": "Locarno Pact, League of Nations membership, Kellogg-Briand Pact, and foreign loans"
+            },
+            {
+              "id": "f1_3_a3",
+              "title": "Golden twenties Weimar culture, Bauhaus, cinema, nightli",
+              "detail": "Golden twenties Weimar culture, Bauhaus, cinema, nightlife, and underlying weaknesses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-2",
+      "number": 2,
+      "title": "Focus 2: Why was Hitler able to dominate Germany by 1934? (1919–1934)",
+      "dateFence": "1919–1934",
+      "outsideFenceWarning": "Keep answers strictly inside 1919–1934. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f2_1",
+          "code": "2.1",
+          "title": "Early Nazi Party, Munich Putsch & Lean Years (1919–1929)",
+          "dateFence": "1919–1934",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            3
+          ],
+          "anchors": [
+            {
+              "id": "f2_1_a1",
+              "title": "Origins of the German Workers’ Party (DAP) and NSDAP, Ad",
+              "detail": "Origins of the German Workers’ Party (DAP) and NSDAP, Adolf Hitler, and the 25-Point Programme"
+            },
+            {
+              "id": "f2_1_a2",
+              "title": "Formation of the SA, the November 1923 Munich Putsch, tr",
+              "detail": "Formation of the SA, the November 1923 Munich Putsch, trial, and Mein Kampf"
+            },
+            {
+              "id": "f2_1_a3",
+              "title": "Reorganisation during the lean years, Bamberg Conference",
+              "detail": "Reorganisation during the lean years, Bamberg Conference, SS creation, and low 1928 vote"
+            }
+          ]
+        },
+        {
+          "id": "f2_2",
+          "code": "2.2",
+          "title": "Great Depression, Propaganda & Rise to Chancellor (1929–1933)",
+          "dateFence": "1919–1934",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "f2_2_a1",
+              "title": "Wall Street Crash, recall of US loans, six million unemp",
+              "detail": "Wall Street Crash, recall of US loans, six million unemployed, and collapse of coalitions"
+            },
+            {
+              "id": "f2_2_a2",
+              "title": "Joseph Goebbels, Nazi propaganda, Hitler’s oratory, SA v",
+              "detail": "Joseph Goebbels, Nazi propaganda, Hitler’s oratory, SA violence, and fear of communism"
+            },
+            {
+              "id": "f2_2_a3",
+              "title": "Brüning, von Papen, von Schleicher, Hindenburg, backstai",
+              "detail": "Brüning, von Papen, von Schleicher, Hindenburg, backstairs intrigue, and January 1933 appointment"
+            }
+          ]
+        },
+        {
+          "id": "f2_3",
+          "code": "2.3",
+          "title": "Consolidation of Dictatorship (1933–1934)",
+          "dateFence": "1919–1934",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            5
+          ],
+          "anchors": [
+            {
+              "id": "f2_3_a1",
+              "title": "Reichstag Fire, emergency decree, March 1933 election, a",
+              "detail": "Reichstag Fire, emergency decree, March 1933 election, and the Enabling Act"
+            },
+            {
+              "id": "f2_3_a2",
+              "title": "Gleichschaltung: banning trade unions, banning political",
+              "detail": "Gleichschaltung: banning trade unions, banning political parties, and ending local parliaments"
+            },
+            {
+              "id": "f2_3_a3",
+              "title": "Night of the Long Knives against Ernst Röhm and the SA, ",
+              "detail": "Night of the Long Knives against Ernst Röhm and the SA, death of Hindenburg, and oath as Führer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-3",
+      "number": 3,
+      "title": "Focus 3: How effectively did the Nazis control Germany, 1933–45?",
+      "dateFence": "1933–1945",
+      "outsideFenceWarning": "Keep answers strictly inside 1933–1945. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f3_1",
+          "code": "3.1",
+          "title": "The Police State, Courts & Churches",
+          "dateFence": "1933–1945",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            6
+          ],
+          "anchors": [
+            {
+              "id": "f3_1_a1",
+              "title": "Heinrich Himmler, the SS, Gestapo secret police, block w",
+              "detail": "Heinrich Himmler, the SS, Gestapo secret police, block wardens, and informers"
+            },
+            {
+              "id": "f3_1_a2",
+              "title": "Concentration camps such as Dachau, People’s Court, and ",
+              "detail": "Concentration camps such as Dachau, People’s Court, and Roland Freisler"
+            },
+            {
+              "id": "f3_1_a3",
+              "title": "Concordat with the Catholic Church, Reich Church, Confes",
+              "detail": "Concordat with the Catholic Church, Reich Church, Confessional Church, and Martin Niemöller"
+            }
+          ]
+        },
+        {
+          "id": "f3_2",
+          "code": "3.2",
+          "title": "Propaganda, Censorship & Persecution of Jews and Minorities",
+          "dateFence": "1933–1945",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "f3_2_a1",
+              "title": "Joseph Goebbels, Ministry of Enlightenment and Propagand",
+              "detail": "Joseph Goebbels, Ministry of Enlightenment and Propaganda, rallies, radio, press, and book burnings"
+            },
+            {
+              "id": "f3_2_a2",
+              "title": "Escalation of antisemitism: 1933 boycott, 1935 Nuremberg",
+              "detail": "Escalation of antisemitism: 1933 boycott, 1935 Nuremberg Laws, and Kristallnacht (November 1938)"
+            },
+            {
+              "id": "f3_2_a3",
+              "title": "Persecution of Roma, disabled people, homosexuals, and t",
+              "detail": "Persecution of Roma, disabled people, homosexuals, and the Holocaust (Final Solution)"
+            }
+          ]
+        },
+        {
+          "id": "f3_3",
+          "code": "3.3",
+          "title": "Opposition, Non-Conformity & Resistance (1933–1945)",
+          "dateFence": "1933–1945",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            8
+          ],
+          "anchors": [
+            {
+              "id": "f3_3_a1",
+              "title": "Youth opposition: Edelweiss Pirates, Swing Youth, and pa",
+              "detail": "Youth opposition: Edelweiss Pirates, Swing Youth, and passive non-conformity"
+            },
+            {
+              "id": "f3_3_a2",
+              "title": "Moral and student resistance: Bishop Galen, Dietrich Bon",
+              "detail": "Moral and student resistance: Bishop Galen, Dietrich Bonhoeffer, Sophie Scholl, and the White Rose"
+            },
+            {
+              "id": "f3_3_a3",
+              "title": "Military resistance: Kreisau Circle, Claus von Stauffenb",
+              "detail": "Military resistance: Kreisau Circle, Claus von Stauffenberg, and the July 1944 Bomb Plot"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-4",
+      "number": 4,
+      "title": "Focus 4: What was it like to live in Nazi Germany? (1933–1945)",
+      "dateFence": "1933–1945",
+      "outsideFenceWarning": "Keep answers strictly inside 1933–1945. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f4_1",
+          "code": "4.1",
+          "title": "Youth, Hitler Youth & Nazi Education",
+          "dateFence": "1933–1945",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "f4_1_a1",
+              "title": "Hitler Youth (HJ), League of German Maidens (BDM), indoc",
+              "detail": "Hitler Youth (HJ), League of German Maidens (BDM), indoctrination, and 1939 compulsion"
+            },
+            {
+              "id": "f4_1_a2",
+              "title": "School curriculum control: eugenics, Nazi history, mathe",
+              "detail": "School curriculum control: eugenics, Nazi history, mathematics, and physical fitness"
+            },
+            {
+              "id": "f4_1_a3",
+              "title": "Teachers’ League, Adolf Hitler Schools, and tensions bet",
+              "detail": "Teachers’ League, Adolf Hitler Schools, and tensions between enthusiasm and resentment"
+            }
+          ]
+        },
+        {
+          "id": "f4_2",
+          "code": "4.2",
+          "title": "Women, Workers & Living Standards (1933–1939)",
+          "dateFence": "1933–1945",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            10
+          ],
+          "anchors": [
+            {
+              "id": "f4_2_a1",
+              "title": "Policies towards women: Kinder, Küche, Kirche, marriage ",
+              "detail": "Policies towards women: Kinder, Küche, Kirche, marriage loans, Mother’s Cross, and labour shortages"
+            },
+            {
+              "id": "f4_2_a2",
+              "title": "Reducing unemployment: RAD, autobahns, conscription, rea",
+              "detail": "Reducing unemployment: RAD, autobahns, conscription, rearmament, and invisible unemployment"
+            },
+            {
+              "id": "f4_2_a3",
+              "title": "German Labour Front (DAF), Strength Through Joy (KdF), B",
+              "detail": "German Labour Front (DAF), Strength Through Joy (KdF), Beauty of Labour, and wages versus prices"
+            }
+          ]
+        },
+        {
+          "id": "f4_3",
+          "code": "4.3",
+          "title": "Impact of the Second World War (1939–1945)",
+          "dateFence": "1933–1945",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            11
+          ],
+          "anchors": [
+            {
+              "id": "f4_3_a1",
+              "title": "Rationing, shortages, black market, evacuations, and shi",
+              "detail": "Rationing, shortages, black market, evacuations, and shifting wartime civilian morale"
+            },
+            {
+              "id": "f4_3_a2",
+              "title": "Albert Speer, Total War mobilisation, women in war facto",
+              "detail": "Albert Speer, Total War mobilisation, women in war factories, and forced foreign labour"
+            },
+            {
+              "id": "f4_3_a3",
+              "title": "Allied area bombing (Hamburg, Dresden), final defeat, an",
+              "detail": "Allied area bombing (Hamburg, Dresden), final defeat, and collapse in May 1945"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

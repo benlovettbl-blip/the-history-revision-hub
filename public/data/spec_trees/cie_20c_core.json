@@ -1,0 +1,401 @@
+{
+  "unitId": "cie_20c_core",
+  "optionCode": "0470/0977 Option B",
+  "paperLabel": "Paper 1 Core (60m) & Paper 2 Document Questions (40m)",
+  "courseTitle": "The Twentieth Century: International Relations since 1919",
+  "examDateBoundary": "1919–c.1989 (2027–2029 Cycle)",
+  "disclaimer": "Cambridge IGCSE is a registered trademark of Cambridge University Press & Assessment. Independent commercial educational resource authored by HistoryStep — not endorsed by Cambridge International Education.",
+  "nonExaminedContextNote": "Zero SPaG marks are awarded on Cambridge IGCSE History (0470/0977) Papers 1, 2, or 4.",
+  "rescueTop10": [
+    {
+      "year": "1919",
+      "event": "Treaty of Versailles",
+      "significance": "Article 231 War Guilt, reparations, land losses & military limits."
+    },
+    {
+      "year": "1923",
+      "event": "Ruhr Crisis & Corfu",
+      "significance": "Hyperinflation weakened Weimar; Mussolini exposed League limits."
+    },
+    {
+      "year": "1931–33",
+      "event": "Manchurian Crisis",
+      "significance": "Slow Lytton Report and no sanctions proved League weakness."
+    },
+    {
+      "year": "1935–36",
+      "event": "Abyssinia & Rhineland",
+      "significance": "Hoare-Laval betrayal and unopposed remilitarisation."
+    },
+    {
+      "year": "1938",
+      "event": "Anschluss & Munich",
+      "significance": "Hitler absorbed Austria and the Sudetenland without war."
+    },
+    {
+      "year": "1939",
+      "event": "Nazi–Soviet Pact",
+      "significance": "Cleared Hitler’s invasion of Poland on 1 September 1939."
+    },
+    {
+      "year": "1945",
+      "event": "Yalta & Potsdam",
+      "significance": "Wartime unity fractured over Poland and the atomic bomb."
+    },
+    {
+      "year": "1948–49",
+      "event": "Berlin Airlift & NATO",
+      "significance": "Permanently divided Germany into FRG and GDR."
+    },
+    {
+      "year": "1962",
+      "event": "Cuban Missile Crisis",
+      "significance": "Closest superpower approach to nuclear war; hotline created."
+    },
+    {
+      "year": "1989",
+      "event": "Fall of the Berlin Wall",
+      "significance": "Solidarity, Gorbachev’s Sinatra Doctrine & peaceful revolutions."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt-1",
+      "number": 1,
+      "title": "Topic 1: Was the Treaty of Versailles fair?",
+      "dateFence": "1919–1936",
+      "outsideFenceWarning": "Keep Paper 1 answers tightly within the dates asked in the question. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "kt1_1",
+          "code": "1.1",
+          "title": "Motives of the Big Three and terms of the Treaty of Versailles",
+          "dateFence": "1919–1936",
+          "outsideFenceTrap": "Focus on causal explanation and balanced evaluation rather than generic narrative.",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "kt1_1_a1",
+              "title": "Aims and motives of Woodrow Wilson, Georges Clemenceau, ",
+              "detail": "Aims and motives of Woodrow Wilson, Georges Clemenceau, and David Lloyd George at the Paris Peace Conference"
+            },
+            {
+              "id": "kt1_1_a2",
+              "title": "Compromises and why the victors did not get everything t",
+              "detail": "Compromises and why the victors did not get everything they wanted"
+            },
+            {
+              "id": "kt1_1_a3",
+              "title": "Main terms of the Treaty of Versailles: territorial loss",
+              "detail": "Main terms of the Treaty of Versailles: territorial losses, military limits, reparations, and War Guilt"
+            }
+          ]
+        },
+        {
+          "id": "kt1_2",
+          "code": "1.2",
+          "title": "Impact on Germany to 1923 and fairness of the Treaty",
+          "dateFence": "1919–1936",
+          "outsideFenceTrap": "Focus on causal explanation and balanced evaluation rather than generic narrative.",
+          "linkedLessonIndices": [
+            1
+          ],
+          "anchors": [
+            {
+              "id": "kt1_2_a1",
+              "title": "Political, economic, and social impact on Germany and th",
+              "detail": "Political, economic, and social impact on Germany and the Weimar Republic to 1923, including the Ruhr crisis and hyperinflation"
+            },
+            {
+              "id": "kt1_2_a2",
+              "title": "Contemporary reactions and arguments over whether the Tr",
+              "detail": "Contemporary reactions and arguments over whether the Treaty of Versailles could be justified"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-2",
+      "number": 2,
+      "title": "Topic 2: To what extent was the League of Nations a success?",
+      "dateFence": "1919–1936",
+      "outsideFenceWarning": "Keep Paper 1 answers tightly within the dates asked in the question. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "kt2_1",
+          "code": "2.1",
+          "title": "League structure, 1920s peacekeeping, and humanitarian work",
+          "dateFence": "1919–1936",
+          "outsideFenceTrap": "Focus on causal explanation and balanced evaluation rather than generic narrative.",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "kt2_1_a1",
+              "title": "Organisation, membership, and weaknesses of the League o",
+              "detail": "Organisation, membership, and weaknesses of the League of Nations, including the absence of the USA"
+            },
+            {
+              "id": "kt2_1_a2",
+              "title": "Peacekeeping in the 1920s: Vilna, Aaland Islands, Corfu,",
+              "detail": "Peacekeeping in the 1920s: Vilna, Aaland Islands, Corfu, and Bulgaria"
+            },
+            {
+              "id": "kt2_1_a3",
+              "title": "Humanitarian work on refugees, health, working condition",
+              "detail": "Humanitarian work on refugees, health, working conditions, and slavery"
+            }
+          ]
+        },
+        {
+          "id": "kt2_2",
+          "code": "2.2",
+          "title": "The Great Depression, Manchuria, and Abyssinia",
+          "dateFence": "1919–1936",
+          "outsideFenceTrap": "Focus on causal explanation and balanced evaluation rather than generic narrative.",
+          "linkedLessonIndices": [
+            3
+          ],
+          "anchors": [
+            {
+              "id": "kt2_2_a1",
+              "title": "Impact of the Great Depression on the League of Nations ",
+              "detail": "Impact of the Great Depression on the League of Nations in the 1930s"
+            },
+            {
+              "id": "kt2_2_a2",
+              "title": "Causes, events, and consequences of the Manchurian crisi",
+              "detail": "Causes, events, and consequences of the Manchurian crisis (1931–33) and the Abyssinian crisis (1935–36), including the Hoare-Laval Pact"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-3",
+      "number": 3,
+      "title": "Topic 3: How far was Hitler’s foreign policy to blame for the outbreak of war in Europe in 1939?",
+      "dateFence": "1933–1949",
+      "outsideFenceWarning": "Keep Paper 1 answers tightly within the dates asked in the question. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "kt3_1",
+          "code": "3.1",
+          "title": "Hitler’s aims, rearmament, Rhineland, and Anschluss",
+          "dateFence": "1933–1949",
+          "outsideFenceTrap": "Focus on causal explanation and balanced evaluation rather than generic narrative.",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "kt3_1_a1",
+              "title": "Long-term consequences of the Treaty of Versailles and f",
+              "detail": "Long-term consequences of the Treaty of Versailles and failures of the League of Nations"
+            },
+            {
+              "id": "kt3_1_a2",
+              "title": "Hitler’s foreign policy aims: overturning Versailles, Le",
+              "detail": "Hitler’s foreign policy aims: overturning Versailles, Lebensraum, uniting Germans, and ending communism"
+            },
+            {
+              "id": "kt3_1_a3",
+              "title": "Rearmament, the Saar plebiscite, remilitarisation of the",
+              "detail": "Rearmament, the Saar plebiscite, remilitarisation of the Rhineland, and Anschluss with Austria (Austrian plebiscite)"
+            }
+          ]
+        },
+        {
+          "id": "kt3_2",
+          "code": "3.2",
+          "title": "Appeasement, Munich, Nazi–Soviet Pact, and outbreak of war",
+          "dateFence": "1933–1949",
+          "outsideFenceTrap": "Focus on causal explanation and balanced evaluation rather than generic narrative.",
+          "linkedLessonIndices": [
+            5
+          ],
+          "anchors": [
+            {
+              "id": "kt3_2_a1",
+              "title": "Sudetenland crisis, Munich Agreement, and arguments for ",
+              "detail": "Sudetenland crisis, Munich Agreement, and arguments for and against appeasement"
+            },
+            {
+              "id": "kt3_2_a2",
+              "title": "Invasion of Czechoslovakia (1939), Nazi–Soviet Pact (Hit",
+              "detail": "Invasion of Czechoslovakia (1939), Nazi–Soviet Pact (Hitler and Stalin), invasion of Poland, and British and French declarations of war"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-4",
+      "number": 4,
+      "title": "Topic 4: Who was to blame for the Cold War?",
+      "dateFence": "1933–1949",
+      "outsideFenceWarning": "Keep Paper 1 answers tightly within the dates asked in the question. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "kt4_1",
+          "code": "4.1",
+          "title": "Wartime conferences and Soviet control of Eastern Europe",
+          "dateFence": "1933–1949",
+          "outsideFenceTrap": "Focus on causal explanation and balanced evaluation rather than generic narrative.",
+          "linkedLessonIndices": [
+            6
+          ],
+          "anchors": [
+            {
+              "id": "kt4_1_a1",
+              "title": "Breakdown of the US–Soviet alliance across the Tehran, Y",
+              "detail": "Breakdown of the US–Soviet alliance across the Tehran, Yalta, and Potsdam conferences"
+            },
+            {
+              "id": "kt4_1_a2",
+              "title": "Soviet expansion in Eastern Europe, satellite states, an",
+              "detail": "Soviet expansion in Eastern Europe, satellite states, and the Iron Curtain"
+            }
+          ]
+        },
+        {
+          "id": "kt4_2",
+          "code": "4.2",
+          "title": "US containment, Berlin Blockade, and Cold War blame",
+          "dateFence": "1933–1949",
+          "outsideFenceTrap": "Focus on causal explanation and balanced evaluation rather than generic narrative.",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "kt4_2_a1",
+              "title": "US reaction to Soviet expansion: containment, the Truman",
+              "detail": "US reaction to Soviet expansion: containment, the Truman Doctrine, and the Marshall Plan"
+            },
+            {
+              "id": "kt4_2_a2",
+              "title": "Berlin Blockade and Airlift (1948–49), division of Germa",
+              "detail": "Berlin Blockade and Airlift (1948–49), division of Germany, NATO, and the Warsaw Pact"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-5",
+      "number": 5,
+      "title": "Topic 5: How effectively did the United States contain the spread of communism?",
+      "dateFence": "1948–c.1989",
+      "outsideFenceWarning": "Keep Paper 1 answers tightly within the dates asked in the question. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "kt5_1",
+          "code": "5.1",
+          "title": "Korea (1950–53) and the Cuban Missile Crisis (1959–62)",
+          "dateFence": "1948–c.1989",
+          "outsideFenceTrap": "Focus on causal explanation and balanced evaluation rather than generic narrative.",
+          "linkedLessonIndices": [
+            8
+          ],
+          "anchors": [
+            {
+              "id": "kt5_1_a1",
+              "title": "Korea (1950–53): North Korean invasion, US and UN interv",
+              "detail": "Korea (1950–53): North Korean invasion, US and UN intervention, MacArthur, and outcome"
+            },
+            {
+              "id": "kt5_1_a2",
+              "title": "Cuba (1959–62): Castro, Bay of Pigs, Soviet missiles, Ke",
+              "detail": "Cuba (1959–62): Castro, Bay of Pigs, Soviet missiles, Kennedy’s blockade, and aftermath"
+            }
+          ]
+        },
+        {
+          "id": "kt5_2",
+          "code": "5.2",
+          "title": "American involvement in the Vietnam War (1955–75)",
+          "dateFence": "1948–c.1989",
+          "outsideFenceTrap": "Focus on causal explanation and balanced evaluation rather than generic narrative.",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "kt5_2_a1",
+              "title": "Reasons for US involvement in Vietnam, including the dom",
+              "detail": "Reasons for US involvement in Vietnam, including the domino theory"
+            },
+            {
+              "id": "kt5_2_a2",
+              "title": "Vietcong guerrilla warfare tactics against US technology",
+              "detail": "Vietcong guerrilla warfare tactics against US technology, growing opposition in the USA, and reasons for withdrawal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-6",
+      "number": 6,
+      "title": "Topic 6: How secure was the USSR’s control over Eastern Europe, 1948–c.1989?",
+      "dateFence": "1948–c.1989",
+      "outsideFenceWarning": "Keep Paper 1 answers tightly within the dates asked in the question. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "kt6_1",
+          "code": "6.1",
+          "title": "Hungary (1956), the Berlin Wall (1961), and Czechoslovakia (1968)",
+          "dateFence": "1948–c.1989",
+          "outsideFenceTrap": "Focus on causal explanation and balanced evaluation rather than generic narrative.",
+          "linkedLessonIndices": [
+            10
+          ],
+          "anchors": [
+            {
+              "id": "kt6_1_a1",
+              "title": "Opposition in Hungary (1956) under Imre Nagy, Soviet inv",
+              "detail": "Opposition in Hungary (1956) under Imre Nagy, Soviet invasion, and comparison with Czechoslovakia (1968)"
+            },
+            {
+              "id": "kt6_1_a2",
+              "title": "Refugee crisis and construction of the Berlin Wall (1961",
+              "detail": "Refugee crisis and construction of the Berlin Wall (1961)"
+            },
+            {
+              "id": "kt6_1_a3",
+              "title": "Alexander Dubcek, the Prague Spring (1968), Brezhnev Doc",
+              "detail": "Alexander Dubcek, the Prague Spring (1968), Brezhnev Doctrine, and Warsaw Pact invasion"
+            }
+          ]
+        },
+        {
+          "id": "kt6_2",
+          "code": "6.2",
+          "title": "Solidarity in Poland and collapse of Soviet control (1980–89)",
+          "dateFence": "1948–c.1989",
+          "outsideFenceTrap": "Focus on causal explanation and balanced evaluation rather than generic narrative.",
+          "linkedLessonIndices": [
+            11
+          ],
+          "anchors": [
+            {
+              "id": "kt6_2_a1",
+              "title": "Significance of Solidarity in Poland under Lech Walesa, ",
+              "detail": "Significance of Solidarity in Poland under Lech Walesa, suppression, and resurgence"
+            },
+            {
+              "id": "kt6_2_a2",
+              "title": "Gorbachev, Glasnost, Perestroika, ending the Brezhnev Do",
+              "detail": "Gorbachev, Glasnost, Perestroika, ending the Brezhnev Doctrine, fall of the Berlin Wall, and collapse of Soviet control"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -121,6 +121,71 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.9',
   },
   {
+    unitId: 'cie_20c_core',
+    slug: 'cambridge-igcse-20th-century-core-1919-1989',
+    aliases: ['cie-0470-20c-core', 'cie-0977-20c-core', 'igcse-international-relations-1919-1989'],
+    keyStage: 'IGCSE / GCSE (9–1)',
+    examBoard: 'Cambridge IGCSE History (0470/0977 • Option B Core)',
+    heading: 'The Twentieth Century: International Relations since 1919',
+    seoTitle:
+      'Cambridge IGCSE History (0470/0977): 20th Century Core 1919–1989 | HistoryStep',
+    metaDescription:
+      'Complete Cambridge IGCSE History (0470/0977) Option B Core revision and classroom lessons covering 1919–c.1989: Treaty of Versailles, League of Nations, Hitler’s foreign policy, Cold War origins, Korea, Cuba, Vietnam, and Soviet control of Eastern Europe (1948–1989). Zero SPaG marks.',
+    priority: '0.9',
+  },
+  {
+    unitId: 'cie_germany',
+    slug: 'cambridge-igcse-germany-1918-1945',
+    aliases: ['cie-0470-germany', 'cie-0977-germany', 'igcse-depth-study-b-germany-1918-45'],
+    keyStage: 'IGCSE / GCSE (9–1)',
+    examBoard: 'Cambridge IGCSE History (0470/0977 • Depth Study B)',
+    heading: 'Germany, 1918–45',
+    seoTitle:
+      'Cambridge IGCSE History (0470/0977): Germany 1918–45 | HistoryStep',
+    metaDescription:
+      'Complete Cambridge IGCSE History (0470/0977) Depth Study B revision and classroom lessons covering Germany 1918–45: Weimar Republic, Stresemann, Great Depression, Hitler’s rise and dictatorship, police state, Holocaust, resistance, daily life, and Total War collapse. Zero SPaG marks.',
+    priority: '0.9',
+  },
+  {
+    unitId: 'cie_russia',
+    slug: 'cambridge-igcse-russia-1905-1941',
+    aliases: ['cie-0470-russia', 'cie-0977-russia', 'igcse-depth-study-c-russia-1905-41'],
+    keyStage: 'IGCSE / GCSE (9–1)',
+    examBoard: 'Cambridge IGCSE History (0470/0977 • Depth Study C)',
+    heading: 'Russia, 1905–41',
+    seoTitle:
+      'Cambridge IGCSE History (0470/0977): Russia 1905–41 | HistoryStep',
+    metaDescription:
+      'Complete Cambridge IGCSE History (0470/0977) Depth Study C revision and classroom lessons covering Russia 1905–41: Tsarist autocracy, 1905 Revolution, 1917 revolutions, Civil War, NEP, Stalin’s rise, Great Purges, Gulags, collectivisation, Holodomor, Five-Year Plans, and daily life. Zero SPaG marks.',
+    priority: '0.9',
+  },
+  {
+    unitId: 'cie_usa',
+    slug: 'cambridge-igcse-usa-1919-1941',
+    aliases: ['cie-0470-usa', 'cie-0977-usa', 'igcse-depth-study-d-usa-1919-41'],
+    keyStage: 'IGCSE / GCSE (9–1)',
+    examBoard: 'Cambridge IGCSE History (0470/0977 • Depth Study D)',
+    heading: 'The United States, 1919–41',
+    seoTitle:
+      'Cambridge IGCSE History (0470/0977): The USA 1919–41 | HistoryStep',
+    metaDescription:
+      'Complete Cambridge IGCSE History (0470/0977) Depth Study D revision and classroom lessons covering The USA 1919–41: 1920s boom, Henry Ford, Roaring Twenties, Prohibition, intolerance, Wall Street Crash, Great Depression, Dust Bowl, Hoover, and FDR’s New Deal. Zero SPaG marks.',
+    priority: '0.9',
+  },
+  {
+    unitId: 'cie_ww1',
+    slug: 'cambridge-igcse-first-world-war-1914-1918',
+    aliases: ['cie-0470-ww1', 'cie-0977-ww1', 'igcse-depth-study-a-ww1-1914-18'],
+    keyStage: 'IGCSE / GCSE (9–1)',
+    examBoard: 'Cambridge IGCSE History (0470/0977 • Depth Study A)',
+    heading: 'The First World War, 1914–18',
+    seoTitle:
+      'Cambridge IGCSE History (0470/0977): First World War 1914–18 | HistoryStep',
+    metaDescription:
+      'Complete Cambridge IGCSE History (0470/0977) Depth Study A revision and classroom lessons covering The First World War 1914–18: Schlieffen Plan, trenches, Verdun, Somme, Passchendaele, Eastern Front, Gallipoli, Jutland, convoys, British & German home fronts, US entry, Hundred Days, and the 11 November 1918 Armistice. Zero SPaG marks.',
+    priority: '0.9',
+  },
+  {
     unitId: 'aqa_cold_war',
     slug: 'aqa-gcse-cold-war-1945-1972',
     aliases: ['aqa-conflict-and-tension-east-west-1945-1972', 'aqa-8145-cold-war'],

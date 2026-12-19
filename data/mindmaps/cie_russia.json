@@ -1,0 +1,1041 @@
+{
+  "unitId": "cie_russia",
+  "schemaVersion": 2,
+  "optionCode": "0470/0977 Depth Study C",
+  "paperType": "Cambridge IGCSE Depth Study",
+  "paperLabel": "Paper 1 Sec B (20m: 4/6/10m) & Paper 4 (40m: 15m Account + 25m Discussion) • Zero SPaG",
+  "courseTitle": "Russia, 1905–41",
+  "examDateBoundary": "1905–1941 (Syllabus 2027–2029)",
+  "disclaimer": "Independent educational resource aligned to Cambridge IGCSE History (0470/0977) — not endorsed by Cambridge International Education.",
+  "contextBoundaryNote": "Depth Study C covers 1905–1941 only (zero post-1941 WWII/Cold War narrative). Zero SPaG marks apply on Paper 1 and Paper 4.",
+  "root": {
+    "id": "cie_russia",
+    "tier": 0,
+    "label": "Russia, 1905–41",
+    "subLabel": "CIE 0470/0977 Depth Study C",
+    "dateChip": "1905–1941",
+    "gloss": "How did Russia transform from Tsarist autocracy through 1917 revolution and civil war into Stalin’s totalitarian superpower by 1941?",
+    "children": [
+      {
+        "id": "f1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#0f766e",
+        "label": "F1: Why did the Tsarist regime collapse in 1",
+        "dateChip": "1905–1917",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "Why did the",
+        "gloss": "Focus 1: Why did the Tsarist regime collapse in 1917? (1905–1917) — 1.1 Tsarist Autocracy, Society & Opposition (1905): Nicholas II, Tsarist autocracy, the Okhrana, censorship, and weaknesses of the Russian Empire; Peasants, industrial workers, middle classes, and ethnic minorities across Russia; Opposition groups: Social Revolutionaries (SRs), Mensheviks, Bolsheviks, and Liberals | 1.2 The 1905 Revolution, October Manifesto, Dumas & Stolypin (1905–1914): Defeat in the Russo-Japanese War, Bloody Sunday (January 1905), and the 1905 Revolution; October Manifesto, Fundamental Laws, and limited power of the four Dumas; Stolypin’s reforms, land changes, suppression, and the Lena Goldfields massacre (1912) | 1.3 The First World War, Rasputin & the March 1917 Revolution (1914–1917): Military defeats, shell shortages, transport breakdown, inflation, and food queues; Nicholas II taking command at the front, Tsarina Alexandra, and Rasputin’s influence; International Women’s Day strikes, Petrograd garrison mutiny, and abdication of Nicholas II",
+        "children": [
+          {
+            "id": "f1_t1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "Tsarist Autocracy, Society & Opposition ",
+            "dateChip": "1894–1905–1898–1905",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Autocracy",
+            "q2Chain": "Explain cause -> event -> consequence across KT 1.1: Tsarist Autocracy, Society & Opposition (1905)",
+            "gloss": "1.1 Tsarist Autocracy, Society & Opposition (1905): Nicholas II, Tsarist autocracy, the Okhrana, censorship, and weaknesses of the Russian Empire; Peasants, industrial workers, middle classes, and ethnic minorities across Russia; Opposition groups: Social Revolutionaries (SRs), Mensheviks, Bolsheviks, and Liberals",
+            "children": [
+              {
+                "id": "f1_t1_p1",
+                "tier": 3,
+                "label": "Nicholas II",
+                "dateChip": "1894–1905",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Nicholas II",
+                "gloss": "Nicholas II, Tsarist autocracy, the Okhrana, censorship, and weaknesses of the Russian Empire",
+                "children": [
+                  {
+                    "id": "f1_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Nicholas II & Tsarist Autocracy",
+                    "dateChip": "1894–1905",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "Nicholas II",
+                    "gloss": "Nicholas II ruled without a parliament, enforcing obedience through the Okhrana, censorship, Cossacks, and Siberian exile. (Nicholas II, Tsarist autocracy, the Okhrana, censorship, and weaknesses of the Russian Empire)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t1_p2",
+                "tier": 3,
+                "label": "Peasants",
+                "dateChip": "1900–1905",
+                "lessonIndex": 0,
+                "stageIndex": 1,
+                "searchTerm": "Peasants",
+                "gloss": "Peasants, industrial workers, middle classes, and ethnic minorities across Russia",
+                "children": [
+                  {
+                    "id": "f1_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Peasants & the Countryside",
+                    "dateChip": "1900–1905",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "Russian Peasants",
+                    "gloss": "Over eighty per cent of Russians were peasants trapped by land shortages, redemption payments, outdated tools, and famine. (Peasants, industrial workers, middle classes, and ethnic minorities across Russia)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t1_p3",
+                "tier": 3,
+                "label": "Opposition groups",
+                "dateChip": "1890–1905",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Opposition groups",
+                "gloss": "Opposition groups: Social Revolutionaries (SRs), Mensheviks, Bolsheviks, and Liberals",
+                "children": [
+                  {
+                    "id": "f1_t1_p3_ev",
+                    "tier": 4,
+                    "label": "Industrial Workers & City Hardship",
+                    "dateChip": "1890–1905",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Factory Workers",
+                    "gloss": "Urban workers endured eleven-hour shifts, banned unions, low pay, and overcrowded barracks, turning big factories into centres of protest. (Opposition groups: Social Revolutionaries (SRs), Mensheviks, Bolsheviks, and Liberals)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f1_t2",
+            "code": "1.2",
+            "tier": 2,
+            "label": "The 1905 Revolution, October Manifesto, ",
+            "dateChip": "1904–Jan 1905–1911–1914",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Bloody Sunday",
+            "q2Chain": "Explain cause -> event -> consequence across KT 1.2: The 1905 Revolution, October Manifesto, Dumas & Stolypin (1905–1914)",
+            "gloss": "1.2 The 1905 Revolution, October Manifesto, Dumas & Stolypin (1905–1914): Defeat in the Russo-Japanese War, Bloody Sunday (January 1905), and the 1905 Revolution; October Manifesto, Fundamental Laws, and limited power of the four Dumas; Stolypin’s reforms, land changes, suppression, and the Lena Goldfields massacre (1912)",
+            "children": [
+              {
+                "id": "f1_t2_p1",
+                "tier": 3,
+                "label": "Defeat in the Russo-Japanese War",
+                "dateChip": "1904–Jan 1905",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Defeat in",
+                "gloss": "Defeat in the Russo-Japanese War, Bloody Sunday (January 1905), and the 1905 Revolution",
+                "children": [
+                  {
+                    "id": "f1_t2_p1_ev",
+                    "tier": 4,
+                    "label": "Russo-Japanese War & Bloody Sunday",
+                    "dateChip": "1904–Jan 1905",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "Father Gapon & Workers",
+                    "gloss": "Defeat in the Russo-Japanese War and the Bloody Sunday shooting of peaceful petitioners destroyed ordinary Russians’ faith in the Tsar. (Defeat in the Russo-Japanese War, Bloody Sunday (January 1905), and the 1905 Revolution)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t2_p2",
+                "tier": 3,
+                "label": "October Manifesto",
+                "dateChip": "Feb–Oct 1905",
+                "lessonIndex": 1,
+                "stageIndex": 1,
+                "searchTerm": "October Manifesto",
+                "gloss": "October Manifesto, Fundamental Laws, and limited power of the four Dumas",
+                "children": [
+                  {
+                    "id": "f1_t2_p2_ev",
+                    "tier": 4,
+                    "label": "The 1905 Revolution & St Petersburg So",
+                    "dateChip": "Feb–Oct 1905",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Soviets & Mutineers",
+                    "gloss": "Peasant seizures, the Potemkin mutiny, a national general strike, and the St Petersburg Soviet brought the empire to a standstill. (October Manifesto, Fundamental Laws, and limited power of the four Dumas)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t2_p3",
+                "tier": 3,
+                "label": "Stolypin’s reforms",
+                "dateChip": "Oct 1905–Apr 1906",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "Stolypin’s reforms",
+                "gloss": "Stolypin’s reforms, land changes, suppression, and the Lena Goldfields massacre (1912)",
+                "children": [
+                  {
+                    "id": "f1_t2_p3_ev",
+                    "tier": 4,
+                    "label": "The October Manifesto & Fundamental La",
+                    "dateChip": "Oct 1905–Apr 1906",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Nicholas II & Witte",
+                    "gloss": "The October Manifesto won over Liberals with a Duma, while the 1906 Fundamental Laws restored the Tsar’s supreme power. (Stolypin’s reforms, land changes, suppression, and the Lena Goldfields massacre (1912))"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f1_t3",
+            "code": "1.3",
+            "tier": 2,
+            "label": "The First World War, Rasputin & the Marc",
+            "dateChip": "1914–1916–15 Mar 1917",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Shell shortages",
+            "q2Chain": "Explain cause -> event -> consequence across KT 1.3: The First World War, Rasputin & the March 1917 Revolution (1914–1917)",
+            "gloss": "1.3 The First World War, Rasputin & the March 1917 Revolution (1914–1917): Military defeats, shell shortages, transport breakdown, inflation, and food queues; Nicholas II taking command at the front, Tsarina Alexandra, and Rasputin’s influence; International Women’s Day strikes, Petrograd garrison mutiny, and abdication of Nicholas II",
+            "children": [
+              {
+                "id": "f1_t3_p1",
+                "tier": 3,
+                "label": "Military defeats",
+                "dateChip": "1914–1916",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Military defeats",
+                "gloss": "Military defeats, shell shortages, transport breakdown, inflation, and food queues",
+                "children": [
+                  {
+                    "id": "f1_t3_p1_ev",
+                    "tier": 4,
+                    "label": "Military Defeats & Economic Breakdown",
+                    "dateChip": "1914–1916",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Russian Army & Civilians",
+                    "gloss": "Early defeats, shell shortages, collapsing railways, runaway inflation, and empty bread shops pushed soldiers and families past breaking point. (Military defeats, shell shortages, transport breakdown, inflation, and food queues)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t3_p2",
+                "tier": 3,
+                "label": "Nicholas II taking command at the front",
+                "dateChip": "Aug 1915–Dec 1916",
+                "lessonIndex": 2,
+                "stageIndex": 1,
+                "searchTerm": "Nicholas II",
+                "gloss": "Nicholas II taking command at the front, Tsarina Alexandra, and Rasputin’s influence",
+                "children": [
+                  {
+                    "id": "f1_t3_p2_ev",
+                    "tier": 4,
+                    "label": "Nicholas at the Front, Alexandra & Ras",
+                    "dateChip": "Aug 1915–Dec 1916",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "Alexandra & Rasputin",
+                    "gloss": "Commanding the army linked Nicholas to defeat, while Alexandra and Rasputin ruined government trust through “ministerial leapfrog”. (Nicholas II taking command at the front, Tsarina Alexandra, and Rasputin’s influence)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t3_p3",
+                "tier": 3,
+                "label": "International Women’s Day strikes",
+                "dateChip": "8 Mar 1917",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "International Women’s",
+                "gloss": "International Women’s Day strikes, Petrograd garrison mutiny, and abdication of Nicholas II",
+                "children": [
+                  {
+                    "id": "f1_t3_p3_ev",
+                    "tier": 4,
+                    "label": "International Women’s Day & City Strik",
+                    "dateChip": "8 Mar 1917",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "Women Textile Workers",
+                    "gloss": "Women textile workers sparked a 200,000-strong general strike across Petrograd, turning bread anger into anti-Tsarist revolution. (International Women’s Day strikes, Petrograd garrison mutiny, and abdication of Nicholas II)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "left",
+        "color": "#b45309",
+        "label": "F2: How did the Bolsheviks gain and consolid",
+        "dateChip": "1917–1924",
+        "lessonIndex": 3,
+        "stageIndex": 0,
+        "searchTerm": "How did the",
+        "gloss": "Focus 2: How did the Bolsheviks gain and consolidate power? (1917–1924) — 2.1 Dual Power, Provisional Government, Lenin’s April Theses & Crises (1917): Dual Power between the Provisional Government, Petrograd Soviet, and Order No. 1; War continuation, land delays, Lenin’s April Theses, and Peace, Bread, Land; July Days, the Kornilov Affair, and surging Bolshevik arming of Red Guards | 2.2 November 1917 Revolution, Sovnarkom & Treaty of Brest-Litovsk (1917–1918): Trotsky, the Military Revolutionary Committee (MRC), and seizure of Petrograd; Sovnarkom, early Bolshevik decrees on land, peace, and workers’ control, and Cheka terror; Closure of the Constituent Assembly (January 1918) and the Treaty of Brest-Litovsk | 2.3 Russian Civil War, War Communism, Kronstadt & NEP (1918–1924): Reds versus Whites and Greens, foreign intervention, Red Army, Trotsky, and Red Terror; War Communism, grain requisitioning, famine, and the 1921 Kronstadt mutiny; The New Economic Policy (NEP), nepmen, partial recovery, and creation of the USSR (1922)",
+        "children": [
+          {
+            "id": "f2_t1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "Dual Power, Provisional Government, Leni",
+            "dateChip": "Mar 1917–Aug–Sep 1917",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Dual Power",
+            "q2Chain": "Explain cause -> event -> consequence across KT 2.1: Dual Power, Provisional Government, Lenin’s April Theses & Crises (1917)",
+            "gloss": "2.1 Dual Power, Provisional Government, Lenin’s April Theses & Crises (1917): Dual Power between the Provisional Government, Petrograd Soviet, and Order No. 1; War continuation, land delays, Lenin’s April Theses, and Peace, Bread, Land; July Days, the Kornilov Affair, and surging Bolshevik arming of Red Guards",
+            "children": [
+              {
+                "id": "f2_t1_p1",
+                "tier": 3,
+                "label": "Dual Power between the Provisional Governm",
+                "dateChip": "Mar 1917",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Dual Power",
+                "gloss": "Dual Power between the Provisional Government, Petrograd Soviet, and Order No. 1",
+                "children": [
+                  {
+                    "id": "f2_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Dual Power & Order No. 1",
+                    "dateChip": "Mar 1917",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Provisional Govt & Soviet",
+                    "gloss": "The unelected Provisional Government had responsibility without full control, while Soviet Order No. 1 handed military obedience to elected councils. (Dual Power between the Provisional Government, Petrograd Soviet, and Order No. 1)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t1_p2",
+                "tier": 3,
+                "label": "War continuation",
+                "dateChip": "Mar–Jun 1917",
+                "lessonIndex": 3,
+                "stageIndex": 1,
+                "searchTerm": "War continuation",
+                "gloss": "War continuation, land delays, Lenin’s April Theses, and Peace, Bread, Land",
+                "children": [
+                  {
+                    "id": "f2_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Continuing the War & Delaying Land Ref",
+                    "dateChip": "Mar–Jun 1917",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Alexander Kerensky",
+                    "gloss": "War continuation through the failed June offensive and land delays drove soldiers, peasants, and workers away from the government. (War continuation, land delays, Lenin’s April Theses, and Peace, Bread, Land)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t1_p3",
+                "tier": 3,
+                "label": "July Days",
+                "dateChip": "Apr 1917",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "July Days",
+                "gloss": "July Days, the Kornilov Affair, and surging Bolshevik arming of Red Guards",
+                "children": [
+                  {
+                    "id": "f2_t1_p3_ev",
+                    "tier": 4,
+                    "label": "Lenin’s Return & the April Theses",
+                    "dateChip": "Apr 1917",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "Vladimir Lenin",
+                    "gloss": "Lenin refused cooperation with the Provisional Government and promised “Peace, Bread, Land” plus “All Power to the Soviets”. (July Days, the Kornilov Affair, and surging Bolshevik arming of Red Guards)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f2_t2",
+            "code": "2.2",
+            "tier": 2,
+            "label": "November 1917 Revolution, Sovnarkom & Tr",
+            "dateChip": "Oct–Nov 1917–Spring 1918",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Military Revolutionary Committee",
+            "q2Chain": "Explain cause -> event -> consequence across KT 2.2: November 1917 Revolution, Sovnarkom & Treaty of Brest-Litovsk (1917–1918)",
+            "gloss": "2.2 November 1917 Revolution, Sovnarkom & Treaty of Brest-Litovsk (1917–1918): Trotsky, the Military Revolutionary Committee (MRC), and seizure of Petrograd; Sovnarkom, early Bolshevik decrees on land, peace, and workers’ control, and Cheka terror; Closure of the Constituent Assembly (January 1918) and the Treaty of Brest-Litovsk",
+            "children": [
+              {
+                "id": "f2_t2_p1",
+                "tier": 3,
+                "label": "Trotsky",
+                "dateChip": "Oct–Nov 1917",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Trotsky",
+                "gloss": "Trotsky, the Military Revolutionary Committee (MRC), and seizure of Petrograd",
+                "children": [
+                  {
+                    "id": "f2_t2_p1_ev",
+                    "tier": 4,
+                    "label": "Trotsky, the MRC & Seizing Petrograd",
+                    "dateChip": "Oct–Nov 1917",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Trotsky & MRC",
+                    "gloss": "Trotsky’s MRC captured key communications overnight before storming the weakly defended Winter Palace on 7 November 1917. (Trotsky, the Military Revolutionary Committee (MRC), and seizure of Petrograd)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t2_p2",
+                "tier": 3,
+                "label": "Sovnarkom",
+                "dateChip": "Nov–Dec 1917",
+                "lessonIndex": 4,
+                "stageIndex": 1,
+                "searchTerm": "Sovnarkom",
+                "gloss": "Sovnarkom, early Bolshevik decrees on land, peace, and workers’ control, and Cheka terror",
+                "children": [
+                  {
+                    "id": "f2_t2_p2_ev",
+                    "tier": 4,
+                    "label": "Sovnarkom, Early Decrees & the Cheka",
+                    "dateChip": "Nov–Dec 1917",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Lenin & Dzerzhinsky",
+                    "gloss": "Sovnarkom passed popular land, peace, and workers’ decrees while the new Cheka secret police silenced political rivals. (Sovnarkom, early Bolshevik decrees on land, peace, and workers’ control, and Cheka terror)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t2_p3",
+                "tier": 3,
+                "label": "Closure of the Constituent Assembly (Janua",
+                "dateChip": "Jan 1918",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Closure of",
+                "gloss": "Closure of the Constituent Assembly (January 1918) and the Treaty of Brest-Litovsk",
+                "children": [
+                  {
+                    "id": "f2_t2_p3_ev",
+                    "tier": 4,
+                    "label": "Closing the Constituent Assembly",
+                    "dateChip": "Jan 1918",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "Red Guard Sailors",
+                    "gloss": "When SRs won a clear majority, Lenin forced the closure of the Constituent Assembly after just one day. (Closure of the Constituent Assembly (January 1918) and the Treaty of Brest-Litovsk)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f2_t3",
+            "code": "2.3",
+            "tier": 2,
+            "label": "Russian Civil War, War Communism, Kronst",
+            "dateChip": "1918–1920–1921–1924",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Whites and Greens",
+            "q2Chain": "Explain cause -> event -> consequence across KT 2.3: Russian Civil War, War Communism, Kronstadt & NEP (1918–1924)",
+            "gloss": "2.3 Russian Civil War, War Communism, Kronstadt & NEP (1918–1924): Reds versus Whites and Greens, foreign intervention, Red Army, Trotsky, and Red Terror; War Communism, grain requisitioning, famine, and the 1921 Kronstadt mutiny; The New Economic Policy (NEP), nepmen, partial recovery, and creation of the USSR (1922)",
+            "children": [
+              {
+                "id": "f2_t3_p1",
+                "tier": 3,
+                "label": "Reds versus Whites and Greens",
+                "dateChip": "1918–1920",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Reds versus",
+                "gloss": "Reds versus Whites and Greens, foreign intervention, Red Army, Trotsky, and Red Terror",
+                "children": [
+                  {
+                    "id": "f2_t3_p1_ev",
+                    "tier": 4,
+                    "label": "Reds, Whites, Greens & Foreign Interve",
+                    "dateChip": "1918–1920",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Reds, Whites & Greens",
+                    "gloss": "In Reds versus Whites, united Reds held Moscow and railways while divided Whites mistreated peasants and relied on foreign aid. (Reds versus Whites and Greens, foreign intervention, Red Army, Trotsky, and Red Terror)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t3_p2",
+                "tier": 3,
+                "label": "War Communism",
+                "dateChip": "1918–1920",
+                "lessonIndex": 5,
+                "stageIndex": 1,
+                "searchTerm": "War Communism",
+                "gloss": "War Communism, grain requisitioning, famine, and the 1921 Kronstadt mutiny",
+                "children": [
+                  {
+                    "id": "f2_t3_p2_ev",
+                    "tier": 4,
+                    "label": "Trotsky’s Red Army & the Red Terror",
+                    "dateChip": "1918–1920",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Trotsky & Cheka",
+                    "gloss": "Trotsky built a disciplined Red Army from an armoured train while Cheka Red Terror crushed internal dissent and executed the Romanovs. (War Communism, grain requisitioning, famine, and the 1921 Kronstadt mutiny)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t3_p3",
+                "tier": 3,
+                "label": "The New Economic Policy (NEP)",
+                "dateChip": "1918–1921",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "The New",
+                "gloss": "The New Economic Policy (NEP), nepmen, partial recovery, and creation of the USSR (1922)",
+                "children": [
+                  {
+                    "id": "f2_t3_p3_ev",
+                    "tier": 4,
+                    "label": "War Communism, Grain Requisitioning & ",
+                    "dateChip": "1918–1921",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Peasants & Cheka",
+                    "gloss": "War Communism seized factories and grain, destroying peasant incentives and worsening the 1921 famine that killed around five million people. (The New Economic Policy (NEP), nepmen, partial recovery, and creation of the USSR (1922))"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "right",
+        "color": "#b91c1c",
+        "label": "F3: How did Stalin gain and hold on to power",
+        "dateChip": "1924–1941",
+        "lessonIndex": 6,
+        "stageIndex": 0,
+        "searchTerm": "How did Stalin",
+        "gloss": "Focus 3: How did Stalin gain and hold on to power? (1924–1941) — 3.1 Lenin’s Death & Stalin’s Triumph Over Trotsky and Rivals (1924–1929): Lenin’s Testament, his funeral, and Stalin’s role as General Secretary of the Communist Party; Socialism in One Country versus Trotsky’s Permanent Revolution; Outmanoeuvring Zinoviev, Kamenev, Trotsky, and Bukharin to dominate the Politburo | 3.2 The Great Purges, Show Trials, NKVD & Gulag Terror (1934–1939): Assassination of Kirov (1934), Moscow Show Trials, and removal of Old Bolsheviks; Purge of the Red Army, Yezhov, NKVD arrests, mass executions, and suspicion; Forced labour inside the Gulag camp system across Siberia and the far north | 3.3 Propaganda, Censorship, Cult of Personality & 1936 Constitution (1929–1941): Cult of personality, rewriting history, erased photographs, and Socialist Realism; Control of schools, Young Pioneers, Komsomol, religion, and the Russian Orthodox Church; The 1936 Soviet Constitution: democratic promises versus one-party dictatorship",
+        "children": [
+          {
+            "id": "f3_t1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "Lenin’s Death & Stalin’s Triumph Over Tr",
+            "dateChip": "1922–Jan 1924–1928–1929",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "Lenin’s Testament",
+            "q2Chain": "Explain cause -> event -> consequence across KT 3.1: Lenin’s Death & Stalin’s Triumph Over Trotsky and Rivals (1924–1929)",
+            "gloss": "3.1 Lenin’s Death & Stalin’s Triumph Over Trotsky and Rivals (1924–1929): Lenin’s Testament, his funeral, and Stalin’s role as General Secretary of the Communist Party; Socialism in One Country versus Trotsky’s Permanent Revolution; Outmanoeuvring Zinoviev, Kamenev, Trotsky, and Bukharin to dominate the Politburo",
+            "children": [
+              {
+                "id": "f3_t1_p1",
+                "tier": 3,
+                "label": "Lenin’s Testament",
+                "dateChip": "1922–Jan 1924",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "Lenin’s Testament",
+                "gloss": "Lenin’s Testament, his funeral, and Stalin’s role as General Secretary of the Communist Party",
+                "children": [
+                  {
+                    "id": "f3_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Lenin’s Testament & the Funeral Trick",
+                    "dateChip": "1922–Jan 1924",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "Stalin & Politburo",
+                    "gloss": "Rivals kept Lenin’s Testament secret to shield themselves, while Stalin posed as chief mourner at Lenin’s funeral as Trotsky missed it. (Lenin’s Testament, his funeral, and Stalin’s role as General Secretary of the Communist Party)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t1_p2",
+                "tier": 3,
+                "label": "Socialism in One Country versus Trotsky’s",
+                "dateChip": "1922–1926",
+                "lessonIndex": 6,
+                "stageIndex": 1,
+                "searchTerm": "Socialism in",
+                "gloss": "Socialism in One Country versus Trotsky’s Permanent Revolution",
+                "children": [
+                  {
+                    "id": "f3_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Stalin’s Power as General Secretary",
+                    "dateChip": "1922–1926",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "Joseph Stalin",
+                    "gloss": "As General Secretary, Stalin packed party congresses with loyal appointees who owed their careers to him, guaranteeing majorities. (Socialism in One Country versus Trotsky’s Permanent Revolution)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t1_p3",
+                "tier": 3,
+                "label": "Outmanoeuvring Zinoviev",
+                "dateChip": "1924–1927",
+                "lessonIndex": 6,
+                "stageIndex": 2,
+                "searchTerm": "Outmanoeuvring Zinoviev",
+                "gloss": "Outmanoeuvring Zinoviev, Kamenev, Trotsky, and Bukharin to dominate the Politburo",
+                "children": [
+                  {
+                    "id": "f3_t1_p3_ev",
+                    "tier": 4,
+                    "label": "Socialism in One Country vs Permanent ",
+                    "dateChip": "1924–1927",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "Stalin vs Trotsky",
+                    "gloss": "Exhausted Soviets backed Socialism in One Country versus Trotsky’s risky Permanent Revolution. (Outmanoeuvring Zinoviev, Kamenev, Trotsky, and Bukharin to dominate the Politburo)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f3_t2",
+            "code": "3.2",
+            "tier": 2,
+            "label": "The Great Purges, Show Trials, NKVD & Gu",
+            "dateChip": "Dec 1934–1936–1930–1941",
+            "lessonIndex": 7,
+            "stageIndex": 0,
+            "searchTerm": "Sergei Kirov",
+            "q2Chain": "Explain cause -> event -> consequence across KT 3.2: The Great Purges, Show Trials, NKVD & Gulag Terror (1934–1939)",
+            "gloss": "3.2 The Great Purges, Show Trials, NKVD & Gulag Terror (1934–1939): Assassination of Kirov (1934), Moscow Show Trials, and removal of Old Bolsheviks; Purge of the Red Army, Yezhov, NKVD arrests, mass executions, and suspicion; Forced labour inside the Gulag camp system across Siberia and the far north",
+            "children": [
+              {
+                "id": "f3_t2_p1",
+                "tier": 3,
+                "label": "Assassination of Kirov (1934)",
+                "dateChip": "Dec 1934–1936",
+                "lessonIndex": 7,
+                "stageIndex": 0,
+                "searchTerm": "Assassination of",
+                "gloss": "Assassination of Kirov (1934), Moscow Show Trials, and removal of Old Bolsheviks",
+                "children": [
+                  {
+                    "id": "f3_t2_p1_ev",
+                    "tier": 4,
+                    "label": "Kirov’s Assassination & the Great Terr",
+                    "dateChip": "Dec 1934–1936",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "Kirov & Stalin",
+                    "gloss": "Kirov’s December 1934 assassination handed Stalin the excuse to blame imaginary plots and launch sweeping Great Purges. (Assassination of Kirov (1934), Moscow Show Trials, and removal of Old Bolsheviks)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t2_p2",
+                "tier": 3,
+                "label": "Purge of the Red Army",
+                "dateChip": "1936–1938",
+                "lessonIndex": 7,
+                "stageIndex": 1,
+                "searchTerm": "Purge of",
+                "gloss": "Purge of the Red Army, Yezhov, NKVD arrests, mass executions, and suspicion",
+                "children": [
+                  {
+                    "id": "f3_t2_p2_ev",
+                    "tier": 4,
+                    "label": "Moscow Show Trials & Old Bolsheviks",
+                    "dateChip": "1936–1938",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "Show Trials & NKVD",
+                    "gloss": "Staged trials forced the removal of Old Bolsheviks including Zinoviev, Kamenev, and Bukharin. (Purge of the Red Army, Yezhov, NKVD arrests, mass executions, and suspicion)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t2_p3",
+                "tier": 3,
+                "label": "Forced labour inside the Gulag camp system",
+                "dateChip": "1937–1938",
+                "lessonIndex": 7,
+                "stageIndex": 2,
+                "searchTerm": "Forced labour",
+                "gloss": "Forced labour inside the Gulag camp system across Siberia and the far north",
+                "children": [
+                  {
+                    "id": "f3_t2_p3_ev",
+                    "tier": 4,
+                    "label": "Purge of the Red Army",
+                    "dateChip": "1937–1938",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "Red Army Officers",
+                    "gloss": "Executing Marshal Tukhachevsky and purging roughly 35,000 officers left the Red Army dangerously inexperienced before WWII. (Forced labour inside the Gulag camp system across Siberia and the far north)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f3_t3",
+            "code": "3.3",
+            "tier": 2,
+            "label": "Propaganda, Censorship, Cult of Personal",
+            "dateChip": "1929–1941–Dec 1936",
+            "lessonIndex": 8,
+            "stageIndex": 0,
+            "searchTerm": "Cult of personality",
+            "q2Chain": "Explain cause -> event -> consequence across KT 3.3: Propaganda, Censorship, Cult of Personality & 1936 Constitution (1929–1941)",
+            "gloss": "3.3 Propaganda, Censorship, Cult of Personality & 1936 Constitution (1929–1941): Cult of personality, rewriting history, erased photographs, and Socialist Realism; Control of schools, Young Pioneers, Komsomol, religion, and the Russian Orthodox Church; The 1936 Soviet Constitution: democratic promises versus one-party dictatorship",
+            "children": [
+              {
+                "id": "f3_t3_p1",
+                "tier": 3,
+                "label": "Cult of personality",
+                "dateChip": "1929–1941",
+                "lessonIndex": 8,
+                "stageIndex": 0,
+                "searchTerm": "Cult of",
+                "gloss": "Cult of personality, rewriting history, erased photographs, and Socialist Realism",
+                "children": [
+                  {
+                    "id": "f3_t3_p1_ev",
+                    "tier": 4,
+                    "label": "The Cult of Personality & Rewriting Hi",
+                    "dateChip": "1929–1941",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "Stalin & Censors",
+                    "gloss": "Non-stop praise, giant portraits, rewritten textbooks, and airbrushed photos turned Stalin into an all-wise, unchallengeable legend. (Cult of personality, rewriting history, erased photographs, and Socialist Realism)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t3_p2",
+                "tier": 3,
+                "label": "Control of schools",
+                "dateChip": "1932–1941",
+                "lessonIndex": 8,
+                "stageIndex": 1,
+                "searchTerm": "Control of",
+                "gloss": "Control of schools, Young Pioneers, Komsomol, religion, and the Russian Orthodox Church",
+                "children": [
+                  {
+                    "id": "f3_t3_p2_ev",
+                    "tier": 4,
+                    "label": "Socialist Realism & Censorship",
+                    "dateChip": "1932–1941",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "Artists & Glavlit",
+                    "gloss": "Socialist Realism and Glavlit censorship forced optimistic art while Shostakovich and Akhmatova lived in fear. (Control of schools, Young Pioneers, Komsomol, religion, and the Russian Orthodox Church)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t3_p3",
+                "tier": 3,
+                "label": "The 1936 Soviet Constitution",
+                "dateChip": "1929–1941",
+                "lessonIndex": 8,
+                "stageIndex": 2,
+                "searchTerm": "The 1936",
+                "gloss": "The 1936 Soviet Constitution: democratic promises versus one-party dictatorship",
+                "children": [
+                  {
+                    "id": "f3_t3_p3_ev",
+                    "tier": 4,
+                    "label": "Schools, Young Pioneers & Komsomol",
+                    "dateChip": "1929–1941",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "searchTerm": "Youth & Teachers",
+                    "gloss": "Strict schools expanded literacy while Young Pioneers and Komsomol trained youths in obedience, energy, and party loyalty. (The 1936 Soviet Constitution: democratic promises versus one-party dictatorship)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#4338ca",
+        "label": "F4: What was the impact of Stalin’s economic",
+        "dateChip": "1928–1941",
+        "lessonIndex": 9,
+        "stageIndex": 0,
+        "searchTerm": "What was the",
+        "gloss": "Focus 4: What was the impact of Stalin’s economic policies? (1928–1941) — 4.1 Collectivisation, Dekulakisation & Soviet Famine / Holodomor (1928–1934): Reasons for collectivisation: grain crises, feeding cities, and funding machinery; Dekulakisation, kolkhoz collective farms, peasant resistance, and destroyed livestock; Catastrophic famine across Ukraine (Holodomor), Kazakhstan, and southern Russia | 4.2 The Five-Year Plans, Heavy Industry & Magnitogorsk (1928–1941): Gosplan, targets of the First, Second, and Third Five-Year Plans for coal, steel, and oil; Showpiece projects: Magnitogorsk, Dnieproges dam, Belomor Canal, and Stakhanovites; Achievements in output and defence versus waste, shoddy goods, and human cost | 4.3 Daily Life Under Stalin: Workers, Peasants, Women & Minorities (1928–1941): Workers’ housing, rationing, internal passports, strict discipline, and Moscow Metro pride; Impact on women: factory work, childcare, Great Retreat, motherhood, and unequal pay; Russification, repression, and forced deportation of ethnic minorities across the USSR",
+        "children": [
+          {
+            "id": "f4_t1",
+            "code": "4.1",
+            "tier": 2,
+            "label": "Collectivisation, Dekulakisation & Sovie",
+            "dateChip": "1927–1929–1934–1941",
+            "lessonIndex": 9,
+            "stageIndex": 0,
+            "searchTerm": "Grain crisis",
+            "q2Chain": "Explain cause -> event -> consequence across KT 4.1: Collectivisation, Dekulakisation & Soviet Famine / Holodomor (1928–1934)",
+            "gloss": "4.1 Collectivisation, Dekulakisation & Soviet Famine / Holodomor (1928–1934): Reasons for collectivisation: grain crises, feeding cities, and funding machinery; Dekulakisation, kolkhoz collective farms, peasant resistance, and destroyed livestock; Catastrophic famine across Ukraine (Holodomor), Kazakhstan, and southern Russia",
+            "children": [
+              {
+                "id": "f4_t1_p1",
+                "tier": 3,
+                "label": "Reasons for collectivisation",
+                "dateChip": "1927–1929",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "searchTerm": "Reasons for",
+                "gloss": "Reasons for collectivisation: grain crises, feeding cities, and funding machinery",
+                "children": [
+                  {
+                    "id": "f4_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Why Stalin Forced Collectivisation",
+                    "dateChip": "1927–1929",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "Stalin & Planners",
+                    "gloss": "Grain crises, feeding cities, buying foreign machinery, and crushing private farming drove kolkhoz farms. (Reasons for collectivisation: grain crises, feeding cities, and funding machinery)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t1_p2",
+                "tier": 3,
+                "label": "Dekulakisation",
+                "dateChip": "1929–1931",
+                "lessonIndex": 9,
+                "stageIndex": 1,
+                "searchTerm": "Dekulakisation",
+                "gloss": "Dekulakisation, kolkhoz collective farms, peasant resistance, and destroyed livestock",
+                "children": [
+                  {
+                    "id": "f4_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Dekulakisation & Terror in the Village",
+                    "dateChip": "1929–1931",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "OGPU & Rural Families",
+                    "gloss": "Armed squads evicted, shot, or deported millions labelled “kulaks” to Siberia, destroying rural leadership and farming skill. (Dekulakisation, kolkhoz collective farms, peasant resistance, and destroyed livestock)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t1_p3",
+                "tier": 3,
+                "label": "Catastrophic famine across Ukraine (Holodo",
+                "dateChip": "1929–1932",
+                "lessonIndex": 9,
+                "stageIndex": 2,
+                "searchTerm": "Catastrophic famine",
+                "gloss": "Catastrophic famine across Ukraine (Holodomor), Kazakhstan, and southern Russia",
+                "children": [
+                  {
+                    "id": "f4_t1_p3_ev",
+                    "tier": 4,
+                    "label": "Kolkhoz Collective Farms & Peasant Res",
+                    "dateChip": "1929–1932",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "Peasant Families",
+                    "gloss": "Outraged peasants fought back and slaughtered nearly half the USSR’s livestock rather than hand animals over to kolkhoz bosses. (Catastrophic famine across Ukraine (Holodomor), Kazakhstan, and southern Russia)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f4_t2",
+            "code": "4.2",
+            "tier": 2,
+            "label": "The Five-Year Plans, Heavy Industry & Ma",
+            "dateChip": "1928–1941–1928–1941",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "searchTerm": "Gosplan",
+            "q2Chain": "Explain cause -> event -> consequence across KT 4.2: The Five-Year Plans, Heavy Industry & Magnitogorsk (1928–1941)",
+            "gloss": "4.2 The Five-Year Plans, Heavy Industry & Magnitogorsk (1928–1941): Gosplan, targets of the First, Second, and Third Five-Year Plans for coal, steel, and oil; Showpiece projects: Magnitogorsk, Dnieproges dam, Belomor Canal, and Stakhanovites; Achievements in output and defence versus waste, shoddy goods, and human cost",
+            "children": [
+              {
+                "id": "f4_t2_p1",
+                "tier": 3,
+                "label": "Gosplan",
+                "dateChip": "1928–1941",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "Gosplan",
+                "gloss": "Gosplan, targets of the First, Second, and Third Five-Year Plans for coal, steel, and oil",
+                "children": [
+                  {
+                    "id": "f4_t2_p1_ev",
+                    "tier": 4,
+                    "label": "Gosplan & the Three Five-Year Plans",
+                    "dateChip": "1928–1941",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "Gosplan Planners",
+                    "gloss": "Gosplan drove three Five-Year Plans multiplying coal, steel, oil, and electricity before shifting sharply to tanks and defence after 1938. (Gosplan, targets of the First, Second, and Third Five-Year Plans for coal, steel, and oil)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t2_p2",
+                "tier": 3,
+                "label": "Showpiece projects",
+                "dateChip": "1929–1937",
+                "lessonIndex": 10,
+                "stageIndex": 1,
+                "searchTerm": "Showpiece projects",
+                "gloss": "Showpiece projects: Magnitogorsk, Dnieproges dam, Belomor Canal, and Stakhanovites",
+                "children": [
+                  {
+                    "id": "f4_t2_p2_ev",
+                    "tier": 4,
+                    "label": "Showpiece Projects: Magnitogorsk & Dni",
+                    "dateChip": "1929–1937",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "searchTerm": "Industrial Builders",
+                    "gloss": "Magnitogorsk forged steel far beyond invaders’ reach while Dnieproges dam powered entire Soviet industrial regions. (Showpiece projects: Magnitogorsk, Dnieproges dam, Belomor Canal, and Stakhanovites)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t2_p3",
+                "tier": 3,
+                "label": "Achievements in output and defence versus",
+                "dateChip": "1931–1936",
+                "lessonIndex": 10,
+                "stageIndex": 2,
+                "searchTerm": "Achievements in",
+                "gloss": "Achievements in output and defence versus waste, shoddy goods, and human cost",
+                "children": [
+                  {
+                    "id": "f4_t2_p3_ev",
+                    "tier": 4,
+                    "label": "Belomor Canal & the Stakhanovite Drive",
+                    "dateChip": "1931–1936",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "Prisoners & Stakhanov",
+                    "gloss": "Forced Gulag labour dug the shallow Belomor Canal while Stakhanovite propaganda pushed ordinary workers to exhausting quotas. (Achievements in output and defence versus waste, shoddy goods, and human cost)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f4_t3",
+            "code": "4.3",
+            "tier": 2,
+            "label": "Daily Life Under Stalin: Workers, Peasan",
+            "dateChip": "1928–1941–1905–1941",
+            "lessonIndex": 11,
+            "stageIndex": 0,
+            "searchTerm": "Kommunalka",
+            "q2Chain": "Explain cause -> event -> consequence across KT 4.3: Daily Life Under Stalin: Workers, Peasants, Women & Minorities (1928–1941)",
+            "gloss": "4.3 Daily Life Under Stalin: Workers, Peasants, Women & Minorities (1928–1941): Workers’ housing, rationing, internal passports, strict discipline, and Moscow Metro pride; Impact on women: factory work, childcare, Great Retreat, motherhood, and unequal pay; Russification, repression, and forced deportation of ethnic minorities across the USSR",
+            "children": [
+              {
+                "id": "f4_t3_p1",
+                "tier": 3,
+                "label": "Workers’ housing",
+                "dateChip": "1928–1941",
+                "lessonIndex": 11,
+                "stageIndex": 0,
+                "searchTerm": "Workers’ housing",
+                "gloss": "Workers’ housing, rationing, internal passports, strict discipline, and Moscow Metro pride",
+                "children": [
+                  {
+                    "id": "f4_t3_p1_ev",
+                    "tier": 4,
+                    "label": "Workers’ Housing, Rationing & Moscow M",
+                    "dateChip": "1928–1941",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "Urban Workers",
+                    "gloss": "Workers endured crowded communal flats, rationing, and queues—yet shared pride in the glittering Moscow Metro and zero official unemployment. (Workers’ housing, rationing, internal passports, strict discipline, and Moscow Metro pride)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t3_p2",
+                "tier": 3,
+                "label": "Impact on women",
+                "dateChip": "1932–1941",
+                "lessonIndex": 11,
+                "stageIndex": 1,
+                "searchTerm": "Impact on",
+                "gloss": "Impact on women: factory work, childcare, Great Retreat, motherhood, and unequal pay",
+                "children": [
+                  {
+                    "id": "f4_t3_p2_ev",
+                    "tier": 4,
+                    "label": "Internal Passports & Harsh Labour Disc",
+                    "dateChip": "1932–1941",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "Workers & Peasants",
+                    "gloss": "Internal passports and strict discipline jailed workers for lateness or quitting jobs without permission. (Impact on women: factory work, childcare, Great Retreat, motherhood, and unequal pay)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t3_p3",
+                "tier": 3,
+                "label": "Russification",
+                "dateChip": "1928–1941",
+                "lessonIndex": 11,
+                "stageIndex": 2,
+                "searchTerm": "Russification",
+                "gloss": "Russification, repression, and forced deportation of ethnic minorities across the USSR",
+                "children": [
+                  {
+                    "id": "f4_t3_p3_ev",
+                    "tier": 4,
+                    "label": "Women: Factory Work & the “Great Retre",
+                    "dateChip": "1928–1941",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "Soviet Women",
+                    "gloss": "Women won careers, doctors’ posts, and childcare, yet endured unequal pay, the Great Retreat on abortion/divorce, and tiring double shifts. (Russification, repression, and forced deportation of ethnic minorities across the USSR)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

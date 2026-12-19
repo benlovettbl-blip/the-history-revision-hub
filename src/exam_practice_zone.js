@@ -1732,11 +1732,17 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
     const activeMockUnitId = String(unitData.id || window.currentUnitId || '');
     const isAqaMocks = activeMockUnitId.startsWith('aqa_');
     const isOcrMocks = activeMockUnitId.startsWith('ocr_');
-    const mockBoardHeader = isAqaMocks
-      ? 'INDEPENDENT PRACTICE PAPERS FOR AQA GCSE (9–1) HISTORY (8145) &bull; NOT ENDORSED BY AQA'
-      : isOcrMocks
-        ? 'INDEPENDENT PRACTICE PAPERS FOR OCR GCSE (9–1) ANCIENT HISTORY (J198) &bull; NOT ENDORSED BY OCR'
-        : 'INDEPENDENT PRACTICE PAPERS FOR PEARSON EDEXCEL GCSE (9–1) HISTORY (1HI0) &bull; NOT ENDORSED BY PEARSON';
+    const isCieMocks = activeMockUnitId.startsWith('cie_');
+    const isIgcseEdexcelMocks = activeMockUnitId.startsWith('igcse_edexcel_');
+    const mockBoardHeader = isCieMocks
+      ? 'INDEPENDENT PRACTICE PAPERS FOR CAMBRIDGE IGCSE HISTORY (0470/0977) &bull; NOT ENDORSED BY CAMBRIDGE INTERNATIONAL'
+      : isIgcseEdexcelMocks
+        ? 'INDEPENDENT PRACTICE PAPERS FOR PEARSON EDEXCEL INTERNATIONAL GCSE (4HI1) &bull; NOT ENDORSED BY PEARSON'
+        : isAqaMocks
+          ? 'INDEPENDENT PRACTICE PAPERS FOR AQA GCSE (9–1) HISTORY (8145) &bull; NOT ENDORSED BY AQA'
+          : isOcrMocks
+            ? 'INDEPENDENT PRACTICE PAPERS FOR OCR GCSE (9–1) ANCIENT HISTORY (J198) &bull; NOT ENDORSED BY OCR'
+            : 'INDEPENDENT PRACTICE PAPERS FOR PEARSON EDEXCEL GCSE (9–1) HISTORY (1HI0) &bull; NOT ENDORSED BY PEARSON';
     const mocksHtml = `
       <div style="margin-top: 50px; background: #ffffff; padding: 28px; border-radius: 4px; border: 2px solid #000000; box-shadow: 0 4px 6px rgba(0,0,0,0.05);">
         <div style="border-bottom: 2px solid #000000; padding-bottom: 12px; margin-bottom: 20px;">
@@ -1747,7 +1753,7 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
             Printable Mock Examination Papers
           </h2>
         </div>
-        <p style="color: #111827; font-size: 1rem; margin-bottom: 24px; line-height: 1.5;">Original exam-style practice papers authored by HistoryStep, featuring source booklets, question papers, and teacher mark schemes for timed conditions. Independent material — not affiliated with or endorsed by Pearson Education Ltd, AQA, or OCR.</p>
+        <p style="color: #111827; font-size: 1rem; margin-bottom: 24px; line-height: 1.5;">Original exam-style practice papers authored by HistoryStep, featuring source booklets, question papers, and teacher mark schemes for timed conditions. Independent material — not affiliated with or endorsed by Pearson Education Ltd, AQA, OCR, or Cambridge International Education.</p>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
           ${unitData.mock_exams
         .map(
@@ -1759,7 +1765,7 @@ export function renderExamPracticeZone(container, unitData, initialQuestion = nu
                     INDEPENDENT PRACTICE PAPER
                   </span>
                   <span style="font-size: 0.8rem; font-weight: 800; color: #000000;">
-                    ${mock.paper_reference || (isAqaMocks ? '8145' : isOcrMocks ? 'J198' : '1HI0')}
+                    ${mock.paper_reference || (isCieMocks ? '0470/0977' : isIgcseEdexcelMocks ? '4HI1' : isAqaMocks ? '8145' : isOcrMocks ? 'J198' : '1HI0')}
                   </span>
                 </div>
                 <h3 style="margin: 0 0 10px 0; color: #000000; font-size: 1.2rem; font-weight: 800; font-family: 'Outfit', sans-serif;">${mock.title}</h3>

@@ -79,6 +79,8 @@ function inferKeyStage(unitId, unitData) {
     GCSE_UNIT_IDS.has(uid) ||
     uid.startsWith('aqa_') ||
     uid.startsWith('ocr_') ||
+    uid.startsWith('cie_') ||
+    uid.startsWith('igcse_edexcel_') ||
     String(unitData?.category || '').toUpperCase() === 'GCSE'
   ) {
     return 'GCSE';

@@ -361,6 +361,8 @@ function getGroupedUnitsHtml(selectedUnitId) {
     { key: 'gcse', label: 'Edexcel GCSE (1HI0)', items: [] },
     { key: 'aqa-gcse', label: 'AQA GCSE (8145)', items: [] },
     { key: 'ocr-ancient', label: 'OCR Ancient History (J198)', items: [] },
+    { key: 'cie-igcse', label: 'Cambridge IGCSE (0470/0977)', items: [] },
+    { key: 'edexcel-igcse', label: 'Edexcel IGCSE (4HI1)', items: [] },
     { key: 'ks3', label: 'Key Stage 3', items: [] },
     { key: 'ks2', label: 'Key Stage 2 (Primary)', items: [] },
   ];

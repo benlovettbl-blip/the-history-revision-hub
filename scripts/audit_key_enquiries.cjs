@@ -80,6 +80,7 @@ const STAGE_MAP = {
     'aqa_migration_empires',
     'aqa_elizabethan_england',
     'aqa_norman_england',
+    'cie_20c_core',
   ],
 };
 

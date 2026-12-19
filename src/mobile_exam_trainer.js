@@ -692,11 +692,15 @@ function renderStimulusBlockHTML(q) {
     String(q.unitId || '').startsWith('aqa_') ||
     String(q.type || '').startsWith('aqa_') ||
     String(q.family || '').startsWith('aqa_');
+  const isCieBullets =
+    String(q.unitId || '').startsWith('cie_') ||
+    String(q.type || '').startsWith('cie_') ||
+    String(q.family || '').startsWith('cie_');
 
   const bulletsHtml = hasBullets
     ? `
       <div>
-        <div style="font-size:0.75rem;font-weight:800;margin-bottom:4px;opacity:0.85;">${isAqaBullets ? 'Explain your answer with reference to BOTH bullet points:' : 'You may use the following in your answer:'}</div>
+        <div style="font-size:0.75rem;font-weight:800;margin-bottom:4px;opacity:0.85;">${isAqaBullets ? 'Explain your answer with reference to BOTH bullet points:' : isCieBullets ? 'In your answer you should consider:' : 'You may use the following in your answer:'}</div>
         <ul class="met-stimulus-bullets">
           ${q.stimulusBullets.map((b) => `<li>${escapeHtml(b)}</li>`).join('')}
         </ul>

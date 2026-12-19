@@ -1,0 +1,163 @@
+{
+  "id": "cie_0470_ww1",
+  "code": "0470/0977 Depth A",
+  "examBoard": "Cambridge IGCSE History (0470/0977)",
+  "paper": "Depth Study A: The First World War, 1914–18",
+  "paperType": "Cambridge IGCSE Depth Study",
+  "title": "Hub IGCSE History Topic Checklist (Aligned to Cambridge 0470/0977)",
+  "subtitle": "Depth Study A: The First World War, 1914–18",
+  "shortTitle": "First World War, 1914–18 (CIE)",
+  "syllabus_cycle": "2027–2029",
+  "non_endorsement_notice": "Independent educational resource aligned to Cambridge IGCSE History (0470/0977) — not endorsed by Cambridge International Education.",
+  "exam_structure": {
+    "paper_code": "0470/11–13 (Sec B) & 0470/41–43 (Paper 4)",
+    "paper_name": "Paper 1 Section B Depth Study & Paper 4 Alternative to Coursework",
+    "total_marks": 60,
+    "duration_minutes": 100,
+    "weighting": "Paper 1 Sec B: 20m (4/6/10m) | Paper 4: 30% (1h, 40m: 15m account + 25m discussion) | Zero SPaG",
+    "overview": "Paper 1 Depth Study: (a) 4m, (b) 6m, (c) 10m. Paper 4 Alternative to Coursework: (a) 15m Write an account (AO1), (b) 25m Discuss the impact/extent/importance (AO2 multi-facet)."
+  },
+  "stats": {
+    "sectionsCount": 4,
+    "topicsCount": 12,
+    "pointsCount": 36
+  },
+  "sections": [
+    {
+      "id": "kt-1",
+      "keyTopicNumber": 1,
+      "title": "Focus 1: Why did the war on the Western Front become stalemated? (1914–1917)",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1.1 Schlieffen Plan, Battle of the Marne & Race to the Sea (1914)",
+          "points": [
+            "Schlieffen Plan assumptions, Belgian resistance, BEF, and Russian rapid mobilisation",
+            "Battle of the Marne, retreat to the Aisne, and Race to the Sea",
+            "Stalemate from the Swiss border to the North Sea by late 1914"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "1.2 Trench Warfare, Daily Life & New Weapons (1914–1917)",
+          "points": [
+            "Trench system design, no-man’s-land, mud, rats, lice, and trench foot",
+            "Machine guns, barbed wire, heavy artillery, and defence beating attack",
+            "New weapons: poison gas, tanks, flamethrowers, aircraft, and limited breakthroughs"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "1.3 Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917)",
+          "points": [
+            "Verdun (1916): Falkenhayn’s plan to bleed France white and French defence",
+            "Battle of the Somme (1916): Haig, creeping barrage, mass casualties, and tanks",
+            "Passchendaele (1917): Third Ypres, flooded mud, attrition, and exhaustion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-2",
+      "keyTopicNumber": 2,
+      "title": "Focus 2: How important were the other fronts & global war? (1914–1918)",
+      "topics": [
+        {
+          "number": 1,
+          "title": "2.1 Eastern Front, Russian Collapse & Brest-Litovsk (1914–1918)",
+          "points": [
+            "War of movement: Tannenberg, Masurian Lakes, and early Russian disasters",
+            "Brusilov Offensive (1916), supply collapse, and declining Tsarist morale",
+            "1917 Russian Revolution and March 1918 Treaty of Brest-Litovsk"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2.2 Gallipoli, Middle East, Colonies & Imperial Troops (1915–1918)",
+          "points": [
+            "Gallipoli campaign (1915): Dardanelles failure, Anzac Cove, and Ottoman defence",
+            "Middle East, Arab Revolt, T. E. Lawrence, and fighting across German colonies",
+            "Contribution of Indian, African, Canadian, ANZAC, and Caribbean troops and workers"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "2.3 War at Sea: Jutland, Blockade & U-Boat Campaign (1914–1918)",
+          "points": [
+            "British naval blockade starving Germany of food, fuel, and raw materials",
+            "Battle of Jutland (1916): tactical draw versus strategic British sea control",
+            "German U-boats, Lusitania, unrestricted warfare, and Allied convoy system"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-3",
+      "keyTopicNumber": 3,
+      "title": "Focus 3: How important were the home fronts? (1914–1918)",
+      "topics": [
+        {
+          "number": 1,
+          "title": "3.1 British Home Front: DORA, Conscription & Women’s Work",
+          "points": [
+            "DORA controls, censorship, rationing, food queues, and Zeppelin raids",
+            "Recruitment, Pals battalions, 1916 conscription, and shell crisis",
+            "Women in munitions factories, transport, farming, nursing, and 1918 vote"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "3.2 German Home Front: Blockade, Turnip Winter & Hardship",
+          "points": [
+            "Allied naval blockade cutting imports and causing severe civilian hunger",
+            "Turnip Winter (1916–17), ersatz food, coal shortages, and civilian deaths",
+            "Wartime strikes, Spanish flu, and crumbling trust in Kaiser Wilhelm II"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3.3 Propaganda, Censorship & Conscientious Objectors",
+          "points": [
+            "Posters, newspapers, official war films, and censoring battlefield casualties",
+            "Patriotic pressure, white feathers, and anti-German hostility at home",
+            "Conscientious objectors, tribunals, prison, and resistance to military service"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-4",
+      "keyTopicNumber": 4,
+      "title": "Focus 4: Why did Germany ask for an armistice in 1918? (1917–1918)",
+      "topics": [
+        {
+          "number": 1,
+          "title": "4.1 Entry of the United States (1917)",
+          "points": [
+            "Unrestricted U-boat warfare, Lusitania outrage, and American trade ties",
+            "Zimmermann Telegram urging Mexico to attack the United States",
+            "Fresh American troops, loans, ships, and vital boost to Allied morale"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "4.2 Ludendorff Spring Offensive & Allied Hundred Days (1918)",
+          "points": [
+            "German gamble using eastern troops after Russia left the war",
+            "Early breakthroughs halted by exhausted supplies and American reinforcements",
+            "Allied Hundred Days counter-offensive combining tanks, aircraft, and artillery"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "4.3 German Collapse, Kiel Mutiny & November Armistice (1918)",
+          "points": [
+            "Allied collapse of Bulgaria, Ottomans, and Austria-Hungary by autumn 1918",
+            "Kiel Mutiny, nationwide revolution, and abdication of Kaiser Wilhelm II",
+            "11 November 1918 Armistice signed at Compiègne ending the First World War"
+          ]
+        }
+      ]
+    }
+  ]
+}

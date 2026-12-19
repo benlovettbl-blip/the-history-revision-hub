@@ -1,0 +1,310 @@
+{
+  "unit_id": "cie_germany",
+  "unit_overview": {
+    "curriculum_focus": "Full Cambridge IGCSE History (0470/0977 Depth Study B) coverage across all four Focus Points (1918–1945) for 2027–2029.",
+    "disciplinary_threads": "Cause & consequence, narrative sequencing (Paper 4a 15m), multi-facet evaluation (Paper 1c 10m & Paper 4b 25m), and critical primary source analysis.",
+    "non_specialist_summary": "Twelve structured 2-session lessons calibrated against Cambridge 0470/0977 Paper 1 Sec B and Paper 4 tariffs with strictly zero SPaG marks."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "Focus 1.1: Impact of the First World War, naval blockade, Kiel Mutiny, abdication of Kaiser Wilhelm II, Armistice; Friedrich Ebert, stab-in-the-back myth, new republic; Weimar Constitution (President, Article 48, proportional representation, Reichstag, coalition governments). (Cambridge IGCSE 0470/0977 Depth Study B — Zero SPaG marks)",
+      "discussion_question": "Why did the Weimar Republic begin its life facing such deep distrust in 1918–19?",
+      "discussion_guidance": "Explain how Germany became a republic in 1918–19 and evaluate the strengths and weaknesses of the Weimar Constitution. Spec Anchor: Focus 1.1: Impact of the First World War, naval blockade, Kiel Mutiny, abdication of Kaiser Wilhelm II, Armistice; Friedrich Ebert, stab-in-the-back myth, new republic; Weimar Constitution (President, Article 48, proportional representation, Reichstag, coalition governments).",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did the Weimar Republic begin its life facing such deep distrust in 1918–19?",
+      "safeguarding_impartiality": "Teach Nazi persecution, Kristallnacht, the T4 programme, and the Holocaust with solemn historical dignity, zero dictator roleplay, and accurate victim/resistance voices.",
+      "source_context": {
+        "Source A": "Sailors and workers had already taken control of Kiel, Hamburg, and parts of Berlin. Class Discussion: Why did announcing the abdication early make it harder for moderates to control events afterwards?",
+        "Source B": "Senior army leaders encouraged the myth to protect the military’s honour. Class Discussion: How might returning soldiers who still stood on foreign soil react when seeing this image?",
+        "Source C": "Forty-one women were elected to the 1919 National Assembly under the new voting law. Class Discussion: Why do historians stress Marie Juchacz’s speech alongside the weaknesses of the constitution?",
+        "Source D": "Daily rations fell well below 1,200 calories in German cities by 1917–18. Class Discussion: Did hunger or army defeat matter more in forcing the November 1918 revolution?",
+        "Source E": "Article 48 was used over 130 times during Ebert’s presidency alone. Class Discussion: Why did democratic writers still include Article 48 in 1919?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "Focus 1.2: Terms and impact of the Treaty of Versailles (Diktat, war guilt, reparations, territorial losses); left- and right-wing threats (Spartacist Uprising, Freikorps, Kapp Putsch, political assassinations); 1923 occupation of the Ruhr, passive resistance, hyperinflation. (Cambridge IGCSE 0470/0977 Depth Study B — Zero SPaG marks)",
+      "discussion_question": "Why did 1919–1923 become a desperate struggle for the Weimar Republic’s survival?",
+      "discussion_guidance": "Explain the impact of Versailles, extremist uprisings, the Ruhr occupation, and hyperinflation on Germany between 1919 and 1923. Spec Anchor: Focus 1.2: Terms and impact of the Treaty of Versailles (Diktat, war guilt, reparations, territorial losses); left- and right-wing threats (Spartacist Uprising, Freikorps, Kapp Putsch, political assassinations); 1923 occupation of the Ruhr, passive resistance, hyperinflation.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did 1919–1923 become a desperate struggle for the Weimar Republic’s survival?",
+      "safeguarding_impartiality": "Teach Nazi persecution, Kristallnacht, the T4 programme, and the Holocaust with solemn historical dignity, zero dictator roleplay, and accurate victim/resistance voices.",
+      "source_context": {
+        "Source A": "Protesters urged lawmakers to reject the Allied peace draft. Class Discussion: Why did Ebert’s government still sign Versailles despite protests like this?",
+        "Source B": "By November 1923, 1 US dollar bought over 4 trillion paper marks. Class Discussion: How would holding notes like Source B affect a pensioner’s trust in Weimar democracy?",
+        "Source C": "Trade unions united briefly across Berlin to save the elected government. Class Discussion: Why did workers defend the republic in 1920 even though some backed strikes earlier?",
+        "Source D": "Families often bartered shoes, rings, or china for potatoes and milk. Class Discussion: Why did hyperinflation leave a deeper mark on middle-class memory than the Kapp Putsch?",
+        "Source E": "Seeckt later kept the army independent as a \"state within a state\". Class Discussion: Compare the army’s reaction to the Kapp Putsch (1920) with the Spartacists (1919)."
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "Focus 1.3: Gustav Stresemann, Rentenmark, Dawes Plan, Young Plan economic recovery; Locarno Pact, League of Nations membership, Kellogg-Briand Pact, foreign loans; Golden twenties Weimar culture, Bauhaus, cinema, nightlife, underlying weaknesses. (Cambridge IGCSE 0470/0977 Depth Study B — Zero SPaG marks)",
+      "discussion_question": "How far did Stresemann’s \"Golden Twenties\" truly solve Weimar’s deeper weaknesses?",
+      "discussion_guidance": "Evaluate the successes and underlying weaknesses of Weimar’s economic, diplomatic, and cultural recovery under Stresemann. Spec Anchor: Focus 1.3: Gustav Stresemann, Rentenmark, Dawes Plan, Young Plan economic recovery; Locarno Pact, League of Nations membership, Kellogg-Briand Pact, foreign loans; Golden twenties Weimar culture, Bauhaus, cinema, nightlife, underlying weaknesses.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How far did Stresemann’s \"Golden Twenties\" truly solve Weimar’s deeper weaknesses?",
+      "safeguarding_impartiality": "Teach Nazi persecution, Kristallnacht, the T4 programme, and the Holocaust with solemn historical dignity, zero dictator roleplay, and accurate victim/resistance voices.",
+      "source_context": {
+        "Source A": "Berlin’s UFA studios produced groundbreaking films seen worldwide. Class Discussion: Why did rural conservatives view films and nightlife like this very differently from young city-dwellers?",
+        "Source B": "Alfred Hugenberg’s press empire partnered with Hitler during this 1929 campaign. Class Discussion: Why did the anti-Young Plan campaign hand Hitler valuable nationwide publicity?",
+        "Source C": "Stresemann died of a stroke on 3 October 1929, three weeks before the Wall Street Crash. Class Discussion: Does Source C prove Stresemann failed, or that he understood the limits of his recovery?",
+        "Source D": "Overproduction drove agricultural prices sharply down across Germany from 1926 onwards. Class Discussion: Why did struggling rural voters drift towards extremist parties even before the Wall Street Crash?",
+        "Source E": "By 1925, over 11 million women worked in paid employment, though wages stayed lower than men’s. Class Discussion: Why did traditionalists feel threatened by the \"New Woman\" of the Weimar years?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "Focus 2.1: Origins of German Workers’ Party (DAP) and NSDAP, Adolf Hitler, 25-Point Programme; formation of the SA, November 1923 Munich Putsch, trial, Mein Kampf; reorganisation during the lean years, Bamberg Conference, SS creation, low 1928 vote. (Cambridge IGCSE 0470/0977 Depth Study B — Zero SPaG marks)",
+      "discussion_question": "How did a tiny Munich fringe group survive failure to build a national organisation by 1929?",
+      "discussion_guidance": "Explain the early growth of the NSDAP, the causes and impact of the Munich Putsch, and Hitler’s reorganisation during the lean years. Spec Anchor: Focus 2.1: Origins of German Workers’ Party (DAP) and NSDAP, Adolf Hitler, 25-Point Programme; formation of the SA, November 1923 Munich Putsch, trial, Mein Kampf; reorganisation during the lean years, Bamberg Conference, SS creation, low 1928 vote.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did a tiny Munich fringe group survive failure to build a national organisation by 1929?",
+      "safeguarding_impartiality": "Teach Nazi persecution, Kristallnacht, the T4 programme, and the Holocaust with solemn historical dignity, zero dictator roleplay, and accurate victim/resistance voices.",
+      "source_context": {
+        "Source A": "Drexler’s DAP had barely forty regular members when Hitler first attended. Class Discussion: What skills did Hitler bring that Drexler lacked?",
+        "Source B": "The NSDAP bought the paper in December 1920 using borrowed funds. Class Discussion: How did the newspaper compare with the SA in recruiting members?",
+        "Source C": "Even though guilty of high treason, Hitler avoided deportation to Austria. Class Discussion: Why did Weimar judges punish right-wing rebels far more lightly than communists?",
+        "Source D": "Formed in 1921, the SA beat up rival speakers and broke up trade-union rallies. Class Discussion: Why did democratic warnings often fail to persuade conservative judges in Bavaria?",
+        "Source E": "Sixteen Nazis and four Bavarian policemen died in the brief gun battle. Class Discussion: Why did Hitler switch to legal election campaigning after seeing this limited reaction?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "Focus 2.2: Wall Street Crash, recall of US loans, six million unemployed, collapse of coalitions; Joseph Goebbels, Nazi propaganda, Hitler’s oratory, SA violence, fear of communism; Brüning, von Papen, von Schleicher, Hindenburg, backstairs intrigue, January 1933 appointment. (Cambridge IGCSE 0470/0977 Depth Study B — Zero SPaG marks)",
+      "discussion_question": "Why did the Great Depression turn Hitler from a fringe leader into Chancellor by 1933?",
+      "discussion_guidance": "Analyse how economic depression, Nazi campaigning, and conservative intrigue combined to make Hitler Chancellor in January 1933. Spec Anchor: Focus 2.2: Wall Street Crash, recall of US loans, six million unemployed, collapse of coalitions; Joseph Goebbels, Nazi propaganda, Hitler’s oratory, SA violence, fear of communism; Brüning, von Papen, von Schleicher, Hindenburg, backstairs intrigue, January 1933 appointment.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did the Great Depression turn Hitler from a fringe leader into Chancellor by 1933?",
+      "safeguarding_impartiality": "Teach Nazi persecution, Kristallnacht, the T4 programme, and the Holocaust with solemn historical dignity, zero dictator roleplay, and accurate victim/resistance voices.",
+      "source_context": {
+        "Source A": "Goebbels targeted emotional desperation rather than detailed policy debates. Class Discussion: Why did simple slogans like Source A beat Brüning’s complex spending cuts?",
+        "Source B": "By 1932, roughly one in three German workers was unemployed. Class Discussion: Why did unemployment split workers between the KPD and the Nazis rather than uniting them behind the SPD?",
+        "Source C": "British observers quickly spotted the weakness of Papen’s plan to control Hitler. Class Discussion: How accurate did Partridge’s title \"The Temporary Triangle\" turn out to be?",
+        "Source D": "Unemployment relief was cut sharply under Brüning’s emergency decrees. Class Discussion: Compare the anger of 1931–32 with the hyperinflation crisis of 1923.",
+        "Source E": "Within two months of this boast, Hitler held absolute dictatorial powers. Class Discussion: Why did intelligent politicians like Papen misread Hitler so badly?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "Focus 2.3: Reichstag Fire, emergency decree, March 1933 election, Enabling Act; Gleichschaltung (banning trade unions, banning political parties, ending local parliaments); Night of the Long Knives against Ernst Röhm and SA, death of Hindenburg, oath as Führer. (Cambridge IGCSE 0470/0977 Depth Study B — Zero SPaG marks)",
+      "discussion_question": "How did Hitler turn a fragile cabinet post into total dictatorship in just eighteen months?",
+      "discussion_guidance": "Explain the step-by-step steps—from the Reichstag Fire to the army oath—that turned Hitler into absolute dictator by August 1934. Spec Anchor: Focus 2.3: Reichstag Fire, emergency decree, March 1933 election, Enabling Act; Gleichschaltung (banning trade unions, banning political parties, ending local parliaments); Night of the Long Knives against Ernst Röhm and SA, death of Hindenburg, oath as Führer.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did Hitler turn a fragile cabinet post into total dictatorship in just eighteen months?",
+      "safeguarding_impartiality": "Teach Nazi persecution, Kristallnacht, the T4 programme, and the Holocaust with solemn historical dignity, zero dictator roleplay, and accurate victim/resistance voices.",
+      "source_context": {
+        "Source A": "This decree remained in force right up until Nazi defeat in May 1945. Class Discussion: Why did Hitler bother getting Hindenburg’s signature rather than simply ignoring the law?",
+        "Source B": "Historians still debate whether van der Lubbe acted alone. Class Discussion: Did it matter politically whether van der Lubbe acted alone once Hitler seized the moment?",
+        "Source C": "Otto Wels fled into exile shortly afterwards; the SPD was banned in June 1933. Class Discussion: Why did the Centre Party vote \"Yes\" while Social Democrats stood firm?",
+        "Source D": "One day after celebrating May Day with workers, the Nazis arrested union leaders nationwide. Class Discussion: Why did the regime promise a May Day holiday on 1 May before raiding unions on 2 May?",
+        "Source E": "Even officers who later doubted Hitler wrestled deeply with breaking this oath. Class Discussion: Compare the army’s reluctance in 1920 (Kapp Putsch) with its total oath in 1934."
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "Focus 3.1: Heinrich Himmler, SS, Gestapo secret police, block wardens, informers; concentration camps such as Dachau, People’s Court, Roland Freisler; Concordat with Catholic Church, Reich Church, Confessional Church, Martin Niemöller. (Cambridge IGCSE 0470/0977 Depth Study B — Zero SPaG marks)",
+      "discussion_question": "How did terror, biased courts, and church deals crush opposition inside Nazi Germany?",
+      "discussion_guidance": "Explain how the SS, Gestapo, courts, concentration camps, and church policies enforced Nazi control between 1933 and 1945. Spec Anchor: Focus 3.1: Heinrich Himmler, SS, Gestapo secret police, block wardens, informers; concentration camps such as Dachau, People’s Court, Roland Freisler; Concordat with Catholic Church, Reich Church, Confessional Church, Martin Niemöller.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did terror, biased courts, and church deals crush opposition inside Nazi Germany?",
+      "safeguarding_impartiality": "Teach Nazi persecution, Kristallnacht, the T4 programme, and the Holocaust with solemn historical dignity, zero dictator roleplay, and accurate victim/resistance voices.",
+      "source_context": {
+        "Source A": "Martin Niemöller’s Berlin-Dahlem parish became a hub of Protestant non-conformity. Class Discussion: Why did carrying a card like Source A show quiet moral courage in 1934?",
+        "Source B": "Four years later, Pius XI issued Mit brennender Sorge condemning Nazi treaty breaches. Class Discussion: Who gained more from the 1933 Concordat: Hitler or the Catholic Church?",
+        "Source C": "Historian Robert Gellately showed most Gestapo cases began with citizen tips. Class Discussion: What does Source C tell us about everyday life under a police state?",
+        "Source D": "Niemöller was imprisoned as Hitler’s \"personal prisoner\" from 1938 to 1945. Class Discussion: Why did many ordinary Germans ignore early arrests at Dachau in 1933?",
+        "Source E": "Between 1942 and 1945, Freisler’s court handed down over 2,600 death sentences. Class Discussion: Why did the Nazis keep holding courtroom trials instead of shooting every critic secretly?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "Focus 3.2: Joseph Goebbels, Ministry of Enlightenment and Propaganda, rallies, radio, press, book burnings; escalation of antisemitism (1933 boycott, 1935 Nuremberg Laws, Kristallnacht November 1938); persecution of Roma, disabled people, homosexuals, and the Holocaust (Final Solution). (Cambridge IGCSE 0470/0977 Depth Study B — Zero SPaG marks)",
+      "discussion_question": "How did propaganda and escalating persecution lead from book burnings to the Holocaust?",
+      "discussion_guidance": "Explain how propaganda and censorship operated and trace the escalation of Nazi persecution of Jews and minorities through the Final Solution. Spec Anchor: Focus 3.2: Joseph Goebbels, Ministry of Enlightenment and Propaganda, rallies, radio, press, book burnings; escalation of antisemitism (1933 boycott, 1935 Nuremberg Laws, Kristallnacht November 1938); persecution of Roma, disabled people, homosexuals, and the Holocaust (Final Solution).",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did propaganda and escalating persecution lead from book burnings to the Holocaust?",
+      "safeguarding_impartiality": "Teach Nazi persecution, Kristallnacht, the T4 programme, and the Holocaust with solemn historical dignity, zero dictator roleplay, and accurate victim/resistance voices.",
+      "source_context": {
+        "Source A": "By 1939, roughly 70 per cent of German homes owned a radio. Class Discussion: Why was radio often more powerful than newspapers for shaping emotion?",
+        "Source B": "Citizenship rights depended strictly on grandparents’ recorded religious heritage. Class Discussion: How did diagrams like Source B make persecution seem normal to bureaucrats and clerks?",
+        "Source C": "Victor Klemperer secretly recorded Nazi language and daily life throughout 1933–1945. Class Discussion: Why are private diaries like Klemperer’s priceless evidence for historians?",
+        "Source D": "Many parents could not obtain visas themselves and never saw their children again. Class Discussion: What does Source D show about the impact of Kristallnacht beyond broken glass and damaged shops?",
+        "Source E": "Chaired by Reinhard Heydrich, Wannsee coordinated ministries, railways, and SS camps. Class Discussion: What does Source E prove about the role of ordinary bureaucrats—not just fanatics—in the Holocaust?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "Focus 3.3: Youth opposition (Edelweiss Pirates, Swing Youth, passive non-conformity); moral and student resistance (Bishop Galen, Dietrich Bonhoeffer, Sophie Scholl, White Rose); military resistance (Kreisau Circle, Claus von Stauffenberg, July 1944 Bomb Plot). (Cambridge IGCSE 0470/0977 Depth Study B — Zero SPaG marks)",
+      "discussion_question": "Why did opposition inside Nazi Germany range from quiet non-conformity to failed assassination?",
+      "discussion_guidance": "Compare youth, moral, student, and military resistance against Nazism and evaluate why none succeeded in overthrowing Hitler. Spec Anchor: Focus 3.3: Youth opposition (Edelweiss Pirates, Swing Youth, passive non-conformity); moral and student resistance (Bishop Galen, Dietrich Bonhoeffer, Sophie Scholl, White Rose); military resistance (Kreisau Circle, Claus von Stauffenberg, July 1944 Bomb Plot).",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did opposition inside Nazi Germany range from quiet non-conformity to failed assassination?",
+      "safeguarding_impartiality": "Teach Nazi persecution, Kristallnacht, the T4 programme, and the Holocaust with solemn historical dignity, zero dictator roleplay, and accurate victim/resistance voices.",
+      "source_context": {
+        "Source A": "Hans and Sophie Scholl threw copies of this leaflet from the university balcony. Class Discussion: Why did the White Rose urge students to rise up even though the Gestapo controlled Munich?",
+        "Source B": "Heinrich Himmler even suggested sending ringleaders of Swing Youth to concentration camps. Class Discussion: Should historians classify Swing Youth as true \"resistance\" or just teenage rebellion?",
+        "Source C": "Copies of the sermon circulated secretly across Germany. Class Discussion: Why did Hitler stop short of arresting Bishop Galen when Martin Niemöller was jailed?",
+        "Source D": "Bonhoeffer was executed on 9 April 1945, barely three weeks before Hitler died. Class Discussion: Compare the methods of Bonhoeffer with those of Bishop Galen.",
+        "Source E": "He was executed in the Bendlerblock courtyard just hours after the failed coup. Class Discussion: Why did Stauffenberg wait until 1944—when Germany was losing—to try assassinating Hitler?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "Focus 4.1: Hitler Youth (HJ), League of German Maidens (BDM), indoctrination, 1939 compulsion; school curriculum control (eugenics, Nazi history, mathematics, physical fitness); Teachers’ League, Adolf Hitler Schools, tensions between enthusiasm and resentment. (Cambridge IGCSE 0470/0977 Depth Study B — Zero SPaG marks)",
+      "discussion_question": "How did the Nazis use schools and youth groups to shape a loyal next generation?",
+      "discussion_guidance": "Explain how Nazi youth organisations and schools indoctrinated children and evaluate how successfully they won young minds. Spec Anchor: Focus 4.1: Hitler Youth (HJ), League of German Maidens (BDM), indoctrination, 1939 compulsion; school curriculum control (eugenics, Nazi history, mathematics, physical fitness); Teachers’ League, Adolf Hitler Schools, tensions between enthusiasm and resentment.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did the Nazis use schools and youth groups to shape a loyal next generation?",
+      "safeguarding_impartiality": "Teach Nazi persecution, Kristallnacht, the T4 programme, and the Holocaust with solemn historical dignity, zero dictator roleplay, and accurate victim/resistance voices.",
+      "source_context": {
+        "Source A": "Schirach took charge of all German youth groups from 1933 until 1940. Class Discussion: Why did uniform discipline appeal to some teenagers while boring or repelling others?",
+        "Source B": "Racial science (Rassenkunde) became mandatory across German schools. Class Discussion: Why was targeting young pupils in primary and secondary schools so important to Hitler?",
+        "Source C": "Many youths enjoyed activities without thinking deeply about political slogans. Class Discussion: How did the regime mix genuine fun with political indoctrination?",
+        "Source D": "Even geography, music, and reading primers carried nationalist themes. Class Discussion: How could a maths teacher safely avoid praising war without being reported?",
+        "Source E": "Even loyal families sometimes resented state interference in raising children. Class Discussion: Why did the Nazis try to weaken parental and church authority over children?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "Focus 4.2: Policies towards women (Kinder, Küche, Kirche, marriage loans, Mother’s Cross, labour shortages); reducing unemployment (RAD, autobahns, conscription, rearmament, invisible unemployment); German Labour Front (DAF), Strength Through Joy (KdF), Beauty of Labour, wages versus prices. (Cambridge IGCSE 0470/0977 Depth Study B — Zero SPaG marks)",
+      "discussion_question": "Did ordinary German women and workers genuinely benefit under Nazi rule before 1939?",
+      "discussion_guidance": "Evaluate the real impact of Nazi economic, workplace, and gender policies on German living standards between 1933 and 1939. Spec Anchor: Focus 4.2: Policies towards women (Kinder, Küche, Kirche, marriage loans, Mother’s Cross, labour shortages); reducing unemployment (RAD, autobahns, conscription, rearmament, invisible unemployment); German Labour Front (DAF), Strength Through Joy (KdF), Beauty of Labour, wages versus prices.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Did ordinary German women and workers genuinely benefit under Nazi rule before 1939?",
+      "safeguarding_impartiality": "Teach Nazi persecution, Kristallnacht, the T4 programme, and the Holocaust with solemn historical dignity, zero dictator roleplay, and accurate victim/resistance voices.",
+      "source_context": {
+        "Source A": "Posters accompanied marriage loans and Mother’s Cross medals. Class Discussion: Why did Nazi propaganda change its tone slightly once factory labour ran short in 1937?",
+        "Source B": "The NS-Frauenschaft reached over two million members organising cooking and charity classes. Class Discussion: Did women lose all influence under Nazism, or gain different limited roles?",
+        "Source C": "Money saved into KdF accounts was never refunded during the war. Class Discussion: Why did workers still keep paying into KdF schemes throughout 1938–1939?",
+        "Source D": "Hermann Göring admitted openly: \"Iron makes a country strong; butter only makes us fat.\" Class Discussion: Compare the views of a newly re-employed man with those of his wife managing the weekly shop.",
+        "Source E": "Hitler told Göring Germany’s economy had to be ready for war within four years. Class Discussion: Was reducing unemployment Hitler’s real main goal in 1936, or preparing for war?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "Focus 4.3: Rationing, shortages, black market, evacuations, shifting wartime civilian morale; Albert Speer, Total War mobilisation, women in war factories, forced foreign labour; Allied area bombing (Hamburg, Dresden), final defeat, collapse in May 1945. (Cambridge IGCSE 0470/0977 Depth Study B — Zero SPaG marks)",
+      "discussion_question": "How did Total War, bombing, and defeat shatter daily life on the German home front?",
+      "discussion_guidance": "Analyse how rationing, Total War mobilisation, forced labour, and Allied bombing transformed civilian life and brought Nazi collapse in May 1945. Spec Anchor: Focus 4.3: Rationing, shortages, black market, evacuations, shifting wartime civilian morale; Albert Speer, Total War mobilisation, women in war factories, forced foreign labour; Allied area bombing (Hamburg, Dresden), final defeat, collapse in May 1945.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1, 2, and 4 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on Paper 1 (c) 10m or Paper 4 (b) 25m questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did Total War, bombing, and defeat shatter daily life on the German home front?",
+      "safeguarding_impartiality": "Teach Nazi persecution, Kristallnacht, the T4 programme, and the Holocaust with solemn historical dignity, zero dictator roleplay, and accurate victim/resistance voices.",
+      "source_context": {
+        "Source A": "From October 1938, every German Jewish passport carried a stamped red \"J\". Class Discussion: Why did historians preserve small everyday documents like Source A alongside battlefield photos?",
+        "Source B": "Over 40 per cent of housing stock in many major German cities was wrecked by 1945. Class Discussion: Why did exhausted Germans still hesitate to rebel openly even in 1944?",
+        "Source C": "The crowd was carefully selected from loyal party members and officials. Class Discussion: How reliable is a staged rally reaction as evidence of true public morale in 1943?",
+        "Source D": "Looking across the whole Depth Study links Weimar’s choices directly to 1945’s collapse. Class Discussion: At which single moment between 1918 and 1934 could Germans still have stopped the path to 1945?",
+        "Source E": "More than seven million forced labourers worked inside the Third Reich by 1944. Class Discussion: Why is it essential to include forced foreign labourers when studying life in wartime Germany?"
+      }
+    }
+  }
+}

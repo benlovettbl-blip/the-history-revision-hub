@@ -1,0 +1,163 @@
+{
+  "id": "cie_0470_germany",
+  "code": "0470/0977 Depth B",
+  "examBoard": "Cambridge IGCSE History (0470/0977)",
+  "paper": "Depth Study B: Germany, 1918–45",
+  "paperType": "Cambridge IGCSE Depth Study",
+  "title": "Hub IGCSE History Topic Checklist (Aligned to Cambridge 0470/0977)",
+  "subtitle": "Depth Study B: Germany, 1918–45",
+  "shortTitle": "Germany, 1918–45 (CIE)",
+  "syllabus_cycle": "2027–2029",
+  "non_endorsement_notice": "Independent educational resource aligned to Cambridge IGCSE History (0470/0977) — not endorsed by Cambridge International Education.",
+  "exam_structure": {
+    "paper_code": "0470/11–13 (Sec B) & 0470/41–43 (Paper 4)",
+    "paper_name": "Paper 1 Section B Depth Study & Paper 4 Alternative to Coursework",
+    "total_marks": 60,
+    "duration_minutes": 100,
+    "weighting": "Paper 1 Sec B: 20m (4/6/10m) | Paper 4: 30% (1h, 40m: 15m account + 25m discussion) | Zero SPaG",
+    "overview": "Paper 1 Depth Study: (a) 4m, (b) 6m, (c) 10m. Paper 4 Alternative to Coursework: (a) 15m Write an account (AO1), (b) 25m Discuss the impact/extent/importance (AO2 multi-facet)."
+  },
+  "stats": {
+    "sectionsCount": 4,
+    "topicsCount": 12,
+    "pointsCount": 36
+  },
+  "sections": [
+    {
+      "id": "kt-1",
+      "keyTopicNumber": 1,
+      "title": "Focus 1: Was the Weimar Republic doomed from the start? (1918–1929)",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1.1 Defeat in 1918, German Revolution & Weimar Constitution",
+          "points": [
+            "Impact of the First World War, naval blockade, Kiel Mutiny, abdication of Kaiser Wilhelm II, and the Armistice",
+            "Friedrich Ebert, stab-in-the-back myth (Dolchstoßlegende), and the new republic",
+            "Weimar Constitution: President, Article 48, proportional representation, Reichstag, and coalition governments"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "1.2 Versailles, Uprisings, Ruhr Crisis & Hyperinflation (1919–1923)",
+          "points": [
+            "Terms and impact of the Treaty of Versailles: Diktat, war guilt, reparations, and territorial losses",
+            "Left- and right-wing threats: Spartacist Uprising, Freikorps, Kapp Putsch, and political assassinations",
+            "1923 occupation of the Ruhr, passive resistance, and hyperinflation"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "1.3 Stresemann’s Recovery, Foreign Policy & Weimar Culture (1923–1929)",
+          "points": [
+            "Gustav Stresemann, Rentenmark, Dawes Plan, and Young Plan economic recovery",
+            "Locarno Pact, League of Nations membership, Kellogg-Briand Pact, and foreign loans",
+            "Golden twenties Weimar culture, Bauhaus, cinema, nightlife, and underlying weaknesses"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-2",
+      "keyTopicNumber": 2,
+      "title": "Focus 2: Why was Hitler able to dominate Germany by 1934? (1919–1934)",
+      "topics": [
+        {
+          "number": 1,
+          "title": "2.1 Early Nazi Party, Munich Putsch & Lean Years (1919–1929)",
+          "points": [
+            "Origins of the German Workers’ Party (DAP) and NSDAP, Adolf Hitler, and the 25-Point Programme",
+            "Formation of the SA, the November 1923 Munich Putsch, trial, and Mein Kampf",
+            "Reorganisation during the lean years, Bamberg Conference, SS creation, and low 1928 vote"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2.2 Great Depression, Propaganda & Rise to Chancellor (1929–1933)",
+          "points": [
+            "Wall Street Crash, recall of US loans, six million unemployed, and collapse of coalitions",
+            "Joseph Goebbels, Nazi propaganda, Hitler’s oratory, SA violence, and fear of communism",
+            "Brüning, von Papen, von Schleicher, Hindenburg, backstairs intrigue, and January 1933 appointment"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "2.3 Consolidation of Dictatorship (1933–1934)",
+          "points": [
+            "Reichstag Fire, emergency decree, March 1933 election, and the Enabling Act",
+            "Gleichschaltung: banning trade unions, banning political parties, and ending local parliaments",
+            "Night of the Long Knives against Ernst Röhm and the SA, death of Hindenburg, and oath as Führer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-3",
+      "keyTopicNumber": 3,
+      "title": "Focus 3: How effectively did the Nazis control Germany, 1933–45?",
+      "topics": [
+        {
+          "number": 1,
+          "title": "3.1 The Police State, Courts & Churches",
+          "points": [
+            "Heinrich Himmler, the SS, Gestapo secret police, block wardens, and informers",
+            "Concentration camps such as Dachau, People’s Court, and Roland Freisler",
+            "Concordat with the Catholic Church, Reich Church, Confessional Church, and Martin Niemöller"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "3.2 Propaganda, Censorship & Persecution of Jews and Minorities",
+          "points": [
+            "Joseph Goebbels, Ministry of Enlightenment and Propaganda, rallies, radio, press, and book burnings",
+            "Escalation of antisemitism: 1933 boycott, 1935 Nuremberg Laws, and Kristallnacht (November 1938)",
+            "Persecution of Roma, disabled people, homosexuals, and the Holocaust (Final Solution)"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "3.3 Opposition, Non-Conformity & Resistance (1933–1945)",
+          "points": [
+            "Youth opposition: Edelweiss Pirates, Swing Youth, and passive non-conformity",
+            "Moral and student resistance: Bishop Galen, Dietrich Bonhoeffer, Sophie Scholl, and the White Rose",
+            "Military resistance: Kreisau Circle, Claus von Stauffenberg, and the July 1944 Bomb Plot"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-4",
+      "keyTopicNumber": 4,
+      "title": "Focus 4: What was it like to live in Nazi Germany? (1933–1945)",
+      "topics": [
+        {
+          "number": 1,
+          "title": "4.1 Youth, Hitler Youth & Nazi Education",
+          "points": [
+            "Hitler Youth (HJ), League of German Maidens (BDM), indoctrination, and 1939 compulsion",
+            "School curriculum control: eugenics, Nazi history, mathematics, and physical fitness",
+            "Teachers’ League, Adolf Hitler Schools, and tensions between enthusiasm and resentment"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "4.2 Women, Workers & Living Standards (1933–1939)",
+          "points": [
+            "Policies towards women: Kinder, Küche, Kirche, marriage loans, Mother’s Cross, and labour shortages",
+            "Reducing unemployment: RAD, autobahns, conscription, rearmament, and invisible unemployment",
+            "German Labour Front (DAF), Strength Through Joy (KdF), Beauty of Labour, and wages versus prices"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "4.3 Impact of the Second World War (1939–1945)",
+          "points": [
+            "Rationing, shortages, black market, evacuations, and shifting wartime civilian morale",
+            "Albert Speer, Total War mobilisation, women in war factories, and forced foreign labour",
+            "Allied area bombing (Hamburg, Dresden), final defeat, and collapse in May 1945"
+          ]
+        }
+      ]
+    }
+  ]
+}

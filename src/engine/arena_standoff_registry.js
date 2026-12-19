@@ -69,6 +69,11 @@ import { AQA_POWER_PEOPLE_STANDOFFS } from './arena_standoffs/aqa_power_people.j
 import { AQA_MIGRATION_EMPIRES_STANDOFFS } from './arena_standoffs/aqa_migration_empires.js';
 import { AQA_ELIZABETHAN_ENGLAND_STANDOFFS } from './arena_standoffs/aqa_elizabethan_england.js';
 import { AQA_NORMAN_ENGLAND_STANDOFFS } from './arena_standoffs/aqa_norman_england.js';
+import { CIE_20C_CORE_STANDOFFS } from './arena_standoffs/cie_20c_core.js';
+import { CIE_GERMANY_STANDOFFS } from './arena_standoffs/cie_germany.js';
+import { CIE_RUSSIA_STANDOFFS } from './arena_standoffs/cie_russia.js';
+import { CIE_USA_STANDOFFS } from './arena_standoffs/cie_usa.js';
+import { CIE_WW1_STANDOFFS } from './arena_standoffs/cie_ww1.js';
 
 export const ARENA_STANDOFF_REGISTRY = {
   cme_new: CME_NEW_STANDOFFS,
@@ -126,6 +131,11 @@ export const ARENA_STANDOFF_REGISTRY = {
   aqa_migration_empires: AQA_MIGRATION_EMPIRES_STANDOFFS,
   aqa_elizabethan_england: AQA_ELIZABETHAN_ENGLAND_STANDOFFS,
   aqa_norman_england: AQA_NORMAN_ENGLAND_STANDOFFS,
+  cie_20c_core: CIE_20C_CORE_STANDOFFS,
+  cie_germany: CIE_GERMANY_STANDOFFS,
+  cie_russia: CIE_RUSSIA_STANDOFFS,
+  cie_usa: CIE_USA_STANDOFFS,
+  cie_ww1: CIE_WW1_STANDOFFS,
 };
 
 function normalizeStandoffPair(raw, lesson) {

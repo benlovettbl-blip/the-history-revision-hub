@@ -69,6 +69,7 @@ const CANONICAL_UNITS = [
   'ocr_alexander',
   'ocr_cleopatra',
   'ocr_foundations_of_rome',
+  'cie_20c_core',
 ];
 
 function stripHtmlNormalized(html) {

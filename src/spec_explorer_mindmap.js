@@ -72,6 +72,22 @@ function stripHtml(raw) {
  */
 function getBoardLabels(unitId) {
   const id = String(unitId || '').toLowerCase();
+  if (id.startsWith('cie_')) {
+    return {
+      shortName: 'Cambridge IGCSE',
+      optionCode: '0470/0977',
+      disclaimer:
+        'Aligned to Cambridge IGCSE History (0470/0977). Independent educational resource — not endorsed by Cambridge International Education.',
+    };
+  }
+  if (id.startsWith('igcse_edexcel_')) {
+    return {
+      shortName: 'Edexcel IGCSE',
+      optionCode: '4HI1',
+      disclaimer:
+        'Aligned to Pearson Edexcel International GCSE History (4HI1). Independent educational resource — not endorsed by Pearson.',
+    };
+  }
   if (id.startsWith('aqa_')) {
     return {
       shortName: 'AQA',

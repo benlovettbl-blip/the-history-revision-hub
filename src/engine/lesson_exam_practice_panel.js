@@ -84,7 +84,11 @@ export function getCanonicalGcsePaperCode(unitId) {
       return 'AQA Paper 2B (8145/2B/C)';
     case 'aqa_norman_england':
       return 'AQA Paper 2B (8145/2B/A)';
+    case 'cie_20c_core':
+      return 'Cambridge IGCSE Option B (0470/0977)';
     default:
+      if (String(unitId || '').startsWith('cie_')) return 'Cambridge IGCSE History (0470/0977)';
+      if (String(unitId || '').startsWith('igcse_edexcel_')) return 'Edexcel International GCSE (4HI1)';
       return String(unitId || '').startsWith('aqa_') ? 'AQA GCSE History (8145)' : 'Pearson Edexcel GCSE (9–1)';
   }
 }
@@ -95,10 +99,11 @@ export function getRecommendedExamMins(marks, unitId = '') {
   if (m <= 4) return 5;
   if (m === 5) return 6;
   if (m === 6) return 7;
-  if (m <= 8) return String(unitId || '').startsWith('aqa_') ? 10 : 12;
-  if (m <= 10) return 12;
+  if (m <= 8) return String(unitId || '').startsWith('aqa_') ? 10 : String(unitId || '').startsWith('cie_') ? 14 : 12;
+  if (m <= 10) return String(unitId || '').startsWith('cie_') ? 14 : 12;
   if (m <= 12) return String(unitId || '').startsWith('aqa_') ? 15 : 18;
-  if (m <= 15) return 18;
+  if (m <= 15) return String(unitId || '').startsWith('cie_') ? 20 : 18;
+  if (m >= 25) return 35;
   return 25;
 }
 

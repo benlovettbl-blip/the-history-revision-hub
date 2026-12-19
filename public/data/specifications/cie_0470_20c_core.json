@@ -1,0 +1,206 @@
+{
+  "id": "cie_0470_20c_core",
+  "code": "0470/0977 Option B",
+  "examBoard": "Cambridge IGCSE History (0470/0977)",
+  "paper": "Core Content: Option B (The twentieth century: international relations from 1919)",
+  "paperType": "Cambridge IGCSE Core Content",
+  "title": "Hub IGCSE History Topic Checklist (Aligned to Cambridge 0470/0977)",
+  "subtitle": "Core Content Option B: International relations from 1919, 1919–c.1989",
+  "shortTitle": "20th Century Core, 1919–89 (CIE)",
+  "syllabus_cycle": "2027–2029",
+  "non_endorsement_notice": "Cambridge IGCSE is a registered trademark of Cambridge University Press & Assessment. Independent commercial educational resource authored by HistoryStep — not endorsed by Cambridge International Education.",
+  "exam_structure": {
+    "paper_code": "0470/11–13 & 0470/21–23 (0977 UK 9–1)",
+    "paper_name": "Paper 1 Structured Questions (Core Option B + Depth) & Paper 2 Document Questions",
+    "total_marks": 100,
+    "duration_minutes": 225,
+    "weighting": "Paper 1: 40% (2h, 60m — 2 Core + 1 Depth) | Paper 2: 30% (1h 45m, 40m — 5 source Qs) | Zero SPaG marks",
+    "overview": "Paper 1 Core questions: (a) 4m Recall/Describe, (b) 6m Explain why/consequences, (c) 10m Balanced evaluation 'How far do you agree?'. Paper 2 Document Questions: 5 source-based questions (40m) on a rotating prescribed Option B topic."
+  },
+  "paper2_prescribed_topics": [
+    {
+      "series": "March 2027 (India)",
+      "keyTopicNumber": 1,
+      "topic": "Was the Treaty of Versailles fair?"
+    },
+    {
+      "series": "June 2027",
+      "keyTopicNumber": 6,
+      "topic": "How secure was the USSR’s control over Eastern Europe, 1948–c.1989?"
+    },
+    {
+      "series": "November 2027",
+      "keyTopicNumber": 1,
+      "topic": "Was the Treaty of Versailles fair?"
+    },
+    {
+      "series": "March 2028 (India)",
+      "keyTopicNumber": 4,
+      "topic": "Who was to blame for the Cold War?"
+    },
+    {
+      "series": "June 2028",
+      "keyTopicNumber": 3,
+      "topic": "How far was Hitler’s foreign policy to blame for the outbreak of war in Europe in 1939?"
+    },
+    {
+      "series": "November 2028",
+      "keyTopicNumber": 4,
+      "topic": "Who was to blame for the Cold War?"
+    },
+    {
+      "series": "June 2029",
+      "keyTopicNumber": 2,
+      "topic": "To what extent was the League of Nations a success?"
+    }
+  ],
+  "stats": {
+    "sectionsCount": 6,
+    "topicsCount": 12,
+    "pointsCount": 24
+  },
+  "sections": [
+    {
+      "id": "kt-1",
+      "keyTopicNumber": 1,
+      "title": "Topic 1: Was the Treaty of Versailles fair?",
+      "topics": [
+        {
+          "number": 1,
+          "title": "1.1 Motives of the Big Three and terms of the Treaty of Versailles",
+          "points": [
+            "Aims and motives of Woodrow Wilson, Georges Clemenceau, and David Lloyd George at the Paris Peace Conference",
+            "Compromises and why the victors did not get everything they wanted",
+            "Main terms of the Treaty of Versailles: territorial losses, military limits, reparations, and War Guilt"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "1.2 Impact on Germany to 1923 and fairness of the Treaty",
+          "points": [
+            "Political, economic, and social impact on Germany and the Weimar Republic to 1923, including the Ruhr crisis and hyperinflation",
+            "Contemporary reactions and arguments over whether the Treaty of Versailles could be justified"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-2",
+      "keyTopicNumber": 2,
+      "title": "Topic 2: To what extent was the League of Nations a success?",
+      "topics": [
+        {
+          "number": 1,
+          "title": "2.1 League structure, 1920s peacekeeping, and humanitarian work",
+          "points": [
+            "Organisation, membership, and weaknesses of the League of Nations, including the absence of the USA",
+            "Peacekeeping in the 1920s: Vilna, Aaland Islands, Corfu, and Bulgaria",
+            "Humanitarian work on refugees, health, working conditions, and slavery"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "2.2 The Great Depression, Manchuria, and Abyssinia",
+          "points": [
+            "Impact of the Great Depression on the League of Nations in the 1930s",
+            "Causes, events, and consequences of the Manchurian crisis (1931–33) and the Abyssinian crisis (1935–36), including the Hoare-Laval Pact"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-3",
+      "keyTopicNumber": 3,
+      "title": "Topic 3: How far was Hitler’s foreign policy to blame for the outbreak of war in Europe in 1939?",
+      "topics": [
+        {
+          "number": 1,
+          "title": "3.1 Hitler’s aims, rearmament, Rhineland, and Anschluss",
+          "points": [
+            "Long-term consequences of the Treaty of Versailles and failures of the League of Nations",
+            "Hitler’s foreign policy aims: overturning Versailles, Lebensraum, uniting Germans, and ending communism",
+            "Rearmament, the Saar plebiscite, remilitarisation of the Rhineland, and Anschluss with Austria (Austrian plebiscite)"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "3.2 Appeasement, Munich, Nazi–Soviet Pact, and outbreak of war",
+          "points": [
+            "Sudetenland crisis, Munich Agreement, and arguments for and against appeasement",
+            "Invasion of Czechoslovakia (1939), Nazi–Soviet Pact (Hitler and Stalin), invasion of Poland, and British and French declarations of war"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-4",
+      "keyTopicNumber": 4,
+      "title": "Topic 4: Who was to blame for the Cold War?",
+      "topics": [
+        {
+          "number": 1,
+          "title": "4.1 Wartime conferences and Soviet control of Eastern Europe",
+          "points": [
+            "Breakdown of the US–Soviet alliance across the Tehran, Yalta, and Potsdam conferences",
+            "Soviet expansion in Eastern Europe, satellite states, and the Iron Curtain"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "4.2 US containment, Berlin Blockade, and Cold War blame",
+          "points": [
+            "US reaction to Soviet expansion: containment, the Truman Doctrine, and the Marshall Plan",
+            "Berlin Blockade and Airlift (1948–49), division of Germany, NATO, and the Warsaw Pact"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-5",
+      "keyTopicNumber": 5,
+      "title": "Topic 5: How effectively did the United States contain the spread of communism?",
+      "topics": [
+        {
+          "number": 1,
+          "title": "5.1 Korea (1950–53) and the Cuban Missile Crisis (1959–62)",
+          "points": [
+            "Korea (1950–53): North Korean invasion, US and UN intervention, MacArthur, and outcome",
+            "Cuba (1959–62): Castro, Bay of Pigs, Soviet missiles, Kennedy’s blockade, and aftermath"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "5.2 American involvement in the Vietnam War (1955–75)",
+          "points": [
+            "Reasons for US involvement in Vietnam, including the domino theory",
+            "Vietcong guerrilla warfare tactics against US technology, growing opposition in the USA, and reasons for withdrawal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-6",
+      "keyTopicNumber": 6,
+      "title": "Topic 6: How secure was the USSR’s control over Eastern Europe, 1948–c.1989?",
+      "topics": [
+        {
+          "number": 1,
+          "title": "6.1 Hungary (1956), the Berlin Wall (1961), and Czechoslovakia (1968)",
+          "points": [
+            "Opposition in Hungary (1956) under Imre Nagy, Soviet invasion, and comparison with Czechoslovakia (1968)",
+            "Refugee crisis and construction of the Berlin Wall (1961)",
+            "Alexander Dubcek, the Prague Spring (1968), Brezhnev Doctrine, and Warsaw Pact invasion"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "6.2 Solidarity in Poland and collapse of Soviet control (1980–89)",
+          "points": [
+            "Significance of Solidarity in Poland under Lech Walesa, suppression, and resurgence",
+            "Gorbachev, Glasnost, Perestroika, ending the Brezhnev Doctrine, fall of the Berlin Wall, and collapse of Soviet control"
+          ]
+        }
+      ]
+    }
+  ]
+}

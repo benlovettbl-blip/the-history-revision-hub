@@ -1,0 +1,1079 @@
+{
+  "unitId": "cie_russia",
+  "schemaVersion": 2,
+  "courseTitle": "Russia, 1905–41",
+  "eyebrow": "CAMBRIDGE IGCSE HISTORY (0470/0977) • 0470/0977 DEPTH STUDY C LIVING TIMELINE",
+  "beatLabels": {
+    "catalyst": "Trigger",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Next Link"
+  },
+  "streamFilters": [
+    {
+      "id": "tsarist_russia",
+      "label": "Collapse of Tsarism (1905–1917)",
+      "color": "#1e3a8a"
+    },
+    {
+      "id": "bolshevik_takeover",
+      "label": "Bolsheviks, Civil War & NEP (1917–1924)",
+      "color": "#b91c1c"
+    },
+    {
+      "id": "stalin_control",
+      "label": "Stalin’s Rise, Terror & Cult (1924–1941)",
+      "color": "#7f1d1d"
+    },
+    {
+      "id": "stalin_economy",
+      "label": "Collectivisation, Plans & Daily Life (1928–1941)",
+      "color": "#b45309"
+    }
+  ],
+  "eras": [
+    {
+      "id": "era1",
+      "code": "F1",
+      "badge": "Focus 1",
+      "pillLabel": "F1: Tsarist Collapse (1905–1917)",
+      "title": "Focus 1: Why did the Tsarist regime collapse in 1917? (1905–1917)",
+      "color": "#1e3a8a",
+      "accent": "#3b82f6",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "era2",
+      "code": "F2",
+      "badge": "Focus 2",
+      "pillLabel": "F2: Bolshevik Power (1917–1924)",
+      "title": "Focus 2: How did the Bolsheviks gain and consolidate power? (1917–1924)",
+      "color": "#b91c1c",
+      "accent": "#ef4444",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "era3",
+      "code": "F3–4",
+      "badge": "Focus 3–4",
+      "pillLabel": "F3–4: Stalin’s USSR (1924–1941)",
+      "title": "Focuses 3–4: Stalin’s Rule, Purges, Collectivisation & Plans (1924–1941)",
+      "color": "#7f1d1d",
+      "accent": "#dc2626",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "cie_russia_ms_01",
+      "num": 1,
+      "order": 1,
+      "era": "era1",
+      "stream": "tsarist_russia",
+      "date": "1894–1905",
+      "shortDate": "1894–1905",
+      "shortTitle": "Nicholas II & Tsarist Autocr…",
+      "title": "Nicholas II & Tsarist Autocracy (1894–1905)",
+      "specTag": "KT 1.1 • Stage 1",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/ki_nicholas_ii.jpg",
+      "image": "/images/russia_soviet_union/ki_nicholas_ii.jpg",
+      "caption": "Portrait of Tsar Nicholas II by Earnest Lipgart, early 1900s, representing the Romanov autocracy (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_1_tsarist_revolution_1905_1917.svg",
+      "mapCaption": "Reference Map: Tsarist Russia, Western Borderlands & 1917 Revolution (1905–1917).",
+      "catalyst": "Nicholas II ruled without a parliament, enforcing obedience through the Okhrana, censorship, Cossacks, and Siberian exile.",
+      "turningPoint": "Nicholas II ruled without a parliament, enforcing obedience through the Okhrana, censorship, Cossacks, and Siberian exile.",
+      "impact": "Critics faced arrest, prison, or exile to Siberia, yet loyalty to the Russian Orthodox Church could not hide how outdated the empire remained.",
+      "bridgeToNext": "Peasants & the Countryside",
+      "keyAgents": [
+        "Nicholas II"
+      ],
+      "keyTerms": [
+        {
+          "term": "Autocracy",
+          "definition": "System of government where one ruler—the Tsar—holds total, unchecked power without a parliament."
+        },
+        {
+          "term": "Okhrana",
+          "definition": "The Tsar’s dreaded secret police force that spied on, arrested, and exiled political opponents."
+        }
+      ],
+      "vocabTerms": [
+        "Autocracy",
+        "Okhrana"
+      ],
+      "stageQuestion": "How did Nicholas II enforce Tsarist autocracy in Russia?"
+    },
+    {
+      "id": "cie_russia_ms_02",
+      "num": 2,
+      "order": 2,
+      "era": "era1",
+      "stream": "tsarist_russia",
+      "date": "1894–1905",
+      "shortDate": "1894–1905",
+      "shortTitle": "Middle Classes & Ethnic Mino…",
+      "title": "Middle Classes & Ethnic Minorities (1894–1905)",
+      "specTag": "KT 1.1 • Stage 4",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 4,
+      "imageUrl": "/images/cie_russia/atlas/cie_russia_era_1_tsarist_revolution_1905_1917.svg",
+      "image": "/images/cie_russia/atlas/cie_russia_era_1_tsarist_revolution_1905_1917.svg",
+      "caption": "Reference Map: European Russia, imperial capitals, and western borderlands during the late Tsarist era, 1905–1917 (HistoryStep GIS).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_1_tsarist_revolution_1905_1917.svg",
+      "mapCaption": "Reference Map: Tsarist Russia, Western Borderlands & 1917 Revolution (1905–1917).",
+      "catalyst": "Middle classes demanded a parliament, while non-Russian peoples suffered Russification and Jewish communities endured pogroms.",
+      "turningPoint": "Middle classes demanded a parliament, while non-Russian peoples suffered Russification and Jewish communities endured pogroms.",
+      "impact": "Jewish communities faced brutal discriminatory laws and violent state-tolerated attacks known as pogroms.",
+      "bridgeToNext": "Liberals, SRs, Mensheviks & Bolsheviks",
+      "keyAgents": [
+        "Minorities & Liberals"
+      ],
+      "keyTerms": [
+        {
+          "term": "Mir",
+          "definition": "Traditional Russian village commune that divided farmland among peasant families and collected taxes."
+        },
+        {
+          "term": "Russification",
+          "definition": "Tsarist policy forcing non-Russian peoples to speak Russian and adopt Russian customs."
+        }
+      ],
+      "vocabTerms": [
+        "Mir",
+        "Russification"
+      ],
+      "stageQuestion": "Why did middle classes and minorities resent Tsarist rule in 1905?"
+    },
+    {
+      "id": "cie_russia_ms_03",
+      "num": 3,
+      "order": 3,
+      "era": "era1",
+      "stream": "tsarist_russia",
+      "date": "1904–Jan 1905",
+      "shortDate": "1904–Jan 1905",
+      "shortTitle": "Russo-Japanese War & Bloody…",
+      "title": "Russo-Japanese War & Bloody Sunday (1904–Jan 1905)",
+      "specTag": "KT 1.2 • Stage 1",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l01_b1_tsarist_ww1_front.jpg",
+      "image": "/images/russia_soviet_union/l01_b1_tsarist_ww1_front.jpg",
+      "caption": "Tsarist soldiers under strain during imperial warfare—military failures repeatedly undermined faith in Nicholas II (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_1_tsarist_revolution_1905_1917.svg",
+      "mapCaption": "Reference Map: Tsarist Russia, Western Borderlands & 1917 Revolution (1905–1917).",
+      "catalyst": "Defeat in the Russo-Japanese War and the Bloody Sunday shooting of peaceful petitioners destroyed ordinary Russians’ faith in the Tsar.",
+      "turningPoint": "Defeat in the Russo-Japanese War and the Bloody Sunday shooting of peaceful petitioners destroyed ordinary Russians’ faith in the Tsar.",
+      "impact": "Bloody Sunday shattered trust in the Tsar as the “Little Father” of his people.",
+      "bridgeToNext": "The 1905 Revolution & St Petersburg Soviet",
+      "keyAgents": [
+        "Father Gapon & Workers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Bloody Sunday",
+          "definition": "22 January 1905 massacre when troops shot peaceful workers marching to the Winter Palace."
+        },
+        {
+          "term": "Potemkin mutiny",
+          "definition": "June 1905 rebellion by Black Sea sailors revealing crumbling loyalty inside the armed forces."
+        }
+      ],
+      "vocabTerms": [
+        "Bloody Sunday",
+        "Potemkin mutiny"
+      ],
+      "stageQuestion": "How did defeat by Japan and Bloody Sunday trigger the 1905 Revolution?"
+    },
+    {
+      "id": "cie_russia_ms_04",
+      "num": 4,
+      "order": 4,
+      "era": "era1",
+      "stream": "tsarist_russia",
+      "date": "1906–1911",
+      "shortDate": "1906–1911",
+      "shortTitle": "The Four Dumas & Stolypin’s…",
+      "title": "The Four Dumas & Stolypin’s “Carrot and Stick” (1906–1911)",
+      "specTag": "KT 1.2 • Stage 4",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_soviet_union/l01_scene_strikes_pitylov.jpg",
+      "image": "/images/russia_soviet_union/l01_scene_strikes_pitylov.jpg",
+      "caption": "Armed barricades and crowds in the capital—repression failed to extinguish deeper urban unrest before 1914 (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_1_tsarist_revolution_1905_1917.svg",
+      "mapCaption": "Reference Map: Tsarist Russia, Western Borderlands & 1917 Revolution (1905–1917).",
+      "catalyst": "Stolypin rigged Duma voting, enforced suppression hanging over 1,100 rebels, and backed private farms for loyal kulaks.",
+      "turningPoint": "Stolypin rigged Duma voting, enforced suppression hanging over 1,100 rebels, and backed private farms for loyal kulaks.",
+      "impact": "He also let peasants leave the mir commune to buy private farms, hoping prosperous kulaks would stay loyal to the Tsar.",
+      "bridgeToNext": "Lena Goldfields & Russia on the Eve of War",
+      "keyAgents": [
+        "Pyotr Stolypin"
+      ],
+      "keyTerms": [
+        {
+          "term": "St Petersburg Soviet",
+          "definition": "Workers’ council formed in October 1905 to coordinate strikes and demand political change."
+        },
+        {
+          "term": "October Manifesto",
+          "definition": "Nicholas II’s October 1905 promise of civil liberties and an elected State Duma parliament."
+        }
+      ],
+      "vocabTerms": [
+        "St Petersburg Soviet",
+        "October Manifesto"
+      ],
+      "stageQuestion": "How did the four Dumas and Stolypin’s reforms change Russia between 1906 and 1911?"
+    },
+    {
+      "id": "cie_russia_ms_05",
+      "num": 5,
+      "order": 5,
+      "era": "era1",
+      "stream": "tsarist_russia",
+      "date": "1914–1916",
+      "shortDate": "1914–1916",
+      "shortTitle": "Military Defeats & Economic…",
+      "title": "Military Defeats & Economic Breakdown (1914–1916)",
+      "specTag": "KT 1.3 • Stage 1",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l01_b1_tsarist_ww1_front.jpg",
+      "image": "/images/russia_soviet_union/l01_b1_tsarist_ww1_front.jpg",
+      "caption": "Exhausted Russian troops struggling to hold the front amid shortages and collapsing morale, 1917 (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_1_tsarist_revolution_1905_1917.svg",
+      "mapCaption": "Reference Map: Tsarist Russia, Western Borderlands & 1917 Revolution (1905–1917).",
+      "catalyst": "Early defeats, shell shortages, collapsing railways, runaway inflation, and empty bread shops pushed soldiers and families past breaking point.",
+      "turningPoint": "Early defeats, shell shortages, collapsing railways, runaway inflation, and empty bread shops pushed soldiers and families past breaking point.",
+      "impact": "Rapid printing of money triggered fierce inflation , turning simple loaves of bread into precious luxuries in freezing winter queues.",
+      "bridgeToNext": "Nicholas at the Front, Alexandra & Rasputin",
+      "keyAgents": [
+        "Russian Army & Civilians"
+      ],
+      "keyTerms": [
+        {
+          "term": "Shell shortages",
+          "definition": "Severe 1915 crisis leaving Russian troops without artillery ammunition or sufficient rifles."
+        },
+        {
+          "term": "Transport breakdown",
+          "definition": "Collapse of Russian railways carrying food and coal to cities while prioritising army trains."
+        }
+      ],
+      "vocabTerms": [
+        "Shell shortages",
+        "Transport breakdown"
+      ],
+      "stageQuestion": "How did the First World War shatter Russia’s army and home-front economy?"
+    },
+    {
+      "id": "cie_russia_ms_06",
+      "num": 6,
+      "order": 6,
+      "era": "era1",
+      "stream": "tsarist_russia",
+      "date": "12 Mar 1917",
+      "shortDate": "12 Mar 1917",
+      "shortTitle": "The Petrograd Garrison Mutiny",
+      "title": "The Petrograd Garrison Mutiny (12 Mar 1917)",
+      "specTag": "KT 1.3 • Stage 4",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
+      "image": "/images/russia_soviet_union/cover_kt1_1917_revolution.jpg",
+      "caption": "Mutinous troops and armed workers outside the Petrograd Arsenal during the March 1917 Revolution (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_1_tsarist_revolution_1905_1917.svg",
+      "mapCaption": "Reference Map: Tsarist Russia, Western Borderlands & 1917 Revolution (1905–1917).",
+      "catalyst": "Fresh peasant recruits refused to fire on hungry crowds, armed factory workers, and left the Tsar defenceless inside Petrograd.",
+      "turningPoint": "Fresh peasant recruits refused to fire on hungry crowds, armed factory workers, and left the Tsar defenceless inside Petrograd.",
+      "impact": "That same day, Duma leaders formed a temporary committee while workers and troops revived the Petrograd Soviet—leaving the Tsar defenceless in his own capital.",
+      "bridgeToNext": "The Abdication of Nicholas II",
+      "keyAgents": [
+        "Petrograd Soldiers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Inflation",
+          "definition": "Rapid rise in prices causing wages and savings to lose their real buying power."
+        },
+        {
+          "term": "Tsarina Alexandra",
+          "definition": "German-born wife of Nicholas II who governed Petrograd in his absence after August 1915."
+        }
+      ],
+      "vocabTerms": [
+        "Inflation",
+        "Tsarina Alexandra"
+      ],
+      "stageQuestion": "Why did the Petrograd garrison mutiny seal the Tsar’s fate?"
+    },
+    {
+      "id": "cie_russia_ms_07",
+      "num": 7,
+      "order": 7,
+      "era": "era2",
+      "stream": "bolshevik_takeover",
+      "date": "Mar 1917",
+      "shortDate": "Mar 1917",
+      "shortTitle": "Dual Power & Order No. 1",
+      "title": "Dual Power & Order No. 1 (Mar 1917)",
+      "specTag": "KT 2.1 • Stage 1",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l02_b2_petrograd_soviet_meeting.jpg",
+      "image": "/images/russia_soviet_union/l02_b2_petrograd_soviet_meeting.jpg",
+      "caption": "Session of the Petrograd Soviet, 1917—rival authority under Dual Power crippled the Provisional Government (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_2_civil_war_nep_1917_1928.svg",
+      "mapCaption": "Reference Map: Brest-Litovsk Losses, Russian Civil War Fronts & Red Heartland (1917–1928).",
+      "catalyst": "The unelected Provisional Government had responsibility without full control, while Soviet Order No. 1 handed military obedience to elected councils.",
+      "turningPoint": "The unelected Provisional Government had responsibility without full control, while Soviet Order No. 1 handed military obedience to elected councils.",
+      "impact": "1 ordered troops to obey the Provisional Government only when orders matched Soviet decisions—stripping ministers of real command over the army.",
+      "bridgeToNext": "Continuing the War & Delaying Land Reform",
+      "keyAgents": [
+        "Provisional Govt & Soviet"
+      ],
+      "keyTerms": [
+        {
+          "term": "Dual Power",
+          "definition": "Uneasy 1917 sharing of authority between the Provisional Government and the Petrograd Soviet."
+        },
+        {
+          "term": "Provisional Government",
+          "definition": "Temporary, unelected cabinet formed from former Duma members to govern until elections."
+        }
+      ],
+      "vocabTerms": [
+        "Dual Power",
+        "Provisional Government"
+      ],
+      "stageQuestion": "How did Dual Power and Order No. 1 weaken the Provisional Government from day one?"
+    },
+    {
+      "id": "cie_russia_ms_08",
+      "num": 8,
+      "order": 8,
+      "era": "era2",
+      "stream": "bolshevik_takeover",
+      "date": "Jul 1917",
+      "shortDate": "Jul 1917",
+      "shortTitle": "The July Days Setback",
+      "title": "The July Days Setback (Jul 1917)",
+      "specTag": "KT 2.1 • Stage 4",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_soviet_union/l03_b2_july_days_shooting.jpg",
+      "image": "/images/russia_soviet_union/l03_b2_july_days_shooting.jpg",
+      "caption": "Street panic on Nevsky Prospekt during the July Days of 1917 when troops fired on armed protesters (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_2_civil_war_nep_1917_1928.svg",
+      "mapCaption": "Reference Map: Brest-Litovsk Losses, Russian Civil War Fronts & Red Heartland (1917–1928).",
+      "catalyst": "Failed July demonstrations led to crackdowns on Pravda, Trotsky’s arrest, and Lenin fleeing to Finland disguised.",
+      "turningPoint": "Failed July demonstrations led to crackdowns on Pravda, Trotsky’s arrest, and Lenin fleeing to Finland disguised.",
+      "impact": "Lenin fled disguised to Finland, and the Bolsheviks looked finished—until a general’s blunder revived them overnight.",
+      "bridgeToNext": "The Kornilov Affair & Armed Red Guards",
+      "keyAgents": [
+        "Kerensky & Rioters"
+      ],
+      "keyTerms": [
+        {
+          "term": "Order No. 1",
+          "definition": "Soviet decree telling soldiers to obey the government only when matching Soviet orders."
+        },
+        {
+          "term": "Alexander Kerensky",
+          "definition": "Key minister and later leader of the Provisional Government whose June offensive failed."
+        }
+      ],
+      "vocabTerms": [
+        "Order No. 1",
+        "Alexander Kerensky"
+      ],
+      "stageQuestion": "How did the July Days nearly destroy the Bolsheviks?"
+    },
+    {
+      "id": "cie_russia_ms_09",
+      "num": 9,
+      "order": 9,
+      "era": "era2",
+      "stream": "bolshevik_takeover",
+      "date": "Oct–Nov 1917",
+      "shortDate": "Oct–Nov 1917",
+      "shortTitle": "Trotsky, the MRC & Seizing P…",
+      "title": "Trotsky, the MRC & Seizing Petrograd (Oct–Nov 1917)",
+      "specTag": "KT 2.2 • Stage 1",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l04_b3_winter_palace_aftermath.jpg",
+      "image": "/images/russia_soviet_union/l04_b3_winter_palace_aftermath.jpg",
+      "caption": "Defenders of the Winter Palace, November 1917—almost no forces remained loyal enough to protect the Provisional Government (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_2_civil_war_nep_1917_1928.svg",
+      "mapCaption": "Reference Map: Brest-Litovsk Losses, Russian Civil War Fronts & Red Heartland (1917–1928).",
+      "catalyst": "Trotsky’s MRC captured key communications overnight before storming the weakly defended Winter Palace on 7 November 1917.",
+      "turningPoint": "Trotsky’s MRC captured key communications overnight before storming the weakly defended Winter Palace on 7 November 1917.",
+      "impact": "With only a handful of casualties, the Bolsheviks announced at the Soviet Congress that they had seized power.",
+      "bridgeToNext": "Sovnarkom, Early Decrees & the Cheka",
+      "keyAgents": [
+        "Trotsky & MRC"
+      ],
+      "keyTerms": [
+        {
+          "term": "Military Revolutionary Committee",
+          "definition": "Body led by Trotsky that planned and executed the November 1917 seizure of Petrograd."
+        },
+        {
+          "term": "Cruiser Aurora",
+          "definition": "Russian warship whose blank shot signalled Red Guards to storm the Winter Palace."
+        }
+      ],
+      "vocabTerms": [
+        "Military Revolutionary Committee",
+        "Cruiser Aurora"
+      ],
+      "stageQuestion": "How did Trotsky and the MRC capture Petrograd in 1917?"
+    },
+    {
+      "id": "cie_russia_ms_10",
+      "num": 10,
+      "order": 10,
+      "era": "era2",
+      "stream": "bolshevik_takeover",
+      "date": "Mar 1918",
+      "shortDate": "Mar 1918",
+      "shortTitle": "The Treaty of Brest-Litovsk",
+      "title": "The Treaty of Brest-Litovsk (Mar 1918)",
+      "specTag": "KT 2.2 • Stage 4",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_soviet_union/l05_b2_brest_litovsk_signing.jpg",
+      "image": "/images/russia_soviet_union/l05_b2_brest_litovsk_signing.jpg",
+      "caption": "German and Soviet delegates negotiating peace at Brest-Litovsk, winter 1917–1918 (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_2_civil_war_nep_1917_1928.svg",
+      "mapCaption": "Reference Map: Brest-Litovsk Losses, Russian Civil War Fronts & Red Heartland (1917–1928).",
+      "catalyst": "Brest-Litovsk surrendered huge western lands, grain, coal, and people—yet bought Lenin breathing space to survive.",
+      "turningPoint": "Brest-Litovsk surrendered huge western lands, grain, coal, and people—yet bought Lenin breathing space to survive.",
+      "impact": "Yet peace let Lenin keep soldiers’ support and defend his fragile revolution at home.",
+      "bridgeToNext": "Opposition & the Capital Moves to Moscow",
+      "keyAgents": [
+        "Lenin & Germany"
+      ],
+      "keyTerms": [
+        {
+          "term": "Sovnarkom",
+          "definition": "The Council of People’s Commissars—Lenin’s new Bolshevik government formed in November 1917."
+        },
+        {
+          "term": "Decree on Land",
+          "definition": "November 1917 law legalising peasant seizures of noble and church estates."
+        }
+      ],
+      "vocabTerms": [
+        "Sovnarkom",
+        "Decree on Land"
+      ],
+      "stageQuestion": "Why did Lenin sign the harsh Treaty of Brest-Litovsk in March 1918?"
+    },
+    {
+      "id": "cie_russia_ms_11",
+      "num": 11,
+      "order": 11,
+      "era": "era2",
+      "stream": "bolshevik_takeover",
+      "date": "1918–1920",
+      "shortDate": "1918–1920",
+      "shortTitle": "Reds, Whites, Greens & Forei…",
+      "title": "Reds, Whites, Greens & Foreign Intervention (1918–1920)",
+      "specTag": "KT 2.3 • Stage 1",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l06_b2_trotsky_armoured_train.jpg",
+      "image": "/images/russia_soviet_union/l06_b2_trotsky_armoured_train.jpg",
+      "caption": "Armoured Civil War train bound for Tsaritsyn, 1919—railways determined supply and victory across Russia’s vast distances (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_2_civil_war_nep_1917_1928.svg",
+      "mapCaption": "Reference Map: Brest-Litovsk Losses, Russian Civil War Fronts & Red Heartland (1917–1928).",
+      "catalyst": "In Reds versus Whites, united Reds held Moscow and railways while divided Whites mistreated peasants and relied on foreign aid.",
+      "turningPoint": "In Reds versus Whites, united Reds held Moscow and railways while divided Whites mistreated peasants and relied on foreign aid.",
+      "impact": "By contrast, White generals hated each other, fought separately across vast distances, abused peasants, and let Bolshevik posters brand them puppets of foreign invaders.",
+      "bridgeToNext": "Trotsky’s Red Army & the Red Terror",
+      "keyAgents": [
+        "Reds, Whites & Greens"
+      ],
+      "keyTerms": [
+        {
+          "term": "Whites and Greens",
+          "definition": "Anti-Bolshevik forces: Whites sought old order/dictatorship; Greens were local peasant militias."
+        },
+        {
+          "term": "Foreign intervention",
+          "definition": "Troops and aid sent by Britain, France, USA, and Japan opposing the Bolsheviks (1918–20)."
+        }
+      ],
+      "vocabTerms": [
+        "Whites and Greens",
+        "Foreign intervention"
+      ],
+      "stageQuestion": "Why did the Reds defeat the Whites, Greens, and foreign armies?"
+    },
+    {
+      "id": "cie_russia_ms_12",
+      "num": 12,
+      "order": 12,
+      "era": "era2",
+      "stream": "bolshevik_takeover",
+      "date": "Mar 1921",
+      "shortDate": "Mar 1921",
+      "shortTitle": "The Kronstadt Mutiny",
+      "title": "The Kronstadt Mutiny (Mar 1921)",
+      "specTag": "KT 2.3 • Stage 4",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_soviet_union/l07_b3_kronstadt_ice_attack.jpg",
+      "image": "/images/russia_soviet_union/l07_b3_kronstadt_ice_attack.jpg",
+      "caption": "Red Army troops attacking across the frozen Gulf of Finland to crush the Kronstadt mutiny, March 1921 (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_2_civil_war_nep_1917_1928.svg",
+      "mapCaption": "Reference Map: Brest-Litovsk Losses, Russian Civil War Fronts & Red Heartland (1917–1928).",
+      "catalyst": "When loyal Kronstadt sailors demanded freer Soviets and less grain terror, Trotsky crushed them—yet Lenin realised he had to retreat.",
+      "turningPoint": "When loyal Kronstadt sailors demanded freer Soviets and less grain terror, Trotsky crushed them—yet Lenin realised he had to retreat.",
+      "impact": "If loyal Kronstadt sailors turned against him, War Communism could destroy Bolshevik rule completely.",
+      "bridgeToNext": "The New Economic Policy & Birth of the USSR",
+      "keyAgents": [
+        "Kronstadt Sailors"
+      ],
+      "keyTerms": [
+        {
+          "term": "Red Terror",
+          "definition": "Wave of Cheka arrests, executions, and camps crushing suspected rivals from August 1918."
+        },
+        {
+          "term": "War Communism",
+          "definition": "Harsh Civil War economy seizing factories, banning trade, and forcing grain collection."
+        }
+      ],
+      "vocabTerms": [
+        "Red Terror",
+        "War Communism"
+      ],
+      "stageQuestion": "Why did the 1921 Kronstadt mutiny force Lenin to change direction?"
+    },
+    {
+      "id": "cie_russia_ms_13",
+      "num": 13,
+      "order": 13,
+      "era": "era3",
+      "stream": "stalin_control",
+      "date": "1922–Jan 1924",
+      "shortDate": "1922–Jan 1924",
+      "shortTitle": "Lenin’s Testament & the Fune…",
+      "title": "Lenin’s Testament & the Funeral Trick (1922–Jan 1924)",
+      "specTag": "KT 3.1 • Stage 1",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/ki_lenin.jpg",
+      "image": "/images/russia_soviet_union/ki_lenin.jpg",
+      "caption": "Vladimir Lenin in 1920—his secret Testament warned comrades against Stalin’s growing power (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_3_stalin_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Collectivisation Famine, Gulags & Five-Year Plan Giants (1928–1941).",
+      "catalyst": "Rivals kept Lenin’s Testament secret to shield themselves, while Stalin posed as chief mourner at Lenin’s funeral as Trotsky missed it.",
+      "turningPoint": "Rivals kept Lenin’s Testament secret to shield themselves, while Stalin posed as chief mourner at Lenin’s funeral as Trotsky missed it.",
+      "impact": "Meanwhile, Trotsky missed the ceremony—reportedly because Stalin misled him about the date—making the Red Army hero look arrogant and disrespectful.",
+      "bridgeToNext": "Stalin’s Power as General Secretary",
+      "keyAgents": [
+        "Stalin & Politburo"
+      ],
+      "keyTerms": [
+        {
+          "term": "Lenin’s Testament",
+          "definition": "Private warning letter urging comrades to remove Stalin from his General Secretary post."
+        },
+        {
+          "term": "General Secretary",
+          "definition": "Party administrative role letting Stalin appoint, promote, and sack officials nationwide."
+        }
+      ],
+      "vocabTerms": [
+        "Lenin’s Testament",
+        "General Secretary"
+      ],
+      "stageQuestion": "How did suppressing Lenin’s Testament and staging the funeral give Stalin an?"
+    },
+    {
+      "id": "cie_russia_ms_14",
+      "num": 14,
+      "order": 14,
+      "era": "era3",
+      "stream": "stalin_control",
+      "date": "1924–1927",
+      "shortDate": "1924–1927",
+      "shortTitle": "Defeating Trotsky, Zinoviev…",
+      "title": "Defeating Trotsky, Zinoviev & Kamenev (1924–1927)",
+      "specTag": "KT 3.1 • Stage 4",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_soviet_union/l09_b2_politburo_rivals_1920s.jpg",
+      "image": "/images/russia_soviet_union/l09_b2_politburo_rivals_1920s.jpg",
+      "caption": "Top Soviet leaders standing together in Moscow, November 1925—hidden rivalries tore the Politburo apart within months (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_3_stalin_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Collectivisation Famine, Gulags & Five-Year Plan Giants (1928–1941).",
+      "catalyst": "Stalin first teamed with Zinoviev and Kamenev against Trotsky, then joined Bukharin to expel the entire Left Opposition by 1927.",
+      "turningPoint": "Stalin first teamed with Zinoviev and Kamenev against Trotsky, then joined Bukharin to expel the entire Left Opposition by 1927.",
+      "impact": "By outmanoeuvring all three inside their “United Opposition”, Stalin accused them of breaking Lenin’s 1921 ban on factions and expelled them by 1927.",
+      "bridgeToNext": "Removing Bukharin & Total Politburo Control",
+      "keyAgents": [
+        "Stalin & Bukharin"
+      ],
+      "keyTerms": [
+        {
+          "term": "Lenin Enrolment",
+          "definition": "1924–25 recruitment drive bringing thousands of loyal new workers into the party."
+        },
+        {
+          "term": "Socialism in One Country",
+          "definition": "Stalin’s optimistic slogan promising to build strong socialism inside the USSR alone."
+        }
+      ],
+      "vocabTerms": [
+        "Lenin Enrolment",
+        "Socialism in One Country"
+      ],
+      "stageQuestion": "How did Stalin isolate Trotsky, Zinoviev, and Kamenev?"
+    },
+    {
+      "id": "cie_russia_ms_15",
+      "num": 15,
+      "order": 15,
+      "era": "era3",
+      "stream": "stalin_control",
+      "date": "Dec 1934–1936",
+      "shortDate": "Dec 1934–1936",
+      "shortTitle": "Kirov’s Assassination & the…",
+      "title": "Kirov’s Assassination & the Great Terror Begins (Dec 1934–1936)",
+      "specTag": "KT 3.2 • Stage 1",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/ki_kirov.jpg",
+      "image": "/images/russia_soviet_union/ki_kirov.jpg",
+      "caption": "Sergei Kirov and Joseph Stalin in 1934—Kirov’s murder months later gave Stalin the pretext to launch mass terror (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_3_stalin_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Collectivisation Famine, Gulags & Five-Year Plan Giants (1928–1941).",
+      "catalyst": "Kirov’s December 1934 assassination handed Stalin the excuse to blame imaginary plots and launch sweeping Great Purges.",
+      "turningPoint": "Kirov’s December 1934 assassination handed Stalin the excuse to blame imaginary plots and launch sweeping Great Purges.",
+      "impact": "Blaming a vast “Trotskyite conspiracy”, Stalin passed emergency laws enabling swift arrests, secret trials, and immediate executions without appeal—turning party paranoia into the sweeping Great Purges .",
+      "bridgeToNext": "Moscow Show Trials & Old Bolsheviks",
+      "keyAgents": [
+        "Kirov & Stalin"
+      ],
+      "keyTerms": [
+        {
+          "term": "Sergei Kirov",
+          "definition": "Popular Leningrad party leader whose December 1934 murder triggered the Great Purges."
+        },
+        {
+          "term": "Great Purges",
+          "definition": "Mass 1934–38 wave of arrests, executions, and deportations crushing real and imagined rivals."
+        }
+      ],
+      "vocabTerms": [
+        "Sergei Kirov",
+        "Great Purges"
+      ],
+      "stageQuestion": "How did the murder of Sergei Kirov in 1934 spark the Great Purges?"
+    },
+    {
+      "id": "cie_russia_ms_16",
+      "num": 16,
+      "order": 16,
+      "era": "era3",
+      "stream": "stalin_control",
+      "date": "1936–1939",
+      "shortDate": "1936–1939",
+      "shortTitle": "Yezhov, NKVD Arrests & Every…",
+      "title": "Yezhov, NKVD Arrests & Everyday Suspicion (1936–1939)",
+      "specTag": "KT 3.2 • Stage 4",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_soviet_union/ki_yezhov.jpg",
+      "image": "/images/russia_soviet_union/ki_yezhov.jpg",
+      "caption": "NKVD chief Nikolai Yezhov beside Stalin, December 1937—Yezhov drove the peak “Yezhovshchina” terror before being shot himself (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_3_stalin_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Collectivisation Famine, Gulags & Five-Year Plan Giants (1928–1941).",
+      "catalyst": "Yezhov’s NKVD enforced arrest quotas that shot over 700,000 people in 1937–38 and filled daily life with paranoia and informers.",
+      "turningPoint": "Yezhov’s NKVD enforced arrest quotas that shot over 700,000 people in 1937–38 and filled daily life with paranoia and informers.",
+      "impact": "Mass executions shot over 700,000 people in 1937–38 alone before Stalin scapegoated Yezhov, replacing him with Beria and executing Yezhov himself.",
+      "bridgeToNext": "Forced Labour Inside the Gulag System",
+      "keyAgents": [
+        "Nikolai Yezhov & NKVD"
+      ],
+      "keyTerms": [
+        {
+          "term": "Moscow Show Trials",
+          "definition": "Staged public trials (1936–38) forcing Old Bolsheviks to confess to absurd treason plots."
+        },
+        {
+          "term": "Old Bolsheviks",
+          "definition": "Veteran comrades who had worked alongside Lenin before Stalin’s absolute rise."
+        }
+      ],
+      "vocabTerms": [
+        "Moscow Show Trials",
+        "Old Bolsheviks"
+      ],
+      "stageQuestion": "How did Yezhov and the NKVD spread fear in daily life?"
+    },
+    {
+      "id": "cie_russia_ms_17",
+      "num": 17,
+      "order": 17,
+      "era": "era3",
+      "stream": "stalin_control",
+      "date": "1929–1941",
+      "shortDate": "1929–1941",
+      "shortTitle": "The Cult of Personality & Re…",
+      "title": "The Cult of Personality & Rewriting History (1929–1941)",
+      "specTag": "KT 3.3 • Stage 1",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l10_src_b_yezhov_erased_after.jpg",
+      "image": "/images/russia_soviet_union/l10_src_b_yezhov_erased_after.jpg",
+      "caption": "Supreme Soviet delegates in 1938—staged unanimous rallies reinforced Stalin’s infallible Cult of Personality (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_3_stalin_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Collectivisation Famine, Gulags & Five-Year Plan Giants (1928–1941).",
+      "catalyst": "Non-stop praise, giant portraits, rewritten textbooks, and airbrushed photos turned Stalin into an all-wise, unchallengeable legend.",
+      "turningPoint": "Non-stop praise, giant portraits, rewritten textbooks, and airbrushed photos turned Stalin into an all-wise, unchallengeable legend.",
+      "impact": "Erased photographs literally airbrushed disgraced rivals like Yezhov and Trotsky out of archival images so Stalin appeared timelessly supported.",
+      "bridgeToNext": "Socialist Realism & Censorship",
+      "keyAgents": [
+        "Stalin & Censors"
+      ],
+      "keyTerms": [
+        {
+          "term": "Cult of personality",
+          "definition": "Non-stop propaganda elevating Stalin into an infallible, godlike father of the nation."
+        },
+        {
+          "term": "Rewriting history",
+          "definition": "Censoring textbooks and photos to glorify Stalin and erase rivals like Trotsky."
+        }
+      ],
+      "vocabTerms": [
+        "Cult of personality",
+        "Rewriting history"
+      ],
+      "stageQuestion": "How did Stalin build a godlike Cult of Personality and erase the past?"
+    },
+    {
+      "id": "cie_russia_ms_18",
+      "num": 18,
+      "order": 18,
+      "era": "era3",
+      "stream": "stalin_control",
+      "date": "1929–1941",
+      "shortDate": "1929–1941",
+      "shortTitle": "Attacking Religion & the Rus…",
+      "title": "Attacking Religion & the Russian Orthodox Church (1929–1941)",
+      "specTag": "KT 3.3 • Stage 4",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_soviet_union/l11_b3_cathedral_christ_saviour_demolished.jpg",
+      "image": "/images/russia_soviet_union/l11_b3_cathedral_christ_saviour_demolished.jpg",
+      "caption": "Demolition of Moscow’s Cathedral of Christ the Saviour, 5 December 1931—symbol of Stalin’s aggressive anti-religious drive (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_3_stalin_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Collectivisation Famine, Gulags & Five-Year Plan Giants (1928–1941).",
+      "catalyst": "Thousands of churches, mosques, and synagogues were shut or blasted, though over half of citizens still quietly kept religious faith.",
+      "turningPoint": "Thousands of churches, mosques, and synagogues were shut or blasted, though over half of citizens still quietly kept religious faith.",
+      "impact": "Yet faith endured privately: the 1937 census shocked officials when over half of respondents still bravely declared themselves religious believers.",
+      "bridgeToNext": "The 1936 Soviet Constitution: Myth vs Reality",
+      "keyAgents": [
+        "Churches & Believers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Socialist Realism",
+          "definition": "Compulsory optimistic art style showing heroic workers, smiling peasants, and Soviet triumph."
+        },
+        {
+          "term": "Glavlit",
+          "definition": "State censorship bureau approving every book, film, play, and newspaper before release."
+        }
+      ],
+      "vocabTerms": [
+        "Socialist Realism",
+        "Glavlit"
+      ],
+      "stageQuestion": "How did Stalin try to destroy the power of the Russian Orthodox Church and?"
+    },
+    {
+      "id": "cie_russia_ms_19",
+      "num": 19,
+      "order": 19,
+      "era": "era3",
+      "stream": "stalin_economy",
+      "date": "1927–1929",
+      "shortDate": "1927–1929",
+      "shortTitle": "Why Stalin Forced Collectivi…",
+      "title": "Why Stalin Forced Collectivisation (1927–1929)",
+      "specTag": "KT 4.1 • Stage 1",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l13_b1_kolkhoz_tractors_1930s.jpg",
+      "image": "/images/russia_soviet_union/l13_b1_kolkhoz_tractors_1930s.jpg",
+      "caption": "<em>The First Tractor</em> (1929) by Vladimir Krikhatsky—official art promised modern collective farms would bring plenty (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_3_stalin_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Collectivisation Famine, Gulags & Five-Year Plan Giants (1928–1941).",
+      "catalyst": "Grain crises, feeding cities, buying foreign machinery, and crushing private farming drove kolkhoz farms.",
+      "turningPoint": "Grain crises, feeding cities, buying foreign machinery, and crushing private farming drove kolkhoz farms.",
+      "impact": "Combining tiny strips into huge, state-controlled kolkhoz collective farms using modern tractors promised bigger harvests, easier grain collection, and millions of spare villagers freed to work inside new industrial factories.",
+      "bridgeToNext": "Dekulakisation & Terror in the Villages",
+      "keyAgents": [
+        "Stalin & Planners"
+      ],
+      "keyTerms": [
+        {
+          "term": "Grain crisis",
+          "definition": "1927–28 drop in grain sold to the state because fixed prices were too low for peasants."
+        },
+        {
+          "term": "Collectivisation",
+          "definition": "Merging private peasant plots into giant state-controlled kolkhoz collective farms."
+        }
+      ],
+      "vocabTerms": [
+        "Grain crisis",
+        "Collectivisation"
+      ],
+      "stageQuestion": "Why did Stalin force collectivisation in 1929?"
+    },
+    {
+      "id": "cie_russia_ms_20",
+      "num": 20,
+      "order": 20,
+      "era": "era3",
+      "stream": "stalin_economy",
+      "date": "1932–1933",
+      "shortDate": "1932–1933",
+      "shortTitle": "The Holodomor & Catastrophic…",
+      "title": "The Holodomor & Catastrophic Soviet Famine (1932–1933)",
+      "specTag": "KT 4.1 • Stage 4",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_soviet_union/l13_b3_holodomor_kharkiv_1933.jpg",
+      "image": "/images/russia_soviet_union/l13_b3_holodomor_kharkiv_1933.jpg",
+      "caption": "Starving citizens in Kharkiv, Ukraine, 1933—documenting the immense human tragedy of the Holodomor (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_3_stalin_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Collectivisation Famine, Gulags & Five-Year Plan Giants (1928–1941).",
+      "catalyst": "Unrelenting grain seizures and sealed borders caused catastrophic famine across Ukraine (Holodomor), Kazakhstan, and southern Russia.",
+      "turningPoint": "Unrelenting grain seizures and sealed borders caused catastrophic famine across Ukraine (Holodomor), Kazakhstan, and southern Russia.",
+      "impact": "Many historians estimate roughly four to seven million people died across the USSR during 1932–33.",
+      "bridgeToNext": "Collectivisation’s Economic & Human Legacy",
+      "keyAgents": [
+        "Ukrainian & Kazakh Peoples"
+      ],
+      "keyTerms": [
+        {
+          "term": "Kolkhoz",
+          "definition": "Large collective farm where families pooled land, animals, and harvest for state quotas."
+        },
+        {
+          "term": "Dekulakisation",
+          "definition": "Violent campaign evicting, jailing, executing, or deporting peasants labelled “kulaks”."
+        }
+      ],
+      "vocabTerms": [
+        "Kolkhoz",
+        "Dekulakisation"
+      ],
+      "stageQuestion": "Why was the 1932–33 famine across Ukraine, Kazakhstan, and southern Russia so?"
+    },
+    {
+      "id": "cie_russia_ms_21",
+      "num": 21,
+      "order": 21,
+      "era": "era3",
+      "stream": "stalin_economy",
+      "date": "1928–1941",
+      "shortDate": "1928–1941",
+      "shortTitle": "Gosplan & the Three Five-Yea…",
+      "title": "Gosplan & the Three Five-Year Plans (1928–1941)",
+      "specTag": "KT 4.2 • Stage 1",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
+      "image": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
+      "caption": "Official 1931 builder’s badge awarded at Magnitogorsk (“Magnet Mountain”) steelworks—symbol of First Five-Year Plan ambition (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_3_stalin_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Collectivisation Famine, Gulags & Five-Year Plan Giants (1928–1941).",
+      "catalyst": "Gosplan drove three Five-Year Plans multiplying coal, steel, oil, and electricity before shifting sharply to tanks and defence after 1938.",
+      "turningPoint": "Gosplan drove three Five-Year Plans multiplying coal, steel, oil, and electricity before shifting sharply to tanks and defence after 1938.",
+      "impact": "The Third Five-Year Plan (1938–41) switched urgently toward tanks, aircraft, and weapons before Nazi Germany invaded in June 1941.",
+      "bridgeToNext": "Showpiece Projects: Magnitogorsk & Dnieproges",
+      "keyAgents": [
+        "Gosplan Planners"
+      ],
+      "keyTerms": [
+        {
+          "term": "Gosplan",
+          "definition": "Central state planning agency setting output targets for every factory, mine, and region."
+        },
+        {
+          "term": "Heavy industry",
+          "definition": "Core sectors—coal, iron, steel, oil, and electricity—prioritised over consumer goods."
+        }
+      ],
+      "vocabTerms": [
+        "Gosplan",
+        "Heavy industry"
+      ],
+      "stageQuestion": "What did Gosplan’s three Five-Year Plans aim to achieve between 1928 and 1941?"
+    },
+    {
+      "id": "cie_russia_ms_22",
+      "num": 22,
+      "order": 22,
+      "era": "era3",
+      "stream": "stalin_economy",
+      "date": "1928–1941",
+      "shortDate": "1928–1941",
+      "shortTitle": "Achievements in Output & Def…",
+      "title": "Achievements in Output & Defence (1928–1941)",
+      "specTag": "KT 4.2 • Stage 4",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_soviet_union/l08_b2_goelro_electrification.jpg",
+      "image": "/images/russia_soviet_union/l08_b2_goelro_electrification.jpg",
+      "caption": "Regional electrification plan—expanding energy output formed the backbone of Stalin’s Five-Year Plan industrial push (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_3_stalin_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Collectivisation Famine, Gulags & Five-Year Plan Giants (1928–1941).",
+      "catalyst": "Coal, steel, oil, and electricity multiplied dramatically, giving the USSR the defence base needed to survive Germany’s 1941 invasion.",
+      "turningPoint": "Coal, steel, oil, and electricity multiplied dramatically, giving the USSR the defence base needed to survive Germany’s 1941 invasion.",
+      "impact": "Without steelworks, mines, and power plants built during the 1930s, the Red Army could never have produced the T-34 tanks and aircraft needed to resist invasion in June 1941.",
+      "bridgeToNext": "Waste, Shoddy Goods & Human Cost",
+      "keyAgents": [
+        "Soviet Workforce"
+      ],
+      "keyTerms": [
+        {
+          "term": "Five-Year Plans",
+          "definition": "Series of ambitious central targets (1928–32, 1933–37, 1938–41) transforming Soviet industry."
+        },
+        {
+          "term": "Magnitogorsk",
+          "definition": "Colossal new steel city built from bare steppe east of the Ural Mountains."
+        }
+      ],
+      "vocabTerms": [
+        "Five-Year Plans",
+        "Magnitogorsk"
+      ],
+      "stageQuestion": "What achievements did the plans deliver by 1941?"
+    },
+    {
+      "id": "cie_russia_ms_23",
+      "num": 23,
+      "order": 23,
+      "era": "era3",
+      "stream": "stalin_economy",
+      "date": "1928–1941",
+      "shortDate": "1928–1941",
+      "shortTitle": "Workers’ Housing, Rationing…",
+      "title": "Workers’ Housing, Rationing & Moscow Metro Pride (1928–1941)",
+      "specTag": "KT 4.3 • Stage 1",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l15_b1_urban_barracks_magnitogorsk.jpg",
+      "image": "/images/russia_soviet_union/l15_b1_urban_barracks_magnitogorsk.jpg",
+      "caption": "Moscow residents washing laundry in the river during the early 1930s—showing daily hardship behind rapid urban growth (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_3_stalin_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Collectivisation Famine, Gulags & Five-Year Plan Giants (1928–1941).",
+      "catalyst": "Workers endured crowded communal flats, rationing, and queues—yet shared pride in the glittering Moscow Metro and zero official unemployment.",
+      "turningPoint": "Workers endured crowded communal flats, rationing, and queues—yet shared pride in the glittering Moscow Metro and zero official unemployment.",
+      "impact": "Free healthcare, cheap holidays, subsidised canteens, and rising employment made some workers feel proud despite tight hardships above ground.",
+      "bridgeToNext": "Internal Passports & Harsh Labour Discipline",
+      "keyAgents": [
+        "Urban Workers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Kommunalka",
+          "definition": "Crowded communal city flat where multiple families shared one kitchen and bathroom."
+        },
+        {
+          "term": "Rationing",
+          "definition": "Strict state coupons limiting bread, meat, and butter supplies in cities until 1935."
+        }
+      ],
+      "vocabTerms": [
+        "Kommunalka",
+        "Rationing"
+      ],
+      "stageQuestion": "How did urban living conditions contrast with showpiece pride like the Moscow?"
+    },
+    {
+      "id": "cie_russia_ms_24",
+      "num": 24,
+      "order": 24,
+      "era": "era3",
+      "stream": "stalin_economy",
+      "date": "1930–1941",
+      "shortDate": "1930–1941",
+      "shortTitle": "Russification & Ethnic Minor…",
+      "title": "Russification & Ethnic Minority Deportations (1930–1941)",
+      "specTag": "KT 4.3 • Stage 4",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_soviet_union/l16_b3_soviet_ethnic_deportation_1937.jpg",
+      "image": "/images/russia_soviet_union/l16_b3_soviet_ethnic_deportation_1937.jpg",
+      "caption": "Flour bazaar in Aulie-Ata (modern Taraz), Kazakhstan—Central Asia became a vast resettlement zone for deported minorities in 1937 (Public Domain).",
+      "mapUrl": "/images/cie_russia/atlas/cie_russia_era_3_stalin_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Collectivisation Famine, Gulags & Five-Year Plan Giants (1928–1941).",
+      "catalyst": "Stalin enforced Russification, repression of local leaders, and forced deportation of 172,000 Koreans in 1937.",
+      "turningPoint": "Stalin enforced Russification, repression of local leaders, and forced deportation of 172,000 Koreans in 1937.",
+      "impact": "In 1937, roughly 172,000 Soviet Koreans were packed onto trains from the Far East and dumped onto barren Kazakhstan and Uzbekistan steppes—foreshadowing even larger wartime deportations after 1941.",
+      "bridgeToNext": "From Tsar Nicholas II to Joseph Stalin",
+      "keyAgents": [
+        "Ethnic Minorities"
+      ],
+      "keyTerms": [
+        {
+          "term": "Moscow Metro",
+          "definition": "Opulent 1935 marble underground railway hailed as “palaces for the people”."
+        },
+        {
+          "term": "Internal passports",
+          "definition": "1932 ID permits restricting movement between towns and trapping peasants on kolkhozes."
+        }
+      ],
+      "vocabTerms": [
+        "Moscow Metro",
+        "Internal passports"
+      ],
+      "stageQuestion": "How did Stalin treat ethnic minorities in the 1930s?"
+    }
+  ]
+}

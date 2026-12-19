@@ -1,0 +1,1041 @@
+{
+  "unitId": "cie_usa",
+  "schemaVersion": 2,
+  "optionCode": "0470/0977 Depth Study D",
+  "paperType": "Cambridge IGCSE Depth Study",
+  "paperLabel": "Paper 1 Sec B (20m: 4/6/10m) & Paper 4 (40m: 15m Account + 25m Discussion) • Zero SPaG",
+  "courseTitle": "The United States, 1919–41",
+  "examDateBoundary": "1919–1941 (Syllabus 2027–2029)",
+  "disclaimer": "Independent educational resource aligned to Cambridge IGCSE History (0470/0977) — not endorsed by Cambridge International Education.",
+  "contextBoundaryNote": "Depth Study D covers 1919–1941 only (zero post-1941 WWII battles/Civil Rights/Cold War narrative). Zero SPaG marks apply on Paper 1 and Paper 4.",
+  "root": {
+    "id": "cie_usa",
+    "tier": 0,
+    "label": "The USA, 1919–41",
+    "subLabel": "CIE 0470/0977 Depth Study D",
+    "dateChip": "1919–1941",
+    "gloss": "How did the United States swing from Roaring Twenties boom and intolerance through the Wall Street Crash and Great Depression to Roosevelt’s New Deal by 1941?",
+    "children": [
+      {
+        "id": "f1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#0f766e",
+        "label": "F1: How far did the US economy boom in the 1",
+        "dateChip": "1919–1929",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "How far did",
+        "gloss": "Focus 1: How far did the US economy boom in the 1920s? (1919–1929) — 1.1 Causes of the 1920s Economic Boom & Republican Policies: First World War boost, rich raw materials, tariffs, and Republican laissez-faire policies; Tax cuts, Fordney-McCumber tariff, rugged individualism, and big business confidence; Mass advertising, hire purchase credit, mail-order catalogues, and consumer spending | 1.2 Henry Ford, Assembly Line & Mass Production: Henry Ford, the Model T car, moving assembly line, and standardisation; Spin-off boom in steel, rubber, glass, oil, road building, and suburbs; Five-dollar day wages versus repetitive work, strict rules, and anti-union control | 1.3 Who Missed Out? Farmers, Old Industries & Uneven Prosperity: Overproduction, falling crop prices, European competition, and farm bankruptcies; Decline of traditional coal, textiles, railways, and shipbuilding industries; Unequal wealth, low wages for Black Americans, immigrants, and Native Americans",
+        "children": [
+          {
+            "id": "f1_t1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "Causes of the 1920s Economic Boom & Repu",
+            "dateChip": "1914–1922–1922–1929",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Laissez-faire",
+            "q2Chain": "Explain cause -> event -> consequence across KT 1.1: Causes of the 1920s Economic Boom & Republican Policies",
+            "gloss": "1.1 Causes of the 1920s Economic Boom & Republican Policies: First World War boost, rich raw materials, tariffs, and Republican laissez-faire policies; Tax cuts, Fordney-McCumber tariff, rugged individualism, and big business confidence; Mass advertising, hire purchase credit, mail-order catalogues, and consumer spending",
+            "children": [
+              {
+                "id": "f1_t1_p1",
+                "tier": 3,
+                "label": "First World War boost",
+                "dateChip": "1914–1922",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "First World",
+                "gloss": "First World War boost, rich raw materials, tariffs, and Republican laissez-faire policies",
+                "children": [
+                  {
+                    "id": "f1_t1_p1_ev",
+                    "tier": 4,
+                    "label": "War Boost & Rich Raw Materials",
+                    "dateChip": "1914–1922",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "US Industry",
+                    "gloss": "The First World War boost and rich raw materials gave America vast profits, resources, and global export leads. (First World War boost, rich raw materials, tariffs, and Republican laissez-faire policies)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t1_p2",
+                "tier": 3,
+                "label": "Tax cuts",
+                "dateChip": "1921–1929",
+                "lessonIndex": 0,
+                "stageIndex": 1,
+                "searchTerm": "Tax cuts",
+                "gloss": "Tax cuts, Fordney-McCumber tariff, rugged individualism, and big business confidence",
+                "children": [
+                  {
+                    "id": "f1_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Republican Laissez-Faire & Tariffs",
+                    "dateChip": "1921–1929",
+                    "lessonIndex": 0,
+                    "stageIndex": 1,
+                    "searchTerm": "Republican Presidents",
+                    "gloss": "Republican laissez-faire policies, tax cuts, and the Fordney-McCumber tariff shielded big business and rewarded investment. (Tax cuts, Fordney-McCumber tariff, rugged individualism, and big business confidence)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t1_p3",
+                "tier": 3,
+                "label": "Mass advertising",
+                "dateChip": "1921–1929",
+                "lessonIndex": 0,
+                "stageIndex": 2,
+                "searchTerm": "Mass advertising",
+                "gloss": "Mass advertising, hire purchase credit, mail-order catalogues, and consumer spending",
+                "children": [
+                  {
+                    "id": "f1_t1_p3_ev",
+                    "tier": 4,
+                    "label": "Rugged Individualism & Big Business Co",
+                    "dateChip": "1921–1929",
+                    "lessonIndex": 0,
+                    "stageIndex": 2,
+                    "searchTerm": "Business Leaders",
+                    "gloss": "Rugged individualism built big business confidence, encouraging expansion in cars, electricity, and household appliances. (Mass advertising, hire purchase credit, mail-order catalogues, and consumer spending)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f1_t2",
+            "code": "1.2",
+            "tier": 2,
+            "label": "Henry Ford, Assembly Line & Mass Product",
+            "dateChip": "1908–1927–1914–1929",
+            "lessonIndex": 1,
+            "stageIndex": 0,
+            "searchTerm": "Model T car",
+            "q2Chain": "Explain cause -> event -> consequence across KT 1.2: Henry Ford, Assembly Line & Mass Production",
+            "gloss": "1.2 Henry Ford, Assembly Line & Mass Production: Henry Ford, the Model T car, moving assembly line, and standardisation; Spin-off boom in steel, rubber, glass, oil, road building, and suburbs; Five-dollar day wages versus repetitive work, strict rules, and anti-union control",
+            "children": [
+              {
+                "id": "f1_t2_p1",
+                "tier": 3,
+                "label": "Henry Ford",
+                "dateChip": "1908–1927",
+                "lessonIndex": 1,
+                "stageIndex": 0,
+                "searchTerm": "Henry Ford",
+                "gloss": "Henry Ford, the Model T car, moving assembly line, and standardisation",
+                "children": [
+                  {
+                    "id": "f1_t2_p1_ev",
+                    "tier": 4,
+                    "label": "Henry Ford & the Model T Car",
+                    "dateChip": "1908–1927",
+                    "lessonIndex": 1,
+                    "stageIndex": 0,
+                    "searchTerm": "Henry Ford",
+                    "gloss": "Henry Ford used standardisation to cut the Model T car price below $300, selling over 15 million vehicles. (Henry Ford, the Model T car, moving assembly line, and standardisation)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t2_p2",
+                "tier": 3,
+                "label": "Spin-off boom in steel",
+                "dateChip": "1913–1925",
+                "lessonIndex": 1,
+                "stageIndex": 1,
+                "searchTerm": "Spin-off boom",
+                "gloss": "Spin-off boom in steel, rubber, glass, oil, road building, and suburbs",
+                "children": [
+                  {
+                    "id": "f1_t2_p2_ev",
+                    "tier": 4,
+                    "label": "The Moving Assembly Line",
+                    "dateChip": "1913–1925",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Ford Workers",
+                    "gloss": "The moving assembly line slashed Model T build time to 93 minutes, inspiring mass production across US industry. (Spin-off boom in steel, rubber, glass, oil, road building, and suburbs)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t2_p3",
+                "tier": 3,
+                "label": "Five-dollar day wages versus repetitive wo",
+                "dateChip": "1920–1929",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "Five-dollar day",
+                "gloss": "Five-dollar day wages versus repetitive work, strict rules, and anti-union control",
+                "children": [
+                  {
+                    "id": "f1_t2_p3_ev",
+                    "tier": 4,
+                    "label": "Spin-Off Boom in Steel, Rubber, Glass ",
+                    "dateChip": "1920–1929",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Linked Industries",
+                    "gloss": "Car output triggered a spin-off boom in steel, rubber, glass, and oil, supporting one in five US jobs. (Five-dollar day wages versus repetitive work, strict rules, and anti-union control)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f1_t3",
+            "code": "1.3",
+            "tier": 2,
+            "label": "Who Missed Out? Farmers, Old Industries ",
+            "dateChip": "1919–1929–1920–1929",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Overproduction",
+            "q2Chain": "Explain cause -> event -> consequence across KT 1.3: Farmers, Old Industries & Uneven Prosperity",
+            "gloss": "1.3 Who Missed Out? Farmers, Old Industries & Uneven Prosperity: Overproduction, falling crop prices, European competition, and farm bankruptcies; Decline of traditional coal, textiles, railways, and shipbuilding industries; Unequal wealth, low wages for Black Americans, immigrants, and Native Americans",
+            "children": [
+              {
+                "id": "f1_t3_p1",
+                "tier": 3,
+                "label": "Overproduction",
+                "dateChip": "1919–1929",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Overproduction",
+                "gloss": "Overproduction, falling crop prices, European competition, and farm bankruptcies",
+                "children": [
+                  {
+                    "id": "f1_t3_p1_ev",
+                    "tier": 4,
+                    "label": "Overproduction & Falling Crop Prices",
+                    "dateChip": "1919–1929",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "US Farmers",
+                    "gloss": "Overproduction, falling crop prices, and revived European competition trapped millions of farmers in crushing debt. (Overproduction, falling crop prices, European competition, and farm bankruptcies)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t3_p2",
+                "tier": 3,
+                "label": "Decline of traditional coal",
+                "dateChip": "1920–1929",
+                "lessonIndex": 2,
+                "stageIndex": 1,
+                "searchTerm": "Decline of",
+                "gloss": "Decline of traditional coal, textiles, railways, and shipbuilding industries",
+                "children": [
+                  {
+                    "id": "f1_t3_p2_ev",
+                    "tier": 4,
+                    "label": "Farm Bankruptcies & Rural Exodus",
+                    "dateChip": "1920–1929",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "Bankrupt Families",
+                    "gloss": "Over 600,000 farm bankruptcies drove six million Americans off the land while Republicans blocked federal help. (Decline of traditional coal, textiles, railways, and shipbuilding industries)"
+                  }
+                ]
+              },
+              {
+                "id": "f1_t3_p3",
+                "tier": 3,
+                "label": "Unequal wealth",
+                "dateChip": "1920–1929",
+                "lessonIndex": 2,
+                "stageIndex": 2,
+                "searchTerm": "Unequal wealth",
+                "gloss": "Unequal wealth, low wages for Black Americans, immigrants, and Native Americans",
+                "children": [
+                  {
+                    "id": "f1_t3_p3_ev",
+                    "tier": 4,
+                    "label": "Decline of Coal, Textiles & Railways",
+                    "dateChip": "1920–1929",
+                    "lessonIndex": 2,
+                    "stageIndex": 2,
+                    "searchTerm": "Coal & Mill Workers",
+                    "gloss": "Decline of traditional coal, textiles, railways, and shipbuilding left old industrial regions stuck with low pay and strikes. (Unequal wealth, low wages for Black Americans, immigrants, and Native Americans)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "left",
+        "color": "#b45309",
+        "label": "F2: How far did US society change in the 192",
+        "dateChip": "1919–1929",
+        "lessonIndex": 3,
+        "stageIndex": 0,
+        "searchTerm": "How far did",
+        "gloss": "Focus 2: How far did US society change in the 1920s? (1919–1929) — 2.1 Roaring Twenties, Popular Culture & Changing Roles of Women: Jazz Age, radio, Hollywood cinema, talkies, sport heroes, and Babe Ruth; 1920 women’s vote, flappers, jobs, freedom, and modern household appliances; Limits of change: traditional rural views and lower wages for working women | 2.2 Prohibition, Speakeasies & Organised Crime: Eighteenth Amendment, Volstead Act, temperance groups, and wartime anti-German feeling; Bootleggers, speakeasies, moonshine, corrupt police, and failure of Prohibition agents; Al Capone, gang warfare, St Valentine’s Day Massacre, and 1933 repeal | 2.3 Intolerance, Ku Klux Klan, Red Scare & Immigration Quotas: Red Scare, Palmer Raids, Sacco and Vanzetti trial, and 1921–24 immigration quotas; Ku Klux Klan revival, Jim Crow segregation, lynching, and Great Migration north; Monkey Trial (Scopes 1925): traditional religion versus modern science",
+        "children": [
+          {
+            "id": "f2_t1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "Roaring Twenties, Popular Culture & Chan",
+            "dateChip": "1920–1929–1920–1929",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Jazz Age",
+            "q2Chain": "Explain cause -> event -> consequence across KT 2.1: Roaring Twenties, Popular Culture & Changing Roles of Women",
+            "gloss": "2.1 Roaring Twenties, Popular Culture & Changing Roles of Women: Jazz Age, radio, Hollywood cinema, talkies, sport heroes, and Babe Ruth; 1920 women’s vote, flappers, jobs, freedom, and modern household appliances; Limits of change: traditional rural views and lower wages for working women",
+            "children": [
+              {
+                "id": "f2_t1_p1",
+                "tier": 3,
+                "label": "Jazz Age",
+                "dateChip": "1920–1929",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Jazz Age",
+                "gloss": "Jazz Age, radio, Hollywood cinema, talkies, sport heroes, and Babe Ruth",
+                "children": [
+                  {
+                    "id": "f2_t1_p1_ev",
+                    "tier": 4,
+                    "label": "The Jazz Age & Radio Revolution",
+                    "dateChip": "1920–1929",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Musicians & Listeners",
+                    "gloss": "The Jazz Age and ten million home radios created America’s first vibrant, shared national culture. (Jazz Age, radio, Hollywood cinema, talkies, sport heroes, and Babe Ruth)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t1_p2",
+                "tier": 3,
+                "label": "1920 women’s vote",
+                "dateChip": "1920–1929",
+                "lessonIndex": 3,
+                "stageIndex": 1,
+                "searchTerm": "1920 women’s",
+                "gloss": "1920 women’s vote, flappers, jobs, freedom, and modern household appliances",
+                "children": [
+                  {
+                    "id": "f2_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Hollywood Cinema, Talkies & Sport Hero",
+                    "dateChip": "1920–1929",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Film & Sport Stars",
+                    "gloss": "Hollywood cinema, 1927 talkies, and sport heroes like Babe Ruth turned leisure into mass entertainment. (1920 women’s vote, flappers, jobs, freedom, and modern household appliances)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t1_p3",
+                "tier": 3,
+                "label": "Limits of change",
+                "dateChip": "1920–1929",
+                "lessonIndex": 3,
+                "stageIndex": 2,
+                "searchTerm": "Limits of",
+                "gloss": "Limits of change: traditional rural views and lower wages for working women",
+                "children": [
+                  {
+                    "id": "f2_t1_p3_ev",
+                    "tier": 4,
+                    "label": "Women’s Vote, Jobs & Modern Appliances",
+                    "dateChip": "1920–1929",
+                    "lessonIndex": 3,
+                    "stageIndex": 2,
+                    "searchTerm": "Working Women",
+                    "gloss": "The 1920 women’s vote, office jobs, and modern household appliances gave urban women new freedom and independence. (Limits of change: traditional rural views and lower wages for working women)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f2_t2",
+            "code": "2.2",
+            "tier": 2,
+            "label": "Prohibition, Speakeasies & Organised Cri",
+            "dateChip": "1917–1920–1931–1933",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Eighteenth Amendment",
+            "q2Chain": "Explain cause -> event -> consequence across KT 2.2: Prohibition, Speakeasies & Organised Crime",
+            "gloss": "2.2 Prohibition, Speakeasies & Organised Crime: Eighteenth Amendment, Volstead Act, temperance groups, and wartime anti-German feeling; Bootleggers, speakeasies, moonshine, corrupt police, and failure of Prohibition agents; Al Capone, gang warfare, St Valentine’s Day Massacre, and 1933 repeal",
+            "children": [
+              {
+                "id": "f2_t2_p1",
+                "tier": 3,
+                "label": "Eighteenth Amendment",
+                "dateChip": "1917–1920",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Eighteenth Amendment",
+                "gloss": "Eighteenth Amendment, Volstead Act, temperance groups, and wartime anti-German feeling",
+                "children": [
+                  {
+                    "id": "f2_t2_p1_ev",
+                    "tier": 4,
+                    "label": "Eighteenth Amendment & Volstead Act",
+                    "dateChip": "1917–1920",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Temperance Groups",
+                    "gloss": "Temperance groups and wartime anti-German feeling drove the Eighteenth Amendment and Volstead Act ban in 1920. (Eighteenth Amendment, Volstead Act, temperance groups, and wartime anti-German feeling)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t2_p2",
+                "tier": 3,
+                "label": "Bootleggers",
+                "dateChip": "1920–1929",
+                "lessonIndex": 4,
+                "stageIndex": 1,
+                "searchTerm": "Bootleggers",
+                "gloss": "Bootleggers, speakeasies, moonshine, corrupt police, and failure of Prohibition agents",
+                "children": [
+                  {
+                    "id": "f2_t2_p2_ev",
+                    "tier": 4,
+                    "label": "Bootleggers, Speakeasies & Moonshine",
+                    "dateChip": "1920–1929",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Bootleggers & Drinkers",
+                    "gloss": "Bootleggers, hidden speakeasies, and toxic homemade moonshine kept illegal alcohol flowing across US cities. (Bootleggers, speakeasies, moonshine, corrupt police, and failure of Prohibition agents)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t2_p3",
+                "tier": 3,
+                "label": "Al Capone",
+                "dateChip": "1920–1929",
+                "lessonIndex": 4,
+                "stageIndex": 2,
+                "searchTerm": "Al Capone",
+                "gloss": "Al Capone, gang warfare, St Valentine’s Day Massacre, and 1933 repeal",
+                "children": [
+                  {
+                    "id": "f2_t2_p3_ev",
+                    "tier": 4,
+                    "label": "Corrupt Police & Failure of Agents",
+                    "dateChip": "1920–1929",
+                    "lessonIndex": 4,
+                    "stageIndex": 2,
+                    "searchTerm": "Police & Agents",
+                    "gloss": "Underpaid agents failed to guard huge borders while corrupt police and judges accepted bribes from smugglers. (Al Capone, gang warfare, St Valentine’s Day Massacre, and 1933 repeal)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f2_t3",
+            "code": "2.3",
+            "tier": 2,
+            "label": "Intolerance, Ku Klux Klan, Red Scare & I",
+            "dateChip": "1919–1927–Jul 1925",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Red Scare",
+            "q2Chain": "Explain cause -> event -> consequence across KT 2.3: Intolerance, Ku Klux Klan, Red Scare & Immigration Quotas",
+            "gloss": "2.3 Intolerance, Ku Klux Klan, Red Scare & Immigration Quotas: Red Scare, Palmer Raids, Sacco and Vanzetti trial, and 1921–24 immigration quotas; Ku Klux Klan revival, Jim Crow segregation, lynching, and Great Migration north; Monkey Trial (Scopes 1925): traditional religion versus modern science",
+            "children": [
+              {
+                "id": "f2_t3_p1",
+                "tier": 3,
+                "label": "Red Scare",
+                "dateChip": "1919–1927",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Red Scare",
+                "gloss": "Red Scare, Palmer Raids, Sacco and Vanzetti trial, and 1921–24 immigration quotas",
+                "children": [
+                  {
+                    "id": "f2_t3_p1_ev",
+                    "tier": 4,
+                    "label": "Red Scare, Palmer Raids & Sacco and Va",
+                    "dateChip": "1919–1927",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Palmer & Immigrants",
+                    "gloss": "The Red Scare, Palmer Raids, and biased Sacco and Vanzetti trial targeted immigrants and suspected radicals unfairly. (Red Scare, Palmer Raids, Sacco and Vanzetti trial, and 1921–24 immigration quotas)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t3_p2",
+                "tier": 3,
+                "label": "Ku Klux Klan revival",
+                "dateChip": "1921–1924",
+                "lessonIndex": 5,
+                "stageIndex": 1,
+                "searchTerm": "Ku Klux",
+                "gloss": "Ku Klux Klan revival, Jim Crow segregation, lynching, and Great Migration north",
+                "children": [
+                  {
+                    "id": "f2_t3_p2_ev",
+                    "tier": 4,
+                    "label": "Closing the Doors: 1921–24 Immigration",
+                    "dateChip": "1921–1924",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Congress & Migrants",
+                    "gloss": "The 1921–24 immigration quotas sharply restricted southern and eastern Europeans and barred Asian migrants altogether. (Ku Klux Klan revival, Jim Crow segregation, lynching, and Great Migration north)"
+                  }
+                ]
+              },
+              {
+                "id": "f2_t3_p3",
+                "tier": 3,
+                "label": "Monkey Trial (Scopes 1925)",
+                "dateChip": "1920–1925",
+                "lessonIndex": 5,
+                "stageIndex": 2,
+                "searchTerm": "Monkey Trial",
+                "gloss": "Monkey Trial (Scopes 1925): traditional religion versus modern science",
+                "children": [
+                  {
+                    "id": "f2_t3_p3_ev",
+                    "tier": 4,
+                    "label": "Ku Klux Klan Revival",
+                    "dateChip": "1920–1925",
+                    "lessonIndex": 5,
+                    "stageIndex": 2,
+                    "searchTerm": "Klan & Victims",
+                    "gloss": "The Ku Klux Klan revival hit five million members targeting Black, Catholic, Jewish, and immigrant Americans before 1925 scandal. (Monkey Trial (Scopes 1925): traditional religion versus modern science)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "right",
+        "color": "#b91c1c",
+        "label": "F3: What were the causes and consequences of",
+        "dateChip": "1929–1933",
+        "lessonIndex": 6,
+        "stageIndex": 0,
+        "searchTerm": "What were the",
+        "gloss": "Focus 3: What were the causes and consequences of the Wall Street Crash? (1929–1933) — 3.1 Causes & Events of the Wall Street Crash (October 1929): Long-term weaknesses: overproduction, falling farm incomes, and European tariff walls; Speculation fever, buying on the margin, easy loans, and inflated share prices; Black Thursday, Black Tuesday, panic selling, and instant collapse of fortunes | 3.2 Human Impact of the Great Depression & Dust Bowl: Bank collapses, wiped-out savings, factory closures, and 12 million unemployed; Breadlines, shanty towns called Hoovervilles, hobos, and rising family poverty; Dust Bowl drought across the Great Plains and Okie migration to California | 3.3 President Hoover’s Response, Bonus Army & 1932 Election: Hoover’s rugged individualism, voluntary relief, and too-little-too-late actions; Reconstruction Finance Corporation, Hoover Dam, and Smoot-Hawley tariff backlash; Bonus Army march (1932), MacArthur crackdown, and FDR’s landslide victory",
+        "children": [
+          {
+            "id": "f3_t1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "Causes & Events of the Wall Street Crash",
+            "dateChip": "1925–1929–Nov–Dec 1929",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "Overproduction",
+            "q2Chain": "Explain cause -> event -> consequence across KT 3.1: Causes & Events of the Wall Street Crash (October 1929)",
+            "gloss": "3.1 Causes & Events of the Wall Street Crash (October 1929): Long-term weaknesses: overproduction, falling farm incomes, and European tariff walls; Speculation fever, buying on the margin, easy loans, and inflated share prices; Black Thursday, Black Tuesday, panic selling, and instant collapse of fortunes",
+            "children": [
+              {
+                "id": "f3_t1_p1",
+                "tier": 3,
+                "label": "Long-term weaknesses",
+                "dateChip": "1925–1929",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "Long-term weaknesses",
+                "gloss": "Long-term weaknesses: overproduction, falling farm incomes, and European tariff walls",
+                "children": [
+                  {
+                    "id": "f3_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Overproduction & Falling Farm Incomes",
+                    "dateChip": "1925–1929",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "Factories & Farmers",
+                    "gloss": "Long-term weaknesses including overproduction, falling farm incomes, and European tariff walls slowed real demand. (Long-term weaknesses: overproduction, falling farm incomes, and European tariff walls)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t1_p2",
+                "tier": 3,
+                "label": "Speculation fever",
+                "dateChip": "1927–1929",
+                "lessonIndex": 6,
+                "stageIndex": 1,
+                "searchTerm": "Speculation fever",
+                "gloss": "Speculation fever, buying on the margin, easy loans, and inflated share prices",
+                "children": [
+                  {
+                    "id": "f3_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Speculation Fever & Buying on the Marg",
+                    "dateChip": "1927–1929",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "Stock Speculators",
+                    "gloss": "Speculation fever, buying on the margin, and easy loans produced wildly inflated share prices beyond real value. (Speculation fever, buying on the margin, easy loans, and inflated share prices)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t1_p3",
+                "tier": 3,
+                "label": "Black Thursday",
+                "dateChip": "Summer–Oct 1929",
+                "lessonIndex": 6,
+                "stageIndex": 2,
+                "searchTerm": "Black Thursday",
+                "gloss": "Black Thursday, Black Tuesday, panic selling, and instant collapse of fortunes",
+                "children": [
+                  {
+                    "id": "f3_t1_p3_ev",
+                    "tier": 4,
+                    "label": "Uneven Trade & Global Warning Signs",
+                    "dateChip": "Summer–Oct 1929",
+                    "lessonIndex": 6,
+                    "stageIndex": 2,
+                    "searchTerm": "Smart Investors",
+                    "gloss": "Slowing car demand and European tariff walls weakened company profits, prompting quiet selling before October. (Black Thursday, Black Tuesday, panic selling, and instant collapse of fortunes)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f3_t2",
+            "code": "3.2",
+            "tier": 2,
+            "label": "Human Impact of the Great Depression & D",
+            "dateChip": "1929–1933–1934–1939",
+            "lessonIndex": 7,
+            "stageIndex": 0,
+            "searchTerm": "Bank collapses",
+            "q2Chain": "Explain cause -> event -> consequence across KT 3.2: Human Impact of the Great Depression & Dust Bowl",
+            "gloss": "3.2 Human Impact of the Great Depression & Dust Bowl: Bank collapses, wiped-out savings, factory closures, and 12 million unemployed; Breadlines, shanty towns called Hoovervilles, hobos, and rising family poverty; Dust Bowl drought across the Great Plains and Okie migration to California",
+            "children": [
+              {
+                "id": "f3_t2_p1",
+                "tier": 3,
+                "label": "Bank collapses",
+                "dateChip": "1929–1933",
+                "lessonIndex": 7,
+                "stageIndex": 0,
+                "searchTerm": "Bank collapses",
+                "gloss": "Bank collapses, wiped-out savings, factory closures, and 12 million unemployed",
+                "children": [
+                  {
+                    "id": "f3_t2_p1_ev",
+                    "tier": 4,
+                    "label": "Bank Collapses & Wiped-Out Savings",
+                    "dateChip": "1929–1933",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "American Workers",
+                    "gloss": "Bank collapses, wiped-out savings, and factory closures drove unemployment past 12 million by 1933. (Bank collapses, wiped-out savings, factory closures, and 12 million unemployed)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t2_p2",
+                "tier": 3,
+                "label": "Breadlines",
+                "dateChip": "1930–1933",
+                "lessonIndex": 7,
+                "stageIndex": 1,
+                "searchTerm": "Breadlines",
+                "gloss": "Breadlines, shanty towns called Hoovervilles, hobos, and rising family poverty",
+                "children": [
+                  {
+                    "id": "f3_t2_p2_ev",
+                    "tier": 4,
+                    "label": "Breadlines, Hoovervilles & Rising Pove",
+                    "dateChip": "1930–1933",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "Homeless Families",
+                    "gloss": "Breadlines, shanty towns called Hoovervilles, and wandering hobos revealed rising family poverty nationwide. (Breadlines, shanty towns called Hoovervilles, hobos, and rising family poverty)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t2_p3",
+                "tier": 3,
+                "label": "Dust Bowl drought across the Great Plains",
+                "dateChip": "1931–1935",
+                "lessonIndex": 7,
+                "stageIndex": 2,
+                "searchTerm": "Dust Bowl",
+                "gloss": "Dust Bowl drought across the Great Plains and Okie migration to California",
+                "children": [
+                  {
+                    "id": "f3_t2_p3_ev",
+                    "tier": 4,
+                    "label": "Hardship for Black Workers & Women",
+                    "dateChip": "1931–1935",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "Marginalised Families",
+                    "gloss": "Rising family poverty struck Black workers, sharecroppers, and working women hardest amidst scarce jobs. (Dust Bowl drought across the Great Plains and Okie migration to California)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f3_t3",
+            "code": "3.3",
+            "tier": 2,
+            "label": "President Hoover’s Response, Bonus Army ",
+            "dateChip": "1929–1931–November 1932",
+            "lessonIndex": 8,
+            "stageIndex": 0,
+            "searchTerm": "Voluntary relief",
+            "q2Chain": "Explain cause -> event -> consequence across KT 3.3: President Hoover’s Response, Bonus Army & 1932 Election",
+            "gloss": "3.3 President Hoover’s Response, Bonus Army & 1932 Election: Hoover’s rugged individualism, voluntary relief, and too-little-too-late actions; Reconstruction Finance Corporation, Hoover Dam, and Smoot-Hawley tariff backlash; Bonus Army march (1932), MacArthur crackdown, and FDR’s landslide victory",
+            "children": [
+              {
+                "id": "f3_t3_p1",
+                "tier": 3,
+                "label": "Hoover’s rugged individualism",
+                "dateChip": "1929–1931",
+                "lessonIndex": 8,
+                "stageIndex": 0,
+                "searchTerm": "Hoover’s rugged",
+                "gloss": "Hoover’s rugged individualism, voluntary relief, and too-little-too-late actions",
+                "children": [
+                  {
+                    "id": "f3_t3_p1_ev",
+                    "tier": 4,
+                    "label": "Rugged Individualism & Voluntary Relie",
+                    "dateChip": "1929–1931",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "President Hoover",
+                    "gloss": "Hoover’s rugged individualism and voluntary relief proved too-little-too-late actions as private charities collapsed. (Hoover’s rugged individualism, voluntary relief, and too-little-too-late actions)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t3_p2",
+                "tier": 3,
+                "label": "Reconstruction Finance Corporation",
+                "dateChip": "1930–1932",
+                "lessonIndex": 8,
+                "stageIndex": 1,
+                "searchTerm": "Reconstruction Finance",
+                "gloss": "Reconstruction Finance Corporation, Hoover Dam, and Smoot-Hawley tariff backlash",
+                "children": [
+                  {
+                    "id": "f3_t3_p2_ev",
+                    "tier": 4,
+                    "label": "Smoot-Hawley Tariff Backlash",
+                    "dateChip": "1930–1932",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "US Congress & Hoover",
+                    "gloss": "The Smoot-Hawley tariff backlash triggered retaliatory foreign taxes, shrinking American exports even further. (Reconstruction Finance Corporation, Hoover Dam, and Smoot-Hawley tariff backlash)"
+                  }
+                ]
+              },
+              {
+                "id": "f3_t3_p3",
+                "tier": 3,
+                "label": "Bonus Army march (1932)",
+                "dateChip": "1931–1932",
+                "lessonIndex": 8,
+                "stageIndex": 2,
+                "searchTerm": "Bonus Army",
+                "gloss": "Bonus Army march (1932), MacArthur crackdown, and FDR’s landslide victory",
+                "children": [
+                  {
+                    "id": "f3_t3_p3_ev",
+                    "tier": 4,
+                    "label": "RFC Loans & the Hoover Dam",
+                    "dateChip": "1931–1932",
+                    "lessonIndex": 8,
+                    "stageIndex": 2,
+                    "searchTerm": "Hoover Administration",
+                    "gloss": "The Reconstruction Finance Corporation and Hoover Dam aided banks and projects, yet felt far too late for voters. (Bonus Army march (1932), MacArthur crackdown, and FDR’s landslide victory)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "f4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#4338ca",
+        "label": "F4: How successful was the New Deal? (1933–1",
+        "dateChip": "1933–1941",
+        "lessonIndex": 9,
+        "stageIndex": 0,
+        "searchTerm": "How successful was",
+        "gloss": "Focus 4: How successful was the New Deal? (1933–1941) — 4.1 Franklin D. Roosevelt, Hundred Days & First New Deal: FDR’s fireside chats, Bank Holiday, Emergency Banking Act, and restored trust; Alphabet Agencies: CCC, AAA, NRA, PWA, and Tennessee Valley Authority (TVA); Relief, recovery, and reform aims helping millions find temporary work | 4.2 Second New Deal & Opposition to Roosevelt: WPA, Wagner Act trade-union rights, and 1935 Social Security Act pensions; Opposition from Republicans, big business, Huey Long, and Father Coughlin; Supreme Court clashes, Schechter case, and FDR’s failed court-packing plan | 4.3 Overall Success & Impact on US Society (1933–1941): Job gains versus ongoing unemployment, 1937 recession, and slow farm recovery; Mixed impact on women, African Americans, Native Americans, and industrial unions; Lend-Lease, war production, and Second World War finally ending the Depression",
+        "children": [
+          {
+            "id": "f4_t1",
+            "code": "4.1",
+            "tier": 2,
+            "label": "Franklin D. Roosevelt, Hundred Days & Fi",
+            "dateChip": "March 1933–1933–1934",
+            "lessonIndex": 9,
+            "stageIndex": 0,
+            "searchTerm": "Fireside chats",
+            "q2Chain": "Explain cause -> event -> consequence across KT 4.1: Franklin D. Roosevelt, Hundred Days & First New Deal",
+            "gloss": "4.1 Franklin D. Roosevelt, Hundred Days & First New Deal: FDR’s fireside chats, Bank Holiday, Emergency Banking Act, and restored trust; Alphabet Agencies: CCC, AAA, NRA, PWA, and Tennessee Valley Authority (TVA); Relief, recovery, and reform aims helping millions find temporary work",
+            "children": [
+              {
+                "id": "f4_t1_p1",
+                "tier": 3,
+                "label": "FDR’s fireside chats",
+                "dateChip": "March 1933",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "searchTerm": "FDR’s fireside",
+                "gloss": "FDR’s fireside chats, Bank Holiday, Emergency Banking Act, and restored trust",
+                "children": [
+                  {
+                    "id": "f4_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Fireside Chats & Emergency Banking Act",
+                    "dateChip": "March 1933",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "President Roosevelt",
+                    "gloss": "FDR’s fireside chats, Bank Holiday, and Emergency Banking Act brought restored trust and ended panic runs. (FDR’s fireside chats, Bank Holiday, Emergency Banking Act, and restored trust)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t1_p2",
+                "tier": 3,
+                "label": "Alphabet Agencies",
+                "dateChip": "Spring 1933",
+                "lessonIndex": 9,
+                "stageIndex": 1,
+                "searchTerm": "Alphabet Agencies",
+                "gloss": "Alphabet Agencies: CCC, AAA, NRA, PWA, and Tennessee Valley Authority (TVA)",
+                "children": [
+                  {
+                    "id": "f4_t1_p2_ev",
+                    "tier": 4,
+                    "label": "CCC & AAA: Work & Farm Rescue",
+                    "dateChip": "Spring 1933",
+                    "lessonIndex": 9,
+                    "stageIndex": 1,
+                    "searchTerm": "CCC & Farmers",
+                    "gloss": "Alphabet Agencies including the CCC and AAA gave young men outdoor jobs and lifted collapsed farm prices. (Alphabet Agencies: CCC, AAA, NRA, PWA, and Tennessee Valley Authority (TVA))"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t1_p3",
+                "tier": 3,
+                "label": "Relief",
+                "dateChip": "1933–1935",
+                "lessonIndex": 9,
+                "stageIndex": 2,
+                "searchTerm": "Relief",
+                "gloss": "Relief, recovery, and reform aims helping millions find temporary work",
+                "children": [
+                  {
+                    "id": "f4_t1_p3_ev",
+                    "tier": 4,
+                    "label": "NRA Codes & PWA Public Building",
+                    "dateChip": "1933–1935",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "NRA & PWA",
+                    "gloss": "The NRA set fair labour codes while the PWA poured federal cash into major schools, bridges, and hospitals. (Relief, recovery, and reform aims helping millions find temporary work)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f4_t2",
+            "code": "4.2",
+            "tier": 2,
+            "label": "Second New Deal & Opposition to Roosevel",
+            "dateChip": "1935–1936–1935–1937",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "searchTerm": "WPA",
+            "q2Chain": "Explain cause -> event -> consequence across KT 4.2: Second New Deal & Opposition to Roosevelt",
+            "gloss": "4.2 Second New Deal & Opposition to Roosevelt: WPA, Wagner Act trade-union rights, and 1935 Social Security Act pensions; Opposition from Republicans, big business, Huey Long, and Father Coughlin; Supreme Court clashes, Schechter case, and FDR’s failed court-packing plan",
+            "children": [
+              {
+                "id": "f4_t2_p1",
+                "tier": 3,
+                "label": "WPA",
+                "dateChip": "1935–1936",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "WPA",
+                "gloss": "WPA, Wagner Act trade-union rights, and 1935 Social Security Act pensions",
+                "children": [
+                  {
+                    "id": "f4_t2_p1_ev",
+                    "tier": 4,
+                    "label": "WPA Jobs, Wagner Act & Social Security",
+                    "dateChip": "1935–1936",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "Second New Deal",
+                    "gloss": "The WPA, Wagner Act trade-union rights, and 1935 Social Security Act pensions created lasting federal protections. (WPA, Wagner Act trade-union rights, and 1935 Social Security Act pensions)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t2_p2",
+                "tier": 3,
+                "label": "Opposition from Republicans",
+                "dateChip": "1936–1937",
+                "lessonIndex": 10,
+                "stageIndex": 1,
+                "searchTerm": "Opposition from",
+                "gloss": "Opposition from Republicans, big business, Huey Long, and Father Coughlin",
+                "children": [
+                  {
+                    "id": "f4_t2_p2_ev",
+                    "tier": 4,
+                    "label": "Trade Unions & the Flint Sit-Down Stri",
+                    "dateChip": "1936–1937",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "searchTerm": "Factory Unions",
+                    "gloss": "Wagner Act trade-union rights boosted sit-down strikes like Flint, deepening fierce opposition from big business. (Opposition from Republicans, big business, Huey Long, and Father Coughlin)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t2_p3",
+                "tier": 3,
+                "label": "Supreme Court clashes",
+                "dateChip": "1934–1936",
+                "lessonIndex": 10,
+                "stageIndex": 2,
+                "searchTerm": "Supreme Court",
+                "gloss": "Supreme Court clashes, Schechter case, and FDR’s failed court-packing plan",
+                "children": [
+                  {
+                    "id": "f4_t2_p3_ev",
+                    "tier": 4,
+                    "label": "Opposition from Republicans & Big Busi",
+                    "dateChip": "1934–1936",
+                    "lessonIndex": 10,
+                    "stageIndex": 2,
+                    "searchTerm": "Republicans & Bosses",
+                    "gloss": "Opposition from Republicans and big business condemned higher taxes, rising debt, and federal interference. (Supreme Court clashes, Schechter case, and FDR’s failed court-packing plan)"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f4_t3",
+            "code": "4.3",
+            "tier": 2,
+            "label": "Overall Success & Impact on US Society (",
+            "dateChip": "1933–1939–December 1941",
+            "lessonIndex": 11,
+            "stageIndex": 0,
+            "searchTerm": "1937 recession",
+            "q2Chain": "Explain cause -> event -> consequence across KT 4.3: Overall Success & Impact on US Society (1933–1941)",
+            "gloss": "4.3 Overall Success & Impact on US Society (1933–1941): Job gains versus ongoing unemployment, 1937 recession, and slow farm recovery; Mixed impact on women, African Americans, Native Americans, and industrial unions; Lend-Lease, war production, and Second World War finally ending the Depression",
+            "children": [
+              {
+                "id": "f4_t3_p1",
+                "tier": 3,
+                "label": "Job gains versus ongoing unemployment",
+                "dateChip": "1933–1939",
+                "lessonIndex": 11,
+                "stageIndex": 0,
+                "searchTerm": "Job gains",
+                "gloss": "Job gains versus ongoing unemployment, 1937 recession, and slow farm recovery",
+                "children": [
+                  {
+                    "id": "f4_t3_p1_ev",
+                    "tier": 4,
+                    "label": "Job Gains vs 1937 Recession & Slow Far",
+                    "dateChip": "1933–1939",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "Economy & Farmers",
+                    "gloss": "Job gains versus ongoing unemployment, the 1937 recession, and slow farm recovery proved limits of recovery alone. (Job gains versus ongoing unemployment, 1937 recession, and slow farm recovery)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t3_p2",
+                "tier": 3,
+                "label": "Mixed impact on women",
+                "dateChip": "1933–1940",
+                "lessonIndex": 11,
+                "stageIndex": 1,
+                "searchTerm": "Mixed impact",
+                "gloss": "Mixed impact on women, African Americans, Native Americans, and industrial unions",
+                "children": [
+                  {
+                    "id": "f4_t3_p2_ev",
+                    "tier": 4,
+                    "label": "Women & African Americans: Mixed Impac",
+                    "dateChip": "1933–1940",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "Women & Black Citizens",
+                    "gloss": "Women and African Americans saw real New Deal appointments and relief jobs, yet faced pay gaps and segregation. (Mixed impact on women, African Americans, Native Americans, and industrial unions)"
+                  }
+                ]
+              },
+              {
+                "id": "f4_t3_p3",
+                "tier": 3,
+                "label": "Lend-Lease",
+                "dateChip": "1934–1940",
+                "lessonIndex": 11,
+                "stageIndex": 2,
+                "searchTerm": "Lend-Lease",
+                "gloss": "Lend-Lease, war production, and Second World War finally ending the Depression",
+                "children": [
+                  {
+                    "id": "f4_t3_p3_ev",
+                    "tier": 4,
+                    "label": "Native Americans & Industrial Unions",
+                    "dateChip": "1934–1940",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "Tribes & Unions",
+                    "gloss": "Native Americans gained tribal self-rule under the 1934 Act while industrial unions surged past eight million members. (Lend-Lease, war production, and Second World War finally ending the Depression)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -308,6 +308,14 @@ function loadMockBanks() {
 function getBoardFamily(unitId, reg) {
   const board = reg.examBoard || '';
   const code = reg.code || '';
+  if (/cambridge\s+igcse|0470|0977/i.test(board) || unitId.startsWith('cie_')) {
+    if (/depth/i.test(code)) return 'CIE_0470_DEPTH';
+    return 'CIE_0470_CORE';
+  }
+  if (/4hi1|international\s+gcse/i.test(board) || unitId.startsWith('igcse_edexcel_')) {
+    if (/02/.test(code)) return 'EDEXCEL_4HI1_P2';
+    return 'EDEXCEL_4HI1_P1';
+  }
   if (/OCR/i.test(board) || unitId.startsWith('ocr_')) {
     if (code === 'J198/01-A' || code === 'J198/02-A') return 'OCR_PERIOD';
     return 'OCR_DEPTH';
@@ -386,12 +394,50 @@ const BOARD_PAPER_RULES = {
     requiredFamilies: ['ocr_discrete_5', 'ocr_source_learn_5', 'ocr_source_accuracy_5', 'ocr_depth_explain_10', 'ocr_depth_essay_20'],
     label: 'OCR J198 Depth Study (Sec B/C/D)',
   },
+  CIE_0470_CORE: {
+    legalMarks: new Set([4, 6, 7, 8, 9, 10, 12]),
+    allowSpagOnMarks: new Set([]),
+    requiredFamilies: ['cie_p1_describe_4', 'cie_p1_explain_6', 'cie_p1_agree_10', 'cie_p2_source_7', 'cie_p2_hypothesis_9'],
+    label: 'Cambridge IGCSE 0470/0977 Core Option B',
+  },
+  CIE_0470_DEPTH: {
+    legalMarks: new Set([4, 6, 10, 15, 25]),
+    allowSpagOnMarks: new Set([]),
+    requiredFamilies: ['cie_p1_describe_4', 'cie_p1_explain_6', 'cie_p1_agree_10', 'cie_p4_account_15', 'cie_p4_discuss_25'],
+    label: 'Cambridge IGCSE 0470/0977 Depth Study',
+  },
+  EDEXCEL_4HI1_P1: {
+    legalMarks: new Set([6, 8, 16]),
+    allowSpagOnMarks: new Set([]),
+    requiredFamilies: ['igcse_edexcel_impression_6', 'igcse_edexcel_effects_8', 'igcse_edexcel_essay_16'],
+    label: 'Pearson Edexcel 4HI1 Paper 1 Depth',
+  },
+  EDEXCEL_4HI1_P2: {
+    legalMarks: new Set([6, 8, 16]),
+    allowSpagOnMarks: new Set([]),
+    requiredFamilies: ['igcse_edexcel_features_6', 'igcse_edexcel_crossref_8', 'igcse_edexcel_interp_16', 'igcse_edexcel_compare_6', 'igcse_edexcel_causes_8', 'igcse_edexcel_essay_16'],
+    label: 'Pearson Edexcel 4HI1 Paper 2 Investigation/Breadth',
+  },
 };
 
 function classifyQuestionFamily(q, boardFamily) {
   const stem = decodeHtml(q.question || q.questionText || q.prompt || '').toLowerCase();
   const qType = String(q.type || q.question_type || '').toLowerCase();
   const marks = Number(q.marks || 0);
+
+  if (boardFamily.startsWith('CIE_0470_')) {
+    if (qType.startsWith('cie_')) return qType;
+    if (marks === 4) return 'cie_p1_describe_4';
+    if (marks === 6) return 'cie_p1_explain_6';
+    if (marks === 10) return 'cie_p1_agree_10';
+    if (marks === 7 || marks === 8) return 'cie_p2_source_7';
+    if (marks === 9 || marks === 12) return 'cie_p2_hypothesis_9';
+    if (marks === 15) return 'cie_p4_account_15';
+    if (marks === 25) return 'cie_p4_discuss_25';
+  }
+  if (boardFamily.startsWith('EDEXCEL_4HI1_')) {
+    if (qType.startsWith('igcse_edexcel_')) return qType;
+  }
 
   if (boardFamily.startsWith('OCR_')) {
     if (qType.includes('discrete_4') || (marks === 4 && /\(a\)/.test(stem))) return 'ocr_discrete_4';
@@ -683,6 +729,20 @@ function checkCommandStemAndTariff(q, boardFamily, lessonTitle) {
   }
 
   // OCR-specific checks
+  if (boardFamily.startsWith('CIE_0470_')) {
+    if (qType.startsWith('cie_')) return qType;
+    if (marks === 4) return 'cie_p1_describe_4';
+    if (marks === 6) return 'cie_p1_explain_6';
+    if (marks === 10) return 'cie_p1_agree_10';
+    if (marks === 7 || marks === 8) return 'cie_p2_source_7';
+    if (marks === 9 || marks === 12) return 'cie_p2_hypothesis_9';
+    if (marks === 15) return 'cie_p4_account_15';
+    if (marks === 25) return 'cie_p4_discuss_25';
+  }
+  if (boardFamily.startsWith('EDEXCEL_4HI1_')) {
+    if (qType.startsWith('igcse_edexcel_')) return qType;
+  }
+
   if (boardFamily.startsWith('OCR_')) {
     if (/interpretation\s+[12a-b]|how\s+convincing|give\s+two\s+things\s+you\s+can\s+infer/i.test(stem)) {
       flags.push('modern_ao4_or_edexcel_stem_in_ocr');

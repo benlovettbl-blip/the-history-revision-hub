@@ -224,9 +224,6 @@ function renderLessonCardMediaHTML(lesson, unitId, overlayBadge, fallbackBorder 
     <div style="position: relative; width: 100%; height: 128px; overflow: hidden; background: ${isContain ? '#0f172a' : '#e2e8f0'}; flex-shrink: 0;">
       ${backdropHtml}
       <img src="${imgUrl}" alt="${lesson.title}" class="lesson-card-banner-img" loading="lazy" decoding="async" style="position: relative; z-index: 2; width: 100%; height: 100%; ${fitRule} display: block; transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);" />
-      <span style="position: absolute; top: 8px; left: 8px; z-index: 3; background: rgba(15, 23, 42, 0.88); color: #ffffff; font-size: 0.63rem; font-weight: 800; letter-spacing: 0.05em; padding: 2.5px 7px; border-radius: 5px; border: 1px solid rgba(255,255,255,0.2);">
-        ${overlayBadge}
-      </span>
     </div>
   `;
 }
@@ -317,7 +314,12 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
     currentUnitId === 'ocr_persian_empire' ||
     currentUnitId === 'ocr_alexander' ||
     currentUnitId === 'ocr_foundations_of_rome' ||
-    currentUnitId === 'ocr_cleopatra'
+    currentUnitId === 'ocr_cleopatra' ||
+    currentUnitId === 'cie_20c_core' ||
+    currentUnitId === 'cie_germany' ||
+    currentUnitId === 'cie_russia' ||
+    currentUnitId === 'cie_usa' ||
+    currentUnitId === 'cie_ww1'
   ) {
     let periods = [];
     if (currentUnitId === 'migrants_britain') {
@@ -1543,6 +1545,241 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           image: '/images/aqa_norman_england/he_2028_white_tower_exterior.jpg',
           bgPos: 'center 40%',
           enquiry: 'Master the 16-mark Question 4 specified site study: 2027 Battle of Hastings, 2028 The White Tower, and 2029 Castle Acre Priory.',
+        },
+      ];
+    } else if (currentUnitId === 'cie_20c_core') {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Key Topic 1: Were the peace treaties of 1919–23 fair?',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #0f766e, #0d9488)',
+          border: '#14b8a6',
+          image: '/images/aqa_conflict_interwar/l01_banner_big_four_paris_1919.jpg',
+          bgPos: 'center 25%',
+          enquiry: 'Why did the Big Three compromise at Paris, and could the Treaty of Versailles be justified?',
+        },
+        {
+          id: 'KT2',
+          title: 'Key Topic 2: To what extent was the League of Nations a success?',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #0369a1, #0284c7)',
+          border: '#38bdf8',
+          image: '/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'How effective were the League’s 1920s peacekeeping, humanitarian agencies, and 1930s crisis responses?',
+        },
+        {
+          id: 'KT3',
+          title: 'Key Topic 3: Why had international peace collapsed by 1939?',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #92400e, #b45309)',
+          border: '#f59e0b',
+          image: '/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg',
+          bgPos: 'center 25%',
+          enquiry: 'How did Hitler’s foreign policy, Appeasement, Munich, and the Nazi–Soviet Pact lead to war in 1939?',
+        },
+        {
+          id: 'KT4',
+          title: 'Key Topic 4: Who was to blame for the Cold War?',
+          prefix: 'KT 4',
+          gradient: 'linear-gradient(135deg, #3730a3, #4338ca)',
+          border: '#818cf8',
+          image: '/images/aqa_cold_war/l01_banner_yalta_conference_1945.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'How did wartime alliance turn into rivalry across Yalta, Potsdam, Truman, Marshall, and Berlin?',
+        },
+        {
+          id: 'KT5',
+          title: 'Key Topic 5: How effectively did the USA contain the spread of Communism?',
+          prefix: 'KT 5',
+          gradient: 'linear-gradient(135deg, #1e3a8a, #1d4ed8)',
+          border: '#60a5fa',
+          image: '/images/aqa_cold_war/l10_banner_excomm_1962.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'Compare US containment outcomes across the Korean War, Cuban Missile Crisis, and Vietnam War.',
+        },
+        {
+          id: 'KT6',
+          title: 'Key Topic 6: How secure was the USSR’s control over Eastern Europe, 1948–c.1989?',
+          prefix: 'KT 6',
+          gradient: 'linear-gradient(135deg, #7f1d1d, #b91c1c)',
+          border: '#f87171',
+          image: '/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'How did Hungary, the Berlin Wall, Prague, Solidarity, and Gorbachev reshape Eastern Europe by 1989?',
+        },
+      ];
+    } else if (currentUnitId === 'cie_germany') {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Focus 1: Was the Weimar Republic doomed from the start? (1918–1929)',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #0f766e, #0d9488)',
+          border: '#14b8a6',
+          image: '/images/aqa_germany/l02_banner_berlin_revolution_1918.jpg',
+          bgPos: 'center 25%',
+          enquiry: 'From defeat, constitution, Versailles, and hyperinflation to Stresemann’s recovery and Golden Twenties.',
+        },
+        {
+          id: 'KT2',
+          title: 'Focus 2: Why was Hitler able to dominate Germany by 1934?',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #92400e, #b45309)',
+          border: '#f59e0b',
+          image: '/images/aqa_germany/l08_banner_reichstag_fire_chamber_1933.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'Early NSDAP, Munich Putsch, Great Depression, backstairs intrigue, Enabling Act, and Night of the Long Knives.',
+        },
+        {
+          id: 'KT3',
+          title: 'Focus 3: How effectively did the Nazis control Germany, 1933–45?',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #7f1d1d, #991b1b)',
+          border: '#ef4444',
+          image: '/images/aqa_germany/l11_banner_aachen_synagogue_1938.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'SS, Gestapo, courts, churches, propaganda, escalating antisemitism, the Holocaust, and resistance.',
+        },
+        {
+          id: 'KT4',
+          title: 'Focus 4: What was it like to live in Nazi Germany? (1933–1945)',
+          prefix: 'KT 4',
+          gradient: 'linear-gradient(135deg, #1e293b, #4338ca)',
+          border: '#818cf8',
+          image: '/images/aqa_germany/l09_b5_allied_bombing_dresden_1945.jpg',
+          bgPos: 'center 40%',
+          enquiry: 'Hitler Youth, education, women, workers, living standards, Total War, bombing, and collapse in May 1945.',
+        },
+      ];
+    } else if (currentUnitId === 'cie_russia') {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Focus 1: Why did the Tsarist regime collapse in 1917? (1905–1917)',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #1e1b4b, #1e3a8a)',
+          border: '#60a5fa',
+          image: '/images/russia_soviet_union/cover_kt1_1917_revolution.jpg',
+          bgPos: 'center 25%',
+          enquiry: 'Autocracy, 1905 Revolution, Stolypin’s reforms, First World War, Rasputin, and abdication of Nicholas II.',
+        },
+        {
+          id: 'KT2',
+          title: 'Focus 2: How did the Bolsheviks gain and consolidate power? (1917–1924)',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #7f1d1d, #b91c1c)',
+          border: '#f87171',
+          image: '/images/russia_soviet_union/cover_kt2_bolsheviks_1917_24.jpg',
+          bgPos: 'center 25%',
+          enquiry: 'Dual Power, April Theses, November 1917, Brest-Litovsk, Civil War, War Communism, Kronstadt, and NEP.',
+        },
+        {
+          id: 'KT3',
+          title: 'Focus 3: How did Stalin gain and hold on to power? (1924–1941)',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #450a0a, #991b1b)',
+          border: '#ef4444',
+          image: '/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg',
+          bgPos: 'center 25%',
+          enquiry: 'Succession struggle, Great Purges, Moscow Show Trials, NKVD terror, Gulags, cult, and 1936 Constitution.',
+        },
+        {
+          id: 'KT4',
+          title: 'Focus 4: What was the impact of Stalin’s economic policies? (1928–1941)',
+          prefix: 'KT 4',
+          gradient: 'linear-gradient(135deg, #78350f, #b45309)',
+          border: '#fbbf24',
+          image: '/images/russia_soviet_union/cover_kt4_economy_society.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'Collectivisation, Holodomor famine, Five-Year Plans, Magnitogorsk, Moscow Metro, women, and minorities.',
+        },
+      ];
+    } else if (currentUnitId === 'cie_ww1') {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Focus 1: Why did the war on the Western Front become stalemated? (1914–1917)',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #450a0a, #7f1d1d)',
+          border: '#fca5a5',
+          image: '/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'Schlieffen Plan, Marne, trench warfare, weapons, Verdun, Somme, and Passchendaele.',
+        },
+        {
+          id: 'KT2',
+          title: 'Focus 2: How important were the other fronts & global war? (1914–1918)',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #134e4a, #0f766e)',
+          border: '#5eead4',
+          image: '/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg',
+          bgPos: 'center 35%',
+          enquiry: 'Eastern Front, Brest-Litovsk, Gallipoli, Middle East, imperial troops, Jutland, and convoys.',
+        },
+        {
+          id: 'KT3',
+          title: 'Focus 3: How important were the home fronts? (1914–1918)',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #78350f, #b45309)',
+          border: '#fbbf24',
+          image: '/images/great_war_part2/gw2_l4_b1_ministry_of_munitions_shells_q30013.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'DORA, conscription, women’s war work, Turnip Winter, propaganda, and conscientious objectors.',
+        },
+        {
+          id: 'KT4',
+          title: 'Focus 4: Why did Germany ask for an armistice in 1918? (1917–1918)',
+          prefix: 'KT 4',
+          gradient: 'linear-gradient(135deg, #0f172a, #1e3a8a)',
+          border: '#93c5fd',
+          image: '/images/aqa_conflict_ww1/l12_b5_compiegne_armistice_1918.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'US entry, Zimmermann Telegram, Spring Offensive, Hundred Days, Kiel Mutiny, and 11 Nov Armistice.',
+        },
+      ];
+    } else if (currentUnitId === 'cie_usa') {
+      periods = [
+        {
+          id: 'KT1',
+          title: 'Focus 1: How far did the US economy boom in the 1920s? (1919–1929)',
+          prefix: 'KT 1',
+          gradient: 'linear-gradient(135deg, #134e4a, #0f766e)',
+          border: '#5eead4',
+          image: '/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'Republican laissez-faire, tariffs, hire purchase, Henry Ford’s Model T assembly line, and who missed out.',
+        },
+        {
+          id: 'KT2',
+          title: 'Focus 2: How far did US society change in the 1920s? (1919–1929)',
+          prefix: 'KT 2',
+          gradient: 'linear-gradient(135deg, #78350f, #b45309)',
+          border: '#fbbf24',
+          image: '/images/aqa_america_opportunity/l03_banner_pouring_liquor_prohibition.jpg',
+          bgPos: 'center 25%',
+          enquiry: 'Jazz Age, cinema, flappers, Prohibition, Al Capone, Red Scare, quotas, KKK revival, and 1925 Monkey Trial.',
+        },
+        {
+          id: 'KT3',
+          title: 'Focus 3: What were the causes and consequences of the Wall Street Crash? (1929–1933)',
+          prefix: 'KT 3',
+          gradient: 'linear-gradient(135deg, #7f1d1d, #991b1b)',
+          border: '#f87171',
+          image: '/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg',
+          bgPos: 'center 30%',
+          enquiry: 'Black Tuesday, bank collapses, Hoovervilles, Dust Bowl, Okie migration, Bonus Army, and FDR’s 1932 landslide.',
+        },
+        {
+          id: 'KT4',
+          title: 'Focus 4: How successful was the New Deal? (1933–1941)',
+          prefix: 'KT 4',
+          gradient: 'linear-gradient(135deg, #1e3a8a, #1d4ed8)',
+          border: '#60a5fa',
+          image: '/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg',
+          bgPos: 'center 25%',
+          enquiry: 'Hundred Days, fireside chats, Alphabet Agencies, Second New Deal, Court clash, social groups, and Lend-Lease.',
         },
       ];
     }

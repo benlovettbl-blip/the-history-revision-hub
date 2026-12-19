@@ -51,7 +51,9 @@
       "code": "12",
       "specFile": "paper1_12_warfare_british_society.json",
       "skipLesson0": false,
-      "metaSkillTopics": ["KT5:2"]
+      "metaSkillTopics": [
+        "KT5:2"
+      ]
     },
     "migrants_britain": {
       "examBoard": "Pearson Edexcel GCSE (9-1) History (1HI0)",
@@ -230,11 +232,77 @@
       "specFile": "aqa_8145_migration_empires.json",
       "skipLesson0": false
     },
-    "aqa_migration_empires": {
-      "examBoard": "AQA GCSE (9-1) History (8145)",
-      "code": "8145/2A/C",
-      "specFile": "aqa_8145_migration_empires.json",
+    "cie_20c_core": {
+      "examBoard": "Cambridge IGCSE History (0470/0977)",
+      "code": "0470/0977 Option B",
+      "specFile": "cie_0470_20c_core.json",
       "skipLesson0": false
+    },
+    "cie_germany": {
+      "examBoard": "Cambridge IGCSE History (0470/0977)",
+      "code": "0470/0977 Depth B",
+      "specFile": "cie_0470_germany.json",
+      "skipLesson0": false
+    },
+    "cie_russia": {
+      "examBoard": "Cambridge IGCSE History (0470/0977)",
+      "code": "0470/0977 Depth C",
+      "specFile": "cie_0470_russia.json",
+      "skipLesson0": false
+    },
+    "cie_usa": {
+      "examBoard": "Cambridge IGCSE History (0470/0977)",
+      "code": "0470/0977 Depth D",
+      "specFile": "cie_0470_usa.json",
+      "skipLesson0": false
+    },
+    "cie_ww1": {
+      "examBoard": "Cambridge IGCSE History (0470/0977)",
+      "code": "0470/0977 Depth A",
+      "specFile": "cie_0470_ww1.json",
+      "skipLesson0": false
+    },
+    "igcse_edexcel_germany": {
+      "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
+      "code": "4HI1/01 Opt 3",
+      "specFile": "edexcel_4hi1_germany.json",
+      "skipLesson0": false,
+      "futureOption": true
+    },
+    "igcse_edexcel_cold_war": {
+      "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
+      "code": "4HI1/01 Opt 6",
+      "specFile": "edexcel_4hi1_cold_war.json",
+      "skipLesson0": false,
+      "futureOption": true
+    },
+    "igcse_edexcel_ussr": {
+      "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
+      "code": "4HI1/01 Opt 5",
+      "specFile": "edexcel_4hi1_ussr.json",
+      "skipLesson0": false,
+      "futureOption": true
+    },
+    "igcse_edexcel_usa": {
+      "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
+      "code": "4HI1/02 Opt A4",
+      "specFile": "edexcel_4hi1_usa.json",
+      "skipLesson0": false,
+      "futureOption": true
+    },
+    "igcse_edexcel_medicine": {
+      "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
+      "code": "4HI1/02 Opt B2",
+      "specFile": "edexcel_4hi1_medicine.json",
+      "skipLesson0": false,
+      "futureOption": true
+    },
+    "igcse_edexcel_ww1": {
+      "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
+      "code": "4HI1/02 Opt A1",
+      "specFile": "edexcel_4hi1_ww1.json",
+      "skipLesson0": false,
+      "futureOption": true
     }
   }
 }

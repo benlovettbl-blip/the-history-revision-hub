@@ -1,0 +1,28 @@
+{
+  "id": "edexcel_4hi1_ussr",
+  "code": "4HI1/01 Opt 5",
+  "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
+  "paper": "Paper 1: Depth Studies — Option 5",
+  "paperType": "Edexcel IGCSE Depth Study",
+  "title": "Hub IGCSE History Topic Checklist (Aligned to Pearson Edexcel 4HI1)",
+  "subtitle": "Option 5: Dictatorship and conflict in the USSR, 1924–53",
+  "shortTitle": "USSR, 1924–53 (4HI1)",
+  "syllabus_cycle": "2027–2029",
+  "non_endorsement_notice": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
+  "exam_structure": {
+    "paper_code": "4HI1/01",
+    "paper_name": "Paper 1: Depth Studies (2 options, 30 marks each)",
+    "total_marks": 60,
+    "duration_minutes": 90,
+    "weighting": "50% of total International GCSE | Zero SPaG marks",
+    "overview": "Per option: (a) 6m Extract impression, (b) 8m Explain two effects, (c) 16m Essay 'How far do you agree?'."
+  },
+  "stats": { "sectionsCount": 5, "topicsCount": 5, "pointsCount": 12 },
+  "sections": [
+    { "id": "kt-1", "keyTopicNumber": 1, "title": "1. The leadership struggle, 1924–29", "topics": [{ "number": 1, "title": "1.1 Stalin’s rise to power", "points": ["Rivals: Stalin, Trotsky, Kamenev, Zinoviev, and Bukharin", "Reasons for Stalin’s victory by 1929"] }] },
+    { "id": "kt-2", "keyTopicNumber": 2, "title": "2. Five-Year Plans and collectivisation", "topics": [{ "number": 1, "title": "2.1 Economic transformation", "points": ["Gosplan, Five-Year Plans, Stakhanovites, and industrialisation", "Collectivisation, kulaks, Kolkhoz, and the Great Famine"] }] },
+    { "id": "kt-3", "keyTopicNumber": 3, "title": "3. Purges, show trials, and cult of Stalin", "topics": [{ "number": 1, "title": "3.1 Terror and propaganda", "points": ["Kirov murder, Great Purges, Show Trials, NKVD, and Gulags", "Cult of Stalin, censorship, and rewriting history"] }] },
+    { "id": "kt-4", "keyTopicNumber": 4, "title": "4. Life in the Soviet Union, 1924–41", "topics": [{ "number": 1, "title": "4.1 Social policies", "points": ["Living and working conditions in towns and countryside", "Education, youth, women, religion, and ethnic minorities"] }] },
+    { "id": "kt-5", "keyTopicNumber": 5, "title": "5. The Second World War and after, 1941–53", "topics": [{ "number": 1, "title": "5.1 Great Patriotic War and post-war USSR", "points": ["German invasion, Stalingrad, and total war", "Post-war reconstruction and control to Stalin’s death"] }] }
+  ]
+}

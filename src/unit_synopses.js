@@ -367,6 +367,66 @@ export const unitSynopses = {
       'The Spanish Armada (1588)',
     ],
   },
+  cie_russia: {
+    period: '1905 – 1941 (Cambridge IGCSE 0470/0977 Depth Study C)',
+    synopsis:
+      'Trace thirty-six turbulent years from Tsar Nicholas II’s autocracy, the 1905 Revolution, and Stolypin’s reforms through the First World War, the double revolutions of 1917, Civil War, and Lenin’s NEP to Stalin’s succession, Great Purges, Gulags, Cult of Personality, devastating collectivisation and Holodomor famine, Five-Year Plans, and everyday Soviet life by 1941.',
+    tags: [
+      'Tsarist Autocracy, 1905 & WWI (1905–17)',
+      '1917 Revolutions, Civil War & NEP (1917–24)',
+      'Stalin’s Rise, Purges & Gulags (1924–39)',
+      'Propaganda, Youth & 1936 Constitution (1929–41)',
+      'Collectivisation, Plans & Daily Life (1928–41)',
+    ],
+  },
+  cie_usa: {
+    period: '1919 – 1941 (Cambridge IGCSE 0470/0977 Depth Study D)',
+    synopsis:
+      'Explore twenty-two dramatic years from the 1920s economic boom, Henry Ford’s moving assembly line, jazz, flappers, and Prohibition through fierce intolerance, immigration quotas, and the revived Ku Klux Klan, into the October 1929 Wall Street Crash, Great Depression, Dust Bowl, Bonus Army, and Roosevelt’s First and Second New Deals before 1941 war orders.',
+    tags: [
+      '1920s Boom & Mass Production (1919–29)',
+      'Uneven Prosperity & Old Industries (1919–29)',
+      'Roaring Twenties, Prohibition & KKK (1919–29)',
+      'Wall Street Crash & Dust Bowl (1929–33)',
+      'FDR’s New Deal & Lend-Lease (1933–41)',
+    ],
+  },
+  cie_ww1: {
+    period: '1914 – 1918 (Cambridge IGCSE 0470/0977 Depth Study A)',
+    synopsis:
+      'Trace how Germany’s promised six-week Schlieffen Plan collapsed on the Marne in 1914, locking Europe into trench stalemate, poison gas, and battles of attrition at Verdun, the Somme, and Passchendaele. Explore Russia’s collapse, Gallipoli, imperial troops, Jutland, convoys, British and German home fronts, propaganda, conscientious objectors, US entry, the Hundred Days, and the 11 November 1918 Armistice.',
+    tags: [
+      'Schlieffen Plan & Trenches (1914–17)',
+      'Verdun, Somme & Passchendaele (1916–17)',
+      'Eastern Front, Empire & Sea War (1914–18)',
+      'Home Fronts, Propaganda & COs (1914–18)',
+      'US Entry, Hundred Days & Armistice (1917–18)',
+    ],
+  },
+  cie_germany: {
+    period: '1918 – 1945 (Cambridge IGCSE 0470/0977 Depth Study B)',
+    synopsis:
+      'Trace Germany’s dramatic journey from defeat and the birth of the Weimar Republic in 1918–19, through Versailles, hyperinflation, and Stresemann’s recovery, to the Great Depression, Hitler’s rise to dominance by 1934, the police state, propaganda, persecution, the Holocaust, courageous resistance, daily life, and Total War collapse in May 1945.',
+    tags: [
+      'Weimar Republic: Crises & Recovery (1918–29)',
+      'Hitler’s Rise & Consolidation (1919–34)',
+      'Police State, Churches & Propaganda (1933–45)',
+      'Persecution, Holocaust & Resistance (1933–45)',
+      'Youth, Women, Workers & Total War (1933–45)',
+    ],
+  },
+  cie_20c_core: {
+    period: '1919 – 1989 (Cambridge IGCSE 0470/0977 Option B)',
+    synopsis:
+      'Trace seventy years of global diplomacy, crisis, and ideological rivalry across the twentieth century—from the contested Treaty of Versailles and the rise and fall of the League of Nations, through Hitler’s foreign policy, Appeasement, and the outbreak of the Second World War, to Cold War origins, US containment in Korea, Cuba, and Vietnam, and the collapse of Soviet control across Eastern Europe by 1989.',
+    tags: [
+      'Treaty of Versailles & League of Nations (1919–36)',
+      'Hitler, Appeasement & Nazi–Soviet Pact (1933–39)',
+      'Cold War Origins & Berlin Blockade (1945–49)',
+      'US Containment: Korea, Cuba & Vietnam (1950–75)',
+      'Hungary, Berlin Wall, Prague, Solidarity & 1989',
+    ],
+  },
   aqa_germany: {
     period: '1890 – 1945 (AQA 8145/1A/B)',
     synopsis:

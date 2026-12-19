@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_1_sB": {
+      "hash": "97f51c9e9171df8b",
+      "bytes": 35084,
+      "voiceKey": "male_historian",
+      "badge": "British Volunteers Enlisting at…",
+      "updatedAt": "2026-12-19T13:56:16.747Z"
+    },
+    "lesson_1_sD": {
+      "hash": "ba50977eb436dea5",
+      "bytes": 48716,
+      "voiceKey": "male_historian",
+      "badge": "Helmuth von Moltke’s Message to…",
+      "updatedAt": "2026-12-19T13:56:16.994Z"
+    },
+    "lesson_2_sD": {
+      "hash": "2ae928b61c5ceb37",
+      "bytes": 53612,
+      "voiceKey": "male_historian",
+      "badge": "Tank Commander’s Report From the…",
+      "updatedAt": "2026-12-19T13:56:17.237Z"
+    },
+    "lesson_3_sB": {
+      "hash": "d1255a5a1ced2ac8",
+      "bytes": 36236,
+      "voiceKey": "male_historian",
+      "badge": "British Artillerymen Hauling a G…",
+      "updatedAt": "2026-12-19T13:56:17.471Z"
+    },
+    "lesson_3_sC": {
+      "hash": "893f83368f56ba8e",
+      "bytes": 46412,
+      "voiceKey": "male_historian",
+      "badge": "Field Marshal Haig’s Diary Defen…",
+      "updatedAt": "2026-12-19T13:56:17.711Z"
+    },
+    "lesson_3_sD": {
+      "hash": "5947db7b58bee0a8",
+      "bytes": 30188,
+      "voiceKey": "male_historian",
+      "badge": "Thiepval Memorial to the Missing…",
+      "updatedAt": "2026-12-19T13:56:17.928Z"
+    },
+    "lesson_4_sB": {
+      "hash": "e691bee80f90522d",
+      "bytes": 45932,
+      "voiceKey": "male_historian",
+      "badge": "Russian Peasant Soldier’s Letter…",
+      "updatedAt": "2026-12-19T13:56:18.169Z"
+    },
+    "lesson_4_sD": {
+      "hash": "efeeba93a093f391",
+      "bytes": 53036,
+      "voiceKey": "male_historian",
+      "badge": "Lenin’s Appeal for Immediate Pea…",
+      "updatedAt": "2026-12-19T13:56:18.413Z"
+    },
+    "lesson_8_sE": {
+      "hash": "d72e4d397ddbe858",
+      "bytes": 61196,
+      "voiceKey": "female_historian",
+      "badge": "German Weekly Urban Food Rations…",
+      "updatedAt": "2026-12-19T13:56:19.253Z"
+    },
+    "lesson_9_sA": {
+      "hash": "5d490806bccee67c",
+      "bytes": 50636,
+      "voiceKey": "female_historian",
+      "badge": "Richmond Sixteen Pencil Graffiti…",
+      "updatedAt": "2026-12-19T13:56:19.926Z"
+    },
+    "lesson_9_sC": {
+      "hash": "f260977178fa3fa7",
+      "bytes": 55628,
+      "voiceKey": "female_historian",
+      "badge": "Viewer’s Memory of The Battle of…",
+      "updatedAt": "2026-12-19T13:56:20.226Z"
+    },
+    "lesson_9_sE": {
+      "hash": "451563b9d79ba40e",
+      "bytes": 51692,
+      "voiceKey": "female_historian",
+      "badge": "Siegfried Sassoon’s Soldier’s De…",
+      "updatedAt": "2026-12-19T13:56:20.490Z"
+    },
+    "lesson_10_sA": {
+      "hash": "f946d1c6544e714c",
+      "bytes": 67436,
+      "voiceKey": "female_historian",
+      "badge": "Decoded Zimmermann Telegram Extr…",
+      "updatedAt": "2026-12-19T13:56:21.220Z"
+    },
+    "lesson_10_sC": {
+      "hash": "8abe413c80d648b9",
+      "bytes": 56492,
+      "voiceKey": "female_historian",
+      "badge": "French Soldier Watching US Dough…",
+      "updatedAt": "2026-12-19T13:56:21.572Z"
+    },
+    "lesson_12_sE": {
+      "hash": "bc41151c8f3a267a",
+      "bytes": 54668,
+      "voiceKey": "female_historian",
+      "badge": "German Civilian’s Reaction to Ex…",
+      "updatedAt": "2026-12-19T13:56:22.001Z"
+    },
+    "lesson_7_sA": {
+      "hash": "e941defc2eefb36a",
+      "bytes": 47180,
+      "voiceKey": "female_historian",
+      "badge": "Munitionette’s Letter on Yellow…",
+      "updatedAt": "2026-12-19T13:56:25.004Z"
+    },
+    "lesson_7_sB": {
+      "hash": "1d69fad64421c018",
+      "bytes": 56204,
+      "voiceKey": "female_historian",
+      "badge": "London Mother’s Diary on Food Qu…",
+      "updatedAt": "2026-12-19T13:56:25.308Z"
+    },
+    "lesson_7_sC": {
+      "hash": "7c552de89284a878",
+      "bytes": 48716,
+      "voiceKey": "female_historian",
+      "badge": "DORA Regulations Notice (1915)",
+      "updatedAt": "2026-12-19T13:56:25.584Z"
+    },
+    "lesson_7_sE": {
+      "hash": "d872832ca7d05689",
+      "bytes": 47276,
+      "voiceKey": "female_historian",
+      "badge": "Representation of the People Act…",
+      "updatedAt": "2026-12-19T13:56:25.856Z"
+    },
+    "lesson_8_sA": {
+      "hash": "9408e4182177fb50",
+      "bytes": 61388,
+      "voiceKey": "female_historian",
+      "badge": "Berlin Mother’s Diary During the…",
+      "updatedAt": "2026-12-19T13:56:26.476Z"
+    },
+    "lesson_8_sC": {
+      "hash": "afcbca44dbebba6e",
+      "bytes": 58508,
+      "voiceKey": "female_historian",
+      "badge": "Berlin Munitions Striker’s Leafl…",
+      "updatedAt": "2026-12-19T13:56:26.791Z"
+    },
+    "lesson_10_sE": {
+      "hash": "598add4fce188dbe",
+      "bytes": 54188,
+      "voiceKey": "female_historian",
+      "badge": "German Soldier’s Letter on Seein…",
+      "updatedAt": "2026-12-19T13:56:27.291Z"
+    },
+    "lesson_11_sA": {
+      "hash": "391552f6bb763508",
+      "bytes": 46124,
+      "voiceKey": "female_historian",
+      "badge": "Ludendorff on the “Black Day” at…",
+      "updatedAt": "2026-12-19T13:56:27.935Z"
+    },
+    "lesson_11_sC": {
+      "hash": "b647996b2a93c601",
+      "bytes": 45068,
+      "voiceKey": "female_historian",
+      "badge": "Chinese Labour Corps Worker Near…",
+      "updatedAt": "2026-12-19T13:56:28.177Z"
+    },
+    "lesson_11_sE": {
+      "hash": "7ab04824413f6f75",
+      "bytes": 45548,
+      "voiceKey": "female_historian",
+      "badge": "British Tank Crew Log at Amiens…",
+      "updatedAt": "2026-12-19T13:56:28.431Z"
+    },
+    "lesson_12_sA": {
+      "hash": "9424b2fe2fe987bd",
+      "bytes": 42956,
+      "voiceKey": "female_historian",
+      "badge": "Official Abdication Notice in Be…",
+      "updatedAt": "2026-12-19T13:56:29.081Z"
+    },
+    "lesson_12_sC": {
+      "hash": "19f6b8cab7b8814b",
+      "bytes": 60812,
+      "voiceKey": "female_historian",
+      "badge": "Allied Soldier Remembering 11 a.…",
+      "updatedAt": "2026-12-19T13:56:29.367Z"
+    },
+    "lesson_1_sA": {
+      "hash": "978d08f65e8a45d9",
+      "bytes": 39788,
+      "voiceKey": "female_historian",
+      "badge": "Ruin of Leuven University Librar…",
+      "updatedAt": "2026-12-19T13:56:31.443Z"
+    },
+    "lesson_1_sC": {
+      "hash": "93032866aad64fda",
+      "bytes": 55724,
+      "voiceKey": "female_historian",
+      "badge": "Belgian Nurse’s Letter From Lièg…",
+      "updatedAt": "2026-12-19T13:56:31.716Z"
+    },
+    "lesson_1_sE": {
+      "hash": "10be259748ce7452",
+      "bytes": 56300,
+      "voiceKey": "female_historian",
+      "badge": "French Infantryman’s Diary on th…",
+      "updatedAt": "2026-12-19T13:56:31.981Z"
+    },
+    "lesson_2_sA": {
+      "hash": "d14f2be87d9989d5",
+      "bytes": 51116,
+      "voiceKey": "female_historian",
+      "badge": "Private’s Letter on Rats and Tre…",
+      "updatedAt": "2026-12-19T13:56:32.604Z"
+    },
+    "lesson_2_sB": {
+      "hash": "f7ade3190a1c6f91",
+      "bytes": 58412,
+      "voiceKey": "female_historian",
+      "badge": "Nurse’s Account of Mustard Gas V…",
+      "updatedAt": "2026-12-19T13:56:32.918Z"
+    },
+    "lesson_2_sC": {
+      "hash": "e0b5fa7843dc91ef",
+      "bytes": 57740,
+      "voiceKey": "female_historian",
+      "badge": "British War Office Order on Barb…",
+      "updatedAt": "2026-12-19T13:56:33.193Z"
+    },
+    "lesson_5_sA": {
+      "hash": "3c9b2056aedb4565",
+      "bytes": 53804,
+      "voiceKey": "female_historian",
+      "badge": "ANZAC Soldier’s Diary at Anzac C…",
+      "updatedAt": "2026-12-19T13:56:33.812Z"
+    },
+    "lesson_5_sC": {
+      "hash": "821e5249f3a37543",
+      "bytes": 55628,
+      "voiceKey": "female_historian",
+      "badge": "Indian Sepoy’s Letter From Franc…",
+      "updatedAt": "2026-12-19T13:56:34.091Z"
+    },
+    "lesson_5_sE": {
+      "hash": "c090944a30bf161b",
+      "bytes": 48812,
+      "voiceKey": "female_historian",
+      "badge": "T. E. Lawrence on Guerrilla Raid…",
+      "updatedAt": "2026-12-19T13:56:34.354Z"
+    },
+    "lesson_6_sA": {
+      "hash": "cbf6f45936cee7e8",
+      "bytes": 51212,
+      "voiceKey": "female_historian",
+      "badge": "Royal Navy Seaman’s Account of J…",
+      "updatedAt": "2026-12-19T13:56:35.012Z"
+    },
+    "lesson_6_sC": {
+      "hash": "4a2f1e6e7203ea7e",
+      "bytes": 49292,
+      "voiceKey": "female_historian",
+      "badge": "Lusitania Survivor’s Testimony (…",
+      "updatedAt": "2026-12-19T13:56:35.263Z"
+    },
+    "lesson_6_sE": {
+      "hash": "f40705978f30e7b3",
+      "bytes": 53228,
+      "voiceKey": "female_historian",
+      "badge": "German Admiral’s Argument for U-…",
+      "updatedAt": "2026-12-19T13:56:35.555Z"
+    },
+    "lesson_2_sE": {
+      "hash": "f2aa866281faf7fd",
+      "bytes": 49676,
+      "voiceKey": "female_historian",
+      "badge": "German Soldier’s Warning on Pois…",
+      "updatedAt": "2026-12-19T13:56:35.905Z"
+    },
+    "lesson_3_sA": {
+      "hash": "3382c5026e3b4fd0",
+      "bytes": 54476,
+      "voiceKey": "female_historian",
+      "badge": "French Soldier’s Account of the…",
+      "updatedAt": "2026-12-19T13:56:36.478Z"
+    },
+    "lesson_3_sE": {
+      "hash": "86b0a78b8223e68c",
+      "bytes": 48428,
+      "voiceKey": "female_historian",
+      "badge": "Private’s Diary From the First D…",
+      "updatedAt": "2026-12-19T13:56:36.749Z"
+    },
+    "lesson_4_sA": {
+      "hash": "f8a4928f5c0062c7",
+      "bytes": 52460,
+      "voiceKey": "female_historian",
+      "badge": "Intercepted Radio Signal Warning…",
+      "updatedAt": "2026-12-19T13:56:37.320Z"
+    },
+    "lesson_4_sC": {
+      "hash": "44ee2ff6b2fd1bf6",
+      "bytes": 55436,
+      "voiceKey": "female_historian",
+      "badge": "Woman Textile Worker’s Account F…",
+      "updatedAt": "2026-12-19T13:56:37.572Z"
+    },
+    "lesson_4_sE": {
+      "hash": "8b8284513983e803",
+      "bytes": 65900,
+      "voiceKey": "female_historian",
+      "badge": "Summary of Losses Under Brest-Li…",
+      "updatedAt": "2026-12-19T13:56:37.840Z"
+    },
+    "lesson_5_sB": {
+      "hash": "c267374821274618",
+      "bytes": 49772,
+      "voiceKey": "male_historian",
+      "badge": "Mustafa Kemal’s Famous Order to…",
+      "updatedAt": "2026-12-19T13:58:19.874Z"
+    },
+    "lesson_5_sD": {
+      "hash": "ec102515fd8a8a96",
+      "bytes": 49100,
+      "voiceKey": "male_historian",
+      "badge": "African Carrier Corps Porter Acc…",
+      "updatedAt": "2026-12-19T13:58:20.143Z"
+    },
+    "lesson_6_sB": {
+      "hash": "864b585772f6c3ee",
+      "bytes": 47372,
+      "voiceKey": "male_historian",
+      "badge": "British Newspaper Headline vs Re…",
+      "updatedAt": "2026-12-19T13:58:20.412Z"
+    },
+    "lesson_6_sD": {
+      "hash": "4edd65bb46b35e8a",
+      "bytes": 73388,
+      "voiceKey": "male_historian",
+      "badge": "Merchant Ship Losses Table (1917)",
+      "updatedAt": "2026-12-19T13:58:20.723Z"
+    },
+    "lesson_7_sD": {
+      "hash": "81b39f9f2a773bc3",
+      "bytes": 49964,
+      "voiceKey": "male_historian",
+      "badge": "David Lloyd George on the Shell…",
+      "updatedAt": "2026-12-19T13:58:21.109Z"
+    },
+    "lesson_8_sB": {
+      "hash": "774966f4741d2a41",
+      "bytes": 54572,
+      "voiceKey": "male_historian",
+      "badge": "German Medical Officer’s Report…",
+      "updatedAt": "2026-12-19T13:58:21.365Z"
+    },
+    "lesson_8_sD": {
+      "hash": "f27ce4762e663528",
+      "bytes": 55148,
+      "voiceKey": "male_historian",
+      "badge": "Soldiers’ Letter Contrasting Cen…",
+      "updatedAt": "2026-12-19T13:58:21.623Z"
+    },
+    "lesson_9_sB": {
+      "hash": "ba97f5913502ac0c",
+      "bytes": 46796,
+      "voiceKey": "male_historian",
+      "badge": "Quaker Witness Before a Local Tr…",
+      "updatedAt": "2026-12-19T13:58:21.878Z"
+    },
+    "lesson_9_sD": {
+      "hash": "47a95d3105e1e509",
+      "bytes": 48044,
+      "voiceKey": "male_historian",
+      "badge": "Wounded Veteran Receiving a Whit…",
+      "updatedAt": "2026-12-19T13:58:25.629Z"
+    },
+    "lesson_10_sB": {
+      "hash": "eea395b461ea5d78",
+      "bytes": 43628,
+      "voiceKey": "male_historian",
+      "badge": "Woodrow Wilson’s War Message to…",
+      "updatedAt": "2026-12-19T13:58:25.876Z"
+    },
+    "lesson_10_sD": {
+      "hash": "e29422ea6431adad",
+      "bytes": 70796,
+      "voiceKey": "male_historian",
+      "badge": "Allied Loans & Trade Table",
+      "updatedAt": "2026-12-19T13:58:26.161Z"
+    },
+    "lesson_11_sB": {
+      "hash": "f999151eeb46061e",
+      "bytes": 57164,
+      "voiceKey": "male_historian",
+      "badge": "German Infantryman Looting a Cap…",
+      "updatedAt": "2026-12-19T13:58:26.412Z"
+    },
+    "lesson_11_sD": {
+      "hash": "157c542638d677f4",
+      "bytes": 45740,
+      "voiceKey": "male_historian",
+      "badge": "Marshal Ferdinand Foch’s Combine…",
+      "updatedAt": "2026-12-19T13:58:26.656Z"
+    },
+    "lesson_12_sB": {
+      "hash": "13ea5dae43dbb975",
+      "bytes": 54284,
+      "voiceKey": "male_historian",
+      "badge": "German Sailor’s Account of the K…",
+      "updatedAt": "2026-12-19T13:58:26.902Z"
+    },
+    "lesson_12_sD": {
+      "hash": "257d1fbcb66481f9",
+      "bytes": 71564,
+      "voiceKey": "male_historian",
+      "badge": "Main Military Terms of the Compi…",
+      "updatedAt": "2026-12-19T13:58:27.175Z"
+    }
+  }
+}

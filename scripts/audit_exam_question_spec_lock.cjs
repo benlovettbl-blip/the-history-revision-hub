@@ -52,6 +52,8 @@ const COMMON_STOPWORDS = new Set([
   'queen', 'king', 'monarch', 'government', 'parliament', 'virgin', 'europe', 'european',
   'catholic', 'protestant', 'puritan', 'spanish', 'french', 'scottish', 'dutch',
   'economic', 'social', 'political', 'religious', 'military', 'cultural', 'financial', 'fear',
+  'discuss', 'ordinary', 'germans', 'belgian',
+  'january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december',
 ]);
 
 const OCR_STOPWORDS = new Set([
@@ -147,7 +149,7 @@ function loadMockBanks() {
 function extractHtmlMockQuestions(filePath) {
   const html = fs.readFileSync(filePath, 'utf8');
   const clean = decodeHtml(html.replace(/<style[\s\S]*?<\/style>/gi, '').replace(/<script[\s\S]*?<\/script>/gi, ''));
-  const matches = clean.match(/(?:(?:\([a-b]\)\s*)?Describe\s+(?:one|two)\s+(?:features?\s+of|(?:problems|features|ways|reasons|differences)\s+(?:faced|of|in|between|why|which|caused))[^.?]{5,200}[.?]|Explain\s+why[^.?]{5,180}[.?]|['‘“][^'’”]{10,200}['’”]\s*How\s+far\s+do\s+you\s+agree\??[^.?]{0,60}[.?]?|How\s+convincing\s+is\s+Interpretation[^.?]{5,180}[.?]|Write\s+an?\s+(?:narrative\s+)?account\s+(?:of|analysing|analyzing|explaining)\b[^.?]{5,220}[.?]|Explain\s+(?:one|two)\s+(?:consequence|way)[^.?]{5,180}[.?]|How\s+does\s+Interpretation\s+B\s+differ\s+from\s+Interpretation\s+A[^.?]{5,220}[.?]|Why\s+might\s+the\s+authors?\s+of\s+Interpretations\s+A\s+and\s+B\s+have\s+a\s+different\s+interpretation[^.?]{5,220}[.?]|Which\s+interpretation\s+gives\s+the\s+more\s+convincing\s+opinion[^.?]{5,220}[.?]|Explain\s+what\s+the\s+two\s+interpretations\s+show[^.?]{5,220}[.?]|In\s+what\s+ways\s+(?:were|was|did)\b[^.?]{5,220}[.?]|Which\s+of\s+the\s+following\s+(?:was|had)\b[^?]{5,320}\?|Source\s+[A-E]\s+(?:supports|opposes|criticises|suggests|shows|reveals)\b[^.?]{5,220}[.?]|How\s+useful\s+(?:is|are)\s+Sources?\s+[A-E](?:\s+and\s+[A-E])?\s+to\s+a\s+historian\s+studying\b[^.?]{5,220}[.?])/gi) || [];
+  const matches = clean.match(/(?:(?:\([a-b]\)\s*)?Describe\s+(?:one|two)\s+(?:features?\s+of|(?:problems|features|ways|reasons|differences)\s+(?:faced|of|in|between|why|which|caused))[^.?]{5,200}[.?]|Explain\s+why[^.?]{5,180}[.?]|['‘“][^'’”]{10,200}['’”]\s*How\s+far\s+do\s+you\s+agree\??[^.?]{0,60}[.?]?|How\s+far\s+do\s+you\s+agree\s+with\s+this\s+statement\??[^.?]{0,80}[.?]?|How\s+convincing\s+is\s+Interpretation[^.?]{5,180}[.?]|Write\s+an?\s+(?:narrative\s+)?account\s+(?:of|analysing|analyzing|explaining)\b[^.?]{5,220}[.?]|Explain\s+(?:one|two)\s+(?:consequence|way|effect)[^.?]{5,180}[.?]|What\s+impression\s+does\s+the\s+author\s+give[^.?]{5,180}[.?]|Are\s+you\s+surprised\s+by\s+Source\s+[A-G][^.?]{5,180}[.?]|Why\s+was\s+this\s+source\s+published[^.?]{5,180}[.?]|How\s+does\s+Interpretation\s+B\s+differ\s+from\s+Interpretation\s+A[^.?]{5,220}[.?]|Why\s+might\s+the\s+authors?\s+of\s+Interpretations\s+A\s+and\s+B\s+have\s+a\s+different\s+interpretation[^.?]{5,220}[.?]|Which\s+interpretation\s+gives\s+the\s+more\s+convincing\s+opinion[^.?]{5,220}[.?]|Explain\s+what\s+the\s+two\s+interpretations\s+show[^.?]{5,220}[.?]|In\s+what\s+ways\s+(?:were|was|did)\b[^.?]{5,220}[.?]|Which\s+of\s+the\s+following\s+(?:was|had)\b[^?]{5,320}\?|Source\s+[A-E]\s+(?:supports|opposes|criticises|suggests|shows|reveals)\b[^.?]{5,220}[.?]|How\s+useful\s+(?:is|are)\s+Sources?\s+[A-G](?:\s+and\s+[A-G])?\s+to\s+a\s+historian\s+studying\b[^.?]{5,220}[.?])/gi) || [];
   return matches.filter((m) => {
     const t = m.trim();
     if (/^Explain why\.?$/i.test(t)) return false;

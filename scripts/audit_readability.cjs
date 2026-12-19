@@ -280,7 +280,7 @@ function getCohort(unitId) {
       : 'KS1_Y2';
   }
   if (unitId.startsWith('ks2_')) return KS2_LOWER_IDS.has(unitId) ? 'KS2_LOWER' : 'KS2_UPPER';
-  if (unitId.startsWith('ocr_') || unitId.startsWith('aqa_') || GCSE_IDS.has(unitId)) return 'GCSE';
+  if (unitId.startsWith('ocr_') || unitId.startsWith('aqa_') || unitId.startsWith('cie_') || unitId.startsWith('igcse_edexcel_') || GCSE_IDS.has(unitId)) return 'GCSE';
   return 'KS3';
 }
 

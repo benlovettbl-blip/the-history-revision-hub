@@ -1,0 +1,423 @@
+{
+  "unitId": "cie_ww1",
+  "optionCode": "0470/0977 Depth Study A",
+  "paperLabel": "Paper 1 Sec B (20m: 4/6/10m) & Paper 4 (40m: 15m Account + 25m Discussion) • Zero SPaG",
+  "courseTitle": "The First World War, 1914–18",
+  "examDateBoundary": "1914–11 November 1918 (Syllabus 2027–2029)",
+  "disclaimer": "Independent educational resource aligned to Cambridge IGCSE History (0470/0977) — not endorsed by Cambridge International Education.",
+  "nonExaminedContextNote": "Zero SPaG marks are awarded on Cambridge IGCSE History (0470/0977) Papers 1, 2, or 4.",
+  "rescueTop10": [
+    {
+      "year": "Aug–Nov 1914",
+      "event": "Marne & Race to the Sea",
+      "significance": "Schlieffen Plan failed; stalemate locked trenches from Switzerland to North Sea."
+    },
+    {
+      "year": "1915",
+      "event": "Gas, Gallipoli & Lusitania",
+      "significance": "Chlorine gas hit Ypres; Anzac Cove stalled; U-20 killed 1,198 including 128 Americans."
+    },
+    {
+      "year": "1916",
+      "event": "Verdun, Somme & Jutland",
+      "significance": "1m+ casualties on the Somme; Jutland kept Germany jailed inside port."
+    },
+    {
+      "year": "1916–17",
+      "event": "Turnip Winter & Conscription",
+      "significance": "Blockade caused German hunger; Britain enacted conscription and CO tribunals."
+    },
+    {
+      "year": "Feb–Apr 1917",
+      "event": "U-Boats, Zimmermann & USA",
+      "significance": "Unrestricted subs & Mexico telegram brought America into war on 6 April 1917."
+    },
+    {
+      "year": "May–Nov 1917",
+      "event": "Convoys & Passchendaele",
+      "significance": "Armed escorts defeated U-boats; Third Ypres drowned in rain and flooded mud."
+    },
+    {
+      "year": "Mar 1918",
+      "event": "Brest-Litovsk & Spring Gamble",
+      "significance": "Russia exited war, freeing 1m German troops for Operation Michael."
+    },
+    {
+      "year": "Aug 1918",
+      "event": "Amiens & Hundred Days",
+      "significance": "Combined tanks, planes & artillery drove Germany across the Hindenburg Line."
+    },
+    {
+      "year": "Sept–Nov 1918",
+      "event": "Allies Quit & Kiel Mutiny",
+      "significance": "Bulgaria, Ottomans & Austria surrendered; sailors ignited German revolution."
+    },
+    {
+      "year": "11 Nov 1918",
+      "event": "Compiègne Armistice",
+      "significance": "Kaiser abdicated 9 Nov; ceasefire signed inside Foch’s carriage took effect at 11 a.m."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt-1",
+      "number": 1,
+      "title": "Focus 1: Why did the war on the Western Front become stalemated? (1914–1917)",
+      "dateFence": "1914–1917",
+      "outsideFenceWarning": "Keep answers strictly inside 1914–1917. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f1_1",
+          "code": "1.1",
+          "title": "Schlieffen Plan, Battle of the Marne & Race to the Sea (1914)",
+          "dateFence": "1914–1917",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "f1_1_a1",
+              "title": "Schlieffen Plan assumptions, Belgian resistance, BEF, an",
+              "detail": "Schlieffen Plan assumptions, Belgian resistance, BEF, and Russian rapid mobilisation"
+            },
+            {
+              "id": "f1_1_a2",
+              "title": "Battle of the Marne, retreat to the Aisne, and Race to t",
+              "detail": "Battle of the Marne, retreat to the Aisne, and Race to the Sea"
+            },
+            {
+              "id": "f1_1_a3",
+              "title": "Stalemate from the Swiss border to the North Sea by late",
+              "detail": "Stalemate from the Swiss border to the North Sea by late 1914"
+            }
+          ]
+        },
+        {
+          "id": "f1_2",
+          "code": "1.2",
+          "title": "Trench Warfare, Daily Life & New Weapons (1914–1917)",
+          "dateFence": "1914–1917",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            1
+          ],
+          "anchors": [
+            {
+              "id": "f1_2_a1",
+              "title": "Trench system design, no-man’s-land, mud, rats, lice, an",
+              "detail": "Trench system design, no-man’s-land, mud, rats, lice, and trench foot"
+            },
+            {
+              "id": "f1_2_a2",
+              "title": "Machine guns, barbed wire, heavy artillery, and defence ",
+              "detail": "Machine guns, barbed wire, heavy artillery, and defence beating attack"
+            },
+            {
+              "id": "f1_2_a3",
+              "title": "New weapons: poison gas, tanks, flamethrowers, aircraft,",
+              "detail": "New weapons: poison gas, tanks, flamethrowers, aircraft, and limited breakthroughs"
+            }
+          ]
+        },
+        {
+          "id": "f1_3",
+          "code": "1.3",
+          "title": "Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917)",
+          "dateFence": "1914–1917",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "f1_3_a1",
+              "title": "Verdun (1916): Falkenhayn’s plan to bleed France white a",
+              "detail": "Verdun (1916): Falkenhayn’s plan to bleed France white and French defence"
+            },
+            {
+              "id": "f1_3_a2",
+              "title": "Battle of the Somme (1916): Haig, creeping barrage, mass",
+              "detail": "Battle of the Somme (1916): Haig, creeping barrage, mass casualties, and tanks"
+            },
+            {
+              "id": "f1_3_a3",
+              "title": "Passchendaele (1917): Third Ypres, flooded mud, attritio",
+              "detail": "Passchendaele (1917): Third Ypres, flooded mud, attrition, and exhaustion"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-2",
+      "number": 2,
+      "title": "Focus 2: How important were the other fronts & global war? (1914–1918)",
+      "dateFence": "1914–1918",
+      "outsideFenceWarning": "Keep answers strictly inside 1914–1918. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f2_1",
+          "code": "2.1",
+          "title": "Eastern Front, Russian Collapse & Brest-Litovsk (1914–1918)",
+          "dateFence": "1914–1918",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            3
+          ],
+          "anchors": [
+            {
+              "id": "f2_1_a1",
+              "title": "War of movement: Tannenberg, Masurian Lakes, and early R",
+              "detail": "War of movement: Tannenberg, Masurian Lakes, and early Russian disasters"
+            },
+            {
+              "id": "f2_1_a2",
+              "title": "Brusilov Offensive (1916), supply collapse, and declinin",
+              "detail": "Brusilov Offensive (1916), supply collapse, and declining Tsarist morale"
+            },
+            {
+              "id": "f2_1_a3",
+              "title": "1917 Russian Revolution and March 1918 Treaty of Brest-L",
+              "detail": "1917 Russian Revolution and March 1918 Treaty of Brest-Litovsk"
+            }
+          ]
+        },
+        {
+          "id": "f2_2",
+          "code": "2.2",
+          "title": "Gallipoli, Middle East, Colonies & Imperial Troops (1915–1918)",
+          "dateFence": "1914–1918",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "f2_2_a1",
+              "title": "Gallipoli campaign (1915): Dardanelles failure, Anzac Co",
+              "detail": "Gallipoli campaign (1915): Dardanelles failure, Anzac Cove, and Ottoman defence"
+            },
+            {
+              "id": "f2_2_a2",
+              "title": "Middle East, Arab Revolt, T. E. Lawrence, and fighting a",
+              "detail": "Middle East, Arab Revolt, T. E. Lawrence, and fighting across German colonies"
+            },
+            {
+              "id": "f2_2_a3",
+              "title": "Contribution of Indian, African, Canadian, ANZAC, and Ca",
+              "detail": "Contribution of Indian, African, Canadian, ANZAC, and Caribbean troops and workers"
+            }
+          ]
+        },
+        {
+          "id": "f2_3",
+          "code": "2.3",
+          "title": "War at Sea: Jutland, Blockade & U-Boat Campaign (1914–1918)",
+          "dateFence": "1914–1918",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            5
+          ],
+          "anchors": [
+            {
+              "id": "f2_3_a1",
+              "title": "British naval blockade starving Germany of food, fuel, a",
+              "detail": "British naval blockade starving Germany of food, fuel, and raw materials"
+            },
+            {
+              "id": "f2_3_a2",
+              "title": "Battle of Jutland (1916): tactical draw versus strategic",
+              "detail": "Battle of Jutland (1916): tactical draw versus strategic British sea control"
+            },
+            {
+              "id": "f2_3_a3",
+              "title": "German U-boats, Lusitania, unrestricted warfare, and All",
+              "detail": "German U-boats, Lusitania, unrestricted warfare, and Allied convoy system"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-3",
+      "number": 3,
+      "title": "Focus 3: How important were the home fronts? (1914–1918)",
+      "dateFence": "1914–1918",
+      "outsideFenceWarning": "Keep answers strictly inside 1914–1918. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f3_1",
+          "code": "3.1",
+          "title": "British Home Front: DORA, Conscription & Women’s Work",
+          "dateFence": "1914–1918",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            6
+          ],
+          "anchors": [
+            {
+              "id": "f3_1_a1",
+              "title": "DORA controls, censorship, rationing, food queues, and Z",
+              "detail": "DORA controls, censorship, rationing, food queues, and Zeppelin raids"
+            },
+            {
+              "id": "f3_1_a2",
+              "title": "Recruitment, Pals battalions, 1916 conscription, and she",
+              "detail": "Recruitment, Pals battalions, 1916 conscription, and shell crisis"
+            },
+            {
+              "id": "f3_1_a3",
+              "title": "Women in munitions factories, transport, farming, nursin",
+              "detail": "Women in munitions factories, transport, farming, nursing, and 1918 vote"
+            }
+          ]
+        },
+        {
+          "id": "f3_2",
+          "code": "3.2",
+          "title": "German Home Front: Blockade, Turnip Winter & Hardship",
+          "dateFence": "1914–1918",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "f3_2_a1",
+              "title": "Allied naval blockade cutting imports and causing severe",
+              "detail": "Allied naval blockade cutting imports and causing severe civilian hunger"
+            },
+            {
+              "id": "f3_2_a2",
+              "title": "Turnip Winter (1916–17), ersatz food, coal shortages, an",
+              "detail": "Turnip Winter (1916–17), ersatz food, coal shortages, and civilian deaths"
+            },
+            {
+              "id": "f3_2_a3",
+              "title": "Wartime strikes, Spanish flu, and crumbling trust in Kai",
+              "detail": "Wartime strikes, Spanish flu, and crumbling trust in Kaiser Wilhelm II"
+            }
+          ]
+        },
+        {
+          "id": "f3_3",
+          "code": "3.3",
+          "title": "Propaganda, Censorship & Conscientious Objectors",
+          "dateFence": "1914–1918",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            8
+          ],
+          "anchors": [
+            {
+              "id": "f3_3_a1",
+              "title": "Posters, newspapers, official war films, and censoring b",
+              "detail": "Posters, newspapers, official war films, and censoring battlefield casualties"
+            },
+            {
+              "id": "f3_3_a2",
+              "title": "Patriotic pressure, white feathers, and anti-German host",
+              "detail": "Patriotic pressure, white feathers, and anti-German hostility at home"
+            },
+            {
+              "id": "f3_3_a3",
+              "title": "Conscientious objectors, tribunals, prison, and resistan",
+              "detail": "Conscientious objectors, tribunals, prison, and resistance to military service"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-4",
+      "number": 4,
+      "title": "Focus 4: Why did Germany ask for an armistice in 1918? (1917–1918)",
+      "dateFence": "1917–1918",
+      "outsideFenceWarning": "Keep answers strictly inside 1917–1918. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f4_1",
+          "code": "4.1",
+          "title": "Entry of the United States (1917)",
+          "dateFence": "1917–1918",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "f4_1_a1",
+              "title": "Unrestricted U-boat warfare, Lusitania outrage, and Amer",
+              "detail": "Unrestricted U-boat warfare, Lusitania outrage, and American trade ties"
+            },
+            {
+              "id": "f4_1_a2",
+              "title": "Zimmermann Telegram urging Mexico to attack the United S",
+              "detail": "Zimmermann Telegram urging Mexico to attack the United States"
+            },
+            {
+              "id": "f4_1_a3",
+              "title": "Fresh American troops, loans, ships, and vital boost to ",
+              "detail": "Fresh American troops, loans, ships, and vital boost to Allied morale"
+            }
+          ]
+        },
+        {
+          "id": "f4_2",
+          "code": "4.2",
+          "title": "Ludendorff Spring Offensive & Allied Hundred Days (1918)",
+          "dateFence": "1917–1918",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            10
+          ],
+          "anchors": [
+            {
+              "id": "f4_2_a1",
+              "title": "German gamble using eastern troops after Russia left the",
+              "detail": "German gamble using eastern troops after Russia left the war"
+            },
+            {
+              "id": "f4_2_a2",
+              "title": "Early breakthroughs halted by exhausted supplies and Ame",
+              "detail": "Early breakthroughs halted by exhausted supplies and American reinforcements"
+            },
+            {
+              "id": "f4_2_a3",
+              "title": "Allied Hundred Days counter-offensive combining tanks, a",
+              "detail": "Allied Hundred Days counter-offensive combining tanks, aircraft, and artillery"
+            }
+          ]
+        },
+        {
+          "id": "f4_3",
+          "code": "4.3",
+          "title": "German Collapse, Kiel Mutiny & November Armistice (1918)",
+          "dateFence": "1917–1918",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 4a) and balanced multi-facet evaluation (Paper 1c / Paper 4b).",
+          "linkedLessonIndices": [
+            11
+          ],
+          "anchors": [
+            {
+              "id": "f4_3_a1",
+              "title": "Allied collapse of Bulgaria, Ottomans, and Austria-Hunga",
+              "detail": "Allied collapse of Bulgaria, Ottomans, and Austria-Hungary by autumn 1918"
+            },
+            {
+              "id": "f4_3_a2",
+              "title": "Kiel Mutiny, nationwide revolution, and abdication of Ka",
+              "detail": "Kiel Mutiny, nationwide revolution, and abdication of Kaiser Wilhelm II"
+            },
+            {
+              "id": "f4_3_a3",
+              "title": "11 November 1918 Armistice signed at Compiègne ending th",
+              "detail": "11 November 1918 Armistice signed at Compiègne ending the First World War"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "edexcel_4hi1_germany",
+  "code": "4HI1/01 Opt 3",
+  "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
+  "paper": "Paper 1: Depth Studies — Option 3",
+  "paperType": "Edexcel IGCSE Depth Study",
+  "title": "Hub IGCSE History Topic Checklist (Aligned to Pearson Edexcel 4HI1)",
+  "subtitle": "Option 3: Germany: development of dictatorship, 1918–45",
+  "shortTitle": "Germany, 1918–45 (4HI1)",
+  "syllabus_cycle": "2027–2029",
+  "non_endorsement_notice": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
+  "exam_structure": {
+    "paper_code": "4HI1/01",
+    "paper_name": "Paper 1: Depth Studies (2 options, 30 marks each)",
+    "total_marks": 60,
+    "duration_minutes": 90,
+    "weighting": "50% of total International GCSE | Zero SPaG marks",
+    "overview": "Per option: (a) 6m Extract impression (tone, language, content), (b) 8m Explain two effects, (c) 16m Essay 'How far do you agree?'."
+  },
+  "stats": { "sectionsCount": 5, "topicsCount": 5, "pointsCount": 14 },
+  "sections": [
+    { "id": "kt-1", "keyTopicNumber": 1, "title": "1. The establishment of the Weimar Republic and its early problems", "topics": [{ "number": 1, "title": "1.1 Weimar Republic, 1918–23", "points": ["German Revolution, armistice, and Weimar Constitution", "Treaty of Versailles, stab-in-the-back myth, and early uprisings", "Ruhr crisis and hyperinflation (1923)"] }] },
+    { "id": "kt-2", "keyTopicNumber": 2, "title": "2. The recovery of Germany, 1924–29", "topics": [{ "number": 1, "title": "2.1 Stresemann era, 1924–29", "points": ["Dawes Plan, Young Plan, and economic recovery", "Locarno Pact, League of Nations, and Weimar culture"] }] },
+    { "id": "kt-3", "keyTopicNumber": 3, "title": "3. The rise of Hitler and the Nazis to January 1933", "topics": [{ "number": 1, "title": "3.1 Rise of Hitler, 1919–33", "points": ["Early Nazi Party, 25-Point Programme, and Munich Putsch", "Great Depression, unemployment, propaganda, and appointment as Chancellor"] }] },
+    { "id": "kt-4", "keyTopicNumber": 4, "title": "4. Nazi Germany, 1933–39", "topics": [{ "number": 1, "title": "4.1 Nazi control and society, 1933–39", "points": ["Reichstag Fire, Enabling Act, Night of the Long Knives, and police state", "Propaganda, churches, economy, women, youth groups, and workers", "Persecution of Jews, Nuremberg Laws, and Kristallnacht"] }] },
+    { "id": "kt-5", "keyTopicNumber": 5, "title": "5. Germany and the occupied territories during the Second World War", "topics": [{ "number": 1, "title": "5.1 Wartime Germany, 1939–45", "points": ["Rationing, bombing, total war, and home front morale", "Opposition including White Rose, Edelweiss Pirates, and July Bomb Plot", "Occupied territories, forced labour, and the Final Solution"] }] }
+  ]
+}

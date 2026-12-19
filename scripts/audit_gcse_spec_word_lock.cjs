@@ -29,6 +29,7 @@ const REGISTRY_PATH = path.join(ROOT, 'data', 'specifications', 'spec_unit_regis
 
 const SHORT_SPEC_TERMS = new Set([
   'uar', 'plo', 'nhs', 'dna', 'kkk', 'sdi', 'oil', 'gas', 'art', 'sa', 'ss', 'tv',
+  'un', 'nato', 'ussr', 'frg', 'gdr', 'ilo',
 ]);
 const args = process.argv.slice(2);
 const isStrict = args.includes('--strict');

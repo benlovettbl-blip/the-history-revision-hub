@@ -72,6 +72,12 @@ const UNITS_WITH_COMPANION_WORKBOOKS = new Set([
 
 export function detectExamBoardId(unitId = '', unitData = null) {
   const uid = String(unitId || unitData?.id || '').trim();
+  if (uid.startsWith('cie_') || /cambridge\s+igcse|0470|0977/i.test(String(unitData?.exam_board || ''))) {
+    return 'CIE_0470';
+  }
+  if (uid.startsWith('igcse_edexcel_') || /4hi1|international\s+gcse/i.test(String(unitData?.exam_board || ''))) {
+    return 'EDEXCEL_4HI1';
+  }
   if (uid.startsWith('ocr_') || unitData?.exam_board === 'OCR_J198' || unitData?.is_ocr_ancient) {
     return 'OCR_J198';
   }

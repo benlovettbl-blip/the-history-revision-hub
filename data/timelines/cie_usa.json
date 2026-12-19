@@ -1,0 +1,1079 @@
+{
+  "unitId": "cie_usa",
+  "schemaVersion": 2,
+  "courseTitle": "The United States, 1919–41",
+  "eyebrow": "CAMBRIDGE IGCSE HISTORY (0470/0977) • 0470/0977 DEPTH STUDY D LIVING TIMELINE",
+  "beatLabels": {
+    "catalyst": "Trigger",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Next Link"
+  },
+  "streamFilters": [
+    {
+      "id": "usa_boom",
+      "label": "1920s Economic Boom & Inequality (1919–1929)",
+      "color": "#0f766e"
+    },
+    {
+      "id": "usa_society",
+      "label": "Roaring Twenties, Prohibition & Intolerance (1919–1929)",
+      "color": "#b45309"
+    },
+    {
+      "id": "usa_depression",
+      "label": "Wall Street Crash & Great Depression (1929–1933)",
+      "color": "#991b1b"
+    },
+    {
+      "id": "usa_new_deal",
+      "label": "FDR’s New Deal & Recovery (1933–1941)",
+      "color": "#1e3a8a"
+    }
+  ],
+  "eras": [
+    {
+      "id": "era1",
+      "code": "F1–2",
+      "badge": "Focus 1–2",
+      "pillLabel": "F1–2: Boom & Society (1919–1929)",
+      "title": "Focuses 1–2: 1920s Economic Boom, Culture & Intolerance (1919–1929)",
+      "color": "#0f766e",
+      "accent": "#14b8a6",
+      "softBg": "#f0fdfa",
+      "softBorder": "#99f6e4"
+    },
+    {
+      "id": "era2",
+      "code": "F3",
+      "badge": "Focus 3",
+      "pillLabel": "F3: Crash & Depression (1929–1933)",
+      "title": "Focus 3: Wall Street Crash, Great Depression & Hoover (1929–1933)",
+      "color": "#991b1b",
+      "accent": "#ef4444",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    },
+    {
+      "id": "era3",
+      "code": "F4",
+      "badge": "Focus 4",
+      "pillLabel": "F4: New Deal (1933–1941)",
+      "title": "Focus 4: How successful was the New Deal? (1933–1941)",
+      "color": "#1e3a8a",
+      "accent": "#3b82f6",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "cie_usa_ms_01",
+      "num": 1,
+      "order": 1,
+      "era": "era1",
+      "stream": "usa_boom",
+      "date": "1914–1922",
+      "shortDate": "1914–1922",
+      "shortTitle": "War Boost & Rich Raw Materials",
+      "title": "War Boost & Rich Raw Materials (1914–1922)",
+      "specTag": "KT 1.1 • Stage 1",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_america_opportunity/l01_ex_stock_ticker_1920s.jpg",
+      "image": "/images/aqa_america_opportunity/l01_ex_stock_ticker_1920s.jpg",
+      "caption": "Wall Street financial district, 1921—American banks gained global dominance supplying wartime Allied loans (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_1_boom_1919_1929.svg",
+      "mapCaption": "Reference Map: 1920s US Economic Boom, Industrial Belt & Great Migration (1919–1929).",
+      "catalyst": "The First World War boost and rich raw materials gave America vast profits, resources, and global export leads.",
+      "turningPoint": "The First World War boost and rich raw materials gave America vast profits, resources, and global export leads.",
+      "impact": "Rapid new electric power lines helped factories run faster and cheaper than Europe’s older steam plants.",
+      "bridgeToNext": "Republican Laissez-Faire & Tariffs",
+      "keyAgents": [
+        "US Industry"
+      ],
+      "keyTerms": [
+        {
+          "term": "Laissez-faire",
+          "definition": "Republican belief that government should leave businesses alone to grow without rules."
+        },
+        {
+          "term": "Fordney-McCumber tariff",
+          "definition": "1922 law placing high taxes on foreign imports to protect American factories."
+        }
+      ],
+      "vocabTerms": [
+        "Laissez-faire",
+        "Fordney-McCumber tariff"
+      ],
+      "stageQuestion": "How did the First World War and raw materials boost America?"
+    },
+    {
+      "id": "cie_usa_ms_02",
+      "num": 2,
+      "order": 2,
+      "era": "era1",
+      "stream": "usa_boom",
+      "date": "1920–1929",
+      "shortDate": "1920–1929",
+      "shortTitle": "Mass Advertising & Mail-Orde…",
+      "title": "Mass Advertising & Mail-Order Catalogues (1920–1929)",
+      "specTag": "KT 1.1 • Stage 4",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_america_opportunity/l01_src_a_appliance_advert.jpg",
+      "image": "/images/aqa_america_opportunity/l01_src_a_appliance_advert.jpg",
+      "caption": "Sears, Roebuck 1922 mail-order catalogue advertising modern homes and household goods nationwide (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_1_boom_1919_1929.svg",
+      "mapCaption": "Reference Map: 1920s US Economic Boom, Industrial Belt & Great Migration (1919–1929).",
+      "catalyst": "Mass advertising and mail-order catalogues turned household luxuries into must-have goods across towns and rural homes.",
+      "turningPoint": "Mass advertising and mail-order catalogues turned household luxuries into must-have goods across towns and rural homes.",
+      "impact": "Customers far outside big cities could now join the national shopping wave.",
+      "bridgeToNext": "Hire Purchase Credit & Consumer Spending",
+      "keyAgents": [
+        "Advertisers & Shops"
+      ],
+      "keyTerms": [
+        {
+          "term": "Rugged individualism",
+          "definition": "Belief that Americans should succeed by hard work rather than government help."
+        },
+        {
+          "term": "Mass advertising",
+          "definition": "Billboards, radio, and magazine campaigns convincing shoppers to buy new products."
+        }
+      ],
+      "vocabTerms": [
+        "Rugged individualism",
+        "Mass advertising"
+      ],
+      "stageQuestion": "How did mass advertising and mail-order catalogues lift sales?"
+    },
+    {
+      "id": "cie_usa_ms_03",
+      "num": 3,
+      "order": 3,
+      "era": "era1",
+      "stream": "usa_boom",
+      "date": "1908–1927",
+      "shortDate": "1908–1927",
+      "shortTitle": "Henry Ford & the Model T Car",
+      "title": "Henry Ford & the Model T Car (1908–1927)",
+      "specTag": "KT 1.2 • Stage 1",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_america_opportunity/ki_henry_ford.jpg",
+      "image": "/images/aqa_america_opportunity/ki_henry_ford.jpg",
+      "caption": "Henry Ford, c. 1919—founder of the Ford Motor Company and pioneer of mass-market motoring (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_1_boom_1919_1929.svg",
+      "mapCaption": "Reference Map: 1920s US Economic Boom, Industrial Belt & Great Migration (1919–1929).",
+      "catalyst": "Henry Ford used standardisation to cut the Model T car price below $300, selling over 15 million vehicles.",
+      "turningPoint": "Henry Ford used standardisation to cut the Model T car price below $300, selling over 15 million vehicles.",
+      "impact": "By 1927, his factories had sold over fifteen million Model Ts, slashing the price from $850 down to under $300.",
+      "bridgeToNext": "The Moving Assembly Line",
+      "keyAgents": [
+        "Henry Ford"
+      ],
+      "keyTerms": [
+        {
+          "term": "Model T car",
+          "definition": "Simple, sturdy, black Ford car mass-produced cheaply for ordinary US families."
+        },
+        {
+          "term": "Standardisation",
+          "definition": "Making identical parts and designs so cars could be built and repaired cheaply."
+        }
+      ],
+      "vocabTerms": [
+        "Model T car",
+        "Standardisation"
+      ],
+      "stageQuestion": "How did Henry Ford make the Model T car affordable for ordinary families?"
+    },
+    {
+      "id": "cie_usa_ms_04",
+      "num": 4,
+      "order": 4,
+      "era": "era1",
+      "stream": "usa_boom",
+      "date": "1920–1929",
+      "shortDate": "1920–1929",
+      "shortTitle": "Road Building & Growing Subu…",
+      "title": "Road Building & Growing Suburbs (1920–1929)",
+      "specTag": "KT 1.2 • Stage 4",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_america_opportunity/l01_src_a_appliance_advert.jpg",
+      "image": "/images/aqa_america_opportunity/l01_src_a_appliance_advert.jpg",
+      "caption": "Modern suburban home designs advertised by Sears, Roebuck, 1922—fuelled by commuting car ownership (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_1_boom_1919_1929.svg",
+      "mapCaption": "Reference Map: 1920s US Economic Boom, Industrial Belt & Great Migration (1919–1929).",
+      "catalyst": "Paved road building and car ownership fuelled booming green suburbs, garages, and construction jobs outside crowded cities.",
+      "turningPoint": "Paved road building and car ownership fuelled booming green suburbs, garages, and construction jobs outside crowded cities.",
+      "impact": "Commuting by car fuelled fast-growing green suburbs lined with lawns, garages, and drive-in diners—while boosting house builders and brickmakers.",
+      "bridgeToNext": "Five-Dollar Day vs Strict Anti-Union Control",
+      "keyAgents": [
+        "Suburban Families"
+      ],
+      "keyTerms": [
+        {
+          "term": "Moving assembly line",
+          "definition": "Electric conveyor belt carrying parts past standing workers doing one simple task."
+        },
+        {
+          "term": "Spin-off boom",
+          "definition": "Surge in steel, rubber, glass, oil, and road jobs triggered by car manufacturing."
+        }
+      ],
+      "vocabTerms": [
+        "Moving assembly line",
+        "Spin-off boom"
+      ],
+      "stageQuestion": "How did road building and cars create modern suburbs?"
+    },
+    {
+      "id": "cie_usa_ms_05",
+      "num": 5,
+      "order": 5,
+      "era": "era1",
+      "stream": "usa_boom",
+      "date": "1919–1929",
+      "shortDate": "1919–1929",
+      "shortTitle": "Overproduction & Falling Cro…",
+      "title": "Overproduction & Falling Crop Prices (1919–1929)",
+      "specTag": "KT 1.3 • Stage 1",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
+      "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
+      "caption": "Rural sharecropper family—millions working the land missed out on 1920s prosperity entirely (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_1_boom_1919_1929.svg",
+      "mapCaption": "Reference Map: 1920s US Economic Boom, Industrial Belt & Great Migration (1919–1929).",
+      "catalyst": "Overproduction, falling crop prices, and revived European competition trapped millions of farmers in crushing debt.",
+      "turningPoint": "Overproduction, falling crop prices, and revived European competition trapped millions of farmers in crushing debt.",
+      "impact": "Falling crop prices slashed farm incomes in half—leaving wheat rotting in barns while farm bills stayed high.",
+      "bridgeToNext": "Farm Bankruptcies & Rural Exodus",
+      "keyAgents": [
+        "US Farmers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Overproduction",
+          "definition": "Growing or making far more crops or goods than customers could afford to buy."
+        },
+        {
+          "term": "Falling crop prices",
+          "definition": "Collapse in wheat and cotton values cutting farm incomes sharply after 1919."
+        }
+      ],
+      "vocabTerms": [
+        "Overproduction",
+        "Falling crop prices"
+      ],
+      "stageQuestion": "How did overproduction and European competition hurt US farmers?"
+    },
+    {
+      "id": "cie_usa_ms_06",
+      "num": 6,
+      "order": 6,
+      "era": "era1",
+      "stream": "usa_boom",
+      "date": "1920–1929",
+      "shortDate": "1920–1929",
+      "shortTitle": "Unequal Wealth & Excluded Wo…",
+      "title": "Unequal Wealth & Excluded Workers (1920–1929)",
+      "specTag": "KT 1.3 • Stage 4",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_america_opportunity/l04_cameo_great_migration_family.jpg",
+      "image": "/images/aqa_america_opportunity/l04_cameo_great_migration_family.jpg",
+      "caption": "Segregated urban housing—Black Americans migrating north escaped rural poverty only to face low pay and discrimination (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_1_boom_1919_1929.svg",
+      "mapCaption": "Reference Map: 1920s US Economic Boom, Industrial Belt & Great Migration (1919–1929).",
+      "catalyst": "Unequal wealth kept 40% near poverty with low wages for Black Americans and recent immigrants in menial jobs.",
+      "turningPoint": "Unequal wealth kept 40% near poverty with low wages for Black Americans and recent immigrants in menial jobs.",
+      "impact": "They were first fired when sales dipped and shut out of boom suburbs.",
+      "bridgeToNext": "Native Americans & Forgotten Communities",
+      "keyAgents": [
+        "Black & Immigrant Workers"
+      ],
+      "keyTerms": [
+        {
+          "term": "European competition",
+          "definition": "Recovery of European farms after WWI ending wartime demand for US grain."
+        },
+        {
+          "term": "Farm bankruptcies",
+          "definition": "Over 600,000 rural families losing land and homes to unpaid bank loans."
+        }
+      ],
+      "vocabTerms": [
+        "European competition",
+        "Farm bankruptcies"
+      ],
+      "stageQuestion": "How did unequal wealth keep Black Americans and immigrants poor?"
+    },
+    {
+      "id": "cie_usa_ms_07",
+      "num": 7,
+      "order": 7,
+      "era": "era1",
+      "stream": "usa_society",
+      "date": "1920–1929",
+      "shortDate": "1920–1929",
+      "shortTitle": "The Jazz Age & Radio Revolut…",
+      "title": "The Jazz Age & Radio Revolution (1920–1929)",
+      "specTag": "KT 2.1 • Stage 1",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_america_opportunity/l02_cameo_radio_listeners_1920s.jpg",
+      "image": "/images/aqa_america_opportunity/l02_cameo_radio_listeners_1920s.jpg",
+      "caption": "Home radio listening, 1922—millions tuned into jazz, sport, and news across the country (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_1_boom_1919_1929.svg",
+      "mapCaption": "Reference Map: 1920s US Economic Boom, Industrial Belt & Great Migration (1919–1929).",
+      "catalyst": "The Jazz Age and ten million home radios created America’s first vibrant, shared national culture.",
+      "turningPoint": "The Jazz Age and ten million home radios created America’s first vibrant, shared national culture.",
+      "impact": "Families owning over ten million sets by 1929 listened together to jazz, comedies, boxing matches, news, and adverts—building America’s first shared national culture.",
+      "bridgeToNext": "Hollywood Cinema, Talkies & Sport Heroes",
+      "keyAgents": [
+        "Musicians & Listeners"
+      ],
+      "keyTerms": [
+        {
+          "term": "Jazz Age",
+          "definition": "Vibrant 1920s era shaped by Black jazz and blues music, Harlem clubs, and dancing."
+        },
+        {
+          "term": "Radio",
+          "definition": "Home broadcast sets (10 million by 1929) creating America’s first shared national culture."
+        }
+      ],
+      "vocabTerms": [
+        "Jazz Age",
+        "Radio"
+      ],
+      "stageQuestion": "How did the Jazz Age and radio unite American popular culture?"
+    },
+    {
+      "id": "cie_usa_ms_08",
+      "num": 8,
+      "order": 8,
+      "era": "era1",
+      "stream": "usa_society",
+      "date": "1922–1929",
+      "shortDate": "1922–1929",
+      "shortTitle": "Flappers & Defying Old Rules",
+      "title": "Flappers & Defying Old Rules (1922–1929)",
+      "specTag": "KT 2.1 • Stage 4",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_america_opportunity/l02_b4_flappers_1920s.jpg",
+      "image": "/images/aqa_america_opportunity/l02_b4_flappers_1920s.jpg",
+      "caption": "1920s flapper style—short hair, lighter dresses, and bold independence captured headlines across urban America (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_1_boom_1919_1929.svg",
+      "mapCaption": "Reference Map: 1920s US Economic Boom, Industrial Belt & Great Migration (1919–1929).",
+      "catalyst": "Flappers challenged old dress and dating rules, though mostly reflecting young, white, wealthier city women.",
+      "turningPoint": "Flappers challenged old dress and dating rules, though mostly reflecting young, white, wealthier city women.",
+      "impact": "Yet most flappers were young, white, wealthier city dwellers—capturing magazine covers far more than everyday rural farm life.",
+      "bridgeToNext": "Limits of Change: Rural Views & Lower Pay",
+      "keyAgents": [
+        "Young Flappers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Talkies",
+          "definition": "Motion pictures with synchronised sound launched by 1927’s The Jazz Singer."
+        },
+        {
+          "term": "Babe Ruth",
+          "definition": "Towering baseball slugger turning professional sport into mass 1920s entertainment."
+        }
+      ],
+      "vocabTerms": [
+        "Talkies",
+        "Babe Ruth"
+      ],
+      "stageQuestion": "Why did flappers symbolise bold new social freedom for young women?"
+    },
+    {
+      "id": "cie_usa_ms_09",
+      "num": 9,
+      "order": 9,
+      "era": "era1",
+      "stream": "usa_society",
+      "date": "1917–1920",
+      "shortDate": "1917–1920",
+      "shortTitle": "Eighteenth Amendment & Volst…",
+      "title": "Eighteenth Amendment & Volstead Act (1917–1920)",
+      "specTag": "KT 2.2 • Stage 1",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_america_opportunity/l03_src_a_temperance_cartoon.jpg",
+      "image": "/images/aqa_america_opportunity/l03_src_a_temperance_cartoon.jpg",
+      "caption": "Anti-Saloon League campaign material—powerful temperance groups pressed Congress for a nationwide ban (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_1_boom_1919_1929.svg",
+      "mapCaption": "Reference Map: 1920s US Economic Boom, Industrial Belt & Great Migration (1919–1929).",
+      "catalyst": "Temperance groups and wartime anti-German feeling drove the Eighteenth Amendment and Volstead Act ban in 1920.",
+      "turningPoint": "Temperance groups and wartime anti-German feeling drove the Eighteenth Amendment and Volstead Act ban in 1920.",
+      "impact": "Passed alongside it, the Volstead Act enforced the dry ban from January 1920—hailed optimistically as the “Noble Experiment”.",
+      "bridgeToNext": "Bootleggers, Speakeasies & Moonshine",
+      "keyAgents": [
+        "Temperance Groups"
+      ],
+      "keyTerms": [
+        {
+          "term": "Eighteenth Amendment",
+          "definition": "1919 constitutional ban on making, selling, and transporting intoxicating liquor."
+        },
+        {
+          "term": "Volstead Act",
+          "definition": "Law enforcing Prohibition from January 1920 by defining illegal alcohol strength."
+        }
+      ],
+      "vocabTerms": [
+        "Eighteenth Amendment",
+        "Volstead Act"
+      ],
+      "stageQuestion": "Why did temperance groups introduce the 1920 alcohol ban?"
+    },
+    {
+      "id": "cie_usa_ms_10",
+      "num": 10,
+      "order": 10,
+      "era": "era1",
+      "stream": "usa_society",
+      "date": "1925–1929",
+      "shortDate": "1925–1929",
+      "shortTitle": "Al Capone & Gang Warfare",
+      "title": "Al Capone & Gang Warfare (1925–1929)",
+      "specTag": "KT 2.2 • Stage 4",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_america_opportunity/l03_b4_st_valentines_day_1929.jpg",
+      "image": "/images/aqa_america_opportunity/l03_b4_st_valentines_day_1929.jpg",
+      "caption": "<em>New York Times</em> front page reporting the brutal St Valentine’s Day Massacre, February 1929 (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_1_boom_1919_1929.svg",
+      "mapCaption": "Reference Map: 1920s US Economic Boom, Industrial Belt & Great Migration (1919–1929).",
+      "catalyst": "Al Capone controlled Chicago through bribery and gang warfare, peaking in the 1929 St Valentine’s Day Massacre.",
+      "turningPoint": "Al Capone controlled Chicago through bribery and gang warfare, peaking in the 1929 St Valentine’s Day Massacre.",
+      "impact": "Juries stayed terrified while public disgust soared.",
+      "bridgeToNext": "Capone Jailed & 1933 Repeal",
+      "keyAgents": [
+        "Al Capone & Gangs"
+      ],
+      "keyTerms": [
+        {
+          "term": "Temperance groups",
+          "definition": "Religious societies like the Anti-Saloon League campaigning to ban alcohol."
+        },
+        {
+          "term": "Bootleggers",
+          "definition": "Smugglers hauling illegal alcohol across Canadian borders, seas, and back roads."
+        }
+      ],
+      "vocabTerms": [
+        "Temperance groups",
+        "Bootleggers"
+      ],
+      "stageQuestion": "How did Al Capone profit from violent gang warfare?"
+    },
+    {
+      "id": "cie_usa_ms_11",
+      "num": 11,
+      "order": 11,
+      "era": "era1",
+      "stream": "usa_society",
+      "date": "1919–1927",
+      "shortDate": "1919–1927",
+      "shortTitle": "Red Scare, Palmer Raids & Sa…",
+      "title": "Red Scare, Palmer Raids & Sacco and Vanzetti (1919–1927)",
+      "specTag": "KT 2.3 • Stage 1",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_america_opportunity/l04_b1_red_scare_cartoon_1919.jpg",
+      "image": "/images/aqa_america_opportunity/l04_b1_red_scare_cartoon_1919.jpg",
+      "caption": "1919 Red Scare cartoon stereotyping European immigrants as dangerous anarchists threatening American freedom (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_1_boom_1919_1929.svg",
+      "mapCaption": "Reference Map: 1920s US Economic Boom, Industrial Belt & Great Migration (1919–1929).",
+      "catalyst": "The Red Scare, Palmer Raids, and biased Sacco and Vanzetti trial targeted immigrants and suspected radicals unfairly.",
+      "turningPoint": "The Red Scare, Palmer Raids, and biased Sacco and Vanzetti trial targeted immigrants and suspected radicals unfairly.",
+      "impact": "Despite global protests, both men were executed in 1927.",
+      "bridgeToNext": "Closing the Doors: 1921–24 Immigration Quotas",
+      "keyAgents": [
+        "Palmer & Immigrants"
+      ],
+      "keyTerms": [
+        {
+          "term": "Red Scare",
+          "definition": "Post-1919 fear of communism driving raids, deportations, and hostility toward radicals."
+        },
+        {
+          "term": "Palmer Raids",
+          "definition": "Warrantless police sweeps arresting thousands of suspected communists and immigrants."
+        }
+      ],
+      "vocabTerms": [
+        "Red Scare",
+        "Palmer Raids"
+      ],
+      "stageQuestion": "How did the Red Scare and Palmer Raids lead to injustice?"
+    },
+    {
+      "id": "cie_usa_ms_12",
+      "num": 12,
+      "order": 12,
+      "era": "era1",
+      "stream": "usa_society",
+      "date": "1919–1929",
+      "shortDate": "1919–1929",
+      "shortTitle": "Jim Crow, Lynching & the Gre…",
+      "title": "Jim Crow, Lynching & the Great Migration North (1919–1929)",
+      "specTag": "KT 2.3 • Stage 4",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_america_opportunity/l04_src_d_jim_crow_sign.jpg",
+      "image": "/images/aqa_america_opportunity/l04_src_d_jim_crow_sign.jpg",
+      "caption": "Segregated “Colored Waiting Room” sign—everyday reminder of legal Jim Crow inequality across the southern states (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_1_boom_1919_1929.svg",
+      "mapCaption": "Reference Map: 1920s US Economic Boom, Industrial Belt & Great Migration (1919–1929).",
+      "catalyst": "Jim Crow segregation and brutal lynching drove over a million Black Americans into the Great Migration north.",
+      "turningPoint": "Jim Crow segregation and brutal lynching drove over a million Black Americans into the Great Migration north.",
+      "impact": "Northern cities brought better wages and votes—yet still imposed housing segregation and fierce competition for jobs.",
+      "bridgeToNext": "The Monkey Trial (Scopes 1925)",
+      "keyAgents": [
+        "African Americans"
+      ],
+      "keyTerms": [
+        {
+          "term": "Sacco and Vanzetti",
+          "definition": "Two Italian anarchist workers unfairly tried and executed in 1927 amid anti-immigrant fear."
+        },
+        {
+          "term": "Immigration quotas",
+          "definition": "1921–24 laws restricting southern/eastern Europeans and barring Asian migration."
+        }
+      ],
+      "vocabTerms": [
+        "Sacco and Vanzetti",
+        "Immigration quotas"
+      ],
+      "stageQuestion": "Why did Jim Crow and lynching push the Great Migration north?"
+    },
+    {
+      "id": "cie_usa_ms_13",
+      "num": 13,
+      "order": 13,
+      "era": "era2",
+      "stream": "usa_depression",
+      "date": "1925–1929",
+      "shortDate": "1925–1929",
+      "shortTitle": "Overproduction & Falling Far…",
+      "title": "Overproduction & Falling Farm Incomes (1925–1929)",
+      "specTag": "KT 3.1 • Stage 1",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_america_opportunity/l01_ex_stock_ticker_1920s.jpg",
+      "image": "/images/aqa_america_opportunity/l01_ex_stock_ticker_1920s.jpg",
+      "caption": "Wall Street financial district, 1921—beneath soaring share trades hid deep weaknesses in farming and exports (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_2_crash_depression_1929_1933.svg",
+      "mapCaption": "Reference Map: Wall Street Crash, Industrial Job Losses & Dust Bowl States (1929–1933).",
+      "catalyst": "Long-term weaknesses including overproduction, falling farm incomes, and European tariff walls slowed real demand.",
+      "turningPoint": "Long-term weaknesses including overproduction, falling farm incomes, and European tariff walls slowed real demand.",
+      "impact": "Overseas sales shrank because angry European tariff walls struck back against American import duties, stopping US factories and farms from selling spare goods abroad.",
+      "bridgeToNext": "Speculation Fever & Buying on the Margin",
+      "keyAgents": [
+        "Factories & Farmers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Overproduction",
+          "definition": "Factories and farms making more goods than customers could afford to buy."
+        },
+        {
+          "term": "Speculation fever",
+          "definition": "Buying company shares purely to resell rapidly at higher prices for easy profit."
+        }
+      ],
+      "vocabTerms": [
+        "Overproduction",
+        "Speculation fever"
+      ],
+      "stageQuestion": "How did overproduction and falling farm incomes weaken the US economy?"
+    },
+    {
+      "id": "cie_usa_ms_14",
+      "num": 14,
+      "order": 14,
+      "era": "era2",
+      "stream": "usa_depression",
+      "date": "24–29 Oct 1929",
+      "shortDate": "24–29 Oct 1929",
+      "shortTitle": "Black Thursday & Black Tuesday",
+      "title": "Black Thursday & Black Tuesday (24–29 Oct 1929)",
+      "specTag": "KT 3.1 • Stage 4",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_america_opportunity/l05_b2_bank_run_depression.jpg",
+      "image": "/images/aqa_america_opportunity/l05_b2_bank_run_depression.jpg",
+      "caption": "Crowds queuing outside the American Union Bank in New York—stock panic swiftly spilled into terrified bank runs (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_2_crash_depression_1929_1933.svg",
+      "mapCaption": "Reference Map: Wall Street Crash, Industrial Job Losses & Dust Bowl States (1929–1933).",
+      "catalyst": "Black Thursday and Black Tuesday unleashed uncontrollable panic selling as sixteen million shares plunged in value.",
+      "turningPoint": "Black Thursday and Black Tuesday unleashed uncontrollable panic selling as sixteen million shares plunged in value.",
+      "impact": "Brokers frantically shouted orders nobody wanted to buy, sending ticker tapes hours behind reality.",
+      "bridgeToNext": "Instant Collapse of Fortunes",
+      "keyAgents": [
+        "Wall Street Traders"
+      ],
+      "keyTerms": [
+        {
+          "term": "Buying on the margin",
+          "definition": "Paying only ten per cent cash for shares while borrowing the rest from brokers."
+        },
+        {
+          "term": "Inflated share prices",
+          "definition": "Stock values pushed wildly higher than companies’ real profits justified."
+        }
+      ],
+      "vocabTerms": [
+        "Buying on the margin",
+        "Inflated share prices"
+      ],
+      "stageQuestion": "What happened on Black Thursday and Black Tuesday in October 1929?"
+    },
+    {
+      "id": "cie_usa_ms_15",
+      "num": 15,
+      "order": 15,
+      "era": "era2",
+      "stream": "usa_depression",
+      "date": "1929–1933",
+      "shortDate": "1929–1933",
+      "shortTitle": "Bank Collapses & Wiped-Out S…",
+      "title": "Bank Collapses & Wiped-Out Savings (1929–1933)",
+      "specTag": "KT 3.2 • Stage 1",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_america_opportunity/l05_src_b_breadline_1931.jpg",
+      "image": "/images/aqa_america_opportunity/l05_src_b_breadline_1931.jpg",
+      "caption": "Unemployed men queuing outside a Chicago relief kitchen offering free soup, coffee, and doughnuts, 1931 (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_2_crash_depression_1929_1933.svg",
+      "mapCaption": "Reference Map: Wall Street Crash, Industrial Job Losses & Dust Bowl States (1929–1933).",
+      "catalyst": "Bank collapses, wiped-out savings, and factory closures drove unemployment past 12 million by 1933.",
+      "turningPoint": "Bank collapses, wiped-out savings, and factory closures drove unemployment past 12 million by 1933.",
+      "impact": "By early 1933, more than 12 million unemployed Americans—one worker in four—roamed streets searching for any shift, while pay for those still employed dropped sharply.",
+      "bridgeToNext": "Breadlines, Hoovervilles & Rising Poverty",
+      "keyAgents": [
+        "American Workers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Bank collapses",
+          "definition": "Thousands of banks shutting permanently when borrowers defaulted and savers panicked."
+        },
+        {
+          "term": "12 million unemployed",
+          "definition": "Roughly one in four US workers left jobless by early 1933."
+        }
+      ],
+      "vocabTerms": [
+        "Bank collapses",
+        "12 million unemployed"
+      ],
+      "stageQuestion": "How did bank collapses and factory closures leave 12 million unemployed?"
+    },
+    {
+      "id": "cie_usa_ms_16",
+      "num": 16,
+      "order": 16,
+      "era": "era2",
+      "stream": "usa_depression",
+      "date": "1931–1936",
+      "shortDate": "1931–1936",
+      "shortTitle": "Dust Bowl Drought on the Gre…",
+      "title": "Dust Bowl Drought on the Great Plains (1931–1936)",
+      "specTag": "KT 3.2 • Stage 4",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_america_opportunity/l05_src_c_dust_bowl_1935.jpg",
+      "image": "/images/aqa_america_opportunity/l05_src_c_dust_bowl_1935.jpg",
+      "caption": "Giant dust storm rolling over Plains homes, 1935—soil stripped by deep ploughing turned sky black (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_2_crash_depression_1929_1933.svg",
+      "mapCaption": "Reference Map: Wall Street Crash, Industrial Job Losses & Dust Bowl States (1929–1933).",
+      "catalyst": "Severe Dust Bowl drought across the Great Plains whipped topsoil into suffocating storms, ruining harvests.",
+      "turningPoint": "Severe Dust Bowl drought across the Great Plains whipped topsoil into suffocating storms, ruining harvests.",
+      "impact": "Thousands of ruined farmers watched banks seize their land when crops failed year after year.",
+      "bridgeToNext": "Okie Migration to California",
+      "keyAgents": [
+        "Plains Farmers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Breadlines",
+          "definition": "Long street queues waiting outside charity kitchens for free soup and bread."
+        },
+        {
+          "term": "Hoovervilles",
+          "definition": "Scrap-wood shanty towns mockingly named after President Hoover."
+        }
+      ],
+      "vocabTerms": [
+        "Breadlines",
+        "Hoovervilles"
+      ],
+      "stageQuestion": "How did the Dust Bowl drought devastate the Great Plains?"
+    },
+    {
+      "id": "cie_usa_ms_17",
+      "num": 17,
+      "order": 17,
+      "era": "era2",
+      "stream": "usa_depression",
+      "date": "1929–1931",
+      "shortDate": "1929–1931",
+      "shortTitle": "Rugged Individualism & Volun…",
+      "title": "Rugged Individualism & Voluntary Relief (1929–1931)",
+      "specTag": "KT 3.3 • Stage 1",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
+      "image": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
+      "caption": "President Herbert Hoover—his belief in rugged individualism kept federal aid away from starving families (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_2_crash_depression_1929_1933.svg",
+      "mapCaption": "Reference Map: Wall Street Crash, Industrial Job Losses & Dust Bowl States (1929–1933).",
+      "catalyst": "Hoover’s rugged individualism and voluntary relief proved too-little-too-late actions as private charities collapsed.",
+      "turningPoint": "Hoover’s rugged individualism and voluntary relief proved too-little-too-late actions as private charities collapsed.",
+      "impact": "Critics attacked Hoover’s response as too-little-too-late actions , mocking empty slogans while families shivered inside Hoovervilles.",
+      "bridgeToNext": "Smoot-Hawley Tariff Backlash",
+      "keyAgents": [
+        "President Hoover"
+      ],
+      "keyTerms": [
+        {
+          "term": "Voluntary relief",
+          "definition": "Relying on private charities and local groups instead of federal government aid."
+        },
+        {
+          "term": "Too-little-too-late",
+          "definition": "Criticism that Hoover’s actions came far too slowly and timidly to stop poverty."
+        }
+      ],
+      "vocabTerms": [
+        "Voluntary relief",
+        "Too-little-too-late"
+      ],
+      "stageQuestion": "Why did Hoover’s rugged individualism limit voluntary relief early on?"
+    },
+    {
+      "id": "cie_usa_ms_18",
+      "num": 18,
+      "order": 18,
+      "era": "era2",
+      "stream": "usa_depression",
+      "date": "Summer 1932",
+      "shortDate": "Summer 1932",
+      "shortTitle": "Bonus Army March & MacArthur…",
+      "title": "Bonus Army March & MacArthur Crackdown (Summer 1932)",
+      "specTag": "KT 3.3 • Stage 4",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_america_opportunity/l05_b4_bonus_army_1932.jpg",
+      "image": "/images/aqa_america_opportunity/l05_b4_bonus_army_1932.jpg",
+      "caption": "Archival newspaper spread covering the 1932 Bonus Army march and Anacostia Flats veteran camp (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_2_crash_depression_1929_1933.svg",
+      "mapCaption": "Reference Map: Wall Street Crash, Industrial Job Losses & Dust Bowl States (1929–1933).",
+      "catalyst": "The 1932 Bonus Army march ended in MacArthur’s brutal tear-gas crackdown, fatally wrecking Hoover’s reputation.",
+      "turningPoint": "The 1932 Bonus Army march ended in MacArthur’s brutal tear-gas crackdown, fatally wrecking Hoover’s reputation.",
+      "impact": "Two veterans died and babies gasped from fumes—turning national sympathy completely against Hoover.",
+      "bridgeToNext": "FDR’s Landslide Election Victory",
+      "keyAgents": [
+        "Bonus Army Veterans"
+      ],
+      "keyTerms": [
+        {
+          "term": "Reconstruction Finance Corporation",
+          "definition": "1932 Hoover agency lending $2 billion to rescue banks, railroads, and big firms."
+        },
+        {
+          "term": "Hoover Dam",
+          "definition": "Massive Colorado River public works dam built to create power and jobs."
+        }
+      ],
+      "vocabTerms": [
+        "Reconstruction Finance Corporation",
+        "Hoover Dam"
+      ],
+      "stageQuestion": "Why did the Bonus Army march and MacArthur crackdown shock America?"
+    },
+    {
+      "id": "cie_usa_ms_19",
+      "num": 19,
+      "order": 19,
+      "era": "era3",
+      "stream": "usa_new_deal",
+      "date": "March 1933",
+      "shortDate": "March 1933",
+      "shortTitle": "Fireside Chats & Emergency B…",
+      "title": "Fireside Chats & Emergency Banking Act (March 1933)",
+      "specTag": "KT 4.1 • Stage 1",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_america_opportunity/l06_b1_fdr_fireside_chat.jpg",
+      "image": "/images/aqa_america_opportunity/l06_b1_fdr_fireside_chat.jpg",
+      "caption": "President Franklin D. Roosevelt—his calm radio fireside chats rebuilt public trust in America’s banking system (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_3_new_deal_1933_1941.svg",
+      "mapCaption": "Reference Map: New Deal Alphabet Agencies, TVA Dams & Wartime Centres (1933–1941).",
+      "catalyst": "FDR’s fireside chats, Bank Holiday, and Emergency Banking Act brought restored trust and ended panic runs.",
+      "turningPoint": "FDR’s fireside chats, Bank Holiday, and Emergency Banking Act brought restored trust and ended panic runs.",
+      "impact": "It worked miracles: restored trust returned over a billion dollars into deposits within weeks.",
+      "bridgeToNext": "CCC & AAA: Work & Farm Rescue",
+      "keyAgents": [
+        "President Roosevelt"
+      ],
+      "keyTerms": [
+        {
+          "term": "Fireside chats",
+          "definition": "Warm, plain-English evening radio broadcasts FDR used to calm the nation."
+        },
+        {
+          "term": "Bank Holiday",
+          "definition": "Four-day March 1933 shutdown letting inspectors reopen only safe banks."
+        }
+      ],
+      "vocabTerms": [
+        "Fireside chats",
+        "Bank Holiday"
+      ],
+      "stageQuestion": "How did FDR’s fireside chats and Bank Holiday restore trust?"
+    },
+    {
+      "id": "cie_usa_ms_20",
+      "num": 20,
+      "order": 20,
+      "era": "era3",
+      "stream": "usa_new_deal",
+      "date": "May 1933",
+      "shortDate": "May 1933",
+      "shortTitle": "The Tennessee Valley Authori…",
+      "title": "The Tennessee Valley Authority (TVA) (May 1933)",
+      "specTag": "KT 4.1 • Stage 4",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_america_opportunity/l06_src_a_tva_norris_dam.jpg",
+      "image": "/images/aqa_america_opportunity/l06_src_a_tva_norris_dam.jpg",
+      "caption": "Concrete turbine foundations rising at Norris Dam, Tennessee—flagship engineering project of the TVA (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_3_new_deal_1933_1941.svg",
+      "mapCaption": "Reference Map: New Deal Alphabet Agencies, TVA Dams & Wartime Centres (1933–1941).",
+      "catalyst": "The Tennessee Valley Authority (TVA) built dams taming floods, bringing cheap electricity, and sparking regional jobs.",
+      "turningPoint": "The Tennessee Valley Authority (TVA) built dams taming floods, bringing cheap electricity, and sparking regional jobs.",
+      "impact": "Critics warned government power undercut private utility firms, yet residents hailed the TVA as a miracle.",
+      "bridgeToNext": "Relief, Recovery & Reform Aims",
+      "keyAgents": [
+        "TVA Engineers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Emergency Banking Act",
+          "definition": "Law inspecting banks and backing sound ones with emergency federal loans."
+        },
+        {
+          "term": "CCC",
+          "definition": "Civilian Conservation Corps employing three million young men planting trees and parks."
+        }
+      ],
+      "vocabTerms": [
+        "Emergency Banking Act",
+        "CCC"
+      ],
+      "stageQuestion": "Why was the Tennessee Valley Authority (TVA) praised across seven states?"
+    },
+    {
+      "id": "cie_usa_ms_21",
+      "num": 21,
+      "order": 21,
+      "era": "era3",
+      "stream": "usa_new_deal",
+      "date": "1935–1936",
+      "shortDate": "1935–1936",
+      "shortTitle": "WPA Jobs, Wagner Act & Socia…",
+      "title": "WPA Jobs, Wagner Act & Social Security (1935–1936)",
+      "specTag": "KT 4.2 • Stage 1",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_america_opportunity/l06_src_e_social_security_poster.jpg",
+      "image": "/images/aqa_america_opportunity/l06_src_e_social_security_poster.jpg",
+      "caption": "FDR signing the 1935 Social Security Act, flanked by US Labour Secretary Frances Perkins—birth of US federal pensions (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_3_new_deal_1933_1941.svg",
+      "mapCaption": "Reference Map: New Deal Alphabet Agencies, TVA Dams & Wartime Centres (1933–1941).",
+      "catalyst": "The WPA, Wagner Act trade-union rights, and 1935 Social Security Act pensions created lasting federal protections.",
+      "turningPoint": "The WPA, Wagner Act trade-union rights, and 1935 Social Security Act pensions created lasting federal protections.",
+      "impact": "Meanwhile, the 1935 Social Security Act created America’s first federal old-age pensions and unemployment insurance—though early rules excluded farmhands and domestic maids.",
+      "bridgeToNext": "Trade Unions & the Flint Sit-Down Strike",
+      "keyAgents": [
+        "Second New Deal"
+      ],
+      "keyTerms": [
+        {
+          "term": "WPA",
+          "definition": "Works Progress Administration employing 8 million building roads, schools, and arts."
+        },
+        {
+          "term": "Wagner Act",
+          "definition": "1935 law protecting workers’ rights to join trade unions and bargain collectively."
+        }
+      ],
+      "vocabTerms": [
+        "WPA",
+        "Wagner Act"
+      ],
+      "stageQuestion": "How did the WPA, Wagner Act, and 1935 Social Security Act help workers?"
+    },
+    {
+      "id": "cie_usa_ms_22",
+      "num": 22,
+      "order": 22,
+      "era": "era3",
+      "stream": "usa_new_deal",
+      "date": "1934–1936",
+      "shortDate": "1934–1936",
+      "shortTitle": "Huey Long & Father Coughlin",
+      "title": "Huey Long & Father Coughlin (1934–1936)",
+      "specTag": "KT 4.2 • Stage 4",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_america_opportunity/l07_src_d_huey_long_speaking.jpg",
+      "image": "/images/aqa_america_opportunity/l07_src_d_huey_long_speaking.jpg",
+      "caption": "Senator Huey Long speaking at a microphone—his “Share Our Wealth” drive pushed FDR further left (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_3_new_deal_1933_1941.svg",
+      "mapCaption": "Reference Map: New Deal Alphabet Agencies, TVA Dams & Wartime Centres (1933–1941).",
+      "catalyst": "Huey Long and Father Coughlin won millions of followers accusing the New Deal of protecting bankers over the poor.",
+      "turningPoint": "Huey Long and Father Coughlin won millions of followers accusing the New Deal of protecting bankers over the poor.",
+      "impact": "Turning sharply against FDR, Coughlin blamed bankers and drifted into ugly antisemitism—pushing Roosevelt to win back ordinary voters through Social Security.",
+      "bridgeToNext": "Supreme Court & Court-Packing Plan",
+      "keyAgents": [
+        "Populist Critics"
+      ],
+      "keyTerms": [
+        {
+          "term": "Social Security Act",
+          "definition": "1935 law introducing America’s first federal old-age pensions and jobless pay."
+        },
+        {
+          "term": "Huey Long",
+          "definition": "Louisiana senator urging “Share Our Wealth” taxes to fund family grants."
+        }
+      ],
+      "vocabTerms": [
+        "Social Security Act",
+        "Huey Long"
+      ],
+      "stageQuestion": "Why did Huey Long and Father Coughlin draw huge crowds demanding more?"
+    },
+    {
+      "id": "cie_usa_ms_23",
+      "num": 23,
+      "order": 23,
+      "era": "era3",
+      "stream": "usa_new_deal",
+      "date": "1933–1939",
+      "shortDate": "1933–1939",
+      "shortTitle": "Job Gains vs 1937 Recession…",
+      "title": "Job Gains vs 1937 Recession & Slow Farms (1933–1939)",
+      "specTag": "KT 4.3 • Stage 1",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
+      "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
+      "caption": "Sharecropper family doorway, 1936—rural poverty and slow farm recovery persisted well after First New Deal reforms (Public Domain, FSA).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_3_new_deal_1933_1941.svg",
+      "mapCaption": "Reference Map: New Deal Alphabet Agencies, TVA Dams & Wartime Centres (1933–1941).",
+      "catalyst": "Job gains versus ongoing unemployment, the 1937 recession, and slow farm recovery proved limits of recovery alone.",
+      "turningPoint": "Job gains versus ongoing unemployment, the 1937 recession, and slow farm recovery proved limits of recovery alone.",
+      "impact": "Meanwhile, slow farm recovery meant small sharecroppers and Dust Bowl tenants stayed impoverished long after wealthier farm owners cashed AAA cheques.",
+      "bridgeToNext": "Women & African Americans: Mixed Impact",
+      "keyAgents": [
+        "Economy & Farmers"
+      ],
+      "keyTerms": [
+        {
+          "term": "1937 recession",
+          "definition": "Sharp renewed downturn sparked when FDR cut federal spending too early."
+        },
+        {
+          "term": "Slow farm recovery",
+          "definition": "Persistent poverty among sharecroppers and tenants despite higher farm prices."
+        }
+      ],
+      "vocabTerms": [
+        "1937 recession",
+        "Slow farm recovery"
+      ],
+      "stageQuestion": "Why did the 1937 recession and slow farm recovery limit job gains?"
+    },
+    {
+      "id": "cie_usa_ms_24",
+      "num": 24,
+      "order": 24,
+      "era": "era3",
+      "stream": "usa_new_deal",
+      "date": "1939–1941",
+      "shortDate": "1939–1941",
+      "shortTitle": "Lend-Lease & Wartime Factory…",
+      "title": "Lend-Lease & Wartime Factory Orders (1939–1941)",
+      "specTag": "KT 4.3 • Stage 4",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_america_opportunity/l08_b3_willow_run_bombers.jpg",
+      "image": "/images/aqa_america_opportunity/l08_b3_willow_run_bombers.jpg",
+      "caption": "Woman aircraft worker inspecting a clear Plexiglas bomber nose cone (OWI wartime photo, 1942–43, illustrating rapid factory expansion begun in 1941)—showing booming defence demand (Public Domain).",
+      "mapUrl": "/images/cie_usa/atlas/cie_usa_era_3_new_deal_1933_1941.svg",
+      "mapCaption": "Reference Map: New Deal Alphabet Agencies, TVA Dams & Wartime Centres (1933–1941).",
+      "catalyst": "Lend-Lease and surging war production poured unprecedented spending into factories, slashing unemployment rapidly.",
+      "turningPoint": "Lend-Lease and surging war production poured unprecedented spending into factories, slashing unemployment rapidly.",
+      "impact": "Unemployment plummeted fast during 1940–41 as round-the-clock shifts hired millions of men, women, and Black workers into heavy industry.",
+      "bridgeToNext": "Second World War Ends the Depression",
+      "keyAgents": [
+        "US Defence Plants"
+      ],
+      "keyTerms": [
+        {
+          "term": "Indian Reorganization Act",
+          "definition": "1934 law ending forced tribal land loss and restoring tribal self-rule."
+        },
+        {
+          "term": "Industrial unions",
+          "definition": "Mass unions representing car, steel, and rubber workers under Wagner protections."
+        }
+      ],
+      "vocabTerms": [
+        "Indian Reorganization Act",
+        "Industrial unions"
+      ],
+      "stageQuestion": "How did Lend-Lease and war production transform US factories by 1941?"
+    }
+  ]
+}

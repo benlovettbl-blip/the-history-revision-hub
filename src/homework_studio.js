@@ -159,7 +159,7 @@ function isKs3Unit(unitId, unitData = null) {
   if (isKs2Unit(id, unitData)) return false;
   const reg = UNIT_TITLE_REGISTRY[id];
   if (reg && reg.stage === 'ks3') return true;
-  if (reg && (reg.stage === 'gcse' || reg.stage === 'aqa-gcse' || reg.stage === 'ocr-ancient')) {
+  if (reg && (reg.stage === 'gcse' || reg.stage === 'aqa-gcse' || reg.stage === 'ocr-ancient' || reg.stage === 'cie-igcse' || reg.stage === 'edexcel-igcse')) {
     return false;
   }
   return Boolean(
@@ -1033,8 +1033,12 @@ export function getUnitRevisionResources(unitId, { lessonIndex = null, unitData 
       (cfg.stage === 'gcse' ||
         cfg.stage === 'aqa-gcse' ||
         cfg.stage === 'ocr-ancient' ||
+        cfg.stage === 'cie-igcse' ||
+        cfg.stage === 'edexcel-igcse' ||
         String(canon).startsWith('aqa_') ||
-        String(canon).startsWith('ocr_')),
+        String(canon).startsWith('ocr_') ||
+        String(canon).startsWith('cie_') ||
+        String(canon).startsWith('igcse_edexcel_')),
   );
 
   const timelineUrl = `${origin}/?view=timeline&unit=${encodeURIComponent(canon)}`;
@@ -1182,6 +1186,8 @@ function groupUnitsForSelect(units) {
     { key: 'gcse', label: 'Edexcel GCSE (1HI0)', items: [] },
     { key: 'aqa-gcse', label: 'AQA GCSE (8145)', items: [] },
     { key: 'ocr-ancient', label: 'OCR Ancient History (J198)', items: [] },
+    { key: 'cie-igcse', label: 'Cambridge IGCSE (0470/0977)', items: [] },
+    { key: 'edexcel-igcse', label: 'Edexcel IGCSE (4HI1)', items: [] },
   ];
   const byKey = new Map(groups.map((g) => [g.key, g]));
   units.forEach((u) => {

@@ -183,7 +183,9 @@ function boardInfo(unitId, data) {
   const spec = specFor(unitId);
   const raw = String((spec && spec.examBoard) || data.exam_board || '');
   let short = '';
-  if (/pearson|edexcel/i.test(raw)) short = 'Pearson Edexcel';
+  if (/cambridge\s+igcse|0470|0977/i.test(raw) || unitId.startsWith('cie_')) short = 'Cambridge IGCSE';
+  else if (/international\s+gcse|4hi1/i.test(raw) || unitId.startsWith('igcse_edexcel_')) short = 'Pearson Edexcel IGCSE';
+  else if (/pearson|edexcel/i.test(raw)) short = 'Pearson Edexcel';
   else if (/aqa/i.test(raw)) short = 'AQA';
   else if (/ocr/i.test(raw)) short = 'OCR';
   let code = spec ? String(spec.code || '') : '';

@@ -220,6 +220,8 @@ async function main() {
     'generate_aqa_cold_war_mastery_pack.cjs',
     'generate_aqa_conflict_ww1_mastery_pack.cjs',
     'generate_aqa_conflict_interwar_mastery_pack.cjs',
+    'generate_cie_20c_core_mastery_pack.cjs',
+    'generate_cie_depth_mastery_pack.cjs',
     'generate_aqa_elizabethan_england_mastery_pack.cjs',
     'generate_aqa_germany_mastery_pack.cjs',
     'generate_aqa_health_people_mastery_pack.cjs',

@@ -19,6 +19,29 @@ const QRCode = require('qrcode');
 const HUB_BASE = 'https://historystep.co.uk';
 
 const GCSE_EXAM_GUIDES = {
+  cie_0470_core: {
+    label: 'Cambridge IGCSE (0470/0977) &bull; Core Option B',
+    items: [
+      {
+        q: 'P1 (a)',
+        tariff: '4 marks &bull; 5 mins',
+        title: 'Recall &amp; Describe',
+        tip: 'Give four clear, accurate factual points or two well-developed points with exact details.',
+      },
+      {
+        q: 'P1 (b)',
+        tariff: '6 marks &bull; 10 mins',
+        title: 'Explain Why',
+        tip: 'Write two separate paragraphs explaining two distinct reasons with clear causal links.',
+      },
+      {
+        q: 'P1 (c)',
+        tariff: '10 marks &bull; 18 mins',
+        title: 'How Far Do You Agree?',
+        tip: 'Explain both sides using precise evidence, then reach a supported judgement.',
+      },
+    ],
+  },
   edexcel_p1_secB: {
     label: 'Edexcel Paper 1 &bull; Section B: Thematic Study',
     items: [
@@ -932,11 +955,13 @@ function renderGcseEditorialBackCover(opts) {
     datesTitle || `Key Topic ${keyTopicNum} &bull; Six Anchor Dates to Know Cold`;
   const resolvedHubLabel = hubLabel || `Full KT${keyTopicNum} Hub`;
   const boardOwner =
-    /aqa/i.test(examCode) || /^aqa_/i.test(examGuideKey)
-      ? 'AQA'
-      : /ocr/i.test(examCode) || /^ocr_/i.test(examGuideKey)
-        ? 'OCR (Oxford Cambridge and RSA)'
-        : 'Pearson Education Limited';
+    /cambridge|\b0470\b|\b0977\b|\bcie\b/i.test(examCode) || /^cie_/i.test(examGuideKey)
+      ? 'Cambridge International Education'
+      : /aqa/i.test(examCode) || /^aqa_/i.test(examGuideKey)
+        ? 'AQA'
+        : /ocr/i.test(examCode) || /^ocr_/i.test(examGuideKey)
+          ? 'OCR (Oxford Cambridge and RSA)'
+          : 'Pearson Education Limited';
   const examCodeDisplay =
     /^(?:Pearson\s+)?(?:Edexcel|AQA|OCR)\b/i.test(examCode) && !/^For\s+/i.test(examCode)
       ? `For ${examCode}`

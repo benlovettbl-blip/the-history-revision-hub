@@ -155,6 +155,10 @@ export function refreshSidebarUnits() {
     ]);
     const cieIgcseUnits = getOrderedUnits([
       'cie_20c_core',
+      'cie_germany',
+  'cie_russia',
+  'cie_usa',
+  'cie_ww1',
     ]);
     const ks1Units = getOrderedUnits([
       'ks1_great_fire_of_london',

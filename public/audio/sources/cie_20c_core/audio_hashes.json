@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_4_sD": {
+      "hash": "7344b378362cb90c",
+      "bytes": 51692,
+      "voiceKey": "male_historian",
+      "badge": "Extracts from the Lytton Report…",
+      "updatedAt": "2026-12-19T10:19:08.489Z"
+    },
+    "lesson_5_sB": {
+      "hash": "df3ee86d414ad7f6",
+      "bytes": 54668,
+      "voiceKey": "male_historian",
+      "badge": "Hitler’s Reflection on the 1936…",
+      "updatedAt": "2026-12-19T10:19:08.769Z"
+    },
+    "lesson_5_sD": {
+      "hash": "5f75df93bf393bd4",
+      "bytes": 56396,
+      "voiceKey": "male_historian",
+      "badge": "Hitler’s Mein Kampf on Lebensrau…",
+      "updatedAt": "2026-12-19T10:19:09.032Z"
+    },
+    "lesson_5_sE": {
+      "hash": "57f20225a5d6f214",
+      "bytes": 41804,
+      "voiceKey": "male_historian",
+      "badge": "Lord Lothian on the Rhineland (1936)",
+      "updatedAt": "2026-12-19T10:19:09.279Z"
+    },
+    "lesson_6_sA": {
+      "hash": "fb7d3809e5cb2fff",
+      "bytes": 45932,
+      "voiceKey": "male_historian",
+      "badge": "Churchill’s Speech on the Munich…",
+      "updatedAt": "2026-12-19T10:19:09.551Z"
+    },
+    "lesson_6_sB": {
+      "hash": "0a19869875803905",
+      "bytes": 38924,
+      "voiceKey": "male_historian",
+      "badge": "Clifford Berryman Cartoon (1939)",
+      "updatedAt": "2026-12-19T10:19:09.827Z"
+    },
+    "lesson_6_sD": {
+      "hash": "dd01b9c5b1ad88b8",
+      "bytes": 53324,
+      "voiceKey": "male_historian",
+      "badge": "British Chiefs of Staff Warning…",
+      "updatedAt": "2026-12-19T10:19:10.329Z"
+    },
+    "lesson_7_sA": {
+      "hash": "540eabd30fec6d5b",
+      "bytes": 61100,
+      "voiceKey": "male_historian",
+      "badge": "Winston Churchill’s \"Iron Curtai…",
+      "updatedAt": "2026-12-19T10:19:10.705Z"
+    },
+    "lesson_7_sB": {
+      "hash": "cfe19ce6cf0d9bfc",
+      "bytes": 47660,
+      "voiceKey": "male_historian",
+      "badge": "Joseph Stalin’s Reply to Churchi…",
+      "updatedAt": "2026-12-19T10:19:12.912Z"
+    },
+    "lesson_7_sC": {
+      "hash": "6265167d82dc7bd6",
+      "bytes": 47660,
+      "voiceKey": "male_historian",
+      "badge": "George Kennan’s Long Telegram (F…",
+      "updatedAt": "2026-12-19T10:19:13.182Z"
+    },
+    "lesson_7_sD": {
+      "hash": "b828e8a263c43a46",
+      "bytes": 28268,
+      "voiceKey": "male_historian",
+      "badge": "Soviet Poster Promoting the 1946…",
+      "updatedAt": "2026-12-19T10:19:13.414Z"
+    },
+    "lesson_7_sE": {
+      "hash": "1d7b3143a05b072f",
+      "bytes": 36908,
+      "voiceKey": "male_historian",
+      "badge": "Truman and Stalin at Potsdam",
+      "updatedAt": "2026-12-19T10:19:13.637Z"
+    },
+    "lesson_8_sB": {
+      "hash": "8c5266c97c388322",
+      "bytes": 33356,
+      "voiceKey": "male_historian",
+      "badge": "Clifford Berryman Cartoon on Gre…",
+      "updatedAt": "2026-12-19T10:19:13.870Z"
+    },
+    "lesson_8_sD": {
+      "hash": "c420570cf74d10ba",
+      "bytes": 51788,
+      "voiceKey": "male_historian",
+      "badge": "Vyshinsky’s UN Attack on the Mar…",
+      "updatedAt": "2026-12-19T10:19:14.116Z"
+    },
+    "lesson_9_sB": {
+      "hash": "31c2cef83d783c70",
+      "bytes": 35468,
+      "voiceKey": "male_historian",
+      "badge": "Truman on Dismissing General Mac…",
+      "updatedAt": "2026-12-19T10:19:14.336Z"
+    },
+    "lesson_9_sD": {
+      "hash": "3b390a243274b7f0",
+      "bytes": 61772,
+      "voiceKey": "male_historian",
+      "badge": "Khrushchev’s Private Letter to K…",
+      "updatedAt": "2026-12-19T10:19:14.602Z"
+    },
+    "lesson_5_sA": {
+      "hash": "688911dafccd6f47",
+      "bytes": 32780,
+      "voiceKey": "female_historian",
+      "badge": "British Cartoon on Rearmament &…",
+      "updatedAt": "2026-12-19T10:19:15.491Z"
+    },
+    "lesson_5_sC": {
+      "hash": "c6fd1f9afefcce88",
+      "bytes": 52268,
+      "voiceKey": "female_historian",
+      "badge": "Staged Anschluss Plebiscite Ball…",
+      "updatedAt": "2026-12-19T10:19:15.748Z"
+    },
+    "lesson_6_sC": {
+      "hash": "6958ad9f9087da64",
+      "bytes": 30476,
+      "voiceKey": "female_historian",
+      "badge": "Berryman Cartoon on Appeasement…",
+      "updatedAt": "2026-12-19T10:19:16.253Z"
+    },
+    "lesson_6_sE": {
+      "hash": "b52c6abb91f070e4",
+      "bytes": 40556,
+      "voiceKey": "female_historian",
+      "badge": "Britain Declares War Radio Broad…",
+      "updatedAt": "2026-12-19T10:19:16.481Z"
+    },
+    "lesson_8_sA": {
+      "hash": "da9ee870a148beeb",
+      "bytes": 70508,
+      "voiceKey": "female_historian",
+      "badge": "Truman Doctrine Address to Congr…",
+      "updatedAt": "2026-12-19T10:19:17.349Z"
+    },
+    "lesson_8_sC": {
+      "hash": "6e8399cd99c80733",
+      "bytes": 29804,
+      "voiceKey": "female_historian",
+      "badge": "Marshall Plan Poster in West Ber…",
+      "updatedAt": "2026-12-19T10:19:17.635Z"
+    },
+    "lesson_8_sE": {
+      "hash": "8133dc6739a52037",
+      "bytes": 37676,
+      "voiceKey": "female_historian",
+      "badge": "The \"Candy Bomber\" Over West Ber…",
+      "updatedAt": "2026-12-19T10:19:17.873Z"
+    },
+    "lesson_9_sA": {
+      "hash": "2fd7bb6d2ff83f14",
+      "bytes": 32108,
+      "voiceKey": "female_historian",
+      "badge": "MacArthur Landing at Inchon",
+      "updatedAt": "2026-12-19T10:19:18.464Z"
+    },
+    "lesson_9_sC": {
+      "hash": "26ac0f58bb2e4457",
+      "bytes": 42092,
+      "voiceKey": "female_historian",
+      "badge": "Adlai Stevenson Confronting the…",
+      "updatedAt": "2026-12-19T10:19:18.791Z"
+    },
+    "lesson_9_sE": {
+      "hash": "6b987f7cfe87a396",
+      "bytes": 35084,
+      "voiceKey": "female_historian",
+      "badge": "Korean Civilian Refugees (1951)",
+      "updatedAt": "2026-12-19T10:19:19.057Z"
+    },
+    "lesson_10_sA": {
+      "hash": "486c2e3ebeeebd56",
+      "bytes": 46316,
+      "voiceKey": "female_historian",
+      "badge": "President Eisenhower’s \"Domino\"…",
+      "updatedAt": "2026-12-19T10:19:19.599Z"
+    },
+    "lesson_1_sB": {
+      "hash": "7fc18c0f2e713470",
+      "bytes": 27788,
+      "voiceKey": "male_historian",
+      "badge": "Georges Clemenceau at Paris (1919)",
+      "updatedAt": "2026-12-19T10:19:20.651Z"
+    },
+    "lesson_1_sC": {
+      "hash": "6fdaaacb99604e98",
+      "bytes": 48908,
+      "voiceKey": "male_historian",
+      "badge": "British Election View",
+      "updatedAt": "2026-12-19T10:19:20.913Z"
+    },
+    "lesson_1_sD": {
+      "hash": "0598aa92e9e56773",
+      "bytes": 32300,
+      "voiceKey": "male_historian",
+      "badge": "The Signing of Peace in the Hall…",
+      "updatedAt": "2026-12-19T10:19:21.145Z"
+    },
+    "lesson_2_sB": {
+      "hash": "696013388d8d0940",
+      "bytes": 75980,
+      "voiceKey": "male_historian",
+      "badge": "John Maynard Keynes (1919)",
+      "updatedAt": "2026-12-19T10:19:21.448Z"
+    },
+    "lesson_2_sD": {
+      "hash": "76e6110fc521fef7",
+      "bytes": 68108,
+      "voiceKey": "male_historian",
+      "badge": "French Defence of the Ruhr Occup…",
+      "updatedAt": "2026-12-19T10:19:21.740Z"
+    },
+    "lesson_3_sB": {
+      "hash": "92b7fea1347a16ef",
+      "bytes": 52940,
+      "voiceKey": "male_historian",
+      "badge": "Greek Reaction to the Bulgaria V…",
+      "updatedAt": "2026-12-19T10:19:21.987Z"
+    },
+    "lesson_3_sD": {
+      "hash": "1fe8930f23dc71a1",
+      "bytes": 59852,
+      "voiceKey": "male_historian",
+      "badge": "Fridtjof Nansen on Stateless Ref…",
+      "updatedAt": "2026-12-19T10:19:22.271Z"
+    },
+    "lesson_4_sB": {
+      "hash": "9bb0430bcdb71e24",
+      "bytes": 35564,
+      "voiceKey": "male_historian",
+      "badge": "Emperor Haile Selassie’s Speech…",
+      "updatedAt": "2026-12-19T10:19:22.539Z"
+    },
+    "lesson_3_sA": {
+      "hash": "8e729c9edc183f2b",
+      "bytes": 30860,
+      "voiceKey": "female_historian",
+      "badge": "Punch Cartoon",
+      "updatedAt": "2026-12-19T10:19:22.854Z"
+    },
+    "lesson_3_sC": {
+      "hash": "3bdacb0952fa64ed",
+      "bytes": 74252,
+      "voiceKey": "female_historian",
+      "badge": "Article 16 of the League Covenan…",
+      "updatedAt": "2026-12-19T10:19:23.209Z"
+    },
+    "lesson_3_sE": {
+      "hash": "8fe9e86ab5350f9b",
+      "bytes": 57068,
+      "voiceKey": "female_historian",
+      "badge": "British Foreign Secretary on Vil…",
+      "updatedAt": "2026-12-19T10:19:23.475Z"
+    },
+    "lesson_4_sA": {
+      "hash": "7fe4e873f9436800",
+      "bytes": 29804,
+      "voiceKey": "female_historian",
+      "badge": "David Low Cartoon (1933)",
+      "updatedAt": "2026-12-19T10:19:24.013Z"
+    },
+    "lesson_4_sC": {
+      "hash": "da18d2735b052279",
+      "bytes": 48524,
+      "voiceKey": "female_historian",
+      "badge": "British Cabinet Fear of Closing…",
+      "updatedAt": "2026-12-19T10:19:24.269Z"
+    },
+    "lesson_4_sE": {
+      "hash": "41b90ef40ea9ef38",
+      "bytes": 59852,
+      "voiceKey": "female_historian",
+      "badge": "British Newspaper Condemnation o…",
+      "updatedAt": "2026-12-19T10:19:24.570Z"
+    },
+    "lesson_11_sA": {
+      "hash": "1225d29b946fa10a",
+      "bytes": 38156,
+      "voiceKey": "female_historian",
+      "badge": "Hungarian Flag With Communist Cr…",
+      "updatedAt": "2026-12-19T10:19:40.213Z"
+    },
+    "lesson_11_sC": {
+      "hash": "e4e4200402e14387",
+      "bytes": 38924,
+      "voiceKey": "female_historian",
+      "badge": "Prague Street Protest Against So…",
+      "updatedAt": "2026-12-19T10:19:40.459Z"
+    },
+    "lesson_12_sA": {
+      "hash": "70ce5445cec21667",
+      "bytes": 30956,
+      "voiceKey": "female_historian",
+      "badge": "Schabowski’s Handwritten Note (9…",
+      "updatedAt": "2026-12-19T10:19:41.020Z"
+    },
+    "lesson_12_sC": {
+      "hash": "0d97dd7a45907550",
+      "bytes": 47372,
+      "voiceKey": "female_historian",
+      "badge": "Gennady Gerasimov Explaining the…",
+      "updatedAt": "2026-12-19T10:19:41.262Z"
+    },
+    "lesson_12_sE": {
+      "hash": "8ef2d25a72181f23",
+      "bytes": 45836,
+      "voiceKey": "female_historian",
+      "badge": "Gdańsk Shipyard Workers’ 21 Dema…",
+      "updatedAt": "2026-12-19T10:19:41.521Z"
+    },
+    "lesson_1_sA": {
+      "hash": "59ee5c9c3e77064f",
+      "bytes": 66380,
+      "voiceKey": "female_historian",
+      "badge": "Woodrow Wilson’s Fourteen Points…",
+      "updatedAt": "2026-12-19T10:20:23.912Z"
+    },
+    "lesson_1_sE": {
+      "hash": "6b0a503e2dd39b7a",
+      "bytes": 62828,
+      "voiceKey": "female_historian",
+      "badge": "Article 231 of the Treaty of Ver…",
+      "updatedAt": "2026-12-19T10:20:24.187Z"
+    },
+    "lesson_2_sA": {
+      "hash": "409c85e0d59c98c6",
+      "bytes": 80012,
+      "voiceKey": "female_historian",
+      "badge": "German Newspaper Headline",
+      "updatedAt": "2026-12-19T10:20:24.761Z"
+    },
+    "lesson_2_sC": {
+      "hash": "079645aa285934da",
+      "bytes": 31532,
+      "voiceKey": "female_historian",
+      "badge": "Hyperinflation Banknotes Used as…",
+      "updatedAt": "2026-12-19T10:20:24.989Z"
+    },
+    "lesson_2_sE": {
+      "hash": "2b2534cf969f0572",
+      "bytes": 61196,
+      "voiceKey": "female_historian",
+      "badge": "Comparing Versailles with Brest-…",
+      "updatedAt": "2026-12-19T10:20:25.267Z"
+    },
+    "lesson_12_sD": {
+      "hash": "bacb2a0f37a2a38a",
+      "bytes": 30092,
+      "voiceKey": "male_historian",
+      "badge": "President Reagan’s Berlin Wall S…",
+      "updatedAt": "2026-12-19T10:20:35.120Z"
+    },
+    "lesson_10_sB": {
+      "hash": "39dcc856a03817ad",
+      "bytes": 29324,
+      "voiceKey": "male_historian",
+      "badge": "Ho Chi Minh Trail Supply Bicycles",
+      "updatedAt": "2026-12-19T10:20:41.489Z"
+    },
+    "lesson_10_sC": {
+      "hash": "8f4de9f8331400f5",
+      "bytes": 62540,
+      "voiceKey": "male_historian",
+      "badge": "Walter Cronkite Broadcast on Tet…",
+      "updatedAt": "2026-12-19T10:20:41.758Z"
+    },
+    "lesson_10_sD": {
+      "hash": "b2f5d8f4c188b767",
+      "bytes": 37484,
+      "voiceKey": "male_historian",
+      "badge": "Vietnamese Peace Delegate Madame…",
+      "updatedAt": "2026-12-19T10:20:42.006Z"
+    },
+    "lesson_10_sE": {
+      "hash": "49e97f12bf5cef03",
+      "bytes": 56780,
+      "voiceKey": "male_historian",
+      "badge": "Martin Luther King Jr. Opposing…",
+      "updatedAt": "2026-12-19T10:20:42.273Z"
+    },
+    "lesson_11_sB": {
+      "hash": "71e7a6d469e35bf5",
+      "bytes": 37772,
+      "voiceKey": "male_historian",
+      "badge": "Conrad Schumann Leaping the Berl…",
+      "updatedAt": "2026-12-19T10:20:42.507Z"
+    },
+    "lesson_11_sD": {
+      "hash": "0632a9aa60dccf2f",
+      "bytes": 61868,
+      "voiceKey": "male_historian",
+      "badge": "The Brezhnev Doctrine",
+      "updatedAt": "2026-12-19T10:20:42.777Z"
+    },
+    "lesson_11_sE": {
+      "hash": "c72b3dd47bfca7af",
+      "bytes": 63596,
+      "voiceKey": "male_historian",
+      "badge": "Imre Nagy’s Final Radio Appeal (…",
+      "updatedAt": "2026-12-19T10:20:43.060Z"
+    },
+    "lesson_12_sB": {
+      "hash": "8591df2ffd32eb8c",
+      "bytes": 34316,
+      "voiceKey": "male_historian",
+      "badge": "East German Border Opening at Bo…",
+      "updatedAt": "2026-12-19T10:20:43.279Z"
+    }
+  }
+}

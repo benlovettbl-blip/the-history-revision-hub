@@ -350,6 +350,11 @@ export const UNIT_VOICE_ASSIGNMENTS = {
   ocr_alexander: 'female_historian',
   ocr_foundations_of_rome: 'male_historian',
   ocr_cleopatra: 'female_historian',
+  cie_20c_core: 'female_historian',
+  cie_germany: 'male_historian',
+  cie_russia: 'female_historian',
+  cie_usa: 'male_historian',
+  cie_ww1: 'female_historian',
 
   // KS3 & KS2 Units
   medieval_england: 'female_historian',

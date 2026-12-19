@@ -317,6 +317,30 @@ export function renderDashboard() {
       paperBadge: 'CIE 0470/0977 • Core B',
       stageLabel: 'Cambridge IGCSE',
     },
+    cie_germany: {
+      paper: '0470/0977',
+      stage: 'cie-igcse',
+      paperBadge: 'CIE 0470/0977 • Depth B',
+      stageLabel: 'Cambridge IGCSE',
+    },
+    cie_russia: {
+      paper: '0470/0977',
+      stage: 'cie-igcse',
+      paperBadge: 'CIE 0470/0977 • Depth C',
+      stageLabel: 'Cambridge IGCSE',
+    },
+    cie_usa: {
+      paper: '0470/0977',
+      stage: 'cie-igcse',
+      paperBadge: 'CIE 0470/0977 • Depth D',
+      stageLabel: 'Cambridge IGCSE',
+    },
+    cie_ww1: {
+      paper: '0470/0977',
+      stage: 'cie-igcse',
+      paperBadge: 'CIE 0470/0977 • Depth A',
+      stageLabel: 'Cambridge IGCSE',
+    },
   };
   const cieIgcseOrder = Object.keys(cieIgcseMeta);
   const cieIgcseUnits = units

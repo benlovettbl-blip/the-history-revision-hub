@@ -1,0 +1,1520 @@
+{
+  "unitId": "cie_20c_core",
+  "version": 1,
+  "tours": {
+    "cie_20c_core_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (1:40)",
+      "matchSourceIds": [
+        "cie_20c_core_unit_cover"
+      ],
+      "title": "The Twentieth Century: International Relations since 1919 — The Big Story",
+      "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • OPTION B CORE",
+      "image": "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
+      "audio": "/audio/source_tours/cie_20c_core_unit_cover_voice.mp3",
+      "audioHash": "1105e68a1169",
+      "scoreAudio": "/audio/source_tours/cie_20c_core_unit_cover_score.mp3",
+      "scoreHash": "cfc49328c2bd",
+      "credit": "Archival plates: Versailles Hall of Mirrors 1919, League Assembly Geneva 1920, Mukden 1931, Munich Conference 1938, Nazi-Soviet Pact 1939, Berlin Airlift 1948, ExComm Cuba 1962, Budapest 1956 & Brandenburg Gate Wall 1989 (Public Domain / Wikimedia Commons, verified in Master Rights Register).",
+      "durationSec": 100.4,
+      "openingTitle": {
+        "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • 1919–1989",
+        "title": "International Relations since 1919",
+        "subtitle": "From Versailles and the League of Nations to the Cold War and the fall of the Berlin Wall"
+      },
+      "closingTitle": {
+        "eyebrow": "OPTION B CORE • 1919–1989",
+        "title": "Seventy years of peace treaties, brinkmanship, and shifting power",
+        "tagline": "Six Key Questions • 12 Lessons • Cambridge 0470 / 0977"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
+        "question": "Across the entire century from 1919 to 1989, what broke peace most repeatedly: harsh treaties, weak international institutions, rival ideologies, or aggressive leadership?",
+        "tip": "Pick one turning point from the trailer—Versailles, Manchuria, Munich, Cuba, or Berlin—and defend your 60-second instinct.",
+        "bookendNote": "Day 1: lock in your starting judgement. After Lesson 12: replay this trailer and test what changed.",
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "KT 1–2",
+            "title": "Versailles & the League (1919–1936)"
+          },
+          {
+            "index": 4,
+            "num": "KT 3",
+            "title": "Collapse of Peace (1933–1939)"
+          },
+          {
+            "index": 6,
+            "num": "KT 4–6",
+            "title": "Cold War & Collapse (1945–1989)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Versailles, June 1919",
+          "eraBadge": "1919–1989",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_conflict_interwar/l02_banner_versailles_crowd_1919.jpg",
+          "pauseAfterSec": 0.12,
+          "objectPosition": "50% 48%",
+          "startScale": 1.85,
+          "startSec": 0,
+          "speechStartSec": 2.2,
+          "speechEndSec": 17.9,
+          "durSec": 17.9,
+          "isPullBack": false,
+          "scale": 1.55,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Crowds crushed beneath the mirrors at Versailles in June 1919, watching victors sign a peace meant to end European war forever. Seven decades later, crowds stood atop a shattered wall in Berlin."
+        },
+        {
+          "id": "b2",
+          "label": "2. Seventy Turbulent Years",
+          "eraBadge": "INTERNATIONAL RELATIONS • 1919–1989",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
+          "pauseAfterSec": 0.16,
+          "objectPosition": "50% 48%",
+          "startSec": 17.9,
+          "speechStartSec": 18.02,
+          "speechEndSec": 32.58,
+          "durSec": 14.68,
+          "isPullBack": true,
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Pull back across seventy years of Cambridge Option B: peacemaking, a failing League, Hitler’s gamble for war, superpower rivalry from Korea to Vietnam, and the sudden collapse of Soviet control in 1989."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fragile Peace & The League",
+          "eraBadge": "KEY TOPICS 1–2 • 1919–1936",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg",
+              "label": "League Assembly, Geneva • 1920",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/aqa_conflict_interwar/l08_banner_japanese_troops_mukden_1931.jpg",
+              "label": "Manchuria Crisis • 1931",
+              "objectPosition": "50% 48%"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.65,
+          "startSec": 32.58,
+          "speechStartSec": 32.74,
+          "speechEndSec": 45.16,
+          "durSec": 12.58,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "First, were the 1919 peace treaties fair, and why did the League of Nations break when Japan seized Manchuria and Italy invaded Abyssinia after the Great Depression struck?"
+        },
+        {
+          "id": "b4",
+          "label": "4. Appeasement & War",
+          "eraBadge": "KEY TOPIC 3 • 1933–1939",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg",
+              "label": "Munich Agreement • Sept 1938",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/aqa_conflict_interwar/l12_banner_nazi_soviet_pact_1939.jpg",
+              "label": "Nazi–Soviet Pact • Aug 1939",
+              "objectPosition": "50% 48%"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.65,
+          "startSec": 45.26,
+          "speechStartSec": 45.81,
+          "speechEndSec": 60.36,
+          "durSec": 15.1,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Then Hitler tore up Versailles, Britain gambled on appeasement at Munich, and Stalin shocked the world with the Nazi–Soviet Pact—tipping Europe into war in September 1939."
+        },
+        {
+          "id": "b5",
+          "label": "5. Cold War & Containment",
+          "eraBadge": "KEY TOPICS 4–5 • 1945–1975",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg",
+              "label": "Berlin Airlift • 1948–49",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/aqa_cold_war/l10_banner_excomm_1962.jpg",
+              "label": "Cuban Missile Crisis • Oct 1962",
+              "objectPosition": "50% 48%"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.65,
+          "startSec": 60.46,
+          "speechStartSec": 61.01,
+          "speechEndSec": 75.89,
+          "durSec": 15.43,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "After 1945, wartime allies split Europe across Berlin. America tried to contain communism in Korea, stared down Soviet missiles over Cuba, and fought a brutal decade in Vietnam."
+        },
+        {
+          "id": "b6",
+          "label": "6. Eastern Europe Breaks Free",
+          "eraBadge": "KEY TOPIC 6 • 1956–1989",
+          "speaker": "Archivist Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_cold_war/l08_banner_budapest_kossuth_1956.jpg",
+          "compareImages": [
+            {
+              "image": "/images/aqa_cold_war/l08_banner_budapest_kossuth_1956.jpg",
+              "label": "Budapest Uprising • 1956",
+              "objectPosition": "50% 48%"
+            },
+            {
+              "image": "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
+              "label": "Berlin Wall Falls • Nov 1989",
+              "objectPosition": "50% 48%"
+            }
+          ],
+          "cutMode": "crossfade",
+          "pauseAfterSec": 0.35,
+          "startSec": 75.99,
+          "speechStartSec": 76.54,
+          "speechEndSec": 96.89,
+          "durSec": 20.9,
+          "isPullBack": false,
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Tanks crushed Hungary in 1956 and Czechoslovakia in 1968. Yet by 1989, Solidarity, Gorbachev’s reforms, and ordinary crowds brought the Berlin Wall down. How secure was Soviet power all along?"
+        }
+      ]
+    },
+    "cie20c_l01_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "watchQuestion": "As the camera moves between these four leaders, which differences in their wartime experience might explain why they disagreed over peace?",
+      "matchSourceIds": [
+        "cie_20c_core_lesson_1_banner"
+      ],
+      "title": "The Council of Four at the Paris Peace Conference (27 May 1919)",
+      "eyebrow": "LESSON SCENE SETTER • PARIS, 27 MAY 1919",
+      "image": "/images/aqa_conflict_interwar/l01_banner_big_four_paris_1919.jpg",
+      "audio": "/audio/source_tours/cie20c_l01_banner.mp3",
+      "credit": "Edward N. Jackson (U.S. Army Signal Corps), Council of Four: David Lloyd George, Vittorio Orlando, Georges Clemenceau, and Woodrow Wilson in Paris (27 May 1919) • U.S. National Archives (Public Domain)",
+      "durationSec": 38.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pressing Allied Demands",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 26,
+          "originY": 42,
+          "subtitle": "Paris, 27 May 1919. Outside Woodrow Wilson’s residence, Britain’s David Lloyd George listens as Italy’s Vittorio Orlando stabs a finger into the air to press Italian border claims."
+        },
+        {
+          "id": "b2",
+          "label": "2. France’s Iron-Willed Tiger",
+          "startSec": 14.1,
+          "scale": 2.05,
+          "originX": 60,
+          "originY": 42,
+          "subtitle": "Beside the open French doors, seventy-seven-year-old Georges Clemenceau stares squarely into the lens. Twice in his lifetime, German armies had invaded French soil."
+        },
+        {
+          "id": "b3",
+          "label": "3. Three Allies, Three Visions",
+          "startSec": 25.6,
+          "scale": 1.95,
+          "originX": 77,
+          "originY": 38,
+          "subtitle": "On the right stands American President Woodrow Wilson, preaching Fourteen Points and self-determination. How could three allies with rival aims write one lasting peace?"
+        }
+      ]
+    },
+    "cie20c_l02_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "watchQuestion": "What mood do these crowded signing doors capture, and why might Germans watching from afar read the very same moment differently?",
+      "matchSourceIds": [
+        "cie_20c_core_lesson_2_banner"
+      ],
+      "title": "Signing the Treaty of Versailles in the Hall of Mirrors (28 June 1919)",
+      "eyebrow": "LESSON SCENE SETTER • VERSAILLES, 28 JUNE 1919",
+      "image": "/images/aqa_conflict_interwar/l02_banner_versailles_crowd_1919.jpg",
+      "audio": "/audio/source_tours/cie20c_l02_banner.mp3",
+      "credit": "Helen Johns Kirtland and Lucian Swift Kirtland, Delegations Signing the Treaty of Versailles in the Hall of Mirrors (28 June 1919) • Library of Congress / Wikimedia Commons (Public Domain)",
+      "durationSec": 39.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bismarck’s Hall Reversed",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 40,
+          "subtitle": "28 June 1919, inside the Palace of Versailles. Beneath gilded arches and tall mirrors, France chose the exact hall where Bismarck had proclaimed the German Empire in 1871."
+        },
+        {
+          "id": "b2",
+          "label": "2. Standing on Chairs to Watch",
+          "startSec": 14.5,
+          "scale": 2.15,
+          "originX": 18,
+          "originY": 56,
+          "subtitle": "Look along the mirrored wall on the left: reporters and diplomats climb onto chairs, craning over hundreds of heads to glimpse the signing table."
+        },
+        {
+          "id": "b3",
+          "label": "3. Four Hundred and Forty Clauses",
+          "startSec": 27,
+          "scale": 2.1,
+          "originX": 54,
+          "originY": 56,
+          "subtitle": "Summoned without negotiation under threat of renewed invasion, two German delegates signed 440 clauses that stripped Germany’s borders, treasury, and armed forces."
+        }
+      ]
+    },
+    "cie20c_l03_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "What clues in this packed Geneva hall tell you both how ambitious the League looked and what might stop it acting quickly?",
+      "matchSourceIds": [
+        "cie_20c_core_lesson_3_banner"
+      ],
+      "title": "Conference Hall Annex of the Palais Wilson, Geneva (1920)",
+      "eyebrow": "LESSON SCENE SETTER • GENEVA, SWITZERLAND, 1920",
+      "image": "/images/aqa_conflict_interwar/l05_banner_league_assembly_geneva_1920.jpg",
+      "audio": "/audio/source_tours/cie20c_l03_banner.mp3",
+      "credit": "Aerial View of the Newly Constructed Conference Hall Adjoining the Palais Wilson in Geneva (1920) • Bibliothèque nationale de France, EI-13 (738) / Wikimedia Commons (Public Domain)",
+      "durationSec": 35.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Headquarters on Lake Geneva",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 76,
+          "originY": 20,
+          "subtitle": "Geneva, 1920. From the air, look at the grand lakeside hotel upper right—renamed the Palais Wilson to house the new League of Nations Secretariat."
+        },
+        {
+          "id": "b2",
+          "label": "2. Nine Arched Windows",
+          "startSec": 11.7,
+          "scale": 2,
+          "originX": 34,
+          "originY": 58,
+          "subtitle": "Stretching left along the waterfront sits the newly built conference annex, lit by nine tall arched windows for forty-two founding member states."
+        },
+        {
+          "id": "b3",
+          "label": "3. Scaffolding on a Fragile Vision",
+          "startSec": 22.4,
+          "scale": 2.1,
+          "originX": 80,
+          "originY": 52,
+          "subtitle": "Spot the builders’ scaffolding still framing the side wing. Even as Geneva opened for business, the League lacked its own army and vital great powers."
+        }
+      ]
+    },
+    "cie20c_l03_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "cie_20c_core_l3_src_a"
+      ],
+      "matchImageSubstrings": [
+        "l05_src_b_gap_in_the_bridge_1919.jpg"
+      ],
+      "title": "Leonard Raven-Hill, “The Gap in the Bridge” (Punch, 10 December 1919)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • LONDON, 10 DECEMBER 1919",
+      "image": "/images/aqa_conflict_interwar/l05_src_b_gap_in_the_bridge_1919.jpg",
+      "audio": "/audio/source_tours/cie20c_l03_src_a.mp3",
+      "credit": "Leonard Raven-Hill, 'The Gap in the Bridge', Punch Magazine, London (10 December 1919) • Wikimedia Commons (Public Domain)",
+      "durationSec": 33.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The American Blueprint",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 17,
+          "originY": 17,
+          "subtitle": "Read the wooden noticeboard on the left: This League of Nations Bridge was designed by the President of the U.S.A., complete with a finished blueprint."
+        },
+        {
+          "id": "b2",
+          "label": "2. An Arch Without Its Centre",
+          "startSec": 11.3,
+          "scale": 2,
+          "originX": 46,
+          "originY": 46,
+          "subtitle": "Yet across the chasm, stone blocks marked Belgium, France, England, and Italy hang precariously around a gaping hole where the central arch stone belongs."
+        },
+        {
+          "id": "b3",
+          "label": "3. Resting on the USA Keystone",
+          "startSec": 22.1,
+          "scale": 2.1,
+          "originX": 82,
+          "originY": 28,
+          "subtitle": "On the right bank, Uncle Sam puffs a cigar against the missing USA keystone. Without Senate ratification, the League lost its richest superpower."
+        }
+      ]
+    },
+    "cie20c_l04_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "watchQuestion": "How does the staging of these advancing troops suggest the League’s first major crisis could test more than paper promises?",
+      "matchSourceIds": [
+        "cie_20c_core_lesson_4_banner"
+      ],
+      "title": "Japanese Kwantung Army Cavalry Entering Mukden (Shenyang, September 1931)",
+      "eyebrow": "LESSON SCENE SETTER • MUKDEN, MANCHURIA, SEPTEMBER 1931",
+      "image": "/images/aqa_conflict_interwar/l08_banner_japanese_troops_mukden_1931.jpg",
+      "audio": "/audio/source_tours/cie20c_l04_banner.mp3",
+      "credit": "Japanese Kwantung Army Cavalry Entering Shenyang (Mukden) Following the Mukden Incident (September 1931) • Wikimedia Commons (Public Domain)",
+      "durationSec": 39.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Kwantung Cavalry Ride In",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 64,
+          "originY": 66,
+          "subtitle": "September 1931, inside the Manchurian city of Mukden. Mounted Japanese Kwantung Army troopers ride forward in steel helmets with bayoneted rifles slung across their backs."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Staged Railway Pretext",
+          "startSec": 14.2,
+          "scale": 2.1,
+          "originX": 14,
+          "originY": 26,
+          "subtitle": "Ahead rises Mukden’s traditional Chinese gatehouse, seized hours after Japanese officers staged a minor explosion on their own South Manchurian Railway track."
+        },
+        {
+          "id": "b3",
+          "label": "3. Testing Collective Security",
+          "startSec": 26.6,
+          "scale": 2,
+          "originX": 74,
+          "originY": 42,
+          "subtitle": "Past shuttered wooden shopfronts, Japan occupied an entire Chinese province—handing the League of Nations its first test against a permanent Council power."
+        }
+      ]
+    },
+    "cie20c_l04_src_b": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "cie_20c_core_l4_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l08_src_b_haile_selassie_geneva_1936.jpg"
+      ],
+      "title": "Emperor Haile Selassie I Addressing the League of Nations Assembly (30 June 1936)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • GENEVA, 30 JUNE 1936",
+      "image": "/images/aqa_conflict_interwar/l08_src_b_haile_selassie_geneva_1936.jpg",
+      "audio": "/audio/source_tours/cie20c_l04_src_b.mp3",
+      "credit": "Emperor Haile Selassie I of Ethiopia Addressing the League of Nations Assembly in Geneva (30 June 1936) • League of Nations Archive / Wikimedia Commons (Public Domain)",
+      "durationSec": 39.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. An Exiled Emperor Speaks",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 41,
+          "originY": 40,
+          "subtitle": "30 June 1936, Geneva. Clad in a black royal cape, Ethiopian Emperor Haile Selassie stands alone before the League Assembly after Italian armies occupied his capital."
+        },
+        {
+          "id": "b2",
+          "label": "2. Microphones Against Jeers",
+          "startSec": 13.2,
+          "scale": 2.2,
+          "originX": 26,
+          "originY": 46,
+          "subtitle": "Under the angled desk lamp, radio microphones carried his Amharic appeal across the world—even after jeering Italian reporters tried to drown him out."
+        },
+        {
+          "id": "b3",
+          "label": "3. “It Will Be You Tomorrow”",
+          "startSec": 24.8,
+          "scale": 2.05,
+          "originX": 70,
+          "originY": 46,
+          "subtitle": "Beside him, League officials listen in silence. Having spared Mussolini an oil ban and left Suez open, Britain and France heard his warning: It will be you tomorrow."
+        }
+      ]
+    },
+    "cie20c_l05_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:35)",
+      "watchQuestion": "What does the scale and choreography of this 1936 rally suggest about the challenge facing European leaders who wanted peace?",
+      "matchSourceIds": [
+        "cie_20c_core_lesson_5_banner"
+      ],
+      "title": "Joseph Goebbels and Luftwaffe Commander Hermann Göring at Nuremberg (September 1937)",
+      "eyebrow": "LESSON SCENE SETTER • NUREMBERG RALLY, 1930s REARMAMENT",
+      "image": "/images/aqa_conflict_interwar/l09_banner_nuremberg_rearmament_1936.jpg",
+      "audio": "/audio/source_tours/cie20c_l05_banner.mp3",
+      "credit": "Presse-Photo, Joseph Goebbels and Hermann Göring in Conversation at the Nuremberg Party Rally (September 1937) • Narodowe Archiwum Cyfrowe, NAC 3/1/0/17/12275/34088 (Public Domain)",
+      "durationSec": 35.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Selling Treaty Defiance",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 28,
+          "originY": 38,
+          "subtitle": "At a sunlit Nuremberg rally, Nazi Propaganda Minister Joseph Goebbels gestures intently on the left—masterminding the slogans that sold treaty-breaking as national pride."
+        },
+        {
+          "id": "b2",
+          "label": "2. Chief of a Forbidden Air Force",
+          "startSec": 11.5,
+          "scale": 2,
+          "originX": 66,
+          "originY": 30,
+          "subtitle": "Listening on the right is Hermann Göring, former First World War fighter ace, dressed openly as Commander-in-Chief of Germany’s new air force."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Silver Luftwaffe Badge",
+          "startSec": 22.5,
+          "scale": 2.25,
+          "originX": 79,
+          "originY": 60,
+          "subtitle": "Spot the winged Luftwaffe pilot badge below his Iron Cross. Versailles banned every German warplane, yet by 1935 Hitler paraded conscription and bombers unchallenged."
+        }
+      ]
+    },
+    "cie20c_l05_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "cie_20c_core_l5_src_a"
+      ],
+      "matchImageSubstrings": [
+        "l09_src_c_rearmament_rhineland_cartoon.jpg"
+      ],
+      "title": "Adolf Hitler Receiving Papal Nuncio Cesare Orsenigo and Foreign Envoys in Berlin (January 1935)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • BERLIN, 1 JANUARY 1935",
+      "image": "/images/aqa_conflict_interwar/l09_src_c_rearmament_rhineland_cartoon.jpg",
+      "audio": "/audio/source_tours/cie20c_l05_src_a.mp3",
+      "credit": "Adolf Hitler Greeting Papal Nuncio Cesare Orsenigo at the New Year Diplomatic Reception in Berlin (1 January 1935) • Wikimedia Commons (Public Domain)",
+      "durationSec": 41.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Tailcoat Instead of Brown Shirt",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 67,
+          "originY": 44,
+          "subtitle": "Berlin, January 1935. Notice what Adolf Hitler wears on the right: not a brown stormtrooper tunic, but a civilian evening tailcoat with hands clasped politely."
+        },
+        {
+          "id": "b2",
+          "label": "2. Reassuring Foreign Diplomats",
+          "startSec": 14,
+          "scale": 2.05,
+          "originX": 37,
+          "originY": 42,
+          "subtitle": "Facing him in silk cape and skullcap stands Papal Nuncio Cesare Orsenigo, clutching a rolled diplomatic address at Berlin’s New Year reception."
+        },
+        {
+          "id": "b3",
+          "label": "3. Peace Speeches, Secret Arms",
+          "startSec": 26.4,
+          "scale": 2.05,
+          "originX": 15,
+          "originY": 48,
+          "subtitle": "Behind him wait foreign envoys in gold-braided coats. By preaching peaceful equality abroad while rearming in secret, Hitler lulled Britain and France until Rhineland remilitarisation."
+        }
+      ]
+    },
+    "cie20c_l05_src_c": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "cie_20c_core_l5_src_c"
+      ],
+      "matchImageSubstrings": [
+        "l10_src_c_anschluss_ballot_1938.jpg"
+      ],
+      "title": "Official Rigged Ballot Paper (Stimmzettel) for the Anschluss Plebiscite (10 April 1938)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • AUSTRIA & GERMANY, 10 APRIL 1938",
+      "image": "/images/aqa_conflict_interwar/l10_src_c_anschluss_ballot_1938.jpg",
+      "audio": "/audio/source_tours/cie20c_l05_src_c.mp3",
+      "credit": "Official Stimmzettel (Ballot Paper) for the 10 April 1938 Plebiscite on the Reunification of Austria with the German Reich • Wikimedia Commons (Public Domain)",
+      "durationSec": 38.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Voting After the Invasion",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 40,
+          "subtitle": "Examine the wording on this 10 April 1938 plebiscite slip: it asks voters to approve Austria’s union with Germany, already seized on 13 March, under Adolf Hitler."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Giant Central “Ja”",
+          "startSec": 14.6,
+          "scale": 2.15,
+          "originX": 51,
+          "originY": 76,
+          "subtitle": "Dead centre sits a giant target circle beneath a bold Ja—guiding every pencil straight toward approval inside booths watched by stormtroopers."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Shrunken Corner “Nein”",
+          "startSec": 25.9,
+          "scale": 2.35,
+          "originX": 80,
+          "originY": 80,
+          "subtitle": "Shoved into the right corner shrinks a tiny Nein circle. Unsurprisingly, Nazi officials announced a 99.7 per cent Yes vote across Austria."
+        }
+      ]
+    },
+    "cie20c_l06_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "watchQuestion": "Look at the faces and seating around this Munich table: who is shaping the future of Europe here, and who is missing?",
+      "matchSourceIds": [
+        "cie_20c_core_lesson_6_banner"
+      ],
+      "title": "Chamberlain, Daladier, Hitler, Mussolini, and Ciano at the Munich Conference (29 September 1938)",
+      "eyebrow": "LESSON SCENE SETTER • MUNICH, 29 SEPTEMBER 1938",
+      "image": "/images/aqa_conflict_interwar/l11_banner_munich_conference_1938.jpg",
+      "audio": "/audio/source_tours/cie20c_l06_banner.mp3",
+      "credit": "Neville Chamberlain, Édouard Daladier, Adolf Hitler, Benito Mussolini, and Galeazzo Ciano at the Munich Conference (29 September 1938) • Bundesarchiv, Bild 183-R69173 (CC BY-SA 3.0 DE)",
+      "durationSec": 36.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Britain and France Yield",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 21,
+          "originY": 42,
+          "subtitle": "Munich, 29 September 1938. On the left, British Prime Minister Neville Chamberlain clutches folded notes beside grim-faced French Premier Édouard Daladier."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mussolini’s Staged Mediation",
+          "startSec": 11.8,
+          "scale": 2,
+          "originX": 60,
+          "originY": 40,
+          "subtitle": "Beside the fireplace stand Adolf Hitler and Benito Mussolini, who posed as a neutral mediator while presenting terms drafted in Berlin."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Nations Shut Outside",
+          "startSec": 23.7,
+          "scale": 2.05,
+          "originX": 78,
+          "originY": 42,
+          "subtitle": "Notice who is missing from the lineup: neither Czechoslovakia, losing its fortified Sudetenland border, nor Joseph Stalin’s Soviet Union was invited inside."
+        }
+      ]
+    },
+    "cie20c_l06_src_b": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "cie_20c_core_l6_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l12_src_a_berryman_honeymoon_1939.jpg"
+      ],
+      "title": "Clifford K. Berryman, “Wonder How Long the Honeymoon Will Last?” (9 October 1939)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WASHINGTON, D.C., OCTOBER 1939",
+      "image": "/images/aqa_conflict_interwar/l12_src_a_berryman_honeymoon_1939.jpg",
+      "audio": "/audio/source_tours/cie20c_l06_src_b.mp3",
+      "credit": "Clifford K. Berryman, 'Wonder How Long the Honeymoon Will Last?', The Washington Evening Star (9 October 1939) • U.S. National Archives / Wikimedia Commons (Public Domain)",
+      "durationSec": 32.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Cynical Dictators’ Wedding",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 48,
+          "originY": 24,
+          "subtitle": "Drawn by Clifford Berryman in October 1939, Adolf Hitler plays the smiling bridegroom opposite a moustached Joseph Stalin draped in a white bridal veil."
+        },
+        {
+          "id": "b2",
+          "label": "2. Swastika and Sickle Cake",
+          "startSec": 10.9,
+          "scale": 2.25,
+          "originX": 19,
+          "originY": 66,
+          "subtitle": "Look bottom left at their tiered wedding cake, iced with rows of Nazi swastikas above Soviet hammers and sickles after both regimes invaded Poland."
+        },
+        {
+          "id": "b3",
+          "label": "3. Twenty-Two Months to Invasion",
+          "startSec": 21.7,
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 94,
+          "subtitle": "Read Berryman’s prophetic question below: Wonder how long the honeymoon will last? Twenty-two months later, Hitler tore up the pact and invaded Russia."
+        }
+      ]
+    },
+    "cie20c_l06_src_c": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "cie_20c_core_l6_src_c"
+      ],
+      "matchImageSubstrings": [
+        "l11_src_c_appeasement_cartoon_berryman_1938.jpg"
+      ],
+      "title": "Neville Chamberlain and Adolf Hitler Across the Tea Table During the Sudeten Crisis (September 1938)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • SUDETEN CRISIS TALKS, SEPTEMBER 1938",
+      "image": "/images/aqa_conflict_interwar/l11_src_c_appeasement_cartoon_berryman_1938.jpg",
+      "audio": "/audio/source_tours/cie20c_l06_src_c.mp3",
+      "credit": "Neville Chamberlain in Direct Talks with Adolf Hitler During the Sudetenland Crisis (September 1938) • Bundesarchiv, Bild 146-1972-001-03 (CC BY-SA 3.0 DE)",
+      "durationSec": 37.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Personal Shuttle Diplomacy",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 41,
+          "originY": 32,
+          "subtitle": "September 1938, inside Hitler’s German talks. Sixty-nine-year-old Neville Chamberlain rests his chin on his hand after boarding an aeroplane for face-to-face crisis diplomacy."
+        },
+        {
+          "id": "b2",
+          "label": "2. Raising Demands Across the Table",
+          "startSec": 11.8,
+          "scale": 2.15,
+          "originX": 81,
+          "originY": 32,
+          "subtitle": "Across the flower-decked table sits Adolf Hitler in a swastika armband, staring fixedly across the room as he escalates his demands for Czech territory."
+        },
+        {
+          "id": "b3",
+          "label": "3. Buying Time or Feeding Ambition?",
+          "startSec": 24.1,
+          "scale": 2,
+          "originX": 24,
+          "originY": 56,
+          "subtitle": "Past the teacups on the left, German officials lean in. Did Appeasement buy Britain vital rearmament time, or convince Hitler the democracies would never fight?"
+        }
+      ]
+    },
+    "cie20c_l07_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "watchQuestion": "As wartime allies pose side by side at Yalta, what small tensions hint at how quickly victory could harden into rivalry?",
+      "matchSourceIds": [
+        "cie_20c_core_lesson_7_banner"
+      ],
+      "title": "The Big Three Around the Yalta Table (February 1945)",
+      "eyebrow": "LESSON SCENE SETTER • YALTA, FEBRUARY 1945",
+      "image": "/images/aqa_cold_war/l01_banner_yalta_conference_1945.jpg",
+      "audio": "/audio/source_tours/cie20c_l07_banner.mp3",
+      "credit": "U.S. Army Signal Corps, Livadia Palace Conference Table, Yalta (February 1945) • NARA NAID 197001 (Public Domain)",
+      "durationSec": 38.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stalin & His Generals",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 28,
+          "originY": 30,
+          "subtitle": "Livadia Palace, February 1945. Look across the round conference table at Joseph Stalin, dressed in his marshal’s tunic with Soviet generals flanking him inside liberated Crimea."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Failing US President",
+          "startSec": 13.4,
+          "scale": 2.05,
+          "originX": 78,
+          "originY": 36,
+          "subtitle": "Directly opposite sits Franklin Roosevelt, visibly frail just weeks before his death. On the far left foreground, Winston Churchill reaches for his cigar."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fragile Unity",
+          "startSec": 25.3,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Together they needed one last push to defeat Adolf Hitler. Yet once Nazi Germany surrendered, what could possibly keep these rival superpowers bound together?"
+        }
+      ]
+    },
+    "cie20c_l07_src_e": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "cie_20c_core_l7_src_e"
+      ],
+      "matchImageSubstrings": [
+        "l01_s2_potsdam_truman_stalin_1945.jpg"
+      ],
+      "title": "Truman, Byrnes, Stalin & Molotov on the Potsdam Steps",
+      "eyebrow": "GUIDED SOURCE TOUR • POTSDAM, JULY 1945",
+      "image": "/images/aqa_cold_war/l01_s2_potsdam_truman_stalin_1945.jpg",
+      "audio": "/audio/source_tours/cie20c_l07_src_e.mp3",
+      "credit": "U.S. Army Signal Corps, Cecilienhof Palace Terrace, Potsdam (July 1945) • NARA NAID 198980 (Public Domain)",
+      "durationSec": 41.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Courteous Smiles",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 51,
+          "originY": 55,
+          "subtitle": "Cecilienhof Palace, July 1945. On these white garden stairs, Truman and Stalin lean close in polite conversation for military photographers."
+        },
+        {
+          "id": "b2",
+          "label": "2. Watching Diplomats",
+          "startSec": 11.6,
+          "scale": 1.95,
+          "originX": 35,
+          "originY": 55,
+          "subtitle": "Behind Truman stands Secretary of State James Byrnes; beside Stalin waits Soviet Foreign Minister Vyacheslav Molotov. Only days before, Truman told Stalin America possessed an unusually destructive weapon."
+        },
+        {
+          "id": "b3",
+          "label": "3. Hidden Knowledge",
+          "startSec": 27.9,
+          "scale": 1.85,
+          "originX": 68,
+          "originY": 55,
+          "subtitle": "Stalin nodded calmly without asking what it was—already briefed by Soviet spies inside the atomic project while planning his own nuclear race."
+        }
+      ]
+    },
+    "cie20c_l08_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "watchQuestion": "What do the crowds gathered below this landing aircraft reveal about the stakes of the 1948 blockade for ordinary Berliners?",
+      "matchSourceIds": [
+        "cie_20c_core_lesson_8_banner"
+      ],
+      "title": "Berlin Children Watching a US C-54 Skymaster Land at Tempelhof (1948)",
+      "eyebrow": "LESSON SCENE SETTER • WEST BERLIN, 1948",
+      "image": "/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg",
+      "audio": "/audio/source_tours/cie20c_l08_banner.mp3",
+      "credit": "Berlin Children Watching a US Air Force C-54 Fly Into Tempelhof Airport (1948) • USAF / NARA (Public Domain)",
+      "durationSec": 40.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Standing on Rubble",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 72,
+          "subtitle": "West Berlin, 1948. Perched atop pale wartime rubble near Tempelhof Airport, barefoot and short-trousered children crane their necks skyward."
+        },
+        {
+          "id": "b2",
+          "label": "2. Lifelines Overhead",
+          "startSec": 11.6,
+          "scale": 2,
+          "originX": 52,
+          "originY": 32,
+          "subtitle": "Just overhead roars a four-engined American C-54 cargo aircraft lowering its wheels, carrying coal, flour, and milk into a city starved by Joseph Stalin’s blockade."
+        },
+        {
+          "id": "b3",
+          "label": "3. Airlift Versus Tanks",
+          "startSec": 26.9,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Instead of shooting down Soviet roadblocks, Western pilots flew through every hour of winter—splitting Germany and forging NATO before Berlin reopened."
+        }
+      ]
+    },
+    "cie20c_l08_src_b": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "cie_20c_core_l8_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l03_s1_berryman_greek_aid_cartoon_1947.jpg"
+      ],
+      "title": "Clifford Berryman Cartoon on the Truman Doctrine Bill (24 April 1947)",
+      "eyebrow": "GUIDED CARTOON TOUR • WASHINGTON, APRIL 1947",
+      "image": "/images/aqa_cold_war/l03_s1_berryman_greek_aid_cartoon_1947.jpg",
+      "audio": "/audio/source_tours/cie20c_l08_src_b.mp3",
+      "credit": "Clifford K. Berryman, Washington Evening Star (24 April 1947) • U.S. National Archives (Public Domain)",
+      "durationSec": 37.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bipartisan Backing",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 30,
+          "originY": 52,
+          "subtitle": "April 1947. Republican Senator Arthur Vandenberg and Democratic President Truman grip a bulging sack stamped four hundred million for Greece and Turkey, approved by the US Senate."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mocking the Critics",
+          "startSec": 14.5,
+          "scale": 1.95,
+          "originX": 74,
+          "originY": 40,
+          "subtitle": "From the doorway bursts former Vice-President Henry Wallace, hat in hand, begging the pair to spare seventeen billion dollars for his Russian friends."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cold War Consensus",
+          "startSec": 26.9,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Berryman ridicules soft US critics while showing how Republican and Democratic leaders united behind active containment in Europe."
+        }
+      ]
+    },
+    "cie20c_l08_src_e": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "cie_20c_core_l8_src_e"
+      ],
+      "matchImageSubstrings": [
+        "l04_s2_candy_bomber_1948.jpg"
+      ],
+      "title": "Lieutenant Gail Halvorsen, “The Candy Bomber” (1948)",
+      "eyebrow": "GUIDED SOURCE TOUR • RHEIN-MAIN BASE, 1948",
+      "image": "/images/aqa_cold_war/l04_s2_candy_bomber_1948.jpg",
+      "audio": "/audio/source_tours/cie20c_l08_src_e.mp3",
+      "credit": "Lt. Gail Halvorsen Tying Sweets to Miniature Parachutes (1948) • U.S. Air Force / Truman Library (Public Domain)",
+      "durationSec": 37.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Handkerchief Parachutes",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 62,
+          "originY": 68,
+          "subtitle": "Look closely at the pile of white cloth on that metal barracks bed. US pilot Gail Halvorsen is tying string onto miniature handkerchief parachutes weighted with chocolate bars and chewing gum."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hanging Supplies",
+          "startSec": 14.9,
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 25,
+          "subtitle": "Above his head hang dozens more bundles donated by ordinary families across Germany and America after children met him along Tempelhof’s barbed-wire fence."
+        },
+        {
+          "id": "b3",
+          "label": "3. Winning Hearts",
+          "startSec": 25.9,
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 44,
+          "subtitle": "Beyond coal and flour, Operation Little Vittles turned former Second World War enemies into loyal Western friends—humiliating Soviet siege propaganda across the world."
+        }
+      ]
+    },
+    "cie20c_l09_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "watchQuestion": "Look at the urgency around this Cabinet table in October 1962: how close do these advisers seem to pushing a crisis into war?",
+      "matchSourceIds": [
+        "cie_20c_core_lesson_9_banner"
+      ],
+      "title": "President Kennedy and ExComm Inside the Cabinet Room (October 1962)",
+      "eyebrow": "LESSON SCENE SETTER • WHITE HOUSE, OCTOBER 1962",
+      "image": "/images/aqa_cold_war/l10_banner_excomm_1962.jpg",
+      "audio": "/audio/source_tours/cie20c_l09_banner.mp3",
+      "credit": "White House Cabinet Room ExComm Crisis Meeting (29 October 1962) • JFK Library (Public Domain)",
+      "durationSec": 38,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Thirteen Tense Days",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 48,
+          "subtitle": "White House Cabinet Room, October 1962. Around this mahogany table beneath tall arched curtains, President Kennedy leans over yellow legal pads with his secret ExComm crisis team."
+        },
+        {
+          "id": "b2",
+          "label": "2. Invisible Pressure",
+          "startSec": 13.8,
+          "scale": 1.95,
+          "originX": 82,
+          "originY": 55,
+          "subtitle": "On the right, an exhausted adviser rubs his brow while Robert Kennedy listens from the far left beneath George Washington’s portrait."
+        },
+        {
+          "id": "b3",
+          "label": "3. Brink of Annihilation",
+          "startSec": 24.5,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Soviet nuclear missiles sat ninety miles from Florida, and generals urged immediate air strikes. How did two superpowers stare into atomic war and pull back?"
+        }
+      ]
+    },
+    "cie20c_l10_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:31)",
+      "watchQuestion": "What details in these shattered streets show why American firepower struggled to translate quickly into political victory in Vietnam?",
+      "matchSourceIds": [
+        "cie_20c_core_lesson_10_banner"
+      ],
+      "title": "KT 2.4: The Tet Offensive & the My Lai Massacre: Turning Points of 1968",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.4 (1968–1969)",
+      "image": "/images/aqa_conflict_asia/l08_banner_tet_hue_marines_1968.jpg",
+      "audio": "/audio/source_tours/cie20c_l10_banner.mp3",
+      "credit": "US Marines Advancing Through Ruined Hue During the Tet Offensive (February 1968) • Wikimedia Commons / Archival Repository",
+      "durationSec": 31,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Surprise Attacks Across South Vietnam",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Step into the opening scene of the 1968 Tet Offensive. US hopes vanished before dawn on 31 January 1968."
+        },
+        {
+          "id": "b2",
+          "label": "2. Walter Cronkite and Johnson Steps Down",
+          "startSec": 10.5,
+          "scale": 1.85,
+          "originX": 62,
+          "originY": 56,
+          "subtitle": "Visiting ruined Hue, trusted CBS TV anchor Walter Cronkite broadcast on 27 February 1968 that the war was “mired in stalemate”."
+        },
+        {
+          "id": "b3",
+          "label": "3. Key Enquiry: Hugh Thompson’s Rescue and 1969 Exposure",
+          "startSec": 22,
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Why did the 1968 Tet Offensive and My Lai Massacre shatter US belief in victory?"
+        }
+      ]
+    },
+    "cie20c_l11_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:37)",
+      "watchQuestion": "What does the mix of soldiers, flags, and crowds in Budapest tell you about the limits of Soviet control in 1956?",
+      "matchSourceIds": [
+        "cie_20c_core_lesson_11_banner"
+      ],
+      "title": "Demonstrators Gathering in Kossuth Square, Budapest (October 1956)",
+      "eyebrow": "ARCHIVAL CONTEXT • BUDAPEST, OCTOBER 1956",
+      "image": "/images/aqa_cold_war/l08_banner_budapest_kossuth_1956.jpg",
+      "audio": "/audio/source_tours/cie20c_l11_banner.mp3",
+      "credit": "Berkó Pál, Kossuth Lajos tér Crowds in Budapest (October 1956) • Fortepan ID 79426 (CC BY-SA 3.0)",
+      "durationSec": 37.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Red-White-Green Flags",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 70,
+          "originY": 62,
+          "subtitle": "Budapest, late October 1956. Wrapped in long autumn coats, ordinary citizens gather before Kossuth Square holding torn Hungarian tricolours stripped of Soviet emblems."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hopes of Reform",
+          "startSec": 12.2,
+          "scale": 1.95,
+          "originX": 30,
+          "originY": 56,
+          "subtitle": "Across the wide square stand workers and students encouraged by Nikita Khrushchev’s Secret Speech condemning Stalin’s terror."
+        },
+        {
+          "id": "b3",
+          "label": "3. Days Before Tanks",
+          "startSec": 21.2,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "For five hopeful days it felt like Hungary had won its freedom. What forced Moscow to send four thousand tanks back into these streets on the fourth of November?"
+        }
+      ]
+    },
+    "cie20c_l11_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:38)",
+      "matchSourceIds": [
+        "cie_20c_core_l11_src_a"
+      ],
+      "matchImageSubstrings": [
+        "l08_s2_hungarian_holed_flag_1956.jpg"
+      ],
+      "title": "Hungarian Flag With Communist Emblem Cut Out (Budapest, October 1956)",
+      "eyebrow": "ARCHIVAL CONTEXT • BUDAPEST STREETS, 1956",
+      "image": "/images/aqa_cold_war/l08_s2_hungarian_holed_flag_1956.jpg",
+      "audio": "/audio/source_tours/cie20c_l11_src_a.mp3",
+      "credit": "Pesti Srác2, Budapest Street Flag With Emblem Cut Out (October 1956) • Fortepan ID 23577 (CC BY-SA 3.0)",
+      "durationSec": 37.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Empty White Circle",
+          "startSec": 0,
+          "scale": 2.15,
+          "originX": 38,
+          "originY": 36,
+          "subtitle": "Look up above those Budapest iron balconies at the gaping round hole punched straight through the centre of the Hungarian tricolour flag."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cutting Out Stalinism",
+          "startSec": 11.6,
+          "scale": 1.95,
+          "originX": 42,
+          "originY": 54,
+          "subtitle": "Protesters took scissors to the Soviet-style red star and wheat-sheaf emblem forced onto their banner, turning the holed flag into an unmistakable symbol of national revolt."
+        },
+        {
+          "id": "b3",
+          "label": "3. Street Witness",
+          "startSec": 25.3,
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 82,
+          "subtitle": "Below on the damp cobblestones, citizens pause beside a small pre-war saloon car—ten days before Soviet tanks returned to crush the uprising."
+        }
+      ]
+    },
+    "cie20c_l11_src_b": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "cie_20c_core_l11_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l09_s1_conrad_schumann_1961.jpg"
+      ],
+      "title": "East German Workers’ Militia Sealing Brandenburg Gate (13 August 1961)",
+      "eyebrow": "GUIDED SOURCE TOUR • BRANDENBURG GATE, 1961",
+      "image": "/images/aqa_cold_war/l09_s1_conrad_schumann_1961.jpg",
+      "audio": "/audio/source_tours/cie20c_l11_src_b.mp3",
+      "credit": "Peter Heinz Junge, Armed Kampfgruppen Militia at Brandenburg Gate (August 1961) • Bundesarchiv (CC BY-SA 3.0 DE)",
+      "durationSec": 37.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Factory Militiamen",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 60,
+          "originY": 52,
+          "subtitle": "Thirteen August 1961. Standing shoulder to shoulder right across Berlin’s tramlines are armed factory workers in grey Kampfgruppen uniforms cradling drum-magazine submachine guns."
+        },
+        {
+          "id": "b2",
+          "label": "2. Water Cannons Behind",
+          "startSec": 11.6,
+          "scale": 2,
+          "originX": 70,
+          "originY": 34,
+          "subtitle": "Just behind them beside the pillars of the Brandenburg Gate sit heavy armoured water-cannon trucks, ready to disperse crowds on either side of the divide."
+        },
+        {
+          "id": "b3",
+          "label": "3. Closing the Loophole",
+          "startSec": 24.3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Rather than risk Allied retaliation with Soviet tanks, East German authorities sent German workers themselves to lock down the city’s last open escape route."
+        }
+      ]
+    },
+    "cie20c_l11_src_c": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "ctaLabel": "Archival Context (0:37)",
+      "matchSourceIds": [
+        "cie_20c_core_l11_src_c"
+      ],
+      "matchImageSubstrings": [
+        "l11_s3_prague_street_protest_1968.jpg"
+      ],
+      "title": "Unarmed Czech Citizens Carrying Their Flag Past a Burning Tank (August 1968)",
+      "eyebrow": "ARCHIVAL CONTEXT • PRAGUE STREETS, 21 AUGUST 1968",
+      "image": "/images/aqa_cold_war/l11_s3_prague_street_protest_1968.jpg",
+      "audio": "/audio/source_tours/cie20c_l11_src_c.mp3",
+      "credit": "Prague Protesters Carrying National Flag Past Burning Soviet Military Vehicle (August 1968) • NARA / CIA Release (Public Domain)",
+      "durationSec": 37.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Unarmed Defiance",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 26,
+          "originY": 52,
+          "subtitle": "Twenty-first of August 1968. Two unarmed young citizens march deliberately up central tram tracks holding high the blue-triangle flag of Czechoslovakia."
+        },
+        {
+          "id": "b2",
+          "label": "2. Smoke and Flames",
+          "startSec": 11.7,
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 54,
+          "subtitle": "Inches to their left, flames lick across the steel deck of an immobilised Warsaw Pact tank wrapped in choking grey smoke."
+        },
+        {
+          "id": "b3",
+          "label": "3. Moral Shock",
+          "startSec": 23.4,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Ordered by Dubček not to shoot, citizens resisted with graffiti, altered road signs, and street courage—forever dividing world communism even as Soviet force prevailed."
+        }
+      ]
+    },
+    "cie20c_l12_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:44)",
+      "watchQuestion": "Looking at these crowds atop the Brandenburg Gate wall, what shifted between 1961 and 1989 to make this scene possible?",
+      "matchSourceIds": [
+        "cie_20c_core_lesson_12_banner"
+      ],
+      "title": "Mobile Crane Lifting Out a Slab of the Berlin Wall Before the Brandenburg Gate (December 1989)",
+      "eyebrow": "LESSON SCENE SETTER • BRANDENBURG GATE, DECEMBER 1989",
+      "image": "/images/gcse_cold_war/kt3/cw_l12_banner_brandenburg_gate_wall_1989.jpg",
+      "audio": "/audio/source_tours/cie20c_l12_banner.mp3",
+      "credit": "SSgt. F. Lee Corkran / United States Air Force, Crane Removing Section of Berlin Wall at Brandenburg Gate (21 December 1989) • US National Archives DF-ST-90-07307 (Public Domain)",
+      "durationSec": 43.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Lifting Out the Concrete",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 34,
+          "originY": 46,
+          "subtitle": "Brandenburg Gate, night of 21 December 1989. Under bright floodlights, a heavy crane hoists a solid concrete slab clean out of the Berlin Wall."
+        },
+        {
+          "id": "b2",
+          "label": "2. Prophetic Graffiti Fulfilled",
+          "startSec": 14.6,
+          "scale": 2.15,
+          "originX": 19,
+          "originY": 62,
+          "subtitle": "Look at the red spray-painted German words on the left: Irgendwann fällt jede Mauer, meaning someday every wall falls, fulfilled after twenty-eight years."
+        },
+        {
+          "id": "b3",
+          "label": "3. Guards Who Never Fired",
+          "startSec": 28.6,
+          "scale": 2.1,
+          "originX": 47,
+          "originY": 74,
+          "subtitle": "Below the gap, East German border guards watch quietly with holstered weapons. Once Gorbachev abandoned the Brezhnev Doctrine, Communist regimes across Europe crumbled peacefully."
+        }
+      ]
+    },
+    "cie20c_l12_src_d": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "cie_20c_core_l12_src_d"
+      ],
+      "matchImageSubstrings": [
+        "reagan_brandenburg_gate_1987.jpg"
+      ],
+      "title": "President Ronald Reagan Speaking Before the Brandenburg Gate, West Berlin (12 June 1987)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WEST BERLIN, 12 JUNE 1987",
+      "image": "/images/gcse_cold_war/reagan_brandenburg_gate_1987.jpg",
+      "audio": "/audio/source_tours/cie20c_l12_src_d.mp3",
+      "credit": "White House Photographic Office, Ronald Reagan’s Berlin Wall Speech at the Brandenburg Gate (12 June 1987) • Ronald Reagan Library / NARA (Public Domain)",
+      "durationSec": 41.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bulletproof Glass Before the Wall",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 56,
+          "subtitle": "West Berlin, 12 June 1987. Look behind President Reagan’s podium: two giant panes of bulletproof glass shield the platform from East German territory yards away."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tear Down This Wall",
+          "startSec": 13.3,
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 34,
+          "subtitle": "Directly behind the glass rises the sealed Brandenburg Gate topped by an East German flag, as Reagan challenged Mikhail Gorbachev to tear down the Berlin Wall."
+        },
+        {
+          "id": "b3",
+          "label": "3. Six Months Before Disarmament",
+          "startSec": 27.1,
+          "scale": 2.1,
+          "originX": 68,
+          "originY": 68,
+          "subtitle": "Seated to Reagan’s left listens West German Chancellor Helmut Kohl. Despite public confrontation, Reagan and Gorbachev signed the landmark INF nuclear treaty just six months later."
+        }
+      ]
+    },
+    "cie20c_l01_src_d": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "cie_20c_core_l1_src_d"
+      ],
+      "matchImageSubstrings": [
+        "l02_b2_orpen_versailles_1919.jpg"
+      ],
+      "title": "Sir William Orpen, “The Signing of Peace in the Hall of Mirrors” (1919)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • VERSAILLES, JUNE 1919",
+      "image": "/images/aqa_conflict_interwar/l02_b2_orpen_versailles_1919.jpg",
+      "audio": "/audio/source_tours/cie20c_l01_src_d.mp3",
+      "credit": "Sir William Orpen, The Signing of Peace in the Hall of Mirrors, Versailles, 28th June 1919 • Imperial War Museum / Wikimedia Commons (Public Domain)",
+      "durationSec": 38.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Towering Mirrors Above",
+          "startSec": 0,
+          "scale": 1.75,
+          "originX": 50,
+          "originY": 22,
+          "subtitle": "Sir William Orpen spent most of the canvas on towering gold-trimmed arches and tall green mirrors, even keeping the old royal motto visible right across the top."
+        },
+        {
+          "id": "b2",
+          "label": "2. Leaders Dwarfed Below",
+          "startSec": 13.2,
+          "scale": 2,
+          "originX": 48,
+          "originY": 82,
+          "subtitle": "Far down at the base sit Wilson holding papers, Clemenceau with his white moustache, and Lloyd George beside him—dwarfed by the grand room where peace was imposed."
+        },
+        {
+          "id": "b3",
+          "label": "3. Leaning to Sign",
+          "startSec": 26.3,
+          "scale": 2.1,
+          "originX": 55,
+          "originY": 86,
+          "subtitle": "Notice the German delegate leaning forward across the table from behind. Orpen painted the victors calmly seated while defeated Germany bent down to sign."
+        }
+      ]
+    },
+    "cie20c_l02_src_c": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "cie_20c_core_l2_src_c"
+      ],
+      "matchImageSubstrings": [
+        "l03_b4_hyperinflation_children_1923.jpg"
+      ],
+      "title": "German Children Stacking Hyperinflation Banknotes (1923)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • WEIMAR GERMANY, 1923",
+      "image": "/images/aqa_germany/l03_b4_hyperinflation_children_1923.jpg",
+      "audio": "/audio/source_tours/cie20c_l02_src_c.mp3",
+      "credit": "German children playing with stacks of worthless paper marks during the 1923 hyperinflation • Bundesarchiv (CC BY-SA 3.0 DE)",
+      "durationSec": 34.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Paper Like Toy Bricks",
+          "startSec": 0,
+          "scale": 1.8,
+          "originX": 56,
+          "originY": 36,
+          "subtitle": "Two older children carefully balance thick bundles of German marks into a tall pyramid against the courtyard wall, treating real currency like wooden building blocks."
+        },
+        {
+          "id": "b2",
+          "label": "2. Discarded on the Stones",
+          "startSec": 11,
+          "scale": 1.95,
+          "originX": 30,
+          "originY": 75,
+          "subtitle": "Down by the flagstones, a toddler and a small dog sit beside loose bundles spilled across the ground—more valuable as playthings than for buying bread."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ordinary Shock of 1923",
+          "startSec": 22.1,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Behind this calm family scene lay devastating panic for German savers. Printing money during the Ruhr strike had wiped out lifetimes of middle-class earnings in months."
+        }
+      ]
+    },
+    "cie20c_l09_src_c": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "matchSourceIds": [
+        "cie_20c_core_l9_src_c"
+      ],
+      "matchImageSubstrings": [
+        "l10_s3_adlai_stevenson_un_1962.jpg"
+      ],
+      "title": "Adlai Stevenson Presenting U-2 Evidence at the UN (25 October 1962)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • UNITED NATIONS, OCTOBER 1962",
+      "image": "/images/aqa_cold_war/l10_s3_adlai_stevenson_un_1962.jpg",
+      "audio": "/audio/source_tours/cie20c_l09_src_c.mp3",
+      "credit": "UN Security Council emergency session showing aerial photographs of Soviet missile sites in Cuba, 25 October 1962 • US National Archives (Public Domain)",
+      "durationSec": 37.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Photographic Proof on Display",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 48,
+          "originY": 34,
+          "subtitle": "Right beneath the tall draped curtain stands an easel bearing three oversized U-2 aerial photographs—declassified proof that Soviet missile launchers were rising in Cuba."
+        },
+        {
+          "id": "b2",
+          "label": "2. Packed Security Council",
+          "startSec": 11.4,
+          "scale": 1.85,
+          "originX": 72,
+          "originY": 58,
+          "subtitle": "Around the curved table sit nameplates for the United Kingdom, United States, and watching powers, while rows of tense diplomats pack tightly against the far wall."
+        },
+        {
+          "id": "b3",
+          "label": "3. Battle for Global Opinion",
+          "startSec": 23.8,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "By turning secret spy images into public courtroom evidence, Washington dared Moscow to deny the sites on live television—winning crucial diplomatic ground before private talks resolved the crisis."
+        }
+      ]
+    },
+    "cie20c_l10_src_b": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "matchSourceIds": [
+        "cie_20c_core_l10_src_b"
+      ],
+      "matchImageSubstrings": [
+        "l07_b2_ho_chi_minh_trail_bicycles.jpg"
+      ],
+      "title": "Overloaded Supply Bicycles on the Ho Chi Minh Trail",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • INDOCHINA SUPPLY LINE",
+      "image": "/images/aqa_conflict_asia/l07_b2_ho_chi_minh_trail_bicycles.jpg",
+      "audio": "/audio/source_tours/cie20c_l10_src_b.mp3",
+      "credit": "Vietnamese porters pushing heavily loaded cargo bicycles along the Ho Chi Minh Trail • Wikimedia Commons (Public Domain)",
+      "durationSec": 37.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bamboo Steering Poles",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 72,
+          "originY": 30,
+          "subtitle": "Look at the rider’s right hand gripping a long bamboo pole braced to the frame, letting him steer and push far heavier loads uphill without ever pedalling."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crates and Heavy Sacks",
+          "startSec": 12.6,
+          "scale": 2,
+          "originX": 46,
+          "originY": 64,
+          "subtitle": "Stencilled wooden crates marked handle with care flank bulging sacks lashed low beside the front wheel—carrying far more cargo than a soldier could hoist on foot."
+        },
+        {
+          "id": "b3",
+          "label": "3. Outlasting Air Power",
+          "startSec": 24.8,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Behind him stretches a steady line of identical bikes. Low-tech supply chains like this slipped silently beneath jungle canopy, frustrating millions of tonnes of American bombing."
+        }
+      ]
+    }
+  }
+}

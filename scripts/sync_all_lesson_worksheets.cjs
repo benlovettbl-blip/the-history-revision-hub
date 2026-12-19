@@ -79,6 +79,28 @@ function buildCanonicalUnitMap(unitId, lessons) {
     return map;
   }
 
+  if (unitId === 'cie_20c_core' || unitId === 'cie_germany' || unitId === 'cie_russia' || unitId === 'cie_usa' || unitId === 'cie_ww1') {
+    const labelMap = {
+      cie_20c_core: 'Cambridge 0470 20th Century Core Workbook (32p)',
+      cie_germany: 'Cambridge 0470 Germany 1918–45 Workbook (32p)',
+      cie_russia: 'Cambridge 0470 Russia 1905–41 Workbook (32p)',
+      cie_usa: 'Cambridge 0470 The USA 1919–41 Workbook (32p)',
+      cie_ww1: 'Cambridge 0470 The First World War 1914–18 Workbook (32p)',
+    };
+    lessons.forEach((l, idx) => {
+      const start = 2 + idx * 2;
+      map[l.id || `lesson_${idx + 1}`] = {
+        page: start,
+        endPage: start + 1,
+        spread: `pp. ${start}–${start + 1}`,
+        booklet: labelMap[unitId],
+        unitId,
+        lessonIndex: idx,
+      };
+    });
+    return map;
+  }
+
   if (unitId === 'aqa_germany') {
     lessons.forEach((l, idx) => {
       const start = 2 + idx * 2;

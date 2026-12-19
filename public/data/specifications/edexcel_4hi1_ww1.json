@@ -1,0 +1,28 @@
+{
+  "id": "edexcel_4hi1_ww1",
+  "code": "4HI1/02 Opt A1",
+  "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
+  "paper": "Paper 2 Section A: Historical Investigation — Option A1",
+  "paperType": "Edexcel IGCSE Historical Investigation",
+  "title": "Hub IGCSE History Topic Checklist (Aligned to Pearson Edexcel 4HI1)",
+  "subtitle": "Option A1: The origins and course of the First World War, 1905–18",
+  "shortTitle": "First World War, 1905–18 (4HI1)",
+  "syllabus_cycle": "2027–2029",
+  "non_endorsement_notice": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
+  "exam_structure": {
+    "paper_code": "4HI1/02 Sec A",
+    "paper_name": "Paper 2 Section A: Historical Investigation (30 marks)",
+    "total_marks": 30,
+    "duration_minutes": 45,
+    "weighting": "25% of total International GCSE | Zero SPaG marks",
+    "overview": "(a) 6m Describe two features (AO1), (b) 8m Cross-reference extent of support (AO3), (c) 16m Evaluate interpretation using sources and own knowledge (AO3 10m + AO4 6m)."
+  },
+  "stats": { "sectionsCount": 5, "topicsCount": 5, "pointsCount": 11 },
+  "sections": [
+    { "id": "kt-1", "keyTopicNumber": 1, "title": "1. The alliance system and international rivalry, 1905–14", "topics": [{ "number": 1, "title": "1.1 Alliances and rivalry", "points": ["Triple Alliance, Triple Entente, imperial rivalry, and Anglo-German naval race"] }] },
+    { "id": "kt-2", "keyTopicNumber": 2, "title": "2. The growth of tension in Europe, 1905–14", "topics": [{ "number": 1, "title": "2.1 Crises leading to war", "points": ["Moroccan crises, Bosnian crisis, Balkan Wars, and Sarajevo assassination"] }] },
+    { "id": "kt-3", "keyTopicNumber": 3, "title": "3. The Schlieffen Plan and outbreak of war", "topics": [{ "number": 1, "title": "3.1 Deadlock in 1914", "points": ["Schlieffen Plan, Belgian resistance, Battle of the Marne, and trench stalemate"] }] },
+    { "id": "kt-4", "keyTopicNumber": 4, "title": "4. The course of the war on land and sea", "topics": [{ "number": 1, "title": "4.1 Land battles and war at sea", "points": ["Trench life, weapons, Verdun, Somme, and Passchendaele", "Battle of Jutland, U-boat campaign, and convoy system"] }] },
+    { "id": "kt-5", "keyTopicNumber": 5, "title": "5. The defeat of Germany", "topics": [{ "number": 1, "title": "5.1 1917–18 turning points", "points": ["Home front, Russian withdrawal, US entry, Spring Offensive, Hundred Days, and Armistice"] }] }
+  ]
+}

@@ -111,6 +111,26 @@ const TEXTBOOK_MAP = {
     mode: 'textbook',
     files: ['AQA GCSE Modern World History Revision Guide 2nd Edition.pdf'],
   },
+  cie_20c_core: {
+    mode: 'proxy',
+    files: ['AQA GCSE Modern World History Revision Guide 2nd Edition.pdf'],
+  },
+  cie_germany: {
+    mode: 'proxy',
+    files: ['AQA GCSE Modern World History Revision Guide 2nd Edition.pdf'],
+  },
+  cie_russia: {
+    mode: 'proxy',
+    files: ['AQA GCSE Modern World History Revision Guide 2nd Edition.pdf'],
+  },
+  cie_usa: {
+    mode: 'proxy',
+    files: ['AQA GCSE Modern World History Revision Guide 2nd Edition.pdf'],
+  },
+  cie_ww1: {
+    mode: 'proxy',
+    files: ['AQA GCSE Modern World History Revision Guide 2nd Edition.pdf'],
+  },
   aqa_health_people: {
     mode: 'proxy',
     files: ['Edexcel 9-1 GCSE - Medicne through time - 1250-present.pdf'],

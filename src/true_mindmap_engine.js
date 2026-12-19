@@ -368,6 +368,28 @@ function getPaperLegendMeta(data) {
         '<b class="lp c">CAUSE</b><b class="lp e">EVENT</b><b class="lp q1">CONSEQ</b><b class="lp q3">SIGNIFICANCE</b>',
     };
   }
+  if (code.includes('0470') || code.includes('0977') || pType.includes('cambridge igcse')) {
+    return {
+      isGcse: true,
+      r2Badge: '🌍 Cambridge IGCSE Core & Source Enquiry',
+      modalTagSummary: '[P1(a) 4m], [P1(b) 6m], [P1(c) 10m] & [P2 Source Analysis]',
+      pillsHtml:
+        '<span class="tmm-role-tag tag-event">P1(a) 4m Recall</span><span class="tmm-role-tag tag-cause">P1(b) 6m Explain</span><span class="tmm-role-tag tag-importance">P1(c) 10m Judge</span><span class="tmm-role-tag tag-continuity">P2 Sources</span>',
+      printPillsHtml:
+        '<b class="lp e">P1(a) 4m</b><b class="lp c">P1(b) 6m</b><b class="lp q3">P1(c) 10m</b><b class="lp q1">P2 SOURCES</b>',
+    };
+  }
+  if (code.includes('4HI1') || pType.includes('edexcel igcse')) {
+    return {
+      isGcse: true,
+      r2Badge: '🌐 Edexcel International GCSE (4HI1)',
+      modalTagSummary: '[6m Features/Impression], [8m Effects/Causes/Cross-Ref] & [16m Essay]',
+      pillsHtml:
+        '<span class="tmm-role-tag tag-event">6m Feature</span><span class="tmm-role-tag tag-cause">8m Explain</span><span class="tmm-role-tag tag-importance">16m Judgement</span>',
+      printPillsHtml:
+        '<b class="lp e">6m</b><b class="lp c">8m</b><b class="lp q3">16m</b>',
+    };
+  }
   if (
     code.includes('8145') ||
     pType.includes('aqa')

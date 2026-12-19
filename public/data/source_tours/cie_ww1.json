@@ -1,0 +1,1832 @@
+{
+  "unitId": "cie_ww1",
+  "version": 1,
+  "tours": {
+    "cie_ww1_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (1:53)",
+      "matchSourceIds": [
+        "cie_ww1_unit_cover"
+      ],
+      "title": "The First World War, 1914–18 — The Big Story",
+      "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • DEPTH STUDY A",
+      "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
+      "audio": "/audio/source_tours/cie_ww1_unit_cover_voice.mp3",
+      "audioHash": "a7bebfb546ee",
+      "scoreAudio": "/audio/source_tours/cie_ww1_unit_cover_score.mp3",
+      "scoreHash": "a3927b4efaeb",
+      "credit": "Archival plates: Battle of the Marne 1914, Somme near Ginchy 1916, Anzac Cove 1915, Ministry of Munitions 1917, Amiens tank 1918 & Compiègne Armistice 1918 (Public Domain / IWM, verified in Master Rights Register).",
+      "durationSec": 113.5,
+      "openingTitle": {
+        "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • 1914–1918",
+        "title": "The First World War, 1914–18",
+        "subtitle": "From the failed Schlieffen Plan and global attrition to the 11 November 1918 Armistice"
+      },
+      "closingTitle": {
+        "eyebrow": "DEPTH STUDY A • 1914–1918",
+        "title": "Four years of mud, global endurance, and the silence at Compiègne",
+        "tagline": "Four Focus Points • 12 Lessons • Cambridge 0470 / 0977"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
+        "question": "Across 1914–1918, did battlefield breakthroughs or home-front endurance matter more in forcing Germany’s surrender?",
+        "tip": "Pick one turning point—the Marne 1914, the Somme 1916, convoys 1917, US entry 1917, or Amiens August 1918—and defend your instinct.",
+        "bookendNote": "Day 1: lock in your starting judgement. After Lesson 12: replay this trailer and test what changed.",
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "Focus 1",
+            "title": "Western Front Stalemate (1914–1917)"
+          },
+          {
+            "index": 3,
+            "num": "Focus 2–3",
+            "title": "Global, Sea & Home Fronts (1914–1918)"
+          },
+          {
+            "index": 9,
+            "num": "Focus 4",
+            "title": "US Entry & 1918 Armistice (1917–1918)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. 1914: The Broken Gamble",
+          "eraBadge": "1914",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_conflict_ww1/l05_banner_battle_marne_1914.jpg",
+          "objectPosition": "50% 35%",
+          "startScale": 1.5,
+          "startSec": 0,
+          "speechStartSec": 2.2,
+          "speechEndSec": 22.48,
+          "durSec": 22.48,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 40,
+          "subtitle": "August 1914. Germany promised victory over France in six weeks before turning east. Belgian defiance, British riflemen, and fast Russian railways broke that gamble on the Marne—locking Europe into trenches from Switzerland to the North Sea."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mud, Wire & Attrition (1916–17)",
+          "eraBadge": "1916–1917",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
+          "objectPosition": "50% 35%",
+          "startScale": 1.48,
+          "startSec": 22.78,
+          "speechStartSec": 23.33,
+          "speechEndSec": 38.73,
+          "durSec": 15.95,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 40,
+          "subtitle": "Machine guns, barbed wire, and heavy artillery crushed open attacks. Verdun, the Somme, and Passchendaele swallowed over two million casualties for tiny scraps of shattered mud."
+        },
+        {
+          "id": "b3",
+          "label": "3. A Truly Global War",
+          "eraBadge": "1915–1918",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg",
+          "objectPosition": "50% 35%",
+          "startScale": 1.5,
+          "startSec": 39.03,
+          "speechStartSec": 39.58,
+          "speechEndSec": 59.56,
+          "durSec": 20.53,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 40,
+          "subtitle": "Fighting spread far beyond northern France. Across Gallipoli, Russia, the Middle East, East Africa, and grey Atlantic lanes, millions of Indian, African, Canadian, ANZAC, and Caribbean troops and workers carried the Allied cause."
+        },
+        {
+          "id": "b4",
+          "label": "4. Home Front Endurance",
+          "eraBadge": "1914–1918",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/great_war_part2/gw2_l4_b1_ministry_of_munitions_shells_q30013.jpg",
+          "objectPosition": "50% 35%",
+          "startScale": 1.48,
+          "startSec": 59.86,
+          "speechStartSec": 60.41,
+          "speechEndSec": 74.62,
+          "durSec": 14.76,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 40,
+          "subtitle": "Total war dragged every kitchen into the conflict. British women forged shells under DORA, while Britain’s naval blockade forced starving German families through the brutal Turnip Winter."
+        },
+        {
+          "id": "b5",
+          "label": "5. 1918: Turning the Tide",
+          "eraBadge": "1917–1918",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
+          "objectPosition": "50% 35%",
+          "startScale": 1.5,
+          "startSec": 74.92,
+          "speechStartSec": 75.47,
+          "speechEndSec": 91.01,
+          "durSec": 16.09,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 40,
+          "subtitle": "After U-boats and the Zimmermann Telegram drew America into war in 1917, Ludendorff gambled one last offensive. Then Marshal Foch combined tanks, planes, and pinpoint guns to smash the Hindenburg Line."
+        },
+        {
+          "id": "b6",
+          "label": "6. Eleventh Hour Silence (Nov 1918)",
+          "eraBadge": "11 NOV 1918",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_conflict_ww1/l12_b5_compiegne_armistice_1918.jpg",
+          "objectPosition": "50% 35%",
+          "startScale": 1.46,
+          "startSec": 91.31,
+          "speechStartSec": 91.86,
+          "speechEndSec": 109.97,
+          "durSec": 18.66,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 40,
+          "subtitle": "Germany’s allies surrendered, sailors mutinied at Kiel, and the Kaiser fled into exile. At eleven o’clock on 11 November 1918, inside a forest carriage at Compiègne, the guns finally fell silent."
+        }
+      ]
+    },
+    "ciew_l01_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "matchSourceIds": [
+        "ciew_l01_banner",
+        "l05_banner_battle_marne_1914",
+        "cie_ww1_lesson_1_banner"
+      ],
+      "title": "Schlieffen Plan, Battle of the Marne & Race to the Sea (1914)",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.1",
+      "image": "/images/aqa_conflict_ww1/l05_banner_battle_marne_1914.jpg",
+      "audio": "/audio/source_tours/ciew_l01_banner.mp3",
+      "credit": "",
+      "durationSec": 33.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 1.1. Schlieffen Plan, Battle of the Marne & Race to the Sea (1914)"
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 9.3,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment reveals about the First World War between 1914 and 1918. Why did the German Schlieffen Plan fail to win a quick victory in 1914?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 22.3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside the written evidence in the lesson. Ask whose experience fills the frame, and whose voice sits quietly beyond it."
+        }
+      ]
+    },
+    "ciew_l01_plate_1": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:37)",
+      "matchSourceIds": [
+        "ciew_l01_plate_1",
+        "l05_b1_schlieffen_plan_map",
+        "cie_ww1_lesson_1_plate_1",
+        "cie_ww1_lesson_1_plate_2",
+        "cie_ww1_lesson_1_plate_3",
+        "cie_ww1_lesson_1_plate_4",
+        "cie_ww1_lesson_1_plate_5"
+      ],
+      "title": "Schlieffen Plan Assumptions",
+      "eyebrow": "ARCHIVAL PLATE • KT 1.1",
+      "image": "/images/aqa_conflict_ww1/l05_b1_schlieffen_plan_map.jpg",
+      "audio": "/audio/source_tours/ciew_l01_plate_1.mp3",
+      "credit": "Map of the Schlieffen Plan sweeping through Belgium and Luxembourg toward Paris alongside French Plan XVII (Public Domain).",
+      "durationSec": 36.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this visual record from KT 1.1. Map of the Schlieffen Plan sweeping through Belgium and Luxembourg toward Paris alongside French Plan XVII (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 13.5,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what Schlieffen Plan Assumptions reveals about the First World War. The Schlieffen Plan gambled on sweeping through Belgium to defeat France in six weeks before Russia could mobilise."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 28.6,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Consider why historians compare visual evidence alongside diaries, orders, and statistical records to judge reliability."
+        }
+      ]
+    },
+    "ciew_l01_src_a": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:45)",
+      "matchSourceIds": [
+        "ciew_l01_src_a",
+        "cie_ww1_l1_src_a",
+        "l05_src_b_louvain_ruins_1914"
+      ],
+      "title": "Ruin of Leuven University Library (August 1914)",
+      "eyebrow": "PRIMARY SOURCE A • KT 1.1",
+      "image": "/images/aqa_conflict_ww1/l05_src_b_louvain_ruins_1914.jpg",
+      "audio": "/audio/source_tours/ciew_l01_src_a.mp3",
+      "credit": "Photograph of the burned stone arches of Leuven (Louvain) University Library, Belgium, August 1914 (Public Domain).",
+      "durationSec": 45.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.42,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Examine Source A from KT 1.1: Ruin of Leuven University Library (August 1914). Photograph of the burned stone arches of Leuven (Louvain) University Library, Belgium, August 1914 (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Enquiry Focus",
+          "startSec": 14.4,
+          "scale": 1.62,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "What does Source A reveal about the cost of Germany’s push through Belgium? Over 230,000 ancient books and manuscripts were destroyed when German troops burned parts of Leuven in August 1914."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 29.7,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Ask what Source A leaves out, and how it shifts your answer to the lesson question: Why did the German Schlieffen Plan fail to win a quick victory in 1914?"
+        }
+      ]
+    },
+    "ciew_l02_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:35)",
+      "matchSourceIds": [
+        "ciew_l02_banner",
+        "l06_banner_aerial_trenches_loos_1917",
+        "cie_ww1_lesson_2_banner"
+      ],
+      "title": "Trench Warfare, Daily Life & New Weapons (1914–1917)",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.2",
+      "image": "/images/aqa_conflict_ww1/l06_banner_aerial_trenches_loos_1917.jpg",
+      "audio": "/audio/source_tours/ciew_l02_banner.mp3",
+      "credit": "",
+      "durationSec": 34.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 1.2. Trench Warfare, Daily Life & New Weapons (1914–1917)"
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 8.8,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment reveals about the First World War between 1914 and 1918. Why did defence beat attack so consistently in Western Front trenches?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 22.3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside the written evidence in the lesson. Ask whose experience fills the frame, and whose voice sits quietly beyond it."
+        }
+      ]
+    },
+    "ciew_l02_plate_1": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:40)",
+      "matchSourceIds": [
+        "ciew_l02_plate_1",
+        "l06_b1_fire_trench_diagram_1914",
+        "cie_ww1_lesson_2_plate_1",
+        "cie_ww1_lesson_2_plate_2",
+        "cie_ww1_lesson_2_plate_3",
+        "cie_ww1_lesson_2_plate_4",
+        "cie_ww1_lesson_2_plate_5"
+      ],
+      "title": "Trench System Design & No-Man’s-Land",
+      "eyebrow": "ARCHIVAL PLATE • KT 1.2",
+      "image": "/images/aqa_conflict_ww1/l06_b1_fire_trench_diagram_1914.jpg",
+      "audio": "/audio/source_tours/ciew_l02_plate_1.mp3",
+      "credit": "1914 War Office manual diagram showing a standard fire trench with sandbag parapet, fire step, and drainage sump (Public Domain).",
+      "durationSec": 39.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this visual record from KT 1.2. 1914 War Office manual diagram showing a standard fire trench with sandbag parapet, fire step, and drainage sump (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 15.8,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what Trench System Design & No-Man’s-Land reveals about the First World War. Zig-zag trench systems with sandbags, duckboards, and dugouts faced deadly barbed wire across no-man’s-land."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 31,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Consider why historians compare visual evidence alongside diaries, orders, and statistical records to judge reliability."
+        }
+      ]
+    },
+    "ciew_l02_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:42)",
+      "matchSourceIds": [
+        "ciew_l02_src_a",
+        "cie_ww1_l2_src_a"
+      ],
+      "title": "Private’s Letter on Rats and Trench Foot (Winter 1915)",
+      "eyebrow": "PRIMARY SOURCE A • KT 1.2",
+      "image": "/images/aqa_conflict_ww1/l06_banner_aerial_trenches_loos_1917.jpg",
+      "audio": "/audio/source_tours/ciew_l02_src_a.mp3",
+      "credit": "Adapted composite reflecting front-line letters written by British infantrymen during the wet winter of 1915–1916.",
+      "durationSec": 41.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.42,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Examine Source A from KT 1.2: Private’s Letter on Rats and Trench Foot (Winter 1915). Adapted composite reflecting front-line letters written by British infantrymen during the wet winter of 1915–1916."
+        },
+        {
+          "id": "b2",
+          "label": "2. Enquiry Focus",
+          "startSec": 14.8,
+          "scale": 1.62,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "What does Source A reveal about daily enemies besides German bullets? Officers inspected feet daily and issued whale-oil grease plus dry spare socks whenever supplies arrived."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 27.6,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Ask what Source A leaves out, and how it shifts your answer to the lesson question: Why did defence beat attack so consistently in Western Front trenches?"
+        }
+      ]
+    },
+    "ciew_l03_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:40)",
+      "matchSourceIds": [
+        "ciew_l03_banner",
+        "l07_banner_somme_ginchy_1916",
+        "cie_ww1_lesson_3_banner"
+      ],
+      "title": "Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917)",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.3",
+      "image": "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg",
+      "audio": "/audio/source_tours/ciew_l03_banner.mp3",
+      "credit": "",
+      "durationSec": 39.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 1.3. Battles of Attrition: Verdun, the Somme & Passchendaele (1916–1917)"
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 10.3,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment reveals about the First World War between 1914 and 1918. How costly were the great battles of attrition in 1916 and 1917?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 25.9,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside the written evidence in the lesson. Ask whose experience fills the frame, and whose voice sits quietly beyond it."
+        }
+      ]
+    },
+    "ciew_l03_plate_1": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:45)",
+      "matchSourceIds": [
+        "ciew_l03_plate_1",
+        "l07_b1_verdun_fort_douaumont_1916",
+        "cie_ww1_lesson_3_plate_1",
+        "cie_ww1_lesson_3_plate_2",
+        "cie_ww1_lesson_3_plate_3",
+        "cie_ww1_lesson_3_plate_4",
+        "cie_ww1_lesson_3_plate_5"
+      ],
+      "title": "Verdun: Bleeding France White",
+      "eyebrow": "ARCHIVAL PLATE • KT 1.3",
+      "image": "/images/aqa_conflict_ww1/l07_b1_verdun_fort_douaumont_1916.jpg",
+      "audio": "/audio/source_tours/ciew_l03_plate_1.mp3",
+      "credit": "Douaumont Ossuary and cemetery at Verdun today—holding remains of over 130,000 unidentified French and German soldiers (Public Domain).",
+      "durationSec": 44.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this visual record from KT 1.3. Douaumont Ossuary and cemetery at Verdun today—holding remains of over 130,000 unidentified French and German soldiers (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 16,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what Verdun: Bleeding France White reveals about the First World War. Falkenhayn aimed to bleed France white at Verdun, yet stubborn French defence cost over 700,000 casualties on both sides."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 35,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Consider why historians compare visual evidence alongside diaries, orders, and statistical records to judge reliability."
+        }
+      ]
+    },
+    "ciew_l03_src_b": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:48)",
+      "matchSourceIds": [
+        "ciew_l03_src_b",
+        "cie_ww1_l3_src_b",
+        "l07_src_b_passchendaele_chateau_wood_1917"
+      ],
+      "title": "British Artillerymen Hauling a Gun at Passchendaele (1917)",
+      "eyebrow": "PRIMARY SOURCE B • KT 1.3",
+      "image": "/images/aqa_conflict_ww1/l07_src_b_passchendaele_chateau_wood_1917.jpg",
+      "audio": "/audio/source_tours/ciew_l03_src_b.mp3",
+      "credit": "Official British IWM photograph showing artillerymen dragging a gun out of deep mud onto duckboards near Chateau Wood, autumn 1917 (Public Domain / IWM).",
+      "durationSec": 48,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.42,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Examine Source B from KT 1.3: British Artillerymen Hauling a Gun at Passchendaele (1917). Official British IWM photograph showing artillerymen dragging a gun out of deep mud onto duckboards near Chateau Wood, autumn 1917 (Public Domain / IWM)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Enquiry Focus",
+          "startSec": 19.8,
+          "scale": 1.62,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "What does Source B reveal about the physical conditions slowing Third Ypres? Shellfire smashed Flanders drainage ditches before the heaviest rains in thirty years struck."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 32.7,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Ask what Source B leaves out, and how it shifts your answer to the lesson question: How costly were the great battles of attrition in 1916 and 1917?"
+        }
+      ]
+    },
+    "ciew_l04_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "ciew_l04_banner",
+        "l08_b2_eastern_front_tannenberg_1914",
+        "cie_ww1_lesson_4_banner"
+      ],
+      "title": "Eastern Front, Russian Collapse & Brest-Litovsk (1914–1918)",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.1",
+      "image": "/images/aqa_conflict_ww1/l08_b2_eastern_front_tannenberg_1914.jpg",
+      "audio": "/audio/source_tours/ciew_l04_banner.mp3",
+      "credit": "",
+      "durationSec": 37.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 2.1. Eastern Front, Russian Collapse & Brest-Litovsk (1914–1918)"
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 8.7,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment reveals about the First World War between 1914 and 1918. Why did Russia collapse out of the First World War by March 1918?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 24,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside the written evidence in the lesson. Ask whose experience fills the frame, and whose voice sits quietly beyond it."
+        }
+      ]
+    },
+    "ciew_l04_plate_1": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:39)",
+      "matchSourceIds": [
+        "ciew_l04_plate_1",
+        "ki_nicholas_ii",
+        "cie_ww1_lesson_4_plate_1",
+        "cie_ww1_lesson_4_plate_2",
+        "cie_ww1_lesson_4_plate_3",
+        "cie_ww1_lesson_4_plate_4",
+        "cie_ww1_lesson_4_plate_5"
+      ],
+      "title": "Supply Collapse & the Brusilov Offensive",
+      "eyebrow": "ARCHIVAL PLATE • KT 2.1",
+      "image": "/images/russia_soviet_union/ki_nicholas_ii.jpg",
+      "audio": "/audio/source_tours/ciew_l04_plate_1.mp3",
+      "credit": "Tsar Nicholas II personally took command of Russia’s armies in 1915, tying every defeat directly to the throne (Public Domain).",
+      "durationSec": 38.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this visual record from KT 2.1. Tsar Nicholas II personally took command of Russia’s armies in 1915, tying every defeat directly to the throne (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 14.4,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what Supply Collapse & the Brusilov Offensive reveals about the First World War. Despite the bold 1916 Brusilov Offensive, severe supply collapse and taking personal command ruined Tsar Nicholas II’s standing."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 30.8,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Consider why historians compare visual evidence alongside diaries, orders, and statistical records to judge reliability."
+        }
+      ]
+    },
+    "ciew_l04_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:45)",
+      "matchSourceIds": [
+        "ciew_l04_src_a",
+        "cie_ww1_l4_src_a"
+      ],
+      "title": "Intercepted Radio Signal Warning Before Tannenberg (1914)",
+      "eyebrow": "PRIMARY SOURCE A • KT 2.1",
+      "image": "/images/aqa_conflict_ww1/l08_b2_eastern_front_tannenberg_1914.jpg",
+      "audio": "/audio/source_tours/ciew_l04_src_a.mp3",
+      "credit": "Adapted summary illustrating Russian uncoded wireless traffic intercepted by German intelligence, August 1914.",
+      "durationSec": 45,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.42,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Examine Source A from KT 2.1: Intercepted Radio Signal Warning Before Tannenberg (1914). Adapted summary illustrating Russian uncoded wireless traffic intercepted by German intelligence, August 1914."
+        },
+        {
+          "id": "b2",
+          "label": "2. Enquiry Focus",
+          "startSec": 14.6,
+          "scale": 1.62,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "Why did uncoded radio messages help Germany trap Russia at Tannenberg? Rival Russian generals Samsonov and Rennenkampf failed to coordinate support during the encirclement."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 28,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Ask what Source A leaves out, and how it shifts your answer to the lesson question: Why did Russia collapse out of the First World War by March 1918?"
+        }
+      ]
+    },
+    "ciew_l05_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchSourceIds": [
+        "ciew_l05_banner",
+        "l08_banner_anzac_cove_1915",
+        "cie_ww1_lesson_5_banner"
+      ],
+      "title": "Gallipoli, Middle East, Colonies & Imperial Troops (1915–1918)",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.2",
+      "image": "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg",
+      "audio": "/audio/source_tours/ciew_l05_banner.mp3",
+      "credit": "",
+      "durationSec": 35.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 2.2. Gallipoli, Middle East, Colonies & Imperial Troops (1915–1918)"
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 8.7,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment reveals about the First World War between 1914 and 1918. How did Gallipoli, the Middle East, and imperial troops widen the Great War?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 23,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside the written evidence in the lesson. Ask whose experience fills the frame, and whose voice sits quietly beyond it."
+        }
+      ]
+    },
+    "ciew_l05_plate_1": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:43)",
+      "matchSourceIds": [
+        "ciew_l05_plate_1",
+        "ki_mustafa_kemal",
+        "cie_ww1_lesson_5_plate_1",
+        "cie_ww1_lesson_5_plate_2",
+        "cie_ww1_lesson_5_plate_3",
+        "cie_ww1_lesson_5_plate_4",
+        "cie_ww1_lesson_5_plate_5"
+      ],
+      "title": "Dardanelles Failure & Anzac Cove",
+      "eyebrow": "ARCHIVAL PLATE • KT 2.2",
+      "image": "/images/aqa_conflict_ww1/ki_mustafa_kemal.jpg",
+      "audio": "/audio/source_tours/ciew_l05_plate_1.mp3",
+      "credit": "Mustafa Kemal observing Allied positions from a Gallipoli trench, 1915—later founder of modern Turkey (Public Domain).",
+      "durationSec": 43.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this visual record from KT 2.2. Mustafa Kemal observing Allied positions from a Gallipoli trench, 1915—later founder of modern Turkey (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 14.9,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what Dardanelles Failure & Anzac Cove reveals about the First World War. Minefields caused Dardanelles failure before troops landed on exposed cliffs at Anzac Cove against determined Ottoman defence."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 33.4,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Consider why historians compare visual evidence alongside diaries, orders, and statistical records to judge reliability."
+        }
+      ]
+    },
+    "ciew_l05_src_a": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:41)",
+      "matchSourceIds": [
+        "ciew_l05_src_a",
+        "cie_ww1_l5_src_a"
+      ],
+      "title": "ANZAC Soldier’s Diary at Anzac Cove (May 1915)",
+      "eyebrow": "PRIMARY SOURCE A • KT 2.2",
+      "image": "/images/aqa_conflict_ww1/l08_banner_anzac_cove_1915.jpg",
+      "audio": "/audio/source_tours/ciew_l05_src_a.mp3",
+      "credit": "Adapted composite echoing diaries of Australian infantry dug into Gallipoli slopes, spring 1915.",
+      "durationSec": 40.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.42,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Examine Source A from KT 2.2: ANZAC Soldier’s Diary at Anzac Cove (May 1915). Adapted composite echoing diaries of Australian infantry dug into Gallipoli slopes, spring 1915."
+        },
+        {
+          "id": "b2",
+          "label": "2. Enquiry Focus",
+          "startSec": 13.7,
+          "scale": 1.62,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "What hardships besides Turkish bullets struck ANZAC troops on Gallipoli? More than 11,000 Australian and New Zealand soldiers died during the eight-month campaign."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 25.5,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Ask what Source A leaves out, and how it shifts your answer to the lesson question: How did Gallipoli, the Middle East, and imperial troops widen the Great War?"
+        }
+      ]
+    },
+    "ciew_l06_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "ciew_l06_banner",
+        "l08_b4_battle_of_jutland_1916",
+        "cie_ww1_lesson_6_banner"
+      ],
+      "title": "War at Sea: Jutland, Blockade & U-Boat Campaign (1914–1918)",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.3",
+      "image": "/images/aqa_conflict_ww1/l08_b4_battle_of_jutland_1916.jpg",
+      "audio": "/audio/source_tours/ciew_l06_banner.mp3",
+      "credit": "",
+      "durationSec": 37.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 2.3. War at Sea: Jutland, Blockade & U-Boat Campaign (1914–1918)"
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 9.6,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment reveals about the First World War between 1914 and 1918. Why did British sea control matter more than winning the Battle of Jutland?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 24.4,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside the written evidence in the lesson. Ask whose experience fills the frame, and whose voice sits quietly beyond it."
+        }
+      ]
+    },
+    "ciew_l06_plate_1": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:41)",
+      "matchSourceIds": [
+        "ciew_l06_plate_1",
+        "ki_jackie_fisher",
+        "cie_ww1_lesson_6_plate_1",
+        "cie_ww1_lesson_6_plate_2",
+        "cie_ww1_lesson_6_plate_3",
+        "cie_ww1_lesson_6_plate_4",
+        "cie_ww1_lesson_6_plate_5"
+      ],
+      "title": "The British Naval Blockade",
+      "eyebrow": "ARCHIVAL PLATE • KT 2.3",
+      "image": "/images/aqa_conflict_ww1/ki_jackie_fisher.jpg",
+      "audio": "/audio/source_tours/ciew_l06_plate_1.mp3",
+      "credit": "Admiral John “Jackie” Fisher—architect of Britain’s Dreadnought fleet that maintained North Sea supremacy (Public Domain).",
+      "durationSec": 41.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this visual record from KT 2.3. Admiral John “Jackie” Fisher—architect of Britain’s Dreadnought fleet that maintained North Sea supremacy (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 13.7,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what The British Naval Blockade reveals about the First World War. The British naval blockade cut German imports of food, fuel, and raw materials, causing deep civilian hunger by 1916."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 31.9,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Consider why historians compare visual evidence alongside diaries, orders, and statistical records to judge reliability."
+        }
+      ]
+    },
+    "ciew_l06_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:41)",
+      "matchSourceIds": [
+        "ciew_l06_src_a",
+        "cie_ww1_l6_src_a"
+      ],
+      "title": "Royal Navy Seaman’s Account of Jutland (June 1916)",
+      "eyebrow": "PRIMARY SOURCE A • KT 2.3",
+      "image": "/images/aqa_conflict_ww1/l08_b4_battle_of_jutland_1916.jpg",
+      "audio": "/audio/source_tours/ciew_l06_src_a.mp3",
+      "credit": "Adapted composite echoing letters of British Grand Fleet sailors after the Battle of Jutland, 1916.",
+      "durationSec": 41.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.42,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Examine Source A from KT 2.3: Royal Navy Seaman’s Account of Jutland (June 1916). Adapted composite echoing letters of British Grand Fleet sailors after the Battle of Jutland, 1916."
+        },
+        {
+          "id": "b2",
+          "label": "2. Enquiry Focus",
+          "startSec": 14.1,
+          "scale": 1.62,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "How did sailors describe the shock and suddenness of Jutland? Weak magazine flash protection caused British battlecruisers Queen Mary, Indefatigable, and Invincible to blow up rapidly."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 26.7,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Ask what Source A leaves out, and how it shifts your answer to the lesson question: Why did British sea control matter more than winning the Battle of Jutland?"
+        }
+      ]
+    },
+    "ciew_l07_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:32)",
+      "matchSourceIds": [
+        "ciew_l07_banner",
+        "gw2_l4_b1_ministry_of_munitions_shells_q30013",
+        "cie_ww1_lesson_7_banner"
+      ],
+      "title": "British Home Front: DORA, Conscription & Women’s Work",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.1",
+      "image": "/images/great_war_part2/gw2_l4_b1_ministry_of_munitions_shells_q30013.jpg",
+      "audio": "/audio/source_tours/ciew_l07_banner.mp3",
+      "credit": "",
+      "durationSec": 31.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 3.1. British Home Front: DORA, Conscription & Women’s Work"
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 7.7,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment reveals about the First World War between 1914 and 1918. How deeply did total war reshape daily life on the British Home Front?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 20.4,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside the written evidence in the lesson. Ask whose experience fills the frame, and whose voice sits quietly beyond it."
+        }
+      ]
+    },
+    "ciew_l07_plate_1": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:42)",
+      "matchSourceIds": [
+        "ciew_l07_plate_1",
+        "gw2_l4_b0_dora_zeppelin_poster_1915",
+        "cie_ww1_lesson_7_plate_1",
+        "cie_ww1_lesson_7_plate_2",
+        "cie_ww1_lesson_7_plate_3",
+        "cie_ww1_lesson_7_plate_4",
+        "cie_ww1_lesson_7_plate_5"
+      ],
+      "title": "DORA Controls, Censorship & Zeppelin Raids",
+      "eyebrow": "ARCHIVAL PLATE • KT 3.1",
+      "image": "/images/great_war_part2/gw2_l4_b0_dora_zeppelin_poster_1915.jpg",
+      "audio": "/audio/source_tours/ciew_l07_plate_1.mp3",
+      "credit": "1915 wartime poster urging Londoners to identify approaching German airships during Zeppelin raids (Public Domain).",
+      "durationSec": 41.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this visual record from KT 3.1. 1915 wartime poster urging Londoners to identify approaching German airships during Zeppelin raids (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 14.1,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what DORA Controls, Censorship & Zeppelin Raids reveals about the First World War. DORA controls gave ministers power over factories, pub hours, censorship, and blackout defences during Zeppelin raids."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 32.3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Consider why historians compare visual evidence alongside diaries, orders, and statistical records to judge reliability."
+        }
+      ]
+    },
+    "ciew_l07_src_a": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:40)",
+      "matchSourceIds": [
+        "ciew_l07_src_a",
+        "cie_ww1_l7_src_a"
+      ],
+      "title": "Munitionette’s Letter on Yellow TNT Skin (1917)",
+      "eyebrow": "PRIMARY SOURCE A • KT 3.1",
+      "image": "/images/great_war_part2/gw2_l4_b1_ministry_of_munitions_shells_q30013.jpg",
+      "audio": "/audio/source_tours/ciew_l07_src_a.mp3",
+      "credit": "Adapted composite reflecting testimonies of British women shell-fillers at Woolwich and Gretna, 1917.",
+      "durationSec": 40.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.42,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Examine Source A from KT 3.1: Munitionette’s Letter on Yellow TNT Skin (1917). Adapted composite reflecting testimonies of British women shell-fillers at Woolwich and Gretna, 1917."
+        },
+        {
+          "id": "b2",
+          "label": "2. Enquiry Focus",
+          "startSec": 13.2,
+          "scale": 1.62,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "What dangers and pride appear together in Source A? Over 600 British women died from munitions explosions and TNT poisoning during the war."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 24.8,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Ask what Source A leaves out, and how it shifts your answer to the lesson question: How deeply did total war reshape daily life on the British Home Front?"
+        }
+      ]
+    },
+    "ciew_l08_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:34)",
+      "matchSourceIds": [
+        "ciew_l08_banner",
+        "l02_banner_dreadnought_squadron_1910",
+        "cie_ww1_lesson_8_banner"
+      ],
+      "title": "German Home Front: Blockade, Turnip Winter & Hardship",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.2",
+      "image": "/images/aqa_conflict_ww1/l02_banner_dreadnought_squadron_1910.jpg",
+      "audio": "/audio/source_tours/ciew_l08_banner.mp3",
+      "credit": "",
+      "durationSec": 34,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 3.2. German Home Front: Blockade, Turnip Winter & Hardship"
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 8.6,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment reveals about the First World War between 1914 and 1918. How severely did the Allied blockade break the German Home Front?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 21.7,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside the written evidence in the lesson. Ask whose experience fills the frame, and whose voice sits quietly beyond it."
+        }
+      ]
+    },
+    "ciew_l08_plate_1": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:40)",
+      "matchSourceIds": [
+        "ciew_l08_plate_1",
+        "ki_kaiser_wilhelm_ii",
+        "cie_ww1_lesson_8_plate_1",
+        "cie_ww1_lesson_8_plate_2",
+        "cie_ww1_lesson_8_plate_3",
+        "cie_ww1_lesson_8_plate_4",
+        "cie_ww1_lesson_8_plate_5"
+      ],
+      "title": "Allied Naval Blockade & Severe Civilian Hunger",
+      "eyebrow": "ARCHIVAL PLATE • KT 3.2",
+      "image": "/images/aqa_conflict_ww1/ki_kaiser_wilhelm_ii.jpg",
+      "audio": "/audio/source_tours/ciew_l08_plate_1.mp3",
+      "credit": "Kaiser Wilhelm II—whose wartime promises of quick triumph rang hollow as hunger gripped German cities (Public Domain).",
+      "durationSec": 39.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this visual record from KT 3.2. Kaiser Wilhelm II—whose wartime promises of quick triumph rang hollow as hunger gripped German cities (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 13.6,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what Allied Naval Blockade & Severe Civilian Hunger reveals about the First World War. The Allied naval blockade cut imports of food and fertiliser, causing severe civilian hunger and thriving black markets."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 31.3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Consider why historians compare visual evidence alongside diaries, orders, and statistical records to judge reliability."
+        }
+      ]
+    },
+    "ciew_l08_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:44)",
+      "matchSourceIds": [
+        "ciew_l08_src_a",
+        "cie_ww1_l8_src_a"
+      ],
+      "title": "Berlin Mother’s Diary During the Turnip Winter (January 1917)",
+      "eyebrow": "PRIMARY SOURCE A • KT 3.2",
+      "image": "/images/aqa_conflict_ww1/l02_banner_dreadnought_squadron_1910.jpg",
+      "audio": "/audio/source_tours/ciew_l08_src_a.mp3",
+      "credit": "Adapted composite reflecting surviving civilian diaries written in Berlin during the 1916–1917 winter.",
+      "durationSec": 43.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.42,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Examine Source A from KT 3.2: Berlin Mother’s Diary During the Turnip Winter (January 1917). Adapted composite reflecting surviving civilian diaries written in Berlin during the 1916–1917 winter."
+        },
+        {
+          "id": "b2",
+          "label": "2. Enquiry Focus",
+          "startSec": 15.2,
+          "scale": 1.62,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "What does Source A show about everyday suffering inside German cities? Rations dropped to roughly 1,000 calories per day in urban centres—below starvation thresholds."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 28.3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Ask what Source A leaves out, and how it shifts your answer to the lesson question: How severely did the Allied blockade break the German Home Front?"
+        }
+      ]
+    },
+    "ciew_l09_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:33)",
+      "matchSourceIds": [
+        "ciew_l09_banner",
+        "gw2_l1_b4_women_of_britain_say_go_1915",
+        "cie_ww1_lesson_9_banner"
+      ],
+      "title": "Propaganda, Censorship & Conscientious Objectors",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.3",
+      "image": "/images/great_war_part2/gw2_l1_b4_women_of_britain_say_go_1915.jpg",
+      "audio": "/audio/source_tours/ciew_l09_banner.mp3",
+      "credit": "",
+      "durationSec": 32.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 3.3. Propaganda, Censorship & Conscientious Objectors"
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 7.2,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment reveals about the First World War between 1914 and 1918. How did governments control public opinion and punish war dissent?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 20.1,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside the written evidence in the lesson. Ask whose experience fills the frame, and whose voice sits quietly beyond it."
+        }
+      ]
+    },
+    "ciew_l09_plate_1": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:39)",
+      "matchSourceIds": [
+        "ciew_l09_plate_1",
+        "gw2_l1_b1_louvain_library_ruins_1914",
+        "cie_ww1_lesson_9_plate_1",
+        "cie_ww1_lesson_9_plate_2",
+        "cie_ww1_lesson_9_plate_3",
+        "cie_ww1_lesson_9_plate_4",
+        "cie_ww1_lesson_9_plate_5"
+      ],
+      "title": "Posters, Newspapers & Official War Films",
+      "eyebrow": "ARCHIVAL PLATE • KT 3.3",
+      "image": "/images/great_war_part2/gw2_l1_b1_louvain_library_ruins_1914.jpg",
+      "audio": "/audio/source_tours/ciew_l09_plate_1.mp3",
+      "credit": "Photographs of Leuven’s ruined library fuelled Allied propaganda portraying Germany as a ruthless enemy (Public Domain).",
+      "durationSec": 39.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this visual record from KT 3.3. Photographs of Leuven’s ruined library fuelled Allied propaganda portraying Germany as a ruthless enemy (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 13.7,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what Posters, Newspapers & Official War Films reveals about the First World War. Posters, newspapers, and official war films rallied patriotism and demonised Germany to sustain public support."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 30.2,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Consider why historians compare visual evidence alongside diaries, orders, and statistical records to judge reliability."
+        }
+      ]
+    },
+    "ciew_l09_src_a": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:42)",
+      "matchSourceIds": [
+        "ciew_l09_src_a",
+        "cie_ww1_l9_src_a"
+      ],
+      "title": "Richmond Sixteen Pencil Graffiti on Castle Cell Walls (1916)",
+      "eyebrow": "PRIMARY SOURCE A • KT 3.3",
+      "image": "/images/great_war_part2/gw2_l1_b4_women_of_britain_say_go_1915.jpg",
+      "audio": "/audio/source_tours/ciew_l09_src_a.mp3",
+      "credit": "Adapted record of messages scratched onto stone walls inside Richmond Castle cells by imprisoned COs, May 1916.",
+      "durationSec": 42.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.42,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Examine Source A from KT 3.3: Richmond Sixteen Pencil Graffiti on Castle Cell Walls (1916). Adapted record of messages scratched onto stone walls inside Richmond Castle cells by imprisoned COs, May 1916."
+        },
+        {
+          "id": "b2",
+          "label": "2. Enquiry Focus",
+          "startSec": 15.8,
+          "scale": 1.62,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "What does Source A reveal about the motives of absolutist conscientious objectors? Sixteen men were sent to Boulogne, France, where refusing orders carried the death penalty."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 28.7,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Ask what Source A leaves out, and how it shifts your answer to the lesson question: How did governments control public opinion and punish war dissent?"
+        }
+      ]
+    },
+    "ciew_l10_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:34)",
+      "matchSourceIds": [
+        "ciew_l10_banner",
+        "l09_banner_us_doughboys_france_1918",
+        "cie_ww1_lesson_10_banner"
+      ],
+      "title": "Entry of the United States (1917)",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.1",
+      "image": "/images/aqa_conflict_ww1/l09_banner_us_doughboys_france_1918.jpg",
+      "audio": "/audio/source_tours/ciew_l10_banner.mp3",
+      "credit": "",
+      "durationSec": 33.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 4.1. Entry of the United States (1917)"
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 7.5,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment reveals about the First World War between 1914 and 1918. Why did the United States join the First World War in April 1917?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 21.6,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside the written evidence in the lesson. Ask whose experience fills the frame, and whose voice sits quietly beyond it."
+        }
+      ]
+    },
+    "ciew_l10_plate_1": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:44)",
+      "matchSourceIds": [
+        "ciew_l10_plate_1",
+        "ki_woodrow_wilson",
+        "cie_ww1_lesson_10_plate_1",
+        "cie_ww1_lesson_10_plate_2",
+        "cie_ww1_lesson_10_plate_3",
+        "cie_ww1_lesson_10_plate_4",
+        "cie_ww1_lesson_10_plate_5"
+      ],
+      "title": "Neutrality, Lusitania Outrage & Trade Ties",
+      "eyebrow": "ARCHIVAL PLATE • KT 4.1",
+      "image": "/images/aqa_conflict_ww1/ki_woodrow_wilson.jpg",
+      "audio": "/audio/source_tours/ciew_l10_plate_1.mp3",
+      "credit": "President Woodrow Wilson—who campaigned to stay neutral in 1916 before asking Congress for war in April 1917 (Public Domain).",
+      "durationSec": 44.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this visual record from KT 4.1. President Woodrow Wilson—who campaigned to stay neutral in 1916 before asking Congress for war in April 1917 (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 16.3,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what Neutrality, Lusitania Outrage & Trade Ties reveals about the First World War. Billions in Allied trade ties and lingering Lusitania outrage leaned neutral America steadily toward Britain and France."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 34.9,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Consider why historians compare visual evidence alongside diaries, orders, and statistical records to judge reliability."
+        }
+      ]
+    },
+    "ciew_l10_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:41)",
+      "matchSourceIds": [
+        "ciew_l10_src_a",
+        "cie_ww1_l10_src_a"
+      ],
+      "title": "Decoded Zimmermann Telegram Extract (January 1917)",
+      "eyebrow": "PRIMARY SOURCE A • KT 4.1",
+      "image": "/images/aqa_conflict_ww1/l09_banner_us_doughboys_france_1918.jpg",
+      "audio": "/audio/source_tours/ciew_l10_src_a.mp3",
+      "credit": "Translation of the secret German telegram decoded by British Room 40 and published in the USA, March 1917.",
+      "durationSec": 40.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.42,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Examine Source A from KT 4.1: Decoded Zimmermann Telegram Extract (January 1917). Translation of the secret German telegram decoded by British Room 40 and published in the USA, March 1917."
+        },
+        {
+          "id": "b2",
+          "label": "2. Enquiry Focus",
+          "startSec": 14.1,
+          "scale": 1.62,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "Why did Source A destroy remaining American resistance to entering the war? Mexico swiftly declined Zimmermann’s unrealistic offer, lacking weapons and strength to fight the USA."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 26.4,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Ask what Source A leaves out, and how it shifts your answer to the lesson question: Why did the United States join the First World War in April 1917?"
+        }
+      ]
+    },
+    "ciew_l11_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:34)",
+      "matchSourceIds": [
+        "ciew_l11_banner",
+        "l11_banner_battle_of_amiens_1918",
+        "cie_ww1_lesson_11_banner"
+      ],
+      "title": "Ludendorff Spring Offensive & Allied Hundred Days (1918)",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.2",
+      "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
+      "audio": "/audio/source_tours/ciew_l11_banner.mp3",
+      "credit": "",
+      "durationSec": 33.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 4.2. Ludendorff Spring Offensive & Allied Hundred Days (1918)"
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 8.3,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment reveals about the First World War between 1914 and 1918. How did the war swing from near-German victory to Allied triumph in 1918?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 22,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside the written evidence in the lesson. Ask whose experience fills the frame, and whose voice sits quietly beyond it."
+        }
+      ]
+    },
+    "ciew_l11_plate_1": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:39)",
+      "matchSourceIds": [
+        "ciew_l11_plate_1",
+        "l10_banner_german_stormtroopers_1918",
+        "cie_ww1_lesson_11_plate_1",
+        "cie_ww1_lesson_11_plate_2",
+        "cie_ww1_lesson_11_plate_3",
+        "cie_ww1_lesson_11_plate_4",
+        "cie_ww1_lesson_11_plate_5"
+      ],
+      "title": "Germany’s Gamble Using Eastern Troops",
+      "eyebrow": "ARCHIVAL PLATE • KT 4.2",
+      "image": "/images/aqa_conflict_ww1/l10_banner_german_stormtroopers_1918.jpg",
+      "audio": "/audio/source_tours/ciew_l11_plate_1.mp3",
+      "credit": "German stormtrooper equipped for fast infiltration raids during the March 1918 Spring Offensive (Public Domain).",
+      "durationSec": 39.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this visual record from KT 4.2. German stormtrooper equipped for fast infiltration raids during the March 1918 Spring Offensive (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 13.9,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what Germany’s Gamble Using Eastern Troops reveals about the First World War. Using freed eastern troops after Brest-Litovsk, Ludendorff’s March 1918 gamble struck rapidly with stormtroopers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 30,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Consider why historians compare visual evidence alongside diaries, orders, and statistical records to judge reliability."
+        }
+      ]
+    },
+    "ciew_l11_src_a": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:44)",
+      "matchSourceIds": [
+        "ciew_l11_src_a",
+        "cie_ww1_l11_src_a"
+      ],
+      "title": "Ludendorff on the “Black Day” at Amiens (8 August 1918)",
+      "eyebrow": "PRIMARY SOURCE A • KT 4.2",
+      "image": "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg",
+      "audio": "/audio/source_tours/ciew_l11_src_a.mp3",
+      "credit": "Recorded wartime memoir reflection of German General Erich Ludendorff describing 8 August 1918.",
+      "durationSec": 44,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.42,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Examine Source A from KT 4.2: Ludendorff on the “Black Day” at Amiens (8 August 1918). Recorded wartime memoir reflection of German General Erich Ludendorff describing 8 August 1918."
+        },
+        {
+          "id": "b2",
+          "label": "2. Enquiry Focus",
+          "startSec": 14.8,
+          "scale": 1.62,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "Why did 8 August 1918 mark the psychological collapse of German command? Over 15,000 German soldiers surrendered on the very first day of the Battle of Amiens."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 28.5,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Ask what Source A leaves out, and how it shifts your answer to the lesson question: How did the war swing from near-German victory to Allied triumph in 1918?"
+        }
+      ]
+    },
+    "ciew_l12_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchSourceIds": [
+        "ciew_l12_banner",
+        "l12_banner_kiel_mutiny_1918",
+        "cie_ww1_lesson_12_banner"
+      ],
+      "title": "German Collapse, Kiel Mutiny & November Armistice (1918)",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.3",
+      "image": "/images/aqa_conflict_ww1/l12_banner_kiel_mutiny_1918.jpg",
+      "audio": "/audio/source_tours/ciew_l12_banner.mp3",
+      "credit": "",
+      "durationSec": 36.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 4.3. German Collapse, Kiel Mutiny & November Armistice (1918)"
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 9.2,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment reveals about the First World War between 1914 and 1918. Why did Germany finally sign the Armistice on 11 November 1918?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 23.3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside the written evidence in the lesson. Ask whose experience fills the frame, and whose voice sits quietly beyond it."
+        }
+      ]
+    },
+    "ciew_l12_plate_1": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:38)",
+      "matchSourceIds": [
+        "ciew_l12_plate_1",
+        "l12_b1_berlin_revolution_1918",
+        "cie_ww1_lesson_12_plate_1",
+        "cie_ww1_lesson_12_plate_2",
+        "cie_ww1_lesson_12_plate_3",
+        "cie_ww1_lesson_12_plate_4",
+        "cie_ww1_lesson_12_plate_5"
+      ],
+      "title": "The Kiel Mutiny & Nationwide Revolution",
+      "eyebrow": "ARCHIVAL PLATE • KT 4.3",
+      "image": "/images/aqa_conflict_ww1/l12_b1_berlin_revolution_1918.jpg",
+      "audio": "/audio/source_tours/ciew_l12_plate_1.mp3",
+      "credit": "Crowds packing Berlin streets in November 1918 rallying behind a new civilian government ending the war (Public Domain).",
+      "durationSec": 38.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this visual record from KT 4.3. Crowds packing Berlin streets in November 1918 rallying behind a new civilian government ending the war (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 13.7,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what The Kiel Mutiny & Nationwide Revolution reveals about the First World War. Refusing a final hopeless sea battle, the Kiel Mutiny ignited nationwide revolution across German ports and cities."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 29.9,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Consider why historians compare visual evidence alongside diaries, orders, and statistical records to judge reliability."
+        }
+      ]
+    },
+    "ciew_l12_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:52)",
+      "matchSourceIds": [
+        "ciew_l12_src_a",
+        "cie_ww1_l12_src_a",
+        "l12_src_b_abdication_decree_1918"
+      ],
+      "title": "Official Abdication Notice in Berlin Newspaper (9 November 1918)",
+      "eyebrow": "PRIMARY SOURCE A • KT 4.3",
+      "image": "/images/aqa_conflict_ww1/l12_src_b_abdication_decree_1918.jpg",
+      "audio": "/audio/source_tours/ciew_l12_src_a.mp3",
+      "credit": "Front page of Deutscher Reichsanzeiger, Berlin, Saturday 9 November 1918 (Evening), printing Chancellor Max von Baden’s announcement of Kaiser Wilhelm II’s abdication (Public Domain).",
+      "durationSec": 52.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.42,
+          "originX": 48,
+          "originY": 42,
+          "subtitle": "Examine Source A from KT 4.3: Official Abdication Notice in Berlin Newspaper (9 November 1918). Front page of Deutscher Reichsanzeiger, Berlin, Saturday 9 November 1918 (Evening), printing Chancellor Max von Baden’s announcement of Kaiser Wilhelm II’s abdication (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Enquiry Focus",
+          "startSec": 21.8,
+          "scale": 1.62,
+          "originX": 54,
+          "originY": 48,
+          "subtitle": "What does Source A show about the speed and finality of imperial collapse? Civilian Social Democrat Friedrich Ebert immediately took charge as temporary head of government."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 36.3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Ask what Source A leaves out, and how it shifts your answer to the lesson question: Why did Germany finally sign the Armistice on 11 November 1918?"
+        }
+      ]
+    }
+  }
+}

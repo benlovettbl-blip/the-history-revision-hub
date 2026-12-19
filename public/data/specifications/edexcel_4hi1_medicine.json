@@ -1,0 +1,28 @@
+{
+  "id": "edexcel_4hi1_medicine",
+  "code": "4HI1/02 Opt B2",
+  "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
+  "paper": "Paper 2 Section B: Breadth Study in Change — Option B2",
+  "paperType": "Edexcel IGCSE Breadth Study",
+  "title": "Hub IGCSE History Topic Checklist (Aligned to Pearson Edexcel 4HI1)",
+  "subtitle": "Option B2: Changes in medicine, c1848–c1948",
+  "shortTitle": "Changes in Medicine, 1848–1948 (4HI1)",
+  "syllabus_cycle": "2027–2029",
+  "non_endorsement_notice": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
+  "exam_structure": {
+    "paper_code": "4HI1/02 Sec B",
+    "paper_name": "Paper 2 Section B: Breadth Study in Change (30 marks)",
+    "total_marks": 30,
+    "duration_minutes": 45,
+    "weighting": "25% of total International GCSE | Zero SPaG marks",
+    "overview": "(a) 6m Explain two similarities/differences across two periods (AO1+AO2), (b) 8m Explain two causes (AO1+AO2), (c) 16m Essay 'How far do you agree?' across 3 aspects (AO1+AO2)."
+  },
+  "stats": { "sectionsCount": 5, "topicsCount": 5, "pointsCount": 12 },
+  "sections": [
+    { "id": "kt-1", "keyTopicNumber": 1, "title": "1. Progress in the mid-nineteenth century", "topics": [{ "number": 1, "title": "1.1 Nightingale, Chadwick, Snow, and Simpson", "points": ["Barriers to progress, miasma, and James Simpson with chloroform", "Florence Nightingale, Edwin Chadwick, 1848 Public Health Act, and John Snow"] }] },
+    { "id": "kt-2", "keyTopicNumber": 2, "title": "2. Discovery and development, 1860–75", "topics": [{ "number": 1, "title": "2.1 Pasteur, Koch, and Lister", "points": ["Louis Pasteur’s Germ Theory and Robert Koch’s bacteriology", "Joseph Lister and carbolic acid antiseptics"] }] },
+    { "id": "kt-3", "keyTopicNumber": 3, "title": "3. Accelerating change, 1875–1905", "topics": [{ "number": 1, "title": "3.1 Magic bullets and public health", "points": ["Vaccines, Paul Ehrlich, and magic bullets", "1875 Public Health Act, clean water, and slum clearance"] }] },
+    { "id": "kt-4", "keyTopicNumber": 4, "title": "4. Government action and war, 1905–20", "topics": [{ "number": 1, "title": "4.1 Liberal reforms and First World War", "points": ["Liberal social reforms (1906–14): school meals, pensions, and National Insurance", "WWI surgery: X-rays, blood transfusions, Thomas splint, and plastic surgery"] }] },
+    { "id": "kt-5", "keyTopicNumber": 5, "title": "5. Advances in medicine, surgery, and public health, 1920–48", "topics": [{ "number": 1, "title": "5.1 Penicillin, WWII, and the NHS", "points": ["Penicillin (Fleming, Florey, Chain) and WWII mass production", "Immunisation campaigns and founding of the NHS (1948)"] }] }
+  ]
+}

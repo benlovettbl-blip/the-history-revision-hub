@@ -56,6 +56,12 @@ export const ARCADE_COURSE_DIRECTORY = [
   { id: 'aqa_migration_empires', title: 'AQA Paper 2A: Britain: Migration, Empires & the People (c790–Present)', group: 'GCSE', track: 'aqa_gcse' },
   { id: 'aqa_elizabethan_england', title: 'AQA Paper 2B: Elizabethan England (c1568–1603)', group: 'GCSE', track: 'aqa_gcse' },
   { id: 'aqa_norman_england', title: 'AQA Paper 2B: Norman England (c1066–c1100)', group: 'GCSE', track: 'aqa_gcse' },
+  // Cambridge IGCSE Track
+  { id: 'cie_20c_core', title: 'Cambridge IGCSE: 20th Century Core (1919–1989)', group: 'GCSE', track: 'cie_igcse' },
+  { id: 'cie_germany', title: 'Cambridge IGCSE: Germany, 1918–45 (Depth B)', group: 'GCSE', track: 'cie_igcse' },
+  { id: 'cie_russia', title: 'Cambridge IGCSE: Russia, 1905–41 (Depth C)', group: 'GCSE', track: 'cie_igcse' },
+  { id: 'cie_usa', title: 'Cambridge IGCSE: The USA, 1919–41 (Depth D)', group: 'GCSE', track: 'cie_igcse' },
+  { id: 'cie_ww1', title: 'Cambridge IGCSE: First World War, 1914–18 (Depth A)', group: 'GCSE', track: 'cie_igcse' },
   // KS3 Chronological Track
   { id: 'water_and_sanitation', title: 'Water & Sanitation (1250–Present)', group: 'KS3', track: 'ks3' },
   { id: 'medieval_england', title: 'Medieval England (1066–1485)', group: 'KS3', track: 'ks3' },

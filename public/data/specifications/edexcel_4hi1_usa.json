@@ -1,0 +1,28 @@
+{
+  "id": "edexcel_4hi1_usa",
+  "code": "4HI1/02 Opt A4",
+  "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
+  "paper": "Paper 2 Section A: Historical Investigation — Option A4",
+  "paperType": "Edexcel IGCSE Historical Investigation",
+  "title": "Hub IGCSE History Topic Checklist (Aligned to Pearson Edexcel 4HI1)",
+  "subtitle": "Option A4: The USA, 1918–41",
+  "shortTitle": "The USA, 1918–41 (4HI1)",
+  "syllabus_cycle": "2027–2029",
+  "non_endorsement_notice": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
+  "exam_structure": {
+    "paper_code": "4HI1/02 Sec A",
+    "paper_name": "Paper 2 Section A: Historical Investigation (30 marks)",
+    "total_marks": 30,
+    "duration_minutes": 45,
+    "weighting": "25% of total International GCSE | Zero SPaG marks",
+    "overview": "(a) 6m Describe two features (AO1), (b) 8m Cross-reference extent of support (AO3), (c) 16m Evaluate interpretation using sources and own knowledge (AO3 10m + AO4 6m)."
+  },
+  "stats": { "sectionsCount": 5, "topicsCount": 5, "pointsCount": 11 },
+  "sections": [
+    { "id": "kt-1", "keyTopicNumber": 1, "title": "1. The Roaring Twenties", "topics": [{ "number": 1, "title": "1.1 Boom and society", "points": ["Mass production, car industry, credit, and consumer boom", "Changing role of women, flappers, and cinema"] }] },
+    { "id": "kt-2", "keyTopicNumber": 2, "title": "2. Increased social tensions in the 1920s", "topics": [{ "number": 1, "title": "2.1 Divisions and intolerance", "points": ["Farmers, Black Americans, Red Scare, Ku Klux Klan, and immigration quotas", "Prohibition, speakeasies, and organised crime"] }] },
+    { "id": "kt-3", "keyTopicNumber": 3, "title": "3. The USA in Depression, 1929–33", "topics": [{ "number": 1, "title": "3.1 Crash and Hoover", "points": ["Wall Street Crash causes and immediate effects", "Unemployment, Hoovervilles, Bonus Marchers, and 1932 election"] }] },
+    { "id": "kt-4", "keyTopicNumber": 4, "title": "4. Roosevelt and the New Deal, 1933–41", "topics": [{ "number": 1, "title": "4.1 First and Second New Deals", "points": ["Hundred Days, AAA, CCC, NRA, and TVA", "WPA, Social Security Act, and impact on recovery"] }] },
+    { "id": "kt-5", "keyTopicNumber": 5, "title": "5. Opposition to the New Deal", "topics": [{ "number": 1, "title": "5.1 Critics and limits", "points": ["Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend"] }] }
+  ]
+}

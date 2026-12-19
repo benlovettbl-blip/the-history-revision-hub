@@ -65,6 +65,11 @@ const CALIBRATED_STAGE_UNITS = new Set([
   'aqa_migration_empires',
   'aqa_elizabethan_england',
   'aqa_norman_england',
+  'cie_20c_core',
+  'cie_germany',
+  'cie_russia',
+  'cie_usa',
+  'cie_ww1',
   'gcse_cold_war',
   'cme_new',
   'cold_war',
@@ -135,6 +140,11 @@ const UNIT_COHORT_CONFIG = {
   aqa_migration_empires: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: false },
   aqa_elizabethan_england: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: false },
   aqa_norman_england: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: false },
+  cie_20c_core: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
+  cie_germany: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
+  cie_russia: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
+  cie_usa: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
+  cie_ww1: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
   maos_china: { label: 'GCSE (Y10–11)', maxWords: 15, maxHardCommonWords: 5, hasPrintedStageBanners: true },
 };
 

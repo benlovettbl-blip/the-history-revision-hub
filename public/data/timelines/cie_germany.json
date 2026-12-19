@@ -1,0 +1,1084 @@
+{
+  "unitId": "cie_germany",
+  "schemaVersion": 2,
+  "courseTitle": "Germany, 1918–45",
+  "eyebrow": "CAMBRIDGE IGCSE HISTORY (0470/0977) • 0470/0977 DEPTH STUDY B LIVING TIMELINE",
+  "beatLabels": {
+    "catalyst": "Trigger",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Next Link"
+  },
+  "streamFilters": [
+    {
+      "id": "weimar_birth",
+      "label": "Birth & Crises of Weimar (1918–1923)",
+      "color": "#0f766e"
+    },
+    {
+      "id": "weimar_recovery",
+      "label": "Stresemann & Golden Twenties (1923–1929)",
+      "color": "#0369a1"
+    },
+    {
+      "id": "nazi_rise",
+      "label": "Hitler’s Rise & Dictatorship (1919–1934)",
+      "color": "#b45309"
+    },
+    {
+      "id": "nazi_control",
+      "label": "Terror, Persecution & Resistance (1933–1945)",
+      "color": "#b91c1c"
+    },
+    {
+      "id": "daily_life",
+      "label": "Youth, Women, Workers & WWII (1933–1945)",
+      "color": "#4338ca"
+    }
+  ],
+  "eras": [
+    {
+      "id": "era1",
+      "code": "F1",
+      "badge": "Focus 1",
+      "pillLabel": "F1: Weimar Republic (1918–1929)",
+      "title": "Focus 1: Was the Weimar Republic doomed from the start? (1918–1929)",
+      "color": "#0f766e",
+      "accent": "#14b8a6",
+      "softBg": "#f0fdfa",
+      "softBorder": "#99f6e4"
+    },
+    {
+      "id": "era2",
+      "code": "F2",
+      "badge": "Focus 2",
+      "pillLabel": "F2: Hitler’s Rise (1919–1934)",
+      "title": "Focus 2: Why was Hitler able to dominate Germany by 1934?",
+      "color": "#b45309",
+      "accent": "#f59e0b",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "era3",
+      "code": "F3–4",
+      "badge": "Focus 3–4",
+      "pillLabel": "F3–4: Control & Daily Life (1933–1945)",
+      "title": "Focuses 3–4: Nazi Control, Persecution, Daily Life & WWII (1933–1945)",
+      "color": "#b91c1c",
+      "accent": "#ef4444",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "cie_germany_ms_01",
+      "num": 1,
+      "order": 1,
+      "era": "era1",
+      "stream": "weimar_birth",
+      "date": "1916–Oct 1918",
+      "shortDate": "1916–Oct 1918",
+      "shortTitle": "War Exhaustion & the Naval B…",
+      "title": "War Exhaustion & the Naval Blockade (1916–Oct 1918)",
+      "specTag": "KT 1.1 • Stage 1",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_germany/l02_b1_german_trench_western_front.jpg",
+      "image": "/images/aqa_germany/l02_b1_german_trench_western_front.jpg",
+      "caption": "German infantrymen resting in a frozen Western Front trench during the First World War (Public Domain).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_1_weimar_1918_1929.svg",
+      "mapCaption": "Reference Map: Weimar Germany — Versailles Losses, Ruhr Crisis & Diplomacy (1918–1929).",
+      "catalyst": "Allied naval blockade and two million dead left Germany starving, bankrupt, and defeated by October 1918.",
+      "turningPoint": "Allied naval blockade and two million dead left Germany starving, bankrupt, and defeated by October 1918.",
+      "impact": "By October 1918, military generals admitted the war was lost.",
+      "bridgeToNext": "The Kiel Mutiny & German Revolution",
+      "keyAgents": [
+        "German People"
+      ],
+      "keyTerms": [
+        {
+          "term": "Naval blockade",
+          "definition": "Royal Navy siege stopping food, fuel, and raw materials reaching German ports (1914–1919)."
+        },
+        {
+          "term": "Kiel Mutiny",
+          "definition": "October 1918 refusal by German sailors to fight a suicidal battle, sparking nationwide revolution."
+        }
+      ],
+      "vocabTerms": [
+        "Naval blockade",
+        "Kiel Mutiny"
+      ],
+      "stageQuestion": "How did the First World War and the naval blockade weaken Germany by 1918?"
+    },
+    {
+      "id": "cie_germany_ms_02",
+      "num": 2,
+      "order": 2,
+      "era": "era1",
+      "stream": "weimar_birth",
+      "date": "Feb–Aug 1919",
+      "shortDate": "Feb–Aug 1919",
+      "shortTitle": "Drafting the Weimar Constitu…",
+      "title": "Drafting the Weimar Constitution (Feb–Aug 1919)",
+      "specTag": "KT 1.1 • Stage 4",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_germany/l02_b5_weimar_assembly_1919.jpg",
+      "image": "/images/aqa_germany/l02_b5_weimar_assembly_1919.jpg",
+      "caption": "Opening session of the democratic National Assembly in Weimar, February 1919 (Public Domain).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_1_weimar_1918_1929.svg",
+      "mapCaption": "Reference Map: Weimar Germany — Versailles Losses, Ruhr Crisis & Diplomacy (1918–1929).",
+      "catalyst": "Created full adult suffrage, a Reichstag, and an elected President holding sweeping Article 48 emergency powers.",
+      "turningPoint": "Created full adult suffrage, a Reichstag, and an elected President holding sweeping Article 48 emergency powers.",
+      "impact": "It was meant as a safety net, yet later enabled dictatorship.",
+      "bridgeToNext": "Proportional Representation & Coalition Governments",
+      "keyAgents": [
+        "National Assembly"
+      ],
+      "keyTerms": [
+        {
+          "term": "Abdication",
+          "definition": "The formal act of a monarch stepping down from the throne, as Kaiser Wilhelm II did on 9 November 1918."
+        },
+        {
+          "term": "Armistice",
+          "definition": "The ceasefire agreement signed on 11 November 1918 ending fighting in the First World War."
+        }
+      ],
+      "vocabTerms": [
+        "Abdication",
+        "Armistice"
+      ],
+      "stageQuestion": "How did the Weimar Constitution balance democratic power and emergency rule?"
+    },
+    {
+      "id": "cie_germany_ms_03",
+      "num": 3,
+      "order": 3,
+      "era": "era1",
+      "stream": "weimar_birth",
+      "date": "28 Jun 1919",
+      "shortDate": "28 Jun 1919",
+      "shortTitle": "Terms & Anger of the Treaty…",
+      "title": "Terms & Anger of the Treaty of Versailles (28 Jun 1919)",
+      "specTag": "KT 1.2 • Stage 1",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_germany/l03_b2_versailles_signing_1919.jpg",
+      "image": "/images/aqa_germany/l03_b2_versailles_signing_1919.jpg",
+      "caption": "Sir William Orpen’s painting of the signing of the Treaty of Versailles, 28 June 1919 (Public Domain).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_1_weimar_1918_1929.svg",
+      "mapCaption": "Reference Map: Weimar Germany — Versailles Losses, Ruhr Crisis & Diplomacy (1918–1929).",
+      "catalyst": "War guilt, £6.6 billion reparations, 13% land lost, and 100,000-man army fuelled fierce German resentment.",
+      "turningPoint": "War guilt, £6.6 billion reparations, 13% land lost, and 100,000-man army fuelled fierce German resentment.",
+      "impact": "Millions protested outside the Reichstag against the government that signed it.",
+      "bridgeToNext": "The Spartacist Uprising & the Freikorps",
+      "keyAgents": [
+        "Allied Powers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Diktat",
+          "definition": "German term meaning \"dictated peace\" because Germany had no say in Versailles talks."
+        },
+        {
+          "term": "War guilt",
+          "definition": "Clause 231 forcing Germany to take sole legal blame for causing the First World War."
+        }
+      ],
+      "vocabTerms": [
+        "Diktat",
+        "War guilt"
+      ],
+      "stageQuestion": "Why did Germans condemn the Treaty of Versailles as a cruel Diktat?"
+    },
+    {
+      "id": "cie_germany_ms_04",
+      "num": 4,
+      "order": 4,
+      "era": "era1",
+      "stream": "weimar_birth",
+      "date": "Jan 1923",
+      "shortDate": "Jan 1923",
+      "shortTitle": "Occupation of the Ruhr & Pas…",
+      "title": "Occupation of the Ruhr & Passive Resistance (Jan 1923)",
+      "specTag": "KT 1.2 • Stage 4",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 4,
+      "imageUrl": "/images/weimar_nazi_germany/maps/wng_map_l2_versailles_losses_ruhr_1919_23.svg",
+      "image": "/images/weimar_nazi_germany/maps/wng_map_l2_versailles_losses_ruhr_1919_23.svg",
+      "caption": "Reference Map: Treaty of Versailles territorial losses (1919) and Franco-Belgian occupation of the Ruhr (1923) (HistoryStep GIS).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_1_weimar_1918_1929.svg",
+      "mapCaption": "Reference Map: Weimar Germany — Versailles Losses, Ruhr Crisis & Diplomacy (1918–1929).",
+      "catalyst": "Foreign troops seized the Ruhr for unpaid reparations; paying striking workers flooded Germany with printed cash.",
+      "turningPoint": "Foreign troops seized the Ruhr for unpaid reparations; paying striking workers flooded Germany with printed cash.",
+      "impact": "The government kept paying striking workers by printing massive piles of paper money with no gold backing.",
+      "bridgeToNext": "Hyperinflation Wipes Out Savings",
+      "keyAgents": [
+        "France & Ruhr Workers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Reparations",
+          "definition": "Compensation payments (£6.6 billion) Germany was ordered to pay for Allied war damage."
+        },
+        {
+          "term": "Spartacist Uprising",
+          "definition": "January 1919 communist revolt in Berlin led by Rosa Luxemburg and Karl Liebknecht."
+        }
+      ],
+      "vocabTerms": [
+        "Reparations",
+        "Spartacist Uprising"
+      ],
+      "stageQuestion": "Why did France and Belgium occupy the Ruhr and how did Germany respond?"
+    },
+    {
+      "id": "cie_germany_ms_05",
+      "num": 5,
+      "order": 5,
+      "era": "era1",
+      "stream": "weimar_recovery",
+      "date": "1923–1924",
+      "shortDate": "1923–1924",
+      "shortTitle": "Stresemann, the Rentenmark &…",
+      "title": "Stresemann, the Rentenmark & the Dawes Plan (1923–1924)",
+      "specTag": "KT 1.3 • Stage 1",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_germany/l04_b1_rentenmark_1923.jpg",
+      "image": "/images/aqa_germany/l04_b1_rentenmark_1923.jpg",
+      "caption": "The new 1-Rentenmark banknote introduced in November 1923 to restore trust in German currency (Public Domain).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_1_weimar_1918_1929.svg",
+      "mapCaption": "Reference Map: Weimar Germany — Versailles Losses, Ruhr Crisis & Diplomacy (1918–1929).",
+      "catalyst": "New currency ended hyperinflation; 1924 Dawes Plan brought US loans and pulled France from the Ruhr.",
+      "turningPoint": "New currency ended hyperinflation; 1924 Dawes Plan brought US loans and pulled France from the Ruhr.",
+      "impact": "German factories restarted, French and Belgian troops withdrew from the Ruhr, and employment climbed steadily across the mid-1920s.",
+      "bridgeToNext": "Locarno, the League & Kellogg-Briand",
+      "keyAgents": [
+        "Gustav Stresemann"
+      ],
+      "keyTerms": [
+        {
+          "term": "Rentenmark",
+          "definition": "New November 1923 currency backed by land and industry that stopped hyperinflation."
+        },
+        {
+          "term": "Dawes Plan",
+          "definition": "1924 agreement cutting yearly reparations and bringing 800 million gold marks in US loans."
+        }
+      ],
+      "vocabTerms": [
+        "Rentenmark",
+        "Dawes Plan"
+      ],
+      "stageQuestion": "How did Stresemann end hyperinflation and stabilise the economy in 1923–24?"
+    },
+    {
+      "id": "cie_germany_ms_06",
+      "num": 6,
+      "order": 6,
+      "era": "era1",
+      "stream": "weimar_recovery",
+      "date": "1926–1929",
+      "shortDate": "1926–1929",
+      "shortTitle": "Dependence on Short-Term For…",
+      "title": "Dependence on Short-Term Foreign Loans (1926–1929)",
+      "specTag": "KT 1.3 • Stage 4",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_germany/l04_b2_dawes_bond_1924.jpg",
+      "image": "/images/aqa_germany/l04_b2_dawes_bond_1924.jpg",
+      "caption": "A $1,000 US gold bond certificate financing the 1924 Dawes Loan to Germany (Public Domain).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_1_weimar_1918_1929.svg",
+      "mapCaption": "Reference Map: Weimar Germany — Versailles Losses, Ruhr Crisis & Diplomacy (1918–1929).",
+      "catalyst": "Recovery depended dangerously on short-term US loans that could be recalled at 90 days’ notice.",
+      "turningPoint": "Recovery depended dangerously on short-term US loans that could be recalled at 90 days’ notice.",
+      "impact": "As Stresemann famously warned shortly before his death in October 1929, Germany was “dancing on a volcano”.",
+      "bridgeToNext": "Political & Rural Fault Lines Beneath the Surface",
+      "keyAgents": [
+        "US Lenders"
+      ],
+      "keyTerms": [
+        {
+          "term": "Young Plan",
+          "definition": "1929 deal cutting total reparations by 20 per cent and stretching payments to 1988."
+        },
+        {
+          "term": "Locarno Pact",
+          "definition": "1925 treaty where Germany accepted its western borders with France and Belgium."
+        }
+      ],
+      "vocabTerms": [
+        "Young Plan",
+        "Locarno Pact"
+      ],
+      "stageQuestion": "Why did Stresemann warn that Germany was \"dancing on a volcano\"?"
+    },
+    {
+      "id": "cie_germany_ms_07",
+      "num": 7,
+      "order": 7,
+      "era": "era2",
+      "stream": "nazi_rise",
+      "date": "1919–1921",
+      "shortDate": "1919–1921",
+      "shortTitle": "From DAP to NSDAP & the 25-P…",
+      "title": "From DAP to NSDAP & the 25-Point Programme (1919–1921)",
+      "specTag": "KT 2.1 • Stage 1",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_germany/l06_b1_25_point_programme_1920.jpg",
+      "image": "/images/aqa_germany/l06_b1_25_point_programme_1920.jpg",
+      "caption": "Original 1920 printed leaflet of the NSDAP 25-Point Programme distributed in Munich (Public Domain).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_2_rise_dictatorship_1929_1934.svg",
+      "mapCaption": "Reference Map: Depression, NSDAP Expansion & Rise of Dictatorship (1929–1934).",
+      "catalyst": "Hitler turned Drexler’s tiny Munich group into the NSDAP around nationalist and antisemitic 25 Points.",
+      "turningPoint": "Hitler turned Drexler’s tiny Munich group into the NSDAP around nationalist and antisemitic 25 Points.",
+      "impact": "That wide mix attracted bitter veterans, shopkeepers, and angry workers across Bavaria.",
+      "bridgeToNext": "Formation of the SA (Brownshirts)",
+      "keyAgents": [
+        "Adolf Hitler"
+      ],
+      "keyTerms": [
+        {
+          "term": "DAP",
+          "definition": "German Workers’ Party founded in Munich by Anton Drexler in 1919, forerunner to the Nazis."
+        },
+        {
+          "term": "NSDAP",
+          "definition": "National Socialist German Workers’ Party — full official name of the Nazi Party."
+        }
+      ],
+      "vocabTerms": [
+        "DAP",
+        "NSDAP"
+      ],
+      "stageQuestion": "How did Hitler transform the tiny DAP into the Nazi Party?"
+    },
+    {
+      "id": "cie_germany_ms_08",
+      "num": 8,
+      "order": 8,
+      "era": "era2",
+      "stream": "nazi_rise",
+      "date": "1924",
+      "shortDate": "1924",
+      "shortTitle": "The Trial & Writing Mein Kampf",
+      "title": "The Trial & Writing Mein Kampf (1924)",
+      "specTag": "KT 2.1 • Stage 4",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/weimar_nazi_germany/kt2/wng_l2_1_cameo_hitler_early_1923.jpg",
+      "image": "/images/weimar_nazi_germany/kt2/wng_l2_1_cameo_hitler_early_1923.jpg",
+      "caption": "Early studio portrait of Adolf Hitler taken in Munich around 1921–1923 (Public Domain).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_2_rise_dictatorship_1929_1934.svg",
+      "mapCaption": "Reference Map: Depression, NSDAP Expansion & Rise of Dictatorship (1929–1934).",
+      "catalyst": "Sympathetic judges gave Hitler nine months inside Landsberg, where Mein Kampf set out his legal election strategy.",
+      "turningPoint": "Sympathetic judges gave Hitler nine months inside Landsberg, where Mein Kampf set out his legal election strategy.",
+      "impact": "Crucially, Hitler resolved to win power legally through elections rather than armed coups.",
+      "bridgeToNext": "Lean Years, Bamberg, the SS & Low 1928 Vote",
+      "keyAgents": [
+        "Hitler at Landsberg"
+      ],
+      "keyTerms": [
+        {
+          "term": "25-Point Programme",
+          "definition": "1920 Nazi manifesto mixing extreme nationalism, antisemitism, and populist promises."
+        },
+        {
+          "term": "SA",
+          "definition": "Sturmabteilung (Brownshirts), Nazi street militia formed in 1921 to guard rallies and beat rivals."
+        }
+      ],
+      "vocabTerms": [
+        "25-Point Programme",
+        "SA"
+      ],
+      "stageQuestion": "How did Hitler turn his 1924 treason trial into propaganda?"
+    },
+    {
+      "id": "cie_germany_ms_09",
+      "num": 9,
+      "order": 9,
+      "era": "era2",
+      "stream": "nazi_rise",
+      "date": "Oct 1929–1932",
+      "shortDate": "Oct 1929–1932",
+      "shortTitle": "Wall Street Crash & Six Mill…",
+      "title": "Wall Street Crash & Six Million Unemployed (Oct 1929–1932)",
+      "specTag": "KT 2.2 • Stage 1",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_germany/l05_b1_wall_street_crash_1929.jpg",
+      "image": "/images/aqa_germany/l05_b1_wall_street_crash_1929.jpg",
+      "caption": "Anxious crowds gathered opposite the New York Stock Exchange during the Wall Street Crash, October 1929 (Public Domain).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_2_rise_dictatorship_1929_1934.svg",
+      "mapCaption": "Reference Map: Depression, NSDAP Expansion & Rise of Dictatorship (1929–1934).",
+      "catalyst": "Recalled US loans crashed German banks, left six million jobless, and tore democratic coalitions apart.",
+      "turningPoint": "Recalled US loans crashed German banks, left six million jobless, and tore democratic coalitions apart.",
+      "impact": "Furious voters abandoned moderate democratic parties and looked sharply towards extremes—the communists (KPD) on the left and the Nazis on the right.",
+      "bridgeToNext": "Goebbels, Nazi Propaganda & Hitler’s Oratory",
+      "keyAgents": [
+        "Global Depression"
+      ],
+      "keyTerms": [
+        {
+          "term": "Wall Street Crash",
+          "definition": "October 1929 US stock market collapse that triggered global depression and recalled loans."
+        },
+        {
+          "term": "Joseph Goebbels",
+          "definition": "Mastermind of Nazi propaganda using posters, rallies, radio, and film to win votes."
+        }
+      ],
+      "vocabTerms": [
+        "Wall Street Crash",
+        "Joseph Goebbels"
+      ],
+      "stageQuestion": "How did the Wall Street Crash shatter Germany’s economy and coalitions?"
+    },
+    {
+      "id": "cie_germany_ms_10",
+      "num": 10,
+      "order": 10,
+      "era": "era2",
+      "stream": "nazi_rise",
+      "date": "1930–1932",
+      "shortDate": "1930–1932",
+      "shortTitle": "Brüning, von Papen & von Sch…",
+      "title": "Brüning, von Papen & von Schleicher (1930–1932)",
+      "specTag": "KT 2.2 • Stage 4",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_germany/l05_b4_papen_schleicher_cabinet_1932.jpg",
+      "image": "/images/aqa_germany/l05_b4_papen_schleicher_cabinet_1932.jpg",
+      "caption": "Chancellor Franz von Papen’s conservative cabinet including General Kurt von Schleicher, November 1932 (Public Domain).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_2_rise_dictatorship_1929_1934.svg",
+      "mapCaption": "Reference Map: Depression, NSDAP Expansion & Rise of Dictatorship (1929–1934).",
+      "catalyst": "Brüning, von Papen, and von Schleicher bypassed parliament via Hindenburg yet failed to win public backing.",
+      "turningPoint": "Brüning, von Papen, and von Schleicher bypassed parliament via Hindenburg yet failed to win public backing.",
+      "impact": "By late 1932, government through Article 48 had totally stalled.",
+      "bridgeToNext": "Backstairs Intrigue & Hitler’s Appointment",
+      "keyAgents": [
+        "Weimar Chancellors"
+      ],
+      "keyTerms": [
+        {
+          "term": "Oratory",
+          "definition": "Powerful, emotional public speaking used by Hitler to inspire anxious 1930s crowds."
+        },
+        {
+          "term": "Fear of communism",
+          "definition": "Anxiety among owners, farmers, and middle classes that a Soviet-style revolution would seize wealth."
+        }
+      ],
+      "vocabTerms": [
+        "Oratory",
+        "Fear of communism"
+      ],
+      "stageQuestion": "Why did Chancellors Brüning, von Papen, and von Schleicher fail to govern?"
+    },
+    {
+      "id": "cie_germany_ms_11",
+      "num": 11,
+      "order": 11,
+      "era": "era2",
+      "stream": "nazi_rise",
+      "date": "27 Feb–5 Mar 1933",
+      "shortDate": "27 Feb–5 Mar 1933",
+      "shortTitle": "The Reichstag Fire, Emergenc…",
+      "title": "The Reichstag Fire, Emergency Decree & March Election (27 Feb–5 Mar 1933)",
+      "specTag": "KT 2.3 • Stage 1",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_germany/l08_b1_reichstag_fire_flames_1933.jpg",
+      "image": "/images/aqa_germany/l08_b1_reichstag_fire_flames_1933.jpg",
+      "caption": "Flames pouring from the Reichstag cupola in Berlin on the night of 27 February 1933 (Public Domain).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_2_rise_dictatorship_1929_1934.svg",
+      "mapCaption": "Reference Map: Depression, NSDAP Expansion & Rise of Dictatorship (1929–1934).",
+      "catalyst": "Hitler blamed communists for the Reichstag Fire and used the emergency decree to arrest rivals before voting.",
+      "turningPoint": "Hitler blamed communists for the Reichstag Fire and used the emergency decree to arrest rivals before voting.",
+      "impact": "Hitler therefore relied on nationalist allies to pass a decisive law.",
+      "bridgeToNext": "The Enabling Act Kills Democracy",
+      "keyAgents": [
+        "Hitler & Göring"
+      ],
+      "keyTerms": [
+        {
+          "term": "Reichstag Fire",
+          "definition": "27 February 1933 arson attack on Germany’s parliament blamed by Hitler on communists."
+        },
+        {
+          "term": "Emergency decree",
+          "definition": "28 February 1933 Article 48 order suspending free speech, press freedom, and trials."
+        }
+      ],
+      "vocabTerms": [
+        "Reichstag Fire",
+        "Emergency decree"
+      ],
+      "stageQuestion": "How did Hitler exploit the Reichstag Fire before the March 1933 election?"
+    },
+    {
+      "id": "cie_germany_ms_12",
+      "num": 12,
+      "order": 12,
+      "era": "era2",
+      "stream": "nazi_rise",
+      "date": "30 Jun 1934",
+      "shortDate": "30 Jun 1934",
+      "shortTitle": "Night of the Long Knives",
+      "title": "Night of the Long Knives (30 Jun 1934)",
+      "specTag": "KT 2.3 • Stage 4",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_germany/l08_b4_hitler_rohm_nuremberg_1933.jpg",
+      "image": "/images/aqa_germany/l08_b4_hitler_rohm_nuremberg_1933.jpg",
+      "caption": "Hitler and SA Chief of Staff Ernst Röhm together at Nuremberg in August 1933—ten months before Röhm’s murder (Bundesarchiv / CC BY-SA 3.0 DE).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_2_rise_dictatorship_1929_1934.svg",
+      "mapCaption": "Reference Map: Depression, NSDAP Expansion & Rise of Dictatorship (1929–1934).",
+      "catalyst": "SS murdered Röhm and SA leaders, removing rivals while securing enthusiastic support from the German army.",
+      "turningPoint": "SS murdered Röhm and SA leaders, removing rivals while securing enthusiastic support from the German army.",
+      "impact": "Around 200–400 died, winning Hitler crucial army loyalty and lifting the SS into supreme terror power.",
+      "bridgeToNext": "Death of Hindenburg & Oath as Führer",
+      "keyAgents": [
+        "Hitler, SS & Röhm"
+      ],
+      "keyTerms": [
+        {
+          "term": "Enabling Act",
+          "definition": "23 March 1933 law letting Hitler make laws without the Reichstag or President for four years."
+        },
+        {
+          "term": "Gleichschaltung",
+          "definition": "Process of bringing unions, parties, courts, and local states under total Nazi control."
+        }
+      ],
+      "vocabTerms": [
+        "Enabling Act",
+        "Gleichschaltung"
+      ],
+      "stageQuestion": "Why did Hitler purge Ernst Röhm and the SA in June 1934?"
+    },
+    {
+      "id": "cie_germany_ms_13",
+      "num": 13,
+      "order": 13,
+      "era": "era3",
+      "stream": "nazi_control",
+      "date": "1933–1939",
+      "shortDate": "1933–1939",
+      "shortTitle": "Himmler, the SS & the Gestapo",
+      "title": "Himmler, the SS & the Gestapo (1933–1939)",
+      "specTag": "KT 3.1 • Stage 1",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 1,
+      "imageUrl": "/images/weimar_nazi_germany/kt3/wng_l10_b1_gestapo_hq_berlin_1933.jpg",
+      "image": "/images/weimar_nazi_germany/kt3/wng_l10_b1_gestapo_hq_berlin_1933.jpg",
+      "caption": "Gestapo headquarters (Geheimes Staatspolizeiamt) at Prinz-Albrecht-Straße 8, Berlin, 1933 (Bundesarchiv / CC BY-SA 3.0 DE).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Nazi Police State, Persecution, Allied Bombing & Collapse (1933–1945).",
+      "catalyst": "Himmler’s SS and plain-clothes Gestapo secret police arrested Germans without trial under protective custody.",
+      "turningPoint": "Himmler’s SS and plain-clothes Gestapo secret police arrested Germans without trial under protective custody.",
+      "impact": "Officers wore plain clothes, tapped telephones, read private post, and arrested suspects into “protective custody” without trial or lawyers.",
+      "bridgeToNext": "Block Wardens & Ordinary Informers",
+      "keyAgents": [
+        "Himmler & Heydrich"
+      ],
+      "keyTerms": [
+        {
+          "term": "Heinrich Himmler",
+          "definition": "Head of the SS and overall architect of Nazi Germany’s police state and camp system."
+        },
+        {
+          "term": "Gestapo",
+          "definition": "Nazi secret state police using plain-clothes officers, wiretaps, and protective custody."
+        }
+      ],
+      "vocabTerms": [
+        "Heinrich Himmler",
+        "Gestapo"
+      ],
+      "stageQuestion": "How did Himmler build the SS and Gestapo into a system of total fear?"
+    },
+    {
+      "id": "cie_germany_ms_14",
+      "num": 14,
+      "order": 14,
+      "era": "era3",
+      "stream": "nazi_control",
+      "date": "1933–1937",
+      "shortDate": "1933–1937",
+      "shortTitle": "The Concordat with the Catho…",
+      "title": "The Concordat with the Catholic Church (1933–1937)",
+      "specTag": "KT 3.1 • Stage 4",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_germany/l10_b5_reichskonkordat_rome_1933.jpg",
+      "image": "/images/aqa_germany/l10_b5_reichskonkordat_rome_1933.jpg",
+      "caption": "Cardinal Pacelli and Franz von Papen signing the Reichskonkordat in Rome, 20 July 1933 (CC BY-SA 3.0 DE).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Nazi Police State, Persecution, Allied Bombing & Collapse (1933–1945).",
+      "catalyst": "Hitler signed the 1933 Concordat to quiet Catholic criticism, then shut youth clubs and harassed priests.",
+      "turningPoint": "Hitler signed the 1933 Concordat to quiet Catholic criticism, then shut youth clubs and harassed priests.",
+      "impact": "In 1937, the Pope issued an angry encyclical ( With Burning Anxiety ) read aloud in churches, proving Catholic tensions never vanished completely.",
+      "bridgeToNext": "Reich Church, Confessional Church & Niemöller",
+      "keyAgents": [
+        "Pope Pius XI"
+      ],
+      "keyTerms": [
+        {
+          "term": "Block warden",
+          "definition": "Local Nazi official checking loyalty, flags, and behaviour across each residential street."
+        },
+        {
+          "term": "Informer",
+          "definition": "Ordinary citizen who reported anti-Nazi jokes or criticisms to the Gestapo."
+        }
+      ],
+      "vocabTerms": [
+        "Block warden",
+        "Informer"
+      ],
+      "stageQuestion": "Why did Hitler sign the Concordat with the Catholic Church—and then break it?"
+    },
+    {
+      "id": "cie_germany_ms_15",
+      "num": 15,
+      "order": 15,
+      "era": "era3",
+      "stream": "nazi_control",
+      "date": "1933–1939",
+      "shortDate": "1933–1939",
+      "shortTitle": "Goebbels, Rallies, Radio, Pr…",
+      "title": "Goebbels, Rallies, Radio, Press & Book Burnings (1933–1939)",
+      "specTag": "KT 3.2 • Stage 1",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_germany/cinema/l12_berlin_book_burning_1933.jpg",
+      "image": "/images/aqa_germany/cinema/l12_berlin_book_burning_1933.jpg",
+      "caption": "Nazi book burning on Berlin’s Opernplatz, 10 May 1933, destroying thousands of banned volumes (Public Domain).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Nazi Police State, Persecution, Allied Bombing & Collapse (1933–1945).",
+      "catalyst": "Goebbels controlled newspapers, banned books, staged huge rallies, and filled homes with cheap state radios.",
+      "turningPoint": "Goebbels controlled newspapers, banned books, staged huge rallies, and filled homes with cheap state radios.",
+      "impact": "Secret diarists like Victor Klemperer recorded how daily propaganda poisoned neighbourly life.",
+      "bridgeToNext": "The 1933 Boycott & 1935 Nuremberg Laws",
+      "keyAgents": [
+        "Joseph Goebbels"
+      ],
+      "keyTerms": [
+        {
+          "term": "Ministry of Enlightenment and Propaganda",
+          "definition": "State department led by Joseph Goebbels controlling press, radio, film, and art."
+        },
+        {
+          "term": "Book burnings",
+          "definition": "Public May 1933 Nazi fires destroying banned Jewish, socialist, and anti-war books."
+        }
+      ],
+      "vocabTerms": [
+        "Ministry of Enlightenment and Propaganda",
+        "Book burnings"
+      ],
+      "stageQuestion": "How did Goebbels’s Ministry control everything Germans read, heard, and saw?"
+    },
+    {
+      "id": "cie_germany_ms_16",
+      "num": 16,
+      "order": 16,
+      "era": "era3",
+      "stream": "nazi_control",
+      "date": "1933–1945",
+      "shortDate": "1933–1945",
+      "shortTitle": "Persecution of Roma, Disable…",
+      "title": "Persecution of Roma, Disabled People & Homosexuals (1933–1945)",
+      "specTag": "KT 3.2 • Stage 4",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_germany/l11_b1_neues_volk_eugenics_1937.jpg",
+      "image": "/images/aqa_germany/l11_b1_neues_volk_eugenics_1937.jpg",
+      "caption": "Nazi eugenics poster from <em>Neues Volk</em> (c. 1937) portraying disabled citizens as a financial burden (Public Domain).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Nazi Police State, Persecution, Allied Bombing & Collapse (1933–1945).",
+      "catalyst": "Sinti and Roma, homosexuals, and disabled citizens faced sterilisation, imprisonment, and mass murder.",
+      "turningPoint": "Sinti and Roma, homosexuals, and disabled citizens faced sterilisation, imprisonment, and mass murder.",
+      "impact": "After 1939, the secret T4 programme systematically murdered over 70,000 disabled children and adults inside clinics before public protests by clergy such as Bishop Galen slowed the programme.",
+      "bridgeToNext": "The Holocaust (Final Solution)",
+      "keyAgents": [
+        "Racial Policy Office"
+      ],
+      "keyTerms": [
+        {
+          "term": "Antisemitism",
+          "definition": "Prejudice, hostility, and persecution directed against Jewish people."
+        },
+        {
+          "term": "Nuremberg Laws",
+          "definition": "September 1935 decrees removing Jewish German citizenship and banning mixed marriages."
+        }
+      ],
+      "vocabTerms": [
+        "Antisemitism",
+        "Nuremberg Laws"
+      ],
+      "stageQuestion": "Which other minority groups suffered systematic persecution under Nazi racial?"
+    },
+    {
+      "id": "cie_germany_ms_17",
+      "num": 17,
+      "order": 17,
+      "era": "era3",
+      "stream": "nazi_control",
+      "date": "1934–1944",
+      "shortDate": "1934–1944",
+      "shortTitle": "Edelweiss Pirates & Swing Yo…",
+      "title": "Edelweiss Pirates & Swing Youth (1934–1944)",
+      "specTag": "KT 3.3 • Stage 1",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_germany/l12_src_c_edelweiss_pirates_cell_graffiti.jpg",
+      "image": "/images/aqa_germany/l12_src_c_edelweiss_pirates_cell_graffiti.jpg",
+      "caption": "Defiant prisoner inscriptions inside a Gestapo cell at Cologne’s EL-DE Haus (CC BY-SA 3.0).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Nazi Police State, Persecution, Allied Bombing & Collapse (1933–1945).",
+      "catalyst": "Edelweiss Pirates mocked Hitler Youth patrols while Swing Youth danced to banned jazz in quiet defiance.",
+      "turningPoint": "Edelweiss Pirates mocked Hitler Youth patrols while Swing Youth danced to banned jazz in quiet defiance.",
+      "impact": "Ignoring rallies and telling quiet jokes stayed widespread, yet dancing to jazz still risked arrest.",
+      "bridgeToNext": "Bishop Galen & Dietrich Bonhoeffer",
+      "keyAgents": [
+        "Youth Groups"
+      ],
+      "keyTerms": [
+        {
+          "term": "Edelweiss Pirates",
+          "definition": "Working-class teen groups who mocked Hitler Youth, camped freely, and sheltered deserters."
+        },
+        {
+          "term": "Swing Youth",
+          "definition": "Middle-class teenagers rebelling via banned American jazz, English styles, and dance clubs."
+        }
+      ],
+      "vocabTerms": [
+        "Edelweiss Pirates",
+        "Swing Youth"
+      ],
+      "stageQuestion": "How did the Edelweiss Pirates and Swing Youth practise youth non-conformity?"
+    },
+    {
+      "id": "cie_germany_ms_18",
+      "num": 18,
+      "order": 18,
+      "era": "era3",
+      "stream": "nazi_control",
+      "date": "1940–1944",
+      "shortDate": "1940–1944",
+      "shortTitle": "The Kreisau Circle & Militar…",
+      "title": "The Kreisau Circle & Military Doubts (1940–1944)",
+      "specTag": "KT 3.3 • Stage 4",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 4,
+      "imageUrl": "/images/weimar_nazi_germany/kt3/wng_l12_b1_sopade_neuer_vorwaerts_1934.jpg",
+      "image": "/images/weimar_nazi_germany/kt3/wng_l12_b1_sopade_neuer_vorwaerts_1934.jpg",
+      "caption": "Exiled German Social Democrat newspaper <em>Neuer Vorwärts</em> published in Prague, 1934 (Public Domain).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Nazi Police State, Persecution, Allied Bombing & Collapse (1933–1945).",
+      "catalyst": "Lawyers, clergy, and officers debated a democratic post-war Germany while army plotters planned direct action.",
+      "turningPoint": "Lawyers, clergy, and officers debated a democratic post-war Germany while army plotters planned direct action.",
+      "impact": "Torn between anger at war crimes and their 1934 personal oath, a determined group chose direct assassination to end the war before Allied armies flattened Germany.",
+      "bridgeToNext": "Claus von Stauffenberg & the July 1944 Bomb Plot",
+      "keyAgents": [
+        "Kreisau Circle"
+      ],
+      "keyTerms": [
+        {
+          "term": "Passive non-conformity",
+          "definition": "Quiet refusal to cooperate fully with Nazi rules without launching open revolution."
+        },
+        {
+          "term": "Bishop Galen",
+          "definition": "Catholic bishop of Münster whose 1941 sermons condemned T4 killings of disabled people."
+        }
+      ],
+      "vocabTerms": [
+        "Passive non-conformity",
+        "Bishop Galen"
+      ],
+      "stageQuestion": "Why did conservative elites inside the Kreisau Circle plan a post-Hitler Germany?"
+    },
+    {
+      "id": "cie_germany_ms_19",
+      "num": 19,
+      "order": 19,
+      "era": "era3",
+      "stream": "daily_life",
+      "date": "1933–1939",
+      "shortDate": "1933–1939",
+      "shortTitle": "Hitler Youth (HJ) & League o…",
+      "title": "Hitler Youth (HJ) & League of German Maidens (BDM) (1933–1939)",
+      "specTag": "KT 4.1 • Stage 1",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_germany/l10_b2_hj_march_camp_1937.jpg",
+      "image": "/images/aqa_germany/l10_b2_hj_march_camp_1937.jpg",
+      "caption": "Tübingen Hitler Youth marching towards spring camp in March 1937 (Public Domain).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Nazi Police State, Persecution, Allied Bombing & Collapse (1933–1945).",
+      "catalyst": "HJ drilled boys for warfare while BDM prepared girls for motherhood, blending fun camps with indoctrination.",
+      "turningPoint": "HJ drilled boys for warfare while BDM prepared girls for motherhood, blending fun camps with indoctrination.",
+      "impact": "Uniforms blurred class differences, creating exciting teamwork alongside steady political indoctrination .",
+      "bridgeToNext": "1939 Compulsion & Growing Tensions",
+      "keyAgents": [
+        "Baldur von Schirach"
+      ],
+      "keyTerms": [
+        {
+          "term": "Hitler Youth (HJ)",
+          "definition": "Nazi organisation for boys aged 14–18 mixing camping, sport, marching, and pre-military drills."
+        },
+        {
+          "term": "League of German Maidens (BDM)",
+          "definition": "Nazi organisation for girls training fitness, cooking, childcare, and future motherhood."
+        }
+      ],
+      "vocabTerms": [
+        "Hitler Youth (HJ)",
+        "League of German Maidens (BDM)"
+      ],
+      "stageQuestion": "How did the HJ and BDM train boys and girls differently?"
+    },
+    {
+      "id": "cie_germany_ms_20",
+      "num": 20,
+      "order": 20,
+      "era": "era3",
+      "stream": "daily_life",
+      "date": "1933–1945",
+      "shortDate": "1933–1945",
+      "shortTitle": "The Teachers’ League & Adolf…",
+      "title": "The Teachers’ League & Adolf Hitler Schools (1933–1945)",
+      "specTag": "KT 4.1 • Stage 4",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 4,
+      "imageUrl": "/images/weimar_nazi_germany/kt4/wng_kt4_l14_b1_bdm_danzig_1937.jpg",
+      "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l14_b1_bdm_danzig_1937.jpg",
+      "caption": "League of German Maidens (BDM) members photographed in Danzig, 1937 (Public Domain).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Nazi Police State, Persecution, Allied Bombing & Collapse (1933–1945).",
+      "catalyst": "97% of teachers joined the Nazi League under surveillance, while elite Adolf Hitler Schools trained future leaders.",
+      "turningPoint": "97% of teachers joined the Nazi League under surveillance, while elite Adolf Hitler Schools trained future leaders.",
+      "impact": "Entry prioritised racial purity, loyalty, and sport over exam results, producing fanatical officers for the SS and party.",
+      "bridgeToNext": "Enthusiasm vs. Resentment Among Youth",
+      "keyAgents": [
+        "Teachers & Elites"
+      ],
+      "keyTerms": [
+        {
+          "term": "Indoctrination",
+          "definition": "Teaching young people to accept Nazi beliefs uncritically as absolute truth."
+        },
+        {
+          "term": "1939 compulsion",
+          "definition": "March 1939 law forcing every eligible German child to join HJ or BDM."
+        }
+      ],
+      "vocabTerms": [
+        "Indoctrination",
+        "1939 compulsion"
+      ],
+      "stageQuestion": "How did the Teachers’ League and elite schools reshape German teaching?"
+    },
+    {
+      "id": "cie_germany_ms_21",
+      "num": 21,
+      "order": 21,
+      "era": "era3",
+      "stream": "daily_life",
+      "date": "1933–1939",
+      "shortDate": "1933–1939",
+      "shortTitle": "Women: Kinder, Küche, Kirche…",
+      "title": "Women: Kinder, Küche, Kirche & Marriage Loans (1933–1939)",
+      "specTag": "KT 4.2 • Stage 1",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_germany/l10_b1_mothers_cross_award.jpg",
+      "image": "/images/aqa_germany/l10_b1_mothers_cross_award.jpg",
+      "caption": "Gold Cross of Honour of the German Mother (<em>Mutterkreuz</em>), awarded for raising eight or more children (CC BY-SA 3.0).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Nazi Police State, Persecution, Allied Bombing & Collapse (1933–1945).",
+      "catalyst": "Loans and Mother’s Cross medals rewarded motherhood, yet 1937–39 labour shortages pulled women back into work.",
+      "turningPoint": "Loans and Mother’s Cross medals rewarded motherhood, yet 1937–39 labour shortages pulled women back into work.",
+      "impact": "By 1937–1939, Hitler had to U-turn, quietly urging women back into factories and offices—often earning less than men while still expected to raise large families.",
+      "bridgeToNext": "Reducing Unemployment: RAD, Autobahns & Rearmament",
+      "keyAgents": [
+        "German Women"
+      ],
+      "keyTerms": [
+        {
+          "term": "Kinder, Küche, Kirche",
+          "definition": "Nazi slogan restricting women’s ideal roles to Children, Kitchen, and Church."
+        },
+        {
+          "term": "Mother’s Cross",
+          "definition": "Bronze, silver, or gold Nazi medal rewarding German mothers of four, six, or eight children."
+        }
+      ],
+      "vocabTerms": [
+        "Kinder, Küche, Kirche",
+        "Mother’s Cross"
+      ],
+      "stageQuestion": "How did Nazi policies towards women clash with economic labour shortages by 1939?"
+    },
+    {
+      "id": "cie_germany_ms_22",
+      "num": 22,
+      "order": 22,
+      "era": "era3",
+      "stream": "daily_life",
+      "date": "1933–1939",
+      "shortDate": "1933–1939",
+      "shortTitle": "DAF, Strength Through Joy (K…",
+      "title": "DAF, Strength Through Joy (KdF) & Beauty of Labour (1933–1939)",
+      "specTag": "KT 4.2 • Stage 4",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_germany/cinema/l09_daf_rally_1934.jpg",
+      "image": "/images/aqa_germany/cinema/l09_daf_rally_1934.jpg",
+      "caption": "German Labour Front (DAF) May Day mass rally on Tempelhof Field, Berlin, 1934 (Bundesarchiv / CC BY-SA 3.0 DE).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Nazi Police State, Persecution, Allied Bombing & Collapse (1933–1945).",
+      "catalyst": "DAF banned strikes and raised hours while KdF cruises and cleaner canteens sweetened lost trade-union rights.",
+      "turningPoint": "DAF banned strikes and raised hours while KdF cruises and cleaner canteens sweetened lost trade-union rights.",
+      "impact": "Hermann Göring drove war preparation through the 1936 Four-Year Plan.",
+      "bridgeToNext": "Wages vs. Prices & Everyday Living Standards",
+      "keyAgents": [
+        "Robert Ley & DAF"
+      ],
+      "keyTerms": [
+        {
+          "term": "RAD",
+          "definition": "National Labour Service requiring young men to do six months of manual public works."
+        },
+        {
+          "term": "Autobahns",
+          "definition": "Modern motorway network creating visible construction jobs and military transport links."
+        }
+      ],
+      "vocabTerms": [
+        "RAD",
+        "Autobahns"
+      ],
+      "stageQuestion": "How did the DAF, KdF, and Beauty of Labour mix control with perks for workers?"
+    },
+    {
+      "id": "cie_germany_ms_23",
+      "num": 23,
+      "order": 23,
+      "era": "era3",
+      "stream": "daily_life",
+      "date": "1939–1942",
+      "shortDate": "1939–1942",
+      "shortTitle": "Rationing, Black Market, Eva…",
+      "title": "Rationing, Black Market, Evacuations & Morale (1939–1942)",
+      "specTag": "KT 4.3 • Stage 1",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_germany/l09_src_d_german_ration_card_ww2.jpg",
+      "image": "/images/aqa_germany/l09_src_d_german_ration_card_ww2.jpg",
+      "caption": "German wartime meat ration card (<em>Reichsfleischkarte</em>, Heilbronn, September–October 1942) (Public Domain).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Nazi Police State, Persecution, Allied Bombing & Collapse (1933–1945).",
+      "catalyst": "Early victory cheer faded fast as rationing, black-market bartering, and child evacuations reshaped family life.",
+      "turningPoint": "Early victory cheer faded fast as rationing, black-market bartering, and child evacuations reshaped family life.",
+      "impact": "Separated families struggled with resentment between city evacuees and stretched country hosts as the war dragged on.",
+      "bridgeToNext": "Albert Speer & Total War Mobilisation",
+      "keyAgents": [
+        "German Civilians"
+      ],
+      "keyTerms": [
+        {
+          "term": "Rationing",
+          "definition": "Strict wartime system limiting bread, meat, clothes, and soap via stamped household cards."
+        },
+        {
+          "term": "Black market",
+          "definition": "Illegal trading of scarce food, coffee, and clothes outside official wartime rations."
+        }
+      ],
+      "vocabTerms": [
+        "Rationing",
+        "Black market"
+      ],
+      "stageQuestion": "How did rationing, shortages, and evacuations shift civilian morale from 1939?"
+    },
+    {
+      "id": "cie_germany_ms_24",
+      "num": 24,
+      "order": 24,
+      "era": "era3",
+      "stream": "daily_life",
+      "date": "1943–1945",
+      "shortDate": "1943–1945",
+      "shortTitle": "Allied Area Bombing: Hamburg…",
+      "title": "Allied Area Bombing: Hamburg & Dresden (1943–1945)",
+      "specTag": "KT 4.3 • Stage 4",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_cold_war/l01_s4_berlin_ruins_1945.jpg",
+      "image": "/images/aqa_cold_war/l01_s4_berlin_ruins_1945.jpg",
+      "caption": "Shattered Brandenburg Gate and Pariser Platz in Berlin, summer 1945, after years of Allied bombing and street battles (Bundesarchiv / CC BY-SA 3.0 DE).",
+      "mapUrl": "/images/cie_germany/atlas/cie_germany_era_3_nazi_germany_war_1933_1945.svg",
+      "mapCaption": "Reference Map: Nazi Police State, Persecution, Allied Bombing & Collapse (1933–1945).",
+      "catalyst": "Hamburg and Dresden firestorms killed tens of thousands, leaving millions homeless inside shattered basements.",
+      "turningPoint": "Hamburg and Dresden firestorms killed tens of thousands, leaving millions homeless inside shattered basements.",
+      "impact": "Families slept nightly inside damp basements without power or water, turning anxious hope into numb exhaustion and quiet fury at leaders who could not stop the sky burning.",
+      "bridgeToNext": "Final Defeat & Collapse in May 1945",
+      "keyAgents": [
+        "Bombed Cities"
+      ],
+      "keyTerms": [
+        {
+          "term": "Evacuations",
+          "definition": "Moving urban children from bombed cities to safer rural villages during WWII."
+        },
+        {
+          "term": "Albert Speer",
+          "definition": "Armaments Minister from 1942 who tripled German weapons output under Total War."
+        }
+      ],
+      "vocabTerms": [
+        "Evacuations",
+        "Albert Speer"
+      ],
+      "stageQuestion": "How did Allied area bombing of cities like Hamburg and Dresden devastate morale?"
+    }
+  ]
+}

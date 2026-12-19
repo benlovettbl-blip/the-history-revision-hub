@@ -1,0 +1,1809 @@
+{
+  "unitId": "cie_usa",
+  "version": 1,
+  "tours": {
+    "cie_usa_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (1:51)",
+      "matchSourceIds": [
+        "cie_usa_unit_cover"
+      ],
+      "title": "The United States, 1919–41 — The Big Story",
+      "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • DEPTH STUDY D",
+      "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
+      "audio": "/audio/source_tours/cie_usa_unit_cover_voice.mp3",
+      "audioHash": "45bae3c6f1de",
+      "scoreAudio": "/audio/source_tours/cie_usa_unit_cover_score.mp3",
+      "scoreHash": "0ef4abb79d9c",
+      "credit": "Archival plates: Ford Highland Park, 1920s Wall Street, Ellis Island, New York Stock Exchange 1929, Migrant Mother 1936 & FDR Inauguration 1933 (Public Domain, verified in Master Rights Register).",
+      "durationSec": 110.8,
+      "openingTitle": {
+        "eyebrow": "CAMBRIDGE IGCSE 0470 / 0977 • 1919–1941",
+        "title": "The United States, 1919–41",
+        "subtitle": "From Roaring Twenties boom and intolerance through the Crash and Depression to FDR’s New Deal"
+      },
+      "closingTitle": {
+        "eyebrow": "DEPTH STUDY D • 1919–1941",
+        "title": "Boom, bust, and the bold rebirth of American government",
+        "tagline": "Four Focus Points • 12 Lessons • Cambridge 0470 / 0977"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
+        "question": "Across 1919–1941, did the New Deal truly solve the Great Depression—or did wartime orders finish what peacetime reform began?",
+        "tip": "Pick one turning point—Ford’s Model T, Prohibition, Black Tuesday 1929, the Bonus Army 1932, or Social Security 1935—and defend your instinct.",
+        "bookendNote": "Day 1: lock in your starting judgement. After Lesson 12: replay this trailer and test what changed.",
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "Focus 1–2",
+            "title": "1920s Boom & Society (1919–1929)"
+          },
+          {
+            "index": 6,
+            "num": "Focus 3",
+            "title": "Crash & Depression (1929–1933)"
+          },
+          {
+            "index": 9,
+            "num": "Focus 4",
+            "title": "FDR’s New Deal (1933–1941)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The 1920s Boom (1919–1929)",
+          "eraBadge": "1919–1929",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
+          "objectPosition": "50% 35%",
+          "startScale": 1.5,
+          "startSec": 0,
+          "speechStartSec": 2.2,
+          "speechEndSec": 19.18,
+          "durSec": 19.18,
+          "isPullBack": false,
+          "scale": 1.24,
+          "originX": 50,
+          "originY": 40,
+          "subtitle": "1919. While Europe counted its war debts, Henry Ford’s moving belts rolled out a black Model T every ten seconds. Easy credit and Republican tax cuts launched the loudest shopping boom the world had ever seen."
+        },
+        {
+          "id": "b2",
+          "label": "2. Jazz, Flappers & Intolerance (1920s)",
+          "eraBadge": "1920–1929",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_america_opportunity/l04_banner_ellis_island_immigrants.jpg",
+          "objectPosition": "50% 35%",
+          "startScale": 1.48,
+          "startSec": 19.48,
+          "speechStartSec": 20.03,
+          "speechEndSec": 34.67,
+          "durSec": 15.19,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 40,
+          "subtitle": "Behind jazz clubs and Hollywood talkies ran a darker America. Prohibition bred Al Capone’s gang wars, strict quotas shut out newcomers, and four million joined a revived Ku Klux Klan."
+        },
+        {
+          "id": "b3",
+          "label": "3. Black Tuesday (October 1929)",
+          "eraBadge": "1929",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg",
+          "objectPosition": "50% 35%",
+          "startScale": 1.5,
+          "startSec": 34.97,
+          "speechStartSec": 35.52,
+          "speechEndSec": 55,
+          "durSec": 20.03,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 40,
+          "subtitle": "October 1929. Built on borrowed margin bets and unsold goods, Wall Street snapped in one terrifying week. Sixteen million shares plunged on Black Tuesday, dragging five thousand banks down with them."
+        },
+        {
+          "id": "b4",
+          "label": "4. Depression & Dust Bowl (1930–1933)",
+          "eraBadge": "1930–1933",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg",
+          "objectPosition": "50% 25%",
+          "startScale": 1.48,
+          "startSec": 55.3,
+          "speechStartSec": 55.85,
+          "speechEndSec": 74.36,
+          "durSec": 19.06,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 35,
+          "subtitle": "Twelve million stood idle in freezing breadlines and scrap-wood Hoovervilles. On the Great Plains, towering black dust storms drove ruined Okie families westward along Route 66 toward California."
+        },
+        {
+          "id": "b5",
+          "label": "5. FDR’s New Deal (1933–1937)",
+          "eraBadge": "1933–1937",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg",
+          "objectPosition": "50% 28%",
+          "startScale": 1.48,
+          "startSec": 74.66,
+          "speechStartSec": 75.21,
+          "speechEndSec": 90.22,
+          "durSec": 15.56,
+          "isPullBack": false,
+          "scale": 1.22,
+          "originX": 50,
+          "originY": 35,
+          "subtitle": "March 1933. Franklin Roosevelt calmed panic with Sunday fireside chats and launched his Hundred Days. Dams, forests, union rights, and America’s first federal pensions gave millions back hope."
+        },
+        {
+          "id": "b6",
+          "label": "6. Arsenal of Democracy (1939–1941)",
+          "eraBadge": "1939–1941",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_america_opportunity/l08_src_c_lend_lease_cargo.jpg",
+          "objectPosition": "50% 35%",
+          "startScale": 1.48,
+          "startSec": 90.52,
+          "speechStartSec": 91.07,
+          "speechEndSec": 107.33,
+          "durSec": 16.81,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 40,
+          "subtitle": "Yet nine million stayed idle in 1939. Only 1941 Lend-Lease orders and global war production silenced the Depression for good—leaving the United States transformed forever."
+        }
+      ]
+    },
+    "cieu_l01_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:27)",
+      "matchSourceIds": [
+        "cieu_l01_banner",
+        "l01_b3_wall_street_1920s",
+        "cie_usa_lesson_1_banner"
+      ],
+      "title": "Causes of the 1920s Economic Boom & Republican Policies",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.1",
+      "image": "/images/aqa_america_opportunity/l01_b3_wall_street_1920s.jpg",
+      "audio": "/audio/source_tours/cieu_l01_banner.mp3",
+      "credit": "",
+      "durationSec": 27.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 1.1. ."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 4.7,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did the American economy boom so rapidly during the 1920s?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 16.9,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l01_plate_1": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:38)",
+      "matchSourceIds": [
+        "cieu_l01_plate_1",
+        "l01_ex_stock_ticker_1920s",
+        "cie_usa_lesson_1_plate_1",
+        "cie_usa_lesson_1_plate_2",
+        "cie_usa_lesson_1_plate_3",
+        "cie_usa_lesson_1_plate_4",
+        "cie_usa_lesson_1_plate_5"
+      ],
+      "title": "War Boost & Rich Raw Materials",
+      "eyebrow": "ARCHIVAL PLATE • KT 1.1",
+      "image": "/images/aqa_america_opportunity/l01_ex_stock_ticker_1920s.jpg",
+      "audio": "/audio/source_tours/cieu_l01_plate_1.mp3",
+      "credit": "Wall Street financial district, 1921—American banks gained global dominance supplying wartime Allied loans (Public Domain).",
+      "durationSec": 37.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 1.1. Wall Street financial district, 1921—American banks gained global dominance supplying wartime Allied loans (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 12.6,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did the American economy boom so rapidly during the 1920s?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 26.1,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l01_b2": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:35)",
+      "matchSourceIds": [
+        "cieu_l01_b2",
+        "ki_herbert_hoover",
+        "cie_usa_lesson_1_plate_2"
+      ],
+      "title": "Republican Laissez-Faire & Tariffs",
+      "eyebrow": "VISUAL STAGE 2 • KT 1.1",
+      "image": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
+      "audio": "/audio/source_tours/cieu_l01_b2.mp3",
+      "credit": "Herbert Hoover, Commerce Secretary through the 1920s and later President, championed business-led growth (Public Domain).",
+      "durationSec": 35.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 1.1. Herbert Hoover, Commerce Secretary through the 1920s and later President, championed business-led growth (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 11.7,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did the American economy boom so rapidly during the 1920s?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 24.3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l02_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:44)",
+      "matchSourceIds": [
+        "cieu_l02_banner",
+        "l01_banner_ford_assembly_line",
+        "cie_usa_lesson_2_banner"
+      ],
+      "title": "Moving Assembly Line at Henry Ford’s Plant (c.1920)",
+      "eyebrow": "LESSON SCENE SETTER • DETROIT, MICHIGAN",
+      "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
+      "audio": "/audio/source_tours/cieu_l02_banner.mp3",
+      "credit": "Workers on Henry Ford’s moving flywheel-magneto assembly line, Highland Park, Michigan (National Archives / Wikimedia Commons, Public Domain)",
+      "durationSec": 44,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Moving Line",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 40,
+          "originY": 55,
+          "subtitle": "Look down Henry Ford’s steel track in Michigan. Instead of skilled craftsmen building one motor car from scratch, assembly workers repeat a single bolt-tightening task as heavy castings glide past."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tray After Tray of Parts",
+          "startSec": 14.1,
+          "scale": 2.05,
+          "originX": 54,
+          "originY": 78,
+          "subtitle": "Check the iron bins stacked beneath the conveyor rail. Standardised bolts, nuts, and flywheels feed straight into workers’ hands, cutting the time to assemble a Model T chassis to just ninety-three minutes."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Reaped the Boom?",
+          "startSec": 29.2,
+          "scale": 1.9,
+          "originX": 64,
+          "originY": 38,
+          "subtitle": "Notice the relentless pace along the line. Mass production slashed car prices and enriched millions—yet raised an urgent question about the farmers, miners, and mill hands left outside this boom."
+        }
+      ]
+    },
+    "cieu_l02_src_e": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:38)",
+      "matchSourceIds": [
+        "cieu_l02_src_e",
+        "l01_cameo_model_t_advert",
+        "cie_usa_l2_src_e"
+      ],
+      "title": "Model T Advertising Campaign (1920)",
+      "eyebrow": "SOURCE E • KT 1.2",
+      "image": "/images/aqa_america_opportunity/l01_cameo_model_t_advert.jpg",
+      "audio": "/audio/source_tours/cieu_l02_src_e.mp3",
+      "credit": "Illustrated magazine advertisement promoting mass-market consumer technology, 1920 (Public Domain).",
+      "durationSec": 37.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 1.2. Illustrated magazine advertisement promoting mass-market consumer technology, 1920 (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 10.5,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. How did Henry Ford’s moving assembly line transform American industry and society?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 25.4,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l02_b1": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:31)",
+      "matchSourceIds": [
+        "cieu_l02_b1",
+        "ki_henry_ford",
+        "cie_usa_lesson_2_plate_1"
+      ],
+      "title": "Henry Ford & the Model T Car",
+      "eyebrow": "VISUAL STAGE 1 • KT 1.2",
+      "image": "/images/aqa_america_opportunity/ki_henry_ford.jpg",
+      "audio": "/audio/source_tours/cieu_l02_b1.mp3",
+      "credit": "Henry Ford, c. 1919—founder of the Ford Motor Company and pioneer of mass-market motoring (Public Domain).",
+      "durationSec": 31.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 1.2. Henry Ford, c."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 6.1,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. How did Henry Ford’s moving assembly line transform American industry and society?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 19.9,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l03_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:28)",
+      "matchSourceIds": [
+        "cieu_l03_banner",
+        "l01_src_d_textile_mill_workers",
+        "cie_usa_lesson_3_banner"
+      ],
+      "title": "Farmers, Old Industries & Uneven Prosperity",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.3",
+      "image": "/images/aqa_america_opportunity/l01_src_d_textile_mill_workers.jpg",
+      "audio": "/audio/source_tours/cieu_l03_banner.mp3",
+      "credit": "",
+      "durationSec": 27.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 1.3. ."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 4.6,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. Who missed out on the 1920s American boom—and why did poverty deepen?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 17.1,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l03_src_c": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:40)",
+      "matchSourceIds": [
+        "cieu_l03_src_c",
+        "l02_src_e_rural_farm_woman",
+        "cie_usa_l3_src_c"
+      ],
+      "title": "Rural Farm Woman’s Laundry Chore (Archival Photo)",
+      "eyebrow": "SOURCE C • KT 1.3",
+      "image": "/images/aqa_america_opportunity/l02_src_e_rural_farm_woman.jpg",
+      "audio": "/audio/source_tours/cieu_l03_src_c.mp3",
+      "credit": "Archival photograph of an African American woman washing laundry by hand in a zinc tub by oil lamp (Public Domain, FSA/OWI).",
+      "durationSec": 40.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 1.3. Archival photograph of an African American woman washing laundry by hand in a zinc tub by oil lamp (Public Domain, FSA/OWI)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 15.3,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. Who missed out on the 1920s American boom—and why did poverty deepen?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 29,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l03_b1": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:43)",
+      "matchSourceIds": [
+        "cieu_l03_b1",
+        "l07_src_b_sharecroppers_1936",
+        "cie_usa_lesson_3_plate_1"
+      ],
+      "title": "Sharecropper Family in Arkansas Cabin Doorway (1936)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CRITTENDEN COUNTY, ARKANSAS, 1936",
+      "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
+      "audio": "/audio/source_tours/cieu_l03_b1.mp3",
+      "credit": "Sharecropper mother and children in Arkansas (1936) • Farm Security Administration / Library of Congress (Public Domain)",
+      "durationSec": 43,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Gripping the Cabin Frame",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 36,
+          "originY": 28,
+          "subtitle": "Look at the young sharecropper mother standing inside her unpainted pine cabin in Crittenden County, Arkansas. Her right hand grips her cotton dress while her left braces against the doorframe."
+        },
+        {
+          "id": "b2",
+          "label": "2. Barefoot on Split Timber",
+          "startSec": 14.3,
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 58,
+          "subtitle": "Look down at the three young girls peering around her skirts, standing barefoot on rough floorboards beside a metal pail and frayed straw broom."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shut Out of Relief",
+          "startSec": 25.7,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Federal photographers captured poverty that Alphabet Agencies failed to reach. Because farm labourers and domestic workers were excluded from Social Security, thousands of southern tenants faced eviction when the AAA paid landowners to cut crops."
+        }
+      ]
+    },
+    "cieu_l04_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:30)",
+      "matchSourceIds": [
+        "cieu_l04_banner",
+        "l02_b1_jazz_singer_cinema_1927",
+        "cie_usa_lesson_4_banner"
+      ],
+      "title": "Roaring Twenties, Popular Culture & Changing Roles of Women",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.1",
+      "image": "/images/aqa_america_opportunity/l02_b1_jazz_singer_cinema_1927.jpg",
+      "audio": "/audio/source_tours/cieu_l04_banner.mp3",
+      "credit": "",
+      "durationSec": 30.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 2.1. ."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 5.1,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. How far did popular culture and women’s lives change in the 1920s?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 18.9,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l04_src_a": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:36)",
+      "matchSourceIds": [
+        "cieu_l04_src_a",
+        "l02_ex_charleston_dancers_1920s",
+        "cie_usa_l4_src_a",
+        "cie_usa_l4_src_d",
+        "cie_usa_l4_src_e"
+      ],
+      "title": "Charleston Dancers Outside the US Capitol (1920s)",
+      "eyebrow": "SOURCE A • KT 2.1",
+      "image": "/images/aqa_america_opportunity/l02_ex_charleston_dancers_1920s.jpg",
+      "audio": "/audio/source_tours/cieu_l04_src_a.mp3",
+      "credit": "Archival photograph of two young women performing the Charleston dance near the US Capitol, 1920s (Public Domain).",
+      "durationSec": 36.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 2.1. Archival photograph of two young women performing the Charleston dance near the US Capitol, 1920s (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 12.4,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. How far did popular culture and women’s lives change in the 1920s?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 25.4,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l04_b1": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:38)",
+      "matchSourceIds": [
+        "cieu_l04_b1",
+        "l02_cameo_radio_listeners_1920s",
+        "cie_usa_lesson_4_plate_1"
+      ],
+      "title": "The Jazz Age & Radio Revolution",
+      "eyebrow": "VISUAL STAGE 1 • KT 2.1",
+      "image": "/images/aqa_america_opportunity/l02_cameo_radio_listeners_1920s.jpg",
+      "audio": "/audio/source_tours/cieu_l04_b1.mp3",
+      "credit": "Home radio listening, 1922—millions tuned into jazz, sport, and news across the country (Public Domain).",
+      "durationSec": 37.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 2.1. Home radio listening, 1922—millions tuned into jazz, sport, and news across the country (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 12.4,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. How far did popular culture and women’s lives change in the 1920s?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 26.3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l05_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:41)",
+      "matchSourceIds": [
+        "cieu_l05_banner",
+        "l03_banner_pouring_liquor_prohibition",
+        "cie_usa_lesson_5_banner"
+      ],
+      "title": "Pouring Confiscated Liquor into a New York Sewer (c.1921)",
+      "eyebrow": "LESSON SCENE SETTER • PROHIBITION ENFORCEMENT, NEW YORK",
+      "image": "/images/aqa_america_opportunity/l03_banner_pouring_liquor_prohibition.jpg",
+      "audio": "/audio/source_tours/cieu_l05_banner.mp3",
+      "credit": "New York City Deputy Police Commissioner John A. Leach watching agents pour liquor into a sewer (Library of Congress, Public Domain)",
+      "durationSec": 40.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Barrel Tipped Over",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 34,
+          "originY": 58,
+          "subtitle": "Two men in vests and caps tilt a wooden cask over an open street drain. Under the Eighteenth Amendment and Volstead Act, brewing, selling, or transporting alcohol became a federal crime."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Commissioner Watches",
+          "startSec": 13.8,
+          "scale": 2.05,
+          "originX": 68,
+          "originY": 36,
+          "subtitle": "Look right at New York Deputy Police Commissioner John Leach, straw boater angled cleanly while a uniformed captain stands beside him. Authorities staged photographs to show the Noble Experiment was winning."
+        },
+        {
+          "id": "b3",
+          "label": "3. Losing the Hidden War",
+          "startSec": 27.5,
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 28,
+          "subtitle": "Check the stacked crates numbered five-seven-five-four-five behind the police van. For every barrel dumped in daylight, millions of gallons slipped through speakeasies, corrupt officials, and Al Capone’s gangs."
+        }
+      ]
+    },
+    "cieu_l05_src_a": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:39)",
+      "matchSourceIds": [
+        "cieu_l05_src_a",
+        "l03_cameo_moonshine_still_seized",
+        "cie_usa_l5_src_a",
+        "cie_usa_l5_src_c",
+        "cie_usa_l5_src_e"
+      ],
+      "title": "Seized Moonshine Still (1921)",
+      "eyebrow": "SOURCE A • KT 2.2",
+      "image": "/images/aqa_america_opportunity/l03_cameo_moonshine_still_seized.jpg",
+      "audio": "/audio/source_tours/cieu_l05_src_a.mp3",
+      "credit": "Archival photograph of an illegal moonshine still confiscated by Internal Revenue officers, 1921 (Public Domain).",
+      "durationSec": 39,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 2.2. Archival photograph of an illegal moonshine still confiscated by Internal Revenue officers, 1921 (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 12.8,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did Prohibition fail so badly—and how did it fuel organised crime?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 27.1,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l05_b1": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:37)",
+      "matchSourceIds": [
+        "cieu_l05_b1",
+        "l03_src_a_temperance_cartoon",
+        "cie_usa_lesson_5_plate_1"
+      ],
+      "title": "Eighteenth Amendment & Volstead Act",
+      "eyebrow": "VISUAL STAGE 1 • KT 2.2",
+      "image": "/images/aqa_america_opportunity/l03_src_a_temperance_cartoon.jpg",
+      "audio": "/audio/source_tours/cieu_l05_b1.mp3",
+      "credit": "Anti-Saloon League campaign material—powerful temperance groups pressed Congress for a nationwide ban (Public Domain).",
+      "durationSec": 36.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 2.2. Anti-Saloon League campaign material—powerful temperance groups pressed Congress for a nationwide ban (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 11.6,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did Prohibition fail so badly—and how did it fuel organised crime?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 25.3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l06_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:47)",
+      "matchSourceIds": [
+        "cieu_l06_banner",
+        "l04_banner_ellis_island_immigrants",
+        "cie_usa_lesson_6_banner"
+      ],
+      "title": "Medical Inspection at Ellis Island (Early 20th Century)",
+      "eyebrow": "LESSON SCENE SETTER • PORT OF NEW YORK, US IMMIGRATION SERVICE",
+      "image": "/images/aqa_america_opportunity/l04_banner_ellis_island_immigrants.jpg",
+      "audio": "/audio/source_tours/cieu_l06_banner.mp3",
+      "credit": "United States Immigration Service Medical Inspection Card & Ellis Island Inspection Hall • Library of Congress (Public Domain)",
+      "durationSec": 46.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bared Chests in the Hall",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 34,
+          "originY": 42,
+          "subtitle": "Step inside the tiled inspection room at Ellis Island. Steerage passengers from Europe stand with shirts pulled open, awaiting brief seconds of scrutiny that could send them straight back across the Atlantic."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Stamped Landing Card",
+          "startSec": 16.1,
+          "scale": 2.05,
+          "originX": 80,
+          "originY": 76,
+          "subtitle": "Inspect the pasted card bottom right: Edward Schlereth, aged twenty-nine, nativity Germany, stamped OK. Earlier migrants needed health clearance; by nineteen twenty-one, strict ethnic quotas barred newcomers before they sailed."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Belonged in 1920s America?",
+          "startSec": 31.2,
+          "scale": 1.9,
+          "originX": 52,
+          "originY": 38,
+          "subtitle": "Watch the uniformed officer measuring the line of anxious faces. Behind the glittering jazz and consumer wealth of the nineteen twenties lay intense fear of immigrants, radicals, and Black citizens."
+        }
+      ]
+    },
+    "cieu_l06_src_a": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:41)",
+      "matchSourceIds": [
+        "cieu_l06_src_a",
+        "ki_sacco_vanzetti",
+        "cie_usa_l6_src_a"
+      ],
+      "title": "Bartolomeo Vanzetti & Nicola Sacco (1923)",
+      "eyebrow": "SOURCE A • KT 2.3",
+      "image": "/images/aqa_america_opportunity/ki_sacco_vanzetti.jpg",
+      "audio": "/audio/source_tours/cieu_l06_src_a.mp3",
+      "credit": "Archival photograph of Italian immigrant workers Bartolomeo Vanzetti and Nicola Sacco handcuffed in Dedham, Massachusetts, 1923 (Public Domain).",
+      "durationSec": 40.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 2.3. Archival photograph of Italian immigrant workers Bartolomeo Vanzetti and Nicola Sacco handcuffed in Dedham, Massachusetts, 1923 (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 14.7,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did racism, fear, and intolerance surge across 1920s America?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 28.4,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l06_b1": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:39)",
+      "matchSourceIds": [
+        "cieu_l06_b1",
+        "l04_b1_red_scare_cartoon_1919",
+        "cie_usa_lesson_6_plate_1"
+      ],
+      "title": "Red Scare, Palmer Raids & Sacco and Vanzetti",
+      "eyebrow": "VISUAL STAGE 1 • KT 2.3",
+      "image": "/images/aqa_america_opportunity/l04_b1_red_scare_cartoon_1919.jpg",
+      "audio": "/audio/source_tours/cieu_l06_b1.mp3",
+      "credit": "1919 Red Scare cartoon stereotyping European immigrants as dangerous anarchists threatening American freedom (Public Domain).",
+      "durationSec": 39.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 2.3. 1919 Red Scare cartoon stereotyping European immigrants as dangerous anarchists threatening American freedom (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 13.3,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did racism, fear, and intolerance surge across 1920s America?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 27.1,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l07_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:42)",
+      "matchSourceIds": [
+        "cieu_l07_banner",
+        "l05_banner_wall_street_crash_1929",
+        "cie_usa_lesson_7_banner"
+      ],
+      "title": "Crowds Outside the Stock Exchange on Wall Street (October 1929)",
+      "eyebrow": "LESSON SCENE SETTER • NEW YORK FINANCIAL DISTRICT, OCTOBER 1929",
+      "image": "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg",
+      "audio": "/audio/source_tours/cieu_l07_banner.mp3",
+      "credit": "Crowd gathering at Broad and Wall Streets during the Stock Market Crash (October 1929) • Library of Congress (Public Domain)",
+      "durationSec": 41.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Packed Beneath the Columns",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 30,
+          "originY": 56,
+          "subtitle": "Look down into the shadowed stone canyon at the corner of Wall and Broad. Hundreds of worried investors and office workers press against Federal Hall’s steps as share tickers collapse inside."
+        },
+        {
+          "id": "b2",
+          "label": "2. Gridlock Along Broad Street",
+          "startSec": 15.2,
+          "scale": 2.05,
+          "originX": 54,
+          "originY": 32,
+          "subtitle": "Trace the lines of nineteen-twenties sedans stalled in both directions up the avenue. Between Black Thursday and Black Tuesday in October nineteen twenty-nine, thirty billion dollars in share value vanished."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crash Into Catastrophe",
+          "startSec": 29.8,
+          "scale": 1.9,
+          "originX": 56,
+          "originY": 78,
+          "subtitle": "Watch pedestrians hurrying across the wet stone crosswalks below. Why did a stockbroker panic trigger bank failures, twenty-five percent unemployment, and Hoovervilles nationwide?"
+        }
+      ]
+    },
+    "cieu_l07_src_e": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:41)",
+      "matchSourceIds": [
+        "cieu_l07_src_e",
+        "ki_herbert_hoover",
+        "cie_usa_l7_src_e"
+      ],
+      "title": "Commerce Secretary & President Herbert Hoover (Archival Portrait)",
+      "eyebrow": "SOURCE E • KT 3.1",
+      "image": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
+      "audio": "/audio/source_tours/cieu_l07_src_e.mp3",
+      "credit": "Official portrait of President Herbert Hoover, who entered office in March 1929 months before the crash (Public Domain).",
+      "durationSec": 40.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 3.1. Official portrait of President Herbert Hoover, who entered office in March 1929 months before the crash (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 14,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did the booming Wall Street stock market crash so suddenly in October 1929?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 29.1,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l07_b1": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:42)",
+      "matchSourceIds": [
+        "cieu_l07_b1",
+        "l01_ex_stock_ticker_1920s",
+        "cie_usa_lesson_7_plate_1"
+      ],
+      "title": "Overproduction & Falling Farm Incomes",
+      "eyebrow": "VISUAL STAGE 1 • KT 3.1",
+      "image": "/images/aqa_america_opportunity/l01_ex_stock_ticker_1920s.jpg",
+      "audio": "/audio/source_tours/cieu_l07_b1.mp3",
+      "credit": "Wall Street financial district, 1921—beneath soaring share trades hid deep weaknesses in farming and exports (Public Domain).",
+      "durationSec": 41.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 3.1. Wall Street financial district, 1921—beneath soaring share trades hid deep weaknesses in farming and exports (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 14,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did the booming Wall Street stock market crash so suddenly in October 1929?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 29.5,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l08_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:46)",
+      "matchSourceIds": [
+        "cieu_l08_banner",
+        "l07_banner_migrant_mother_1936",
+        "cie_usa_lesson_8_banner"
+      ],
+      "title": "Dorothea Lange, “Migrant Mother” — Nipomo Pea-Pickers Camp (1936)",
+      "eyebrow": "LESSON SCENE SETTER • NIPOMO, CALIFORNIA, MARCH 1936",
+      "image": "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg",
+      "audio": "/audio/source_tours/cieu_l08_banner.mp3",
+      "credit": "Dorothea Lange, Florence Owens Thompson and children at Nipomo pea-pickers' camp (March 1936) • Farm Security Administration / Library of Congress (Public Domain)",
+      "durationSec": 46.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Florence Owens Thompson’s Gaze",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 34,
+          "subtitle": "Look into the weathered lines around Florence Owens Thompson’s brow as her fingers brush her chin. When Dorothea Lange photographed this Cherokee mother in March nineteen thirty-six, freezing rain had ruined the pea crop."
+        },
+        {
+          "id": "b2",
+          "label": "2. Children Turning Away",
+          "startSec": 16.2,
+          "scale": 2,
+          "originX": 50,
+          "originY": 54,
+          "subtitle": "Notice her two older children burying their faces into her worn cardigan while a baby sleeps in her lap. Seven families survived here on frozen vegetables and birds the children caught."
+        },
+        {
+          "id": "b3",
+          "label": "3. Limits of the New Deal",
+          "startSec": 31,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 62,
+          "subtitle": "Pull back to read the whole frame. Lange’s photograph forced Washington to rush twenty thousand pounds of food to Nipomo—yet exposed millions of migrant workers, women, and minorities still left behind."
+        }
+      ]
+    },
+    "cieu_l08_src_d": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:37)",
+      "matchSourceIds": [
+        "cieu_l08_src_d",
+        "l01_ex_midwest_farm_1920s",
+        "cie_usa_l8_src_d"
+      ],
+      "title": "1935 Archival Photograph of Dust Bowl Refugees",
+      "eyebrow": "SOURCE D • KT 3.2",
+      "image": "/images/aqa_america_opportunity/l01_ex_midwest_farm_1920s.jpg",
+      "audio": "/audio/source_tours/cieu_l08_src_d.mp3",
+      "credit": "FSA archival photograph showing Oklahoma Dust Bowl refugees camping beside packed belongings in California, 1935 (Public Domain).",
+      "durationSec": 37.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 3.2. FSA archival photograph showing Oklahoma Dust Bowl refugees camping beside packed belongings in California, 1935 (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 12.8,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. How severely did the Great Depression and Dust Bowl devastate ordinary Americans?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 26,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l08_b1": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:43)",
+      "matchSourceIds": [
+        "cieu_l08_b1",
+        "l05_src_b_breadline_1931",
+        "cie_usa_lesson_8_plate_1"
+      ],
+      "title": "Unemployed Men in Chicago Soup Kitchen Queue (1931)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CHICAGO, ILLINOIS, 1931",
+      "image": "/images/aqa_america_opportunity/l05_src_b_breadline_1931.jpg",
+      "audio": "/audio/source_tours/cieu_l08_b1.mp3",
+      "credit": "Unemployed men lining up outside Al Capone’s Chicago soup kitchen (1931) • National Archives / Wikimedia Commons (Public Domain)",
+      "durationSec": 43.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Free Soup, Coffee and Doughnuts",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 32,
+          "originY": 16,
+          "subtitle": "Read the hand-painted banner spanning the brick storefront: Free Soup, Coffee and Doughnuts for the Unemployed. In the early Depression, there was no federal unemployment benefit."
+        },
+        {
+          "id": "b2",
+          "label": "2. Overcoats in the Cold Rain",
+          "startSec": 13.1,
+          "scale": 2.05,
+          "originX": 62,
+          "originY": 62,
+          "subtitle": "Look closely down the damp Chicago pavement. White and Black working men in collars, fedoras, and flat caps stand shoulder to shoulder waiting for a hot mug and a crust of bread."
+        },
+        {
+          "id": "b3",
+          "label": "3. Paid For by Gangsters",
+          "startSec": 29.3,
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 58,
+          "subtitle": "Notice the doorway beside the painted bailiff’s sign. This very Chicago kitchen was funded by gangster Al Capone—exposing how President Hoover’s rugged individualism failed starving families."
+        }
+      ]
+    },
+    "cieu_l09_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:30)",
+      "matchSourceIds": [
+        "cieu_l09_banner",
+        "l05_ex_fdr_campaign_1932",
+        "cie_usa_lesson_9_banner"
+      ],
+      "title": "President Hoover’s Response, Bonus Army & 1932 Election",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.3",
+      "image": "/images/aqa_america_opportunity/l05_ex_fdr_campaign_1932.jpg",
+      "audio": "/audio/source_tours/cieu_l09_banner.mp3",
+      "credit": "",
+      "durationSec": 29.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 3.3. ."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 4.8,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did President Hoover’s response fail to stop the Depression or save him in 1932?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 19,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l09_src_e": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:38)",
+      "matchSourceIds": [
+        "cieu_l09_src_e",
+        "l05_b2_bank_run_depression",
+        "cie_usa_l9_src_e"
+      ],
+      "title": "Crowds Outside the American Union Bank (1930)",
+      "eyebrow": "SOURCE E • KT 3.3",
+      "image": "/images/aqa_america_opportunity/l05_b2_bank_run_depression.jpg",
+      "audio": "/audio/source_tours/cieu_l09_src_e.mp3",
+      "credit": "Archival photograph of crowds outside the American Union Bank during the bank-failure crisis (Public Domain).",
+      "durationSec": 37.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 3.3. Archival photograph of crowds outside the American Union Bank during the bank-failure crisis (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 11.8,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did President Hoover’s response fail to stop the Depression or save him in 1932?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 26.6,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l09_b1": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:38)",
+      "matchSourceIds": [
+        "cieu_l09_b1",
+        "ki_herbert_hoover",
+        "cie_usa_lesson_9_plate_1"
+      ],
+      "title": "Rugged Individualism & Voluntary Relief",
+      "eyebrow": "VISUAL STAGE 1 • KT 3.3",
+      "image": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
+      "audio": "/audio/source_tours/cieu_l09_b1.mp3",
+      "credit": "President Herbert Hoover—his belief in rugged individualism kept federal aid away from starving families (Public Domain).",
+      "durationSec": 38.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 3.3. President Herbert Hoover—his belief in rugged individualism kept federal aid away from starving families (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 12.4,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did President Hoover’s response fail to stop the Depression or save him in 1932?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 27.2,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l10_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:45)",
+      "matchSourceIds": [
+        "cieu_l10_banner",
+        "l06_banner_fdr_inauguration_1933",
+        "cie_usa_lesson_10_banner"
+      ],
+      "title": "Hoover and Roosevelt Riding to the Inauguration (4 March 1933)",
+      "eyebrow": "LESSON SCENE SETTER • WASHINGTON, D.C., 4 MARCH 1933",
+      "image": "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg",
+      "audio": "/audio/source_tours/cieu_l10_banner.mp3",
+      "credit": "President Herbert Hoover and President-elect Franklin D. Roosevelt riding to the US Capitol (4 March 1933) • Library of Congress (Public Domain)",
+      "durationSec": 45.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Defeated President",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 40,
+          "originY": 28,
+          "subtitle": "Look left at outgoing President Herbert Hoover, staring stonily into the street. Four years after promising prosperity, five thousand banks had collapsed and one in four workers stood jobless."
+        },
+        {
+          "id": "b2",
+          "label": "2. Roosevelt’s Confident Glance",
+          "startSec": 14.3,
+          "scale": 2.05,
+          "originX": 76,
+          "originY": 32,
+          "subtitle": "Turn right to Franklin Delano Roosevelt, pince-nez gleaming as he flashes an assured smile beneath his silk top hat. Hours later, he told America the only thing to fear was fear itself."
+        },
+        {
+          "id": "b3",
+          "label": "3. Bold, Persistent Experimentation",
+          "startSec": 30.1,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 62,
+          "subtitle": "Notice the heavy wool blanket tucked neatly over Roosevelt’s paralysed legs inside the open tourer. Within one hundred days, fifteen landmark laws would remake the role of federal government."
+        }
+      ]
+    },
+    "cieu_l10_src_c": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:39)",
+      "matchSourceIds": [
+        "cieu_l10_src_c",
+        "l06_cameo_nra_blue_eagle",
+        "cie_usa_l10_src_c"
+      ],
+      "title": "NRA Blue Eagle Emblem (1933)",
+      "eyebrow": "SOURCE C • KT 4.1",
+      "image": "/images/aqa_america_opportunity/l06_cameo_nra_blue_eagle.jpg",
+      "audio": "/audio/source_tours/cieu_l10_src_c.mp3",
+      "credit": "Stamped National Recovery Administration emblem reading “NRA MEMBER / U.S. / WE DO OUR PART” (Public Domain).",
+      "durationSec": 39.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 4.1. Stamped National Recovery Administration emblem reading “NRA MEMBER / U."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 10.7,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. How did Roosevelt’s Hundred Days and First New Deal restore hope in 1933?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 26.6,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l10_b1": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:32)",
+      "matchSourceIds": [
+        "cieu_l10_b1",
+        "l06_b1_fdr_fireside_chat",
+        "cie_usa_lesson_10_plate_1"
+      ],
+      "title": "Fireside Chats & Emergency Banking Act",
+      "eyebrow": "VISUAL STAGE 1 • KT 4.1",
+      "image": "/images/aqa_america_opportunity/l06_b1_fdr_fireside_chat.jpg",
+      "audio": "/audio/source_tours/cieu_l10_b1.mp3",
+      "credit": "President Franklin D. Roosevelt—his calm radio fireside chats rebuilt public trust in America’s banking system (Public Domain).",
+      "durationSec": 32.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 4.1. President Franklin D."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 6.2,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. How did Roosevelt’s Hundred Days and First New Deal restore hope in 1933?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 20.7,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l11_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:42)",
+      "matchSourceIds": [
+        "cieu_l11_banner",
+        "l06_src_c_wpa_poster",
+        "cie_usa_lesson_11_banner"
+      ],
+      "title": "Works Progress Administration Poster — “Work Pays America!” (1936)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • FEDERAL ART PROJECT, 1936",
+      "image": "/images/aqa_america_opportunity/l06_src_c_wpa_poster.jpg",
+      "audio": "/audio/source_tours/cieu_l11_banner.mp3",
+      "credit": "Federal Art Project WPA Screenprint Poster 'Work Pays America!' (1936) • Library of Congress (Public Domain)",
+      "durationSec": 41.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Work, Not Charity Handouts",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 16,
+          "subtitle": "Read the bold arched ribbon at the top: Work Pays America! Roosevelt insisted Second New Deal relief should pay real wages for useful labour rather than humiliating doles."
+        },
+        {
+          "id": "b2",
+          "label": "2. Farmer and Factory Hand United",
+          "startSec": 13.5,
+          "scale": 2,
+          "originX": 50,
+          "originY": 46,
+          "subtitle": "Look at the central handshake across the rising wheat stalk stamped Prosperity. A farm labourer holding a hay rake clasps hands with an industrial builder holding a heavy mallet."
+        },
+        {
+          "id": "b3",
+          "label": "3. Building Schools, Roads and Art",
+          "startSec": 27.6,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 90,
+          "subtitle": "Read the bottom stamp: Works Progress Administration, Federal Art Project. The WPA employed eight and a half million people, constructing hospitals, bridges, murals, and posters like this one."
+        }
+      ]
+    },
+    "cieu_l11_plate_1": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:44)",
+      "matchSourceIds": [
+        "cieu_l11_plate_1",
+        "l06_src_e_social_security_poster",
+        "cie_usa_lesson_11_plate_1",
+        "cie_usa_lesson_11_plate_2",
+        "cie_usa_lesson_11_plate_3",
+        "cie_usa_lesson_11_plate_4",
+        "cie_usa_lesson_11_plate_5"
+      ],
+      "title": "WPA Jobs, Wagner Act & Social Security",
+      "eyebrow": "ARCHIVAL PLATE • KT 4.2",
+      "image": "/images/aqa_america_opportunity/l06_src_e_social_security_poster.jpg",
+      "audio": "/audio/source_tours/cieu_l11_plate_1.mp3",
+      "credit": "FDR signing the 1935 Social Security Act, flanked by US Labour Secretary Frances Perkins—birth of US federal pensions (Public Domain).",
+      "durationSec": 43.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 4.2. FDR signing the 1935 Social Security Act, flanked by US Labour Secretary Frances Perkins—birth of US federal pensions (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 15.4,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did the Second New Deal trigger fierce opposition from business, demagogues, and the Supreme Court?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 31.9,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l11_b2": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:43)",
+      "matchSourceIds": [
+        "cieu_l11_b2",
+        "l07_cameo_flint_sit_down_strike",
+        "cie_usa_lesson_11_plate_2"
+      ],
+      "title": "Trade Unions & the Flint Sit-Down Strike",
+      "eyebrow": "VISUAL STAGE 2 • KT 4.2",
+      "image": "/images/aqa_america_opportunity/l07_cameo_flint_sit_down_strike.jpg",
+      "audio": "/audio/source_tours/cieu_l11_b2.mp3",
+      "credit": "Sit-down strikers occupying the Fisher Body plant in Flint, Michigan, 1937—testing new Wagner Act union rights (Public Domain).",
+      "durationSec": 42.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 4.2. Sit-down strikers occupying the Fisher Body plant in Flint, Michigan, 1937—testing new Wagner Act union rights (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 14.3,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did the Second New Deal trigger fierce opposition from business, demagogues, and the Supreme Court?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 30.8,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    },
+    "cieu_l12_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:44)",
+      "matchSourceIds": [
+        "cieu_l12_banner",
+        "l08_src_c_lend_lease_cargo",
+        "cie_usa_lesson_12_banner"
+      ],
+      "title": "M3 Tanks Inside a Converted Detroit Plant (1941–1942)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • ARSENAL OF DEMOCRACY, 1942",
+      "image": "/images/aqa_america_opportunity/l08_src_c_lend_lease_cargo.jpg",
+      "audio": "/audio/source_tours/cieu_l12_banner.mp3",
+      "credit": "Tank assembly bay in Chrysler / Detroit Arsenal (1941–1942) • Library of Congress / FSA-OWI (Public Domain)",
+      "durationSec": 44.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rows of Armoured Hulls",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 54,
+          "originY": 58,
+          "subtitle": "Look down the endless factory floor bathed in daylight from glass curtain walls. Line after line of riveted M3 medium tank hulls move toward final turret assembly."
+        },
+        {
+          "id": "b2",
+          "label": "2. From Cars to War Production",
+          "startSec": 13.3,
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 22,
+          "subtitle": "Check the massive steel crane gliding beneath the roof trusses. Once Roosevelt’s Lend-Lease contracts and Pearl Harbor orders surged, Detroit car factories converted overnight into the Arsenal of Democracy."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Ended the Slump?",
+          "startSec": 27.5,
+          "scale": 1.9,
+          "originX": 30,
+          "originY": 52,
+          "subtitle": "Look at the machinists bending inside half-built hulls. Vast wartime spending slashed unemployment from over fourteen percent in nineteen forty to barely over one percent by nineteen forty-four—completing what the New Deal began."
+        }
+      ]
+    },
+    "cieu_l12_plate_1": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:42)",
+      "matchSourceIds": [
+        "cieu_l12_plate_1",
+        "l07_src_b_sharecroppers_1936",
+        "cie_usa_lesson_12_plate_1",
+        "cie_usa_lesson_12_plate_2",
+        "cie_usa_lesson_12_plate_3",
+        "cie_usa_lesson_12_plate_4",
+        "cie_usa_lesson_12_plate_5"
+      ],
+      "title": "Sharecropper Family in Arkansas Cabin Doorway (1936)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CRITTENDEN COUNTY, ARKANSAS, 1936",
+      "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
+      "audio": "/audio/source_tours/cieu_l12_plate_1.mp3",
+      "credit": "Sharecropper mother and children in Arkansas (1936) • Farm Security Administration / Library of Congress (Public Domain)",
+      "durationSec": 41.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Gripping the Cabin Frame",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 36,
+          "originY": 28,
+          "subtitle": "Look at the young sharecropper mother standing inside her unpainted pine cabin in Crittenden County, Arkansas. Her right hand grips her cotton dress while her left braces against the doorframe."
+        },
+        {
+          "id": "b2",
+          "label": "2. Barefoot on Split Timber",
+          "startSec": 13.8,
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 58,
+          "subtitle": "Look down at the three young girls peering around her skirts, standing barefoot on rough floorboards beside a metal pail and frayed straw broom."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shut Out of Relief",
+          "startSec": 24.8,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Federal photographers captured poverty that Alphabet Agencies failed to reach. Because farm labourers and domestic workers were excluded from Social Security, thousands of southern tenants faced eviction when the AAA paid landowners to cut crops."
+        }
+      ]
+    },
+    "cieu_l12_b2": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:47)",
+      "matchSourceIds": [
+        "cieu_l12_b2",
+        "l07_b1_nya_black_youths",
+        "cie_usa_lesson_12_plate_2"
+      ],
+      "title": "Women & African Americans: Mixed Impact",
+      "eyebrow": "VISUAL STAGE 2 • KT 4.3",
+      "image": "/images/aqa_america_opportunity/l07_b1_nya_black_youths.jpg",
+      "audio": "/audio/source_tours/cieu_l12_b2.mp3",
+      "credit": "African American woman welder (OWI wartime photo, 1942–43, illustrating rapid factory expansion begun in 1941)—heavy industry opened wider only as rearmament replaced 1930s limits (Public Domain).",
+      "durationSec": 46.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 4.3. African American woman welder (OWI wartime photo, 1942–43, illustrating rapid factory expansion begun in 1941)—heavy industry opened wider only as rearmament replaced 1930s limits (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 19,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. How successful was the New Deal before war production ended the Depression in 1941?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 34.7,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ]
+    }
+  }
+}

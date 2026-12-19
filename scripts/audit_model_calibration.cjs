@@ -61,6 +61,16 @@ const OCR_UNITS = [
   'ocr_cleopatra',
 ];
 
+const CIE_UNITS = [
+  'cie_20c_core',
+  'cie_germany',
+  'cie_russia',
+  'cie_usa',
+  'cie_ww1',
+];
+
+const IGCSE_EDEXCEL_UNITS = [];
+
 const KS3_Y7_UNITS = new Set([
   'medieval_england',
   'monarchy_religion_power',
@@ -166,7 +176,7 @@ function splitParagraphs(str) {
 function parseMarks(q, ep) {
   if (typeof q.marks === 'number' && Number.isFinite(q.marks)) return q.marks;
   const raw = String(q.marks || q.tariff || ep?.tariff || q.type || '');
-  const m = raw.match(/\b(2|4|5|6|8|10|12|15|16|20)\b/);
+  const m = raw.match(/\b(2|4|5|6|7|8|9|10|12|15|16|20|25)\b/);
   return m ? Number(m[1]) : 0;
 }
 
@@ -197,6 +207,56 @@ function detectStem(q, ep, unitId = '') {
       return 'ks3_source_interp';
     }
     return 'ks3_short_explain';
+  }
+
+  if (String(unitId).startsWith('cie_')) {
+    const cieKnown = new Set([
+      'cie_p1_describe_4',
+      'cie_p1_explain_6',
+      'cie_p1_agree_10',
+      'cie_p2_source_7',
+      'cie_p2_hypothesis_9',
+      'cie_p4_account_15',
+      'cie_p4_discuss_25',
+    ]);
+    if (cieKnown.has(qType)) return qType;
+    if (marks === 4) return 'cie_p1_describe_4';
+    if (marks === 6) return 'cie_p1_explain_6';
+    if (marks === 10) return 'cie_p1_agree_10';
+    if (marks === 7 || marks === 8) return 'cie_p2_source_7';
+    if (marks === 9 || marks === 12) return 'cie_p2_hypothesis_9';
+    if (marks === 15) return 'cie_p4_account_15';
+    if (marks === 25) return 'cie_p4_discuss_25';
+    return null;
+  }
+
+  if (String(unitId).startsWith('igcse_edexcel_')) {
+    const igKnown = new Set([
+      'igcse_edexcel_impression_6',
+      'igcse_edexcel_effects_8',
+      'igcse_edexcel_essay_16',
+      'igcse_edexcel_features_6',
+      'igcse_edexcel_crossref_8',
+      'igcse_edexcel_interp_16',
+      'igcse_edexcel_compare_6',
+      'igcse_edexcel_causes_8',
+    ]);
+    if (igKnown.has(qType)) return qType;
+    if (marks === 6) {
+      if (/impression/i.test(text)) return 'igcse_edexcel_impression_6';
+      if (/similar|different|difference|compare/i.test(text)) return 'igcse_edexcel_compare_6';
+      return 'igcse_edexcel_features_6';
+    }
+    if (marks === 8) {
+      if (/support|source/i.test(text)) return 'igcse_edexcel_crossref_8';
+      if (/effect/i.test(text)) return 'igcse_edexcel_effects_8';
+      return 'igcse_edexcel_causes_8';
+    }
+    if (marks >= 16) {
+      if (/source|interpretation|extract/i.test(text)) return 'igcse_edexcel_interp_16';
+      return 'igcse_edexcel_essay_16';
+    }
+    return null;
   }
 
   if (String(unitId).startsWith('ocr_')) {
@@ -333,6 +393,8 @@ function parseArgs(argv) {
   let units = PAPER1_UNITS;
   if (positional.length > 0) units = positional;
   else if (flags.has('--ks3')) units = KS3_UNITS;
+  else if (flags.has('--cie')) units = CIE_UNITS;
+  else if (flags.has('--igcse-edexcel')) units = IGCSE_EDEXCEL_UNITS;
   else if (flags.has('--ocr')) units = OCR_UNITS;
   else if (flags.has('--aqa')) units = AQA_UNITS;
   else if (flags.has('--edexcel')) units = EDEXCEL_UNITS;
@@ -405,6 +467,8 @@ function main() {
           const issues = [];
           const spec =
             (memoryBank.stems && memoryBank.stems[stem]) ||
+            (memoryBank.cie_stems && memoryBank.cie_stems[stem]) ||
+            (memoryBank.igcse_edexcel_stems && memoryBank.igcse_edexcel_stems[stem]) ||
             (memoryBank.aqa_stems && memoryBank.aqa_stems[stem]) ||
             (memoryBank.ocr_stems && memoryBank.ocr_stems[stem]) ||
             (memoryBank.ks3_stems && memoryBank.ks3_stems[stem]);
@@ -564,6 +628,10 @@ function main() {
               'ocr_passage_15',
               'ocr_source_accuracy_5',
               'ocr_depth_essay_20',
+              'cie_p2_source_7',
+              'cie_p2_hypothesis_9',
+              'igcse_edexcel_crossref_8',
+              'igcse_edexcel_interp_16',
             ]);
             if (!allowOwnKnowledgeMeta.has(stem)) {
               const ownKnowRx = /\bfrom\s+(?:my\s+|our\s+)?own\s+knowledge\b/i;
@@ -600,9 +668,30 @@ function main() {
               }
             }
 
+            // Cambridge IGCSE & Edexcel 4HI1 SPaG placement check (STRICTLY ZERO SPaG)
+            if ((String(unitId).startsWith('cie_') || String(unitId).startsWith('igcse_edexcel_')) && ((typeof q.spag_marks === 'number' && q.spag_marks > 0) || /\+\s*\d+\s*SPaG/i.test(String(q.tariff || '')))) {
+              structFails++;
+              issues.push('igcse_unexpected_spag');
+            }
+
             // Structural checks on top tier
             const paras = splitParagraphs(topText);
-            if (stem === 'edexcel_12m_explain') {
+            if (stem === 'cie_p1_explain_6' && paras.length < 2) {
+              structFails++;
+              issues.push(`cie_6m_paras=${paras.length}(expect >=2)`);
+            } else if (stem === 'cie_p1_agree_10' && paras.length < 3) {
+              structFails++;
+              issues.push(`cie_10m_paras=${paras.length}(expect >=3)`);
+            } else if (stem === 'cie_p4_discuss_25' && paras.length < 4) {
+              structFails++;
+              issues.push(`cie_25m_paras=${paras.length}(expect >=4)`);
+            } else if ((stem === 'igcse_edexcel_effects_8' || stem === 'igcse_edexcel_causes_8') && paras.length < 2) {
+              structFails++;
+              issues.push(`igcse_8m_paras=${paras.length}(expect >=2)`);
+            } else if ((stem === 'igcse_edexcel_essay_16' || stem === 'igcse_edexcel_interp_16') && paras.length < 4) {
+              structFails++;
+              issues.push(`igcse_16m_paras=${paras.length}(expect >=4)`);
+            } else if (stem === 'edexcel_12m_explain') {
               if (paras.length !== 3) {
                 structFails++;
                 issues.push(`12m_paras=${paras.length}(expect 3)`);
