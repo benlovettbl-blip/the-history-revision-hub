@@ -266,43 +266,37 @@
       "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
       "code": "4HI1/01 Opt 3",
       "specFile": "edexcel_4hi1_germany.json",
-      "skipLesson0": false,
-      "futureOption": true
+      "skipLesson0": false
     },
     "igcse_edexcel_cold_war": {
       "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
       "code": "4HI1/01 Opt 6",
       "specFile": "edexcel_4hi1_cold_war.json",
-      "skipLesson0": false,
-      "futureOption": true
+      "skipLesson0": false
     },
     "igcse_edexcel_ussr": {
       "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
       "code": "4HI1/01 Opt 5",
       "specFile": "edexcel_4hi1_ussr.json",
-      "skipLesson0": false,
-      "futureOption": true
+      "skipLesson0": false
     },
     "igcse_edexcel_usa": {
       "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
       "code": "4HI1/02 Opt A4",
       "specFile": "edexcel_4hi1_usa.json",
-      "skipLesson0": false,
-      "futureOption": true
+      "skipLesson0": false
     },
     "igcse_edexcel_medicine": {
       "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
       "code": "4HI1/02 Opt B2",
       "specFile": "edexcel_4hi1_medicine.json",
-      "skipLesson0": false,
-      "futureOption": true
+      "skipLesson0": false
     },
     "igcse_edexcel_ww1": {
       "examBoard": "Pearson Edexcel International GCSE History (4HI1)",
       "code": "4HI1/02 Opt A1",
       "specFile": "edexcel_4hi1_ww1.json",
-      "skipLesson0": false,
-      "futureOption": true
+      "skipLesson0": false
     }
   }
 }

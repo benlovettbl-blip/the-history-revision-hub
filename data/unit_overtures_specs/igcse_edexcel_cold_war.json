@@ -1,0 +1,144 @@
+{
+  "unitId": "igcse_edexcel_cold_war",
+  "id": "igcse_edexcel_cold_war_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "igcse_edexcel_cold_war_unit_cover"
+  ],
+  "title": "Superpower Relations, 1943–72 — The Big Story",
+  "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/01 • Option 6",
+  "image": "/images/aqa_cold_war/unit_cover_cold_war_potsdam_1945.jpg",
+  "credit": "Verified commercial-cleared archival plates registered in the Master Rights Register (1943–1972).",
+  "coldOpenSec": 2.2,
+  "actSwellSec": 0.85,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.5,
+  "openingTitle": {
+    "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/01 • Option 6 • 1943–1972",
+    "title": "Superpower Relations, 1943–72",
+    "subtitle": "From the wartime Grand Alliance to Berlin, Hungary, Cuba, Prague Spring, and SALT 1"
+  },
+  "closingTitle": {
+    "eyebrow": "4HI1/01 • Option 6 • 1943–1972",
+    "title": "How wartime allies slid into nuclear rivalry—and stepped back toward Détente",
+    "tagline": "Key Topics • 12 Lessons • Pearson Edexcel 4HI1/01"
+  },
+  "scorePrompt": "Create a 75-second strictly instrumental BBC prestige historical documentary trailer score for the Cold War (1943–1972). Strictly NO vocals, NO singing, NO humming, NO choir, NO harsh synth braaams. Three-act arc in D minor: Act 1 (0:00–0:20) austere cello and distant piano echoing post-1945 ruin and uneasy truce; Act 2 (0:20–0:55) taut muted strings and pulsing double-bass capturing Berlin, Cuba, and Cold War brinkmanship; Act 3 (0:55–1:15) calm reflective strings resolving cautiously on a warm open chord for 1972 Détente.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
+    "question": "Across 1943–1972, what drove Cold War crises more strongly: ideological mistrust between capitalism and communism, security fears over borders, or the nuclear arms race?",
+    "tip": "Choose one flashpoint—Potsdam 1945, Berlin 1948, Hungary 1956, Cuba 1962, or Prague 1968—and defend your 60-second judgement.",
+    "bookendNote": "Day 1: lock in your starting judgement. After Lesson 12: replay this trailer and test what changed.",
+    "keyTopics": [
+      {
+        "index": 0,
+        "num": "KT1–2",
+        "title": "Origins & Berlin (1943–49)"
+      },
+      {
+        "index": 5,
+        "num": "KT3",
+        "title": "Arms Race & Hungary (1949–58)"
+      },
+      {
+        "index": 7,
+        "num": "KT4–5",
+        "title": "Crises & Détente (1958–72)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Ideology & the Tehran Conference",
+      "eraBadge": "1943–1972",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "measured, atmospheric British documentary narrator with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/upgraded/ks3-modern/cw_l1_banner_elbe_day_torgau_1945.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.45,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 45,
+      "text": "By summer 1941, German armies drove east across Europe, forcing bitter rivals into an uneasy wartime pact. When Allied leaders met to plan post-war peace, old fears threatened to break their fragile bond."
+    },
+    {
+      "id": "b2",
+      "label": "2. Soviet Satellite States, Iron Cu",
+      "eraBadge": "5 Mar 1946",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "female_historian",
+      "style": "clear, poised British documentary narrator conveying rising tension and historical precision, steady broadcast volume",
+      "image": "/images/aqa_cold_war/l02_banner_churchill_truman_fulton_1946.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.45,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 45,
+      "text": "By early 1946, Soviet troops still held the ruined towns of Eastern Europe months after peace returned. As Stalin tightened control over those states, Western leaders faced a stark choice over how to answer Moscow."
+    },
+    {
+      "id": "b3",
+      "label": "3. The Berlin Blockade, Airlift & F",
+      "eraBadge": "Jan–Jun 1948",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "measured, atmospheric British documentary narrator with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.45,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 45,
+      "text": "By spring 1948, West Berlin sat like a lonely island deep inside Soviet-held land. As Western leaders pushed ahead with money and trade reforms, Stalin weighed how hard he dared strike back."
+    },
+    {
+      "id": "b4",
+      "label": "4. The Warsaw Pact & Hungarian Upri",
+      "eraBadge": "1943–1972",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "female_historian",
+      "style": "clear, poised British documentary narrator conveying rising tension and historical precision, steady broadcast volume",
+      "image": "/images/upgraded/gcse-cw-cme/cw_l4_budapest_kossuth_square_1956.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.45,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 45,
+      "text": "Seven years after Soviet rule gripped Eastern Europe, living standards fell and anger simmered across Hungary. When sudden hope from Moscow lit bold calls for freedom, the Kremlin had to choose between reform and force."
+    },
+    {
+      "id": "b5",
+      "label": "5. Castro, Bay of Pigs & Cuban Miss",
+      "eraBadge": "1943–1972",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "measured, atmospheric British documentary narrator with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/upgraded/gcse-cw-cme/cw_l6_excomm_cabinet_room_oct_1962.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.45,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 45,
+      "text": "While Cold War foes stood locked in Europe, a 1959 island revolt brought Soviet power close to US shores. When White House anger drove the new state towards Moscow, one fierce clash pushed the world near atomic war."
+    },
+    {
+      "id": "b6",
+      "label": "6. Détente — Nixon’s Visit to China",
+      "eraBadge": "1969–1971",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "female_historian",
+      "style": "clear, poised British documentary narrator conveying rising tension and historical precision, steady broadcast volume",
+      "image": "/images/aqa_cold_war/l12_banner_nixon_brezhnev_salt1_1972.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.45,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 45,
+      "text": "After years of costly arms races and bitter crises, both Cold War rivals entered a new decade needing calm. Yet as leaders finally met to limit deadly weapons, deep mistrust tested how far peace could really go."
+    }
+  ]
+}

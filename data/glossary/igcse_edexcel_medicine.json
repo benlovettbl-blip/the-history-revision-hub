@@ -1,0 +1,362 @@
+[
+  {
+    "term": "1848 Public Health Act",
+    "pronunciation": "1848 Public Health Act",
+    "definition": "Britain’s first national public health law, creating a Central Board of Health yet leaving local sanitary action largely voluntary."
+  },
+  {
+    "term": "1867 Reform Act",
+    "pronunciation": "1867 Reform Act",
+    "definition": "Law granting the vote to over one million skilled urban working-class men, forcing political parties to promise sanitary reform."
+  },
+  {
+    "term": "1875 Public Health Act",
+    "pronunciation": "1875 Public Health Act",
+    "definition": "Compulsory law passed by Benjamin Disraeli’s government forcing every council to provide clean water, sewers, rubbish collection, and health officers."
+  },
+  {
+    "term": "1911 National Insurance",
+    "pronunciation": "1911 National Insurance",
+    "definition": "Contributory scheme (\"ninepence for fourpence\") providing insured workers sick pay and free GP visits, though excluding wives and children."
+  },
+  {
+    "term": "Agar",
+    "pronunciation": "Agar",
+    "definition": "Solid jelly-like growth medium inside Petri dishes allowing Robert Koch to grow pure, separate colonies of specific bacteria."
+  },
+  {
+    "term": "Agar Jelly",
+    "pronunciation": "Agar Jelly",
+    "definition": "A nutrient-rich seaweed gelatin used in flat glass Petri dishes by Robert Koch to grow pure, unmixed colonies of individual bacteria."
+  },
+  {
+    "term": "Anaesthetics",
+    "pronunciation": "Anaesthetics",
+    "definition": "Pain-blocking drugs such as ether and chloroform that rendered surgical patients unconscious and stopped surgical shock."
+  },
+  {
+    "term": "Aniline Dyes",
+    "pronunciation": "Aniline Dyes",
+    "definition": "Synthetic industrial chemical dyes (such as methyl violet) used by Robert Koch to stain transparent bacteria so they stood out sharply under microscopes."
+  },
+  {
+    "term": "Antibiotic",
+    "pronunciation": "Antibiotic",
+    "definition": "A chemical substance produced by microorganisms that kills or inhibits the growth of bacteria inside a living body."
+  },
+  {
+    "term": "Antibiotic Resistance",
+    "pronunciation": "Antibiotic Resistance",
+    "definition": "When bacteria adapt and survive exposure to antibiotic drugs, making infections harder to treat."
+  },
+  {
+    "term": "Antiseptic surgery",
+    "pronunciation": "Antiseptic surgery",
+    "definition": "Joseph Lister’s 1865 method of using carbolic acid to kill germs on wounds, hands, instruments, and air during operations."
+  },
+  {
+    "term": "Artisans’ Dwellings Act",
+    "pronunciation": "Artisans’ Dwellings Act",
+    "definition": "Companion 1875 law giving British town councils legal powers to buy, demolish, and replace rotting slum housing."
+  },
+  {
+    "term": "Aseptic surgery",
+    "pronunciation": "Aseptic surgery",
+    "definition": "Late nineteenth-century practice of keeping all germs out of operating theatres beforehand via steam sterilisers, gowns, masks, and gloves."
+  },
+  {
+    "term": "Autoclave",
+    "pronunciation": "Autoclave",
+    "definition": "Pressurised steam steriliser introduced by Ernst von Bergmann in 1886 to boil surgical instruments and dressings completely germ-free."
+  },
+  {
+    "term": "Back-to-back housing",
+    "pronunciation": "Back-to-back housing",
+    "definition": "Cheap, cramped Victorian working-class terraces sharing three walls with poor ventilation, damp cellars, and shared outdoor privies."
+  },
+  {
+    "term": "Beveridge Report",
+    "pronunciation": "Beveridge Report",
+    "definition": "Sir William Beveridge’s bestselling December 1942 blueprint declaring war on Five Giants and proposing a free National Health Service."
+  },
+  {
+    "term": "Black Period of Surgery",
+    "pronunciation": "Black Period of Surgery",
+    "definition": "The 1850s–1860s when anaesthetics let surgeons attempt longer, deeper operations with dirty hands, causing infection deaths to rise."
+  },
+  {
+    "term": "Blood Depot",
+    "pronunciation": "Blood Depot",
+    "definition": "The world’s first blood bank established by Captain Oswald Robertson at the Battle of Cambrai (1917), storing citrated blood in ice chests for up to 28 days."
+  },
+  {
+    "term": "Boer War fitness crisis",
+    "pronunciation": "Boer War fitness crisis",
+    "definition": "National shock during 1899–1902 when roughly 40% of British working-class army recruits failed medical exams."
+  },
+  {
+    "term": "Broad Street pump",
+    "pronunciation": "Broad Street pump",
+    "definition": "Contaminated Soho drinking pump whose handle John Snow had removed in September 1854 after mapping 500 clustered cholera deaths."
+  },
+  {
+    "term": "Carbolic acid",
+    "pronunciation": "kar-BOL-ik AS-id",
+    "definition": "Strong germ-killing chemical adapted from sewage treatment by Joseph Lister in 1865 to slash ward gangrene mortality."
+  },
+  {
+    "term": "Carrel-Dakin Method",
+    "pronunciation": "Carrel-Dakin Method",
+    "definition": "The continuous irrigation of open wound cavities with dilute sodium hypochlorite (buffered bleach) through perforated rubber tubes to disinfect deep tissue safely."
+  },
+  {
+    "term": "Charles Booth",
+    "pronunciation": "Charles Booth",
+    "definition": "Wealthy shipowner whose 1889–1903 London poverty maps proved 30% of Londoners lived in stark poverty."
+  },
+  {
+    "term": "Chloroform",
+    "pronunciation": "KLOR-oh-form",
+    "definition": "Smooth, non-flammable anaesthetic discovered by James Simpson in Edinburgh in 1847 and endorsed by Queen Victoria in 1853."
+  },
+  {
+    "term": "Chloroform (1847)",
+    "pronunciation": "Chloroform (1847)",
+    "definition": "A potent, non-flammable liquid chemical vapour discovered by James Simpson that produced painless surgical anaesthesia and unconsciousness."
+  },
+  {
+    "term": "Cholera",
+    "pronunciation": "Cholera",
+    "definition": "Deadly waterborne bacterial disease causing severe dehydration and blue skin, striking Britain in 1831–32, 1848–49, and 1853–54."
+  },
+  {
+    "term": "Compound Fracture",
+    "pronunciation": "Compound Fracture",
+    "definition": "A severe bone fracture where jagged broken bone ends pierce through muscle and skin, creating an open wound highly vulnerable to lethal bacterial infection."
+  },
+  {
+    "term": "Coxcomb (Polar Area Chart)",
+    "pronunciation": "Coxcomb (Polar Area Chart)",
+    "definition": "A revolutionary statistical circular chart invented by Florence Nightingale in 1858 to visually prove that preventable disease killed more soldiers than combat."
+  },
+  {
+    "term": "Deep-Tank Fermentation",
+    "pronunciation": "Deep-Tank Fermentation",
+    "definition": "An industrial manufacturing method using 10,000-gallon sterilised steel vats pumped with oxygen to mass-produce mould."
+  },
+  {
+    "term": "Dirty Party",
+    "pronunciation": "Dirty Party",
+    "definition": "Nickname for greedy landlords, private water owners, and councillors who opposed spending local rates on public health after 1848."
+  },
+  {
+    "term": "Edwin Chadwick",
+    "pronunciation": "Edwin Chadwick",
+    "definition": "Poor Law reformer whose 1842 Sanitary Report proved urban filth caused poverty and urged clean piped water and sewers."
+  },
+  {
+    "term": "Elizabeth Garrett Anderson",
+    "pronunciation": "Elizabeth Garrett Anderson",
+    "definition": "Britain’s first qualified female doctor (1865), who fought male college bans and founded London’s New Hospital for Women."
+  },
+  {
+    "term": "Emergency Medical Service",
+    "pronunciation": "Emergency Medical Service",
+    "definition": "WWII national state-run hospital network providing free treatment for Blitz casualties, proving a unified health service worked."
+  },
+  {
+    "term": "End of laissez-faire",
+    "pronunciation": "End of laissez-faire",
+    "definition": "The decisive late Victorian shift in which Parliament accepted a permanent state duty to protect citizens’ public health."
+  },
+  {
+    "term": "Freeze-Drying",
+    "pronunciation": "Freeze-Drying",
+    "definition": "A low-temperature dehydration process using a vacuum to purify and stabilise heat-sensitive chemical compounds."
+  },
+  {
+    "term": "Germ Theory",
+    "pronunciation": "Germ Theory",
+    "definition": "Louis Pasteur’s 1861 proof that invisible living microorganisms cause decay and infectious disease, overturning miasma."
+  },
+  {
+    "term": "Germ Theory (1861)",
+    "pronunciation": "Germ Theory (1861)",
+    "definition": "Louis Pasteur’s revolutionary discovery that microscopic airborne microorganisms (bacteria) cause fermentation, decay, and human infectious disease."
+  },
+  {
+    "term": "Great Stink",
+    "pronunciation": "Great Stink",
+    "definition": "The scorching summer of 1858 when raw sewage baked in the River Thames outside Parliament, forcing MPs to fund London’s sewers."
+  },
+  {
+    "term": "Harold Gillies",
+    "pronunciation": "Harold Gillies",
+    "definition": "New Zealand-born surgeon who founded Queen’s Hospital, Sidcup, pioneering modern plastic surgery and the tubed pedicle skin flap for disfigured soldiers."
+  },
+  {
+    "term": "Harvey Cushing",
+    "pronunciation": "Harvey Cushing",
+    "definition": "Pioneering American neurosurgeon who operated under local anaesthetic and used electromagnets to extract shrapnel from brain tissue, reducing head wound mortality to 29%."
+  },
+  {
+    "term": "Hospitalism",
+    "pronunciation": "Hospitalism",
+    "definition": "A 19th-century medical term describing the deadly infections (gangrene, septicaemia) caught by patients inside filthy, overcrowded hospital wards."
+  },
+  {
+    "term": "Immunisation",
+    "pronunciation": "Immunisation",
+    "definition": "Mass vaccination campaigns protecting children from deadly diseases such as diphtheria."
+  },
+  {
+    "term": "Interceptor sewers",
+    "pronunciation": "Interceptor sewers",
+    "definition": "Massive underground oval brick tunnels built by Bazalgette beneath the Thames Embankments to carry sewage downriver away from drinking water."
+  },
+  {
+    "term": "John Snow",
+    "pronunciation": "John Snow",
+    "definition": "London doctor (1813–1858) who proved cholera spread through polluted water via his 1854 Soho Broad Street pump investigation."
+  },
+  {
+    "term": "Joseph Bazalgette",
+    "pronunciation": "Joseph Bazalgette",
+    "definition": "Chief engineer who designed London’s 83-mile brick interceptor sewer network (1858–1865), ending capital cholera forever."
+  },
+  {
+    "term": "Koch’s Postulates (1882)",
+    "pronunciation": "Koch’s Postulates (1882)",
+    "definition": "A strict four-step scientific method established by Robert Koch to conclusively prove that a specific microbe causes a specific disease."
+  },
+  {
+    "term": "Laissez-faire",
+    "pronunciation": "Laissez-faire",
+    "definition": "The Victorian political belief (\"leave it alone\") that governments should not interfere in business, landlords, or public health."
+  },
+  {
+    "term": "Liberal Social Reforms",
+    "pronunciation": "Liberal Social Reforms",
+    "definition": "1906–1911 welfare laws including Free School Meals, School Medical Inspections, Old Age Pensions, and National Insurance."
+  },
+  {
+    "term": "Magic Bullet",
+    "pronunciation": "Magic Bullet",
+    "definition": "A chemical compound that targets and destroys specific disease-causing microbes without poisoning human body cells."
+  },
+  {
+    "term": "Magic bullets",
+    "pronunciation": "Magic bullets",
+    "definition": "Targeted laboratory chemicals designed to kill a specific invading microbe inside the human body without harming healthy tissue."
+  },
+  {
+    "term": "Medical Officer of Health",
+    "pronunciation": "Medical Officer of Health",
+    "definition": "Qualified local doctor councils were legally required to employ after 1875 to monitor disease and enforce sanitary standards."
+  },
+  {
+    "term": "National Health Service (NHS)",
+    "pronunciation": "National Health Service (NHS)",
+    "definition": "The UK state healthcare system established on 5 July 1948, providing comprehensive medical care free at the point of delivery."
+  },
+  {
+    "term": "NHS",
+    "pronunciation": "NHS",
+    "definition": "National Health Service launched on 5 July 1948 offering free healthcare at point of need."
+  },
+  {
+    "term": "Nightingale Training School (1860)",
+    "pronunciation": "Nightingale Training School (1860)",
+    "definition": "The world’s first professional nursing academy, founded at St Thomas’ Hospital in London, establishing nursing as a respected scientific career."
+  },
+  {
+    "term": "Old Age Pensions Act",
+    "pronunciation": "Old Age Pensions Act",
+    "definition": "1908 Liberal law paying 5 shillings a week to poor Britons aged over 70, helping rescue elderly workers from the workhouse."
+  },
+  {
+    "term": "Paul Ehrlich",
+    "pronunciation": "Paul Ehrlich",
+    "definition": "German scientist who developed the concept of chemical \"magic bullets\" and co-created Salvarsan 606 in 1909."
+  },
+  {
+    "term": "Pavilion Hospital Plan",
+    "pronunciation": "Pavilion Hospital Plan",
+    "definition": "An architectural design championed by Nightingale featuring separate detached wards with large facing windows for cross-ventilation and glazed wipeable walls."
+  },
+  {
+    "term": "Penicillin",
+    "pronunciation": "pen-ih-SIL-in",
+    "definition": "The world’s first true antibiotic, derived from the fungus green Penicillium mould, which destroys bacterial cell walls."
+  },
+  {
+    "term": "Prontosil",
+    "pronunciation": "Prontosil",
+    "definition": "A red industrial dye derivative discovered by Gerhard Domagk in 1932 that cured fatal streptococcal blood poisoning."
+  },
+  {
+    "term": "Robert Koch",
+    "pronunciation": "Robert Koch",
+    "definition": "German bacteriologist who pioneered microbe hunting with agar plates and chemical dyes, isolating anthrax (1876), TB (1882), and cholera (1883)."
+  },
+  {
+    "term": "Salvarsan 606",
+    "pronunciation": "Salvarsan 606",
+    "definition": "World’s first targeted chemical cure (1909), discovered by Paul Ehrlich and Sahachiro Hata on their 606th test to cure syphilis."
+  },
+  {
+    "term": "Scutari Barrack Hospital",
+    "pronunciation": "Scutari Barrack Hospital",
+    "definition": "The British military hospital near Constantinople during the Crimean War where Florence Nightingale introduced military-grade sanitary reforms."
+  },
+  {
+    "term": "Seebohm Rowntree",
+    "pronunciation": "Seebohm Rowntree",
+    "definition": "York reformer whose 1901 survey defined a scientific poverty line and proved 28% lived in poverty due to low pay, illness, or old age."
+  },
+  {
+    "term": "Sodium Citrate",
+    "pronunciation": "Sodium Citrate",
+    "definition": "A chemical anticoagulant added to fresh blood in 1914 by Hustin and Agote that stopped blood from clotting outside the body by binding calcium ions."
+  },
+  {
+    "term": "Spontaneous Generation",
+    "pronunciation": "Spontaneous Generation",
+    "definition": "The ancient, incorrect belief that living microscopic organisms, maggots, and fleas naturally generated out of rotting, decaying organic matter."
+  },
+  {
+    "term": "steam steriliser (1881)",
+    "pronunciation": "steam steriliser (1881)",
+    "definition": "A sealed pressurised steam chamber invented by Charles Chamberland to sterilise surgical instruments at temperatures far above boiling water."
+  },
+  {
+    "term": "Swan-neck flask",
+    "pronunciation": "Swan-neck flask",
+    "definition": "Curved-neck glass vessel used by Louis Pasteur in 1861 to trap airborne dust and prove boiled broth stayed sterile without germs."
+  },
+  {
+    "term": "The \"Black Period\" of Surgery",
+    "pronunciation": "The \"Black Period\" of Surgery",
+    "definition": "The era between 1847 and 1865 when surgical infection deaths rose because anaesthetics led doctors to perform longer operations with unwashed hands."
+  },
+  {
+    "term": "Thomas Splint",
+    "pronunciation": "Thomas Splint",
+    "definition": "A rigid metal frame designed by Hugh Owen Thomas and championed by Robert Jones, applying traction to broken thigh bones and reducing femur mortality from 80% to 20%."
+  },
+  {
+    "term": "Traction",
+    "pronunciation": "Traction",
+    "definition": "The steady mechanical pulling force applied to a fractured limb to counteract violent muscle spasms, pull bone ends into alignment, and prevent internal bleeding."
+  },
+  {
+    "term": "Tubed Pedicle",
+    "pronunciation": "Tubed Pedicle",
+    "definition": "A revolutionary surgical technique where a living flap of skin was rolled into a tube to maintain blood supply while grafting new skin onto facial wounds."
+  },
+  {
+    "term": "Wound Debridement",
+    "pronunciation": "Wound Debridement",
+    "definition": "The surgical cutting away (excision) of all dead, devitalised tissue and foreign matter around a wound to starve soil bacteria of the material they need to cause gangrene."
+  }
+]

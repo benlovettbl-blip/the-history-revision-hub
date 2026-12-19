@@ -74,6 +74,12 @@ import { CIE_GERMANY_STANDOFFS } from './arena_standoffs/cie_germany.js';
 import { CIE_RUSSIA_STANDOFFS } from './arena_standoffs/cie_russia.js';
 import { CIE_USA_STANDOFFS } from './arena_standoffs/cie_usa.js';
 import { CIE_WW1_STANDOFFS } from './arena_standoffs/cie_ww1.js';
+import { IGCSE_EDEXCEL_GERMANY_STANDOFFS } from './arena_standoffs/igcse_edexcel_germany.js';
+import { IGCSE_EDEXCEL_COLD_WAR_STANDOFFS } from './arena_standoffs/igcse_edexcel_cold_war.js';
+import { IGCSE_EDEXCEL_USSR_STANDOFFS } from './arena_standoffs/igcse_edexcel_ussr.js';
+import { IGCSE_EDEXCEL_USA_STANDOFFS } from './arena_standoffs/igcse_edexcel_usa.js';
+import { IGCSE_EDEXCEL_MEDICINE_STANDOFFS } from './arena_standoffs/igcse_edexcel_medicine.js';
+import { IGCSE_EDEXCEL_WW1_STANDOFFS } from './arena_standoffs/igcse_edexcel_ww1.js';
 
 export const ARENA_STANDOFF_REGISTRY = {
   cme_new: CME_NEW_STANDOFFS,
@@ -136,6 +142,12 @@ export const ARENA_STANDOFF_REGISTRY = {
   cie_russia: CIE_RUSSIA_STANDOFFS,
   cie_usa: CIE_USA_STANDOFFS,
   cie_ww1: CIE_WW1_STANDOFFS,
+  igcse_edexcel_germany: IGCSE_EDEXCEL_GERMANY_STANDOFFS,
+  igcse_edexcel_cold_war: IGCSE_EDEXCEL_COLD_WAR_STANDOFFS,
+  igcse_edexcel_ussr: IGCSE_EDEXCEL_USSR_STANDOFFS,
+  igcse_edexcel_usa: IGCSE_EDEXCEL_USA_STANDOFFS,
+  igcse_edexcel_medicine: IGCSE_EDEXCEL_MEDICINE_STANDOFFS,
+  igcse_edexcel_ww1: IGCSE_EDEXCEL_WW1_STANDOFFS,
 };
 
 function normalizeStandoffPair(raw, lesson) {

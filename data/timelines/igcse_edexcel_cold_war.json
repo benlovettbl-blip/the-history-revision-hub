@@ -1,0 +1,1084 @@
+{
+  "unitId": "igcse_edexcel_cold_war",
+  "schemaVersion": 2,
+  "courseTitle": "A world divided: superpower relations, 1943–72",
+  "eyebrow": "Pearson Edexcel IGCSE HISTORY (4HI1) • 4HI1/01 OPT 6 LIVING TIMELINE",
+  "beatLabels": {
+    "catalyst": "Trigger",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Next Link"
+  },
+  "streamFilters": [
+    {
+      "id": "cw_origins",
+      "label": "KT1: Reasons for the Cold War (1943–1945)",
+      "color": "#1d4ed8"
+    },
+    {
+      "id": "cw_early",
+      "label": "KT2: Early Cold War & Berlin (1945–1949)",
+      "color": "#0f766e"
+    },
+    {
+      "id": "cw_1950s",
+      "label": "KT3: Arms Race & Hungary (1949–1956)",
+      "color": "#b45309"
+    },
+    {
+      "id": "cw_crises",
+      "label": "KT4: Berlin, Cuba & Prague (1958–1968)",
+      "color": "#b91c1c"
+    },
+    {
+      "id": "cw_detente",
+      "label": "KT5: Thaw & Détente (1963–1972)",
+      "color": "#334155"
+    }
+  ],
+  "eras": [
+    {
+      "id": "era1",
+      "code": "KT1–2",
+      "badge": "KT1–2",
+      "pillLabel": "KT1–2: Origins & Europe (1943–1949)",
+      "title": "Key Topics 1–2: Origins, Conferences & Divided Europe (1943–1949)",
+      "color": "#1d4ed8",
+      "accent": "#3b82f6",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "era2",
+      "code": "KT3",
+      "badge": "KT3",
+      "pillLabel": "KT3: 1950s Alliances & Hungary (1949–1956)",
+      "title": "Key Topic 3: Arms Race, Warsaw Pact & Hungary (1949–1956)",
+      "color": "#b45309",
+      "accent": "#f59e0b",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "era3",
+      "code": "KT4–5",
+      "badge": "KT4–5",
+      "pillLabel": "KT4–5: Crises & Détente (1958–1972)",
+      "title": "Key Topics 4–5: Berlin, Cuba, Prague & Détente (1958–1972)",
+      "color": "#0f766e",
+      "accent": "#14b8a6",
+      "softBg": "#f0fdfa",
+      "softBorder": "#99f6e4"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "igcse_edexcel_cold_war_ms_01",
+      "num": 1,
+      "order": 1,
+      "era": "era1",
+      "stream": "cw_origins",
+      "date": "1943–1972",
+      "shortDate": "1943–1972",
+      "shortTitle": "Ideological Rivals in a Marr…",
+      "title": "Ideological Rivals in a Marriage of Convenience (1943–1972)",
+      "specTag": "KT 1.1 • Stage 1",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/cold_war/vladimir_lenin_speech_1920.jpg",
+      "image": "/images/cold_war/vladimir_lenin_speech_1920.jpg",
+      "caption": "Vladimir Lenin addressing a crowd in Moscow, 1920 — roots of Soviet communist ideology (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_1_europe_1945_1949.svg",
+      "mapCaption": "Reference Map: Divided Europe, Iron Curtain & Satellite States (1945–1949).",
+      "catalyst": "When Hitler’s tanks rolled into the USSR in June 1941, Winston Churchill vowed that if Hitler invaded Hell, Britain would back the Devil.",
+      "turningPoint": "When Hitler’s tanks rolled into the USSR in June 1941, Winston Churchill vowed that if Hitler invaded Hell, Britain would back the Devil.",
+      "impact": "US aid helped, yet Stalin feared allies delayed a Second Front in France to bleed Moscow.",
+      "bridgeToNext": "The Tehran Conference & Early Compromises",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Grand Alliance",
+          "definition": "The wartime coalition formed in 1941 between the United States, Britain, and the Soviet Union to defeat Nazi Germany and its Axis partners."
+        },
+        {
+          "term": "Capitalism",
+          "definition": "The Western political and economic system based on multi-party democratic elections, private ownership of business, and free-market competition."
+        }
+      ],
+      "vocabTerms": [
+        "Grand Alliance",
+        "Capitalism"
+      ],
+      "stageQuestion": "Why did capitalism and communism clash even during wartime?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_02",
+      "num": 2,
+      "order": 2,
+      "era": "era1",
+      "stream": "cw_origins",
+      "date": "1943–1972",
+      "shortDate": "1943–1972",
+      "shortTitle": "New Leaders & Clashes at Pot…",
+      "title": "New Leaders & Clashes at Potsdam (1943–1972)",
+      "specTag": "KT 1.1 • Stage 4",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 4,
+      "imageUrl": "/images/cold_war/potsdam_conference_1945.jpg",
+      "image": "/images/cold_war/potsdam_conference_1945.jpg",
+      "caption": "Clement Attlee, Harry S. Truman, and Joseph Stalin at the Potsdam Conference in July–August 1945, after Attlee replaced Churchill and Truman adopted a tougher line toward Moscow.",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_1_europe_1945_1949.svg",
+      "mapCaption": "Reference Map: Divided Europe, Iron Curtain & Satellite States (1945–1949).",
+      "catalyst": "Five months later, delegates picked through bombed-out Berlin for July 1945 ’s Potsdam Conference .",
+      "turningPoint": "Five months later, delegates picked through bombed-out Berlin for July 1945 ’s Potsdam Conference .",
+      "impact": "Each power took payments from its own zone.",
+      "bridgeToNext": "Atomic Diplomacy & The End of Trust",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Communism",
+          "definition": "The Soviet Marxist-Leninist system built on one-party Communist rule, state ownership of industry and land, and a centrally planned economy."
+        },
+        {
+          "term": "Second Front",
+          "definition": "The Allied invasion of Nazi-occupied northern France launched in June 1944 (promised at Tehran for May 1944) to relieve German military pressure on the USSR."
+        }
+      ],
+      "vocabTerms": [
+        "Communism",
+        "Second Front"
+      ],
+      "stageQuestion": "Why did new leaders clash sharply at Potsdam in July 1945?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_03",
+      "num": 3,
+      "order": 3,
+      "era": "era1",
+      "stream": "cw_origins",
+      "date": "Spring 1945",
+      "shortDate": "Spring 1945",
+      "shortTitle": "Ideological Differences & th…",
+      "title": "Ideological Differences & the Grand Alliance (Spring 1945)",
+      "specTag": "KT 1.2 • Stage 1",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_cold_war/l01_b1_elbe_day_torgau_1945.jpg",
+      "image": "/images/aqa_cold_war/l01_b1_elbe_day_torgau_1945.jpg",
+      "caption": "American and Soviet troops meeting on the River Elbe in April 1945—a brief moment of warmth before Nazi defeat exposed bitter rivalry (US Army / Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_1_europe_1945_1949.svg",
+      "mapCaption": "Reference Map: Divided Europe, Iron Curtain & Satellite States (1945–1949).",
+      "catalyst": "In April 1945, American and Soviet soldiers clasped hands across a ruined bridge on Germany’s River Elbe.",
+      "turningPoint": "In April 1945, American and Soviet soldiers clasped hands across a ruined bridge on Germany’s River Elbe.",
+      "impact": "Stalin also remembered Western armies backing his enemies in 1918, leaving mutual distrust ready to erupt.",
+      "bridgeToNext": "The Yalta Conference & Allied Agreements",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Capitalism",
+          "definition": "An economic and political system based on private business ownership, free markets, and multi-party democracy."
+        },
+        {
+          "term": "Communism",
+          "definition": "A system where the state owns all land and industry and a single Communist Party rules without political opposition."
+        }
+      ],
+      "vocabTerms": [
+        "Capitalism",
+        "Communism"
+      ],
+      "stageQuestion": "Why was the wartime Grand Alliance built on fragile foundations?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_04",
+      "num": 4,
+      "order": 4,
+      "era": "era1",
+      "stream": "cw_origins",
+      "date": "Jul 1945",
+      "shortDate": "Jul 1945",
+      "shortTitle": "Potsdam Disputes Over German…",
+      "title": "Potsdam Disputes Over Germany & Poland (Jul 1945)",
+      "specTag": "KT 1.2 • Stage 4",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_cold_war/l01_b3_potsdam_terrace_1945.jpg",
+      "image": "/images/aqa_cold_war/l01_b3_potsdam_terrace_1945.jpg",
+      "caption": "Churchill, Truman, and Stalin at Cecilienhof Palace in Potsdam, July 1945, where arguments over Germany and Poland hardened Cold War lines (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_1_europe_1945_1949.svg",
+      "mapCaption": "Reference Map: Divided Europe, Iron Curtain & Satellite States (1945–1949).",
+      "catalyst": "Meeting at Potsdam inside Cecilienhof Palace near Berlin, the leaders finalised four occupation zones in Germany —run by Britain, France, the USA,.",
+      "turningPoint": "Meeting at Potsdam inside Cecilienhof Palace near Berlin, the leaders finalised four occupation zones in Germany —run by Britain, France, the USA,.",
+      "impact": "They compromised by letting each power take reparations from its own zone, while Stalin insisted on controlling Poland as a friendly buffer zone against future German invasion.",
+      "bridgeToNext": "Hiroshima, Nagasaki & Atomic Mistrust",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Grand Alliance",
+          "definition": "The wartime partnership between Britain, the USA, and the USSR from 1941 to 1945 formed to defeat Nazi Germany."
+        },
+        {
+          "term": "Yalta Conference",
+          "definition": "The February 1945 summit in Crimea where Roosevelt, Churchill, and Stalin planned Germany’s division and the United Nations."
+        }
+      ],
+      "vocabTerms": [
+        "Grand Alliance",
+        "Yalta Conference"
+      ],
+      "stageQuestion": "Why did Germany and Poland cause fierce arguments at Potsdam?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_05",
+      "num": 5,
+      "order": 5,
+      "era": "era1",
+      "stream": "cw_early",
+      "date": "5 Mar 1946",
+      "shortDate": "5 Mar 1946",
+      "shortTitle": "Churchill’s Iron Curtain Spe…",
+      "title": "Churchill’s Iron Curtain Speech (5 Mar 1946)",
+      "specTag": "KT 2.1 • Stage 1",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_cold_war/l02_b1_iron_curtain_speech_1946.jpg",
+      "image": "/images/aqa_cold_war/l02_b1_iron_curtain_speech_1946.jpg",
+      "caption": "Winston Churchill delivering his \"Sinews of Peace\" (Iron Curtain) address at Westminster College, Fulton, on 5 March 1946 (US Federal Record / Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_1_europe_1945_1949.svg",
+      "mapCaption": "Reference Map: Divided Europe, Iron Curtain & Satellite States (1945–1949).",
+      "catalyst": "On 5 March 1946 , former British Prime Minister Winston Churchill stepped onto a college stage in Fulton, Missouri, with President Truman sitting.",
+      "turningPoint": "On 5 March 1946 , former British Prime Minister Winston Churchill stepped onto a college stage in Fulton, Missouri, with President Truman sitting.",
+      "impact": "Within days, an enraged Stalin compared Churchill to Hitler and accused him of plotting war, ending polite wartime language forever.",
+      "bridgeToNext": "Soviet Expansion in Eastern Europe",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Iron Curtain",
+          "definition": "Winston Churchill’s March 1946 phrase describing the ideological, military, and police barrier dividing Soviet Eastern Europe from the West."
+        },
+        {
+          "term": "Satellite states",
+          "definition": "Countries in Eastern Europe that remained formally independent but were tightly controlled politically and economically by Moscow."
+        }
+      ],
+      "vocabTerms": [
+        "Iron Curtain",
+        "Satellite states"
+      ],
+      "stageQuestion": "Why did Churchill’s March 1946 Iron Curtain speech mark a turning point?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_06",
+      "num": 6,
+      "order": 6,
+      "era": "era1",
+      "stream": "cw_early",
+      "date": "1945–1948",
+      "shortDate": "1945–1948",
+      "shortTitle": "Mapping Europe’s Divided Sph…",
+      "title": "Mapping Europe’s Divided Spheres (1945–1948)",
+      "specTag": "KT 2.1 • Stage 4",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_cold_war/atlas/aqa_cold_war_era_1_divided_europe_1945_1949.svg",
+      "image": "/images/aqa_cold_war/atlas/aqa_cold_war_era_1_divided_europe_1945_1949.svg",
+      "caption": "Reference Map: Divided Europe (1945–1949) showing Churchill’s Iron Curtain line, Soviet satellite states, and Tito’s independent Yugoslavia (Hub GIS Studio).",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_1_europe_1945_1949.svg",
+      "mapCaption": "Reference Map: Divided Europe, Iron Curtain & Satellite States (1945–1949).",
+      "catalyst": "Look at the map of Europe in 1948.",
+      "turningPoint": "Look at the map of Europe in 1948.",
+      "impact": "He had zero intention of taking orders from the Kremlin.",
+      "bridgeToNext": "Tito’s Yugoslavia: Split With Stalin",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Salami tactics",
+          "definition": "The step-by-step method used by Soviet-backed communists to eliminate rival political parties one slice at a time."
+        },
+        {
+          "term": "Buffer zone",
+          "definition": "A protective belt of Moscow-controlled states along the USSR’s western border designed to shield Russia from future invasion."
+        }
+      ],
+      "vocabTerms": [
+        "Salami tactics",
+        "Buffer zone"
+      ],
+      "stageQuestion": "How did the map of Europe reflect both Soviet strength and hidden cracks by 1948?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_07",
+      "num": 7,
+      "order": 7,
+      "era": "era1",
+      "stream": "cw_early",
+      "date": "Feb 1946–Feb 1947",
+      "shortDate": "Feb 1946–Feb 1947",
+      "shortTitle": "Kennan’s Long Telegram & Bri…",
+      "title": "Kennan’s Long Telegram & Britain’s Crisis (Feb 1946–Feb 1947)",
+      "specTag": "KT 2.2 • Stage 1",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_cold_war/ki_george_kennan.jpg",
+      "image": "/images/aqa_cold_war/ki_george_kennan.jpg",
+      "caption": "US Moscow diplomat George F. Kennan (1947), whose Long Telegram laid the intellectual foundation for US containment (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_1_europe_1945_1949.svg",
+      "mapCaption": "Reference Map: Divided Europe, Iron Curtain & Satellite States (1945–1949).",
+      "catalyst": "Before 1947, many Americans hoped to avoid permanent foreign commitments.",
+      "turningPoint": "Before 1947, many Americans hoped to avoid permanent foreign commitments.",
+      "impact": "If Washington stayed silent, two strategic Mediterranean countries risked falling under communist rule.",
+      "bridgeToNext": "The Truman Doctrine & Global Containment",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Containment",
+          "definition": "The US Cold War strategy of stopping communism from spreading into new countries rather than attacking existing Soviet territory."
+        },
+        {
+          "term": "Truman Doctrine",
+          "definition": "President Truman’s March 1947 pledge to give financial and military aid to free peoples resisting armed minorities or communist pressure."
+        }
+      ],
+      "vocabTerms": [
+        "Containment",
+        "Truman Doctrine"
+      ],
+      "stageQuestion": "What triggered America’s dramatic shift toward US containment in early 1947?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_08",
+      "num": 8,
+      "order": 8,
+      "era": "era1",
+      "stream": "cw_early",
+      "date": "1947–1949",
+      "shortDate": "1947–1949",
+      "shortTitle": "Soviet Retaliation: Cominfor…",
+      "title": "Soviet Retaliation: Cominform & Comecon (1947–1949)",
+      "specTag": "KT 2.2 • Stage 4",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/ks3_cold_war/cw_l3_b2_gottwald_prague_1948.jpg",
+      "image": "/images/ks3_cold_war/cw_l3_b2_gottwald_prague_1948.jpg",
+      "caption": "Klement Gottwald in Prague, 1948 — communist takeovers cemented Moscow’s bloc (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_1_europe_1945_1949.svg",
+      "mapCaption": "Reference Map: Divided Europe, Iron Curtain & Satellite States (1945–1949).",
+      "catalyst": "Viewing the Truman Doctrine and Marshall Aid as dangerous traps, Stalin saw a deadly risk: American inspectors would examine Soviet budgets and.",
+      "turningPoint": "Viewing the Truman Doctrine and Marshall Aid as dangerous traps, Stalin saw a deadly risk: American inspectors would examine Soviet budgets and.",
+      "impact": "Then in January 1949, Stalin launched Comecon (1949) —a rival economic bloc forcing satellite countries to trade mainly with the USSR.",
+      "bridgeToNext": "Impact on Berlin & Divided Europe",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Marshall Plan",
+          "definition": "America’s June 1947 programme providing over $13 billion in aid to rebuild Western Europe’s economies and block communist support."
+        },
+        {
+          "term": "Isolationism",
+          "definition": "America’s traditional pre-WWII policy of staying out of European alliances and peacetime conflicts, ended by the Truman Doctrine."
+        }
+      ],
+      "vocabTerms": [
+        "Marshall Plan",
+        "Isolationism"
+      ],
+      "stageQuestion": "How did Stalin retaliate against the Truman Doctrine and Marshall Plan?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_09",
+      "num": 9,
+      "order": 9,
+      "era": "era1",
+      "stream": "cw_early",
+      "date": "Jan–Jun 1948",
+      "shortDate": "Jan–Jun 1948",
+      "shortTitle": "Bizonia, the Deutschmark & S…",
+      "title": "Bizonia, the Deutschmark & Stalin’s Blockade (Jan–Jun 1948)",
+      "specTag": "KT 2.3 • Stage 1",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_cold_war/l04_b1_deutschmark_essen_1948.jpg",
+      "image": "/images/aqa_cold_war/l04_b1_deutschmark_essen_1948.jpg",
+      "caption": "German citizens queuing in Essen during the June 1948 Deutschmark currency reform—the immediate trigger for Stalin’s Berlin Blockade (CC BY-SA 3.0 DE).",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_1_europe_1945_1949.svg",
+      "mapCaption": "Reference Map: Divided Europe, Iron Curtain & Satellite States (1945–1949).",
+      "catalyst": "By early 1948, Allied plans to govern Germany together had completely collapsed.",
+      "turningPoint": "By early 1948, Allied plans to govern Germany together had completely collapsed.",
+      "impact": "Trapping over two million West Berliners inside the Soviet zone, Stalin hoped starvation would force the Allies to abandon the city.",
+      "bridgeToNext": "The Allied Berlin Airlift Defies the Siege",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Deutschmark",
+          "definition": "The strong new currency introduced by the Western Allies in June 1948 to revive western Germany’s economy, triggering Stalin’s Berlin Blockade."
+        },
+        {
+          "term": "Berlin Blockade",
+          "definition": "Stalin’s closure of all road, rail, and canal routes into West Berlin from June 1948 to May 1949 to force Western troops out."
+        }
+      ],
+      "vocabTerms": [
+        "Deutschmark",
+        "Berlin Blockade"
+      ],
+      "stageQuestion": "Why did Stalin launch the Berlin Blockade in June 1948?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_10",
+      "num": 10,
+      "order": 10,
+      "era": "era1",
+      "stream": "cw_early",
+      "date": "May–Oct 1949",
+      "shortDate": "May–Oct 1949",
+      "shortTitle": "Division of Germany Into Eas…",
+      "title": "Division of Germany Into East & West (May–Oct 1949)",
+      "specTag": "KT 2.3 • Stage 4",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_cold_war/l04_b4_gdr_founding_1949.jpg",
+      "image": "/images/aqa_cold_war/l04_b4_gdr_founding_1949.jpg",
+      "caption": "East German communist leaders Walter Ulbricht, Wilhelm Pieck, and Otto Grotewohl at the founding of the GDR on 7 October 1949 (CC BY-SA 3.0 DE).",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_1_europe_1945_1949.svg",
+      "mapCaption": "Reference Map: Divided Europe, Iron Curtain & Satellite States (1945–1949).",
+      "catalyst": "The Berlin Blockade destroyed the last fragile dream of reuniting Germany peacefully.",
+      "turningPoint": "The Berlin Blockade destroyed the last fragile dream of reuniting Germany peacefully.",
+      "impact": "Thus the temporary 1945 occupation lines hardened into the Division of Germany into East and West .",
+      "bridgeToNext": "Formation of NATO & Armed Containment",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Berlin Airlift",
+          "definition": "The 1948–1949 US and British air operation that flew 2.3 million tons of supplies into West Berlin, defeating Stalin’s blockade."
+        },
+        {
+          "term": "Air corridors",
+          "definition": "Three twenty-mile-wide sky lanes guaranteed by 1945 Allied agreements allowing Western planes into Berlin."
+        }
+      ],
+      "vocabTerms": [
+        "Berlin Airlift",
+        "Air corridors"
+      ],
+      "stageQuestion": "How did the Berlin crisis cement the division of Germany in 1949?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_11",
+      "num": 11,
+      "order": 11,
+      "era": "era2",
+      "stream": "cw_1950s",
+      "date": "1949–1954",
+      "shortDate": "1949–1954",
+      "shortTitle": "Escalation of the Nuclear Ar…",
+      "title": "Escalation of the Nuclear Arms Race (1949–1954)",
+      "specTag": "KT 3.1 • Stage 1",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_cold_war/l07_b1_castle_bravo_1954.jpg",
+      "image": "/images/aqa_cold_war/l07_b1_castle_bravo_1954.jpg",
+      "caption": "The 15-megaton Castle Bravo thermonuclear hydrogen bomb test at Bikini Atoll on 1 March 1954—a blast 1,000 times stronger than Hiroshima (US DoE / Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_2_alliances_1949_1956.svg",
+      "mapCaption": "Reference Map: NATO vs Warsaw Pact & Europe in the 1950s (1949–1956).",
+      "catalyst": "For four years after Hiroshima, America relied on its nuclear monopoly to deter Soviet armies in Europe.",
+      "turningPoint": "For four years after Hiroshima, America relied on its nuclear monopoly to deter Soviet armies in Europe.",
+      "impact": "In March 1954, America’s Castle Bravo test exploded at fifteen megatons, spreading widespread radioactive fallout harming civilians and islands.",
+      "bridgeToNext": "Formation of the Warsaw Pact (1955)",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Arms Race",
+          "definition": "The fierce Cold War competition between the USA and USSR to build larger, faster, and deadlier nuclear arsenals."
+        },
+        {
+          "term": "Hydrogen bomb",
+          "definition": "A thermonuclear weapon (H-bomb) first tested in 1952–53 capable of blasts hundreds of times stronger than Hiroshima."
+        }
+      ],
+      "vocabTerms": [
+        "Arms Race",
+        "Hydrogen bomb"
+      ],
+      "stageQuestion": "How did the nuclear Arms Race escalate dramatically between 1949 and 1954?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_12",
+      "num": 12,
+      "order": 12,
+      "era": "era2",
+      "stream": "cw_1950s",
+      "date": "1957–1963",
+      "shortDate": "1957–1963",
+      "shortTitle": "The Space Race: Sputnik & Yu…",
+      "title": "The Space Race: Sputnik & Yuri Gagarin (1957–1963)",
+      "specTag": "KT 3.1 • Stage 4",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_cold_war/l07_b4_sputnik_1_1957.jpg",
+      "image": "/images/aqa_cold_war/l07_b4_sputnik_1_1957.jpg",
+      "caption": "Replica of Sputnik 1 (launched 4 October 1957)—the basketball-sized satellite whose radio beeps stunned the Western world (NASA / Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_2_alliances_1949_1956.svg",
+      "mapCaption": "Reference Map: NATO vs Warsaw Pact & Europe in the 1950s (1949–1956).",
+      "catalyst": "Rocket science turned the skies into the Cold War’s brightest propaganda arena: the Space Race .",
+      "turningPoint": "Rocket science turned the skies into the Cold War’s brightest propaganda arena: the Space Race .",
+      "impact": "In 1963, Valentina Tereshkova became the first woman in orbit, giving Khrushchev loud bragging rights.",
+      "bridgeToNext": "Kennedy’s Challenge & the Apollo Programme",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Warsaw Pact",
+          "definition": "The May 1955 Soviet-led military alliance of eight communist countries created in response to West Germany joining NATO."
+        },
+        {
+          "term": "ICBM",
+          "definition": "Intercontinental Ballistic Missile—a long-range rocket first tested in 1957 able to cross continents in under thirty minutes."
+        }
+      ],
+      "vocabTerms": [
+        "Warsaw Pact",
+        "ICBM"
+      ],
+      "stageQuestion": "Why did Sputnik (1957) and Yuri Gagarin (1961) shock the Western world?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_13",
+      "num": 13,
+      "order": 13,
+      "era": "era2",
+      "stream": "cw_1950s",
+      "date": "1943–1972",
+      "shortDate": "1943–1972",
+      "shortTitle": "Rákosi’s Terror & Khrushchev…",
+      "title": "Rákosi’s Terror & Khrushchev’s \"Secret Speech\" (1943–1972)",
+      "specTag": "KT 3.2 • Stage 1",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 1,
+      "imageUrl": "/images/gcse_cold_war/kt1/cw_l4_b0_toppled_stalin_statue_budapest_1956.jpg",
+      "image": "/images/gcse_cold_war/kt1/cw_l4_b0_toppled_stalin_statue_budapest_1956.jpg",
+      "caption": "The granite plinth of Budapest’s giant Stalin Monument after demonstrators toppled the dictator’s bronze statue on 23 October 1956, leaving only \"Stalin’s boots\" standing draped with the Hungarian national flag.",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_2_alliances_1949_1956.svg",
+      "mapCaption": "Reference Map: NATO vs Warsaw Pact & Europe in the 1950s (1949–1956).",
+      "catalyst": "Late-night knocks haunted Budapest homes after 1949 under harsh Stalinist boss Mátyás Rákosi , who bragged of being \" Stalin’s best pupil \".",
+      "turningPoint": "Late-night knocks haunted Budapest homes after 1949 under harsh Stalinist boss Mátyás Rákosi , who bragged of being \" Stalin’s best pupil \".",
+      "impact": "On 23 October 1956, Budapest students marched for free votes, sparked the Hungarian Uprising , and sawed Stalin’s bronze statue down to its empty boots.",
+      "bridgeToNext": "Imre Nagy’s Reforms & Leaving the Warsaw Pact",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "De-Stalinisation",
+          "definition": "Nikita Khrushchev’s policy launched in his February 1956 Secret Speech denouncing Stalin’s purges and loosening some Stalinist terror without ending one-party rule."
+        },
+        {
+          "term": "ÁVH",
+          "definition": "The brutal Hungarian Communist state security police under Mátyás Rákosi that arrested, tortured, and imprisoned hundreds of thousands of political opponents."
+        }
+      ],
+      "vocabTerms": [
+        "De-Stalinisation",
+        "ÁVH"
+      ],
+      "stageQuestion": "How did Rákosi’s rule and Khrushchev’s Secret Speech spark unrest?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_14",
+      "num": 14,
+      "order": 14,
+      "era": "era2",
+      "stream": "cw_1950s",
+      "date": "1943–1972",
+      "shortDate": "1943–1972",
+      "shortTitle": "Western Inaction, Suez & Col…",
+      "title": "Western Inaction, Suez & Cold War Consequences (1943–1972)",
+      "specTag": "KT 3.2 • Stage 4",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 4,
+      "imageUrl": "/images/gcse_cold_war/kt1/cw_l4_b4_suez_port_said_nov_1956.jpg",
+      "image": "/images/gcse_cold_war/kt1/cw_l4_b4_suez_port_said_nov_1956.jpg",
+      "caption": "Thick smoke rising over Port Said, Egypt during the Anglo-French Suez invasion on 5 November 1956 — the day after Khrushchev’s Operation Whirlwind hit Budapest — illustrating how Suez divided NATO and distracted Western powers.",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_2_alliances_1949_1956.svg",
+      "mapCaption": "Reference Map: NATO vs Warsaw Pact & Europe in the 1950s (1949–1956).",
+      "catalyst": "Huddled round wireless sets in 1956, Budapest fighters listened to Radio Free Europe , trusting Western talk of rolling back communism.",
+      "turningPoint": "Huddled round wireless sets in 1956, Budapest fighters listened to Radio Free Europe , trusting Western talk of rolling back communism.",
+      "impact": "Moscow kept Hungary by force, yet Western Communists quit in disgust, exposing \" peaceful coexistence \" as hollow.",
+      "bridgeToNext": "János Kádár’s Repression & Nagy’s Execution",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Imre Nagy",
+          "definition": "The reformist Communist appointed Hungarian Prime Minister in October 1956 whose pledge of free elections and withdrawal from the Warsaw Pact triggered Soviet invasion."
+        },
+        {
+          "term": "Operation Whirlwind",
+          "definition": "The massive 4 November 1956 Soviet military invasion of Hungary using over 1,000 tanks to crush Nagy’s government, killing ~2,500 Hungarians."
+        }
+      ],
+      "vocabTerms": [
+        "Imre Nagy",
+        "Operation Whirlwind"
+      ],
+      "stageQuestion": "Why did Western powers fail to intervene during Hungary’s uprising?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_15",
+      "num": 15,
+      "order": 15,
+      "era": "era3",
+      "stream": "cw_crises",
+      "date": "1943–1972",
+      "shortDate": "1943–1972",
+      "shortTitle": "The East German Refugee Cris…",
+      "title": "The East German Refugee Crisis & Brain Drain (1943–1972)",
+      "specTag": "KT 4.1 • Stage 1",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 1,
+      "imageUrl": "/images/gcse_cold_war/kt2/cw_parallel_west_berliners_wall_1961.jpg",
+      "image": "/images/gcse_cold_war/kt2/cw_parallel_west_berliners_wall_1961.jpg",
+      "caption": "Crowds of West Berliners and vehicles gathered before the Brandenburg Gate in August 1961 as the open border between East and West Berlin closed.",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_3_crises_detente_1958_1972.svg",
+      "mapCaption": "Reference Map: Three Crises (Berlin, Cuba, Prague) & Détente (1958–1972).",
+      "catalyst": "Each morning through the 1950s, East Berliners bought cheap U-Bahn tickets, crossed openly into West Berlin’s bright shopfronts, and never rode home.",
+      "turningPoint": "Each morning through the 1950s, East Berliners bought cheap U-Bahn tickets, crossed openly into West Berlin’s bright shopfronts, and never rode home.",
+      "impact": "On 27 November 1958, Nikita Khrushchev issued his Berlin Ultimatum , giving Western troops six months to quit and leave West Berlin a demilitarised \"free city\".",
+      "bridgeToNext": "Geneva, Camp David & The U-2 Crisis",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Brain Drain",
+          "definition": "The mass emigration of roughly 2.7–3 million East Germans—especially young doctors, engineers, and skilled workers—to the West via West Berlin by 1961."
+        },
+        {
+          "term": "Berlin Ultimatum",
+          "definition": "Nikita Khrushchev’s November 1958 demand giving the USA, Britain, and France six months to withdraw troops from West Berlin and make it a demilitarised \"free city\"."
+        }
+      ],
+      "vocabTerms": [
+        "Brain Drain",
+        "Berlin Ultimatum"
+      ],
+      "stageQuestion": "Why did millions of East Germans flee through Berlin before 1961?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_16",
+      "num": 16,
+      "order": 16,
+      "era": "era3",
+      "stream": "cw_crises",
+      "date": "1943–1972",
+      "shortDate": "1943–1972",
+      "shortTitle": "Construction of the Berlin W…",
+      "title": "Construction of the Berlin Wall & Checkpoint Charlie (1943–1972)",
+      "specTag": "KT 4.1 • Stage 4",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 4,
+      "imageUrl": "/images/cold_war/berlin_wall_barbed_wire_1961.jpg",
+      "image": "/images/cold_war/berlin_wall_barbed_wire_1961.jpg",
+      "caption": "East German construction crews guarded by an armed border soldier lowering precast concrete blocks behind barbed wire to fortify the Berlin Wall in late 1961.",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_3_crises_detente_1958_1972.svg",
+      "mapCaption": "Reference Map: Three Crises (Berlin, Cuba, Prague) & Détente (1958–1972).",
+      "catalyst": "After 40,000 fled in twelve days of August 1961, Ulbricht begged Khrushchev to act.",
+      "turningPoint": "After 40,000 fled in twelve days of August 1961, Ulbricht begged Khrushchev to act.",
+      "impact": "Yet borders turned deadly: guards shot 18-year-old bricklayer Peter Fechter in August 1962, leaving him bleeding beside the wire.",
+      "bridgeToNext": "Impact on Superpower Relations & Kennedy in Berlin",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Camp David Summit",
+          "definition": "The friendly September 1959 summit in Maryland between President Eisenhower and Nikita Khrushchev where Khrushchev temporarily withdrew his Berlin Ultimatum."
+        },
+        {
+          "term": "U-2 Incident",
+          "definition": "The shooting down of CIA pilot Francis Gary Powers’s high-altitude spy plane over the USSR on 1 May 1960, causing Khrushchev to walk out of the Paris Summit."
+        }
+      ],
+      "vocabTerms": [
+        "Camp David Summit",
+        "U-2 Incident"
+      ],
+      "stageQuestion": "Why did East Germany build the Berlin Wall in August 1961?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_17",
+      "num": 17,
+      "order": 17,
+      "era": "era3",
+      "stream": "cw_crises",
+      "date": "1943–1972",
+      "shortDate": "1943–1972",
+      "shortTitle": "The Cuban Revolution & Castr…",
+      "title": "The Cuban Revolution & Castro’s Shift Toward Moscow (1943–1972)",
+      "specTag": "KT 4.2 • Stage 1",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 1,
+      "imageUrl": "/images/gcse_cold_war/kt2/cw_l6_b0_castro_havana_1959.jpg",
+      "image": "/images/gcse_cold_war/kt2/cw_l6_b0_castro_havana_1959.jpg",
+      "caption": "Fidel Castro (left) with revolutionary commanders in Havana after toppling US-backed dictator Fulgencio Batista in January 1959, before the 1960 US trade embargo pushed Cuba toward Soviet economic and military aid.",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_3_crises_detente_1958_1972.svg",
+      "mapCaption": "Reference Map: Three Crises (Berlin, Cuba, Prague) & Détente (1958–1972).",
+      "catalyst": "Ninety miles off Florida, US banks and sugar firms treated Cuba as their backyard under corrupt ruler Fulgencio Batista .",
+      "turningPoint": "Ninety miles off Florida, US banks and sugar firms treated Cuba as their backyard under corrupt ruler Fulgencio Batista .",
+      "impact": "In January 1961, Washington ended ties in a formal refusal of the USA to recognise Castro’s government.",
+      "bridgeToNext": "The Bay of Pigs Invasion & Soviet Missiles",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Cuban Revolution",
+          "definition": "Fidel Castro and Che Guevara’s January 1959 overthrow of pro-American dictator Fulgencio Batista just 90 miles off the coast of Florida."
+        },
+        {
+          "term": "Bay of Pigs",
+          "definition": "The failed CIA-backed landing of 1,400 Cuban exiles (Brigade 2506) in April 1961, crushed within 72 hours by Castro’s forces and humiliating President Kennedy."
+        }
+      ],
+      "vocabTerms": [
+        "Cuban Revolution",
+        "Bay of Pigs"
+      ],
+      "stageQuestion": "Why did Castro turn from Washington toward the Soviet Union?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_18",
+      "num": 18,
+      "order": 18,
+      "era": "era3",
+      "stream": "cw_crises",
+      "date": "1943–1972",
+      "shortDate": "1943–1972",
+      "shortTitle": "The Thirteen Days Climax & S…",
+      "title": "The Thirteen Days Climax & Secret Turkey Deal (1943–1972)",
+      "specTag": "KT 4.2 • Stage 4",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 4,
+      "imageUrl": "/images/cold_war/jfk_cuba_address_oval_office_1962.jpg",
+      "image": "/images/cold_war/jfk_cuba_address_oval_office_1962.jpg",
+      "caption": "President John F. Kennedy addressing Americans on live television on 22 October 1962 to reveal Soviet missiles in Cuba.",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_3_crises_detente_1958_1972.svg",
+      "mapCaption": "Reference Map: Three Crises (Berlin, Cuba, Prague) & Détente (1958–1972).",
+      "catalyst": "Relief lasted hours because Soviet crews already on Cuba worked frantically to arm their pads.",
+      "turningPoint": "Relief lasted hours because Soviet crews already on Cuba worked frantically to arm their pads.",
+      "impact": "On 28 October 1962, Khrushchev stood down for a public non-invasion pledge and that hidden deal.",
+      "bridgeToNext": "The Hotline, Nuclear Treaties & Long-Term Consequences",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "ExComm",
+          "definition": "The Executive Committee of the National Security Council convened secretly by President Kennedy in October 1962 to manage the Cuban Missile Crisis."
+        },
+        {
+          "term": "Naval Quarantine",
+          "definition": "The 500-mile US Navy zone ordered around Cuba on 22 October 1962 to stop Soviet ships delivering nuclear weapons without declaring formal war."
+        }
+      ],
+      "vocabTerms": [
+        "ExComm",
+        "Naval Quarantine"
+      ],
+      "stageQuestion": "Why did the crisis end peacefully on 28 October 1962?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_19",
+      "num": 19,
+      "order": 19,
+      "era": "era3",
+      "stream": "cw_crises",
+      "date": "1967–Jan 1968",
+      "shortDate": "1967–Jan 1968",
+      "shortTitle": "Economic Failure & Rise of A…",
+      "title": "Economic Failure & Rise of Alexander Dubček (1967–Jan 1968)",
+      "specTag": "KT 4.3 • Stage 1",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_cold_war/l11_b1_alexander_dubcek_1968.jpg",
+      "image": "/images/aqa_cold_war/l11_b1_alexander_dubcek_1968.jpg",
+      "caption": "Crowds rallying behind \"VIVA DUBČEK!\" placards in Helsinki, August 1968—reflecting international admiration for Czechoslovakia’s reformist leader (Finnish Heritage Agency / CC BY 4.0).",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_3_crises_detente_1958_1972.svg",
+      "mapCaption": "Reference Map: Three Crises (Berlin, Cuba, Prague) & Détente (1958–1972).",
+      "catalyst": "Before communism, Czechoslovakia had boasted Central Europe’s strongest factories and proud democratic traditions.",
+      "turningPoint": "Before communism, Czechoslovakia had boasted Central Europe’s strongest factories and proud democratic traditions.",
+      "impact": "Nobody in the Kremlin expected what would unleash the dazzling flowering soon nicknamed the Prague Spring .",
+      "bridgeToNext": "‘Socialism with a Human Face’ & the Prague Spring",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Alexander Dubček",
+          "definition": "The reformist Czechoslovak Communist leader elected in January 1968 who launched the Prague Spring."
+        },
+        {
+          "term": "Prague Spring",
+          "definition": "The brief period from January to August 1968 when political openness and cultural freedom bloomed in Czechoslovakia."
+        }
+      ],
+      "vocabTerms": [
+        "Alexander Dubček",
+        "Prague Spring"
+      ],
+      "stageQuestion": "Why was Alexander Dubček chosen to replace Antonín Novotný in January 1968?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_20",
+      "num": 20,
+      "order": 20,
+      "era": "era3",
+      "stream": "cw_crises",
+      "date": "Nov 1968–1971",
+      "shortDate": "Nov 1968–1971",
+      "shortTitle": "The Brezhnev Doctrine & \"Nor…",
+      "title": "The Brezhnev Doctrine & \"Normalisation\" (Nov 1968–1971)",
+      "specTag": "KT 4.3 • Stage 4",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_cold_war/l11_b4_brezhnev_ulbricht_1971.jpg",
+      "image": "/images/aqa_cold_war/l11_b4_brezhnev_ulbricht_1971.jpg",
+      "caption": "Leonid Brezhnev greeting East German leader Erich Honecker under Lenin’s portrait in 1971—enforcing Eastern bloc loyalty under the Brezhnev Doctrine (Bundesarchiv / CC BY-SA 3.0 DE).",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_3_crises_detente_1958_1972.svg",
+      "mapCaption": "Reference Map: Three Crises (Berlin, Cuba, Prague) & Détente (1958–1972).",
+      "catalyst": "To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping rule in November 1968: the Brezhnev Doctrine .",
+      "turningPoint": "To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping rule in November 1968: the Brezhnev Doctrine .",
+      "impact": "Under the Brezhnev Doctrine, East Germany’s Erich Honecker and neighbouring regimes knew Soviet tanks guaranteed one-party survival.",
+      "bridgeToNext": "Impact of the Invasion on Global Cold War Relations",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Socialism with a human face",
+          "definition": "Dubček’s slogan promising free speech, consumer reform, and honest law without abandoning communism."
+        },
+        {
+          "term": "Action Programme",
+          "definition": "Dubček’s April 1968 manifesto abolishing press censorship, curbing secret police, and allowing travel."
+        }
+      ],
+      "vocabTerms": [
+        "Socialism with a human face",
+        "Action Programme"
+      ],
+      "stageQuestion": "What was the Brezhnev Doctrine announced in November 1968?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_21",
+      "num": 21,
+      "order": 21,
+      "era": "era3",
+      "stream": "cw_detente",
+      "date": "1968–1971",
+      "shortDate": "1968–1971",
+      "shortTitle": "Hotline, Test Ban Treaty & E…",
+      "title": "Hotline, Test Ban Treaty & Early Thaw (1968–1971)",
+      "specTag": "KT 5.1 • Stage 1",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_cold_war/atlas/aqa_cold_war_era_3_cuba_prague_detente_1961_1972.svg",
+      "image": "/images/aqa_cold_war/atlas/aqa_cold_war_era_3_cuba_prague_detente_1961_1972.svg",
+      "caption": "Reference Map: Transformation of the Cold War (1961–1972), linking Berlin and Cuba with Prague, Beijing, and Moscow’s 1972 SALT I summit (Hub GIS Studio).",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_3_crises_detente_1958_1972.svg",
+      "mapCaption": "Reference Map: Three Crises (Berlin, Cuba, Prague) & Détente (1958–1972).",
+      "catalyst": "Shaken by the Cuban Missile Crisis, the USA and USSR opened a direct Hotline teletype link in June 1963 to clarify urgent misunderstandings instantly.",
+      "turningPoint": "Shaken by the Cuban Missile Crisis, the USA and USSR opened a direct Hotline teletype link in June 1963 to clarify urgent misunderstandings instantly.",
+      "impact": "[1.2] Though underground testing continued and Cold War rivalry endured, these practical agreements proved sworn enemies could still step back from catastrophe.",
+      "bridgeToNext": "Nuclear Non-Proliferation Treaty (1968)",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Détente",
+          "definition": "The deliberate easing of Cold War superpower tension between 1969 and 1972 through treaties and trade."
+        },
+        {
+          "term": "Dissidents",
+          "definition": "Courageous Soviet writers, scientists, and citizens who openly challenged censorship and political repression."
+        }
+      ],
+      "vocabTerms": [
+        "Détente",
+        "Dissidents"
+      ],
+      "stageQuestion": "How did the Hotline and Test Ban Treaty lower nuclear risk in 1963?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_22",
+      "num": 22,
+      "order": 22,
+      "era": "era3",
+      "stream": "cw_detente",
+      "date": "1969–1972",
+      "shortDate": "1969–1972",
+      "shortTitle": "Ostpolitik & the Logic of Su…",
+      "title": "Ostpolitik & the Logic of Superpower Parity (1969–1972)",
+      "specTag": "KT 5.1 • Stage 4",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 4,
+      "imageUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_3_crises_detente_1958_1972.svg",
+      "image": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_3_crises_detente_1958_1972.svg",
+      "caption": "Reference Map: Moves from crises toward superpower Détente, 1958–72 (HistoryStep Cartography).",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_3_crises_detente_1958_1972.svg",
+      "mapCaption": "Reference Map: Three Crises (Berlin, Cuba, Prague) & Détente (1958–1972).",
+      "catalyst": "Before Washington and Moscow shook hands in 1972, German tensions had to ease to unlock Détente.",
+      "turningPoint": "Before Washington and Moscow shook hands in 1972, German tensions had to ease to unlock Détente.",
+      "impact": "Meanwhile, Soviet–US nuclear parity meant costly anti-ballistic missile (ABM) shields threatened a ruinous new spending race, making mutual caps attractive by 1972.",
+      "bridgeToNext": "SALT I & the May 1972 Moscow Summit",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Samizdat",
+          "definition": "Banned underground newspapers and books secretly typed and passed hand-to-hand across the Soviet Union."
+        },
+        {
+          "term": "Andrei Sakharov",
+          "definition": "Top Soviet physicist who became a leading human-rights dissident founding Moscow’s Human Rights Committee in 1970."
+        }
+      ],
+      "vocabTerms": [
+        "Samizdat",
+        "Andrei Sakharov"
+      ],
+      "stageQuestion": "How did Ostpolitik and nuclear parity unlock Détente by 1972?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_23",
+      "num": 23,
+      "order": 23,
+      "era": "era3",
+      "stream": "cw_detente",
+      "date": "1969–1971",
+      "shortDate": "1969–1971",
+      "shortTitle": "Superpower Pressures Behind…",
+      "title": "Superpower Pressures Behind Détente (1969–1971)",
+      "specTag": "KT 5.2 • Stage 1",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_cold_war/l12_s1_nixon_kissinger_camp_david_1972.jpg",
+      "image": "/images/aqa_cold_war/l12_s1_nixon_kissinger_camp_david_1972.jpg",
+      "caption": "Nixon and National Security Adviser Henry Kissinger planning Détente diplomacy at Camp David, 1972 (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_3_crises_detente_1958_1972.svg",
+      "mapCaption": "Reference Map: Three Crises (Berlin, Cuba, Prague) & Détente (1958–1972).",
+      "catalyst": "By 1970, Vietnam’s endless bills ($150 billion and 58,000 US lives) weighed heavily on Richard Nixon and Henry Kissinger in the USA .",
+      "turningPoint": "By 1970, Vietnam’s endless bills ($150 billion and 58,000 US lives) weighed heavily on Richard Nixon and Henry Kissinger in the USA .",
+      "impact": "Having split with China , Moscow also feared standing alone after Nixon shook hands in Beijing in February 1972, pushing Moscow to talk.",
+      "bridgeToNext": "The Moscow Summit & SALT 1 Agreements",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Détente",
+          "definition": "The 1970s period of relaxed superpower tension managed through summit diplomacy, arms limits, and trade."
+        },
+        {
+          "term": "Mutually Assured Destruction (MAD)",
+          "definition": "Nuclear deterrence logic holding that a first strike by either superpower would trigger total mutual annihilation."
+        }
+      ],
+      "vocabTerms": [
+        "Détente",
+        "Mutually Assured Destruction (MAD)"
+      ],
+      "stageQuestion": "Why did both superpowers feel pressure toward Détente by 1970?"
+    },
+    {
+      "id": "igcse_edexcel_cold_war_ms_24",
+      "num": 24,
+      "order": 24,
+      "era": "era3",
+      "stream": "cw_detente",
+      "date": "Feb 1972",
+      "shortDate": "Feb 1972",
+      "shortTitle": "Nixon’s Visit to China (Febr…",
+      "title": "Nixon’s Visit to China (February 1972) (Feb 1972)",
+      "specTag": "KT 5.2 • Stage 4",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_cold_war/l12_b3_nixon_china_1972.jpg",
+      "image": "/images/aqa_cold_war/l12_b3_nixon_china_1972.jpg",
+      "caption": "Mao Zedong and President Richard Nixon shaking hands during Nixon’s historic visit to Beijing, February 1972 (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_cold_war/atlas/igcse_edexcel_cold_war_era_3_crises_detente_1958_1972.svg",
+      "mapCaption": "Reference Map: Three Crises (Berlin, Cuba, Prague) & Détente (1958–1972).",
+      "catalyst": "Exploiting the bitter Sino-Soviet split, President Richard Nixon stunned the world with Nixon’s visit to China in February 1972.",
+      "turningPoint": "Exploiting the bitter Sino-Soviet split, President Richard Nixon stunned the world with Nixon’s visit to China in February 1972.",
+      "impact": "[4.2] Terrified of facing a hostile US–China partnership along its Asian border, Soviet leader Leonid Brezhnev rushed to protect ties with Washington through arms talks.",
+      "bridgeToNext": "Limits & Significance of Détente by 1972",
+      "keyAgents": [
+        "Superpowers"
+      ],
+      "keyTerms": [
+        {
+          "term": "SALT 1",
+          "definition": "May 1972 Moscow accords comprising the ABM Treaty, five-year Interim Agreement on ICBMs/SLBMs, and Basic Principles."
+        },
+        {
+          "term": "Anti-Ballistic Missile (ABM) Treaty",
+          "definition": "1972 treaty restricting the USA and USSR to two defensive anti-missile sites each so nuclear deterrence remained intact."
+        }
+      ],
+      "vocabTerms": [
+        "SALT 1",
+        "Anti-Ballistic Missile (ABM) Treaty"
+      ],
+      "stageQuestion": "Why did Nixon’s 1972 visit to China worry Soviet leader Brezhnev?"
+    }
+  ]
+}

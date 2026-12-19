@@ -110,7 +110,7 @@ export const CIE_IGCSE_CANONICAL_UNITS = [
   'cie_usa',
   'cie_ww1',
 ];
-export const EDEXCEL_IGCSE_CANONICAL_UNITS = [];
+export const EDEXCEL_IGCSE_CANONICAL_UNITS = ['igcse_edexcel_germany', 'igcse_edexcel_cold_war', 'igcse_edexcel_ussr', 'igcse_edexcel_usa', 'igcse_edexcel_medicine', 'igcse_edexcel_ww1'];
 
 export const isGCSEInteractiveUnit = (uId) =>
   GCSE_CANONICAL_UNITS.includes(uId) ||

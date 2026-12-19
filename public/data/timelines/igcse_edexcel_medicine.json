@@ -1,0 +1,1084 @@
+{
+  "unitId": "igcse_edexcel_medicine",
+  "schemaVersion": 2,
+  "courseTitle": "Changes in medicine, c1848–c1948",
+  "eyebrow": "Pearson Edexcel IGCSE HISTORY (4HI1) • 4HI1/02 OPT B2 LIVING TIMELINE",
+  "beatLabels": {
+    "catalyst": "Trigger",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Next Link"
+  },
+  "streamFilters": [
+    {
+      "id": "med_1848",
+      "label": "KT1: Mid-19th Century Progress (1848–1860)",
+      "color": "#1d4ed8"
+    },
+    {
+      "id": "med_1860",
+      "label": "KT2: Discovery & Antiseptics (1860–1875)",
+      "color": "#047857"
+    },
+    {
+      "id": "med_1875",
+      "label": "KT3: Magic Bullets & Public Health (1875–1905)",
+      "color": "#b45309"
+    },
+    {
+      "id": "med_1905",
+      "label": "KT4: Government & WWI (1905–1920)",
+      "color": "#991b1b"
+    },
+    {
+      "id": "med_1920",
+      "label": "KT5: Penicillin, WWII & NHS (1920–1948)",
+      "color": "#334155"
+    }
+  ],
+  "eras": [
+    {
+      "id": "era1",
+      "code": "KT1–3",
+      "badge": "KT1–3",
+      "pillLabel": "KT1–3: Public Health & Germs (1848–1905)",
+      "title": "Key Topics 1–3: Mid-19th Century to Magic Bullets (1848–1905)",
+      "color": "#047857",
+      "accent": "#10b981",
+      "softBg": "#ecfdf5",
+      "softBorder": "#a7f3d0"
+    },
+    {
+      "id": "era2",
+      "code": "KT4–5",
+      "badge": "KT4–5",
+      "pillLabel": "KT4–5: War, Penicillin & NHS (1905–1948)",
+      "title": "Key Topics 4–5: Liberal Reforms, Wars, Penicillin & NHS (1905–1948)",
+      "color": "#1d4ed8",
+      "accent": "#3b82f6",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "era3",
+      "code": "EUR",
+      "badge": "EUR",
+      "pillLabel": "European Lab & Surgery Hubs (1848–1948)",
+      "title": "European Laboratories & Battlefield Surgery Hubs (1848–1948)",
+      "color": "#334155",
+      "accent": "#64748b",
+      "softBg": "#f1f5f9",
+      "softBorder": "#cbd5e1"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "igcse_edexcel_medicine_ms_01",
+      "num": 1,
+      "order": 1,
+      "era": "era1",
+      "stream": "med_1848",
+      "date": "1846–1848",
+      "shortDate": "1846–1848",
+      "shortTitle": "Three Surgical Barriers & Ea…",
+      "title": "Three Surgical Barriers & Early Anaesthetics (1846–1848)",
+      "specTag": "KT 1.1 • Stage 1",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_health_people/l09_b1_robert_liston.jpg",
+      "image": "/images/aqa_health_people/l09_b1_robert_liston.jpg",
+      "caption": "Scottish surgeon Robert Liston (1794–1847), famous for ultra-fast amputations and Britain’s first public operation using ether in December 1846 (Wellcome Collection, CC BY 4.0).",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
+      "mapCaption": "Reference Map: British Public Health, Cholera & Hospital Reform (1848–1905).",
+      "catalyst": "In 1800, surgery remained a grim race against three killers: pain, blood loss, and infection.",
+      "turningPoint": "In 1800, surgery remained a grim race against three killers: pain, blood loss, and infection.",
+      "impact": "In December 1846, Liston performed Britain’s first public operation using ether in London, praising the \"Yankee dodge.\" However, ether carried real dangers: its harsh fumes irritated lungs, caused violent vomiting, and risked exploding near the open candles and gas lamps lighting Victorian operating theatres.",
+      "bridgeToNext": "Simpson, Chloroform, Greener & Victoria",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Anaesthetics",
+          "definition": "Pain-blocking drugs such as ether and chloroform that rendered surgical patients unconscious and stopped surgical shock."
+        },
+        {
+          "term": "Chloroform",
+          "definition": "Smooth, non-flammable anaesthetic discovered by James Simpson in Edinburgh in 1847 and endorsed by Queen Victoria in 1853."
+        }
+      ],
+      "vocabTerms": [
+        "Anaesthetics",
+        "Chloroform"
+      ],
+      "stageQuestion": "Why did early anaesthetics like nitrous oxide and ether have major flaws?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_02",
+      "num": 2,
+      "order": 2,
+      "era": "era1",
+      "stream": "med_1848",
+      "date": "1867–1875",
+      "shortDate": "1867–1875",
+      "shortTitle": "Opposition to Joseph Lister’…",
+      "title": "Opposition to Joseph Lister’s Methods (1867–1875)",
+      "specTag": "KT 1.1 • Stage 4",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_health_people/l09_b4_carbolic_apparatus.jpg",
+      "image": "/images/aqa_health_people/l09_b4_carbolic_apparatus.jpg",
+      "caption": "Joseph Lister’s brass steam carbolic acid spray apparatus (\"the donkey engine\"), which soaked surgeons’ faces and hands in stinging chemical mist (Wellcome Collection, CC BY 4.0).",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
+      "mapCaption": "Reference Map: British Public Health, Cholera & Hospital Reform (1848–1905).",
+      "catalyst": "Despite publishing dramatic survival numbers in The Lancet , Lister met fierce opposition to Lister across Britain.",
+      "turningPoint": "Despite publishing dramatic survival numbers in The Lancet , Lister met fierce opposition to Lister across Britain.",
+      "impact": "Only after Robert Koch proved specific microbes caused wound sepsis in 1878 did resistance collapse.",
+      "bridgeToNext": "Aseptic Operating Theatres & Women Doctors",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Black Period of Surgery",
+          "definition": "The 1850s–1860s when anaesthetics let surgeons attempt longer, deeper operations with dirty hands, causing infection deaths to rise."
+        },
+        {
+          "term": "Antiseptic surgery",
+          "definition": "Joseph Lister’s 1865 method of using carbolic acid to kill germs on wounds, hands, instruments, and air during operations."
+        }
+      ],
+      "vocabTerms": [
+        "Black Period of Surgery",
+        "Antiseptic surgery"
+      ],
+      "stageQuestion": "Why did many British surgeons initially oppose Lister’s antiseptic methods?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_03",
+      "num": 3,
+      "order": 3,
+      "era": "era1",
+      "stream": "med_1848",
+      "date": "1848–1850",
+      "shortDate": "1848–1850",
+      "shortTitle": "Pauper Hospital Squalor and…",
+      "title": "Pauper Hospital Squalor and Pre-Modern Nursing (c1700–1850) (1848–1850)",
+      "specTag": "KT 1.2 • Stage 1",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/pre_nightingale_ward.jpg",
+      "image": "/images/pre_nightingale_ward.jpg",
+      "caption": "Early Nineteenth-Century Hospital Ward (Middlesex Hospital, London, Rowlandson & Pugin, 1808): Before Nightingale’s nursing and pavilion reforms, urban voluntary hospitals lacked trained nursing standards, systematic cross-ventilation, and aseptic isolation.",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
+      "mapCaption": "Reference Map: British Public Health, Cholera & Hospital Reform (1848–1905).",
+      "catalyst": "In early nineteenth-century Britain, cramped hospitals offered poor standards of care and treatment inside stuffy wards that bred deadly fevers.",
+      "turningPoint": "In early nineteenth-century Britain, cramped hospitals offered poor standards of care and treatment inside stuffy wards that bred deadly fevers.",
+      "impact": "Going into hospital was far deadlier than staying at home.",
+      "bridgeToNext": "Florence Nightingale at Scutari: The Sanitary Revolution (1854–1856)",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Hospitalism",
+          "definition": "A 19th-century medical term describing the deadly infections (gangrene, septicaemia) caught by patients inside filthy, overcrowded hospital wards."
+        },
+        {
+          "term": "Scutari Barrack Hospital",
+          "definition": "The British military hospital near Constantinople during the Crimean War where Florence Nightingale introduced military-grade sanitary reforms."
+        }
+      ],
+      "vocabTerms": [
+        "Hospitalism",
+        "Scutari Barrack Hospital"
+      ],
+      "stageQuestion": "Why were early Victorian hospital wards notorious death traps?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_04",
+      "num": 4,
+      "order": 4,
+      "era": "era1",
+      "stream": "med_1848",
+      "date": "1860s",
+      "shortDate": "1860s",
+      "shortTitle": "The Pavilion Plan: Revolutio…",
+      "title": "The Pavilion Plan: Revolutionising Hospital Architecture (1860s) (1860s)",
+      "specTag": "KT 1.2 • Stage 4",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 4,
+      "imageUrl": "/images/edexcel_medicine/kt3/med_kt3_l3_b3_st_thomas_pavilion.jpg",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l3_b3_st_thomas_pavilion.jpg",
+      "caption": "The Pavilion Plan Realised — New St Thomas’s Hospital, Lambeth (Wood engraving by T. Sulman, Old and New London, 1878): Designed by architect Henry Currey under Florence Nightingale’s direct guidance (opened 1871), seven separate riverfront pavilion wings maximised cross-ventilation and isolated infectious wards.",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
+      "mapCaption": "Reference Map: British Public Health, Cholera & Hospital Reform (1848–1905).",
+      "catalyst": "In 1859, Nightingale's second book, Notes on Hospitals , reshaped hospital design around her pavilion plan , used at St Thomas' Hospital beside.",
+      "turningPoint": "In 1859, Nightingale's second book, Notes on Hospitals , reshaped hospital design around her pavilion plan , used at St Thomas' Hospital beside.",
+      "impact": "Polished wood floors and washable tiled walls replaced damp plaster so nurses could scrub rooms daily with carbolic wash , cutting deadly ward infections across British cities.",
+      "bridgeToNext": "Professional Nurse Training and Mary Seacole (1860–1890s)",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Coxcomb (Polar Area Chart)",
+          "definition": "A revolutionary statistical circular chart invented by Florence Nightingale in 1858 to visually prove that preventable disease killed more soldiers than combat."
+        },
+        {
+          "term": "Pavilion Hospital Plan",
+          "definition": "An architectural design championed by Nightingale featuring separate detached wards with large facing windows for cross-ventilation and glazed wipeable walls."
+        }
+      ],
+      "vocabTerms": [
+        "Coxcomb (Polar Area Chart)",
+        "Pavilion Hospital Plan"
+      ],
+      "stageQuestion": "How did the pavilion plan prevent cross-infection between wards?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_05",
+      "num": 5,
+      "order": 5,
+      "era": "era1",
+      "stream": "med_1848",
+      "date": "1840s",
+      "shortDate": "1840s",
+      "shortTitle": "Overcrowding & Back-to-Back…",
+      "title": "Overcrowding & Back-to-Back Housing (1840s)",
+      "specTag": "KT 1.3 • Stage 1",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_health_people/l11_b1_dore_slum_1872.jpg",
+      "image": "/images/aqa_health_people/l11_b1_dore_slum_1872.jpg",
+      "caption": "Gustave Doré, \"Over London—By Rail\" (1872), revealing tightly packed Victorian working-class terraces and smoky backyard courts (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
+      "mapCaption": "Reference Map: British Public Health, Cholera & Hospital Reform (1848–1905).",
+      "catalyst": "Between 1800 and 1850, Britain’s Industrial Revolution packed millions of rural workers into factory towns like Manchester, Leeds, Liverpool, and.",
+      "turningPoint": "Between 1800 and 1850, Britain’s Industrial Revolution packed millions of rural workers into factory towns like Manchester, Leeds, Liverpool, and.",
+      "impact": "By the 1840s, average life expectancy for a Manchester labourer fell to seventeen years, as typhoid, tuberculosis, and diarrhoea killed half of city children before age five.",
+      "bridgeToNext": "Cholera Epidemics & Laissez-Faire Attitudes",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Back-to-back housing",
+          "definition": "Cheap, cramped Victorian working-class terraces sharing three walls with poor ventilation, damp cellars, and shared outdoor privies."
+        },
+        {
+          "term": "Cholera",
+          "definition": "Deadly waterborne bacterial disease causing severe dehydration and blue skin, striking Britain in 1831–32, 1848–49, and 1853–54."
+        }
+      ],
+      "vocabTerms": [
+        "Back-to-back housing",
+        "Cholera"
+      ],
+      "stageQuestion": "Why did public health worsen sharply in Britain’s 19th-century industrial towns?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_06",
+      "num": 6,
+      "order": 6,
+      "era": "era1",
+      "stream": "med_1848",
+      "date": "1848",
+      "shortDate": "1848",
+      "shortTitle": "The 1848 Public Health Act &…",
+      "title": "The 1848 Public Health Act & Its Limits (1848)",
+      "specTag": "KT 1.3 • Stage 4",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 4,
+      "imageUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
+      "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
+      "caption": "Reference Map: British Public Health, Cholera & Hospital Reform, 1848–1905 (HistoryStep Cartography).",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
+      "mapCaption": "Reference Map: British Public Health, Cholera & Hospital Reform (1848–1905).",
+      "catalyst": "Parliament ignored Chadwick’s 1842 Report until a second deadly cholera wave killed 53,000 Britons in 1848.",
+      "turningPoint": "Parliament ignored Chadwick’s 1842 Report until a second deadly cholera wave killed 53,000 Britons in 1848.",
+      "impact": "When cholera faded in 1854, angry MPs sacked Chadwick and shut the Board down.",
+      "bridgeToNext": "John Snow & the Broad Street Pump (1854)",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Laissez-faire",
+          "definition": "The Victorian political belief (\"leave it alone\") that governments should not interfere in business, landlords, or public health."
+        },
+        {
+          "term": "Edwin Chadwick",
+          "definition": "Poor Law reformer whose 1842 Sanitary Report proved urban filth caused poverty and urged clean piped water and sewers."
+        }
+      ],
+      "vocabTerms": [
+        "Laissez-faire",
+        "Edwin Chadwick"
+      ],
+      "stageQuestion": "Why did the 1848 Public Health Act have only limited impact across Britain?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_07",
+      "num": 7,
+      "order": 7,
+      "era": "era1",
+      "stream": "med_1860",
+      "date": "1848–1860",
+      "shortDate": "1848–1860",
+      "shortTitle": "Spontaneous Generation and M…",
+      "title": "Spontaneous Generation and Miasma Orthodoxy (c1700–1850s) (1848–1860)",
+      "specTag": "KT 2.1 • Stage 1",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 1,
+      "imageUrl": null,
+      "image": null,
+      "caption": "",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
+      "mapCaption": "Reference Map: British Public Health, Cholera & Hospital Reform (1848–1905).",
+      "catalyst": "Into the 1800s, doctors in Britain still struggled to explain disease and illness .",
+      "turningPoint": "Into the 1800s, doctors in Britain still struggled to explain disease and illness .",
+      "impact": "Thinking bad air poisoned blood, town councils flushed streets with limewash instead of hunting unseen germs, leaving crowded towns helpless when fevers struck.",
+      "bridgeToNext": "Louis Pasteur and the Germ Theory Breakthrough (1861)",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Spontaneous Generation",
+          "definition": "The ancient, incorrect belief that living microscopic organisms, maggots, and fleas naturally generated out of rotting, decaying organic matter."
+        },
+        {
+          "term": "Germ Theory (1861)",
+          "definition": "Louis Pasteur’s revolutionary discovery that microscopic airborne microorganisms (bacteria) cause fermentation, decay, and human infectious disease."
+        }
+      ],
+      "vocabTerms": [
+        "Spontaneous Generation",
+        "Germ Theory (1861)"
+      ],
+      "stageQuestion": "Why did doctors believe disease created germs, rather than vice versa?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_08",
+      "num": 8,
+      "order": 8,
+      "era": "era1",
+      "stream": "med_1860",
+      "date": "1876–1882",
+      "shortDate": "1876–1882",
+      "shortTitle": "Robert Koch: The Father of M…",
+      "title": "Robert Koch: The Father of Modern Bacteriology (1876–1882) (1876–1882)",
+      "specTag": "KT 2.1 • Stage 4",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_3_european_hubs.svg",
+      "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_3_european_hubs.svg",
+      "caption": "Reference Map: European Laboratories & Scientific Hubs, 1848–1948 (HistoryStep Cartography).",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
+      "mapCaption": "Reference Map: British Public Health, Cholera & Hospital Reform (1848–1905).",
+      "catalyst": "While Pasteur proved germs caused rot, Koch's work on microbes linked specific germs to human illnesses.",
+      "turningPoint": "While Pasteur proved germs caused rot, Koch's work on microbes linked specific germs to human illnesses.",
+      "impact": "His repeatable steps launched modern germ hunting across Europe.",
+      "bridgeToNext": "Isolating Specific Pathogens: Tuberculosis and Cholera (1882–1883)",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Agar Jelly",
+          "definition": "A nutrient-rich seaweed gelatin used in flat glass Petri dishes by Robert Koch to grow pure, unmixed colonies of individual bacteria."
+        },
+        {
+          "term": "Aniline Dyes",
+          "definition": "Synthetic industrial chemical dyes (such as methyl violet) used by Robert Koch to stain transparent bacteria so they stood out sharply under microscopes."
+        }
+      ],
+      "vocabTerms": [
+        "Agar Jelly",
+        "Aniline Dyes"
+      ],
+      "stageQuestion": "How did Koch’s staining and culture methods prove specificity?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_09",
+      "num": 9,
+      "order": 9,
+      "era": "era1",
+      "stream": "med_1860",
+      "date": "1840–1846",
+      "shortDate": "1840–1846",
+      "shortTitle": "Pre-Anaesthetic Surgery: Raw…",
+      "title": "Pre-Anaesthetic Surgery: Raw Speed and Agony (c1700–1846) (1840–1846)",
+      "specTag": "KT 2.2 • Stage 1",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 1,
+      "imageUrl": "/images/med_stage_liston_ether_1846.jpg",
+      "image": "/images/med_stage_liston_ether_1846.jpg",
+      "caption": "Portrait of Scottish surgeon Robert Liston (1794–1847), famed for 30-second pre-anaesthetic amputations before performing Europe’s first ether operation in December 1846.",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
+      "mapCaption": "Reference Map: British Public Health, Cholera & Hospital Reform (1848–1905).",
+      "catalyst": "Before 1846 , surgery was a terrifying ordeal because awake patients felt every cut while strong helpers pinned them down.",
+      "turningPoint": "Before 1846 , surgery was a terrifying ordeal because awake patients felt every cut while strong helpers pinned them down.",
+      "impact": "Yet ether still burned throats, caused vomiting, and risked exploding near open gas lamps.",
+      "bridgeToNext": "James Simpson and the Discovery of Chloroform (1847)",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Chloroform (1847)",
+          "definition": "A potent, non-flammable liquid chemical vapour discovered by James Simpson that produced painless surgical anaesthesia and unconsciousness."
+        },
+        {
+          "term": "The \"Black Period\" of Surgery",
+          "definition": "The era between 1847 and 1865 when surgical infection deaths rose because anaesthetics led doctors to perform longer operations with unwashed hands."
+        }
+      ],
+      "vocabTerms": [
+        "Chloroform (1847)",
+        "The \"Black Period\" of Surgery"
+      ],
+      "stageQuestion": "Why was surgical speed essential before the discovery of anaesthetics?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_10",
+      "num": 10,
+      "order": 10,
+      "era": "era1",
+      "stream": "med_1860",
+      "date": "1865–1875",
+      "shortDate": "1865–1875",
+      "shortTitle": "Joseph Lister and the Carbol…",
+      "title": "Joseph Lister and the Carbolic Acid Spray (1865–1870s) (1865–1875)",
+      "specTag": "KT 2.2 • Stage 4",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 4,
+      "imageUrl": "/images/lister_carbolic_spray_apparatus.jpg",
+      "image": "/images/lister_carbolic_spray_apparatus.jpg",
+      "caption": "Joseph Lister’s Steam Carbolic Spray (\"The Donkey Engine\", c.1873, Hunterian Museum): Boiling water over a spirit burner forced carbolic acid vapour out of the brass nozzle across the incision site to destroy airborne microbes identified by Pasteur’s Germ Theory.",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
+      "mapCaption": "Reference Map: British Public Health, Cholera & Hospital Reform (1848–1905).",
+      "catalyst": "Surgery turned a corner in 1865 under Scottish surgeon Joseph Lister at Glasgow Royal Infirmary, showing the combined impact of anaesthetics and.",
+      "turningPoint": "Surgery turned a corner in 1865 under Scottish surgeon Joseph Lister at Glasgow Royal Infirmary, showing the combined impact of anaesthetics and.",
+      "impact": "Within three years, his surgical death rate fell from 46% down to 15% .",
+      "bridgeToNext": "From Antiseptic to Aseptic Surgery (1880s–1890s)",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Antiseptic Surgery",
+          "definition": "Joseph Lister’s technique of using chemical carbolic acid wash and spray to actively kill bacteria already present in wounds and on instruments."
+        },
+        {
+          "term": "Aseptic Surgery",
+          "definition": "The modern surgical method of sterilising the entire operating environment (instruments, gowns, gloves, air) to keep all germs out completely."
+        }
+      ],
+      "vocabTerms": [
+        "Antiseptic Surgery",
+        "Aseptic Surgery"
+      ],
+      "stageQuestion": "How did Lister apply Germ Theory to solve hospital gangrene?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_11",
+      "num": 11,
+      "order": 11,
+      "era": "era1",
+      "stream": "med_1875",
+      "date": "1861–1875",
+      "shortDate": "1861–1875",
+      "shortTitle": "Louis Pasteur’s Germ Theory…",
+      "title": "Louis Pasteur’s Germ Theory (1861) (1861–1875)",
+      "specTag": "KT 3.1 • Stage 1",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_health_people/l10_b1_pasteur_swan_neck_flask.jpg",
+      "image": "/images/aqa_health_people/l10_b1_pasteur_swan_neck_flask.jpg",
+      "caption": "One of Louis Pasteur’s original curved swan-neck glass flasks (1861), which trapped airborne dust and proved broth never decayed spontaneously (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
+      "mapCaption": "Reference Map: British Public Health, Cholera & Hospital Reform (1848–1905).",
+      "catalyst": "In 1860, most British doctors still blamed sickness on miasma (bad smells) or spontaneous generation , the mistaken belief that rotting food or.",
+      "turningPoint": "In 1860, most British doctors still blamed sickness on miasma (bad smells) or spontaneous generation , the mistaken belief that rotting food or.",
+      "impact": "Publishing Germ Theory (1861) , Pasteur proved invisible germs caused decay and silkworm disease.",
+      "bridgeToNext": "Robert Koch’s Microbe Hunting (Anthrax, TB, Cholera)",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Germ Theory",
+          "definition": "Louis Pasteur’s 1861 proof that invisible living microorganisms cause decay and infectious disease, overturning miasma."
+        },
+        {
+          "term": "Spontaneous generation",
+          "definition": "The mistaken pre-1861 belief that rotting matter magically created microbes as a result of decay rather than its cause."
+        }
+      ],
+      "vocabTerms": [
+        "Germ Theory",
+        "Spontaneous generation"
+      ],
+      "stageQuestion": "How did Louis Pasteur prove Germ Theory (1861) over spontaneous generation?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_12",
+      "num": 12,
+      "order": 12,
+      "era": "era1",
+      "stream": "med_1875",
+      "date": "1905–1909",
+      "shortDate": "1905–1909",
+      "shortTitle": "Paul Ehrlich & the First Mag…",
+      "title": "Paul Ehrlich & the First Magic Bullet (1905–1909)",
+      "specTag": "KT 3.1 • Stage 4",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_health_people/l10_b4_ehrlich_hata_salvarsan.jpg",
+      "image": "/images/aqa_health_people/l10_b4_ehrlich_hata_salvarsan.jpg",
+      "caption": "Paul Ehrlich (left) and Sahachiro Hata (right), whose teamwork produced Salvarsan 606 in 1909—the world’s first chemical magic bullet against syphilis (Wellcome Collection, CC BY 4.0).",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
+      "mapCaption": "Reference Map: British Public Health, Cholera & Hospital Reform (1848–1905).",
+      "catalyst": "Vaccines stopped future illness, yet doctors still lacked medicines to cure patients already infected.",
+      "turningPoint": "Vaccines stopped future illness, yet doctors still lacked medicines to cure patients already infected.",
+      "impact": "Named Salvarsan 606 , it became medicine’s first targeted chemical cure, though dangerous arsenic side-effects demanded tiny, careful doses.",
+      "bridgeToNext": "Why Germ Theory Was a Turning Point — & Its Limits",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Swan-neck flask",
+          "definition": "Curved-neck glass vessel used by Louis Pasteur in 1861 to trap airborne dust and prove boiled broth stayed sterile without germs."
+        },
+        {
+          "term": "Robert Koch",
+          "definition": "German bacteriologist who pioneered microbe hunting with agar plates and chemical dyes, isolating anthrax (1876), TB (1882), and cholera (1883)."
+        }
+      ],
+      "vocabTerms": [
+        "Swan-neck flask",
+        "Robert Koch"
+      ],
+      "stageQuestion": "How did Paul Ehrlich and Sahachiro Hata create the first magic bullet (1909)?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_13",
+      "num": 13,
+      "order": 13,
+      "era": "era1",
+      "stream": "med_1875",
+      "date": "1858",
+      "shortDate": "1858",
+      "shortTitle": "The Great Stink of London (1…",
+      "title": "The Great Stink of London (1858) (1858)",
+      "specTag": "KT 3.2 • Stage 1",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_health_people/l12_b1_father_thames_1858.jpg",
+      "image": "/images/aqa_health_people/l12_b1_father_thames_1858.jpg",
+      "caption": "Punch cartoon, \"Father Thames Introducing His Offspring [Diphtheria, Scrofula, and Cholera] to the Fair City of London\" (3 July 1858; Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
+      "mapCaption": "Reference Map: British Public Health, Cholera & Hospital Reform (1848–1905).",
+      "catalyst": "What fifty thousand poor cholera deaths failed to achieve, one scorching London summer forced in days.",
+      "turningPoint": "What fifty thousand poor cholera deaths failed to achieve, one scorching London summer forced in days.",
+      "impact": "Fearing lethal miasma inside Westminster, MPs rushed through £3 million in eighteen days to build London sewers.",
+      "bridgeToNext": "Joseph Bazalgette’s London Sewer Network",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Great Stink",
+          "definition": "The scorching summer of 1858 when raw sewage baked in the River Thames outside Parliament, forcing MPs to fund London’s sewers."
+        },
+        {
+          "term": "Joseph Bazalgette",
+          "definition": "Chief engineer who designed London’s 83-mile brick interceptor sewer network (1858–1865), ending capital cholera forever."
+        }
+      ],
+      "vocabTerms": [
+        "Great Stink",
+        "Joseph Bazalgette"
+      ],
+      "stageQuestion": "Why did the Great Stink of 1858 force Parliament to act after years of delay?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_14",
+      "num": 14,
+      "order": 14,
+      "era": "era1",
+      "stream": "med_1875",
+      "date": "1875",
+      "shortDate": "1875",
+      "shortTitle": "The Compulsory 1875 Public H…",
+      "title": "The Compulsory 1875 Public Health Act (1875)",
+      "specTag": "KT 3.2 • Stage 4",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 4,
+      "imageUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
+      "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
+      "caption": "Reference Map: British Public Health, Sewers & Slum Clearance, 1848–1905 (HistoryStep Cartography).",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_1_1848_1905.svg",
+      "mapCaption": "Reference Map: British Public Health, Cholera & Hospital Reform (1848–1905).",
+      "catalyst": "Winning the 1874 election on sanitary reform, Conservative Prime Minister Benjamin Disraeli passed the compulsory 1875 Public Health Act .",
+      "turningPoint": "Winning the 1874 election on sanitary reform, Conservative Prime Minister Benjamin Disraeli passed the compulsory 1875 Public Health Act .",
+      "impact": "Alongside clean water and drains, the 1875 Artisans’ Dwellings Act also began urban slum clearance .",
+      "bridgeToNext": "The End of Laissez-Faire & Turning Point",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Interceptor sewers",
+          "definition": "Massive underground oval brick tunnels built by Bazalgette beneath the Thames Embankments to carry sewage downriver away from drinking water."
+        },
+        {
+          "term": "1867 Reform Act",
+          "definition": "Law granting the vote to over one million skilled urban working-class men, forcing political parties to promise sanitary reform."
+        }
+      ],
+      "vocabTerms": [
+        "Interceptor sewers",
+        "1867 Reform Act"
+      ],
+      "stageQuestion": "What did the compulsory 1875 Public Health Act force British councils to provide?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_15",
+      "num": 15,
+      "order": 15,
+      "era": "era3",
+      "stream": "med_1905",
+      "date": "1899–1902",
+      "shortDate": "1899–1902",
+      "shortTitle": "Booth, Rowntree & the Boer W…",
+      "title": "Booth, Rowntree & the Boer War Crisis (1899–1902)",
+      "specTag": "KT 4.1 • Stage 1",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_health_people/l15_b1_charles_booth_poverty_map.jpg",
+      "image": "/images/aqa_health_people/l15_b1_charles_booth_poverty_map.jpg",
+      "caption": "Charles Booth’s 1889 Descriptive Map of London Poverty with its colour-coded street key—proving 30% of Londoners lived in stark deprivation (CC0).",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_3_european_hubs.svg",
+      "mapCaption": "Reference Map: Paris, Berlin, Edinburgh, London & Western Front Hubs (1848–1948).",
+      "catalyst": "By 1900, clean sewers had ended cholera, yet rich Britons still blamed poverty on laziness or drink.",
+      "turningPoint": "By 1900, clean sewers had ended cholera, yet rich Britons still blamed poverty on laziness or drink.",
+      "impact": "Fearing Britain could not defend its empire against Germany, politicians saw government had to tackle poverty directly.",
+      "bridgeToNext": "Liberal Reforms: School Meals & Pensions",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Charles Booth",
+          "definition": "Wealthy shipowner whose 1889–1903 London poverty maps proved 30% of Londoners lived in stark poverty."
+        },
+        {
+          "term": "Seebohm Rowntree",
+          "definition": "York reformer whose 1901 survey defined a scientific poverty line and proved 28% lived in poverty due to low pay, illness, or old age."
+        }
+      ],
+      "vocabTerms": [
+        "Charles Booth",
+        "Seebohm Rowntree"
+      ],
+      "stageQuestion": "Why did Booth, Rowntree, and the Boer War push politicians to welfare reform?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_16",
+      "num": 16,
+      "order": 16,
+      "era": "era3",
+      "stream": "med_1905",
+      "date": "1939–1942",
+      "shortDate": "1939–1942",
+      "shortTitle": "Impact of the Second World W…",
+      "title": "Impact of the Second World War on Welfare (1939–1942)",
+      "specTag": "KT 4.1 • Stage 4",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 4,
+      "imageUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_2_1905_1948.svg",
+      "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_2_1905_1948.svg",
+      "caption": "Reference Map: Liberal Reforms, Wartime Medicine, Penicillin & NHS, 1905–1948 (HistoryStep Cartography).",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_3_european_hubs.svg",
+      "mapCaption": "Reference Map: Paris, Berlin, Edinburgh, London & Western Front Hubs (1848–1948).",
+      "catalyst": "The Second World War (1939–1945) weakened old class divisions and reshaped changing expectations of state welfare .",
+      "turningPoint": "The Second World War (1939–1945) weakened old class divisions and reshaped changing expectations of state welfare .",
+      "impact": "Having endured bombs and rationing together, citizens across all classes demanded a healthier, fairer post-war country.",
+      "bridgeToNext": "The 1942 Beveridge Report & the Five Giants",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Boer War fitness crisis",
+          "definition": "National shock during 1899–1902 when roughly 40% of British working-class army recruits failed medical exams."
+        },
+        {
+          "term": "Liberal Social Reforms",
+          "definition": "1906–1911 welfare laws including Free School Meals, School Medical Inspections, Old Age Pensions, and National Insurance."
+        }
+      ],
+      "vocabTerms": [
+        "Boer War fitness crisis",
+        "Liberal Social Reforms"
+      ],
+      "stageQuestion": "How did the Second World War transform British attitudes towards state welfare?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_17",
+      "num": 17,
+      "order": 17,
+      "era": "era3",
+      "stream": "med_1905",
+      "date": "1914–1918",
+      "shortDate": "1914–1918",
+      "shortTitle": "Wound Debridement & Surgical…",
+      "title": "Wound Debridement & Surgical Excision (1914–1918) (1914–1918)",
+      "specTag": "KT 4.2 • Stage 1",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 1,
+      "imageUrl": "/images/med_stage_ww1_operating_theatre.jpg",
+      "image": "/images/med_stage_ww1_operating_theatre.jpg",
+      "caption": "RAMC Surgical Team Performing Wound Excision in a Bombproof Vaulted Cellar Theatre (IWM Q 33431, Western Front): Wearing sterile gowns and caps beneath electric lamps, surgeons excised devitalised tissue, cloth scraps, and shrapnel within hours of injury before anaerobic gas gangrene could spread.",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_3_european_hubs.svg",
+      "mapCaption": "Reference Map: Paris, Berlin, Edinburgh, London & Western Front Hubs (1848–1948).",
+      "catalyst": "By the early twentieth century , city hospitals understood germs and had moved toward aseptic surgery , yet clean peacetime habits broke down in.",
+      "turningPoint": "By the early twentieth century , city hospitals understood germs and had moved toward aseptic surgery , yet clean peacetime habits broke down in.",
+      "impact": "They then left wounds open to fresh air for forty-eight hours before stitching them once infection cleared.",
+      "bridgeToNext": "The Carrel-Dakin Antiseptic Irrigation Method (1915–1918)",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Compound Fracture",
+          "definition": "A severe bone fracture where jagged broken bone ends pierce through muscle and skin, creating an open wound highly vulnerable to lethal bacterial infection."
+        },
+        {
+          "term": "Thomas Splint",
+          "definition": "A rigid metal frame designed by Hugh Owen Thomas and championed by Robert Jones, applying traction to broken thigh bones and reducing femur mortality from 80% to 20%."
+        }
+      ],
+      "vocabTerms": [
+        "Compound Fracture",
+        "Thomas Splint"
+      ],
+      "stageQuestion": "Why was surgical excision of dead tissue more effective than chemical antiseptics?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_18",
+      "num": 18,
+      "order": 18,
+      "era": "era3",
+      "stream": "med_1905",
+      "date": "1914–1918",
+      "shortDate": "1914–1918",
+      "shortTitle": "Mobile X-Ray Units & Radiolo…",
+      "title": "Mobile X-Ray Units & Radiology (1914–1918) (1914–1918)",
+      "specTag": "KT 4.2 • Stage 4",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 4,
+      "imageUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_3_european_hubs.svg",
+      "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_3_european_hubs.svg",
+      "caption": "Reference Map: European Laboratories & Battlefield Surgery Hubs, 1914–1918 (HistoryStep Cartography).",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_3_european_hubs.svg",
+      "mapCaption": "Reference Map: Paris, Berlin, Edinburgh, London & Western Front Hubs (1848–1948).",
+      "catalyst": "Building on Wilhelm Röntgen's 1895 development of x-rays , military doctors stopped poking blindly into wounds with metal probes.",
+      "turningPoint": "Building on Wilhelm Röntgen's 1895 development of x-rays , military doctors stopped poking blindly into wounds with metal probes.",
+      "impact": "These clear images revealed the exact depth and path of buried metal fragments, cutting operating times and helping stop deadly gas gangrene .",
+      "bridgeToNext": "Tactical Limits of Battlefield X-Rays (1914–1918)",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Traction",
+          "definition": "The steady mechanical pulling force applied to a fractured limb to counteract violent muscle spasms, pull bone ends into alignment, and prevent internal bleeding."
+        },
+        {
+          "term": "Wound Debridement",
+          "definition": "The surgical cutting away (excision) of all dead, devitalised tissue and foreign matter around a wound to starve soil bacteria of the material they need to cause gangrene."
+        }
+      ],
+      "vocabTerms": [
+        "Traction",
+        "Wound Debridement"
+      ],
+      "stageQuestion": "Why was locating shrapnel on an X-ray vital before operating on gas gangrene?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_19",
+      "num": 19,
+      "order": 19,
+      "era": "era3",
+      "stream": "med_1905",
+      "date": "1914–1915",
+      "shortDate": "1914–1915",
+      "shortTitle": "Haemorrhagic Shock & Sodium…",
+      "title": "Haemorrhagic Shock & Sodium Citrate (1914–1915) (1914–1915)",
+      "specTag": "KT 4.3 • Stage 1",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 1,
+      "imageUrl": "/images/edexcel_medicine/kt5/med_kt5_l56_b4_transfusion_bottle_l0058184.jpg",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l56_b4_transfusion_bottle_l0058184.jpg",
+      "caption": "Portable Military Blood Transfusion Set Case (First World War, Wellcome Collection L0058184): Before sodium citrate solved clotting in 1915, emergency transfusions required cumbersome direct donor-to-patient equipment that could rarely keep pace with frontline blood loss.",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_3_european_hubs.svg",
+      "mapCaption": "Reference Map: Paris, Berlin, Edinburgh, London & Western Front Hubs (1848–1948).",
+      "catalyst": "Heavy bleeding killed thousands of Western Front soldiers from sudden shock before surgery could begin.",
+      "turningPoint": "Heavy bleeding killed thousands of Western Front soldiers from sudden shock before surgery could begin.",
+      "impact": "Lewisohn proved sodium citrate stopped clotting safely, letting medics collect donor blood in bottles for later use.",
+      "bridgeToNext": "Glucose Refrigeration & Extended Blood Storage (1916–1917)",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Sodium Citrate",
+          "definition": "A chemical anticoagulant added to fresh blood in 1914 by Hustin and Agote that stopped blood from clotting outside the body by binding calcium ions."
+        },
+        {
+          "term": "Blood Depot",
+          "definition": "The world’s first blood bank established by Captain Oswald Robertson at the Battle of Cambrai (1917), storing citrated blood in ice chests for up to 28 days."
+        }
+      ],
+      "vocabTerms": [
+        "Sodium Citrate",
+        "Blood Depot"
+      ],
+      "stageQuestion": "How did sodium citrate liberate blood transfusion from donor-to-patient tubing?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_20",
+      "num": 20,
+      "order": 20,
+      "era": "era3",
+      "stream": "med_1905",
+      "date": "1917–1918",
+      "shortDate": "1917–1918",
+      "shortTitle": "Harvey Cushing & Specialised…",
+      "title": "Harvey Cushing & Specialised Brain Surgery (1917–1918) (1917–1918)",
+      "specTag": "KT 4.3 • Stage 4",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 4,
+      "imageUrl": "/images/med_stage_cushing_neurosurgery.jpg",
+      "image": "/images/med_stage_cushing_neurosurgery.jpg",
+      "caption": "Neurosurgeon Dr Harvey Cushing in Aseptic Surgical Gown and Rubber Gloves: Operating at Mendinghem Casualty Clearing Station during Passchendaele (1917), Cushing used giant electromagnets to extract steel brain splinters and local anaesthesia rather than general ether, cutting cranial surgery mortality from 71% to roughly 35%.",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_3_european_hubs.svg",
+      "mapCaption": "Reference Map: Paris, Berlin, Edinburgh, London & Western Front Hubs (1848–1948).",
+      "catalyst": "Deep skull and brain wounds killed over half of brain-injured soldiers in 1914 and were widely seen as hopeless.",
+      "turningPoint": "Deep skull and brain wounds killed over half of brain-injured soldiers in 1914 and were widely seen as hopeless.",
+      "impact": "His careful skill cut brain-surgery deaths from 54% down to 29% in three months.",
+      "bridgeToNext": "Harold Gillies & Plastic Reconstruction (1917–1918)",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Harvey Cushing",
+          "definition": "Pioneering American neurosurgeon who operated under local anaesthetic and used electromagnets to extract shrapnel from brain tissue, reducing head wound mortality to 29%."
+        },
+        {
+          "term": "Harold Gillies",
+          "definition": "New Zealand-born surgeon who founded Queen’s Hospital, Sidcup, pioneering modern plastic surgery and the tubed pedicle skin flap for disfigured soldiers."
+        }
+      ],
+      "vocabTerms": [
+        "Harvey Cushing",
+        "Harold Gillies"
+      ],
+      "stageQuestion": "Why did Cushing use local anaesthetic and magnets in 1917 brain surgery?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_21",
+      "num": 21,
+      "order": 21,
+      "era": "era2",
+      "stream": "med_1920",
+      "date": "1928–1929",
+      "shortDate": "1928–1929",
+      "shortTitle": "Alexander Fleming’s Accident…",
+      "title": "Alexander Fleming’s Accidental Discovery (1928–1929) (1928–1929)",
+      "specTag": "KT 5.1 • Stage 1",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 1,
+      "imageUrl": "/images/penicillin_mould.jpg",
+      "image": "/images/penicillin_mould.jpg",
+      "caption": "Professor Alexander Fleming in his Laboratory at St Mary’s Hospital, Paddington (Official Ministry of Information photograph, 1943, IWM TR 1468): Fleming examines a glass culture dish at the bench where, in September 1928, a stray Penicillium notatum mould spore lysed surrounding staphylococcal colonies.",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_2_1905_1948.svg",
+      "mapCaption": "Reference Map: Liberal Reforms, Wartime Medicine, Penicillin & NHS (1905–1948).",
+      "catalyst": "Treating wounded soldiers in the First World War showed Scottish doctor Alexander Fleming how badly harsh washes failed inside deep cuts.",
+      "turningPoint": "Treating wounded soldiers in the First World War showed Scottish doctor Alexander Fleming how badly harsh washes failed inside deep cuts.",
+      "impact": "Yet crude mould juice stayed weak, and after 1929 Fleming could not purify enough to treat people.",
+      "bridgeToNext": "Florey, Chain & The Oxford Team (1938–1940)",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Penicillin",
+          "definition": "The world’s first true antibiotic, derived from the fungus green Penicillium mould, which destroys bacterial cell walls."
+        },
+        {
+          "term": "Antibiotic",
+          "definition": "A chemical substance produced by microorganisms that kills or inhibits the growth of bacteria inside a living body."
+        }
+      ],
+      "vocabTerms": [
+        "Penicillin",
+        "Antibiotic"
+      ],
+      "stageQuestion": "Why could Fleming not turn mould into a clinical medicine?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_22",
+      "num": 22,
+      "order": 22,
+      "era": "era2",
+      "stream": "med_1920",
+      "date": "1941–1944",
+      "shortDate": "1941–1944",
+      "shortTitle": "Peoria & US Industrial Mass…",
+      "title": "Peoria & US Industrial Mass Production (1941–1944) (1941–1944)",
+      "specTag": "KT 5.1 • Stage 4",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 4,
+      "imageUrl": "/images/florey_chain_apparatus.jpg",
+      "image": "/images/florey_chain_apparatus.jpg",
+      "caption": "Wartime Penicillin Culture Racks (1940s Archival Photograph): Scaling up from fragile racks of individual glass surface-culture vessels to industrial deep-tank fermentation in Peoria, Illinois enabled 2.3 million Allied doses in time for D-Day (June 1944).",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_2_1905_1948.svg",
+      "mapCaption": "Reference Map: Liberal Reforms, Wartime Medicine, Penicillin & NHS (1905–1948).",
+      "catalyst": "Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July 1941 with mould spores hidden in.",
+      "turningPoint": "Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July 1941 with mould spores hidden in.",
+      "impact": "By D-Day in June 1944 , US factories supplied 2.3 million doses for Allied troops, stopping wound gangrene and saving thousands of injured soldiers from losing limbs.",
+      "bridgeToNext": "D-Day Allied Victory & Post-War Penicillin (1944–1948)",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Freeze-Drying",
+          "definition": "A low-temperature dehydration process using a vacuum to purify and stabilise heat-sensitive chemical compounds."
+        },
+        {
+          "term": "Deep-Tank Fermentation",
+          "definition": "An industrial manufacturing method using 10,000-gallon sterilised steel vats pumped with oxygen to mass-produce mould."
+        }
+      ],
+      "vocabTerms": [
+        "Freeze-Drying",
+        "Deep-Tank Fermentation"
+      ],
+      "stageQuestion": "How did US industrial fermentation enable mass production?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_23",
+      "num": 23,
+      "order": 23,
+      "era": "era2",
+      "stream": "med_1920",
+      "date": "1906–1909",
+      "shortDate": "1906–1909",
+      "shortTitle": "Paul Ehrlich & Salvarsan 606…",
+      "title": "Paul Ehrlich & Salvarsan 606 (1906–1909) (1906–1909)",
+      "specTag": "KT 5.2 • Stage 1",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 1,
+      "imageUrl": "/images/edexcel_medicine/kt4/med_kt4_3_b0_ehrlich_hata_salvarsan_wellcome.jpg",
+      "image": "/images/edexcel_medicine/kt4/med_kt4_3_b0_ehrlich_hata_salvarsan_wellcome.jpg",
+      "caption": "Discoverers of the First \"Magic Bullet\" (Frankfurt, c. 1909–1910): German immunologist Paul Ehrlich (left) and Japanese bacteriologist Sahachiro Hata (right), whose systematic re-testing of arsenic derivatives identified Compound 606 (Salvarsan) as the first targeted synthetic chemical cure for syphilis (Wellcome Collection M0013258).",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_2_1905_1948.svg",
+      "mapCaption": "Reference Map: Liberal Reforms, Wartime Medicine, Penicillin & NHS (1905–1948).",
+      "catalyst": "Once Robert Koch showed how to stain and spot single germs, German scientist Paul Ehrlich led new advances in medicines by hunting magic bullets .",
+      "turningPoint": "Once Robert Koch showed how to stain and spot single germs, German scientist Paul Ehrlich led new advances in medicines by hunting magic bullets .",
+      "impact": "Sold worldwide as Salvarsan 606 , it killed syphilis germs inside blood safely, becoming the world's first chemical cure.",
+      "bridgeToNext": "Gerhard Domagk & Prontosil (1932–1935)",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Magic Bullet",
+          "definition": "A chemical compound that targets and destroys specific disease-causing microbes without poisoning human body cells."
+        },
+        {
+          "term": "Salvarsan 606",
+          "definition": "An arsenic-based chemical drug discovered in 1909 that cured syphilis, the first synthetic antibacterial magic bullet."
+        }
+      ],
+      "vocabTerms": [
+        "Magic Bullet",
+        "Salvarsan 606"
+      ],
+      "stageQuestion": "Why was Salvarsan 606 termed the first \"magic bullet\"?"
+    },
+    {
+      "id": "igcse_edexcel_medicine_ms_24",
+      "num": 24,
+      "order": 24,
+      "era": "era2",
+      "stream": "med_1920",
+      "date": "1945–1948",
+      "shortDate": "1945–1948",
+      "shortTitle": "Aneurin Bevan & The Launch o…",
+      "title": "Aneurin Bevan & The Launch of the NHS (1945–1948) (1945–1948)",
+      "specTag": "KT 5.2 • Stage 4",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 4,
+      "imageUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_2_1905_1948.svg",
+      "image": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_2_1905_1948.svg",
+      "caption": "Reference Map: Welfare Reform, Penicillin & the 1948 NHS Across Britain (HistoryStep Cartography).",
+      "mapUrl": "/images/igcse_edexcel_medicine/atlas/igcse_edexcel_medicine_era_2_1905_1948.svg",
+      "mapCaption": "Reference Map: Liberal Reforms, Wartime Medicine, Penicillin & NHS (1905–1948).",
+      "catalyst": "Britain's biggest shift in care and treatment arrived after 1945, when Health Minister Aneurin Bevan built the NHS .",
+      "turningPoint": "Britain's biggest shift in care and treatment arrived after 1945, when Health Minister Aneurin Bevan built the NHS .",
+      "impact": "Soon the impact of the NHS gave everyone improved access to care and mass vaccinations against polio and diphtheria.",
+      "bridgeToNext": "Immunisation Campaigns & Universal Care by 1948 (1920–1948)",
+      "keyAgents": [
+        "British Doctors & Reformers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Prontosil",
+          "definition": "A red industrial dye derivative discovered by Gerhard Domagk in 1932 that cured fatal streptococcal blood poisoning."
+        },
+        {
+          "term": "National Health Service (NHS)",
+          "definition": "The UK state healthcare system established on 5 July 1948, providing comprehensive medical care free at the point of delivery."
+        }
+      ],
+      "vocabTerms": [
+        "Prontosil",
+        "National Health Service (NHS)"
+      ],
+      "stageQuestion": "How did Bevan compromise to persuade resistant doctors?"
+    }
+  ]
+}

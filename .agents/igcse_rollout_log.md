@@ -134,3 +134,63 @@ Pilot #1 (`cie_20c_core`) proves the end-to-end automated pipeline for IGCSE bui
 
 ## Wave 1 Summary — 5/5 COMPLETE & R2-SYNCED
 All 5 Cambridge IGCSE (`0470`/`0977`) Wave 1 units (`cie_20c_core`, `cie_germany`, `cie_russia`, `cie_usa`, `cie_ww1`) passed **13/13 Master Quality Gates**, independent Examiner Reviews, independent **5/5 Visual Inspector sign-off (25/25 proofs PASS, 0 defects)**, and **Cloudflare R2 sync (`0` failed)**. Held cleanly locally — **NO `git push` performed.**
+
+---
+
+## Wave 2 Pilot #1 — `igcse_edexcel_germany` (Pearson Edexcel International GCSE 4HI1/01 Opt 3: Germany, 1918–45)
+
+**Status:** **100% COMPLETE, 13/13 GATES PASS & R2-SYNCED** (`2026-12-19`) — Ready for Wave 2 selective push.
+- **Digital & Media:** 12 lessons, 60 stages, 240 MCQs, 36 calibrated 4HI1 P1 Qs (`spag_marks: 0`), 18 key individuals; **British Male Historian** voice; `27/27` Guided Source Tours (`M:13/F:14`) + `106.9s` Two-Voice Overture with `106.8s` Lyria 3.5 score; `12/12` Cinema Quick Stories (120 beats, `18.5 MB`); `132` lesson+source MP3s verified & R2-synced (`0` failed).
+- **Examiner Review (`b4354219`):** All defects resolved (`L1 Q2` German Revolution/armistice 1918, `L4 B2`/`L5 Q4` 1921 SA founder Röhm → Klintzsch/Göring, `L7 Q2` Freisler 1933–39, `L2 Q1/Q2`, `L5 Q2`, `L12` Wannsee/bombing casualties, `Sobibór`, `League of German Girls`, `build_igcse_edexcel_unit.cjs` `"some UK GCSE History exams"`).
+- **Print Suite (All `< 25 MiB`, `0px` Overflow, R2-Synced):** `28/28p` Master Textbook (`2.52 MB`) + `KT1`/`KT2`/`KT3` (`12p` each), `32/32p` Pupil Workbook (`2.32 MB`) + `25p` MS (`0.67 MB`), `16p+6p` Retrieval (`1.69 + 0.44 MB`), `16/16p` Quick Story Pack (`14.92 MB`), `13p` SOW (`0.31 MB`), 3 Mocks + 3 MS (`3p` each) + `11p` FULL, `19p` Source Bibliography (`1.31 MB`), `12/12` sliced worksheets.
+- **Verification:** `audit_igcse_edexcel_unit_gates.cjs igcse_edexcel_germany` **13/13 PASS** (Spec Word-Lock 44/44, Calibration 36/36, Readability 0 violations, Do Now 100%, Answerability 60/60, Vocab 0/0, Images/Layer-4 100% CLEAN, Sanitization 30,633 files / 0 issues, 7/7 sidecars, 27 clean student HTMLs) · Visual Inspector (`3b227e05`) **5/5 PASS (0 defects)** → `igcse_edexcel_germany_visual_proof.md`.
+
+---
+
+## Wave 2 Unit #2 — `igcse_edexcel_cold_war` (Pearson Edexcel International GCSE 4HI1/01 Opt 6: Superpower Relations, 1943–72)
+
+**Status:** **100% COMPLETE, 13/13 GATES PASS & R2-SYNCED** (`2026-12-19`) — Ready for Wave 2 selective push.
+- **Digital & Media:** 12 lessons, 60 stages, 240 MCQs, 36 calibrated 4HI1 P1 Qs (`spag_marks: 0`), 18 key individuals; **British Female Historian** voice; `34` Guided Source Tours + `114s` Lyria 3.5 Overture; `12/12` Cinema Quick Stories (120 beats, `--strict-visuals` `0` warnings); `132` unit MP3s R2-synced (`218 + 48` files, `0` failed).
+- **Print Suite:** `18/18` PDFs compiled & synced to R2 (`0` failed); fixed `L9` enquiry (17w → 14w across all 3 mirror keys) and real `1941–1945` stage dates inside `L1` Workbook Verso & `lesson_01_visual_story.html` (`MAT_CARDS`/`TOUR_DATA`).
+- **Verification:** `audit_igcse_edexcel_unit_gates.cjs igcse_edexcel_cold_war` **13/13 PASS** (Spec Word-Lock 35/35, Calibration 36/36, Readability 0 violations, Do Now 100%, Answerability 60/60, Vocab 0/0, Images 100% CLEAN, Exam Spec-Lock 0, Stage 5 PASS, Sanitization 30,633 files / 0 issues, 7/7 sidecars, 27 clean student HTMLs) · Visual Inspector (`3b227e05`) **5/5 PASS (0 defects)** → `igcse_edexcel_cold_war_visual_proof.md`.
+
+---
+
+## Wave 2 Unit #3 — `igcse_edexcel_ussr` (Pearson Edexcel International GCSE 4HI1/01 Opt 5: Dictatorship and conflict in the USSR, 1924–53)
+
+**Status:** **100% COMPLETE, 13/13 GATES PASS & R2-SYNCED** (`2026-12-19`) — Ready for Wave 2 selective push.
+- **Digital & Media:** 12 lessons, 60 stages, 240 MCQs, 36 calibrated 4HI1 P1 Qs (`spag_marks: 0`), 18 key individuals; **British Male Historian** voice; `30` Guided Source Tours + `146.4s` Lyria 3.5 Overture; `12/12` Cinema Quick Stories (120 beats, `--strict-visuals` `0` warnings); `132` unit MP3s R2-synced (`218 + 12 + 177` files, `0` failed).
+- **Print Suite & Polish:** `18/18` PDFs compiled & synced to R2 (`0` failed); fixed L1 Q1/Q2/Q3 complete questions (recompiled 32p Workbook `98–99% OPTIMAL`), L1/L5/L6/L12 VSS card truncations (`sync_visual_story_sheets.cjs`), and `mobile_exam_adapter.js` `igcse_edexcel_*` tariff routing (`audit_exam_strip_hygiene.cjs` now 0 errors across 1,855 Qs / 70 units).
+- **Verification:** `audit_igcse_edexcel_unit_gates.cjs igcse_edexcel_ussr` **13/13 PASS** (Spec Word-Lock 36/36, Calibration 36/36, Readability 0, Do Now 100%, Answerability 60/60, Vocab 0/0, Images 100% CLEAN, Exam Spec-Lock 0, Stage 5 PASS, Sanitization 30,633 files / 0 issues, 7/7 sidecars, 27 clean student HTMLs) · Visual Inspector (`3b227e05`) **5/5 PASS (0 defects)** → `igcse_edexcel_ussr_visual_proof.md`.
+
+---
+
+## Wave 2 Unit #4 — `igcse_edexcel_usa` (Pearson Edexcel International GCSE 4HI1/02 Opt A4: The USA, 1918–41)
+
+**Status:** **100% COMPLETE, 13/13 GATES PASS & R2-SYNCED** (`2026-12-19`) — Ready for Wave 2 selective push.
+- **Digital & Media:** 12 lessons, 60 stages, 240 MCQs, 36 calibrated 4HI1 P2A Qs (`spag_marks: 0`), 18 key individuals; **British Female Historian** voice; `24` Guided Source Tours + `127.0s` Lyria 3.5 Overture; `12/12` Cinema Quick Stories (120 beats); `156` MP3s (`72` lesson + `84` source) R2-synced (`171` uploaded, `0` failed).
+- **Print Suite & Polish:** `18/18` PDFs compiled & synced to R2 (`0` failed); aligned `miniMockA` to L2 exact stem (`12/12` workbook-to-app parity PASS), fixed L1 Stage 1 worked cue (`1914–1929` Boom, `32/32p` Workbook `98–99% OPTIMAL`), replaced L1 VSS Card 4 atlas screenshot with Eyes-First verified `l01_b1_ford_factory_cars.jpg` and cleaned Card 1 heading (`The 1920s Economic Boom & Credit`).
+- **Verification:** `audit_igcse_edexcel_unit_gates.cjs igcse_edexcel_usa` **13/13 PASS** (Spec Word-Lock 34/34, Calibration 36/36, Readability 0, Do Now 100%, Answerability 60/60, Vocab 0/0, Images 100% CLEAN, Exam Spec-Lock 0, Stage 5 PASS, Sanitization 30,633 files / 0 issues, 7/7 sidecars, 27 clean student HTMLs) · Visual Inspector (`3b227e05`) **5/5 PASS (0 defects)** → `igcse_edexcel_usa_visual_proof.md`.
+
+---
+
+## Wave 2 Unit #5 — `igcse_edexcel_medicine` (Pearson Edexcel International GCSE 4HI1/02 Opt B2: Changes in medicine, c1848–c1948)
+
+**Status:** **100% COMPLETE, 13/13 GATES PASS & R2-SYNCED** (`2026-12-19`) — Ready for Wave 2 selective push.
+- **Digital & Media:** 12 lessons, 60 stages, 240 MCQs, 36 calibrated 4HI1 P2B Qs (`spag_marks: 0`), 18 key individuals; **British Male Historian** voice; `34` Guided Source Tours (`M:17/F:17`) + `123.4s` Lyria 3.5 Overture; `12/12` Cinema Quick Stories (120 beats, `18.4 MB`); `132` MP3s (`72` lesson + `60` source) R2-synced (`156` uploaded, `0` failed).
+- **Print Suite & Polish:** `18/18` PDFs compiled & synced to R2 (`28` uploaded, `0` failed); fixed L8 key enquiry wording (`break laissez-faire with` → `introduce ... health`), L1 Stage 1 worked cue (`1847–1860`, `32/32p` Workbook `98–99% OPTIMAL`), and L1 VSS card titles/prose (`Barriers to Progress & Miasma`, `Simpson & Chloroform`, `Opposition to Lister’s Methods`, `"opposition to his methods"`).
+- **Verification:** `audit_igcse_edexcel_unit_gates.cjs igcse_edexcel_medicine` **13/13 PASS** (Spec Word-Lock 32/32, Calibration 36/36, Readability 0, Do Now 100%, Answerability 60/60, Vocab 0/0, Images 100% CLEAN, Exam Spec-Lock 0, Stage 5 PASS, Sanitization 30,633 files / 0 issues, 7/7 sidecars, 27 clean student HTMLs) · Visual Inspector (`3b227e05`) **5/5 PASS (0 defects)** → `igcse_edexcel_medicine_visual_proof.md`.
+
+---
+
+## Wave 2 Unit #6 — `igcse_edexcel_ww1` (Pearson Edexcel International GCSE 4HI1/02 Opt A1: The origins and course of the First World War, 1905–18)
+
+**Status:** **100% COMPLETE, 13/13 GATES PASS & R2-SYNCED** (`2026-12-19`) — Ready for Wave 2 selective push.
+- **Digital & Media:** 12 lessons, 60 stages, 240 MCQs, 36 calibrated 4HI1 P2A Qs (`spag_marks: 0`), 18 key individuals; **British Female Historian** voice; `24` Guided Source Tours (`M:12/F:12`) + `130.1s` Lyria 3.5 Overture; `12/12` Cinema Quick Stories (120 beats, `18.6 MB`); `156` MP3s (`72` lesson + `84` source) R2-synced (`148 + 12` uploaded, `0` failed).
+- **Print Suite & Polish:** `18/18` PDFs compiled & synced to R2 (`28` uploaded, `0` failed); fixed L1 Stage 1 worked cue (`1905–1914`, `32/32p` Workbook `98–99% OPTIMAL`), replaced L1 VSS Card 5 atlas SVG with Eyes-First verified Berlin Conference engraving `l02_src_b_berlin_colonial.jpg`, and tightened C1/C6 headings (`The Alliance System (1905–14)`, `Local Crises Turned Global`).
+- **Verification:** `audit_igcse_edexcel_unit_gates.cjs igcse_edexcel_ww1` **13/13 PASS** (Spec Word-Lock 26/26, Calibration 36/36, Readability 0, Do Now 100%, Answerability 60/60, Vocab 0/0, Images 100% CLEAN, Exam Spec-Lock 0, Stage 5 PASS, Sanitization 30,633 files / 0 issues, 7/7 sidecars, 27 clean student HTMLs) · Visual Inspector (`3b227e05`) **5/5 PASS (0 defects)** → `igcse_edexcel_ww1_visual_proof.md`.
+
+---
+
+## Wave 2 Summary — 6/6 COMPLETE & R2-SYNCED
+All 6 Pearson Edexcel International GCSE (`4HI1`) Wave 2 units (`igcse_edexcel_germany`, `igcse_edexcel_cold_war`, `igcse_edexcel_ussr`, `igcse_edexcel_usa`, `igcse_edexcel_medicine`, `igcse_edexcel_ww1`) passed **13/13 Master Quality Gates (78/78)**, independent Examiner Reviews (`b4354219`), independent **5/5 Visual Inspector sign-off (30/30 proofs PASS, 0 defects)**, **108/108 R2 PDFs (`0` failed)**, and full Studio Media (`72` Cinema Quick Stories, `163` Source Tours, `6` Lyria 3.5 Overtures, `840+` MP3s). Platform totals synced to **70 courses / 742 lessons**.

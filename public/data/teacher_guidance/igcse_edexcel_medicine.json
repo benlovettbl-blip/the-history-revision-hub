@@ -1,0 +1,310 @@
+{
+  "unit_id": "igcse_edexcel_medicine",
+  "unit_overview": {
+    "curriculum_focus": "Full Pearson Edexcel IGCSE History (4HI1/02 Opt B2) coverage across all five Key Topics (c1848–c1948) for 2027–2029.",
+    "disciplinary_threads": "Cause & consequence, narrative sequencing (Paper 1b/2B 8m), multi-facet evaluation (16m essay/interpretation evaluation), and critical primary source analysis.",
+    "non_specialist_summary": "Twelve structured 2-session lessons calibrated against Pearson Edexcel 4HI1 Papers 1 and 2 tariffs with strictly zero SPaG marks."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "KT1: Barriers to progress, miasma, and James Simpson with chloroform. (Pearson Edexcel IGCSE 4HI1/02 Opt B2 — Zero SPaG marks)",
+      "discussion_question": "Why did miasma, pain, and sepsis hold surgery back before Simpson’s chloroform?",
+      "discussion_guidance": "Explain mid-century barriers to progress, miasma beliefs, and the impact and limits of Simpson’s chloroform. Spec Anchor: KT1: Barriers to progress, miasma, and James Simpson with chloroform.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did miasma, pain, and sepsis hold surgery back before Simpson’s chloroform?",
+      "safeguarding_impartiality": "Teach cholera suffering, WWI wounds, and facial reconstruction with dignified historical sensitivity and zero gratuitous gore.",
+      "source_context": {
+        "Source A": "Dr John Snow administered small, carefully measured doses of chloroform on a folded handkerchief to Queen Victoria in 1853 and again in 1857. Class Discussion: How reliably does Source A capture medical change during barriers to progress, miasma, and chloroform?",
+        "Source B": "Without John Snow’s metered inhaler on chaotic Crimean battlefields, rough handkerchief dosing risked fatal overdoses. Class Discussion: How reliably does Source B capture medical change during barriers to progress, miasma, and chloroform?",
+        "Source C": "Publishing in Britain’s leading weekly medical journal, The Lancet, allowed Lister to share exact case notes of eleven-year-old Jamie Greenlees and other Glasgow patients nationwide. Class Discussion: How reliably does Source C capture medical change during barriers to progress, miasma, and chloroform?",
+        "Source D": "After qualifying in 1865, the Society of Apothecaries immediately changed its rules to stop any other woman using the same loophole—yet Anderson’s campaign helped pass the 1876 Enabling Act opening medical degrees to women. Class Discussion: How reliably does Source D capture medical change during barriers to progress, miasma, and chloroform?",
+        "Source E": "The shift from Lister’s chemical antiseptic sprays (1865) to Bergmann’s steam-sterilised aseptic theatres (1886–1900) eliminated hospital gangrene. Class Discussion: How reliably does Source E capture medical change during barriers to progress, miasma, and chloroform?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "KT1: Florence Nightingale, Edwin Chadwick, 1848 Public Health Act, and John Snow. (Pearson Edexcel IGCSE 4HI1/02 Opt B2 — Zero SPaG marks)",
+      "discussion_question": "How did Florence Nightingale and Edwin Chadwick begin transforming hospitals and public health?",
+      "discussion_guidance": "Evaluate Nightingale’s ward and nursing reforms alongside Chadwick’s 1842 report and the 1848 Act. Spec Anchor: KT1: Florence Nightingale, Edwin Chadwick, 1848 Public Health Act, and John Snow.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did Florence Nightingale and Edwin Chadwick begin transforming hospitals and public health?",
+      "safeguarding_impartiality": "Teach cholera suffering, WWI wounds, and facial reconstruction with dignified historical sensitivity and zero gratuitous gore.",
+      "source_context": {
+        "Source A": "Florence Nightingale's 'Coxcomb' Diagram of Crimean War Mortality (1858). Nightingale was an expert statistician and the first female fellow of the Royal Statistical Society. She invented this 'rose' or 'coxcomb' diagram because she knew politicians and generals would skip long written tables but could not ignore dramatic visual wedges. Class Discussion: How reliably does Source A capture medical change during Nightingale, Chadwick, and the 1848 Act?",
+        "Source B": "Florence Nightingale, Letter from the Barrack Hospital, Scutari (November 1854). Nightingale arrived at Scutari with thirty-eight nurses following shocking dispatches in The Times by war correspondent William Howard Russell. Military medical officers initially resented her intrusion and tried to block her work. Class Discussion: How reliably does Source B capture medical change during Nightingale, Chadwick, and the 1848 Act?",
+        "Source C": "Florence Nightingale, \"Diagram of the Causes of Mortality in the Army in the East\" (1858, Wellcome Collection). Covering April 1854 to March 1856, each polar-area (\"Coxcomb\") wedge compares preventable zymotic infectious deaths (large outer blue wedges) against battle wounds (small inner red wedges) and all other causes (black wedges)—showing the dramatic drop after the Sanitary Commission arrived at Scutari in spring 1855. Class Discussion: How reliably does Source C capture medical change during Nightingale, Chadwick, and the 1848 Act?",
+        "Source D": "Mary Seacole, 'Wonderful Adventures of Mrs. Seacole in Many Lands' (1857). Seacole possessed extensive experience treating cholera outbreaks in Panama and yellow fever in Jamaica before travelling to London. Her practical herbal medicines often proved more effective than the bleeding and calomel administered by army surgeons. Class Discussion: How reliably does Source D capture medical change during Nightingale, Chadwick, and the 1848 Act?",
+        "Source E": "Backed by £44,000 in public donations, Nightingale’s Training School at St Thomas’ Hospital admitted probationers onto supervised wards from June 1860. Graduates became senior matrons across England and Scotland. Class Discussion: How reliably does Source E capture medical change during Nightingale, Chadwick, and the 1848 Act?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "KT1: Florence Nightingale, Edwin Chadwick, 1848 Public Health Act, and John Snow. (Pearson Edexcel IGCSE 4HI1/02 Opt B2 — Zero SPaG marks)",
+      "discussion_question": "Why did John Snow’s 1854 cholera breakthrough face fierce resistance from officials?",
+      "discussion_guidance": "Assess industrial slums, the voluntary 1848 Public Health Act, and John Snow’s 1854 Soho map. Spec Anchor: KT1: Florence Nightingale, Edwin Chadwick, 1848 Public Health Act, and John Snow.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did John Snow’s 1854 cholera breakthrough face fierce resistance from officials?",
+      "safeguarding_impartiality": "Teach cholera suffering, WWI wounds, and facial reconstruction with dignified historical sensitivity and zero gratuitous gore.",
+      "source_context": {
+        "Source A": "Even though 1854 microscopes were not strong enough to spot tiny cholera bacteria, Hassall’s shocking drawings alarmed London readers about private water companies. Class Discussion: How reliably does Source A capture medical change during John Snow and the 1848 Public Health Act?",
+        "Source B": "Britain’s booming steamships and global trading network accelerated the arrival of international pandemics like cholera. Class Discussion: How reliably does Source B capture medical change during John Snow and the 1848 Public Health Act?",
+        "Source C": "Chadwick compiled detailed parish death figures gathered by Britain’s newly created Registrar-General’s office (established 1837). Class Discussion: How reliably does Source C capture medical change during John Snow and the 1848 Public Health Act?",
+        "Source D": "Ironically, The Times printed this furious attack on Chadwick just four weeks before the deadly August 1854 Soho cholera outbreak began. Class Discussion: How reliably does Source D capture medical change during John Snow and the 1848 Public Health Act?",
+        "Source E": "Lambeth Water Company had recently moved its intake pipe upstream above London’s sewage, while Southwark & Vauxhall still pumped filthy tidal water straight from central London. Class Discussion: How reliably does Source E capture medical change during John Snow and the 1848 Public Health Act?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "KT2: Louis Pasteur’s Germ Theory and Robert Koch’s bacteriology. (Pearson Edexcel IGCSE 4HI1/02 Opt B2 — Zero SPaG marks)",
+      "discussion_question": "How did Pasteur’s Germ Theory and Koch’s bacteriology overturn centuries of miasma?",
+      "discussion_guidance": "Explain Pasteur’s 1861 swan-necked flasks and Koch’s bacteriology isolating anthrax, TB, and cholera. Spec Anchor: KT2: Louis Pasteur’s Germ Theory and Robert Koch’s bacteriology.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did Pasteur’s Germ Theory and Koch’s bacteriology overturn centuries of miasma?",
+      "safeguarding_impartiality": "Teach cholera suffering, WWI wounds, and facial reconstruction with dignified historical sensitivity and zero gratuitous gore.",
+      "source_context": {
+        "Source A": "Dr Henry Charlton Bastian, Leading British Physician, 'The Lancet' (1875). Dr Henry Charlton Bastian was a respected professor at University College London who fought a bitter ten-year intellectual duel in the medical press against John Tyndall and Joseph Lister, fiercely defending spontaneous generation and miasma theory well into the late 1870s. Class Discussion: How reliably does Source A capture medical change during Pasteur’s Germ Theory and Koch’s bacteriology?",
+        "Source B": "Louis Pasteur, Address to the Sorbonne University, Paris (7 April 1864). Pasteur delivered this triumphant public address before France's scientific elite, brandishing his swan-neck flasks to refute Felix Pouchet's belief that life arose spontaneously from dead matter. Class Discussion: How reliably does Source B capture medical change during Pasteur’s Germ Theory and Koch’s bacteriology?",
+        "Source C": "Louis Pasteur in his Laboratory (1885) by Albert Edelfelt. Edelfelt's celebrated 1885 portrait captures Pasteur at the height of his prestige, surrounded by specialised chemical flasks, measuring cylinders, and experimental tissues. The composition deliberately elevates the laboratory scientist above the traditional clinical doctor. Class Discussion: How reliably does Source C capture medical change during Pasteur’s Germ Theory and Koch’s bacteriology?",
+        "Source D": "Published in Robert Koch, \"Die Aetiologie der Tuberkulose\", Mittheilungen aus dem Kaiserlichen Gesundheitsamte (1884, Tafel XXVI, Wellcome Collection M0012591). This monochrome lithographic plate links Koch’s clean solid-medium glass test tubes and flat Petri-style culture dish (Fig. 1–2) directly with magnified cord-like colonies of the tuberculosis bacillus (Fig. 3–4), proving a single isolated microbe caused a specific human killer. Class Discussion: How reliably does Source D capture medical change during Pasteur’s Germ Theory and Koch’s bacteriology?",
+        "Source E": "Robert Koch, Address to the Berlin Physiological Society (24 March 1882). Tuberculosis was the greatest killer in nineteenth-century industrial Europe, responsible for one in every seven deaths, previously blamed on inherited constitutional weakness or poor foul air. Koch's lecture was met with stunned silence followed by a standing ovation from leading physicians. Class Discussion: How reliably does Source E capture medical change during Pasteur’s Germ Theory and Koch’s bacteriology?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "KT2: Joseph Lister and carbolic acid antiseptics. (Pearson Edexcel IGCSE 4HI1/02 Opt B2 — Zero SPaG marks)",
+      "discussion_question": "Why did Joseph Lister’s carbolic acid antiseptics turn surgery into safer modern care?",
+      "discussion_guidance": "Trace surgery from pre-anaesthetic agony and the Black Period to Lister’s carbolic acid and asepsis. Spec Anchor: KT2: Joseph Lister and carbolic acid antiseptics.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did Joseph Lister’s carbolic acid antiseptics turn surgery into safer modern care?",
+      "safeguarding_impartiality": "Teach cholera suffering, WWI wounds, and facial reconstruction with dignified historical sensitivity and zero gratuitous gore.",
+      "source_context": {
+        "Source A": "Before 1846, surgical operations were severely limited by unbearable pain, requiring rapid limb amputations that often caused fatal cardiovascular shock. Class Discussion: How reliably does Source A capture medical change during Joseph Lister and carbolic acid antiseptics?",
+        "Source B": "James Young Simpson’s Edinburgh Dining-Room Chloroform Experiment (4 November 1847). Dissatisfied with ether because it irritated patients’ lungs, Edinburgh obstetrician James Young Simpson tested dozens of volatile liquids on himself and his assistants until inhaling chloroform on 4 November 1847 knocked all three men unconscious under the dining table. Class Discussion: How reliably does Source B capture medical change during Joseph Lister and carbolic acid antiseptics?",
+        "Source C": "Following the introduction of anaesthesia, surgeons attempted longer, deeper operations in unsterilised conditions, wearing blood-encrusted coats, causing sepsis rates to soar during the \"Black Period\". Class Discussion: How reliably does Source C capture medical change during Joseph Lister and carbolic acid antiseptics?",
+        "Source D": "Operating Under Joseph Lister’s Steam Carbolic Spray, Antiseptic Surgery (1882). Having read Louis Pasteur’s Germ Theory in 1865, Glasgow and Edinburgh surgeon Joseph Lister soaked dressings and sprayed the air with carbolic acid (phenol), formerly used to deodorise Carlisle sewage. By 1890, Lister himself abandoned the harsh spray as hospitals transitioned to steam-sterilised aseptic theatres. Class Discussion: How reliably does Source D capture medical change during Joseph Lister and carbolic acid antiseptics?",
+        "Source E": "Robert Lawson Tait, Address to the British Medical Association, 'British Medical Journal' (1880). Robert Lawson Tait was a brilliant Birmingham gynaecological surgeon who achieved world-record low mortality rates without using Lister's carbolic spray. His pioneering focus on steam-sterilised instruments and spotless cleanliness paved the way for modern aseptic operating theatres with autoclaves, sterile gowns, and rubber gloves. Class Discussion: How reliably does Source E capture medical change during Joseph Lister and carbolic acid antiseptics?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "KT3: Vaccines, Paul Ehrlich, and magic bullets. (Pearson Edexcel IGCSE 4HI1/02 Opt B2 — Zero SPaG marks)",
+      "discussion_question": "How did new vaccines and Paul Ehrlich’s magic bullets move medicine toward cures?",
+      "discussion_guidance": "Explain anthrax and rabies vaccines alongside Ehrlich and Hata’s discovery of Salvarsan 606. Spec Anchor: KT3: Vaccines, Paul Ehrlich, and magic bullets.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did new vaccines and Paul Ehrlich’s magic bullets move medicine toward cures?",
+      "safeguarding_impartiality": "Teach cholera suffering, WWI wounds, and facial reconstruction with dignified historical sensitivity and zero gratuitous gore.",
+      "source_context": {
+        "Source A": "Koch’s 1883 discovery of the cholera microbe in Egypt and India finally gave scientific proof confirming Dr John Snow’s 1854 Broad Street pump theory. Class Discussion: How reliably does Source A capture medical change during vaccines, Paul Ehrlich, and magic bullets?",
+        "Source B": "Koch’s announcement in Berlin on 24 March 1882 stunned the packed medical hall into complete silence before sparking worldwide acclaim. Class Discussion: How reliably does Source B capture medical change during vaccines, Paul Ehrlich, and magic bullets?",
+        "Source C": "In July 1885 Pasteur famously used this weakened rabies vaccine to save nine-year-old Joseph Meister, who had been mauled fourteen times by a rabid dog. Class Discussion: How reliably does Source C capture medical change during vaccines, Paul Ehrlich, and magic bullets?",
+        "Source D": "Bastian’s flawed experiments failed to boil bacterial spores hot enough; physicist John Tyndall later exposed his errors publicly at the Royal Institution. Class Discussion: How reliably does Source D capture medical change during vaccines, Paul Ehrlich, and magic bullets?",
+        "Source E": "Only a year after this lecture, Ehrlich and Sahachiro Hata identified compound 606 (Salvarsan) to cure syphilis, launching the modern pharmaceutical quest that later produced Prontosil and antibiotics. Class Discussion: How reliably does Source E capture medical change during vaccines, Paul Ehrlich, and magic bullets?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "KT3: 1875 Public Health Act, clean water, and slum clearance. (Pearson Edexcel IGCSE 4HI1/02 Opt B2 — Zero SPaG marks)",
+      "discussion_question": "What finally forced Parliament to deliver clean water, sewers, and slum clearance by 1875?",
+      "discussion_guidance": "Evaluate the 1858 Great Stink, Bazalgette’s sewers, 1867 Reform Act, and 1875 Public Health Act. Spec Anchor: KT3: 1875 Public Health Act, clean water, and slum clearance.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: What finally forced Parliament to deliver clean water, sewers, and slum clearance by 1875?",
+      "safeguarding_impartiality": "Teach cholera suffering, WWI wounds, and facial reconstruction with dignified historical sensitivity and zero gratuitous gore.",
+      "source_context": {
+        "Source A": "Faraday’s famous July 1855 letter to The Times warned that the Thames had turned into \"a fermenting sewer,\" yet Parliament still delayed spending £3 million until the 1858 Great Stink choked Westminster directly. Class Discussion: How reliably does Source A capture medical change during the 1875 Public Health Act and slum clearance?",
+        "Source B": "Crossness housed four giant coal-fired beam engines decorated with ornate Victorian ironwork, nicknamed \"the Cathedral on the Marsh.\" Class Discussion: How reliably does Source B capture medical change during the 1875 Public Health Act and slum clearance?",
+        "Source C": "Disraeli’s rivals mocked his \"policy of sewage,\" yet his victory in the 1874 general election delivered Britain’s decisive 1875 sanitary laws. Class Discussion: How reliably does Source C capture medical change during the 1875 Public Health Act and slum clearance?",
+        "Source D": "The 1875 Act consolidated over a hundred scattered Victorian health rules into one enforceable national code. Class Discussion: How reliably does Source D capture medical change during the 1875 Public Health Act and slum clearance?",
+        "Source E": "Because MPs still believed miasma carried cholera in 1858, smelling raw sewage directly under Parliament convinced them their own lives were in danger. Class Discussion: How reliably does Source E capture medical change during the 1875 Public Health Act and slum clearance?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "KT4: Liberal social reforms (1906–14): school meals, pensions, and National Insurance. (Pearson Edexcel IGCSE 4HI1/02 Opt B2 — Zero SPaG marks)",
+      "discussion_question": "Why did the Liberal government break laissez-faire with school meals, pensions, and insurance?",
+      "discussion_guidance": "Assess Booth, Rowntree, Boer War alarm, Liberal social reforms (1906–14), and Beveridge (1942). Spec Anchor: KT4: Liberal social reforms (1906–14): school meals, pensions, and National Insurance.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did the Liberal government break laissez-faire with school meals, pensions, and insurance?",
+      "safeguarding_impartiality": "Teach cholera suffering, WWI wounds, and facial reconstruction with dignified historical sensitivity and zero gratuitous gore.",
+      "source_context": {
+        "Source A": "Politicians had dismissed Charles Booth’s earlier London survey as unique to the giant capital; Rowntree’s York study proved poverty was a nationwide crisis. Class Discussion: How reliably does Source A capture medical change during the Liberal social reforms (1906–14)?",
+        "Source B": "In 1904 an official Inter-Departmental Committee on Physical Deterioration confirmed poverty and poor diets—not hereditary weakness—made young men unfit. Class Discussion: How reliably does Source B capture medical change during the Liberal social reforms (1906–14)?",
+        "Source C": "Memories of the 1930s Means Test and unpaid doctors’ bills convinced millions of voters in 1945 to embrace the Beveridge Report wholeheartedly. Class Discussion: How reliably does Source C capture medical change during the Liberal social reforms (1906–14)?",
+        "Source D": "Over 1.5 million children and mothers were evacuated from industrial towns in September 1939, bringing Britain’s hidden class health gap into public view. Class Discussion: How reliably does Source D capture medical change during the Liberal social reforms (1906–14)?",
+        "Source E": "Churchill initially worried Beveridge’s promises would cost too much in wartime, yet huge public enthusiasm made the Five Giants impossible to ignore. Class Discussion: How reliably does Source E capture medical change during the Liberal social reforms (1906–14)?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "KT4: WWI surgery: X-rays, blood transfusions, Thomas splint, and plastic surgery. (Pearson Edexcel IGCSE 4HI1/02 Opt B2 — Zero SPaG marks)",
+      "discussion_question": "How did the Western Front drive rapid breakthroughs in mobile X-rays and the Thomas splint?",
+      "discussion_guidance": "Explain wound debridement, Carrel–Dakin irrigation, the Thomas splint, and mobile X-ray units. Spec Anchor: KT4: WWI surgery: X-rays, blood transfusions, Thomas splint, and plastic surgery.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did the Western Front drive rapid breakthroughs in mobile X-rays and the Thomas splint?",
+      "safeguarding_impartiality": "Teach cholera suffering, WWI wounds, and facial reconstruction with dignified historical sensitivity and zero gratuitous gore.",
+      "source_context": {
+        "Source A": "Prefabricated Operating Theatre Hut at No. 23 Casualty Clearing Station, Lozinghem (July 1916). Photographed inside No. 23 CCS at Lozinghem (IWM Q 33441), this prefabricated wooden theatre shows why CCS hubs became the \"neck of the bottle\" in the evacuation chain: anaerobic Clostridium welchii bacteria multiplied fatally within 12–24 hours unless surgeons operated close to the front. Class Discussion: How reliably does Source A capture medical change during WWI X-rays and the Thomas splint?",
+        "Source B": "From a Paper by Dr Alexis Carrel and Dr Henry Dakin on Wound Treatment (1916). Carrel and Dakin, The Treatment of Infected Wounds, 1916. Sodium hypochlorite was unstable and had to be freshly prepared every 24 hours. Class Discussion: How reliably does Source B capture medical change during WWI X-rays and the Thomas splint?",
+        "Source C": "From an Official Report by Sir Robert Jones on the Use of the Thomas Splint (1917). Sir Robert Jones, report on the Thomas Splint, 1917. Jones was Inspector of Military Orthopaedics. Class Discussion: How reliably does Source C capture medical change during WWI X-rays and the Thomas splint?",
+        "Source D": "Allied Mobile Field Radiography Van (\"Voiture Radiologique\" / \"Petite Curie\", Agence Rol 43169, 1914–1915). Marie Curie equipped 20 French mobile radiography vans and trained 150 female technicians—while the British Sector deployed six mobile X-ray lorries—examining over one million wounded soldiers behind the front. Class Discussion: How reliably does Source D capture medical change during WWI X-rays and the Thomas splint?",
+        "Source E": "From the Memoir of a British Army Surgeon at CCS No. 44 near Poperinghe (1917). Memoir of a CCS surgeon, Poperinghe, 1917. Poperinghe was the primary hospital railhead behind Ypres. Class Discussion: How reliably does Source E capture medical change during WWI X-rays and the Thomas splint?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "KT4: WWI surgery: X-rays, blood transfusions, Thomas splint, and plastic surgery. (Pearson Edexcel IGCSE 4HI1/02 Opt B2 — Zero SPaG marks)",
+      "discussion_question": "How did blood storage, neurosurgery, and plastic surgery save thousands of soldiers by 1918?",
+      "discussion_guidance": "Evaluate sodium citrate blood depots, Harvey Cushing’s brain surgery, and Harold Gillies’s skin grafts. Spec Anchor: KT4: WWI surgery: X-rays, blood transfusions, Thomas splint, and plastic surgery.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did blood storage, neurosurgery, and plastic surgery save thousands of soldiers by 1918?",
+      "safeguarding_impartiality": "Teach cholera suffering, WWI wounds, and facial reconstruction with dignified historical sensitivity and zero gratuitous gore.",
+      "source_context": {
+        "Source A": "In 1914–1915, doctors discovered that adding sodium citrate prevented blood from clotting, allowing blood to be collected in bottles and stored away from donors. Class Discussion: How reliably does Source A capture medical change during WWI blood transfusions and plastic surgery?",
+        "Source B": "In 1916, Rous and Turner proved that adding glucose to citrated blood and chilling it allowed red blood cells to survive for up to 4 weeks, laying the scientific foundation for blood banks. Class Discussion: How reliably does Source B capture medical change during WWI blood transfusions and plastic surgery?",
+        "Source C": "From a Report by Captain Oswald H. Robertson on Stored Blood Transfusions at the Battle of Cambrai (1917). Captain Oswald Robertson, BMJ report on stored blood, 1918. Robertson was an American doctor working with the British Army. Class Discussion: How reliably does Source C capture medical change during WWI blood transfusions and plastic surgery?",
+        "Source D": "From the Western Front War Diary of Major Harvey Cushing at CCS No. 46, Mendinghem (August 1917). Major Harvey Cushing, From a Surgeon's Journal, 1917. Cushing was an American pioneer considered the father of modern neurosurgery. Class Discussion: How reliably does Source D capture medical change during WWI blood transfusions and plastic surgery?",
+        "Source E": "From an Account by Sir Harold Gillies on the Foundation of Queen's Hospital, Sidcup (1920). Sir Harold Gillies, Plastic Surgery of the Face, 1920. Gillies is recognised as the father of modern plastic surgery. Class Discussion: How reliably does Source E capture medical change during WWI blood transfusions and plastic surgery?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "KT5: Penicillin (Fleming, Florey, Chain) and WWII mass production. (Pearson Edexcel IGCSE 4HI1/02 Opt B2 — Zero SPaG marks)",
+      "discussion_question": "Why did penicillin need Florey, Chain, and Second World War funding to save millions?",
+      "discussion_guidance": "Contrast Fleming’s 1928 discovery with Florey and Chain’s purification and US wartime mass production. Spec Anchor: KT5: Penicillin (Fleming, Florey, Chain) and WWII mass production.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did penicillin need Florey, Chain, and Second World War funding to save millions?",
+      "safeguarding_impartiality": "Teach cholera suffering, WWI wounds, and facial reconstruction with dignified historical sensitivity and zero gratuitous gore.",
+      "source_context": {
+        "Source A": "Penicillium and Staphylococcus Inhibition-Zone Culture Plate (Wellcome Collection). Fleming had returned from a two-week family holiday in Suffolk to find mould growing on culture dishes left on his bench. While others might have scrubbed the dirty dish, Fleming investigated the clear halo. Class Discussion: How reliably does Source A capture medical change during penicillin and WWII mass production?",
+        "Source B": "Dr Norman Heatley’s Recollection of Improvised Penicillin Extraction at Oxford (1940). Working under Howard Florey alongside Ernst Chain and six women laboratory technicians, biochemist Norman Heatley devised ceramic culture vessels and back-extraction apparatus to produce the first pure penicillin doses in wartime Oxford. Class Discussion: How reliably does Source B capture medical change during penicillin and WWII mass production?",
+        "Source C": "Allied Wartime Penicillin Motivational Poster: 'Penicillin Saves Soldiers' Lives!' (1944). By D-Day in June 1944, Allied pharmaceutical plants were producing 300 billion units of penicillin a month—enough to treat every single Allied casualty of the Normandy invasion, cutting bacterial wound deaths by 85%. Class Discussion: How reliably does Source C capture medical change during penicillin and WWII mass production?",
+        "Source D": "US Office of War Information / industrial factory poster, \"Penicillin—The New Life-Saving Drug—Saves Soldiers’ Lives!\" (1944, National Library of Medicine). Once Howard Florey’s Oxford team crossed to Peoria, Illinois in 1941, US government funding and pharmaceutical mass-fermentation turned penicillin from a scarce lab curiosity into an industrial asset ready for D-Day. Class Discussion: How reliably does Source D capture medical change during penicillin and WWII mass production?",
+        "Source E": "Sir Alexander Fleming, Nobel Prize Acceptance Lecture, Stockholm (11 December 1945). Fleming's 1945 warning proved remarkably prescient: by the late twentieth century, over-prescription of antibiotics and widespread agricultural use led to the emergence of resistant bacteria and pan-resistant 'resistant infections', creating one of modern medicine's greatest global crises. Class Discussion: How reliably does Source E capture medical change during penicillin and WWII mass production?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "KT5: Immunisation campaigns and founding of the NHS (1948). (Pearson Edexcel IGCSE 4HI1/02 Opt B2 — Zero SPaG marks)",
+      "discussion_question": "How did immunisation drives and Aneurin Bevan’s 1948 NHS reshape British health?",
+      "discussion_guidance": "Evaluate magic bullets, interwar immunisation campaigns, the Emergency Medical Service, and 1948 NHS. Spec Anchor: KT5: Immunisation campaigns and founding of the NHS (1948).",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did immunisation drives and Aneurin Bevan’s 1948 NHS reshape British health?",
+      "safeguarding_impartiality": "Teach cholera suffering, WWI wounds, and facial reconstruction with dignified historical sensitivity and zero gratuitous gore.",
+      "source_context": {
+        "Source A": "Paul Ehrlich, Address to the 17th International Medical Congress, London (August 1913). Ehrlich had worked with Robert Koch on staining bacterial cells with chemical dyes, noticing that certain dyes only bound to specific microbes. He reasoned that if a dye could be chemically bonded with a poison like arsenic, it would kill the microbe while sparing the human host. Class Discussion: How reliably does Source A capture medical change during immunisation campaigns and the 1948 NHS?",
+        "Source B": "Gerhard Domagk, Discoverer of Prontosil (c.1935). Domagk famously tested Prontosil on his own six-year-old daughter Hildegard when she developed a severe, life-threatening streptococcal blood infection from an accidental needle prick, completely curing her. He was awarded the 1939 Nobel Prize. Class Discussion: How reliably does Source B capture medical change during immunisation campaigns and the 1948 NHS?",
+        "Source C": "Sent to every home in Britain ahead of 5 July 1948, this Ministry of Health leaflet explained universal tax-funded access following the wartime Emergency Medical Service. Class Discussion: How reliably does Source C capture medical change during immunisation campaigns and the 1948 NHS?",
+        "Source D": "Geoff Charles, photograph of Health Minister Aneurin Bevan speaking in Corwen Pavilion, Wales (12 February 1949, National Library of Wales). Seven months after the NHS launched on 5 July 1948, Bevan defended the principle of tax-funded universal healthcare free at the point of need after overcoming fierce BMA resistance through strategic concessions over consultants’ pay and private beds. Class Discussion: How reliably does Source D capture medical change during immunisation campaigns and the 1948 NHS?",
+        "Source E": "By 1941, wartime fear of overcrowded air-raid shelters pushed the Ministry of Health into Britain’s first major nationwide diphtheria immunisation campaign. Class Discussion: Why did the government persuade parents with posters rather than forcing vaccination by law?"
+      }
+    }
+  }
+}

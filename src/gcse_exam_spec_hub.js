@@ -1231,6 +1231,96 @@ const PAPER_BLUEPRINTS = {
       { id: 'cie_p4b', qNum: 'Paper 4 (b)', marksLabel: '25m · 35 mins', stem: 'Discuss the extent / impact…', formula: '4+ balanced multi-facet paragraphs with sustained judgement (AO2).', families: ['cie_p4_discuss_25'] },
     ],
   },
+  igcse_edexcel_germany: {
+    code: '4HI1/01 Opt 3',
+    paperTitle: 'Pearson Edexcel International GCSE Paper 1 Opt 3: Germany, 1918–45',
+    duration: '45 Mins (Option 3) / 90 Mins (Full Paper 1)',
+    marks: '30m (Option 3: 6m + 8m + 16m) · 0 SPaG',
+    sittingAlert:
+      'Pearson Edexcel International GCSE History (4HI1/01 Option 3) covers 1918–1945 strictly across KT1–KT5. Question (a) 6m Extract impression focuses solely on tone, language choice, and content selection; (b) 8m requires two distinct effects; (c) 16m essay requires three aspects plus criteria-led judgement. Zero SPaG marks apply.',
+    pairedUnitId: 'igcse_edexcel_germany',
+    pairedLabel: '2027–2029 Syllabus Aligned',
+    slots: [
+      { id: 'ed4_p1a', qNum: 'Q(a)', marksLabel: '6m · 8 mins', stem: 'What impression does the author give about…?', formula: 'Analyse tone, language choice & content selection with short quotes only (AO4/AO3).', families: ['igcse_edexcel_impression_6'] },
+      { id: 'ed4_p1b', qNum: 'Q(b)', marksLabel: '8m · 11 mins', stem: 'Explain two effects of…', formula: '2 developed paragraphs explaining 2 distinct effects with accurate detail (AO1+AO2).', families: ['igcse_edexcel_effects_8'] },
+      { id: 'ed4_p1c', qNum: 'Q(c)', marksLabel: '16m · 24 mins', stem: '‘[Claim].’ How far do you agree?', formula: 'Intro + 3 distinct aspects (2 stimulus + 1 own) + criteria-led verdict (AO1+AO2).', families: ['igcse_edexcel_essay_16'] },
+    ],
+  },
+  igcse_edexcel_cold_war: {
+    code: '4HI1/01 Opt 6',
+    paperTitle: 'Pearson Edexcel International GCSE Paper 1 Opt 6: Superpower Relations, 1943–72',
+    duration: '45 Mins (Option 6) / 90 Mins (Full Paper 1)',
+    marks: '30m (Option 6: 6m + 8m + 16m) · 0 SPaG',
+    sittingAlert:
+      'Pearson Edexcel International GCSE History (4HI1/01 Option 6) covers 1943–1972 strictly across KT1–KT5. Question (a) 6m Extract impression focuses solely on tone, language choice, and content selection; (b) 8m requires two distinct effects; (c) 16m essay requires three aspects plus criteria-led judgement. Zero SPaG marks apply.',
+    pairedUnitId: 'igcse_edexcel_cold_war',
+    pairedLabel: '2027–2029 Syllabus Aligned',
+    slots: [
+      { id: 'ed4_p1a', qNum: 'Q(a)', marksLabel: '6m · 8 mins', stem: 'What impression does the author give about…?', formula: 'Analyse tone, language choice & content selection with short quotes only (AO4/AO3).', families: ['igcse_edexcel_impression_6'] },
+      { id: 'ed4_p1b', qNum: 'Q(b)', marksLabel: '8m · 11 mins', stem: 'Explain two effects of…', formula: '2 developed paragraphs explaining 2 distinct effects with accurate detail (AO1+AO2).', families: ['igcse_edexcel_effects_8'] },
+      { id: 'ed4_p1c', qNum: 'Q(c)', marksLabel: '16m · 24 mins', stem: '‘[Claim].’ How far do you agree?', formula: 'Intro + 3 distinct aspects (2 stimulus + 1 own) + criteria-led verdict (AO1+AO2).', families: ['igcse_edexcel_essay_16'] },
+    ],
+  },
+  igcse_edexcel_ussr: {
+    code: '4HI1/01 Opt 5',
+    paperTitle: 'Pearson Edexcel International GCSE Paper 1 Opt 5: The USSR, 1924–53',
+    duration: '45 Mins (Option 5) / 90 Mins (Full Paper 1)',
+    marks: '30m (Option 5: 6m + 8m + 16m) · 0 SPaG',
+    sittingAlert:
+      'Pearson Edexcel International GCSE History (4HI1/01 Option 5) covers 1924–1953 strictly across KT1–KT5. Question (a) 6m Extract impression focuses solely on tone, language choice, and content selection; (b) 8m requires two distinct effects; (c) 16m essay requires three aspects plus criteria-led judgement. Zero SPaG marks apply.',
+    pairedUnitId: 'igcse_edexcel_ussr',
+    pairedLabel: '2027–2029 Syllabus Aligned',
+    slots: [
+      { id: 'ed4_p1a', qNum: 'Q(a)', marksLabel: '6m · 8 mins', stem: 'What impression does the author give about…?', formula: 'Analyse tone, language choice & content selection with short quotes only (AO4/AO3).', families: ['igcse_edexcel_impression_6'] },
+      { id: 'ed4_p1b', qNum: 'Q(b)', marksLabel: '8m · 11 mins', stem: 'Explain two effects of…', formula: '2 developed paragraphs explaining 2 distinct effects with accurate detail (AO1+AO2).', families: ['igcse_edexcel_effects_8'] },
+      { id: 'ed4_p1c', qNum: 'Q(c)', marksLabel: '16m · 24 mins', stem: '‘[Claim].’ How far do you agree?', formula: 'Intro + 3 distinct aspects (2 stimulus + 1 own) + criteria-led verdict (AO1+AO2).', families: ['igcse_edexcel_essay_16'] },
+    ],
+  },
+  igcse_edexcel_usa: {
+    code: '4HI1/02 Opt A4',
+    paperTitle: 'Pearson Edexcel International GCSE Paper 2A Opt A4: The USA, 1918–41',
+    duration: '45 Mins (Option A4) / 90 Mins (Full Paper 2)',
+    marks: '30m (Option A4: 6m + 8m + 16m) · 0 SPaG',
+    sittingAlert:
+      'Pearson Edexcel International GCSE History (4HI1/02 Option A4) covers 1918–1941 strictly across KT1–KT5. Question (a) 6m Describe two features (AO1); (b) 8m Cross-reference extent of support requiring BOTH agreement and difference; (c) 16m Evaluate interpretation using Extract C, Sources A & B, and own knowledge. Zero SPaG marks apply.',
+    pairedUnitId: 'igcse_edexcel_usa',
+    pairedLabel: '2027–2029 Syllabus Aligned',
+    slots: [
+      { id: 'ed4_p2aa', qNum: 'Q(a)', marksLabel: '6m · 8 mins', stem: 'Describe two features of…', formula: '2 distinct features backed by accurate factual detail (AO1).', families: ['igcse_edexcel_features_6'] },
+      { id: 'ed4_p2ab', qNum: 'Q(b)', marksLabel: '8m · 12 mins', stem: 'How far does Source B support Source A…?', formula: 'Explain BOTH agreement and difference + clear extent judgement (AO3).', families: ['igcse_edexcel_crossref_8'] },
+      { id: 'ed4_p2ac', qNum: 'Q(c)', marksLabel: '16m · 25 mins', stem: 'Evaluate the interpretation in Extract C…', formula: 'Integrate Extract C + Sources A & B + own knowledge + direct verdict (AO3/AO4).', families: ['igcse_edexcel_interp_16'] },
+    ],
+  },
+  igcse_edexcel_medicine: {
+    code: '4HI1/02 Opt B2',
+    paperTitle: 'Pearson Edexcel International GCSE Paper 2B Opt B2: Changes in medicine, c1848–c1948',
+    duration: '45 Mins (Option B2) / 90 Mins (Full Paper 2)',
+    marks: '30m (Option B2: 6m + 8m + 16m) · 0 SPaG',
+    sittingAlert:
+      'Pearson Edexcel International GCSE History (4HI1/02 Option B2) covers c1848–c1948 strictly across KT1–KT5 (zero post-1948 DNA, smoking, or modern NHS politics). Question (a) 6m Explain two similarities/differences; (b) 8m Explain two causes; (c) 16m Essay across 3 aspects with judgement. Zero SPaG marks apply.',
+    pairedUnitId: 'igcse_edexcel_medicine',
+    pairedLabel: '2027–2029 Syllabus Aligned',
+    slots: [
+      { id: 'ed4_p2ba', qNum: 'Q(a)', marksLabel: '6m · 8 mins', stem: 'Explain two ways X was similar/different to Y…', formula: '2 explicit comparisons citing specific facts from BOTH named periods (AO1/AO2).', families: ['igcse_edexcel_compare_6'] },
+      { id: 'ed4_p2bb', qNum: 'Q(b)', marksLabel: '8m · 11 mins', stem: 'Explain two causes of…', formula: '2 developed paragraphs explaining 2 distinct causes (1 cause capped at 4/8).', families: ['igcse_edexcel_causes_8'] },
+      { id: 'ed4_p2bc', qNum: 'Q(c)', marksLabel: '16m · 24 mins', stem: '‘[Claim].’ How far do you agree?', formula: 'Intro + 3 distinct aspects (2 stimulus + 1 own) + criteria-led verdict (AO1/AO2).', families: ['igcse_edexcel_essay_16'] },
+    ],
+  },
+  igcse_edexcel_ww1: {
+    code: '4HI1/02 Opt A1',
+    paperTitle: 'Pearson Edexcel International GCSE Paper 2A Opt A1: First World War, 1905–18',
+    duration: '45 Mins (Option A1) / 90 Mins (Full Paper 2)',
+    marks: '30m (Option A1: 6m + 8m + 16m) · 0 SPaG',
+    sittingAlert:
+      'Pearson Edexcel International GCSE History (4HI1/02 Option A1) covers 1905–1918 strictly across KT1–KT5 (zero 1919 Treaty of Versailles or League of Nations). Question (a) 6m Describe two features (AO1); (b) 8m Cross-reference extent of support; (c) 16m Evaluate interpretation using Extract C, Sources A & B, and own knowledge. Zero SPaG marks apply.',
+    pairedUnitId: 'igcse_edexcel_ww1',
+    pairedLabel: '2027–2029 Syllabus Aligned',
+    slots: [
+      { id: 'ed4_p2aa', qNum: 'Q(a)', marksLabel: '6m · 8 mins', stem: 'Describe two features of…', formula: '2 distinct features backed by accurate factual detail (AO1).', families: ['igcse_edexcel_features_6'] },
+      { id: 'ed4_p2ab', qNum: 'Q(b)', marksLabel: '8m · 12 mins', stem: 'How far does Source B support Source A…?', formula: 'Explain BOTH agreement and difference + clear extent judgement (AO3).', families: ['igcse_edexcel_crossref_8'] },
+      { id: 'ed4_p2ac', qNum: 'Q(c)', marksLabel: '16m · 25 mins', stem: 'Evaluate the interpretation in Extract C…', formula: 'Integrate Extract C + Sources A & B + own knowledge + direct verdict (AO3/AO4).', families: ['igcse_edexcel_interp_16'] },
+    ],
+  },
   cie_germany: {
     code: 'CIE 0470/0977 Depth B',
     paperTitle: 'Cambridge IGCSE Depth Study B: Germany, 1918–45',

@@ -17,7 +17,7 @@
     "weighting": "50% of total International GCSE | Zero SPaG marks",
     "overview": "Per option: (a) 6m Extract impression, (b) 8m Explain two effects, (c) 16m Essay 'How far do you agree?'."
   },
-  "stats": { "sectionsCount": 5, "topicsCount": 5, "pointsCount": 12 },
+  "stats": { "sectionsCount": 5, "topicsCount": 5, "pointsCount": 10 },
   "sections": [
     { "id": "kt-1", "keyTopicNumber": 1, "title": "1. The leadership struggle, 1924–29", "topics": [{ "number": 1, "title": "1.1 Stalin’s rise to power", "points": ["Rivals: Stalin, Trotsky, Kamenev, Zinoviev, and Bukharin", "Reasons for Stalin’s victory by 1929"] }] },
     { "id": "kt-2", "keyTopicNumber": 2, "title": "2. Five-Year Plans and collectivisation", "topics": [{ "number": 1, "title": "2.1 Economic transformation", "points": ["Gosplan, Five-Year Plans, Stakhanovites, and industrialisation", "Collectivisation, kulaks, Kolkhoz, and the Great Famine"] }] },

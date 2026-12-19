@@ -1,0 +1,1290 @@
+{
+  "unit_id": "igcse_edexcel_cold_war",
+  "plain_english_verified": true,
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "prose_hash": "1d2c8714ab",
+        "prose_fp": "5dc0f2c0",
+        "question_hash": "8a0c34a338",
+        "passage": [
+          {
+            "hint": "Ideological Rivals",
+            "bullet": "When Hitler’s tanks rolled into the USSR in June 1941, Winston Churchill vowed that if Hitler invaded Hell"
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "Until then, deep ideological differences had split Britain and the USA from Moscow."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Western capitalism rested on free votes, private firms, and liberty."
+          }
+        ],
+        "answer_summary": "When Hitler’s tanks rolled into the USSR in June 1941, Winston Churchill vowed that if Hitler invaded Hell, Britain would back"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "0bea0994d7",
+        "prose_fp": "8ebd0062",
+        "question_hash": "013fbec911",
+        "passage": [
+          {
+            "hint": "The Tehran Conference &",
+            "bullet": "Under heavy security in Iran in November 1943, Churchill, Roosevelt, and Stalin sat round one table"
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "Roosevelt quietly sidestepped Churchill’s warnings, making winning Stalin’s trust his main goal so the powers could work together"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Overruling Churchill’s push for a Balkan thrust, Britain and the USA pledged to open a Second Front"
+          }
+        ],
+        "answer_summary": "Under heavy security in Iran in November 1943, Churchill, Roosevelt, and Stalin sat round one table for the first time"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "e6843f60e4",
+        "prose_fp": "f4e713e4",
+        "question_hash": "eab7f69630",
+        "passage": [
+          {
+            "hint": "The Yalta Conference",
+            "bullet": "In February 1945, an exhausted Roosevelt and Churchill flew to Crimea for the Yalta Conference, knowing Red Army"
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "With Nazi collapse near, the three men drew lines to split defeated Germany and Berlin into four Allied"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Germany also faced $20 billion in reparations, half going to Moscow."
+          }
+        ],
+        "answer_summary": "In February 1945, an exhausted Roosevelt and Churchill flew to Crimea for the Yalta Conference, knowing Red Army troops already held Poland."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "5538fdd377",
+        "prose_fp": "ea800bda",
+        "question_hash": "c2e7258a5d",
+        "passage": [
+          {
+            "hint": "New Leaders & Clashes",
+            "bullet": "Five months later, delegates picked through bombed-out Berlin for July 1945 ’s Potsdam Conference."
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "The faces around the table had changed."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Roosevelt had died in April, putting blunt, anti-communist Harry S."
+          }
+        ],
+        "answer_summary": "Five months later, delegates picked through bombed-out Berlin for July 1945 ’s Potsdam Conference."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "96cff69430",
+        "prose_fp": "a07aaafd",
+        "question_hash": "1c70ddeec4",
+        "passage": [
+          {
+            "hint": "Atomic Diplomacy &",
+            "bullet": "At dawn on 16 July 1945, on the eve of Potsdam, a blinding flash lit the New Mexico"
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "Certain America no longer needed Red Army troops against Japan, Truman casually told Stalin on 24 July"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Poker-faced, Stalin already knew through spies inside the Manhattan Project."
+          }
+        ],
+        "answer_summary": "At dawn on 16 July 1945, on the eve of Potsdam, a blinding flash lit the New Mexico desert as US scientists"
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "prose_hash": "2d1b24a9ff",
+        "prose_fp": "7f5e6089",
+        "question_hash": "dadd88f856",
+        "passage": [
+          {
+            "hint": "Ideological Differences &",
+            "bullet": "In April 1945, American and Soviet soldiers clasped hands across a ruined bridge on Germany’s River Elbe."
+          },
+          {
+            "hint": "Spring 1945",
+            "bullet": "Since 1941, Britain, the United States, and the Soviet Union had fought Nazi Germany together as the Grand"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Yet their partnership was a marriage of convenience forced solely by Adolf Hitler’s aggression."
+          }
+        ],
+        "answer_summary": "In April 1945, American and Soviet soldiers clasped hands across a ruined bridge on Germany’s River Elbe."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "0a3519ce30",
+        "prose_fp": "2075fab2",
+        "question_hash": "1a2cf3b44d",
+        "passage": [
+          {
+            "hint": "The Yalta Conference &",
+            "bullet": "In February 1945, as Allied armies closed in on Berlin, the Big Three met at the Yalta Conference"
+          },
+          {
+            "hint": "Feb 1945",
+            "bullet": "Roosevelt, Winston Churchill, and Stalin needed unity to finish the war."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Stalin pledged to join the war against Japan three months after Germany surrendered."
+          }
+        ],
+        "answer_summary": "In February 1945, as Allied armies closed in on Berlin, the Big Three met at the Yalta Conference in Soviet Crimea."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "4547a3b51e",
+        "prose_fp": "963e2140",
+        "question_hash": "0bab68f943",
+        "passage": [
+          {
+            "hint": "From Yalta to Potsdam",
+            "bullet": "Five dramatic months separated Yalta from the Potsdam Conference in July 1945."
+          },
+          {
+            "hint": "Apr–Jul 1945",
+            "bullet": "Germany surrendered on 8 May 1945, removing the shared Nazi enemy that had kept the allies together."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Meanwhile, the Soviet Red Army remained stationed across Poland, Hungary, and eastern Germany, giving Stalin enormous leverage"
+          }
+        ],
+        "answer_summary": "Five dramatic months separated Yalta from the Potsdam Conference in July 1945."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "8f82fed540",
+        "prose_fp": "2de9cfdd",
+        "question_hash": "3683fdddfd",
+        "passage": [
+          {
+            "hint": "Potsdam Disputes Over Germany",
+            "bullet": "Meeting at Potsdam inside Cecilienhof Palace near Berlin, the leaders finalised four occupation zones in Germany, run"
+          },
+          {
+            "hint": "Jul 1945",
+            "bullet": "Berlin itself, lying deep inside the Soviet zone, was also split into four sectors."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Yet Truman and Stalin argued angrily over Germany’s economic future."
+          }
+        ],
+        "answer_summary": "Meeting at Potsdam inside Cecilienhof Palace near Berlin, the leaders finalised four occupation zones in Germany —run by Britain, France, the USA,."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "bf532c55dc",
+        "prose_fp": "67f50e9b",
+        "question_hash": "17b223fbeb",
+        "passage": [
+          {
+            "hint": "Hiroshima, Nagasaki & Atomic",
+            "bullet": "During the Potsdam talks, Truman casually told Stalin that America had tested a \"new weapon of unusual destructive"
+          },
+          {
+            "hint": "Aug 1945",
+            "bullet": "Stalin calmly wished him luck, though Soviet spies had already alerted Moscow."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "On 6 and 9 August 1945, American bombers dropped atomic bombs on Hiroshima and Nagasaki, killing over 200,000"
+          }
+        ],
+        "answer_summary": "During the Potsdam talks, Truman casually told Stalin that America had tested a \"new weapon of unusual destructive force\"."
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "prose_hash": "f15957960a",
+        "prose_fp": "4bdfe795",
+        "question_hash": "dae15d3f6a",
+        "passage": [
+          {
+            "hint": "Churchill’s Iron Curtain Speech",
+            "bullet": "On 5 March 1946, former British Prime Minister Winston Churchill stepped onto a college stage in Fulton, Missouri"
+          },
+          {
+            "hint": "5 Mar 1946",
+            "bullet": "Speaking to forty thousand listeners and global radio audiences, Churchill’s Iron Curtain speech sounded an urgent warning."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "He declared that an \"iron curtain\" had descended across Europe from Stettin on the Baltic to Trieste"
+          }
+        ],
+        "answer_summary": "On 5 March 1946, former British Prime Minister Winston Churchill stepped onto a college stage in Fulton, Missouri, with President Truman sitting."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "3df9d33856",
+        "prose_fp": "93a0e932",
+        "question_hash": "f87fc17446",
+        "passage": [
+          {
+            "hint": "Soviet Expansion in Eastern",
+            "bullet": "Churchill’s warning reflected rapid Soviet expansion in Eastern Europe."
+          },
+          {
+            "hint": "1945–1947",
+            "bullet": "Determined never again to let invaders cross Soviet borders, Stalin used the occupying Red Army to build"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Rather than seizing power violently overnight, local communists used what Hungarian leader Mátyás Rákosi called \"salami tactics\", slicing"
+          }
+        ],
+        "answer_summary": "Churchill’s warning reflected rapid Soviet expansion in Eastern Europe."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "441e0f8b32",
+        "prose_fp": "79cd8a27",
+        "question_hash": "5855f21027",
+        "passage": [
+          {
+            "hint": "The Czechoslovak Coup Completes",
+            "bullet": "By early 1948, only one country east of Germany still kept genuine democratic freedom: Czechoslovakia."
+          },
+          {
+            "hint": "Feb 1948",
+            "bullet": "Unlike its neighbours, Czechoslovakia had held fair 1946 elections and hoped to bridge East and West."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Yet when democratic ministers protested against communist packing of the police force in February 1948, Communist Prime Minister"
+          }
+        ],
+        "answer_summary": "By early 1948, only one country east of Germany still kept genuine democratic freedom: Czechoslovakia."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "f3dc64ba09",
+        "prose_fp": "246bbf91",
+        "question_hash": "cab7e0bed0",
+        "passage": [
+          {
+            "hint": "Mapping Europe’s Divided Spheres",
+            "bullet": "Look at the map of Europe in 1948."
+          },
+          {
+            "hint": "1945–1948",
+            "bullet": "Seven countries, East Germany, Poland, Czechoslovakia, Hungary, Romania, Bulgaria, and Albania, formed a solid Soviet buffer of satellite"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "To Stalin, this belt was defensive insurance against another German invasion; to Western leaders, it looked like ruthless"
+          }
+        ],
+        "answer_summary": "Look at the map of Europe in 1948."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "f8e43761aa",
+        "prose_fp": "08aeb2a4",
+        "question_hash": "2ebb6e617c",
+        "passage": [
+          {
+            "hint": "Tito’s Yugoslavia: Split",
+            "bullet": "That rebel was Marshal Josip Broz Tito of Tito’s Yugoslavia."
+          },
+          {
+            "hint": "Jun 1948",
+            "bullet": "During the Second World War, Tito’s Partisan guerrillas had defeated German occupiers largely themselves, winning huge popular backing"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "As a result, Tito refused to let Soviet advisers control Yugoslav trade, foreign policy, or intelligence agencies."
+          }
+        ],
+        "answer_summary": "That rebel was Marshal Josip Broz Tito of Tito’s Yugoslavia."
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "prose_hash": "d896d10d74",
+        "prose_fp": "fe3d663c",
+        "question_hash": "c6c0d03b43",
+        "passage": [
+          {
+            "hint": "Kennan’s Long Telegram &",
+            "bullet": "Before 1947, many Americans hoped to avoid permanent foreign commitments."
+          },
+          {
+            "hint": "Feb 1946–Feb 1947",
+            "bullet": "That mood changed when US diplomat George Kennan sent his famous 8,000-word \"Long Telegram\" from Moscow in February"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Kennan warned that Stalin’s regime sought endless expansion yet would back down whenever met with patient, firm Western"
+          }
+        ],
+        "answer_summary": "Before 1947, many Americans hoped to avoid permanent foreign commitments."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "7e8834a62a",
+        "prose_fp": "1ad70022",
+        "question_hash": "5f13e06aed",
+        "passage": [
+          {
+            "hint": "The Truman Doctrine &",
+            "bullet": "On 12 March 1947, President Truman addressed Congress to unveil the Truman Doctrine."
+          },
+          {
+            "hint": "12 Mar 1947",
+            "bullet": "He framed the world as a stark choice between \"free peoples\" and \"totalitarian regimes\"."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Truman declared it must be United States policy to support free nations resisting subjugation by armed minorities"
+          }
+        ],
+        "answer_summary": "On 12 March 1947, President Truman addressed Congress to unveil the Truman Doctrine."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "08ce02ccdc",
+        "prose_fp": "962d408a",
+        "question_hash": "9f8c18080a",
+        "passage": [
+          {
+            "hint": "The Marshall Plan Rebuilds",
+            "bullet": "Truman knew soldiers alone could not defeat communism when Western Europe lay hungry and broke."
+          },
+          {
+            "hint": "Jun 1947–1951",
+            "bullet": "In 1947, rationing, coal shortages, and bombed railways left millions unemployed in France and Italy, where powerful local"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "US Secretary of State George Marshall warned that \"starvation and chaos\" invited Soviet takeover."
+          }
+        ],
+        "answer_summary": "Truman knew soldiers alone could not defeat communism when Western Europe lay hungry and broke."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "106b9ea0c8",
+        "prose_fp": "49ff5d8a",
+        "question_hash": "ae9b3afd7f",
+        "passage": [
+          {
+            "hint": "Soviet Retaliation: Cominform &",
+            "bullet": "Viewing the Truman Doctrine and Marshall Aid as dangerous traps, Stalin saw a deadly risk: American inspectors would"
+          },
+          {
+            "hint": "1947–1949",
+            "bullet": "Denouncing the Marshall Plan as American \"dollar imperialism\", Stalin forced Czechoslovakia and Poland to withdraw their applications immediately."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Next came rapid Soviet retaliation."
+          }
+        ],
+        "answer_summary": "Viewing the Truman Doctrine and Marshall Aid as dangerous traps, Stalin saw a deadly risk: American inspectors would examine Soviet budgets and."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "730a92c791",
+        "prose_fp": "8d8d9e30",
+        "question_hash": "170d9de3d0",
+        "passage": [
+          {
+            "hint": "Impact on Berlin &",
+            "bullet": "Nowhere did the Cold War clash between Marshall Aid and Soviet control cut sharper than inside divided Germany."
+          },
+          {
+            "hint": "1948–1949",
+            "bullet": "Britain, France, and the USA merged their western zones economically and poured Marshall dollars into rebuilding West German"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "By spring 1948, shop windows in western Germany were beginning to refill while Soviet-occupied eastern Germany still endured"
+          }
+        ],
+        "answer_summary": "Nowhere did the Cold War clash between Marshall Aid and Soviet control cut sharper than inside divided Germany."
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "prose_hash": "93d178a44c",
+        "prose_fp": "1141dc05",
+        "question_hash": "b1aa584691",
+        "passage": [
+          {
+            "hint": "Bizonia, the Deutschmark &",
+            "bullet": "By early 1948, Allied plans to govern Germany together had completely collapsed."
+          },
+          {
+            "hint": "Jan–Jun 1948",
+            "bullet": "Britain, France, and the United States united their western zones, first as Bizonia, then Trizonia, to revive German"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "On 20 June 1948, they introduced a strong new currency, the Deutschmark, without consulting Moscow."
+          }
+        ],
+        "answer_summary": "By early 1948, Allied plans to govern Germany together had completely collapsed."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "8628b02c17",
+        "prose_fp": "dcf136f8",
+        "question_hash": "810a337d61",
+        "passage": [
+          {
+            "hint": "The Allied Berlin Airlift",
+            "bullet": "President Truman faced an agonising dilemma: breaking the blockade with armoured tanks risked sparking a Third World War"
+          },
+          {
+            "hint": "Jun 1948–May 1949",
+            "bullet": "Truman turned to a bold third option, supplying the entire city exclusively from the sky along three agreed"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "During the Allied Berlin Airlift, American and British Royal Air Force crews flew over 277,000 round-the-clock flights, delivering"
+          }
+        ],
+        "answer_summary": "President Truman faced an agonising dilemma: breaking the blockade with armoured tanks risked sparking a Third World War, yet abandoning Berlin."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "70ddff4f48",
+        "prose_fp": "f604e5c8",
+        "question_hash": "81ab55f114",
+        "passage": [
+          {
+            "hint": "Why Stalin Could Not",
+            "bullet": "Why did Stalin back down after 324 days?"
+          },
+          {
+            "hint": "1948–1949",
+            "bullet": "Written 1945 agreements guaranteed three twenty-mile air corridors during the Berlin Airlift."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Shooting down unarmed cargo aircraft carrying flour and children’s medicine would have made the USSR look like"
+          }
+        ],
+        "answer_summary": "Why did Stalin back down after 324 days?"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "048a2f1f2d",
+        "prose_fp": "ab203cf4",
+        "question_hash": "238e2cd0ac",
+        "passage": [
+          {
+            "hint": "Division of Germany",
+            "bullet": "The Berlin Blockade destroyed the last fragile dream of reuniting Germany peacefully."
+          },
+          {
+            "hint": "May–Oct 1949",
+            "bullet": "Convinced Stalin could never be trusted with control of the whole country, the Western Allies pressed ahead immediately"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "On 23 May 1949, their three zones became the Federal Republic of Germany, or West Germany, led"
+          }
+        ],
+        "answer_summary": "The Berlin Blockade destroyed the last fragile dream of reuniting Germany peacefully."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "5b307b8d34",
+        "prose_fp": "8d144a63",
+        "question_hash": "928c153d2c",
+        "passage": [
+          {
+            "hint": "Formation of NATO &",
+            "bullet": "Even while cargo planes still roared over Berlin, Western leaders forged a permanent shield against Soviet power."
+          },
+          {
+            "hint": "4 Apr 1949",
+            "bullet": "On 4 April 1949, twelve nations, including the United States, Canada, Britain, and France, signed the North Atlantic"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "The formation of NATO pledged collective military defence: an armed attack on any member would be treated"
+          }
+        ],
+        "answer_summary": "Even while cargo planes still roared over Berlin, Western leaders forged a permanent shield against Soviet power."
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "prose_hash": "8acd193e5f",
+        "prose_fp": "204b8497",
+        "question_hash": "88931c3ac1",
+        "passage": [
+          {
+            "hint": "Escalation of the Nuclear",
+            "bullet": "For four years after Hiroshima, America relied on its nuclear monopoly to deter Soviet armies in Europe."
+          },
+          {
+            "hint": "1949–1954",
+            "bullet": "That shield vanished in August 1949 when the USSR tested its first atomic bomb."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Fear gripped Washington, triggering an unstoppable nuclear Arms Race where neither superpower dared fall behind."
+          }
+        ],
+        "answer_summary": "For four years after Hiroshima, America relied on its nuclear monopoly to deter Soviet armies in Europe."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "f91842bf45",
+        "prose_fp": "454ac5d0",
+        "question_hash": "2ece7744d0",
+        "passage": [
+          {
+            "hint": "Formation of the Warsaw",
+            "bullet": "By 1955, nuclear rivalry had hardened Europe’s military alliances too."
+          },
+          {
+            "hint": "14 May 1955",
+            "bullet": "Fearing Soviet tank superiority, Western leaders invited democratic West Germany to rearm and join NATO on 6 May"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Having lost 27 million people fighting Germany, Russians viewed a rearmed West Germany inside NATO with alarm."
+          }
+        ],
+        "answer_summary": "By 1955, nuclear rivalry had hardened Europe’s military alliances too."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "995d5ff8eb",
+        "prose_fp": "9fe75f5a",
+        "question_hash": "e98180ecf5",
+        "passage": [
+          {
+            "hint": "ICBMs, Polaris & Mutually",
+            "bullet": "Until the mid-1950s, nuclear weapons depended on slow bombers taking hours to cross oceans."
+          },
+          {
+            "hint": "1957–1960s",
+            "bullet": "Everything changed in August 1957 when Soviet engineers tested the first Intercontinental Ballistic Missile, ICBMs crossing the globe"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Warning times shrank overnight inside the nuclear Arms Race."
+          }
+        ],
+        "answer_summary": "Until the mid-1950s, nuclear weapons depended on slow bombers taking hours to cross oceans."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "3a838650f9",
+        "prose_fp": "776a6384",
+        "question_hash": "fe9862b47c",
+        "passage": [
+          {
+            "hint": "The Space Race: Sputnik",
+            "bullet": "Rocket science turned the skies into the Cold War’s brightest propaganda arena: the Space Race."
+          },
+          {
+            "hint": "1957–1963",
+            "bullet": "On 4 October 1957, Soviet designer Sergei Korolev launched Sputnik, a metal sphere broadcasting radio beeps every ninety-six"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Americans panicked because the rocket lifting Sputnik could also launch nuclear ICBMs at US cities."
+          }
+        ],
+        "answer_summary": "Rocket science turned the skies into the Cold War’s brightest propaganda arena: the Space Race."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "fb77005ca4",
+        "prose_fp": "e35dd87f",
+        "question_hash": "0af83befce",
+        "passage": [
+          {
+            "hint": "Kennedy’s Challenge &",
+            "bullet": "Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster."
+          },
+          {
+            "hint": "1961–1969",
+            "bullet": "In May 1961, President John F."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Kennedy announced a bold Cold War race: landing a human on the Moon before 1970."
+          }
+        ],
+        "answer_summary": "Gagarin’s flight humiliated Washington just weeks after the Bay of Pigs disaster."
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "prose_hash": "b9f5265466",
+        "prose_fp": "5885d905",
+        "question_hash": "6acde24602",
+        "passage": [
+          {
+            "hint": "Rákosi’s Terror & Khrushchev’s",
+            "bullet": "Late-night knocks haunted Budapest homes after 1949 under harsh Stalinist boss Mátyás Rákosi, who bragged of being \""
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "His ÁVH secret police jailed over 380,000 people, executed thousands, silenced newspapers, and locked up Cardinal Mindszenty, while"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Hope stirred after Stalin died in 1953, when Nikita Khrushchev shocked Communists with his February 1956 \" Secret"
+          }
+        ],
+        "answer_summary": "Late-night knocks haunted Budapest homes after 1949 under harsh Stalinist boss Mátyás Rákosi, who bragged of being \" Stalin’s best pupil \"."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "04e29abfa5",
+        "prose_fp": "b0efe6a5",
+        "question_hash": "c71c5d1d5e",
+        "passage": [
+          {
+            "hint": "Imre Nagy’s Reforms &",
+            "bullet": "Hoping a trusted face would quiet Budapest’s gunfire, Khrushchev named reformer Imre Nagy Prime Minister on 24 October"
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "At first Moscow watched warily."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Within days, though, Nagy swept far past mild Polish changes: he dissolved the hated ÁVH, freed prisoners, ended"
+          }
+        ],
+        "answer_summary": "Hoping a trusted face would quiet Budapest’s gunfire, Khrushchev named reformer Imre Nagy Prime Minister on 24 October 1956 and pulled Soviet."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "8d02c92fbb",
+        "prose_fp": "63e43858",
+        "question_hash": "0191fc8505",
+        "passage": [
+          {
+            "hint": "Operation Whirlwind: Khrushchev’s Tank",
+            "bullet": "Khrushchev could stomach mild home reforms, yet letting Hungary leave the Warsaw Pact would split Moscow’s defensive shield"
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "Pressed hard by Kremlin hawks and Chinese leader Mao Zedong to hold the bloc together, Khrushchev chose iron"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Before dawn on 4 November 1956, Operation Whirlwind began the Soviet invasion of Hungary as over 1,000 tanks"
+          }
+        ],
+        "answer_summary": "Khrushchev could stomach mild home reforms, yet letting Hungary leave the Warsaw Pact would split Moscow’s defensive shield across Poland, East."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "82db2d1f15",
+        "prose_fp": "17697577",
+        "question_hash": "fc0fe867a2",
+        "passage": [
+          {
+            "hint": "Western Inaction, Suez &",
+            "bullet": "Huddled round wireless sets in 1956, Budapest fighters listened to Radio Free Europe, trusting Western talk of rolling"
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "Rescue never arrived from the USA or Britain."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Eisenhower dared not send troops inside a Warsaw Pact state and start nuclear war."
+          }
+        ],
+        "answer_summary": "Huddled round wireless sets in 1956, Budapest fighters listened to Radio Free Europe, trusting Western talk of rolling back communism."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "ff77ffcdff",
+        "prose_fp": "1ea81ac0",
+        "question_hash": "e6be813696",
+        "passage": [
+          {
+            "hint": "János Kádár’s Repression &",
+            "bullet": "In the smoking streets of defeated Budapest, Khrushchev installed loyal Communist János Kádár to restore Kremlin rule."
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "Kádár’s 15-point plan clamped one-party control back on Hungary inside the Warsaw Pact."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Courts jailed roughly 35,000 activists and hanged around 300 before easing harsh controls in later years."
+          }
+        ],
+        "answer_summary": "In the smoking streets of defeated Budapest, Khrushchev installed loyal Communist János Kádár to restore Kremlin rule."
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "prose_hash": "09fc2c60ad",
+        "prose_fp": "bd18bfd3",
+        "question_hash": "d8f9d85120",
+        "passage": [
+          {
+            "hint": "The East German Refugee",
+            "bullet": "Each morning through the 1950s, East Berliners bought cheap U-Bahn tickets, crossed openly into West Berlin’s bright shopfronts"
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "Unpopular leader Walter Ulbricht forced low pay, collective farms, and Stasi spying across East Germany, turning Marshall Plan"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Between 1949 and 1961, this refugee problem saw 2.7 to 3 million citizens leave East Germany, draining young"
+          }
+        ],
+        "answer_summary": "Each morning through the 1950s, East Berliners bought cheap U-Bahn tickets, crossed openly into West Berlin’s bright shopfronts, and never rode home."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "7877c87909",
+        "prose_fp": "83049cd0",
+        "question_hash": "6ca40b83c1",
+        "passage": [
+          {
+            "hint": "Geneva, Camp David &",
+            "bullet": "Neither power wanted nuclear war over Berlin, opening two years of summit meetings from 1959 to 1961."
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "Ministers made zero deal at Geneva in May 1959."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Yet warm fireside talks at Eisenhower’s September 1959 Camp David Summit got Khrushchev to drop his six-month deadline"
+          }
+        ],
+        "answer_summary": "Neither power wanted nuclear war over Berlin, opening two years of summit meetings from 1959 to 1961."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "95d0edec07",
+        "prose_fp": "260f64aa",
+        "question_hash": "af6b9123b1",
+        "passage": [
+          {
+            "hint": "Kennedy & Khrushchev",
+            "bullet": "In June 1961, newly elected 44-year-old John F."
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "Kennedy stepped into Vienna still bruised from America’s April Bay of Pigs fiasco in Cuba."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Guessing the young president would fold under pressure, Khrushchev shouted threats at the Vienna Summit, bringing back his"
+          }
+        ],
+        "answer_summary": "In June 1961, newly elected 44-year-old John F."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "97da999679",
+        "prose_fp": "a77932fc",
+        "question_hash": "c74acd339e",
+        "passage": [
+          {
+            "hint": "Construction of the Berlin",
+            "bullet": "After 40,000 fled in twelve days of August 1961, Ulbricht begged Khrushchev to act."
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "Both gambled that sealing East Berlin, sparing West Berlin itself, would stop the flight without war."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Past midnight on 13 August 1961, searchlights flickered on."
+          }
+        ],
+        "answer_summary": "After 40,000 fled in twelve days of August 1961, Ulbricht begged Khrushchev to act."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "c3ede77eaf",
+        "prose_fp": "34a3faf6",
+        "question_hash": "df5e36f3f2",
+        "passage": [
+          {
+            "hint": "Impact on Superpower Relations",
+            "bullet": "Strangely, concrete settled US–Soviet relations by ending Berlin as an instant spark for nuclear war."
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "Sealing East Berlin stopped the \"brain drain\", calmed the GDR, and let Khrushchev drop his 1958 deadline."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Relieved Allied routes stayed open, Kennedy privately muttered that a wall was \" a hell of a lot"
+          }
+        ],
+        "answer_summary": "Strangely, concrete settled US–Soviet relations by ending Berlin as an instant spark for nuclear war."
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "prose_hash": "2a68b19973",
+        "prose_fp": "9af8300e",
+        "question_hash": "25d16d80a2",
+        "passage": [
+          {
+            "hint": "The Cuban Revolution &",
+            "bullet": "Ninety miles off Florida, US banks and sugar firms treated Cuba as their backyard under corrupt ruler Fulgencio"
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "That ended in January 1959."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Bearded rebels led by Fidel Castro and Che Guevara rode into Havana during the Cuban Revolution, ousting Batista"
+          }
+        ],
+        "answer_summary": "Ninety miles off Florida, US banks and sugar firms treated Cuba as their backyard under corrupt ruler Fulgencio Batista."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "b2092285b0",
+        "prose_fp": "b84a0709",
+        "question_hash": "22bf18bd8d",
+        "passage": [
+          {
+            "hint": "The Bay of Pigs",
+            "bullet": "Before dawn on 17 April 1961, 1,400 CIA-trained Cuban exiles waded ashore onto Cuba’s Bay of Pigs under"
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "Kennedy had hoped exiles would spark a revolt without US blame."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Within 72 hours the landing collapsed: Kennedy withheld US planes, Cubans rallied behind Castro, and 20,000 troops pinned"
+          }
+        ],
+        "answer_summary": "Before dawn on 17 April 1961, 1,400 CIA-trained Cuban exiles waded ashore onto Cuba’s Bay of Pigs under a covert plot inherited."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "99cc5155a7",
+        "prose_fp": "6e70c26a",
+        "question_hash": "4635d53a4d",
+        "passage": [
+          {
+            "hint": "U-2 Discovery & Kennedy’s",
+            "bullet": "Over breakfast on 16 October 1962, aides laid U-2 spy photos from two days before on Kennedy’s desk."
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "Soviet nuclear launch pads sat at San Cristóbal, sparking the Cuban Missile Crisis."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Calling his top team, ExComm, Kennedy faced two traps."
+          }
+        ],
+        "answer_summary": "Over breakfast on 16 October 1962, aides laid U-2 spy photos from two days before on Kennedy’s desk."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "e968b3b63c",
+        "prose_fp": "c0ee57b2",
+        "question_hash": "8b798d41f8",
+        "passage": [
+          {
+            "hint": "The Thirteen Days Climax",
+            "bullet": "Relief lasted hours because Soviet crews already on Cuba worked frantically to arm their pads."
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "On 26 October, Khrushchev sent a worried note offering to pull missiles home if America vowed never"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Next morning came a stiffer letter demanding removal of US Jupiter missiles from Turkey, just as Soviet fire"
+          }
+        ],
+        "answer_summary": "Relief lasted hours because Soviet crews already on Cuba worked frantically to arm their pads."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "43d7acebc5",
+        "prose_fp": "56c62aa3",
+        "question_hash": "4c353a3f9f",
+        "passage": [
+          {
+            "hint": "The Hotline, Nuclear Treaties",
+            "bullet": "Having stared into nuclear war during the 1962 Cuban Missile Crisis, both capitals built safer crisis rails."
+          },
+          {
+            "hint": "1943–1972",
+            "bullet": "In June 1963, engineers opened a direct Moscow–Washington \" hotline \" link so leaders could speak fast."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "That August, the USA, USSR, and Britain signed the Limited Test Ban Treaty, banning nuclear blasts in air"
+          }
+        ],
+        "answer_summary": "Having stared into nuclear war during the 1962 Cuban Missile Crisis, both capitals built safer crisis rails."
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "prose_hash": "2e716b9e23",
+        "prose_fp": "4bb4cb1d",
+        "question_hash": "e3d995e90e",
+        "passage": [
+          {
+            "hint": "Economic Failure & Rise",
+            "bullet": "Before communism, Czechoslovakia had boasted Central Europe’s strongest factories and proud democratic traditions."
+          },
+          {
+            "hint": "1967–Jan 1968",
+            "bullet": "Yet twenty years of rigid Moscow-style central planning under harsh Stalinist leader Antonín Novotný had drained living standards."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Wages stagnated, shops ran short of everyday goods, and students protesting darkness in Prague dormitories were beaten"
+          }
+        ],
+        "answer_summary": "Before communism, Czechoslovakia had boasted Central Europe’s strongest factories and proud democratic traditions."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "3458f63fc3",
+        "prose_fp": "89b5d994",
+        "question_hash": "f363629e3a",
+        "passage": [
+          {
+            "hint": "‘Socialism with a Human",
+            "bullet": "Careful not to repeat Hungary’s 1956 walkout, Dubček stressed Czechoslovakia would stay inside the Warsaw Pact."
+          },
+          {
+            "hint": "Apr–Jul 1968",
+            "bullet": "Yet his April 1968 Prague Spring reforms promised ‘socialism with a human face’, ending state censorship so newspapers"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Dubček curbed secret police arrests, allowed foreign travel, and backed small private shops."
+          }
+        ],
+        "answer_summary": "Careful not to repeat Hungary’s fatal 1956 walkout, Dubček stressed repeatedly that Czechoslovakia would stay loyal to Moscow and the Warsaw Pact."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "11c2596d1b",
+        "prose_fp": "2369d842",
+        "question_hash": "16b7c284f7",
+        "passage": [
+          {
+            "hint": "The Warsaw Pact Invasion",
+            "bullet": "After warnings failed to restore censorship, Brezhnev launched the Warsaw Pact invasion."
+          },
+          {
+            "hint": "20–21 Aug 1968",
+            "bullet": "Five hundred thousand troops from the USSR, Poland, Hungary, and Bulgaria crossed Czech borders late on 20 August"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Remembering 1956, Dubček ordered the Czech army not to shoot."
+          }
+        ],
+        "answer_summary": "After tense summer warnings failed to restore censorship, Kremlin patience snapped."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "82342f71ce",
+        "prose_fp": "0147b344",
+        "question_hash": "09991fc544",
+        "passage": [
+          {
+            "hint": "The Brezhnev Doctrine &",
+            "bullet": "To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping rule"
+          },
+          {
+            "hint": "Nov 1968–1971",
+            "bullet": "Speaking in Warsaw, he warned that turning any socialist state toward capitalism threatened every communist nation."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Moscow therefore claimed the right to intervene by military force."
+          }
+        ],
+        "answer_summary": "To justify crushing an ally that had never left the Warsaw Pact, Brezhnev unveiled a sweeping rule in November 1968: the Brezhnev"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "5eb692b57a",
+        "prose_fp": "dc2bcb6c",
+        "question_hash": "8f7aba9cdc",
+        "passage": [
+          {
+            "hint": "Impact of the Invasion",
+            "bullet": "Western reaction followed the grim 1956 Hungarian pattern."
+          },
+          {
+            "hint": "1968–1972",
+            "bullet": "Bogged down in the Vietnam War, US President Lyndon Johnson refused to risk nuclear combat inside Moscow’s sphere."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "He denounced the August 1968 attack at the United Nations yet took zero action, and NATO later signalled"
+          }
+        ],
+        "answer_summary": "Western reaction followed the grim 1956 Hungarian pattern."
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "prose_hash": "89587cea91",
+        "prose_fp": "112398cf",
+        "question_hash": "07b9023d45",
+        "passage": [
+          {
+            "hint": "Hotline, Test Ban Treaty",
+            "bullet": "Shaken by the Cuban Missile Crisis, the USA and USSR opened a direct Hotline teletype link in June"
+          },
+          {
+            "hint": "1968–1971",
+            "bullet": "In August 1963, they signed the Test Ban Treaty, prohibiting atmospheric, underwater, and space nuclear explosions to cut"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Though underground testing continued and Cold War rivalry endured, these practical agreements proved sworn enemies could still step"
+          }
+        ],
+        "answer_summary": "Shaken by the Cuban Missile Crisis, the USA and USSR opened a direct Hotline teletype link in June 1963 to clarify urgent"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "f1d3822d3f",
+        "prose_fp": "3293f47b",
+        "question_hash": "003680408a",
+        "passage": [
+          {
+            "hint": "Nuclear Non-Proliferation Treaty",
+            "bullet": "Fearing dozens of nations might build atomic bombs, superpowers signed the Non-Proliferation Treaty in July 1968."
+          },
+          {
+            "hint": "1968–1972",
+            "bullet": "Nuclear powers pledged never to share weapons with non-nuclear states, while signatories promised peaceful nuclear energy only."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Even amid rising tension over Vietnam and Czechoslovakia, the treaty built vital momentum toward broader Détente talks between"
+          }
+        ],
+        "answer_summary": "Fearing dozens of nations might build atomic bombs, superpowers signed the Non-Proliferation Treaty in July 1968."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "06af58f730",
+        "prose_fp": "92954aa8",
+        "question_hash": "b42e9694b7",
+        "passage": [
+          {
+            "hint": "Reasons for Détente: Economic",
+            "bullet": "By 1969, practical pressures pushed both superpowers toward Détente, a deliberate easing of Cold War tension."
+          },
+          {
+            "hint": "1969–Feb 1972",
+            "bullet": "The United States was bleeding money and unity in Vietnam, facing rising prices and campus protests."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "President Richard Nixon and adviser Henry Kissinger hoped Soviet pressure on Hanoi would help America exit Vietnam."
+          }
+        ],
+        "answer_summary": "By 1969, practical pressures pushed both superpowers toward Détente —a deliberate easing of Cold War tension."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "0086e17393",
+        "prose_fp": "c642aef8",
+        "question_hash": "92f4f2e98e",
+        "passage": [
+          {
+            "hint": "Ostpolitik & the Logic",
+            "bullet": "Before Washington and Moscow shook hands in 1972, German tensions had to ease to unlock Détente."
+          },
+          {
+            "hint": "1969–1972",
+            "bullet": "From 1969, West German Chancellor Willy Brandt launched Ostpolitik, signing treaties with Moscow and Poland accepting post-1945 borders."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "In September 1971, the Four-Power Berlin Agreement secured Western access into West Berlin."
+          }
+        ],
+        "answer_summary": "Before Washington and Moscow shook hands in 1972, German tensions had to ease to unlock Détente."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "caae04e1e9",
+        "prose_fp": "a17df0f7",
+        "question_hash": "b068387292",
+        "passage": [
+          {
+            "hint": "SALT I &",
+            "bullet": "In May 1972, Richard Nixon became the first serving American president ever to visit Moscow."
+          },
+          {
+            "hint": "26 May 1972",
+            "bullet": "Amid grand Kremlin banquets, Nixon and Brezhnev signed the historic Strategic Arms Limitation Talks agreements."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "The Interim Agreement froze land-based ICBMs and submarine launchers for five years, while the ABM Treaty limited each"
+          }
+        ],
+        "answer_summary": "In May 1972, Richard Nixon became the first serving American president ever to visit Moscow."
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "prose_hash": "e69e0acd77",
+        "prose_fp": "ddceae0a",
+        "question_hash": "bd351eabf1",
+        "passage": [
+          {
+            "hint": "Superpower Pressures Behind Détente",
+            "bullet": "By 1970, Vietnam’s endless bills weighed heavily on Richard Nixon and Henry Kissinger in the USA."
+          },
+          {
+            "hint": "1969–1971",
+            "bullet": "Both sides also dreaded Mutually Assured Destruction."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Together, rising costs pushed the USA and USSR toward Détente, meaning steady attempts to reduce tensions"
+          }
+        ],
+        "answer_summary": "By 1970, Vietnam’s endless bills weighed heavily on Richard Nixon and Henry Kissinger in the USA."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "2aa6d318cd",
+        "prose_fp": "205a6ebd",
+        "question_hash": "d2d678bbd3",
+        "passage": [
+          {
+            "hint": "The Moscow Summit &",
+            "bullet": "Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed SALT 1, their first nuclear arms"
+          },
+          {
+            "hint": "May 1972",
+            "bullet": "Under the Anti-Ballistic Missile Treaty, each power kept just two missile shields guarding one city and one base."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "A five-year deal also froze land and submarine missile launchers."
+          }
+        ],
+        "answer_summary": "Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed SALT 1, their first nuclear arms cap."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "d64f5afaf1",
+        "prose_fp": "ec059ab4",
+        "question_hash": "7bea6433ec",
+        "passage": [
+          {
+            "hint": "Ostpolitik & European Relaxation",
+            "bullet": "Alongside superpower talks, West German Chancellor Willy Brandt launched Ostpolitik from 1969 to improve relations with communist neighbours."
+          },
+          {
+            "hint": "1969–1972",
+            "bullet": "Treaties with the USSR and Poland in 1970 accepted post-war borders, reducing fears of sudden European conflict."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "By late 1972, West and East Germany signed the Basic Treaty, recognising each other’s governments and opening limited"
+          }
+        ],
+        "answer_summary": "Alongside superpower talks, West German Chancellor Willy Brandt launched Ostpolitik from 1969 to improve relations with communist neighbours."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "6e486ef8e2",
+        "prose_fp": "0aa274ab",
+        "question_hash": "b739a36854",
+        "passage": [
+          {
+            "hint": "Nixon’s Visit to China",
+            "bullet": "Exploiting the bitter Sino-Soviet split, President Richard Nixon stunned the world with Nixon’s visit to China in February"
+          },
+          {
+            "hint": "Feb 1972",
+            "bullet": "Meeting Mao Zedong in Beijing ended twenty-two years of diplomatic freeze and opened trade via the Shanghai Communiqué."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Terrified of facing a hostile US–China partnership along its Asian border, Soviet leader Leonid Brezhnev rushed to protect"
+          }
+        ],
+        "answer_summary": "Exploiting the bitter Sino-Soviet split, President Richard Nixon stunned the world with Nixon’s visit to China in February 1972."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "3b6fbd9259",
+        "prose_fp": "1da46368",
+        "question_hash": "23391202a6",
+        "passage": [
+          {
+            "hint": "Limits & Significance",
+            "bullet": "Even after Nixon and Brezhnev signed SALT 1 in May 1972, deep limits weakened Détente."
+          },
+          {
+            "hint": "May–Dec 1972",
+            "bullet": "The five-year Interim Agreement froze strategic missile launchers, yet left total warheads and multiple-warhead MIRVs unrestricted, so nuclear"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Neither superpower surrendered ideological rivalry or proxy conflicts such as Vietnam."
+          }
+        ],
+        "answer_summary": "Even after Nixon and Brezhnev signed SALT 1 in May 1972, deep limits weakened Détente."
+      }
+    ]
+  }
+}

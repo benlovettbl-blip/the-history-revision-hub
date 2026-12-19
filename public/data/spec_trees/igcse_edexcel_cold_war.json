@@ -1,0 +1,223 @@
+{
+  "unitId": "igcse_edexcel_cold_war",
+  "optionCode": "4HI1/01 Opt 6",
+  "paperLabel": "Paper 1 Opt 6 (30m: 6m impression, 8m two effects, 16m essay) • Zero SPaG",
+  "courseTitle": "A world divided: superpower relations, 1943–72",
+  "examDateBoundary": "1943–1972 (Syllabus 2027–2029)",
+  "disclaimer": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
+  "nonExaminedContextNote": "Zero SPaG marks are awarded on Pearson Edexcel International GCSE History (4HI1) Papers 1 and 2.",
+  "rescueTop10": [
+    {
+      "year": "1943",
+      "event": "Tehran Conference",
+      "significance": "First Big Three summit; second front pledged amid growing ideological mistrust."
+    },
+    {
+      "year": "1945",
+      "event": "Yalta & Potsdam",
+      "significance": "Germany split into 4 zones; clashes over Poland, reparations & atomic bomb."
+    },
+    {
+      "year": "1946–48",
+      "event": "Iron Curtain & Satellites",
+      "significance": "Fulton speech, Cominform (1947) & Comecon (1949) sealed Moscow’s bloc."
+    },
+    {
+      "year": "1947",
+      "event": "Truman Doctrine & Marshall Plan",
+      "significance": "US containment + $13bn economic aid vs Stalin’s “dollar imperialism”."
+    },
+    {
+      "year": "1948–49",
+      "event": "Berlin Blockade & NATO",
+      "significance": "Airlift broke Stalin’s siege; FRG/GDR created; NATO formed April 1949."
+    },
+    {
+      "year": "1955–56",
+      "event": "Warsaw Pact & Hungary",
+      "significance": "Khrushchev preached peaceful coexistence yet crushed Nagy’s revolt."
+    },
+    {
+      "year": "Aug 1961",
+      "event": "Berlin Wall Built",
+      "significance": "Sealed East Germany’s brain drain; concrete symbol of division."
+    },
+    {
+      "year": "Oct 1962",
+      "event": "Cuban Missile Crisis",
+      "significance": "13 days at nuclear brink; quarantine + secret Turkey deal saved peace."
+    },
+    {
+      "year": "Aug 1968",
+      "event": "Prague Spring & Brezhnev Doctrine",
+      "significance": "Warsaw Pact crushed Dubček’s reforms; Husák enforced normalisation."
+    },
+    {
+      "year": "1963–72",
+      "event": "Thaw, China & SALT 1",
+      "significance": "Hotline, Test Ban, NPT, Nixon in Beijing & May 1972 Moscow SALT 1."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt-1",
+      "number": 1,
+      "title": "1. Reasons for the Cold War",
+      "dateFence": "1943–1945",
+      "outsideFenceWarning": "Keep answers strictly inside 1943–1945. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f1_1",
+          "code": "1.1",
+          "title": "Ideology and wartime conferences",
+          "dateFence": "1943–1945",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "f1_1_a1",
+              "title": "Ideological differences between capitalism and communism",
+              "detail": "Ideological differences between capitalism and communism"
+            },
+            {
+              "id": "f1_1_a2",
+              "title": "Tehran, Yalta, and Potsdam conferences and rival aims of",
+              "detail": "Tehran, Yalta, and Potsdam conferences and rival aims of Truman and Stalin"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-2",
+      "number": 2,
+      "title": "2. Early developments in the Cold War, 1945–49",
+      "dateFence": "1945–1949",
+      "outsideFenceWarning": "Keep answers strictly inside 1945–1949. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f2_1",
+          "code": "2.1",
+          "title": "Eastern Europe, containment, and Berlin",
+          "dateFence": "1945–1949",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "f2_1_a1",
+              "title": "Soviet satellite states, Iron Curtain speech, Cominform,",
+              "detail": "Soviet satellite states, Iron Curtain speech, Cominform, and Comecon"
+            },
+            {
+              "id": "f2_1_a2",
+              "title": "Truman Doctrine, Marshall Plan, Berlin Blockade, Airlift",
+              "detail": "Truman Doctrine, Marshall Plan, Berlin Blockade, Airlift, and NATO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-3",
+      "number": 3,
+      "title": "3. The Cold War in the 1950s",
+      "dateFence": "1949–1956",
+      "outsideFenceWarning": "Keep answers strictly inside 1949–1956. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f3_1",
+          "code": "3.1",
+          "title": "Arms race, Warsaw Pact, and Hungary",
+          "dateFence": "1949–1956",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "f3_1_a1",
+              "title": "Nuclear arms race, Khrushchev, and peaceful coexistence",
+              "detail": "Nuclear arms race, Khrushchev, and peaceful coexistence"
+            },
+            {
+              "id": "f3_1_a2",
+              "title": "Warsaw Pact and Hungarian Uprising (1956)",
+              "detail": "Warsaw Pact and Hungarian Uprising (1956)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-4",
+      "number": 4,
+      "title": "4. Three crises: Berlin, Cuba, and Czechoslovakia",
+      "dateFence": "1958–1968",
+      "outsideFenceWarning": "Keep answers strictly inside 1958–1968. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f4_1",
+          "code": "4.1",
+          "title": "Crises, 1958–68",
+          "dateFence": "1958–1968",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "f4_1_a1",
+              "title": "Berlin Ultimatum, Vienna Summit, and Berlin Wall (1961)",
+              "detail": "Berlin Ultimatum, Vienna Summit, and Berlin Wall (1961)"
+            },
+            {
+              "id": "f4_1_a2",
+              "title": "Castro, Bay of Pigs, and Cuban Missile Crisis (1962)",
+              "detail": "Castro, Bay of Pigs, and Cuban Missile Crisis (1962)"
+            },
+            {
+              "id": "f4_1_a3",
+              "title": "Prague Spring (1968), Soviet invasion, and Brezhnev Doct",
+              "detail": "Prague Spring (1968), Soviet invasion, and Brezhnev Doctrine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-5",
+      "number": 5,
+      "title": "5. The Thaw and moves towards Detente, 1963–72",
+      "dateFence": "1963–1972",
+      "outsideFenceWarning": "Keep answers strictly inside 1963–1972. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f5_1",
+          "code": "5.1",
+          "title": "Thaw and Detente",
+          "dateFence": "1963–1972",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "f5_1_a1",
+              "title": "Hotline, Test Ban Treaty, and Non-Proliferation Treaty",
+              "detail": "Hotline, Test Ban Treaty, and Non-Proliferation Treaty"
+            },
+            {
+              "id": "f5_1_a2",
+              "title": "SALT 1 (1972) and Nixon’s visit to China",
+              "detail": "SALT 1 (1972) and Nixon’s visit to China"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

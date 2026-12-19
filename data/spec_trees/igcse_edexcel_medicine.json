@@ -1,0 +1,218 @@
+{
+  "unitId": "igcse_edexcel_medicine",
+  "optionCode": "4HI1/02 Opt B2",
+  "paperLabel": "Paper 2B Opt B2 (30m: 6m compare periods, 8m two causes, 16m essay) • Zero SPaG",
+  "courseTitle": "Changes in medicine, c1848–c1948",
+  "examDateBoundary": "c1848–c1948 (Syllabus 2027–2029)",
+  "disclaimer": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
+  "nonExaminedContextNote": "Zero SPaG marks are awarded on Pearson Edexcel International GCSE History (4HI1) Papers 1 and 2.",
+  "rescueTop10": [
+    {
+      "year": "1847–54",
+      "event": "Simpson & Nightingale",
+      "significance": "Chloroform eased pain; Scutari reforms cleaned wards and trained nurses."
+    },
+    {
+      "year": "1848–54",
+      "event": "Chadwick & John Snow",
+      "significance": "Voluntary 1848 Act passed; Snow linked Broad Street pump to cholera."
+    },
+    {
+      "year": "1861",
+      "event": "Pasteur’s Germ Theory",
+      "significance": "Disproved spontaneous generation and revealed microbes caused decay/disease."
+    },
+    {
+      "year": "1865–83",
+      "event": "Lister & Robert Koch",
+      "significance": "Carbolic spray cut sepsis; Koch isolated TB and cholera bacteria."
+    },
+    {
+      "year": "1875",
+      "event": "Public Health Act",
+      "significance": "Made clean water, sewers, and housing standards compulsory for councils."
+    },
+    {
+      "year": "1909",
+      "event": "Ehrlich’s Salvarsan 606",
+      "significance": "First targeted chemical “magic bullet” killing syphilis microbes inside bodies."
+    },
+    {
+      "year": "1906–14",
+      "event": "Liberal Social Reforms",
+      "significance": "School meals, old-age pensions, and National Insurance tackled poverty."
+    },
+    {
+      "year": "1914–18",
+      "event": "WWI Surgical Leap",
+      "significance": "Mobile X-rays, Thomas splint, blood banks & Gillies’s facial grafts."
+    },
+    {
+      "year": "1928–44",
+      "event": "Penicillin Mass Production",
+      "significance": "Fleming discovered mould; Florey, Chain & US war funds scaled supply."
+    },
+    {
+      "year": "5 Jul 1948",
+      "event": "Birth of the NHS",
+      "significance": "Beveridge Report + Bevan launched universal healthcare free at point of need."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt-1",
+      "number": 1,
+      "title": "1. Progress in the mid-nineteenth century",
+      "dateFence": "1848–1860",
+      "outsideFenceWarning": "Keep answers strictly inside 1848–1860. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f1_1",
+          "code": "1.1",
+          "title": "Nightingale, Chadwick, Snow, and Simpson",
+          "dateFence": "1848–1860",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "f1_1_a1",
+              "title": "Barriers to progress, miasma, and James Simpson with chl",
+              "detail": "Barriers to progress, miasma, and James Simpson with chloroform"
+            },
+            {
+              "id": "f1_1_a2",
+              "title": "Florence Nightingale, Edwin Chadwick, 1848 Public Health",
+              "detail": "Florence Nightingale, Edwin Chadwick, 1848 Public Health Act, and John Snow"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-2",
+      "number": 2,
+      "title": "2. Discovery and development, 1860–75",
+      "dateFence": "1860–1875",
+      "outsideFenceWarning": "Keep answers strictly inside 1860–1875. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f2_1",
+          "code": "2.1",
+          "title": "Pasteur, Koch, and Lister",
+          "dateFence": "1860–1875",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "f2_1_a1",
+              "title": "Louis Pasteur’s Germ Theory and Robert Koch’s bacteriolo",
+              "detail": "Louis Pasteur’s Germ Theory and Robert Koch’s bacteriology"
+            },
+            {
+              "id": "f2_1_a2",
+              "title": "Joseph Lister and carbolic acid antiseptics",
+              "detail": "Joseph Lister and carbolic acid antiseptics"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-3",
+      "number": 3,
+      "title": "3. Accelerating change, 1875–1905",
+      "dateFence": "1875–1905",
+      "outsideFenceWarning": "Keep answers strictly inside 1875–1905. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f3_1",
+          "code": "3.1",
+          "title": "Magic bullets and public health",
+          "dateFence": "1875–1905",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "f3_1_a1",
+              "title": "Vaccines, Paul Ehrlich, and magic bullets",
+              "detail": "Vaccines, Paul Ehrlich, and magic bullets"
+            },
+            {
+              "id": "f3_1_a2",
+              "title": "1875 Public Health Act, clean water, and slum clearance",
+              "detail": "1875 Public Health Act, clean water, and slum clearance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-4",
+      "number": 4,
+      "title": "4. Government action and war, 1905–20",
+      "dateFence": "1905–1920",
+      "outsideFenceWarning": "Keep answers strictly inside 1905–1920. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f4_1",
+          "code": "4.1",
+          "title": "Liberal reforms and First World War",
+          "dateFence": "1905–1920",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "f4_1_a1",
+              "title": "Liberal social reforms (1906–14): school meals, pensions",
+              "detail": "Liberal social reforms (1906–14): school meals, pensions, and National Insurance"
+            },
+            {
+              "id": "f4_1_a2",
+              "title": "WWI surgery: X-rays, blood transfusions, Thomas splint, ",
+              "detail": "WWI surgery: X-rays, blood transfusions, Thomas splint, and plastic surgery"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-5",
+      "number": 5,
+      "title": "5. Advances in medicine, surgery, and public health, 1920–48",
+      "dateFence": "1920–1948",
+      "outsideFenceWarning": "Keep answers strictly inside 1920–1948. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f5_1",
+          "code": "5.1",
+          "title": "Penicillin, WWII, and the NHS",
+          "dateFence": "1920–1948",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "f5_1_a1",
+              "title": "Penicillin (Fleming, Florey, Chain) and WWII mass produc",
+              "detail": "Penicillin (Fleming, Florey, Chain) and WWII mass production"
+            },
+            {
+              "id": "f5_1_a2",
+              "title": "Immunisation campaigns and founding of the NHS (1948)",
+              "detail": "Immunisation campaigns and founding of the NHS (1948)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

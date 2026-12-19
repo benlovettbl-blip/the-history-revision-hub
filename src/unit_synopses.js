@@ -403,6 +403,78 @@ export const unitSynopses = {
       'US Entry, Hundred Days & Armistice (1917–18)',
     ],
   },
+  igcse_edexcel_germany: {
+    period: '1918 – 1945 (Pearson Edexcel International GCSE 4HI1/01 Option 3)',
+    synopsis:
+      'Trace Germany’s transformation from defeat, revolution, and the Weimar Republic (1918–23), through Stresemann’s recovery and Golden Twenties culture (1924–29), to Hitler’s rise (1919–33), the Nazi police state, youth, women, workers, Nuremberg Laws, Kristallnacht, wartime opposition, forced labour, and the Final Solution (1939–45).',
+    tags: [
+      'KT1: Weimar Republic & Crises (1918–23)',
+      'KT2: Stresemann Recovery & Culture (1924–29)',
+      'KT3: Rise of Hitler & Nazis (1919–Jan 1933)',
+      'KT4: Nazi Germany & Persecution (1933–39)',
+      'KT5: WWII, Opposition & Final Solution (1939–45)',
+    ],
+  },
+  igcse_edexcel_cold_war: {
+    period: '1943 – 1972 (Pearson Edexcel International GCSE 4HI1/01 Option 6)',
+    synopsis:
+      'Trace superpower rivalry from Tehran, Yalta, and Potsdam (1943–45), through Soviet satellite states, the Truman Doctrine, Marshall Plan, Berlin Airlift, and NATO (1945–49), into the nuclear arms race, Hungary 1956, Berlin Wall 1961, Cuban Missile Crisis 1962, Prague Spring 1968, and early Détente through Nixon in China and SALT 1 (1963–72).',
+    tags: [
+      'KT1: Origins & Wartime Conferences (1943–45)',
+      'KT2: Early Cold War & Berlin Airlift (1945–49)',
+      'KT3: Arms Race & Hungary 1956 (1949–58)',
+      'KT4: Berlin Wall, Cuba & Prague Spring (1958–68)',
+      'KT5: The Thaw & SALT 1 Détente (1963–72)',
+    ],
+  },
+  igcse_edexcel_ussr: {
+    period: '1924 – 1953 (Pearson Edexcel International GCSE 4HI1/01 Option 5)',
+    synopsis:
+      'Explore Stalin’s Soviet Union from Lenin’s death and the leadership struggle (1924–29), through collectivisation, the Great Famine, and Gosplan’s Five-Year Plans, into the Great Purges, Cult of Stalin, daily life for workers, youth, women, and minorities, and the Great Patriotic War through Stalingrad, post-war rebuilding, and Stalin’s death in 1953.',
+    tags: [
+      'KT1: Leadership Struggle (1924–29)',
+      'KT2: Five-Year Plans & Collectivisation',
+      'KT3: Purges, Show Trials & Cult of Stalin',
+      'KT4: Life in the Soviet Union (1924–41)',
+      'KT5: WWII & Post-War USSR (1941–53)',
+    ],
+  },
+  igcse_edexcel_usa: {
+    period: '1918 – 1941 (Pearson Edexcel International GCSE 4HI1/02 Option A4)',
+    synopsis:
+      'Investigate America’s turbulent interwar decades from the Roaring Twenties boom, flappers, and cinema through farmers, Black Americans, Prohibition, the KKK, and immigration quotas, into the 1929 Wall Street Crash, Dust Bowl, Hoovervilles, Roosevelt’s First and Second New Deals, and fierce critics including the Supreme Court, Huey Long, Father Coughlin, and Francis Townsend.',
+    tags: [
+      'KT1: The Roaring Twenties (1918–29)',
+      'KT2: Social Tensions & Prohibition',
+      'KT3: Crash & Depression (1929–33)',
+      'KT4: Roosevelt & New Deal (1933–41)',
+      'KT5: Opposition to the New Deal',
+    ],
+  },
+  igcse_edexcel_medicine: {
+    period: 'c1848 – c1948 (Pearson Edexcel International GCSE 4HI1/02 Option B2)',
+    synopsis:
+      'Trace a century of medical transformation from miasma, chloroform, Florence Nightingale, Edwin Chadwick, and John Snow’s Broad Street pump through Pasteur’s Germ Theory, Koch’s bacteriology, Lister’s carbolic acid, Paul Ehrlich’s magic bullets, the 1875 Public Health Act, Liberal social reforms, First World War surgery, penicillin mass production, immunisation campaigns, and Aneurin Bevan’s 1948 NHS.',
+    tags: [
+      'KT1: Mid-Century Progress (1848–60)',
+      'KT2: Germ Theory & Antiseptics',
+      'KT3: Magic Bullets & 1875 Act',
+      'KT4: Liberal Reforms & WWI Surgery',
+      'KT5: Penicillin & the 1948 NHS',
+    ],
+  },
+  igcse_edexcel_ww1: {
+    period: '1905 – 1918 (Pearson Edexcel International GCSE 4HI1/02 Option A1)',
+    synopsis:
+      'Investigate how rival European alliances, imperial competition, the Dreadnought naval race, Moroccan crises, Bosnian annexation, Balkan Wars, and Sarajevo plunged Europe into war in 1914. Follow the failed Schlieffen Plan, trench warfare, Verdun, the Somme, Passchendaele, Jutland, U-boats, convoys, German home-front hardship, US entry, the Hundred Days, and the Armistice of 11 November 1918.',
+    tags: [
+      'KT1: Alliances & Naval Race (1905–14)',
+      'KT2: Crises & Sarajevo',
+      'KT3: Schlieffen & Stalemate (1914)',
+      'KT4: Land Battles & War at Sea',
+      'KT5: Defeat of Germany (1917–18)',
+    ],
+  },
   cie_germany: {
     period: '1918 – 1945 (Cambridge IGCSE 0470/0977 Depth Study B)',
     synopsis:

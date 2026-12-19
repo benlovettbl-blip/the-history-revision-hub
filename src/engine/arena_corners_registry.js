@@ -73,6 +73,12 @@ import { CIE_GERMANY_CORNERS } from './arena_corners/cie_germany.js';
 import { CIE_RUSSIA_CORNERS } from './arena_corners/cie_russia.js';
 import { CIE_USA_CORNERS } from './arena_corners/cie_usa.js';
 import { CIE_WW1_CORNERS } from './arena_corners/cie_ww1.js';
+import { IGCSE_EDEXCEL_GERMANY_CORNERS } from './arena_corners/igcse_edexcel_germany.js';
+import { IGCSE_EDEXCEL_COLD_WAR_CORNERS } from './arena_corners/igcse_edexcel_cold_war.js';
+import { IGCSE_EDEXCEL_USSR_CORNERS } from './arena_corners/igcse_edexcel_ussr.js';
+import { IGCSE_EDEXCEL_USA_CORNERS } from './arena_corners/igcse_edexcel_usa.js';
+import { IGCSE_EDEXCEL_MEDICINE_CORNERS } from './arena_corners/igcse_edexcel_medicine.js';
+import { IGCSE_EDEXCEL_WW1_CORNERS } from './arena_corners/igcse_edexcel_ww1.js';
 
 export const ARENA_CORNERS_REGISTRY = {
   cme_new: CME_NEW_CORNERS,
@@ -135,6 +141,12 @@ export const ARENA_CORNERS_REGISTRY = {
   cie_russia: CIE_RUSSIA_CORNERS,
   cie_usa: CIE_USA_CORNERS,
   cie_ww1: CIE_WW1_CORNERS,
+  igcse_edexcel_germany: IGCSE_EDEXCEL_GERMANY_CORNERS,
+  igcse_edexcel_cold_war: IGCSE_EDEXCEL_COLD_WAR_CORNERS,
+  igcse_edexcel_ussr: IGCSE_EDEXCEL_USSR_CORNERS,
+  igcse_edexcel_usa: IGCSE_EDEXCEL_USA_CORNERS,
+  igcse_edexcel_medicine: IGCSE_EDEXCEL_MEDICINE_CORNERS,
+  igcse_edexcel_ww1: IGCSE_EDEXCEL_WW1_CORNERS,
 };
 
 /**

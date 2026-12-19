@@ -1660,6 +1660,108 @@ export const ICONIC_LESSON_VISUALS = {
     lesson_12: { cardImage: "/images/aqa_conflict_ww1/l12_banner_kiel_mutiny_1918.jpg", cardPosition: "center 25%" },
   },
   // =========================================================================
+  // igcse_edexcel_germany (Pearson Edexcel 4HI1/01 Opt 3: Germany, 1918–45)
+  // =========================================================================
+  igcse_edexcel_germany: {
+    lesson_1: { cardImage: "/images/aqa_germany/l02_banner_berlin_revolution_1918.jpg" },
+    lesson_2: { cardImage: "/images/aqa_germany/l03_banner_ruhr_occupation_dortmund_1923.jpg" },
+    lesson_3: { cardImage: "/images/aqa_germany/l04_banner_locarno_treaties_1925.jpg" },
+    lesson_4: { cardImage: "/images/aqa_germany/l03_b5_munich_putsch_marienplatz_1923.jpg" },
+    lesson_5: { cardImage: "/images/aqa_germany/l05_banner_berlin_bank_run_1931.jpg" },
+    lesson_6: { cardImage: "/images/aqa_germany/l08_banner_reichstag_fire_chamber_1933.jpg" },
+    lesson_7: { cardImage: "/images/aqa_germany/l12_b1_himmler_heydrich_1938.jpg" },
+    lesson_8: { cardImage: "/images/aqa_germany/l11_banner_aachen_synagogue_1938.jpg", cardPosition: "center 30%" },
+    lesson_9: { cardImage: "/images/aqa_germany/l10_banner_hitler_youth_nuremberg_1935.jpg" },
+    lesson_10: { cardImage: "/images/aqa_germany/l09_banner_kdf_ship_passengers_1934.jpg" },
+    lesson_11: { cardImage: "/images/aqa_germany/l12_banner_august_landmesser_1936.jpg" },
+    lesson_12: { cardImage: "/images/aqa_germany/l09_b5_allied_bombing_dresden_1945.jpg", cardPosition: "center 40%" },
+  },
+  // =========================================================================
+  // igcse_edexcel_cold_war (Pearson Edexcel 4HI1/01 Opt 6: Cold War, 1943–72)
+  // =========================================================================
+  igcse_edexcel_cold_war: {
+    lesson_1: { cardImage: "/images/upgraded/ks3-modern/cw_l1_banner_elbe_day_torgau_1945.jpg" },
+    lesson_2: { cardImage: "/images/aqa_cold_war/l01_banner_yalta_conference_1945.jpg" },
+    lesson_3: { cardImage: "/images/aqa_cold_war/l02_banner_churchill_truman_fulton_1946.jpg" },
+    lesson_4: { cardImage: "/images/aqa_cold_war/l03_banner_truman_congress_1947.jpg" },
+    lesson_5: { cardImage: "/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg" },
+    lesson_6: { cardImage: "/images/aqa_cold_war/l07_banner_apollo_11_launch_1969.jpg" },
+    lesson_7: { cardImage: "/images/upgraded/gcse-cw-cme/cw_l4_budapest_kossuth_square_1956.jpg" },
+    lesson_8: { cardImage: "/images/upgraded/gcse-cw-cme/cw_l5_kennedy_khrushchev_vienna_1961.jpg" },
+    lesson_9: { cardImage: "/images/upgraded/gcse-cw-cme/cw_l6_excomm_cabinet_room_oct_1962.jpg" },
+    lesson_10: { cardImage: "/images/aqa_cold_war/l11_banner_prague_invasion_1968.jpg" },
+    lesson_11: { cardImage: "/images/aqa_cold_war/l10_b5_test_ban_treaty_1963.jpg" },
+    lesson_12: { cardImage: "/images/aqa_cold_war/l12_banner_nixon_brezhnev_salt1_1972.jpg" },
+  },
+  // =========================================================================
+  // igcse_edexcel_ussr (Pearson Edexcel 4HI1/01 Opt 5: USSR, 1924–53)
+  // =========================================================================
+  igcse_edexcel_ussr: {
+    lesson_1: { cardImage: "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg" },
+    lesson_2: { cardImage: "/images/russia_soviet_union/ki_stalin.jpg" },
+    lesson_3: { cardImage: "/images/russia_soviet_union/cover_kt4_economy_society.jpg" },
+    lesson_4: { cardImage: "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg" },
+    lesson_5: { cardImage: "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg" },
+    lesson_6: { cardImage: "/images/interwar_ww2/l01_b3_cult_of_stalin_parade.jpg" },
+    lesson_7: { cardImage: "/images/cold_war/soviet_consumer_goods_shortage_shoes.jpg" },
+    lesson_8: { cardImage: "/images/russia_soviet_union/ki_anna_akhmatova.png" },
+    lesson_9: { cardImage: "/images/russia_soviet_union/ki_kollontai.jpg" },
+    lesson_10: { cardImage: "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg" },
+    lesson_11: { cardImage: "/images/interwar_ww2/l04_banner_stalingrad_ruins_1942.jpg" },
+    lesson_12: { cardImage: "/images/cold_war/stalin_bolshoi_speech_1946.jpg" },
+  },
+  // =========================================================================
+  // igcse_edexcel_usa (Pearson Edexcel 4HI1/02 Opt A4: The USA, 1918–41)
+  // =========================================================================
+  igcse_edexcel_usa: {
+    lesson_1: { cardImage: "/images/aqa_america_opportunity/l01_b3_wall_street_1920s.jpg" },
+    lesson_2: { cardImage: "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg" },
+    lesson_3: { cardImage: "/images/aqa_america_opportunity/l02_b1_jazz_singer_cinema_1927.jpg" },
+    lesson_4: { cardImage: "/images/aqa_america_opportunity/l01_src_d_textile_mill_workers.jpg" },
+    lesson_5: { cardImage: "/images/aqa_america_opportunity/l03_banner_pouring_liquor_prohibition.jpg" },
+    lesson_6: { cardImage: "/images/aqa_america_opportunity/l04_banner_ellis_island_immigrants.jpg" },
+    lesson_7: { cardImage: "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg" },
+    lesson_8: { cardImage: "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg" },
+    lesson_9: { cardImage: "/images/aqa_america_opportunity/l05_ex_fdr_campaign_1932.jpg" },
+    lesson_10: { cardImage: "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg" },
+    lesson_11: { cardImage: "/images/aqa_america_opportunity/l06_src_c_wpa_poster.jpg" },
+    lesson_12: { cardImage: "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg" },
+  },
+  // =========================================================================
+  // igcse_edexcel_medicine (Pearson Edexcel 4HI1/02 Opt B2: Changes in medicine, c1848–c1948)
+  // =========================================================================
+  igcse_edexcel_medicine: {
+    lesson_1: { cardImage: "/images/edexcel_medicine/kt3/med_kt3_l4_banner_liston_ether_1846.jpg" },
+    lesson_2: { cardImage: "/images/edexcel_medicine/kt3/med_kt3_l3_banner_nightingale_scutari_arrival.jpg" },
+    lesson_3: { cardImage: "/images/edexcel_medicine/kt3/med_kt3_l5_banner_metropolis_main_drainage.jpg" },
+    lesson_4: { cardImage: "/images/edexcel_medicine/kt3/med_kt3_l1_banner_pasteur_lab.jpg" },
+    lesson_5: { cardImage: "/images/aqa_health_people/l09_banner_lister_antiseptic.jpg" },
+    lesson_6: { cardImage: "/images/aqa_health_people/l10_banner_pasteur_lab.jpg" },
+    lesson_7: { cardImage: "/images/aqa_health_people/l12_banner_thames_embankment_sewer.jpg" },
+    lesson_8: { cardImage: "/images/aqa_health_people/l15_banner_workhouse_queue.jpg" },
+    lesson_9: { cardImage: "/images/edexcel_medicine/kt5/med_kt5_l55_banner_ccs_operating_theatre_l0030464.jpg" },
+    lesson_10: { cardImage: "/images/edexcel_medicine/kt5/med_kt5_l56_banner_queens_hospital_sidcup_iwm3767.jpg" },
+    lesson_11: { cardImage: "/images/med_banner_kt4_4_penicillin_mass_prod.jpg" },
+    lesson_12: { cardImage: "/images/upgraded/gcse-med-eee/med_banner_kt4_3_st_barts_ward_nurses.jpg" },
+  },
+  // =========================================================================
+  // igcse_edexcel_ww1 (Pearson Edexcel 4HI1/02 Opt A1: First World War, 1905–18)
+  // =========================================================================
+  igcse_edexcel_ww1: {
+    lesson_1: { cardImage: "/images/aqa_conflict_ww1/l01_banner_triple_entente_1914.jpg" },
+    lesson_2: { cardImage: "/images/aqa_conflict_ww1/l02_banner_dreadnought_squadron_1910.jpg" },
+    lesson_3: { cardImage: "/images/aqa_conflict_ww1/l03_banner_algeciras_1906.jpg" },
+    lesson_4: { cardImage: "/images/aqa_conflict_ww1/l04_banner_sarajevo_arrest_1914.jpg" },
+    lesson_5: { cardImage: "/images/aqa_conflict_ww1/l05_banner_battle_marne_1914.jpg" },
+    lesson_6: { cardImage: "/images/aqa_conflict_ww1/l06_banner_aerial_trenches_loos_1917.jpg" },
+    lesson_7: { cardImage: "/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg" },
+    lesson_8: { cardImage: "/images/aqa_conflict_ww1/l08_b4_battle_of_jutland_1916.jpg" },
+    lesson_9: { cardImage: "/images/aqa_conflict_ww1/l12_b1_berlin_revolution_1918.jpg" },
+    lesson_10: { cardImage: "/images/aqa_conflict_ww1/l09_banner_us_doughboys_france_1918.jpg" },
+    lesson_11: { cardImage: "/images/aqa_conflict_ww1/l11_banner_battle_of_amiens_1918.jpg" },
+    lesson_12: { cardImage: "/images/aqa_conflict_ww1/l12_banner_kiel_mutiny_1918.jpg" },
+  },
+  // =========================================================================
   // cie_germany (Cambridge IGCSE 0470/0977 Depth Study B: Germany, 1918–45)
   // =========================================================================
   cie_germany: {

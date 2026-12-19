@@ -2533,6 +2533,111 @@ export const CURATED_COMPARE_PAIRS = {
         'Miner Stakhanov was celebrated by Soviet propaganda as a record-breaking socialist hero; poet Akhmatova endured censorship and wrote secretly about the human grief of the Great Terror.',
     },
   ],
+
+  igcse_edexcel_usa: [
+    {
+      label: 'Hoover vs Roosevelt',
+      badge: 'Depression Response · 1929–33',
+      a: 'Herbert Hoover',
+      b: 'Franklin D. Roosevelt',
+      takeaway:
+        'Hoover relied on "rugged individualism" and limited voluntary aid during the Great Depression; Roosevelt launched the Hundred Days and alphabet agencies expanding federal intervention.',
+    },
+    {
+      label: 'FDR vs Huey Long',
+      badge: 'New Deal vs Radical Left',
+      a: 'Franklin D. Roosevelt',
+      b: 'Huey Long',
+      takeaway:
+        'Roosevelt aimed to rescue capitalism through regulated relief and Social Security; Huey Long demanded sweeping wealth taxes funding $5,000 grants for every family.',
+    },
+    {
+      label: 'Ford vs Bessie Smith',
+      badge: '1920s Boom vs Uneven Society',
+      a: 'Henry Ford',
+      b: 'Bessie Smith',
+      takeaway:
+        'Ford symbolised mass-production prosperity through the Model T assembly line; Bessie Smith pioneered blues recording success while navigating enduring Jim Crow barriers.',
+    },
+    {
+      label: 'Perkins vs Coughlin',
+      badge: 'Policy Builder vs Radio Critic',
+      a: 'Frances Perkins',
+      b: 'Father Charles Coughlin',
+      takeaway:
+        'Secretary of Labour Frances Perkins shaped Social Security and minimum-wage protections; radio priest Father Coughlin turned millions of listeners against New Deal banking policies.',
+    },
+  ],
+
+  igcse_edexcel_medicine: [
+    {
+      label: 'Nightingale vs Seacole',
+      badge: 'Crimean War Nursing · 1854–56',
+      a: 'Florence Nightingale',
+      b: 'Mary Seacole',
+      takeaway:
+        'Nightingale drove official sanitary reform at Scutari and opened formal nurse training at St Thomas’s; Jamaican–Scottish nurse Seacole funded her own care independently at Balaclava.',
+    },
+    {
+      label: 'Pasteur vs Koch',
+      badge: 'Germ Theory & Bacteriology',
+      a: 'Louis Pasteur',
+      b: 'Robert Koch',
+      takeaway:
+        'French chemist Pasteur proved germs caused decay and developed vaccines (1861–85); German doctor Koch isolated specific TB and cholera bacteria using solid agar and chemical stains.',
+    },
+    {
+      label: 'Snow vs Chadwick',
+      badge: 'Waterborne Proof vs Sanitary Law',
+      a: 'John Snow',
+      b: 'Edwin Chadwick',
+      takeaway:
+        'John Snow mapped Soho’s 1854 pump proving dirty water carried cholera; Edwin Chadwick drove Britain’s first 1848 Public Health Act while still accepting miasma theory.',
+    },
+    {
+      label: 'Fleming vs Florey & Chain',
+      badge: 'Discovery vs Mass Production',
+      a: 'Alexander Fleming',
+      b: 'Howard Florey & Ernst Chain',
+      takeaway:
+        'Fleming spotted penicillin mould by chance in 1928 yet lacked resources to purify it; Florey, Chain, and WWII US funding transformed it into a mass life-saving antibiotic.',
+    },
+  ],
+
+  igcse_edexcel_ww1: [
+    {
+      label: 'Fisher vs Tirpitz',
+      badge: 'Anglo-German Naval Race',
+      a: 'Admiral Jackie Fisher',
+      b: 'Alfred von Tirpitz',
+      takeaway:
+        'Fisher launched HMS Dreadnought (1906) preserving Britain’s North Sea blockade; Tirpitz drove Germany’s Naval Laws and later unrestricted U-boat warfare.',
+    },
+    {
+      label: 'Haig vs Sassoon',
+      badge: 'High Command vs Trench Witness',
+      a: 'Field Marshal Douglas Haig',
+      b: 'Siegfried Sassoon',
+      takeaway:
+        'Haig directed attrition battles at the Somme and Passchendaele before winning the 1918 Hundred Days; decorated officer Sassoon protested relentless slaughter in bitter poetry.',
+    },
+    {
+      label: 'Wilson vs Ludendorff',
+      badge: '1917–18 Turning Points',
+      a: 'President Woodrow Wilson',
+      b: 'Erich Ludendorff',
+      takeaway:
+        'Wilson brought fresh US soldiers, loans, and morale into the Allied cause in 1917; Ludendorff gambled Germany’s last reserves on the failed March 1918 Spring Offensive.',
+    },
+    {
+      label: 'Cavell vs Luxemburg',
+      badge: 'Women’s Voices in Wartime',
+      a: 'Edith Cavell',
+      b: 'Rosa Luxemburg',
+      takeaway:
+        'Nurse Edith Cavell risked her life helping Allied troops escape occupied Belgium; socialist Rosa Luxemburg opposed imperial war relentlessly inside Germany’s starving home front.',
+    },
+  ],
 };
 
 function findCuratedProfile(entity, unitId) {

@@ -17,7 +17,7 @@
     "weighting": "25% of total International GCSE | Zero SPaG marks",
     "overview": "(a) 6m Describe two features (AO1), (b) 8m Cross-reference extent of support (AO3), (c) 16m Evaluate interpretation using sources and own knowledge (AO3 10m + AO4 6m)."
   },
-  "stats": { "sectionsCount": 5, "topicsCount": 5, "pointsCount": 11 },
+  "stats": { "sectionsCount": 5, "topicsCount": 5, "pointsCount": 6 },
   "sections": [
     { "id": "kt-1", "keyTopicNumber": 1, "title": "1. The alliance system and international rivalry, 1905–14", "topics": [{ "number": 1, "title": "1.1 Alliances and rivalry", "points": ["Triple Alliance, Triple Entente, imperial rivalry, and Anglo-German naval race"] }] },
     { "id": "kt-2", "keyTopicNumber": 2, "title": "2. The growth of tension in Europe, 1905–14", "topics": [{ "number": 1, "title": "2.1 Crises leading to war", "points": ["Moroccan crises, Bosnian crisis, Balkan Wars, and Sarajevo assassination"] }] },

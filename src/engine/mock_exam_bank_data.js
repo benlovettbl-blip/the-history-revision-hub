@@ -94,6 +94,18 @@ export function ensureCieMockBank(unitId) {
     loader = () => import('./mock_exam_bank_cie_usa.js').then((m) => m.MOCK_BANK_CIE_USA);
   } else if (uid === 'cie_ww1') {
     loader = () => import('./mock_exam_bank_cie_ww1.js').then((m) => m.MOCK_BANK_CIE_WW1);
+  } else if (uid === 'igcse_edexcel_germany') {
+    loader = () => import('./mock_exam_bank_igcse_edexcel_germany.js').then((m) => m.MOCK_BANK_IGCSE_EDEXCEL_GERMANY);
+  } else if (uid === 'igcse_edexcel_cold_war') {
+    loader = () => import('./mock_exam_bank_igcse_edexcel_cold_war.js').then((m) => m.MOCK_BANK_IGCSE_EDEXCEL_COLD_WAR);
+  } else if (uid === 'igcse_edexcel_ussr') {
+    loader = () => import('./mock_exam_bank_igcse_edexcel_ussr.js').then((m) => m.MOCK_BANK_IGCSE_EDEXCEL_USSR);
+  } else if (uid === 'igcse_edexcel_usa') {
+    loader = () => import('./mock_exam_bank_igcse_edexcel_usa.js').then((m) => m.MOCK_BANK_IGCSE_EDEXCEL_USA);
+  } else if (uid === 'igcse_edexcel_medicine') {
+    loader = () => import('./mock_exam_bank_igcse_edexcel_medicine.js').then((m) => m.MOCK_BANK_IGCSE_EDEXCEL_MEDICINE);
+  } else if (uid === 'igcse_edexcel_ww1') {
+    loader = () => import('./mock_exam_bank_igcse_edexcel_ww1.js').then((m) => m.MOCK_BANK_IGCSE_EDEXCEL_WW1);
   }
   if (!loader) return Promise.resolve(UNIT_LESSON_MOCK_QUESTIONS);
   const p = loader()

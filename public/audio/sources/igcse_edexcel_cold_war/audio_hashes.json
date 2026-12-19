@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_12_sC": {
+      "hash": "a999bf23e3bc4903",
+      "bytes": 46508,
+      "voiceKey": "female_historian",
+      "badge": "Shanghai Communiqué",
+      "updatedAt": "2026-12-19T17:05:06.828Z"
+    },
+    "lesson_12_sE": {
+      "hash": "c7fab3ddd36e83cb",
+      "bytes": 61676,
+      "voiceKey": "female_historian",
+      "badge": "Basic Treaty Between West and Ea…",
+      "updatedAt": "2026-12-19T17:05:07.138Z"
+    },
+    "lesson_5_sE": {
+      "hash": "bc30b75d9944af38",
+      "bytes": 85484,
+      "voiceKey": "female_historian",
+      "badge": "Article 5 of the North Atlantic…",
+      "updatedAt": "2026-12-19T17:05:09.090Z"
+    },
+    "lesson_6_sA": {
+      "hash": "67ff05ab7fd39b10",
+      "bytes": 62828,
+      "voiceKey": "female_historian",
+      "badge": "Nuclear Test Photograph",
+      "updatedAt": "2026-12-19T17:05:09.726Z"
+    },
+    "lesson_6_sC": {
+      "hash": "9d1c4982dd833023",
+      "bytes": 45548,
+      "voiceKey": "female_historian",
+      "badge": "US Titan II ICBM Inside Undergro…",
+      "updatedAt": "2026-12-19T17:05:10.029Z"
+    },
+    "lesson_6_sE": {
+      "hash": "c570bfd4e0edb676",
+      "bytes": 70988,
+      "voiceKey": "female_historian",
+      "badge": "Surface Entrance of the York Roy…",
+      "updatedAt": "2026-12-19T17:05:10.320Z"
+    },
+    "lesson_7_sE": {
+      "hash": "1840209a69cd8711",
+      "bytes": 65420,
+      "voiceKey": "female_historian",
+      "badge": "Sputnik 1",
+      "updatedAt": "2026-12-19T17:05:10.914Z"
+    },
+    "lesson_1_sA": {
+      "hash": "e5f549e1e5e78951",
+      "bytes": 73772,
+      "voiceKey": "female_historian",
+      "badge": "Signed Secret Yalta Agreement on…",
+      "updatedAt": "2026-12-19T17:05:12.097Z"
+    },
+    "lesson_1_sC": {
+      "hash": "4cf7603ba571d0fe",
+      "bytes": 80780,
+      "voiceKey": "female_historian",
+      "badge": "The Ruined Brandenburg Gate and…",
+      "updatedAt": "2026-12-19T17:05:12.428Z"
+    },
+    "lesson_1_sE": {
+      "hash": "b2ecc84046fab627",
+      "bytes": 59468,
+      "voiceKey": "female_historian",
+      "badge": "USAAF Aerial Photograph of the A…",
+      "updatedAt": "2026-12-19T17:05:12.707Z"
+    },
+    "lesson_2_sA": {
+      "hash": "39da03b333e7b343",
+      "bytes": 55340,
+      "voiceKey": "female_historian",
+      "badge": "Ruined Reichstag & Brandenburg G…",
+      "updatedAt": "2026-12-19T17:05:13.321Z"
+    },
+    "lesson_2_sE": {
+      "hash": "0a58d2a6aa9d7560",
+      "bytes": 50444,
+      "voiceKey": "female_historian",
+      "badge": "Atomic Cloud Rising Over Nagasak…",
+      "updatedAt": "2026-12-19T17:05:13.612Z"
+    },
+    "lesson_3_sC": {
+      "hash": "c45a57a2128392ef",
+      "bytes": 88268,
+      "voiceKey": "female_historian",
+      "badge": "US Embassy Telegram Reporting th…",
+      "updatedAt": "2026-12-19T17:05:14.550Z"
+    },
+    "lesson_3_sE": {
+      "hash": "da796366409688fa",
+      "bytes": 84428,
+      "voiceKey": "female_historian",
+      "badge": "Marshal Tito Rejects Soviet Dema…",
+      "updatedAt": "2026-12-19T17:05:14.882Z"
+    },
+    "lesson_4_sA": {
+      "hash": "adcb38d217f709cd",
+      "bytes": 48908,
+      "voiceKey": "female_historian",
+      "badge": "Clifford Berryman Cartoon on Aid…",
+      "updatedAt": "2026-12-19T17:05:15.477Z"
+    },
+    "lesson_4_sE": {
+      "hash": "e7e46d355072eab8",
+      "bytes": 98252,
+      "voiceKey": "female_historian",
+      "badge": "Andrei Zhdanov’s \"Two Camps\" Spe…",
+      "updatedAt": "2026-12-19T17:05:15.864Z"
+    },
+    "lesson_5_sA": {
+      "hash": "dd39a549d83beca3",
+      "bytes": 88364,
+      "voiceKey": "female_historian",
+      "badge": "Soviet Military Announcement Beg…",
+      "updatedAt": "2026-12-19T17:05:16.527Z"
+    },
+    "lesson_5_sC": {
+      "hash": "31be88a0e599abf1",
+      "bytes": 61004,
+      "voiceKey": "female_historian",
+      "badge": "Lieutenant Gail Halvorsen (1948)",
+      "updatedAt": "2026-12-19T17:05:16.817Z"
+    },
+    "lesson_1_sB": {
+      "hash": "3e0b18ca48578d41",
+      "bytes": 55916,
+      "voiceKey": "male_historian",
+      "badge": "The Big Three at the Yalta Confe…",
+      "updatedAt": "2026-12-19T17:05:18.738Z"
+    },
+    "lesson_1_sD": {
+      "hash": "efbe68a1cc843242",
+      "bytes": 166892,
+      "voiceKey": "male_historian",
+      "badge": "President Harry S. Truman’s Pots…",
+      "updatedAt": "2026-12-19T17:05:19.182Z"
+    },
+    "lesson_2_sB": {
+      "hash": "76789112a4ca47c7",
+      "bytes": 52844,
+      "voiceKey": "male_historian",
+      "badge": "Top Secret Yalta Far East Agreem…",
+      "updatedAt": "2026-12-19T17:05:19.462Z"
+    },
+    "lesson_2_sC": {
+      "hash": "2832f0891d45cb11",
+      "bytes": 66860,
+      "voiceKey": "male_historian",
+      "badge": "Winston Churchill’s Private Warn…",
+      "updatedAt": "2026-12-19T17:05:19.787Z"
+    },
+    "lesson_2_sD": {
+      "hash": "8a0c1a7d85501fa7",
+      "bytes": 56588,
+      "voiceKey": "male_historian",
+      "badge": "Truman",
+      "updatedAt": "2026-12-19T17:05:20.073Z"
+    },
+    "lesson_3_sA": {
+      "hash": "bee46b261c95e889",
+      "bytes": 88364,
+      "voiceKey": "male_historian",
+      "badge": "Joseph Stalin’s Interview in Pra…",
+      "updatedAt": "2026-12-19T17:05:20.449Z"
+    },
+    "lesson_3_sB": {
+      "hash": "cd63ebd4a5757467",
+      "bytes": 63308,
+      "voiceKey": "male_historian",
+      "badge": "Soviet State Poster Glorifying J…",
+      "updatedAt": "2026-12-19T17:05:20.749Z"
+    },
+    "lesson_3_sD": {
+      "hash": "8a621d25d83444ef",
+      "bytes": 94028,
+      "voiceKey": "male_historian",
+      "badge": "Inner-German Border Photograph:…",
+      "updatedAt": "2026-12-19T17:05:21.096Z"
+    },
+    "lesson_4_sB": {
+      "hash": "fe72c1b9c5bff619",
+      "bytes": 120716,
+      "voiceKey": "male_historian",
+      "badge": "Harry S. Truman’s Address to Con…",
+      "updatedAt": "2026-12-19T17:05:21.996Z"
+    },
+    "lesson_4_sC": {
+      "hash": "1494161e9e7064ab",
+      "bytes": 87116,
+      "voiceKey": "male_historian",
+      "badge": "George Marshall’s Speech at Harv…",
+      "updatedAt": "2026-12-19T17:05:22.374Z"
+    },
+    "lesson_4_sD": {
+      "hash": "68ea7531a03ea4be",
+      "bytes": 87308,
+      "voiceKey": "male_historian",
+      "badge": "Founding Communiqué of Comecon (…",
+      "updatedAt": "2026-12-19T17:05:22.720Z"
+    },
+    "lesson_5_sB": {
+      "hash": "166bcd5f13f13f3e",
+      "bytes": 85964,
+      "voiceKey": "male_historian",
+      "badge": "President Truman Signing the NAT…",
+      "updatedAt": "2026-12-19T17:05:23.034Z"
+    },
+    "lesson_5_sD": {
+      "hash": "13d3614d9bf95552",
+      "bytes": 72140,
+      "voiceKey": "male_historian",
+      "badge": "Mayor Ernst Reuter’s Speech to 3…",
+      "updatedAt": "2026-12-19T17:05:23.343Z"
+    },
+    "lesson_6_sB": {
+      "hash": "f6028c494c243eb7",
+      "bytes": 79916,
+      "voiceKey": "male_historian",
+      "badge": "Preamble & Article 4 of the Wars…",
+      "updatedAt": "2026-12-19T17:05:23.671Z"
+    },
+    "lesson_6_sD": {
+      "hash": "d199ceb5b9406576",
+      "bytes": 53708,
+      "voiceKey": "male_historian",
+      "badge": "Portrait of Cosmonaut Yuri Gagar…",
+      "updatedAt": "2026-12-19T17:05:23.942Z"
+    },
+    "lesson_7_sA": {
+      "hash": "269f2b85343d6057",
+      "bytes": 112268,
+      "voiceKey": "male_historian",
+      "badge": "Nikita Khrushchev’s \"Secret Spee…",
+      "updatedAt": "2026-12-19T17:05:24.311Z"
+    },
+    "lesson_7_sB": {
+      "hash": "6479a13791a7b4a9",
+      "bytes": 160556,
+      "voiceKey": "male_historian",
+      "badge": "Sixteen Points of the Hungarian…",
+      "updatedAt": "2026-12-19T17:05:24.841Z"
+    },
+    "lesson_7_sC": {
+      "hash": "75c955d3ad4020fa",
+      "bytes": 112556,
+      "voiceKey": "male_historian",
+      "badge": "Prime Minister Imre Nagy’s Final…",
+      "updatedAt": "2026-12-19T17:05:25.220Z"
+    },
+    "lesson_7_sD": {
+      "hash": "bd9c871aaf688f3f",
+      "bytes": 43532,
+      "voiceKey": "male_historian",
+      "badge": "Wrecked Soviet T-34-85 Tank Outs…",
+      "updatedAt": "2026-12-19T17:05:25.474Z"
+    },
+    "lesson_8_sA": {
+      "hash": "a9e7aad437a94599",
+      "bytes": 165644,
+      "voiceKey": "male_historian",
+      "badge": "Nikita Khrushchev’s Berlin Ultim…",
+      "updatedAt": "2026-12-19T17:05:25.939Z"
+    },
+    "lesson_8_sB": {
+      "hash": "a1b912c82313bad3",
+      "bytes": 121196,
+      "voiceKey": "male_historian",
+      "badge": "President John F. Kennedy’s Priv…",
+      "updatedAt": "2026-12-19T17:05:26.300Z"
+    },
+    "lesson_8_sC": {
+      "hash": "74bb6ffd4f9ddd05",
+      "bytes": 100940,
+      "voiceKey": "male_historian",
+      "badge": "West Berlin Mayor Willy Brandt’s…",
+      "updatedAt": "2026-12-19T17:05:26.629Z"
+    },
+    "lesson_8_sD": {
+      "hash": "90d08b39c2d2ea84",
+      "bytes": 65804,
+      "voiceKey": "male_historian",
+      "badge": "US and Soviet Tanks Facing Off a…",
+      "updatedAt": "2026-12-19T17:05:26.917Z"
+    },
+    "lesson_8_sE": {
+      "hash": "f93bfc6e88ec5641",
+      "bytes": 57932,
+      "voiceKey": "male_historian",
+      "badge": "President Kennedy’s Motorcade Ch…",
+      "updatedAt": "2026-12-19T17:05:27.185Z"
+    },
+    "lesson_9_sE": {
+      "hash": "71c582983da59ae5",
+      "bytes": 175628,
+      "voiceKey": "female_historian",
+      "badge": "Preamble & Article I of the Limi…",
+      "updatedAt": "2026-12-19T17:05:29.058Z"
+    },
+    "lesson_10_sC": {
+      "hash": "67c787fc3547fe5d",
+      "bytes": 51788,
+      "voiceKey": "female_historian",
+      "badge": "Unarmed Czech Protesters With Na…",
+      "updatedAt": "2026-12-19T17:05:29.631Z"
+    },
+    "lesson_10_sE": {
+      "hash": "128e50fa7726a968",
+      "bytes": 63788,
+      "voiceKey": "female_historian",
+      "badge": "Romanian Leader Nicolae Ceaușesc…",
+      "updatedAt": "2026-12-19T17:05:29.923Z"
+    },
+    "lesson_11_sA": {
+      "hash": "00d2d0a36abb0b49",
+      "bytes": 106316,
+      "voiceKey": "female_historian",
+      "badge": "Poet Natalya Gorbanevskaya’s Acc…",
+      "updatedAt": "2026-12-19T17:05:30.647Z"
+    },
+    "lesson_9_sA": {
+      "hash": "e98ccc5323cb1d80",
+      "bytes": 55628,
+      "voiceKey": "male_historian",
+      "badge": "Cuban Revolutionary Leader Fidel…",
+      "updatedAt": "2026-12-19T17:07:11.808Z"
+    },
+    "lesson_9_sB": {
+      "hash": "9f9d717395c44102",
+      "bytes": 60812,
+      "voiceKey": "male_historian",
+      "badge": "US Navy P-2H Neptune Patrol Airc…",
+      "updatedAt": "2026-12-19T17:07:12.100Z"
+    },
+    "lesson_9_sC": {
+      "hash": "6ae49440e3124a46",
+      "bytes": 70412,
+      "voiceKey": "male_historian",
+      "badge": "Declassified USAF U-2 Reconnaiss…",
+      "updatedAt": "2026-12-19T17:07:12.410Z"
+    },
+    "lesson_9_sD": {
+      "hash": "425df7a271e575da",
+      "bytes": 134540,
+      "voiceKey": "male_historian",
+      "badge": "Nikita Khrushchev’s First Urgent…",
+      "updatedAt": "2026-12-19T17:07:12.869Z"
+    },
+    "lesson_10_sA": {
+      "hash": "c0f7ad77d7bc1032",
+      "bytes": 88076,
+      "voiceKey": "male_historian",
+      "badge": "The Czechoslovak Communist Party…",
+      "updatedAt": "2026-12-19T17:07:13.229Z"
+    },
+    "lesson_10_sB": {
+      "hash": "be9ea1a029495cd3",
+      "bytes": 88172,
+      "voiceKey": "male_historian",
+      "badge": "Ludvík Vaculík’s \"Two Thousand W…",
+      "updatedAt": "2026-12-19T17:07:13.558Z"
+    },
+    "lesson_10_sD": {
+      "hash": "92bfd69673ce7112",
+      "bytes": 84716,
+      "voiceKey": "male_historian",
+      "badge": "Leonid Brezhnev Explains the \"Br…",
+      "updatedAt": "2026-12-19T17:07:13.919Z"
+    },
+    "lesson_11_sB": {
+      "hash": "9321497e2034c08e",
+      "bytes": 43436,
+      "voiceKey": "male_historian",
+      "badge": "Soviet Dissident Author Aleksand…",
+      "updatedAt": "2026-12-19T17:07:14.332Z"
+    },
+    "lesson_11_sC": {
+      "hash": "ce0a7b279a63e59b",
+      "bytes": 53804,
+      "voiceKey": "male_historian",
+      "badge": "President Nixon and Adviser Henr…",
+      "updatedAt": "2026-12-19T17:07:17.497Z"
+    },
+    "lesson_11_sD": {
+      "hash": "8bfe30d324b87109",
+      "bytes": 62924,
+      "voiceKey": "male_historian",
+      "badge": "Apollo 8 \"Earthrise\" Photograph…",
+      "updatedAt": "2026-12-19T17:07:17.827Z"
+    },
+    "lesson_11_sE": {
+      "hash": "d8ec04694f114c86",
+      "bytes": 90188,
+      "voiceKey": "male_historian",
+      "badge": "US",
+      "updatedAt": "2026-12-19T17:07:18.161Z"
+    },
+    "lesson_12_sA": {
+      "hash": "b46212233a526b83",
+      "bytes": 63692,
+      "voiceKey": "male_historian",
+      "badge": "Official White House Portrait of…",
+      "updatedAt": "2026-12-19T17:07:18.476Z"
+    },
+    "lesson_12_sB": {
+      "hash": "16ccbf2b694f6425",
+      "bytes": 208748,
+      "voiceKey": "male_historian",
+      "badge": "Extract from the Anti-Ballistic…",
+      "updatedAt": "2026-12-19T17:07:18.991Z"
+    },
+    "lesson_12_sD": {
+      "hash": "1fe266a30782a983",
+      "bytes": 49676,
+      "voiceKey": "male_historian",
+      "badge": "Basic Principles of US",
+      "updatedAt": "2026-12-19T17:07:19.272Z"
+    }
+  }
+}

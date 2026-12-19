@@ -1,0 +1,452 @@
+{
+  "unitId": "igcse_edexcel_germany",
+  "schemaVersion": 2,
+  "optionCode": "4HI1/01 Opt 3",
+  "paperType": "Pearson Edexcel 4HI1 Depth Study",
+  "paperLabel": "Paper 1 Opt 3 (30m: 6m impression, 8m two effects, 16m essay) • Zero SPaG",
+  "courseTitle": "Germany: development of dictatorship, 1918–45",
+  "examDateBoundary": "1918–1945 (Syllabus 2027–2029)",
+  "disclaimer": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
+  "contextBoundaryNote": "Option 3 covers 1918–1945 strictly across KT1–KT5. Zero SPaG marks apply on 4HI1 Papers 1 and 2.",
+  "root": {
+    "id": "igcse_edexcel_germany",
+    "tier": 0,
+    "label": "Germany, 1918–45",
+    "subLabel": "Edexcel 4HI1/01 Opt 3",
+    "dateChip": "1918–1945",
+    "gloss": "How did Germany move from fragile Weimar democracy to Nazi dictatorship, persecution, and total defeat in 1945?",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#1d4ed8",
+        "label": "KT1: 1. The establishment of the Weimar Repub",
+        "dateChip": "1918–1923",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "1. The establishment",
+        "gloss": "1. The establishment of the Weimar Republic and its early problems — 1.1 Weimar Republic, 1918–23: German Revolution, armistice, and Weimar Constitution; Treaty of Versailles, stab-in-the-back myth, and early uprisings; Ruhr crisis and hyperinflation (1923)",
+        "children": [
+          {
+            "id": "f1_t1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "Weimar Republic, 1918–23",
+            "dateChip": "1916–Oct 1918–1919–1920",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Naval blockade",
+            "q2Chain": "Explain cause -> event -> consequence across KT 1.1: Defeat in 1918, German Revolution & Weimar Constitution",
+            "gloss": "1.1 Weimar Republic, 1918–23: German Revolution, armistice, and Weimar Constitution; Treaty of Versailles, stab-in-the-back myth, and early uprisings; Ruhr crisis and hyperinflation (1923)",
+            "children": [
+              {
+                "id": "kt1_t1_p1",
+                "tier": 3,
+                "label": "German Revolution",
+                "dateChip": "1916–Oct 1918",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "German Revolution",
+                "gloss": "German Revolution, armistice, and Weimar Constitution",
+                "children": [
+                  {
+                    "id": "kt1_t1_p1_ev",
+                    "tier": 4,
+                    "label": "War Exhaustion & the Naval Blockade",
+                    "dateChip": "1916–Oct 1918",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "German People",
+                    "gloss": "Allied naval blockade and two million dead left Germany starving, bankrupt, and defeated by October 1918. (German Revolution, armistice, and Weimar Constitution)"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_t1_p2",
+                "tier": 3,
+                "label": "Treaty of Versailles",
+                "dateChip": "Jan 1919",
+                "lessonIndex": 1,
+                "stageIndex": 1,
+                "searchTerm": "Treaty of",
+                "gloss": "Treaty of Versailles, stab-in-the-back myth, and early uprisings",
+                "children": [
+                  {
+                    "id": "kt1_t1_p2_ev",
+                    "tier": 4,
+                    "label": "The Spartacist Uprising & the Freikorp",
+                    "dateChip": "Jan 1919",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Spartacists & Freikorps",
+                    "gloss": "Ebert hired anti-democratic Freikorps ex-soldiers to crush the communist Spartacist Uprising. (Treaty of Versailles, stab-in-the-back myth, and early uprisings)"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_t1_p3",
+                "tier": 3,
+                "label": "Ruhr crisis and hyperinflation (1923)",
+                "dateChip": "1920–1922",
+                "lessonIndex": 1,
+                "stageIndex": 2,
+                "searchTerm": "Ruhr crisis",
+                "gloss": "Ruhr crisis and hyperinflation (1923)",
+                "children": [
+                  {
+                    "id": "kt1_t1_p3_ev",
+                    "tier": 4,
+                    "label": "The Kapp Putsch & Political Assassinat",
+                    "dateChip": "1920–1922",
+                    "lessonIndex": 1,
+                    "stageIndex": 2,
+                    "searchTerm": "Wolfgang Kapp",
+                    "gloss": "Workers defeated the Kapp Putsch, but right-wing threats continued through assassinations and biased judges. (Ruhr crisis and hyperinflation (1923))"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "left",
+        "color": "#0f766e",
+        "label": "KT2: 2. The recovery of Germany, 1924–29",
+        "dateChip": "1924–1929",
+        "lessonIndex": 2,
+        "stageIndex": 0,
+        "searchTerm": "2. The recovery",
+        "gloss": "2. The recovery of Germany, 1924–29 — 2.1 Stresemann era, 1924–29: Dawes Plan, Young Plan, and economic recovery; Locarno Pact, League of Nations, and Weimar culture",
+        "children": [
+          {
+            "id": "f2_t1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "Stresemann era, 1924–29",
+            "dateChip": "1923–1924–1925–1929",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Rentenmark",
+            "q2Chain": "Explain cause -> event -> consequence across KT 2.1: Stresemann’s Recovery, Foreign Policy & Weimar Culture (1923–1929)",
+            "gloss": "2.1 Stresemann era, 1924–29: Dawes Plan, Young Plan, and economic recovery; Locarno Pact, League of Nations, and Weimar culture",
+            "children": [
+              {
+                "id": "kt2_t1_p1",
+                "tier": 3,
+                "label": "Dawes Plan",
+                "dateChip": "1923–1924",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Dawes Plan",
+                "gloss": "Dawes Plan, Young Plan, and economic recovery",
+                "children": [
+                  {
+                    "id": "kt2_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Stresemann, the Rentenmark & the Dawes",
+                    "dateChip": "1923–1924",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Gustav Stresemann",
+                    "gloss": "New currency ended hyperinflation; 1924 Dawes Plan brought US loans and pulled France from the Ruhr. (Dawes Plan, Young Plan, and economic recovery)"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_t1_p2",
+                "tier": 3,
+                "label": "Locarno Pact",
+                "dateChip": "1925–1929",
+                "lessonIndex": 2,
+                "stageIndex": 1,
+                "searchTerm": "Locarno Pact",
+                "gloss": "Locarno Pact, League of Nations, and Weimar culture",
+                "children": [
+                  {
+                    "id": "kt2_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Locarno, the League & Kellogg-Briand",
+                    "dateChip": "1925–1929",
+                    "lessonIndex": 2,
+                    "stageIndex": 1,
+                    "searchTerm": "Stresemann & Briand",
+                    "gloss": "Locarno, 1926 League entry, Kellogg-Briand, and Young Plan economic recovery restored Germany’s standing. (Locarno Pact, League of Nations, and Weimar culture)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "left",
+        "color": "#b45309",
+        "label": "KT3: 3. The rise of Hitler and the Nazis to J",
+        "dateChip": "1919–1933",
+        "lessonIndex": 3,
+        "stageIndex": 0,
+        "searchTerm": "3. The rise",
+        "gloss": "3. The rise of Hitler and the Nazis to January 1933 — 3.1 Rise of Hitler, 1919–33: Early Nazi Party, 25-Point Programme, and Munich Putsch; Great Depression, unemployment, propaganda, and appointment as Chancellor",
+        "children": [
+          {
+            "id": "f3_t1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "Rise of Hitler, 1919–33",
+            "dateChip": "1919–1921–1924–1928",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "DAP",
+            "q2Chain": "Explain cause -> event -> consequence across KT 3.1: Early Nazi Party, Munich Putsch & Lean Years (1919–1929)",
+            "gloss": "3.1 Rise of Hitler, 1919–33: Early Nazi Party, 25-Point Programme, and Munich Putsch; Great Depression, unemployment, propaganda, and appointment as Chancellor",
+            "children": [
+              {
+                "id": "kt3_t1_p1",
+                "tier": 3,
+                "label": "Early Nazi Party",
+                "dateChip": "1919–1921",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Early Nazi",
+                "gloss": "Early Nazi Party, 25-Point Programme, and Munich Putsch",
+                "children": [
+                  {
+                    "id": "kt3_t1_p1_ev",
+                    "tier": 4,
+                    "label": "From DAP to NSDAP & the 25-Point Progr",
+                    "dateChip": "1919–1921",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "Adolf Hitler",
+                    "gloss": "Hitler turned Drexler’s tiny Munich group into the NSDAP around nationalist and antisemitic 25 Points. (Early Nazi Party, 25-Point Programme, and Munich Putsch)"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_t1_p2",
+                "tier": 3,
+                "label": "Great Depression",
+                "dateChip": "1930–1932",
+                "lessonIndex": 4,
+                "stageIndex": 1,
+                "searchTerm": "Great Depression",
+                "gloss": "Great Depression, unemployment, propaganda, and appointment as Chancellor",
+                "children": [
+                  {
+                    "id": "kt3_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Goebbels, Nazi Propaganda & Hitler’s O",
+                    "dateChip": "1930–1932",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Hitler & Goebbels",
+                    "gloss": "Modern posters, aeroplane rallies, and emotional oratory pushed the Nazis to 230 seats in July 1932. (Great Depression, unemployment, propaganda, and appointment as Chancellor)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#b91c1c",
+        "label": "KT4: 4. Nazi Germany, 1933–39",
+        "dateChip": "1933–1939",
+        "lessonIndex": 5,
+        "stageIndex": 0,
+        "searchTerm": "4. Nazi Germany,",
+        "gloss": "4. Nazi Germany, 1933–39 — 4.1 Nazi control and society, 1933–39: Reichstag Fire, Enabling Act, Night of the Long Knives, and police state; Propaganda, churches, economy, women, youth groups, and workers; Persecution of Jews, Nuremberg Laws, and Kristallnacht",
+        "children": [
+          {
+            "id": "f4_t1",
+            "code": "4.1",
+            "tier": 2,
+            "label": "Nazi control and society, 1933–39",
+            "dateChip": "27 Feb–5 Mar 1933–Aug 1934",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Reichstag Fire",
+            "q2Chain": "Explain cause -> event -> consequence across KT 4.1: Consolidation of Dictatorship (1933–1934)",
+            "gloss": "4.1 Nazi control and society, 1933–39: Reichstag Fire, Enabling Act, Night of the Long Knives, and police state; Propaganda, churches, economy, women, youth groups, and workers; Persecution of Jews, Nuremberg Laws, and Kristallnacht",
+            "children": [
+              {
+                "id": "kt4_t1_p1",
+                "tier": 3,
+                "label": "Reichstag Fire",
+                "dateChip": "27 Feb–5 Mar 1933",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Reichstag Fire",
+                "gloss": "Reichstag Fire, Enabling Act, Night of the Long Knives, and police state",
+                "children": [
+                  {
+                    "id": "kt4_t1_p1_ev",
+                    "tier": 4,
+                    "label": "The Reichstag Fire, Emergency Decree &",
+                    "dateChip": "27 Feb–5 Mar 1933",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Hitler & Göring",
+                    "gloss": "Hitler blamed communists for the Reichstag Fire and used the emergency decree to arrest rivals before voting. (Reichstag Fire, Enabling Act, Night of the Long Knives, and police state)"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_t1_p2",
+                "tier": 3,
+                "label": "Propaganda",
+                "dateChip": "1933–1945",
+                "lessonIndex": 6,
+                "stageIndex": 1,
+                "searchTerm": "Propaganda",
+                "gloss": "Propaganda, churches, economy, women, youth groups, and workers",
+                "children": [
+                  {
+                    "id": "kt4_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Block Wardens & Ordinary Informers",
+                    "dateChip": "1933–1945",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "Block Wardens",
+                    "gloss": "With few full-time agents, the Gestapo relied on street block wardens and citizen informers to spot dissent. (Propaganda, churches, economy, women, youth groups, and workers)"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_t1_p3",
+                "tier": 3,
+                "label": "Persecution of Jews",
+                "dateChip": "9–10 Nov 1938",
+                "lessonIndex": 7,
+                "stageIndex": 2,
+                "searchTerm": "Persecution of",
+                "gloss": "Persecution of Jews, Nuremberg Laws, and Kristallnacht",
+                "children": [
+                  {
+                    "id": "kt4_t1_p3_ev",
+                    "tier": 4,
+                    "label": "Kristallnacht (Night of Broken Glass)",
+                    "dateChip": "9–10 Nov 1938",
+                    "lessonIndex": 7,
+                    "stageIndex": 2,
+                    "searchTerm": "SA & SS Mobs",
+                    "gloss": "Synagogues burned, shops were wrecked, nearly 100 murdered, and 30,000 Jewish men jailed in concentration camps. (Persecution of Jews, Nuremberg Laws, and Kristallnacht)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt5",
+        "keyTopicNumber": 5,
+        "tier": 1,
+        "side": "right",
+        "color": "#4338ca",
+        "label": "KT5: 5. Germany and the occupied territories ",
+        "dateChip": "1939–1945",
+        "lessonIndex": 10,
+        "stageIndex": 0,
+        "searchTerm": "5. Germany and",
+        "gloss": "5. Germany and the occupied territories during the Second World War — 5.1 Wartime Germany, 1939–45: Rationing, bombing, total war, and home front morale; Opposition including White Rose, Edelweiss Pirates, and July Bomb Plot; Occupied territories, forced labour, and the Final Solution",
+        "children": [
+          {
+            "id": "f5_t1",
+            "code": "5.1",
+            "tier": 2,
+            "label": "Wartime Germany, 1939–45",
+            "dateChip": "1934–1944–20 Jul 1944",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "searchTerm": "Edelweiss Pirates",
+            "q2Chain": "Explain cause -> event -> consequence across KT 5.1: Opposition, Non-Conformity & Resistance (1933–1945)",
+            "gloss": "5.1 Wartime Germany, 1939–45: Rationing, bombing, total war, and home front morale; Opposition including White Rose, Edelweiss Pirates, and July Bomb Plot; Occupied territories, forced labour, and the Final Solution",
+            "children": [
+              {
+                "id": "kt5_t1_p1",
+                "tier": 3,
+                "label": "Rationing",
+                "dateChip": "1934–1944",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "Rationing",
+                "gloss": "Rationing, bombing, total war, and home front morale",
+                "children": [
+                  {
+                    "id": "kt5_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Edelweiss Pirates & Swing Youth",
+                    "dateChip": "1934–1944",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "Youth Groups",
+                    "gloss": "Edelweiss Pirates mocked Hitler Youth patrols while Swing Youth danced to banned jazz in quiet defiance. (Rationing, bombing, total war, and home front morale)"
+                  }
+                ]
+              },
+              {
+                "id": "kt5_t1_p2",
+                "tier": 3,
+                "label": "Opposition including White Rose",
+                "dateChip": "1942–1944",
+                "lessonIndex": 11,
+                "stageIndex": 1,
+                "searchTerm": "Opposition including",
+                "gloss": "Opposition including White Rose, Edelweiss Pirates, and July Bomb Plot",
+                "children": [
+                  {
+                    "id": "kt5_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Albert Speer & Total War Mobilisation",
+                    "dateChip": "1942–1944",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "Albert Speer",
+                    "gloss": "Speer shut non-essential businesses and drove 60-hour weeks, tripling weapons output even under air raids. (Opposition including White Rose, Edelweiss Pirates, and July Bomb Plot)"
+                  }
+                ]
+              },
+              {
+                "id": "kt5_t1_p3",
+                "tier": 3,
+                "label": "Occupied territories",
+                "dateChip": "1942–1945",
+                "lessonIndex": 11,
+                "stageIndex": 2,
+                "searchTerm": "Occupied territories",
+                "gloss": "Occupied territories, forced labour, and the Final Solution",
+                "children": [
+                  {
+                    "id": "kt5_t1_p3_ev",
+                    "tier": 4,
+                    "label": "Women in War Factories & Forced Foreig",
+                    "dateChip": "1942–1945",
+                    "lessonIndex": 11,
+                    "stageIndex": 2,
+                    "searchTerm": "Workers & Captives",
+                    "gloss": "German women filled munitions lines while over seven million enslaved foreign labourers powered war farms and mines. (Occupied territories, forced labour, and the Final Solution)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

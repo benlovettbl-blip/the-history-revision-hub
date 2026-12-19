@@ -1,0 +1,386 @@
+{
+  "unitId": "igcse_edexcel_medicine",
+  "schemaVersion": 2,
+  "optionCode": "4HI1/02 Opt B2",
+  "paperType": "Pearson Edexcel 4HI1 Breadth Study in Change",
+  "paperLabel": "Paper 2B Opt B2 (30m: 6m compare periods, 8m two causes, 16m essay) • Zero SPaG",
+  "courseTitle": "Changes in medicine, c1848–c1948",
+  "examDateBoundary": "c1848–c1948 (Syllabus 2027–2029)",
+  "disclaimer": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
+  "contextBoundaryNote": "Option B2 covers c1848–c1948 strictly across KT1–KT5 (stop at 1948 NHS launch — zero 1953 DNA, smoking bans, or lung-cancer campaigns). Zero SPaG marks apply.",
+  "root": {
+    "id": "igcse_edexcel_medicine",
+    "tier": 0,
+    "label": "Changes in medicine, c1848–c1948",
+    "subLabel": "Edexcel 4HI1/02 Opt B2",
+    "dateChip": "c1848–c1948",
+    "gloss": "How did medicine, surgery, and public health transform from miasma and cholera to penicillin and the NHS by 1948?",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#1d4ed8",
+        "label": "KT1: 1. Progress in the mid-nineteenth centur",
+        "dateChip": "1848–1860",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "1. Progress in",
+        "gloss": "1. Progress in the mid-nineteenth century — 1.1 Nightingale, Chadwick, Snow, and Simpson: Barriers to progress, miasma, and James Simpson with chloroform; Florence Nightingale, Edwin Chadwick, 1848 Public Health Act, and John Snow",
+        "children": [
+          {
+            "id": "f1_t1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "Nightingale, Chadwick, Snow, and Simpson",
+            "dateChip": "1846–1848–1880s–1890s",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Anaesthetics",
+            "q2Chain": "Explain cause -> event -> consequence across KT 1.1: Barriers to Progress, Miasma & Simpson’s Chloroform (1847–1860)",
+            "gloss": "1.1 Nightingale, Chadwick, Snow, and Simpson: Barriers to progress, miasma, and James Simpson with chloroform; Florence Nightingale, Edwin Chadwick, 1848 Public Health Act, and John Snow",
+            "children": [
+              {
+                "id": "kt1_t1_p1",
+                "tier": 3,
+                "label": "Barriers to progress",
+                "dateChip": "1846–1848",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Barriers to",
+                "gloss": "Barriers to progress, miasma, and James Simpson with chloroform",
+                "children": [
+                  {
+                    "id": "kt1_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Three Surgical Barriers & Early Anaest",
+                    "dateChip": "1846–1848",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "British Doctors & Reformers",
+                    "gloss": "In 1800, surgery remained a grim race against three killers: pain, blood loss, and infection. (Barriers to progress, miasma, and James Simpson with chloroform)"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_t1_p2",
+                "tier": 3,
+                "label": "Florence Nightingale",
+                "dateChip": "1854–1856",
+                "lessonIndex": 1,
+                "stageIndex": 1,
+                "searchTerm": "Florence Nightingale",
+                "gloss": "Florence Nightingale, Edwin Chadwick, 1848 Public Health Act, and John Snow",
+                "children": [
+                  {
+                    "id": "kt1_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Florence Nightingale at Scutari: The S",
+                    "dateChip": "1854–1856",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "British Doctors & Reformers",
+                    "gloss": "Pressure to reform hospital care grew after Britain entered the Crimean War in 1854 and press reports exposed filthy army wards at Scutari. (Florence Nightingale, Edwin Chadwick, 1848 Public Health Act, and John Snow)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "left",
+        "color": "#0f766e",
+        "label": "KT2: 2. Discovery and development, 1860–75",
+        "dateChip": "1860–1875",
+        "lessonIndex": 3,
+        "stageIndex": 0,
+        "searchTerm": "2. Discovery and",
+        "gloss": "2. Discovery and development, 1860–75 — 2.1 Pasteur, Koch, and Lister: Louis Pasteur’s Germ Theory and Robert Koch’s bacteriology; Joseph Lister and carbolic acid antiseptics",
+        "children": [
+          {
+            "id": "f2_t1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "Pasteur, Koch, and Lister",
+            "dateChip": "1848–1860–1882–1883",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Spontaneous Generation",
+            "q2Chain": "Explain cause -> event -> consequence across KT 2.1: Louis Pasteur’s Germ Theory & Robert Koch’s Bacteriology (1861–1883)",
+            "gloss": "2.1 Pasteur, Koch, and Lister: Louis Pasteur’s Germ Theory and Robert Koch’s bacteriology; Joseph Lister and carbolic acid antiseptics",
+            "children": [
+              {
+                "id": "kt2_t1_p1",
+                "tier": 3,
+                "label": "Louis Pasteur’s Germ Theory and Robert Koc",
+                "dateChip": "1848–1860",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Louis Pasteur’s",
+                "gloss": "Louis Pasteur’s Germ Theory and Robert Koch’s bacteriology",
+                "children": [
+                  {
+                    "id": "kt2_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Spontaneous Generation and Miasma Orth",
+                    "dateChip": "1848–1860",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "British Doctors & Reformers",
+                    "gloss": "Into the 1800s, doctors in Britain still struggled to explain disease and illness . (Louis Pasteur’s Germ Theory and Robert Koch’s bacteriology)"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_t1_p2",
+                "tier": 3,
+                "label": "Joseph Lister and carbolic acid antiseptic",
+                "dateChip": "1847",
+                "lessonIndex": 4,
+                "stageIndex": 1,
+                "searchTerm": "Joseph Lister",
+                "gloss": "Joseph Lister and carbolic acid antiseptics",
+                "children": [
+                  {
+                    "id": "kt2_t1_p2_ev",
+                    "tier": 4,
+                    "label": "James Simpson and the Discovery of Chl",
+                    "dateChip": "1847",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "British Doctors & Reformers",
+                    "gloss": "Smooth pain relief arrived in November 1847 , when Edinburgh doctor James Young Simpson hunted a gentler gas for childbirth. (Joseph Lister and carbolic acid antiseptics)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "left",
+        "color": "#b45309",
+        "label": "KT3: 3. Accelerating change, 1875–1905",
+        "dateChip": "1875–1905",
+        "lessonIndex": 5,
+        "stageIndex": 0,
+        "searchTerm": "3. Accelerating change,",
+        "gloss": "3. Accelerating change, 1875–1905 — 3.1 Magic bullets and public health: Vaccines, Paul Ehrlich, and magic bullets; 1875 Public Health Act, clean water, and slum clearance",
+        "children": [
+          {
+            "id": "f3_t1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "Magic bullets and public health",
+            "dateChip": "1861–1875–1875–1909",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Germ Theory",
+            "q2Chain": "Explain cause -> event -> consequence across KT 3.1: Vaccines, Paul Ehrlich & Magic Bullets (1875–1909)",
+            "gloss": "3.1 Magic bullets and public health: Vaccines, Paul Ehrlich, and magic bullets; 1875 Public Health Act, clean water, and slum clearance",
+            "children": [
+              {
+                "id": "kt3_t1_p1",
+                "tier": 3,
+                "label": "Vaccines",
+                "dateChip": "1861–1875",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Vaccines",
+                "gloss": "Vaccines, Paul Ehrlich, and magic bullets",
+                "children": [
+                  {
+                    "id": "kt3_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Louis Pasteur’s Germ Theory (1861)",
+                    "dateChip": "1861–1875",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "British Doctors & Reformers",
+                    "gloss": "In 1860, most British doctors still blamed sickness on miasma (bad smells) or spontaneous generation , the mistaken belief that rotting food or. (Vaccines, Paul Ehrlich, and magic bullets)"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_t1_p2",
+                "tier": 3,
+                "label": "1875 Public Health Act",
+                "dateChip": "1859–1865",
+                "lessonIndex": 6,
+                "stageIndex": 1,
+                "searchTerm": "1875 Public",
+                "gloss": "1875 Public Health Act, clean water, and slum clearance",
+                "children": [
+                  {
+                    "id": "kt3_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Joseph Bazalgette’s London Sewer Netwo",
+                    "dateChip": "1859–1865",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "British Doctors & Reformers",
+                    "gloss": "Parliament handed the project to chief engineer Joseph Bazalgette of the Metropolitan Board of Works. (1875 Public Health Act, clean water, and slum clearance)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#b91c1c",
+        "label": "KT4: 4. Government action and war, 1905–20",
+        "dateChip": "1905–1920",
+        "lessonIndex": 7,
+        "stageIndex": 0,
+        "searchTerm": "4. Government action",
+        "gloss": "4. Government action and war, 1905–20 — 4.1 Liberal reforms and First World War: Liberal social reforms (1906–14): school meals, pensions, and National Insurance; WWI surgery: X-rays, blood transfusions, Thomas splint, and plastic surgery",
+        "children": [
+          {
+            "id": "f4_t1",
+            "code": "4.1",
+            "tier": 2,
+            "label": "Liberal reforms and First World War",
+            "dateChip": "1899–1902–1942",
+            "lessonIndex": 7,
+            "stageIndex": 0,
+            "searchTerm": "Charles Booth",
+            "q2Chain": "Explain cause -> event -> consequence across KT 4.1: Liberal Social Reforms (1906–14) & the Origins of Welfare (1900–1942)",
+            "gloss": "4.1 Liberal reforms and First World War: Liberal social reforms (1906–14): school meals, pensions, and National Insurance; WWI surgery: X-rays, blood transfusions, Thomas splint, and plastic surgery",
+            "children": [
+              {
+                "id": "kt4_t1_p1",
+                "tier": 3,
+                "label": "Liberal social reforms (1906–14)",
+                "dateChip": "1899–1902",
+                "lessonIndex": 7,
+                "stageIndex": 0,
+                "searchTerm": "Liberal social",
+                "gloss": "Liberal social reforms (1906–14): school meals, pensions, and National Insurance",
+                "children": [
+                  {
+                    "id": "kt4_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Booth, Rowntree & the Boer War Crisis",
+                    "dateChip": "1899–1902",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "British Doctors & Reformers",
+                    "gloss": "By 1900, clean sewers had ended cholera, yet rich Britons still blamed poverty on laziness or drink. (Liberal social reforms (1906–14): school meals, pensions, and National Insurance)"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_t1_p2",
+                "tier": 3,
+                "label": "WWI surgery",
+                "dateChip": "1915–1918",
+                "lessonIndex": 8,
+                "stageIndex": 1,
+                "searchTerm": "WWI surgery",
+                "gloss": "WWI surgery: X-rays, blood transfusions, Thomas splint, and plastic surgery",
+                "children": [
+                  {
+                    "id": "kt4_t1_p2_ev",
+                    "tier": 4,
+                    "label": "The Carrel-Dakin Antiseptic Irrigation",
+                    "dateChip": "1915–1918",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "British Doctors & Reformers",
+                    "gloss": "Deep, ragged wounds sitting right beside major blood vessels risked fatal bleeding if surgeons cut too widely, so doctors needed a gentle liquid. (WWI surgery: X-rays, blood transfusions, Thomas splint, and plastic surgery)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt5",
+        "keyTopicNumber": 5,
+        "tier": 1,
+        "side": "right",
+        "color": "#4338ca",
+        "label": "KT5: 5. Advances in medicine, surgery, and pu",
+        "dateChip": "1920–1948",
+        "lessonIndex": 10,
+        "stageIndex": 0,
+        "searchTerm": "5. Advances in",
+        "gloss": "5. Advances in medicine, surgery, and public health, 1920–48 — 5.1 Penicillin, WWII, and the NHS: Penicillin (Fleming, Florey, Chain) and WWII mass production; Immunisation campaigns and founding of the NHS (1948)",
+        "children": [
+          {
+            "id": "f5_t1",
+            "code": "5.1",
+            "tier": 2,
+            "label": "Penicillin, WWII, and the NHS",
+            "dateChip": "1928–1929–1944–1948",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "searchTerm": "Penicillin",
+            "q2Chain": "Explain cause -> event -> consequence across KT 5.1: Penicillin: Fleming, Florey, Chain & WWII Mass Production (1928–1945)",
+            "gloss": "5.1 Penicillin, WWII, and the NHS: Penicillin (Fleming, Florey, Chain) and WWII mass production; Immunisation campaigns and founding of the NHS (1948)",
+            "children": [
+              {
+                "id": "kt5_t1_p1",
+                "tier": 3,
+                "label": "Penicillin (Fleming",
+                "dateChip": "1928–1929",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "Penicillin (Fleming",
+                "gloss": "Penicillin (Fleming, Florey, Chain) and WWII mass production",
+                "children": [
+                  {
+                    "id": "kt5_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Alexander Fleming’s Accidental Discove",
+                    "dateChip": "1928–1929",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "British Doctors & Reformers",
+                    "gloss": "Treating wounded soldiers in the First World War showed Scottish doctor Alexander Fleming how badly harsh washes failed inside deep cuts. (Penicillin (Fleming, Florey, Chain) and WWII mass production)"
+                  }
+                ]
+              },
+              {
+                "id": "kt5_t1_p2",
+                "tier": 3,
+                "label": "Immunisation campaigns and founding of the",
+                "dateChip": "1932–1935",
+                "lessonIndex": 11,
+                "stageIndex": 1,
+                "searchTerm": "Immunisation campaigns",
+                "gloss": "Immunisation campaigns and founding of the NHS (1948)",
+                "children": [
+                  {
+                    "id": "kt5_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Gerhard Domagk & Prontosil (1932–1935)",
+                    "dateChip": "1932–1935",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "British Doctors & Reformers",
+                    "gloss": "Because Salvarsan 606 could not cure everyday blood poisoning, German doctor Gerhard Domagk tested hundreds of bright leather dyes at Bayer labs. (Immunisation campaigns and founding of the NHS (1948))"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

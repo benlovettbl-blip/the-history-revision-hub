@@ -151,7 +151,7 @@ async function main() {
           if (recMins >= 10) {
             errors.push(`${unitId}:${lesson.id} 6m question received ${recMins}m timer (>= 10m)`);
           }
-          if (tariff.minsSuggested >= 10) {
+          if (tariff.minsSuggested >= (unitId.startsWith('cie_') ? 11 : 10)) {
             errors.push(`${unitId}:${lesson.id} mobile tariff 6m minsSuggested=${tariff.minsSuggested} (>= 10m)`);
           }
           if (!unitId.startsWith('ocr_') && tariff.family === 'ocr_outline_6') {

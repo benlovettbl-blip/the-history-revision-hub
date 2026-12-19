@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_3_sC": {
+      "hash": "553fd169c8bb9566",
+      "bytes": 102188,
+      "voiceKey": "male_historian",
+      "badge": "Edwin Chadwick’s 1842 Sanitary R…",
+      "updatedAt": "2026-12-19T18:12:33.781Z"
+    },
+    "lesson_3_sD": {
+      "hash": "ff6206d15adc11f4",
+      "bytes": 83468,
+      "voiceKey": "male_historian",
+      "badge": "The Times Newspaper Attacks Edwi…",
+      "updatedAt": "2026-12-19T18:12:34.093Z"
+    },
+    "lesson_3_sE": {
+      "hash": "aac42600ff423eac",
+      "bytes": 78380,
+      "voiceKey": "male_historian",
+      "badge": "Dr John Snow’s \"Grand Experiment…",
+      "updatedAt": "2026-12-19T18:12:34.461Z"
+    },
+    "lesson_4_sA": {
+      "hash": "7a759a59e77f87a6",
+      "bytes": 102572,
+      "voiceKey": "male_historian",
+      "badge": "Early Victorian Medical Textbook…",
+      "updatedAt": "2026-12-19T18:12:35.129Z"
+    },
+    "lesson_4_sB": {
+      "hash": "513c428f9b225341",
+      "bytes": 164588,
+      "voiceKey": "male_historian",
+      "badge": "Louis Pasteur",
+      "updatedAt": "2026-12-19T18:12:35.594Z"
+    },
+    "lesson_4_sC": {
+      "hash": "84816477df64986c",
+      "bytes": 39212,
+      "voiceKey": "male_historian",
+      "badge": "Two Clashing Views in Britain —…",
+      "updatedAt": "2026-12-19T18:12:35.853Z"
+    },
+    "lesson_4_sD": {
+      "hash": "2f5a84f0e18df1ae",
+      "bytes": 105836,
+      "voiceKey": "male_historian",
+      "badge": "Robert Koch’s Solid Culture & Mi…",
+      "updatedAt": "2026-12-19T18:12:36.221Z"
+    },
+    "lesson_1_sA": {
+      "hash": "366ee1e8c766e6bc",
+      "bytes": 73388,
+      "voiceKey": "female_historian",
+      "badge": "Royal Portrait of Queen Victoria…",
+      "updatedAt": "2026-12-19T18:12:37.956Z"
+    },
+    "lesson_1_sB": {
+      "hash": "15adefdeea1f721b",
+      "bytes": 90284,
+      "voiceKey": "female_historian",
+      "badge": "Dr John Hall Opposes Chloroform…",
+      "updatedAt": "2026-12-19T18:12:38.277Z"
+    },
+    "lesson_1_sD": {
+      "hash": "2ea1b58075af0648",
+      "bytes": 82124,
+      "voiceKey": "female_historian",
+      "badge": "Portrait of Dr Elizabeth Garrett…",
+      "updatedAt": "2026-12-19T18:12:38.598Z"
+    },
+    "lesson_2_sB": {
+      "hash": "e4b7ae8522adc899",
+      "bytes": 194060,
+      "voiceKey": "female_historian",
+      "badge": "Florence Nightingale",
+      "updatedAt": "2026-12-19T18:12:39.090Z"
+    },
+    "lesson_2_sC": {
+      "hash": "c43521ceb2ecf472",
+      "bytes": 136844,
+      "voiceKey": "female_historian",
+      "badge": "Florence Nightingale's 'Coxcomb'…",
+      "updatedAt": "2026-12-19T18:12:39.495Z"
+    },
+    "lesson_2_sD": {
+      "hash": "5d7a86bbd493bd3a",
+      "bytes": 217004,
+      "voiceKey": "female_historian",
+      "badge": "Florence Nightingale (1859)",
+      "updatedAt": "2026-12-19T18:12:40.071Z"
+    },
+    "lesson_3_sB": {
+      "hash": "440bdcaf7b19ae45",
+      "bytes": 54860,
+      "voiceKey": "female_historian",
+      "badge": "1831 Contemporary Map Tracing Ch…",
+      "updatedAt": "2026-12-19T18:12:40.362Z"
+    },
+    "lesson_5_sB": {
+      "hash": "90a04ebfb396dc58",
+      "bytes": 118028,
+      "voiceKey": "female_historian",
+      "badge": "Two Clashing Views on Chloroform…",
+      "updatedAt": "2026-12-19T18:12:40.729Z"
+    },
+    "lesson_1_sC": {
+      "hash": "97a022a2f0365f42",
+      "bytes": 101516,
+      "voiceKey": "male_historian",
+      "badge": "Joseph Lister Reports His First…",
+      "updatedAt": "2026-12-19T18:12:42.052Z"
+    },
+    "lesson_1_sE": {
+      "hash": "e7c7418b8feed412",
+      "bytes": 109868,
+      "voiceKey": "male_historian",
+      "badge": "A British Surgeon Recalls Operat…",
+      "updatedAt": "2026-12-19T18:12:42.414Z"
+    },
+    "lesson_2_sA": {
+      "hash": "49a512c58ed44205",
+      "bytes": 108908,
+      "voiceKey": "male_historian",
+      "badge": "Hospital Physician’s Testimony o…",
+      "updatedAt": "2026-12-19T18:12:43.487Z"
+    },
+    "lesson_2_sE": {
+      "hash": "5393f2da530aa50c",
+      "bytes": 125036,
+      "voiceKey": "male_historian",
+      "badge": "Nightingale Fund Training School…",
+      "updatedAt": "2026-12-19T18:12:43.964Z"
+    },
+    "lesson_3_sA": {
+      "hash": "24af08750d6bbd7f",
+      "bytes": 58508,
+      "voiceKey": "male_historian",
+      "badge": "Microscopic Examination of Pollu…",
+      "updatedAt": "2026-12-19T18:12:44.510Z"
+    },
+    "lesson_12_sA": {
+      "hash": "1471d5df5b9def74",
+      "bytes": 197420,
+      "voiceKey": "male_historian",
+      "badge": "Paul Ehrlich",
+      "updatedAt": "2026-12-19T18:12:46.791Z"
+    },
+    "lesson_12_sD": {
+      "hash": "23c8a1e50840c49f",
+      "bytes": 122252,
+      "voiceKey": "male_historian",
+      "badge": "The Battle Over the NHS",
+      "updatedAt": "2026-12-19T18:12:47.163Z"
+    },
+    "lesson_12_sE": {
+      "hash": "7c285f066863fd45",
+      "bytes": 55916,
+      "voiceKey": "male_historian",
+      "badge": "Ministry of Health Diphtheria Im…",
+      "updatedAt": "2026-12-19T18:12:47.436Z"
+    },
+    "lesson_6_sB": {
+      "hash": "bc1cfe7a48cf9314",
+      "bytes": 69356,
+      "voiceKey": "male_historian",
+      "badge": "Robert Koch’s Pure Tuberculosis…",
+      "updatedAt": "2026-12-19T18:12:48.351Z"
+    },
+    "lesson_6_sC": {
+      "hash": "724e1274c279b3c7",
+      "bytes": 45068,
+      "voiceKey": "male_historian",
+      "badge": "Louis Pasteur in His Laboratory…",
+      "updatedAt": "2026-12-19T18:12:48.607Z"
+    },
+    "lesson_6_sE": {
+      "hash": "6954992c41e02c81",
+      "bytes": 81452,
+      "voiceKey": "male_historian",
+      "badge": "Paul Ehrlich Explains the Concep…",
+      "updatedAt": "2026-12-19T18:12:48.928Z"
+    },
+    "lesson_7_sA": {
+      "hash": "d043f9f2a8bc2f62",
+      "bytes": 62924,
+      "voiceKey": "male_historian",
+      "badge": "Punch Cartoon",
+      "updatedAt": "2026-12-19T18:12:49.549Z"
+    },
+    "lesson_7_sC": {
+      "hash": "0eaf81ff13cb9dd1",
+      "bytes": 120812,
+      "voiceKey": "male_historian",
+      "badge": "Benjamin Disraeli’s \"Sanitas San…",
+      "updatedAt": "2026-12-19T18:12:49.920Z"
+    },
+    "lesson_7_sE": {
+      "hash": "7df8869780ba99ca",
+      "bytes": 109196,
+      "voiceKey": "male_historian",
+      "badge": "The Illustrated London News Desc…",
+      "updatedAt": "2026-12-19T18:12:50.265Z"
+    },
+    "lesson_4_sE": {
+      "hash": "f9c9260cdb77175d",
+      "bytes": 152588,
+      "voiceKey": "male_historian",
+      "badge": "Robert Koch",
+      "updatedAt": "2026-12-19T18:12:52.724Z"
+    },
+    "lesson_5_sA": {
+      "hash": "0a1477bf2dd97ab8",
+      "bytes": 133100,
+      "voiceKey": "male_historian",
+      "badge": "Contemporary Medical Account of…",
+      "updatedAt": "2026-12-19T18:12:53.425Z"
+    },
+    "lesson_5_sC": {
+      "hash": "f9bdeef244c88e41",
+      "bytes": 141068,
+      "voiceKey": "male_historian",
+      "badge": "John Eric Erichsen (1874)",
+      "updatedAt": "2026-12-19T18:12:53.816Z"
+    },
+    "lesson_5_sD": {
+      "hash": "045d425b592886dc",
+      "bytes": 202508,
+      "voiceKey": "male_historian",
+      "badge": "Operating Under Joseph Lister’s…",
+      "updatedAt": "2026-12-19T18:12:54.308Z"
+    },
+    "lesson_5_sE": {
+      "hash": "cd76c533e33665e4",
+      "bytes": 197612,
+      "voiceKey": "male_historian",
+      "badge": "Robert Lawson Tait (1880)",
+      "updatedAt": "2026-12-19T18:12:54.799Z"
+    },
+    "lesson_6_sA": {
+      "hash": "2546c1116266ae28",
+      "bytes": 66476,
+      "voiceKey": "male_historian",
+      "badge": "Microscopic Plate of Robert Koch…",
+      "updatedAt": "2026-12-19T18:12:55.388Z"
+    },
+    "lesson_8_sA": {
+      "hash": "07317c006afae24b",
+      "bytes": 103820,
+      "voiceKey": "male_historian",
+      "badge": "Seebohm Rowntree’s Poverty Surve…",
+      "updatedAt": "2026-12-19T18:12:57.242Z"
+    },
+    "lesson_8_sC": {
+      "hash": "6a49c2c9fed422cd",
+      "bytes": 58700,
+      "voiceKey": "male_historian",
+      "badge": "Unemployed Shipbuilders on the J…",
+      "updatedAt": "2026-12-19T18:12:57.520Z"
+    },
+    "lesson_8_sE": {
+      "hash": "c4c061a668162d40",
+      "bytes": 80684,
+      "voiceKey": "male_historian",
+      "badge": "Sir William Beveridge Preparing…",
+      "updatedAt": "2026-12-19T18:12:57.871Z"
+    },
+    "lesson_9_sA": {
+      "hash": "a61c3f56b5b0dfa0",
+      "bytes": 107948,
+      "voiceKey": "male_historian",
+      "badge": "Prefabricated Operating Theatre…",
+      "updatedAt": "2026-12-19T18:12:58.636Z"
+    },
+    "lesson_9_sC": {
+      "hash": "370aafb88c6e9510",
+      "bytes": 245516,
+      "voiceKey": "male_historian",
+      "badge": "From an Official Report by Sir R…",
+      "updatedAt": "2026-12-19T18:12:59.211Z"
+    },
+    "lesson_9_sE": {
+      "hash": "5a5027f891d61b84",
+      "bytes": 202892,
+      "voiceKey": "male_historian",
+      "badge": "From the Memoir of a British Arm…",
+      "updatedAt": "2026-12-19T18:12:59.706Z"
+    },
+    "lesson_10_sA": {
+      "hash": "11da0d5b625c4f58",
+      "bytes": 149036,
+      "voiceKey": "male_historian",
+      "badge": "Dr. Richard Lewisohn (1915)",
+      "updatedAt": "2026-12-19T18:13:02.172Z"
+    },
+    "lesson_10_sC": {
+      "hash": "33865ce3cb3a0c56",
+      "bytes": 239756,
+      "voiceKey": "male_historian",
+      "badge": "From a Report by Captain Oswald…",
+      "updatedAt": "2026-12-19T18:13:02.705Z"
+    },
+    "lesson_10_sE": {
+      "hash": "4add492f45296002",
+      "bytes": 264140,
+      "voiceKey": "male_historian",
+      "badge": "From an Account by Sir Harold Gi…",
+      "updatedAt": "2026-12-19T18:13:03.297Z"
+    },
+    "lesson_11_sA": {
+      "hash": "58b932dff442162f",
+      "bytes": 210476,
+      "voiceKey": "male_historian",
+      "badge": "Alexander Fleming’s Penicillium…",
+      "updatedAt": "2026-12-19T18:13:04.132Z"
+    },
+    "lesson_11_sB": {
+      "hash": "5d7273b034468025",
+      "bytes": 123500,
+      "voiceKey": "male_historian",
+      "badge": "Dr Norman Heatley’s Recollection…",
+      "updatedAt": "2026-12-19T18:13:04.504Z"
+    },
+    "lesson_11_sC": {
+      "hash": "ab9aa7a07ec1587b",
+      "bytes": 242156,
+      "voiceKey": "male_historian",
+      "badge": "Howard Florey",
+      "updatedAt": "2026-12-19T18:13:05.051Z"
+    },
+    "lesson_11_sE": {
+      "hash": "23340e1c45422e67",
+      "bytes": 260588,
+      "voiceKey": "male_historian",
+      "badge": "Sir Alexander Fleming",
+      "updatedAt": "2026-12-19T18:13:05.653Z"
+    },
+    "lesson_10_sD": {
+      "hash": "5edf7c19dc6fdc29",
+      "bytes": 226988,
+      "voiceKey": "female_historian",
+      "badge": "From the Western Front War Diary…",
+      "updatedAt": "2026-12-19T18:14:31.540Z"
+    },
+    "lesson_11_sD": {
+      "hash": "033e6ede6c9702e5",
+      "bytes": 108428,
+      "voiceKey": "female_historian",
+      "badge": "Allied Wartime Penicillin Motiva…",
+      "updatedAt": "2026-12-19T18:14:31.953Z"
+    },
+    "lesson_12_sB": {
+      "hash": "66e3a836b5d4e483",
+      "bytes": 113036,
+      "voiceKey": "female_historian",
+      "badge": "Gerhard Domagk",
+      "updatedAt": "2026-12-19T18:14:32.324Z"
+    },
+    "lesson_12_sC": {
+      "hash": "6710cd5cdc854cd3",
+      "bytes": 61676,
+      "voiceKey": "female_historian",
+      "badge": "UK Government Household Informat…",
+      "updatedAt": "2026-12-19T18:14:32.671Z"
+    },
+    "lesson_6_sD": {
+      "hash": "3debcfd0b3caa647",
+      "bytes": 102284,
+      "voiceKey": "female_historian",
+      "badge": "Dr Henry Bastian Defends Spontan…",
+      "updatedAt": "2026-12-19T18:14:34.569Z"
+    },
+    "lesson_7_sB": {
+      "hash": "e708968f1e6da571",
+      "bytes": 52076,
+      "voiceKey": "female_historian",
+      "badge": "Opening of Crossness Main Draina…",
+      "updatedAt": "2026-12-19T18:14:34.834Z"
+    },
+    "lesson_7_sD": {
+      "hash": "f3c7984042d2e355",
+      "bytes": 93164,
+      "voiceKey": "female_historian",
+      "badge": "Extracts from the Compulsory Pub…",
+      "updatedAt": "2026-12-19T18:14:35.167Z"
+    },
+    "lesson_8_sB": {
+      "hash": "9bcd136685f8c14c",
+      "bytes": 76460,
+      "voiceKey": "female_historian",
+      "badge": "British Soldiers Awaiting Medica…",
+      "updatedAt": "2026-12-19T18:14:35.487Z"
+    },
+    "lesson_8_sD": {
+      "hash": "1e7cf699224a15fc",
+      "bytes": 105356,
+      "voiceKey": "female_historian",
+      "badge": "A Country Host Mother Recalls Wa…",
+      "updatedAt": "2026-12-19T18:14:35.885Z"
+    },
+    "lesson_9_sB": {
+      "hash": "8a0f544df874894f",
+      "bytes": 247628,
+      "voiceKey": "female_historian",
+      "badge": "From a Paper by Dr Alexis Carrel…",
+      "updatedAt": "2026-12-19T18:14:36.524Z"
+    },
+    "lesson_9_sD": {
+      "hash": "5fcfdcb5aa9a34d8",
+      "bytes": 120620,
+      "voiceKey": "female_historian",
+      "badge": "Allied Mobile Field Radiography…",
+      "updatedAt": "2026-12-19T18:14:36.993Z"
+    },
+    "lesson_10_sB": {
+      "hash": "c73b5e1343d67f35",
+      "bytes": 142028,
+      "voiceKey": "female_historian",
+      "badge": "Dr. Francis Peyton Rous and Dr.…",
+      "updatedAt": "2026-12-19T18:14:37.418Z"
+    }
+  }
+}

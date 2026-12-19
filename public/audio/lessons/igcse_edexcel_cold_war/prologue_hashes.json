@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_6_prologue": {
+      "hash": "58964759ffd978e8",
+      "bytes": 70028,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-19T17:05:09.421Z"
+    },
+    "lesson_7_prologue": {
+      "hash": "aa92009ae21c3914",
+      "bytes": 73100,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-19T17:05:10.622Z"
+    },
+    "lesson_8_prologue": {
+      "hash": "dae3e8d4f058cfcf",
+      "bytes": 76268,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-19T17:05:11.216Z"
+    },
+    "lesson_1_prologue": {
+      "hash": "87ba30be980221cb",
+      "bytes": 70796,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-19T17:05:11.765Z"
+    },
+    "lesson_2_prologue": {
+      "hash": "80f1e132ef57c898",
+      "bytes": 79628,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-19T17:05:13.035Z"
+    },
+    "lesson_3_prologue": {
+      "hash": "222df27534f0e47d",
+      "bytes": 76076,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-19T17:05:13.946Z"
+    },
+    "lesson_4_prologue": {
+      "hash": "db7397b7ea91f9c8",
+      "bytes": 68780,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-19T17:05:15.192Z"
+    },
+    "lesson_5_prologue": {
+      "hash": "a83ad486ef1a27a1",
+      "bytes": 70796,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-19T17:05:16.174Z"
+    },
+    "lesson_9_prologue": {
+      "hash": "f08ea331342d7e51",
+      "bytes": 77132,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-19T17:05:28.567Z"
+    },
+    "lesson_10_prologue": {
+      "hash": "1b451e8d52ef3846",
+      "bytes": 84428,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-19T17:05:29.375Z"
+    },
+    "lesson_11_prologue": {
+      "hash": "53fc5decd1a5934d",
+      "bytes": 83852,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-19T17:05:30.246Z"
+    },
+    "lesson_12_prologue": {
+      "hash": "6d1d94dd8c006cf5",
+      "bytes": 67436,
+      "voiceKey": "female_historian",
+      "badge": "Studio Cold-Open · Historian",
+      "updatedAt": "2026-12-19T17:05:30.934Z"
+    }
+  }
+}

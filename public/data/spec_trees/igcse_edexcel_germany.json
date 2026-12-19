@@ -1,0 +1,233 @@
+{
+  "unitId": "igcse_edexcel_germany",
+  "optionCode": "4HI1/01 Opt 3",
+  "paperLabel": "Paper 1 Opt 3 (30m: 6m impression, 8m two effects, 16m essay) • Zero SPaG",
+  "courseTitle": "Germany: development of dictatorship, 1918–45",
+  "examDateBoundary": "1918–1945 (Syllabus 2027–2029)",
+  "disclaimer": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
+  "nonExaminedContextNote": "Zero SPaG marks are awarded on Pearson Edexcel International GCSE History (4HI1) Papers 1 and 2.",
+  "rescueTop10": [
+    {
+      "year": "1918",
+      "event": "Kiel Mutiny & Armistice",
+      "significance": "Kaiser abdicated 9 Nov; Ebert signed Armistice 11 Nov amid stab-in-the-back myth."
+    },
+    {
+      "year": "1919",
+      "event": "Weimar Constitution & Versailles",
+      "significance": "Universal vote + Article 48; Diktat, Art. 231, £6.6bn reparations."
+    },
+    {
+      "year": "1923",
+      "event": "Ruhr Crisis & Hyperinflation",
+      "significance": "Passive resistance & endless printing wiped out middle-class savings."
+    },
+    {
+      "year": "1924–29",
+      "event": "Dawes Plan, Young Plan & Locarno",
+      "significance": "Stresemann stabilised Germany; League entry 1926; reliant on US loans."
+    },
+    {
+      "year": "1929–32",
+      "event": "Great Depression",
+      "significance": "Recalled US loans left 6 million unemployed; Nazis hit 230 seats (July 1932)."
+    },
+    {
+      "year": "Jan 1933",
+      "event": "Hitler Appointed Chancellor",
+      "significance": "Von Papen’s intrigue convinced Hindenburg to appoint Hitler legally."
+    },
+    {
+      "year": "1933–34",
+      "event": "Enabling Act & Long Knives",
+      "significance": "Reichstag Fire, Enabling Act, Röhm purged, personal Führer oath."
+    },
+    {
+      "year": "1935–38",
+      "event": "Nuremberg Laws & Kristallnacht",
+      "significance": "Citizenship stripped, synagogues burned, thousands sent to camps."
+    },
+    {
+      "year": "1942–44",
+      "event": "Wannsee & Total War",
+      "significance": "Final Solution murdered 6m Jews; forced labour ran Speer’s war economy."
+    },
+    {
+      "year": "May 1945",
+      "event": "Opposition, Bombing & Collapse",
+      "significance": "White Rose & July Plot defied terror; Dresden bombed; surrender 8 May 1945."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt-1",
+      "number": 1,
+      "title": "1. The establishment of the Weimar Republic and its early problems",
+      "dateFence": "1918–1923",
+      "outsideFenceWarning": "Keep answers strictly inside 1918–1923. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f1_1",
+          "code": "1.1",
+          "title": "Weimar Republic, 1918–23",
+          "dateFence": "1918–1923",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "f1_1_a1",
+              "title": "German Revolution, armistice, and Weimar Constitution",
+              "detail": "German Revolution, armistice, and Weimar Constitution"
+            },
+            {
+              "id": "f1_1_a2",
+              "title": "Treaty of Versailles, stab-in-the-back myth, and early u",
+              "detail": "Treaty of Versailles, stab-in-the-back myth, and early uprisings"
+            },
+            {
+              "id": "f1_1_a3",
+              "title": "Ruhr crisis and hyperinflation (1923)",
+              "detail": "Ruhr crisis and hyperinflation (1923)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-2",
+      "number": 2,
+      "title": "2. The recovery of Germany, 1924–29",
+      "dateFence": "1924–1929",
+      "outsideFenceWarning": "Keep answers strictly inside 1924–1929. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f2_1",
+          "code": "2.1",
+          "title": "Stresemann era, 1924–29",
+          "dateFence": "1924–1929",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "f2_1_a1",
+              "title": "Dawes Plan, Young Plan, and economic recovery",
+              "detail": "Dawes Plan, Young Plan, and economic recovery"
+            },
+            {
+              "id": "f2_1_a2",
+              "title": "Locarno Pact, League of Nations, and Weimar culture",
+              "detail": "Locarno Pact, League of Nations, and Weimar culture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-3",
+      "number": 3,
+      "title": "3. The rise of Hitler and the Nazis to January 1933",
+      "dateFence": "1919–1933",
+      "outsideFenceWarning": "Keep answers strictly inside 1919–1933. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f3_1",
+          "code": "3.1",
+          "title": "Rise of Hitler, 1919–33",
+          "dateFence": "1919–1933",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "f3_1_a1",
+              "title": "Early Nazi Party, 25-Point Programme, and Munich Putsch",
+              "detail": "Early Nazi Party, 25-Point Programme, and Munich Putsch"
+            },
+            {
+              "id": "f3_1_a2",
+              "title": "Great Depression, unemployment, propaganda, and appointm",
+              "detail": "Great Depression, unemployment, propaganda, and appointment as Chancellor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-4",
+      "number": 4,
+      "title": "4. Nazi Germany, 1933–39",
+      "dateFence": "1933–1939",
+      "outsideFenceWarning": "Keep answers strictly inside 1933–1939. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f4_1",
+          "code": "4.1",
+          "title": "Nazi control and society, 1933–39",
+          "dateFence": "1933–1939",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "f4_1_a1",
+              "title": "Reichstag Fire, Enabling Act, Night of the Long Knives, ",
+              "detail": "Reichstag Fire, Enabling Act, Night of the Long Knives, and police state"
+            },
+            {
+              "id": "f4_1_a2",
+              "title": "Propaganda, churches, economy, women, youth groups, and ",
+              "detail": "Propaganda, churches, economy, women, youth groups, and workers"
+            },
+            {
+              "id": "f4_1_a3",
+              "title": "Persecution of Jews, Nuremberg Laws, and Kristallnacht",
+              "detail": "Persecution of Jews, Nuremberg Laws, and Kristallnacht"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-5",
+      "number": 5,
+      "title": "5. Germany and the occupied territories during the Second World War",
+      "dateFence": "1939–1945",
+      "outsideFenceWarning": "Keep answers strictly inside 1939–1945. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f5_1",
+          "code": "5.1",
+          "title": "Wartime Germany, 1939–45",
+          "dateFence": "1939–1945",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "f5_1_a1",
+              "title": "Rationing, bombing, total war, and home front morale",
+              "detail": "Rationing, bombing, total war, and home front morale"
+            },
+            {
+              "id": "f5_1_a2",
+              "title": "Opposition including White Rose, Edelweiss Pirates, and ",
+              "detail": "Opposition including White Rose, Edelweiss Pirates, and July Bomb Plot"
+            },
+            {
+              "id": "f5_1_a3",
+              "title": "Occupied territories, forced labour, and the Final Solut",
+              "detail": "Occupied territories, forced labour, and the Final Solution"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

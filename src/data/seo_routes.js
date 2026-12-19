@@ -11,9 +11,9 @@ export const SCHOOLS_SEO_PAGE = {
   aliases: ['for-schools', 'departments', 'for-departments'],
   heading: 'For UK Primary (KS1–KS2), KS3, GCSE & IGCSE History Teachers',
   seoTitle:
-    'For UK Primary, KS3, GCSE & IGCSE History Teachers | 64 Courses | HistoryStep',
+    'For UK Primary, KS3, GCSE & IGCSE History Teachers | 70 Courses | HistoryStep',
   metaDescription:
-    'Built by a practising UK History teacher across 64 courses (670 lessons) for Key Stage 1, Key Stage 2, Key Stage 3, GCSE (Edexcel 1HI0, AQA 8145 & OCR J198), and Cambridge IGCSE (0470/0977): studio audio, illustrated primary textbooks, photocopy-ready workbooks, and zero student logins.',
+    'Built by a practising UK History teacher across 70 courses (742 lessons) for Key Stage 1, Key Stage 2, Key Stage 3, GCSE (Edexcel 1HI0, AQA 8145 & OCR J198), Cambridge IGCSE (0470/0977) & Pearson Edexcel International GCSE (4HI1): studio audio, illustrated primary textbooks, photocopy-ready workbooks, and zero student logins.',
   priority: '0.9',
 };
 
@@ -131,6 +131,84 @@ export const SEO_UNIT_ROUTES = [
       'Cambridge IGCSE History (0470/0977): 20th Century Core 1919–1989 | HistoryStep',
     metaDescription:
       'Complete Cambridge IGCSE History (0470/0977) Option B Core revision and classroom lessons covering 1919–c.1989: Treaty of Versailles, League of Nations, Hitler’s foreign policy, Cold War origins, Korea, Cuba, Vietnam, and Soviet control of Eastern Europe (1948–1989). Zero SPaG marks.',
+    priority: '0.9',
+  },
+  {
+    unitId: 'igcse_edexcel_germany',
+    slug: 'edexcel-igcse-germany-1918-1945',
+    aliases: ['4hi1-germany', 'edexcel-4hi1-germany-1918-45', 'igcse-germany-dictatorship-1918-45'],
+    keyStage: 'IGCSE / GCSE (9–1)',
+    examBoard: 'Pearson Edexcel International GCSE History (4HI1/01 • Option 3)',
+    heading: 'Germany: development of dictatorship, 1918–45',
+    seoTitle:
+      'Pearson Edexcel International GCSE (4HI1) History: Germany 1918–45 | HistoryStep',
+    metaDescription:
+      'Complete Pearson Edexcel International GCSE History (4HI1/01 Option 3) revision and classroom lessons covering Germany 1918–45: Weimar Republic, Stresemann recovery, rise of Hitler, Nazi dictatorship, persecution, opposition, occupied territories, and WWII collapse. Zero SPaG marks.',
+    priority: '0.9',
+  },
+  {
+    unitId: 'igcse_edexcel_cold_war',
+    slug: 'edexcel-igcse-cold-war-1943-1972',
+    aliases: ['4hi1-cold-war', 'edexcel-4hi1-cold-war-1943-72', 'igcse-superpower-relations-1943-72'],
+    keyStage: 'IGCSE / GCSE (9–1)',
+    examBoard: 'Pearson Edexcel International GCSE History (4HI1/01 • Option 6)',
+    heading: 'A world divided: superpower relations, 1943–72',
+    seoTitle:
+      'Pearson Edexcel International GCSE (4HI1) History: Superpower Relations 1943–72 | HistoryStep',
+    metaDescription:
+      'Complete Pearson Edexcel International GCSE History (4HI1/01 Option 6) revision and classroom lessons covering 1943–72: Tehran, Yalta, Potsdam, Truman Doctrine, Marshall Plan, Berlin Blockade, Hungary 1956, Berlin Wall, Cuba 1962, Prague Spring, Hotline, Test Ban, Nixon in China, and SALT 1. Zero SPaG marks.',
+    priority: '0.9',
+  },
+  {
+    unitId: 'igcse_edexcel_ussr',
+    slug: 'edexcel-igcse-ussr-1924-1953',
+    aliases: ['4hi1-ussr', 'edexcel-4hi1-ussr-1924-53', 'igcse-dictatorship-conflict-ussr-1924-53'],
+    keyStage: 'IGCSE / GCSE (9–1)',
+    examBoard: 'Pearson Edexcel International GCSE History (4HI1/01 • Option 5)',
+    heading: 'Dictatorship and conflict in the USSR, 1924–53',
+    seoTitle:
+      'Pearson Edexcel International GCSE (4HI1) History: USSR 1924–53 | HistoryStep',
+    metaDescription:
+      'Complete Pearson Edexcel International GCSE History (4HI1/01 Option 5) revision and classroom lessons covering 1924–53: leadership struggle, Five-Year Plans, collectivisation, Great Purges, Cult of Stalin, Soviet life, Operation Barbarossa, Stalingrad, post-war rebuilding, and Stalin’s death. Zero SPaG marks.',
+    priority: '0.9',
+  },
+  {
+    unitId: 'igcse_edexcel_usa',
+    slug: 'edexcel-igcse-usa-1918-1941',
+    aliases: ['4hi1-usa', 'edexcel-4hi1-usa-1918-41', 'igcse-usa-1918-41'],
+    keyStage: 'IGCSE / GCSE (9–1)',
+    examBoard: 'Pearson Edexcel International GCSE History (4HI1/02 • Option A4)',
+    heading: 'The USA, 1918–41',
+    seoTitle:
+      'Pearson Edexcel International GCSE (4HI1) History: The USA 1918–41 | HistoryStep',
+    metaDescription:
+      'Complete Pearson Edexcel International GCSE History (4HI1/02 Option A4) revision and classroom lessons covering 1918–41: Roaring Twenties boom, flappers, Prohibition, KKK, Wall Street Crash, Dust Bowl, First and Second New Deals, and New Deal opposition. Zero SPaG marks.',
+    priority: '0.9',
+  },
+  {
+    unitId: 'igcse_edexcel_medicine',
+    slug: 'edexcel-igcse-medicine-1848-1948',
+    aliases: ['4hi1-medicine', 'edexcel-4hi1-medicine-1848-1948', 'igcse-medicine-1848-1948'],
+    keyStage: 'IGCSE / GCSE (9–1)',
+    examBoard: 'Pearson Edexcel International GCSE History (4HI1/02 • Option B2)',
+    heading: 'Changes in medicine, c1848–c1948',
+    seoTitle:
+      'Pearson Edexcel International GCSE (4HI1) History: Changes in medicine, c1848–c1948 | HistoryStep',
+    metaDescription:
+      'Complete Pearson Edexcel International GCSE History (4HI1/02 Option B2) revision and classroom lessons covering c1848–c1948: Simpson, Nightingale, Chadwick, John Snow, Pasteur, Koch, Lister, Ehrlich, 1875 Act, Liberal reforms, WWI surgery, penicillin, immunisation, and the 1948 NHS. Zero SPaG marks.',
+    priority: '0.9',
+  },
+  {
+    unitId: 'igcse_edexcel_ww1',
+    slug: 'edexcel-igcse-first-world-war-1905-1918',
+    aliases: ['4hi1-ww1', 'edexcel-4hi1-ww1-1905-18', 'igcse-ww1-1905-18'],
+    keyStage: 'IGCSE / GCSE (9–1)',
+    examBoard: 'Pearson Edexcel International GCSE History (4HI1/02 • Option A1)',
+    heading: 'The origins and course of the First World War, 1905–18',
+    seoTitle:
+      'Pearson Edexcel International GCSE (4HI1) History: First World War 1905–18 | HistoryStep',
+    metaDescription:
+      'Complete Pearson Edexcel International GCSE History (4HI1/02 Option A1) revision and classroom lessons covering 1905–18: alliances, naval race, Morocco, Balkans, Sarajevo, Schlieffen Plan, trench stalemate, Verdun, Somme, Passchendaele, Jutland, U-boats, convoys, blockade, US entry, Hundred Days, and Armistice. Zero SPaG marks.',
     priority: '0.9',
   },
   {

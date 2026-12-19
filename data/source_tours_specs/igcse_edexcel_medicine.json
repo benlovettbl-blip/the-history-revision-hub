@@ -1,0 +1,1387 @@
+{
+  "unitId": "igcse_edexcel_medicine",
+  "tours": [
+    {
+      "id": "ed4md_l01_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_lesson_1_banner"
+      ],
+      "title": "Barriers to Progress, Miasma & Simpson’s Chloroform (1847–1860)",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.1 • c1848–c1948",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l4_banner_liston_ether_1846.jpg",
+      "credit": "Ernest Board, Robert Liston Performing the First Public Ether Operation in Europe, 21 December 1846 • Wellcome Collection, L0011351 (CC BY 4.0 / Public Domain)",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Knife Ready, Patient Still",
+          "scale": 1.95,
+          "originX": 72,
+          "originY": 42,
+          "text": "Twenty-first of December 1846, in London: famed speed-surgeon Robert Liston grips his long amputation blade, yet butler Frederick Churchill lies completely still without screaming."
+        },
+        {
+          "id": "b2",
+          "label": "2. Squire’s Glass Ether Inhaler",
+          "scale": 2.2,
+          "originX": 93,
+          "originY": 46,
+          "text": "On the wooden table to the right rests Peter Squire’s glass ether flask and rubber tube, which lulled the patient into painless unconsciousness."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pain Defeated, Sepsis Waiting",
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 36,
+          "text": "Doctors crowd the wooden gallery in astonishment, yet notice their unwashed street coats, reminding us conquering pain still left deadly post-operative infection unsolved."
+        }
+      ]
+    },
+    {
+      "id": "ed4md_l01_src_a",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l1_src_a"
+      ],
+      "title": "Royal Portrait of Queen Victoria (Franz Xaver Winterhalter)",
+      "eyebrow": "SOURCE A • KT 1.1",
+      "image": "/images/aqa_health_people/l09_s1_queen_victoria.jpg",
+      "credit": "Oval Royal Portrait of Queen Victoria Wearing the Diamond Diadem and Riband of the Garter (1856 (after 1840s–1850s royal sittings)) • Royal Collection / Wikimedia Commons",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "Official Victorian royal portrait of Queen Victoria (c. 1859, after Winterhalter)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "Dr John Snow administered small, carefully measured doses of chloroform on a folded handkerchief to Queen Victoria in 1853 and again in 1857."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "As head of the Church of England and moral role model for Victorian Britain, Queen Victoria’s endorsement of John Snow’s chloroform during Prince Leopold’s birth silenced religious objections and convinced respectable mothers and doctors that anaesthetics were safe."
+        }
+      ],
+      "watchQuestion": "How reliably does Source A capture medical change during barriers to progress, miasma, and chloroform?"
+    },
+    {
+      "id": "ed4md_l01_src_d",
+      "mode": "source_zoom",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l1_src_d"
+      ],
+      "title": "Portrait of Dr Elizabeth Garrett Anderson (Britain’s First Female Doctor, 1865)",
+      "eyebrow": "SOURCE D • KT 1.1",
+      "image": "/images/aqa_health_people/ki_elizabeth_garrett_anderson.jpg",
+      "credit": "Portrait Photograph of Dr Elizabeth Garrett Anderson (1836–1917), Britain’s First Qualified Female Doctor (circa 1889date QS:P,+1889-00-00T00:00:00Z/9,P1480,Q5727902) • Wikimedia Commons / Wellcome Collection",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hand to Forehead",
+          "scale": 2.05,
+          "originX": 42,
+          "originY": 30,
+          "text": "Focus on her serene concentration—right fingertips braced thoughtfully against her brow while hair is pulled back tightly from her brow."
+        },
+        {
+          "id": "b2",
+          "label": "2. Open Casebook",
+          "scale": 2,
+          "originX": 28,
+          "originY": 72,
+          "text": "Between crisp white cuffed sleeves rests an open bound notebook on a carved wooden table—emblem of disciplined scientific training."
+        },
+        {
+          "id": "b3",
+          "label": "3. Finding Loopholes to Qualify",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Barred by male universities and medical boards in 1860s Britain, Elizabeth Garrett Anderson qualified via the Apothecaries’ loophole before opening London’s New Hospital for Women."
+        }
+      ],
+      "watchQuestion": "How reliably does Source D capture medical change during barriers to progress, miasma, and chloroform?"
+    },
+    {
+      "id": "ed4md_l02_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_lesson_2_banner"
+      ],
+      "title": "Florence Nightingale, Nursing & Chadwick’s Early Reforms (1848–1860s)",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.2 • c1848–c1948",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l3_banner_nightingale_scutari_arrival.jpg",
+      "credit": "Samuel Bellin after Jerry Barrett, The Mission of Mercy: Florence Nightingale Receiving the Wounded at Scutari (1857) • National Portrait Gallery / Wellcome Collection (Public Domain)",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Arrival From the Battlefield",
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 60,
+          "text": "Autumn 1854, inside Constantinople’s vast Scutari Barrack Hospital: Florence Nightingale stands calmly above a kneeling nurse tending an exhausted casualty on the flagstones."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crutches and Filthy Wards",
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 62,
+          "text": "Wounded redcoats hobble in on sticks, yet overflowing sewers beneath Scutari’s floors killed far more British soldiers through typhus and cholera than Russian bullets."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ships Across the Bosphorus",
+          "scale": 2,
+          "originX": 84,
+          "originY": 56,
+          "text": "Through the stone arch ride supply transports on the Bosphorus. Soon Nightingale’s thirty-eight nurses scrubbed wards, boiled linen, and proved clean hospitals saved lives."
+        }
+      ]
+    },
+    {
+      "id": "ed4md_l02_src_c",
+      "mode": "source_zoom",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l2_src_c"
+      ],
+      "title": "Florence Nightingale's 'Coxcomb' Diagram of Crimean War Mortality (1858)",
+      "eyebrow": "SOURCE C • KT 1.2",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l3_s2_nightingale_coxcomb_1858.jpg",
+      "credit": "Diagram of the Causes of Mortality in the Army in the East (\"Coxcomb\" Polar-Area Statistical Chart) (1858) • Wellcome Collection / Wikimedia Commons",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Giant Blue Disease Wedges",
+          "scale": 1.95,
+          "originX": 73,
+          "originY": 56,
+          "text": "Start on the right diagram covering 1854 to March 1855: vast pale-blue wedges represent soldiers dying from preventable epidemic diseases, dwarfing pink battle-wound slices."
+        },
+        {
+          "id": "b2",
+          "label": "2. Dramatic Drop After Spring 1855",
+          "scale": 2.05,
+          "originX": 19,
+          "originY": 32,
+          "text": "Follow the dotted line left to April 1855 onward: once the Sanitary Commission flushed sewers and ventilated Scutari, blue disease deaths collapsed dramatically."
+        },
+        {
+          "id": "b3",
+          "label": "3. Persuading Politicians at a Glance",
+          "scale": 2,
+          "originX": 25,
+          "originY": 76,
+          "text": "Read Nightingale’s italic key below: she invented this polar area chart so busy Cabinet ministers could not ignore preventable army hospital deaths."
+        }
+      ],
+      "watchQuestion": "How reliably does Source C capture medical change during Nightingale, Chadwick, and the 1848 Act?"
+    },
+    {
+      "id": "ed4md_l03_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_lesson_3_banner"
+      ],
+      "title": "Cholera, the 1848 Act & John Snow’s Broad Street Pump (1848–1854)",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.3 • c1848–c1948",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l5_banner_metropolis_main_drainage.jpg",
+      "credit": "Cutaway engineering engraving of the Thames Embankment and Main Drainage, The Illustrated London News (22 June 1867) • Wellcome Collection (Public Domain)",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hidden Brick Intercepting Sewers",
+          "scale": 2.1,
+          "originX": 56,
+          "originY": 64,
+          "text": "Peer underground beneath the granite river wall: tunnel two carries London’s low-level intercepting sewer below service pipes in gallery one, sealing waste away."
+        },
+        {
+          "id": "b2",
+          "label": "2. Underground Steam Railway",
+          "scale": 2.05,
+          "originX": 17,
+          "originY": 61,
+          "text": "Beside it in chamber three puffs a subterranean steam train, part of engineer Joseph Bazalgette’s vast civic redesign after the 1858 Great Stink."
+        },
+        {
+          "id": "b3",
+          "label": "3. Ending Cholera Along the Thames",
+          "scale": 1.95,
+          "originX": 82,
+          "originY": 48,
+          "text": "Once over a thousand miles of new sewers diverted waste downstream away from drinking-water intakes, epidemic cholera never devastated central London again."
+        }
+      ]
+    },
+    {
+      "id": "ed4md_l03_src_a",
+      "mode": "source_zoom",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l3_src_a"
+      ],
+      "title": "Microscopic Examination of Polluted London Water (Dr Arthur Hassall, 1854)",
+      "eyebrow": "SOURCE A • KT 1.3",
+      "image": "/images/aqa_health_people/l11_s3_broad_street_microscope.jpg",
+      "credit": "Microscopic Examination of Broad Street Pump Water by Dr Arthur Hill Hassall (1854) (1854) • General Board of Health / Wellcome Collection",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Title & 220x Lens",
+          "scale": 2,
+          "originX": 50,
+          "originY": 16,
+          "text": "Examine the plain Victorian headline: “FROM WATER FROM PUMP IN BROAD ST GOLDEN SQUARE”, drawn carefully at two-hundred-and-twenty-times magnification."
+        },
+        {
+          "id": "b2",
+          "label": "2. Sewage Organisms & Clusters",
+          "scale": 2,
+          "originX": 44,
+          "originY": 44,
+          "text": "Inside the clear circular sample drift swimming ciliates marked a, tiny darting monads b, and dark clustered organic brown oval clumps labelled c."
+        },
+        {
+          "id": "b3",
+          "label": "3. Proof Miasma Could Not Explain",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Even before Robert Koch spotted comma-shaped cholera bacteria three decades later, Hassall’s 1854 plate backed Snow’s case that sewage seeped straight into drinking wells."
+        }
+      ],
+      "watchQuestion": "How reliably does Source A capture medical change during John Snow and the 1848 Public Health Act?"
+    },
+    {
+      "id": "ed4md_l03_src_b",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l3_src_b"
+      ],
+      "title": "1831 Contemporary Map Tracing Cholera’s March from India to Europe",
+      "eyebrow": "SOURCE B • KT 1.3",
+      "image": "/images/aqa_health_people/l11_s1_cholera_handbill_1832.jpg",
+      "credit": "1831 Contemporary Epidemiological Map Tracing the Advance of Asiatic Cholera Across Europe (1831date QS:P571,+1831-00-00T00:00:00Z/9) • Wikimedia Commons / Wellcome Collection",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "Contemporary map published in Paris by F. Gigault d’Olincourt in 1831 as cholera reached Britain."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "Britain’s booming steamships and global trading network accelerated the arrival of international pandemics like cholera."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Source B shows European observers watching helplessly in 1831 as cholera marched relentlessly along shipping and trade routes from India across Russia towards Britain, explaining the nationwide panic when an unknown fast-killing disease arrived."
+        }
+      ],
+      "watchQuestion": "How reliably does Source B capture medical change during John Snow and the 1848 Public Health Act?"
+    },
+    {
+      "id": "ed4md_l04_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_lesson_4_banner"
+      ],
+      "title": "Louis Pasteur’s Germ Theory & Robert Koch’s Bacteriology (1861–1883)",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.1 • c1848–c1948",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l1_banner_pasteur_lab.jpg",
+      "credit": "Nineteenth-century wood engraving of Louis Pasteur working at a microscope in his Paris laboratory • Wellcome Collection (Public Domain)",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Focussing on Invisible Microbes",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 54,
+          "text": "Inside his Paris laboratory, French chemist Louis Pasteur bends intently over a brass compound microscope, hunting living organisms smaller than dust motes."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Curved Glass Flask",
+          "scale": 2.15,
+          "originX": 32,
+          "originY": 62,
+          "text": "Look left along the bench at the curved-neck glass flask: boiled broth stayed clear when airborne microbes were trapped, refuting spontaneous generation in 1861."
+        },
+        {
+          "id": "b3",
+          "label": "3. Overturning Centuries of Miasma",
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 38,
+          "text": "Surrounded by belt-driven stirrers and notebooks, Pasteur proved decay came from living germs in the air, not mysterious bad smells or spontaneous rot."
+        }
+      ]
+    },
+    {
+      "id": "ed4md_l04_src_d",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l4_src_d"
+      ],
+      "title": "Robert Koch’s Solid Culture & Microscopic Plate of Tuberculosis Bacilli (1884)",
+      "eyebrow": "SOURCE D • KT 2.1",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l1_s3_koch_tb_solid_culture_plate.jpg",
+      "credit": "Bacillus Tuberculosis Pure Culture on Solid Serum, Petri Dish & Stained Microscopic Colonies (Koch’s Method) (c. 1886–1896) • Wellcome Collection / Wikimedia Commons",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pure Colonies on Solid Serum",
+          "scale": 2,
+          "originX": 18,
+          "originY": 56,
+          "text": "Examine Figure 1 on the left: inside a cotton-plugged glass tube, Robert Koch grew wrinkled colonies of pure tuberculosis bacteria on sloped solid serum."
+        },
+        {
+          "id": "b2",
+          "label": "2. Isolating Single Species",
+          "scale": 2.1,
+          "originX": 62,
+          "originY": 16,
+          "text": "In Figure 2 at top right, a covered glass dish separates individual bacterial streaks, solving the messy soup of mixed microbes in liquid broths."
+        },
+        {
+          "id": "b3",
+          "label": "3. Corded Tuberculosis Bacilli",
+          "scale": 2.05,
+          "originX": 65,
+          "originY": 86,
+          "text": "Drop to Figure 4 below, where chemical aniline dyes and high-powered lenses reveal twisted chains of tuberculosis rods, linking one specific germ to one disease."
+        }
+      ],
+      "watchQuestion": "How reliably does Source D capture medical change during Pasteur’s Germ Theory and Koch’s bacteriology?"
+    },
+    {
+      "id": "ed4md_l04_src_e",
+      "mode": "source_zoom",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l4_src_e"
+      ],
+      "title": "Robert Koch, Address to the Berlin Physiological Society (24 March 1882)",
+      "eyebrow": "SOURCE E • KT 2.1",
+      "image": "/images/koch_bacteria.jpg",
+      "credit": "Chromolithographic Histological Plate of Blue-Stained Tuberculosis Bacilli (Tafel XXVI) (1884) • Wellcome Collection / National Library of Medicine",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "Robert Koch’s address \"Die Aetiologie der Tuberkulose\" delivered to the Physiological Society of Berlin, 24 March 1882, paired with stained Mycobacterium tuberculosis microscopy."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "Robert Koch, Address to the Berlin Physiological Society (24 March 1882). Tuberculosis was the greatest killer in nineteenth-century industrial Europe, responsible for one in every seven deaths, previously blamed on inherited constitutional weakness or poor foul air. Koch's lecture was met with stunned silence followed by a standing ovation from leading physicians."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Isolating Mycobacterium tuberculosis and comma-shaped Vibrio cholerae finally ended British resistance to Germ Theory, vindicated John Snow’s 1854 waterborne thesis, and inspired vaccine hunters and Paul Ehrlich to target specific disease bacteria—even though curing TB inside human lungs still awaited 20th-century antibiotics."
+        }
+      ],
+      "watchQuestion": "How reliably does Source E capture medical change during Pasteur’s Germ Theory and Koch’s bacteriology?"
+    },
+    {
+      "id": "ed4md_l05_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_lesson_5_banner"
+      ],
+      "title": "Joseph Lister, Carbolic Acid & the Surgical Revolution (1846–1890s)",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.2 • c1848–c1948",
+      "image": "/images/aqa_health_people/l09_banner_lister_antiseptic.jpg",
+      "credit": "William Watson Cheyne Antiseptic Surgery Illustration (1882) • Wellcome M0003436 (CC BY 4.0)",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Brass Carbolic Donkey-Engine",
+          "scale": 2.05,
+          "originX": 34,
+          "originY": 56,
+          "text": "Look at the brass carbolic-acid steam pump perched on the left stool—fanning a fine antiseptic mist steadily over both patient and open incision."
+        },
+        {
+          "id": "b2",
+          "label": "2. Frock Coats Into Mist",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 46,
+          "text": "Even here in 1882, surgeons operate bare-handed in ordinary dark jackets without masks or gowns—yet carefully soak instruments inside chemical carbolic trays."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pain Solves Half—Cleanliness Finishes",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Chloroform conquered pain in 1847 only to trigger an agonising Black Period of infection—so how did Lister slash ward death rates using Pasteur’s germs?"
+        }
+      ]
+    },
+    {
+      "id": "ed4md_l05_src_b",
+      "mode": "source_zoom",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l5_src_b"
+      ],
+      "title": "Two Clashing Views on Chloroform Anaesthesia — Prof. James Young Simpson (1847) vs Dr John Hall (Crimea, 1854)",
+      "eyebrow": "SOURCE B • KT 2.2",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l4_s1_simpson_chloroform_1847.jpg",
+      "credit": "Sir James Young Simpson and Two Friends (George Keith & Matthews Duncan) Having Tested Chloroform, 4 November 1847 (Late 19th century (depicting 4 November 1847)) • Wellcome Collection / Wikimedia Commons",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "Comparison of James Young Simpson’s Account of a New Anaesthetic Agent (Edinburgh, Nov 1847) and Principal Medical Officer Dr John Hall’s caution to British Army surgeons in the Crimea (1854)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "James Young Simpson’s Edinburgh Dining-Room Chloroform Experiment (4 November 1847). Dissatisfied with ether because it irritated patients’ lungs, Edinburgh obstetrician James Young Simpson tested dozens of volatile liquids on himself and his assistants until inhaling chloroform on 4 November 1847 knocked all three men unconscious under the dining table."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Early handkerchief dosing caused sudden cardiac deaths (Hannah Greener, 1848), while traditional military surgeons like Hall believed a patient’s screams proved their heart remained stimulated under shock. John Snow’s regulated vapour inhaler solved dosage safety, Simpson answered biblical objections, and Queen Victoria praising \"blessed chloroform\" during Prince Leopold’s birth (1853) made anaesthesia socially respectable."
+        }
+      ],
+      "watchQuestion": "How reliably does Source B capture medical change during Joseph Lister and carbolic acid antiseptics?"
+    },
+    {
+      "id": "ed4md_l05_src_d",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l5_src_d"
+      ],
+      "title": "Source D (Surgical Engraving): Operating Under Joseph Lister’s Steam Carbolic Spray, Antiseptic Surgery (1882)",
+      "eyebrow": "SOURCE D • KT 2.2",
+      "image": "/images/edexcel_medicine/kt3/med_kt3_l4_s3_lister_carbolic_spray_1882.jpg",
+      "credit": "Use of the Lister Carbolic Spray (\"FIG. 23\" from William Watson Cheyne’s Antiseptic Surgery) (1882) • Wellcome Collection / Wikimedia Commons",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Brass Steam Atomiser",
+          "scale": 2.15,
+          "originX": 30,
+          "originY": 48,
+          "text": "Look at the three-legged stool on the left: a brass boiler blasts a continuous cone of carbolic acid mist directly across the open incision."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hands Inside the Chemical Cloud",
+          "scale": 2.1,
+          "originX": 56,
+          "originY": 40,
+          "text": "Follow the spray across the table, where the house surgeon passes forceps from a carbolic lotion dish so every instrument enters through antiseptic mist."
+        },
+        {
+          "id": "b3",
+          "label": "3. Street Coats and Bare Hands",
+          "scale": 2,
+          "originX": 66,
+          "originY": 36,
+          "text": "Yet notice every doctor still wears a woollen frock coat without gloves or masks, showing why steam-sterilised aseptic theatres replaced chemical sprays by 1900."
+        }
+      ],
+      "watchQuestion": "How reliably does Source D capture medical change during Joseph Lister and carbolic acid antiseptics?"
+    },
+    {
+      "id": "ed4md_l06_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_lesson_6_banner"
+      ],
+      "title": "Vaccines, Paul Ehrlich & Magic Bullets (1875–1909)",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.1 • c1848–c1948",
+      "image": "/images/aqa_health_people/l10_banner_pasteur_lab.jpg",
+      "credit": "Late Nineteenth-Century Engraving of Louis Pasteur in His Laboratory • Wellcome M0010355 (CC BY 4.0)",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Curved Swan-Neck Flask",
+          "scale": 2.05,
+          "originX": 30,
+          "originY": 68,
+          "text": "Notice that strange curved glass spout resting beside heavy reference books on the left bench—trapping airborne microbes inside its S-bend neck."
+        },
+        {
+          "id": "b2",
+          "label": "2. Eye at Brass Microscope",
+          "scale": 2,
+          "originX": 64,
+          "originY": 54,
+          "text": "Bearded and skullcapped on the right, chemist Louis Pasteur peers calmly down brass lenses beneath belts, pulleys, and sterile culture jars."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Rivals Hunt Specific Killers",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pasteur proved microbes caused souring and anthrax—yet how did German rival Robert Koch actually stain, photograph, and convict individual deadly bacteria?"
+        }
+      ]
+    },
+    {
+      "id": "ed4md_l06_src_a",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l6_src_a"
+      ],
+      "title": "Microscopic Plate of Robert Koch’s Cholera Bacilli (W. Gummelt, 1897)",
+      "eyebrow": "SOURCE A • KT 3.1",
+      "image": "/images/aqa_health_people/l10_s2_cholera_bacilli_plate.jpg",
+      "credit": "Ileum cum Contentis — Bacilli Kochii cum Epitheliis ex Contentis (Cholera Asiatica) (1897) • Wellcome Collection / Wikimedia Commons",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "Nineteenth-century scientific bacteriological plate showing stained cholera bacilli discovered by Robert Koch in 1883."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "Koch’s 1883 discovery of the cholera microbe in Egypt and India finally gave scientific proof confirming Dr John Snow’s 1854 Broad Street pump theory."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Source A depended on vastly improved high-magnification Victorian microscopes and Robert Koch’s chemical dye-staining technique, which made tiny transparent comma-shaped cholera bacteria clearly visible and reproducible in printed textbooks."
+        }
+      ],
+      "watchQuestion": "How reliably does Source A capture medical change during vaccines, Paul Ehrlich, and magic bullets?"
+    },
+    {
+      "id": "ed4md_l06_src_b",
+      "mode": "source_zoom",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l6_src_b"
+      ],
+      "title": "Robert Koch’s Pure Tuberculosis Culture Plate (1882–1884)",
+      "eyebrow": "SOURCE B • KT 3.1",
+      "image": "/images/aqa_health_people/l10_b3_koch_tb_culture.jpg",
+      "credit": "Bacillus Tuberculosis Pure Culture on Solid Serum, Petri Dish & Stained Microscopic Colonies (Koch’s Method) (c. 1886–1896) • Wellcome Collection / Wikimedia Commons",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "Plate from Robert Koch’s published bacteriological treatise on the cause of tuberculosis (1882–1884)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "Koch’s announcement in Berlin on 24 March 1882 stunned the packed medical hall into complete silence before sparking worldwide acclaim."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Tuberculosis (\"consumption\") killed one in seven Europeans and had long been blamed on bad air or heredity; by growing pure TB bacteria on solid culture and reproducing the disease systematically, Koch gave undeniable proof that specific microbes caused human disease."
+        }
+      ],
+      "watchQuestion": "How reliably does Source B capture medical change during vaccines, Paul Ehrlich, and magic bullets?"
+    },
+    {
+      "id": "ed4md_l07_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_lesson_7_banner"
+      ],
+      "title": "Great Stink, Clean Water & the 1875 Public Health Act (1858–1905)",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.2 • c1848–c1948",
+      "image": "/images/aqa_health_people/l12_banner_thames_embankment_sewer.jpg",
+      "credit": "Illustrated London News Cross-Section of the Thames Embankment (22 June 1867) • Wellcome M0010346 (Public Domain)",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stacked Pipe & Sewer Tunnels",
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 62,
+          "text": "Slice clean through Victorian stone masonry: numbered duct 1 carries fresh water and gas pipes directly above Bazalgette’s giant brick interceptor sewer marked 2."
+        },
+        {
+          "id": "b2",
+          "label": "2. Rail Beside the River Wall",
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 62,
+          "text": "Left of those sewers rumbles a steam District Underground train inside box 3 while paddle steamers churn the pushed-back Thames riverbed below 4."
+        },
+        {
+          "id": "b3",
+          "label": "3. Laissez-Faire Surrenders to State Action",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "What shockingly foul summer forced reluctant MPs to grant Joseph Bazalgette three million pounds—turning clean cities into compulsory national law by 1875?"
+        }
+      ]
+    },
+    {
+      "id": "ed4md_l07_src_a",
+      "mode": "source_zoom",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l7_src_a"
+      ],
+      "title": "Punch Cartoon: \"Faraday Giving His Card to Father Thames\" (21 July 1855)",
+      "eyebrow": "SOURCE A • KT 3.2",
+      "image": "/images/aqa_health_people/l12_s1_faraday_thames_1855.jpg",
+      "credit": "\"Faraday Giving His Card to Father Thames; And we hope the Dirty Fellow will consult the learned Professor\" (21 July 1855) • Wellcome Collection / Wikimedia Commons",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pinching Nose From Boat",
+          "scale": 2,
+          "originX": 66,
+          "originY": 38,
+          "text": "Top-hatted chemist Michael Faraday leans over a Thames ferry pinching his nose with one hand while handing across his white visiting card."
+        },
+        {
+          "id": "b2",
+          "label": "2. Filthy Father Thames",
+          "scale": 2,
+          "originX": 26,
+          "originY": 64,
+          "text": "Slime-covered Father Thames clutches a dripping basket staff amidst swollen animal carcasses floating past smoking riverfront gasworks and factory stacks."
+        },
+        {
+          "id": "b3",
+          "label": "3. Science Ridiculed Civic Inertia",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "After Faraday dropped white paper cards into the thick brown river and watched them vanish inches below the surface, Punch shamed lazy politicians before the Great Stink."
+        }
+      ],
+      "watchQuestion": "How reliably does Source A capture medical change during the 1875 Public Health Act and slum clearance?"
+    },
+    {
+      "id": "ed4md_l07_src_b",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l7_src_b"
+      ],
+      "title": "Opening of Crossness Main Drainage Works by the Prince of Wales (April 1865)",
+      "eyebrow": "SOURCE B • KT 3.2",
+      "image": "/images/aqa_health_people/l12_s2_crossness_opening_1865.jpg",
+      "credit": "The Prince of Wales Opening the Metropolitan Main-Drainage Works at Crossness (April 1865) (15 April 1865) • Wikimedia Commons",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "Engraving published in the Illustrated London News, 15 April 1865."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "Crossness housed four giant coal-fired beam engines decorated with ornate Victorian ironwork, nicknamed \"the Cathedral on the Marsh.\""
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Seeing the Prince of Wales and grand crowds celebrate a sewage pumping station proves Victorian attitudes had flipped completely from 1854 laissez-faire hostility to fierce civic pride in monumental public engineering."
+        }
+      ],
+      "watchQuestion": "How reliably does Source B capture medical change during the 1875 Public Health Act and slum clearance?"
+    },
+    {
+      "id": "ed4md_l08_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_lesson_8_banner"
+      ],
+      "title": "Liberal Social Reforms (1906–14) & the Origins of Welfare (1900–1942)",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.1 • c1848–c1948",
+      "image": "/images/aqa_health_people/l15_banner_workhouse_queue.jpg",
+      "credit": "Queue Outside St Marylebone Workhouse Dispensary & Relief Office (c1900) • Wellcome L0027183 (CC BY 4.0)",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Sign at the Brick Gate",
+          "scale": 2.05,
+          "originX": 74,
+          "originY": 46,
+          "text": "Read the stark iron letters bolted across soot-stained brick: “TO THE DISPENSARY & RELIEF OFFICE”—guarded inside by St Marylebone’s uniform official."
+        },
+        {
+          "id": "b2",
+          "label": "2. Families Pressed Along Walls",
+          "scale": 1.95,
+          "originX": 24,
+          "originY": 66,
+          "text": "Wrapped tight in shabby wool shawls and bowler hats, hollow-cheeked men, women, and young children line wet stone flags waiting for soup or infirmary shelter."
+        },
+        {
+          "id": "b3",
+          "label": "3. Why Poverty Became a Political Duty",
+          "scale": 1.1,
+          "originX": 50,
+          "originY": 50,
+          "text": "Around 1900, surveys by Booth and Rowntree exposed poverty inside rich industrial Britain—forcing politicians toward school meals, pensions, and later Beveridge’s 1942 report."
+        }
+      ]
+    },
+    {
+      "id": "ed4md_l08_src_b",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l8_src_b"
+      ],
+      "title": "British Soldiers Awaiting Medical Aid During the Boer War (Lance Calkin, 1900)",
+      "eyebrow": "SOURCE B • KT 4.1",
+      "image": "/images/aqa_health_people/l15_s2_boer_war_recruits.jpg",
+      "credit": "British Soldiers Awaiting Medical Care During the Second Boer War (1899–1902) (2014-10-30 12:59:43) • Wikimedia Commons / Wellcome Collection",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Exhausted Comrades at Water",
+          "scale": 2,
+          "originX": 34,
+          "originY": 46,
+          "text": "Under khaki tropical pith helmets, a strained British soldier props his bandaged, exhausted companion upright among tall reeds beside a dark river."
+        },
+        {
+          "id": "b2",
+          "label": "2. Circling Vultures Overhead",
+          "scale": 2.05,
+          "originX": 82,
+          "originY": 22,
+          "text": "Against bleak overcast horizons above the rocky kopje, waiting scavengers signal deadly isolation far away from stretched field ambulance units."
+        },
+        {
+          "id": "b3",
+          "label": "3. Alarm Bell Over Army Fitness",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "South Africa revealed Britain’s vulnerability in startling figures too—nearly forty percent of young British city volunteers failed basic Boer War medical checks, triggering Liberal reforms."
+        }
+      ],
+      "watchQuestion": "How reliably does Source B capture medical change during the Liberal social reforms (1906–14)?"
+    },
+    {
+      "id": "ed4md_l08_src_c",
+      "mode": "source_zoom",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l8_src_c"
+      ],
+      "title": "Unemployed Shipbuilders on the Jarrow March to Westminster (October 1936)",
+      "eyebrow": "SOURCE C • KT 4.1",
+      "image": "/images/aqa_health_people/l15_s3_jarrow_marchers_1936.jpg",
+      "credit": "Unemployed Tyneside Shipbuilders on the Jarrow March en Route to London (October 1936) • National Science and Media Museum (UK) / Flickr Commons / Wikimedia Commons",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "Archival news photograph of the Jarrow March from County Durham to London, October 1936."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "Memories of the 1930s Means Test and unpaid doctors’ bills convinced millions of voters in 1945 to embrace the Beveridge Report wholeheartedly."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Long-term mass unemployment during the 1930s Depression exhausted the 1911 Act’s short-term sickness and unemployment benefits, forcing jobless families onto the humiliating household Means Test. Because 1911 insurance also excluded wives and children from free doctors, the Jarrow March exposed how urgently Britain needed universal welfare."
+        }
+      ],
+      "watchQuestion": "How reliably does Source C capture medical change during the Liberal social reforms (1906–14)?"
+    },
+    {
+      "id": "ed4md_l09_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_lesson_9_banner"
+      ],
+      "title": "WWI Surgery: Thomas Splint, Debridement & Mobile X-Rays (1914–1918)",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.2 • c1848–c1948",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l55_banner_ccs_operating_theatre_l0030464.jpg",
+      "credit": "Surgical team operating inside the 34th (West Lancashire) Casualty Clearing Station • Wellcome Collection, L0030464 (CC BY 4.0 / Public Domain)",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Electric Light Near the Front",
+          "scale": 2.05,
+          "originX": 39,
+          "originY": 24,
+          "text": "Inside a timber hut just miles behind the trenches, a wired electric lamp blazes overhead so Casualty Clearing Station surgeons can operate day and night."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cutting Away Infected Tissue",
+          "scale": 2,
+          "originX": 48,
+          "originY": 56,
+          "text": "White-gowned surgeons and a nursing sister bend over the table: because soil bacteria triggered gas gangrene within hours, teams excised damaged flesh and shrapnel promptly."
+        },
+        {
+          "id": "b3",
+          "label": "3. Antiseptics on Packing Crates",
+          "scale": 2.05,
+          "originX": 88,
+          "originY": 62,
+          "text": "Along the plank wall stand rows of Carrel-Dakin antiseptic bottles above wooden supply crates, turning forward tents and huts into life-saving surgical hubs."
+        }
+      ]
+    },
+    {
+      "id": "ed4md_l09_src_a",
+      "mode": "source_zoom",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l9_src_a"
+      ],
+      "title": "Source A (Photograph): Prefabricated Operating Theatre Hut at No. 23 Casualty Clearing Station, Lozinghem (July 1916)",
+      "eyebrow": "SOURCE A • KT 4.2",
+      "image": "/images/casualty_clearing_station_ww1.jpg",
+      "credit": "Interior of the Prefabricated Operating Theatre Hut at No. 23 Casualty Clearing Station, Lozinghem (July 1916 / 1917) • Imperial War Museum, London",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "Official British War Office photograph, No. 23 Casualty Clearing Station, Lozinghem, France (Imperial War Museum, IWM Q 33441)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "Prefabricated Operating Theatre Hut at No. 23 Casualty Clearing Station, Lozinghem (July 1916). Photographed inside No. 23 CCS at Lozinghem (IWM Q 33441), this prefabricated wooden theatre shows why CCS hubs became the \"neck of the bottle\" in the evacuation chain: anaerobic Clostridium welchii bacteria multiplied fatally within 12–24 hours unless surgeons operated close to the front."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "The whitewashed timber walls, bright overhead electric lamps, parallel operating tables, and suspended antiseptic reservoirs show how forward CCS huts were purpose-built for rapid sterile debridement close to the front. However, because it was photographed completely empty between casualty surges, it hides the overcrowding, blood, and 18-hour surgical shifts of a Somme offensive."
+        }
+      ],
+      "watchQuestion": "How reliably does Source A capture medical change during WWI X-rays and the Thomas splint?"
+    },
+    {
+      "id": "ed4md_l09_src_d",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l9_src_d"
+      ],
+      "title": "Allied Mobile Field Radiography Van (\"Voiture Radiologique\" / \"Petite Curie\") on the Western Front (1914–1915)",
+      "eyebrow": "SOURCE D • KT 4.2",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l55_s3_voiture_radiologique_exterior_1914.jpg",
+      "credit": "French Military Service de Santé Mobile Field Radiography Van (\"Voiture Radiologique\" / \"Petite Curie\") (November 1914) • Bibliothèque nationale de France (Gallica)",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Rolling Darkroom Marked Radiologie",
+          "scale": 2.05,
+          "originX": 58,
+          "originY": 34,
+          "text": "Read the white lettering curved beneath the Red Cross: organised on the Western Front from 1914, light-tight vans carried X-ray machines and darkrooms to forward hospitals."
+        },
+        {
+          "id": "b2",
+          "label": "2. Car Engine Powers the X-Rays",
+          "scale": 2.05,
+          "originX": 30,
+          "originY": 62,
+          "text": "Look at the open front cab and bolted tool-chest: where field hospitals lacked mains electricity, the motor car’s own petrol engine drove an electric dynamo."
+        },
+        {
+          "id": "b3",
+          "label": "3. Pinpointing Hidden Shrapnel",
+          "scale": 2,
+          "originX": 56,
+          "originY": 16,
+          "text": "With folding tent poles strapped to the roof rack, mobile X-ray units located buried bullets and cloth-wrapped shrapnel before surgeons made a single cut."
+        }
+      ],
+      "watchQuestion": "How reliably does Source D capture medical change during WWI X-rays and the Thomas splint?"
+    },
+    {
+      "id": "ed4md_l10_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_lesson_10_banner"
+      ],
+      "title": "WWI Blood Transfusions, Brain Surgery & Plastic Surgery (1914–1918)",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.3 • c1848–c1948",
+      "image": "/images/edexcel_medicine/kt5/med_kt5_l56_banner_queens_hospital_sidcup_iwm3767.jpg",
+      "credit": "John Hodgson Lobley, The Commercial Class, Queen’s Hospital, Sidcup (1918) • Imperial War Museums, IWM ART 3767 (Public Domain)",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Hospital-Blue Suits and Jaw Slings",
+          "scale": 2.05,
+          "originX": 70,
+          "originY": 50,
+          "text": "Inside a sunlit hut at Sidcup in Kent, soldiers in blue convalescent suits wear white jaw bandages between staged operations to rebuild shattered faces."
+        },
+        {
+          "id": "b2",
+          "label": "2. Bookkeeping Inkwells and Rulers",
+          "scale": 2,
+          "originX": 52,
+          "originY": 64,
+          "text": "Along the green baize table lie accounting sheets, rulers, and inkpots. While skin grafts healed over months, patients retrained in commercial skills for civilian life."
+        },
+        {
+          "id": "b3",
+          "label": "3. Restoring Dignity After Trench Trauma",
+          "scale": 1.9,
+          "originX": 20,
+          "originY": 52,
+          "text": "Opened in 1917 after sniper and shrapnel head wounds multiplied, Sidcup combined pioneering blood-era surgery with psychological care, even banning mirrors from wards."
+        }
+      ]
+    },
+    {
+      "id": "ed4md_l10_src_e",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l10_src_e"
+      ],
+      "title": "From an Account by Sir Harold Gillies on the Foundation of Queen's Hospital, Sidcup (1920)",
+      "eyebrow": "SOURCE E • KT 4.3",
+      "image": "/images/gillies_plastic_surgery_titlepage.jpg",
+      "credit": "Title Page of Major H. D. Gillies, Plastic Surgery of the Face (Oxford University Press) (1920) • Wellcome Collection / Internet Archive Medical Heritage Library",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Born Directly From War Wounds",
+          "scale": 2,
+          "originX": 46,
+          "originY": 18,
+          "text": "Read the bold subtitle beneath Plastic Surgery of the Face: Western Front shellfire, cordite burns, and sniper bullets created an entirely new surgical discipline."
+        },
+        {
+          "id": "b2",
+          "label": "2. Dental Surgeons Beside Surgeons",
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 48,
+          "text": "Drop to the middle credit for Captain Kelsey Fry: Sidcup paired surgeons with dental specialists, artists, and photographers to rebuild jaws before grafting skin."
+        },
+        {
+          "id": "b3",
+          "label": "3. Breathing Tubes for Facial Surgery",
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 62,
+          "text": "Below that, Captain Wade’s anaesthesia chapter records another breakthrough: passing breathing tubes safely into the windpipe so surgeons could operate freely across the face."
+        }
+      ],
+      "watchQuestion": "How reliably does Source E capture medical change during WWI blood transfusions and plastic surgery?"
+    },
+    {
+      "id": "ed4md_l11_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_lesson_11_banner"
+      ],
+      "title": "Penicillin: Fleming, Florey, Chain & WWII Mass Production (1928–1945)",
+      "eyebrow": "LESSON SCENE SETTER • KT 5.1 • c1848–c1948",
+      "image": "/images/med_banner_kt4_4_penicillin_mass_prod.jpg",
+      "credit": "Ministry of Information official photograph of Dr Wilson Baker purifying penicillin at Oxford (1944) • Imperial War Museums (Public Domain)",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Drop by Precious Drop",
+          "scale": 2.05,
+          "originX": 30,
+          "originY": 46,
+          "text": "Inside Oxford’s Dyson Perrins Laboratory in 1944, chemist Dr Wilson Baker carefully turns the glass tap of a separating funnel to purify liquid penicillin."
+        },
+        {
+          "id": "b2",
+          "label": "2. Crowded Wartime Glassware",
+          "scale": 1.95,
+          "originX": 60,
+          "originY": 58,
+          "text": "Scan the packed bench of distillation columns and desiccators: in 1940–41, Florey’s team even grew mould inside ceramic bedpans and milk churns."
+        },
+        {
+          "id": "b3",
+          "label": "3. Scaling Up for D-Day",
+          "scale": 2,
+          "originX": 82,
+          "originY": 24,
+          "text": "Turning Alexander Fleming’s fragile mould juice into 2.3 million Allied D-Day doses took Oxford biochemistry backed by giant US government fermentation plants."
+        }
+      ]
+    },
+    {
+      "id": "ed4md_l11_src_a",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l11_src_a"
+      ],
+      "title": "Alexander Fleming’s Penicillium Culture Plate & Paper in the British Journal of Experimental Pathology (1928–1929)",
+      "eyebrow": "SOURCE A • KT 5.1",
+      "image": "/images/fleming_petri_dish.jpg",
+      "credit": "Alexander Fleming's Original Penicillium Notatum Staphylococcus Culture Plate (September 1928) • The Science Museum, London",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Stray Mould Colony",
+          "scale": 2.15,
+          "originX": 66,
+          "originY": 36,
+          "text": "Zoom into the fuzzy, white-rimmed blue-green patch at top right: in September 1928, stray Penicillium notatum spores landed on Alexander Fleming’s unwashed culture dish."
+        },
+        {
+          "id": "b2",
+          "label": "2. Thriving Golden Staphylococci",
+          "scale": 2.05,
+          "originX": 31,
+          "originY": 54,
+          "text": "Now pan to the far left of the yellow agar jelly, where round golden colonies of pus-forming Staphylococcus bacteria multiply thickly undisturbed."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Clear Zone of Death",
+          "scale": 2,
+          "originX": 56,
+          "originY": 46,
+          "text": "Look right between them at the empty translucent halo: diffusing mould juice killed nearby bacteria, though Fleming lacked chemists to purify unstable penicillin for patients."
+        }
+      ],
+      "watchQuestion": "How reliably does Source A capture medical change during penicillin and WWII mass production?"
+    },
+    {
+      "id": "ed4md_l11_src_d",
+      "mode": "source_zoom",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l11_src_d"
+      ],
+      "title": "Allied Wartime Penicillin Motivational Poster: 'Penicillin Saves Soldiers' Lives!' (1944)",
+      "eyebrow": "SOURCE D • KT 5.1",
+      "image": "/images/edexcel_medicine/kt4/med_kt4_4_s3_penicillin_saves_soldiers_poster.jpg",
+      "credit": "World War II Industrial Production Poster: \"Penicillin — The New Life-Saving Drug Saves Soldiers’ Lives!\" (c. 1943–1944) • Science History Institute / National Library of Medicine (NLM ID 101454641) / Wikimedia Commons",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "National Library of Medicine, Bethesda, NLM ID 101454641 (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "US Office of War Information / industrial factory poster, \"Penicillin—The New Life-Saving Drug—Saves Soldiers’ Lives!\" (1944, National Library of Medicine). Once Howard Florey’s Oxford team crossed to Peoria, Illinois in 1941, US government funding and pharmaceutical mass-fermentation turned penicillin from a scarce lab curiosity into an industrial asset ready for D-Day."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "After Pearl Harbor (Dec 1941), the US War Production Board gave 21 pharmaceutical giants (Pfizer, Merck, Squibb) interest-free loans while Peoria researchers swapped shallow bedpans for 25,000-gallon aerated corn-steep liquor tanks and a high-yield Penicillium chrysogenum strain found on a mouldy cantaloupe—multiplying output thousands-fold to save 12–15% of Allied wounded."
+        }
+      ],
+      "watchQuestion": "How reliably does Source D capture medical change during penicillin and WWII mass production?"
+    },
+    {
+      "id": "ed4md_l12_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_lesson_12_banner"
+      ],
+      "title": "Immunisation Campaigns & Founding of the NHS (1920–1948)",
+      "eyebrow": "LESSON SCENE SETTER • KT 5.2 • c1848–c1948",
+      "image": "/images/upgraded/gcse-med-eee/med_banner_kt4_3_st_barts_ward_nurses.jpg",
+      "credit": "Photograph of uniformed nurses in a ward at St Bartholomew’s Hospital, London (c.1908) • Wellcome Collection (CC BY 4.0 / Public Domain)",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Starched Aprons and Clean Wards",
+          "scale": 2,
+          "originX": 56,
+          "originY": 50,
+          "text": "Along a polished timber ward in Edwardian London, five uniformed nurses stand beside tidy iron beds transformed since Florence Nightingale’s sanitary reforms."
+        },
+        {
+          "id": "b2",
+          "label": "2. Coal Stove and Charitable Care",
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 78,
+          "text": "In the foreground glows a cast-iron ward stove: historic voluntary hospitals like St Bartholomew’s relied heavily on charitable donations and municipal patchworks."
+        },
+        {
+          "id": "b3",
+          "label": "3. Who Paid the Family Doctor?",
+          "scale": 1.95,
+          "originX": 18,
+          "originY": 48,
+          "text": "Even after 1911 National Insurance covered low-paid workers, millions of women, children, and elderly Britons still feared steep doctors’ bills before July 1948."
+        }
+      ]
+    },
+    {
+      "id": "ed4md_l12_src_c",
+      "mode": "source_zoom",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l12_src_c"
+      ],
+      "title": "Source C (Official Leaflet): UK Government Household Information Leaflet, \"The New National Health Service\" (July 1948)",
+      "eyebrow": "SOURCE C • KT 5.2",
+      "image": "/images/aqa_health_people/l16_b2_nhs_household_leaflet_1948.jpg",
+      "credit": "Official Ministry of Health Household Leaflet ('The New National Health Service') (Spring 1948) • The National Archives, Kew, London",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "Official British Ministry of Health leaflet distributed to every household across Britain ahead of the NHS launch on 5 July 1948 (Crown Copyright / Public Information Leaflet)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "Sent to every home in Britain ahead of 5 July 1948, this Ministry of Health leaflet explained universal tax-funded access following the wartime Emergency Medical Service."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Source C explicitly promises \"everyone—rich or poor, man, woman or child\" free medical, dental, and nursing care funded through general taxation rather than \"charity\" or insurance stamps, directly ending the 1911 National Insurance system that had excluded uninsured wives, children, and the elderly."
+        }
+      ],
+      "watchQuestion": "How reliably does Source C capture medical change during immunisation campaigns and the 1948 NHS?"
+    },
+    {
+      "id": "ed4md_l12_src_d",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_medicine_l12_src_d"
+      ],
+      "title": "The Battle Over the NHS (1946–1948) — Aneurin Bevan vs The British Medical Association (BMA)",
+      "eyebrow": "SOURCE D • KT 5.2",
+      "image": "/images/edexcel_medicine/kt4/med_kt4_3_s3_aneurin_bevan_speaking_1949.jpg",
+      "credit": "Minister of Health Aneurin Bevan Addressing a Public Meeting at Corwen Pavilion (February 1949) • National Library of Wales (Geoff Charles Collection) / Wikimedia Commons",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bevan At the Microphone",
+          "scale": 2.05,
+          "originX": 30,
+          "originY": 44,
+          "text": "Look at Labour Health Minister Aneurin Bevan leaning past the stand microphone with outstretched finger just seven months after launching the NHS on 5 July 1948."
+        },
+        {
+          "id": "b2",
+          "label": "2. Winning Over Doctors",
+          "scale": 2.1,
+          "originX": 49,
+          "originY": 76,
+          "text": "Below the table hangs a bold campaign poster: before launch day, forty thousand doctors in the British Medical Association had threatened to boycott state control."
+        },
+        {
+          "id": "b3",
+          "label": "3. Compromise and Surging Demand",
+          "scale": 2,
+          "originX": 76,
+          "originY": 36,
+          "text": "Beneath Labour posters along the hall wall, Bevan won consultants over by protecting private fee-paying beds, whereupon eight million Britons claimed free spectacles and dental care."
+        }
+      ],
+      "watchQuestion": "How reliably does Source D capture medical change during immunisation campaigns and the 1948 NHS?"
+    }
+  ]
+}

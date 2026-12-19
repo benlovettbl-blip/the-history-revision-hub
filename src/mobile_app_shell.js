@@ -61,6 +61,12 @@ export const CANONICAL_COURSES = [
   { id: 'cie_russia', title: 'Russia, 1905–41 (Depth Study C)', group: 'gcse', badge: 'CIE IGCSE 0470' },
   { id: 'cie_usa', title: 'The USA, 1919–41 (Depth Study D)', group: 'gcse', badge: 'CIE IGCSE 0470' },
   { id: 'cie_ww1', title: 'First World War, 1914–18 (Depth Study A)', group: 'gcse', badge: 'CIE IGCSE 0470' },
+  { id: 'igcse_edexcel_germany', title: 'Germany, 1918–45 (4HI1 Opt 3)', group: 'gcse', badge: 'Edexcel 4HI1' },
+  { id: 'igcse_edexcel_cold_war', title: 'Cold War, 1943–72 (4HI1 Opt 6)', group: 'gcse', badge: 'Edexcel 4HI1' },
+  { id: 'igcse_edexcel_ussr', title: 'The USSR, 1924–53 (4HI1 Opt 5)', group: 'gcse', badge: 'Edexcel 4HI1' },
+  { id: 'igcse_edexcel_usa', title: 'The USA, 1918–41 (4HI1 Opt A4)', group: 'gcse', badge: 'Edexcel 4HI1' },
+  { id: 'igcse_edexcel_medicine', title: 'Medicine, c1848–c1948 (4HI1 Opt B2)', group: 'gcse', badge: 'Edexcel 4HI1' },
+  { id: 'igcse_edexcel_ww1', title: 'First World War, 1905–18 (4HI1 Opt A1)', group: 'gcse', badge: 'Edexcel 4HI1' },
 
   // Key Stage 3 (12 Units)
   { id: 'water_and_sanitation', title: 'Water & Sanitation (1250–Present)', group: 'ks3', badge: 'KS3 Thematic' },
@@ -1785,8 +1791,10 @@ export function openQuickCoursePickerDialog({
         ? 'aqa'
         : c.id.startsWith('ocr_')
           ? 'ocr'
-          : c.id.startsWith('cie_') || c.id.startsWith('igcse_edexcel_')
+          : c.id.startsWith('cie_')
             ? 'cie'
+            : c.id.startsWith('igcse_edexcel_')
+              ? 'igcse_edexcel'
             : c.group === 'gcse'
               ? 'edexcel'
               : c.group;
@@ -2027,7 +2035,8 @@ export function openPinUnitsModal(options = {}) {
       renderGroup('gcse', 'Pearson Edexcel GCSE (9–1) — 1HI0', (c) => c.group === 'gcse' && !c.id.startsWith('ocr_') && !c.id.startsWith('aqa_') && !c.id.startsWith('cie_') && !c.id.startsWith('igcse_edexcel_'), 'edexcel'),
       renderGroup('gcse', 'AQA GCSE (9–1) — 8145', (c) => c.id.startsWith('aqa_'), 'aqa'),
       renderGroup('gcse', 'OCR GCSE Ancient History (9–1) — J198', (c) => c.id.startsWith('ocr_'), 'ocr'),
-      renderGroup('gcse', 'Cambridge IGCSE — 0470/0977', (c) => c.id.startsWith('cie_') || c.id.startsWith('igcse_edexcel_'), 'cie'),
+      renderGroup('gcse', 'Cambridge IGCSE — 0470/0977', (c) => c.id.startsWith('cie_'), 'cie'),
+      renderGroup('gcse', 'Pearson Edexcel International GCSE — 4HI1', (c) => c.id.startsWith('igcse_edexcel_'), 'igcse_edexcel'),
     ].join('');
 
   const dialog = document.createElement('dialog');

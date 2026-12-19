@@ -347,11 +347,24 @@ export function renderDashboard() {
     .filter((u) => cieIgcseOrder.includes(u.id))
     .sort((a, b) => cieIgcseOrder.indexOf(a.id) - cieIgcseOrder.indexOf(b.id));
 
+  const igcseEdexcelMeta = {
+    igcse_edexcel_germany: { paper: '4HI1/01', stage: 'igcse-edexcel', paperBadge: '4HI1/01 • Opt 3', stageLabel: 'Edexcel IGCSE' },
+    igcse_edexcel_cold_war: { paper: '4HI1/01', stage: 'igcse-edexcel', paperBadge: '4HI1/01 • Opt 6', stageLabel: 'Edexcel IGCSE' },
+    igcse_edexcel_ussr: { paper: '4HI1/01', stage: 'igcse-edexcel', paperBadge: '4HI1/01 • Opt 5', stageLabel: 'Edexcel IGCSE' },
+    igcse_edexcel_usa: { paper: '4HI1/02', stage: 'igcse-edexcel', paperBadge: '4HI1/02 • Opt A4', stageLabel: 'Edexcel IGCSE' },
+    igcse_edexcel_medicine: { paper: '4HI1/02', stage: 'igcse-edexcel', paperBadge: '4HI1/02 • Opt B2', stageLabel: 'Edexcel IGCSE' },
+    igcse_edexcel_ww1: { paper: '4HI1/02', stage: 'igcse-edexcel', paperBadge: '4HI1/02 • Opt A1', stageLabel: 'Edexcel IGCSE' },
+  };
+  const igcseEdexcelOrder = Object.keys(igcseEdexcelMeta);
+  const igcseEdexcelUnits = units
+    .filter((u) => igcseEdexcelOrder.includes(u.id))
+    .sort((a, b) => igcseEdexcelOrder.indexOf(a.id) - igcseEdexcelOrder.indexOf(b.id));
+
   const ks1Count = ks1Units.length;
   const ks2Count = ks2Units.length;
   const primaryCount = ks1Count + ks2Count;
   const ks3Count = ks3Units.length;
-  const gcseTotalCount = gcseUnits.length + aqaGcseUnits.length + ocrAncientUnits.length + cieIgcseUnits.length;
+  const gcseTotalCount = gcseUnits.length + aqaGcseUnits.length + ocrAncientUnits.length + cieIgcseUnits.length + igcseEdexcelUnits.length;
   const allCount = units.length;
   const initialKs2Calm = isLockedPrimaryDash || parts.isKs2OnlyPinned;
 
@@ -385,6 +398,7 @@ export function renderDashboard() {
             <button type="button" class="course-filter-pill hh-filter-subpill" data-filter="aqa-gcse">AQA 8145</button>
             <button type="button" class="course-filter-pill hh-filter-subpill" data-filter="ocr-ancient">OCR J198 Ancient</button>
             <button type="button" class="course-filter-pill hh-filter-subpill" data-filter="cie-igcse">Cambridge IGCSE</button>
+            <button type="button" class="course-filter-pill hh-filter-subpill" data-filter="igcse-edexcel">Edexcel 4HI1</button>
           </div>
           <button type="button" class="hh-gcse-hub-link" onclick="window.switchView && window.switchView('mock-exams', null, false, { preservePupilTab: true })" title="Open Year 11 GCSE Paper Blueprint, Quick Questions, Grade 9 Answers &amp; Spec Mind Map">
             <span>Open GCSE Exam Hub</span>
@@ -474,53 +488,14 @@ export function renderDashboard() {
     const isAqaGcse = meta.stage === 'aqa-gcse';
     const isOcrAncient = meta.stage === 'ocr-ancient';
     const isCieIgcse = meta.stage === 'cie-igcse';
+    const isIgcseEdexcel = meta.stage === 'igcse-edexcel';
     const isKs2 = meta.stage === 'ks2';
     const isKs1 = meta.stage === 'ks1' || String(unit.id || '').startsWith('ks1_');
-    const badgeText = isCieIgcse
-      ? (meta.paperBadge || 'CIE 0470/0977')
-      : isOcrAncient
-        ? (meta.paperBadge || 'OCR J198')
-        : isAqaGcse
-          ? (meta.paperBadge || 'AQA 8145')
-          : isGcse
-            ? (meta.paperBadge || 'Edexcel Paper')
-            : isKs2
-              ? (meta.eraBadge || meta.stageLabel || 'Key Stage 2')
-              : (meta.eraBadge || meta.stageLabel || 'Key Stage 3');
+    const badgeText = isIgcseEdexcel ? (meta.paperBadge || 'Edexcel 4HI1') : isCieIgcse ? (meta.paperBadge || 'CIE 0470/0977') : isOcrAncient ? (meta.paperBadge || 'OCR J198') : isAqaGcse ? (meta.paperBadge || 'AQA 8145') : isGcse ? (meta.paperBadge || 'Edexcel Paper') : isKs2 ? (meta.eraBadge || meta.stageLabel || 'Key Stage 2') : (meta.eraBadge || meta.stageLabel || 'Key Stage 3');
 
-    const cardTopBorder = isCieIgcse
-      ? 'border-top: 3.5px solid #0f766e;'
-      : isOcrAncient
-        ? 'border-top: 3.5px solid #c2410c;'
-        : isAqaGcse
-          ? 'border-top: 3.5px solid #7c3aed;'
-          : isGcse
-            ? 'border-top: 3.5px solid #d97706;'
-            : isKs2
-              ? 'border-top: 3.5px solid #4f46e5;'
-              : 'border-top: 3.5px solid #2563eb;';
-    const cardBadgeBg = isCieIgcse
-      ? 'rgba(15, 118, 110, 0.95)'
-      : isOcrAncient
-        ? 'rgba(154, 52, 18, 0.95)'
-        : isAqaGcse
-          ? 'rgba(107, 33, 168, 0.95)'
-          : isGcse
-            ? 'rgba(146, 64, 14, 0.95)'
-            : isKs2
-              ? (meta.badgeBg || 'rgba(67, 56, 202, 0.95)')
-              : 'rgba(30, 58, 138, 0.95)';
-    const launchColor = isCieIgcse
-      ? '#0f766e'
-      : isOcrAncient
-        ? '#9a3412'
-        : isAqaGcse
-          ? '#6b21a8'
-          : isGcse
-            ? '#b45309'
-            : isKs2
-              ? '#4f46e5'
-              : '#2563eb';
+    const cardTopBorder = isIgcseEdexcel ? 'border-top: 3.5px solid #1d4ed8;' : isCieIgcse ? 'border-top: 3.5px solid #0f766e;' : isOcrAncient ? 'border-top: 3.5px solid #c2410c;' : isAqaGcse ? 'border-top: 3.5px solid #7c3aed;' : isGcse ? 'border-top: 3.5px solid #d97706;' : isKs2 ? 'border-top: 3.5px solid #4f46e5;' : 'border-top: 3.5px solid #2563eb;';
+    const cardBadgeBg = isIgcseEdexcel ? 'rgba(29, 78, 216, 0.95)' : isCieIgcse ? 'rgba(15, 118, 110, 0.95)' : isOcrAncient ? 'rgba(154, 52, 18, 0.95)' : isAqaGcse ? 'rgba(107, 33, 168, 0.95)' : isGcse ? 'rgba(146, 64, 14, 0.95)' : isKs2 ? (meta.badgeBg || 'rgba(67, 56, 202, 0.95)') : 'rgba(30, 58, 138, 0.95)';
+    const launchColor = isIgcseEdexcel ? '#1d4ed8' : isCieIgcse ? '#0f766e' : isOcrAncient ? '#9a3412' : isAqaGcse ? '#6b21a8' : isGcse ? '#b45309' : isKs2 ? '#4f46e5' : '#2563eb';
 
     const isAboveFoldCard = (isLockedKs1Dash ? isKs1 : (isLockedKs2Dash ? isKs2 : isGcse)) && index < 3;
     const isLcpHeroCard = (isLockedKs1Dash ? isKs1 : (isLockedKs2Dash ? isKs2 : isGcse)) && index < 2;
@@ -699,13 +674,40 @@ export function renderDashboard() {
               Cambridge IGCSE History (2027–2029 Syllabus)
             </h3>
           </div>
-          <span style="font-size: 0.76rem; font-weight: 600; color: #64748b;">Core Option B &bull; ${cieIgcseUnits.length} ${cieIgcseUnits.length === 1 ? 'Unit' : 'Units'}</span>
+          <span style="font-size: 0.76rem; font-weight: 600; color: #64748b;">Core &amp; Depth Studies &bull; ${cieIgcseUnits.length} ${cieIgcseUnits.length === 1 ? 'Unit' : 'Units'}</span>
         </div>
 
         <div class="modules-grid cie-igcse-modules-grid" style="margin-bottom: 1.5rem;">
           ${cieIgcseUnits
             .map((u, idx) => {
               const meta = cieIgcseMeta[u.id] || { stage: 'cie-igcse', paperBadge: 'CIE 0470/0977' };
+              return renderUnitCard(u, idx, meta);
+            })
+            .join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  // Pearson Edexcel International GCSE History (4HI1) — International & UK Independent Board Section
+  if (igcseEdexcelUnits.length > 0) {
+    html += `
+      <div class="dashboard-curriculum-block stage-block-igcse-edexcel" id="block-igcse-edexcel" style="margin-bottom: 24px;">
+        <div id="igcse-edexcel-section" style="position: relative; top: -14px;"></div>
+        <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1.5px solid var(--border-glass, #e2e8f0);">
+          <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+            <span style="background: #dbeafe; color: #1e40af; border: 1px solid #93c5fd; padding: 3px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">Edexcel IGCSE &bull; 4HI1</span>
+            <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
+              Pearson Edexcel International GCSE History (4HI1 &bull; 2027–2029)
+            </h3>
+          </div>
+          <span style="font-size: 0.76rem; font-weight: 600; color: #64748b;">Paper 1 &amp; Paper 2 &bull; ${igcseEdexcelUnits.length} ${igcseEdexcelUnits.length === 1 ? 'Unit' : 'Units'}</span>
+        </div>
+
+        <div class="modules-grid igcse-edexcel-modules-grid" style="margin-bottom: 1.5rem;">
+          ${igcseEdexcelUnits
+            .map((u, idx) => {
+              const meta = igcseEdexcelMeta[u.id] || { stage: 'igcse-edexcel', paperBadge: 'Edexcel 4HI1' };
               return renderUnitCard(u, idx, meta);
             })
             .join('')}
@@ -886,20 +888,13 @@ export function renderDashboard() {
   const hasAqaGcse = aqaGcseUnits.length > 0;
   const hasOcrGcse = ocrAncientUnits.length > 0;
   const hasCieIgcse = cieIgcseUnits.length > 0;
-  const hasAnyGcse = hasEdexcelGcse || hasAqaGcse || hasOcrGcse || hasCieIgcse;
+  const hasIgcseEdexcel = igcseEdexcelUnits.length > 0;
+  const hasAnyGcse = hasEdexcelGcse || hasAqaGcse || hasOcrGcse || hasCieIgcse || hasIgcseEdexcel;
   const pillAvailability = {
-    primary: hasPrimaryAny,
-    ks1: hasKs1Any,
-    ks2: hasKs2Any,
-    ks3: hasKs3Any,
-    'ks3-early': hasKs3Early,
-    'ks3-empire': hasKs3Empire,
-    'ks3-modern': hasKs3Modern,
-    'gcse-all': hasAnyGcse,
-    gcse: hasEdexcelGcse,
-    'aqa-gcse': hasAqaGcse,
-    'ocr-ancient': hasOcrGcse,
-    'cie-igcse': hasCieIgcse,
+    primary: hasPrimaryAny, ks1: hasKs1Any, ks2: hasKs2Any, ks3: hasKs3Any,
+    'ks3-early': hasKs3Early, 'ks3-empire': hasKs3Empire, 'ks3-modern': hasKs3Modern,
+    'gcse-all': hasAnyGcse, gcse: hasEdexcelGcse, 'aqa-gcse': hasAqaGcse,
+    'ocr-ancient': hasOcrGcse, 'cie-igcse': hasCieIgcse, 'igcse-edexcel': hasIgcseEdexcel,
   };
   container.querySelectorAll('.course-filter-pill').forEach((pill) => {
     const key = pill.dataset.filter;
@@ -1052,24 +1047,14 @@ function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2M
   const aqaBlocks = container.querySelectorAll('.stage-block-aqa-gcse');
   const ocrBlocks = container.querySelectorAll('.stage-block-ocr-ancient');
   const cieBlocks = container.querySelectorAll('.stage-block-cie-igcse');
+  const igcseEdexcelBlocks = container.querySelectorAll('.stage-block-igcse-edexcel');
   const ks3Cards = container.querySelectorAll('.ks3-modules-grid .module-card');
   const gcseCards = container.querySelectorAll('.gcse-modules-grid .module-card');
 
   const resolveTier1ForMode = (mode) => {
     if (mode === 'primary' || mode === 'ks2' || mode === 'ks1') return 'primary';
     if (mode === 'ks3' || mode.startsWith('ks3-') || mode.startsWith('y')) return 'ks3';
-    if (
-      mode === 'gcse-all' ||
-      mode === 'gcse' ||
-      mode === 'aqa-gcse' ||
-      mode === 'ocr-ancient' ||
-      mode === 'cie-igcse' ||
-      mode === 'p1' ||
-      mode === 'p2' ||
-      mode === 'p3'
-    ) {
-      return 'gcse-all';
-    }
+    if (mode === 'gcse-all' || mode === 'gcse' || mode === 'aqa-gcse' || mode === 'ocr-ancient' || mode === 'cie-igcse' || mode === 'igcse-edexcel' || mode === 'p1' || mode === 'p2' || mode === 'p3') return 'gcse-all';
     return 'all';
   };
 
@@ -1100,101 +1085,34 @@ function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2M
     }
 
     if (normalizedMode === 'all') {
-      ks1Blocks.forEach((el) => (el.style.display = ''));
-      ks2Blocks.forEach((el) => (el.style.display = ''));
-      ks3Blocks.forEach((el) => (el.style.display = ''));
-      gcseBlocks.forEach((el) => (el.style.display = ''));
-      aqaBlocks.forEach((el) => (el.style.display = ''));
-      ocrBlocks.forEach((el) => (el.style.display = ''));
-      cieBlocks.forEach((el) => (el.style.display = ''));
-      ks3Cards.forEach((c) => (c.style.display = ''));
-      gcseCards.forEach((c) => (c.style.display = ''));
+      ks1Blocks.forEach((el) => (el.style.display = '')); ks2Blocks.forEach((el) => (el.style.display = '')); ks3Blocks.forEach((el) => (el.style.display = '')); gcseBlocks.forEach((el) => (el.style.display = '')); aqaBlocks.forEach((el) => (el.style.display = '')); ocrBlocks.forEach((el) => (el.style.display = '')); cieBlocks.forEach((el) => (el.style.display = '')); igcseEdexcelBlocks.forEach((el) => (el.style.display = ''));
+      ks3Cards.forEach((c) => (c.style.display = '')); gcseCards.forEach((c) => (c.style.display = ''));
     } else if (normalizedMode === 'gcse-all') {
-      ks1Blocks.forEach((el) => (el.style.display = 'none'));
-      ks2Blocks.forEach((el) => (el.style.display = 'none'));
-      ks3Blocks.forEach((el) => (el.style.display = 'none'));
-      gcseBlocks.forEach((el) => (el.style.display = ''));
-      aqaBlocks.forEach((el) => (el.style.display = ''));
-      ocrBlocks.forEach((el) => (el.style.display = ''));
-      cieBlocks.forEach((el) => (el.style.display = ''));
+      ks1Blocks.forEach((el) => (el.style.display = 'none')); ks2Blocks.forEach((el) => (el.style.display = 'none')); ks3Blocks.forEach((el) => (el.style.display = 'none')); gcseBlocks.forEach((el) => (el.style.display = '')); aqaBlocks.forEach((el) => (el.style.display = '')); ocrBlocks.forEach((el) => (el.style.display = '')); cieBlocks.forEach((el) => (el.style.display = '')); igcseEdexcelBlocks.forEach((el) => (el.style.display = ''));
       gcseCards.forEach((c) => (c.style.display = ''));
     } else if (normalizedMode === 'aqa-gcse') {
-      ks1Blocks.forEach((el) => (el.style.display = 'none'));
-      ks2Blocks.forEach((el) => (el.style.display = 'none'));
-      ks3Blocks.forEach((el) => (el.style.display = 'none'));
-      gcseBlocks.forEach((el) => (el.style.display = 'none'));
-      aqaBlocks.forEach((el) => (el.style.display = ''));
-      ocrBlocks.forEach((el) => (el.style.display = 'none'));
-      cieBlocks.forEach((el) => (el.style.display = 'none'));
+      [ks1Blocks, ks2Blocks, ks3Blocks, gcseBlocks, ocrBlocks, cieBlocks, igcseEdexcelBlocks].forEach((list) => list.forEach((el) => (el.style.display = 'none'))); aqaBlocks.forEach((el) => (el.style.display = ''));
     } else if (normalizedMode === 'ocr-ancient') {
-      ks1Blocks.forEach((el) => (el.style.display = 'none'));
-      ks2Blocks.forEach((el) => (el.style.display = 'none'));
-      ks3Blocks.forEach((el) => (el.style.display = 'none'));
-      gcseBlocks.forEach((el) => (el.style.display = 'none'));
-      aqaBlocks.forEach((el) => (el.style.display = 'none'));
-      ocrBlocks.forEach((el) => (el.style.display = ''));
-      cieBlocks.forEach((el) => (el.style.display = 'none'));
+      [ks1Blocks, ks2Blocks, ks3Blocks, gcseBlocks, aqaBlocks, cieBlocks, igcseEdexcelBlocks].forEach((list) => list.forEach((el) => (el.style.display = 'none'))); ocrBlocks.forEach((el) => (el.style.display = ''));
     } else if (normalizedMode === 'cie-igcse') {
-      ks1Blocks.forEach((el) => (el.style.display = 'none'));
-      ks2Blocks.forEach((el) => (el.style.display = 'none'));
-      ks3Blocks.forEach((el) => (el.style.display = 'none'));
-      gcseBlocks.forEach((el) => (el.style.display = 'none'));
-      aqaBlocks.forEach((el) => (el.style.display = 'none'));
-      ocrBlocks.forEach((el) => (el.style.display = 'none'));
-      cieBlocks.forEach((el) => (el.style.display = ''));
+      [ks1Blocks, ks2Blocks, ks3Blocks, gcseBlocks, aqaBlocks, ocrBlocks, igcseEdexcelBlocks].forEach((list) => list.forEach((el) => (el.style.display = 'none'))); cieBlocks.forEach((el) => (el.style.display = ''));
+    } else if (normalizedMode === 'igcse-edexcel') {
+      [ks1Blocks, ks2Blocks, ks3Blocks, gcseBlocks, aqaBlocks, ocrBlocks, cieBlocks].forEach((list) => list.forEach((el) => (el.style.display = 'none'))); igcseEdexcelBlocks.forEach((el) => (el.style.display = ''));
     } else if (normalizedMode === 'primary') {
-      ks1Blocks.forEach((el) => (el.style.display = ''));
-      ks2Blocks.forEach((el) => (el.style.display = ''));
-      ks3Blocks.forEach((el) => (el.style.display = 'none'));
-      gcseBlocks.forEach((el) => (el.style.display = 'none'));
-      aqaBlocks.forEach((el) => (el.style.display = 'none'));
-      ocrBlocks.forEach((el) => (el.style.display = 'none'));
-      cieBlocks.forEach((el) => (el.style.display = 'none'));
+      ks1Blocks.forEach((el) => (el.style.display = '')); ks2Blocks.forEach((el) => (el.style.display = ''));
+      [ks3Blocks, gcseBlocks, aqaBlocks, ocrBlocks, cieBlocks, igcseEdexcelBlocks].forEach((list) => list.forEach((el) => (el.style.display = 'none')));
     } else if (normalizedMode === 'ks1') {
       ks1Blocks.forEach((el) => (el.style.display = ''));
-      ks2Blocks.forEach((el) => (el.style.display = 'none'));
-      ks3Blocks.forEach((el) => (el.style.display = 'none'));
-      gcseBlocks.forEach((el) => (el.style.display = 'none'));
-      aqaBlocks.forEach((el) => (el.style.display = 'none'));
-      ocrBlocks.forEach((el) => (el.style.display = 'none'));
-      cieBlocks.forEach((el) => (el.style.display = 'none'));
+      [ks2Blocks, ks3Blocks, gcseBlocks, aqaBlocks, ocrBlocks, cieBlocks, igcseEdexcelBlocks].forEach((list) => list.forEach((el) => (el.style.display = 'none')));
     } else if (normalizedMode === 'ks2') {
-      ks1Blocks.forEach((el) => (el.style.display = 'none'));
       ks2Blocks.forEach((el) => (el.style.display = ''));
-      ks3Blocks.forEach((el) => (el.style.display = 'none'));
-      gcseBlocks.forEach((el) => (el.style.display = 'none'));
-      aqaBlocks.forEach((el) => (el.style.display = 'none'));
-      ocrBlocks.forEach((el) => (el.style.display = 'none'));
-      cieBlocks.forEach((el) => (el.style.display = 'none'));
-    } else if (
-      normalizedMode === 'ks3' ||
-      normalizedMode === 'ks3-early' ||
-      normalizedMode === 'ks3-empire' ||
-      normalizedMode === 'ks3-modern'
-    ) {
-      ks1Blocks.forEach((el) => (el.style.display = 'none'));
-      ks2Blocks.forEach((el) => (el.style.display = 'none'));
-      ks3Blocks.forEach((el) => (el.style.display = ''));
-      gcseBlocks.forEach((el) => (el.style.display = 'none'));
-      aqaBlocks.forEach((el) => (el.style.display = 'none'));
-      ocrBlocks.forEach((el) => (el.style.display = 'none'));
-      cieBlocks.forEach((el) => (el.style.display = 'none'));
-      ks3Cards.forEach((c) => {
-        const show =
-          normalizedMode === 'ks3' ||
-          c.dataset.era === normalizedMode ||
-          (mode.startsWith('y') && c.dataset.year === mode.slice(1));
-        c.style.display = show ? '' : 'none';
-      });
+      [ks1Blocks, ks3Blocks, gcseBlocks, aqaBlocks, ocrBlocks, cieBlocks, igcseEdexcelBlocks].forEach((list) => list.forEach((el) => (el.style.display = 'none')));
+    } else if (normalizedMode === 'ks3' || normalizedMode === 'ks3-early' || normalizedMode === 'ks3-empire' || normalizedMode === 'ks3-modern') {
+      [ks1Blocks, ks2Blocks, gcseBlocks, aqaBlocks, ocrBlocks, cieBlocks, igcseEdexcelBlocks].forEach((list) => list.forEach((el) => (el.style.display = 'none'))); ks3Blocks.forEach((el) => (el.style.display = ''));
+      ks3Cards.forEach((c) => { const show = normalizedMode === 'ks3' || c.dataset.era === normalizedMode || (mode.startsWith('y') && c.dataset.year === mode.slice(1)); c.style.display = show ? '' : 'none'; });
     } else if (normalizedMode === 'p1' || normalizedMode === 'p2' || normalizedMode === 'p3' || normalizedMode === 'gcse') {
       const pNum = normalizedMode === 'gcse' ? 'all' : normalizedMode.slice(1);
-      ks1Blocks.forEach((el) => (el.style.display = 'none'));
-      ks2Blocks.forEach((el) => (el.style.display = 'none'));
-      ks3Blocks.forEach((el) => (el.style.display = 'none'));
-      gcseBlocks.forEach((el) => (el.style.display = ''));
-      aqaBlocks.forEach((el) => (el.style.display = 'none'));
-      ocrBlocks.forEach((el) => (el.style.display = 'none'));
-      cieBlocks.forEach((el) => (el.style.display = 'none'));
+      [ks1Blocks, ks2Blocks, ks3Blocks, aqaBlocks, ocrBlocks, cieBlocks, igcseEdexcelBlocks].forEach((list) => list.forEach((el) => (el.style.display = 'none'))); gcseBlocks.forEach((el) => (el.style.display = ''));
       gcseCards.forEach((c) => (c.style.display = pNum === 'all' || c.dataset.paper === pNum ? '' : 'none'));
     }
 
@@ -3194,7 +3112,27 @@ window.setHubExamClockMinutes = function (mins, label) {
 
 function getHubTimingStrategyRows(unitId) {
   let rows = [];
-  if (String(unitId || '').startsWith('cie_')) {
+  if (String(unitId || '').startsWith('igcse_edexcel_')) {
+    const isP2A = /_usa$|_ww1$/.test(unitId);
+    const isP2B = /_medicine$/.test(unitId);
+    rows = isP2A
+      ? [
+          { tariff: '6 Marks (0 SPaG)', type: 'Paper 2A (a): Describe two features (AO1)', totalTime: '8 mins', planSplit: '<strong>1 min</strong> recall 2 distinct features', writeSplit: '<strong>7 mins</strong> 2 clear features with specific detail', actionMins: 8, actionLabel: '6-Mark Features (8m)' },
+          { tariff: '8 Marks (0 SPaG)', type: 'Paper 2A (b): Cross-reference support (AO3)', totalTime: '12 mins', planSplit: '<strong>2 mins</strong> mark agreement & difference', writeSplit: '<strong>10 mins</strong> compare sources + extent judgement', actionMins: 12, actionLabel: '8-Mark Cross-Ref (12m)' },
+          { tariff: '16 Marks (0 SPaG)', type: 'Paper 2A (c): Evaluate interpretation (AO3+AO4)', totalTime: '25 mins', planSplit: '<strong>4 mins</strong> group sources + own knowledge', writeSplit: '<strong>21 mins</strong> integrate sources, context & verdict', actionMins: 25, actionLabel: '16-Mark Interp (25m)' },
+        ]
+      : isP2B
+        ? [
+            { tariff: '6 Marks (0 SPaG)', type: 'Paper 2B (a): Two similarities/differences (AO1+AO2)', totalTime: '8 mins', planSplit: '<strong>1 min</strong> pick 2 comparisons across both periods', writeSplit: '<strong>7 mins</strong> factual detail from both named periods', actionMins: 8, actionLabel: '6-Mark Compare (8m)' },
+            { tariff: '8 Marks (0 SPaG)', type: 'Paper 2B (b): Explain two causes (AO1+AO2)', totalTime: '11 mins', planSplit: '<strong>2 mins</strong> pick 2 distinct causes', writeSplit: '<strong>9 mins</strong> 2 developed causal paragraphs', actionMins: 11, actionLabel: '8-Mark Causes (11m)' },
+            { tariff: '16 Marks (0 SPaG)', type: 'Paper 2B (c): How far do you agree? (AO1+AO2)', totalTime: '24 mins', planSplit: '<strong>4 mins</strong> plan 3 aspects + criteria', writeSplit: '<strong>20 mins</strong> 3 aspects + reasoned judgement', actionMins: 24, actionLabel: '16-Mark Essay (24m)' },
+          ]
+        : [
+            { tariff: '6 Marks (0 SPaG)', type: 'Paper 1 (a): Extract impression (AO4/AO3)', totalTime: '8 mins', planSplit: '<strong>2 mins</strong> underline tone, language & selection', writeSplit: '<strong>6 mins</strong> short quotes analysing impression only', actionMins: 8, actionLabel: '6-Mark Impression (8m)' },
+            { tariff: '8 Marks (0 SPaG)', type: 'Paper 1 (b): Explain two effects (AO1+AO2)', totalTime: '11 mins', planSplit: '<strong>2 mins</strong> choose 2 distinct effects', writeSplit: '<strong>9 mins</strong> 2 developed causal paragraphs', actionMins: 11, actionLabel: '8-Mark Effects (11m)' },
+            { tariff: '16 Marks (0 SPaG)', type: 'Paper 1 (c): How far do you agree? (AO1+AO2)', totalTime: '24 mins', planSplit: '<strong>4 mins</strong> plan 3 aspects + criteria', writeSplit: '<strong>20 mins</strong> 2 stimulus + 1 own aspect + verdict', actionMins: 24, actionLabel: '16-Mark Essay (24m)' },
+          ];
+  } else if (String(unitId || '').startsWith('cie_')) {
     const isCore = unitId === 'cie_20c_core';
     rows = [
       {
@@ -4035,6 +3973,21 @@ function renderOfficialPastPapers(container, unitId) {
     return;
   }
 
+  if (String(unitId || '').startsWith('igcse_edexcel_')) {
+    const edMetaMap = {
+      igcse_edexcel_germany: { code: '4HI1/01 Opt 3', name: 'Paper 1 Depth Study Option 3: Germany: development of dictatorship, 1918–45', hint: 'Assessed in Paper 1 (90 mins, 2 options × 30m): (a) 6m Extract impression, (b) 8m Explain two effects, (c) 16m Essay. Zero SPaG marks.' },
+      igcse_edexcel_cold_war: { code: '4HI1/01 Opt 6', name: 'Paper 1 Depth Study Option 6: A world divided: superpower relations, 1943–72', hint: 'Assessed in Paper 1 (90 mins, 2 options × 30m): (a) 6m Extract impression, (b) 8m Explain two effects, (c) 16m Essay. Zero SPaG marks.' },
+      igcse_edexcel_ussr: { code: '4HI1/01 Opt 5', name: 'Paper 1 Depth Study Option 5: Dictatorship and conflict in the USSR, 1924–53', hint: 'Assessed in Paper 1 (90 mins, 2 options × 30m): (a) 6m Extract impression, (b) 8m Explain two effects, (c) 16m Essay. Zero SPaG marks.' },
+      igcse_edexcel_usa: { code: '4HI1/02 Opt A4', name: 'Paper 2 Investigation Option A4: The USA, 1918–41', hint: 'Assessed in Paper 2 Section A (30m): (a) 6m Describe two features, (b) 8m Cross-reference support, (c) 16m Evaluate interpretation. Zero SPaG marks.' },
+      igcse_edexcel_medicine: { code: '4HI1/02 Opt B2', name: 'Paper 2 Breadth Study Option B2: Changes in medicine, c1848–c1948', hint: 'Assessed in Paper 2 Section B (30m): (a) 6m Compare two periods, (b) 8m Explain two causes, (c) 16m Essay. Zero SPaG marks.' },
+      igcse_edexcel_ww1: { code: '4HI1/02 Opt A1', name: 'Paper 2 Investigation Option A1: The origins and course of the First World War, 1905–18', hint: 'Assessed in Paper 2 Section A (30m): (a) 6m Describe two features, (b) 8m Cross-reference support, (c) 16m Evaluate interpretation. Zero SPaG marks.' },
+    };
+    const edMeta = edMetaMap[unitId] || edMetaMap.igcse_edexcel_germany;
+    const edPastPapersUrl = 'https://qualifications.pearson.com/en/qualifications/edexcel-international-gcses/international-gcse-history-2017.html';
+    container.innerHTML = `<div style="background: #ffffff; border: 2px solid #000000; border-radius: 4px; padding: 26px 28px; margin-bottom: 24px;"><div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 14px; border-bottom: 2px solid #000000; padding-bottom: 16px; margin-bottom: 18px;"><div><div style="font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; color: #000000;">External Awarding-Body Portal &bull; ${edMeta.code}</div><h2 style="margin: 4px 0 6px 0; font-size: 1.45rem; font-weight: 900; font-family: 'Outfit', sans-serif; color: #000000;">Pearson Edexcel International GCSE (4HI1) Past Papers Portal</h2><p style="margin: 0; font-size: 0.9rem; color: #374151; max-width: 820px; line-height: 1.5;">Official Pearson Edexcel International GCSE History (4HI1) question papers and mark schemes are published directly by Pearson Education Limited. Independent Practice Papers above are authored by HistoryStep and are not affiliated with or endorsed by Pearson.</p></div><div><span style="display: inline-block; background: #000000; color: #ffffff; padding: 6px 14px; border-radius: 3px; font-weight: 800; font-size: 0.8rem; letter-spacing: 0.5px;">CODE: ${edMeta.code}</span></div></div><div style="background: #f8fafc; border: 1.5px solid #000000; border-radius: 4px; padding: 18px 20px; margin-bottom: 20px; font-size: 0.85rem; color: #1f2937;"><strong>${edMeta.name}:</strong> ${edMeta.hint}</div><a href="${edPastPapersUrl}" target="_blank" rel="noopener noreferrer" style="text-decoration: none; background: #000000; color: #ffffff; border: 2px solid #000000; padding: 11px 18px; border-radius: 4px; font-size: 0.86rem; font-weight: 800; display: inline-flex; align-items: center; gap: 8px;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open Pearson Edexcel 4HI1 Past Papers</a></div>`;
+    return;
+  }
+
   if (String(unitId || '').startsWith('cie_')) {
     const cieMetaMap = {
       cie_20c_core: {
@@ -4395,6 +4348,23 @@ export async function renderMockExamsIntoContainer(contentArea, explicitUnitId =
     defaultMarks = '60m (P1) / 40m (P2) · 0 SPaG';
     pacingSummary =
       'Paper 1 (2h): 2 Core + 1 Depth (4m/6m/10m) &bull; Paper 2 (1h 45m): 5 Document Qs (40m) &bull; Zero SPaG';
+  } else if (String(unitId || '').startsWith('igcse_edexcel_')) {
+    const edTitles = {
+      igcse_edexcel_germany: 'Pearson Edexcel 4HI1/01 Option 3 — Germany: development of dictatorship, 1918–45',
+      igcse_edexcel_cold_war: 'Pearson Edexcel 4HI1/01 Option 6 — A world divided: superpower relations, 1943–72',
+      igcse_edexcel_ussr: 'Pearson Edexcel 4HI1/01 Option 5 — Dictatorship and conflict in the USSR, 1924–53',
+      igcse_edexcel_usa: 'Pearson Edexcel 4HI1/02 Option A4 — The USA, 1918–41',
+      igcse_edexcel_medicine: 'Pearson Edexcel 4HI1/02 Option B2 — Changes in medicine, c1848–c1948',
+      igcse_edexcel_ww1: 'Pearson Edexcel 4HI1/02 Option A1 — First World War, 1905–18',
+    };
+    const isP2 = /_usa$|_medicine$|_ww1$/.test(unitId);
+    specTitle = edTitles[unitId] || 'Pearson Edexcel International GCSE History (4HI1)';
+    specPaperRef = isP2 ? '4HI1/02' : '4HI1/01';
+    defaultTime = '45 Minutes';
+    defaultMarks = '30m (Option) · 0 SPaG';
+    pacingSummary = isP2
+      ? '4HI1/02 (45m per option): (a) 6m (8m) &bull; (b) 8m (11–12m) &bull; (c) 16m (24–25m) &bull; Zero SPaG'
+      : '4HI1/01 (45m per option): (a) 6m Impression (8m) &bull; (b) 8m Two Effects (11m) &bull; (c) 16m Essay (24m) &bull; Zero SPaG';
   } else if (String(unitId || '').startsWith('cie_')) {
     const cieTitles = {
       cie_germany: 'Cambridge IGCSE History (0470/0977) — Depth Study B: Germany, 1918–45',

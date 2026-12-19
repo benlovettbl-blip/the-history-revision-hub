@@ -1,0 +1,1084 @@
+{
+  "unitId": "igcse_edexcel_ussr",
+  "schemaVersion": 2,
+  "courseTitle": "Dictatorship and conflict in the USSR, 1924–53",
+  "eyebrow": "Pearson Edexcel IGCSE HISTORY (4HI1) • 4HI1/01 OPT 5 LIVING TIMELINE",
+  "beatLabels": {
+    "catalyst": "Trigger",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Next Link"
+  },
+  "streamFilters": [
+    {
+      "id": "ussr_rise",
+      "label": "KT1: Leadership Struggle (1924–1929)",
+      "color": "#1d4ed8"
+    },
+    {
+      "id": "ussr_econ",
+      "label": "KT2: Plans & Collectivisation (1928–1941)",
+      "color": "#b45309"
+    },
+    {
+      "id": "ussr_terror",
+      "label": "KT3: Purges & Cult of Stalin (1929–1941)",
+      "color": "#991b1b"
+    },
+    {
+      "id": "ussr_life",
+      "label": "KT4: Life in the USSR (1924–1941)",
+      "color": "#0f766e"
+    },
+    {
+      "id": "ussr_war",
+      "label": "KT5: WWII & After (1941–1953)",
+      "color": "#334155"
+    }
+  ],
+  "eras": [
+    {
+      "id": "era1",
+      "code": "KT1",
+      "badge": "KT1",
+      "pillLabel": "KT1: Leadership Struggle (1924–1929)",
+      "title": "Key Topic 1: Leadership Struggle & Stalin’s Rise (1924–1929)",
+      "color": "#1d4ed8",
+      "accent": "#3b82f6",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "era2",
+      "code": "KT2–4",
+      "badge": "KT2–4",
+      "pillLabel": "KT2–4: Plans, Terror & Life (1928–1941)",
+      "title": "Key Topics 2–4: Five-Year Plans, Terror & Life (1928–1941)",
+      "color": "#b45309",
+      "accent": "#f59e0b",
+      "softBg": "#fffbeb",
+      "softBorder": "#fde68a"
+    },
+    {
+      "id": "era3",
+      "code": "KT5",
+      "badge": "KT5",
+      "pillLabel": "KT5: Gulags, WWII & Post-War (1934–1953)",
+      "title": "Key Topic 5: Gulags, Great Patriotic War & After (1934–1953)",
+      "color": "#991b1b",
+      "accent": "#ef4444",
+      "softBg": "#fef2f2",
+      "softBorder": "#fecaca"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "igcse_edexcel_ussr_ms_01",
+      "num": 1,
+      "order": 1,
+      "era": "era1",
+      "stream": "ussr_rise",
+      "date": "1922–Jan 1924",
+      "shortDate": "1922–Jan 1924",
+      "shortTitle": "Lenin’s Testament & the Fune…",
+      "title": "Lenin’s Testament & the Funeral Trick (1922–Jan 1924)",
+      "specTag": "KT 1.1 • Stage 1",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/ki_lenin.jpg",
+      "image": "/images/russia_soviet_union/ki_lenin.jpg",
+      "caption": "Vladimir Lenin in 1920—his secret Testament warned comrades against Stalin’s growing power (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_1_power_struggle_1924_1929.svg",
+      "mapCaption": "Reference Map: Soviet Union Leadership Struggle & Regional Party Control (1924–1929).",
+      "catalyst": "Before his death in January 1924, Lenin wrote a private letter— Lenin’s Testament —warning that Stalin had gathered dangerous power and urging.",
+      "turningPoint": "Before his death in January 1924, Lenin wrote a private letter— Lenin’s Testament —warning that Stalin had gathered dangerous power and urging.",
+      "impact": "Meanwhile, Trotsky missed the ceremony—reportedly because Stalin misled him about the date—making the Red Army hero look arrogant and disrespectful.",
+      "bridgeToNext": "Stalin’s Power as General Secretary",
+      "keyAgents": [
+        "Stalin & Politburo"
+      ],
+      "keyTerms": [
+        {
+          "term": "Lenin’s Testament",
+          "definition": "Private warning letter urging comrades to remove Stalin from his General Secretary post."
+        },
+        {
+          "term": "General Secretary",
+          "definition": "Party administrative role letting Stalin appoint, promote, and sack officials nationwide."
+        }
+      ],
+      "vocabTerms": [
+        "Lenin’s Testament",
+        "General Secretary"
+      ],
+      "stageQuestion": "How did suppressing Lenin’s Testament and staging the funeral give Stalin an?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_02",
+      "num": 2,
+      "order": 2,
+      "era": "era1",
+      "stream": "ussr_rise",
+      "date": "1924–1927",
+      "shortDate": "1924–1927",
+      "shortTitle": "Defeating Trotsky, Zinoviev…",
+      "title": "Defeating Trotsky, Zinoviev & Kamenev (1924–1927)",
+      "specTag": "KT 1.1 • Stage 4",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_soviet_union/l09_b2_politburo_rivals_1920s.jpg",
+      "image": "/images/russia_soviet_union/l09_b2_politburo_rivals_1920s.jpg",
+      "caption": "Top Soviet leaders standing together in Moscow, November 1925—hidden rivalries tore the Politburo apart within months (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_1_power_struggle_1924_1929.svg",
+      "mapCaption": "Reference Map: Soviet Union Leadership Struggle & Regional Party Control (1924–1929).",
+      "catalyst": "First, Stalin allied with Left rivals Lev Kamenev and Grigory Zinoviev to attack Trotsky as a “Menshevik” newcomer plotting against the revolution.",
+      "turningPoint": "First, Stalin allied with Left rivals Lev Kamenev and Grigory Zinoviev to attack Trotsky as a “Menshevik” newcomer plotting against the revolution.",
+      "impact": "By outmanoeuvring all three inside their “United Opposition”, Stalin accused them of breaking Lenin’s 1921 ban on factions and expelled them by 1927.",
+      "bridgeToNext": "Removing Bukharin & Total Politburo Control",
+      "keyAgents": [
+        "Stalin & Bukharin"
+      ],
+      "keyTerms": [
+        {
+          "term": "Lenin Enrolment",
+          "definition": "1924–25 recruitment drive bringing thousands of loyal new workers into the party."
+        },
+        {
+          "term": "Socialism in One Country",
+          "definition": "Stalin’s optimistic slogan promising to build strong socialism inside the USSR alone."
+        }
+      ],
+      "vocabTerms": [
+        "Lenin Enrolment",
+        "Socialism in One Country"
+      ],
+      "stageQuestion": "How did Stalin isolate Trotsky, Zinoviev, and Kamenev?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_03",
+      "num": 3,
+      "order": 3,
+      "era": "era1",
+      "stream": "ussr_rise",
+      "date": "1924–1953",
+      "shortDate": "1924–1953",
+      "shortTitle": "Lenin’s Death & His Suppress…",
+      "title": "Lenin’s Death & His Suppressed Testament (1924–1953)",
+      "specTag": "KT 1.2 • Stage 1",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/ki_lenin.jpg",
+      "image": "/images/russia_soviet_union/ki_lenin.jpg",
+      "caption": "Vladimir Lenin: his 1922–23 Political Testament warned comrades to remove Stalin as General Secretary (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_1_power_struggle_1924_1929.svg",
+      "mapCaption": "Reference Map: Soviet Union Leadership Struggle & Regional Party Control (1924–1929).",
+      "catalyst": "After suffering strokes from 1922, Vladimir Lenin died in January 1924 without a legal heir, sparking a fierce struggle for power .",
+      "turningPoint": "After suffering strokes from 1922, Vladimir Lenin died in January 1924 without a legal heir, sparking a fierce struggle for power .",
+      "impact": "Therefore, Zinoviev and Kamenev persuaded the Central Committee in May 1924 to hide the letter—rescuing Stalin.",
+      "bridgeToNext": "Stalin vs His Rivals: Strengths & Weaknesses",
+      "keyAgents": [
+        "Soviet State"
+      ],
+      "keyTerms": [
+        {
+          "term": "struggle for power",
+          "definition": "The fierce 1924–29 Politburo contest to replace Vladimir Lenin between Stalin, Trotsky, Zinoviev, Kamenev and Bukharin."
+        },
+        {
+          "term": "General Secretary",
+          "definition": "Stalin’s powerful administrative post controlling Party promotions, regional bosses and Congress delegate lists."
+        }
+      ],
+      "vocabTerms": [
+        "struggle for power",
+        "General Secretary"
+      ],
+      "stageQuestion": "Why did Lenin’s death leave a bitter leadership struggle in 1924?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_04",
+      "num": 4,
+      "order": 4,
+      "era": "era1",
+      "stream": "ussr_rise",
+      "date": "1924–1953",
+      "shortDate": "1924–1953",
+      "shortTitle": "Crushing the United Opposition",
+      "title": "Crushing the United Opposition (1924–1953)",
+      "specTag": "KT 1.2 • Stage 4",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_soviet_union/l09_b2_politburo_rivals_1920s.jpg",
+      "image": "/images/russia_soviet_union/l09_b2_politburo_rivals_1920s.jpg",
+      "caption": "A stark archival photo of Stalin with colleagues whose faces were later crossed out after expulsion and purges—showing how rivals were erased one by one (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_1_power_struggle_1924_1929.svg",
+      "mapCaption": "Reference Map: Soviet Union Leadership Struggle & Regional Party Control (1924–1929).",
+      "catalyst": "With Trotsky sidelined, Kamenev and Zinoviev grew alarmed by Stalin’s control over Moscow delegates.",
+      "turningPoint": "With Trotsky sidelined, Kamenev and Zinoviev grew alarmed by Stalin’s control over Moscow delegates.",
+      "impact": "Kamenev and Zinoviev begged forgiveness, while Trotsky was exiled to Alma-Ata and deported abroad in 1929.",
+      "bridgeToNext": "Defeating Bukharin & Stalin’s Emergence as Leader",
+      "keyAgents": [
+        "Soviet State"
+      ],
+      "keyTerms": [
+        {
+          "term": "Lenin’s Testament",
+          "definition": "Lenin’s secret 1922–23 letter warning comrades to remove rude Stalin and questioning Trotsky’s arrogance."
+        },
+        {
+          "term": "Socialism in One Country",
+          "definition": "Stalin’s popular 1924 slogan arguing the USSR could build socialism alone without waiting for world revolution."
+        }
+      ],
+      "vocabTerms": [
+        "Lenin’s Testament",
+        "Socialism in One Country"
+      ],
+      "stageQuestion": "How did Stalin defeat Zinoviev and Kamenev inside the United Opposition?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_05",
+      "num": 5,
+      "order": 5,
+      "era": "era2",
+      "stream": "ussr_econ",
+      "date": "1927–1929",
+      "shortDate": "1927–1929",
+      "shortTitle": "Why Stalin Forced Collectivi…",
+      "title": "Why Stalin Forced Collectivisation (1927–1929)",
+      "specTag": "KT 2.1 • Stage 1",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l13_b1_kolkhoz_tractors_1930s.jpg",
+      "image": "/images/russia_soviet_union/l13_b1_kolkhoz_tractors_1930s.jpg",
+      "caption": "<em>The First Tractor</em> (1929) by Vladimir Krikhatsky—official art promised modern collective farms would bring plenty (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Five-Year Plans, Collectivisation, Famine & Great Purges (1928–1941).",
+      "catalyst": "By 1927–28, sharp grain crises alarmed Stalin, pushing him into collectivisation by 1929.",
+      "turningPoint": "By 1927–28, sharp grain crises alarmed Stalin, pushing him into collectivisation by 1929.",
+      "impact": "Combining tiny strips into huge, state-controlled kolkhoz collective farms using modern tractors promised bigger harvests, easier grain collection, and millions of spare villagers freed to work inside new industrial factories.",
+      "bridgeToNext": "Dekulakisation & Terror in the Villages",
+      "keyAgents": [
+        "Stalin & Planners"
+      ],
+      "keyTerms": [
+        {
+          "term": "Grain crisis",
+          "definition": "1927–28 drop in grain sold to the state because fixed prices were too low for peasants."
+        },
+        {
+          "term": "Collectivisation",
+          "definition": "Merging private peasant plots into giant state-controlled kolkhoz collective farms."
+        }
+      ],
+      "vocabTerms": [
+        "Grain crisis",
+        "Collectivisation"
+      ],
+      "stageQuestion": "Why did Stalin force collectivisation in 1929?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_06",
+      "num": 6,
+      "order": 6,
+      "era": "era2",
+      "stream": "ussr_econ",
+      "date": "1932–1933",
+      "shortDate": "1932–1933",
+      "shortTitle": "The Holodomor & Catastrophic…",
+      "title": "The Holodomor & Catastrophic Soviet Famine (1932–1933)",
+      "specTag": "KT 2.1 • Stage 4",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_soviet_union/l13_b3_holodomor_kharkiv_1933.jpg",
+      "image": "/images/russia_soviet_union/l13_b3_holodomor_kharkiv_1933.jpg",
+      "caption": "Starving citizens in Kharkiv, Ukraine, 1933—documenting the immense human tragedy of the Holodomor (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Five-Year Plans, Collectivisation, Famine & Great Purges (1928–1941).",
+      "catalyst": "Poor harvests followed chaos and lost horses—yet Stalin refused to cut state grain quotas.",
+      "turningPoint": "Poor harvests followed chaos and lost horses—yet Stalin refused to cut state grain quotas.",
+      "impact": "Many historians estimate roughly four to seven million people died across the USSR during 1932–33.",
+      "bridgeToNext": "Collectivisation’s Economic & Human Legacy",
+      "keyAgents": [
+        "Ukrainian & Kazakh Peoples"
+      ],
+      "keyTerms": [
+        {
+          "term": "Kolkhoz",
+          "definition": "Large collective farm where families pooled land, animals, and harvest for state quotas."
+        },
+        {
+          "term": "Dekulakisation",
+          "definition": "Violent campaign evicting, jailing, executing, or deporting peasants labelled “kulaks”."
+        }
+      ],
+      "vocabTerms": [
+        "Kolkhoz",
+        "Dekulakisation"
+      ],
+      "stageQuestion": "Why was the 1932–33 famine across Ukraine, Kazakhstan, and southern Russia so?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_07",
+      "num": 7,
+      "order": 7,
+      "era": "era2",
+      "stream": "ussr_econ",
+      "date": "1924–1953",
+      "shortDate": "1924–1953",
+      "shortTitle": "Reasons for Stalin’s Rapid I…",
+      "title": "Reasons for Stalin’s Rapid Industrialisation Drive (1924–1953)",
+      "specTag": "KT 2.2 • Stage 1",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
+      "image": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
+      "caption": "Magnitostroi shock-builder badge celebrating blast furnaces at Magnitogorsk—the giant new Urals steel city built from bare steppe (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Five-Year Plans, Collectivisation, Famine & Great Purges (1928–1941).",
+      "catalyst": "Stalin’s urgent motives for rapid industrialisation blended military survival with the failings of the NEP.",
+      "turningPoint": "Stalin’s urgent motives for rapid industrialisation blended military survival with the failings of the NEP.",
+      "impact": "Rapid growth visibly proved socialist planning beat Western Great Depression unemployment.",
+      "bridgeToNext": "Gosplan & the Three Five-Year Plans",
+      "keyAgents": [
+        "Soviet State"
+      ],
+      "keyTerms": [
+        {
+          "term": "industrialisation",
+          "definition": "Stalin’s massive 1928–41 state drive to convert the USSR rapidly from a peasant economy into an industrial giant."
+        },
+        {
+          "term": "Gosplan",
+          "definition": "The State Planning Commission setting compulsory production quotas, prices and supplies for all Soviet industry."
+        }
+      ],
+      "vocabTerms": [
+        "industrialisation",
+        "Gosplan"
+      ],
+      "stageQuestion": "Why did Stalin push rapid industrialisation from 1928?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_08",
+      "num": 8,
+      "order": 8,
+      "era": "era2",
+      "stream": "ussr_econ",
+      "date": "1924–1953",
+      "shortDate": "1924–1953",
+      "shortTitle": "Failures, Botched Quality &…",
+      "title": "Failures, Botched Quality & Forced Labour (1924–1953)",
+      "specTag": "KT 2.2 • Stage 4",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_soviet_union/l14_b3_belomor_canal_gulag.jpg",
+      "image": "/images/russia_soviet_union/l14_b3_belomor_canal_gulag.jpg",
+      "caption": "Belomor Canal OGPU commanders including Naftaly Frenkel (centre, 1932–33): tens of thousands of Gulag prisoners perished digging a canal too shallow for warships (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Five-Year Plans, Collectivisation, Famine & Great Purges (1928–1941).",
+      "catalyst": "Yet behind booming Five-Year Plan totals lay major failures .",
+      "turningPoint": "Yet behind booming Five-Year Plan totals lay major failures .",
+      "impact": "Roughly 25,000 workers perished building a canal too shallow for battleships, while 1937–38 purges decimated skilled engineers.",
+      "bridgeToNext": "The Stakhanovite Movement & Piece-Rate Pressure",
+      "keyAgents": [
+        "Soviet State"
+      ],
+      "keyTerms": [
+        {
+          "term": "Five-Year Plans",
+          "definition": "Three sequential central economic blueprints (1928–32, 1933–37, 1938–41) targeting steel, power and arms."
+        },
+        {
+          "term": "successes and failures",
+          "definition": "Quadrupled steel/coal and new Ural cities contrasted with shoddy consumer goods, lies and Gulag casualties."
+        }
+      ],
+      "vocabTerms": [
+        "Five-Year Plans",
+        "successes and failures"
+      ],
+      "stageQuestion": "Why did poor quality and harsh quotas hurt industrial factories?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_09",
+      "num": 9,
+      "order": 9,
+      "era": "era2",
+      "stream": "ussr_terror",
+      "date": "Dec 1934–1936",
+      "shortDate": "Dec 1934–1936",
+      "shortTitle": "Kirov’s Assassination & the…",
+      "title": "Kirov’s Assassination & the Great Terror Begins (Dec 1934–1936)",
+      "specTag": "KT 3.1 • Stage 1",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/ki_kirov.jpg",
+      "image": "/images/russia_soviet_union/ki_kirov.jpg",
+      "caption": "Sergei Kirov and Joseph Stalin in 1934—Kirov’s murder months later gave Stalin the pretext to launch mass terror (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Five-Year Plans, Collectivisation, Famine & Great Purges (1928–1941).",
+      "catalyst": "By 1934, Stalin’s harsh policies had bred quiet resentment even inside the Communist Party.",
+      "turningPoint": "By 1934, Stalin’s harsh policies had bred quiet resentment even inside the Communist Party.",
+      "impact": "Blaming a vast “Trotskyite conspiracy”, Stalin passed emergency laws enabling swift arrests, secret trials, and immediate executions without appeal—turning party paranoia into the sweeping Great Purges .",
+      "bridgeToNext": "Moscow Show Trials & Old Bolsheviks",
+      "keyAgents": [
+        "Kirov & Stalin"
+      ],
+      "keyTerms": [
+        {
+          "term": "Sergei Kirov",
+          "definition": "Popular Leningrad party leader whose December 1934 murder triggered the Great Purges."
+        },
+        {
+          "term": "Great Purges",
+          "definition": "Mass 1934–38 wave of arrests, executions, and deportations crushing real and imagined rivals."
+        }
+      ],
+      "vocabTerms": [
+        "Sergei Kirov",
+        "Great Purges"
+      ],
+      "stageQuestion": "How did the murder of Sergei Kirov in 1934 spark the Great Purges?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_10",
+      "num": 10,
+      "order": 10,
+      "era": "era2",
+      "stream": "ussr_terror",
+      "date": "1936–1939",
+      "shortDate": "1936–1939",
+      "shortTitle": "Yezhov, NKVD Arrests & Every…",
+      "title": "Yezhov, NKVD Arrests & Everyday Suspicion (1936–1939)",
+      "specTag": "KT 3.1 • Stage 4",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_soviet_union/ki_yezhov.jpg",
+      "image": "/images/russia_soviet_union/ki_yezhov.jpg",
+      "caption": "NKVD chief Nikolai Yezhov beside Stalin, December 1937—Yezhov drove the peak “Yezhovshchina” terror before being shot himself (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Five-Year Plans, Collectivisation, Famine & Great Purges (1928–1941).",
+      "catalyst": "Under ruthless chief Nikolai Yezhov , the NKVD enforced fixed regional arrest quotas, detaining thousands whether guilty or innocent.",
+      "turningPoint": "Under ruthless chief Nikolai Yezhov , the NKVD enforced fixed regional arrest quotas, detaining thousands whether guilty or innocent.",
+      "impact": "Mass executions shot over 700,000 people in 1937–38 alone before Stalin scapegoated Yezhov, replacing him with Beria and executing Yezhov himself.",
+      "bridgeToNext": "Forced Labour Inside the Gulag System",
+      "keyAgents": [
+        "Nikolai Yezhov & NKVD"
+      ],
+      "keyTerms": [
+        {
+          "term": "Moscow Show Trials",
+          "definition": "Staged public trials (1936–38) forcing Old Bolsheviks to confess to absurd treason plots."
+        },
+        {
+          "term": "Old Bolsheviks",
+          "definition": "Veteran comrades who had worked alongside Lenin before Stalin’s absolute rise."
+        }
+      ],
+      "vocabTerms": [
+        "Moscow Show Trials",
+        "Old Bolsheviks"
+      ],
+      "stageQuestion": "How did Yezhov and the NKVD spread fear in daily life?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_11",
+      "num": 11,
+      "order": 11,
+      "era": "era2",
+      "stream": "ussr_terror",
+      "date": "1924–1953",
+      "shortDate": "1924–1953",
+      "shortTitle": "Propaganda, Censorship & Con…",
+      "title": "Propaganda, Censorship & Control of the Media (1924–1953)",
+      "specTag": "KT 3.2 • Stage 1",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l12_src_b_short_course_history.jpg",
+      "image": "/images/russia_soviet_union/l12_src_b_short_course_history.jpg",
+      "caption": "Soviet state literacy and print propaganda—mass reading expanded alongside tight pre-publication censorship under Glavlit (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Five-Year Plans, Collectivisation, Famine & Great Purges (1928–1941).",
+      "catalyst": "Propaganda , strict censorship and total state control over the media formed the persuasive twin to NKVD terror across Soviet life.",
+      "turningPoint": "Propaganda , strict censorship and total state control over the media formed the persuasive twin to NKVD terror across Soviet life.",
+      "impact": "News reports hid the 1932–33 Ukrainian famine, train crashes and industrial breakdowns completely; instead, media celebrated glowing harvests, heroic dam builders and fearless border guards catching foreign spies.",
+      "bridgeToNext": "Official Culture & Socialist Realism",
+      "keyAgents": [
+        "Soviet State"
+      ],
+      "keyTerms": [
+        {
+          "term": "propaganda",
+          "definition": "One-sided state posters, radio, films and press rallies designed to rally obedience and celebrate Stalinism."
+        },
+        {
+          "term": "censorship",
+          "definition": "Strict state vetting by Glavlit suppressing unhappy news, foreign media and critical manuscripts."
+        }
+      ],
+      "vocabTerms": [
+        "propaganda",
+        "censorship"
+      ],
+      "stageQuestion": "How did propaganda and censorship shape Soviet culture?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_12",
+      "num": 12,
+      "order": 12,
+      "era": "era2",
+      "stream": "ussr_terror",
+      "date": "1924–1953",
+      "shortDate": "1924–1953",
+      "shortTitle": "The New Constitution of 1936…",
+      "title": "The New Constitution of 1936: Paper Democracy (1924–1953)",
+      "specTag": "KT 3.2 • Stage 4",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 4,
+      "imageUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "caption": "Reference Map: Five-Year Plans, Collectivisation & Terror, 1928–41 (HistoryStep Cartography).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Five-Year Plans, Collectivisation, Famine & Great Purges (1928–1941).",
+      "catalyst": "Right as the Moscow Show Trials began in December 1936, Moscow unveiled the New Constitution of 1936 —nicknamed the \"Stalin Constitution\".",
+      "turningPoint": "Right as the Moscow Show Trials began in December 1936, Moscow unveiled the New Constitution of 1936 —nicknamed the \"Stalin Constitution\".",
+      "impact": "Elections offered voters only one Communist-approved candidate per seat, and citizens trying to claim written rights to free press or fair trials risked instant NKVD arrest.",
+      "bridgeToNext": "The Cult of Stalin: Building a Secular God",
+      "keyAgents": [
+        "Soviet State"
+      ],
+      "keyTerms": [
+        {
+          "term": "official culture",
+          "definition": "State-approved music, literature, architecture and art permitted only through official Communist creative unions."
+        },
+        {
+          "term": "socialist realism",
+          "definition": "The compulsory 1930s Soviet artistic style demanding heroic, optimistic portrayals of workers and Party triumph."
+        }
+      ],
+      "vocabTerms": [
+        "official culture",
+        "socialist realism"
+      ],
+      "stageQuestion": "How did the 1936 Constitution hide real dictatorship?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_13",
+      "num": 13,
+      "order": 13,
+      "era": "era2",
+      "stream": "ussr_life",
+      "date": "1924–1953",
+      "shortDate": "1924–1953",
+      "shortTitle": "Living Conditions in Booming…",
+      "title": "Living Conditions in Booming Soviet Towns (1924–1953)",
+      "specTag": "KT 4.1 • Stage 1",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
+      "image": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
+      "caption": "Magnitogorsk steel city emblem—hundreds of thousands of peasant migrants flooded into crowded barracks around such giant plants (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Five-Year Plans, Collectivisation, Famine & Great Purges (1928–1941).",
+      "catalyst": "Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding towns .",
+      "turningPoint": "Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding towns .",
+      "impact": "Working mothers spent hours queueing daily for coarse bread or a single pair of boots.",
+      "bridgeToNext": "Working Conditions, Discipline & Internal Passports",
+      "keyAgents": [
+        "Soviet State"
+      ],
+      "keyTerms": [
+        {
+          "term": "living",
+          "definition": "Everyday housing, food queues, public healthcare and leisure standards experienced across Soviet towns and villages."
+        },
+        {
+          "term": "working conditions",
+          "definition": "Factory shifts, strict piecework quotas, safety hazards and tough 1938–40 penalties for lateness or job-changing."
+        }
+      ],
+      "vocabTerms": [
+        "living",
+        "working conditions"
+      ],
+      "stageQuestion": "What were housing and living conditions like in Soviet towns?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_14",
+      "num": 14,
+      "order": 14,
+      "era": "era2",
+      "stream": "ussr_life",
+      "date": "1924–1953",
+      "shortDate": "1924–1953",
+      "shortTitle": "Sharp Inequality Among Sovie…",
+      "title": "Sharp Inequality Among Soviet Social Groups (1924–1953)",
+      "specTag": "KT 4.1 • Stage 4",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 4,
+      "imageUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "caption": "Reference Map: Urban hubs, Collectivisation & Terror, 1928–41 (HistoryStep Cartography).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Five-Year Plans, Collectivisation, Famine & Great Purges (1928–1941).",
+      "catalyst": "Despite claiming classlessness in the 1936 Constitution, Stalinism brought starkly differing experiences across social groups after Stalin.",
+      "turningPoint": "Despite claiming classlessness in the 1936 Constitution, Stalinism brought starkly differing experiences across social groups after Stalin.",
+      "impact": "Curtained \"closed stores\" sold elites butter and silk hidden from street queues.",
+      "bridgeToNext": "Genuine Gains: Metro Palaces, Health & Welfare",
+      "keyAgents": [
+        "Soviet State"
+      ],
+      "keyTerms": [
+        {
+          "term": "towns",
+          "definition": "Overcrowded urban centres whose populations doubled during 1926–39, breeding shared kommunalka rooms alongside metro palaces."
+        },
+        {
+          "term": "countryside",
+          "definition": "Collectivised rural areas deprived of internal passports, regular cash wages, tarmac roads and electricity."
+        }
+      ],
+      "vocabTerms": [
+        "towns",
+        "countryside"
+      ],
+      "stageQuestion": "How did privileges divide party elites from ordinary workers?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_15",
+      "num": 15,
+      "order": 15,
+      "era": "era2",
+      "stream": "ussr_life",
+      "date": "1924–1953",
+      "shortDate": "1924–1953",
+      "shortTitle": "Strict Discipline, Exams & P…",
+      "title": "Strict Discipline, Exams & Political Schools (1924–1953)",
+      "specTag": "KT 4.2 • Stage 1",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l08_src_b_pioneers_1922.jpg",
+      "image": "/images/russia_soviet_union/l08_src_b_pioneers_1922.jpg",
+      "caption": "Uniformed Soviet youth wearing Pioneer neckerchiefs—classroom discipline, exams, and youth organisations trained loyal future citizens (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Five-Year Plans, Collectivisation, Famine & Great Purges (1928–1941).",
+      "catalyst": "Stalin sharply overhauled Soviet education , reversing 1920s permissive classrooms to train reliable engineers and loyal citizens.",
+      "turningPoint": "Stalin sharply overhauled Soviet education , reversing 1920s permissive classrooms to train reliable engineers and loyal citizens.",
+      "impact": "Compulsory Russian language lessons also spread across non-Russian republics from 1938, tying schooling tightly into central state control.",
+      "bridgeToNext": "Pioneers, Komsomol & Pavlik Morozov",
+      "keyAgents": [
+        "Soviet State"
+      ],
+      "keyTerms": [
+        {
+          "term": "Young Pioneers",
+          "definition": "Mass Soviet youth organisation for ages 10–15 wearing red neckerchiefs to blend camping with socialist loyalty."
+        },
+        {
+          "term": "Komsomol",
+          "definition": "The Communist Youth League (ages 14–28), training ideological activists and shock workers for future Party roles."
+        }
+      ],
+      "vocabTerms": [
+        "Young Pioneers",
+        "Komsomol"
+      ],
+      "stageQuestion": "How did Stalin tighten discipline and exams in Soviet schools?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_16",
+      "num": 16,
+      "order": 16,
+      "era": "era2",
+      "stream": "ussr_life",
+      "date": "1924–1953",
+      "shortDate": "1924–1953",
+      "shortTitle": "Everyday Conformity, Private…",
+      "title": "Everyday Conformity, Private Doubts & Survival (1924–1953)",
+      "specTag": "KT 4.2 • Stage 4",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_soviet_union/l12_b1_soviet_schoolroom_1930s.jpg",
+      "image": "/images/russia_soviet_union/l12_b1_soviet_schoolroom_1930s.jpg",
+      "caption": "Soviet schoolchildren inside a disciplined 1930s classroom (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Five-Year Plans, Collectivisation, Famine & Great Purges (1928–1941).",
+      "catalyst": "Beneath roaring rallies, ordinary citizens learned careful self-censorship.",
+      "turningPoint": "Beneath roaring rallies, ordinary citizens learned careful self-censorship.",
+      "impact": "Other secret pages recorded bitter anger over bread shortages and innocent arrests, proving propaganda never completely silenced thought.",
+      "bridgeToNext": "Synthesis: How Stalin’s Dictatorship Held Together",
+      "keyAgents": [
+        "Soviet State"
+      ],
+      "keyTerms": [
+        {
+          "term": "Pavlik Morozov",
+          "definition": "A peasant boy glorified by Stalin’s press as a hero for allegedly denouncing his father to the secret police."
+        },
+        {
+          "term": "Short Course",
+          "definition": "The compulsory 1938 Party history textbook edited by Stalin that deleted purged rivals and elevated Stalin beside Lenin."
+        }
+      ],
+      "vocabTerms": [
+        "Pavlik Morozov",
+        "Short Course"
+      ],
+      "stageQuestion": "Why did ordinary people mix fear with loyalty during the 1930s?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_17",
+      "num": 17,
+      "order": 17,
+      "era": "era2",
+      "stream": "ussr_life",
+      "date": "1924–1953",
+      "shortDate": "1924–1953",
+      "shortTitle": "The “Great Retreat” & 1936 F…",
+      "title": "The “Great Retreat” & 1936 Family Code (1924–1953)",
+      "specTag": "KT 4.3 • Stage 1",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 1,
+      "imageUrl": "/images/russia_soviet_union/l11_b2_worker_kolkhoz_woman_1937.jpg",
+      "image": "/images/russia_soviet_union/l11_b2_worker_kolkhoz_woman_1937.jpg",
+      "caption": "Vera Mukhina’s 1937 Worker and Kolkhoz Woman sculpture (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Five-Year Plans, Collectivisation, Famine & Great Purges (1928–1941).",
+      "catalyst": "By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged.",
+      "turningPoint": "By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged.",
+      "impact": "State posters praised loyal motherhood alongside factory shifts.",
+      "bridgeToNext": "Women’s Employment & the “Double Burden”",
+      "keyAgents": [
+        "Soviet State"
+      ],
+      "keyTerms": [
+        {
+          "term": "family life",
+          "definition": "Soviet marriage and child-rearing policies, shifting sharply from easy 1920s divorce to Stalin’s 1936 conservative Family Code."
+        },
+        {
+          "term": "employment",
+          "definition": "Rapid entry of over 13 million women into Soviet factories, tractor teams and medicine by 1940 alongside double housework."
+        }
+      ],
+      "vocabTerms": [
+        "family life",
+        "employment"
+      ],
+      "stageQuestion": "Why did the 1936 Family Code restrict abortion and divorce?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_18",
+      "num": 18,
+      "order": 18,
+      "era": "era2",
+      "stream": "ussr_life",
+      "date": "1924–1953",
+      "shortDate": "1924–1953",
+      "shortTitle": "From National Tolerance to R…",
+      "title": "From National Tolerance to Russification & Purges (1924–1953)",
+      "specTag": "KT 4.3 • Stage 4",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 4,
+      "imageUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "caption": "Reference Map: Soviet republics under Stalinist Russification, 1928–41 (HistoryStep Cartography).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+      "mapCaption": "Reference Map: Five-Year Plans, Collectivisation, Famine & Great Purges (1928–1941).",
+      "catalyst": "During the 1920s, Lenin’s Korenizatsiya (\"indigenisation\") encouraged minority languages and schools across republics.",
+      "turningPoint": "During the 1920s, Lenin’s Korenizatsiya (\"indigenisation\") encouraged minority languages and schools across republics.",
+      "impact": "Pride in local roots faded fast under harsh Moscow rule.",
+      "bridgeToNext": "Ethnic Operations & Mass Borderland Deportations",
+      "keyAgents": [
+        "Soviet State"
+      ],
+      "keyTerms": [
+        {
+          "term": "political position of women",
+          "definition": "Women’s uneven civic role—19% in ceremonial Soviets, ~14% in Party ranks, yet zero women in Stalin’s Politburo."
+        },
+        {
+          "term": "persecution of ethnic minorities",
+          "definition": "Cultural purges, 1938 forced Russian schooling, NKVD national shootings and mass borderland deportations (1932–41)."
+        }
+      ],
+      "vocabTerms": [
+        "political position of women",
+        "persecution of ethnic minorities"
+      ],
+      "stageQuestion": "How did Stalin replace local languages with Russian rule?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_19",
+      "num": 19,
+      "order": 19,
+      "era": "era3",
+      "stream": "ussr_war",
+      "date": "1939–Jun 1941",
+      "shortDate": "1939–Jun 1941",
+      "shortTitle": "From the Nazi–Soviet Pact to…",
+      "title": "From the Nazi–Soviet Pact to Surprise Attack (1939–Jun 1941)",
+      "specTag": "KT 5.1 • Stage 1",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 1,
+      "imageUrl": "/images/cold_war/molotov_ribbentrop_pact_1939.jpg",
+      "image": "/images/cold_war/molotov_ribbentrop_pact_1939.jpg",
+      "caption": "Stalin shaking hands with Ribbentrop after signing the Nazi–Soviet Pact, August 1939 (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_3_gulags_war_1934_1953.svg",
+      "mapCaption": "Reference Map: Gulag Network, Eastern Front Turning Points & Post-War USSR (1934–1953).",
+      "catalyst": "Germany launched Operation Barbarossa on 22 June 1941, catching purged Soviet forces off guard.",
+      "turningPoint": "Germany launched Operation Barbarossa on 22 June 1941, catching purged Soviet forces off guard.",
+      "impact": "Worse, the 1930s Great Purges had killed experienced officers, leaving stunned Red Army units short of clear orders, modern radios, and ammunition.",
+      "bridgeToNext": "Territorial Losses & the Siege of Leningrad",
+      "keyAgents": [
+        "Hitler & Stalin"
+      ],
+      "keyTerms": [
+        {
+          "term": "Operation Barbarossa",
+          "definition": "Germany’s massive surprise invasion of the Soviet Union launched on 22 June 1941."
+        },
+        {
+          "term": "Nazi–Soviet Pact",
+          "definition": "August 1939 agreement between Hitler and Stalin pausing conflict briefly."
+        }
+      ],
+      "vocabTerms": [
+        "Operation Barbarossa",
+        "Nazi–Soviet Pact"
+      ],
+      "stageQuestion": "Why did the German invasion catch Stalin unprepared in June 1941?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_20",
+      "num": 20,
+      "order": 20,
+      "era": "era3",
+      "stream": "ussr_war",
+      "date": "Oct–Dec 1941",
+      "shortDate": "Oct–Dec 1941",
+      "shortTitle": "Russian Winter & the Defence…",
+      "title": "Russian Winter & the Defence of Moscow (Oct–Dec 1941)",
+      "specTag": "KT 5.1 • Stage 4",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_soviet_union/l11_b2_worker_kolkhoz_woman_1937.jpg",
+      "image": "/images/russia_soviet_union/l11_b2_worker_kolkhoz_woman_1937.jpg",
+      "caption": "Vera Mukhina’s 1937 Worker and Kolkhoz Woman sculpture (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_3_gulags_war_1934_1953.svg",
+      "mapCaption": "Reference Map: Gulag Network, Eastern Front Turning Points & Post-War USSR (1934–1953).",
+      "catalyst": "Autumn mud, freezing winter, and Zhukov’s Siberian reserves pushed German forces back from Moscow.",
+      "turningPoint": "Autumn mud, freezing winter, and Zhukov’s Siberian reserves pushed German forces back from Moscow.",
+      "impact": "In December 1941, Soviet counter-attacks drove German forces back from the capital permanently.",
+      "bridgeToNext": "Patriotism & the Great Patriotic War",
+      "keyAgents": [
+        "Georgy Zhukov"
+      ],
+      "keyTerms": [
+        {
+          "term": "Great Patriotic War",
+          "definition": "Soviet name for the 1941–45 struggle defending the homeland against Nazi invasion."
+        },
+        {
+          "term": "Siege of Leningrad",
+          "definition": "872-day Axis encirclement killing hundreds of thousands through starvation and cold."
+        }
+      ],
+      "vocabTerms": [
+        "Great Patriotic War",
+        "Siege of Leningrad"
+      ],
+      "stageQuestion": "How did harsh winter and Zhukov’s reserves halt Germany outside Moscow?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_21",
+      "num": 21,
+      "order": 21,
+      "era": "era3",
+      "stream": "ussr_war",
+      "date": "Aug 1942–Feb 1943",
+      "shortDate": "Aug 1942–Feb 1943",
+      "shortTitle": "The Battle of Stalingrad",
+      "title": "The Battle of Stalingrad (Aug 1942–Feb 1943)",
+      "specTag": "KT 5.2 • Stage 1",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 1,
+      "imageUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_3_gulags_war_1934_1953.svg",
+      "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_3_gulags_war_1934_1953.svg",
+      "caption": "Reference Map: Stalingrad, Eastern Front turning points, and the Gulag network, 1934–53 (HistoryStep Cartography).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_3_gulags_war_1934_1953.svg",
+      "mapCaption": "Reference Map: Gulag Network, Eastern Front Turning Points & Post-War USSR (1934–1953).",
+      "catalyst": "Operation Uranus encircled Germany’s Sixth Army at Stalingrad, ending Axis victory hopes by February 1943.",
+      "turningPoint": "Operation Uranus encircled Germany’s Sixth Army at Stalingrad, ending Axis victory hopes by February 1943.",
+      "impact": "Trapped without fuel or food, nearly 300,000 Axis troops were lost before surrender in February 1943.",
+      "bridgeToNext": "Total War & Women’s Labour",
+      "keyAgents": [
+        "Sixth Army & Red Army"
+      ],
+      "keyTerms": [
+        {
+          "term": "Stalingrad",
+          "definition": "Volga city where Soviet forces encircled Germany’s Sixth Army (1942–43)."
+        },
+        {
+          "term": "Operation Uranus",
+          "definition": "November 1942 Soviet winter counter-offensive trapping German troops at Stalingrad."
+        }
+      ],
+      "vocabTerms": [
+        "Stalingrad",
+        "Operation Uranus"
+      ],
+      "stageQuestion": "How did Operation Uranus turn the Battle of Stalingrad into victory?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_22",
+      "num": 22,
+      "order": 22,
+      "era": "era3",
+      "stream": "ussr_war",
+      "date": "1943–May 1945",
+      "shortDate": "1943–May 1945",
+      "shortTitle": "Kursk to the Fall of Berlin",
+      "title": "Kursk to the Fall of Berlin (1943–May 1945)",
+      "specTag": "KT 5.2 • Stage 4",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 4,
+      "imageUrl": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
+      "image": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
+      "caption": "Ruins of the Reichstag in Berlin, June 1945 — symbol of total Soviet victory (IWM / Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_3_gulags_war_1934_1953.svg",
+      "mapCaption": "Reference Map: Gulag Network, Eastern Front Turning Points & Post-War USSR (1934–1953).",
+      "catalyst": "After Kursk in July 1943, Soviet armies drove westward until Germany surrendered in May 1945.",
+      "turningPoint": "After Kursk in July 1943, Soviet armies drove westward until Germany surrendered in May 1945.",
+      "impact": "On 8 May 1945 , Nazi Germany surrendered unconditionally, leaving Soviet red flags flying atop the ruined Reichstag.",
+      "bridgeToNext": "The Human Cost of Victory",
+      "keyAgents": [
+        "Red Army"
+      ],
+      "keyTerms": [
+        {
+          "term": "Sixth Army",
+          "definition": "Elite German field army trapped and destroyed at Stalingrad in February 1943."
+        },
+        {
+          "term": "Total war",
+          "definition": "Complete mobilisation of factories, rations, women, and civilians to win victory."
+        }
+      ],
+      "vocabTerms": [
+        "Sixth Army",
+        "Total war"
+      ],
+      "stageQuestion": "How did Soviet forces advance from Kursk to Berlin by May 1945?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_23",
+      "num": 23,
+      "order": 23,
+      "era": "era3",
+      "stream": "ussr_war",
+      "date": "1946–1950",
+      "shortDate": "1946–1950",
+      "shortTitle": "The Fourth Five-Year Plan &…",
+      "title": "The Fourth Five-Year Plan & Heavy Recovery (1946–1950)",
+      "specTag": "KT 5.3 • Stage 1",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 1,
+      "imageUrl": "/images/cold_war/soviet_election_poster_1946.jpg",
+      "image": "/images/cold_war/soviet_election_poster_1946.jpg",
+      "caption": "1946 Soviet Cult of Stalin poster: ‘Long live our teacher, our father, our leader Comrade Stalin!’ (Moscow–Leningrad, 1946, Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_3_gulags_war_1934_1953.svg",
+      "mapCaption": "Reference Map: Gulag Network, Eastern Front Turning Points & Post-War USSR (1934–1953).",
+      "catalyst": "The Fourth Five-Year Plan rebuilt steel and coal past 1940 levels amid severe 1946–47 famine.",
+      "turningPoint": "The Fourth Five-Year Plan rebuilt steel and coal past 1940 levels amid severe 1946–47 famine.",
+      "impact": "Worse, severe drought combined with rigid grain quotas caused a deadly 1946–47 famine killing over one million citizens.",
+      "bridgeToNext": "Superpower Security & the Atomic Bomb",
+      "keyAgents": [
+        "Soviet Workers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Fourth Five-Year Plan",
+          "definition": "1946–50 economic drive rebuilding heavy coal, steel, and rail past 1940 levels."
+        },
+        {
+          "term": "1946–47 famine",
+          "definition": "Deadly post-war food crisis caused by drought and rigid state grain quotas."
+        }
+      ],
+      "vocabTerms": [
+        "Fourth Five-Year Plan",
+        "1946–47 famine"
+      ],
+      "stageQuestion": "How did the Fourth Five-Year Plan rebuild heavy industry?"
+    },
+    {
+      "id": "igcse_edexcel_ussr_ms_24",
+      "num": 24,
+      "order": 24,
+      "era": "era3",
+      "stream": "ussr_war",
+      "date": "1946–1953",
+      "shortDate": "1946–1953",
+      "shortTitle": "Zhdanovshchina & Late Stalin…",
+      "title": "Zhdanovshchina & Late Stalin Purges (1946–1953)",
+      "specTag": "KT 5.3 • Stage 4",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 4,
+      "imageUrl": "/images/russia_soviet_union/ki_anna_akhmatova.png",
+      "image": "/images/russia_soviet_union/ki_anna_akhmatova.png",
+      "caption": "Anna Akhmatova was denounced and silenced during Zhdanov’s post-war crackdown (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_3_gulags_war_1934_1953.svg",
+      "mapCaption": "Reference Map: Gulag Network, Eastern Front Turning Points & Post-War USSR (1934–1953).",
+      "catalyst": "Zhdanov silenced culture while the Leningrad Affair and Doctors’ Plot terrified elites.",
+      "turningPoint": "Zhdanov silenced culture while the Leningrad Affair and Doctors’ Plot terrified elites.",
+      "impact": "Later, the fabricated 1953 Doctors’ Plot accused mostly Jewish doctors of plotting to murder Kremlin chiefs—sparking chilling fear.",
+      "bridgeToNext": "The Death of Stalin",
+      "keyAgents": [
+        "Zhdanov & Stalin"
+      ],
+      "keyTerms": [
+        {
+          "term": "Atomic bomb",
+          "definition": "Nuclear weapon first tested by the USSR in August 1949."
+        },
+        {
+          "term": "Igor Kurchatov",
+          "definition": "Lead Soviet physicist directing the post-war atomic bomb project."
+        }
+      ],
+      "vocabTerms": [
+        "Atomic bomb",
+        "Igor Kurchatov"
+      ],
+      "stageQuestion": "How did Zhdanov’s censorship and fresh purges silence elites?"
+    }
+  ]
+}

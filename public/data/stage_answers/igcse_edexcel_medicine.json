@@ -1,0 +1,1290 @@
+{
+  "unit_id": "igcse_edexcel_medicine",
+  "plain_english_verified": true,
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "prose_hash": "fac01c12b0",
+        "prose_fp": "145ff5dc",
+        "question_hash": "01a0d28b1f",
+        "passage": [
+          {
+            "hint": "Three Surgical Barriers &",
+            "bullet": "In 1800, surgery remained a grim race against three killers: pain, blood loss, and infection."
+          },
+          {
+            "hint": "1846–1848",
+            "bullet": "Scottish speed-surgeon Robert Liston could saw off a leg in under thirty seconds while assistants pinned down screaming"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "In 1799, chemist Humphry Davy noted that nitrous oxide dulled toothache, yet proved too weak for amputations."
+          }
+        ],
+        "answer_summary": "In 1800, surgery remained a grim race against three killers: pain, blood loss, and infection."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "e18c8166d8",
+        "prose_fp": "2c09af56",
+        "question_hash": "cfec824928",
+        "passage": [
+          {
+            "hint": "Simpson, Chloroform, Greener &",
+            "bullet": "In November 1847, Edinburgh professor James Simpson sniffed chemicals after dinner and woke under the table, discovering chloroform."
+          },
+          {
+            "hint": "1847–1853",
+            "bullet": "Smooth and non-flammable, chloroform spread quickly."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Yet fierce opposition followed after fifteen-year-old Hannah Greener died from an overdose during a toenail operation in 1848."
+          }
+        ],
+        "answer_summary": "In November 1847, Edinburgh professor James Simpson sniffed chemicals after dinner and woke under the table, discovering chloroform."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "a4ffffff43",
+        "prose_fp": "af5e7a96",
+        "question_hash": "7819a80dc5",
+        "passage": [
+          {
+            "hint": "Joseph Lister & Carbolic",
+            "bullet": "The breakthrough against infection came from Glasgow surgeon Joseph Lister."
+          },
+          {
+            "hint": "1865–1867",
+            "bullet": "Appalled that nearly half his amputation patients died of ward gangrene, Lister read Louis Pasteur’s 1861 Germ Theory"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Knowing towns sprayed carbolic acid onto sewage, Lister tested it as a surgical antiseptic."
+          }
+        ],
+        "answer_summary": "The breakthrough against infection came from Glasgow surgeon Joseph Lister."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "88c9f58be0",
+        "prose_fp": "c6b780b2",
+        "question_hash": "4cc6765da4",
+        "passage": [
+          {
+            "hint": "Opposition to Joseph Lister’s",
+            "bullet": "Despite publishing dramatic survival numbers in The Lancet, Lister met fierce opposition to Lister across Britain."
+          },
+          {
+            "hint": "1867–1875",
+            "bullet": "Practical complaints began immediately: carbolic acid smelled foul, cracked surgeons’ hands, stung their eyes, and made steel knives"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Nurses hated soaking heavy piles of bandages, and proud senior surgeons disliked slowing down their fast operating routines."
+          }
+        ],
+        "answer_summary": "Despite publishing dramatic survival numbers in The Lancet, Lister met fierce opposition to Lister across Britain."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "04e96ac5ac",
+        "prose_fp": "12bc51bd",
+        "question_hash": "6c7cdcf531",
+        "passage": [
+          {
+            "hint": "Aseptic Operating Theatres &",
+            "bullet": "By the 1880s, Lister’s chemical sprays evolved into aseptic surgery, keeping all germs out before cutting began."
+          },
+          {
+            "hint": "1880s–1890s",
+            "bullet": "In 1886, German surgeon Ernst von Bergmann introduced steam sterilisers to boil every metal instrument and dressing completely"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "In 1889, American surgeon William Halsted ordered thin rubber gloves to protect nurse Caroline Hampton’s carbolic-burned hands, setting"
+          }
+        ],
+        "answer_summary": "By the 1880s, Lister’s chemical sprays evolved into aseptic surgery, keeping all germs out before cutting began."
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "prose_hash": "89e3f67177",
+        "prose_fp": "53efbdd1",
+        "question_hash": "e07272b3f1",
+        "passage": [
+          {
+            "hint": "Pauper Hospital Squalor",
+            "bullet": "In early nineteenth-century Britain, cramped hospitals offered poor standards of care and treatment inside stuffy wards that bred"
+          },
+          {
+            "hint": "1848–1850",
+            "bullet": "Sick patients shared dirty sheets on crowded wooden beds."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Ward doctors spread germs from dead bodies to living patients by operating in blood-stiff coats without washing hands."
+          }
+        ],
+        "answer_summary": "In early nineteenth-century Britain, cramped hospitals offered poor standards of care and treatment inside stuffy wards that bred deadly fevers."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "9d19777e4e",
+        "prose_fp": "04035069",
+        "question_hash": "571e9993a2",
+        "passage": [
+          {
+            "hint": "Florence Nightingale at Scutari",
+            "bullet": "Pressure to reform hospital care grew after Britain entered the Crimean War in 1854 and press reports exposed"
+          },
+          {
+            "hint": "1854–1856",
+            "bullet": "War Minister Sidney Herbert sent Florence Nightingale there with thirty-eight nurses."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Scrubbing wards, boiling sheets, and clearing drains cut deaths from 42% down to 2%."
+          }
+        ],
+        "answer_summary": "Pressure to reform hospital care grew after Britain entered the Crimean War in 1854 and press reports exposed filthy army wards"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "767f709180",
+        "prose_fp": "13b4ffe4",
+        "question_hash": "ce133ebe9b",
+        "passage": [
+          {
+            "hint": "Notes on Nursing",
+            "bullet": "Returning home a national hero, Nightingale shaped nursing and hospitals in Britain for decades."
+          },
+          {
+            "hint": "1859",
+            "bullet": "In 1859, she wrote Notes on Nursing for everyday homes."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "It called for five daily basics: fresh air, clean water, good drains, strict cleanliness, and daylight."
+          }
+        ],
+        "answer_summary": "Returning home a national hero, Nightingale shaped nursing and hospitals in Britain for decades."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "b8d6e761d2",
+        "prose_fp": "db4e5e7b",
+        "question_hash": "25f1494bbd",
+        "passage": [
+          {
+            "hint": "The Pavilion Plan: Revolutionising",
+            "bullet": "In 1859, Nightingale's second book, Notes on Hospitals, reshaped hospital design around her pavilion plan, used at St"
+          },
+          {
+            "hint": "1860s",
+            "bullet": "Instead of one cramped block, builders placed detached single-storey wings along covered walks so fever wards stayed apart"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Tall windows sat opposite each other to sweep fresh air across every bright ward."
+          }
+        ],
+        "answer_summary": "In 1859, Nightingale's second book, Notes on Hospitals, reshaped hospital design around her pavilion plan, used at St Thomas' Hospital beside."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "22d93bdee0",
+        "prose_fp": "c51d5d15",
+        "question_hash": "5c08916d4c",
+        "passage": [
+          {
+            "hint": "Professional Nurse Training",
+            "bullet": "In 1860, Nightingale turned nursing into a skilled career by opening the Nightingale Training School at St Thomas'"
+          },
+          {
+            "hint": "1860–1890s",
+            "bullet": "Paid for by the £44,000 public Nightingale Fund, trainee nurses learned strict ward hygiene, feeding, and patient care"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Trained Nightingale matrons soon carried these habits into town and workhouse hospitals across Britain."
+          }
+        ],
+        "answer_summary": "In 1860, Nightingale turned nursing into a skilled career by opening the Nightingale Training School at St Thomas' Hospital in London."
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "prose_hash": "7c549b4b78",
+        "prose_fp": "83edd650",
+        "question_hash": "c8630001ac",
+        "passage": [
+          {
+            "hint": "Overcrowding & Back-to-Back Housing",
+            "bullet": "Between 1800 and 1850, Britain’s Industrial Revolution packed millions of rural workers into factory towns like Manchester, Leeds"
+          },
+          {
+            "hint": "1840s",
+            "bullet": "Seeking quick profits near mills, builders crammed rows of cheap back-to-back housing sharing three walls."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "With no back windows or indoor plumbing, families slept on damp straw in dark cellars."
+          }
+        ],
+        "answer_summary": "Between 1800 and 1850, Britain’s Industrial Revolution packed millions of rural workers into factory towns like Manchester, Leeds, Liverpool, and."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "e2e98df975",
+        "prose_fp": "cb13ee30",
+        "question_hash": "11b8af0a71",
+        "passage": [
+          {
+            "hint": "Cholera Epidemics & Laissez-Faire",
+            "bullet": "In October 1831, a terrifying new killer landed at Sunderland and swept across Britain: cholera."
+          },
+          {
+            "hint": "1848–1854",
+            "bullet": "Violent diarrhoea and vomiting thickened patients’ blood and turned skin ghostly blue, often killing within twenty-four hours."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Major cholera epidemics struck in 1831–32, 1848–49, and 1853–54, terrifying wealthy middle-class streets as well as slums."
+          }
+        ],
+        "answer_summary": "In October 1831, a terrifying new killer landed at Sunderland and swept across Britain: cholera."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "19a9bbeafb",
+        "prose_fp": "94e04649",
+        "question_hash": "6b580558da",
+        "passage": [
+          {
+            "hint": "Edwin Chadwick’s 1842 Sanitary",
+            "bullet": "The first blow against laissez-faire came from civil servant Edwin Chadwick."
+          },
+          {
+            "hint": "1842",
+            "bullet": "Sending doctors into slums, Chadwick used grim statistics in his bestselling 1842 Report to prove dirty slums caused"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Losing young fathers pushed widows and orphans onto expensive workhouse poor rates."
+          }
+        ],
+        "answer_summary": "The first blow against laissez-faire came from civil servant Edwin Chadwick."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "c87469bb63",
+        "prose_fp": "b0c4a06b",
+        "question_hash": "688d9ab208",
+        "passage": [
+          {
+            "hint": "The 1848 Public Health",
+            "bullet": "Parliament ignored Chadwick’s 1842 Report until a second deadly cholera wave killed 53,000 Britons in 1848."
+          },
+          {
+            "hint": "1848",
+            "bullet": "Panicked MPs passed the 1848 Public Health Act, setting up a Central Board of Health led by Chadwick."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Councils could now form Local Boards, borrow money, raise rates, and hire Medical Officers to build sewers"
+          }
+        ],
+        "answer_summary": "Parliament ignored Chadwick’s 1842 Report until a second deadly cholera wave killed 53,000 Britons in 1848."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "0ffb0f3b5f",
+        "prose_fp": "4151991d",
+        "question_hash": "d272f4f770",
+        "passage": [
+          {
+            "hint": "John Snow &",
+            "bullet": "In August 1854, cholera killed over 500 Soho neighbours in ten days, sparking John Snow’s landmark 1854 discovery."
+          },
+          {
+            "hint": "1854",
+            "bullet": "Doctor John Snow doubted miasma and mapped every victim on a spot map around Soho’s Broad Street water"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Nearby brewery workers drank free beer instead of pump water and escaped."
+          }
+        ],
+        "answer_summary": "In August 1854, cholera killed over 500 Soho neighbours in ten days, sparking John Snow’s landmark 1854 discovery."
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "prose_hash": "d9b5560b79",
+        "prose_fp": "6177fa88",
+        "question_hash": "95a5049cd9",
+        "passage": [
+          {
+            "hint": "Spontaneous Generation and Miasma",
+            "bullet": "Into the 1800s, doctors in Britain still struggled to explain disease and illness."
+          },
+          {
+            "hint": "1848–1860",
+            "bullet": "Before 1861, most doctors backed spontaneous generation."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Because tiny germs appeared inside rotting food or flesh, doctors thought the rot itself made the germs, treating"
+          }
+        ],
+        "answer_summary": "Into the 1800s, doctors in Britain still struggled to explain disease and illness."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "f7729d8260",
+        "prose_fp": "3d1d41b0",
+        "question_hash": "b812d67f11",
+        "passage": [
+          {
+            "hint": "Louis Pasteur",
+            "bullet": "That old idea collapsed in 1861 thanks to French chemist Louis Pasteur."
+          },
+          {
+            "hint": "1861",
+            "bullet": "Asked by brewers in Lille why vats of beetroot drink turned sour, Pasteur used microscopes to spot living"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Heating wine gently, called pasteurisation, killed those germs cleanly."
+          }
+        ],
+        "answer_summary": "That old idea collapsed in 1861 thanks to French chemist Louis Pasteur."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "e055f9b4c5",
+        "prose_fp": "e1d30d65",
+        "question_hash": "342bf6ed4a",
+        "passage": [
+          {
+            "hint": "British Medical Scepticism",
+            "bullet": "Even so, Pasteur's Germ Theory met stubborn resistance for over a decade in Britain."
+          },
+          {
+            "hint": "1867–1876",
+            "bullet": "Leading London doctor Charlton Bastian defended spontaneous generation, arguing diseases grew inside human tissue."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Old-school doctors also ignored Pasteur because he was a chemist studying wine rather than a hospital doctor."
+          }
+        ],
+        "answer_summary": "Even so, Pasteur's Germ Theory met stubborn resistance for over a decade in Britain."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "670c520c32",
+        "prose_fp": "fa7f0644",
+        "question_hash": "d641a7c55f",
+        "passage": [
+          {
+            "hint": "Robert Koch: The Father",
+            "bullet": "While Pasteur proved germs caused rot, Koch's work on microbes linked specific germs to human illnesses."
+          },
+          {
+            "hint": "1876–1882",
+            "bullet": "In 1876, German country doctor Robert Koch tracked anthrax in sheep."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Taking pure anthrax germs from dead sheep and injecting them into healthy mice proved one specific microbe caused"
+          }
+        ],
+        "answer_summary": "While Pasteur proved germs caused rot, Koch's work on microbes linked specific germs to human illnesses."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "c512df6bbb",
+        "prose_fp": "d428ebdc",
+        "question_hash": "9661713090",
+        "passage": [
+          {
+            "hint": "Isolating Specific Pathogens: Tuberculosis",
+            "bullet": "Armed with solid jelly plates and bright stains, Koch's Berlin team tracked down Europe's deadliest killers."
+          },
+          {
+            "hint": "1882–1883",
+            "bullet": "In 1882, Koch found the germ causing tuberculosis, proving a lung disease that killed one in seven people"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Travelling to Egypt and India in 1883, Koch found the comma-shaped cholera germ in dirty water, proving John"
+          }
+        ],
+        "answer_summary": "Armed with solid jelly plates and bright stains, Koch's Berlin team tracked down Europe's deadliest killers."
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "prose_hash": "78b73ab685",
+        "prose_fp": "163fa077",
+        "question_hash": "483862eac9",
+        "passage": [
+          {
+            "hint": "Pre-Anaesthetic Surgery: Raw Speed",
+            "bullet": "Before 1846, surgery was a terrifying ordeal because awake patients felt every cut while strong helpers pinned them"
+          },
+          {
+            "hint": "1840–1846",
+            "bullet": "London surgeon Robert Liston could saw off a leg in under thirty seconds, limiting operations to quick surface"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Agonising pain and heavy blood loss triggered fatal surgical shock on wooden tables."
+          }
+        ],
+        "answer_summary": "Before 1846, surgery was a terrifying ordeal because awake patients felt every cut while strong helpers pinned them down."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "f2f5427ad8",
+        "prose_fp": "60bae0ec",
+        "question_hash": "6abdccfbf6",
+        "passage": [
+          {
+            "hint": "James Simpson",
+            "bullet": "Smooth pain relief arrived in November 1847, when Edinburgh doctor James Young Simpson hunted a gentler gas"
+          },
+          {
+            "hint": "1847",
+            "bullet": "Testing bottled liquids after dinner with two friends, Simpson breathed chloroform fumes and woke up under the dining"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Early anaesthetics still faced fierce doubts across Britain."
+          }
+        ],
+        "answer_summary": "Smooth pain relief arrived in November 1847, when Edinburgh doctor James Young Simpson hunted a gentler gas for childbirth."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "6b7559ee6a",
+        "prose_fp": "a722ef13",
+        "question_hash": "5b782aef06",
+        "passage": [
+          {
+            "hint": "The Black Period",
+            "bullet": "Strangely, beating pain brought the Black Period of Surgery between 1847 and 1865."
+          },
+          {
+            "hint": "1847–1865",
+            "bullet": "With unconscious patients lying still on the table, surgeons tried longer, deeper operations inside the body using unwashed"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Rejecting Germ Theory, senior surgeons wore stiff, blood-caked coats as proud badges of skill."
+          }
+        ],
+        "answer_summary": "Strangely, beating pain brought the Black Period of Surgery between 1847 and 1865."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "6db51443c7",
+        "prose_fp": "75bdd7df",
+        "question_hash": "6512133b1f",
+        "passage": [
+          {
+            "hint": "Joseph Lister",
+            "bullet": "Surgery turned a corner in 1865 under Scottish surgeon Joseph Lister at Glasgow Royal Infirmary, showing the combined"
+          },
+          {
+            "hint": "1865–1875",
+            "bullet": "Reading Pasteur's 1861 Germ Theory and seeing carbolic acid clean sewage safely in Carlisle, Lister saw living airborne"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "In August 1865, Lister wrapped carbolic-soaked lint round eleven-year-old Jamie Greenlees's open broken leg, healing it cleanly without"
+          }
+        ],
+        "answer_summary": "Surgery turned a corner in 1865 under Scottish surgeon Joseph Lister at Glasgow Royal Infirmary, showing the combined impact of anaesthetics and."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "1786f27898",
+        "prose_fp": "c4ed713b",
+        "question_hash": "b939e50fc0",
+        "passage": [
+          {
+            "hint": "From Antiseptic to Aseptic",
+            "bullet": "Many doctors still hated Lister's harsh carbolic spray because it cracked hands, stung lungs, and made knives slippery."
+          },
+          {
+            "hint": "1880s–1890s",
+            "bullet": "From the late 1880s, pioneers moved beyond antiseptics to aseptic surgery."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Instead of spraying acid onto open wounds, aseptic theatres kept every germ out before cutting began."
+          }
+        ],
+        "answer_summary": "Many doctors still hated Lister's harsh carbolic spray because it cracked hands, stung lungs, and made knives slippery."
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "prose_hash": "965750dd28",
+        "prose_fp": "9e954342",
+        "question_hash": "d3e85d7a04",
+        "passage": [
+          {
+            "hint": "Louis Pasteur’s Germ Theory",
+            "bullet": "In 1860, most British doctors still blamed sickness on miasma or spontaneous generation, the mistaken belief that rotting"
+          },
+          {
+            "hint": "1861–1875",
+            "bullet": "Everything changed when French brewers asked chemist Louis Pasteur why wine and beer vats kept turning sour."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Looking through stronger microscopes, Pasteur spotted living microorganisms inside spoiled liquid."
+          }
+        ],
+        "answer_summary": "In 1860, most British doctors still blamed sickness on miasma or spontaneous generation, the mistaken belief that rotting food or."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "28954739f7",
+        "prose_fp": "09fb5f96",
+        "question_hash": "300f1d2817",
+        "passage": [
+          {
+            "hint": "Robert Koch’s Microbe Hunting",
+            "bullet": "Pasteur proved germs caused decay, yet had not linked single microbes to specific human illnesses."
+          },
+          {
+            "hint": "1876–1883",
+            "bullet": "That leap came from German doctor Robert Koch, spurred by patriotic rivalry with France after the 1870–71 Franco-Prussian"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Koch pioneered microbe hunting, growing pure bacteria on potato slices and solid agar jelly in Petri dishes."
+          }
+        ],
+        "answer_summary": "Pasteur proved germs caused decay, yet had not linked single microbes to specific human illnesses."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "fa24327bee",
+        "prose_fp": "773d82ab",
+        "question_hash": "5d346962e0",
+        "passage": [
+          {
+            "hint": "New Vaccines & Acceptance",
+            "bullet": "Spurred by Koch, Pasteur raced to turn microbe hunting into cures while state rivalry funded both labs."
+          },
+          {
+            "hint": "1880–1885",
+            "bullet": "In 1879, assistant Charles Chamberland left chicken cholera germs out over summer."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Aged, weakened microbes trained birds’ bodies against lethal doses, explaining Jenner’s 1796 vaccine and yielding vaccines for anthrax"
+          }
+        ],
+        "answer_summary": "Spurred by Koch, Pasteur raced to turn microbe hunting into cures while state rivalry funded both labs."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "d4a612eebb",
+        "prose_fp": "bb5be538",
+        "question_hash": "65d430960f",
+        "passage": [
+          {
+            "hint": "Paul Ehrlich &",
+            "bullet": "Vaccines stopped future illness, yet doctors still lacked medicines to cure patients already infected."
+          },
+          {
+            "hint": "1905–1909",
+            "bullet": "German scientist Paul Ehrlich, a former colleague of Robert Koch, saw industrial dyes latch onto specific microbes while"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "He imagined chemical \"magic bullets\" that would hunt a single killer germ inside the bloodstream without harming human"
+          }
+        ],
+        "answer_summary": "Vaccines stopped future illness, yet doctors still lacked medicines to cure patients already infected."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "3e59c7cd92",
+        "prose_fp": "7080e5cf",
+        "question_hash": "82713db7fe",
+        "passage": [
+          {
+            "hint": "Why Germ Theory Was",
+            "bullet": "Germ Theory was the biggest scientific turning point in British medical history."
+          },
+          {
+            "hint": "1875–1909",
+            "bullet": "Within forty years, Pasteur, Koch, and Ehrlich overturned two thousand years of Four Humours, bad smells, and spontaneous"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Knowing exact microbes transformed surgery through Lister and aseptic theatres, justified clean-water laws, and delivered vaccines against anthrax"
+          }
+        ],
+        "answer_summary": "Germ Theory was the biggest scientific turning point in British medical history."
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "prose_hash": "911454762c",
+        "prose_fp": "ab4c3e41",
+        "question_hash": "ccbf21ed31",
+        "passage": [
+          {
+            "hint": "The Great Stink",
+            "bullet": "What fifty thousand poor cholera deaths failed to achieve, one scorching London summer forced in days."
+          },
+          {
+            "hint": "1858",
+            "bullet": "By 1858, new flushing toilets had poured millions of gallons of raw sewage straight into the River Thames."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "In July’s blazing heatwave, falling river levels baked foul banks of sewage mud right outside Parliament, creating London’s"
+          }
+        ],
+        "answer_summary": "What fifty thousand poor cholera deaths failed to achieve, one scorching London summer forced in days."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "8e623b6425",
+        "prose_fp": "e6026525",
+        "question_hash": "e4f9c81780",
+        "passage": [
+          {
+            "hint": "Joseph Bazalgette’s London Sewer",
+            "bullet": "Parliament handed the project to chief engineer Joseph Bazalgette of the Metropolitan Board of Works."
+          },
+          {
+            "hint": "1859–1865",
+            "bullet": "Bazalgette built a gravity-fed London sewer network using 318 million bricks and Portland cement."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Navvies dug 1,100 miles of drains feeding 83 miles of oval tunnels hidden beneath the new Victoria, Albert"
+          }
+        ],
+        "answer_summary": "Parliament handed the project to chief engineer Joseph Bazalgette of the Metropolitan Board of Works."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "b2dfca71fc",
+        "prose_fp": "c5e15d46",
+        "question_hash": "1fad1a4a91",
+        "passage": [
+          {
+            "hint": "Germ Theory &",
+            "bullet": "Even as Bazalgette transformed London, most northern industrial towns lacked compulsory hygiene rules."
+          },
+          {
+            "hint": "1861–1867",
+            "bullet": "Two major forces broke the deadlock in the 1860s."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "First, Louis Pasteur’s Germ Theory proved sewage carried deadly microbes, silencing critics who dismissed clean water"
+          }
+        ],
+        "answer_summary": "Even as Bazalgette transformed London, most northern industrial towns lacked compulsory hygiene rules."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "6d198533a6",
+        "prose_fp": "b60bd253",
+        "question_hash": "26517cf878",
+        "passage": [
+          {
+            "hint": "The Compulsory 1875 Public",
+            "bullet": "Winning the 1874 election on sanitary reform, Conservative Prime Minister Benjamin Disraeli passed the compulsory 1875 Public Health"
+          },
+          {
+            "hint": "1875",
+            "bullet": "Unlike 1848’s voluntary rules, this Act was legally compulsory on every British council."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Councils had to provide piped water, sewers, lit streets, rubbish collection, public toilets, and lodging checks."
+          }
+        ],
+        "answer_summary": "Winning the 1874 election on sanitary reform, Conservative Prime Minister Benjamin Disraeli passed the compulsory 1875 Public Health Act."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "591e98a238",
+        "prose_fp": "e35aa65d",
+        "question_hash": "f9066e8259",
+        "passage": [
+          {
+            "hint": "The End of Laissez-Faire",
+            "bullet": "Together, Disraeli’s 1875 laws marked the decisive end of laissez-faire in public health."
+          },
+          {
+            "hint": "1875–1905",
+            "bullet": "Parliament accepted that protecting citizens from deadly disease mattered more than landlords’ freedom to rent slums or dodge"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Over twenty-five years, councils built reservoirs, piped clean water into poor streets, paved alleys, and replaced overflowing cesspits"
+          }
+        ],
+        "answer_summary": "Together, Disraeli’s 1875 laws marked the decisive end of laissez-faire in public health."
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "prose_hash": "7c553c729f",
+        "prose_fp": "93028203",
+        "question_hash": "5466879c67",
+        "passage": [
+          {
+            "hint": "Booth, Rowntree &",
+            "bullet": "By 1900, clean sewers had ended cholera, yet rich Britons still blamed poverty on laziness or drink."
+          },
+          {
+            "hint": "1899–1902",
+            "bullet": "Two careful surveys broke that myth."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "From 1889 to 1903, shipowner Charles Booth colour-coded London maps, proving thirty per cent lived in dire poverty."
+          }
+        ],
+        "answer_summary": "By 1900, clean sewers had ended cholera, yet rich Britons still blamed poverty on laziness or drink."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "e6f7940f57",
+        "prose_fp": "393999cb",
+        "question_hash": "f29ca6f59a",
+        "passage": [
+          {
+            "hint": "Liberal Reforms: School Meals",
+            "bullet": "Winning a 1906 election landslide amid rising Labour pressure, New Liberals David Lloyd George and Winston Churchill passed"
+          },
+          {
+            "hint": "1906–1908",
+            "bullet": "First they helped children."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "The 1906 Free School Meals Act let councils feed hungry pupils, serving 14 million meals yearly by 1914."
+          }
+        ],
+        "answer_summary": "Winning a 1906 election landslide amid rising Labour pressure, New Liberals David Lloyd George and Winston Churchill passed the Liberal Social."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "8ba0f1e4ba",
+        "prose_fp": "102b6e4b",
+        "question_hash": "c301c173ef",
+        "passage": [
+          {
+            "hint": "The 1911 National Insurance",
+            "bullet": "In 1911, Lloyd George launched his boldest measure: the 1911 National Insurance Act."
+          },
+          {
+            "hint": "1911",
+            "bullet": "Promoted as \"ninepence for fourpence,\" it covered workers earning under £160 yearly."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Each week the worker paid 4d, the employer 3d, and the state 2d."
+          }
+        ],
+        "answer_summary": "In 1911, Lloyd George launched his boldest measure: the 1911 National Insurance Act."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "4d0cc7acc5",
+        "prose_fp": "f6492c0f",
+        "question_hash": "b9cf892f11",
+        "passage": [
+          {
+            "hint": "Impact of the Second",
+            "bullet": "The Second World War weakened old class divisions and reshaped changing expectations of state welfare."
+          },
+          {
+            "hint": "1939–1942",
+            "bullet": "In September 1939, over 1.5 million city children were evacuated to rural villages."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Wealthier country hosts were horrified to see city youngsters arriving barefoot, underfed, infested with lice, and bow-legged"
+          }
+        ],
+        "answer_summary": "The Second World War weakened old class divisions and reshaped changing expectations of state welfare."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "7f1232cca3",
+        "prose_fp": "0efa9978",
+        "question_hash": "8601405e2c",
+        "passage": [
+          {
+            "hint": "The 1942 Beveridge Report",
+            "bullet": "In December 1942, civil servant Sir William Beveridge published the 1942 Beveridge Report."
+          },
+          {
+            "hint": "1942",
+            "bullet": "Queuing Britons bought over 600,000 copies, and summaries were read to Allied soldiers overseas."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Beveridge declared Britain must defeat Five Giants blocking progress: Want, Disease, Ignorance, Squalor, and Idleness."
+          }
+        ],
+        "answer_summary": "In December 1942, civil servant Sir William Beveridge published the 1942 Beveridge Report."
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "prose_hash": "b55141ee1e",
+        "prose_fp": "d75bd336",
+        "question_hash": "43b324adde",
+        "passage": [
+          {
+            "hint": "Wound Debridement & Surgical",
+            "bullet": "By the early twentieth century, city hospitals understood germs and had moved toward aseptic surgery, yet clean peacetime"
+          },
+          {
+            "hint": "1914–1918",
+            "bullet": "In 1914, harsh carbolic acid burned healthy flesh, and stitching wounds shut trapped soil germs inside deep, airless"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Urgent experiments in surgery and medicine brought new techniques in the treatment of wounds and infection."
+          }
+        ],
+        "answer_summary": "By the early twentieth century, city hospitals understood germs and had moved toward aseptic surgery, yet clean peacetime habits broke down in."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "d86bb97d89",
+        "prose_fp": "fb007f0a",
+        "question_hash": "cc4f8884cc",
+        "passage": [
+          {
+            "hint": "The Carrel-Dakin Antiseptic Irrigation",
+            "bullet": "Deep, ragged wounds sitting right beside major blood vessels risked fatal bleeding if surgeons cut too widely, so"
+          },
+          {
+            "hint": "1915–1918",
+            "bullet": "In 1915, French surgeon Alexis Carrel and English chemist Henry Dakin solved this surgical dilemma with steady wound"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Their Carrel-Dakin method flushed deep cavities with a mild, freshly mixed bleach solution that did not burn living"
+          }
+        ],
+        "answer_summary": "Deep, ragged wounds sitting right beside major blood vessels risked fatal bleeding if surgeons cut too widely, so doctors needed a gentle"
+      },
+      {
+        "stage": 3,
+        "prose_hash": "0007a0bf88",
+        "prose_fp": "356e0bd1",
+        "question_hash": "075a25ac61",
+        "passage": [
+          {
+            "hint": "The Thomas Splint Revolution",
+            "bullet": "Broken thigh bones were terribly deadly early in the war: eighty percent of British troops with shattered thigh"
+          },
+          {
+            "hint": "1915–1916",
+            "bullet": "On bumpy stretcher carries down narrow trenches, powerful leg muscles pulled sharp bone ends past each other, slicing"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "In December 1915, Welsh surgeon Robert Jones rolled out the Thomas splint across British units."
+          }
+        ],
+        "answer_summary": "Broken thigh bones were terribly deadly early in the war: eighty percent of British troops with shattered thigh bones died in 1914–1915"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "7c3902dacc",
+        "prose_fp": "32a62fca",
+        "question_hash": "0c663721e3",
+        "passage": [
+          {
+            "hint": "Mobile X-Ray Units &",
+            "bullet": "Building on Wilhelm Röntgen's 1895 development of x-rays, military doctors stopped poking blindly into wounds with metal probes."
+          },
+          {
+            "hint": "1914–1918",
+            "bullet": "Blind probing risked tearing major blood vessels or pushing soil germs deeper into flesh."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Instead, the RAMC brought fleets of mobile x-ray units mounted inside light trucks straight to Casualty Clearing Stations."
+          }
+        ],
+        "answer_summary": "Building on Wilhelm Röntgen's 1895 development of x-rays, military doctors stopped poking blindly into wounds with metal probes."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "79d8738fbd",
+        "prose_fp": "ea002bc0",
+        "question_hash": "526f1ec5d0",
+        "passage": [
+          {
+            "hint": "Tactical Limits of Battlefield",
+            "bullet": "Under heavy Somme and Passchendaele casualty surges, however, battlefield X-rays hit frustrating practical limits."
+          },
+          {
+            "hint": "1916–1918",
+            "bullet": "Busy operators had to stop scans repeatedly to cool fragile glass X-ray tubes that overheated quickly and risked"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Delicate glass photo plates also shattered when trucks bounced over shell-torn French roads."
+          }
+        ],
+        "answer_summary": "Under heavy Somme and Passchendaele casualty surges, however, battlefield X-rays hit frustrating practical limits."
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "prose_hash": "85d2767f25",
+        "prose_fp": "d0be039b",
+        "question_hash": "84d6e2e4ef",
+        "passage": [
+          {
+            "hint": "Haemorrhagic Shock & Sodium",
+            "bullet": "Heavy bleeding killed thousands of Western Front soldiers from sudden shock before surgery could begin."
+          },
+          {
+            "hint": "1914–1915",
+            "bullet": "In 1914, early blood transfusions were rare because doctors used direct tubes linking a live donor beside"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Blood clotted swiftly inside needles and glass tubes, turning emergency care into a race against time."
+          }
+        ],
+        "answer_summary": "Heavy bleeding killed thousands of Western Front soldiers from sudden shock before surgery could begin."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "ce25ee44ef",
+        "prose_fp": "4bb7a8df",
+        "question_hash": "5e2e2437a1",
+        "passage": [
+          {
+            "hint": "Glucose Refrigeration & Extended",
+            "bullet": "Also in 1915, New York doctor Richard Weil proved citrated blood kept safely inside a fridge for two"
+          },
+          {
+            "hint": "1916–1917",
+            "bullet": "That forty-eight-hour window helped nearby operating huts."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "However, Casualty Clearing Stations still could not stockpile crates of blood ahead of week-long offensives."
+          }
+        ],
+        "answer_summary": "Also in 1915, New York doctor Richard Weil proved citrated blood kept safely inside a fridge for two days before spoiling."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "2fa7f55af5",
+        "prose_fp": "26a9e635",
+        "question_hash": "0bfacd1f9a",
+        "passage": [
+          {
+            "hint": "Captain Oswald Robertson &",
+            "bullet": "In autumn 1917, RAMC officer Captain Oswald Robertson combined Lewisohn's sodium citrate and Rous-Turner's sugar mix."
+          },
+          {
+            "hint": "Nov 1917",
+            "bullet": "He led the creation of a blood bank for the Battle of Cambrai."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Working ahead of November's surprise tank assault, Robertson collected universal Type O blood from healthy donors behind British"
+          }
+        ],
+        "answer_summary": "In autumn 1917, RAMC officer Captain Oswald Robertson combined Lewisohn's sodium citrate and Rous-Turner's sugar mix."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "eaa87e3ab4",
+        "prose_fp": "23943ede",
+        "question_hash": "e6491d6f56",
+        "passage": [
+          {
+            "hint": "Harvey Cushing & Specialised",
+            "bullet": "Deep skull and brain wounds killed over half of brain-injured soldiers in 1914 and were widely seen"
+          },
+          {
+            "hint": "1917–1918",
+            "bullet": "Operating near Passchendaele in 1917, American brain surgeon Harvey Cushing transformed survival."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Instead of ether or chloroform, Cushing used local pain injections so patients stayed awake without dangerous brain swelling."
+          }
+        ],
+        "answer_summary": "Deep skull and brain wounds killed over half of brain-injured soldiers in 1914 and were widely seen as hopeless."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "bd9b69905b",
+        "prose_fp": "5fde1b23",
+        "question_hash": "1cc7229214",
+        "passage": [
+          {
+            "hint": "Harold Gillies & Plastic",
+            "bullet": "Bullets and shrapnel also tore away jaws, noses, and cheeks whenever soldiers peered above trench tops."
+          },
+          {
+            "hint": "1917–1918",
+            "bullet": "In 1917, New Zealand surgeon Harold Gillies opened Queen's Hospital in Sidcup, Kent."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "There he led over eleven thousand operations on scarred servicemen alongside dental teams and mask-makers."
+          }
+        ],
+        "answer_summary": "Bullets and shrapnel also tore away jaws, noses, and cheeks whenever soldiers peered above trench tops."
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "prose_hash": "594aa2aba9",
+        "prose_fp": "d88be7f9",
+        "question_hash": "97181ce007",
+        "passage": [
+          {
+            "hint": "Alexander Fleming’s Accidental Discovery",
+            "bullet": "Treating wounded soldiers in the First World War showed Scottish doctor Alexander Fleming how badly harsh washes failed"
+          },
+          {
+            "hint": "1928–1929",
+            "bullet": "Strong carbolic acid killed helpful white blood cells without reaching deep germs."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Returning to St Mary's Hospital in London in September 1928, Fleming tidied old germ dishes on his bench."
+          }
+        ],
+        "answer_summary": "Treating wounded soldiers in the First World War showed Scottish doctor Alexander Fleming how badly harsh washes failed inside deep cuts."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "baec557638",
+        "prose_fp": "adc19c65",
+        "question_hash": "179510f34c",
+        "passage": [
+          {
+            "hint": "Florey, Chain &",
+            "bullet": "In 1938, Australian scientist Howard Florey and German-Jewish chemist Ernst Chain took up Fleming's forgotten discovery at Oxford"
+          },
+          {
+            "hint": "1938–1940",
+            "bullet": "Together their Oxford team had the chemistry skills Fleming lacked to turn penicillin into a real drug."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Grants from British and US funds paid for trials to make pure penicillin."
+          }
+        ],
+        "answer_summary": "In 1938, Australian scientist Howard Florey and German-Jewish chemist Ernst Chain took up Fleming's forgotten discovery at Oxford University."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "94ce24673e",
+        "prose_fp": "6cd95b85",
+        "question_hash": "a58e687237",
+        "passage": [
+          {
+            "hint": "Mice Trials &",
+            "bullet": "In May 1940, Florey and Chain's Oxford team ran a key mouse trial: eight mice caught deadly blood"
+          },
+          {
+            "hint": "1940–1941",
+            "bullet": "Within one day, all four treated mice bounced back healthy while the four untreated mice died, proving pure"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "First human tests began in February 1941 on Oxford policeman Albert Alexander, dying after a rose-thorn scratch turned"
+          }
+        ],
+        "answer_summary": "In May 1940, Florey and Chain's Oxford team ran a key mouse trial: eight mice caught deadly blood germs, and four got"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "e32a4ef0db",
+        "prose_fp": "d9744dd5",
+        "question_hash": "6cdf64155c",
+        "passage": [
+          {
+            "hint": "Peoria & US Industrial",
+            "bullet": "Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July"
+          },
+          {
+            "hint": "1941–1944",
+            "bullet": "In Illinois, corn-steep liquid and a mouldy melon boosted yields two hundred times."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "After December 1941, huge US government money funded giant drug plants."
+          }
+        ],
+        "answer_summary": "Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July 1941 with mould spores"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "a6f02173a7",
+        "prose_fp": "08962047",
+        "question_hash": "4503c5a571",
+        "passage": [
+          {
+            "hint": "D-Day Allied Victory &",
+            "bullet": "By June 1944, mass-made penicillin reached every Allied unit landing in Normandy, saving thousands of wounded soldiers"
+          },
+          {
+            "hint": "1944–1948",
+            "bullet": "In 1945, Fleming, Florey, and Chain shared the Nobel Prize for turning mould into life-saving medicine."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Free on Britain’s new NHS from July 1948, penicillin transformed everyday hospital wards by curing throat, chest"
+          }
+        ],
+        "answer_summary": "By June 1944, mass-made penicillin reached every Allied unit landing in Normandy—saving thousands of wounded soldiers from fatal wound infections."
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "prose_hash": "dfd1cfb4a8",
+        "prose_fp": "c8821850",
+        "question_hash": "e905f76402",
+        "passage": [
+          {
+            "hint": "Paul Ehrlich & Salvarsan",
+            "bullet": "Once Robert Koch showed how to stain and spot single germs, German scientist Paul Ehrlich led new advances"
+          },
+          {
+            "hint": "1906–1909",
+            "bullet": "Just as dyes stuck to one kind of germ, Ehrlich searched for a man-made drug that could kill"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "With Japanese scientist Sahachiro Hata, Ehrlich tested hundreds of arsenic mixtures without luck."
+          }
+        ],
+        "answer_summary": "Once Robert Koch showed how to stain and spot single germs, German scientist Paul Ehrlich led new advances in medicines by hunting"
+      },
+      {
+        "stage": 2,
+        "prose_hash": "64f0462254",
+        "prose_fp": "c0bc5e54",
+        "question_hash": "c80dcae024",
+        "passage": [
+          {
+            "hint": "Gerhard Domagk & Prontosil",
+            "bullet": "Because Salvarsan 606 could not cure everyday blood poisoning, German doctor Gerhard Domagk tested hundreds of bright leather"
+          },
+          {
+            "hint": "1932–1935",
+            "bullet": "In 1932, Domagk found red Prontosil killed deadly strep germs in mice while sparing healthy organs."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "In 1935, he used it to save his own dying daughter after a needle prick."
+          }
+        ],
+        "answer_summary": "Because Salvarsan 606 could not cure everyday blood poisoning, German doctor Gerhard Domagk tested hundreds of bright leather dyes at Bayer labs."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "1c15668672",
+        "prose_fp": "64b7bc13",
+        "question_hash": "896360fa12",
+        "passage": [
+          {
+            "hint": "Unequal Access &",
+            "bullet": "Despite stronger drugs, access to care in Britain before 1948 stayed deeply unfair under the 1911 National Insurance"
+          },
+          {
+            "hint": "1911–1945",
+            "bullet": "Only paying male workers got free GP visits, leaving wives, children, and old people facing steep doctor bills"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Many town hospitals struggled under heavy debts."
+          }
+        ],
+        "answer_summary": "Despite stronger drugs, access to care in Britain before 1948 stayed deeply unfair under the 1911 National Insurance Act."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "0ac4109ac2",
+        "prose_fp": "29d77c1e",
+        "question_hash": "638e277b28",
+        "passage": [
+          {
+            "hint": "Aneurin Bevan &",
+            "bullet": "Britain's biggest shift in care and treatment arrived after 1945, when Health Minister Aneurin Bevan built the NHS."
+          },
+          {
+            "hint": "1945–1948",
+            "bullet": "Over ninety percent of doctors first opposed state rules through the British Medical Association, fearing lost freedom"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Bevan won doctors over by letting GPs keep per-patient fees and letting consultants keep private pay beds inside"
+          }
+        ],
+        "answer_summary": "Britain's biggest shift in care and treatment arrived after 1945, when Health Minister Aneurin Bevan built the NHS."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "fd8d57a9cf",
+        "prose_fp": "387f7c30",
+        "question_hash": "9ae7b0e382",
+        "passage": [
+          {
+            "hint": "Immunisation Campaigns & Universal",
+            "bullet": "Alongside Bevan’s hospitals, national immunisation campaigns transformed childhood survival between the 1920s and 1948."
+          },
+          {
+            "hint": "1920–1948",
+            "bullet": "During the Second World War, government posters urged parents to protect children against deadly diphtheria, slashing deaths"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Combined with cleaner water, free milk, antibiotics, and the NHS opening on 5 July 1948, Britain closed"
+          }
+        ],
+        "answer_summary": "Alongside Bevan’s hospitals, national immunisation campaigns transformed childhood survival between the 1920s and 1948."
+      }
+    ]
+  }
+}

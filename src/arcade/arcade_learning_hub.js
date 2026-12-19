@@ -62,6 +62,13 @@ export const ARCADE_COURSE_DIRECTORY = [
   { id: 'cie_russia', title: 'Cambridge IGCSE: Russia, 1905–41 (Depth C)', group: 'GCSE', track: 'cie_igcse' },
   { id: 'cie_usa', title: 'Cambridge IGCSE: The USA, 1919–41 (Depth D)', group: 'GCSE', track: 'cie_igcse' },
   { id: 'cie_ww1', title: 'Cambridge IGCSE: First World War, 1914–18 (Depth A)', group: 'GCSE', track: 'cie_igcse' },
+  // Pearson Edexcel International GCSE (4HI1) Track
+  { id: 'igcse_edexcel_germany', title: 'Edexcel 4HI1: Germany, 1918–45 (Opt 3)', group: 'GCSE', track: 'igcse_edexcel' },
+  { id: 'igcse_edexcel_cold_war', title: 'Edexcel 4HI1: Cold War, 1943–72 (Opt 6)', group: 'GCSE', track: 'igcse_edexcel' },
+  { id: 'igcse_edexcel_ussr', title: 'Edexcel 4HI1: The USSR, 1924–53 (Opt 5)', group: 'GCSE', track: 'igcse_edexcel' },
+  { id: 'igcse_edexcel_usa', title: 'Edexcel 4HI1: The USA, 1918–41 (Opt A4)', group: 'GCSE', track: 'igcse_edexcel' },
+  { id: 'igcse_edexcel_medicine', title: 'Edexcel 4HI1: Medicine, c1848–c1948 (Opt B2)', group: 'GCSE', track: 'igcse_edexcel' },
+  { id: 'igcse_edexcel_ww1', title: 'Edexcel 4HI1: First World War, 1905–18 (Opt A1)', group: 'GCSE', track: 'igcse_edexcel' },
   // KS3 Chronological Track
   { id: 'water_and_sanitation', title: 'Water & Sanitation (1250–Present)', group: 'KS3', track: 'ks3' },
   { id: 'medieval_england', title: 'Medieval England (1066–1485)', group: 'KS3', track: 'ks3' },

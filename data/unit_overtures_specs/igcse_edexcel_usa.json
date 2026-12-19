@@ -1,0 +1,144 @@
+{
+  "unitId": "igcse_edexcel_usa",
+  "id": "igcse_edexcel_usa_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "igcse_edexcel_usa_unit_cover"
+  ],
+  "title": "The USA, 1918–41 — The Big Story",
+  "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/02 • Option A4",
+  "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
+  "credit": "Verified commercial-cleared archival plates registered in the Master Rights Register (1918–1941).",
+  "coldOpenSec": 2.2,
+  "actSwellSec": 0.85,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.5,
+  "openingTitle": {
+    "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/02 • Option A4 • 1918–1941",
+    "title": "The USA, 1918–41",
+    "subtitle": "From Roaring Twenties prosperity and Prohibition to the Wall Street Crash and New Deal"
+  },
+  "closingTitle": {
+    "eyebrow": "4HI1/02 • Option A4 • 1918–1941",
+    "title": "How boom turned to bust—and reshaped American government forever",
+    "tagline": "Key Topics • 12 Lessons • Pearson Edexcel 4HI1/02"
+  },
+  "scorePrompt": "Create a 75-second strictly instrumental BBC prestige historical documentary trailer score for interwar America (1918–1941). Strictly NO vocals, NO singing. Warm muted brass-free chamber ensemble: Act 1 bright rhythmic piano and light strings for 1920s optimism; Act 2 sparse sombre cello for the 1929 Crash and Dust Bowl; Act 3 resilient rising strings for New Deal recovery.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
+    "question": "Across 1918–1941, what reshaped ordinary American lives more deeply: 1920s consumer prosperity and social divisions, the Great Depression, or Roosevelt’s New Deal?",
+    "tip": "Pick one turning point—Prohibition, the 1929 Crash, the Dust Bowl, or Social Security—and defend your instinct.",
+    "bookendNote": "Day 1: lock in your starting judgement. After Lesson 12: replay this trailer and test what changed.",
+    "keyTopics": [
+      {
+        "index": 0,
+        "num": "KT1–2",
+        "title": "Boom & Divisions (1918–29)"
+      },
+      {
+        "index": 5,
+        "num": "KT3",
+        "title": "Crash & Depression (1929–33)"
+      },
+      {
+        "index": 8,
+        "num": "KT4–5",
+        "title": "New Deal & Opposition (1933–41)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. The 1920s Economic Boom, Credit ",
+      "eraBadge": "1914–1922",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "measured, atmospheric British documentary narrator with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l01_b3_wall_street_1920s.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.45,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 45,
+      "text": "After 1918, the United States emerged richer than battered Europe, stocked with coal, oil, and iron. Republican presidents cut taxes, raised tariffs, and stepped aside—while bold advertising, easy credit, and mail-order catalogues drove a wave of consumer spending."
+    },
+    {
+      "id": "b2",
+      "label": "2. Changing Role of Women, Flappers",
+      "eraBadge": "1920–1929",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "female_historian",
+      "style": "clear, poised British documentary narrator conveying rising tension and historical precision, steady broadcast volume",
+      "image": "/images/aqa_america_opportunity/l02_b1_jazz_singer_cinema_1927.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.45,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 45,
+      "text": "Radios crackled inside living rooms, Hollywood invented “talkies”, and crowds cheered baseball star Babe Ruth while jazz swept dance halls. Women won the vote in 1920 and flappers defied old rules—yet rural traditions and lower pay kept real limits firmly in place."
+    },
+    {
+      "id": "b3",
+      "label": "3. Red Scare, Ku Klux Klan & Immigr",
+      "eraBadge": "1919–1927",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "measured, atmospheric British documentary narrator with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l04_banner_ellis_island_immigrants.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.45,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 45,
+      "text": "Beside jazz clubs and soaring skyscrapers lay bitter fear and racial violence. The Red Scare, Sacco and Vanzetti, strict immigration quotas, a revived Ku Klux Klan, Jim Crow lynchings, and the 1925 Monkey Trial exposed an America."
+    },
+    {
+      "id": "b4",
+      "label": "4. Unemployment, Hoovervilles & the",
+      "eraBadge": "1929–1933",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "female_historian",
+      "style": "clear, poised British documentary narrator conveying rising tension and historical precision, steady broadcast volume",
+      "image": "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.45,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 45,
+      "text": "Between 1929 and 1933, bank collapses erased savings and left twelve million Americans without work. Shanty towns called Hoovervilles ringed cities, breadlines stretched round blocks, and brutal Dust Bowl storms drove ruined Okie families westward to California."
+    },
+    {
+      "id": "b5",
+      "label": "5. Hundred Days & First New Deal (A",
+      "eraBadge": "March 1933",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "measured, atmospheric British documentary narrator with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.45,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 45,
+      "text": "Taking office amid bank panic, Franklin D. Roosevelt launched a frantic Hundred Days of lawmaking."
+    },
+    {
+      "id": "b6",
+      "label": "6. Critics & Limits: Supreme Court,",
+      "eraBadge": "1935–1936",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "female_historian",
+      "style": "clear, poised British documentary narrator conveying rising tension and historical precision, steady broadcast volume",
+      "image": "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.45,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 45,
+      "text": "From 1935, Roosevelt’s Second New Deal built the WPA, Wagner Act union rights, and Social Security pensions. Yet furious opposition erupted—from Republicans, big business, Huey Long, Father Coughlin, and a Supreme Court that forced FDR into his failed court-packing plan."
+    }
+  ]
+}

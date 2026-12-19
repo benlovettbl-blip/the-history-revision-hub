@@ -1,0 +1,1290 @@
+{
+  "unit_id": "igcse_edexcel_ussr",
+  "plain_english_verified": true,
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "prose_hash": "b853837b5a",
+        "prose_fp": "75607201",
+        "question_hash": "ac3ef68c31",
+        "passage": [
+          {
+            "hint": "Lenin’s Testament",
+            "bullet": "Before dying in January 1924, Lenin warned that Stalin held too much power."
+          },
+          {
+            "hint": "Suppressed warning",
+            "bullet": "Because the letter criticised other rivals too, party leaders hid it from ordinary members."
+          },
+          {
+            "hint": "1924 funeral",
+            "bullet": "Stalin gave Trotsky the wrong funeral date and acted as Lenin’s loyal chief mourner."
+          }
+        ],
+        "answer_summary": "Party rivals hid Lenin’s Testament, while Stalin misled Trotsky over the funeral date and posed as Lenin’s loyal successor."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "9a037334d5",
+        "prose_fp": "d27f1166",
+        "question_hash": "527006efcc",
+        "passage": [
+          {
+            "hint": "General Secretary",
+            "bullet": "As General Secretary from 1922, Stalin appointed, promoted, and moved party officials across the USSR."
+          },
+          {
+            "hint": "Lenin Enrolment",
+            "bullet": "He flooded the party with new working-class recruits who owed their jobs to him."
+          },
+          {
+            "hint": "Conference votes",
+            "bullet": "Loyal supporters packed Party Congress votes, quietly silencing Trotsky and every rival."
+          }
+        ],
+        "answer_summary": "As General Secretary, Stalin placed loyal supporters in key jobs and packed Party Congress votes to block rivals."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "c9413a54a8",
+        "prose_fp": "7bdaafd9",
+        "question_hash": "e82f303ca1",
+        "passage": [
+          {
+            "hint": "Trotsky’s vision",
+            "bullet": "Trotsky argued for Permanent Revolution, spreading communism abroad before socialism could survive."
+          },
+          {
+            "hint": "Stalin’s slogan",
+            "bullet": "Stalin urged Socialism in One Country, building Soviet strength safely inside its own borders."
+          },
+          {
+            "hint": "Member appeal",
+            "bullet": "Exhausted by war and famine, most party members backed Stalin’s promise of stability."
+          }
+        ],
+        "answer_summary": "After years of war and famine, members preferred Stalin’s promise of stability over Trotsky’s risky push for world revolution."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "98c50db0a2",
+        "prose_fp": "82733d33",
+        "question_hash": "73b1df029f",
+        "passage": [
+          {
+            "hint": "Defeating Trotsky, Zinoviev &",
+            "bullet": "First, Stalin allied with Left rivals Lev Kamenev and Grigory Zinoviev to attack Trotsky as a “Menshevik” newcomer"
+          },
+          {
+            "hint": "1924–1927",
+            "bullet": "By 1925, Trotsky lost his post as War Commissar, stripping away any chance of using the Red Army"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Once Trotsky was weakened, Stalin immediately switched sides to join Right leader Nikolai Bukharin, backing the NEP"
+          }
+        ],
+        "answer_summary": "First, Stalin allied with Left rivals Lev Kamenev and Grigory Zinoviev to attack Trotsky as a “Menshevik” newcomer plotting against the revolution."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "33eb2237d2",
+        "prose_fp": "c8a186ac",
+        "question_hash": "a46d9f39c8",
+        "passage": [
+          {
+            "hint": "Removing Bukharin & Total",
+            "bullet": "With the Left defeated, Stalin suddenly flipped again in 1928."
+          },
+          {
+            "hint": "1928–1929",
+            "bullet": "Pointing to falling grain deliveries and threats of foreign war, he abandoned the NEP and demanded rapid collectivisation"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Nikolai Bukharin and his Right allies protested furiously that peasants would be crushed."
+          }
+        ],
+        "answer_summary": "With the Left defeated, Stalin suddenly flipped again in 1928."
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "prose_hash": "fb14844155",
+        "prose_fp": "ebd6bdff",
+        "question_hash": "38bd419231",
+        "passage": [
+          {
+            "hint": "Lenin’s Death & His",
+            "bullet": "After suffering strokes from 1922, Vladimir Lenin died in January 1924 without a legal heir, sparking a fierce"
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Earlier in his secret Political Testament, Lenin warned that Joseph Stalin held \"unlimited authority\" as Party General Secretary."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "He even advised comrades to remove Stalin for rudeness."
+          }
+        ],
+        "answer_summary": "After suffering strokes from 1922, Vladimir Lenin died in January 1924 without a legal heir, sparking a fierce struggle for power."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "de54ab8cb4",
+        "prose_fp": "e9cceb3d",
+        "question_hash": "1c5cdc56ec",
+        "passage": [
+          {
+            "hint": "Stalin vs His Rivals",
+            "bullet": "Each Politburo rival brought sharp contrasts."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Leon Trotsky was Russia’s finest speaker and Red Army hero, yet looked arrogant and joined the Bolsheviks only"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Worse, Stalin gave him the wrong date for Lenin’s funeral."
+          }
+        ],
+        "answer_summary": "Each Politburo rival brought sharp contrasts."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "66e35c0a43",
+        "prose_fp": "301ae8e3",
+        "question_hash": "6b527b93fe",
+        "passage": [
+          {
+            "hint": "Isolating Trotsky: Permanent Revolution",
+            "bullet": "To block Trotsky first, Stalin formed the \"Triumvirate\" with Kamenev and Zinoviev."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "While Trotsky demanded \"Permanent Revolution\", arguing Soviet Russia could only survive by sparking revolutions abroad, Stalin unveiled \"Socialism"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "This shrewd slogan flattered weary Communists that Russians could build a strong socialist homeland on their own without"
+          }
+        ],
+        "answer_summary": "To block Trotsky first, Stalin formed the \"Triumvirate\" with Kamenev and Zinoviev."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "906570bfc4",
+        "prose_fp": "e9263ccf",
+        "question_hash": "87d05a8f83",
+        "passage": [
+          {
+            "hint": "Crushing the United Opposition",
+            "bullet": "With Trotsky sidelined, Kamenev and Zinoviev grew alarmed by Stalin’s control over Moscow delegates."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Joining their bitter enemy Trotsky in 1926, they formed the \"United Opposition\" demanding faster industry."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Stalin smoothly shifted right, teaming up with Bukharin, Rykov and Tomsky."
+          }
+        ],
+        "answer_summary": "With Trotsky sidelined, Kamenev and Zinoviev grew alarmed by Stalin’s control over Moscow delegates."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "a57ffc4dff",
+        "prose_fp": "ec2cedc4",
+        "question_hash": "ab2f9eeece",
+        "passage": [
+          {
+            "hint": "Defeating Bukharin & Stalin’s",
+            "bullet": "In 1928, a serious grain procurement crisis struck as peasants hoarded harvests over low prices."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Seizing the crisis, Stalin abandoned the NEP and stole Trotsky’s rapid industrialisation and forced grain policies."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "When Bukharin protested against peasant exploitation, Stalin attacked him as a soft \"Right Deviationist\"."
+          }
+        ],
+        "answer_summary": "In 1928, a serious grain procurement crisis struck as peasants hoarded harvests over low prices."
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "prose_hash": "748290550f",
+        "prose_fp": "7de58d33",
+        "question_hash": "2df0523e40",
+        "passage": [
+          {
+            "hint": "Why Stalin Forced Collectivisation",
+            "bullet": "By 1927–28, sharp grain crises alarmed Stalin, pushing him into collectivisation by 1929."
+          },
+          {
+            "hint": "1927–1929",
+            "bullet": "Peasants refused to sell grain at low state prices when shops lacked tools and clothes to buy."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Stalin feared hungry industrial cities would stall his Five-Year Plans, and believed exporting grain abroad was the only"
+          }
+        ],
+        "answer_summary": "By 1927–28, sharp grain crises alarmed Stalin, pushing him into collectivisation by 1929."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "c635216ed8",
+        "prose_fp": "7deaff05",
+        "question_hash": "a579d6c5c0",
+        "passage": [
+          {
+            "hint": "Dekulakisation & Terror",
+            "bullet": "In December 1929, Stalin vowed to destroy the kulaks as a class."
+          },
+          {
+            "hint": "1929–1931",
+            "bullet": "Armed squads of urban workers and OGPU police marched into villages enforcing dekulakisation."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Anyone labelled a rich peasant, even families owning merely two cows or hiring a neighbour, had land, homes"
+          }
+        ],
+        "answer_summary": "In December 1929, Stalin vowed to destroy the kulaks as a class."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "b80672ae6f",
+        "prose_fp": "eb8626d5",
+        "question_hash": "91f580ce5c",
+        "passage": [
+          {
+            "hint": "Kolkhoz Collective Farms &",
+            "bullet": "Forced into huge kolkhoz farms, peasants lost control of their own land, horses, and harvest."
+          },
+          {
+            "hint": "1929–1932",
+            "bullet": "Party managers took crops straight for the state at rock-bottom prices, leaving villagers paid pitiful “workday” shares only"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Tractors promised by Moscow remained scarce, while Motor Tractor Stations charged heavy grain fees."
+          }
+        ],
+        "answer_summary": "Forced into huge kolkhoz farms, peasants lost control of their own land, horses, and harvest."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "ca2630ab0d",
+        "prose_fp": "66ee7f66",
+        "question_hash": "847e49bcec",
+        "passage": [
+          {
+            "hint": "The Holodomor & Catastrophic",
+            "bullet": "Poor harvests followed chaos and lost horses, yet Stalin refused to cut state grain quotas."
+          },
+          {
+            "hint": "1932–1933",
+            "bullet": "Armed brigades searched huts with iron rods, confiscating even seed grain and hidden crumbs."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "A terrible famine swept southern Russia, the Volga, Kazakhstan, and above all Ukraine."
+          }
+        ],
+        "answer_summary": "Poor harvests followed chaos and lost horses—yet Stalin refused to cut state grain quotas."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "093b5291e0",
+        "prose_fp": "d16e317c",
+        "question_hash": "3eafe7fd35",
+        "passage": [
+          {
+            "hint": "Collectivisation’s Economic & Human",
+            "bullet": "Stalin ruthlessly crushed peasant independence forever."
+          },
+          {
+            "hint": "1934–1941",
+            "bullet": "By 1939, over 95 per cent of Soviet farmland lay inside collective or state farms under firm party"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "State grain procurement doubled compared with 1928, feeding urban workers and funding foreign machinery, while millions of displaced"
+          }
+        ],
+        "answer_summary": "Stalin ruthlessly crushed peasant independence forever."
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "prose_hash": "bbc33ccfc8",
+        "prose_fp": "ef0e24fa",
+        "question_hash": "e7848bc16f",
+        "passage": [
+          {
+            "hint": "Reasons for Stalin’s Rapid",
+            "bullet": "Stalin’s urgent motives for rapid industrialisation blended military survival with the failings of the NEP."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "By 1928 Soviet iron and coal lagged far behind Britain, Germany and the USA."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "In 1931 Stalin warned: \"We are fifty or a hundred years behind advanced countries, catch up in ten"
+          }
+        ],
+        "answer_summary": "Stalin’s urgent motives for rapid industrialisation blended military survival with the failings of the NEP."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "4541eac8e2",
+        "prose_fp": "f5358657",
+        "question_hash": "d1a56ee1e7",
+        "passage": [
+          {
+            "hint": "Gosplan & the Three",
+            "bullet": "Rather than letting prices guide output, Moscow empowered central agency Gosplan to run three Five-Year Plans."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Gosplan drafted mammoth books setting binding tonnage quotas for every coal mine and mill."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Managers were even ordered to hit First Plan goals in four years."
+          }
+        ],
+        "answer_summary": "Rather than letting prices guide output, Moscow empowered central agency Gosplan to run three Five-Year Plans."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "bd78227323",
+        "prose_fp": "2bb025b5",
+        "question_hash": "138545d491",
+        "passage": [
+          {
+            "hint": "Spectacular Industrial Successes",
+            "bullet": "By crude output, the Five-Year Plans achieved remarkable successes."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Between 1928 and 1940, Soviet coal quadrupled from 35 million to 166 million tonnes while steel soared"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Electricity output grew nearly tenfold, lifting the USSR into Europe’s second-largest industrial giant."
+          }
+        ],
+        "answer_summary": "By crude output, the Five-Year Plans achieved remarkable successes."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "c216e94b1e",
+        "prose_fp": "078cbfd6",
+        "question_hash": "ec4b3f1017",
+        "passage": [
+          {
+            "hint": "Failures, Botched Quality &",
+            "bullet": "Yet behind booming Five-Year Plan totals lay major failures."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Measuring output solely by weight encouraged brittle tractors and huge unusable metal bolts."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Managers faked output books to dodge arrest, while ordinary clothes, shoes and soap ran desperately short."
+          }
+        ],
+        "answer_summary": "Yet behind booming Five-Year Plan totals lay major failures."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "16cab75f16",
+        "prose_fp": "b8349cb3",
+        "question_hash": "5d25ce5fd5",
+        "passage": [
+          {
+            "hint": "The Stakhanovite Movement &",
+            "bullet": "In August 1935, Donbas miner Alexei Stakhanov allegedly cut 102 tonnes of coal in one six-hour shift, fourteen"
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Seizing this feat, Stalin launched the Stakhanovite Movement."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Record-breakers won medals, bonuses and scarce Moscow flats to inspire non-stop socialist effort."
+          }
+        ],
+        "answer_summary": "In August 1935, Donbas miner Alexei Stakhanov allegedly cut 102 tonnes of coal in one six-hour shift—fourteen times his normal quota."
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "prose_hash": "3e7d3e6260",
+        "prose_fp": "728b8759",
+        "question_hash": "89cb114230",
+        "passage": [
+          {
+            "hint": "Kirov’s Assassination &",
+            "bullet": "By 1934, Stalin’s harsh policies had bred quiet resentment even inside the Communist Party."
+          },
+          {
+            "hint": "Dec 1934–1936",
+            "bullet": "At the Seventeenth Party Congress, popular Leningrad leader Sergei Kirov reportedly received more approval votes than Stalin."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "On 1 December 1934, a lone gunman shot Kirov dead outside his office."
+          }
+        ],
+        "answer_summary": "By 1934, Stalin’s harsh policies had bred quiet resentment even inside the Communist Party."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "6984dc62dd",
+        "prose_fp": "7a78f2bd",
+        "question_hash": "9f17e08080",
+        "passage": [
+          {
+            "hint": "Moscow Show Trials &",
+            "bullet": "Stalin staged three Moscow Show Trials in 1936, 1937, and 1938."
+          },
+          {
+            "hint": "1936–1938",
+            "bullet": "Former Lenin-era comrades faced foreign journalists."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "They confessed to false plots of treason, sabotage, and spying for Trotsky or Nazi Germany."
+          }
+        ],
+        "answer_summary": "Stalin staged three Moscow Show Trials in 1936, 1937, and 1938."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "2d7554b70c",
+        "prose_fp": "cdcac4d5",
+        "question_hash": "8f490629f3",
+        "passage": [
+          {
+            "hint": "Purge of the Red",
+            "bullet": "Terrified that army officers might stage a coup, Stalin purged the armed forces in 1937–38."
+          },
+          {
+            "hint": "1937–1938",
+            "bullet": "Brilliant commander Marshal Tukhachevsky was tortured into signing a blood-stained confession and shot alongside top generals."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Three of the USSR’s five Marshals, nearly all naval admirals, and roughly 35,000 officers were arrested, imprisoned"
+          }
+        ],
+        "answer_summary": "Terrified that army officers might stage a coup, Stalin purged the armed forces in 1937–38."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "adfa2c48ae",
+        "prose_fp": "517cc9ed",
+        "question_hash": "b3d628e4a8",
+        "passage": [
+          {
+            "hint": "Yezhov, NKVD Arrests &",
+            "bullet": "Under ruthless chief Nikolai Yezhov, the NKVD enforced fixed regional arrest quotas, detaining thousands whether guilty or innocent."
+          },
+          {
+            "hint": "1936–1939",
+            "bullet": "Citizens dreaded the midnight knock on apartment doors."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Neighbours, teachers, engineers, and factory clerks were arrested merely for telling a joke or meeting a foreigner."
+          }
+        ],
+        "answer_summary": "Under ruthless chief Nikolai Yezhov, the NKVD enforced fixed regional arrest quotas, detaining thousands whether guilty or innocent."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "0b5fc58686",
+        "prose_fp": "46a8fb34",
+        "question_hash": "7cdcd8bb2a",
+        "passage": [
+          {
+            "hint": "Forced Labour Inside",
+            "bullet": "Victims sentenced to ten or twenty years vanished into the Gulag, a vast network of forced-labour camps sprawling"
+          },
+          {
+            "hint": "1930–1941",
+            "bullet": "Guarded by barbed wire, watchtowers, and sub-zero wilderness, inmates dug gold, felled timber, mined coal, and built canals"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Starvation rations, rotting clothing, cruel guards, and brutal frostbite turned camps into slow death sentences for immense numbers"
+          }
+        ],
+        "answer_summary": "Victims sentenced to ten or twenty years vanished into the Gulag —a vast network of forced-labour camps sprawling across freezing Siberia, Kolyma,."
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "prose_hash": "da12b76fb7",
+        "prose_fp": "b139d070",
+        "question_hash": "00938cc98c",
+        "passage": [
+          {
+            "hint": "Propaganda, Censorship & Control",
+            "bullet": "Propaganda, strict censorship and total state control over the media formed the persuasive twin to NKVD terror across"
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "State newspapers Pravda and Izvestia followed Moscow’s line, while Glavlit inspected books, plays and radio scripts."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Listening to foreign broadcasts risked severe arrest."
+          }
+        ],
+        "answer_summary": "Propaganda, strict censorship and total state control over the media formed the persuasive twin to NKVD terror across Soviet life."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "4d38f19ecf",
+        "prose_fp": "e65faaf2",
+        "question_hash": "796cec24ae",
+        "passage": [
+          {
+            "hint": "Official Culture & Socialist",
+            "bullet": "Stalin ended 1920s avant-garde experimentation in April 1932, forcing creators into state-controlled Soviet unions."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Official culture demanded strict obedience to socialist realism."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Artists and writers had to depict life in radiant \"revolutionary development\" to inspire workers rather than show grim"
+          }
+        ],
+        "answer_summary": "Stalin ended 1920s avant-garde experimentation in April 1932, forcing creators into state-controlled Soviet unions."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "e868ac9b86",
+        "prose_fp": "759b5c60",
+        "question_hash": "4d73496e2d",
+        "passage": [
+          {
+            "hint": "Control over Religion: Churches",
+            "bullet": "Stalin increased Lenin’s drive against religion across the USSR, branding churches \"outposts of kulak opposition\"."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "The League of the Militant Godless mocked Easter and turned churches into atheist museums."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "In December 1931, engineers dynamited Moscow’s Cathedral of Christ the Saviour."
+          }
+        ],
+        "answer_summary": "Stalin increased Lenin’s drive against religion across the USSR, branding churches \"outposts of kulak opposition\"."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "3491e2cd10",
+        "prose_fp": "bb310cb9",
+        "question_hash": "4fdfe5051d",
+        "passage": [
+          {
+            "hint": "The New Constitution",
+            "bullet": "Right as the Moscow Show Trials began in December 1936, Moscow unveiled the New Constitution of 1936, nicknamed"
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Bukharin’s drafting committees promised universal suffrage and secret ballots for a new two-chamber Supreme Soviet."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Written clauses also guaranteed healthcare, pensions, free speech and religion."
+          }
+        ],
+        "answer_summary": "Right as the Moscow Show Trials began in December 1936, Moscow unveiled the New Constitution of 1936 —nicknamed the \"Stalin Constitution\"."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "bfa087f70f",
+        "prose_fp": "fb8ac14f",
+        "question_hash": "ba527ea695",
+        "passage": [
+          {
+            "hint": "The Cult of Stalin",
+            "bullet": "The true meaning of the Cult of Stalin lay in turning one dictator into an infallible father figure"
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Reasons for its introduction centred on unifying the nation: cities like Stalingrad bore his name while nobody dared"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "How the Cult of Stalin was achieved blended censorship with older traditions of revering a protective \"Little Father"
+          }
+        ],
+        "answer_summary": "The true meaning of the Cult of Stalin lay in turning one dictator into an infallible father figure—hailed as \"Great Leader\""
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "prose_hash": "6741801ba4",
+        "prose_fp": "f9a2ac45",
+        "question_hash": "fbea63169d",
+        "passage": [
+          {
+            "hint": "Living Conditions in Booming",
+            "bullet": "Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding towns."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Yet Gosplan poured concrete into steel mills rather than flats."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "In Moscow and Leningrad, families squeezed into cramped kommunalki, sharing one stove, toilet and corridor between crowded single"
+          }
+        ],
+        "answer_summary": "Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding towns."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "721ff17dd1",
+        "prose_fp": "d2abb562",
+        "question_hash": "55f576d2c3",
+        "passage": [
+          {
+            "hint": "Working Conditions, Discipline &",
+            "bullet": "Early working conditions mixed full employment with exhausting hours and strict control."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "High job-hopping alarmed planners, so Moscow imposed mandatory urban internal passports in December 1932."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "From 1938, bosses held every worker’s labour book to prevent quitting without permission."
+          }
+        ],
+        "answer_summary": "Early working conditions mixed full employment with exhausting hours and strict control."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "6aeb69aa3f",
+        "prose_fp": "57ce1921",
+        "question_hash": "ca4d5d0a5d",
+        "passage": [
+          {
+            "hint": "Living & Working Conditions",
+            "bullet": "Harsh as towns felt, life in the countryside remained far worse, leaving peasants second-class citizens."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Collective farmers were denied 1932 internal passports, tying families legally to their kolkhoz unless granted rare manager permits."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Villagers received no fixed wages, only leftover grain after state quotas and tractor fees."
+          }
+        ],
+        "answer_summary": "Harsh as towns felt, life in the countryside remained far worse, leaving peasants second-class citizens."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "3c29283be1",
+        "prose_fp": "d12873b7",
+        "question_hash": "ab24f5a0fd",
+        "passage": [
+          {
+            "hint": "Sharp Inequality Among Soviet",
+            "bullet": "Despite claiming classlessness in the 1936 Constitution, Stalinism brought starkly differing experiences across social groups after Stalin attacked"
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "At the bottom lingered powerless collective farmers, Gulag prisoners and powerless former elites."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Above average labourers rose a new elite of engineers, army officers and senior Party officials."
+          }
+        ],
+        "answer_summary": "Despite claiming classlessness in the 1936 Constitution, Stalinism brought starkly differing experiences across social groups after Stalin."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "e4453dadc2",
+        "prose_fp": "43c29847",
+        "question_hash": "6c948afea7",
+        "passage": [
+          {
+            "hint": "Genuine Gains: Metro Palaces",
+            "bullet": "Balancing harsh shortages, Stalin’s regime delivered genuine public welfare gains in cities."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Between 1928 and 1940, Soviet doctor numbers tripled and hospital beds doubled, sharply reducing typhus and cholera."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Full employment also wiped out 1920s dole queues."
+          }
+        ],
+        "answer_summary": "Balancing harsh shortages, Stalin’s regime delivered genuine public welfare gains in cities."
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "prose_hash": "ea55a6470e",
+        "prose_fp": "aa0eab87",
+        "question_hash": "74e3fdaa4b",
+        "passage": [
+          {
+            "hint": "Strict Discipline, Exams &",
+            "bullet": "Stalin sharply overhauled Soviet education, reversing 1920s permissive classrooms to train reliable engineers and loyal citizens."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "From 1931–35, decrees restored strict teacher authority, exams, school uniforms and homework."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Expanding primary schooling pushed adult literacy above 87 per cent by 1939."
+          }
+        ],
+        "answer_summary": "Stalin sharply overhauled Soviet education, reversing 1920s permissive classrooms to train reliable engineers and loyal citizens."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "46b4a79246",
+        "prose_fp": "6e1b618c",
+        "question_hash": "52c94c726d",
+        "passage": [
+          {
+            "hint": "Pioneers, Komsomol & Pavlik",
+            "bullet": "Outside school, children aged 10–15 wore red scarves inside the Young Pioneers."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Older youths joined the Komsomol, exceeding ten million members by 1940."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Both clubs offered exciting sports camps alongside vital career entry into technical institutes."
+          }
+        ],
+        "answer_summary": "Outside school, children aged 10–15 wore red scarves inside the Young Pioneers."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "580dedc054",
+        "prose_fp": "55247fdb",
+        "question_hash": "79f38f7905",
+        "passage": [
+          {
+            "hint": "Rewriting History &",
+            "bullet": "Once Stalin arrested and shot most of Lenin’s 1917 Politburo, old schoolbooks and archival pictures suddenly looked embarrassing."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Librarians received secret instructions to slice out names or pages praising Trotsky, Zinoviev, Bukharin and Marshal Tukhachevsky."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Skilled airbrush retouchers erased disgraced officials from historic photos so citizens grew up never knowing who had led"
+          }
+        ],
+        "answer_summary": "Once Stalin arrested and shot most of Lenin’s 1917 Politburo, old schoolbooks and archival pictures suddenly looked embarrassing."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "1648bc51de",
+        "prose_fp": "dd86d199",
+        "question_hash": "bd216f83ee",
+        "passage": [
+          {
+            "hint": "Everyday Conformity, Private Doubts",
+            "bullet": "Beneath roaring rallies, ordinary citizens learned careful self-censorship."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Telling a political joke under Stalin risked ten years in the Gulag under Article 58."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Families lowered voices behind communal kitchen walls and kept quiet whenever colleagues vanished overnight."
+          }
+        ],
+        "answer_summary": "Beneath roaring rallies, ordinary citizens learned careful self-censorship."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "fd46c8bc39",
+        "prose_fp": "536740a3",
+        "question_hash": "2aa30a227a",
+        "passage": [
+          {
+            "hint": "Synthesis: How Stalin’s Dictatorship",
+            "bullet": "By 1941, Stalin’s dictatorship stood unchallenged because fear, illusion and opportunity reinforced each other."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Critics faced the NKVD police state and Gulag."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Meanwhile, censorship, socialist realism and the Short Course ensured younger citizens knew no alternative story of Russia’s past."
+          }
+        ],
+        "answer_summary": "By 1941, Stalin’s dictatorship stood unchallenged because fear, illusion and opportunity reinforced each other."
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "prose_hash": "d45548521d",
+        "prose_fp": "f9b776c4",
+        "question_hash": "e158607319",
+        "passage": [
+          {
+            "hint": "The “Great Retreat” &",
+            "bullet": "By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth"
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Determined to build stable homes raising workers and soldiers, Stalin abolished Zhenotdel in 1930."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Policy swung sharply back toward traditional family life."
+          }
+        ],
+        "answer_summary": "By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "674b3c37e5",
+        "prose_fp": "fcb2d096",
+        "question_hash": "5a981cc9fa",
+        "passage": [
+          {
+            "hint": "Women’s Employment &",
+            "bullet": "Economically, Stalinism transformed women’s employment dramatically across every city."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Five-Year Plan labour shortages swept women into formerly male trades, lifting female workers from under three million"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Women filled 43 per cent of industrial roles and 79 per cent of doctors."
+          }
+        ],
+        "answer_summary": "Economically, Stalinism transformed women’s employment dramatically across every city."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "b153b49753",
+        "prose_fp": "eb63725e",
+        "question_hash": "ac68750a49",
+        "passage": [
+          {
+            "hint": "The Political Position",
+            "bullet": "Despite posters hailing \"Soviet Women Equals\", the true political position of women stayed sharply restricted across the USSR."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Closing Zhenotdel ended any dedicated Party lobby for female rights, while female Party membership stayed below 15 per"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Women held around 19 per cent of seats in ceremonial Supreme Soviet assemblies and local welfare panels."
+          }
+        ],
+        "answer_summary": "Despite posters hailing \"Soviet Women Equals\", the true political position of women stayed sharply restricted across the USSR."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "df5274d270",
+        "prose_fp": "1a8178db",
+        "question_hash": "7e357b638b",
+        "passage": [
+          {
+            "hint": "From National Tolerance",
+            "bullet": "In the 1920s, Lenin’s policy backed local languages and schools in Soviet republics."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Under Stalin, Moscow took tight control and ended that freedom."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Schools taught Russian first."
+          }
+        ],
+        "answer_summary": "During the 1920s, Lenin’s Korenizatsiya encouraged minority languages and schools across republics."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "bae53ab54b",
+        "prose_fp": "c0837fb3",
+        "question_hash": "8da37243c7",
+        "passage": [
+          {
+            "hint": "Ethnic Operations & Mass",
+            "bullet": "Between 1935 and 1941, Stalin sent terror against whole border groups."
+          },
+          {
+            "hint": "1924–1953",
+            "bullet": "Fearing spies in 1937, the NKVD forced 172,000 Soviet Koreans east onto trains bound for Central Asia."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Poles, Germans, and Finns near Soviet borders faced mass arrests and exile too."
+          }
+        ],
+        "answer_summary": "Between 1935 and 1941, Stalin widened terror to entire ethnic border communities."
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "prose_hash": "df599ae72f",
+        "prose_fp": "68e0767a",
+        "question_hash": "8411211ad8",
+        "passage": [
+          {
+            "hint": "From the Nazi–Soviet Pact",
+            "bullet": "In August 1939, Stalin signed the Nazi–Soviet Pact with Hitler to buy time and avoid early war."
+          },
+          {
+            "hint": "1939–Jun 1941",
+            "bullet": "Yet on 22 June 1941, Germany smashed the pact by launching Operation Barbarossa with over three million Axis"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Ignoring intelligence warnings, Stalin froze momentarily."
+          }
+        ],
+        "answer_summary": "Germany launched Operation Barbarossa on 22 June 1941, catching purged Soviet forces off guard."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "edaf808ba9",
+        "prose_fp": "59f1fe58",
+        "question_hash": "a9a401dd55",
+        "passage": [
+          {
+            "hint": "Territorial Losses &",
+            "bullet": "German panzers swept rapidly across Belarus and Ukraine, capturing fertile grain belts, coal mines, and key cities."
+          },
+          {
+            "hint": "Summer–Autumn 1941",
+            "bullet": "Over three million Soviet soldiers were captured or killed inside the opening six months."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "In September 1941, Axis forces encircled Leningrad, triggering a horrifying 872-day siege."
+          }
+        ],
+        "answer_summary": "Three million Soviet soldiers fell quickly while Leningrad entered a deadly 872-day siege."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "b07ce1e15a",
+        "prose_fp": "c7558dba",
+        "question_hash": "2c6b693cc4",
+        "passage": [
+          {
+            "hint": "Evacuating Factories East",
+            "bullet": "Determined not to hand steelworks to Hitler, Soviet crews dismantled over 1,500 whole factories."
+          },
+          {
+            "hint": "1941–1942",
+            "bullet": "Workers loaded heavy machines, tools, and families onto flatcar trains racing east across the Ural Mountains."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Reassembled quickly in freezing snow near cities like Magnitogorsk, these relocated plants sat safely beyond German bomber range."
+          }
+        ],
+        "answer_summary": "Over 1,500 factories moved east of the Urals, securing T-34 tank production beyond bomber reach."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "29806c7451",
+        "prose_fp": "3d651203",
+        "question_hash": "643a4aba50",
+        "passage": [
+          {
+            "hint": "Russian Winter &",
+            "bullet": "By October 1941, German armies pushed within twenty miles of Moscow."
+          },
+          {
+            "hint": "Oct–Dec 1941",
+            "bullet": "Yet Hitler had diverted armour south toward Kyiv earlier, delaying the strike until autumn mud turned roads"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Troops lacked winter coats, while Marshal Georgy Zhukov rushed fresh Siberian divisions trained for snow warfare."
+          }
+        ],
+        "answer_summary": "Autumn mud, freezing winter, and Zhukov’s Siberian reserves pushed German forces back from Moscow."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "b4afe3e048",
+        "prose_fp": "cdf38528",
+        "question_hash": "fdb035a16f",
+        "passage": [
+          {
+            "hint": "Patriotism & the Great",
+            "bullet": "Calling the struggle the Great Patriotic War, Stalin appealed to love of Mother Russia rather than communist slogans"
+          },
+          {
+            "hint": "1941–1942",
+            "bullet": "Radio broadcasts revived historic Russian heroes, and Stalin eased harsh rules to reopen Orthodox churches."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Brutal Nazi crimes inside occupied towns hardened partisan resistance fiercely."
+          }
+        ],
+        "answer_summary": "Stalin invoked Mother Russia and reopened churches to unite citizens in the Great Patriotic War."
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "prose_hash": "8c2e1584ea",
+        "prose_fp": "e16fa012",
+        "question_hash": "6d41a32d97",
+        "passage": [
+          {
+            "hint": "The Battle of Stalingrad",
+            "bullet": "In summer 1942, Hitler struck south for oil fields and Stalin’s namesake city, Stalingrad."
+          },
+          {
+            "hint": "Aug 1942–Feb 1943",
+            "bullet": "House-to-house combat raged inside blackened factories and cellars, where defenders clung fiercely to narrow strips along the Volga"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "In November 1942, Zhukov launched Operation Uranus, snapping winter pincers around General Paulus’s Sixth Army."
+          }
+        ],
+        "answer_summary": "Operation Uranus encircled Germany’s Sixth Army at Stalingrad, ending Axis victory hopes by February 1943."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "ee88791381",
+        "prose_fp": "6648f841",
+        "question_hash": "c662e65bb8",
+        "passage": [
+          {
+            "hint": "Total War & Women’s",
+            "bullet": "Fighting demanded brutal total war mobilisation across every Soviet home."
+          },
+          {
+            "hint": "1942–1944",
+            "bullet": "With millions of men at the front, women and youths formed the majority inside ammunition plants, steelworks"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Working exhausting shifts under harsh rationing, relocated Ural factories outbuilt Germany by 1943–44, pouring out thousands of rugged"
+          }
+        ],
+        "answer_summary": "Women and youths ran Ural factories under harsh rationing, outbuilding Germany in tanks and planes."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "e4b553002e",
+        "prose_fp": "daeadb79",
+        "question_hash": "9c799299fd",
+        "passage": [
+          {
+            "hint": "Allied Lend-Lease &",
+            "bullet": "American and British Lend-Lease aid shipped vital Studebaker trucks, jeeps, radios, boots, aviation fuel, and tinned food."
+          },
+          {
+            "hint": "1942–1945",
+            "bullet": "Those vehicles gave the Red Army rapid mobility across vast eastern plains."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "At the same time, Allied bombing hammered German fuel and aircraft plants."
+          }
+        ],
+        "answer_summary": "Lend-Lease trucks, fuel, and D-Day pinned German forces across two collapsing fronts."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "3b18c81f97",
+        "prose_fp": "d6e8153e",
+        "question_hash": "0c826f5c31",
+        "passage": [
+          {
+            "hint": "Kursk to the Fall",
+            "bullet": "In July 1943, Soviet forces smashed Germany’s final major eastern offensive at Kursk, the largest tank battle"
+          },
+          {
+            "hint": "1943–May 1945",
+            "bullet": "From that moment, Nazi armies retreated steadily across Belarus, Ukraine, and Poland."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Pushing through bitter street battles, Zhukov’s armies stormed Berlin in April 1945."
+          }
+        ],
+        "answer_summary": "After Kursk in July 1943, Soviet armies drove westward until Germany surrendered in May 1945."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "410610e92e",
+        "prose_fp": "2e5a5ef4",
+        "question_hash": "c5595dbce4",
+        "passage": [
+          {
+            "hint": "The Human Cost",
+            "bullet": "Soviet triumph came at unimaginable sacrifice."
+          },
+          {
+            "hint": "May 1945",
+            "bullet": "Roughly 27 million soldiers and civilians lay dead, while over 1,700 towns and 70,000 villages stood reduced"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "That trauma forged fierce pride in defeating fascism, yet hardened Stalin’s resolve never again to leave western Soviet"
+          }
+        ],
+        "answer_summary": "Roughly 27 million dead forged fierce pride alongside determination to shield Soviet borders."
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "prose_hash": "1c8773c2c4",
+        "prose_fp": "1ef968bc",
+        "question_hash": "51b51c0ff8",
+        "passage": [
+          {
+            "hint": "The Fourth Five-Year Plan",
+            "bullet": "Launching the Fourth Five-Year Plan, Stalin focused on coal, steel, railways, and electricity over consumer comfort."
+          },
+          {
+            "hint": "1946–1950",
+            "bullet": "Dismantled factories taken as reparations from eastern Germany joined exhausted citizens and Gulag prisoners rebuilding ruined hubs."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Heavy output surpassed 1940 levels by 1950, yet housing stayed badly overcrowded."
+          }
+        ],
+        "answer_summary": "The Fourth Five-Year Plan rebuilt steel and coal past 1940 levels amid severe 1946–47 famine."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "ca355bb0d9",
+        "prose_fp": "62243ca1",
+        "question_hash": "197c7f5d2d",
+        "passage": [
+          {
+            "hint": "Superpower Security &",
+            "bullet": "Determined to match American power, Stalin poured vast budgets into nuclear science led by Igor Kurchatov."
+          },
+          {
+            "hint": "Aug 1949–1950",
+            "bullet": "In August 1949, the USSR detonated its first atomic bomb, ending America’s brief nuclear monopoly."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Around its western borders, loyal communist satellite states shielded Soviet territory, while in February 1950 Stalin signed"
+          }
+        ],
+        "answer_summary": "Testing the atomic bomb in August 1949 ended America’s nuclear monopoly."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "f82149df1c",
+        "prose_fp": "f8b85cc8",
+        "question_hash": "607a9c4032",
+        "passage": [
+          {
+            "hint": "Returning Prisoners & Gulag",
+            "bullet": "Survivors returning from wartime German captivity expected warm gratitude."
+          },
+          {
+            "hint": "1945–1948",
+            "bullet": "Instead, paranoid Stalin distrusted anyone who had surrendered or glimpsed higher Western living standards abroad."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Hundreds of thousands of repatriated soldiers and workers faced harsh secret-police screening and long sentences inside Siberian Gulags."
+          }
+        ],
+        "answer_summary": "Stalin distrusted returning prisoners, swelling Siberian Gulags past pre-war totals."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "4ff1cba065",
+        "prose_fp": "abcccda0",
+        "question_hash": "ff9e951e5c",
+        "passage": [
+          {
+            "hint": "Zhdanovshchina & Late Stalin",
+            "bullet": "Ideology chief Andrei Zhdanov enforced harsh cultural censorship called Zhdanovshchina, silencing poets like Anna Akhmatova and condemning Western"
+          },
+          {
+            "hint": "1946–1953",
+            "bullet": "Fresh political terror struck senior leaders too."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "The 1949–50 Leningrad Affair arrested rising party officials in 1949 and executed them in 1950."
+          }
+        ],
+        "answer_summary": "Zhdanov silenced culture while the Leningrad Affair and Doctors’ Plot terrified elites."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "841909ad85",
+        "prose_fp": "63dea5a3",
+        "question_hash": "11c400a006",
+        "passage": [
+          {
+            "hint": "The Death of Stalin",
+            "bullet": "On 5 March 1953, Joseph Stalin died after a severe stroke at his Kuntsevo dacha."
+          },
+          {
+            "hint": "5 Mar 1953",
+            "bullet": "Paralysed by decades of terror, fearful doctors and ministers had waited hours before daring to disturb him."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Millions wept openly in Moscow streets, genuinely terrified of an uncertain future."
+          }
+        ],
+        "answer_summary": "Stalin died on 5 March 1953, leaving a nuclear superpower shaped by sacrifice and fear."
+      }
+    ]
+  }
+}

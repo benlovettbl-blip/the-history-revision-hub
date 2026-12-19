@@ -1,0 +1,213 @@
+{
+  "unitId": "igcse_edexcel_usa",
+  "optionCode": "4HI1/02 Opt A4",
+  "paperLabel": "Paper 2A Opt A4 (30m: 6m features, 8m cross-ref, 16m interpretation) • Zero SPaG",
+  "courseTitle": "The USA, 1918–41",
+  "examDateBoundary": "1918–1941 (Syllabus 2027–2029)",
+  "disclaimer": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
+  "nonExaminedContextNote": "Zero SPaG marks are awarded on Pearson Edexcel International GCSE History (4HI1) Papers 1 and 2.",
+  "rescueTop10": [
+    {
+      "year": "1920s",
+      "event": "Assembly Line & Boom",
+      "significance": "Ford Model T, credit, tariffs & radio lifted urban prosperity unevenly."
+    },
+    {
+      "year": "1920–33",
+      "event": "Prohibition & Crime",
+      "significance": "18th Amendment fuelled speakeasies, bootleggers & Al Capone’s gang."
+    },
+    {
+      "year": "1921–24",
+      "event": "Immigration Quotas & KKK",
+      "significance": "Red Scare, Sacco–Vanzetti & Quota Acts exposed harsh 1920s intolerance."
+    },
+    {
+      "year": "1920s",
+      "event": "Flappers, Cinema & Jazz",
+      "significance": "Hollywood, Harlem Renaissance & women’s vote reshaped urban life."
+    },
+    {
+      "year": "Oct 1929",
+      "event": "Wall Street Crash",
+      "significance": "Over-speculation & margin buying collapsed share prices and banks."
+    },
+    {
+      "year": "1930–32",
+      "event": "Hoovervilles & Dust Bowl",
+      "significance": "12m jobless, breadlines & Great Plains drought devastated families."
+    },
+    {
+      "year": "Jul 1932",
+      "event": "Bonus March & Election",
+      "significance": "Troops cleared veterans; FDR crushed Hoover promising a New Deal."
+    },
+    {
+      "year": "1933",
+      "event": "First New Deal (100 Days)",
+      "significance": "Banks reopened; AAA, CCC, NRA & TVA tackled relief and recovery."
+    },
+    {
+      "year": "1935",
+      "event": "Second New Deal",
+      "significance": "WPA jobs, Wagner Act & Social Security built lasting federal support."
+    },
+    {
+      "year": "1934–37",
+      "event": "New Deal Opposition",
+      "significance": "Supreme Court, Liberty League, Long, Coughlin & Townsend fought FDR."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt-1",
+      "number": 1,
+      "title": "1. The Roaring Twenties",
+      "dateFence": "1918–1929",
+      "outsideFenceWarning": "Keep answers strictly inside 1918–1929. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f1_1",
+          "code": "1.1",
+          "title": "Boom and society",
+          "dateFence": "1918–1929",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "f1_1_a1",
+              "title": "Mass production, car industry, credit, and consumer boom",
+              "detail": "Mass production, car industry, credit, and consumer boom"
+            },
+            {
+              "id": "f1_1_a2",
+              "title": "Changing role of women, flappers, and cinema",
+              "detail": "Changing role of women, flappers, and cinema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-2",
+      "number": 2,
+      "title": "2. Increased social tensions in the 1920s",
+      "dateFence": "1918–1929",
+      "outsideFenceWarning": "Keep answers strictly inside 1918–1929. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f2_1",
+          "code": "2.1",
+          "title": "Divisions and intolerance",
+          "dateFence": "1918–1929",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "f2_1_a1",
+              "title": "Farmers, Black Americans, Red Scare, Ku Klux Klan, and i",
+              "detail": "Farmers, Black Americans, Red Scare, Ku Klux Klan, and immigration quotas"
+            },
+            {
+              "id": "f2_1_a2",
+              "title": "Prohibition, speakeasies, and organised crime",
+              "detail": "Prohibition, speakeasies, and organised crime"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-3",
+      "number": 3,
+      "title": "3. The USA in Depression, 1929–33",
+      "dateFence": "1929–1933",
+      "outsideFenceWarning": "Keep answers strictly inside 1929–1933. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f3_1",
+          "code": "3.1",
+          "title": "Crash and Hoover",
+          "dateFence": "1929–1933",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "f3_1_a1",
+              "title": "Wall Street Crash causes and immediate effects",
+              "detail": "Wall Street Crash causes and immediate effects"
+            },
+            {
+              "id": "f3_1_a2",
+              "title": "Unemployment, Hoovervilles, Bonus Marchers, and 1932 ele",
+              "detail": "Unemployment, Hoovervilles, Bonus Marchers, and 1932 election"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-4",
+      "number": 4,
+      "title": "4. Roosevelt and the New Deal, 1933–41",
+      "dateFence": "1933–1941",
+      "outsideFenceWarning": "Keep answers strictly inside 1933–1941. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f4_1",
+          "code": "4.1",
+          "title": "First and Second New Deals",
+          "dateFence": "1933–1941",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "f4_1_a1",
+              "title": "Hundred Days, AAA, CCC, NRA, and TVA",
+              "detail": "Hundred Days, AAA, CCC, NRA, and TVA"
+            },
+            {
+              "id": "f4_1_a2",
+              "title": "WPA, Social Security Act, and impact on recovery",
+              "detail": "WPA, Social Security Act, and impact on recovery"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-5",
+      "number": 5,
+      "title": "5. Opposition to the New Deal",
+      "dateFence": "1933–1941",
+      "outsideFenceWarning": "Keep answers strictly inside 1933–1941. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f5_1",
+          "code": "5.1",
+          "title": "Critics and limits",
+          "dateFence": "1933–1941",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "f5_1_a1",
+              "title": "Supreme Court, Liberty League, Huey Long, Father Coughli",
+              "detail": "Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

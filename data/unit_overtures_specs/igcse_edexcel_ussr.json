@@ -1,0 +1,144 @@
+{
+  "unitId": "igcse_edexcel_ussr",
+  "id": "igcse_edexcel_ussr_unit_cover",
+  "mode": "unit_cover_intro",
+  "isOverture": true,
+  "ctaLabel": "Unit Trailer · The Big Story",
+  "matchSourceIds": [
+    "igcse_edexcel_ussr_unit_cover"
+  ],
+  "title": "The USSR, 1924–53 — The Big Story",
+  "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/01 • Option 5",
+  "image": "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg",
+  "credit": "Verified commercial-cleared archival plates registered in the Master Rights Register (1924–1953).",
+  "coldOpenSec": 2.2,
+  "actSwellSec": 0.85,
+  "turnPauseSec": 0.22,
+  "finalLingerSec": 3.5,
+  "openingTitle": {
+    "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/01 • Option 5 • 1924–1953",
+    "title": "The USSR, 1924–53",
+    "subtitle": "From Lenin’s death and Stalin’s Five-Year Plans to the Great Terror, WWII, and post-war rule"
+  },
+  "closingTitle": {
+    "eyebrow": "4HI1/01 • Option 5 • 1924–1953",
+    "title": "How Stalin rebuilt a superpower through terror, sacrifice, and total war",
+    "tagline": "Key Topics • 12 Lessons • Pearson Edexcel 4HI1/01"
+  },
+  "scorePrompt": "Create a 75-second strictly instrumental BBC prestige historical documentary trailer score for Stalin’s Soviet Union (1924–1953). Strictly NO vocals, NO choir, NO singing. Three-act arc in C minor: Act 1 sombre low strings and stark piano; Act 2 measured industrial cello pulse for Five-Year Plans and wartime endurance; Act 3 hushed mournful elegy resolving into quiet stillness for 1953.",
+  "endDilemma": {
+    "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
+    "question": "Across 1924–1953, did Stalin secure the USSR’s survival mainly through rapid industrialisation, ruthless terror and control, or Soviet wartime endurance?",
+    "tip": "Choose one turning point—1929 collectivisation, 1937 Great Terror, 1942 Stalingrad, or 1949 atomic test—and argue your view.",
+    "bookendNote": "Day 1: lock in your starting judgement. After Lesson 12: replay this trailer and test what changed.",
+    "keyTopics": [
+      {
+        "index": 0,
+        "num": "KT1–2",
+        "title": "Rise & Terror (1924–39)"
+      },
+      {
+        "index": 4,
+        "num": "KT3",
+        "title": "Industry & Society (1928–41)"
+      },
+      {
+        "index": 7,
+        "num": "KT4–5",
+        "title": "WWII & Late Stalin (1941–53)"
+      }
+    ]
+  },
+  "beats": [
+    {
+      "id": "b1",
+      "label": "1. Lenin’s Death, Testament & Rival",
+      "eraBadge": "1922–Jan 1924",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "measured, atmospheric British documentary narrator with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.45,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 45,
+      "text": "When Vladimir Lenin died in January 1924, almost every observer expected brilliant Red Army hero Leon Trotsky to lead the USSR. Yet quiet party manager Joseph Stalin controlled appointments, suppressed Lenin’s Testament, hijacked Lenin’s funeral, and defeated his rivals one by one to rule alone by 1929."
+    },
+    {
+      "id": "b2",
+      "label": "2. Collectivisation, Kulaks, Kolkho",
+      "eraBadge": "1927–1929",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "female_historian",
+      "style": "clear, poised British documentary narrator conveying rising tension and historical precision, steady broadcast volume",
+      "image": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.45,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 45,
+      "text": "To feed fast-growing industrial cities and buy foreign machinery, Stalin destroyed centuries of independent village farming in 1929. Forced collectivisation hunted down “kulaks”, drove desperate peasants to slaughter their own livestock, and unleashed devastating man-made famine across Ukraine (the Holodomor), Kazakhstan, and southern Russia."
+    },
+    {
+      "id": "b3",
+      "label": "3. Kirov Murder, Great Purges, Show",
+      "eraBadge": "Dec 1934–1936",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "measured, atmospheric British documentary narrator with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.45,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 45,
+      "text": "In December 1934, Sergei Kirov’s murder triggered a nightmare of terror across the USSR. Stalin’s Great Purges executed Old Bolsheviks in Show Trials, devastated Red Army officers, unleashed Yezhov’s NKVD quotas, and drove millions into Siberian Gulags."
+    },
+    {
+      "id": "b4",
+      "label": "4. Living & Working Conditions: Tow",
+      "eraBadge": "1924–1953",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "female_historian",
+      "style": "clear, poised British documentary narrator conveying rising tension and historical precision, steady broadcast volume",
+      "image": "/images/cold_war/soviet_consumer_goods_shortage_shoes.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.45,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 45,
+      "text": "As giant works rose across the Soviet land in the 1930s, working families paid the daily price of growth. Behind loud boasts of shared progress, life tested whether citizens gained real comfort or faced harsher want."
+    },
+    {
+      "id": "b5",
+      "label": "5. German Invasion & the Great Patr",
+      "eraBadge": "1939–Jun 1941",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "male_historian",
+      "style": "measured, atmospheric British documentary narrator with quiet gravitas, steady warm broadcast volume, zero whispering",
+      "image": "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.45,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 45,
+      "text": "At dawn on 22 June 1941, Hitler shattered the Nazi–Soviet Pact and hurled three million troops across Soviet borders. Disaster hit immediately—yet astonishing factory evacuation and fierce patriotic grit kept Moscow standing."
+    },
+    {
+      "id": "b6",
+      "label": "6. Post-War Reconstruction, Control",
+      "eraBadge": "1946–1950",
+      "speaker": "Chronicle Lens",
+      "voiceKey": "female_historian",
+      "style": "clear, poised British documentary narrator conveying rising tension and historical precision, steady broadcast volume",
+      "image": "/images/cold_war/stalin_bolshoi_speech_1946.jpg",
+      "objectPosition": "50% 45%",
+      "startScale": 1.45,
+      "scale": 1.2,
+      "originX": 50,
+      "originY": 45,
+      "text": "Exhausted survivors hoped victory in May 1945 would soften Stalin’s iron grip. Instead, the Fourth Five-Year Plan rebuilt steelworks and atomic arms fast—while fresh censorship, Gulag arrests, and fear lasted until Stalin died in March 1953."
+    }
+  ]
+}

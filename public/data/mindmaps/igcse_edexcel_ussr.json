@@ -1,0 +1,386 @@
+{
+  "unitId": "igcse_edexcel_ussr",
+  "schemaVersion": 2,
+  "optionCode": "4HI1/01 Opt 5",
+  "paperType": "Pearson Edexcel 4HI1 Depth Study",
+  "paperLabel": "Paper 1 Opt 5 (30m: 6m impression, 8m two effects, 16m essay) • Zero SPaG",
+  "courseTitle": "Dictatorship and conflict in the USSR, 1924–53",
+  "examDateBoundary": "1924–1953 (Syllabus 2027–2029)",
+  "disclaimer": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
+  "contextBoundaryNote": "Option 5 covers 1924–1953 strictly across KT1–KT5 (no post-1953 Khrushchev Secret Speech or Cold War crises). Zero SPaG marks apply.",
+  "root": {
+    "id": "igcse_edexcel_ussr",
+    "tier": 0,
+    "label": "USSR, 1924–53",
+    "subLabel": "Edexcel 4HI1/01 Opt 5",
+    "dateChip": "1924–1953",
+    "gloss": "How did Stalin transform the Soviet Union through dictatorship, industrialisation, terror, and total war by 1953?",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#1d4ed8",
+        "label": "KT1: 1. The leadership struggle, 1924–29",
+        "dateChip": "1924–1929",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "1. The leadership",
+        "gloss": "1. The leadership struggle, 1924–29 — 1.1 Stalin’s rise to power: Rivals: Stalin, Trotsky, Kamenev, Zinoviev, and Bukharin; Reasons for Stalin’s victory by 1929",
+        "children": [
+          {
+            "id": "f1_t1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "Stalin’s rise to power",
+            "dateChip": "1922–Jan 1924–1928–1929",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Lenin’s Testament",
+            "q2Chain": "Explain cause -> event -> consequence across KT 1.1: Lenin’s Death, Testament & Rival Leaders (1924)",
+            "gloss": "1.1 Stalin’s rise to power: Rivals: Stalin, Trotsky, Kamenev, Zinoviev, and Bukharin; Reasons for Stalin’s victory by 1929",
+            "children": [
+              {
+                "id": "kt1_t1_p1",
+                "tier": 3,
+                "label": "Rivals",
+                "dateChip": "1922–Jan 1924",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Rivals",
+                "gloss": "Rivals: Stalin, Trotsky, Kamenev, Zinoviev, and Bukharin",
+                "children": [
+                  {
+                    "id": "kt1_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Lenin’s Testament & the Funeral Trick",
+                    "dateChip": "1922–Jan 1924",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "Stalin & Politburo",
+                    "gloss": "Before his death in January 1924, Lenin wrote a private letter— Lenin’s Testament —warning that Stalin had gathered dangerous power and urging. (Rivals: Stalin, Trotsky, Kamenev, Zinoviev, and Bukharin)"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_t1_p2",
+                "tier": 3,
+                "label": "Reasons for Stalin’s victory by 1929",
+                "dateChip": "1924–1953",
+                "lessonIndex": 1,
+                "stageIndex": 1,
+                "searchTerm": "Reasons for",
+                "gloss": "Reasons for Stalin’s victory by 1929",
+                "children": [
+                  {
+                    "id": "kt1_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Stalin vs His Rivals: Strengths & Weak",
+                    "dateChip": "1924–1953",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Soviet State",
+                    "gloss": "Each Politburo rival brought sharp contrasts. (Reasons for Stalin’s victory by 1929)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "left",
+        "color": "#0f766e",
+        "label": "KT2: 2. Five-Year Plans and collectivisation",
+        "dateChip": "1928–1934",
+        "lessonIndex": 2,
+        "stageIndex": 0,
+        "searchTerm": "2. Five-Year Plans",
+        "gloss": "2. Five-Year Plans and collectivisation — 2.1 Economic transformation: Gosplan, Five-Year Plans, Stakhanovites, and industrialisation; Collectivisation, kulaks, Kolkhoz, and the Great Famine",
+        "children": [
+          {
+            "id": "f2_t1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "Economic transformation",
+            "dateChip": "1927–1929–1934–1941",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Grain crisis",
+            "q2Chain": "Explain cause -> event -> consequence across KT 2.1: Collectivisation, Kulaks, Kolkhoz & the Great Famine",
+            "gloss": "2.1 Economic transformation: Gosplan, Five-Year Plans, Stakhanovites, and industrialisation; Collectivisation, kulaks, Kolkhoz, and the Great Famine",
+            "children": [
+              {
+                "id": "kt2_t1_p1",
+                "tier": 3,
+                "label": "Gosplan",
+                "dateChip": "1927–1929",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Gosplan",
+                "gloss": "Gosplan, Five-Year Plans, Stakhanovites, and industrialisation",
+                "children": [
+                  {
+                    "id": "kt2_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Why Stalin Forced Collectivisation",
+                    "dateChip": "1927–1929",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Stalin & Planners",
+                    "gloss": "By 1927–28, sharp grain crises alarmed Stalin, pushing him into collectivisation by 1929. (Gosplan, Five-Year Plans, Stakhanovites, and industrialisation)"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_t1_p2",
+                "tier": 3,
+                "label": "Collectivisation",
+                "dateChip": "1924–1953",
+                "lessonIndex": 3,
+                "stageIndex": 1,
+                "searchTerm": "Collectivisation",
+                "gloss": "Collectivisation, kulaks, Kolkhoz, and the Great Famine",
+                "children": [
+                  {
+                    "id": "kt2_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Gosplan & the Three Five-Year Plans",
+                    "dateChip": "1924–1953",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Soviet State",
+                    "gloss": "Rather than letting prices guide output, Moscow empowered central agency Gosplan to run three Five-Year Plans . (Collectivisation, kulaks, Kolkhoz, and the Great Famine)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "left",
+        "color": "#b45309",
+        "label": "KT3: 3. Purges, show trials, and cult of Stal",
+        "dateChip": "1934–1939",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "3. Purges, show",
+        "gloss": "3. Purges, show trials, and cult of Stalin — 3.1 Terror and propaganda: Kirov murder, Great Purges, Show Trials, NKVD, and Gulags; Cult of Stalin, censorship, and rewriting history",
+        "children": [
+          {
+            "id": "f3_t1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "Terror and propaganda",
+            "dateChip": "Dec 1934–1936–1930–1941",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Sergei Kirov",
+            "q2Chain": "Explain cause -> event -> consequence across KT 3.1: Kirov Murder, Great Purges, Show Trials, NKVD & Gulags",
+            "gloss": "3.1 Terror and propaganda: Kirov murder, Great Purges, Show Trials, NKVD, and Gulags; Cult of Stalin, censorship, and rewriting history",
+            "children": [
+              {
+                "id": "kt3_t1_p1",
+                "tier": 3,
+                "label": "Kirov murder",
+                "dateChip": "Dec 1934–1936",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Kirov murder",
+                "gloss": "Kirov murder, Great Purges, Show Trials, NKVD, and Gulags",
+                "children": [
+                  {
+                    "id": "kt3_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Kirov’s Assassination & the Great Terr",
+                    "dateChip": "Dec 1934–1936",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "Kirov & Stalin",
+                    "gloss": "By 1934, Stalin’s harsh policies had bred quiet resentment even inside the Communist Party. (Kirov murder, Great Purges, Show Trials, NKVD, and Gulags)"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_t1_p2",
+                "tier": 3,
+                "label": "Cult of Stalin",
+                "dateChip": "1924–1953",
+                "lessonIndex": 5,
+                "stageIndex": 1,
+                "searchTerm": "Cult of",
+                "gloss": "Cult of Stalin, censorship, and rewriting history",
+                "children": [
+                  {
+                    "id": "kt3_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Official Culture & Socialist Realism",
+                    "dateChip": "1924–1953",
+                    "lessonIndex": 5,
+                    "stageIndex": 1,
+                    "searchTerm": "Soviet State",
+                    "gloss": "Stalin ended 1920s avant-garde experimentation in April 1932, forcing creators into state-controlled Soviet unions. (Cult of Stalin, censorship, and rewriting history)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#b91c1c",
+        "label": "KT4: 4. Life in the Soviet Union, 1924–41",
+        "dateChip": "1924–1941",
+        "lessonIndex": 6,
+        "stageIndex": 0,
+        "searchTerm": "4. Life in",
+        "gloss": "4. Life in the Soviet Union, 1924–41 — 4.1 Social policies: Living and working conditions in towns and countryside; Education, youth, women, religion, and ethnic minorities",
+        "children": [
+          {
+            "id": "f4_t1",
+            "code": "4.1",
+            "tier": 2,
+            "label": "Social policies",
+            "dateChip": "1924–1953–1924–1953",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "living",
+            "q2Chain": "Explain cause -> event -> consequence across KT 4.1: Living & Working Conditions: Towns vs Countryside",
+            "gloss": "4.1 Social policies: Living and working conditions in towns and countryside; Education, youth, women, religion, and ethnic minorities",
+            "children": [
+              {
+                "id": "kt4_t1_p1",
+                "tier": 3,
+                "label": "Living and working conditions in towns and",
+                "dateChip": "1924–1953",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "Living and",
+                "gloss": "Living and working conditions in towns and countryside",
+                "children": [
+                  {
+                    "id": "kt4_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Living Conditions in Booming Soviet To",
+                    "dateChip": "1924–1953",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "Soviet State",
+                    "gloss": "Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding towns . (Living and working conditions in towns and countryside)"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_t1_p2",
+                "tier": 3,
+                "label": "Education",
+                "dateChip": "1924–1953",
+                "lessonIndex": 7,
+                "stageIndex": 1,
+                "searchTerm": "Education",
+                "gloss": "Education, youth, women, religion, and ethnic minorities",
+                "children": [
+                  {
+                    "id": "kt4_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Pioneers, Komsomol & Pavlik Morozov",
+                    "dateChip": "1924–1953",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "Soviet State",
+                    "gloss": "Outside school, children aged 10–15 wore red scarves inside the Young Pioneers . (Education, youth, women, religion, and ethnic minorities)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt5",
+        "keyTopicNumber": 5,
+        "tier": 1,
+        "side": "right",
+        "color": "#4338ca",
+        "label": "KT5: 5. The Second World War and after, 1941–",
+        "dateChip": "1941–1953",
+        "lessonIndex": 9,
+        "stageIndex": 0,
+        "searchTerm": "5. The Second",
+        "gloss": "5. The Second World War and after, 1941–53 — 5.1 Great Patriotic War and post-war USSR: German invasion, Stalingrad, and total war; Post-war reconstruction and control to Stalin’s death",
+        "children": [
+          {
+            "id": "f5_t1",
+            "code": "5.1",
+            "tier": 2,
+            "label": "Great Patriotic War and post-war USSR",
+            "dateChip": "1939–Jun 1941–1941–1942",
+            "lessonIndex": 9,
+            "stageIndex": 0,
+            "searchTerm": "Operation Barbarossa",
+            "q2Chain": "Explain cause -> event -> consequence across KT 5.1: German Invasion & the Great Patriotic War (1941–42)",
+            "gloss": "5.1 Great Patriotic War and post-war USSR: German invasion, Stalingrad, and total war; Post-war reconstruction and control to Stalin’s death",
+            "children": [
+              {
+                "id": "kt5_t1_p1",
+                "tier": 3,
+                "label": "German invasion",
+                "dateChip": "1939–Jun 1941",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "searchTerm": "German invasion",
+                "gloss": "German invasion, Stalingrad, and total war",
+                "children": [
+                  {
+                    "id": "kt5_t1_p1_ev",
+                    "tier": 4,
+                    "label": "From the Nazi–Soviet Pact to Surprise ",
+                    "dateChip": "1939–Jun 1941",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "Hitler & Stalin",
+                    "gloss": "Germany launched Operation Barbarossa on 22 June 1941, catching purged Soviet forces off guard. (German invasion, Stalingrad, and total war)"
+                  }
+                ]
+              },
+              {
+                "id": "kt5_t1_p2",
+                "tier": 3,
+                "label": "Post-war reconstruction and control to Sta",
+                "dateChip": "1942–1944",
+                "lessonIndex": 10,
+                "stageIndex": 1,
+                "searchTerm": "Post-war reconstruction",
+                "gloss": "Post-war reconstruction and control to Stalin’s death",
+                "children": [
+                  {
+                    "id": "kt5_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Total War & Women’s Labour",
+                    "dateChip": "1942–1944",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "searchTerm": "Soviet Women",
+                    "gloss": "Women and youths ran Ural factories under harsh rationing, outbuilding Germany in tanks and planes. (Post-war reconstruction and control to Stalin’s death)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

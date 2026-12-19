@@ -1,0 +1,408 @@
+{
+  "unitId": "igcse_edexcel_cold_war",
+  "schemaVersion": 2,
+  "optionCode": "4HI1/01 Opt 6",
+  "paperType": "Pearson Edexcel 4HI1 Depth Study",
+  "paperLabel": "Paper 1 Opt 6 (30m: 6m impression, 8m two effects, 16m essay) • Zero SPaG",
+  "courseTitle": "A world divided: superpower relations, 1943–72",
+  "examDateBoundary": "1943–1972 (Syllabus 2027–2029)",
+  "disclaimer": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
+  "contextBoundaryNote": "Option 6 covers 1943–1972 strictly across KT1–KT5 (no Helsinki 1975, Afghanistan 1979, or Gorbachev). Zero SPaG marks apply.",
+  "root": {
+    "id": "igcse_edexcel_cold_war",
+    "tier": 0,
+    "label": "Superpower Relations, 1943–72",
+    "subLabel": "Edexcel 4HI1/01 Opt 6",
+    "dateChip": "1943–1972",
+    "gloss": "How did wartime allies become bitter nuclear rivals before cautiously stepping toward Détente by 1972?",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#1d4ed8",
+        "label": "KT1: 1. Reasons for the Cold War",
+        "dateChip": "1943–1945",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "1. Reasons for",
+        "gloss": "1. Reasons for the Cold War — 1.1 Ideology and wartime conferences: Ideological differences between capitalism and communism; Tehran, Yalta, and Potsdam conferences and rival aims of Truman and Stalin",
+        "children": [
+          {
+            "id": "f1_t1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "Ideology and wartime conferences",
+            "dateChip": "1943–1972–1943–1972",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Grand Alliance",
+            "q2Chain": "Explain cause -> event -> consequence across KT 1.1: Ideology & the Tehran Conference (1943)",
+            "gloss": "1.1 Ideology and wartime conferences: Ideological differences between capitalism and communism; Tehran, Yalta, and Potsdam conferences and rival aims of Truman and Stalin",
+            "children": [
+              {
+                "id": "kt1_t1_p1",
+                "tier": 3,
+                "label": "Ideological differences between capitalism",
+                "dateChip": "1943–1972",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Ideological differences",
+                "gloss": "Ideological differences between capitalism and communism",
+                "children": [
+                  {
+                    "id": "kt1_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Ideological Rivals in a Marriage of Co",
+                    "dateChip": "1943–1972",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "Superpowers",
+                    "gloss": "When Hitler’s tanks rolled into the USSR in June 1941, Winston Churchill vowed that if Hitler invaded Hell, Britain would back the Devil. (Ideological differences between capitalism and communism)"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_t1_p2",
+                "tier": 3,
+                "label": "Tehran",
+                "dateChip": "Feb 1945",
+                "lessonIndex": 1,
+                "stageIndex": 1,
+                "searchTerm": "Tehran",
+                "gloss": "Tehran, Yalta, and Potsdam conferences and rival aims of Truman and Stalin",
+                "children": [
+                  {
+                    "id": "kt1_t1_p2_ev",
+                    "tier": 4,
+                    "label": "The Yalta Conference & Allied Agreemen",
+                    "dateChip": "Feb 1945",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Superpowers",
+                    "gloss": "In February 1945 , as Allied armies closed in on Berlin, the Big Three met at the Yalta Conference in Soviet Crimea. (Tehran, Yalta, and Potsdam conferences and rival aims of Truman and Stalin)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "left",
+        "color": "#0f766e",
+        "label": "KT2: 2. Early developments in the Cold War, 1",
+        "dateChip": "1945–1949",
+        "lessonIndex": 2,
+        "stageIndex": 0,
+        "searchTerm": "2. Early developments",
+        "gloss": "2. Early developments in the Cold War, 1945–49 — 2.1 Eastern Europe, containment, and Berlin: Soviet satellite states, Iron Curtain speech, Cominform, and Comecon; Truman Doctrine, Marshall Plan, Berlin Blockade, Airlift, and NATO",
+        "children": [
+          {
+            "id": "f2_t1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "Eastern Europe, containment, and Berlin",
+            "dateChip": "5 Mar 1946–Jun 1948",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Iron Curtain",
+            "q2Chain": "Explain cause -> event -> consequence across KT 2.1: Soviet Satellite States, Iron Curtain Speech & Cominform (1945–49)",
+            "gloss": "2.1 Eastern Europe, containment, and Berlin: Soviet satellite states, Iron Curtain speech, Cominform, and Comecon; Truman Doctrine, Marshall Plan, Berlin Blockade, Airlift, and NATO",
+            "children": [
+              {
+                "id": "kt2_t1_p1",
+                "tier": 3,
+                "label": "Soviet satellite states",
+                "dateChip": "5 Mar 1946",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Soviet satellite",
+                "gloss": "Soviet satellite states, Iron Curtain speech, Cominform, and Comecon",
+                "children": [
+                  {
+                    "id": "kt2_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Churchill’s Iron Curtain Speech",
+                    "dateChip": "5 Mar 1946",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "Superpowers",
+                    "gloss": "On 5 March 1946 , former British Prime Minister Winston Churchill stepped onto a college stage in Fulton, Missouri, with President Truman sitting. (Soviet satellite states, Iron Curtain speech, Cominform, and Comecon)"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_t1_p2",
+                "tier": 3,
+                "label": "Truman Doctrine",
+                "dateChip": "12 Mar 1947",
+                "lessonIndex": 3,
+                "stageIndex": 1,
+                "searchTerm": "Truman Doctrine",
+                "gloss": "Truman Doctrine, Marshall Plan, Berlin Blockade, Airlift, and NATO",
+                "children": [
+                  {
+                    "id": "kt2_t1_p2_ev",
+                    "tier": 4,
+                    "label": "The Truman Doctrine & Global Containme",
+                    "dateChip": "12 Mar 1947",
+                    "lessonIndex": 3,
+                    "stageIndex": 1,
+                    "searchTerm": "Superpowers",
+                    "gloss": "On 12 March 1947 , President Truman addressed Congress to unveil the Truman Doctrine . (Truman Doctrine, Marshall Plan, Berlin Blockade, Airlift, and NATO)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "left",
+        "color": "#b45309",
+        "label": "KT3: 3. The Cold War in the 1950s",
+        "dateChip": "1949–1956",
+        "lessonIndex": 5,
+        "stageIndex": 0,
+        "searchTerm": "3. The Cold",
+        "gloss": "3. The Cold War in the 1950s — 3.1 Arms race, Warsaw Pact, and Hungary: Nuclear arms race, Khrushchev, and peaceful coexistence; Warsaw Pact and Hungarian Uprising (1956)",
+        "children": [
+          {
+            "id": "f3_t1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "Arms race, Warsaw Pact, and Hungary",
+            "dateChip": "1949–1954–1961–1969",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Arms Race",
+            "q2Chain": "Explain cause -> event -> consequence across KT 3.1: The Nuclear Arms Race, Khrushchev & Peaceful Coexistence",
+            "gloss": "3.1 Arms race, Warsaw Pact, and Hungary: Nuclear arms race, Khrushchev, and peaceful coexistence; Warsaw Pact and Hungarian Uprising (1956)",
+            "children": [
+              {
+                "id": "kt3_t1_p1",
+                "tier": 3,
+                "label": "Nuclear arms race",
+                "dateChip": "1949–1954",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Nuclear arms",
+                "gloss": "Nuclear arms race, Khrushchev, and peaceful coexistence",
+                "children": [
+                  {
+                    "id": "kt3_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Escalation of the Nuclear Arms Race",
+                    "dateChip": "1949–1954",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Superpowers",
+                    "gloss": "For four years after Hiroshima, America relied on its nuclear monopoly to deter Soviet armies in Europe. (Nuclear arms race, Khrushchev, and peaceful coexistence)"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_t1_p2",
+                "tier": 3,
+                "label": "Warsaw Pact and Hungarian Uprising (1956)",
+                "dateChip": "1943–1972",
+                "lessonIndex": 6,
+                "stageIndex": 1,
+                "searchTerm": "Warsaw Pact",
+                "gloss": "Warsaw Pact and Hungarian Uprising (1956)",
+                "children": [
+                  {
+                    "id": "kt3_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Imre Nagy’s Reforms & Leaving the Wars",
+                    "dateChip": "1943–1972",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "Superpowers",
+                    "gloss": "Hoping a trusted face would quiet Budapest’s gunfire, Khrushchev named reformer Imre Nagy Prime Minister on 24 October 1956 and pulled Soviet. (Warsaw Pact and Hungarian Uprising (1956))"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#b91c1c",
+        "label": "KT4: 4. Three crises: Berlin, Cuba, and Czech",
+        "dateChip": "1958–1968",
+        "lessonIndex": 7,
+        "stageIndex": 0,
+        "searchTerm": "4. Three crises:",
+        "gloss": "4. Three crises: Berlin, Cuba, and Czechoslovakia — 4.1 Crises, 1958–68: Berlin Ultimatum, Vienna Summit, and Berlin Wall (1961); Castro, Bay of Pigs, and Cuban Missile Crisis (1962); Prague Spring (1968), Soviet invasion, and Brezhnev Doctrine",
+        "children": [
+          {
+            "id": "f4_t1",
+            "code": "4.1",
+            "tier": 2,
+            "label": "Crises, 1958–68",
+            "dateChip": "1943–1972–1943–1972",
+            "lessonIndex": 7,
+            "stageIndex": 0,
+            "searchTerm": "Brain Drain",
+            "q2Chain": "Explain cause -> event -> consequence across KT 4.1: Berlin Ultimatum, Vienna Summit & Berlin Wall (1958–61)",
+            "gloss": "4.1 Crises, 1958–68: Berlin Ultimatum, Vienna Summit, and Berlin Wall (1961); Castro, Bay of Pigs, and Cuban Missile Crisis (1962); Prague Spring (1968), Soviet invasion, and Brezhnev Doctrine",
+            "children": [
+              {
+                "id": "kt4_t1_p1",
+                "tier": 3,
+                "label": "Berlin Ultimatum",
+                "dateChip": "1943–1972",
+                "lessonIndex": 7,
+                "stageIndex": 0,
+                "searchTerm": "Berlin Ultimatum",
+                "gloss": "Berlin Ultimatum, Vienna Summit, and Berlin Wall (1961)",
+                "children": [
+                  {
+                    "id": "kt4_t1_p1_ev",
+                    "tier": 4,
+                    "label": "The East German Refugee Crisis & Brain",
+                    "dateChip": "1943–1972",
+                    "lessonIndex": 7,
+                    "stageIndex": 0,
+                    "searchTerm": "Superpowers",
+                    "gloss": "Each morning through the 1950s, East Berliners bought cheap U-Bahn tickets, crossed openly into West Berlin’s bright shopfronts, and never rode home. (Berlin Ultimatum, Vienna Summit, and Berlin Wall (1961))"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_t1_p2",
+                "tier": 3,
+                "label": "Castro",
+                "dateChip": "1943–1972",
+                "lessonIndex": 8,
+                "stageIndex": 1,
+                "searchTerm": "Castro",
+                "gloss": "Castro, Bay of Pigs, and Cuban Missile Crisis (1962)",
+                "children": [
+                  {
+                    "id": "kt4_t1_p2_ev",
+                    "tier": 4,
+                    "label": "The Bay of Pigs Invasion & Soviet Miss",
+                    "dateChip": "1943–1972",
+                    "lessonIndex": 8,
+                    "stageIndex": 1,
+                    "searchTerm": "Superpowers",
+                    "gloss": "Before dawn on 17 April 1961, 1,400 CIA-trained Cuban exiles (Brigade 2506) waded ashore onto Cuba’s Bay of Pigs under a covert plot inherited. (Castro, Bay of Pigs, and Cuban Missile Crisis (1962))"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_t1_p3",
+                "tier": 3,
+                "label": "Prague Spring (1968)",
+                "dateChip": "20–21 Aug 1968",
+                "lessonIndex": 9,
+                "stageIndex": 2,
+                "searchTerm": "Prague Spring",
+                "gloss": "Prague Spring (1968), Soviet invasion, and Brezhnev Doctrine",
+                "children": [
+                  {
+                    "id": "kt4_t1_p3_ev",
+                    "tier": 4,
+                    "label": "The Warsaw Pact Invasion (August 1968)",
+                    "dateChip": "20–21 Aug 1968",
+                    "lessonIndex": 9,
+                    "stageIndex": 2,
+                    "searchTerm": "Superpowers",
+                    "gloss": "After tense summer warnings failed to restore censorship, Kremlin patience snapped. (Prague Spring (1968), Soviet invasion, and Brezhnev Doctrine)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt5",
+        "keyTopicNumber": 5,
+        "tier": 1,
+        "side": "right",
+        "color": "#4338ca",
+        "label": "KT5: 5. The Thaw and moves towards Detente, 1",
+        "dateChip": "1963–1972",
+        "lessonIndex": 10,
+        "stageIndex": 0,
+        "searchTerm": "5. The Thaw",
+        "gloss": "5. The Thaw and moves towards Detente, 1963–72 — 5.1 Thaw and Detente: Hotline, Test Ban Treaty, and Non-Proliferation Treaty; SALT 1 (1972) and Nixon’s visit to China",
+        "children": [
+          {
+            "id": "f5_t1",
+            "code": "5.1",
+            "tier": 2,
+            "label": "Thaw and Detente",
+            "dateChip": "1968–1971–26 May 1972",
+            "lessonIndex": 10,
+            "stageIndex": 0,
+            "searchTerm": "Détente",
+            "q2Chain": "Explain cause -> event -> consequence across KT 5.1: The Thaw — Hotline, Test Ban Treaty & Non-Proliferation Treaty (1963–68)",
+            "gloss": "5.1 Thaw and Detente: Hotline, Test Ban Treaty, and Non-Proliferation Treaty; SALT 1 (1972) and Nixon’s visit to China",
+            "children": [
+              {
+                "id": "kt5_t1_p1",
+                "tier": 3,
+                "label": "Hotline",
+                "dateChip": "1968–1971",
+                "lessonIndex": 10,
+                "stageIndex": 0,
+                "searchTerm": "Hotline",
+                "gloss": "Hotline, Test Ban Treaty, and Non-Proliferation Treaty",
+                "children": [
+                  {
+                    "id": "kt5_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Hotline, Test Ban Treaty & Early Thaw",
+                    "dateChip": "1968–1971",
+                    "lessonIndex": 10,
+                    "stageIndex": 0,
+                    "searchTerm": "Superpowers",
+                    "gloss": "Shaken by the Cuban Missile Crisis, the USA and USSR opened a direct Hotline teletype link in June 1963 to clarify urgent misunderstandings instantly. (Hotline, Test Ban Treaty, and Non-Proliferation Treaty)"
+                  }
+                ]
+              },
+              {
+                "id": "kt5_t1_p2",
+                "tier": 3,
+                "label": "SALT 1 (1972) and Nixon’s visit to China",
+                "dateChip": "May 1972",
+                "lessonIndex": 11,
+                "stageIndex": 1,
+                "searchTerm": "SALT 1",
+                "gloss": "SALT 1 (1972) and Nixon’s visit to China",
+                "children": [
+                  {
+                    "id": "kt5_t1_p2_ev",
+                    "tier": 4,
+                    "label": "The Moscow Summit & SALT 1 Agreements",
+                    "dateChip": "May 1972",
+                    "lessonIndex": 11,
+                    "stageIndex": 1,
+                    "searchTerm": "Superpowers",
+                    "gloss": "Inside Moscow’s gilded Kremlin hall in May 1972, Nixon and Brezhnev signed SALT 1 , their first nuclear arms cap. (SALT 1 (1972) and Nixon’s visit to China)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

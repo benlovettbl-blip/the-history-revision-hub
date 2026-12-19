@@ -17,7 +17,7 @@
     "weighting": "50% of total International GCSE | Zero SPaG marks",
     "overview": "Per option: (a) 6m Extract impression, (b) 8m Explain two effects, (c) 16m Essay 'How far do you agree?'."
   },
-  "stats": { "sectionsCount": 5, "topicsCount": 5, "pointsCount": 13 },
+  "stats": { "sectionsCount": 5, "topicsCount": 5, "pointsCount": 11 },
   "sections": [
     { "id": "kt-1", "keyTopicNumber": 1, "title": "1. Reasons for the Cold War", "topics": [{ "number": 1, "title": "1.1 Ideology and wartime conferences", "points": ["Ideological differences between capitalism and communism", "Tehran, Yalta, and Potsdam conferences and rival aims of Truman and Stalin"] }] },
     { "id": "kt-2", "keyTopicNumber": 2, "title": "2. Early developments in the Cold War, 1945–49", "topics": [{ "number": 1, "title": "2.1 Eastern Europe, containment, and Berlin", "points": ["Soviet satellite states, Iron Curtain speech, Cominform, and Comecon", "Truman Doctrine, Marshall Plan, Berlin Blockade, Airlift, and NATO"] }] },

@@ -69,7 +69,14 @@ const CIE_UNITS = [
   'cie_ww1',
 ];
 
-const IGCSE_EDEXCEL_UNITS = [];
+const IGCSE_EDEXCEL_UNITS = [
+  'igcse_edexcel_germany',
+  'igcse_edexcel_cold_war',
+  'igcse_edexcel_ussr',
+  'igcse_edexcel_usa',
+  'igcse_edexcel_medicine',
+  'igcse_edexcel_ww1',
+];
 
 const KS3_Y7_UNITS = new Set([
   'medieval_england',

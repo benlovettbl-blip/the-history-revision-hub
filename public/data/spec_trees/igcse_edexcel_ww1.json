@@ -1,0 +1,198 @@
+{
+  "unitId": "igcse_edexcel_ww1",
+  "optionCode": "4HI1/02 Opt A1",
+  "paperLabel": "Paper 2A Opt A1 (30m: 6m features, 8m cross-ref, 16m interpretation) • Zero SPaG",
+  "courseTitle": "The origins and course of the First World War, 1905–18",
+  "examDateBoundary": "1905–11 Nov 1918 (Syllabus 2027–2029)",
+  "disclaimer": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
+  "nonExaminedContextNote": "Zero SPaG marks are awarded on Pearson Edexcel International GCSE History (4HI1) Papers 1 and 2.",
+  "rescueTop10": [
+    {
+      "year": "1906",
+      "event": "HMS Dreadnought Launched",
+      "significance": "Reset Anglo-German naval race and hardened pre-1914 distrust."
+    },
+    {
+      "year": "1905/11",
+      "event": "Moroccan Crises",
+      "significance": "Kaiser challenges pushed Britain and France into tighter Entente ties."
+    },
+    {
+      "year": "1908–13",
+      "event": "Bosnian Crisis & Balkan Wars",
+      "significance": "Inflamed Serbian nationalism and Austro-Russian hostility."
+    },
+    {
+      "year": "28 Jun 1914",
+      "event": "Sarajevo Assassination",
+      "significance": "Gavrilo Princip killed Franz Ferdinand, sparking the July Crisis."
+    },
+    {
+      "year": "Aug–Sep 1914",
+      "event": "Schlieffen Plan & Marne",
+      "significance": "Belgian resistance and Marne wrecked Germany’s quick victory plan."
+    },
+    {
+      "year": "1916",
+      "event": "Verdun, Somme & Jutland",
+      "significance": "Attrition killed hundreds of thousands; Royal Navy held the blockade."
+    },
+    {
+      "year": "1917",
+      "event": "U-Boats, Convoys & US Entry",
+      "significance": "Allied convoys cut losses; fresh US troops tipped 1918 balance."
+    },
+    {
+      "year": "Mar 1918",
+      "event": "Brest-Litovsk & Spring Push",
+      "significance": "Russian exit freed German troops for Ludendorff’s last gamble."
+    },
+    {
+      "year": "Aug 1918",
+      "event": "Amiens & Hundred Days",
+      "significance": "Combined-arms tanks, air, and artillery cracked German lines."
+    },
+    {
+      "year": "11 Nov 1918",
+      "event": "Kiel Mutiny & Armistice",
+      "significance": "Sailors’ revolt and Kaiser abdication ended fighting at 11 a.m."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt-1",
+      "number": 1,
+      "title": "1. The alliance system and international rivalry, 1905–14",
+      "dateFence": "1905–1914",
+      "outsideFenceWarning": "Keep answers strictly inside 1905–1914. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f1_1",
+          "code": "1.1",
+          "title": "Alliances and rivalry",
+          "dateFence": "1905–1914",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "f1_1_a1",
+              "title": "Triple Alliance, Triple Entente, imperial rivalry, and A",
+              "detail": "Triple Alliance, Triple Entente, imperial rivalry, and Anglo-German naval race"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-2",
+      "number": 2,
+      "title": "2. The growth of tension in Europe, 1905–14",
+      "dateFence": "1905–1914",
+      "outsideFenceWarning": "Keep answers strictly inside 1905–1914. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f2_1",
+          "code": "2.1",
+          "title": "Crises leading to war",
+          "dateFence": "1905–1914",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "f2_1_a1",
+              "title": "Moroccan crises, Bosnian crisis, Balkan Wars, and Saraje",
+              "detail": "Moroccan crises, Bosnian crisis, Balkan Wars, and Sarajevo assassination"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-3",
+      "number": 3,
+      "title": "3. The Schlieffen Plan and outbreak of war",
+      "dateFence": "1914",
+      "outsideFenceWarning": "Keep answers strictly inside 1914. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f3_1",
+          "code": "3.1",
+          "title": "Deadlock in 1914",
+          "dateFence": "1914",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "f3_1_a1",
+              "title": "Schlieffen Plan, Belgian resistance, Battle of the Marne",
+              "detail": "Schlieffen Plan, Belgian resistance, Battle of the Marne, and trench stalemate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-4",
+      "number": 4,
+      "title": "4. The course of the war on land and sea",
+      "dateFence": "1914–1917",
+      "outsideFenceWarning": "Keep answers strictly inside 1914–1917. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f4_1",
+          "code": "4.1",
+          "title": "Land battles and war at sea",
+          "dateFence": "1914–1917",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "f4_1_a1",
+              "title": "Trench life, weapons, Verdun, Somme, and Passchendaele",
+              "detail": "Trench life, weapons, Verdun, Somme, and Passchendaele"
+            },
+            {
+              "id": "f4_1_a2",
+              "title": "Battle of Jutland, U-boat campaign, and convoy system",
+              "detail": "Battle of Jutland, U-boat campaign, and convoy system"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-5",
+      "number": 5,
+      "title": "5. The defeat of Germany",
+      "dateFence": "1917–1918",
+      "outsideFenceWarning": "Keep answers strictly inside 1917–1918. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f5_1",
+          "code": "5.1",
+          "title": "1917–18 turning points",
+          "dateFence": "1917–1918",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "f5_1_a1",
+              "title": "Home front, Russian withdrawal, US entry, Spring Offensi",
+              "detail": "Home front, Russian withdrawal, US entry, Spring Offensive, Hundred Days, and Armistice"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -17,7 +17,7 @@
     "weighting": "25% of total International GCSE | Zero SPaG marks",
     "overview": "(a) 6m Explain two similarities/differences across two periods (AO1+AO2), (b) 8m Explain two causes (AO1+AO2), (c) 16m Essay 'How far do you agree?' across 3 aspects (AO1+AO2)."
   },
-  "stats": { "sectionsCount": 5, "topicsCount": 5, "pointsCount": 12 },
+  "stats": { "sectionsCount": 5, "topicsCount": 5, "pointsCount": 10 },
   "sections": [
     { "id": "kt-1", "keyTopicNumber": 1, "title": "1. Progress in the mid-nineteenth century", "topics": [{ "number": 1, "title": "1.1 Nightingale, Chadwick, Snow, and Simpson", "points": ["Barriers to progress, miasma, and James Simpson with chloroform", "Florence Nightingale, Edwin Chadwick, 1848 Public Health Act, and John Snow"] }] },
     { "id": "kt-2", "keyTopicNumber": 2, "title": "2. Discovery and development, 1860–75", "topics": [{ "number": 1, "title": "2.1 Pasteur, Koch, and Lister", "points": ["Louis Pasteur’s Germ Theory and Robert Koch’s bacteriology", "Joseph Lister and carbolic acid antiseptics"] }] },

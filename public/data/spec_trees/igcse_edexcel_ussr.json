@@ -1,0 +1,218 @@
+{
+  "unitId": "igcse_edexcel_ussr",
+  "optionCode": "4HI1/01 Opt 5",
+  "paperLabel": "Paper 1 Opt 5 (30m: 6m impression, 8m two effects, 16m essay) • Zero SPaG",
+  "courseTitle": "Dictatorship and conflict in the USSR, 1924–53",
+  "examDateBoundary": "1924–1953 (Syllabus 2027–2029)",
+  "disclaimer": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
+  "nonExaminedContextNote": "Zero SPaG marks are awarded on Pearson Edexcel International GCSE History (4HI1) Papers 1 and 2.",
+  "rescueTop10": [
+    {
+      "year": "1924",
+      "event": "Lenin’s Death & Testament",
+      "significance": "Testament hidden; Trotsky missed funeral; General Secretary post boosted Stalin."
+    },
+    {
+      "year": "1927–29",
+      "event": "Stalin Defeats All Rivals",
+      "significance": "Crushed Trotsky, Zinoviev, Kamenev, then Bukharin via “Socialism in One Country”."
+    },
+    {
+      "year": "1928–34",
+      "event": "Collectivisation & Famine",
+      "significance": "Kulaks deported, Kolkhoz forced, Great Famine killed 5–7 million."
+    },
+    {
+      "year": "1928–41",
+      "event": "Five-Year Plans & Gosplan",
+      "significance": "Heavy steel, coal & Magnitogorsk surged; consumer goods stayed scarce."
+    },
+    {
+      "year": "1934–38",
+      "event": "Kirov & Great Purges",
+      "significance": "Show Trials, NKVD quotas & Gulags wiped out rivals and army officers."
+    },
+    {
+      "year": "1936",
+      "event": "Family Code & Constitution",
+      "significance": "Great Retreat banned abortion; double burden strained Soviet women."
+    },
+    {
+      "year": "Jun 1941",
+      "event": "Operation Barbarossa",
+      "significance": "Unprepared Red Army shattered; 1,500+ factories evacuated east of Urals."
+    },
+    {
+      "year": "1942–43",
+      "event": "Battle of Stalingrad",
+      "significance": "Axis Sixth Army encircled; decisive turning point toward Berlin."
+    },
+    {
+      "year": "1945–50",
+      "event": "Fourth Plan & Atomic Bomb",
+      "significance": "Rebuilt heavy industry past 1940 levels; Soviet A-bomb tested Aug 1949."
+    },
+    {
+      "year": "Mar 1953",
+      "event": "Purges & Stalin’s Death",
+      "significance": "Zhdanov censorship, Leningrad Affair & Doctors’ Plot ended with Stalin’s death."
+    }
+  ],
+  "keyTopics": [
+    {
+      "id": "kt-1",
+      "number": 1,
+      "title": "1. The leadership struggle, 1924–29",
+      "dateFence": "1924–1929",
+      "outsideFenceWarning": "Keep answers strictly inside 1924–1929. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f1_1",
+          "code": "1.1",
+          "title": "Stalin’s rise to power",
+          "dateFence": "1924–1929",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            0
+          ],
+          "anchors": [
+            {
+              "id": "f1_1_a1",
+              "title": "Rivals: Stalin, Trotsky, Kamenev, Zinoviev, and Bukharin",
+              "detail": "Rivals: Stalin, Trotsky, Kamenev, Zinoviev, and Bukharin"
+            },
+            {
+              "id": "f1_1_a2",
+              "title": "Reasons for Stalin’s victory by 1929",
+              "detail": "Reasons for Stalin’s victory by 1929"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-2",
+      "number": 2,
+      "title": "2. Five-Year Plans and collectivisation",
+      "dateFence": "1928–1934",
+      "outsideFenceWarning": "Keep answers strictly inside 1928–1934. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f2_1",
+          "code": "2.1",
+          "title": "Economic transformation",
+          "dateFence": "1928–1934",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            2
+          ],
+          "anchors": [
+            {
+              "id": "f2_1_a1",
+              "title": "Gosplan, Five-Year Plans, Stakhanovites, and industriali",
+              "detail": "Gosplan, Five-Year Plans, Stakhanovites, and industrialisation"
+            },
+            {
+              "id": "f2_1_a2",
+              "title": "Collectivisation, kulaks, Kolkhoz, and the Great Famine",
+              "detail": "Collectivisation, kulaks, Kolkhoz, and the Great Famine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-3",
+      "number": 3,
+      "title": "3. Purges, show trials, and cult of Stalin",
+      "dateFence": "1934–1939",
+      "outsideFenceWarning": "Keep answers strictly inside 1934–1939. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f3_1",
+          "code": "3.1",
+          "title": "Terror and propaganda",
+          "dateFence": "1934–1939",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            4
+          ],
+          "anchors": [
+            {
+              "id": "f3_1_a1",
+              "title": "Kirov murder, Great Purges, Show Trials, NKVD, and Gulag",
+              "detail": "Kirov murder, Great Purges, Show Trials, NKVD, and Gulags"
+            },
+            {
+              "id": "f3_1_a2",
+              "title": "Cult of Stalin, censorship, and rewriting history",
+              "detail": "Cult of Stalin, censorship, and rewriting history"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-4",
+      "number": 4,
+      "title": "4. Life in the Soviet Union, 1924–41",
+      "dateFence": "1924–1941",
+      "outsideFenceWarning": "Keep answers strictly inside 1924–1941. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f4_1",
+          "code": "4.1",
+          "title": "Social policies",
+          "dateFence": "1924–1941",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            7
+          ],
+          "anchors": [
+            {
+              "id": "f4_1_a1",
+              "title": "Living and working conditions in towns and countryside",
+              "detail": "Living and working conditions in towns and countryside"
+            },
+            {
+              "id": "f4_1_a2",
+              "title": "Education, youth, women, religion, and ethnic minorities",
+              "detail": "Education, youth, women, religion, and ethnic minorities"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt-5",
+      "number": 5,
+      "title": "5. The Second World War and after, 1941–53",
+      "dateFence": "1941–1953",
+      "outsideFenceWarning": "Keep answers strictly inside 1941–1953. Zero SPaG marks apply.",
+      "subTopics": [
+        {
+          "id": "f5_1",
+          "code": "5.1",
+          "title": "Great Patriotic War and post-war USSR",
+          "dateFence": "1941–1953",
+          "outsideFenceTrap": "Focus on causal sequencing (Paper 1/2) and balanced multi-facet evaluation (Paper 1c / 16m essays).",
+          "linkedLessonIndices": [
+            9
+          ],
+          "anchors": [
+            {
+              "id": "f5_1_a1",
+              "title": "German invasion, Stalingrad, and total war",
+              "detail": "German invasion, Stalingrad, and total war"
+            },
+            {
+              "id": "f5_1_a2",
+              "title": "Post-war reconstruction and control to Stalin’s death",
+              "detail": "Post-war reconstruction and control to Stalin’s death"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

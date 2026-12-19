@@ -1,0 +1,1223 @@
+{
+  "unitId": "igcse_edexcel_ussr",
+  "tours": [
+    {
+      "id": "ed4ur_l01_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_lesson_1_banner"
+      ],
+      "title": "Lenin’s Death, Testament & Rival Leaders (1924)",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.1 • 1924–1953",
+      "image": "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg",
+      "credit": "I scanned this image from: \"Сталин. К шестидесятилетию со дня рождения.\" Москва, Правда, 1940. (1937-06-25) • \"Сталин. К шестидесятилетию со дня рождения.\" Москва, Правда, 1940.",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "When Vladimir Lenin died in January 1924, almost every observer expected brilliant Red Army hero Leon Trotsky to lead the USSR."
+        },
+        {
+          "id": "b2",
+          "label": "2. Inside the Frame",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "Yet quiet party manager Joseph Stalin controlled appointments, suppressed Lenin’s Testament, hijacked Lenin’s funeral, and defeated his rivals one by one to rule alone by 1929."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Big Enquiry",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why was the Soviet leadership struggle so bitterly contested after Lenin’s death in 1924?"
+        }
+      ]
+    },
+    {
+      "id": "ed4ur_l01_src_a",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_l1_src_a"
+      ],
+      "title": "Stalin and Lenin at Gorki (September 1922)",
+      "eyebrow": "SOURCE A • KT 1.1",
+      "image": "/images/russia_soviet_union/l09_src_a_stalin_lenin_gorki.jpg",
+      "credit": "Stalin and Lenin at Gorki, just outside Moscow, September 1922. Photograph by Maria Ulyanova, Lenin’s sister. Stalin had images of his visit published to show Lenin’s supposed recovery—and his own proximity to the Bolshevik leader. This pose was not among thos (1922-09-01) • https://www.e-reading.club/bookreader.php/1059359/Kotkin_-_Stalin%2C_Volume_1.html",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Vladimir Lenin and Joseph Stalin at Gorki (1922). Focus first on who produced it and what visual details stand out immediately."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "By winter 1922–23, Stalin had clashed bitterly with Lenin over Georgia and even insulted Lenin’s wife, Nadezhda Krupskaya."
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+        }
+      ],
+      "watchQuestion": "How powerful was visual image-building in winning over poorly educated new party members?"
+    },
+    {
+      "id": "ed4ur_l02_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_lesson_2_banner"
+      ],
+      "title": "Stalin’s Victory Over His Rivals (1924–29)",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.2 • 1924–1953",
+      "image": "/images/russia_soviet_union/ki_stalin.jpg",
+      "credit": "Andreev, Nikolai Andreevich (1873-1932), Joseph Stalin (1878–1953), General Secretary and totalitarian dictator of the USSR by 1929 • Scanned from ISBN 0814754430 (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Identity & Role",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 34,
+          "text": "Study Joseph Stalin by the mid-1930s, styled across classrooms and cinema reels as the infallible Father of Peoples."
+        },
+        {
+          "id": "b2",
+          "label": "2. Visual Details",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 54,
+          "text": "Behind the calm marshal tunic and attentive gaze stood the General Secretary who used party patronage to defeat every 1924 rival."
+        },
+        {
+          "id": "b3",
+          "label": "3. Historical Impact",
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 46,
+          "text": "By controlling textbooks, youth leagues, and Short Course history, Stalin remade Soviet memory itself around his own sole leadership."
+        }
+      ]
+    },
+    {
+      "id": "ed4ur_l02_src_a",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_l2_src_a"
+      ],
+      "title": "Vladimir Lenin and Joseph Stalin at Gorki (1922)",
+      "eyebrow": "SOURCE A • KT 1.2",
+      "image": "/images/russia_soviet_union/l09_src_a_stalin_lenin_gorki.jpg",
+      "credit": "Stalin and Lenin at Gorki, just outside Moscow, September 1922. Photograph by Maria Ulyanova, Lenin’s sister. Stalin had images of his visit published to show Lenin’s supposed recovery—and his own proximity to the Bolshevik leader. This pose was not among thos (1922-09-01) • https://www.e-reading.club/bookreader.php/1059359/Kotkin_-_Stalin%2C_Volume_1.html",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Vladimir Lenin and Joseph Stalin at Gorki (1922). Focus first on who produced it and what visual details stand out immediately."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "By winter 1922–23, Stalin had clashed bitterly with Lenin over Georgia and even insulted Lenin’s wife, Nadezhda Krupskaya."
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+        }
+      ],
+      "watchQuestion": "How reliably does Source A capture life in the Soviet Union?"
+    },
+    {
+      "id": "ed4ur_l02_src_d",
+      "mode": "source_zoom",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_l2_src_d"
+      ],
+      "title": "Leon Trotsky’s Preserved Study in Exile (Coyoacán, Mexico)",
+      "eyebrow": "SOURCE D • KT 1.2",
+      "image": "/images/russia_soviet_union/l09_src_b_trotsky_coyoacan.jpg",
+      "credit": "Leon Trotsky's last study where the fatal attack took place. (Taken November 2002 by en:User:fabioj , uploaded to en: on 20 Jul 2004) • Own work",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Leon Trotsky’s Preserved Study in Exile (Coyoacán, Mexico). Focus first on who produced it and what visual details stand out immediately."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "Even from Norway and Mexico, Trotsky relentlessly exposed Stalin’s crimes until NKVD agent Ramón Mercader killed him with an ice axe in August 1940."
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+        }
+      ],
+      "watchQuestion": "How reliably does Source D capture life in the Soviet Union?"
+    },
+    {
+      "id": "ed4ur_l03_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_lesson_3_banner"
+      ],
+      "title": "Collectivisation, Kulaks, Kolkhoz & the Great Famine",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.1 • 1924–1953",
+      "image": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
+      "credit": "РГАЭ, Soviet Five-Year Plan Hydroelectric Turbine Construction (1930s) • http://energymuseum.ru/docs/ (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Soviet Five-Year Plan Hydroelectric Turbine Construction (1930s). Focus first on who produced it and what visual details stand out immediately."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "Foreign visitors like American engineers hired at Magnitogorsk were genuinely amazed by the pace of giant steel and turbine works."
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+        }
+      ]
+    },
+    {
+      "id": "ed4ur_l03_src_a",
+      "mode": "source_zoom",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_l3_src_a"
+      ],
+      "title": "“No Place for Priests and Kulaks!” Collectivisation Poster (1930s)",
+      "eyebrow": "SOURCE A • KT 2.1",
+      "image": "/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg",
+      "credit": "\"There is no place for priests and kulaks in our collective farm.\" Poster by Nikolay I. Mikhailov. Multicolor lithography, 86 x 58 cm. Moscow: Association of Artists of the Revolution, 1922–1930. Circulation 40,000. (before 1941 date QS:P,+1941-00-00T00:00:00Z/7,P1326,+1941-00-00T00:00:00Z/9) • http://redavantgarde.com/collection/show-collection/1041-don-t-let-greedy-priests-and-kulaks-into-our-kolhoz-.html?authorId=331",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Ukrainian Anti-Kulak & Anti-Religious Kolkhoz Poster (1930s). Focus first on who produced it and what visual details stand out immediately."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "Real \"kulaks\" rarely matched poster stereotypes; many were simply thrifty families owning one iron roof or two horses."
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+        }
+      ],
+      "watchQuestion": "Why did propaganda paint resistance as sabotage by greedy kulaks rather than real rural fear?"
+    },
+    {
+      "id": "ed4ur_l04_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_lesson_4_banner"
+      ],
+      "title": "Gosplan, Five-Year Plans & Stakhanovites (1928–41)",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.2 • 1924–1953",
+      "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
+      "credit": "Archival Contributor, Workers pouring concrete along the colossal Dnieproges hydroelectric dam under construction, 1932—showpiece of Stalin’s First Five-Year Plan (Public Domain). • Wikimedia Commons Archival Collection (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene (KT 4.2)",
+          "scale": 1.9,
+          "originX": 38,
+          "originY": 40,
+          "text": "Look closely at the foreground of this historical record from 1928 – 1941. Workers pouring concrete along the colossal Dnieproges hydroelectric dam under construction, 1932—showpiece of Stalin’s First Five-Year Plan."
+        },
+        {
+          "id": "b2",
+          "label": "2. Pressure Points & Human Stakes",
+          "scale": 1.95,
+          "originX": 64,
+          "originY": 48,
+          "text": "Scan across the figures and details inside the frame. Every detail reflects the deep crisis behind our core question: How far did Stalin’s Five-Year Plans transform the USSR into an industrial superpower by 1941?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Stepping Into the Enquiry",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "text": "As you work through these five narrative stages, weigh how structural pressures, bold decisions, and ordinary people shaped Industrialisation, Five-Year Plans & Stakhanovites."
+        }
+      ]
+    },
+    {
+      "id": "ed4ur_l04_src_b",
+      "mode": "source_zoom",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_l4_src_b"
+      ],
+      "title": "“Stakhanovites of Socialist Production” Painting by Tikhov (1930s)",
+      "eyebrow": "SOURCE B • KT 2.2",
+      "image": "/images/russia_soviet_union/l14_src_b_turksib_railway_1930.jpg",
+      "credit": "Stakhanovite from OGPU plant by Tikhov.jpg (from 1931 until 1939 date QS:P571,+1931-00-00T00:00:00Z/8,P580,+1931-00-00T00:00) • [1]",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: “Stakhanovites of Socialist Production” Painting by Tikhov (1930s). Focus first on who produced it and what visual details stand out immediately."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "Some Stakhanovites genuinely felt proud winning medals and new apartments, especially women promoted from peasant poverty."
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+        }
+      ],
+      "watchQuestion": "How reliably does Source B capture life in the Soviet Union?"
+    },
+    {
+      "id": "ed4ur_l04_src_c",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_l4_src_c"
+      ],
+      "title": "Soviet Five-Year Plan Hydroelectric Turbine Construction (1930s)",
+      "eyebrow": "SOURCE C • KT 2.2",
+      "image": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
+      "credit": "Turbine construction, DneproGES, 1932 , (1932) • http://energymuseum.ru/docs/",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Soviet Five-Year Plan Hydroelectric Turbine Construction (1930s). Focus first on who produced it and what visual details stand out immediately."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "Foreign visitors like American engineers hired at Magnitogorsk were genuinely amazed by the pace of giant steel and turbine works."
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+        }
+      ],
+      "watchQuestion": "How reliably does Source C capture life in the Soviet Union?"
+    },
+    {
+      "id": "ed4ur_l05_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_lesson_5_banner"
+      ],
+      "title": "Kirov Murder, Great Purges, Show Trials, NKVD & Gulags",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.1 • 1924–1953",
+      "image": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
+      "credit": "White Sea–Baltic Canal (Belomorkanal) construction panorama showing forced labourers pushing wheelbarrows along plankways (1932) • Russian State Documentary Archive / Wikimedia Commons",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "In December 1934, Sergei Kirov’s murder triggered a nightmare of terror across the USSR."
+        },
+        {
+          "id": "b2",
+          "label": "2. Inside the Frame",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "Stalin’s Great Purges executed Old Bolsheviks in Show Trials, devastated Red Army officers, unleashed Yezhov’s NKVD quotas, and drove millions into Siberian Gulags."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Big Enquiry",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did Stalin unleash the Great Purges and Moscow Show Trials in the 1930s?"
+        }
+      ]
+    },
+    {
+      "id": "ed4ur_l05_src_a",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_l5_src_a"
+      ],
+      "title": "Stalin & Nikolai Yezhov at the Volga Dam (April 1937)",
+      "eyebrow": "SOURCE A • KT 3.1",
+      "image": "/images/russia_soviet_union/l10_src_a_yezhov_erased_before.jpg",
+      "credit": "Nikolai Yezhov with Stalin along the Volga Dam, original. Yezhov would later be removed from the image after the great purge, an example of Damnatio memoriae. Stalin in center, Yezhov right, Molotov left. Shot sometime in April 1937. (Taken on 15 April 1937) • https://ww2db.com/image.php?image_id=10792",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Stalin Walking with NKVD Chief Nikolai Yezhov along the Moscow–Volga Canal (1937). Focus first on who produced it and what visual details stand out immediately."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "By 1939 Stalin claimed \"mistakes\" had been caused by \"enemy Yezhov\", keeping his own image spotless among naïve citizens."
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+        }
+      ],
+      "watchQuestion": "What does erasing fallen leaders from photographs tell us about trusting official Soviet records?"
+    },
+    {
+      "id": "ed4ur_l06_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_lesson_6_banner"
+      ],
+      "title": "Cult of Stalin, Censorship & Rewriting History",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.2 • 1924–1953",
+      "image": "/images/interwar_ww2/l01_b3_cult_of_stalin_parade.jpg",
+      "credit": "Участницы демонстрации в честь Первомая на Красной площади. Фото Н. Грановского. Конец 1930-х годов. Главархив Москвы (1939) • https://www.mos.ru/news/item/106063073/",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "During the 1930s, secret police arrests alone could not win true support across a vast union of millions."
+        },
+        {
+          "id": "b2",
+          "label": "2. Inside the Frame",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "To gain active backing, the regime set out to rule not just public duty, but every private thought."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Big Enquiry",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "How did the Cult of Stalin, censorship, and rewriting history sustain dictatorship?"
+        }
+      ]
+    },
+    {
+      "id": "ed4ur_l06_src_a",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_l6_src_a"
+      ],
+      "title": "Planned Architectural Model of the Palace of Soviets (1930s)",
+      "eyebrow": "SOURCE A • KT 3.2",
+      "image": "/images/russia_soviet_union/l11_src_b_palace_of_soviets_plan.jpg",
+      "credit": "l11_src_b_palace_of_soviets_plan.jpg (c. 1917–41) • Wikimedia Commons Archival Collection",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Planned Architectural Model of the Palace of Soviets (1930s). Focus first on who produced it and what visual details stand out immediately."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "Even though structural steel rusted and the tower was never built, the design summed up Stalin’s grandiose 1930s Moscow vision."
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+        }
+      ],
+      "watchQuestion": "How reliably does Source A capture life in the Soviet Union?"
+    },
+    {
+      "id": "ed4ur_l06_src_c",
+      "mode": "source_zoom",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_l6_src_c"
+      ],
+      "title": "Anti-Religious Poster “The Triumph of Christianity” by Dmitry Moor (1930s)",
+      "eyebrow": "SOURCE C • KT 3.2",
+      "image": "/images/russia_soviet_union/l11_src_a_bezbozhnik_poster.jpg",
+      "credit": "Плакат. Моор. Торжество Христианства.jpg (between 1922 and 1930 date QS:P,+1950-00-00T00:00:00Z/7,P1319,+1922-00-00T00:00:) • http://redavantgarde.com/collection/show-collection/1381-the-triumph-of-christianity-.html?authorId=1",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Anti-Religious Poster “The Triumph of Christianity” by Dmitry Moor (1930s). Focus first on who produced it and what visual details stand out immediately."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "Alongside posters in Bezbozhnik (\"The Godless\"), Komsomol youths mocked Easter services outside village churches."
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+        }
+      ],
+      "watchQuestion": "How reliably does Source C capture life in the Soviet Union?"
+    },
+    {
+      "id": "ed4ur_l07_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_lesson_7_banner"
+      ],
+      "title": "Living & Working Conditions: Towns vs Countryside",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.1 • 1924–1953",
+      "image": "/images/cold_war/soviet_consumer_goods_shortage_shoes.jpg",
+      "credit": "Soviet Shoppers Facing Chronic Consumer Goods Shortages in Moscow (c. 1980s) (c. 1980s) • Library of Congress Prints and Photographs Division, Washington, DC",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "As giant works rose across the Soviet land in the 1930s, working families paid the daily price of growth."
+        },
+        {
+          "id": "b2",
+          "label": "2. Inside the Frame",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "Behind loud boasts of shared progress, life tested whether citizens gained real comfort or faced harsher want."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Big Enquiry",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Did daily living and working conditions improve in towns or countryside by 1941?"
+        }
+      ]
+    },
+    {
+      "id": "ed4ur_l07_src_a",
+      "mode": "source_zoom",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_l7_src_a"
+      ],
+      "title": "Soviet Bilingual Identity and Residence Booklet (Post-War Example of the 1932 Passport Regime)",
+      "eyebrow": "SOURCE A • KT 4.1",
+      "image": "/images/russia_soviet_union/l15_src_a_internal_passport_ussr.jpg",
+      "credit": "Data page of Soviet passport (1965-10-14) • МВД СССР",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: a Soviet bilingual identity and residence booklet stamped by the Ministry of Foreign Affairs. Focus first on who produced it and what visual details stand out immediately."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "Collective farmers finally gained universal automatic internal passports only in 1974—more than forty years after Stalin introduced the system."
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+        }
+      ],
+      "watchQuestion": "How reliably does Source A capture life in the Soviet Union?"
+    },
+    {
+      "id": "ed4ur_l07_src_b",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_l7_src_b"
+      ],
+      "title": "Soviet Constructivist Workers’ Club Exterior (1930s)",
+      "eyebrow": "SOURCE B • KT 4.1",
+      "image": "/images/russia_soviet_union/l15_src_b_workers_club_sports_1930s.jpg",
+      "credit": "The Workers Club Serp i molot in Moscow. Designed by Ignati Milinis and built 1929–33 (1930s date QS:P,+1930-00-00T00:00:00Z/8) • Anke Zalivako: Die Bauten des russischen Konstruktivismus Moskau 1919–32. Michael Imhof, Petersberg 2012. ISBN 978-3-86568-716-6 . p. 256",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Moscow Workers’ Club Sports and Leisure Facilities (1930s). Focus first on who produced it and what visual details stand out immediately."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "Notice how Soviet policy kept private bedrooms small while building huge shared canteens, Metro halls and factory clubs."
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+        }
+      ],
+      "watchQuestion": "How reliably does Source B capture life in the Soviet Union?"
+    },
+    {
+      "id": "ed4ur_l08_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_lesson_8_banner"
+      ],
+      "title": "Education, Youth & Rewriting the Past (1924–41)",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.2 • 1924–1953",
+      "image": "/images/russia_soviet_union/ki_anna_akhmatova.png",
+      "credit": "Portrait photograph of poet Anna Akhmatova (1926–1928) (1926–1928) • Wikimedia Commons",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "While posters and radio reshaped adult culture in the 1930s, Moscow turned its gaze towards the young."
+        },
+        {
+          "id": "b2",
+          "label": "2. Inside the Frame",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "Teaching millions to read meant opening fresh minds, yet the regime demanded blind faith in one set truth."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Big Enquiry",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "How did Stalin use schools, textbooks, and youth groups to shape a loyal generation?"
+        }
+      ]
+    },
+    {
+      "id": "ed4ur_l08_src_a",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_l8_src_a"
+      ],
+      "title": "Joseph Stalin Carrying Daughter Svetlana (1935)",
+      "eyebrow": "SOURCE A • KT 4.2",
+      "image": "/images/russia_soviet_union/l12_src_a_stalin_children_mamlakat.jpg",
+      "credit": "Joseph Stalin with daughter Svetlana, 1935. (1935) • \"Сталин. К шестидесятилетию со дня рождения.\" Москва, Правда, 1940.",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Joseph Stalin Carrying Daughter Svetlana (1935). Focus first on who produced it and what visual details stand out immediately."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "Ironically, Stalin’s own daughter Svetlana Alliluyeva later fled the USSR in 1967 and wrote bitterly about her father’s cold, destructive paranoia inside their family home."
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+        }
+      ],
+      "watchQuestion": "How reliably does Source A capture life in the Soviet Union?"
+    },
+    {
+      "id": "ed4ur_l08_src_b",
+      "mode": "source_zoom",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_l8_src_b"
+      ],
+      "title": "Soviet Adult & Youth Literacy Propaganda Poster (Interwar Era)",
+      "eyebrow": "SOURCE B • KT 4.2",
+      "image": "/images/russia_soviet_union/l12_src_b_short_course_history.jpg",
+      "credit": "Плакат «Ты помогаешь ликвидировать неграмотность? Все в общество „Долой неграмотность“». Ленинград: Издание общества «Долой неграмотность», 1925. Хромолитография, 104×73 см. (1925) • Российская государственная библиотека",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Soviet Adult & Youth Literacy Propaganda Poster (Interwar Era). Focus first on who produced it and what visual details stand out immediately."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "Rising from under 45% pre-war literacy toward nearly 90% in cities transformed life chances, yet every school textbook passed Glavlit censorship first."
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+        }
+      ],
+      "watchQuestion": "How reliably does Source B capture life in the Soviet Union?"
+    },
+    {
+      "id": "ed4ur_l09_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_lesson_9_banner"
+      ],
+      "title": "Women, Family Life, Religion & Ethnic Minorities",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.3 • 1924–1953",
+      "image": "/images/russia_soviet_union/ki_kollontai.jpg",
+      "credit": "Albert Engström, Swedish artist (1869-1940), Aleksandra Kollontai (1872–1952), Bolshevik Women’s Department (Zhenotdel) leader championing early family and literacy equality • http://libris.kb.se/bib/1912036 or Albert Engström , Skrifter 18 Moskoviter , Stockholm, Bonnier, 1948, p. 169. (Public domain (Commercial Use Permitted))",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Identity & Role",
+          "scale": 1.85,
+          "originX": 48,
+          "originY": 34,
+          "text": "Here is Aleksandra Kollontai, pioneering Bolshevik feminist and Commissar for Social Welfare after October 1917."
+        },
+        {
+          "id": "b2",
+          "label": "2. Visual Details",
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 54,
+          "text": "She drove bold legal decrees granting civil marriage, equal wages, and literacy campaigns for Russian working women."
+        },
+        {
+          "id": "b3",
+          "label": "3. Historical Impact",
+          "scale": 1.35,
+          "originX": 50,
+          "originY": 46,
+          "text": "Yet NEP budget cuts and persistent workplace sexism left full social liberation far behind Moscow’s glowing written promises."
+        }
+      ]
+    },
+    {
+      "id": "ed4ur_l09_src_b",
+      "mode": "source_zoom",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_l9_src_b"
+      ],
+      "title": "Women Workers’ Dormitory Beneath “Cadres Decide Everything” Banner (1935)",
+      "eyebrow": "SOURCE B • KT 4.3",
+      "image": "/images/russia_soviet_union/l16_src_a_motherhood_hospital_1930s.jpg",
+      "credit": "The female dormitory of workers on construction of the Ural aluminum plant, Soviet Union, 1935 (1935) • https://i.mycdn.me/image?id=859050723688&t=3&plc=WEB&tkn=*Dt4QfIAKoVhPAhdY-rsfbcsdVJA",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Women Workers’ Dormitory Beneath “Cadres Decide Everything” Banner (1935). Focus first on who produced it and what visual details stand out immediately."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "Stalin’s 1935 slogan \"Cadres Decide Everything\" praised trained specialists, spurring many young women into technical colleges."
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+        }
+      ],
+      "watchQuestion": "How reliably does Source B capture life in the Soviet Union?"
+    },
+    {
+      "id": "ed4ur_l09_src_d",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_l9_src_d"
+      ],
+      "title": "Central Asian “Hujum” Campaign Meeting Calling Women to Discard Veils (Late 1920s)",
+      "eyebrow": "SOURCE D • KT 4.3",
+      "image": "/images/russia_soviet_union/l16_src_b_hujum_unveiling_1927.jpg",
+      "credit": "Photograph of a veil-burning ceremony during the Hujum era in Uzbekistan (1920's) on International Women's Day. (1927-03-08) • https://i.mycdn.me/image?id=863328099464&t=35&plc=WEB&tkn=*8ZC-d4dOaSb-1Ft9xHBV_SnZ0nU (shortly after it was taken in 1927 and repeatedly on the anniversary of ",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Provenance & Frame",
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 38,
+          "text": "Examine this contemporary record closely: Central Asian “Hujum” Campaign Meeting Calling Women to Discard Veils (Late 1920s). Focus first on who produced it and what visual details stand out immediately."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 56,
+          "text": "Hundreds of unveiled women activists were murdered by conservative relatives in 1927–29 before Moscow shifted toward shutting mosques and restricting ethnic autonomy in the 1930s."
+        },
+        {
+          "id": "b3",
+          "label": "3. Source Utility Check",
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "text": "Pull back to judge its historical utility: ask what this evidence reveals reliably, and what hidden perspectives or propaganda distortion it leaves out."
+        }
+      ],
+      "watchQuestion": "How reliably does Source D capture life in the Soviet Union?"
+    },
+    {
+      "id": "ed4ur_l10_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_lesson_10_banner"
+      ],
+      "title": "German Invasion & the Great Patriotic War (1941–42)",
+      "eyebrow": "LESSON SCENE SETTER • KT 5.1 • 1924–1953",
+      "image": "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg",
+      "credit": "Wehrmacht Soldiers Inspecting Disabled Soviet KV-2 Tank During Operation Barbarossa (June–July 1941) • German Federal Archives (Bundesarchiv) / Wikimedia Commons",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "At dawn on 22 June 1941, Hitler shattered the Nazi–Soviet Pact and hurled three million troops across Soviet borders."
+        },
+        {
+          "id": "b2",
+          "label": "2. Inside the Frame",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "Disaster hit immediately—yet astonishing factory evacuation and fierce patriotic grit kept Moscow standing."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Big Enquiry",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "How did the Soviet Union survive the shock of Germany’s June 1941 invasion?"
+        }
+      ]
+    },
+    {
+      "id": "ed4ur_l10_src_e",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_l10_src_e"
+      ],
+      "title": "Allied Conference at Tehran (November 1943)",
+      "eyebrow": "SOURCE E • KT 5.1",
+      "image": "/images/gcse_cold_war/tehran_conference_1943.jpg",
+      "credit": "Joseph Stalin, Franklin D. Roosevelt, and Winston Churchill Seated on the Portico of the Soviet Embassy at the Tehran Conference (28 November 1943) • U.S. National Archives and Records Administration (NARA) / Library of Congress / Wikimedia Commons",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "Photograph of Joseph Stalin, Franklin D. Roosevelt, and Winston Churchill at Tehran, November 1943."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "Stalin pressed Roosevelt and Churchill urgently for a second front in France."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Meeting as an equal partner beside US and British leaders shows Soviet survival and victories had turned the USSR into an indispensable Allied superpower."
+        }
+      ],
+      "watchQuestion": "Why did survival in 1941 make the USSR far stronger diplomatically by 1943?"
+    },
+    {
+      "id": "ed4ur_l11_banner",
+      "mode": "banner_intro",
+      "voiceKey": "male_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_lesson_11_banner"
+      ],
+      "title": "Stalingrad, Total War & Soviet Victory (1942–45)",
+      "eyebrow": "LESSON SCENE SETTER • KT 5.2 • 1924–1953",
+      "image": "/images/interwar_ww2/l04_banner_stalingrad_ruins_1942.jpg",
+      "credit": "“Battle of Stalingrad”. Soviet soldiers during a street fight in Stalingrad. The 1941-1945 Great Patriotic War. (Taken on 1 September 1942) • Wikimedia Commons Public Domain Archive",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "Inside the shattered cellars of Stalingrad, Soviet soldiers refused to yield a single stairwell."
+        },
+        {
+          "id": "b2",
+          "label": "2. Inside the Frame",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "When Zhukov’s winter pincer trapped Germany’s Sixth Army in early 1943, the entire war pivoted westward toward Berlin."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Big Enquiry",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did Stalingrad and Soviet total war production turn defeat into victory by 1945?"
+        }
+      ]
+    },
+    {
+      "id": "ed4ur_l11_src_e",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_l11_src_e"
+      ],
+      "title": "Big Three Terrace Photograph at Potsdam (July 1945)",
+      "eyebrow": "SOURCE E • KT 5.2",
+      "image": "/images/cold_war/potsdam_terrace_allies_1945.jpg",
+      "credit": "Churchill, Truman, and Stalin on the Terrace of Cecilienhof Palace, Potsdam (23 July 1945) (23 July 1945) • UK Foreign Office Archive (FO 954/10A) / US National Archives (NARA RG 43)",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "Official Allied photograph of Churchill, Truman, and Stalin seated at Potsdam, July 1945."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "Taken two months after Germany’s unconditional surrender."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Seated calmly alongside British and American leaders inside defeated Germany, Stalin commanded the undisputed superpower status forged by Stalingrad and Berlin."
+        }
+      ],
+      "watchQuestion": "Why did shared victory in May 1945 quickly give way to post-war suspicion?"
+    },
+    {
+      "id": "ed4ur_l12_banner",
+      "mode": "banner_intro",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Enter the Scene",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_lesson_12_banner"
+      ],
+      "title": "Post-War Reconstruction, Control & Stalin’s Death (1945–53)",
+      "eyebrow": "LESSON SCENE SETTER • KT 5.3 • 1924–1953",
+      "image": "/images/cold_war/stalin_bolshoi_speech_1946.jpg",
+      "credit": "Soviet Premier Joseph Stalin Delivering Election Speech at the Bolshoi Theatre (9 February 1946) (9 February 1946) • RGASPI (Russian State Archive of Socio-Political History), Moscow",
+      "styleSuffix": "speaking with calm British documentary clarity and vivid narrative poise",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "Exhausted survivors hoped victory in May 1945 would soften Stalin’s iron grip."
+        },
+        {
+          "id": "b2",
+          "label": "2. Inside the Frame",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "Instead, the Fourth Five-Year Plan rebuilt steelworks and atomic arms fast—while fresh censorship, Gulag arrests, and fear lasted until Stalin died in March 1953."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Big Enquiry",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Why did victory in 1945 bring renewed repression rather than freedom before Stalin’s death?"
+        }
+      ]
+    },
+    {
+      "id": "ed4ur_l12_src_d",
+      "mode": "source_zoom",
+      "voiceKey": "female_historian",
+      "ctaLabel": "Guided Source Tour",
+      "matchSourceIds": [
+        "igcse_edexcel_ussr_l12_src_d"
+      ],
+      "title": "US–Soviet Potsdam Tension (July 1945)",
+      "eyebrow": "SOURCE D • KT 5.3",
+      "image": "/images/aqa_cold_war/l01_s2_potsdam_truman_stalin_1945.jpg",
+      "credit": "President Harry S. Truman, Secretary of State James F. Byrnes, Premier Joseph Stalin, and Foreign Minister Vyacheslav Molotov at Potsdam (July 1945) • Harry S. Truman Library & U.S. National Archives and Records Administration (NARA)",
+      "styleSuffix": "speaking like a thoughtful British archival historian guiding students through primary evidence",
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "text": "Photograph of President Truman and Joseph Stalin standing and talking on a balcony at Potsdam, July 1945."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "The Soviet Union detonated its first atomic weapon four years later in August 1949."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "text": "Truman’s atomic secrecy at Potsdam convinced Stalin the USSR urgently needed its own nuclear bomb to deter future American pressure."
+        }
+      ],
+      "watchQuestion": "Did post-war rivalry strengthen or weaken Stalin’s grip inside Russia?"
+    }
+  ]
+}

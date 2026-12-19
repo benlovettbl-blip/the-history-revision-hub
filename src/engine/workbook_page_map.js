@@ -3558,6 +3558,666 @@ export const WORKBOOK_PAGE_MAP = {
       "lessonPdf": "/pdfs/henry_viii_ministers/henry_viii_ministers_lesson_12_workbook.pdf"
     }
   },
+  "igcse_edexcel_cold_war": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Edexcel 4HI1 Superpower Relations 1943–72 Workbook (32p)",
+      "unitId": "igcse_edexcel_cold_war",
+      "lessonIndex": 0,
+      "lessonPdf": "/pdfs/igcse_edexcel_cold_war/igcse_edexcel_cold_war_lesson_01_workbook.pdf"
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Edexcel 4HI1 Superpower Relations 1943–72 Workbook (32p)",
+      "unitId": "igcse_edexcel_cold_war",
+      "lessonIndex": 1,
+      "lessonPdf": "/pdfs/igcse_edexcel_cold_war/igcse_edexcel_cold_war_lesson_02_workbook.pdf"
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Edexcel 4HI1 Superpower Relations 1943–72 Workbook (32p)",
+      "unitId": "igcse_edexcel_cold_war",
+      "lessonIndex": 2,
+      "lessonPdf": "/pdfs/igcse_edexcel_cold_war/igcse_edexcel_cold_war_lesson_03_workbook.pdf"
+    },
+    "lesson_4": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Edexcel 4HI1 Superpower Relations 1943–72 Workbook (32p)",
+      "unitId": "igcse_edexcel_cold_war",
+      "lessonIndex": 3,
+      "lessonPdf": "/pdfs/igcse_edexcel_cold_war/igcse_edexcel_cold_war_lesson_04_workbook.pdf"
+    },
+    "lesson_5": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Edexcel 4HI1 Superpower Relations 1943–72 Workbook (32p)",
+      "unitId": "igcse_edexcel_cold_war",
+      "lessonIndex": 4,
+      "lessonPdf": "/pdfs/igcse_edexcel_cold_war/igcse_edexcel_cold_war_lesson_05_workbook.pdf"
+    },
+    "lesson_6": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Edexcel 4HI1 Superpower Relations 1943–72 Workbook (32p)",
+      "unitId": "igcse_edexcel_cold_war",
+      "lessonIndex": 5,
+      "lessonPdf": "/pdfs/igcse_edexcel_cold_war/igcse_edexcel_cold_war_lesson_06_workbook.pdf"
+    },
+    "lesson_7": {
+      "page": 14,
+      "endPage": 15,
+      "spread": "pp. 14–15",
+      "booklet": "Edexcel 4HI1 Superpower Relations 1943–72 Workbook (32p)",
+      "unitId": "igcse_edexcel_cold_war",
+      "lessonIndex": 6,
+      "lessonPdf": "/pdfs/igcse_edexcel_cold_war/igcse_edexcel_cold_war_lesson_07_workbook.pdf"
+    },
+    "lesson_8": {
+      "page": 16,
+      "endPage": 17,
+      "spread": "pp. 16–17",
+      "booklet": "Edexcel 4HI1 Superpower Relations 1943–72 Workbook (32p)",
+      "unitId": "igcse_edexcel_cold_war",
+      "lessonIndex": 7,
+      "lessonPdf": "/pdfs/igcse_edexcel_cold_war/igcse_edexcel_cold_war_lesson_08_workbook.pdf"
+    },
+    "lesson_9": {
+      "page": 18,
+      "endPage": 19,
+      "spread": "pp. 18–19",
+      "booklet": "Edexcel 4HI1 Superpower Relations 1943–72 Workbook (32p)",
+      "unitId": "igcse_edexcel_cold_war",
+      "lessonIndex": 8,
+      "lessonPdf": "/pdfs/igcse_edexcel_cold_war/igcse_edexcel_cold_war_lesson_09_workbook.pdf"
+    },
+    "lesson_10": {
+      "page": 20,
+      "endPage": 21,
+      "spread": "pp. 20–21",
+      "booklet": "Edexcel 4HI1 Superpower Relations 1943–72 Workbook (32p)",
+      "unitId": "igcse_edexcel_cold_war",
+      "lessonIndex": 9,
+      "lessonPdf": "/pdfs/igcse_edexcel_cold_war/igcse_edexcel_cold_war_lesson_10_workbook.pdf"
+    },
+    "lesson_11": {
+      "page": 22,
+      "endPage": 23,
+      "spread": "pp. 22–23",
+      "booklet": "Edexcel 4HI1 Superpower Relations 1943–72 Workbook (32p)",
+      "unitId": "igcse_edexcel_cold_war",
+      "lessonIndex": 10,
+      "lessonPdf": "/pdfs/igcse_edexcel_cold_war/igcse_edexcel_cold_war_lesson_11_workbook.pdf"
+    },
+    "lesson_12": {
+      "page": 24,
+      "endPage": 25,
+      "spread": "pp. 24–25",
+      "booklet": "Edexcel 4HI1 Superpower Relations 1943–72 Workbook (32p)",
+      "unitId": "igcse_edexcel_cold_war",
+      "lessonIndex": 11,
+      "lessonPdf": "/pdfs/igcse_edexcel_cold_war/igcse_edexcel_cold_war_lesson_12_workbook.pdf"
+    }
+  },
+  "igcse_edexcel_germany": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Edexcel 4HI1 Germany 1918–45 Workbook (32p)",
+      "unitId": "igcse_edexcel_germany",
+      "lessonIndex": 0,
+      "lessonPdf": "/pdfs/igcse_edexcel_germany/igcse_edexcel_germany_lesson_01_workbook.pdf"
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Edexcel 4HI1 Germany 1918–45 Workbook (32p)",
+      "unitId": "igcse_edexcel_germany",
+      "lessonIndex": 1,
+      "lessonPdf": "/pdfs/igcse_edexcel_germany/igcse_edexcel_germany_lesson_02_workbook.pdf"
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Edexcel 4HI1 Germany 1918–45 Workbook (32p)",
+      "unitId": "igcse_edexcel_germany",
+      "lessonIndex": 2,
+      "lessonPdf": "/pdfs/igcse_edexcel_germany/igcse_edexcel_germany_lesson_03_workbook.pdf"
+    },
+    "lesson_4": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Edexcel 4HI1 Germany 1918–45 Workbook (32p)",
+      "unitId": "igcse_edexcel_germany",
+      "lessonIndex": 3,
+      "lessonPdf": "/pdfs/igcse_edexcel_germany/igcse_edexcel_germany_lesson_04_workbook.pdf"
+    },
+    "lesson_5": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Edexcel 4HI1 Germany 1918–45 Workbook (32p)",
+      "unitId": "igcse_edexcel_germany",
+      "lessonIndex": 4,
+      "lessonPdf": "/pdfs/igcse_edexcel_germany/igcse_edexcel_germany_lesson_05_workbook.pdf"
+    },
+    "lesson_6": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Edexcel 4HI1 Germany 1918–45 Workbook (32p)",
+      "unitId": "igcse_edexcel_germany",
+      "lessonIndex": 5,
+      "lessonPdf": "/pdfs/igcse_edexcel_germany/igcse_edexcel_germany_lesson_06_workbook.pdf"
+    },
+    "lesson_7": {
+      "page": 14,
+      "endPage": 15,
+      "spread": "pp. 14–15",
+      "booklet": "Edexcel 4HI1 Germany 1918–45 Workbook (32p)",
+      "unitId": "igcse_edexcel_germany",
+      "lessonIndex": 6,
+      "lessonPdf": "/pdfs/igcse_edexcel_germany/igcse_edexcel_germany_lesson_07_workbook.pdf"
+    },
+    "lesson_8": {
+      "page": 16,
+      "endPage": 17,
+      "spread": "pp. 16–17",
+      "booklet": "Edexcel 4HI1 Germany 1918–45 Workbook (32p)",
+      "unitId": "igcse_edexcel_germany",
+      "lessonIndex": 7,
+      "lessonPdf": "/pdfs/igcse_edexcel_germany/igcse_edexcel_germany_lesson_08_workbook.pdf"
+    },
+    "lesson_9": {
+      "page": 18,
+      "endPage": 19,
+      "spread": "pp. 18–19",
+      "booklet": "Edexcel 4HI1 Germany 1918–45 Workbook (32p)",
+      "unitId": "igcse_edexcel_germany",
+      "lessonIndex": 8,
+      "lessonPdf": "/pdfs/igcse_edexcel_germany/igcse_edexcel_germany_lesson_09_workbook.pdf"
+    },
+    "lesson_10": {
+      "page": 20,
+      "endPage": 21,
+      "spread": "pp. 20–21",
+      "booklet": "Edexcel 4HI1 Germany 1918–45 Workbook (32p)",
+      "unitId": "igcse_edexcel_germany",
+      "lessonIndex": 9,
+      "lessonPdf": "/pdfs/igcse_edexcel_germany/igcse_edexcel_germany_lesson_10_workbook.pdf"
+    },
+    "lesson_11": {
+      "page": 22,
+      "endPage": 23,
+      "spread": "pp. 22–23",
+      "booklet": "Edexcel 4HI1 Germany 1918–45 Workbook (32p)",
+      "unitId": "igcse_edexcel_germany",
+      "lessonIndex": 10,
+      "lessonPdf": "/pdfs/igcse_edexcel_germany/igcse_edexcel_germany_lesson_11_workbook.pdf"
+    },
+    "lesson_12": {
+      "page": 24,
+      "endPage": 25,
+      "spread": "pp. 24–25",
+      "booklet": "Edexcel 4HI1 Germany 1918–45 Workbook (32p)",
+      "unitId": "igcse_edexcel_germany",
+      "lessonIndex": 11,
+      "lessonPdf": "/pdfs/igcse_edexcel_germany/igcse_edexcel_germany_lesson_12_workbook.pdf"
+    }
+  },
+  "igcse_edexcel_medicine": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Edexcel 4HI1 Changes in Medicine c1848–c1948 Workbook (32p)",
+      "unitId": "igcse_edexcel_medicine",
+      "lessonIndex": 0,
+      "lessonPdf": "/pdfs/igcse_edexcel_medicine/igcse_edexcel_medicine_lesson_01_workbook.pdf"
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Edexcel 4HI1 Changes in Medicine c1848–c1948 Workbook (32p)",
+      "unitId": "igcse_edexcel_medicine",
+      "lessonIndex": 1,
+      "lessonPdf": "/pdfs/igcse_edexcel_medicine/igcse_edexcel_medicine_lesson_02_workbook.pdf"
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Edexcel 4HI1 Changes in Medicine c1848–c1948 Workbook (32p)",
+      "unitId": "igcse_edexcel_medicine",
+      "lessonIndex": 2,
+      "lessonPdf": "/pdfs/igcse_edexcel_medicine/igcse_edexcel_medicine_lesson_03_workbook.pdf"
+    },
+    "lesson_4": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Edexcel 4HI1 Changes in Medicine c1848–c1948 Workbook (32p)",
+      "unitId": "igcse_edexcel_medicine",
+      "lessonIndex": 3,
+      "lessonPdf": "/pdfs/igcse_edexcel_medicine/igcse_edexcel_medicine_lesson_04_workbook.pdf"
+    },
+    "lesson_5": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Edexcel 4HI1 Changes in Medicine c1848–c1948 Workbook (32p)",
+      "unitId": "igcse_edexcel_medicine",
+      "lessonIndex": 4,
+      "lessonPdf": "/pdfs/igcse_edexcel_medicine/igcse_edexcel_medicine_lesson_05_workbook.pdf"
+    },
+    "lesson_6": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Edexcel 4HI1 Changes in Medicine c1848–c1948 Workbook (32p)",
+      "unitId": "igcse_edexcel_medicine",
+      "lessonIndex": 5,
+      "lessonPdf": "/pdfs/igcse_edexcel_medicine/igcse_edexcel_medicine_lesson_06_workbook.pdf"
+    },
+    "lesson_7": {
+      "page": 14,
+      "endPage": 15,
+      "spread": "pp. 14–15",
+      "booklet": "Edexcel 4HI1 Changes in Medicine c1848–c1948 Workbook (32p)",
+      "unitId": "igcse_edexcel_medicine",
+      "lessonIndex": 6,
+      "lessonPdf": "/pdfs/igcse_edexcel_medicine/igcse_edexcel_medicine_lesson_07_workbook.pdf"
+    },
+    "lesson_8": {
+      "page": 16,
+      "endPage": 17,
+      "spread": "pp. 16–17",
+      "booklet": "Edexcel 4HI1 Changes in Medicine c1848–c1948 Workbook (32p)",
+      "unitId": "igcse_edexcel_medicine",
+      "lessonIndex": 7,
+      "lessonPdf": "/pdfs/igcse_edexcel_medicine/igcse_edexcel_medicine_lesson_08_workbook.pdf"
+    },
+    "lesson_9": {
+      "page": 18,
+      "endPage": 19,
+      "spread": "pp. 18–19",
+      "booklet": "Edexcel 4HI1 Changes in Medicine c1848–c1948 Workbook (32p)",
+      "unitId": "igcse_edexcel_medicine",
+      "lessonIndex": 8,
+      "lessonPdf": "/pdfs/igcse_edexcel_medicine/igcse_edexcel_medicine_lesson_09_workbook.pdf"
+    },
+    "lesson_10": {
+      "page": 20,
+      "endPage": 21,
+      "spread": "pp. 20–21",
+      "booklet": "Edexcel 4HI1 Changes in Medicine c1848–c1948 Workbook (32p)",
+      "unitId": "igcse_edexcel_medicine",
+      "lessonIndex": 9,
+      "lessonPdf": "/pdfs/igcse_edexcel_medicine/igcse_edexcel_medicine_lesson_10_workbook.pdf"
+    },
+    "lesson_11": {
+      "page": 22,
+      "endPage": 23,
+      "spread": "pp. 22–23",
+      "booklet": "Edexcel 4HI1 Changes in Medicine c1848–c1948 Workbook (32p)",
+      "unitId": "igcse_edexcel_medicine",
+      "lessonIndex": 10,
+      "lessonPdf": "/pdfs/igcse_edexcel_medicine/igcse_edexcel_medicine_lesson_11_workbook.pdf"
+    },
+    "lesson_12": {
+      "page": 24,
+      "endPage": 25,
+      "spread": "pp. 24–25",
+      "booklet": "Edexcel 4HI1 Changes in Medicine c1848–c1948 Workbook (32p)",
+      "unitId": "igcse_edexcel_medicine",
+      "lessonIndex": 11,
+      "lessonPdf": "/pdfs/igcse_edexcel_medicine/igcse_edexcel_medicine_lesson_12_workbook.pdf"
+    }
+  },
+  "igcse_edexcel_usa": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Edexcel 4HI1 The USA 1918–41 Workbook (32p)",
+      "unitId": "igcse_edexcel_usa",
+      "lessonIndex": 0,
+      "lessonPdf": "/pdfs/igcse_edexcel_usa/igcse_edexcel_usa_lesson_01_workbook.pdf"
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Edexcel 4HI1 The USA 1918–41 Workbook (32p)",
+      "unitId": "igcse_edexcel_usa",
+      "lessonIndex": 1,
+      "lessonPdf": "/pdfs/igcse_edexcel_usa/igcse_edexcel_usa_lesson_02_workbook.pdf"
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Edexcel 4HI1 The USA 1918–41 Workbook (32p)",
+      "unitId": "igcse_edexcel_usa",
+      "lessonIndex": 2,
+      "lessonPdf": "/pdfs/igcse_edexcel_usa/igcse_edexcel_usa_lesson_03_workbook.pdf"
+    },
+    "lesson_4": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Edexcel 4HI1 The USA 1918–41 Workbook (32p)",
+      "unitId": "igcse_edexcel_usa",
+      "lessonIndex": 3,
+      "lessonPdf": "/pdfs/igcse_edexcel_usa/igcse_edexcel_usa_lesson_04_workbook.pdf"
+    },
+    "lesson_5": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Edexcel 4HI1 The USA 1918–41 Workbook (32p)",
+      "unitId": "igcse_edexcel_usa",
+      "lessonIndex": 4,
+      "lessonPdf": "/pdfs/igcse_edexcel_usa/igcse_edexcel_usa_lesson_05_workbook.pdf"
+    },
+    "lesson_6": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Edexcel 4HI1 The USA 1918–41 Workbook (32p)",
+      "unitId": "igcse_edexcel_usa",
+      "lessonIndex": 5,
+      "lessonPdf": "/pdfs/igcse_edexcel_usa/igcse_edexcel_usa_lesson_06_workbook.pdf"
+    },
+    "lesson_7": {
+      "page": 14,
+      "endPage": 15,
+      "spread": "pp. 14–15",
+      "booklet": "Edexcel 4HI1 The USA 1918–41 Workbook (32p)",
+      "unitId": "igcse_edexcel_usa",
+      "lessonIndex": 6,
+      "lessonPdf": "/pdfs/igcse_edexcel_usa/igcse_edexcel_usa_lesson_07_workbook.pdf"
+    },
+    "lesson_8": {
+      "page": 16,
+      "endPage": 17,
+      "spread": "pp. 16–17",
+      "booklet": "Edexcel 4HI1 The USA 1918–41 Workbook (32p)",
+      "unitId": "igcse_edexcel_usa",
+      "lessonIndex": 7,
+      "lessonPdf": "/pdfs/igcse_edexcel_usa/igcse_edexcel_usa_lesson_08_workbook.pdf"
+    },
+    "lesson_9": {
+      "page": 18,
+      "endPage": 19,
+      "spread": "pp. 18–19",
+      "booklet": "Edexcel 4HI1 The USA 1918–41 Workbook (32p)",
+      "unitId": "igcse_edexcel_usa",
+      "lessonIndex": 8,
+      "lessonPdf": "/pdfs/igcse_edexcel_usa/igcse_edexcel_usa_lesson_09_workbook.pdf"
+    },
+    "lesson_10": {
+      "page": 20,
+      "endPage": 21,
+      "spread": "pp. 20–21",
+      "booklet": "Edexcel 4HI1 The USA 1918–41 Workbook (32p)",
+      "unitId": "igcse_edexcel_usa",
+      "lessonIndex": 9,
+      "lessonPdf": "/pdfs/igcse_edexcel_usa/igcse_edexcel_usa_lesson_10_workbook.pdf"
+    },
+    "lesson_11": {
+      "page": 22,
+      "endPage": 23,
+      "spread": "pp. 22–23",
+      "booklet": "Edexcel 4HI1 The USA 1918–41 Workbook (32p)",
+      "unitId": "igcse_edexcel_usa",
+      "lessonIndex": 10,
+      "lessonPdf": "/pdfs/igcse_edexcel_usa/igcse_edexcel_usa_lesson_11_workbook.pdf"
+    },
+    "lesson_12": {
+      "page": 24,
+      "endPage": 25,
+      "spread": "pp. 24–25",
+      "booklet": "Edexcel 4HI1 The USA 1918–41 Workbook (32p)",
+      "unitId": "igcse_edexcel_usa",
+      "lessonIndex": 11,
+      "lessonPdf": "/pdfs/igcse_edexcel_usa/igcse_edexcel_usa_lesson_12_workbook.pdf"
+    }
+  },
+  "igcse_edexcel_ussr": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Edexcel 4HI1 USSR 1924–53 Workbook (32p)",
+      "unitId": "igcse_edexcel_ussr",
+      "lessonIndex": 0,
+      "lessonPdf": "/pdfs/igcse_edexcel_ussr/igcse_edexcel_ussr_lesson_01_workbook.pdf"
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Edexcel 4HI1 USSR 1924–53 Workbook (32p)",
+      "unitId": "igcse_edexcel_ussr",
+      "lessonIndex": 1,
+      "lessonPdf": "/pdfs/igcse_edexcel_ussr/igcse_edexcel_ussr_lesson_02_workbook.pdf"
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Edexcel 4HI1 USSR 1924–53 Workbook (32p)",
+      "unitId": "igcse_edexcel_ussr",
+      "lessonIndex": 2,
+      "lessonPdf": "/pdfs/igcse_edexcel_ussr/igcse_edexcel_ussr_lesson_03_workbook.pdf"
+    },
+    "lesson_4": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Edexcel 4HI1 USSR 1924–53 Workbook (32p)",
+      "unitId": "igcse_edexcel_ussr",
+      "lessonIndex": 3,
+      "lessonPdf": "/pdfs/igcse_edexcel_ussr/igcse_edexcel_ussr_lesson_04_workbook.pdf"
+    },
+    "lesson_5": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Edexcel 4HI1 USSR 1924–53 Workbook (32p)",
+      "unitId": "igcse_edexcel_ussr",
+      "lessonIndex": 4,
+      "lessonPdf": "/pdfs/igcse_edexcel_ussr/igcse_edexcel_ussr_lesson_05_workbook.pdf"
+    },
+    "lesson_6": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Edexcel 4HI1 USSR 1924–53 Workbook (32p)",
+      "unitId": "igcse_edexcel_ussr",
+      "lessonIndex": 5,
+      "lessonPdf": "/pdfs/igcse_edexcel_ussr/igcse_edexcel_ussr_lesson_06_workbook.pdf"
+    },
+    "lesson_7": {
+      "page": 14,
+      "endPage": 15,
+      "spread": "pp. 14–15",
+      "booklet": "Edexcel 4HI1 USSR 1924–53 Workbook (32p)",
+      "unitId": "igcse_edexcel_ussr",
+      "lessonIndex": 6,
+      "lessonPdf": "/pdfs/igcse_edexcel_ussr/igcse_edexcel_ussr_lesson_07_workbook.pdf"
+    },
+    "lesson_8": {
+      "page": 16,
+      "endPage": 17,
+      "spread": "pp. 16–17",
+      "booklet": "Edexcel 4HI1 USSR 1924–53 Workbook (32p)",
+      "unitId": "igcse_edexcel_ussr",
+      "lessonIndex": 7,
+      "lessonPdf": "/pdfs/igcse_edexcel_ussr/igcse_edexcel_ussr_lesson_08_workbook.pdf"
+    },
+    "lesson_9": {
+      "page": 18,
+      "endPage": 19,
+      "spread": "pp. 18–19",
+      "booklet": "Edexcel 4HI1 USSR 1924–53 Workbook (32p)",
+      "unitId": "igcse_edexcel_ussr",
+      "lessonIndex": 8,
+      "lessonPdf": "/pdfs/igcse_edexcel_ussr/igcse_edexcel_ussr_lesson_09_workbook.pdf"
+    },
+    "lesson_10": {
+      "page": 20,
+      "endPage": 21,
+      "spread": "pp. 20–21",
+      "booklet": "Edexcel 4HI1 USSR 1924–53 Workbook (32p)",
+      "unitId": "igcse_edexcel_ussr",
+      "lessonIndex": 9,
+      "lessonPdf": "/pdfs/igcse_edexcel_ussr/igcse_edexcel_ussr_lesson_10_workbook.pdf"
+    },
+    "lesson_11": {
+      "page": 22,
+      "endPage": 23,
+      "spread": "pp. 22–23",
+      "booklet": "Edexcel 4HI1 USSR 1924–53 Workbook (32p)",
+      "unitId": "igcse_edexcel_ussr",
+      "lessonIndex": 10,
+      "lessonPdf": "/pdfs/igcse_edexcel_ussr/igcse_edexcel_ussr_lesson_11_workbook.pdf"
+    },
+    "lesson_12": {
+      "page": 24,
+      "endPage": 25,
+      "spread": "pp. 24–25",
+      "booklet": "Edexcel 4HI1 USSR 1924–53 Workbook (32p)",
+      "unitId": "igcse_edexcel_ussr",
+      "lessonIndex": 11,
+      "lessonPdf": "/pdfs/igcse_edexcel_ussr/igcse_edexcel_ussr_lesson_12_workbook.pdf"
+    }
+  },
+  "igcse_edexcel_ww1": {
+    "lesson_1": {
+      "page": 2,
+      "endPage": 3,
+      "spread": "pp. 2–3",
+      "booklet": "Edexcel 4HI1 First World War 1905–18 Workbook (32p)",
+      "unitId": "igcse_edexcel_ww1",
+      "lessonIndex": 0,
+      "lessonPdf": "/pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_01_workbook.pdf"
+    },
+    "lesson_2": {
+      "page": 4,
+      "endPage": 5,
+      "spread": "pp. 4–5",
+      "booklet": "Edexcel 4HI1 First World War 1905–18 Workbook (32p)",
+      "unitId": "igcse_edexcel_ww1",
+      "lessonIndex": 1,
+      "lessonPdf": "/pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_02_workbook.pdf"
+    },
+    "lesson_3": {
+      "page": 6,
+      "endPage": 7,
+      "spread": "pp. 6–7",
+      "booklet": "Edexcel 4HI1 First World War 1905–18 Workbook (32p)",
+      "unitId": "igcse_edexcel_ww1",
+      "lessonIndex": 2,
+      "lessonPdf": "/pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_03_workbook.pdf"
+    },
+    "lesson_4": {
+      "page": 8,
+      "endPage": 9,
+      "spread": "pp. 8–9",
+      "booklet": "Edexcel 4HI1 First World War 1905–18 Workbook (32p)",
+      "unitId": "igcse_edexcel_ww1",
+      "lessonIndex": 3,
+      "lessonPdf": "/pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_04_workbook.pdf"
+    },
+    "lesson_5": {
+      "page": 10,
+      "endPage": 11,
+      "spread": "pp. 10–11",
+      "booklet": "Edexcel 4HI1 First World War 1905–18 Workbook (32p)",
+      "unitId": "igcse_edexcel_ww1",
+      "lessonIndex": 4,
+      "lessonPdf": "/pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_05_workbook.pdf"
+    },
+    "lesson_6": {
+      "page": 12,
+      "endPage": 13,
+      "spread": "pp. 12–13",
+      "booklet": "Edexcel 4HI1 First World War 1905–18 Workbook (32p)",
+      "unitId": "igcse_edexcel_ww1",
+      "lessonIndex": 5,
+      "lessonPdf": "/pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_06_workbook.pdf"
+    },
+    "lesson_7": {
+      "page": 14,
+      "endPage": 15,
+      "spread": "pp. 14–15",
+      "booklet": "Edexcel 4HI1 First World War 1905–18 Workbook (32p)",
+      "unitId": "igcse_edexcel_ww1",
+      "lessonIndex": 6,
+      "lessonPdf": "/pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_07_workbook.pdf"
+    },
+    "lesson_8": {
+      "page": 16,
+      "endPage": 17,
+      "spread": "pp. 16–17",
+      "booklet": "Edexcel 4HI1 First World War 1905–18 Workbook (32p)",
+      "unitId": "igcse_edexcel_ww1",
+      "lessonIndex": 7,
+      "lessonPdf": "/pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_08_workbook.pdf"
+    },
+    "lesson_9": {
+      "page": 18,
+      "endPage": 19,
+      "spread": "pp. 18–19",
+      "booklet": "Edexcel 4HI1 First World War 1905–18 Workbook (32p)",
+      "unitId": "igcse_edexcel_ww1",
+      "lessonIndex": 8,
+      "lessonPdf": "/pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_09_workbook.pdf"
+    },
+    "lesson_10": {
+      "page": 20,
+      "endPage": 21,
+      "spread": "pp. 20–21",
+      "booklet": "Edexcel 4HI1 First World War 1905–18 Workbook (32p)",
+      "unitId": "igcse_edexcel_ww1",
+      "lessonIndex": 9,
+      "lessonPdf": "/pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_10_workbook.pdf"
+    },
+    "lesson_11": {
+      "page": 22,
+      "endPage": 23,
+      "spread": "pp. 22–23",
+      "booklet": "Edexcel 4HI1 First World War 1905–18 Workbook (32p)",
+      "unitId": "igcse_edexcel_ww1",
+      "lessonIndex": 10,
+      "lessonPdf": "/pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_11_workbook.pdf"
+    },
+    "lesson_12": {
+      "page": 24,
+      "endPage": 25,
+      "spread": "pp. 24–25",
+      "booklet": "Edexcel 4HI1 First World War 1905–18 Workbook (32p)",
+      "unitId": "igcse_edexcel_ww1",
+      "lessonIndex": 11,
+      "lessonPdf": "/pdfs/igcse_edexcel_ww1/igcse_edexcel_ww1_lesson_12_workbook.pdf"
+    }
+  },
   "industrialisation_and_empire": {
     "lesson_1": {
       "page": 2,

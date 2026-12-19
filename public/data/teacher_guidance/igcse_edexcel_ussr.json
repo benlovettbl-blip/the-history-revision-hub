@@ -1,0 +1,310 @@
+{
+  "unit_id": "igcse_edexcel_ussr",
+  "unit_overview": {
+    "curriculum_focus": "Full Pearson Edexcel IGCSE History (4HI1/01 Opt 5) coverage across all five Key Topics (1924–1953) for 2027–2029.",
+    "disciplinary_threads": "Cause & consequence, narrative sequencing (Paper 1b/2B 8m), multi-facet evaluation (16m essay/interpretation evaluation), and critical primary source analysis.",
+    "non_specialist_summary": "Twelve structured 2-session lessons calibrated against Pearson Edexcel 4HI1 Papers 1 and 2 tariffs with strictly zero SPaG marks."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "KT1: Rivals: Stalin, Trotsky, Kamenev, Zinoviev, and Bukharin (1924–29). (Pearson Edexcel IGCSE 4HI1/01 Opt 5 — Zero SPaG marks)",
+      "discussion_question": "Why was the Soviet leadership struggle so bitterly contested after Lenin’s death in 1924?",
+      "discussion_guidance": "Explain the strengths and weaknesses of Stalin, Trotsky, Kamenev, Zinoviev, and Bukharin following Lenin’s death. Spec Anchor: KT1: Rivals: Stalin, Trotsky, Kamenev, Zinoviev, and Bukharin (1924–29).",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why was the Soviet leadership struggle so bitterly contested after Lenin’s death in 1924?",
+      "safeguarding_impartiality": "Teach the Great Famine, NKVD purges, Gulags, and WWII suffering with solemn historical gravity and zero glorification of dictatorship.",
+      "source_context": {
+        "Source A": "In reality, Lenin had deeply offended Stalin and demanded his removal months later. Class Discussion: How powerful was visual image-building in winning over poorly educated new party members?",
+        "Source B": "Because Lenin also criticised Trotsky, Zinoviev, and Kamenev, the Politburo kept the note secret. Class Discussion: Why did senior Bolsheviks fail to act on Lenin’s clearest warning while they still could?",
+        "Source C": "Over 240,000 workers joined the party during the Lenin Enrolment, mostly loyal to Stalin’s machine. Class Discussion: Why did Trotsky’s superior intellect actually hurt him when addressing ordinary delegates?",
+        "Source D": "Stalin quickly stripped Bukharin of his posts; years later, Bukharin was executed in the 1938 Show Trial. Class Discussion: Looking ahead to the 1930s famine, how accurate did Bukharin’s warning prove?",
+        "Source E": "Within a year of winning the power struggle, Stalin abandoned the NEP and launched collectivisation. Class Discussion: Why did urban party delegates decide Stalin’s victory while rural peasants had almost no voice?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "KT1: Reasons for Stalin’s victory by 1929. (Pearson Edexcel IGCSE 4HI1/01 Opt 5 — Zero SPaG marks)",
+      "discussion_question": "How did Stalin defeat Trotsky, Kamenev, Zinoviev, and Bukharin by 1929?",
+      "discussion_guidance": "Evaluate how patronage, Socialism in One Country, and rival divisions secured Stalin’s victory by 1929. Spec Anchor: KT1: Reasons for Stalin’s victory by 1929.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did Stalin defeat Trotsky, Kamenev, Zinoviev, and Bukharin by 1929?",
+      "safeguarding_impartiality": "Teach the Great Famine, NKVD purges, Gulags, and WWII suffering with solemn historical gravity and zero glorification of dictatorship.",
+      "source_context": {
+        "Source A": "By winter 1922–23, Stalin had clashed bitterly with Lenin over Georgia and even insulted Lenin’s wife, Nadezhda Krupskaya. Class Discussion: How reliably does Source A capture life in the Soviet Union?",
+        "Source B": "Had Nadezhda Krupskaya’s release of this document reached open Party members in May 1924, Stalin’s career might have ended overnight. Class Discussion: How reliably does Source B capture life in the Soviet Union?",
+        "Source C": "Ironically, Stalin had agreed with Lenin in early 1924 that socialism needed world revolution before reversing his line months later to isolate Trotsky. Class Discussion: How reliably does Source C capture life in the Soviet Union?",
+        "Source D": "Even from Norway and Mexico, Trotsky steadily exposed Stalin’s crimes until NKVD agent Ramón Mercader killed him with an ice axe in August 1940. Class Discussion: How reliably does Source D capture life in the Soviet Union?",
+        "Source E": "Ironically, Kamenev himself had helped Stalin silence Trotsky four years earlier before realising Bukharin’s grim warning was true. Class Discussion: How reliably does Source E capture life in the Soviet Union?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "KT2: Collectivisation, kulaks, Kolkhoz, and the Great Famine. (Pearson Edexcel IGCSE 4HI1/01 Opt 5 — Zero SPaG marks)",
+      "discussion_question": "Why did forced collectivisation lead to dekulakisation and the Great Famine?",
+      "discussion_guidance": "Explain the motives, violent methods, and human cost of collectivisation, kulaks, Kolkhoz farms, and the Great Famine. Spec Anchor: KT2: Collectivisation, kulaks, Kolkhoz, and the Great Famine.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did forced collectivisation lead to dekulakisation and the Great Famine?",
+      "safeguarding_impartiality": "Teach the Great Famine, NKVD purges, Gulags, and WWII suffering with solemn historical gravity and zero glorification of dictatorship.",
+      "source_context": {
+        "Source A": "In practice, anyone refusing collectivisation risked being labelled a “kulak” enemy. Class Discussion: Why did propaganda paint resistance as sabotage by greedy kulaks rather than real rural fear?",
+        "Source B": "The infamous “Law of Spikelets” punished hungry villagers with ten years in camps or death for picking fallen wheat. Class Discussion: Why is the Holodomor regarded by historians as fundamentally different from an ordinary natural drought?",
+        "Source C": "Soviet officials fiercely denounced Jones as a liar, yet history proved his eyewitness dispatches accurate. Class Discussion: How did censorship make hiding a massive famine inside Europe possible in 1933?",
+        "Source D": "Kazakhstan suffered one of the highest death rates per head of population anywhere in the USSR. Class Discussion: Why do historians look beyond Russia and Ukraine to include Kazakhstan when studying collectivisation?",
+        "Source E": "Peasants temporarily rushed out of kolkhozes in spring 1930 until grain taxes forced them back inside. Class Discussion: Compare Source E with Source B: how honest was Stalin about who ordered the brutal pace?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "KT2: Gosplan, Five-Year Plans, Stakhanovites, and industrialisation. (Pearson Edexcel IGCSE 4HI1/01 Opt 5 — Zero SPaG marks)",
+      "discussion_question": "How successful were Gosplan’s Five-Year Plans in industrialising the USSR?",
+      "discussion_guidance": "Assess heavy industrial achievements alongside waste, quotas, and Stakhanovite pressure under Gosplan. Spec Anchor: KT2: Gosplan, Five-Year Plans, Stakhanovites, and industrialisation.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How successful were Gosplan’s Five-Year Plans in industrialising the USSR?",
+      "safeguarding_impartiality": "Teach the Great Famine, NKVD purges, Gulags, and WWII suffering with solemn historical gravity and zero glorification of dictatorship.",
+      "source_context": {
+        "Source A": "Remember this speech predated Hitler taking power in Germany in 1933, yet Stalin already feared capitalist encirclement by Britain, France and Japan. Class Discussion: How reliably does Source A capture life in the Soviet Union?",
+        "Source B": "Some Stakhanovites genuinely felt proud winning medals and new apartments, especially women promoted from peasant poverty. Class Discussion: How reliably does Source B capture life in the Soviet Union?",
+        "Source C": "Foreign visitors like American engineers hired at Magnitogorsk were genuinely amazed by the pace of giant steel and turbine works. Class Discussion: How reliably does Source C capture life in the Soviet Union?",
+        "Source D": "Notice how foreign volunteers who later left the USSR could describe lethal safety failures forbidden in Pravda. Class Discussion: How reliably does Source D capture life in the Soviet Union?",
+        "Source E": "NKVD reports show numerous incidents of Stakhanovite tools being smashed or activists assaulted during 1935–36. Class Discussion: How reliably does Source E capture life in the Soviet Union?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "KT3: Kirov murder, Great Purges, Show Trials, NKVD, and Gulags. (Pearson Edexcel IGCSE 4HI1/01 Opt 5 — Zero SPaG marks)",
+      "discussion_question": "Why did Stalin unleash the Great Purges and Moscow Show Trials in the 1930s?",
+      "discussion_guidance": "Explain the causes, methods, and impact of Kirov’s murder, the Show Trials, NKVD terror, and Gulags. Spec Anchor: KT3: Kirov murder, Great Purges, Show Trials, NKVD, and Gulags.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did Stalin unleash the Great Purges and Moscow Show Trials in the 1930s?",
+      "safeguarding_impartiality": "Teach the Great Famine, NKVD purges, Gulags, and WWII suffering with solemn historical gravity and zero glorification of dictatorship.",
+      "source_context": {
+        "Source A": "Notice also the Moscow–Volga Canal behind them, itself dug using huge Gulag forced labour. Class Discussion: What does erasing fallen leaders from photographs tell us about trusting official Soviet records?",
+        "Source B": "Bukharin was shot days later, refusing to admit one specific claim: that he had plotted to kill Lenin. Class Discussion: Why did Stalin insist on public confessions rather than quietly shooting rivals in prison?",
+        "Source C": "Even relatives of “enemies of the people” frequently lost jobs, homes, or university places. Class Discussion: Why did fear of speaking honestly isolate neighbours from one another during 1937–38?",
+        "Source D": "Camp administrators tied extra bread slices strictly to meeting impossible daily digging quotas. Class Discussion: Were the Gulags mainly meant to punish political crime, or to supply free labour for Stalin’s plans?",
+        "Source E": "Local NKVD bosses even begged Moscow for permission to raise their execution quotas higher. Class Discussion: How does Source E challenge Stalin’s public claim that the NKVD was merely fighting foreign spies?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "KT3: Cult of Stalin, censorship, and rewriting history. (Pearson Edexcel IGCSE 4HI1/01 Opt 5 — Zero SPaG marks)",
+      "discussion_question": "How did the Cult of Stalin, censorship, and rewriting history sustain dictatorship?",
+      "discussion_guidance": "Analyse how Glavlit censorship, Socialist Realism, airbrushed photographs, and propaganda manufactured loyalty. Spec Anchor: KT3: Cult of Stalin, censorship, and rewriting history.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did the Cult of Stalin, censorship, and rewriting history sustain dictatorship?",
+      "safeguarding_impartiality": "Teach the Great Famine, NKVD purges, Gulags, and WWII suffering with solemn historical gravity and zero glorification of dictatorship.",
+      "source_context": {
+        "Source A": "Even though structural steel rusted and the tower was never built, the design summed up Stalin’s grandiose 1930s Moscow vision. Class Discussion: How reliably does Source A capture life in the Soviet Union?",
+        "Source B": "Andrei Zhdanov personally reprimanded composer Dmitri Shostakovich in 1936 when Stalin walked out of his opera Lady Macbeth of Mtsensk, calling it \"muddle instead of music\". Class Discussion: How reliably does Source B capture life in the Soviet Union?",
+        "Source C": "Alongside posters in Bezbozhnik (\"The Godless\"), Komsomol youths mocked Easter services outside village churches. Class Discussion: How reliably does Source C capture life in the Soviet Union?",
+        "Source D": "Notice how the 1936 Constitution also falsely claimed \"exploiting classes\" no longer existed in the USSR even as NKVD purges targeted millions of \"class enemies\". Class Discussion: How reliably does Source D capture life in the Soviet Union?",
+        "Source E": "Solzhenitsyn wrote decades later based on camp testimonies, though real-time diaries also confirm genuine admiration among some enthusiastic youths. Class Discussion: How reliably does Source E capture life in the Soviet Union?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "KT4: Living and working conditions in towns and countryside. (Pearson Edexcel IGCSE 4HI1/01 Opt 5 — Zero SPaG marks)",
+      "discussion_question": "Did daily living and working conditions improve in towns or countryside by 1941?",
+      "discussion_guidance": "Compare urban housing, rations, and workplace discipline with peasant life on Kolkhoz farms. Spec Anchor: KT4: Living and working conditions in towns and countryside.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Did daily living and working conditions improve in towns or countryside by 1941?",
+      "safeguarding_impartiality": "Teach the Great Famine, NKVD purges, Gulags, and WWII suffering with solemn historical gravity and zero glorification of dictatorship.",
+      "source_context": {
+        "Source A": "Collective farmers finally gained universal automatic internal passports only in 1974—more than forty years after Stalin introduced the system. Class Discussion: How reliably does Source A capture life in the Soviet Union?",
+        "Source B": "Notice how Soviet policy kept private bedrooms small while building huge shared canteens, Metro halls and factory clubs. Class Discussion: How reliably does Source B capture life in the Soviet Union?",
+        "Source C": "Compare Source B’s urban worker palace against Source C’s exile barracks—both existed at the same time inside Stalin’s 1930s USSR. Class Discussion: How reliably does Source C capture life in the Soviet Union?",
+        "Source D": "On average, urban living space shrank to barely four square metres per person across major Soviet industrial hubs during the 1930s. Class Discussion: How reliably does Source D capture life in the Soviet Union?",
+        "Source E": "Millions of prosecutions occurred under the harsh 1940 decree as managers panicked about hitting wartime munitions goals. Class Discussion: How reliably does Source E capture life in the Soviet Union?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "KT4: Education, youth, and rewriting history. (Pearson Edexcel IGCSE 4HI1/01 Opt 5 — Zero SPaG marks)",
+      "discussion_question": "How did Stalin use schools, textbooks, and youth groups to shape a loyal generation?",
+      "discussion_guidance": "Evaluate literacy and technical gains alongside indoctrination in schools, Young Pioneers, and Komsomol. Spec Anchor: KT4: Education, youth, and rewriting history.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did Stalin use schools, textbooks, and youth groups to shape a loyal generation?",
+      "safeguarding_impartiality": "Teach the Great Famine, NKVD purges, Gulags, and WWII suffering with solemn historical gravity and zero glorification of dictatorship.",
+      "source_context": {
+        "Source A": "Ironically, Stalin’s own daughter Svetlana Alliluyeva later fled the USSR in 1967 and wrote bitterly about her father’s cold, destructive paranoia inside their family home. Class Discussion: How reliably does Source A capture life in the Soviet Union?",
+        "Source B": "Rising from under 45% pre-war literacy toward nearly 90% in cities transformed life chances, yet every school textbook passed Glavlit censorship first. Class Discussion: How reliably does Source B capture life in the Soviet Union?",
+        "Source C": "Students, officers and Party officials had to memorise Short Course passages to pass state examinations. Class Discussion: How reliably does Source C capture life in the Soviet Union?",
+        "Source D": "Lugovskaya survived Kolyma camps and her diary was published decades later from NKVD case archives. Class Discussion: How reliably does Source D capture life in the Soviet Union?",
+        "Source E": "Some pupils remembered spending whole afternoons gluing paper strips or scribbling ink over generals’ faces in history books. Class Discussion: How reliably does Source E capture life in the Soviet Union?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "KT4: Women, religion, and ethnic minorities. (Pearson Edexcel IGCSE 4HI1/01 Opt 5 — Zero SPaG marks)",
+      "discussion_question": "How did Stalin’s policies reshape women’s lives, religious faith, and ethnic minorities?",
+      "discussion_guidance": "Assess the double burden on women, anti-religious campaigns, and Russification of minorities. Spec Anchor: KT4: Women, religion, and ethnic minorities.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did Stalin’s policies reshape women’s lives, religious faith, and ethnic minorities?",
+      "safeguarding_impartiality": "Teach the Great Famine, NKVD purges, Gulags, and WWII suffering with solemn historical gravity and zero glorification of dictatorship.",
+      "source_context": {
+        "Source A": "Interestingly, Pravda pretended Soviet citizens enthusiastically wrote in demanding the 1936 abortion ban, though private letters showed working mothers panicked over small kommunalka rooms. Class Discussion: How reliably does Source A capture life in the Soviet Union?",
+        "Source B": "Stalin’s 1935 slogan \"Cadres Decide Everything\" praised trained specialists, spurring many young women into technical colleges. Class Discussion: How reliably does Source B capture life in the Soviet Union?",
+        "Source C": "Letters in Rabotnitsa avoided attacking Stalin personally, instead blaming local factory bosses for neglecting creches. Class Discussion: How reliably does Source C capture life in the Soviet Union?",
+        "Source D": "Hundreds of unveiled women activists were murdered by conservative relatives in 1927–29 before Moscow shifted toward shutting mosques and restricting ethnic autonomy in the 1930s. Class Discussion: How reliably does Source D capture life in the Soviet Union?",
+        "Source E": "Even decorated Korean Communist Red Army veterans and collective-farm leaders were loaded onto cattle trains alongside babies in autumn 1937. Class Discussion: How reliably does Source E capture life in the Soviet Union?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "KT5: German invasion, Stalingrad, and total war (1941–45). (Pearson Edexcel IGCSE 4HI1/01 Opt 5 — Zero SPaG marks)",
+      "discussion_question": "How did the Soviet Union survive the shock of Germany’s June 1941 invasion?",
+      "discussion_guidance": "Explain the impact of Operation Barbarossa, early Red Army defeats, factory evacuation, and the defence of Moscow. Spec Anchor: KT5: German invasion, Stalingrad, and total war (1941–45).",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did the Soviet Union survive the shock of Germany’s June 1941 invasion?",
+      "safeguarding_impartiality": "Teach the Great Famine, NKVD purges, Gulags, and WWII suffering with solemn historical gravity and zero glorification of dictatorship.",
+      "source_context": {
+        "Source A": "Delivered eleven days after Operation Barbarossa shattered Soviet borders. Class Discussion: Did genuine patriotism or fear of Nazi cruelty motivate ordinary soldiers more strongly?",
+        "Source B": "Over 1,500 industrial plants travelled east by rail during 1941. Class Discussion: How did pre-war Five-Year Plan steel hubs like Magnitogorsk make this evacuation possible?",
+        "Source C": "Daily bread rations dropped as low as 125 grams for non-workers during winter 1941–42. Class Discussion: Why do personal diaries reveal wartime reality differently from official military statistics?",
+        "Source D": "Hitler had expected quick summer victory before winter struck. Class Discussion: Did German mistakes or Soviet strength matter more in saving Moscow?",
+        "Source E": "Stalin pressed Roosevelt and Churchill urgently for a second front in France. Class Discussion: Why did survival in 1941 make the USSR far stronger diplomatically by 1943?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "KT5: Stalingrad and total war (1942–45). (Pearson Edexcel IGCSE 4HI1/01 Opt 5 — Zero SPaG marks)",
+      "discussion_question": "Why did Stalingrad and Soviet total war production turn defeat into victory by 1945?",
+      "discussion_guidance": "Evaluate the turning point of Stalingrad, total war home-front sacrifice, Allied Lend-Lease, and victory in May 1945. Spec Anchor: KT5: Stalingrad and total war (1942–45).",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did Stalingrad and Soviet total war production turn defeat into victory by 1945?",
+      "safeguarding_impartiality": "Teach the Great Famine, NKVD purges, Gulags, and WWII suffering with solemn historical gravity and zero glorification of dictatorship.",
+      "source_context": {
+        "Source A": "Over one million Axis and Soviet casualties occurred around Stalingrad. Class Discussion: Why did holding tiny strips along the Volga matter psychologically to both Hitler and Stalin?",
+        "Source B": "By 1943, women made up over half of Soviet industrial labour. Class Discussion: Did wartime sacrifice change women’s status permanently after 1945?",
+        "Source C": "Enforced tightly during the dark summer ahead of Stalingrad. Class Discussion: Did patriotism or harsh discipline hold the Stalingrad line more effectively?",
+        "Source D": "Over 400,000 US trucks arrived via Lend-Lease routes. Class Discussion: Why did official Soviet histories later downplay Allied Lend-Lease aid during the Cold War?",
+        "Source E": "Taken two months after Germany’s unconditional surrender. Class Discussion: Why did shared victory in May 1945 quickly give way to post-war suspicion?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "KT5: Post-war reconstruction and control to Stalin’s death (1945–53). (Pearson Edexcel IGCSE 4HI1/01 Opt 5 — Zero SPaG marks)",
+      "discussion_question": "Why did victory in 1945 bring renewed repression rather than freedom before Stalin’s death?",
+      "discussion_guidance": "Assess the Fourth Five-Year Plan, 1949 atomic bomb, Zhdanov censorship, renewed purges, and Stalin’s death in March 1953. Spec Anchor: KT5: Post-war reconstruction and control to Stalin’s death (1945–53).",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did victory in 1945 bring renewed repression rather than freedom before Stalin’s death?",
+      "safeguarding_impartiality": "Teach the Great Famine, NKVD purges, Gulags, and WWII suffering with solemn historical gravity and zero glorification of dictatorship.",
+      "source_context": {
+        "Source A": "Delivered six months after WWII ended amid severe housing ruin. Class Discussion: Why did Western listeners view this 1946 speech with alarm?",
+        "Source B": "Part of the Zhdanovshchina campaign clamping down on Western influence. Class Discussion: Why did Stalin fear poems and music after winning the greatest war in history?",
+        "Source C": "Over 1.5 million returning citizens faced filtration camps after 1945. Class Discussion: How did post-war fear destroy the brief unity shared during 1941–45?",
+        "Source D": "The Soviet Union detonated its first atomic weapon four years later in August 1949. Class Discussion: Did post-war rivalry strengthen or weaken Stalin’s grip inside Russia?",
+        "Source E": "Stalin lay unchecked at his dacha for hours before scared aides called doctors. Class Discussion: Why did millions cry sincerely when such a brutal dictator died?"
+      }
+    }
+  }
+}

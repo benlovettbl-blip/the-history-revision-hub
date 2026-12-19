@@ -42,6 +42,12 @@ const GCSE_UNIT_IDS = new Set([
   'cie_russia',
   'cie_usa',
   'cie_ww1',
+  'igcse_edexcel_germany',
+  'igcse_edexcel_cold_war',
+  'igcse_edexcel_ussr',
+  'igcse_edexcel_usa',
+  'igcse_edexcel_medicine',
+  'igcse_edexcel_ww1',
   'american_west',
   'gcse_cold_war',
   'crime_punishment',
@@ -764,7 +770,7 @@ function renderWorkbookAndExamKeyHTML(lesson, isGcse, unitId = '') {
 
   return `
     <div style="background: #f0fdf4; border: 1.5px solid #bbf7d0; border-left: 5px solid #16a34a; border-radius: 6px; padding: 13px 18px; margin-bottom: 18px; font-size: 0.85rem; color: #14532d;">
-      <strong>Pupil Workbook &amp; Written Assessment Crib:</strong> Marks both the <strong>Verso ${spineHeadingLabel}</strong> (left-hand page) and the <strong>Recto ${isGcse ? (String(unitId || '').startsWith('cie_') ? 'Cambridge IGCSE (0470/0977) Exam Practice' : String(unitId || '').startsWith('aqa_') ? 'AQA 8145 GCSE Exam Practice' : String(unitId || '').startsWith('ocr_') ? 'OCR J198 Exam Practice' : 'Edexcel GCSE Exam Practice') : 'Extended Historical Writing'}</strong> tasks (right-hand page).
+      <strong>Pupil Workbook &amp; Written Assessment Crib:</strong> Marks both the <strong>Verso ${spineHeadingLabel}</strong> (left-hand page) and the <strong>Recto ${isGcse ? (String(unitId || '').startsWith('igcse_edexcel_') ? 'Pearson Edexcel International GCSE (4HI1) Exam Practice' : String(unitId || '').startsWith('cie_') ? 'Cambridge IGCSE (0470/0977) Exam Practice' : String(unitId || '').startsWith('aqa_') ? 'AQA 8145 GCSE Exam Practice' : String(unitId || '').startsWith('ocr_') ? 'OCR J198 Exam Practice' : 'Edexcel GCSE Exam Practice') : 'Extended Historical Writing'}</strong> tasks (right-hand page).
     </div>
 
     <h3 style="font-size: 0.96rem; font-weight: 800; color: #0f172a; margin: 0 0 10px 0; display: flex; align-items: center; gap: 8px;">
@@ -1099,11 +1105,14 @@ export async function openUnifiedTeacherGuidance(lessonId, lessonIndex, unitId, 
   const isOcr = canonicalId.startsWith('ocr_');
   const isAqa = canonicalId.startsWith('aqa_');
   const isCie = canonicalId.startsWith('cie_');
-  const cohortBadge = isGcse ? (isCie ? 'IGCSE Teacher Companion' : 'GCSE Teacher Companion') : 'KS3 Teacher Companion';
+  const isIgcseEdexcel = canonicalId.startsWith('igcse_edexcel_');
+  const cohortBadge = isGcse ? (isCie || isIgcseEdexcel ? 'IGCSE Teacher Companion' : 'GCSE Teacher Companion') : 'KS3 Teacher Companion';
   const cohortSubtitle = isGcse
-    ? isCie
-      ? `Cambridge IGCSE History (0470/0977) • ${meta.lessonLabel}`
-      : `${isOcr ? 'OCR GCSE Ancient History' : isAqa ? 'AQA GCSE History (8145)' : 'Pearson Edexcel'} • ${getCanonicalGcsePaperCode(canonicalId)} • ${meta.lessonLabel}`
+    ? isIgcseEdexcel
+      ? `Pearson Edexcel International GCSE History (4HI1) • ${meta.lessonLabel}`
+      : isCie
+        ? `Cambridge IGCSE History (0470/0977) • ${meta.lessonLabel}`
+        : `${isOcr ? 'OCR GCSE Ancient History' : isAqa ? 'AQA GCSE History (8145)' : 'Pearson Edexcel'} • ${getCanonicalGcsePaperCode(canonicalId)} • ${meta.lessonLabel}`
     : `${unitData?.year_group || 'Key Stage 3 History'} • ${meta.lessonLabel}`;
 
   const safeguardingHtml = renderSafeguardingCalloutHTML(tn);
@@ -1138,8 +1147,10 @@ export async function openUnifiedTeacherGuidance(lessonId, lessonIndex, unitId, 
     lesson?.skill ||
     tn.unitOverview?.disciplinary_threads ||
     (isGcse
-      ? isCie
-        ? 'Cambridge IGCSE 0470/0977 AO1 Factual Recall, AO2 Causal Explanation & Evaluation, and AO3 Document Scrutiny (Zero SPaG).'
+      ? isIgcseEdexcel
+        ? 'Pearson Edexcel 4HI1 AO1 Knowledge, AO2 Analysis, and AO3/AO4 Source & Interpretation Evaluation (Zero SPaG).'
+        : isCie
+          ? 'Cambridge IGCSE 0470/0977 AO1 Factual Recall, AO2 Causal Explanation & Evaluation, and AO3 Document Scrutiny (Zero SPaG).'
         : isOcr
           ? 'OCR J198 AO1 Historical Knowledge, AO2 Second-Order Analysis & AO3 Ancient Source Evaluation.'
           : isAqa
@@ -1235,7 +1246,7 @@ export async function openUnifiedTeacherGuidance(lessonId, lessonIndex, unitId, 
             <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 15px 18px;">
               <h4 style="margin: 0 0 7px 0; font-size: 0.87rem; font-weight: 800; color: #0f172a; display: flex; align-items: center; gap: 8px;">
                 <i class="fa-solid fa-landmark" style="color: #2563eb;"></i>
-                <span>${isGcse ? (isCie ? 'Cambridge IGCSE (0470/0977) Specification &amp; Exam Focus' : isOcr ? 'OCR J198 Specification &amp; Exam Focus' : isAqa ? 'AQA 8145 Specification &amp; Exam Focus' : 'Edexcel Specification &amp; Exam Focus') : 'National Curriculum &amp; Enquiry Focus'}</span>
+                <span>${isGcse ? (isIgcseEdexcel ? 'Pearson Edexcel International GCSE (4HI1) Specification &amp; Exam Focus' : isCie ? 'Cambridge IGCSE (0470/0977) Specification &amp; Exam Focus' : isOcr ? 'OCR J198 Specification &amp; Exam Focus' : isAqa ? 'AQA 8145 Specification &amp; Exam Focus' : 'Edexcel Specification &amp; Exam Focus') : 'National Curriculum &amp; Enquiry Focus'}</span>
               </h4>
               <div style="font-size: 0.84rem; color: #334155; line-height: 1.58;">
                 ${formatRichText(tn.curriculum_link || lesson?.specification_anchor || catEntry?.specSubtitle || unitData?.title || '')}

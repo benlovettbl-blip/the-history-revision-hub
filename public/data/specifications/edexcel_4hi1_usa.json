@@ -17,7 +17,7 @@
     "weighting": "25% of total International GCSE | Zero SPaG marks",
     "overview": "(a) 6m Describe two features (AO1), (b) 8m Cross-reference extent of support (AO3), (c) 16m Evaluate interpretation using sources and own knowledge (AO3 10m + AO4 6m)."
   },
-  "stats": { "sectionsCount": 5, "topicsCount": 5, "pointsCount": 11 },
+  "stats": { "sectionsCount": 5, "topicsCount": 5, "pointsCount": 9 },
   "sections": [
     { "id": "kt-1", "keyTopicNumber": 1, "title": "1. The Roaring Twenties", "topics": [{ "number": 1, "title": "1.1 Boom and society", "points": ["Mass production, car industry, credit, and consumer boom", "Changing role of women, flappers, and cinema"] }] },
     { "id": "kt-2", "keyTopicNumber": 2, "title": "2. Increased social tensions in the 1920s", "topics": [{ "number": 1, "title": "2.1 Divisions and intolerance", "points": ["Farmers, Black Americans, Red Scare, Ku Klux Klan, and immigration quotas", "Prohibition, speakeasies, and organised crime"] }] },

@@ -840,6 +840,84 @@ export const TEXTBOOK_CATALOG = {
     },
   },
 
+  igcse_edexcel_germany: {
+    unitTitle: 'Germany: development of dictatorship, 1918–45',
+    shortTitle: '4HI1 Germany, 1918–45 (Opt 3)',
+    unitCode: 'Pearson Edexcel International GCSE (4HI1/01 Option 3)',
+    badgeColor: '#1d4ed8',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: makeGcseFourEnquiryKtEdition('igcse_edexcel_germany', 'KT1', 'Booklet 1: Weimar & Recovery (12p)', 'Booklet 1: Weimar Republic & Recovery (1918–1929)', '1918–1929', ['German Revolution & Constitution', 'Versailles & Early Uprisings', 'Ruhr Crisis & Hyperinflation', 'Stresemann Recovery & Culture']),
+      KT2: makeGcseFourEnquiryKtEdition('igcse_edexcel_germany', 'KT2', 'Booklet 2: Rise & Control (12p)', 'Booklet 2: Hitler’s Rise & Nazi Control (1919–1939)', '1919–1939', ['Early NSDAP & Munich Putsch', 'Depression & Chancellor 1933', 'Enabling Act & Police State', 'Propaganda, Economy & Society']),
+      KT3: makeGcseFourEnquiryKtEdition('igcse_edexcel_germany', 'KT3', 'Booklet 3: Persecution & WWII (12p)', 'Booklet 3: Persecution, Opposition & WWII (1933–1945)', '1933–1945', ['Weimar Culture & Context', 'Nuremberg Laws & Kristallnacht', 'Home Front & Opposition', 'Occupied Territories & Final Solution']),
+    },
+  },
+
+  igcse_edexcel_cold_war: {
+    unitTitle: 'A world divided: superpower relations, 1943–72',
+    shortTitle: '4HI1 Cold War, 1943–72 (Opt 6)',
+    unitCode: 'Pearson Edexcel International GCSE (4HI1/01 Option 6)',
+    badgeColor: '#1d4ed8',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: makeGcseFourEnquiryKtEdition('igcse_edexcel_cold_war', 'KT1', 'Booklet 1: Origins & Division (12p)', 'Booklet 1: Origins & Early Division (1943–1948)', '1943–1948', ['Ideology & Tehran (1943)', 'Yalta & Potsdam (1945)', 'Satellite States & Iron Curtain', 'Truman Doctrine & Marshall Plan']),
+      KT2: makeGcseFourEnquiryKtEdition('igcse_edexcel_cold_war', 'KT2', 'Booklet 2: Berlin & 1950s (12p)', 'Booklet 2: Berlin Blockade, Arms Race & Hungary (1948–1958)', '1948–1958', ['Berlin Blockade & NATO', 'Arms Race & Coexistence', 'Warsaw Pact & Hungary 1956', 'Berlin Ultimatum & Wall']),
+      KT3: makeGcseFourEnquiryKtEdition('igcse_edexcel_cold_war', 'KT3', 'Booklet 3: Crises & Détente (12p)', 'Booklet 3: Cuba, Prague Spring & Détente (1962–1972)', '1962–1972', ['Cuba Missile Crisis (1962)', 'Prague Spring (1968)', 'Hotline & Test Ban Treaties', 'Nixon in China & SALT 1']),
+    },
+  },
+
+  igcse_edexcel_ussr: {
+    unitTitle: 'Dictatorship and conflict in the USSR, 1924–53',
+    shortTitle: '4HI1 The USSR, 1924–53 (Opt 5)',
+    unitCode: 'Pearson Edexcel International GCSE (4HI1/01 Option 5)',
+    badgeColor: '#991b1b',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: makeGcseFourEnquiryKtEdition('igcse_edexcel_ussr', 'KT1', 'Booklet 1: Rise & Industry (12p)', 'Booklet 1: Rise, Collectivisation & Industry (1924–1934)', '1924–1934', ['Lenin’s Death & Rivals', 'Stalin’s Victory (1929)', 'Collectivisation & Famine', 'Gosplan & Five-Year Plans']),
+      KT2: makeGcseFourEnquiryKtEdition('igcse_edexcel_ussr', 'KT2', 'Booklet 2: Terror & Youth (12p)', 'Booklet 2: Purges, Propaganda & Youth (1924–1941)', '1924–1941', ['Great Purges & Gulags', 'Cult of Stalin & Censorship', 'Towns vs Countryside', 'Education & Komsomol']),
+      KT3: makeGcseFourEnquiryKtEdition('igcse_edexcel_ussr', 'KT3', 'Booklet 3: Society & WWII (12p)', 'Booklet 3: Society, WWII & Late Stalin (1924–1953)', '1924–1953', ['Women, Faith & Minorities', 'Operation Barbarossa (1941)', 'Stalingrad & Total War', 'Post-War USSR (1945–53)']),
+    },
+  },
+
+  igcse_edexcel_usa: {
+    unitTitle: 'The USA, 1918–41',
+    shortTitle: '4HI1 The USA, 1918–41 (Opt A4)',
+    unitCode: 'Pearson Edexcel International GCSE (4HI1/02 Option A4)',
+    badgeColor: '#b45309',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: makeGcseFourEnquiryKtEdition('igcse_edexcel_usa', 'KT1', 'Booklet 1: Boom & Flappers (12p)', 'Booklet 1: Roaring Twenties & Uneven Boom (1918–1929)', '1918–1929', ['1920s Boom & Credit', 'Ford & Assembly Line', 'Women, Flappers & Cinema', 'Farmers & Black Americans']),
+      KT2: makeGcseFourEnquiryKtEdition('igcse_edexcel_usa', 'KT2', 'Booklet 2: Tensions & Crash (12p)', 'Booklet 2: Prohibition, Intolerance & Crash (1920–1933)', '1920–1933', ['Prohibition & Capone', 'Red Scare, KKK & Quotas', 'Wall Street Crash (1929)', 'Hoovervilles & Dust Bowl']),
+      KT3: makeGcseFourEnquiryKtEdition('igcse_edexcel_usa', 'KT3', 'Booklet 3: New Deal & Critics (12p)', 'Booklet 3: New Deal & Opposition (1932–1941)', '1932–1941', ['Bonus March & 1932 Vote', 'Hundred Days (AAA/CCC/TVA)', 'WPA, Social Security & 1941', 'Supreme Court & Critics']),
+    },
+  },
+
+  igcse_edexcel_medicine: {
+    unitTitle: 'Changes in medicine, c1848–c1948',
+    shortTitle: '4HI1 Medicine, c1848–c1948 (Opt B2)',
+    unitCode: 'Pearson Edexcel International GCSE (4HI1/02 Option B2)',
+    badgeColor: '#047857',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: makeGcseFourEnquiryKtEdition('igcse_edexcel_medicine', 'KT1', 'Booklet 1: Reform & Germs (12p)', 'Booklet 1: Mid-Century Reform & Germ Theory (1848–1883)', '1848–1883', ['Miasma & Simpson (1847)', 'Nightingale & Chadwick', 'John Snow & Broad Street', 'Pasteur & Koch']),
+      KT2: makeGcseFourEnquiryKtEdition('igcse_edexcel_medicine', 'KT2', 'Booklet 2: Antiseptics & 1875 (12p)', 'Booklet 2: Antiseptics, Magic Bullets & Public Health (1865–1914)', '1865–1914', ['Lister & Carbolic Acid', 'Vaccines & Paul Ehrlich', '1875 Public Health Act', 'Liberal Reforms (1906–14)']),
+      KT3: makeGcseFourEnquiryKtEdition('igcse_edexcel_medicine', 'KT3', 'Booklet 3: Wars, Penicillin & NHS (12p)', 'Booklet 3: World Wars, Penicillin & the NHS (1914–1948)', '1914–1948', ['Thomas Splint & X-Rays', 'Blood Banks & Plastic Surgery', 'Penicillin & WWII Factories', 'Immunisation & 1948 NHS']),
+    },
+  },
+
+  igcse_edexcel_ww1: {
+    unitTitle: 'The origins and course of the First World War, 1905–18',
+    shortTitle: '4HI1 First World War, 1905–18 (Opt A1)',
+    unitCode: 'Pearson Edexcel International GCSE (4HI1/02 Option A1)',
+    badgeColor: '#475569',
+    lessonPageType: 'gcse_kt_4',
+    keyTopics: {
+      KT1: makeGcseFourEnquiryKtEdition('igcse_edexcel_ww1', 'KT1', 'Booklet 1: Alliances & Sarajevo (12p)', 'Booklet 1: Alliances, Rivalry & Sarajevo (1905–1914)', '1905–1914', ['Alliances & Entente', 'Dreadnought Naval Race', 'Morocco, Bosnia & Balkans', 'Sarajevo & July Crisis']),
+      KT2: makeGcseFourEnquiryKtEdition('igcse_edexcel_ww1', 'KT2', 'Booklet 2: Trenches & Sea (12p)', 'Booklet 2: Stalemate, Attrition & War at Sea (1914–1917)', '1914–1917', ['Schlieffen Plan & Marne', 'Trenches & Weapons', 'Verdun, Somme & Ypres', 'Jutland, U-Boats & Convoys']),
+      KT3: makeGcseFourEnquiryKtEdition('igcse_edexcel_ww1', 'KT3', 'Booklet 3: 1917–18 Defeat (12p)', 'Booklet 3: Blockade, US Entry & Armistice (1917–1918)', '1917–1918', ['German Home Front', 'Russia Exit & US Entry', 'Spring Push & Hundred Days', 'Kiel Mutiny & Armistice']),
+    },
+  },
+
   cie_germany: {
     unitTitle: 'Germany, 1918–45',
     shortTitle: 'CIE Germany, 1918–45 (Depth B)',

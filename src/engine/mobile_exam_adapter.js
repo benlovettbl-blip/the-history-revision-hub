@@ -318,6 +318,60 @@ export const GCSE_EXAM_COURSES = [
     optionCode: 'P1 Sec B 20m + P4 40m (0 SPaG)',
     examBoard: 'CIE_0470',
   },
+  {
+    id: 'igcse_edexcel_germany',
+    pillLabel: 'Germany 1918–45 (4HI1)',
+    shortTitle: 'Germany, 1918–45',
+    fullTitle: 'Germany: development of dictatorship, 1918–45',
+    paperLabel: 'Edexcel 4HI1/01 · Paper 1 Depth Study (Opt 3)',
+    optionCode: '30m (0 SPaG · 45 mins)',
+    examBoard: 'EDEXCEL_4HI1',
+  },
+  {
+    id: 'igcse_edexcel_cold_war',
+    pillLabel: 'Cold War 1943–72 (4HI1)',
+    shortTitle: 'Cold War, 1943–72',
+    fullTitle: 'A world divided: superpower relations, 1943–72',
+    paperLabel: 'Edexcel 4HI1/01 · Paper 1 Depth Study (Opt 6)',
+    optionCode: '30m (0 SPaG · 45 mins)',
+    examBoard: 'EDEXCEL_4HI1',
+  },
+  {
+    id: 'igcse_edexcel_ussr',
+    pillLabel: 'USSR 1924–53 (4HI1)',
+    shortTitle: 'The USSR, 1924–53',
+    fullTitle: 'Dictatorship and conflict in the USSR, 1924–53',
+    paperLabel: 'Edexcel 4HI1/01 · Paper 1 Depth Study (Opt 5)',
+    optionCode: '30m (0 SPaG · 45 mins)',
+    examBoard: 'EDEXCEL_4HI1',
+  },
+  {
+    id: 'igcse_edexcel_usa',
+    pillLabel: 'USA 1918–41 (4HI1)',
+    shortTitle: 'The USA, 1918–41',
+    fullTitle: 'The USA, 1918–41',
+    paperLabel: 'Edexcel 4HI1/02 · Paper 2A Investigation (Opt A4)',
+    optionCode: '30m (0 SPaG · 45 mins)',
+    examBoard: 'EDEXCEL_4HI1',
+  },
+  {
+    id: 'igcse_edexcel_medicine',
+    pillLabel: 'Medicine 1848–1948 (4HI1)',
+    shortTitle: 'Changes in medicine, c1848–c1948',
+    fullTitle: 'Changes in medicine, c1848–c1948',
+    paperLabel: 'Edexcel 4HI1/02 · Paper 2B Breadth Study (Opt B2)',
+    optionCode: '30m (0 SPaG · 45 mins)',
+    examBoard: 'EDEXCEL_4HI1',
+  },
+  {
+    id: 'igcse_edexcel_ww1',
+    pillLabel: 'WW1 1905–18 (4HI1)',
+    shortTitle: 'First World War, 1905–18',
+    fullTitle: 'The origins and course of the First World War, 1905–18',
+    paperLabel: 'Edexcel 4HI1/02 · Paper 2A Investigation (Opt A1)',
+    optionCode: '30m (0 SPaG · 45 mins)',
+    examBoard: 'EDEXCEL_4HI1',
+  },
 ];
 
 export const TARIFF_FILTERS = [
@@ -433,6 +487,48 @@ const CANONICAL_KT_TITLES = {
     KT2: 'Focus 2: Hitler’s Rise to Power (1919–33)',
     KT3: 'Focus 3: Nazi Control & Dictatorship (1933–39)',
     KT4: 'Focus 4: Life in Nazi Germany & WWII (1933–45)',
+  },
+  igcse_edexcel_germany: {
+    KT1: 'KT1: Establishment of Weimar & Early Problems (1918–23)',
+    KT2: 'KT2: The Recovery of Germany (1924–29)',
+    KT3: 'KT3: Rise of Hitler & the Nazis to Jan 1933',
+    KT4: 'KT4: Nazi Germany (1933–39)',
+    KT5: 'KT5: Germany & Occupied Territories in WWII (1939–45)',
+  },
+  igcse_edexcel_cold_war: {
+    KT1: 'KT1: Reasons for the Cold War (1943–45)',
+    KT2: 'KT2: Early Developments in the Cold War (1945–49)',
+    KT3: 'KT3: The Cold War in the 1950s (1949–58)',
+    KT4: 'KT4: Three Crises: Berlin, Cuba & Czechoslovakia (1958–68)',
+    KT5: 'KT5: The Thaw & Moves Towards Détente (1963–72)',
+  },
+  igcse_edexcel_ussr: {
+    KT1: 'KT1: The leadership struggle, 1924–29',
+    KT2: 'KT2: Five-Year Plans and collectivisation',
+    KT3: 'KT3: Purges, show trials, and cult of Stalin',
+    KT4: 'KT4: Life in the Soviet Union, 1924–41',
+    KT5: 'KT5: The Second World War and after, 1941–53',
+  },
+  igcse_edexcel_usa: {
+    KT1: 'KT1: The Roaring Twenties',
+    KT2: 'KT2: Increased social tensions in the 1920s',
+    KT3: 'KT3: The USA in Depression, 1929–33',
+    KT4: 'KT4: Roosevelt and the New Deal, 1933–41',
+    KT5: 'KT5: Opposition to the New Deal',
+  },
+  igcse_edexcel_medicine: {
+    KT1: 'KT1: Progress in the mid-nineteenth century',
+    KT2: 'KT2: Discovery and development, 1860–75',
+    KT3: 'KT3: Accelerating change, 1875–1905',
+    KT4: 'KT4: Government action and war, 1905–20',
+    KT5: 'KT5: Advances in medicine, surgery, and public health, 1920–48',
+  },
+  igcse_edexcel_ww1: {
+    KT1: 'KT1: The alliance system and international rivalry, 1905–14',
+    KT2: 'KT2: The growth of tension in Europe, 1905–14',
+    KT3: 'KT3: The Schlieffen Plan and outbreak of war',
+    KT4: 'KT4: The course of the war on land and sea',
+    KT5: 'KT5: The defeat of Germany',
   },
   cie_russia: {
     KT1: 'Focus 1: Tsarist Collapse & 1917 Revolutions (1905–17)',
@@ -811,6 +907,32 @@ export function normalizeExamTariff(qObj = {}) {
       minsSuggested: 12,
       family: isPassage ? 'ocr_passage_10' : 'ocr_depth_explain_10',
     };
+  }
+
+  // Pearson Edexcel International GCSE 4HI1 (zero SPaG across Papers 1 & 2)
+  if (rawType.includes('igcse_edexcel_impression_6')) {
+    return { marks: 6, rawMarks: 6, spagMarks: 0, tariffKey: '6m', badgeLabel: '6m Extract Impression', minsSuggested: 8, family: 'igcse_edexcel_impression_6' };
+  }
+  if (rawType.includes('igcse_edexcel_features_6')) {
+    return { marks: 6, rawMarks: 6, spagMarks: 0, tariffKey: '6m', badgeLabel: '6m Two Features', minsSuggested: 8, family: 'igcse_edexcel_features_6' };
+  }
+  if (rawType.includes('igcse_edexcel_compare_6')) {
+    return { marks: 6, rawMarks: 6, spagMarks: 0, tariffKey: '6m', badgeLabel: '6m Two Comparisons', minsSuggested: 8, family: 'igcse_edexcel_compare_6' };
+  }
+  if (rawType.includes('igcse_edexcel_effects_8')) {
+    return { marks: 8, rawMarks: 8, spagMarks: 0, tariffKey: '8m', badgeLabel: '8m Two Effects', minsSuggested: 11, family: 'igcse_edexcel_effects_8' };
+  }
+  if (rawType.includes('igcse_edexcel_causes_8')) {
+    return { marks: 8, rawMarks: 8, spagMarks: 0, tariffKey: '8m', badgeLabel: '8m Two Causes', minsSuggested: 11, family: 'igcse_edexcel_causes_8' };
+  }
+  if (rawType.includes('igcse_edexcel_crossref_8')) {
+    return { marks: 8, rawMarks: 8, spagMarks: 0, tariffKey: '8m', badgeLabel: '8m Cross-Reference', minsSuggested: 12, family: 'igcse_edexcel_crossref_8' };
+  }
+  if (rawType.includes('igcse_edexcel_essay_16')) {
+    return { marks: 16, rawMarks: 16, spagMarks: 0, tariffKey: '16m', badgeLabel: '16m Essay (0 SPaG)', minsSuggested: 24, family: 'igcse_edexcel_essay_16' };
+  }
+  if (rawType.includes('igcse_edexcel_interp_16')) {
+    return { marks: 16, rawMarks: 16, spagMarks: 0, tariffKey: '16m', badgeLabel: '16m Interpretation (0 SPaG)', minsSuggested: 25, family: 'igcse_edexcel_interp_16' };
   }
 
   // OCR J198 6-mark Outline (never hijack Edexcel Paper 1 6-mark 3x2m Feature drills)

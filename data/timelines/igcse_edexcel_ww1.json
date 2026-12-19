@@ -1,0 +1,1084 @@
+{
+  "unitId": "igcse_edexcel_ww1",
+  "schemaVersion": 2,
+  "courseTitle": "The origins and course of the First World War, 1905–18",
+  "eyebrow": "Pearson Edexcel IGCSE HISTORY (4HI1) • 4HI1/02 OPT A1 LIVING TIMELINE",
+  "beatLabels": {
+    "catalyst": "Trigger",
+    "turningPoint": "Turning Point",
+    "impact": "Consequence",
+    "bridgeBadge": "Next Link"
+  },
+  "streamFilters": [
+    {
+      "id": "ww1_all",
+      "label": "KT1: Alliances & Naval Race (1905–1914)",
+      "color": "#1d4ed8"
+    },
+    {
+      "id": "ww1_crises",
+      "label": "KT2: Crises & Sarajevo (1905–1914)",
+      "color": "#b45309"
+    },
+    {
+      "id": "ww1_1914",
+      "label": "KT3: Schlieffen & Stalemate (1914)",
+      "color": "#991b1b"
+    },
+    {
+      "id": "ww1_landsea",
+      "label": "KT4: Land Battles & War at Sea (1914–1917)",
+      "color": "#0f766e"
+    },
+    {
+      "id": "ww1_1918",
+      "label": "KT5: Defeat of Germany (1917–1918)",
+      "color": "#334155"
+    }
+  ],
+  "eras": [
+    {
+      "id": "era1",
+      "code": "KT1–3",
+      "badge": "KT1–3",
+      "pillLabel": "KT1–3: Alliances, 1914 & Trenches (1905–1916)",
+      "title": "Key Topics 1–3: Rival Alliances, Schlieffen Plan & Western Front (1905–1916)",
+      "color": "#1d4ed8",
+      "accent": "#3b82f6",
+      "softBg": "#eff6ff",
+      "softBorder": "#bfdbfe"
+    },
+    {
+      "id": "era2",
+      "code": "KT4",
+      "badge": "KT4",
+      "pillLabel": "KT4: War at Sea & Wider Fronts (1914–1917)",
+      "title": "Key Topic 4: Jutland, U-Boats, Blockade & Global War (1914–1917)",
+      "color": "#0f766e",
+      "accent": "#14b8a6",
+      "softBg": "#f0fdfa",
+      "softBorder": "#99f6e4"
+    },
+    {
+      "id": "era3",
+      "code": "KT5",
+      "badge": "KT5",
+      "pillLabel": "KT5: 1917–18 Defeat & Armistice (1917–1918)",
+      "title": "Key Topic 5: Russian Exit, US Entry, Hundred Days & Armistice (1917–1918)",
+      "color": "#334155",
+      "accent": "#64748b",
+      "softBg": "#f1f5f9",
+      "softBorder": "#cbd5e1"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "igcse_edexcel_ww1_ms_01",
+      "num": 1,
+      "order": 1,
+      "era": "era1",
+      "stream": "ww1_all",
+      "date": "1882–1894",
+      "shortDate": "1882–1894",
+      "shortTitle": "The Triple Alliance & Franco…",
+      "title": "The Triple Alliance & Franco-Russian Pact (1882–1894)",
+      "specTag": "KT 1.1 • Stage 1",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_conflict_ww1/l01_b3_nine_sovereigns_1910.jpg",
+      "image": "/images/aqa_conflict_ww1/l01_b3_nine_sovereigns_1910.jpg",
+      "caption": "Nine European monarchs at Windsor in May 1910, showing the royal family ties that masked bitter national rivalries (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
+      "mapCaption": "Reference Map: Western Front, Schlieffen Plan & Attrition Battles (1914–1916).",
+      "catalyst": "By the 1890s, Europe’s great powers were bound together by the Alliance System .",
+      "turningPoint": "By the 1890s, Europe’s great powers were bound together by the Alliance System .",
+      "impact": "For Berlin, this pact created an existential nightmare: the danger of fighting a two-front war against France in the west and Russia in the east.",
+      "bridgeToNext": "Ending Splendid Isolation & the Entente Cordiale",
+      "keyAgents": [
+        "European Powers & Soldiers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Alliance System",
+          "definition": "The web of formal military and diplomatic agreements dividing Europe into rival armed camps before 1914."
+        },
+        {
+          "term": "Triple Alliance",
+          "definition": "The 1882 defensive military pact between Germany, Austria-Hungary, and Italy."
+        }
+      ],
+      "vocabTerms": [
+        "Alliance System",
+        "Triple Alliance"
+      ],
+      "stageQuestion": "Why did the Triple Alliance and Franco-Russian pact raise tension in Europe?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_02",
+      "num": 2,
+      "order": 2,
+      "era": "era1",
+      "stream": "ww1_all",
+      "date": "1907–1914",
+      "shortDate": "1907–1914",
+      "shortTitle": "Fear of Encirclement & Mutua…",
+      "title": "Fear of Encirclement & Mutual Suspicion (1907–1914)",
+      "specTag": "KT 1.1 • Stage 4",
+      "lessonId": "lesson_1",
+      "lessonIndex": 0,
+      "stageNum": 4,
+      "imageUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
+      "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
+      "caption": "Reference Map: Europe divided into the Triple Alliance and Triple Entente, illustrating Germany’s fear of encirclement on two fronts.",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
+      "mapCaption": "Reference Map: Western Front, Schlieffen Plan & Attrition Battles (1914–1916).",
+      "catalyst": "While London and Paris claimed their agreements were purely defensive, Berlin saw a deliberate trap.",
+      "turningPoint": "While London and Paris claimed their agreements were purely defensive, Berlin saw a deliberate trap.",
+      "impact": "In Berlin, commanders believed any delay would allow France and Russia to crush Germany in a two-front war , turning future crises into hair-trigger emergencies.",
+      "bridgeToNext": "How Alliances Turned Local Crises Global",
+      "keyAgents": [
+        "European Powers & Soldiers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Franco-Russian Alliance",
+          "definition": "The 1894 military and financial treaty binding France and Russia to fight Germany together if attacked."
+        },
+        {
+          "term": "Splendid Isolation",
+          "definition": "Britain’s nineteenth-century foreign policy of avoiding permanent European alliances while relying on its navy and empire."
+        }
+      ],
+      "vocabTerms": [
+        "Franco-Russian Alliance",
+        "Splendid Isolation"
+      ],
+      "stageQuestion": "Why did German leaders fear encirclement by Britain, France, and Russia?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_03",
+      "num": 3,
+      "order": 3,
+      "era": "era1",
+      "stream": "ww1_all",
+      "date": "1897–1905",
+      "shortDate": "1897–1905",
+      "shortTitle": "Kaiser Wilhelm II & Weltpoli…",
+      "title": "Kaiser Wilhelm II & Weltpolitik (1897–1905)",
+      "specTag": "KT 1.2 • Stage 1",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_conflict_ww1/ki_kaiser_wilhelm_ii.jpg",
+      "image": "/images/aqa_conflict_ww1/ki_kaiser_wilhelm_ii.jpg",
+      "caption": "Kaiser Wilhelm II of Germany, whose ambitious Weltpolitik (\"World Policy\") demanded colonies and a mighty battle fleet (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
+      "mapCaption": "Reference Map: Western Front, Schlieffen Plan & Attrition Battles (1914–1916).",
+      "catalyst": "Until 1890, Chancellor Otto von Bismarck kept Germany focused on European security rather than overseas expansion.",
+      "turningPoint": "Until 1890, Chancellor Otto von Bismarck kept Germany focused on European security rather than overseas expansion.",
+      "impact": "Wilhelm’s boastful speeches, including his 1896 telegram congratulating Boer rebels fighting British influence, convinced London that Splendid Isolation was no longer safe while an aggressive, unpredictable Germany sought world power.",
+      "bridgeToNext": "Colonial Tensions & Imperial Competition",
+      "keyAgents": [
+        "European Powers & Soldiers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Weltpolitik",
+          "definition": "Kaiser Wilhelm II’s \"World Policy\" from 1897, aiming to make Germany a global colonial and naval power."
+        },
+        {
+          "term": "German Naval Laws",
+          "definition": "Laws passed in 1898 and 1900 (and expanded later) to build a large German battle fleet in the North Sea."
+        }
+      ],
+      "vocabTerms": [
+        "Weltpolitik",
+        "German Naval Laws"
+      ],
+      "stageQuestion": "What did Kaiser Wilhelm II aim to achieve through Weltpolitik?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_04",
+      "num": 4,
+      "order": 4,
+      "era": "era1",
+      "stream": "ww1_all",
+      "date": "1909–1912",
+      "shortDate": "1909–1912",
+      "shortTitle": "HMS Dreadnought & the Anglo-…",
+      "title": "HMS Dreadnought & the Anglo-German Naval Race (1909–1912)",
+      "specTag": "KT 1.2 • Stage 4",
+      "lessonId": "lesson_2",
+      "lessonIndex": 1,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_conflict_ww1/l02_b4_hms_neptune_1909.jpg",
+      "image": "/images/aqa_conflict_ww1/l02_b4_hms_neptune_1909.jpg",
+      "caption": "Launch of the British dreadnought HMS Neptune in 1909, built during the height of public cries of \"We want eight, and we won’t wait!\" (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
+      "mapCaption": "Reference Map: Western Front, Schlieffen Plan & Attrition Battles (1914–1916).",
+      "catalyst": "In February 1906 , Britain launched HMS Dreadnought , a revolutionary all-big-gun, turbine-powered battleship faster and deadlier than anything.",
+      "turningPoint": "In February 1906 , Britain launched HMS Dreadnought , a revolutionary all-big-gun, turbine-powered battleship faster and deadlier than anything.",
+      "impact": "By 1914, Britain led by 29 dreadnoughts to 17, yet bitter distrust lingered.",
+      "bridgeToNext": "European Rearmament on Land & Sea",
+      "keyAgents": [
+        "European Powers & Soldiers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Admiral Tirpitz",
+          "definition": "German Navy Secretary who designed and drove through the expansion of Germany’s High Seas Fleet."
+        },
+        {
+          "term": "HMS Dreadnought",
+          "definition": "Revolutionary 1906 British all-big-gun battleship that made all earlier warships obsolete overnight."
+        }
+      ],
+      "vocabTerms": [
+        "Admiral Tirpitz",
+        "HMS Dreadnought"
+      ],
+      "stageQuestion": "How did HMS Dreadnought intensify the Anglo-German naval race after 1906?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_05",
+      "num": 5,
+      "order": 5,
+      "era": "era1",
+      "stream": "ww1_crises",
+      "date": "1905–1906",
+      "shortDate": "1905–1906",
+      "shortTitle": "First Moroccan Crisis: Tangi…",
+      "title": "First Moroccan Crisis: Tangier & Algeciras (1905–1906)",
+      "specTag": "KT 2.1 • Stage 1",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_conflict_ww1/l03_b1_wilhelm_tangier_1905.jpg",
+      "image": "/images/aqa_conflict_ww1/l03_b1_wilhelm_tangier_1905.jpg",
+      "caption": "Kaiser Wilhelm II riding into Tangier in March 1905 to declare support for Moroccan independence against France (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
+      "mapCaption": "Reference Map: Western Front, Schlieffen Plan & Attrition Battles (1914–1916).",
+      "catalyst": "In 1905, Germany launched the first of two Moroccan Crises to test whether Britain would truly stand by France.",
+      "turningPoint": "In 1905, Germany launched the first of two Moroccan Crises to test whether Britain would truly stand by France.",
+      "impact": "Humiliated and feeling encircled, Germany watched Britain and France begin secret army staff talks—turning a friendly colonial deal into a real military understanding.",
+      "bridgeToNext": "Second Moroccan Crisis: The Agadir Gunboat",
+      "keyAgents": [
+        "European Powers & Soldiers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Moroccan Crises",
+          "definition": "Two international confrontations in 1905–06 and 1911 when Germany challenged French control in Morocco."
+        },
+        {
+          "term": "Tangier",
+          "definition": "Moroccan port where Kaiser Wilhelm II landed in 1905 to oppose France and test the Entente Cordiale."
+        }
+      ],
+      "vocabTerms": [
+        "Moroccan Crises",
+        "Tangier"
+      ],
+      "stageQuestion": "Why did the First Moroccan Crisis (1905–06) backfire on Germany?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_06",
+      "num": 6,
+      "order": 6,
+      "era": "era1",
+      "stream": "ww1_crises",
+      "date": "1912–1913",
+      "shortDate": "1912–1913",
+      "shortTitle": "First & Second Balkan Wars",
+      "title": "First & Second Balkan Wars (1912–1913)",
+      "specTag": "KT 2.1 • Stage 4",
+      "lessonId": "lesson_3",
+      "lessonIndex": 2,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_conflict_ww1/l03_b4_serbian_infantry_1912.jpg",
+      "image": "/images/aqa_conflict_ww1/l03_b4_serbian_infantry_1912.jpg",
+      "caption": "Serbian infantrymen in action during the First Balkan War (1912), which doubled Serbia’s territory and alarmed Vienna (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
+      "mapCaption": "Reference Map: Western Front, Schlieffen Plan & Attrition Battles (1914–1916).",
+      "catalyst": "Chaos deepened during the First and Second Balkan Wars (1912–13) .",
+      "turningPoint": "Chaos deepened during the First and Second Balkan Wars (1912–13) .",
+      "impact": "Across Vienna, generals warned that triumphant Serbia would soon try to tear Bosnia away from the Habsburg Empire.",
+      "bridgeToNext": "Impact on International Relations by 1914",
+      "keyAgents": [
+        "European Powers & Soldiers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Algeciras",
+          "definition": "1906 Spanish conference where Britain and Russia backed France over Morocco, leaving Germany isolated."
+        },
+        {
+          "term": "Agadir",
+          "definition": "Moroccan Atlantic port where Germany sent the gunboat SMS Panther in 1911, alarming Britain."
+        }
+      ],
+      "vocabTerms": [
+        "Algeciras",
+        "Agadir"
+      ],
+      "stageQuestion": "How did the Balkan Wars of 1912–13 alarm Austria-Hungary?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_07",
+      "num": 7,
+      "order": 7,
+      "era": "era1",
+      "stream": "ww1_crises",
+      "date": "28 Jun 1914",
+      "shortDate": "28 Jun 1914",
+      "shortTitle": "Sarajevo: Assassination of F…",
+      "title": "Sarajevo: Assassination of Franz Ferdinand (28 Jun 1914)",
+      "specTag": "KT 2.2 • Stage 1",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_conflict_ww1/l04_b2_franz_ferdinand_car_1914.jpg",
+      "image": "/images/aqa_conflict_ww1/l04_b2_franz_ferdinand_car_1914.jpg",
+      "caption": "Archduke Franz Ferdinand and his wife Sophie stepping into their open-top car in Sarajevo shortly before Gavrilo Princip fired the fatal shots (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
+      "mapCaption": "Reference Map: Western Front, Schlieffen Plan & Attrition Battles (1914–1916).",
+      "catalyst": "By 1914, Slav nationalism had poisoned relations between Serbia and Austria-Hungary.",
+      "turningPoint": "By 1914, Slav nationalism had poisoned relations between Serbia and Austria-Hungary.",
+      "impact": "Nineteen-year-old Gavrilo Princip stepped forward and fired two pistol shots, killing both the Archduke and his wife Sophie.",
+      "bridgeToNext": "The German Blank Cheque & Austrian Ultimatum",
+      "keyAgents": [
+        "European Powers & Soldiers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Black Hand",
+          "definition": "Secret Serbian nationalist terrorist organisation that armed Gavrilo Princip to assassinate Archduke Franz Ferdinand."
+        },
+        {
+          "term": "Gavrilo Princip",
+          "definition": "Nineteen-year-old Bosnian Serb nationalist who shot Archduke Franz Ferdinand and Duchess Sophie on 28 June 1914."
+        }
+      ],
+      "vocabTerms": [
+        "Black Hand",
+        "Gavrilo Princip"
+      ],
+      "stageQuestion": "Why did the Black Hand target Archduke Franz Ferdinand on 28 June 1914?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_08",
+      "num": 8,
+      "order": 8,
+      "era": "era1",
+      "stream": "ww1_crises",
+      "date": "29 Jul–3 Aug 1914",
+      "shortDate": "29 Jul–3 Aug 1914",
+      "shortTitle": "The Schlieffen Plan & Neutra…",
+      "title": "The Schlieffen Plan & Neutral Belgium (29 Jul–3 Aug 1914)",
+      "specTag": "KT 2.2 • Stage 4",
+      "lessonId": "lesson_4",
+      "lessonIndex": 3,
+      "stageNum": 4,
+      "imageUrl": null,
+      "image": null,
+      "caption": "",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
+      "mapCaption": "Reference Map: Western Front, Schlieffen Plan & Attrition Battles (1914–1916).",
+      "catalyst": "Under the Schlieffen Plan , Germany aimed to defeat France in six weeks by bypassing heavy French border forts through neutral Belgium .",
+      "turningPoint": "Under the Schlieffen Plan , Germany aimed to defeat France in six weeks by bypassing heavy French border forts through neutral Belgium .",
+      "impact": "that night.",
+      "bridgeToNext": "Britain’s Entry & Responsibility for War (4 Aug 1914)",
+      "keyAgents": [
+        "European Powers & Soldiers"
+      ],
+      "keyTerms": [
+        {
+          "term": "July Crisis",
+          "definition": "The month of escalating ultimatums, threats, and mobilisations between 28 June and 4 August 1914."
+        },
+        {
+          "term": "Blank Cheque",
+          "definition": "Germany’s 5 July 1914 promise of unconditional military support to Austria-Hungary against Serbia."
+        }
+      ],
+      "vocabTerms": [
+        "July Crisis",
+        "Blank Cheque"
+      ],
+      "stageQuestion": "Why did Germany’s invasion of neutral Belgium bring Britain into the war?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_09",
+      "num": 9,
+      "order": 9,
+      "era": "era1",
+      "stream": "ww1_1914",
+      "date": "Aug 1914",
+      "shortDate": "Aug 1914",
+      "shortTitle": "Schlieffen Plan Assumptions",
+      "title": "Schlieffen Plan Assumptions (Aug 1914)",
+      "specTag": "KT 3.1 • Stage 1",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_conflict_ww1/l05_b1_schlieffen_plan_map.jpg",
+      "image": "/images/aqa_conflict_ww1/l05_b1_schlieffen_plan_map.jpg",
+      "caption": "Map of the Schlieffen Plan sweeping through Belgium and Luxembourg toward Paris alongside French Plan XVII (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
+      "mapCaption": "Reference Map: Western Front, Schlieffen Plan & Attrition Battles (1914–1916).",
+      "catalyst": "Germany feared fighting a war on two fronts against France and Russia together.",
+      "turningPoint": "Germany feared fighting a war on two fronts against France and Russia together.",
+      "impact": "Every one of those guesses proved dangerously wrong.",
+      "bridgeToNext": "Belgian Resistance & the BEF",
+      "keyAgents": [
+        "German General Staff"
+      ],
+      "keyTerms": [
+        {
+          "term": "Schlieffen Plan",
+          "definition": "German war plan to beat France in six weeks via Belgium before fighting Russia."
+        },
+        {
+          "term": "Two-front war",
+          "definition": "Fighting enemies on both western and eastern borders at the same time."
+        }
+      ],
+      "vocabTerms": [
+        "Schlieffen Plan",
+        "Two-front war"
+      ],
+      "stageQuestion": "What assumptions did Germany’s Schlieffen Plan rely upon?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_10",
+      "num": 10,
+      "order": 10,
+      "era": "era1",
+      "stream": "ww1_1914",
+      "date": "Sep–Oct 1914",
+      "shortDate": "Sep–Oct 1914",
+      "shortTitle": "Battle of the Marne & Retrea…",
+      "title": "Battle of the Marne & Retreat to the Aisne (Sep–Oct 1914)",
+      "specTag": "KT 3.1 • Stage 4",
+      "lessonId": "lesson_5",
+      "lessonIndex": 4,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_conflict_ww1/l05_b3_bef_mons_1914.jpg",
+      "image": "/images/aqa_conflict_ww1/l05_b3_bef_mons_1914.jpg",
+      "caption": "British Expeditionary Force troops gathered during the August–September 1914 Mons and Marne campaign (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
+      "mapCaption": "Reference Map: Western Front, Schlieffen Plan & Attrition Battles (1914–1916).",
+      "catalyst": "Marching in blistering heat left German troops outrunning food and horse wagons, opening a wide gap between two armies near Paris.",
+      "turningPoint": "Marching in blistering heat left German troops outrunning food and horse wagons, opening a wide gap between two armies near Paris.",
+      "impact": "On high ground overlooking Allied attackers, German engineers dug deep trenches with barbed wire, proving rifles could stop open charges cold.",
+      "bridgeToNext": "Race to the Sea & Stalemate",
+      "keyAgents": [
+        "Allied Armies"
+      ],
+      "keyTerms": [
+        {
+          "term": "Belgian resistance",
+          "definition": "Stubborn fighting by Belgium’s army that delayed Germany’s 1914 timetable."
+        },
+        {
+          "term": "BEF",
+          "definition": "British Expeditionary Force: Britain’s small, highly trained regular army sent in 1914."
+        }
+      ],
+      "vocabTerms": [
+        "Belgian resistance",
+        "BEF"
+      ],
+      "stageQuestion": "How did the Battle of the Marne lead to a retreat to the Aisne?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_11",
+      "num": 11,
+      "order": 11,
+      "era": "era1",
+      "stream": "ww1_landsea",
+      "date": "1914–1915",
+      "shortDate": "1914–1915",
+      "shortTitle": "Trench System Design & No-Ma…",
+      "title": "Trench System Design & No-Man’s-Land (1914–1915)",
+      "specTag": "KT 4.1 • Stage 1",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_conflict_ww1/l06_b1_fire_trench_diagram_1914.jpg",
+      "image": "/images/aqa_conflict_ww1/l06_b1_fire_trench_diagram_1914.jpg",
+      "caption": "1914 War Office manual diagram showing a standard fire trench with sandbag parapet, fire step, and drainage sump (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
+      "mapCaption": "Reference Map: Western Front, Schlieffen Plan & Attrition Battles (1914–1916).",
+      "catalyst": "Armies never dug straight lines because one blast could sweep an entire ditch.",
+      "turningPoint": "Armies never dug straight lines because one blast could sweep an entire ditch.",
+      "impact": "German trenches often ran deeper with dry concrete dugouts because Berlin planned to hold captured land, while Allied ditches stayed shallower for attacking forward.",
+      "bridgeToNext": "Mud, Rats, Lice & Trench Foot",
+      "keyAgents": [
+        "Trench Engineers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Trench system",
+          "definition": "Zig-zag rows of front, support, and reserve ditches shielding troops from shellfire."
+        },
+        {
+          "term": "No-man’s-land",
+          "definition": "Shell-torn, wire-strewn strip of ground dividing opposing enemy trenches."
+        }
+      ],
+      "vocabTerms": [
+        "Trench system",
+        "No-man’s-land"
+      ],
+      "stageQuestion": "How was a Western Front trench system built to protect soldiers?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_12",
+      "num": 12,
+      "order": 12,
+      "era": "era1",
+      "stream": "ww1_landsea",
+      "date": "1916",
+      "shortDate": "1916",
+      "shortTitle": "Poison Gas & Flamethrowers",
+      "title": "Poison Gas & Flamethrowers (1916)",
+      "specTag": "KT 4.1 • Stage 4",
+      "lessonId": "lesson_6",
+      "lessonIndex": 5,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_conflict_ww1/l06_b4_sargent_gassed_1919.jpg",
+      "image": "/images/aqa_conflict_ww1/l06_b4_sargent_gassed_1919.jpg",
+      "caption": "John Singer Sargent’s solemn painting <em>Gassed</em>, depicting mustard-gas casualties waiting for medical help in 1918 (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
+      "mapCaption": "Reference Map: Western Front, Schlieffen Plan & Attrition Battles (1914–1916).",
+      "catalyst": "In April 1915 at Ypres, Germany unleashed chlorine poison gas , choking unprepared troops with blistering green clouds.",
+      "turningPoint": "In April 1915 at Ypres, Germany unleashed chlorine poison gas , choking unprepared troops with blistering green clouds.",
+      "impact": "Still, heavy fuel tanks made carriers slow, easy targets whose deadly streams reached only a short distance across open ground.",
+      "bridgeToNext": "Tanks, Aircraft & Limited Breakthroughs",
+      "keyAgents": [
+        "Gas & Raid Teams"
+      ],
+      "keyTerms": [
+        {
+          "term": "Trench foot",
+          "definition": "Painful rotting condition caused by standing for days in freezing, muddy water."
+        },
+        {
+          "term": "Machine gun",
+          "definition": "Rapid-firing gun capable of firing hundreds of bullets every minute."
+        }
+      ],
+      "vocabTerms": [
+        "Trench foot",
+        "Machine gun"
+      ],
+      "stageQuestion": "Why did poison gas and flamethrowers fail to win decisive breakthroughs?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_13",
+      "num": 13,
+      "order": 13,
+      "era": "era1",
+      "stream": "ww1_landsea",
+      "date": "Feb–Dec 1916",
+      "shortDate": "Feb–Dec 1916",
+      "shortTitle": "Verdun: Bleeding France White",
+      "title": "Verdun: Bleeding France White (Feb–Dec 1916)",
+      "specTag": "KT 4.2 • Stage 1",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_conflict_ww1/l07_b1_verdun_fort_douaumont_1916.jpg",
+      "image": "/images/aqa_conflict_ww1/l07_b1_verdun_fort_douaumont_1916.jpg",
+      "caption": "Douaumont Ossuary and cemetery at Verdun today—holding remains of over 130,000 unidentified French and German soldiers (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
+      "mapCaption": "Reference Map: Western Front, Schlieffen Plan & Attrition Battles (1914–1916).",
+      "catalyst": "In February 1916, German commander Erich von Falkenhayn targeted the historic fortress city of Verdun .",
+      "turningPoint": "In February 1916, German commander Erich von Falkenhayn targeted the historic fortress city of Verdun .",
+      "impact": "Ten months of brutal shelling left over 700,000 combined casualties, exhausting German divisions almost as badly as France.",
+      "bridgeToNext": "The Battle of the Somme: Haig & First Day",
+      "keyAgents": [
+        "France & Germany"
+      ],
+      "keyTerms": [
+        {
+          "term": "Attrition",
+          "definition": "Wearing an enemy down by inflicting heavier losses than they can replace."
+        },
+        {
+          "term": "Verdun",
+          "definition": "Historic French fortress attacked by Germany in 1916 to bleed France white."
+        }
+      ],
+      "vocabTerms": [
+        "Attrition",
+        "Verdun"
+      ],
+      "stageQuestion": "Why did Verdun become such a devastating battle of attrition?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_14",
+      "num": 14,
+      "order": 14,
+      "era": "era1",
+      "stream": "ww1_landsea",
+      "date": "Jul–Nov 1917",
+      "shortDate": "Jul–Nov 1917",
+      "shortTitle": "Passchendaele: Third Ypres i…",
+      "title": "Passchendaele: Third Ypres in Flooded Mud (Jul–Nov 1917)",
+      "specTag": "KT 4.2 • Stage 4",
+      "lessonId": "lesson_7",
+      "lessonIndex": 6,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_conflict_ww1/l07_b4_flooded_trench_ypres_1917.jpg",
+      "image": "/images/aqa_conflict_ww1/l07_b4_flooded_trench_ypres_1917.jpg",
+      "caption": "Soldiers picking their way across wooden duckboards through shattered, flooded mud near Ypres, 1917 (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_1_western_front_1914_1916.svg",
+      "mapCaption": "Reference Map: Western Front, Schlieffen Plan & Attrition Battles (1914–1916).",
+      "catalyst": "In July 1917, Haig launched the Third Battle of Ypres, remembered forever as Passchendaele , aiming to capture Belgian U-boat ports on the coast.",
+      "turningPoint": "In July 1917, Haig launched the Third Battle of Ypres, remembered forever as Passchendaele , aiming to capture Belgian U-boat ports on the coast.",
+      "impact": "Canadian troops finally captured Passchendaele ridge in November, winning five miles after attrition and exhaustion cost over half a million casualties combined.",
+      "bridgeToNext": "Price of Attrition & Remembering the Dead",
+      "keyAgents": [
+        "British & Canadian Troops"
+      ],
+      "keyTerms": [
+        {
+          "term": "Erich von Falkenhayn",
+          "definition": "German commander who launched the 1916 Verdun attrition offensive."
+        },
+        {
+          "term": "Sir Douglas Haig",
+          "definition": "British Commander-in-Chief leading the Somme and Passchendaele offensives."
+        }
+      ],
+      "vocabTerms": [
+        "Erich von Falkenhayn",
+        "Sir Douglas Haig"
+      ],
+      "stageQuestion": "Why did Passchendaele become synonymous with mud and exhaustion?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_15",
+      "num": 15,
+      "order": 15,
+      "era": "era2",
+      "stream": "ww1_landsea",
+      "date": "1914–1915",
+      "shortDate": "1914–1915",
+      "shortTitle": "The British Naval Blockade",
+      "title": "The British Naval Blockade (1914–1915)",
+      "specTag": "KT 4.3 • Stage 1",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_conflict_ww1/ki_jackie_fisher.jpg",
+      "image": "/images/aqa_conflict_ww1/ki_jackie_fisher.jpg",
+      "caption": "Admiral John “Jackie” Fisher—architect of Britain’s Dreadnought fleet that maintained North Sea supremacy (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_2_sea_global_1914_1917.svg",
+      "mapCaption": "Reference Map: War at Sea, U-Boats, Blockade & Wider Fronts (1914–1917).",
+      "catalyst": "Controlling the North Sea exits with its superior Grand Fleet, Britain enforced a ruthless British naval blockade .",
+      "turningPoint": "Controlling the North Sea exits with its superior Grand Fleet, Britain enforced a ruthless British naval blockade .",
+      "impact": "Unlike loud trench battles, this silent choke tightened slowly every single month.",
+      "bridgeToNext": "Battle of Jutland: Tactical Draw vs Strategic Control",
+      "keyAgents": [
+        "Royal Navy"
+      ],
+      "keyTerms": [
+        {
+          "term": "British naval blockade",
+          "definition": "Royal Navy sealing North Sea routes to stop food and raw materials reaching Germany."
+        },
+        {
+          "term": "Battle of Jutland",
+          "definition": "Massive May 1916 battleship clash leaving Britain in strategic sea control."
+        }
+      ],
+      "vocabTerms": [
+        "British naval blockade",
+        "Battle of Jutland"
+      ],
+      "stageQuestion": "How did the British naval blockade slowly strangle Germany?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_16",
+      "num": 16,
+      "order": 16,
+      "era": "era2",
+      "stream": "ww1_landsea",
+      "date": "May–Dec 1917",
+      "shortDate": "May–Dec 1917",
+      "shortTitle": "Unrestricted Submarine Warfare",
+      "title": "Unrestricted Submarine Warfare (May–Dec 1917)",
+      "specTag": "KT 4.3 • Stage 4",
+      "lessonId": "lesson_8",
+      "lessonIndex": 7,
+      "stageNum": 4,
+      "imageUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_2_sea_global_1914_1917.svg",
+      "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_2_sea_global_1914_1917.svg",
+      "caption": "Reference Map: Jutland, U-Boats & Blockade, 1914–1917 (HistoryStep Cartography).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_2_sea_global_1914_1917.svg",
+      "mapCaption": "Reference Map: War at Sea, U-Boats, Blockade & Wider Fronts (1914–1917).",
+      "catalyst": "Desperate to knock Britain out through hunger before American armies could arrive, Germany declared unrestricted warfare in February 1917—sinking.",
+      "turningPoint": "Desperate to knock Britain out through hunger before American armies could arrive, Germany declared unrestricted warfare in February 1917—sinking.",
+      "impact": "Adopting the escorted convoy system soon slashed Allied merchant losses dramatically.",
+      "bridgeToNext": "The Allied Convoy System",
+      "keyAgents": [
+        "German Admiralty"
+      ],
+      "keyTerms": [
+        {
+          "term": "Strategic sea control",
+          "definition": "Mastery over trade lanes and blockades despite losing individual ships."
+        },
+        {
+          "term": "German U-boats",
+          "definition": "Stealthy submarines hunting Allied merchant ships beneath Atlantic waves."
+        }
+      ],
+      "vocabTerms": [
+        "Strategic sea control",
+        "German U-boats"
+      ],
+      "stageQuestion": "Why did Germany restart unrestricted submarine warfare in February 1917?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_17",
+      "num": 17,
+      "order": 17,
+      "era": "era3",
+      "stream": "ww1_1918",
+      "date": "1914–1916",
+      "shortDate": "1914–1916",
+      "shortTitle": "Allied Naval Blockade & Seve…",
+      "title": "Allied Naval Blockade & Severe Civilian Hunger (1914–1916)",
+      "specTag": "KT 5.1 • Stage 1",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_conflict_ww1/ki_kaiser_wilhelm_ii.jpg",
+      "image": "/images/aqa_conflict_ww1/ki_kaiser_wilhelm_ii.jpg",
+      "caption": "Kaiser Wilhelm II—whose wartime promises of quick triumph rang hollow as hunger gripped German cities (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_3_defeat_armistice_1917_1918.svg",
+      "mapCaption": "Reference Map: US Entry, Hundred Days, Kiel Mutiny & Armistice (1917–1918).",
+      "catalyst": "Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea.",
+      "turningPoint": "Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea.",
+      "impact": "Rationing failed badly without enough food to share; black markets flourished for the wealthy while working families grew skeletal and exhausted.",
+      "bridgeToNext": "The Turnip Winter & Ersatz Food",
+      "keyAgents": [
+        "German Civilians"
+      ],
+      "keyTerms": [
+        {
+          "term": "Allied naval blockade",
+          "definition": "Royal Navy sealing sea trade to starve Germany of grain, fats, and fertiliser."
+        },
+        {
+          "term": "Turnip Winter",
+          "definition": "Bitter 1916–1917 winter when potato blight forced Germans to survive on cattle turnips."
+        }
+      ],
+      "vocabTerms": [
+        "Allied naval blockade",
+        "Turnip Winter"
+      ],
+      "stageQuestion": "Why did the Allied naval blockade hit German civilians so brutally?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_18",
+      "num": 18,
+      "order": 18,
+      "era": "era3",
+      "stream": "ww1_1918",
+      "date": "1917–1918",
+      "shortDate": "1917–1918",
+      "shortTitle": "Wartime Strikes & Spanish Flu",
+      "title": "Wartime Strikes & Spanish Flu (1917–1918)",
+      "specTag": "KT 5.1 • Stage 4",
+      "lessonId": "lesson_9",
+      "lessonIndex": 8,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_conflict_ww1/ki_rosa_luxemburg.jpg",
+      "image": "/images/aqa_conflict_ww1/ki_rosa_luxemburg.jpg",
+      "caption": "Anti-war socialist leader Rosa Luxemburg—imprisoned during the war for opposing militarism and rallying German workers (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_3_defeat_armistice_1917_1918.svg",
+      "mapCaption": "Reference Map: US Entry, Hundred Days, Kiel Mutiny & Armistice (1917–1918).",
+      "catalyst": "Anger at hunger, black markets, and endless war exploded into massive wartime strikes .",
+      "turningPoint": "Anger at hunger, black markets, and endless war exploded into massive wartime strikes .",
+      "impact": "Overcrowded factories and weakened bodies turned ordinary coughs into deadly fevers within days.",
+      "bridgeToNext": "Crumbling Trust in Kaiser Wilhelm II",
+      "keyAgents": [
+        "German Workers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Ersatz food",
+          "definition": "Fake wartime food substitutes like acorn coffee and sawdust-mixed bread."
+        },
+        {
+          "term": "Coal shortages",
+          "definition": "Severe fuel scarcity leaving apartments unheated and closing schools in winter."
+        }
+      ],
+      "vocabTerms": [
+        "Ersatz food",
+        "Coal shortages"
+      ],
+      "stageQuestion": "How did wartime strikes and Spanish flu push Germany toward collapse?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_19",
+      "num": 19,
+      "order": 19,
+      "era": "era3",
+      "stream": "ww1_1918",
+      "date": "Mar 1917",
+      "shortDate": "Mar 1917",
+      "shortTitle": "Consequences of the Bolshevi…",
+      "title": "Consequences of the Bolshevik Revolution (Mar 1917)",
+      "specTag": "KT 5.2 • Stage 1",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_conflict_ww1/l09_b1_petrograd_bolshevik_1917.jpg",
+      "image": "/images/aqa_conflict_ww1/l09_b1_petrograd_bolshevik_1917.jpg",
+      "caption": "Armed Bolshevik Red Guards in Petrograd in late 1917; Lenin’s takeover pulled exhausted Russia out of the First World War (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_3_defeat_armistice_1917_1918.svg",
+      "mapCaption": "Reference Map: US Entry, Hundred Days, Kiel Mutiny & Armistice (1917–1918).",
+      "catalyst": "Three years of staggering casualties, hunger, and frozen transport shattered Tsarist Russia.",
+      "turningPoint": "Three years of staggering casualties, hunger, and frozen transport shattered Tsarist Russia.",
+      "impact": "For the first time since 1914, Germany escaped a two-front war—freeing nearly a million German troops and heavy guns to shift west.",
+      "bridgeToNext": "The Harsh Treaty of Brest-Litovsk",
+      "keyAgents": [
+        "European Powers & Soldiers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Bolshevik Revolution",
+          "definition": "November 1917 takeover in Russia led by Vladimir Lenin’s Bolsheviks, who promised peace and ended Russian fighting."
+        },
+        {
+          "term": "Treaty of Brest-Litovsk",
+          "definition": "Harsh March 1918 peace treaty forcing Russia to surrender vast western lands and mines to Germany."
+        }
+      ],
+      "vocabTerms": [
+        "Bolshevik Revolution",
+        "Treaty of Brest-Litovsk"
+      ],
+      "stageQuestion": "What were the military consequences of the November 1917 Bolshevik Revolution?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_20",
+      "num": 20,
+      "order": 20,
+      "era": "era3",
+      "stream": "ww1_1918",
+      "date": "Apr 1917",
+      "shortDate": "Apr 1917",
+      "shortTitle": "Impact of US Entry: Finance,…",
+      "title": "Impact of US Entry: Finance, Supplies & Manpower (Apr 1917)",
+      "specTag": "KT 5.2 • Stage 4",
+      "lessonId": "lesson_10",
+      "lessonIndex": 9,
+      "stageNum": 4,
+      "imageUrl": null,
+      "image": null,
+      "caption": "",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_3_defeat_armistice_1917_1918.svg",
+      "mapCaption": "Reference Map: US Entry, Hundred Days, Kiel Mutiny & Armistice (1917–1918).",
+      "catalyst": "America’s impact was felt in money and factories months before its troops reached France.",
+      "turningPoint": "America’s impact was felt in money and factories months before its troops reached France.",
+      "impact": "Combined with President Woodrow Wilson’s Fourteen Points ideal of a fair post-war world, US entry electrified Allied morale .",
+      "bridgeToNext": "The Strategic Race Between East and West",
+      "keyAgents": [
+        "European Powers & Soldiers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Unrestricted submarine warfare",
+          "definition": "Germany’s February 1917 return to sinking all Allied and neutral ships without warning, angering the USA."
+        },
+        {
+          "term": "Zimmermann Telegram",
+          "definition": "Secret January 1917 German telegram inviting Mexico to attack the USA, decoded by Britain and sparking US war entry."
+        }
+      ],
+      "vocabTerms": [
+        "Unrestricted submarine warfare",
+        "Zimmermann Telegram"
+      ],
+      "stageQuestion": "How did American finance, supplies, and manpower boost the Allied war effort?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_21",
+      "num": 21,
+      "order": 21,
+      "era": "era3",
+      "stream": "ww1_1918",
+      "date": "Mar 1918",
+      "shortDate": "Mar 1918",
+      "shortTitle": "Germany’s Gamble Using Easte…",
+      "title": "Germany’s Gamble Using Eastern Troops (Mar 1918)",
+      "specTag": "KT 5.3 • Stage 1",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 1,
+      "imageUrl": "/images/aqa_conflict_ww1/l10_banner_german_stormtroopers_1918.jpg",
+      "image": "/images/aqa_conflict_ww1/l10_banner_german_stormtroopers_1918.jpg",
+      "caption": "German stormtrooper equipped for fast infiltration raids during the March 1918 Spring Offensive (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_3_defeat_armistice_1917_1918.svg",
+      "mapCaption": "Reference Map: US Entry, Hundred Days, Kiel Mutiny & Armistice (1917–1918).",
+      "catalyst": "After Russia left the war, nearly one million eastern German troops raced west by train.",
+      "turningPoint": "After Russia left the war, nearly one million eastern German troops raced west by train.",
+      "impact": "Fast, lightly armed stormtroopers crept through dense morning fog behind brief shock barrages, bypassing tough strongpoints to race straight through Allied front lines.",
+      "bridgeToNext": "Early Breakthroughs & Overstretched Bulges",
+      "keyAgents": [
+        "Erich Ludendorff"
+      ],
+      "keyTerms": [
+        {
+          "term": "Spring Offensive",
+          "definition": "Germany’s March 1918 Operation Michael gamble striking west after Russia exited."
+        },
+        {
+          "term": "Stormtroopers",
+          "definition": "Fast, lightly armed German assault teams creeping through fog past strongpoints."
+        }
+      ],
+      "vocabTerms": [
+        "Spring Offensive",
+        "Stormtroopers"
+      ],
+      "stageQuestion": "Why did Ludendorff launch his huge gamble in March 1918?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_22",
+      "num": 22,
+      "order": 22,
+      "era": "era3",
+      "stream": "ww1_1918",
+      "date": "Aug–Oct 1918",
+      "shortDate": "Aug–Oct 1918",
+      "shortTitle": "Allied Hundred Days: Tanks,…",
+      "title": "Allied Hundred Days: Tanks, Aircraft & Artillery (Aug–Oct 1918)",
+      "specTag": "KT 5.3 • Stage 4",
+      "lessonId": "lesson_11",
+      "lessonIndex": 10,
+      "stageNum": 4,
+      "imageUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_3_defeat_armistice_1917_1918.svg",
+      "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_3_defeat_armistice_1917_1918.svg",
+      "caption": "Reference Map: US Entry, Hundred Days & Collapse, 1917–1918 (HistoryStep Cartography).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_3_defeat_armistice_1917_1918.svg",
+      "mapCaption": "Reference Map: US Entry, Hundred Days, Kiel Mutiny & Armistice (1917–1918).",
+      "catalyst": "On 8 August 1918—called the “Black Day of the German Army” by Ludendorff—Allies launched the Allied Hundred Days counter-offensive at Amiens.",
+      "turningPoint": "On 8 August 1918—called the “Black Day of the German Army” by Ludendorff—Allies launched the Allied Hundred Days counter-offensive at Amiens.",
+      "impact": "Canadian, ANZAC, British, French, and US armies pushed forward non-stop across France.",
+      "bridgeToNext": "Breaching the Hindenburg Line",
+      "keyAgents": [
+        "Combined Allied Arms"
+      ],
+      "keyTerms": [
+        {
+          "term": "Operation Michael",
+          "definition": "Opening March 1918 attack driving forty miles deep across old Somme ground."
+        },
+        {
+          "term": "Second Battle of the Marne",
+          "definition": "July 1918 counter-attack halting Germany’s final push with US help."
+        }
+      ],
+      "vocabTerms": [
+        "Operation Michael",
+        "Second Battle of the Marne"
+      ],
+      "stageQuestion": "How did Allied combined-arms tactics win the Hundred Days?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_23",
+      "num": 23,
+      "order": 23,
+      "era": "era3",
+      "stream": "ww1_1918",
+      "date": "Sep–Oct 1918",
+      "shortDate": "Sep–Oct 1918",
+      "shortTitle": "Collapse of Bulgaria, Ottoma…",
+      "title": "Collapse of Bulgaria, Ottomans & Austria-Hungary (Sep–Oct 1918)",
+      "specTag": "KT 5.4 • Stage 1",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 1,
+      "imageUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_3_defeat_armistice_1917_1918.svg",
+      "image": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_3_defeat_armistice_1917_1918.svg",
+      "caption": "Reference Map: Germany’s allies surrendered in sequence while mutiny and revolution swept German ports and cities (HistoryStep GIS).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_3_defeat_armistice_1917_1918.svg",
+      "mapCaption": "Reference Map: US Entry, Hundred Days, Kiel Mutiny & Armistice (1917–1918).",
+      "catalyst": "Between September and early November 1918, Germany’s entire wartime coalition crumbled like dominoes.",
+      "turningPoint": "Between September and early November 1918, Germany’s entire wartime coalition crumbled like dominoes.",
+      "impact": "Berlin stood completely alone, facing invading Allied armies from France to the southern Alps.",
+      "bridgeToNext": "The Kiel Mutiny & Nationwide Revolution",
+      "keyAgents": [
+        "Central Powers"
+      ],
+      "keyTerms": [
+        {
+          "term": "Bulgaria & Ottoman collapse",
+          "definition": "Germany’s southern allies surrendering by October 1918, leaving Berlin isolated."
+        },
+        {
+          "term": "Austria-Hungary",
+          "definition": "Germany’s main empire ally that splintered and surrendered on 3 November 1918."
+        }
+      ],
+      "vocabTerms": [
+        "Bulgaria & Ottoman collapse",
+        "Austria-Hungary"
+      ],
+      "stageQuestion": "How did the collapse of Germany’s allies leave Berlin completely isolated?"
+    },
+    {
+      "id": "igcse_edexcel_ww1_ms_24",
+      "num": 24,
+      "order": 24,
+      "era": "era3",
+      "stream": "ww1_1918",
+      "date": "9 Nov 1918",
+      "shortDate": "9 Nov 1918",
+      "shortTitle": "Armistice Signed at Compiègne",
+      "title": "Armistice Signed at Compiègne (9 Nov 1918)",
+      "specTag": "KT 5.4 • Stage 4",
+      "lessonId": "lesson_12",
+      "lessonIndex": 11,
+      "stageNum": 4,
+      "imageUrl": "/images/aqa_conflict_ww1/l12_b5_compiegne_armistice_1918.jpg",
+      "image": "/images/aqa_conflict_ww1/l12_b5_compiegne_armistice_1918.jpg",
+      "caption": "Marshal Foch and Allied officers standing outside the Compiègne railway carriage after the Armistice signing, 11 November 1918 (Public Domain).",
+      "mapUrl": "/images/igcse_edexcel_ww1/atlas/igcse_edexcel_ww1_era_3_defeat_armistice_1917_1918.svg",
+      "mapCaption": "Reference Map: US Entry, Hundred Days, Kiel Mutiny & Armistice (1917–1918).",
+      "catalyst": "Inside Marshal Foch’s parked railway carriage in the Forest of Compiègne , German civilian delegates signed the 11 November 1918 Armistice shortly.",
+      "turningPoint": "Inside Marshal Foch’s parked railway carriage in the Forest of Compiègne , German civilian delegates signed the 11 November 1918 Armistice shortly.",
+      "impact": "Allied forces occupied west of the Rhine while the blockade continued.",
+      "bridgeToNext": "Silence, Grief & the End of the First World War",
+      "keyAgents": [
+        "Foch & German Delegates"
+      ],
+      "keyTerms": [
+        {
+          "term": "Kiel Mutiny",
+          "definition": "November 1918 rebellion by sailors refusing a hopeless suicide battle at sea."
+        },
+        {
+          "term": "Nationwide revolution",
+          "definition": "Rapid spread of workers’ and soldiers’ councils toppling imperial Germany."
+        }
+      ],
+      "vocabTerms": [
+        "Kiel Mutiny",
+        "Nationwide revolution"
+      ],
+      "stageQuestion": "What ended inside the railway carriage at Compiègne on 11 November 1918?"
+    }
+  ]
+}

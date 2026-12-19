@@ -1,0 +1,425 @@
+{
+  "version": 1,
+  "clips": {
+    "lesson_11_sC": {
+      "hash": "08623a9cdabcbcfe",
+      "bytes": 33836,
+      "voiceKey": "male_historian",
+      "badge": "Order No. 227",
+      "updatedAt": "2026-12-19T17:29:44.856Z"
+    },
+    "lesson_11_sE": {
+      "hash": "55cf3b0445460b75",
+      "bytes": 30860,
+      "voiceKey": "male_historian",
+      "badge": "Big Three Terrace Photograph at…",
+      "updatedAt": "2026-12-19T17:29:45.087Z"
+    },
+    "lesson_12_sA": {
+      "hash": "5bcdd6762ac31b54",
+      "bytes": 63308,
+      "voiceKey": "male_historian",
+      "badge": "Stalin’s Bolshoi Theatre Electio…",
+      "updatedAt": "2026-12-19T17:29:45.708Z"
+    },
+    "lesson_12_sC": {
+      "hash": "318203d91987a269",
+      "bytes": 46316,
+      "voiceKey": "male_historian",
+      "badge": "Repatriated Soldier’s Account (1946)",
+      "updatedAt": "2026-12-19T17:29:45.957Z"
+    },
+    "lesson_12_sD": {
+      "hash": "10289017ba1dba3b",
+      "bytes": 34892,
+      "voiceKey": "male_historian",
+      "badge": "US",
+      "updatedAt": "2026-12-19T17:29:46.204Z"
+    },
+    "lesson_12_sE": {
+      "hash": "8b9ff8677ab4f0a4",
+      "bytes": 48812,
+      "voiceKey": "male_historian",
+      "badge": "Pravda Announcement of Stalin’s…",
+      "updatedAt": "2026-12-19T17:29:46.471Z"
+    },
+    "lesson_1_sB": {
+      "hash": "19a52f44ef853553",
+      "bytes": 53132,
+      "voiceKey": "female_historian",
+      "badge": "Extract from Lenin’s Testament (…",
+      "updatedAt": "2026-12-19T17:29:47.672Z"
+    },
+    "lesson_1_sD": {
+      "hash": "c1e33a1d343f45c7",
+      "bytes": 44972,
+      "voiceKey": "female_historian",
+      "badge": "Nikolai Bukharin’s Warning Again…",
+      "updatedAt": "2026-12-19T17:29:47.927Z"
+    },
+    "lesson_1_sE": {
+      "hash": "22059160ca025650",
+      "bytes": 51884,
+      "voiceKey": "female_historian",
+      "badge": "Peasant Woman’s Letter on the Le…",
+      "updatedAt": "2026-12-19T17:29:48.214Z"
+    },
+    "lesson_2_sB": {
+      "hash": "730576b08c2b111d",
+      "bytes": 87788,
+      "voiceKey": "female_historian",
+      "badge": "Extracts from Lenin’s Secret Pol…",
+      "updatedAt": "2026-12-19T17:29:48.568Z"
+    },
+    "lesson_2_sD": {
+      "hash": "8bbc590232faf259",
+      "bytes": 52076,
+      "voiceKey": "female_historian",
+      "badge": "Leon Trotsky’s Preserved Study i…",
+      "updatedAt": "2026-12-19T17:29:48.826Z"
+    },
+    "lesson_3_sB": {
+      "hash": "cf05e36fe6ba2114",
+      "bytes": 61196,
+      "voiceKey": "female_historian",
+      "badge": "Ukrainian Survivor’s Account of…",
+      "updatedAt": "2026-12-19T17:29:49.102Z"
+    },
+    "lesson_3_sD": {
+      "hash": "94dc2f3165061b2f",
+      "bytes": 53516,
+      "voiceKey": "female_historian",
+      "badge": "Kazakh Pastoralist Account of Lo…",
+      "updatedAt": "2026-12-19T17:29:49.364Z"
+    },
+    "lesson_4_sB": {
+      "hash": "a291f1adb044559d",
+      "bytes": 46220,
+      "voiceKey": "female_historian",
+      "badge": "“Stakhanovites of Socialist Prod…",
+      "updatedAt": "2026-12-19T17:29:49.609Z"
+    },
+    "lesson_1_sA": {
+      "hash": "3606211238862506",
+      "bytes": 37388,
+      "voiceKey": "male_historian",
+      "badge": "Stalin and Lenin at Gorki",
+      "updatedAt": "2026-12-19T17:29:50.540Z"
+    },
+    "lesson_1_sC": {
+      "hash": "397c4af2bfe93999",
+      "bytes": 52364,
+      "voiceKey": "male_historian",
+      "badge": "Young Communist Factory Worker o…",
+      "updatedAt": "2026-12-19T17:29:50.809Z"
+    },
+    "lesson_2_sA": {
+      "hash": "8dc9b8436253aa86",
+      "bytes": 45836,
+      "voiceKey": "male_historian",
+      "badge": "Vladimir Lenin and Joseph Stalin…",
+      "updatedAt": "2026-12-19T17:29:51.374Z"
+    },
+    "lesson_2_sC": {
+      "hash": "5135e3d475199fde",
+      "bytes": 70508,
+      "voiceKey": "male_historian",
+      "badge": "Stalin’s Speech Defending “Socia…",
+      "updatedAt": "2026-12-19T17:29:51.671Z"
+    },
+    "lesson_2_sE": {
+      "hash": "e9ba0f37bd7145b9",
+      "bytes": 64268,
+      "voiceKey": "male_historian",
+      "badge": "Nikolai Bukharin’s Secret Warnin…",
+      "updatedAt": "2026-12-19T17:29:52.004Z"
+    },
+    "lesson_5_sA": {
+      "hash": "12e29246e818a797",
+      "bytes": 42092,
+      "voiceKey": "male_historian",
+      "badge": "Stalin & Nikolai Yezhov at the V…",
+      "updatedAt": "2026-12-19T17:29:54.417Z"
+    },
+    "lesson_5_sC": {
+      "hash": "f87c348d58761d24",
+      "bytes": 56588,
+      "voiceKey": "male_historian",
+      "badge": "Family Waiting Outside a Leningr…",
+      "updatedAt": "2026-12-19T17:29:54.711Z"
+    },
+    "lesson_5_sE": {
+      "hash": "79e78aeceaafa83a",
+      "bytes": 50732,
+      "voiceKey": "male_historian",
+      "badge": "NKVD Secret Order No. 00447 Arre…",
+      "updatedAt": "2026-12-19T17:29:55.086Z"
+    },
+    "lesson_6_sA": {
+      "hash": "35acac01463bca71",
+      "bytes": 53132,
+      "voiceKey": "male_historian",
+      "badge": "Planned Architectural Model of t…",
+      "updatedAt": "2026-12-19T17:29:55.742Z"
+    },
+    "lesson_6_sC": {
+      "hash": "a00e4b635ab3cc92",
+      "bytes": 53036,
+      "voiceKey": "male_historian",
+      "badge": "Anti-Religious Poster “The Trium…",
+      "updatedAt": "2026-12-19T17:29:56.067Z"
+    },
+    "lesson_6_sE": {
+      "hash": "5b762f9a96231894",
+      "bytes": 104780,
+      "voiceKey": "male_historian",
+      "badge": "Alexander Solzhenitsyn Describin…",
+      "updatedAt": "2026-12-19T17:29:56.490Z"
+    },
+    "lesson_3_sA": {
+      "hash": "5c245257efcef64a",
+      "bytes": 31052,
+      "voiceKey": "male_historian",
+      "badge": "“No Place for Priests and Kulaks…",
+      "updatedAt": "2026-12-19T17:29:57.296Z"
+    },
+    "lesson_3_sC": {
+      "hash": "d0f553aa461fcbd9",
+      "bytes": 50156,
+      "voiceKey": "male_historian",
+      "badge": "British Journalist Gareth Jones…",
+      "updatedAt": "2026-12-19T17:29:57.585Z"
+    },
+    "lesson_3_sE": {
+      "hash": "b003a62997eb4f27",
+      "bytes": 43148,
+      "voiceKey": "male_historian",
+      "badge": "Stalin’s “Dizzy with Success” Ar…",
+      "updatedAt": "2026-12-19T17:29:57.882Z"
+    },
+    "lesson_4_sA": {
+      "hash": "7c11b59fce8fbb92",
+      "bytes": 110636,
+      "voiceKey": "male_historian",
+      "badge": "Joseph Stalin’s Warning to Facto…",
+      "updatedAt": "2026-12-19T17:29:58.594Z"
+    },
+    "lesson_4_sC": {
+      "hash": "917ea1d28e842a92",
+      "bytes": 54284,
+      "voiceKey": "male_historian",
+      "badge": "Soviet Five-Year Plan Hydroelect…",
+      "updatedAt": "2026-12-19T17:29:58.921Z"
+    },
+    "lesson_4_sE": {
+      "hash": "4a5db63c7a939b8b",
+      "bytes": 99212,
+      "voiceKey": "male_historian",
+      "badge": "Anonymous Factory Worker’s Lette…",
+      "updatedAt": "2026-12-19T17:29:59.274Z"
+    },
+    "lesson_7_sA": {
+      "hash": "972d15374e78db8e",
+      "bytes": 77804,
+      "voiceKey": "male_historian",
+      "badge": "Soviet Bilingual Identity and Re…",
+      "updatedAt": "2026-12-19T17:30:00.107Z"
+    },
+    "lesson_7_sC": {
+      "hash": "024edd454c171dcc",
+      "bytes": 57644,
+      "voiceKey": "male_historian",
+      "badge": "Children Outside a Snowy “Specia…",
+      "updatedAt": "2026-12-19T17:30:00.588Z"
+    },
+    "lesson_7_sE": {
+      "hash": "2bf31b5f660bda87",
+      "bytes": 97388,
+      "voiceKey": "male_historian",
+      "badge": "Supreme Soviet Work-Discipline D…",
+      "updatedAt": "2026-12-19T17:30:01.009Z"
+    },
+    "lesson_8_sA": {
+      "hash": "5287492934383513",
+      "bytes": 60812,
+      "voiceKey": "male_historian",
+      "badge": "Joseph Stalin Carrying Daughter…",
+      "updatedAt": "2026-12-19T17:30:01.628Z"
+    },
+    "lesson_8_sC": {
+      "hash": "f16a9fa5f8dfc1f3",
+      "bytes": 81836,
+      "voiceKey": "male_historian",
+      "badge": "Extracts from Stalin’s Short Cou…",
+      "updatedAt": "2026-12-19T17:30:01.947Z"
+    },
+    "lesson_8_sE": {
+      "hash": "4e10daaf9cd95ba1",
+      "bytes": 86924,
+      "voiceKey": "male_historian",
+      "badge": "Teacher Instructions for Ink-Era…",
+      "updatedAt": "2026-12-19T17:30:02.284Z"
+    },
+    "lesson_9_sA": {
+      "hash": "2fed408daebe4c3c",
+      "bytes": 87980,
+      "voiceKey": "male_historian",
+      "badge": "Extracts from the Decree Protect…",
+      "updatedAt": "2026-12-19T17:30:02.987Z"
+    },
+    "lesson_9_sE": {
+      "hash": "5e60746654dbf685",
+      "bytes": 86348,
+      "voiceKey": "male_historian",
+      "badge": "NKVD Secret Order Deporting Sovi…",
+      "updatedAt": "2026-12-19T17:30:03.325Z"
+    },
+    "lesson_10_sA": {
+      "hash": "9eb679151a91b5bb",
+      "bytes": 61868,
+      "voiceKey": "male_historian",
+      "badge": "Stalin’s Radio Broadcast to the…",
+      "updatedAt": "2026-12-19T17:30:03.987Z"
+    },
+    "lesson_10_sC": {
+      "hash": "4a07f6bdc7562dca",
+      "bytes": 52652,
+      "voiceKey": "male_historian",
+      "badge": "Siege of Leningrad Diary",
+      "updatedAt": "2026-12-19T17:30:04.313Z"
+    },
+    "lesson_10_sE": {
+      "hash": "998e2a54e0e1400d",
+      "bytes": 31820,
+      "voiceKey": "male_historian",
+      "badge": "Allied Conference at Tehran",
+      "updatedAt": "2026-12-19T17:30:04.593Z"
+    },
+    "lesson_11_sA": {
+      "hash": "2225ffc12aef82fa",
+      "bytes": 45548,
+      "voiceKey": "male_historian",
+      "badge": "Soviet Sniper’s Account of Stali…",
+      "updatedAt": "2026-12-19T17:30:05.241Z"
+    },
+    "lesson_4_sD": {
+      "hash": "4869cdb5a81cd853",
+      "bytes": 117356,
+      "voiceKey": "female_historian",
+      "badge": "American Volunteer John Scott De…",
+      "updatedAt": "2026-12-19T17:30:05.798Z"
+    },
+    "lesson_5_sB": {
+      "hash": "1aecc53db8fce380",
+      "bytes": 46508,
+      "voiceKey": "female_historian",
+      "badge": "Bukharin’s Final Plea at the 193…",
+      "updatedAt": "2026-12-19T17:30:06.096Z"
+    },
+    "lesson_5_sD": {
+      "hash": "04b8ad0810968188",
+      "bytes": 59756,
+      "voiceKey": "female_historian",
+      "badge": "Survivor Account of Labour in a…",
+      "updatedAt": "2026-12-19T17:30:06.372Z"
+    },
+    "lesson_6_sB": {
+      "hash": "dc84764c441a033d",
+      "bytes": 75116,
+      "voiceKey": "female_historian",
+      "badge": "Rules of Socialist Realism at th…",
+      "updatedAt": "2026-12-19T17:30:06.670Z"
+    },
+    "lesson_6_sD": {
+      "hash": "6063dc628403c194",
+      "bytes": 106988,
+      "voiceKey": "female_historian",
+      "badge": "Article 125 & Article 126 of the…",
+      "updatedAt": "2026-12-19T17:30:07.035Z"
+    },
+    "lesson_7_sB": {
+      "hash": "ffbf177978b7b4c0",
+      "bytes": 56876,
+      "voiceKey": "female_historian",
+      "badge": "Soviet Constructivist Workers’ C…",
+      "updatedAt": "2026-12-19T17:30:07.315Z"
+    },
+    "lesson_7_sD": {
+      "hash": "3eb3ed808efdc2b1",
+      "bytes": 74156,
+      "voiceKey": "female_historian",
+      "badge": "Resident’s Account of Life Insid…",
+      "updatedAt": "2026-12-19T17:30:07.620Z"
+    },
+    "lesson_8_sB": {
+      "hash": "3c07a76eacffc0d9",
+      "bytes": 67148,
+      "voiceKey": "female_historian",
+      "badge": "Soviet Adult & Youth Literacy Pr…",
+      "updatedAt": "2026-12-19T17:30:07.915Z"
+    },
+    "lesson_12_sB": {
+      "hash": "1931febf47d88319",
+      "bytes": 47372,
+      "voiceKey": "female_historian",
+      "badge": "Zhdanov Attack on Anna Akhmatova…",
+      "updatedAt": "2026-12-19T17:31:44.506Z"
+    },
+    "lesson_8_sD": {
+      "hash": "7eeebadf0f5ecb45",
+      "bytes": 72332,
+      "voiceKey": "female_historian",
+      "badge": "Moscow Student Nina Lugovskaya’s…",
+      "updatedAt": "2026-12-19T17:31:51.979Z"
+    },
+    "lesson_9_sB": {
+      "hash": "03d0a1827f69d572",
+      "bytes": 65708,
+      "voiceKey": "female_historian",
+      "badge": "Women Workers’ Dormitory Beneath…",
+      "updatedAt": "2026-12-19T17:31:52.291Z"
+    },
+    "lesson_9_sC": {
+      "hash": "1080e05c4892a337",
+      "bytes": 71564,
+      "voiceKey": "female_historian",
+      "badge": "Working Mother’s Complaint Print…",
+      "updatedAt": "2026-12-19T17:31:52.899Z"
+    },
+    "lesson_9_sD": {
+      "hash": "da46a16d8109bc98",
+      "bytes": 66188,
+      "voiceKey": "female_historian",
+      "badge": "Central Asian “Hujum” Campaign M…",
+      "updatedAt": "2026-12-19T17:31:53.272Z"
+    },
+    "lesson_10_sB": {
+      "hash": "a34a74ae42a80083",
+      "bytes": 68012,
+      "voiceKey": "female_historian",
+      "badge": "Factory Evacuation Worker’s Memo…",
+      "updatedAt": "2026-12-19T17:31:53.614Z"
+    },
+    "lesson_10_sD": {
+      "hash": "b796fc7f49bb90d4",
+      "bytes": 48044,
+      "voiceKey": "female_historian",
+      "badge": "German Soldier’s Letter Outside…",
+      "updatedAt": "2026-12-19T17:31:53.922Z"
+    },
+    "lesson_11_sB": {
+      "hash": "65340ea69c44d709",
+      "bytes": 51692,
+      "voiceKey": "female_historian",
+      "badge": "Ural Tank Factory Woman Welder’s…",
+      "updatedAt": "2026-12-19T17:31:54.246Z"
+    },
+    "lesson_11_sD": {
+      "hash": "6920976e5d7f337e",
+      "bytes": 42764,
+      "voiceKey": "female_historian",
+      "badge": "Marshal Zhukov on Lend-Lease Tru…",
+      "updatedAt": "2026-12-19T17:31:54.540Z"
+    }
+  }
+}

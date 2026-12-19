@@ -1,0 +1,1290 @@
+{
+  "unit_id": "igcse_edexcel_ww1",
+  "plain_english_verified": true,
+  "lessons": {
+    "lesson_1": [
+      {
+        "stage": 1,
+        "prose_hash": "8b3f3f0d23",
+        "prose_fp": "7c33bf54",
+        "question_hash": "6a4ecd3be1",
+        "passage": [
+          {
+            "hint": "The Triple Alliance &",
+            "bullet": "By the 1890s, Europe’s great powers were bound together by the Alliance System."
+          },
+          {
+            "hint": "1882–1894",
+            "bullet": "In 1882, Germany, Austria-Hungary, and Italy had signed the defensive Triple Alliance."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Germany’s leaders wanted to keep France isolated after taking French Alsace-Lorraine in 1871."
+          }
+        ],
+        "answer_summary": "By the 1890s, Europe’s great powers were bound together by the Alliance System."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "1ae82d16bd",
+        "prose_fp": "55656bf7",
+        "question_hash": "93d7a64303",
+        "passage": [
+          {
+            "hint": "Ending Splendid Isolation &",
+            "bullet": "Throughout the late nineteenth century, Britain had avoided European alliances under a policy called Splendid Isolation."
+          },
+          {
+            "hint": "1894–1904",
+            "bullet": "Protected by the Royal Navy and its vast empire, Britain focused on trade rather than continental quarrels."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Yet the 1899–1902 Boer War in South Africa exposed how lonely and unpopular Britain had become across Europe."
+          }
+        ],
+        "answer_summary": "Throughout the late nineteenth century, Britain had avoided European alliances under a policy called Splendid Isolation."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "78d15e6cf6",
+        "prose_fp": "5415c811",
+        "question_hash": "3578400d17",
+        "passage": [
+          {
+            "hint": "The Anglo-Russian Agreement &",
+            "bullet": "For decades, Britain and Russia had clashed over Central Asia, especially threats to British India."
+          },
+          {
+            "hint": "1904–1907",
+            "bullet": "Yet Russia’s humiliating defeat by Japan in 1905 weakened Russian power and alarmed London about Germany’s rising influence"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Encouraged by France, British and Russian diplomats met to settle old colonial quarrels."
+          }
+        ],
+        "answer_summary": "For decades, Britain and Russia had clashed over Central Asia, especially threats to British India."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "81ff262eab",
+        "prose_fp": "6f7f91f7",
+        "question_hash": "f64c9e224d",
+        "passage": [
+          {
+            "hint": "Fear of Encirclement &",
+            "bullet": "While London and Paris claimed their agreements were purely defensive, Berlin saw a deliberate trap."
+          },
+          {
+            "hint": "1907–1914",
+            "bullet": "From Kaiser Wilhelm II’s viewpoint, France, Russia, and Britain were tightening an iron ring around Germany, what Germans"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "With Italy’s loyalty doubtful, Germany felt increasingly reliant on a fragile Austria-Hungary."
+          }
+        ],
+        "answer_summary": "While London and Paris claimed their agreements were purely defensive, Berlin saw a deliberate trap."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "25ed0d107c",
+        "prose_fp": "24d5491d",
+        "question_hash": "8dd20c7178",
+        "passage": [
+          {
+            "hint": "How Alliances Turned Local",
+            "bullet": "Before 1914, many politicians claimed that two equal alliances deterred war through a balance of power."
+          },
+          {
+            "hint": "1905–1914",
+            "bullet": "Yet in reality, alliances bred recklessness."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Germany feared losing Austria-Hungary, its only reliable partner, while France feared losing Russian support against Germany’s huge army."
+          }
+        ],
+        "answer_summary": "Before 1914, many politicians claimed that two equal alliances deterred war through a balance of power."
+      }
+    ],
+    "lesson_2": [
+      {
+        "stage": 1,
+        "prose_hash": "842100749e",
+        "prose_fp": "21588012",
+        "question_hash": "8ea77905d8",
+        "passage": [
+          {
+            "hint": "Kaiser Wilhelm II &",
+            "bullet": "Until 1890, Chancellor Otto von Bismarck kept Germany focused on European security rather than overseas expansion."
+          },
+          {
+            "hint": "1897–1905",
+            "bullet": "That caution ended when young Kaiser Wilhelm II dismissed Bismarck and took personal charge."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Proud, impulsive, and envious of his British cousins’ global empire, the Kaiser adopted Weltpolitik, \"World Policy\", declaring"
+          }
+        ],
+        "answer_summary": "Until 1890, Chancellor Otto von Bismarck kept Germany focused on European security rather than overseas expansion."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "b6b9eedcaf",
+        "prose_fp": "c8ec494c",
+        "question_hash": "e915f020da",
+        "passage": [
+          {
+            "hint": "Colonial Tensions & Imperial",
+            "bullet": "Because Germany unified only in 1871, it arrived late to Europe’s scramble for empires."
+          },
+          {
+            "hint": "1905–1906",
+            "bullet": "Britain and France already controlled vast, wealthy territories across Africa and Asia, leaving Germany with smaller, less profitable"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Yet colonial tensions flared whenever Berlin pushed for more."
+          }
+        ],
+        "answer_summary": "Because Germany unified only in 1871, it arrived late to Europe’s scramble for empires."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "f791bbec0c",
+        "prose_fp": "c212cf6d",
+        "question_hash": "94f67489f4",
+        "passage": [
+          {
+            "hint": "Admiral Tirpitz &",
+            "bullet": "Nothing alarmed Britain more than Germany’s decision to challenge the seas."
+          },
+          {
+            "hint": "1906–1909",
+            "bullet": "In 1898 and 1900, Admiral Tirpitz persuaded the German Reichstag to pass the German Naval Laws, ordering dozens"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Tirpitz argued that a strong fleet would force Britain to yield rather than risk battle."
+          }
+        ],
+        "answer_summary": "Nothing alarmed Britain more than Germany’s decision to challenge the seas."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "4a8dd8e07a",
+        "prose_fp": "b54952f0",
+        "question_hash": "13abc4b1e0",
+        "passage": [
+          {
+            "hint": "HMS Dreadnought &",
+            "bullet": "In February 1906, Britain launched HMS Dreadnought, a revolutionary all-big-gun, turbine-powered battleship faster and deadlier than anything afloat."
+          },
+          {
+            "hint": "1909–1912",
+            "bullet": "Yet Dreadnought unexpectedly wiped out Britain’s huge lead in older warships overnight."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Both nations now started a brand-new contest almost from zero."
+          }
+        ],
+        "answer_summary": "In February 1906, Britain launched HMS Dreadnought, a revolutionary all-big-gun, turbine-powered battleship faster and deadlier than anything."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "1e32b2f8ee",
+        "prose_fp": "989f1b3a",
+        "question_hash": "3e4649686c",
+        "passage": [
+          {
+            "hint": "European Rearmament on Land",
+            "bullet": "Alongside warships, European rearmament exploded across the continent on land."
+          },
+          {
+            "hint": "1912–1914",
+            "bullet": "Between 1910 and 1914, military spending jumped by 73% in Germany and roughly 40% in Russia."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "France extended compulsory military service from two years to three in 1913 to match Germany’s larger population, while"
+          }
+        ],
+        "answer_summary": "Alongside warships, European rearmament exploded across the continent on land."
+      }
+    ],
+    "lesson_3": [
+      {
+        "stage": 1,
+        "prose_hash": "940edb74aa",
+        "prose_fp": "9275f067",
+        "question_hash": "4d431d0d37",
+        "passage": [
+          {
+            "hint": "First Moroccan Crisis: Tangier",
+            "bullet": "In 1905, Germany launched the first of two Moroccan Crises to test whether Britain would truly stand"
+          },
+          {
+            "hint": "1905–1906",
+            "bullet": "Riding a white horse into the port of Tangier, Kaiser Wilhelm II declared Morocco an independent nation"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Berlin hoped Britain would abandon France and shatter the year-old Entente Cordiale."
+          }
+        ],
+        "answer_summary": "In 1905, Germany launched the first of two Moroccan Crises to test whether Britain would truly stand by France."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "d9d8d4e804",
+        "prose_fp": "391c7d70",
+        "question_hash": "23854f77d9",
+        "passage": [
+          {
+            "hint": "Second Moroccan Crisis",
+            "bullet": "Six years later, a revolt against Morocco’s Sultan saw French troops enter Fez."
+          },
+          {
+            "hint": "1911",
+            "bullet": "Germany immediately sent the gunboat SMS Panther to the Moroccan Atlantic port of Agadir, demanding huge chunks"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Berlin expected Britain to stay neutral over a dusty African harbour."
+          }
+        ],
+        "answer_summary": "Six years later, a revolt against Morocco’s Sultan saw French troops enter Fez."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "eac5702a3e",
+        "prose_fp": "7b1001e0",
+        "question_hash": "ed8734b06c",
+        "passage": [
+          {
+            "hint": "The Bosnian Crisis: Austria",
+            "bullet": "While Morocco poisoned western Europe, explosive Balkan Crises tore at the south-east."
+          },
+          {
+            "hint": "1908–1909",
+            "bullet": "As the old Ottoman Empire weakened, Austria-Hungary and Russia both coveted the Balkan crossroads."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Meanwhile, independent Serbia championed Slav nationalism, hoping to unite Serbs, Croats, and Bosnians, including millions living inside Austria-Hungary."
+          }
+        ],
+        "answer_summary": "While Morocco poisoned western Europe, explosive Balkan Crises tore at the south-east."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "5da68624ff",
+        "prose_fp": "66f83f6d",
+        "question_hash": "64387c12b6",
+        "passage": [
+          {
+            "hint": "First & Second Balkan",
+            "bullet": "Chaos deepened during the First and Second Balkan Wars."
+          },
+          {
+            "hint": "1912–1913",
+            "bullet": "First, Serbia, Greece, Bulgaria, and Montenegro formed the Balkan League and drove Ottoman forces from nearly all"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Months later in 1913, the victors quarrelled over spoils, and Bulgaria lost territory to Serbia and Greece."
+          }
+        ],
+        "answer_summary": "Chaos deepened during the First and Second Balkan Wars."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "0462b9ecd3",
+        "prose_fp": "f4d6d33c",
+        "question_hash": "2106b16a7e",
+        "passage": [
+          {
+            "hint": "Impact on International Relations",
+            "bullet": "Looking back across 1905 to 1913, the impact on international relations was unmistakable."
+          },
+          {
+            "hint": "1905–1913",
+            "bullet": "Germany’s Moroccan gambles failed to split Britain and France; instead, they accelerated joint British-French army and navy planning."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Meanwhile, Berlin felt forced to stand ever closer behind Austria-Hungary, its sole remaining dependable ally."
+          }
+        ],
+        "answer_summary": "Looking back across 1905 to 1913, the impact on international relations was unmistakable."
+      }
+    ],
+    "lesson_4": [
+      {
+        "stage": 1,
+        "prose_hash": "312c00c6df",
+        "prose_fp": "bdf69d72",
+        "question_hash": "27251568cc",
+        "passage": [
+          {
+            "hint": "Sarajevo: Assassination of Franz",
+            "bullet": "By 1914, Slav nationalism had poisoned relations between Serbia and Austria-Hungary."
+          },
+          {
+            "hint": "28 Jun 1914",
+            "bullet": "In Belgrade, Serbian officers secretly funded the Black Hand, sworn to tear Bosnia from Vienna."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Heir to the Austrian throne Archduke Franz Ferdinand announced a visit to Sarajevo on 28 June 1914."
+          }
+        ],
+        "answer_summary": "By 1914, Slav nationalism had poisoned relations between Serbia and Austria-Hungary."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "4aaa5e43f4",
+        "prose_fp": "8673612e",
+        "question_hash": "c30bc61dc4",
+        "passage": [
+          {
+            "hint": "The German Blank Cheque",
+            "bullet": "Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand."
+          },
+          {
+            "hint": "5 Jul 1914",
+            "bullet": "Yet Vienna delayed for nearly a month to secure German backing first."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "On 5 July, Kaiser Wilhelm II issued the famous Blank Cheque, promising full German military support for whatever"
+          }
+        ],
+        "answer_summary": "Shocked monarchs across Europe expected Austria-Hungary to punish the Black Hand."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "04a3a7f16f",
+        "prose_fp": "d707c8f8",
+        "question_hash": "9d4ff37831",
+        "passage": [
+          {
+            "hint": "Mobilisation & Germany’s Two-Front",
+            "bullet": "Remembering its 1908 Bosnian humiliation, Russia refused to abandon Serbia."
+          },
+          {
+            "hint": "23–28 Jul 1914",
+            "bullet": "On 30 July, Tsar Nicholas II ordered full Russian mobilisation, calling millions of reservists to railway stations."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "In Berlin, generals panicked: Germany’s entire strategy rested on striking France first while slow Russian railways were still"
+          }
+        ],
+        "answer_summary": "Remembering its 1908 Bosnian humiliation, Russia refused to abandon Serbia."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "87108b8db8",
+        "prose_fp": "17cccebd",
+        "question_hash": "47036c67b7",
+        "passage": [
+          {
+            "hint": "The Schlieffen Plan &",
+            "bullet": "Under the Schlieffen Plan, Germany aimed to defeat France in six weeks by bypassing heavy French border forts"
+          },
+          {
+            "hint": "29 Jul–3 Aug 1914",
+            "bullet": "On 2 August, Berlin demanded free passage for German troops."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Brave King Albert I of Belgium refused, declaring his country was \"a nation, not a road\"."
+          }
+        ],
+        "answer_summary": "Under the Schlieffen Plan, Germany aimed to defeat France in six weeks by bypassing heavy French border forts through neutral Belgium."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "d17ce2a22c",
+        "prose_fp": "cc5ee9d9",
+        "question_hash": "63f0b46d60",
+        "passage": [
+          {
+            "hint": "Britain’s Entry & Responsibility",
+            "bullet": "Within weeks of Sarajevo, five great powers and their global empires were locked in war."
+          },
+          {
+            "hint": "4 Aug 1914",
+            "bullet": "Historians still argue fiercely over blame."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "One school stresses German responsibility: issuing the Blank Cheque, declaring war on Russia and France, and invading Belgium"
+          }
+        ],
+        "answer_summary": "Within weeks of Sarajevo, five great powers and their global empires were locked in war."
+      }
+    ],
+    "lesson_5": [
+      {
+        "stage": 1,
+        "prose_hash": "8ad0580013",
+        "prose_fp": "f6d3bb34",
+        "question_hash": "769713d7ef",
+        "passage": [
+          {
+            "hint": "Schlieffen Plan Assumptions",
+            "bullet": "Germany feared fighting a war on two fronts against France and Russia together."
+          },
+          {
+            "hint": "Aug 1914",
+            "bullet": "The Schlieffen Plan gambled on invading neutral Belgium to swing behind Paris, knocking France out in six weeks"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Those bold Schlieffen Plan assumptions rested on three fragile beliefs."
+          }
+        ],
+        "answer_summary": "Germany feared fighting a war on two fronts against France and Russia together."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "d27cb7677c",
+        "prose_fp": "050cfaaa",
+        "question_hash": "e3933b24dd",
+        "passage": [
+          {
+            "hint": "Belgian Resistance &",
+            "bullet": "German troops expected a swift walk across Belgium, yet stubborn Belgian resistance at Liège delayed the timetable."
+          },
+          {
+            "hint": "Aug 1914",
+            "bullet": "Heavy siege guns smashed forts, yet Belgian soldiers blew up bridges and slowed vital supply wagons heading west."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Invading Belgium also triggered Britain’s treaty pledge, bringing the small but highly trained British Expeditionary Force, or BEF"
+          }
+        ],
+        "answer_summary": "German troops expected a swift walk across Belgium, yet stubborn Belgian resistance at Liège delayed the timetable."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "3e8231a128",
+        "prose_fp": "bd3c0648",
+        "question_hash": "a1b9b6ea83",
+        "passage": [
+          {
+            "hint": "Russian Rapid Mobilisation",
+            "bullet": "Planners had counted on Russia needing six slow weeks to gather soldiers."
+          },
+          {
+            "hint": "Sep 1914",
+            "bullet": "Instead, Russian rapid mobilisation pushed two huge armies across East Prussia’s border within ten days, spreading panic among"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Commander Moltke nervously pulled 100,000 troops away from the right wing attacking Paris and rushed them east"
+          }
+        ],
+        "answer_summary": "Planners had counted on Russia needing six slow weeks to gather soldiers."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "52d1fda300",
+        "prose_fp": "104650f6",
+        "question_hash": "46e58f9297",
+        "passage": [
+          {
+            "hint": "Battle of the Marne",
+            "bullet": "Marching in blistering heat left German troops outrunning food and horse wagons, opening a wide gap between two"
+          },
+          {
+            "hint": "Sep–Oct 1914",
+            "bullet": "In early September, French and British troops counter-attacked during the Battle of the Marne, rushing reserve soldiers forward"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Halted just thirty miles from Paris, Germany ordered a retreat to the Aisne river ridge."
+          }
+        ],
+        "answer_summary": "Marching in blistering heat left German troops outrunning food and horse wagons, opening a wide gap between two armies near Paris."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "894ec9ddf7",
+        "prose_fp": "89e9a873",
+        "question_hash": "d104456d30",
+        "passage": [
+          {
+            "hint": "Race to the Sea",
+            "bullet": "Through autumn 1914, each side marched north trying to outflank the other and reach Channel ports first."
+          },
+          {
+            "hint": "Nov 1914",
+            "bullet": "Known as the Race to the Sea, bloody clashes around Ypres halted both armies after terrible losses among"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "By November, no open flank remained anywhere on the map."
+          }
+        ],
+        "answer_summary": "Through autumn 1914, each side marched north trying to outflank the other and reach Channel ports first."
+      }
+    ],
+    "lesson_6": [
+      {
+        "stage": 1,
+        "prose_hash": "dc4d72284a",
+        "prose_fp": "6f08ffd5",
+        "question_hash": "b13778b8b6",
+        "passage": [
+          {
+            "hint": "Trench System Design &",
+            "bullet": "Armies never dug straight lines because one blast could sweep an entire ditch."
+          },
+          {
+            "hint": "1914–1915",
+            "bullet": "Instead, a trench system zig-zagged into front-line, support, and reserve rows joined by communication trenches."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Sandbags topped front walls while duckboards kept boots above pooling rainwater."
+          }
+        ],
+        "answer_summary": "Armies never dug straight lines because one blast could sweep an entire ditch."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "28279e6a2c",
+        "prose_fp": "fe985b94",
+        "question_hash": "f7585e63ef",
+        "passage": [
+          {
+            "hint": "Mud, Rats, Lice &",
+            "bullet": "Endless rain turned smashed clay into waist-deep mud swallowing mules, guns, and exhausted men."
+          },
+          {
+            "hint": "1914–1917",
+            "bullet": "Giant rats fed on discarded tins and corpses, scuttling over sleeping faces in pitch dark."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Tiny lice bred inside warm uniform seams, spreading itchy bites and painful trench fever."
+          }
+        ],
+        "answer_summary": "Endless rain turned smashed clay into waist-deep mud swallowing mules, guns, and exhausted men."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "9c7d069e15",
+        "prose_fp": "688ad076",
+        "question_hash": "bcac41b99e",
+        "passage": [
+          {
+            "hint": "Machine Guns, Wire &",
+            "bullet": "Modern weapons tipped the balance firmly toward defence beating attack."
+          },
+          {
+            "hint": "1915",
+            "bullet": "One water-cooled machine gun fired 500 bullets each minute, scything down advancing lines faster than riders or infantry"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Tangled barbed wire slowed attackers directly inside killing zones."
+          }
+        ],
+        "answer_summary": "Modern weapons tipped the balance firmly toward defence beating attack."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "ac7cb9fefd",
+        "prose_fp": "8586acb0",
+        "question_hash": "793a9a4d3d",
+        "passage": [
+          {
+            "hint": "Poison Gas & Flamethrowers",
+            "bullet": "In April 1915 at Ypres, Germany unleashed chlorine poison gas, choking unprepared troops with blistering green clouds."
+          },
+          {
+            "hint": "1916",
+            "bullet": "Phosgene and mustard gas followed, burning eyes and lungs cruelly."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Yet shifting winds blew gas back onto attackers, and gas masks soon blunted its shock value."
+          }
+        ],
+        "answer_summary": "In April 1915 at Ypres, Germany unleashed chlorine poison gas, choking unprepared troops with blistering green clouds."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "9e223a09e5",
+        "prose_fp": "16507038",
+        "question_hash": "3e93592aaa",
+        "passage": [
+          {
+            "hint": "Tanks, Aircraft & Limited",
+            "bullet": "Britain unveiled armoured tanks on the Somme in 1916 to crush barbed wire and cross trenches."
+          },
+          {
+            "hint": "1914–1917",
+            "bullet": "Early models broke down constantly, sank in mud, crawled slower than walking speed, and choked crews inside baking"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Overhead, fragile aircraft scouted enemy trenches, spotted artillery targets, and fought dramatic dogfights."
+          }
+        ],
+        "answer_summary": "Britain unveiled armoured tanks on the Somme in 1916 to crush barbed wire and cross trenches."
+      }
+    ],
+    "lesson_7": [
+      {
+        "stage": 1,
+        "prose_hash": "828ba78e4a",
+        "prose_fp": "a1cb5fdf",
+        "question_hash": "4c5c5bb6f0",
+        "passage": [
+          {
+            "hint": "Verdun: Bleeding France White",
+            "bullet": "In February 1916, German commander Erich von Falkenhayn targeted the historic fortress city of Verdun."
+          },
+          {
+            "hint": "Feb–Dec 1916",
+            "bullet": "He did not expect easy breakthrough; instead, Falkenhayn’s plan to bleed France white aimed to force proud French"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Under General Pétain, heroic French defence kept the Sacred Way road running constantly with supply lorries and fresh"
+          }
+        ],
+        "answer_summary": "In February 1916, German commander Erich von Falkenhayn targeted the historic fortress city of Verdun."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "2808a36ea3",
+        "prose_fp": "7eff7abb",
+        "question_hash": "0cdb618d2c",
+        "passage": [
+          {
+            "hint": "The Battle",
+            "bullet": "On 1 July 1916, British commander Sir Douglas Haig opened the Battle of the Somme to relieve pressure"
+          },
+          {
+            "hint": "1 Jul 1916",
+            "bullet": "A week-long bombardment fired 1.5 million shells meant to flatten German wire and silence bunkers."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Many shells failed to explode, while Germans survived inside deep chalk dugouts."
+          }
+        ],
+        "answer_summary": "On 1 July 1916, British commander Sir Douglas Haig opened the Battle of the Somme to relieve pressure on Verdun."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "62bf6446da",
+        "prose_fp": "cf91a7c6",
+        "question_hash": "fbcc2ba04d",
+        "passage": [
+          {
+            "hint": "Creeping Barrage, Tanks &",
+            "bullet": "Learning painfully from July, Allied gunners adopted the creeping barrage, moving a curtain of shellfire slowly ahead"
+          },
+          {
+            "hint": "Jul–Nov 1916",
+            "bullet": "In September, Britain also debuted armoured tanks, though mechanical faults kept gains small."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "When snow halted fighting in November, total losses topped one million men across both sides for roughly seven"
+          }
+        ],
+        "answer_summary": "Learning painfully from July, Allied gunners adopted the creeping barrage —moving a curtain of shellfire slowly ahead of advancing infantry so."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "12c24fb92d",
+        "prose_fp": "1b536ceb",
+        "question_hash": "a7c69c93a9",
+        "passage": [
+          {
+            "hint": "Passchendaele: Third Ypres",
+            "bullet": "In July 1917, Haig launched the Third Battle of Ypres, remembered forever as Passchendaele, aiming to capture Belgian"
+          },
+          {
+            "hint": "Jul–Nov 1917",
+            "bullet": "Heavy shelling shattered underground drainage pipes before weeks of record rain turned lowlands into treacherous flooded mud."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Men, horses, and artillery sank into bottomless craters off narrow wooden duckboards."
+          }
+        ],
+        "answer_summary": "In July 1917, Haig launched the Third Battle of Ypres, remembered forever as Passchendaele, aiming to capture Belgian U-boat ports"
+      },
+      {
+        "stage": 5,
+        "prose_hash": "b2cdb5a157",
+        "prose_fp": "43bee543",
+        "question_hash": "afd78bf269",
+        "passage": [
+          {
+            "hint": "Price of Attrition &",
+            "bullet": "Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele broke the trench deadlock openly."
+          },
+          {
+            "hint": "1916–1917",
+            "bullet": "Yet grinding attrition hollowed out Germany’s experienced officer corps while forcing fresh imperial regiments, including African, Indian, ANZAC"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "By late 1917, French morale trembled after mutinies, Britain lay exhausted, and Germany faced growing hunger at home."
+          }
+        ],
+        "answer_summary": "Across 1916 and 1917, neither Verdun, the Somme, nor Passchendaele broke the trench deadlock openly."
+      }
+    ],
+    "lesson_8": [
+      {
+        "stage": 1,
+        "prose_hash": "82d19d1464",
+        "prose_fp": "ebfa7207",
+        "question_hash": "498e463360",
+        "passage": [
+          {
+            "hint": "The British Naval Blockade",
+            "bullet": "Controlling the North Sea exits with its superior Grand Fleet, Britain enforced a ruthless British naval blockade."
+          },
+          {
+            "hint": "1914–1915",
+            "bullet": "Royal Navy cruisers stopped even neutral merchant ships bound for German ports, seizing wheat, meat, rubber, nitrates"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Deprived of vital imports, Germany suffered crippling shortages of food, fuel, and raw materials."
+          }
+        ],
+        "answer_summary": "Controlling the North Sea exits with its superior Grand Fleet, Britain enforced a ruthless British naval blockade."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "a5d05ad1af",
+        "prose_fp": "8ce6e3ae",
+        "question_hash": "08bd0a19b7",
+        "passage": [
+          {
+            "hint": "Battle of Jutland: Tactical",
+            "bullet": "On 31 May 1916, rival Dreadnought fleets clashed in the war’s only major battleship duel: the Battle"
+          },
+          {
+            "hint": "May 1916",
+            "bullet": "Britain lost more ships and sailors, letting Berlin boast of a scoreboard win."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Yet Jutland was a tactical draw versus strategic sea control."
+          }
+        ],
+        "answer_summary": "On 31 May 1916, rival Dreadnought fleets clashed in the war’s only major battleship duel: the Battle of Jutland."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "d690b38738",
+        "prose_fp": "f6c0d2d4",
+        "question_hash": "8effbb728b",
+        "passage": [
+          {
+            "hint": "German U-Boats & Sinking",
+            "bullet": "Stealthy German U-boats hunted Allied merchant ships carrying wheat and munitions from North America."
+          },
+          {
+            "hint": "Feb 1917",
+            "bullet": "In May 1915, submarine U-20 torpedoed the British passenger liner Lusitania off Ireland without warning, killing 1,198 civilians"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Fury erupted straight across the neutral United States."
+          }
+        ],
+        "answer_summary": "Stealthy German U-boats hunted Allied merchant ships carrying wheat and munitions from North America."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "0ac9a6b76d",
+        "prose_fp": "433913f5",
+        "question_hash": "c74b9795c5",
+        "passage": [
+          {
+            "hint": "Unrestricted Submarine Warfare",
+            "bullet": "Desperate to knock Britain out through hunger before American armies could arrive, Germany declared unrestricted warfare in February"
+          },
+          {
+            "hint": "May–Dec 1917",
+            "bullet": "By April, U-boats sank over 860,000 tons of vital shipping in one single month, leaving Britain barely six"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Starvation looked terrifyingly close unless the Royal Navy found an answer fast."
+          }
+        ],
+        "answer_summary": "Desperate to knock Britain out through hunger before American armies could arrive, Germany declared unrestricted warfare in February 1917—sinking."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "28f745586f",
+        "prose_fp": "8f8dd337",
+        "question_hash": "669a4b68c7",
+        "passage": [
+          {
+            "hint": "The Allied Convoy System",
+            "bullet": "Urged on by Prime Minister David Lloyd George, admirals adopted the Allied convoy system in May 1917."
+          },
+          {
+            "hint": "1914–1918",
+            "bullet": "Instead of lone ships wandering helplessly, clusters of twenty or more merchant vessels sailed tightly guarded by fast"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Shipping losses plummeted dramatically while U-boat sinkings climbed."
+          }
+        ],
+        "answer_summary": "Urged on by Prime Minister David Lloyd George, admirals adopted the Allied convoy system in May 1917."
+      }
+    ],
+    "lesson_9": [
+      {
+        "stage": 1,
+        "prose_hash": "ac3db2faa8",
+        "prose_fp": "c6281ff9",
+        "question_hash": "82fa135c87",
+        "passage": [
+          {
+            "hint": "Allied Naval Blockade &",
+            "bullet": "Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea."
+          },
+          {
+            "hint": "1914–1916",
+            "bullet": "Once Britain’s Allied naval blockade sealed North Sea lanes, cutting imports of grain, fats, coffee, and raw materials"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Because generals claimed first share of meat and flour for front-line trenches, causing severe civilian hunger across ordinary"
+          }
+        ],
+        "answer_summary": "Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "627e94e770",
+        "prose_fp": "ef4c2fec",
+        "question_hash": "2a9f5e8f60",
+        "passage": [
+          {
+            "hint": "The Turnip Winter &",
+            "bullet": "Wet blight wiped out Germany’s autumn 1916 potato crop right before freezing frost hit."
+          },
+          {
+            "hint": "1916–1917",
+            "bullet": "Through the infamous Turnip Winter, families ate cattle turnips boiled for soup, mashed as potatoes, baked into soggy"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Average city rations plunged near 1,000 calories daily, less than half what heavy workers needed to stay healthy."
+          }
+        ],
+        "answer_summary": "Wet blight wiped out Germany’s autumn 1916 potato crop right before freezing frost hit."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "c39f6a4e9e",
+        "prose_fp": "ca647e93",
+        "question_hash": "16e535cf73",
+        "passage": [
+          {
+            "hint": "Coal Shortages & Rising",
+            "bullet": "Conscripting miners and seizing trains for troops caused crippling coal shortages in freezing cities."
+          },
+          {
+            "hint": "Jan 1918",
+            "bullet": "Apartments went unheated, gas lights shut down early, and schools closed simply to save precious fuel for steelworks"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Malnutrition weakened immune systems fatally against pneumonia, rickets, and tuberculosis."
+          }
+        ],
+        "answer_summary": "Conscripting miners and seizing trains for troops caused crippling coal shortages in freezing cities."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "bda10c6fd1",
+        "prose_fp": "0159f5d0",
+        "question_hash": "69a3956778",
+        "passage": [
+          {
+            "hint": "Wartime Strikes & Spanish",
+            "bullet": "Anger at hunger, black markets, and endless war exploded into massive wartime strikes."
+          },
+          {
+            "hint": "1917–1918",
+            "bullet": "In January 1918, roughly one million German metal and munitions workers walked out demanding peace without conquest, bread"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Then in summer 1918, the lethal Spanish flu pandemic swept across Europe, hitting half-starved German civilians and exhausted"
+          }
+        ],
+        "answer_summary": "Anger at hunger, black markets, and endless war exploded into massive wartime strikes."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "758d9791d9",
+        "prose_fp": "ca31bdfa",
+        "question_hash": "67b944a5ba",
+        "passage": [
+          {
+            "hint": "Crumbling Trust in Kaiser",
+            "bullet": "Censored newspapers kept boasting Germany stood on the edge of victory, even while soldiers wrote home describing empty"
+          },
+          {
+            "hint": "Oct 1918",
+            "bullet": "By 1917, Generals Hindenburg and Ludendorff virtually ran the country, sidelining Parliament and silencing peace campaigners."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Seeing rich war profiteers eating meat while children starved produced crumbling trust in Kaiser Wilhelm II."
+          }
+        ],
+        "answer_summary": "Censored newspapers kept boasting Germany stood on the edge of victory, even while soldiers wrote home describing empty kitchens and crumbling."
+      }
+    ],
+    "lesson_10": [
+      {
+        "stage": 1,
+        "prose_hash": "15d0d97f80",
+        "prose_fp": "0e571bc0",
+        "question_hash": "ff650e7ed6",
+        "passage": [
+          {
+            "hint": "Consequences of the Bolshevik",
+            "bullet": "Three years of staggering casualties, hunger, and frozen transport shattered Tsarist Russia."
+          },
+          {
+            "hint": "Mar 1917",
+            "bullet": "After Tsar Nicholas II abdicated in March 1917, a temporary government tried to keep fighting, triggering mass army"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "In the Bolshevik Revolution, Vladimir Lenin and his Bolshevik Party seized power in Petrograd, promising desperate soldiers"
+          }
+        ],
+        "answer_summary": "Three years of staggering casualties, hunger, and frozen transport shattered Tsarist Russia."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "9634b679bd",
+        "prose_fp": "48609122",
+        "question_hash": "79790f49dd",
+        "passage": [
+          {
+            "hint": "The Harsh Treaty",
+            "bullet": "When Russian delegates stalled talks, German armies marched deeper into Russia, forcing Lenin to accept the punishing Treaty"
+          },
+          {
+            "hint": "Nov 1917–Mar 1918",
+            "bullet": "Under its terms, Russia lost Ukraine, Poland, Finland, and the Baltic states, around a third of Russia’s population"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Germany’s eastern triumph seemed terrifying in London and Paris."
+          }
+        ],
+        "answer_summary": "When Russian delegates stalled talks, German armies marched deeper into Russia, forcing Lenin to accept the punishing Treaty of Brest-Litovsk."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "d231f1ee6f",
+        "prose_fp": "0006b668",
+        "question_hash": "30457071d3",
+        "passage": [
+          {
+            "hint": "Why the USA Entered",
+            "bullet": "For nearly three years, President Woodrow Wilson kept the United States neutral, winning re-election in 1916"
+          },
+          {
+            "hint": "Feb–Mar 1917",
+            "bullet": "Yet two German actions in early 1917 destroyed American neutrality."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "First, in February 1917, Germany resumed unrestricted submarine warfare, torpedoing American merchant vessels sailing to Britain."
+          }
+        ],
+        "answer_summary": "For nearly three years, President Woodrow Wilson kept the United States neutral—winning re-election in 1916 as the man who \"kept us out"
+      },
+      {
+        "stage": 4,
+        "prose_hash": "646106d56d",
+        "prose_fp": "c172dd13",
+        "question_hash": "943879e728",
+        "passage": [
+          {
+            "hint": "Impact of US Entry",
+            "bullet": "America’s impact was felt in money and factories months before its troops reached France."
+          },
+          {
+            "hint": "Apr 1917",
+            "bullet": "By April 1917, Britain was running out of dollars to pay for American steel and shells."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Immediately, Washington extended billions in Allied finance alongside huge industrial supplies of grain, oil, trucks, and destroyers"
+          }
+        ],
+        "answer_summary": "America’s impact was felt in money and factories months before its troops reached France."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "153c28a9db",
+        "prose_fp": "c4780285",
+        "question_hash": "6caf30ba15",
+        "passage": [
+          {
+            "hint": "The Strategic Race Between",
+            "bullet": "By January 1918, the war hung on a dramatic race against time."
+          },
+          {
+            "hint": "1918",
+            "bullet": "Russia’s collapse gave Germany a brief edge on the Western Front, about 192 German divisions facing 178 tired"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Inside Germany, meanwhile, US entry crushed civilian morale."
+          }
+        ],
+        "answer_summary": "By January 1918, the war hung on a dramatic race against time."
+      }
+    ],
+    "lesson_11": [
+      {
+        "stage": 1,
+        "prose_hash": "5870fc09b8",
+        "prose_fp": "7c844ca9",
+        "question_hash": "26eb44d3e4",
+        "passage": [
+          {
+            "hint": "Germany’s Gamble Using Eastern",
+            "bullet": "After Russia left the war, nearly one million eastern German troops raced west by train."
+          },
+          {
+            "hint": "Mar 1918",
+            "bullet": "General Erich Ludendorff knew Germany faced a ticking clock: he had to crush Britain and France before millions"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "On 21 March 1918, Operation Michael unleashed Germany’s Spring Offensive."
+          }
+        ],
+        "answer_summary": "After Russia left the war, nearly one million eastern German troops raced west by train."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "3b5292d7a8",
+        "prose_fp": "391ad116",
+        "question_hash": "7afbbd22c8",
+        "passage": [
+          {
+            "hint": "Early Breakthroughs & Overstretched",
+            "bullet": "Allied armies reeled backwards as stormtroopers drove early breakthroughs up to forty miles deep."
+          },
+          {
+            "hint": "Apr–Jul 1918",
+            "bullet": "They reclaimed shattered Somme ground and shelled Paris with giant long-range guns."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Yet fast advances carved huge curved bulges across ruined farmland with no good roads or rail lines."
+          }
+        ],
+        "answer_summary": "Allied armies reeled backwards as stormtroopers drove early breakthroughs up to forty miles deep."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "71aed2f71b",
+        "prose_fp": "fdb5c360",
+        "question_hash": "12543ca244",
+        "passage": [
+          {
+            "hint": "Exhausted Supplies & American",
+            "bullet": "Hungry soldiers overran captured Allied depots filled with wine, chocolate, and crisp boots, stopping to loot instead"
+          },
+          {
+            "hint": "8 Aug 1918",
+            "bullet": "Total German exhausted supplies and elite losses fatally drained momentum during the Spring Offensive by July 1918."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Meanwhile, unified under French General Ferdinand Foch, Allies poured American reinforcements into the Second Battle of the Marne."
+          }
+        ],
+        "answer_summary": "Hungry soldiers overran captured Allied depots filled with wine, chocolate, and crisp boots, stopping to loot instead of chasing retreating foes."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "23de9a5a15",
+        "prose_fp": "689dd9b5",
+        "question_hash": "31157acfb0",
+        "passage": [
+          {
+            "hint": "Allied Hundred Days: Tanks",
+            "bullet": "On 8 August 1918, called the “Black Day of the German Army” by Ludendorff, Allies launched the Allied"
+          },
+          {
+            "hint": "Aug–Oct 1918",
+            "bullet": "Unlike slow 1916 walks, commanders planned tight teamwork combining tanks, aircraft, and artillery."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Short surprise artillery strikes pinpointed enemy guns precisely, hundreds of faster tanks punched straight through barbed wire"
+          }
+        ],
+        "answer_summary": "On 8 August 1918—called the “Black Day of the German Army” by Ludendorff—Allies launched the Allied Hundred Days counter-offensive at Amiens."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "fef61cb7eb",
+        "prose_fp": "32c6a64f",
+        "question_hash": "3db08c55f9",
+        "passage": [
+          {
+            "hint": "Breaching the Hindenburg Line",
+            "bullet": "Germany poured remaining strength into the mighty concrete bunkers and flooded canals of the Hindenburg Line."
+          },
+          {
+            "hint": "Oct 1918",
+            "bullet": "Yet supported by vital behind-the-lines haulers including the Chinese Labour Corps, Allied troops blasted straight across it"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Exhausted German soldiers surrendered in record tens of thousands rather than keep dying for a lost cause."
+          }
+        ],
+        "answer_summary": "Germany poured remaining strength into the mighty concrete bunkers and flooded canals of the Hindenburg Line."
+      }
+    ],
+    "lesson_12": [
+      {
+        "stage": 1,
+        "prose_hash": "50a1bb9931",
+        "prose_fp": "e61aacbf",
+        "question_hash": "387dfc4e6a",
+        "passage": [
+          {
+            "hint": "Collapse of Bulgaria, Ottomans",
+            "bullet": "Between September and early November 1918, Germany’s entire wartime coalition crumbled like dominoes."
+          },
+          {
+            "hint": "Sep–Oct 1918",
+            "bullet": "Exhausted Bulgaria surrendered first in late September, exposing southern borders."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "One month later, defeated across Palestine and Mesopotamia, the Ottoman Empire signed an armistice on 30 October."
+          }
+        ],
+        "answer_summary": "Between September and early November 1918, Germany’s entire wartime coalition crumbled like dominoes."
+      },
+      {
+        "stage": 2,
+        "prose_hash": "f9782367ba",
+        "prose_fp": "2fcda991",
+        "question_hash": "996b7fa7d5",
+        "passage": [
+          {
+            "hint": "The Kiel Mutiny &",
+            "bullet": "Knowing defeat was near, German admirals secretly planned a final hopeless suicide battle against Britain’s Royal Navy."
+          },
+          {
+            "hint": "Late Oct 1918",
+            "bullet": "Sailors at Wilhelmshaven and Kiel flatly refused to die for officers’ pride, sparking the famous Kiel Mutiny"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Within days, red flags flew over Hamburg, Munich, and Berlin as workers’ and soldiers’ councils seized town halls"
+          }
+        ],
+        "answer_summary": "Knowing defeat was near, German admirals secretly planned a final hopeless suicide battle against Britain’s Royal Navy."
+      },
+      {
+        "stage": 3,
+        "prose_hash": "577bc5ee11",
+        "prose_fp": "9037d1da",
+        "question_hash": "5cf78378d7",
+        "passage": [
+          {
+            "hint": "Abdication of Kaiser Wilhelm",
+            "bullet": "With revolution paralysing Berlin and army generals admitting troops would no longer obey him, the abdication of Kaiser"
+          },
+          {
+            "hint": "4–8 Nov 1918",
+            "bullet": "He fled quietly across the border into exile in the neutral Netherlands."
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "That same afternoon, Social Democrat leader Philipp Scheidemann leaned from a Reichstag window proclaiming Germany a republic before"
+          }
+        ],
+        "answer_summary": "With revolution paralysing Berlin and army generals admitting troops would no longer obey him, the abdication of Kaiser Wilhelm II was announced."
+      },
+      {
+        "stage": 4,
+        "prose_hash": "56b0d1d425",
+        "prose_fp": "b107afd1",
+        "question_hash": "07bd6bfc7f",
+        "passage": [
+          {
+            "hint": "Armistice Signed at Compiègne",
+            "bullet": "Inside Marshal Foch’s parked railway carriage in the Forest of Compiègne, German civilian delegates signed the 11 November"
+          },
+          {
+            "hint": "9 Nov 1918",
+            "bullet": "Taking effect at the eleventh hour of the eleventh day of the eleventh month, artillery guns finally fell"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Terms were strict: Germany evacuated France and Belgium and surrendered 5,000 guns, thousands of aircraft, lorries, and submarines."
+          }
+        ],
+        "answer_summary": "Inside Marshal Foch’s parked railway carriage in the Forest of Compiègne, German civilian delegates signed the 11 November 1918 Armistice shortly."
+      },
+      {
+        "stage": 5,
+        "prose_hash": "ff126d4c4c",
+        "prose_fp": "c9be8713",
+        "question_hash": "edfb6151ef",
+        "passage": [
+          {
+            "hint": "Silence, Grief &",
+            "bullet": "Church bells rang joyfully across London, Paris, and New York while stunned soldiers climbed slowly out of shattered"
+          },
+          {
+            "hint": "11 Nov 1918",
+            "bullet": "Yet celebrations stood beside quiet grief: roughly ten million troops and millions of civilians perished across the First"
+          },
+          {
+            "hint": "Key outcome",
+            "bullet": "Four ancient empires lay smashed in ruins: German, Austro-Hungarian, Russian, and Ottoman."
+          }
+        ],
+        "answer_summary": "Church bells rang joyfully across London, Paris, and New York while stunned soldiers climbed slowly out of shattered trenches without dodging shells."
+      }
+    ]
+  }
+}

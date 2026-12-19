@@ -1,0 +1,364 @@
+{
+  "unitId": "igcse_edexcel_usa",
+  "schemaVersion": 2,
+  "optionCode": "4HI1/02 Opt A4",
+  "paperType": "Pearson Edexcel 4HI1 Historical Investigation",
+  "paperLabel": "Paper 2A Opt A4 (30m: 6m features, 8m cross-ref, 16m interpretation) • Zero SPaG",
+  "courseTitle": "The USA, 1918–41",
+  "examDateBoundary": "1918–1941 (Syllabus 2027–2029)",
+  "disclaimer": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
+  "contextBoundaryNote": "Option A4 covers 1918–1941 strictly across KT1–KT5 (stop at December 1941 — no post-1941 WWII campaigns or Civil Rights Act 1964). Zero SPaG marks apply.",
+  "root": {
+    "id": "igcse_edexcel_usa",
+    "tier": 0,
+    "label": "The USA, 1918–41",
+    "subLabel": "Edexcel 4HI1/02 Opt A4",
+    "dateChip": "1918–1941",
+    "gloss": "How did the United States move from 1920s boom and sharp social tensions to the Great Depression and New Deal by 1941?",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#1d4ed8",
+        "label": "KT1: 1. The Roaring Twenties",
+        "dateChip": "1918–1929",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "1. The Roaring",
+        "gloss": "1. The Roaring Twenties — 1.1 Boom and society: Mass production, car industry, credit, and consumer boom; Changing role of women, flappers, and cinema",
+        "children": [
+          {
+            "id": "f1_t1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "Boom and society",
+            "dateChip": "1914–1922–1922–1929",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Laissez-faire",
+            "q2Chain": "Explain cause -> event -> consequence across KT 1.1: The 1920s Economic Boom, Credit & Republican Policies",
+            "gloss": "1.1 Boom and society: Mass production, car industry, credit, and consumer boom; Changing role of women, flappers, and cinema",
+            "children": [
+              {
+                "id": "kt1_t1_p1",
+                "tier": 3,
+                "label": "Mass production",
+                "dateChip": "1914–1922",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Mass production",
+                "gloss": "Mass production, car industry, credit, and consumer boom",
+                "children": [
+                  {
+                    "id": "kt1_t1_p1_ev",
+                    "tier": 4,
+                    "label": "War Boost & Rich Raw Materials",
+                    "dateChip": "1914–1922",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "US Industry",
+                    "gloss": "America emerged from the First World War without bombed towns or wrecked factories. (Mass production, car industry, credit, and consumer boom)"
+                  }
+                ]
+              },
+              {
+                "id": "kt1_t1_p2",
+                "tier": 3,
+                "label": "Changing role of women",
+                "dateChip": "1913–1925",
+                "lessonIndex": 1,
+                "stageIndex": 1,
+                "searchTerm": "Changing role",
+                "gloss": "Changing role of women, flappers, and cinema",
+                "children": [
+                  {
+                    "id": "kt1_t1_p2_ev",
+                    "tier": 4,
+                    "label": "The Moving Assembly Line",
+                    "dateChip": "1913–1925",
+                    "lessonIndex": 1,
+                    "stageIndex": 1,
+                    "searchTerm": "Ford Workers",
+                    "gloss": "Inside Highland Park, Michigan, Ford invented the moving assembly line . (Changing role of women, flappers, and cinema)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "left",
+        "color": "#0f766e",
+        "label": "KT2: 2. Increased social tensions in the 1920",
+        "dateChip": "1918–1929",
+        "lessonIndex": 3,
+        "stageIndex": 0,
+        "searchTerm": "2. Increased social",
+        "gloss": "2. Increased social tensions in the 1920s — 2.1 Divisions and intolerance: Farmers, Black Americans, Red Scare, Ku Klux Klan, and immigration quotas; Prohibition, speakeasies, and organised crime",
+        "children": [
+          {
+            "id": "f2_t1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "Divisions and intolerance",
+            "dateChip": "1919–1929–1920–1929",
+            "lessonIndex": 3,
+            "stageIndex": 0,
+            "searchTerm": "Overproduction",
+            "q2Chain": "Explain cause -> event -> consequence across KT 2.1: Farmers, Old Industries & Black Americans Left Behind",
+            "gloss": "2.1 Divisions and intolerance: Farmers, Black Americans, Red Scare, Ku Klux Klan, and immigration quotas; Prohibition, speakeasies, and organised crime",
+            "children": [
+              {
+                "id": "kt2_t1_p1",
+                "tier": 3,
+                "label": "Farmers",
+                "dateChip": "1919–1929",
+                "lessonIndex": 3,
+                "stageIndex": 0,
+                "searchTerm": "Farmers",
+                "gloss": "Farmers, Black Americans, Red Scare, Ku Klux Klan, and immigration quotas",
+                "children": [
+                  {
+                    "id": "kt2_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Overproduction & Falling Crop Prices",
+                    "dateChip": "1919–1929",
+                    "lessonIndex": 3,
+                    "stageIndex": 0,
+                    "searchTerm": "US Farmers",
+                    "gloss": "During the war, American farmers bought new tractors and land to feed Europe. (Farmers, Black Americans, Red Scare, Ku Klux Klan, and immigration quotas)"
+                  }
+                ]
+              },
+              {
+                "id": "kt2_t1_p2",
+                "tier": 3,
+                "label": "Prohibition",
+                "dateChip": "1920–1929",
+                "lessonIndex": 4,
+                "stageIndex": 1,
+                "searchTerm": "Prohibition",
+                "gloss": "Prohibition, speakeasies, and organised crime",
+                "children": [
+                  {
+                    "id": "kt2_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Bootleggers, Speakeasies & Moonshine",
+                    "dateChip": "1920–1929",
+                    "lessonIndex": 4,
+                    "stageIndex": 1,
+                    "searchTerm": "Bootleggers & Drinkers",
+                    "gloss": "Millions of ordinary Americans refused to stop drinking. (Prohibition, speakeasies, and organised crime)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "left",
+        "color": "#b45309",
+        "label": "KT3: 3. The USA in Depression, 1929–33",
+        "dateChip": "1929–1933",
+        "lessonIndex": 6,
+        "stageIndex": 0,
+        "searchTerm": "3. The USA",
+        "gloss": "3. The USA in Depression, 1929–33 — 3.1 Crash and Hoover: Wall Street Crash causes and immediate effects; Unemployment, Hoovervilles, Bonus Marchers, and 1932 election",
+        "children": [
+          {
+            "id": "f3_t1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "Crash and Hoover",
+            "dateChip": "1925–1929–Nov–Dec 1929",
+            "lessonIndex": 6,
+            "stageIndex": 0,
+            "searchTerm": "Overproduction",
+            "q2Chain": "Explain cause -> event -> consequence across KT 3.1: Wall Street Crash: Causes & Immediate Effects (1929)",
+            "gloss": "3.1 Crash and Hoover: Wall Street Crash causes and immediate effects; Unemployment, Hoovervilles, Bonus Marchers, and 1932 election",
+            "children": [
+              {
+                "id": "kt3_t1_p1",
+                "tier": 3,
+                "label": "Wall Street Crash causes and immediate eff",
+                "dateChip": "1925–1929",
+                "lessonIndex": 6,
+                "stageIndex": 0,
+                "searchTerm": "Wall Street",
+                "gloss": "Wall Street Crash causes and immediate effects",
+                "children": [
+                  {
+                    "id": "kt3_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Overproduction & Falling Farm Incomes",
+                    "dateChip": "1925–1929",
+                    "lessonIndex": 6,
+                    "stageIndex": 0,
+                    "searchTerm": "Factories & Farmers",
+                    "gloss": "Long before October 1929, serious long-term weaknesses hid beneath America’s boom. (Wall Street Crash causes and immediate effects)"
+                  }
+                ]
+              },
+              {
+                "id": "kt3_t1_p2",
+                "tier": 3,
+                "label": "Unemployment",
+                "dateChip": "1930–1933",
+                "lessonIndex": 7,
+                "stageIndex": 1,
+                "searchTerm": "Unemployment",
+                "gloss": "Unemployment, Hoovervilles, Bonus Marchers, and 1932 election",
+                "children": [
+                  {
+                    "id": "kt3_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Breadlines, Hoovervilles & Rising Pove",
+                    "dateChip": "1930–1933",
+                    "lessonIndex": 7,
+                    "stageIndex": 1,
+                    "searchTerm": "Homeless Families",
+                    "gloss": "With federal welfare almost absent, desperate families queued in freezing breadlines run by churches and local charities. (Unemployment, Hoovervilles, Bonus Marchers, and 1932 election)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#b91c1c",
+        "label": "KT4: 4. Roosevelt and the New Deal, 1933–41",
+        "dateChip": "1933–1941",
+        "lessonIndex": 9,
+        "stageIndex": 0,
+        "searchTerm": "4. Roosevelt and",
+        "gloss": "4. Roosevelt and the New Deal, 1933–41 — 4.1 First and Second New Deals: Hundred Days, AAA, CCC, NRA, and TVA; WPA, Social Security Act, and impact on recovery",
+        "children": [
+          {
+            "id": "f4_t1",
+            "code": "4.1",
+            "tier": 2,
+            "label": "First and Second New Deals",
+            "dateChip": "March 1933–1933–1934",
+            "lessonIndex": 9,
+            "stageIndex": 0,
+            "searchTerm": "Fireside chats",
+            "q2Chain": "Explain cause -> event -> consequence across KT 4.1: Hundred Days & First New Deal (AAA, CCC, NRA, TVA)",
+            "gloss": "4.1 First and Second New Deals: Hundred Days, AAA, CCC, NRA, and TVA; WPA, Social Security Act, and impact on recovery",
+            "children": [
+              {
+                "id": "kt4_t1_p1",
+                "tier": 3,
+                "label": "Hundred Days",
+                "dateChip": "March 1933",
+                "lessonIndex": 9,
+                "stageIndex": 0,
+                "searchTerm": "Hundred Days",
+                "gloss": "Hundred Days, AAA, CCC, NRA, and TVA",
+                "children": [
+                  {
+                    "id": "kt4_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Fireside Chats & Emergency Banking Act",
+                    "dateChip": "March 1933",
+                    "lessonIndex": 9,
+                    "stageIndex": 0,
+                    "searchTerm": "President Roosevelt",
+                    "gloss": "Telling worried crowds they had nothing to fear but fear itself, Franklin D. (Hundred Days, AAA, CCC, NRA, and TVA)"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_t1_p2",
+                "tier": 3,
+                "label": "WPA",
+                "dateChip": "1933–1940",
+                "lessonIndex": 10,
+                "stageIndex": 1,
+                "searchTerm": "WPA",
+                "gloss": "WPA, Social Security Act, and impact on recovery",
+                "children": [
+                  {
+                    "id": "kt4_t1_p2_ev",
+                    "tier": 4,
+                    "label": "Women & African Americans: Mixed Impac",
+                    "dateChip": "1933–1940",
+                    "lessonIndex": 10,
+                    "stageIndex": 1,
+                    "searchTerm": "Women & Black Citizens",
+                    "gloss": "For women , breakthroughs stood beside stubborn barriers. (WPA, Social Security Act, and impact on recovery)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt5",
+        "keyTopicNumber": 5,
+        "tier": 1,
+        "side": "right",
+        "color": "#4338ca",
+        "label": "KT5: 5. Opposition to the New Deal",
+        "dateChip": "1933–1941",
+        "lessonIndex": 11,
+        "stageIndex": 0,
+        "searchTerm": "5. Opposition to",
+        "gloss": "5. Opposition to the New Deal — 5.1 Critics and limits: Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend",
+        "children": [
+          {
+            "id": "f5_t1",
+            "code": "5.1",
+            "tier": 2,
+            "label": "Critics and limits",
+            "dateChip": "1935–1936–1935–1937",
+            "lessonIndex": 11,
+            "stageIndex": 0,
+            "searchTerm": "WPA",
+            "q2Chain": "Explain cause -> event -> consequence across KT 5.1: Critics & Limits: Supreme Court, Long, Coughlin & Townsend",
+            "gloss": "5.1 Critics and limits: Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend",
+            "children": [
+              {
+                "id": "kt5_t1_p1",
+                "tier": 3,
+                "label": "Supreme Court",
+                "dateChip": "1935–1936",
+                "lessonIndex": 11,
+                "stageIndex": 0,
+                "searchTerm": "Supreme Court",
+                "gloss": "Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend",
+                "children": [
+                  {
+                    "id": "kt5_t1_p1_ev",
+                    "tier": 4,
+                    "label": "WPA Jobs, Wagner Act & Social Security",
+                    "dateChip": "1935–1936",
+                    "lessonIndex": 11,
+                    "stageIndex": 0,
+                    "searchTerm": "Second New Deal",
+                    "gloss": "Pushing further left in 1935, the Works Progress Administration ( WPA ) hired eight million people building roads, schools, and airports. (Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

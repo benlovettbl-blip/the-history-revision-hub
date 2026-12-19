@@ -1,0 +1,298 @@
+{
+  "unitId": "igcse_edexcel_ww1",
+  "schemaVersion": 2,
+  "optionCode": "4HI1/02 Opt A1",
+  "paperType": "Pearson Edexcel 4HI1 Historical Investigation",
+  "paperLabel": "Paper 2A Opt A1 (30m: 6m features, 8m cross-ref, 16m interpretation) • Zero SPaG",
+  "courseTitle": "The origins and course of the First World War, 1905–18",
+  "examDateBoundary": "1905–11 Nov 1918 (Syllabus 2027–2029)",
+  "disclaimer": "Independent educational resource aligned to Pearson Edexcel International GCSE History (4HI1) — not endorsed by Pearson.",
+  "contextBoundaryNote": "Option A1 covers 1905–1918 strictly across KT1–KT5 (zero 1919 Treaty of Versailles or League of Nations). Zero SPaG marks apply.",
+  "root": {
+    "id": "igcse_edexcel_ww1",
+    "tier": 0,
+    "label": "First World War, 1905–18",
+    "subLabel": "Edexcel 4HI1/02 Opt A1",
+    "dateChip": "1905–1918",
+    "gloss": "How did European rivalries ignite the First World War in 1914 and lead to Germany’s defeat by November 1918?",
+    "children": [
+      {
+        "id": "kt1",
+        "keyTopicNumber": 1,
+        "tier": 1,
+        "side": "left",
+        "color": "#1d4ed8",
+        "label": "KT1: 1. The alliance system and international",
+        "dateChip": "1905–1914",
+        "lessonIndex": 0,
+        "stageIndex": 0,
+        "searchTerm": "1. The alliance",
+        "gloss": "1. The alliance system and international rivalry, 1905–14 — 1.1 Alliances and rivalry: Triple Alliance, Triple Entente, imperial rivalry, and Anglo-German naval race",
+        "children": [
+          {
+            "id": "f1_t1",
+            "code": "1.1",
+            "tier": 2,
+            "label": "Alliances and rivalry",
+            "dateChip": "1882–1894–1905–1914",
+            "lessonIndex": 0,
+            "stageIndex": 0,
+            "searchTerm": "Alliance System",
+            "q2Chain": "Explain cause -> event -> consequence across KT 1.1: The Alliance System: Triple Alliance & Triple Entente (1905–14)",
+            "gloss": "1.1 Alliances and rivalry: Triple Alliance, Triple Entente, imperial rivalry, and Anglo-German naval race",
+            "children": [
+              {
+                "id": "kt1_t1_p1",
+                "tier": 3,
+                "label": "Triple Alliance",
+                "dateChip": "1882–1894",
+                "lessonIndex": 0,
+                "stageIndex": 0,
+                "searchTerm": "Triple Alliance",
+                "gloss": "Triple Alliance, Triple Entente, imperial rivalry, and Anglo-German naval race",
+                "children": [
+                  {
+                    "id": "kt1_t1_p1_ev",
+                    "tier": 4,
+                    "label": "The Triple Alliance & Franco-Russian P",
+                    "dateChip": "1882–1894",
+                    "lessonIndex": 0,
+                    "stageIndex": 0,
+                    "searchTerm": "European Powers & Soldiers",
+                    "gloss": "By the 1890s, Europe’s great powers were bound together by the Alliance System . (Triple Alliance, Triple Entente, imperial rivalry, and Anglo-German naval race)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt2",
+        "keyTopicNumber": 2,
+        "tier": 1,
+        "side": "left",
+        "color": "#0f766e",
+        "label": "KT2: 2. The growth of tension in Europe, 1905",
+        "dateChip": "1905–1914",
+        "lessonIndex": 2,
+        "stageIndex": 0,
+        "searchTerm": "2. The growth",
+        "gloss": "2. The growth of tension in Europe, 1905–14 — 2.1 Crises leading to war: Moroccan crises, Bosnian crisis, Balkan Wars, and Sarajevo assassination",
+        "children": [
+          {
+            "id": "f2_t1",
+            "code": "2.1",
+            "tier": 2,
+            "label": "Crises leading to war",
+            "dateChip": "1905–1906–1905–1913",
+            "lessonIndex": 2,
+            "stageIndex": 0,
+            "searchTerm": "Moroccan Crises",
+            "q2Chain": "Explain cause -> event -> consequence across KT 2.1: Moroccan Crises, Bosnian Crisis & Balkan Wars (1905–13)",
+            "gloss": "2.1 Crises leading to war: Moroccan crises, Bosnian crisis, Balkan Wars, and Sarajevo assassination",
+            "children": [
+              {
+                "id": "kt2_t1_p1",
+                "tier": 3,
+                "label": "Moroccan crises",
+                "dateChip": "1905–1906",
+                "lessonIndex": 2,
+                "stageIndex": 0,
+                "searchTerm": "Moroccan crises",
+                "gloss": "Moroccan crises, Bosnian crisis, Balkan Wars, and Sarajevo assassination",
+                "children": [
+                  {
+                    "id": "kt2_t1_p1_ev",
+                    "tier": 4,
+                    "label": "First Moroccan Crisis: Tangier & Algec",
+                    "dateChip": "1905–1906",
+                    "lessonIndex": 2,
+                    "stageIndex": 0,
+                    "searchTerm": "European Powers & Soldiers",
+                    "gloss": "In 1905, Germany launched the first of two Moroccan Crises to test whether Britain would truly stand by France. (Moroccan crises, Bosnian crisis, Balkan Wars, and Sarajevo assassination)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt3",
+        "keyTopicNumber": 3,
+        "tier": 1,
+        "side": "left",
+        "color": "#b45309",
+        "label": "KT3: 3. The Schlieffen Plan and outbreak of w",
+        "dateChip": "1914",
+        "lessonIndex": 4,
+        "stageIndex": 0,
+        "searchTerm": "3. The Schlieffen",
+        "gloss": "3. The Schlieffen Plan and outbreak of war — 3.1 Deadlock in 1914: Schlieffen Plan, Belgian resistance, Battle of the Marne, and trench stalemate",
+        "children": [
+          {
+            "id": "f3_t1",
+            "code": "3.1",
+            "tier": 2,
+            "label": "Deadlock in 1914",
+            "dateChip": "Aug 1914–Nov 1914",
+            "lessonIndex": 4,
+            "stageIndex": 0,
+            "searchTerm": "Schlieffen Plan",
+            "q2Chain": "Explain cause -> event -> consequence across KT 3.1: Schlieffen Plan, Belgian Resistance, Marne & Stalemate (1914)",
+            "gloss": "3.1 Deadlock in 1914: Schlieffen Plan, Belgian resistance, Battle of the Marne, and trench stalemate",
+            "children": [
+              {
+                "id": "kt3_t1_p1",
+                "tier": 3,
+                "label": "Schlieffen Plan",
+                "dateChip": "Aug 1914",
+                "lessonIndex": 4,
+                "stageIndex": 0,
+                "searchTerm": "Schlieffen Plan",
+                "gloss": "Schlieffen Plan, Belgian resistance, Battle of the Marne, and trench stalemate",
+                "children": [
+                  {
+                    "id": "kt3_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Schlieffen Plan Assumptions",
+                    "dateChip": "Aug 1914",
+                    "lessonIndex": 4,
+                    "stageIndex": 0,
+                    "searchTerm": "German General Staff",
+                    "gloss": "Germany feared fighting a war on two fronts against France and Russia together. (Schlieffen Plan, Belgian resistance, Battle of the Marne, and trench stalemate)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt4",
+        "keyTopicNumber": 4,
+        "tier": 1,
+        "side": "right",
+        "color": "#b91c1c",
+        "label": "KT4: 4. The course of the war on land and sea",
+        "dateChip": "1914–1917",
+        "lessonIndex": 5,
+        "stageIndex": 0,
+        "searchTerm": "4. The course",
+        "gloss": "4. The course of the war on land and sea — 4.1 Land battles and war at sea: Trench life, weapons, Verdun, Somme, and Passchendaele; Battle of Jutland, U-boat campaign, and convoy system",
+        "children": [
+          {
+            "id": "f4_t1",
+            "code": "4.1",
+            "tier": 2,
+            "label": "Land battles and war at sea",
+            "dateChip": "1914–1915–1914–1917",
+            "lessonIndex": 5,
+            "stageIndex": 0,
+            "searchTerm": "Trench system",
+            "q2Chain": "Explain cause -> event -> consequence across KT 4.1: Trench Life, Conditions & Industrial Weapons (1914–17)",
+            "gloss": "4.1 Land battles and war at sea: Trench life, weapons, Verdun, Somme, and Passchendaele; Battle of Jutland, U-boat campaign, and convoy system",
+            "children": [
+              {
+                "id": "kt4_t1_p1",
+                "tier": 3,
+                "label": "Trench life",
+                "dateChip": "1914–1915",
+                "lessonIndex": 5,
+                "stageIndex": 0,
+                "searchTerm": "Trench life",
+                "gloss": "Trench life, weapons, Verdun, Somme, and Passchendaele",
+                "children": [
+                  {
+                    "id": "kt4_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Trench System Design & No-Man’s-Land",
+                    "dateChip": "1914–1915",
+                    "lessonIndex": 5,
+                    "stageIndex": 0,
+                    "searchTerm": "Trench Engineers",
+                    "gloss": "Armies never dug straight lines because one blast could sweep an entire ditch. (Trench life, weapons, Verdun, Somme, and Passchendaele)"
+                  }
+                ]
+              },
+              {
+                "id": "kt4_t1_p2",
+                "tier": 3,
+                "label": "Battle of Jutland",
+                "dateChip": "1 Jul 1916",
+                "lessonIndex": 6,
+                "stageIndex": 1,
+                "searchTerm": "Battle of",
+                "gloss": "Battle of Jutland, U-boat campaign, and convoy system",
+                "children": [
+                  {
+                    "id": "kt4_t1_p2_ev",
+                    "tier": 4,
+                    "label": "The Battle of the Somme: Haig & First ",
+                    "dateChip": "1 Jul 1916",
+                    "lessonIndex": 6,
+                    "stageIndex": 1,
+                    "searchTerm": "Sir Douglas Haig",
+                    "gloss": "On 1 July 1916, British commander Sir Douglas Haig opened the Battle of the Somme to relieve pressure on Verdun. (Battle of Jutland, U-boat campaign, and convoy system)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "kt5",
+        "keyTopicNumber": 5,
+        "tier": 1,
+        "side": "right",
+        "color": "#4338ca",
+        "label": "KT5: 5. The defeat of Germany",
+        "dateChip": "1917–1918",
+        "lessonIndex": 8,
+        "stageIndex": 0,
+        "searchTerm": "5. The defeat",
+        "gloss": "5. The defeat of Germany — 5.1 1917–18 turning points: Home front, Russian withdrawal, US entry, Spring Offensive, Hundred Days, and Armistice",
+        "children": [
+          {
+            "id": "f5_t1",
+            "code": "5.1",
+            "tier": 2,
+            "label": "1917–18 turning points",
+            "dateChip": "1914–1916–Oct 1918",
+            "lessonIndex": 8,
+            "stageIndex": 0,
+            "searchTerm": "Allied naval blockade",
+            "q2Chain": "Explain cause -> event -> consequence across KT 5.1: German Home Front, Blockade & Turnip Winter (1916–18)",
+            "gloss": "5.1 1917–18 turning points: Home front, Russian withdrawal, US entry, Spring Offensive, Hundred Days, and Armistice",
+            "children": [
+              {
+                "id": "kt5_t1_p1",
+                "tier": 3,
+                "label": "Home front",
+                "dateChip": "1914–1916",
+                "lessonIndex": 8,
+                "stageIndex": 0,
+                "searchTerm": "Home front",
+                "gloss": "Home front, Russian withdrawal, US entry, Spring Offensive, Hundred Days, and Armistice",
+                "children": [
+                  {
+                    "id": "kt5_t1_p1_ev",
+                    "tier": 4,
+                    "label": "Allied Naval Blockade & Severe Civilia",
+                    "dateChip": "1914–1916",
+                    "lessonIndex": 8,
+                    "stageIndex": 0,
+                    "searchTerm": "German Civilians",
+                    "gloss": "Before 1914, Germany imported roughly one-third of its food and most fertiliser nitrates by sea. (Home front, Russian withdrawal, US entry, Spring Offensive, Hundred Days, and Armistice)"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

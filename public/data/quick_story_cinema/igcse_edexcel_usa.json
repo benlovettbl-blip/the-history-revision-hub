@@ -1,0 +1,4470 @@
+{
+  "unitId": "igcse_edexcel_usa",
+  "version": 1,
+  "lessons": [
+    {
+      "lessonId": "lesson_1",
+      "num": 1,
+      "shortTitle": "The 1920s Economic Boom, Credit & Republic",
+      "takeaway": "Republican tariffs, low taxes, and consumer confidence powered America’s 1920s industrial boom.",
+      "cover": {
+        "title": "The 1920s Economic Boom, Credit & Republican Policies",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did the United States experience a booming consumer economy during the 1920s?",
+        "hookSub": "Press Play to trace KT 1.1 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Crowds in Wall Street during America’s booming 1920s economy (Public Domain).",
+        "image": "/images/aqa_america_opportunity/l01_b3_wall_street_1920s.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "WAR BOOST",
+          "date": "1914–1922",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "America emerged from",
+            "sub": "America emerged from the First World War",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "War Boost & Rich Raw",
+            "sub": "Three Republican presidents backed business",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "POLICIES",
+          "date": "1921–1929",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "Throughout the 1920s,",
+            "sub": "Throughout the 1920s, Republican presidents",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Republican",
+            "sub": "Ministers preached one core belief about",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "CONFIDENCE",
+          "date": "1921–1929",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "Republicans championed",
+            "sub": "Republicans championed rugged individualism",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Rugged Individualism &",
+            "sub": "Selling millions of goods needed smart new",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "ADVERTISING",
+          "date": "1920–1929",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "Companies poured money",
+            "sub": "Companies poured money into mass",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Mass Advertising &",
+            "sub": "One final financial tool let families buy",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "EASY CREDIT",
+          "date": "1922–1929",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "Shoppers no longer",
+            "sub": "Shoppers no longer waited years to save",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Hire Purchase Credit &",
+            "sub": "No businessman drove this boom faster than",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 1.1 Summary",
+          "date": "1922–1929",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "War Boost & Rich",
+              "sub": "America emerged from the First World",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Rugged",
+              "sub": "Republicans championed rugged",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "Hire Purchase",
+              "sub": "Republican tariffs, low taxes, and",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. The 1920s Economic Boom, Cre",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_b3_wall_street_1920s.jpg",
+          "caption": "Crowds in Wall Street during America’s booming 1920s economy (Public Domain).",
+          "sourceTag": "KT 1.1",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 17.71,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "After 1918, the United States emerged richer than battered Europe, stocked with coal, oil, and iron. Republican presidents cut taxes, raised tariffs, and stepped aside—while bold advertising, easy credit, and mail-order catalogues drove a wave of consumer spending."
+        },
+        {
+          "id": "b1",
+          "label": "2. War Boost & Rich Raw Mater",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_ex_stock_ticker_1920s.jpg",
+          "caption": "Wall Street financial district, 1921—American banks gained global dominance supplying wartime Allied loans (Public Domain).",
+          "sourceTag": "1914–1922",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 17.71,
+          "durSec": 12.68,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "America emerged from the First World War without bombed towns or wrecked factories. Selling food, steel, and munitions to Britain and France brought huge profits and turned New York into the world’s top lender."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
+          "caption": "Herbert Hoover, Commerce Secretary through the 1920s and later President, championed business-led growth (Public Domain).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 4.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 30.39,
+          "durSec": 10.8,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "European rivals lost global markets while US factories surged ahead. Inside its own borders, America held vast raw materials including coal, iron, oil, and timber."
+        },
+        {
+          "id": "b3",
+          "label": "4. Republican Laissez-Faire &",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_1_boom_1918_1929.svg",
+          "caption": "Reference Map: Northern industrial boom hubs contrasted with struggling farms and the Jim Crow South, 1919–1929 (HistoryStep GIS).",
+          "sourceTag": "1921–1929",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 41.19,
+          "durSec": 14.14,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Throughout the 1920s, Republican presidents Harding, Coolidge, and Hoover practised laissez-faire policies—leaving business free from government rules. Calvin Coolidge famously declared that the chief business of the American people was business itself."
+        },
+        {
+          "id": "b4",
+          "label": "5. Rugged Individualism & Big",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_src_a_appliance_advert.jpg",
+          "caption": "Sears, Roebuck 1922 mail-order catalogue advertising modern homes and household goods nationwide (Public Domain).",
+          "sourceTag": "1921–1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 55.33,
+          "durSec": 15.8,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Republicans championed rugged individualism —the belief people should succeed through hard work without government handouts. Strong big business confidence grew because owners trusted ministers would not raise taxes, break trusts, or favour trade unions."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_cameo_model_t_advert.jpg",
+          "caption": "1920 magazine advertisement—bright branding paired with easy hire purchase lifted consumer sales sharply (Public Domain).",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 71.13,
+          "durSec": 11.54,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "New electric appliances such as fridges, radios, and vacuum cleaners flooded city shops. Rising wages for skilled factory workers left spare cash to spend on modern home comforts."
+        },
+        {
+          "id": "b6",
+          "label": "7. Mass Advertising & Mail-Or",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_2_depression_1929_1933.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "1920–1929",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 82.67,
+          "durSec": 13.14,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Companies poured money into mass advertising across glossy magazines, huge billboards, and lively radio shows. Adverts turned luxury gadgets into urgent needs, promising happy families and modern social status."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_3_new_deal_1933_1941.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 95.81,
+          "durSec": 10.88,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Giant mail-order catalogues from firms like Sears, Roebuck shipped clothes, tools, and even flat-pack homes straight to rural doorsteps. Customers far outside big cities could now join the national shopping wave."
+        },
+        {
+          "id": "b8",
+          "label": "9. Hire Purchase Credit & Con",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
+          "caption": "Workers operating Henry Ford’s moving assembly line in Michigan (Public Domain).",
+          "sourceTag": "1922–1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 106.69,
+          "durSec": 13.63,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Shoppers no longer waited years to save full cash. Hire purchase credit let families “buy now and pay later” in small monthly chunks—funding nearly three-quarters of all cars and radios sold by 1929."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_b3_wall_street_1920s.jpg",
+          "caption": "Crowds in Wall Street during America’s booming 1920s economy (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 120.32,
+          "durSec": 10.13,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Republican tariffs, low taxes, and consumer confidence powered America’s 1920s industrial boom. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which war boosted US profits while leaving Europe indebted?",
+          "opts": [
+            "First World War",
+            "US Civil War",
+            "Spanish–American War"
+          ],
+          "ans": 0,
+          "fb": "Selling food, steel, and munitions enriched US banks."
+        },
+        {
+          "q": "Which city became the world’s leading financial lender?",
+          "opts": [
+            "Detroit",
+            "New York",
+            "Chicago"
+          ],
+          "ans": 1,
+          "fb": "Wall Street overtook battered European capitals after 1918."
+        },
+        {
+          "q": "Which natural resources gave US factories cheap inputs?",
+          "opts": [
+            "Gold, silver, tin",
+            "Diamonds, tea, silk",
+            "Coal, iron, oil, timber"
+          ],
+          "ans": 2,
+          "fb": "Domestic raw materials kept manufacturing costs low."
+        }
+      ],
+      "id": "igcse_edexcel_usa_cinema_l1",
+      "lessonNum": 1,
+      "lessonCode": "KT 1.1",
+      "ktBadge": "KT 1.1",
+      "audio": "/audio/visual_sheets/igcse_edexcel_usa/l01_cinema.mp3?v=0699895c",
+      "durationSec": 130.5
+    },
+    {
+      "lessonId": "lesson_2",
+      "num": 2,
+      "shortTitle": "Henry Ford, Mass Production & the Car Indu",
+      "takeaway": "Henry Ford’s moving assembly line, cheap credit, and mass advertising fuelled car ownership nationwide.",
+      "cover": {
+        "title": "Henry Ford, Mass Production & the Car Industry",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did Henry Ford’s moving assembly line transform American manufacturing and daily life?",
+        "hookSub": "Press Play to trace KT 1.2 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Workers operating Henry Ford’s moving assembly line in Michigan (Public Domain).",
+        "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "MODEL T",
+          "date": "1908–1927",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "Before Henry Ford ,",
+            "sub": "Before Henry Ford , cars were expensive",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Henry Ford & the Model",
+            "sub": "One moving factory belt made that",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "ASSEMBLY LINE",
+          "date": "1913–1925",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "Inside Highland Park,",
+            "sub": "Inside Highland Park, Michigan, Ford",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "The Moving Assembly Line",
+            "sub": "One booming car plant dragged half a dozen",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "SPIN-OFF BOOM",
+          "date": "1920–1929",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "Mass car production",
+            "sub": "Mass car production sparked a massive",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Spin-Off Boom in Steel,",
+            "sub": "Cars also reshaped the physical map of",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "SUBURBS",
+          "date": "1920–1929",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "Muddy country tracks",
+            "sub": "Muddy country tracks could not carry",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Road Building & Growing",
+            "sub": "Yet inside Ford’s own factory walls, high",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "WORK CONDITIONS",
+          "date": "1914–1929",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "Staring at the endless",
+            "sub": "Staring at the endless belt drove exhausted",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Five-Dollar Day vs",
+            "sub": "Even beyond Detroit, millions of Americans",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 1.2 Summary",
+          "date": "1914–1929",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "Henry Ford & the",
+              "sub": "Before Henry Ford , cars were",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Spin-Off Boom in",
+              "sub": "Mass car production sparked a massive",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "Five-Dollar Day vs",
+              "sub": "Henry Ford’s moving assembly line,",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Henry Ford, Mass Production ",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
+          "caption": "Workers operating Henry Ford’s moving assembly line in Michigan (Public Domain).",
+          "sourceTag": "KT 1.2",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 17.18,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Henry Ford cut the price of his Model T car from $850 down to under $300 by inventing the moving assembly line. One affordable car sparked a spin-off boom in steel, rubber, glass, roads, and suburbs—yet came paired with exhausting, repetitive work and."
+        },
+        {
+          "id": "b1",
+          "label": "2. Henry Ford & the Model T C",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/ki_henry_ford.jpg",
+          "caption": "Henry Ford, c. 1919—founder of the Ford Motor Company and pioneer of mass-market motoring (Public Domain).",
+          "sourceTag": "1908–1927",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 17.18,
+          "durSec": 11.19,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Before Henry Ford , cars were expensive luxury toys handmade for millionaires. Ford dreamed of one sturdy, simple vehicle ordinary families could afford: the Model T car ."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_b1_ford_factory_cars.jpg",
+          "caption": "Ford Model T chassis advancing down the moving assembly line, June 1923 (Public Domain).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 4.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 28.37,
+          "durSec": 12.24,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Every chassis used identical parts so repairs stayed quick and cheap. Famous for saying customers could choose any colour as long as it was black, Ford relied on ruthless standardisation ."
+        },
+        {
+          "id": "b3",
+          "label": "4. The Moving Assembly Line",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_1_boom_1918_1929.svg",
+          "caption": "Reference Map: Detroit’s car industry anchored an interconnected industrial boom across the northern states (HistoryStep GIS).",
+          "sourceTag": "1913–1925",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 40.61,
+          "durSec": 12.01,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Inside Highland Park, Michigan, Ford invented the moving assembly line . Instead of craftsmen walking around one parked car, unfinished bodies glided past standing workers on electric belts."
+        },
+        {
+          "id": "b4",
+          "label": "5. Spin-Off Boom in Steel, Ru",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_src_a_appliance_advert.jpg",
+          "caption": "Modern suburban home designs advertised by Sears, Roebuck, 1922—fuelled by commuting car ownership (Public Domain).",
+          "sourceTag": "1920–1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 52.62,
+          "durSec": 12.04,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Mass car production sparked a massive spin-off boom across America. Building millions of vehicles soaked up huge shares of national steel , rubber tyres, plate glass , leather, and paint—creating millions of linked."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_b3_wall_street_1920s.jpg",
+          "caption": "Behind booming 1920s headlines stood fierce clashes between high wages, repetitive belts, and anti-union discipline (Public Domain).",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 64.66,
+          "durSec": 12.58,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Every driver also bought fuel, sparking booming Texas and California oil towns, garages, and motels. By 1929, roughly one in every five Americans depended on the motor industry for wages."
+        },
+        {
+          "id": "b6",
+          "label": "7. Road Building & Growing Su",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_cameo_model_t_advert.jpg",
+          "caption": "Model T Advertising Campaign (1920)",
+          "sourceTag": "1920–1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 77.24,
+          "durSec": 13.96,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Muddy country tracks could not carry millions of cars, forcing huge federally aided road building projects across every state. Paved highways stretched nationwide, linking isolated farms to town shops and holiday resorts."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_2_depression_1929_1933.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 91.2,
+          "durSec": 14.06,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Families no longer needed homes squeezed beside smoky city factories. Commuting by car fuelled fast-growing green suburbs lined with lawns, garages, and drive-in diners—while boosting house builders and brickmakers."
+        },
+        {
+          "id": "b8",
+          "label": "9. Five-Dollar Day vs Strict ",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_3_new_deal_1933_1941.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "1914–1929",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 105.26,
+          "durSec": 12.7,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Staring at the endless belt drove exhausted staff to quit quickly. In 1914, Ford shocked rivals by doubling pay to the famous five-dollar day —letting workers buy the very cars they built and slashing turnover."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg",
+          "caption": "Workers operating Henry Ford’s moving assembly line in Michigan (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 117.96,
+          "durSec": 9.72,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Henry Ford’s moving assembly line, cheap credit, and mass advertising fuelled car ownership nationwide. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What affordable car did Henry Ford mass-produce?",
+          "opts": [
+            "Model T car",
+            "Model Z van",
+            "Ford Explorer"
+          ],
+          "ans": 0,
+          "fb": "Standardisation slashed its price below $300."
+        },
+        {
+          "q": "What single colour did Ford famously choose for Model Ts?",
+          "opts": [
+            "Black",
+            "Dark green",
+            "Crimson red"
+          ],
+          "ans": 0,
+          "fb": "Identical paint dried quickly and saved costs."
+        },
+        {
+          "q": "Over how many Model Ts sold by 1927?",
+          "opts": [
+            "Under five hundred thousand",
+            "Over fifteen million",
+            "About two million"
+          ],
+          "ans": 1,
+          "fb": "Cheap mass output put America on wheels."
+        }
+      ],
+      "id": "igcse_edexcel_usa_cinema_l2",
+      "lessonNum": 2,
+      "lessonCode": "KT 1.2",
+      "ktBadge": "KT 1.2",
+      "audio": "/audio/visual_sheets/igcse_edexcel_usa/l02_cinema.mp3?v=a359a58b",
+      "durationSec": 127.7
+    },
+    {
+      "lessonId": "lesson_3",
+      "num": 3,
+      "shortTitle": "Changing Role of Women, Flappers, Jazz & C",
+      "takeaway": "Jazz, cinema, and flappers reshaped urban culture while rural and traditional families stayed divided.",
+      "cover": {
+        "title": "Changing Role of Women, Flappers, Jazz & Cinema",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How far did flappers, jazz, and Hollywood cinema transform women’s lives in the 1920s?",
+        "hookSub": "Press Play to trace KT 1.3 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Promotion for The Jazz Singer (1927), heralding sound inside Hollywood cinema (Public Domain).",
+        "image": "/images/aqa_america_opportunity/l02_b1_jazz_singer_cinema_1927.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "JAZZ & RADIO",
+          "date": "1920–1929",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "Black musicians",
+            "sub": "Black musicians migrating north brought",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "The Jazz Age & Radio",
+            "sub": "On dark theatre screens, Hollywood drew",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "HOLLYWOOD & SPORT",
+          "date": "1920–1929",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "Over ninety million",
+            "sub": "Over ninety million tickets sold weekly at",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Hollywood Cinema,",
+            "sub": "Outside cinemas and stadiums, women claimed",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "NEW FREEDOMS",
+          "date": "1920–1929",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "In 1920, the Nineteenth",
+            "sub": "In 1920, the Nineteenth Amendment won",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Women’s Vote, Jobs &",
+            "sub": "Bold young women soon shocked parents with",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "FLAPPERS",
+          "date": "1922–1929",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "Stylish young urban",
+            "sub": "Stylish young urban women called flappers",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Flappers & Defying Old",
+            "sub": "Outside bright cities, change moved far",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "LIMITS",
+          "date": "1920–1929",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "Millions outside big",
+            "sub": "Millions outside big cities held firm",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Limits of Change: Rural",
+            "sub": "Moral panic over jazz and wild nights fed",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 1.3 Summary",
+          "date": "1920–1929",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "The Jazz Age &",
+              "sub": "Black musicians migrating north",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Women’s Vote, Jobs",
+              "sub": "In 1920, the Nineteenth Amendment won",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "Limits of Change:",
+              "sub": "Jazz, cinema, and flappers reshaped",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Changing Role of Women, Flap",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l02_b1_jazz_singer_cinema_1927.jpg",
+          "caption": "Promotion for The Jazz Singer (1927), heralding sound inside Hollywood cinema (Public Domain).",
+          "sourceTag": "KT 1.3",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 17.79,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Radios crackled inside living rooms, Hollywood invented “talkies”, and crowds cheered baseball star Babe Ruth while jazz swept dance halls. Women won the vote in 1920 and flappers defied old rules—yet rural traditions and lower pay kept real limits firmly in place."
+        },
+        {
+          "id": "b1",
+          "label": "2. The Jazz Age & Radio Revol",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l02_cameo_radio_listeners_1920s.jpg",
+          "caption": "Home radio listening, 1922—millions tuned into jazz, sport, and news across the country (Public Domain).",
+          "sourceTag": "1920–1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 17.79,
+          "durSec": 15.27,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Black musicians migrating north brought vibrant new music that named the decade the Jazz Age . Blues and jazz legends like Bessie Smith and Louis Armstrong filled Harlem clubs and Chicago dance halls, captivating young audiences dancing the Charleston."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l02_b2_babe_ruth_baseball.jpg",
+          "caption": "Baseball icon Babe Ruth (left), c. 1923—one of America’s towering Roaring Twenties sport heroes (Public Domain).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 33.06,
+          "durSec": 13.71,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Cheap home radio spread that music nationwide overnight. Families owning over ten million sets by 1929 listened together to jazz, comedies, boxing matches, news, and adverts—building America’s first shared national culture."
+        },
+        {
+          "id": "b3",
+          "label": "4. Hollywood Cinema, Talkies ",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l02_src_c_women_typists_1920s.jpg",
+          "caption": "Female telephone switchboard operators, April 1927—office and switchboard jobs expanded paid work for single women (Public Domain).",
+          "sourceTag": "1920–1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 46.77,
+          "durSec": 13.83,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Over ninety million tickets sold weekly at glittering Hollywood cinema palaces. Silent stars like Charlie Chaplin and Clara Bow dazzled crowds before 1927’s The Jazz Singer launched sound talkies , transforming film into a."
+        },
+        {
+          "id": "b4",
+          "label": "5. Women’s Vote, Jobs & Moder",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l02_b4_flappers_1920s.jpg",
+          "caption": "1920s flapper style—short hair, lighter dresses, and bold independence captured headlines across urban America (Public Domain).",
+          "sourceTag": "1920–1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 60.6,
+          "durSec": 13.8,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In 1920, the Nineteenth Amendment won women’s vote nationwide. Expanding offices, shops, and telephone exchanges opened millions of paid jobs , giving young single women their own wages and independence before marriage."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/ki_bessie_smith.jpg",
+          "caption": "Blues star Bessie Smith—celebrated by millions yet navigating deep racial and gender barriers of the 1920s (Public Domain).",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 74.4,
+          "durSec": 13.94,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Inside middle-class homes, modern household appliances —electric irons, washers, and vacuum cleaners—cut hours of heavy chores. Easier divorce laws also let some women escape unhappy marriages more freely than before 1919."
+        },
+        {
+          "id": "b6",
+          "label": "7. Flappers & Defying Old Rul",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l02_ex_charleston_dancers_1920s.jpg",
+          "caption": "Charleston Dancers Outside the US Capitol (1920s)",
+          "sourceTag": "1922–1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 88.34,
+          "durSec": 13.17,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Stylish young urban women called flappers cast aside ankle-length Victorian skirts and tight corsets. They cut hair into short bobs, wore knee-length dresses and lipstick, smoked in public, drove cars, and danced to jazz late at night."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l02_src_b_silent_movie_theatre.jpg",
+          "caption": "Silent Movie Theatre Marquee (1920s)",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 101.51,
+          "durSec": 13.14,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Flappers shocked church elders and conservative parents who feared morals were collapsing. Yet most flappers were young, white, wealthier city dwellers—capturing magazine covers far more than everyday rural farm life."
+        },
+        {
+          "id": "b8",
+          "label": "9. Limits of Change: Rural Vi",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l02_ex_jazz_broadcast_1924.jpg",
+          "caption": "April 1924 Radio Broadcast Listing (Indiana)",
+          "sourceTag": "1920–1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 114.65,
+          "durSec": 15.37,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Millions outside big cities held firm traditional rural views , condemning jazz, short skirts, and late nights as sinful. Most farm wives still lacked electricity, running water, or expensive appliances, working exhausting dawn-to-dusk chores."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l02_b1_jazz_singer_cinema_1927.jpg",
+          "caption": "Promotion for The Jazz Singer (1927), heralding sound inside Hollywood cinema (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 130.02,
+          "durSec": 9.78,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Jazz, cinema, and flappers reshaped urban culture while rural and traditional families stayed divided. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Who brought vibrant new jazz music north?",
+          "opts": [
+            "Black musicians",
+            "Wall Street brokers",
+            "Rural coal owners"
+          ],
+          "ans": 0,
+          "fb": "Harlem and Chicago became great jazz hubs."
+        },
+        {
+          "q": "Which blues singer dazzled millions in the 1920s?",
+          "opts": [
+            "Bessie Smith",
+            "Frances Perkins",
+            "Zitkala-Sa"
+          ],
+          "ans": 0,
+          "fb": "She became famous alongside Louis Armstrong."
+        },
+        {
+          "q": "How many US homes owned radios by 1929?",
+          "opts": [
+            "Under two hundred thousand",
+            "Over fifty million",
+            "Over ten million"
+          ],
+          "ans": 2,
+          "fb": "Radio created a shared national culture."
+        }
+      ],
+      "id": "igcse_edexcel_usa_cinema_l3",
+      "lessonNum": 3,
+      "lessonCode": "KT 1.3",
+      "ktBadge": "KT 1.3",
+      "audio": "/audio/visual_sheets/igcse_edexcel_usa/l03_cinema.mp3?v=68816671",
+      "durationSec": 139.8
+    },
+    {
+      "lessonId": "lesson_4",
+      "num": 4,
+      "shortTitle": "Farmers, Old Industries & Black Americans ",
+      "takeaway": "Farmers, textile workers, and Black Americans endured falling wages, sharecropping, and Jim Crow barriers.",
+      "cover": {
+        "title": "Farmers, Old Industries & Black Americans Left Behind",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did farmers, older industries, and Black Americans miss out on 1920s prosperity?",
+        "hookSub": "Press Play to trace KT 2.1 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Textile mill workers whose industry struggled despite 1920s boom headlines (Public Domain).",
+        "image": "/images/aqa_america_opportunity/l01_src_d_textile_mill_workers.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "FARM CRISIS",
+          "date": "1919–1929",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "During the war,",
+            "sub": "During the war, American farmers bought new",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Overproduction &",
+            "sub": "Unpaid loans soon cost hundreds of",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "RURAL DEBT",
+          "date": "1920–1929",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "Unable to repay wartime",
+            "sub": "Unable to repay wartime loans, over 600,000",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Farm Bankruptcies &",
+            "sub": "Older factory towns suffered a matching",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "OLD INDUSTRIES",
+          "date": "1920–1929",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "New fuels—oil, gas, and",
+            "sub": "New fuels—oil, gas, and electricity—cut",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Decline of Coal,",
+            "sub": "Wealth itself was also shared deeply",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "INEQUALITY",
+          "date": "1920–1929",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "Beneath shiny adverts",
+            "sub": "Beneath shiny adverts lay stark unequal",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Unequal Wealth &",
+            "sub": "One other group faced centuries of forced",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "NEGLECT",
+          "date": "1920–1929",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "Most Native Americans",
+            "sub": "Most Native Americans lived on poor, dry",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Native Americans &",
+            "sub": "Yet inside booming cities, popular culture",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 2.1 Summary",
+          "date": "1920–1929",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "Overproduction &",
+              "sub": "During the war, American farmers",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Decline of Coal,",
+              "sub": "New fuels—oil, gas, and",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "Native Americans &",
+              "sub": "Farmers, textile workers, and Black",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Farmers, Old Industries & Bl",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_src_d_textile_mill_workers.jpg",
+          "caption": "Textile mill workers whose industry struggled despite 1920s boom headlines (Public Domain).",
+          "sourceTag": "KT 2.1",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 13.99,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Behind bright car ads and skyscraper skylines stood a harsher America. Overproduction crushed farmers into bankruptcy, traditional coal and textile towns declined, and Black Americans, new immigrants, and Native Americans remained locked."
+        },
+        {
+          "id": "b1",
+          "label": "2. Overproduction & Falling C",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
+          "caption": "Rural sharecropper family—millions working the land missed out on 1920s prosperity entirely (Public Domain).",
+          "sourceTag": "1919–1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 13.99,
+          "durSec": 11.53,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "During the war, American farmers bought new tractors and land to feed Europe. Once peace returned, European competition revived and high US tariffs caused foreign buyers to stop purchasing American wheat and cotton."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_1_boom_1918_1929.svg",
+          "caption": "Reference Map: Farm Belt debt pushed millions toward northern cities during the 1920s (HistoryStep GIS).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 25.52,
+          "durSec": 11.14,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Modern machines pumped out massive overproduction that markets could not eat. Falling crop prices slashed farm incomes in half—leaving wheat rotting in barns while farm bills stayed high."
+        },
+        {
+          "id": "b3",
+          "label": "4. Farm Bankruptcies & Rural ",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_src_c_coal_miners_1920s.jpg",
+          "caption": "Underground coal mine workers in West Virginia—older fuel industries suffered falling wages and job cuts (Public Domain).",
+          "sourceTag": "1920–1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 36.66,
+          "durSec": 12.3,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Unable to repay wartime loans, over 600,000 families suffered farm bankruptcies during the 1920s. Rural banks folded too, wiping out local savings before the Wall Street Crash ever struck."
+        },
+        {
+          "id": "b4",
+          "label": "5. Decline of Coal, Textiles ",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l04_cameo_great_migration_family.jpg",
+          "caption": "Segregated urban housing—Black Americans migrating north escaped rural poverty only to face low pay and discrimination (Public Domain).",
+          "sourceTag": "1920–1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 48.96,
+          "durSec": 13.69,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "New fuels—oil, gas, and electricity—cut demand for traditional coal , throwing miners out of work and triggering bitter wage cuts and strikes. Older New England textiles suffered too as buyers switched to cheap rayon and southern non-union mills."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/ki_zitkala_sa.jpg",
+          "caption": "Zitkala-Sa (Gertrude Simmons Bonnin), Lakota/Dakota activist who exposed federal neglect and championed Native rights (Public Domain).",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 62.65,
+          "durSec": 9.59,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Cars and lorries stole freight from railways , while shrinking peacetime trade hit shipbuilding ports hard. Not every factory town rode Henry Ford’s wave of prosperity."
+        },
+        {
+          "id": "b6",
+          "label": "7. Unequal Wealth & Excluded ",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l02_src_e_rural_farm_woman.jpg",
+          "caption": "Rural Farm Woman’s Laundry Chore (Archival Photo)",
+          "sourceTag": "1920–1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 72.25,
+          "durSec": 19.12,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Beneath shiny adverts lay stark unequal wealth : the richest five per cent took one-third of all national income, while two-fifths of families. Racism and language barriers locked Black Americans and recent immigrants into the lowest-paid, dirtiest jobs as sweepers, domestics, or casual labourers."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_2_depression_1929_1933.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 91.37,
+          "durSec": 3.96,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "They were first fired when sales dipped and shut out of boom suburbs."
+        },
+        {
+          "id": "b8",
+          "label": "9. Native Americans & Forgott",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_3_new_deal_1933_1941.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "1920–1929",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 95.33,
+          "durSec": 13.92,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Most Native Americans lived on poor, dry reservations stripped of rich hunting and farming lands decades earlier. Even after gaining US citizenship in 1924, families lacked schools, clean water, healthcare, and capital to farm."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_src_d_textile_mill_workers.jpg",
+          "caption": "Textile mill workers whose industry struggled despite 1920s boom headlines (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 109.25,
+          "durSec": 9.98,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Farmers, textile workers, and Black Americans endured falling wages, sharecropping, and Jim Crow barriers. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What happened to demand for US grain after WWI ended?",
+          "opts": [
+            "Britain doubled purchases",
+            "Tractors stopped working",
+            "European competition returned"
+          ],
+          "ans": 2,
+          "fb": "Recovered European farms hurt US exports."
+        },
+        {
+          "q": "What pushed crop prices sharply downward in the 1920s?",
+          "opts": [
+            "Massive overproduction",
+            "Shortage of tractors",
+            "Record drought every year"
+          ],
+          "ans": 0,
+          "fb": "More grain hit markets than shoppers could eat."
+        },
+        {
+          "q": "How did US tariffs hurt American farmers overseas?",
+          "opts": [
+            "Foreign buyers stopped purchasing",
+            "Wheat became illegal abroad",
+            "Prices doubled automatically"
+          ],
+          "ans": 0,
+          "fb": "Matching tariffs blocked US wheat and cotton."
+        }
+      ],
+      "id": "igcse_edexcel_usa_cinema_l4",
+      "lessonNum": 4,
+      "lessonCode": "KT 2.1",
+      "ktBadge": "KT 2.1",
+      "audio": "/audio/visual_sheets/igcse_edexcel_usa/l04_cinema.mp3?v=b97d1bb3",
+      "durationSec": 119.2
+    },
+    {
+      "lessonId": "lesson_5",
+      "num": 5,
+      "shortTitle": "Prohibition, Speakeasies & Organised Crime",
+      "takeaway": "Prohibition banned alcohol legally yet fuelled speakeasies, bootleggers, and violent gangs like Al Capone’s.",
+      "cover": {
+        "title": "Prohibition, Speakeasies & Organised Crime",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did Prohibition fail to stop drinking and end up fuelling organised crime?",
+        "hookSub": "Press Play to trace KT 2.2 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Agents pouring seized illegal alcohol into city drains during Prohibition (Public Domain).",
+        "image": "/images/aqa_america_opportunity/l03_banner_pouring_liquor_prohibition.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "DRY LAW",
+          "date": "1917–1920",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "Powerful religious",
+            "sub": "Powerful religious temperance groups like",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Eighteenth Amendment &",
+            "sub": "Turning millions of drinkers sober",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "SPEAKEASIES",
+          "date": "1920–1929",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "Millions of ordinary",
+            "sub": "Millions of ordinary Americans refused to",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Bootleggers,",
+            "sub": "Trying to stop them exposed how weak",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "CORRUPTION",
+          "date": "1920–1929",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "The government hired",
+            "sub": "The government hired barely 1,500–3,000",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Corrupt Police &",
+            "sub": "Ruthless gang bosses stepped in to rule",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "GANG WARFARE",
+          "date": "1925–1929",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "In Chicago, ruthless",
+            "sub": "In Chicago, ruthless gangster Al Capone",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Al Capone & Gang Warfare",
+            "sub": "When Depression hit, Americans demanded",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "1933 REPEAL",
+          "date": "1931–1933",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "Federal officers",
+            "sub": "Federal officers finally jailed Al Capone",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Capone Jailed & 1933",
+            "sub": "Alongside Prohibition burned even darker",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 2.2 Summary",
+          "date": "1931–1933",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "Eighteenth",
+              "sub": "Powerful religious temperance groups",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Corrupt Police &",
+              "sub": "The government hired barely",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "Capone Jailed &",
+              "sub": "Prohibition banned alcohol legally",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Prohibition, Speakeasies & O",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l03_banner_pouring_liquor_prohibition.jpg",
+          "caption": "Agents pouring seized illegal alcohol into city drains during Prohibition (Public Domain).",
+          "sourceTag": "KT 2.2",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 17.75,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In 1920, America banned making, selling, and transporting alcohol in a bold “Noble Experiment”. Instead of ending drunkenness, Prohibition filled hidden speakeasies, enriched bootleggers like Al Capone, corrupted police, and sparked bloody gang warfare until."
+        },
+        {
+          "id": "b1",
+          "label": "2. Eighteenth Amendment & Vol",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l03_src_a_temperance_cartoon.jpg",
+          "caption": "Anti-Saloon League campaign material—powerful temperance groups pressed Congress for a nationwide ban (Public Domain).",
+          "sourceTag": "1917–1920",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 17.75,
+          "durSec": 16.25,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Powerful religious temperance groups like the Anti-Saloon League blamed alcohol for poverty, crime, and broken homes. During WWI, wartime anti-German feeling turned drinkers against German-named brewers, while grain saving felt patriotic."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l03_b2_speakeasy_or_rumrunner.jpg",
+          "caption": "Wrecked rum-runner car packed with confiscated moonshine, 1922—smugglers raced past underfunded agents (Public Domain).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 34,
+          "durSec": 13.59,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In 1919, the Eighteenth Amendment banned making, selling, and transporting intoxicating liquor. Passed alongside it, the Volstead Act enforced the dry ban from January 1920—hailed optimistically as the “Noble Experiment”."
+        },
+        {
+          "id": "b3",
+          "label": "4. Bootleggers, Speakeasies &",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l03_b1_dry_agents_barrels.jpg",
+          "caption": "Dry agent smashing seized liquor barrels, 1921—rare public raids barely dented vast illegal supplies (Public Domain).",
+          "sourceTag": "1920–1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 47.59,
+          "durSec": 13.17,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Millions of ordinary Americans refused to stop drinking. Smugglers called bootleggers hauled Canadian whisky across vast borders and coastlines, while secret illegal bars called speakeasies opened behind locked doors requiring passwords."
+        },
+        {
+          "id": "b4",
+          "label": "5. Corrupt Police & Failure o",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l03_b4_st_valentines_day_1929.jpg",
+          "caption": "New York Times front page reporting the brutal St Valentine’s Day Massacre, February 1929 (Public Domain).",
+          "sourceTag": "1920–1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 60.76,
+          "durSec": 13.87,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "The government hired barely 1,500–3,000 poorly paid Prohibition agents to patrol 18,000 miles of borders and millions of thirsty citizens. Smugglers outran old police boats using faster cars and speedboats."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l03_src_e_repeal_prohibition_1933.jpg",
+          "caption": "Celebrations marking the 1933 repeal of Prohibition—ending thirteen years of costly, violent failure (Public Domain).",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 74.63,
+          "durSec": 12.58,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Huge illegal profits bought massive bribery. Corrupt police , judges, and mayors took cash to ignore speakeasies or warn gang bosses before raids—causing a sharp failure of Prohibition agents."
+        },
+        {
+          "id": "b6",
+          "label": "7. Al Capone & Gang Warfare",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l03_cameo_moonshine_still_seized.jpg",
+          "caption": "Seized Moonshine Still (1921)",
+          "sourceTag": "1925–1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 87.21,
+          "durSec": 15.76,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In Chicago, ruthless gangster Al Capone built an empire worth $60 million a year controlling illegal breweries, speakeasies, gambling, and bribed city officials. Rival Italian and Irish gangs fought brutally in gang warfare over rich street territory."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/ki_al_capone.jpg",
+          "caption": "Al Capone Police Mugshot & Record (1930)",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 102.97,
+          "durSec": 12.48,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Horror peaked at the St Valentine’s Day Massacre in February 1929, when gunmen disguised as police shot dead seven unarmed rival gang members. Juries stayed terrified while public disgust soared."
+        },
+        {
+          "id": "b8",
+          "label": "9. Capone Jailed & 1933 Repea",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l03_ex_chicago_police_raid_1920s.jpg",
+          "caption": "Chicago Police Raid on the Krazy Kat Speakeasy (1921)",
+          "sourceTag": "1931–1933",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 115.45,
+          "durSec": 13.02,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Federal officers finally jailed Al Capone in 1931—not for murder, but for unpaid income tax. By then, the Great Depression had ruined budgets while gang violence shamed American law abroad."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l03_banner_pouring_liquor_prohibition.jpg",
+          "caption": "Agents pouring seized illegal alcohol into city drains during Prohibition (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 128.47,
+          "durSec": 10.98,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Prohibition banned alcohol legally yet fuelled speakeasies, bootleggers, and violent gangs like Al Capone’s. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which group campaigned hard to ban alcohol?",
+          "opts": [
+            "Temperance groups",
+            "Hollywood studios",
+            "Labour unions"
+          ],
+          "ans": 0,
+          "fb": "The Anti-Saloon League held huge political sway."
+        },
+        {
+          "q": "What wartime feeling turned drinkers against brewers?",
+          "opts": [
+            "Anti-Canadian fear",
+            "Anti-British anger",
+            "Anti-German feeling"
+          ],
+          "ans": 2,
+          "fb": "Many breweries carried German family names."
+        },
+        {
+          "q": "Which amendment banned selling liquor in 1919?",
+          "opts": [
+            "Eighteenth Amendment",
+            "First Amendment",
+            "Nineteenth Amendment"
+          ],
+          "ans": 0,
+          "fb": "It launched the dry era from January 1920."
+        }
+      ],
+      "id": "igcse_edexcel_usa_cinema_l5",
+      "lessonNum": 5,
+      "lessonCode": "KT 2.2",
+      "ktBadge": "KT 2.2",
+      "audio": "/audio/visual_sheets/igcse_edexcel_usa/l05_cinema.mp3?v=583dca2c",
+      "durationSec": 139.5
+    },
+    {
+      "lessonId": "lesson_6",
+      "num": 6,
+      "shortTitle": "Red Scare, Ku Klux Klan & Immigration Quot",
+      "takeaway": "The Red Scare, Ku Klux Klan, Sacco–Vanzetti trial, and immigration quotas exposed fierce 1920s intolerance.",
+      "cover": {
+        "title": "Red Scare, Ku Klux Klan & Immigration Quotas",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "What caused fierce intolerance toward immigrants, radicals, and Black Americans in the 1920s?",
+        "hookSub": "Press Play to trace KT 2.3 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Immigrants arriving at Ellis Island ahead of strict 1921 and 1924 Quota Acts (Public Domain).",
+        "image": "/images/aqa_america_opportunity/l04_banner_ellis_island_immigrants.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "RED SCARE",
+          "date": "1919–1927",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "After Russia’s 1917",
+            "sub": "After Russia’s 1917 revolution, fear of",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Red Scare, Palmer Raids",
+            "sub": "Congress soon slammed the gates against",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "QUOTAS",
+          "date": "1921–1924",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "Ending centuries of",
+            "sub": "Ending centuries of open entry, Congress",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Closing the Doors:",
+            "sub": "Inside America’s own borders, terror",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "KKK REVIVAL",
+          "date": "1920–1925",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "Reborn in 1915, the Ku",
+            "sub": "Reborn in 1915, the Ku Klux Klan revival",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Ku Klux Klan Revival",
+            "sub": "Across the South, laws enforced brutal",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "JIM CROW",
+          "date": "1919–1929",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "Southern states",
+            "sub": "Southern states enforced Jim Crow",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Jim Crow, Lynching &",
+            "sub": "Faith and modern science collided sharply",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "MONKEY TRIAL",
+          "date": "Jul 1925",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "Tennessee banned",
+            "sub": "Tennessee banned teaching Darwin’s",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "The Monkey Trial",
+            "sub": "In October 1929, roaring prosperity crashed",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 2.3 Summary",
+          "date": "Jul 1925",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "Red Scare, Palmer",
+              "sub": "After Russia’s 1917 revolution, fear",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Ku Klux Klan Revival",
+              "sub": "Reborn in 1915, the Ku Klux Klan",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "The Monkey Trial",
+              "sub": "The Red Scare, Ku Klux Klan,",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Red Scare, Ku Klux Klan & Im",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l04_banner_ellis_island_immigrants.jpg",
+          "caption": "Immigrants arriving at Ellis Island ahead of strict 1921 and 1924 Quota Acts (Public Domain).",
+          "sourceTag": "KT 2.3",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 13.13,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Beside jazz clubs and soaring skyscrapers lay bitter fear and racial violence. The Red Scare, Sacco and Vanzetti, strict immigration quotas, a revived Ku Klux Klan, Jim Crow lynchings, and the 1925 Monkey."
+        },
+        {
+          "id": "b1",
+          "label": "2. Red Scare, Palmer Raids & ",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l04_b1_red_scare_cartoon_1919.jpg",
+          "caption": "1919 Red Scare cartoon stereotyping European immigrants as dangerous anarchists threatening American freedom (Public Domain).",
+          "sourceTag": "1919–1927",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 13.13,
+          "durSec": 15.09,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "After Russia’s 1917 revolution, fear of communism—the Red Scare —swept America during 1919 strikes and bombings. Attorney General Mitchell Palmer launched violent Palmer Raids , arresting thousands of suspected radicals without warrants and deporting hundreds abroad."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l04_src_a_immigration_quota_cartoon.jpg",
+          "caption": "1921 Milton Halladay cartoon “The Only Way to Handle It” —reflecting widespread support for strict immigration quotas (Public Domain).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 28.22,
+          "durSec": 9.72,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Anti-immigrant fear peaked in the unfair Sacco and Vanzetti trial . Two Italian anarchist workers faced murder charges on weak evidence before a biased judge."
+        },
+        {
+          "id": "b3",
+          "label": "4. Closing the Doors: 1921–24",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l04_b4_kkk_march_washington_1925.jpg",
+          "caption": "Ku Klux Klan parade along Pennsylvania Avenue, 1925—exposing how deeply intolerance reached mainstream politics (Public Domain).",
+          "sourceTag": "1921–1924",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 37.94,
+          "durSec": 13.42,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Ending centuries of open entry, Congress passed strict 1921–24 immigration quotas . The 1921 Emergency Quota Act capped newcomers at three per cent of each group’s 1910 US numbers."
+        },
+        {
+          "id": "b4",
+          "label": "5. Ku Klux Klan Revival",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_1_boom_1918_1929.svg",
+          "caption": "Reference Map: Immigration, Great Migration & Social Tensions, 1918–29 (HistoryStep Cartography).",
+          "sourceTag": "1920–1925",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 51.36,
+          "durSec": 11.59,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Reborn in 1915, the Ku Klux Klan revival surged past four to five million members by 1925. Klan crowds even marched openly down Pennsylvania Avenue in Washington D."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l04_src_e_naacp_harlem_1920s.jpg",
+          "caption": "NAACP Silent Parade in New York—Black Americans actively resisted lynching, injustice, and racism throughout the era (Public Domain).",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 62.95,
+          "durSec": 6.64,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "C. They attacked Black Americans, Catholics, Jews, immigrants, and anyone breaking strict Protestant rules."
+        },
+        {
+          "id": "b6",
+          "label": "7. Jim Crow, Lynching & the G",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/ki_sacco_vanzetti.jpg",
+          "caption": "Bartolomeo Vanzetti & Nicola Sacco (1923)",
+          "sourceTag": "1919–1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 69.59,
+          "durSec": 17.18,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Southern states enforced Jim Crow segregation , forcing Black families into separate, poorly funded schools, buses, cafes, and waiting rooms while blocking voting rights. Horrific mob murders known as lynching killed hundreds during the decade while white courts rarely punished killers."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_2_depression_1929_1933.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 86.77,
+          "durSec": 15.06,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Escaping violence and low-paid sharecropping, over a million Black Americans joined the Great Migration north to Chicago, Detroit, and Harlem. Northern cities brought better wages and votes—yet still imposed housing segregation and fierce competition for jobs."
+        },
+        {
+          "id": "b8",
+          "label": "9. The Monkey Trial (Scopes 1",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_3_new_deal_1933_1941.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "JUL 1925",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 101.82,
+          "durSec": 14.06,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Tennessee banned teaching Darwin’s evolution because Christian fundamentalists read the Bible word for word. In the famous Monkey Trial ( Scopes 1925 ), teacher John Scopes broke the law to test freedom of teaching, sparking a heated."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l04_banner_ellis_island_immigrants.jpg",
+          "caption": "Immigrants arriving at Ellis Island ahead of strict 1921 and 1924 Quota Acts (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 115.88,
+          "durSec": 10.31,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "The Red Scare, Ku Klux Klan, Sacco–Vanzetti trial, and immigration quotas exposed fierce 1920s intolerance. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which event triggered America’s 1919 Red Scare?",
+          "opts": [
+            "Russia’s 1917 revolution",
+            "German naval defeat",
+            "Wall Street boom"
+          ],
+          "ans": 0,
+          "fb": "Strikes and bombings deepened fear of communism."
+        },
+        {
+          "q": "Who launched warrantless 1919 sweeps against radicals?",
+          "opts": [
+            "Mitchell Palmer",
+            "Herbert Hoover",
+            "Al Capone"
+          ],
+          "ans": 0,
+          "fb": "Hundreds of immigrants were deported abroad."
+        },
+        {
+          "q": "Who were unfairly executed in 1927 amid anti-immigrant bias?",
+          "opts": [
+            "Capone and Moran",
+            "Darrow and Bryan",
+            "Sacco and Vanzetti"
+          ],
+          "ans": 2,
+          "fb": "Weak evidence faced a prejudiced judge."
+        }
+      ],
+      "id": "igcse_edexcel_usa_cinema_l6",
+      "lessonNum": 6,
+      "lessonCode": "KT 2.3",
+      "ktBadge": "KT 2.3",
+      "audio": "/audio/visual_sheets/igcse_edexcel_usa/l06_cinema.mp3?v=e2892705",
+      "durationSec": 126.2
+    },
+    {
+      "lessonId": "lesson_7",
+      "num": 7,
+      "shortTitle": "Wall Street Crash: Causes & Immediate Effe",
+      "takeaway": "Speculative buying on the margin triggered the October 1929 Wall Street Crash and sweeping bank failures.",
+      "cover": {
+        "title": "Wall Street Crash: Causes & Immediate Effects (1929)",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "What caused the Wall Street Crash of October 1929, and why did it wreck banks so fast?",
+        "hookSub": "Press Play to trace KT 3.1 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Anxious crowds gathering outside the New York Stock Exchange in October 1929 (Public Domain).",
+        "image": "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "WEAKNESSES",
+          "date": "1925–1929",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "Long before October",
+            "sub": "Long before October 1929, serious long-term",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Overproduction &",
+            "sub": "Yet stock prices kept climbing far above",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "SPECULATION",
+          "date": "1927–1929",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "Millions of ordinary",
+            "sub": "Millions of ordinary savers caught",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Speculation Fever &",
+            "sub": "By autumn 1929, nervous insiders started",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "WARNING SIGNS",
+          "date": "Summer–Oct 1929",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "Car sales dipped in",
+            "sub": "Car sales dipped in mid-1929 once most",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Uneven Trade & Global",
+            "sub": "Then confidence snapped in a single",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "PANIC SELLING",
+          "date": "24–29 Oct 1929",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "On Black Thursday , 24",
+            "sub": "On Black Thursday , 24 October 1929,",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Black Thursday & Black",
+            "sub": "In seconds, paper fortunes vanished into",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "RUIN",
+          "date": "Nov–Dec 1929",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "The instant collapse of",
+            "sub": "The instant collapse of fortunes wiped out",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Instant Collapse of",
+            "sub": "Over the next three years, economic pain",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 3.1 Summary",
+          "date": "Nov–Dec 1929",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "Overproduction &",
+              "sub": "Long before October 1929, serious",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Uneven Trade &",
+              "sub": "Car sales dipped in mid-1929 once",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "Instant Collapse of",
+              "sub": "Speculative buying on the margin",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Wall Street Crash: Causes & ",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg",
+          "caption": "Anxious crowds gathering outside the New York Stock Exchange in October 1929 (Public Domain).",
+          "sourceTag": "KT 3.1",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 16.67,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Behind the glitter of 1920s prosperity sat unsold goods, falling farm incomes, and borrowed stock bets. When panic struck Wall Street in October 1929, inflated share prices tumbled overnight, wiping out savings and shaking the world economy."
+        },
+        {
+          "id": "b1",
+          "label": "2. Overproduction & Falling F",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_ex_stock_ticker_1920s.jpg",
+          "caption": "Wall Street financial district, 1921—beneath soaring share trades hid deep weaknesses in farming and exports (Public Domain).",
+          "sourceTag": "1925–1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 16.67,
+          "durSec": 12.09,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Long before October 1929, serious long-term weaknesses hid beneath America’s boom. Factories kept turning out more cars, radios, and fridges than ordinary families could afford to keep buying."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_b3_wall_street_1920s.jpg",
+          "caption": "Curb brokers trading stocks on Wall Street—speculation surged as easy loans funded margin gambling (Public Domain).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 28.76,
+          "durSec": 10.26,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "That overproduction left unsold stock piling up inside warehouses by 1928. At the same time, falling farm incomes pushed millions of rural families deeper into debt."
+        },
+        {
+          "id": "b3",
+          "label": "4. Speculation Fever & Buying",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_2_depression_1929_1933.svg",
+          "caption": "Reference Map: Wall Street’s collapse triggered bank failures across industrial hubs and compounded drought on the Great Plains (HistoryStep",
+          "sourceTag": "1927–1929",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 39.02,
+          "durSec": 15.36,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Millions of ordinary savers caught speculation fever —buying company shares purely to resell them quickly for easy profit. Newspapers celebrated stories of clerks and barbers doubling their money within weeks, pushing inflated share prices far higher than true company earnings."
+        },
+        {
+          "id": "b4",
+          "label": "5. Uneven Trade & Global Warn",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l05_b2_bank_run_depression.jpg",
+          "caption": "Crowds queuing outside the American Union Bank in New York—stock panic swiftly spilled into terrified bank runs (Public Domain).",
+          "sourceTag": "SUMMER–OCT 1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 54.38,
+          "durSec": 13.62,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Car sales dipped in mid-1929 once most middle-class homes already owned a vehicle. Meanwhile, harsh European tariff walls blocked American grain and steel, leaving company profits much thinner than Wall Street tickers suggested."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l05_cameo_jobless_apple_seller.jpg",
+          "caption": "Unemployed men leaning against a streetfront during the downturn—financial collapse rapidly hit ordinary livelihoods (Public Domain).",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 68.01,
+          "durSec": 13.26,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "By September 1929, experienced financiers saw real profits falling and quietly sold shares. Ordinary margin buyers ignored those warnings, trusting the booming bull market could never lose money."
+        },
+        {
+          "id": "b6",
+          "label": "7. Black Thursday & Black Tue",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
+          "caption": "Commerce Secretary & President Herbert Hoover (Archival Portrait)",
+          "sourceTag": "24–29 OCT 1929",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 4.0",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 81.27,
+          "durSec": 14.79,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "On Black Thursday , 24 October 1929, frantic traders dumped nearly thirteen million shares on Wall Street. Major bankers briefly pooled cash to buy stocks and steady nerves, yet fear flared again once the weekend passed."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_1_boom_1918_1929.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 96.06,
+          "durSec": 15.61,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "On Black Tuesday , 29 October 1929, unstoppable panic selling swamped the exchange as sixteen million shares crashed in value. Brokers frantically shouted orders nobody wanted to buy, sending ticker tapes hours behind reality."
+        },
+        {
+          "id": "b8",
+          "label": "9. Instant Collapse of Fortun",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_3_new_deal_1933_1941.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "NOV–DEC 1929",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 111.67,
+          "durSec": 14.08,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "The instant collapse of fortunes wiped out thirty billion dollars in market value within weeks. Ordinary margin buyers still owed brokers massive loans for shares now worth pennies, losing homes, cars, and lifetime savings overnight."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg",
+          "caption": "Anxious crowds gathering outside the New York Stock Exchange in October 1929 (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 125.75,
+          "durSec": 10.12,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Speculative buying on the margin triggered the October 1929 Wall Street Crash and sweeping bank failures. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What hidden factory flaw left unsold cars piling up by 1928?",
+          "opts": [
+            "Export surges",
+            "Labour shortages",
+            "Overproduction"
+          ],
+          "ans": 2,
+          "fb": "Output outgrew what families could afford."
+        },
+        {
+          "q": "Why did US farms struggle badly before October 1929?",
+          "opts": [
+            "Falling farm incomes",
+            "Rising European sales",
+            "Free tractor loans"
+          ],
+          "ans": 0,
+          "fb": "Overproduction drove crop prices lower."
+        },
+        {
+          "q": "What blocked US grain and steel from Europe?",
+          "opts": [
+            "European tariff walls",
+            "British naval bans",
+            "Ocean storm routes"
+          ],
+          "ans": 0,
+          "fb": "Foreign nations retaliated against US tariffs."
+        }
+      ],
+      "id": "igcse_edexcel_usa_cinema_l7",
+      "lessonNum": 7,
+      "lessonCode": "KT 3.1",
+      "ktBadge": "KT 3.1",
+      "audio": "/audio/visual_sheets/igcse_edexcel_usa/l07_cinema.mp3?v=d9d762b6",
+      "durationSec": 135.9
+    },
+    {
+      "lessonId": "lesson_8",
+      "num": 8,
+      "shortTitle": "Unemployment, Hoovervilles & the Dust Bowl",
+      "takeaway": "Twelve million unemployed, Hoovervilles, breadlines, and the Dust Bowl devastated ordinary families.",
+      "cover": {
+        "title": "Unemployment, Hoovervilles & the Dust Bowl",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did mass unemployment, Hoovervilles, and the Dust Bowl devastate ordinary Americans?",
+        "hookSub": "Press Play to trace KT 3.2 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Dorothea Lange’s Migrant Mother (1936), capturing Dust Bowl and Depression hardship (Public Domain).",
+        "image": "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "MASS JOBLESSNESS",
+          "date": "1929–1933",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "Between 1929 and 1933,",
+            "sub": "Between 1929 and 1933, over five thousand",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Bank Collapses &",
+            "sub": "Without national unemployment benefits,",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "HOOVERVILLES",
+          "date": "1930–1933",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "With federal welfare",
+            "sub": "With federal welfare almost absent,",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Breadlines,",
+            "sub": "Black and female workers often hit hardest",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "UNEQUAL PAIN",
+          "date": "1931–1935",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "Discrimination",
+            "sub": "Discrimination sharpened every blow",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Hardship for Black",
+            "sub": "Meanwhile, nature dealt a shattering blow",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "DUST BOWL",
+          "date": "1931–1936",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "Years of careless deep",
+            "sub": "Years of careless deep ploughing during the",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Dust Bowl Drought on",
+            "sub": "With land lost, hundreds of thousands",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "OKIE MIGRATION",
+          "date": "1934–1939",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "Nearly three million",
+            "sub": "Nearly three million desperate residents",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Okie Migration to",
+            "sub": "Millions now looked to Washington for help",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 3.2 Summary",
+          "date": "1934–1939",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "Bank Collapses &",
+              "sub": "Between 1929 and 1933, over five",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Hardship for Black",
+              "sub": "Discrimination sharpened every blow",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "Okie Migration to",
+              "sub": "Twelve million unemployed,",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Unemployment, Hoovervilles &",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg",
+          "caption": "Dorothea Lange’s Migrant Mother (1936), capturing Dust Bowl and Depression hardship (Public Domain).",
+          "sourceTag": "KT 3.2",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 16.82,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Between 1929 and 1933, bank collapses erased savings and left twelve million Americans without work. Shanty towns called Hoovervilles ringed cities, breadlines stretched round blocks, and brutal Dust Bowl storms drove ruined Okie families westward to California."
+        },
+        {
+          "id": "b1",
+          "label": "2. Bank Collapses & Wiped-Out",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l05_src_b_breadline_1931.jpg",
+          "caption": "Unemployed men queuing outside a Chicago relief kitchen offering free soup, coffee, and doughnuts, 1931 (Public Domain).",
+          "sourceTag": "1929–1933",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 16.82,
+          "durSec": 12.83,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Between 1929 and 1933, over five thousand bank collapses swept America. With no government insurance guarding deposits, wiped-out savings left cautious pensioners and working families penniless overnight."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l05_b3_hooverville_1933.jpg",
+          "caption": "Makeshift shanty town (“Hooverville”) built from salvaged timber and tin—mocking President Hoover’s response (Public Domain).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY 2.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 29.65,
+          "durSec": 9.81,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Terrified crowds stopped spending, starving shops and factories of customers. Brutal factory closures followed fast—car output tumbled by nearly three-quarters."
+        },
+        {
+          "id": "b3",
+          "label": "4. Breadlines, Hoovervilles &",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l07_ex_okie_migrants_highway.jpg",
+          "caption": "Migrant mother and infant paused beside their packed truck along an open highway—family life uprooted by poverty (Public Domain, FSA).",
+          "sourceTag": "1930–1933",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 39.46,
+          "durSec": 16.56,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "With federal welfare almost absent, desperate families queued in freezing breadlines run by churches and local charities. Thousands lost mortgaged homes and packed into scrap-wood shanty towns called Hoovervilles —mockingly named after President Hoover—where tin roofs and cardboard walls barely."
+        },
+        {
+          "id": "b4",
+          "label": "5. Hardship for Black Workers",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_2_depression_1929_1933.svg",
+          "caption": "Reference Map: Wall Street Crash, Great Depression & Dust Bowl, 1929–33 (HistoryStep Cartography).",
+          "sourceTag": "1931–1935",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 56.02,
+          "durSec": 8.94,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Discrimination sharpened every blow. Black workers were often “last hired, first fired,” pushing Black urban unemployment roughly double the white rate."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l05_ex_dust_bowl_farm_abandoned.jpg",
+          "caption": "Child standing alone amid blowing Dust Bowl sand—families fled parched Plains counties seeking work west (Public Domain, FSA).",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 64.96,
+          "durSec": 10.67,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In the South, plummeting cotton prices crushed sharecroppers already trapped by Jim Crow segregation. Many married women faced angry pressure to give up jobs to men, even when their families desperately needed income."
+        },
+        {
+          "id": "b6",
+          "label": "7. Dust Bowl Drought on the G",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_ex_midwest_farm_1920s.jpg",
+          "caption": "1935 Archival Photograph of Dust Bowl Refugees",
+          "sourceTag": "1931–1936",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 75.63,
+          "durSec": 16.59,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Years of careless deep ploughing during the 1920s stripped wild grasses holding prairie topsoil together. When severe Dust Bowl drought struck the Great Plains from 1931, blistering winds whipped dry earth into towering black clouds called “black blizzards."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_1_boom_1918_1929.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 92.22,
+          "durSec": 14.9,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "” Grit choked lungs, buried tractors, killed livestock, and darkened midday skies across Oklahoma, Kansas, and Texas. Thousands of ruined farmers watched banks seize their land when crops failed year after year."
+        },
+        {
+          "id": "b8",
+          "label": "9. Okie Migration to Californ",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_3_new_deal_1933_1941.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "1934–1939",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 107.12,
+          "durSec": 13.55,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Nearly three million desperate residents abandoned the Plains—many from Oklahoma, earning the nickname “Okies. ” This Okie migration to California jammed Route 66 with rattling trucks piled high with mattresses, pots, and hungry children."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l07_banner_migrant_mother_1936.jpg",
+          "caption": "Dorothea Lange’s Migrant Mother (1936), capturing Dust Bowl and Depression hardship (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 120.68,
+          "durSec": 10.12,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Twelve million unemployed, Hoovervilles, breadlines, and the Dust Bowl devastated ordinary families. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "How many banks collapsed between 1929 and 1933?",
+          "opts": [
+            "About 500 banks",
+            "Over five thousand banks",
+            "Around 200 banks"
+          ],
+          "ans": 1,
+          "fb": "No federal insurance guarded ordinary deposits."
+        },
+        {
+          "q": "Why were savers left penniless when banks shut?",
+          "opts": [
+            "Lost postal stamps",
+            "Foreign debts seized",
+            "Wiped-out savings"
+          ],
+          "ans": 2,
+          "fb": "There was zero deposit guarantee until 1933."
+        },
+        {
+          "q": "How many Americans were unemployed by early 1933?",
+          "opts": [
+            "12 million",
+            "2 million",
+            "30 million"
+          ],
+          "ans": 0,
+          "fb": "Roughly one worker in four lacked a job."
+        }
+      ],
+      "id": "igcse_edexcel_usa_cinema_l8",
+      "lessonNum": 8,
+      "lessonCode": "KT 3.2",
+      "ktBadge": "KT 3.2",
+      "audio": "/audio/visual_sheets/igcse_edexcel_usa/l08_cinema.mp3?v=1dfe91ab",
+      "durationSec": 130.8
+    },
+    {
+      "lessonId": "lesson_9",
+      "num": 9,
+      "shortTitle": "Hoover, Bonus Marchers & the 1932 Election",
+      "takeaway": "Hoover’s rugged individualism and the Bonus March clash paved the way for FDR’s 1932 landslide.",
+      "cover": {
+        "title": "Hoover, Bonus Marchers & the 1932 Election",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did Franklin D. Roosevelt defeat Herbert Hoover so decisively in November 1932?",
+        "hookSub": "Press Play to trace KT 3.3 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Franklin D. Roosevelt speaking from his whistle-stop campaign train in 1932 (Public Domain).",
+        "image": "/images/aqa_america_opportunity/l05_ex_fdr_campaign_1932.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "VOLUNTARISM",
+          "date": "1929–1931",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "President Hoover’s",
+            "sub": "President Hoover’s rugged individualism",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Rugged Individualism &",
+            "sub": "Desperate, Hoover quietly tried bigger",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "TARIFF ERROR",
+          "date": "1930–1932",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "In 1930, Hoover signed",
+            "sub": "In 1930, Hoover signed the Smoot-Hawley",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Smoot-Hawley Tariff",
+            "sub": "By 1932, Hoover finally created federal",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "LATE ACTION",
+          "date": "1931–1932",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "Late in his term,",
+            "sub": "Late in his term, Hoover launched the",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "RFC Loans & the Hoover",
+            "sub": "Then one brutal summer clash destroyed",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "CRACKDOWN",
+          "date": "Summer 1932",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "In summer 1932, twenty",
+            "sub": "In summer 1932, twenty thousand First World",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Bonus Army March &",
+            "sub": "That November, voters delivered an",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "LANDSLIDE",
+          "date": "November 1932",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "Democrat Franklin D.",
+            "sub": "Democrat Franklin D. Roosevelt promised a",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "FDR’s Landslide",
+            "sub": "On 4 March 1933, a hundred frantic days",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 3.3 Summary",
+          "date": "November 1932",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "Rugged",
+              "sub": "President Hoover’s rugged",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "RFC Loans & the",
+              "sub": "Late in his term, Hoover launched the",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "FDR’s Landslide",
+              "sub": "Hoover’s rugged individualism and the",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Hoover, Bonus Marchers & the",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l05_ex_fdr_campaign_1932.jpg",
+          "caption": "Franklin D. Roosevelt speaking from his whistle-stop campaign train in 1932 (Public Domain).",
+          "sourceTag": "KT 3.3",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 16.28,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "President Herbert Hoover trusted rugged individualism and voluntary relief, rejecting direct federal aid to starving families. Late schemes like the Hoover Dam could not beat the Smoot-Hawley backlash, and crushing the 1932 Bonus Army sealed Franklin Roosevelt’s."
+        },
+        {
+          "id": "b1",
+          "label": "2. Rugged Individualism & Vol",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/ki_herbert_hoover.jpg",
+          "caption": "President Herbert Hoover—his belief in rugged individualism kept federal aid away from starving families (Public Domain).",
+          "sourceTag": "1929–1931",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 4.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 16.28,
+          "durSec": 17.07,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "President Hoover’s rugged individualism argued that federal handouts destroyed self-reliance and weakened national character. Insisting prosperity sat “just around the corner,” he relied on voluntary relief —asking charities, cities, and wealthy owners to keep wages steady and."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_2_depression_1929_1933.svg",
+          "caption": "Reference Map: Retaliatory tariffs worsened industrial contraction across northern manufacturing states and export farms (HistoryStep GIS).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 33.35,
+          "durSec": 12.34,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Those appeals failed as charities ran out of funds and companies slashed pay to survive. Critics attacked Hoover’s response as too-little-too-late actions , mocking empty slogans while families shivered inside Hoovervilles."
+        },
+        {
+          "id": "b3",
+          "label": "4. Smoot-Hawley Tariff Backla",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l05_b3_hooverville_1933.jpg",
+          "caption": "A Depression Hooverville—public anger boiled because RFC funds aided big banks before ordinary families (Public Domain).",
+          "sourceTag": "1930–1932",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY 2.0",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 45.69,
+          "durSec": 12.23,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In 1930, Hoover signed the Smoot-Hawley tariff , raising US taxes on foreign imports to record highs to protect domestic factories and farms. Over a thousand economists begged him to veto the bill."
+        },
+        {
+          "id": "b4",
+          "label": "5. RFC Loans & the Hoover Dam",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l05_b4_bonus_army_1932.jpg",
+          "caption": "Archival newspaper spread covering the 1932 Bonus Army march and Anacostia Flats veteran camp (Public Domain).",
+          "sourceTag": "1931–1932",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 57.92,
+          "durSec": 13.19,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Late in his term, Hoover launched the Reconstruction Finance Corporation (RFC), lending two billion dollars to rescue failing banks, railroads, and big businesses. He hoped helping firms at the top would trickle jobs downward."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg",
+          "caption": "Franklin D. Roosevelt’s inauguration, 4 March 1933—promising Americans a bold New Deal after his 1932 landslide (Public Domain).",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 71.11,
+          "durSec": 13.86,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "He also backed vast public works like the Hoover Dam on the Colorado River, creating thousands of construction jobs. Yet voters felt angry that Washington rescued giant banks while offering hungry families barely a dollar."
+        },
+        {
+          "id": "b6",
+          "label": "7. Bonus Army March & MacArth",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l05_b2_bank_run_depression.jpg",
+          "caption": "Crowds Outside the American Union Bank (1930)",
+          "sourceTag": "SUMMER 1932",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 84.97,
+          "durSec": 7.22,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In summer 1932, twenty thousand First World War veterans staged the Bonus Army march on Washington D. C."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_1_boom_1918_1929.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 92.19,
+          "durSec": 8.54,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Families camped peacefully demanding early payment of war bonuses promised for 1945. When Congress refused, thousands stayed in tent camps."
+        },
+        {
+          "id": "b8",
+          "label": "9. FDR’s Landslide Election V",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_3_new_deal_1933_1941.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "NOVEMBER 1932",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 100.73,
+          "durSec": 11.13,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Democrat Franklin D. Roosevelt promised a bold “New Deal” for the forgotten man in 1932—active federal help, jobs, and real regulation of banks."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l05_ex_fdr_campaign_1932.jpg",
+          "caption": "Franklin D. Roosevelt speaking from his whistle-stop campaign train in 1932 (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 111.86,
+          "durSec": 10.98,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Hoover’s rugged individualism and the Bonus March clash paved the way for FDR’s 1932 landslide. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What belief stopped Hoover paying direct federal welfare?",
+          "opts": [
+            "Rugged individualism",
+            "State planning",
+            "Social security"
+          ],
+          "ans": 0,
+          "fb": "He feared handouts would harm self-reliance."
+        },
+        {
+          "q": "Who did Hoover ask to handle voluntary relief?",
+          "opts": [
+            "Overseas lending banks",
+            "Charities and local groups",
+            "Federal relief agencies"
+          ],
+          "ans": 1,
+          "fb": "Local funds collapsed fast under huge crowds."
+        },
+        {
+          "q": "What optimistic claim did Hoover repeat early in the slump?",
+          "opts": [
+            "Prosperity round the corner",
+            "Free homes for all",
+            "Closing all factories"
+          ],
+          "ans": 0,
+          "fb": "Voters grew bitter as breadlines stretched."
+        }
+      ],
+      "id": "igcse_edexcel_usa_cinema_l9",
+      "lessonNum": 9,
+      "lessonCode": "KT 3.3",
+      "ktBadge": "KT 3.3",
+      "audio": "/audio/visual_sheets/igcse_edexcel_usa/l09_cinema.mp3?v=f74e18fd",
+      "durationSec": 122.8
+    },
+    {
+      "lessonId": "lesson_10",
+      "num": 10,
+      "shortTitle": "Hundred Days & First New Deal (AAA, CCC, N",
+      "takeaway": "Roosevelt’s Hundred Days launched alphabet agencies—AAA, CCC, NRA, and TVA—to rescue a collapsed nation.",
+      "cover": {
+        "title": "Hundred Days & First New Deal (AAA, CCC, NRA, TVA)",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did Roosevelt’s Hundred Days and alphabet agencies restore hope in 1933–34?",
+        "hookSub": "Press Play to trace KT 4.1 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Franklin D. Roosevelt taking the oath of office, 4 March 1933 (Public Domain).",
+        "image": "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "BANK RESCUE",
+          "date": "March 1933",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "Telling worried crowds",
+            "sub": "Telling worried crowds they had nothing to",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Fireside Chats &",
+            "sub": "Next, fifteen bold laws flew through",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "CCC & AAA",
+          "date": "Spring 1933",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "To combat mass despair,",
+            "sub": "To combat mass despair, FDR launched famous",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "CCC & AAA: Work & Farm",
+            "sub": "Three more giant agencies transformed",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "NRA & PWA",
+          "date": "1933–1935",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "The National Recovery",
+            "sub": "The National Recovery Administration ( NRA",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "NRA Codes & PWA Public",
+            "sub": "One bold regional scheme transformed",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "TVA",
+          "date": "May 1933",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "Covering seven",
+            "sub": "Covering seven poverty-stricken states",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "The Tennessee Valley",
+            "sub": "Every agency targeted three linked New Deal",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "THREE RS",
+          "date": "1933–1934",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "Together, the Hundred",
+            "sub": "Together, the Hundred Days balanced three",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Relief, Recovery &",
+            "sub": "Yet fierce critics from both left and right",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 4.1 Summary",
+          "date": "1933–1934",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "Fireside Chats &",
+              "sub": "Telling worried crowds they had",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "NRA Codes & PWA",
+              "sub": "The National Recovery Administration",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "Relief, Recovery &",
+              "sub": "Roosevelt’s Hundred Days launched",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Hundred Days & First New Dea",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg",
+          "caption": "Franklin D. Roosevelt taking the oath of office, 4 March 1933 (Public Domain).",
+          "sourceTag": "KT 4.1",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 5.71,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Taking office amid bank panic, Franklin D. Roosevelt launched a frantic Hundred Days of lawmaking."
+        },
+        {
+          "id": "b1",
+          "label": "2. Fireside Chats & Emergency",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l06_b1_fdr_fireside_chat.jpg",
+          "caption": "President Franklin D. Roosevelt—his calm radio fireside chats rebuilt public trust in America’s banking system (Public Domain).",
+          "sourceTag": "MARCH 1933",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 5.71,
+          "durSec": 8.41,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Telling worried crowds they had nothing to fear but fear itself, Franklin D. Roosevelt immediately closed all US banks for a four-day Bank Holiday ."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l06_b2_ccc_workers.jpg",
+          "caption": "Relief workers laying brick and stone paving outdoors—New Deal projects traded idle despair for paid labour (Public Domain).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 14.12,
+          "durSec": 18.66,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Congress rushed through the Emergency Banking Act so inspectors checked vaults, reopening only sound banks backed by federal loans. On Sunday evenings, FDR’s fireside chats spoke calmly over family radios in plain English, explaining why cash stayed safe inside reopened banks."
+        },
+        {
+          "id": "b3",
+          "label": "4. CCC & AAA: Work & Farm Res",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l06_ex_wpa_road_workers.jpg",
+          "caption": "New Deal crew clearing land beside a steel lookout tower—public projects created lasting rural infrastructure (Public Domain).",
+          "sourceTag": "SPRING 1933",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 32.78,
+          "durSec": 13.56,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "To combat mass despair, FDR launched famous Alphabet Agencies . The Civilian Conservation Corps ( CCC ) gave three million jobless young men outdoor work planting trees, cutting fire trails, and building parks."
+        },
+        {
+          "id": "b4",
+          "label": "5. NRA Codes & PWA Public Bui",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l06_src_a_tva_norris_dam.jpg",
+          "caption": "Concrete turbine foundations rising at Norris Dam, Tennessee—flagship engineering project of the TVA (Public Domain).",
+          "sourceTag": "1933–1935",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 46.34,
+          "durSec": 13.21,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "The National Recovery Administration ( NRA ) set fair prices, maximum hours, minimum wages, and banned child labour. Firms obeying the codes proudly hung a bright Blue Eagle window badge under the slogan “We Do Our Part."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_3_new_deal_1933_1941.svg",
+          "caption": "Reference Map: TVA dams, western power projects, and federal Alphabet Agencies reshaped American geography (HistoryStep GIS).",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 59.55,
+          "durSec": 11.96,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "” Over two million employers joined. Beside it, the Public Works Administration ( PWA ) spent billions funding skilled building crews to construct schools, hospitals, bridges, and aircraft carriers."
+        },
+        {
+          "id": "b6",
+          "label": "7. The Tennessee Valley Autho",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l06_cameo_nra_blue_eagle.jpg",
+          "caption": "NRA Blue Eagle Emblem (1933)",
+          "sourceTag": "MAY 1933",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY 2.0",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 71.51,
+          "durSec": 18.57,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Covering seven poverty-stricken states ruined by floods and barren farms, the Tennessee Valley Authority (TVA) built twenty-one giant hydroelectric dams. Dams tamed deadly floods, stopped soil erosion, and strung cheap electricity lines into isolated rural cabins for the first time."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_1_boom_1918_1929.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 90.08,
+          "durSec": 14.42,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Affordable power drew aluminium and paper factories into the valley, creating thousands of steady jobs where bare survival had ruled. Critics warned government power undercut private utility firms, yet residents hailed the TVA as a miracle."
+        },
+        {
+          "id": "b8",
+          "label": "9. Relief, Recovery & Reform ",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_2_depression_1929_1933.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "1933–1934",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 104.5,
+          "durSec": 9.33,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Together, the Hundred Days balanced three aims: relief, recovery, and reform . Urgent relief fed the hungry while helping millions find temporary work quickly."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg",
+          "caption": "Franklin D. Roosevelt taking the oath of office, 4 March 1933 (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 113.83,
+          "durSec": 12.05,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Roosevelt’s Hundred Days launched alphabet agencies—AAA, CCC, NRA, and TVA—to rescue a collapsed nation. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What four-day closure halted bank panic in March 1933?",
+          "opts": [
+            "Black Tuesday",
+            "Hundred Days",
+            "The Bank Holiday"
+          ],
+          "ans": 2,
+          "fb": "Inspectors checked vaults before reopening banks."
+        },
+        {
+          "q": "Which law let inspectors reopen only safe banks?",
+          "opts": [
+            "Smoot-Hawley Act",
+            "Emergency Banking Act",
+            "Wagner Act"
+          ],
+          "ans": 1,
+          "fb": "Federal loans backed strong surviving banks."
+        },
+        {
+          "q": "What were FDR’s calm evening radio talks called?",
+          "opts": [
+            "Fireside chats",
+            "Blue Eagle talks",
+            "New Deal lectures"
+          ],
+          "ans": 0,
+          "fb": "Plain English rebuilt ordinary depositors’ trust."
+        }
+      ],
+      "id": "igcse_edexcel_usa_cinema_l10",
+      "lessonNum": 10,
+      "lessonCode": "KT 4.1",
+      "ktBadge": "KT 4.1",
+      "audio": "/audio/visual_sheets/igcse_edexcel_usa/l10_cinema.mp3?v=b1b3ee4a",
+      "durationSec": 125.9
+    },
+    {
+      "lessonId": "lesson_11",
+      "num": 11,
+      "shortTitle": "Second New Deal, WPA, Social Security & Re",
+      "takeaway": "The Second New Deal added WPA jobs and Social Security before wartime factory orders finally cut joblessness.",
+      "cover": {
+        "title": "Second New Deal, WPA, Social Security & Recovery (1935–41)",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How far did the WPA, Social Security Act, and Second New Deal end the Great Depression?",
+        "hookSub": "Press Play to trace KT 4.2 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Federal Art Project poster promoting the Works Progress Administration (WPA) (Public Domain).",
+        "image": "/images/aqa_america_opportunity/l06_src_c_wpa_poster.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "1937 SETBACK",
+          "date": "1933–1939",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "Measuring job gains",
+            "sub": "Measuring job gains versus ongoing",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Job Gains vs 1937",
+            "sub": "Social groups experienced equally mixed",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "MIXED IMPACT",
+          "date": "1933–1940",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "For women ,",
+            "sub": "For women , breakthroughs stood beside",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Women & African",
+            "sub": "Meanwhile, federal policy towards Native",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "MIXED LEGACY",
+          "date": "1934–1940",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "Commissioner John",
+            "sub": "Commissioner John Collier’s 1934 Indian",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Native Americans &",
+            "sub": "Ultimately, foreign war—not peacetime",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "LEND-LEASE",
+          "date": "1939–1941",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "When war erupted in",
+            "sub": "When war erupted in Europe in 1939, British",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Lend-Lease & Wartime",
+            "sub": "Attack at Pearl Harbor brought America",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "END OF DEPRESSION",
+          "date": "December 1941",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "On 7 December 1941,",
+            "sub": "On 7 December 1941, Japan bombed Pearl",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Second World War Ends",
+            "sub": "America stepped from Depression straight",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 4.2 Summary",
+          "date": "December 1941",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "Job Gains vs 1937",
+              "sub": "Measuring job gains versus ongoing",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Native Americans &",
+              "sub": "Commissioner John Collier’s 1934",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "Second World War",
+              "sub": "The Second New Deal added WPA jobs",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Second New Deal, WPA, Social",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l06_src_c_wpa_poster.jpg",
+          "caption": "Federal Art Project poster promoting the Works Progress Administration (WPA) (Public Domain).",
+          "sourceTag": "KT 4.2",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 19.57,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "By 1937, New Deal job gains stalled into a sharp recession, leaving millions idle and farm recovery slow. Women, African Americans, Native Americans, and unions saw mixed progress—until 1941 Lend-Lease orders and Second World War production finally ended the Depression."
+        },
+        {
+          "id": "b1",
+          "label": "2. Job Gains vs 1937 Recessio",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
+          "caption": "Sharecropper family doorway, 1936—rural poverty and slow farm recovery persisted well after First New Deal reforms (Public Domain, FSA).",
+          "sourceTag": "1933–1939",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 19.57,
+          "durSec": 15.83,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Pushing further left in 1935, Roosevelt’s Second New Deal launched the WPA (Works Progress Administration) hiring eight million workers. It also passed the landmark Social Security Act creating federal pensions and unemployment insurance."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l07_b1_nya_black_youths.jpg",
+          "caption": "African American woman welder (OWI wartime photo, 1942–43, illustrating rapid factory expansion begun in 1941)—heavy industry opened wider o",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 35.4,
+          "durSec": 16.01,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Still, measuring job gains exposes clear limits: unemployment fell from twelve million in 1933 to seven million in 1937. When Roosevelt cut spending in 1937, a sharp recession struck again, while poor sharecroppers remained trapped by slow farm recovery."
+        },
+        {
+          "id": "b3",
+          "label": "4. Women & African Americans:",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l07_b3_indigenous_new_deal.jpg",
+          "caption": "Federal New Deal bulletin “Indians at Work,” July 1940—documenting tribal work projects alongside ongoing poverty (Public Domain).",
+          "sourceTag": "1933–1940",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 51.41,
+          "durSec": 9.96,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "For women , breakthroughs stood beside stubborn barriers. Frances Perkins became the first female Cabinet minister, and Eleanor Roosevelt championed equal dignity nationwide."
+        },
+        {
+          "id": "b4",
+          "label": "5. Native Americans & Industr",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l08_src_c_lend_lease_cargo.jpg",
+          "caption": "Detroit Tank Arsenal mass-producing M3 Lee tanks under 1941 Lend-Lease defence contracts (Public Domain).",
+          "sourceTag": "1934–1940",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 61.37,
+          "durSec": 17.88,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Commissioner John Collier’s 1934 Indian Reorganization Act ended forced land allotment and encouraged Native Americans to revive tribal councils, languages, and schools—the “Indian. ” Still, poverty stayed acute on reservations, and federal control never vanished fully."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_3_new_deal_1933_1941.svg",
+          "caption": "Reference Map: Federal dams and industrial corridors built during the 1930s powered America’s 1941 defence surge (HistoryStep GIS).",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 79.25,
+          "durSec": 9.77,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "By contrast, industrial unions won sweeping gains. Protected by the Wagner Act and Flint sit-down strikes, union rolls climbed past eight million."
+        },
+        {
+          "id": "b6",
+          "label": "7. Lend-Lease & Wartime Facto",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_1_boom_1918_1929.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "1939–1941",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 89.02,
+          "durSec": 14.13,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "When war erupted in Europe in 1939, British and French orders immediately reopened idle US steel mills and aircraft lines. By March 1941, Roosevelt’s Lend-Lease Act sent billions in ships, tanks, and food to Allies fighting Nazi Germany."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_2_depression_1929_1933.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 103.15,
+          "durSec": 13.68,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Massive war production pumped far more cash into American factories than all New Deal agencies combined. Unemployment plummeted fast during 1940–41 as round-the-clock shifts hired millions of men, women, and Black workers into heavy industry."
+        },
+        {
+          "id": "b8",
+          "label": "9. Second World War Ends the ",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_b3_wall_street_1920s.jpg",
+          "caption": "Crowds in Wall Street during America’s booming 1920s economy (Public Domain).",
+          "sourceTag": "DECEMBER 1941",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 116.83,
+          "durSec": 16.78,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "On 7 December 1941, Japan bombed Pearl Harbor, pulling the United States directly into the Second World War . Total mobilisation erased every remaining trace of unemployment—absorbing idle workers into armed forces, shipyards, and bomber plants across every state."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l06_src_c_wpa_poster.jpg",
+          "caption": "Federal Art Project poster promoting the Works Progress Administration (WPA) (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 133.61,
+          "durSec": 11.4,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "The Second New Deal added WPA jobs and Social Security before wartime factory orders finally cut joblessness. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What happened to unemployment between 1933 and early 1937?",
+          "opts": [
+            "Fell 12m to 7m",
+            "Doubled to 24m",
+            "Vanished completely"
+          ],
+          "ans": 0,
+          "fb": "New Deal agencies cut joblessness noticeably."
+        },
+        {
+          "q": "What triggered the sharp 1937 recession?",
+          "opts": [
+            "New Hoover tariff",
+            "Pearl Harbor attack",
+            "Roosevelt cut spending"
+          ],
+          "ans": 2,
+          "fb": "Two million lost jobs again quickly."
+        },
+        {
+          "q": "How many Americans stayed unemployed in 1939?",
+          "opts": [
+            "About 2 million",
+            "About 9 million",
+            "Under 500,000"
+          ],
+          "ans": 1,
+          "fb": "Full recovery remained unfinished before war."
+        }
+      ],
+      "id": "igcse_edexcel_usa_cinema_l11",
+      "lessonNum": 11,
+      "lessonCode": "KT 4.2",
+      "ktBadge": "KT 4.2",
+      "audio": "/audio/visual_sheets/igcse_edexcel_usa/l11_cinema.mp3?v=f5ee391f",
+      "durationSec": 145
+    },
+    {
+      "lessonId": "lesson_12",
+      "num": 12,
+      "shortTitle": "Critics & Limits: Supreme Court, Long, Cou",
+      "takeaway": "The Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend fiercely challenged FDR.",
+      "cover": {
+        "title": "Critics & Limits: Supreme Court, Long, Coughlin & Townsend",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Who posed the biggest threat to Roosevelt’s New Deal between 1934 and 1937?",
+        "hookSub": "Press Play to trace KT 5.1 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "The nine US Supreme Court justices in session, 1937 — fierce centre of constitutional opposition to the New Deal (Public Domain).",
+        "image": "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "WELFARE & UNIONS",
+          "date": "1935–1936",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "Pushing further left in",
+            "sub": "Pushing further left in 1935, the Works",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "WPA Jobs, Wagner Act &",
+            "sub": "Energised workers soon tested those",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "LABOUR POWER",
+          "date": "1936–1937",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "Backed by the Wagner",
+            "sub": "Backed by the Wagner Act, union membership",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Trade Unions & the",
+            "sub": "Wealthy opponents were only one side",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "RIGHT CRITICS",
+          "date": "1934–1936",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "Conservative",
+            "sub": "Conservative Republicans and the wealthy",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Opposition from",
+            "sub": "Meanwhile, louder populist voices attacked",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "LEFT CRITICS",
+          "date": "1934–1936",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "From the radical left,",
+            "sub": "From the radical left, Louisiana Senator",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Huey Long & Father",
+            "sub": "Yet Roosevelt’s toughest constitutional",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "COURT CLASH",
+          "date": "1935–1937",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "In May 1935’s Schechter",
+            "sub": "In May 1935’s Schechter case (the “Sick",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Supreme Court &",
+            "sub": "By 1938, Americans began judging how far",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 5.1 Summary",
+          "date": "1935–1937",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "WPA Jobs, Wagner",
+              "sub": "Pushing further left in 1935, the",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Opposition from",
+              "sub": "Conservative Republicans and the",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "Supreme Court &",
+              "sub": "The Supreme Court, Liberty League,",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Critics & Limits: Supreme Co",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg",
+          "caption": "The nine US Supreme Court justices in session, 1937 — fierce centre of constitutional opposition to the New Deal (Public Domain).",
+          "sourceTag": "KT 5.1",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 15.83,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "From 1935, Roosevelt’s Second New Deal built the WPA, Wagner Act union rights, and Social Security pensions. Yet furious opposition erupted—from Republicans, big business, Huey Long, Father Coughlin, and a Supreme Court that forced FDR into his failed."
+        },
+        {
+          "id": "b1",
+          "label": "2. WPA Jobs, Wagner Act & Soc",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l06_src_e_social_security_poster.jpg",
+          "caption": "FDR signing the 1935 Social Security Act, flanked by US Labour Secretary Frances Perkins—birth of US federal pensions (Public Domain).",
+          "sourceTag": "1935–1936",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 15.83,
+          "durSec": 14.06,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Pushing further left in 1935, the Works Progress Administration ( WPA ) hired eight million people building roads, schools, and airports. It also paid artists, writers, and actors for murals and oral histories."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l07_cameo_flint_sit_down_strike.jpg",
+          "caption": "Sit-down strikers occupying the Fisher Body plant in Flint, Michigan, 1937—testing new Wagner Act union rights (Public Domain).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 29.89,
+          "durSec": 9.07,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Critics sneered at “boondoggling,” yet families won pay and pride. Two landmark laws reshaped working life permanently."
+        },
+        {
+          "id": "b3",
+          "label": "4. Trade Unions & the Flint S",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_america_opportunity/l08_cameo_wpa_theatre_poster.jpg",
+          "caption": "WPA Federal Theatre Project poster—critics mocked arts funding as waste while supporters hailed cultural jobs (Public Domain).",
+          "sourceTag": "1936–1937",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 38.96,
+          "durSec": 15.15,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Backed by the Wagner Act, union membership surged past eight million by 1938. At General Motors in Flint, Michigan, car workers pioneered the sit-down strike —occupying assembly halls peacefully so bosses could not sneak in strikebreakers."
+        },
+        {
+          "id": "b4",
+          "label": "5. Opposition from Republican",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l07_src_d_huey_long_speaking.jpg",
+          "caption": "Senator Huey Long speaking at a microphone—his “Share Our Wealth” drive pushed FDR further left (Public Domain).",
+          "sourceTag": "1934–1936",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 54.11,
+          "durSec": 14.14,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Conservative Republicans and the wealthy American Liberty League fiercely condemned higher taxes on high earners and corporations. They argued Alphabet Agencies wasted taxpayer money, built crushing national debt, and destroyed rugged self-reliance."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_3_new_deal_1933_1941.svg",
+          "caption": "Reference Map: New Deal Agencies, Courts & Opposition Across the USA, 1933–41 (HistoryStep Cartography).",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 68.25,
+          "durSec": 13.33,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Many business leaders branded FDR a “traitor to his class” and warned America was drifting toward European dictatorship. Despite lavish campaign spending, Republicans suffered an even bigger landslide loss to Roosevelt in 1936."
+        },
+        {
+          "id": "b6",
+          "label": "7. Huey Long & Father Coughli",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_1_boom_1918_1929.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "1934–1936",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 81.58,
+          "durSec": 17.08,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "From the radical left, Louisiana Senator Huey Long launched “Share Our Wealth,” demanding taxes cap vast fortunes to fund $5,000 grants and $2,000. Millions cheered until an assassin shot Long dead in September 1935."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_usa/atlas/igcse_edexcel_usa_era_2_depression_1929_1933.svg",
+          "caption": "Reference Map (1918–1941, HistoryStep Cartography).",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 98.66,
+          "durSec": 17.32,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Equally fierce, Catholic priest Father Coughlin broadcast fiery weekly sermons to thirty million radio listeners. Turning sharply against FDR, Coughlin blamed bankers and drifted into ugly antisemitism—pushing Roosevelt to win back ordinary voters through Social Security."
+        },
+        {
+          "id": "b8",
+          "label": "9. Supreme Court & Court-Pack",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l01_b3_wall_street_1920s.jpg",
+          "caption": "Crowds in Wall Street during America’s booming 1920s economy (Public Domain).",
+          "sourceTag": "1935–1937",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 115.98,
+          "durSec": 15.81,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In May 1935’s Schechter case (the “Sick Chicken” case), conservative judges ruled the NRA unconstitutional because federal rules overstepped states’ rights. Supreme Court clashes soon struck down the AAA too, threatening the entire New Deal."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg",
+          "caption": "The nine US Supreme Court justices in session, 1937 — fierce centre of constitutional opposition to the New Deal (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 131.79,
+          "durSec": 9.54,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "The Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend fiercely challenged FDR. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "How many Americans did the WPA employ overall?",
+          "opts": [
+            "Eight million",
+            "Two hundred thousand",
+            "Twenty million"
+          ],
+          "ans": 0,
+          "fb": "Workers built roads, schools, and airports."
+        },
+        {
+          "q": "Which unusual group did the WPA also pay?",
+          "opts": [
+            "Artists, writers, actors",
+            "Wall Street brokers",
+            "Foreign ship captains"
+          ],
+          "ans": 0,
+          "fb": "Critics mocked projects as “boondoggling.”"
+        },
+        {
+          "q": "What did the 1935 Wagner Act guarantee workers?",
+          "opts": [
+            "Trade-union rights",
+            "Lower import tariffs",
+            "Free college fees"
+          ],
+          "ans": 0,
+          "fb": "Employers could not punish union organising."
+        }
+      ],
+      "id": "igcse_edexcel_usa_cinema_l12",
+      "lessonNum": 12,
+      "lessonCode": "KT 5.1",
+      "ktBadge": "KT 5.1",
+      "audio": "/audio/visual_sheets/igcse_edexcel_usa/l12_cinema.mp3?v=47c43cc4",
+      "durationSec": 141.3
+    }
+  ]
+}

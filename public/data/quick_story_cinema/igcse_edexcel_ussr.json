@@ -1,0 +1,4470 @@
+{
+  "unitId": "igcse_edexcel_ussr",
+  "version": 1,
+  "lessons": [
+    {
+      "lessonId": "lesson_1",
+      "num": 1,
+      "shortTitle": "Lenin’s Death, Testament & Rival Leaders (",
+      "takeaway": "Lenin’s death left rival Bolsheviks divided, opening the path for Stalin’s quiet patronage machine.",
+      "cover": {
+        "title": "Lenin’s Death, Testament & Rival Leaders (1924)",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why was the Soviet leadership struggle so bitterly contested after Lenin’s death in 1924?",
+        "hookSub": "Press Play to trace KT 1.1 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Joseph Stalin and Soviet citizens during the consolidation of Stalinist rule (Public Domain).",
+        "image": "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "SUCCESSION",
+          "date": "1922–Jan 1924",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "Before his death in",
+            "sub": "Before his death in January 1924, Lenin",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Lenin’s Testament & the",
+            "sub": "Even more powerful than appearances was",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "PATRONAGE",
+          "date": "1922–1926",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "Ambitious rivals mocked",
+            "sub": "Ambitious rivals mocked Stalin as a dull",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Stalin’s Power as",
+            "sub": "Next, Stalin turned ideology into a sharp",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "IDEOLOGY",
+          "date": "1924–1927",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "Trotsky championed",
+            "sub": "Trotsky championed Permanent Revolution ,",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Socialism in One",
+            "sub": "Armed with votes and slogans, Stalin calmly",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "ALLIANCES",
+          "date": "1924–1927",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "First, Stalin allied",
+            "sub": "First, Stalin allied with Left rivals Lev",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Defeating Trotsky,",
+            "sub": "Only one final obstacle separated Stalin",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "TRIUMPH",
+          "date": "1928–1929",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "With the Left defeated,",
+            "sub": "With the Left defeated, Stalin suddenly",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Removing Bukharin &",
+            "sub": "Secure at the top, Stalin soon launched a",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 1.1 Summary",
+          "date": "1928–1929",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "Lenin’s Testament &",
+              "sub": "Before his death in January 1924,",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Socialism in One",
+              "sub": "Trotsky championed Permanent",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "Removing Bukharin &",
+              "sub": "Lenin’s death left rival Bolsheviks",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Lenin’s Death, Testament & R",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg",
+          "caption": "Joseph Stalin and Soviet citizens during the consolidation of Stalinist rule (Public Domain).",
+          "sourceTag": "KT 1.1",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 18.97,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "When Vladimir Lenin died in January 1924, almost every observer expected brilliant Red Army hero Leon Trotsky to lead the USSR. Yet quiet party manager Joseph Stalin controlled appointments, suppressed Lenin’s Testament, hijacked Lenin’s funeral, and defeated his rivals one by one."
+        },
+        {
+          "id": "b1",
+          "label": "2. Lenin’s Testament & the Fu",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/ki_lenin.jpg",
+          "caption": "Vladimir Lenin in 1920—his secret Testament warned comrades against Stalin’s growing power (Public Domain).",
+          "sourceTag": "1922–JAN 1924",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 18.97,
+          "durSec": 19.04,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Before his death in January 1924, Lenin wrote a private letter— Lenin’s Testament —warning that Stalin had gathered dangerous power and urging comrades. Yet because the letter also criticised Trotsky, Zinoviev, Kamenev, and Bukharin, rival leaders agreed not to publish it, sparing Stalin’s career."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/ki_stalin.jpg",
+          "caption": "Portrait of Joseph Stalin by Nikolai Andreev, May 1922, shortly after his appointment as General Secretary (Public Domain).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 38.01,
+          "durSec": 8.78,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Stalin swiftly posed as Lenin’s closest disciple. Acting as chief mourner at Lenin’s funeral , he swore a solemn oath to guard Lenin’s teachings."
+        },
+        {
+          "id": "b3",
+          "label": "4. Stalin’s Power as General ",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l09_b3_trotsky_opposition_1927.jpg",
+          "caption": "Leon Trotsky (right) with Mikhail Kalinin—despite Trotsky’s Civil War fame, party members feared his Permanent Revolution theory (Public Dom",
+          "sourceTag": "1922–1926",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 46.79,
+          "durSec": 17.01,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Ambitious rivals mocked Stalin as a dull bureaucrat, overlooking his appointment in 1922 as General Secretary of the Communist Party. That role gave him control over hiring, promoting, transferring, and expelling party officials across every city and republic of the Soviet Union."
+        },
+        {
+          "id": "b4",
+          "label": "5. Socialism in One Country v",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l09_b2_politburo_rivals_1920s.jpg",
+          "caption": "Top Soviet leaders standing together in Moscow, November 1925—hidden rivalries tore the Politburo apart within months (Public Domain).",
+          "sourceTag": "1924–1927",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 63.8,
+          "durSec": 17.79,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Trotsky championed Permanent Revolution , arguing the USSR could only survive if Communism spread quickly across wealthy industrial Europe. Exhausted after years of world war, civil war, and famine, many Russians feared Trotsky’s ideas meant endless foreign fighting and fresh hardship."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/ki_bukharin.jpg",
+          "caption": "Nikolai Bukharin, drawn by Isaak Brodsky in 1920—outmanoeuvred by Stalin in 1928–29 after defending the NEP (Public Domain).",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 81.59,
+          "durSec": 14.52,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Stalin offered a rival slogan—Socialism in One Country versus Permanent Revolution. He told Soviet citizens they were strong enough to build a modern, self-sufficient socialist nation inside their own borders without waiting for foreigners."
+        },
+        {
+          "id": "b6",
+          "label": "7. Defeating Trotsky, Zinovie",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l09_src_a_stalin_lenin_gorki.jpg",
+          "caption": "Stalin and Lenin at Gorki (September 1922)",
+          "sourceTag": "1924–1927",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 96.11,
+          "durSec": 15.4,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "First, Stalin allied with Left rivals Lev Kamenev and Grigory Zinoviev to attack Trotsky as a “Menshevik” newcomer plotting against the revolution. By 1925, Trotsky lost his post as War Commissar, stripping away any chance of using the Red Army against Stalin."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_1_power_struggle_1924_1929.svg",
+          "caption": "Reference Map (1924–1953, HistoryStep Cartography).",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 111.52,
+          "durSec": 19.61,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Once Trotsky was weakened, Stalin immediately switched sides to join Right leader Nikolai Bukharin —backing the NEP to isolate Zinoviev and Kamenev. By outmanoeuvring all three inside their “United Opposition”, Stalin accused them of breaking Lenin’s 1921 ban on factions and expelled them by 1927."
+        },
+        {
+          "id": "b8",
+          "label": "9. Removing Bukharin & Total ",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+          "caption": "Reference Map (1924–1953, HistoryStep Cartography).",
+          "sourceTag": "1928–1929",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 131.13,
+          "durSec": 12.24,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "With the Left defeated, Stalin suddenly flipped again in 1928. Pointing to falling grain deliveries and threats of foreign war, he abandoned the NEP and demanded rapid collectivisation and heavy industry."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg",
+          "caption": "Joseph Stalin and Soviet citizens during the consolidation of Stalinist rule (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 143.37,
+          "durSec": 10.45,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Lenin’s death left rival Bolsheviks divided, opening the path for Stalin’s quiet patronage machine. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What private document urged the party to remove Stalin as General Secretary?",
+          "opts": [
+            "Lenin’s Testament",
+            "The April Theses",
+            "The Fundamental Laws"
+          ],
+          "ans": 0,
+          "fb": "Rivals suppressed it because it also criticised them."
+        },
+        {
+          "q": "Why did Politburo rivals refuse to publish Lenin’s Testament?",
+          "opts": [
+            "It praised the former Tsar",
+            "It criticised other rivals too",
+            "It was lost inside archives"
+          ],
+          "ans": 1,
+          "fb": "Self-protection spared Stalin’s political career."
+        },
+        {
+          "q": "What role did Stalin take at Lenin’s January 1924 funeral?",
+          "opts": [
+            "Foreign envoy speaker",
+            "Absent army commander",
+            "Chief mourner and heir"
+          ],
+          "ans": 2,
+          "fb": "Meanwhile, Trotsky missed the funeral completely."
+        }
+      ],
+      "id": "igcse_edexcel_ussr_cinema_l1",
+      "lessonNum": 1,
+      "lessonCode": "KT 1.1",
+      "ktBadge": "KT 1.1",
+      "audio": "/audio/visual_sheets/igcse_edexcel_ussr/l01_cinema.mp3?v=9c83ce29",
+      "durationSec": 153.8
+    },
+    {
+      "lessonId": "lesson_2",
+      "num": 2,
+      "shortTitle": "Stalin’s Victory Over His Rivals (1924–29)",
+      "takeaway": "By 1929, Stalin defeated Trotsky, Zinoviev, Kamenev, and Bukharin to secure personal dictatorship.",
+      "cover": {
+        "title": "Stalin’s Victory Over His Rivals (1924–29)",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did Stalin defeat Trotsky, Kamenev, Zinoviev, and Bukharin by 1929?",
+        "hookSub": "Press Play to trace KT 1.2 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Sketch of Joseph Stalin by Nikolai Andreev (May 1922), shortly after he became General Secretary (Public Domain).",
+        "image": "/images/russia_soviet_union/ki_stalin.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "After suffering strokes",
+            "sub": "After suffering strokes from 1922, Vladimir",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Lenin’s Death & His",
+            "sub": "Pressure soon deepened further",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "Each Politburo rival",
+            "sub": "Each Politburo rival brought sharp contrasts",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Stalin vs His Rivals:",
+            "sub": "Pressure soon deepened further",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "To block Trotsky first,",
+            "sub": "To block Trotsky first, Stalin formed the",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Isolating Trotsky:",
+            "sub": "Pressure soon deepened further",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "With Trotsky sidelined,",
+            "sub": "With Trotsky sidelined, Kamenev and",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Crushing the United",
+            "sub": "Pressure soon deepened further",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "In 1928, a serious",
+            "sub": "In 1928, a serious grain procurement crisis",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Defeating Bukharin &",
+            "sub": "This turning point reshaped the Soviet Union",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 1.2 Summary",
+          "date": "1924–1953",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "Lenin’s Death & His",
+              "sub": "After suffering strokes from 1922,",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Isolating Trotsky:",
+              "sub": "To block Trotsky first, Stalin formed",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "Defeating Bukharin",
+              "sub": "By 1929, Stalin defeated Trotsky,",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Stalin’s Victory Over His Ri",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/ki_stalin.jpg",
+          "caption": "Sketch of Joseph Stalin by Nikolai Andreev (May 1922), shortly after he became General Secretary (Public Domain).",
+          "sourceTag": "KT 1.2",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 12.68,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "As the young Soviet Union steadied after years of crisis, its towering founder neared the end of his life. With strong rivals split over Russia's path, a ruthless contest loomed over who would claim full rule."
+        },
+        {
+          "id": "b1",
+          "label": "2. Lenin’s Death & His Suppre",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/ki_lenin.jpg",
+          "caption": "Vladimir Lenin: his 1922–23 Political Testament warned comrades to remove Stalin as General Secretary (Public Domain).",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 12.68,
+          "durSec": 16.21,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "After suffering strokes from 1922, Vladimir Lenin died in January 1924 without a legal heir, sparking a fierce struggle for power . Earlier in his secret Political Testament, Lenin warned that Joseph Stalin held \"unlimited authority\" as Party General Secretary ."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/ki_bukharin.jpg",
+          "caption": "Nikolai Bukharin, leader of the Right Opposition during 1924–29 (Public Domain).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 28.89,
+          "durSec": 12.58,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "He even advised comrades to remove Stalin for rudeness. Yet Lenin’s Testament also criticised Trotsky’s overconfidence and recalled Kamenev and Zinoviev’s hesitation during October 1917."
+        },
+        {
+          "id": "b3",
+          "label": "4. Stalin vs His Rivals: Stre",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l09_b3_trotsky_opposition_1927.jpg",
+          "caption": "Trotsky (right) with Soviet President Mikhail Kalinin: by 1925, Stalin’s Triumvirate stripped Trotsky of command over the Red Army he had fo",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 41.47,
+          "durSec": 10.97,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Each Politburo rival brought sharp contrasts. Leon Trotsky was Russia’s finest speaker and Red Army hero, yet looked arrogant and joined the Bolsheviks only in 1917."
+        },
+        {
+          "id": "b4",
+          "label": "5. Isolating Trotsky: Permane",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l09_b2_politburo_rivals_1920s.jpg",
+          "caption": "A stark archival photo of Stalin with colleagues whose faces were later crossed out after expulsion and purges—showing how rivals were erase",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 52.44,
+          "durSec": 15.71,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "To block Trotsky first, Stalin formed the \"Triumvirate\" with Kamenev and Zinoviev . While Trotsky demanded \"Permanent Revolution\"—arguing Soviet Russia could only survive by sparking revolutions abroad—Stalin unveiled \"Socialism in One Country\" in late 1924."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_1_power_struggle_1924_1929.svg",
+          "caption": "Reference Map: Leadership Struggle & Early USSR, 1924–29 (HistoryStep Cartography).",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 68.15,
+          "durSec": 15.77,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "This shrewd slogan flattered weary Communists that Russians could build a strong socialist homeland on their own without endless foreign wars. Stalin painted himself as Lenin’s modest pupil while exposing Trotsky’s earlier 1913 letters attacking Lenin."
+        },
+        {
+          "id": "b6",
+          "label": "7. Crushing the United Opposi",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l09_src_a_stalin_lenin_gorki.jpg",
+          "caption": "Stalin visiting an unwell Lenin at Gorki in 1922—widely reproduced by Stalin after 1924 to prove close personal devotion (Public Domain).",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 83.92,
+          "durSec": 13.67,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "With Trotsky sidelined, Kamenev and Zinoviev grew alarmed by Stalin’s control over Moscow delegates. Joining their bitter enemy Trotsky in 1926, they formed the \"United Opposition\" demanding faster industry."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l09_src_b_trotsky_coyoacan.jpg",
+          "caption": "Leon Trotsky’s preserved exile study in Coyoacán, Mexico, showing his desk, books, walking cane, and a map of Mexico on the wall (Public Dom",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 3.0",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 97.59,
+          "durSec": 13.79,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Stalin smoothly shifted right, teaming up with Bukharin , Rykov and Tomsky. Presenting himself as a moderate guardian of Lenin’s NEP, Stalin used Party branches and secret police pressure to block Opposition meetings."
+        },
+        {
+          "id": "b8",
+          "label": "9. Defeating Bukharin & Stali",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+          "caption": "Reference Map (1924–1953, HistoryStep Cartography).",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 111.38,
+          "durSec": 12.15,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In 1928, a serious grain procurement crisis struck as peasants hoarded harvests over low prices. Seizing the crisis, Stalin abandoned the NEP and stole Trotsky’s rapid industrialisation and forced grain policies."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/ki_stalin.jpg",
+          "caption": "Sketch of Joseph Stalin by Nikolai Andreev (May 1922), shortly after he became General Secretary (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 123.53,
+          "durSec": 9.81,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "By 1929, Stalin defeated Trotsky, Zinoviev, Kamenev, and Bukharin to secure personal dictatorship. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "When did Vladimir Lenin die without leaving an agreed legal successor?",
+          "opts": [
+            "21 January 1924",
+            "7 November 1917",
+            "3 March 1918"
+          ],
+          "ans": 0,
+          "fb": "Lenin died on 21 January 1924 after several strokes."
+        },
+        {
+          "q": "What did Lenin advise Party leaders to do regarding Joseph Stalin in his secret Political Testament?",
+          "opts": [
+            "Remove Stalin from the post of General Secretary because he was too rude",
+            "Send Stalin to command the Baltic Fleet",
+            "Put Stalin in charge of private farming"
+          ],
+          "ans": 0,
+          "fb": "Lenin warned Stalin held too much power and lacked caution."
+        },
+        {
+          "q": "Why did Politburo rivals rescue Joseph Stalin in May 1924 despite Lenin's warning to remove him?",
+          "opts": [
+            "Trotsky threatened to resign as War Commissar unless the Central Committee hid Lenin's letter",
+            "Every top leader felt embarrassed by Lenin's criticisms while underestimating quiet Secretariat patronage",
+            "Bukharin persuaded Party Congresses that Lenin had written the Testament before his strokes"
+          ],
+          "ans": 1,
+          "fb": "Because the Testament stung Trotsky, Zinoviev, and Kamenev too, Zinoviev and Kamenev suppressed it while mocking Stalin "
+        }
+      ],
+      "id": "igcse_edexcel_ussr_cinema_l2",
+      "lessonNum": 2,
+      "lessonCode": "KT 1.2",
+      "ktBadge": "KT 1.2",
+      "audio": "/audio/visual_sheets/igcse_edexcel_ussr/l02_cinema.mp3?v=f88f6964",
+      "durationSec": 133.3
+    },
+    {
+      "lessonId": "lesson_3",
+      "num": 3,
+      "shortTitle": "Collectivisation, Kulaks, Kolkhoz & the Gr",
+      "takeaway": "Collectivisation crushed kulaks, built Kolkhoz farms, and triggered the catastrophic Great Famine (1932–33).",
+      "cover": {
+        "title": "Collectivisation, Kulaks, Kolkhoz & the Great Famine",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did forced collectivisation lead to dekulakisation and the Great Famine?",
+        "hookSub": "Press Play to trace KT 2.1 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Soviet economic transformation during collectivisation and early industrialisation (Public Domain).",
+        "image": "/images/russia_soviet_union/cover_kt4_economy_society.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "MOTIVES",
+          "date": "1927–1929",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "By 1927–28, sharp grain",
+            "sub": "By 1927–28, sharp grain crises alarmed",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Why Stalin Forced",
+            "sub": "Turning propaganda paintings into reality",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "DEKULAKISATION",
+          "date": "1929–1931",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "In December 1929,",
+            "sub": "In December 1929, Stalin vowed to destroy",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Dekulakisation & Terror",
+            "sub": "Ordinary villagers responded with desperate",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "RESISTANCE",
+          "date": "1929–1932",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "Forced into huge",
+            "sub": "Forced into huge kolkhoz farms, peasants",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Kolkhoz Collective",
+            "sub": "When Stalin refused to lower impossible",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "HOLODOMOR",
+          "date": "1932–1933",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "Poor harvests followed",
+            "sub": "Poor harvests followed chaos and lost",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "The Holodomor &",
+            "sub": "Stalin denied the famine existed—yet his",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "BALANCE SHEET",
+          "date": "1934–1941",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "Stalin ruthlessly",
+            "sub": "Stalin ruthlessly crushed peasant",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Collectivisation’s",
+            "sub": "Grain squeezed from starving villages paid",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 2.1 Summary",
+          "date": "1934–1941",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "Why Stalin Forced",
+              "sub": "By 1927–28, sharp grain crises",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Kolkhoz Collective",
+              "sub": "Forced into huge kolkhoz farms,",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "Collectivisation’s",
+              "sub": "Collectivisation crushed kulaks,",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Collectivisation, Kulaks, Ko",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
+          "caption": "Soviet economic transformation during collectivisation and early industrialisation (Public Domain).",
+          "sourceTag": "KT 2.1",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 20.26,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "To feed fast-growing industrial cities and buy foreign machinery, Stalin destroyed centuries of independent village farming in 1929. Forced collectivisation hunted down “kulaks”, drove desperate peasants to slaughter their own livestock, and unleashed devastating man-made famine across Ukraine (the."
+        },
+        {
+          "id": "b1",
+          "label": "2. Why Stalin Forced Collecti",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l13_b1_kolkhoz_tractors_1930s.jpg",
+          "caption": "The First Tractor (1929) by Vladimir Krikhatsky—official art promised modern collective farms would bring plenty (Public Domain).",
+          "sourceTag": "1927–1929",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 20.26,
+          "durSec": 13.11,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "By 1927–28, sharp grain crises alarmed Stalin, pushing him into collectivisation by 1929. Peasants refused to sell grain at low state prices when shops lacked tools and clothes to buy."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l13_b2_dekulakisation_1930.jpg",
+          "caption": "Dekulakised peasants evicted from their village in the Donetsk region, early 1930s (Public Domain).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 33.37,
+          "durSec": 14.35,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Stalin feared hungry industrial cities would stall his Five-Year Plans—and believed exporting grain abroad was the only way to buy foreign steel and. Ideologically, Communists hated private smallholdings and wealthy kulaks as mini-capitalists."
+        },
+        {
+          "id": "b3",
+          "label": "4. Dekulakisation & Terror in",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l14_src_a_stalingrad_tractor_1930.jpg",
+          "caption": "Children of deported “kulak” families relocated to Russia’s frozen northern regions, 1930 (Public Domain).",
+          "sourceTag": "1929–1931",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 47.72,
+          "durSec": 10.58,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In December 1929, Stalin vowed to destroy the kulaks as a class. Armed squads of urban workers and OGPU police marched into villages enforcing dekulakisation ."
+        },
+        {
+          "id": "b4",
+          "label": "5. Kolkhoz Collective Farms &",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l13_b3_holodomor_kharkiv_1933.jpg",
+          "caption": "Starving citizens in Kharkiv, Ukraine, 1933—documenting the immense human tragedy of the Holodomor (Public Domain).",
+          "sourceTag": "1929–1932",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 58.3,
+          "durSec": 15.94,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Forced into huge kolkhoz farms, peasants lost control of their own land, horses, and harvest. Party managers took crops straight for the state at rock-bottom prices, leaving villagers paid pitiful “workday” shares only after quotas were met."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/cie_russia/atlas/cie_russia_era_3_stalin_plans_terror_1928_1941.svg",
+          "caption": "Reference Map: Collectivisation famine zones, deportation routes, and industrial giants across the USSR, 1928–1941 (HistoryStep GIS).",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 74.24,
+          "durSec": 14.07,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Tractors promised by Moscow remained scarce, while Motor Tractor Stations charged heavy grain fees. Furious at losing everything, peasants launched bitter resistance —especially women staging “bab’i bunty” protests."
+        },
+        {
+          "id": "b6",
+          "label": "7. The Holodomor & Catastroph",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l13_src_b_kolkhoz_poster_1930s.jpg",
+          "caption": "“No Place for Priests and Kulaks!” Collectivisation Poster (1930s)",
+          "sourceTag": "1932–1933",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 88.31,
+          "durSec": 10.68,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Poor harvests followed chaos and lost horses—yet Stalin refused to cut state grain quotas. Armed brigades searched huts with iron rods, confiscating even seed grain and hidden crumbs."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_1_power_struggle_1924_1929.svg",
+          "caption": "Reference Map (1924–1953, HistoryStep Cartography).",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 98.99,
+          "durSec": 12.56,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "A terrible famine swept southern Russia, the Volga, Kazakhstan (losing over a third of its population), and above all Ukraine . Ukrainians remember this man-made disaster as the Holodomor (“death by hunger”)."
+        },
+        {
+          "id": "b8",
+          "label": "9. Collectivisation’s Economi",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+          "caption": "Reference Map (1924–1953, HistoryStep Cartography).",
+          "sourceTag": "1934–1941",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 111.55,
+          "durSec": 11.76,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Stalin ruthlessly crushed peasant independence forever. By 1939, over 95 per cent of Soviet farmland lay inside collective or state farms under firm party control."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
+          "caption": "Soviet economic transformation during collectivisation and early industrialisation (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 123.31,
+          "durSec": 11.59,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Collectivisation crushed kulaks, built Kolkhoz farms, and triggered the catastrophic Great Famine (1932–33). Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "What 1927–28 economic problem helped push Stalin into collectivisation?",
+          "opts": [
+            "The grain crisis",
+            "Oil surplus",
+            "Too many foreign tourists"
+          ],
+          "ans": 0,
+          "fb": "Peasants withheld grain at low state prices."
+        },
+        {
+          "q": "Why did Stalin want to export surplus grain abroad?",
+          "opts": [
+            "To buy foreign machinery for industry",
+            "To repay 1905 Japan loans",
+            "To stop tractor production"
+          ],
+          "ans": 0,
+          "fb": "Grain paid for turbines, steel equipment, and engineers."
+        },
+        {
+          "q": "What was a large Soviet collective farm called?",
+          "opts": [
+            "A gulag",
+            "A duma",
+            "A kolkhoz"
+          ],
+          "ans": 2,
+          "fb": "Families pooled land, tools, and crops under party control."
+        }
+      ],
+      "id": "igcse_edexcel_ussr_cinema_l3",
+      "lessonNum": 3,
+      "lessonCode": "KT 2.1",
+      "ktBadge": "KT 2.1",
+      "audio": "/audio/visual_sheets/igcse_edexcel_ussr/l03_cinema.mp3?v=74bf0bc3",
+      "durationSec": 134.9
+    },
+    {
+      "lessonId": "lesson_4",
+      "num": 4,
+      "shortTitle": "Gosplan, Five-Year Plans & Stakhanovites (",
+      "takeaway": "Gosplan’s Five-Year Plans transformed heavy industry at brutal human cost to urban workers.",
+      "cover": {
+        "title": "Gosplan, Five-Year Plans & Stakhanovites (1928–41)",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How successful were Gosplan’s Five-Year Plans in industrialising the USSR?",
+        "hookSub": "Press Play to trace KT 2.2 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Construction of the Dnieper Hydroelectric Dam during the First Five-Year Plan (Public Domain).",
+        "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "Stalin’s urgent motives",
+            "sub": "Stalin’s urgent motives for rapid",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Reasons for Stalin’s",
+            "sub": "Pressure soon deepened further",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "Rather than letting",
+            "sub": "Rather than letting prices guide output,",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Gosplan & the Three",
+            "sub": "Pressure soon deepened further",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "By crude output, the",
+            "sub": "By crude output, the Five-Year Plans",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Spectacular Industrial",
+            "sub": "Pressure soon deepened further",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "Yet behind booming",
+            "sub": "Yet behind booming Five-Year Plan totals",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Failures, Botched",
+            "sub": "Pressure soon deepened further",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "In August 1935, Donbas",
+            "sub": "In August 1935, Donbas miner Alexei",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "The Stakhanovite",
+            "sub": "This turning point reshaped the Soviet Union",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 2.2 Summary",
+          "date": "1924–1953",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "Reasons for",
+              "sub": "Stalin’s urgent motives for rapid",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Spectacular",
+              "sub": "By crude output, the Five-Year Plans",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "The Stakhanovite",
+              "sub": "Gosplan’s Five-Year Plans transformed",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Gosplan, Five-Year Plans & S",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
+          "caption": "Construction of the Dnieper Hydroelectric Dam during the First Five-Year Plan (Public Domain).",
+          "sourceTag": "KT 2.2",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 14.42,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "As grain seizures shook the countryside, Moscow staked all on turning a farming land into a factory giant. Pushing output to record highs promised modern strength, yet breakneck haste risked waste, chaos, and bitter human cost."
+        },
+        {
+          "id": "b1",
+          "label": "2. Reasons for Stalin’s Rapid",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
+          "caption": "Magnitostroi shock-builder badge celebrating blast furnaces at Magnitogorsk—the giant new Urals steel city built from bare steppe (Public Do",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 14.42,
+          "durSec": 12.64,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Stalin’s urgent motives for rapid industrialisation blended military survival with the failings of the NEP. By 1928 Soviet iron and coal lagged far behind Britain, Germany and the USA."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/atlas/rsu_atlas_kt4_plans_collectivisation_deportations.svg",
+          "caption": "Five-Year Plan industrial geography: Gosplan built huge steel and power complexes east of Moscow beyond European bombers’ easy reach.",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 27.06,
+          "durSec": 16.07,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In 1931 Stalin warned: \"We are fifty or a hundred years behind advanced countries—catch up in ten years or they crush us. \" Economically, \"Socialism in One Country\" needed steel, tractors and tanks made at home without capitalist loans."
+        },
+        {
+          "id": "b3",
+          "label": "4. Gosplan & the Three Five-Y",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l15_b2_moscow_metro_station_1935.jpg",
+          "caption": "Moscow Metro showcase station (opened 1935)—heralded worldwide as a triumph of Second Five-Year Plan engineering (Public Domain).",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 3.0",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 43.13,
+          "durSec": 13.26,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Rather than letting prices guide output, Moscow empowered central agency Gosplan to run three Five-Year Plans . Gosplan drafted mammoth books setting binding tonnage quotas for every coal mine and mill."
+        },
+        {
+          "id": "b4",
+          "label": "5. Spectacular Industrial Suc",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l14_b3_belomor_canal_gulag.jpg",
+          "caption": "Belomor Canal OGPU commanders including Naftaly Frenkel (centre, 1932–33): tens of thousands of Gulag prisoners perished digging a canal too",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 56.39,
+          "durSec": 13.26,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "By crude output, the Five-Year Plans achieved remarkable successes . Between 1928 and 1940, Soviet coal quadrupled from 35 million to 166 million tonnes while steel soared to 18 million tonnes."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/ki_stakhanov.jpg",
+          "caption": "Coal miner Alexei Stakhanov, hero of the 1935 shock-worker campaign (Public Domain).",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 69.65,
+          "durSec": 14.99,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Electricity output grew nearly tenfold, lifting the USSR into Europe’s second-largest industrial giant. Iconic cities and dams sprang from bare steppe: Magnitogorsk steelworks in the Urals, Kuznetsk coal mines and the giant Dnieproges hydroelectric dam."
+        },
+        {
+          "id": "b6",
+          "label": "7. Failures, Botched Quality ",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l14_src_b_turksib_railway_1930.jpg",
+          "caption": "Tikhov’s socialist realist painting of happy female factory Stakhanovites—official art celebrated women winning production awards (Public Do",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 84.64,
+          "durSec": 11.8,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Yet behind booming Five-Year Plan totals lay major failures . Measuring output solely by weight encouraged brittle tractors and huge unusable metal bolts."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/cover_kt4_economy_society.jpg",
+          "caption": "Installing a monumental hydroelectric turbine inside a 1930s Soviet plant—heavy machinery engineering soared alongside urgent rearmament (Pu",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 96.44,
+          "durSec": 11.89,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Managers faked output books to dodge arrest, while ordinary clothes, shoes and soap ran desperately short. Megaprojects also relied heavily on lethal Gulag forced labour."
+        },
+        {
+          "id": "b8",
+          "label": "9. The Stakhanovite Movement ",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_1_power_struggle_1924_1929.svg",
+          "caption": "Reference Map (1924–1953, HistoryStep Cartography).",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 108.33,
+          "durSec": 13.05,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In August 1935, Donbas miner Alexei Stakhanov allegedly cut 102 tonnes of coal in one six-hour shift—fourteen times his normal quota. Seizing this feat, Stalin launched the Stakhanovite Movement ."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
+          "caption": "Construction of the Dnieper Hydroelectric Dam during the First Five-Year Plan (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 121.38,
+          "durSec": 9.34,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Gosplan’s Five-Year Plans transformed heavy industry at brutal human cost to urban workers. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did Stalin insist in 1931 that the USSR had only ten years to catch up with advanced industrial states?",
+          "opts": [
+            "He planned to shut all factories in 1941",
+            "Lenin had written a 10-year treaty with Britain",
+            "Behind advanced countries—catch up or they crush us"
+          ],
+          "ans": 2,
+          "fb": "Stalin warned the USSR was far behind advanced countries and had to catch up before rivals crushed it."
+        },
+        {
+          "q": "Why did “Socialism in One Country” require rapid heavy industrialisation?",
+          "opts": [
+            "Needed steel, tractors and tanks without capitalist loans",
+            "To close all Soviet railways by 1935",
+            "To rely permanently on German steelworks"
+          ],
+          "ans": 0,
+          "fb": "Economic self-sufficiency demanded domestic steel, tractors and tanks without capitalist loans."
+        },
+        {
+          "q": "How did the 1929 Western Great Depression aid Soviet industrial propaganda?",
+          "opts": [
+            "Proved socialist planning beat Western Great Depression unemployment",
+            "American bankers paid Stalin to stop building factories",
+            "Soviet shops imported free American luxury goods"
+          ],
+          "ans": 0,
+          "fb": "Rapid growth visibly proved socialist planning beat Western Great Depression unemployment."
+        }
+      ],
+      "id": "igcse_edexcel_ussr_cinema_l4",
+      "lessonNum": 4,
+      "lessonCode": "KT 2.2",
+      "ktBadge": "KT 2.2",
+      "audio": "/audio/visual_sheets/igcse_edexcel_ussr/l04_cinema.mp3?v=0e0b528a",
+      "durationSec": 130.7
+    },
+    {
+      "lessonId": "lesson_5",
+      "num": 5,
+      "shortTitle": "Kirov Murder, Great Purges, Show Trials, N",
+      "takeaway": "Kirov’s 1934 murder sparked the Great Purges, Moscow Show Trials, NKVD terror, and Gulag expansion.",
+      "cover": {
+        "title": "Kirov Murder, Great Purges, Show Trials, NKVD & Gulags",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did Stalin unleash the Great Purges and Moscow Show Trials in the 1930s?",
+        "hookSub": "Press Play to trace KT 3.1 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Forced labour camp conditions inside the Soviet Gulag network (Public Domain).",
+        "image": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "TRIGGER",
+          "date": "Dec 1934–1936",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "By 1934, Stalin’s harsh",
+            "sub": "By 1934, Stalin’s harsh policies had bred",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Kirov’s Assassination &",
+            "sub": "Next, Stalin put Lenin’s oldest comrades on",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "SHOW TRIALS",
+          "date": "1936–1938",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "Stalin staged three",
+            "sub": "Stalin staged three Moscow Show Trials in",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Moscow Show Trials &",
+            "sub": "Then Stalin turned the blade straight",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "ARMY PURGE",
+          "date": "1937–1938",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "Terrified that army",
+            "sub": "Terrified that army officers might stage a",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Purge of the Red Army",
+            "sub": "Soon the terror moved far beyond leaders",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "MASS TERROR",
+          "date": "1936–1939",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "Under ruthless chief",
+            "sub": "Under ruthless chief Nikolai Yezhov , the",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Yezhov, NKVD Arrests &",
+            "sub": "Millions who escaped execution vanished",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "GULAG",
+          "date": "1930–1941",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "Victims sentenced to",
+            "sub": "Victims sentenced to ten or twenty years",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Forced Labour Inside",
+            "sub": "Terror crushed dissent—while propaganda",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 3.1 Summary",
+          "date": "1930–1941",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "Kirov’s",
+              "sub": "By 1934, Stalin’s harsh policies had",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Purge of the Red",
+              "sub": "Terrified that army officers might",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "Forced Labour",
+              "sub": "Kirov’s 1934 murder sparked the Great",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Kirov Murder, Great Purges, ",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
+          "caption": "Forced labour camp conditions inside the Soviet Gulag network (Public Domain).",
+          "sourceTag": "KT 3.1",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 16.2,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In December 1934, Sergei Kirov’s murder triggered a nightmare of terror across the USSR. Stalin’s Great Purges executed Old Bolsheviks in Show Trials, devastated Red Army officers, unleashed Yezhov’s NKVD quotas, and drove millions into."
+        },
+        {
+          "id": "b1",
+          "label": "2. Kirov’s Assassination & th",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/ki_kirov.jpg",
+          "caption": "Sergei Kirov and Joseph Stalin in 1934—Kirov’s murder months later gave Stalin the pretext to launch mass terror (Public Domain).",
+          "sourceTag": "DEC 1934–1936",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 16.2,
+          "durSec": 14.74,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "By 1934, Stalin’s harsh policies had bred quiet resentment even inside the Communist Party. At the Seventeenth Party Congress, popular Leningrad leader Sergei Kirov reportedly received more approval votes than Stalin."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l10_b2_moscow_show_trials_1936.jpg",
+          "caption": "Official NKVD troika death sentence extract (8 November 1937) condemning Ukrainian blind bard Ivan Kuchugura-Kucherenko to be shot (Public D",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 30.94,
+          "durSec": 10.42,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "On 1 December 1934, a lone gunman shot Kirov dead outside his office. Historians still debate whether Stalin ordered Kirov’s death, yet he exploited it instantly."
+        },
+        {
+          "id": "b3",
+          "label": "4. Moscow Show Trials & Old B",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l10_scene_tukhachevsky_1930s.jpg",
+          "caption": "The five Soviet Marshals in 1935—Stalin’s 1937–38 purge eliminated three of them and devastated the officer corps (Public Domain).",
+          "sourceTag": "1936–1938",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 41.36,
+          "durSec": 12.27,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Stalin staged three Moscow Show Trials in 1936, 1937, and 1938. Former Lenin-era comrades (Zinoviev, Kamenev, and Bukharin) faced foreign journalists."
+        },
+        {
+          "id": "b4",
+          "label": "5. Purge of the Red Army",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/ki_yezhov.jpg",
+          "caption": "NKVD chief Nikolai Yezhov beside Stalin, December 1937—Yezhov drove the peak “Yezhovshchina” terror before being shot himself (Public Domain",
+          "sourceTag": "1937–1938",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 53.63,
+          "durSec": 14.04,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Terrified that army officers might stage a coup, Stalin purged the armed forces in 1937–38. Brilliant commander Marshal Tukhachevsky was tortured into signing a blood-stained confession and shot alongside top generals."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l10_b3_gulag_work_camp.jpg",
+          "caption": "Layout map of the Butugychag Gulag forced-labour camp complex in Magadan, eastern Siberia—illustrating the isolated Arctic scale of the camp",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 4.0",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 67.67,
+          "durSec": 16.08,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Three of the USSR’s five Marshals, nearly all naval admirals, and roughly 35,000 officers were arrested, imprisoned, or executed. Replacing experienced veterans with timid political loyalists shattered Soviet military readiness."
+        },
+        {
+          "id": "b6",
+          "label": "7. Yezhov, NKVD Arrests & Eve",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l10_src_a_yezhov_erased_before.jpg",
+          "caption": "Stalin & Nikolai Yezhov at the Volga Dam (April 1937)",
+          "sourceTag": "1936–1939",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 83.75,
+          "durSec": 11.39,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Under ruthless chief Nikolai Yezhov , the NKVD enforced fixed regional arrest quotas, detaining thousands whether guilty or innocent. Citizens dreaded the midnight knock on apartment doors."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_1_power_struggle_1924_1929.svg",
+          "caption": "Reference Map (1924–1953, HistoryStep Cartography).",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 95.14,
+          "durSec": 11.46,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Neighbours, teachers, engineers, and factory clerks were arrested merely for telling a joke or meeting a foreigner. Because torture forced victims to name conspirators, suspicion poisoned every family and workplace."
+        },
+        {
+          "id": "b8",
+          "label": "9. Forced Labour Inside the G",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+          "caption": "Reference Map (1924–1953, HistoryStep Cartography).",
+          "sourceTag": "1930–1941",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 106.6,
+          "durSec": 18.48,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Victims sentenced to ten or twenty years vanished into the Gulag —a vast network of forced-labour camps sprawling across freezing Siberia, Kolyma, and. Guarded by barbed wire, watchtowers, and sub-zero wilderness, inmates dug gold, felled timber, mined coal, and built canals and railways with crude picks."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
+          "caption": "Forced labour camp conditions inside the Soviet Gulag network (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 125.08,
+          "durSec": 11.05,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Kirov’s 1934 murder sparked the Great Purges, Moscow Show Trials, NKVD terror, and Gulag expansion. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Whose murder in December 1934 triggered the Great Purges?",
+          "opts": [
+            "Sergei Kirov",
+            "Leon Trotsky",
+            "Felix Dzerzhinsky"
+          ],
+          "ans": 0,
+          "fb": "Kirov was a popular Leningrad party leader."
+        },
+        {
+          "q": "When were the three major Moscow Show Trials staged?",
+          "opts": [
+            "1939, 1940, and 1941",
+            "1918, 1919, and 1920",
+            "1936, 1937, and 1938"
+          ],
+          "ans": 2,
+          "fb": "Each targeted Lenin-era veterans before foreign journalists."
+        },
+        {
+          "q": "Which former Lenin-era rivals stood trial and died in the Show Trials?",
+          "opts": [
+            "Zinoviev, Kamenev, and Bukharin",
+            "Stolypin, Gapon, and Rodzianko",
+            "Kerensky, Kornilov, and Witte"
+          ],
+          "ans": 0,
+          "fb": "Executing Old Bolsheviks erased rivals who remembered Lenin."
+        }
+      ],
+      "id": "igcse_edexcel_ussr_cinema_l5",
+      "lessonNum": 5,
+      "lessonCode": "KT 3.1",
+      "ktBadge": "KT 3.1",
+      "audio": "/audio/visual_sheets/igcse_edexcel_ussr/l05_cinema.mp3?v=b80b080e",
+      "durationSec": 136.1
+    },
+    {
+      "lessonId": "lesson_6",
+      "num": 6,
+      "shortTitle": "Cult of Stalin, Censorship & Rewriting His",
+      "takeaway": "Censorship, airbrushed photos, and the Cult of Stalin rewrote Soviet history into infallible myth.",
+      "cover": {
+        "title": "Cult of Stalin, Censorship & Rewriting History",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did the Cult of Stalin, censorship, and rewriting history sustain dictatorship?",
+        "hookSub": "Press Play to trace KT 3.2 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Mass Soviet parade celebrating the Cult of Stalin during the 1930s (Public Domain).",
+        "image": "/images/interwar_ww2/l01_b3_cult_of_stalin_parade.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "Propaganda , strict",
+            "sub": "Propaganda , strict censorship and total",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Propaganda, Censorship",
+            "sub": "Pressure soon deepened further",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "Stalin ended 1920s",
+            "sub": "Stalin ended 1920s avant-garde",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Official Culture &",
+            "sub": "Pressure soon deepened further",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "Stalin increased",
+            "sub": "Stalin increased Lenin’s drive against",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Control over Religion:",
+            "sub": "Pressure soon deepened further",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "Right as the Moscow",
+            "sub": "Right as the Moscow Show Trials began in",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "The New Constitution of",
+            "sub": "Pressure soon deepened further",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "The true meaning of the",
+            "sub": "The true meaning of the Cult of Stalin lay",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "The Cult of Stalin:",
+            "sub": "This turning point reshaped the Soviet Union",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 3.2 Summary",
+          "date": "1924–1953",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "Propaganda,",
+              "sub": "Propaganda , strict censorship and",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Control over",
+              "sub": "Stalin increased Lenin’s drive",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "The Cult of Stalin:",
+              "sub": "Censorship, airbrushed photos, and",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Cult of Stalin, Censorship &",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/interwar_ww2/l01_b3_cult_of_stalin_parade.jpg",
+          "caption": "Mass Soviet parade celebrating the Cult of Stalin during the 1930s (Public Domain).",
+          "sourceTag": "KT 3.2",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY 4.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 12.63,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "During the 1930s, secret police arrests alone could not win true support across a vast union of millions. To gain active backing, the regime set out to rule not just public duty, but every private thought."
+        },
+        {
+          "id": "b1",
+          "label": "2. Propaganda, Censorship & C",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l12_src_b_short_course_history.jpg",
+          "caption": "Soviet state literacy and print propaganda—mass reading expanded alongside tight pre-publication censorship under Glavlit (Public Domain).",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 12.63,
+          "durSec": 15.56,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Propaganda , strict censorship and total state control over the media formed the persuasive twin to NKVD terror across Soviet life. State newspapers Pravda and Izvestia followed Moscow’s line, while Glavlit inspected books, plays and radio scripts."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l11_b2_worker_kolkhoz_woman_1937.jpg",
+          "caption": "Vera Mukhina’s famous 1937 sculpture Worker and Kolkhoz Woman—a triumph of socialist realism glorifying heroic Soviet labour (CC BY-SA).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 28.19,
+          "durSec": 12.63,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Listening to foreign broadcasts risked severe arrest. Across factory canteens, city squares and collective farms, wired loudspeakers broadcast stirring marches and official economic boasts."
+        },
+        {
+          "id": "b3",
+          "label": "4. Official Culture & Sociali",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l11_b3_cathedral_christ_saviour_demolished.jpg",
+          "caption": "Demolition of Moscow’s Cathedral of Christ the Saviour in December 1931—churches, bells and mosques were wrecked nationwide during Stalin’s ",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 40.82,
+          "durSec": 12.36,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Stalin ended 1920s avant-garde experimentation in April 1932, forcing creators into state-controlled Soviet unions. Official culture demanded strict obedience to socialist realism ."
+        },
+        {
+          "id": "b4",
+          "label": "5. Control over Religion: Chu",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+          "caption": "Reference Map: Five-Year Plans, Collectivisation & Terror, 1928–41 (HistoryStep Cartography).",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 53.18,
+          "durSec": 11,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Stalin increased Lenin’s drive against religion across the USSR, branding churches \"outposts of kulak opposition\". The League of the Militant Godless mocked Easter and turned churches into atheist museums."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l11_b1_cult_of_stalin_parade.jpg",
+          "caption": "Soviet parade celebrating the Cult of Stalin during the 1930s (Public Domain).",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY 4.0",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 64.18,
+          "durSec": 10.33,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In December 1931, engineers dynamited Moscow’s Cathedral of Christ the Saviour. Persecution struck Orthodox Christians, Muslims and Jews alike across every region."
+        },
+        {
+          "id": "b6",
+          "label": "7. The New Constitution of 19",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l11_src_b_palace_of_soviets_plan.jpg",
+          "caption": "Design for the colossal Palace of Soviets meant to replace Moscow’s demolished Cathedral of Christ the Saviour with a 415-metre Lenin tower ",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 74.51,
+          "durSec": 85.66,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Right as the Moscow Show Trials began in December 1936, Moscow unveiled the New Constitution of 1936 —nicknamed the \"Stalin Constitution\". Bukharin’s drafting committees promised universal suffrage and secret ballots for a new two-chamber Supreme Soviet ."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l11_src_a_bezbozhnik_poster.jpg",
+          "caption": "Dmitry Moor’s anti-religious poster attacking Christianity as a tool of wealthy exploitation keeping chained workers obedient, 1930s (Public",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 160.17,
+          "durSec": 12.31,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Written clauses also guaranteed healthcare, pensions, free speech and religion. In reality, the 1936 Constitution was careful showcase propaganda aimed at admiring Western anti-fascists."
+        },
+        {
+          "id": "b8",
+          "label": "9. The Cult of Stalin: Buildi",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_1_power_struggle_1924_1929.svg",
+          "caption": "Reference Map (1924–1953, HistoryStep Cartography).",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 172.48,
+          "durSec": 16.12,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "The true meaning of the Cult of Stalin lay in turning one dictator into an infallible father figure—hailed as \"Great Leader\" and \"Best. Reasons for its introduction centred on unifying the nation: cities like Stalingrad bore his name while nobody dared stop applauding first."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/interwar_ww2/l01_b3_cult_of_stalin_parade.jpg",
+          "caption": "Mass Soviet parade celebrating the Cult of Stalin during the 1930s (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY 4.0",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 188.6,
+          "durSec": 9.7,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Censorship, airbrushed photos, and the Cult of Stalin rewrote Soviet history into infallible myth. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which state agency inspected Soviet books, theatre plays and broadcasts before publication in the 1930s?",
+          "opts": [
+            "Glavlit",
+            "Sovnarkom",
+            "Gosplan"
+          ],
+          "ans": 0,
+          "fb": "Glavlit pre-censored every printed work and public script across the USSR."
+        },
+        {
+          "q": "What were the two most famous national Soviet daily newspapers controlled by the Party?",
+          "opts": [
+            "Pravda (“Truth”) and Izvestia (“News”)",
+            "Gazette and Duma Review",
+            "The Petrograd Messenger and New York Times"
+          ],
+          "ans": 0,
+          "fb": "Pravda spoke for the Communist Party and Izvestia for the Soviet government."
+        },
+        {
+          "q": "Which grim 1930s events were completely hidden from Soviet newspapers and radio?",
+          "opts": [
+            "Steel output figures from Magnitogorsk",
+            "Soviet polar expeditions",
+            "The 1932–33 Ukrainian famine, industrial crashes and secret NKVD mass shootings"
+          ],
+          "ans": 2,
+          "fb": "Censors hid famine, accidents and Gulag horrors behind upbeat progress stories."
+        }
+      ],
+      "id": "igcse_edexcel_ussr_cinema_l6",
+      "lessonNum": 6,
+      "lessonCode": "KT 3.2",
+      "ktBadge": "KT 3.2",
+      "audio": "/audio/visual_sheets/igcse_edexcel_ussr/l06_cinema.mp3?v=af27be20",
+      "durationSec": 198.3
+    },
+    {
+      "lessonId": "lesson_7",
+      "num": 7,
+      "shortTitle": "Living & Working Conditions: Towns vs Coun",
+      "takeaway": "Industrial towns faced cramped communal flats and strict discipline alongside expanding factory work.",
+      "cover": {
+        "title": "Living & Working Conditions: Towns vs Countryside",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Did daily living and working conditions improve in towns or countryside by 1941?",
+        "hookSub": "Press Play to trace KT 4.1 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Everyday consumer shortages reflected heavy-industry priorities in Soviet towns (Public Domain).",
+        "image": "/images/cold_war/soviet_consumer_goods_shortage_shoes.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "Between 1926 and 1939,",
+            "sub": "Between 1926 and 1939, the USSR’s urban",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Living Conditions in",
+            "sub": "Pressure soon deepened further",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "Early working",
+            "sub": "Early working conditions mixed full",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Working Conditions,",
+            "sub": "Pressure soon deepened further",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "Harsh as towns felt,",
+            "sub": "Harsh as towns felt, life in the",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Living & Working",
+            "sub": "Pressure soon deepened further",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "Despite claiming",
+            "sub": "Despite claiming classlessness in the 1936",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Sharp Inequality Among",
+            "sub": "Pressure soon deepened further",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "Balancing harsh",
+            "sub": "Balancing harsh shortages, Stalin’s regime",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Genuine Gains: Metro",
+            "sub": "This turning point reshaped the Soviet Union",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 4.1 Summary",
+          "date": "1924–1953",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "Living Conditions",
+              "sub": "Between 1926 and 1939, the USSR’s",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Living & Working",
+              "sub": "Harsh as towns felt, life in the",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "Genuine Gains:",
+              "sub": "Industrial towns faced cramped",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Living & Working Conditions:",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/cold_war/soviet_consumer_goods_shortage_shoes.jpg",
+          "caption": "Everyday consumer shortages reflected heavy-industry priorities in Soviet towns (Public Domain).",
+          "sourceTag": "KT 4.1",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 14,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "As giant works rose across the Soviet land in the 1930s, working families paid the daily price of growth. Behind loud boasts of shared progress, life tested whether citizens gained real comfort or faced harsher want."
+        },
+        {
+          "id": "b1",
+          "label": "2. Living Conditions in Boomi",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l14_b1_magnitogorsk_furnaces.jpg",
+          "caption": "Magnitogorsk steel city emblem—hundreds of thousands of peasant migrants flooded into crowded barracks around such giant plants (Public Doma",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 14,
+          "durSec": 13.15,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Between 1926 and 1939, the USSR’s urban population doubled as twenty million peasants moved into expanding towns . Yet Gosplan poured concrete into steel mills rather than flats."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l15_b1_urban_barracks_magnitogorsk.jpg",
+          "caption": "Soviet women washing clothes by hand on stone steps beside the water amid scarce 1930s urban plumbing (Public Domain).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 27.15,
+          "durSec": 15.34,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In Moscow and Leningrad, families squeezed into cramped kommunalki —sharing one stove, toilet and corridor between crowded single rooms. In brand-new steel towns like Magnitogorsk, families endured freezing wooden tents and mud barracks without running water."
+        },
+        {
+          "id": "b3",
+          "label": "4. Working Conditions, Discip",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l15_b3_torgsin_bread_queue_1930s.jpg",
+          "caption": "Citizens queueing outside a Torgsin hard-currency shop in Kharkiv, 1932—villagers lacked food, shops and internal passports to leave the cou",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 42.49,
+          "durSec": 13.08,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Early working conditions mixed full employment with exhausting hours and strict control. High job-hopping alarmed planners, so Moscow imposed mandatory urban internal passports in December 1932."
+        },
+        {
+          "id": "b4",
+          "label": "5. Living & Working Condition",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+          "caption": "Reference Map: Urban hubs, Collectivisation & Terror, 1928–41 (HistoryStep Cartography).",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 55.57,
+          "durSec": 15.32,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Harsh as towns felt, life in the countryside remained far worse, leaving peasants second-class citizens. Collective farmers were denied 1932 internal passports, tying families legally to their kolkhoz unless granted rare manager permits."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l15_b2_moscow_metro_station_1935.jpg",
+          "caption": "Moscow’s ornate Metro stations opened from 1935 onwards—celebrated as \"palaces for the people\" even while families crowded into shared flats",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 3.0",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 70.89,
+          "durSec": 12.56,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Villagers received no fixed wages—only leftover grain after state quotas and tractor fees. Most rural districts lacked electricity, paved roads or hospitals even by 1940."
+        },
+        {
+          "id": "b6",
+          "label": "7. Sharp Inequality Among Sov",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l15_src_a_internal_passport_ussr.jpg",
+          "caption": "Soviet bilingual identity and residence booklet stamped by the USSR Ministry of Foreign Affairs—illustrating the strict passport and movemen",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 83.45,
+          "durSec": 16.85,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Despite claiming classlessness in the 1936 Constitution, Stalinism brought starkly differing experiences across social groups after Stalin attacked equal pay in 1931. At the bottom lingered powerless collective farmers, Gulag prisoners and powerless former elites."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l15_src_b_workers_club_sports_1930s.jpg",
+          "caption": "Serp i Molot (\"Hammer and Sickle\") Factory Workers’ Club in 1930s Moscow—offering cheap leisure, sports and cinema alongside exhausting shif",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 100.3,
+          "durSec": 13.49,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Above average labourers rose a new elite of engineers, army officers and senior Party officials (the nomenklatura ). Alongside Stakhanovites, top bosses enjoyed chauffeur-driven cars, country dachas and Kremlin clinics."
+        },
+        {
+          "id": "b8",
+          "label": "9. Genuine Gains: Metro Palac",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l14_src_a_stalingrad_tractor_1930.jpg",
+          "caption": "Deported peasant (\"kulak\") children photographed outside a timber barrack at an isolated northern special settlement—highlighting extreme in",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 113.79,
+          "durSec": 14.66,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Balancing harsh shortages, Stalin’s regime delivered genuine public welfare gains in cities. Between 1928 and 1940, Soviet doctor numbers tripled and hospital beds doubled, sharply reducing typhus and cholera."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/cold_war/soviet_consumer_goods_shortage_shoes.jpg",
+          "caption": "Everyday consumer shortages reflected heavy-industry priorities in Soviet towns (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 128.45,
+          "durSec": 9.74,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Industrial towns faced cramped communal flats and strict discipline alongside expanding factory work. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Roughly how many rural peasants migrated into Soviet towns between 1926 and 1939?",
+          "opts": [
+            "Only 50,000 managers",
+            "Around 500,000 migrants",
+            "Over 20 million migrants"
+          ],
+          "ans": 2,
+          "fb": "Massive peasant migration doubled the USSR’s urban population in thirteen years."
+        },
+        {
+          "q": "What was a “kommunalka” inside 1930s Soviet cities?",
+          "opts": [
+            "Crowded single rooms sharing one stove, toilet and corridor",
+            "A rural collective barn for horses",
+            "A Moscow railway station"
+          ],
+          "ans": 0,
+          "fb": "Families squeezed into kommunalki sharing one stove, toilet and corridor between crowded single rooms."
+        },
+        {
+          "q": "How did builders in brand-new cities like Magnitogorsk house tens of thousands of early recruits?",
+          "opts": [
+            "In freezing tents, earth dugouts and crowded timber barracks without running water",
+            "On cruise ships along the Volga",
+            "Inside finished Moscow hotels"
+          ],
+          "ans": 0,
+          "fb": "Factories went up first while basic flats lagged years behind."
+        }
+      ],
+      "id": "igcse_edexcel_ussr_cinema_l7",
+      "lessonNum": 7,
+      "lessonCode": "KT 4.1",
+      "ktBadge": "KT 4.1",
+      "audio": "/audio/visual_sheets/igcse_edexcel_ussr/l07_cinema.mp3?v=4aaa72cb",
+      "durationSec": 138.2
+    },
+    {
+      "lessonId": "lesson_8",
+      "num": 8,
+      "shortTitle": "Education, Youth & Rewriting the Past (192",
+      "takeaway": "Schools and the Komsomol lifted literacy sharply while drilling unwavering loyalty to Stalin.",
+      "cover": {
+        "title": "Education, Youth & Rewriting the Past (1924–41)",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did Stalin use schools, textbooks, and youth groups to shape a loyal generation?",
+        "hookSub": "Press Play to trace KT 4.2 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Poet Anna Akhmatova witnessed censorship and ideological pressure across Stalinist culture (Public Domain).",
+        "image": "/images/russia_soviet_union/ki_anna_akhmatova.png"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "Stalin sharply",
+            "sub": "Stalin sharply overhauled Soviet education",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Strict Discipline,",
+            "sub": "Pressure soon deepened further",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "Outside school,",
+            "sub": "Outside school, children aged 10–15 wore",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Pioneers, Komsomol &",
+            "sub": "Pressure soon deepened further",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "Once Stalin arrested",
+            "sub": "Once Stalin arrested and shot most of",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Rewriting History & the",
+            "sub": "Pressure soon deepened further",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "Beneath roaring",
+            "sub": "Beneath roaring rallies, ordinary citizens",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Everyday Conformity,",
+            "sub": "Pressure soon deepened further",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "By 1941, Stalin’s",
+            "sub": "By 1941, Stalin’s dictatorship stood",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Synthesis: How Stalin’s",
+            "sub": "This turning point reshaped the Soviet Union",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 4.2 Summary",
+          "date": "1924–1953",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "Strict Discipline,",
+              "sub": "Stalin sharply overhauled Soviet",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Rewriting History &",
+              "sub": "Once Stalin arrested and shot most of",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "Synthesis: How",
+              "sub": "Schools and the Komsomol lifted",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Education, Youth & Rewriting",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/ki_anna_akhmatova.png",
+          "caption": "Poet Anna Akhmatova witnessed censorship and ideological pressure across Stalinist culture (Public Domain).",
+          "sourceTag": "KT 4.2",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 12.68,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "While posters and radio reshaped adult culture in the 1930s, Moscow turned its gaze towards the young. Teaching millions to read meant opening fresh minds, yet the regime demanded blind faith in one set truth."
+        },
+        {
+          "id": "b1",
+          "label": "2. Strict Discipline, Exams &",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l08_src_b_pioneers_1922.jpg",
+          "caption": "Uniformed Soviet youth wearing Pioneer neckerchiefs—classroom discipline, exams, and youth organisations trained loyal future citizens (Publ",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 12.68,
+          "durSec": 14.76,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Stalin sharply overhauled Soviet education , reversing 1920s permissive classrooms to train reliable engineers and loyal citizens. From 1931–35, decrees restored strict teacher authority, exams, school uniforms and homework."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l12_b2_young_pioneers_1930s.jpg",
+          "caption": "Young Pioneers gathering around an accordionist in the 1930s: youth leagues blended genuine camping joy with militant devotion to Communist ",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY 4.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 27.44,
+          "durSec": 10.37,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Expanding primary schooling pushed adult literacy above 87 per cent by 1939. Yet every subject carried heavy ideological weight and strict censorship ."
+        },
+        {
+          "id": "b3",
+          "label": "4. Pioneers, Komsomol & Pavli",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l10_src_b_yezhov_erased_after.jpg",
+          "caption": "Joseph Stalin seated beside senior Soviet leaders including Molotov, Kalinin, Voroshilov, and Beria at a party assembly (Public Domain).",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 37.81,
+          "durSec": 11.22,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Outside school, children aged 10–15 wore red scarves inside the Young Pioneers . Older youths joined the Komsomol (Young Communist League), exceeding ten million members by 1940."
+        },
+        {
+          "id": "b4",
+          "label": "5. Rewriting History & the 19",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l12_b1_soviet_schoolroom_1930s.jpg",
+          "caption": "Soviet schoolchildren inside a disciplined 1930s classroom (Public Domain).",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 49.03,
+          "durSec": 17.24,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Once Stalin arrested and shot most of Lenin’s 1917 Politburo, old schoolbooks and archival pictures suddenly looked embarrassing. Librarians received secret instructions to slice out names or pages praising Trotsky, Zinoviev, Bukharin and Marshal Tukhachevsky."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg",
+          "caption": "Molotov, Stalin and Voroshilov on Lenin’s Mausoleum, 1937: Stalin’s loyal inner circle ruled over a disciplined one-party dictatorship by 19",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 66.27,
+          "durSec": 16.16,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Skilled airbrush retouchers erased disgraced officials from historic photos so citizens grew up never knowing who had led the Red Army. In 1938, Moscow published Stalin’s personal textbook: History of the Communist Party (Short Course) , selling forty million copies."
+        },
+        {
+          "id": "b6",
+          "label": "7. Everyday Conformity, Priva",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l12_src_a_stalin_children_mamlakat.jpg",
+          "caption": "Smiling Stalin holding his young daughter Svetlana in 1935—carefully curated fatherly images underpinned the Cult of Stalin in schools and h",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 82.43,
+          "durSec": 10.68,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Beneath roaring rallies, ordinary citizens learned careful self-censorship. Telling a political joke under Stalin risked ten years in the Gulag under Article 58."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l12_src_b_short_course_history.jpg",
+          "caption": "Soviet anti-illiteracy poster urging citizens to master reading—expanding literacy opened technical careers yet bound citizens into Party ne",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 93.11,
+          "durSec": 13.25,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Families lowered voices behind communal kitchen walls and kept quiet whenever colleagues vanished overnight. Yet recently opened 1930s diaries reveal mixed mindsets rather than blind loyalty."
+        },
+        {
+          "id": "b8",
+          "label": "9. Synthesis: How Stalin’s Di",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_1_power_struggle_1924_1929.svg",
+          "caption": "Reference Map (1924–1953, HistoryStep Cartography).",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 106.35,
+          "durSec": 10.09,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "By 1941, Stalin’s dictatorship stood unchallenged because fear, illusion and opportunity reinforced each other. Critics faced the NKVD police state and Gulag ."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/ki_anna_akhmatova.png",
+          "caption": "Poet Anna Akhmatova witnessed censorship and ideological pressure across Stalinist culture (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 116.44,
+          "durSec": 8.89,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Schools and the Komsomol lifted literacy sharply while drilling unwavering loyalty to Stalin. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "How did Stalin’s 1931–35 school reforms reverse 1920s progressive classrooms?",
+          "opts": [
+            "By banning maths, science and reading classes",
+            "By restoring uniforms, homework, formal exams and strict teacher authority",
+            "By handing state schools back to Orthodox priests"
+          ],
+          "ans": 1,
+          "fb": "Stalin restored traditional academic discipline alongside heavy state propaganda."
+        },
+        {
+          "q": "How did Stalin's 1930s schooling and youth clubs serve both industrial and political goals?",
+          "opts": [
+            "Technical institutes admitted only Pioneers who refused to learn compulsory Russian lessons",
+            "Permissive classrooms taught rural children to challenge collective farm targets and Party bosses",
+            "Strict exams and youth clubs trained loyal workers"
+          ],
+          "ans": 2,
+          "fb": "Restoring discipline pushed literacy past 87% to supply skilled specialists, while youth clubs and ideological lessons t"
+        },
+        {
+          "q": "What slogan hung visibly across Soviet schoolrooms during the 1930s?",
+          "opts": [
+            "“Thank You, Dear Comrade Stalin, for Our Happy Childhood!”",
+            "“Return Landlords to Our Villages!”",
+            "“Vote Freely Between Five Parties!”"
+          ],
+          "ans": 0,
+          "fb": "Schools credited Stalin personally for children’s classrooms and meals."
+        }
+      ],
+      "id": "igcse_edexcel_ussr_cinema_l8",
+      "lessonNum": 8,
+      "lessonCode": "KT 4.2",
+      "ktBadge": "KT 4.2",
+      "audio": "/audio/visual_sheets/igcse_edexcel_ussr/l08_cinema.mp3?v=8663674b",
+      "durationSec": 125.3
+    },
+    {
+      "lessonId": "lesson_9",
+      "num": 9,
+      "shortTitle": "Women, Family Life, Religion & Ethnic Mino",
+      "takeaway": "Women bore the double burden under the 1936 Family Code while faith and minorities faced persecution.",
+      "cover": {
+        "title": "Women, Family Life, Religion & Ethnic Minorities",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did Stalin’s policies reshape women’s lives, religious faith, and ethnic minorities?",
+        "hookSub": "Press Play to trace KT 4.3 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Aleksandra Kollontai witnessed the shift from early 1920s reforms to the 1936 Great Retreat (Public Domain).",
+        "image": "/images/russia_soviet_union/ki_kollontai.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "By the early 1930s,",
+            "sub": "By the early 1930s, easy Bolshevik",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "The “Great Retreat” &",
+            "sub": "Pressure soon deepened further",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "Economically, Stalinism",
+            "sub": "Economically, Stalinism transformed women’s",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Women’s Employment &",
+            "sub": "Pressure soon deepened further",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "Despite posters hailing",
+            "sub": "Despite posters hailing \"Soviet Women",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "The Political Position",
+            "sub": "Pressure soon deepened further",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "During the 1920s,",
+            "sub": "During the 1920s, Lenin’s Korenizatsiya",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "From National Tolerance",
+            "sub": "Pressure soon deepened further",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "USSR",
+          "date": "1924–1953",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "Between 1935 and 1941,",
+            "sub": "Between 1935 and 1941, Stalin widened",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Ethnic Operations &",
+            "sub": "This turning point reshaped the Soviet Union",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 4.3 Summary",
+          "date": "1924–1953",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "The “Great Retreat”",
+              "sub": "By the early 1930s, easy Bolshevik",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "The Political",
+              "sub": "Despite posters hailing \"Soviet Women",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "Ethnic Operations &",
+              "sub": "Women bore the double burden under",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Women, Family Life, Religion",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/ki_kollontai.jpg",
+          "caption": "Aleksandra Kollontai witnessed the shift from early 1920s reforms to the 1936 Great Retreat (Public Domain).",
+          "sourceTag": "KT 4.3",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 14.38,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Fast social change shook Soviet life in the 1930s, straining working families and ethnic groups alike. Needing women in jobs while curbing freedom, the Kremlin soon ruled private homes and diverse cultures tightly."
+        },
+        {
+          "id": "b1",
+          "label": "2. The “Great Retreat” & 1936",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l11_b2_worker_kolkhoz_woman_1937.jpg",
+          "caption": "Vera Mukhina’s 1937 Worker and Kolkhoz Woman sculpture (Public Domain).",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 14.38,
+          "durSec": 16.08,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "By the early 1930s, easy Bolshevik divorces, crowded flats and famine left homeless orphans roaming streets as birth rates plunged. Determined to build stable homes raising workers and soldiers, Stalin abolished Zhenotdel in 1930."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l08_b3_womens_congress_1920s.jpg",
+          "caption": "Soviet women in education and training—rapidly rising female employment sat alongside unpaid housework and caring duties (Public Domain).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 30.46,
+          "durSec": 9.39,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Policy swung sharply back toward traditional family life . Unveiled in June 1936, Stalin’s Family Code outlawed abortion except for severe medical danger."
+        },
+        {
+          "id": "b3",
+          "label": "4. Women’s Employment & the “",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l16_b1_soviet_women_factory_1930s.jpg",
+          "caption": "Joseph Stalin applauding beside two women delegates on a Soviet podium during the 1930s (Public Domain).",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 3.0",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 39.85,
+          "durSec": 13.71,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Economically, Stalinism transformed women’s employment dramatically across every city. Five-Year Plan labour shortages swept women into formerly male trades, lifting female workers from under three million to over thirteen million by 1940."
+        },
+        {
+          "id": "b4",
+          "label": "5. The Political Position of ",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+          "caption": "Reference Map: Soviet republics under Stalinist Russification, 1928–41 (HistoryStep Cartography).",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 53.56,
+          "durSec": 16.3,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Despite posters hailing \"Soviet Women Equals\", the true political position of women stayed sharply restricted across the USSR. Closing Zhenotdel ended any dedicated Party lobby for female rights, while female Party membership stayed below 15 per cent."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l16_b3_soviet_ethnic_deportation_1937.jpg",
+          "caption": "Aulie-Ata (Dzhambul), Kazakhstan, 1930s—a rail hub in Soviet Central Asia where deported Koreans and borderland minorities were unloaded ont",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 4.0",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 69.86,
+          "durSec": 13.1,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Women held around 19 per cent of seats in ceremonial Supreme Soviet assemblies and local welfare panels. However, Stalin’s decisive Politburo, NKVD command and Red Army leadership remained completely male."
+        },
+        {
+          "id": "b6",
+          "label": "7. From National Tolerance to",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l16_src_a_motherhood_hospital_1930s.jpg",
+          "caption": "Young Soviet women workers in a 1935 factory dormitory underneath Stalin’s banner “Cadres Decide Everything”—capturing expanding female indu",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 82.96,
+          "durSec": 9.03,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In the 1920s, Lenin’s policy backed local languages and schools in Soviet republics. Under Stalin, Moscow took tight control and ended that freedom."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l16_src_b_hujum_unveiling_1927.jpg",
+          "caption": "Soviet Hujum unveiling rally in Uzbekistan (1927–28): early Moscow campaigns challenged traditional Central Asian patriarchy alongside cultu",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 92,
+          "durSec": 7.28,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Schools taught Russian first. Local scripts gave way to Cyrillic letters, and local leaders faced arrest as enemies of the state."
+        },
+        {
+          "id": "b8",
+          "label": "9. Ethnic Operations & Mass B",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_1_power_struggle_1924_1929.svg",
+          "caption": "Reference Map (1924–1953, HistoryStep Cartography).",
+          "sourceTag": "1924–1953",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 99.28,
+          "durSec": 15.13,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Between 1935 and 1941, Stalin sent terror against whole border groups. Fearing spies in 1937, the NKVD forced 172,000 Soviet Koreans east onto trains bound for Central Asia."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/ki_kollontai.jpg",
+          "caption": "Aleksandra Kollontai witnessed the shift from early 1920s reforms to the 1936 Great Retreat (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 114.41,
+          "durSec": 10.76,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Women bore the double burden under the 1936 Family Code while faith and minorities faced persecution. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Why did Stalin’s government disband the Party’s Women’s Department (Zhenotdel) in 1930?",
+          "opts": [
+            "To build stable homes raising workers and soldiers",
+            "Zhenotdel supported Tsar Nicholas II",
+            "All Soviet factories banned female labour"
+          ],
+          "ans": 0,
+          "fb": "Determined to build stable homes raising workers and soldiers, Stalin abolished Zhenotdel in 1930."
+        },
+        {
+          "q": "What dramatic changes did Stalin’s June 1936 Family Code enforce?",
+          "opts": [
+            "It abolished all marriage certificates forever",
+            "Outlawed abortion, raised divorce fees and paid mothers",
+            "It outlawed families having more than one child"
+          ],
+          "ans": 1,
+          "fb": "The June 1936 Family Code outlawed most abortions, raised divorce fees and gave mothers cash grants."
+        },
+        {
+          "q": "Why did Stalin's 1930s family and labour policies create a heavy 'double burden' for Soviet women?",
+          "opts": [
+            "Outlawed abortion and praised motherhood alongside factory shifts",
+            "Raising divorce fees forced women out of skilled medicine back into rural collective farming",
+            "Closing Zhenotdel barred mothers from working inside heavy engineering or tractor driving roles"
+          ],
+          "ans": 0,
+          "fb": "Women poured into 43% of industrial jobs yet received lower pay and lacked promised nurseries or laundries, leaving them"
+        }
+      ],
+      "id": "igcse_edexcel_ussr_cinema_l9",
+      "lessonNum": 9,
+      "lessonCode": "KT 4.3",
+      "ktBadge": "KT 4.3",
+      "audio": "/audio/visual_sheets/igcse_edexcel_ussr/l09_cinema.mp3?v=eb2598b1",
+      "durationSec": 125.2
+    },
+    {
+      "lessonId": "lesson_10",
+      "num": 10,
+      "shortTitle": "German Invasion & the Great Patriotic War ",
+      "takeaway": "Operation Barbarossa shattered unprepared Soviet defences, forcing massive evacuation of factories east.",
+      "cover": {
+        "title": "German Invasion & the Great Patriotic War (1941–42)",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "How did the Soviet Union survive the shock of Germany’s June 1941 invasion?",
+        "hookSub": "Press Play to trace KT 5.1 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "German troops inspecting a captured Soviet KV-2 tank during Operation Barbarossa, summer 1941 (Public Domain).",
+        "image": "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "INVASION",
+          "date": "1939–Jun 1941",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "Germany launched",
+            "sub": "Germany launched Operation Barbarossa on 22",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "From the Nazi–Soviet",
+            "sub": "Within weeks, Axis armies drove deep inside",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "BARBAROSSA",
+          "date": "Summer–Autumn",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "Three million Soviet",
+            "sub": "Three million Soviet soldiers fell quickly",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Territorial Losses &",
+            "sub": "Even amid disaster, workers pulled off a",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "EVACUATION",
+          "date": "1941–1942",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "Over 1,500 factories",
+            "sub": "Over 1,500 factories moved east of the",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Evacuating Factories",
+            "sub": "Meanwhile, German tanks closed within sight",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "MOSCOW 1941",
+          "date": "Oct–Dec 1941",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "Autumn mud, freezing",
+            "sub": "Autumn mud, freezing winter, and Zhukov’s",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Russian Winter & the",
+            "sub": "Stalin also turned fiercely to patriotism",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "PATRIOTISM",
+          "date": "1941–1942",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "Stalin invoked Mother",
+            "sub": "Stalin invoked Mother Russia and reopened",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Patriotism & the Great",
+            "sub": "Still, Hitler prepared one massive southern",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 5.1 Summary",
+          "date": "1941–1942",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "From the",
+              "sub": "Germany launched Operation Barbarossa",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Evacuating",
+              "sub": "Over 1,500 factories moved east of",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "Patriotism & the",
+              "sub": "Operation Barbarossa shattered",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. German Invasion & the Great ",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg",
+          "caption": "German troops inspecting a captured Soviet KV-2 tank during Operation Barbarossa, summer 1941 (Public Domain).",
+          "sourceTag": "KT 5.1",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 3.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 16.31,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "At dawn on 22 June 1941, Hitler shattered the Nazi–Soviet Pact and hurled three million troops across Soviet borders. Disaster hit immediately—yet astonishing factory evacuation and fierce patriotic grit kept Moscow standing."
+        },
+        {
+          "id": "b1",
+          "label": "2. From the Nazi–Soviet Pact ",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/cold_war/molotov_ribbentrop_pact_1939.jpg",
+          "caption": "Stalin shaking hands with Ribbentrop after signing the Nazi–Soviet Pact, August 1939 (Public Domain).",
+          "sourceTag": "1939–JUN 1941",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 16.31,
+          "durSec": 14.56,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In August 1939, Stalin signed the Nazi–Soviet Pact with Hitler to buy time and avoid early war. Yet on 22 June 1941 , Germany smashed the pact by launching Operation Barbarossa with over three million Axis troops."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_3_gulags_war_1934_1953.svg",
+          "caption": "Reference Map: Operation Barbarossa, Leningrad, Moscow, and Stalingrad (HistoryStep Cartography).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 30.87,
+          "durSec": 13.99,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Ignoring intelligence warnings, Stalin froze momentarily. Worse, the 1930s Great Purges had killed experienced officers, leaving stunned Red Army units short of clear orders, modern radios, and ammunition."
+        },
+        {
+          "id": "b3",
+          "label": "4. Territorial Losses & the S",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
+          "caption": "Dnieper Hydroelectric Dam — pre-war heavy Soviet power infrastructure before Ural evacuation (Public Domain).",
+          "sourceTag": "SUMMER–AUTUMN 1941",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 44.86,
+          "durSec": 13.11,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "German panzers swept rapidly across Belarus and Ukraine, capturing fertile grain belts, coal mines, and key cities. Over three million Soviet soldiers were captured or killed inside the opening six months."
+        },
+        {
+          "id": "b4",
+          "label": "5. Evacuating Factories East ",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l11_b2_worker_kolkhoz_woman_1937.jpg",
+          "caption": "Vera Mukhina’s 1937 Worker and Kolkhoz Woman sculpture (Public Domain).",
+          "sourceTag": "1941–1942",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 57.97,
+          "durSec": 12.66,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Determined not to hand steelworks to Hitler, Soviet crews dismantled over 1,500 whole factories . Workers loaded heavy machines, tools, and families onto flatcar trains racing east across the Ural Mountains ."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/ks3_cold_war/cw_l1_cameo_stalin_portrait_1942.jpg",
+          "caption": "Joseph Stalin at his Kremlin desk in 1942 during the Great Patriotic War (Public Domain).",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 70.63,
+          "durSec": 12.81,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Reassembled quickly in freezing snow near cities like Magnitogorsk , these relocated plants sat safely beyond German bomber range. Soon they mass-produced rugged T-34 tanks and fighter aircraft to supply the front."
+        },
+        {
+          "id": "b6",
+          "label": "7. Russian Winter & the Defen",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/gcse_cold_war/tehran_conference_1943.jpg",
+          "caption": "Big Three leaders at Tehran, November 1943 (Public Domain).",
+          "sourceTag": "OCT–DEC 1941",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 83.44,
+          "durSec": 13.93,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "By October 1941, German armies pushed within twenty miles of Moscow . Yet Hitler had diverted armour south toward Kyiv earlier, delaying the strike until autumn mud turned roads into bogs and minus-thirty frost froze engines."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_1_power_struggle_1924_1929.svg",
+          "caption": "Reference Map (1924–1953, HistoryStep Cartography).",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 97.37,
+          "durSec": 14.4,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Troops lacked winter coats, while Marshal Georgy Zhukov rushed fresh Siberian divisions trained for snow warfare. In December 1941, Soviet counter-attacks drove German forces back from the capital permanently."
+        },
+        {
+          "id": "b8",
+          "label": "9. Patriotism & the Great Pat",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+          "caption": "Reference Map (1924–1953, HistoryStep Cartography).",
+          "sourceTag": "1941–1942",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 111.77,
+          "durSec": 14.43,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Calling the struggle the Great Patriotic War , Stalin appealed to love of Mother Russia rather than communist slogans alone. Radio broadcasts revived historic Russian heroes, and Stalin eased harsh rules to reopen Orthodox churches ."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/upgraded/ks3-modern/shoah_l4_banner_barbarossa_eastern_front_1941.jpg",
+          "caption": "German troops inspecting a captured Soviet KV-2 tank during Operation Barbarossa, summer 1941 (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 3.0",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 126.2,
+          "durSec": 9.85,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Operation Barbarossa shattered unprepared Soviet defences, forcing massive evacuation of factories east. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which pact did Hitler break by invading the Soviet Union in 1941?",
+          "opts": [
+            "Locarno Pact",
+            "Atlantic Charter",
+            "Nazi–Soviet Pact"
+          ],
+          "ans": 2,
+          "fb": "Signed in August 1939 to buy brief time before war."
+        },
+        {
+          "q": "When did Germany launch Operation Barbarossa?",
+          "opts": [
+            "7 December 1941",
+            "22 June 1941",
+            "1 September 1939"
+          ],
+          "ans": 1,
+          "fb": "Over three million Axis troops crossed Soviet borders."
+        },
+        {
+          "q": "How many Axis troops launched Operation Barbarossa?",
+          "opts": [
+            "Over three million",
+            "Five hundred thousand",
+            "One million"
+          ],
+          "ans": 0,
+          "fb": "Hitler threw massive armoured columns across the frontier."
+        }
+      ],
+      "id": "igcse_edexcel_ussr_cinema_l10",
+      "lessonNum": 10,
+      "lessonCode": "KT 5.1",
+      "ktBadge": "KT 5.1",
+      "audio": "/audio/visual_sheets/igcse_edexcel_ussr/l10_cinema.mp3?v=d393dc31",
+      "durationSec": 136.1
+    },
+    {
+      "lessonId": "lesson_11",
+      "num": 11,
+      "shortTitle": "Stalingrad, Total War & Soviet Victory (19",
+      "takeaway": "Stalingrad, total war industry, and immense sacrifice turned the tide toward Berlin by May 1945.",
+      "cover": {
+        "title": "Stalingrad, Total War & Soviet Victory (1942–45)",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did Stalingrad and Soviet total war production turn defeat into victory by 1945?",
+        "hookSub": "Press Play to trace KT 5.2 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Red Army soldiers climbing shattered brick ruins during the Battle of Stalingrad, 1942–43 (Public Domain).",
+        "image": "/images/interwar_ww2/l04_banner_stalingrad_ruins_1942.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "STALINGRAD",
+          "date": "Aug 1942–Feb",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "Operation Uranus",
+            "sub": "Operation Uranus encircled Germany’s Sixth",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "The Battle of Stalingrad",
+            "sub": "Behind those guns roared relentless Soviet",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "TOTAL WAR",
+          "date": "1942–1944",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "Women and youths ran",
+            "sub": "Women and youths ran Ural factories under",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Total War & Women’s",
+            "sub": "Allied aid accelerated those roaring Soviet",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "LEND-LEASE",
+          "date": "1942–1945",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "Lend-Lease trucks,",
+            "sub": "Lend-Lease trucks, fuel, and D-Day pinned",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Allied Lend-Lease & the",
+            "sub": "By July 1943, Soviet armies never stopped",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "BERLIN 1945",
+          "date": "1943–May 1945",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "After Kursk in July",
+            "sub": "After Kursk in July 1943, Soviet armies",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Kursk to the Fall of",
+            "sub": "Yet victory carried the heaviest human",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "27M DEAD",
+          "date": "May 1945",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "Roughly 27 million dead",
+            "sub": "Roughly 27 million dead forged fierce pride",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "The Human Cost of",
+            "sub": "Exhausted survivors hoped victory would",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 5.2 Summary",
+          "date": "May 1945",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "The Battle of",
+              "sub": "Operation Uranus encircled Germany’s",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Allied Lend-Lease &",
+              "sub": "Lend-Lease trucks, fuel, and D-Day",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "The Human Cost of",
+              "sub": "Stalingrad, total war industry, and",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Stalingrad, Total War & Sovi",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/interwar_ww2/l04_banner_stalingrad_ruins_1942.jpg",
+          "caption": "Red Army soldiers climbing shattered brick ruins during the Battle of Stalingrad, 1942–43 (Public Domain).",
+          "sourceTag": "KT 5.2",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 3.0",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 14.94,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Inside the shattered cellars of Stalingrad, Soviet soldiers refused to yield a single stairwell. When Zhukov’s winter pincer trapped Germany’s Sixth Army in early 1943, the entire war pivoted westward toward Berlin."
+        },
+        {
+          "id": "b1",
+          "label": "2. The Battle of Stalingrad",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_3_gulags_war_1934_1953.svg",
+          "caption": "Reference Map: Stalingrad, Eastern Front turning points, and the Gulag network, 1934–53 (HistoryStep Cartography).",
+          "sourceTag": "AUG 1942–FEB 1943",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 14.94,
+          "durSec": 15.06,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In summer 1942, Hitler struck south for oil fields and Stalin’s namesake city, Stalingrad . House-to-house combat raged inside blackened factories and cellars, where defenders clung fiercely to narrow strips along the Volga River."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l11_b2_worker_kolkhoz_woman_1937.jpg",
+          "caption": "Vera Mukhina’s 1937 Worker and Kolkhoz Woman sculpture (Public Domain).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 30,
+          "durSec": 14.25,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In November 1942, Zhukov launched Operation Uranus , snapping winter pincers around General Paulus’s Sixth Army . Trapped without fuel or food, nearly 300,000 Axis troops were lost before surrender in February 1943."
+        },
+        {
+          "id": "b3",
+          "label": "4. Total War & Women’s Labour",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/l14_b2_dnieproges_hydro_dam.jpg",
+          "caption": "Dnieper Hydroelectric Dam built under the Five-Year Plans (Public Domain).",
+          "sourceTag": "1942–1944",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 44.25,
+          "durSec": 11.24,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Fighting demanded brutal total war mobilisation across every Soviet home. With millions of men at the front, women and youths formed the majority inside ammunition plants, steelworks, and collective farms."
+        },
+        {
+          "id": "b4",
+          "label": "5. Allied Lend-Lease & the We",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
+          "caption": "Ruins of the Reichstag in Berlin, June 1945 — symbol of total Soviet victory (IWM / Public Domain).",
+          "sourceTag": "1942–1945",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 55.49,
+          "durSec": 12.91,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "American and British Lend-Lease aid shipped vital Studebaker trucks, jeeps, radios, boots, aviation fuel, and tinned food. Those vehicles gave the Red Army rapid mobility across vast eastern plains."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/ks3_cold_war/cw_l2_b0_yalta_livadia_palace_nara_197001.jpg",
+          "caption": "Interior plenary conference table at Yalta, February 1945 — Soviet sacrifice drove demands for secure borders (Public Domain).",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 68.4,
+          "durSec": 12.15,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "At the same time, Allied bombing hammered German fuel and aircraft plants. Once Western troops landed at D-Day (June 1944) , Germany faced crushing two-front warfare it could no longer sustain."
+        },
+        {
+          "id": "b6",
+          "label": "7. Kursk to the Fall of Berli",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/cold_war/potsdam_terrace_allies_1945.jpg",
+          "caption": "Churchill, Truman, and Stalin at Potsdam, July 1945 (Public Domain).",
+          "sourceTag": "1943–MAY 1945",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 80.55,
+          "durSec": 12.62,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "In July 1943, Soviet forces smashed Germany’s final major eastern offensive at Kursk , the largest tank battle in history. From that moment, Nazi armies retreated steadily across Belarus, Ukraine, and Poland."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_1_power_struggle_1924_1929.svg",
+          "caption": "Reference Map (1924–1953, HistoryStep Cartography).",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 93.17,
+          "durSec": 12.18,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Pushing through bitter street battles, Zhukov’s armies stormed Berlin in April 1945. On 8 May 1945 , Nazi Germany surrendered unconditionally, leaving Soviet red flags flying atop the ruined Reichstag."
+        },
+        {
+          "id": "b8",
+          "label": "9. The Human Cost of Victory",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+          "caption": "Reference Map (1924–1953, HistoryStep Cartography).",
+          "sourceTag": "MAY 1945",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 105.35,
+          "durSec": 14.05,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Soviet triumph came at unimaginable sacrifice. Roughly 27 million soldiers and civilians lay dead, while over 1,700 towns and 70,000 villages stood reduced to blackened rubble across western Russia."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/interwar_ww2/l04_banner_stalingrad_ruins_1942.jpg",
+          "caption": "Red Army soldiers climbing shattered brick ruins during the Battle of Stalingrad, 1942–43 (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights · CC BY-SA 3.0",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 119.4,
+          "durSec": 11.69,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Stalingrad, total war industry, and immense sacrifice turned the tide toward Berlin by May 1945. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "Which river ran beside the ruined city of Stalingrad?",
+          "opts": [
+            "Volga River",
+            "River Elbe",
+            "Thames"
+          ],
+          "ans": 0,
+          "fb": "Defenders clung stubbornly to narrow Volga strips."
+        },
+        {
+          "q": "What codename described Zhukov’s encirclement at Stalingrad?",
+          "opts": [
+            "Operation Overlord",
+            "Operation Whirlwind",
+            "Operation Uranus"
+          ],
+          "ans": 2,
+          "fb": "Launched in November 1942 around Axis flanks."
+        },
+        {
+          "q": "Which German army was trapped and destroyed at Stalingrad?",
+          "opts": [
+            "Afrika Korps",
+            "Sixth Army",
+            "First Army"
+          ],
+          "ans": 1,
+          "fb": "Lost nearly 300,000 Axis soldiers by February 1943."
+        }
+      ],
+      "id": "igcse_edexcel_ussr_cinema_l11",
+      "lessonNum": 11,
+      "lessonCode": "KT 5.2",
+      "ktBadge": "KT 5.2",
+      "audio": "/audio/visual_sheets/igcse_edexcel_ussr/l11_cinema.mp3?v=3f53f61d",
+      "durationSec": 131.1
+    },
+    {
+      "lessonId": "lesson_12",
+      "num": 12,
+      "shortTitle": "Post-War Reconstruction, Control & Stalin’",
+      "takeaway": "The Fourth Five-Year Plan rebuilt heavy power and atomic arms while renewed terror gripped the USSR to 1953.",
+      "cover": {
+        "title": "Post-War Reconstruction, Control & Stalin’s Death (1945–53)",
+        "hookLabel": "Enquiry Hook",
+        "hookQuestion": "Why did victory in 1945 bring renewed repression rather than freedom before Stalin’s death?",
+        "hookSub": "Press Play to trace KT 5.3 step by step with Studio narration.",
+        "sourceLabel": "Key Evidence",
+        "provenance": "Soviet press report of Stalin’s Bolshoi Theatre speech, 9 February 1946, launching post-war plans (Public Domain).",
+        "image": "/images/cold_war/stalin_bolshoi_speech_1946.jpg"
+      },
+      "graphics": [
+        {
+          "type": "pair",
+          "badge": "4TH PLAN",
+          "date": "1946–1950",
+          "top": {
+            "kicker": "STAGE 1 · CAUSE",
+            "title": "The Fourth Five-Year",
+            "sub": "The Fourth Five-Year Plan rebuilt steel and",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "The Fourth Five-Year",
+            "sub": "Meanwhile, Soviet scientists raced",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "ATOMIC 1949",
+          "date": "Aug 1949–1950",
+          "top": {
+            "kicker": "STAGE 2 · CAUSE",
+            "title": "Testing the atomic bomb",
+            "sub": "Testing the atomic bomb in August 1949",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Superpower Security &",
+            "sub": "At home, however, post-war terror slammed",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "GULAGS",
+          "date": "1945–1948",
+          "top": {
+            "kicker": "STAGE 3 · CAUSE",
+            "title": "Stalin distrusted",
+            "sub": "Stalin distrusted returning prisoners,",
+            "tone": "gold"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Returning Prisoners &",
+            "sub": "Cultural control tightened just as savagely",
+            "tone": "red"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "REPRESSION",
+          "date": "1946–1953",
+          "top": {
+            "kicker": "STAGE 4 · CAUSE",
+            "title": "Zhdanov silenced",
+            "sub": "Zhdanov silenced culture while the",
+            "tone": "red"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "Zhdanovshchina & Late",
+            "sub": "Only one sudden night in March 1953 broke",
+            "tone": "blue"
+          }
+        },
+        {
+          "type": "pair",
+          "badge": "MARCH 1953",
+          "date": "5 Mar 1953",
+          "top": {
+            "kicker": "STAGE 5 · CAUSE",
+            "title": "Stalin died on 5 March",
+            "sub": "Stalin died on 5 March 1953, leaving a",
+            "tone": "blue"
+          },
+          "connector": "→",
+          "bottom": {
+            "kicker": "IMPACT",
+            "title": "The Death of Stalin",
+            "sub": "A new generation now faced the daunting",
+            "tone": "gold"
+          }
+        },
+        {
+          "type": "verdict3",
+          "badge": "KT 5.3 Summary",
+          "date": "5 Mar 1953",
+          "cards": [
+            {
+              "kicker": "TRIGGER",
+              "title": "The Fourth",
+              "sub": "The Fourth Five-Year Plan rebuilt",
+              "tone": "blue"
+            },
+            {
+              "kicker": "TURNING POINT",
+              "title": "Returning Prisoners",
+              "sub": "Stalin distrusted returning",
+              "tone": "red"
+            },
+            {
+              "kicker": "KEY OUTCOME",
+              "title": "The Death of Stalin",
+              "sub": "The Fourth Five-Year Plan rebuilt",
+              "tone": "gold"
+            }
+          ]
+        }
+      ],
+      "beats": [
+        {
+          "id": "b0",
+          "label": "1. Post-War Reconstruction, Con",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/cold_war/stalin_bolshoi_speech_1946.jpg",
+          "caption": "Soviet press report of Stalin’s Bolshoi Theatre speech, 9 February 1946, launching post-war plans (Public Domain).",
+          "sourceTag": "KT 5.3",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 0,
+          "durSec": 15.82,
+          "isPullBack": false,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Exhausted survivors hoped victory in May 1945 would soften Stalin’s iron grip. Instead, the Fourth Five-Year Plan rebuilt steelworks and atomic arms fast—while fresh censorship, Gulag arrests, and fear lasted until Stalin died."
+        },
+        {
+          "id": "b1",
+          "label": "2. The Fourth Five-Year Plan ",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/cold_war/soviet_election_poster_1946.jpg",
+          "caption": "1946 Soviet Cult of Stalin poster: ‘Long live our teacher, our father, our leader Comrade Stalin!’ (Moscow–Leningrad, 1946, Public Domain).",
+          "sourceTag": "1946–1950",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 15.82,
+          "durSec": 16.28,
+          "isPullBack": false,
+          "scale": 1.35,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Launching the Fourth Five-Year Plan (1946–50) , Stalin focused on coal, steel, railways, and electricity over consumer comfort. Dismantled factories taken as reparations from eastern Germany joined exhausted citizens and Gulag prisoners rebuilding ruined hubs."
+        },
+        {
+          "id": "b2",
+          "label": "3. Key Pressure",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_conflict_asia/l01_b4_mao_stalin_moscow_1950.jpg",
+          "caption": "Mao Zedong and Joseph Stalin at Stalin’s 70th birthday in the Bolshoi Theatre, December 1949 (Public Domain).",
+          "sourceTag": "CONTEXT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 0,
+          "graphicPart": null,
+          "startSec": 32.1,
+          "durSec": 14.98,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Heavy output surpassed 1940 levels by 1950, yet housing stayed badly overcrowded. Worse, severe drought combined with rigid grain quotas caused a deadly 1946–47 famine killing over one million citizens."
+        },
+        {
+          "id": "b3",
+          "label": "4. Superpower Security & the ",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/interwar_ww2/l01_src_b_gulag_work_camp.jpg",
+          "caption": "Forced labourers excavating a rock-filled canal pit with wheelbarrows in the Soviet Gulag system (Public Domain).",
+          "sourceTag": "AUG 1949–1950",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 1,
+          "graphicPart": null,
+          "startSec": 47.08,
+          "durSec": 13.98,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Determined to match American power, Stalin poured vast budgets into nuclear science led by Igor Kurchatov. In August 1949 , the USSR detonated its first atomic bomb , ending America’s brief nuclear monopoly."
+        },
+        {
+          "id": "b4",
+          "label": "5. Returning Prisoners & Gula",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/russia_soviet_union/ki_anna_akhmatova.png",
+          "caption": "Anna Akhmatova was denounced and silenced during Zhdanov’s post-war crackdown (Public Domain).",
+          "sourceTag": "1945–1948",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 61.06,
+          "durSec": 10.82,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Survivors returning from wartime German captivity expected warm gratitude. Instead, paranoid Stalin distrusted anyone who had surrendered or glimpsed higher Western living standards abroad."
+        },
+        {
+          "id": "b5",
+          "label": "6. Turning Point",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/cold_war/berlin_ruins_brandenburg_gate_1945.jpg",
+          "caption": "Ruined Brandenburg Gate and Reichstag, 1945 — symbol of the battered superpower Stalin left behind on 5 March 1953 (Bundesarchiv / Public Do",
+          "sourceTag": "IMPACT",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 2,
+          "graphicPart": null,
+          "startSec": 71.88,
+          "durSec": 12.9,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Hundreds of thousands of repatriated soldiers and workers faced harsh secret-police screening and long sentences inside Siberian Gulags . By 1950, forced labour camp populations surged above pre-war 1930s levels."
+        },
+        {
+          "id": "b6",
+          "label": "7. Zhdanovshchina & Late Stal",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/aqa_cold_war/l01_s2_potsdam_truman_stalin_1945.jpg",
+          "caption": "Truman and Stalin standing and talking on a balcony at Potsdam, July 1945 (Public Domain).",
+          "sourceTag": "1946–1953",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 84.78,
+          "durSec": 13.61,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Ideology chief Andrei Zhdanov enforced harsh cultural censorship called Zhdanovshchina , silencing poets like Anna Akhmatova and condemning Western music or science as. Fresh political terror struck senior leaders too."
+        },
+        {
+          "id": "b7",
+          "label": "8. Escalation",
+          "speaker": "Presenter A",
+          "voiceKey": "rev_female_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_1_power_struggle_1924_1929.svg",
+          "caption": "Reference Map (1924–1953, HistoryStep Cartography).",
+          "sourceTag": "CONSEQUENCE",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 3,
+          "graphicPart": null,
+          "startSec": 98.39,
+          "durSec": 17.48,
+          "isPullBack": false,
+          "scale": 1.12,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "The 1949–50 Leningrad Affair arrested rising party officials in 1949 and executed them in 1950. Later, the fabricated 1953 Doctors’ Plot accused mostly Jewish doctors of plotting to murder Kremlin chiefs—sparking chilling fear."
+        },
+        {
+          "id": "b8",
+          "label": "9. The Death of Stalin",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/igcse_edexcel_ussr/atlas/igcse_edexcel_ussr_era_2_plans_terror_1928_1941.svg",
+          "caption": "Reference Map (1924–1953, HistoryStep Cartography).",
+          "sourceTag": "5 MAR 1953",
+          "sourceMeta": "HistoryStep Cartography",
+          "graphicIdx": 4,
+          "graphicPart": null,
+          "startSec": 115.88,
+          "durSec": 12.13,
+          "isPullBack": false,
+          "scale": 1.3,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "On 5 March 1953 , Joseph Stalin died after a severe stroke at his Kuntsevo dacha. Paralysed by decades of terror, fearful doctors and ministers had waited hours before daring to disturb him."
+        },
+        {
+          "id": "b9",
+          "label": "10. Exam Takeaway",
+          "speaker": "Presenter B",
+          "voiceKey": "rev_male_modern_gb",
+          "image": "/images/cold_war/stalin_bolshoi_speech_1946.jpg",
+          "caption": "Soviet press report of Stalin’s Bolshoi Theatre speech, 9 February 1946, launching post-war plans (Public Domain).",
+          "sourceTag": "TAKEAWAY",
+          "sourceMeta": "Archival Photo · Verified Rights",
+          "graphicIdx": 5,
+          "graphicPart": null,
+          "startSec": 128.01,
+          "durSec": 10.47,
+          "isPullBack": true,
+          "scale": 1,
+          "driftScale": null,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "The Fourth Five-Year Plan rebuilt heavy power and atomic arms while renewed terror gripped the USSR to 1953. Keep that turning point sharp for your Pearson Edexcel exam answers."
+        }
+      ],
+      "quickCheck": [
+        {
+          "q": "When did the Fourth Five-Year Plan run?",
+          "opts": [
+            "1946–50",
+            "1933–37",
+            "1928–32"
+          ],
+          "ans": 0,
+          "fb": "Focused on rebuilding coal, steel, railways, and electricity."
+        },
+        {
+          "q": "From where did Stalin take dismantled factories as war reparations?",
+          "opts": [
+            "Eastern Germany",
+            "Britain",
+            "Japan"
+          ],
+          "ans": 0,
+          "fb": "Used alongside Soviet labour and Gulag prisoners."
+        },
+        {
+          "q": "When did heavy Soviet output surpass pre-war 1940 levels?",
+          "opts": [
+            "By 1947",
+            "By 1952",
+            "By 1950"
+          ],
+          "ans": 2,
+          "fb": "Recovered rapidly despite scarce consumer goods."
+        }
+      ],
+      "id": "igcse_edexcel_ussr_cinema_l12",
+      "lessonNum": 12,
+      "lessonCode": "KT 5.3",
+      "ktBadge": "KT 5.3",
+      "audio": "/audio/visual_sheets/igcse_edexcel_ussr/l12_cinema.mp3?v=a808b715",
+      "durationSec": 138.5
+    }
+  ]
+}

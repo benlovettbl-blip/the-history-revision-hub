@@ -319,7 +319,13 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
     currentUnitId === 'cie_germany' ||
     currentUnitId === 'cie_russia' ||
     currentUnitId === 'cie_usa' ||
-    currentUnitId === 'cie_ww1'
+    currentUnitId === 'cie_ww1' ||
+    currentUnitId === 'igcse_edexcel_germany' ||
+    currentUnitId === 'igcse_edexcel_cold_war' ||
+    currentUnitId === 'igcse_edexcel_ussr' ||
+    currentUnitId === 'igcse_edexcel_usa' ||
+    currentUnitId === 'igcse_edexcel_medicine' ||
+    currentUnitId === 'igcse_edexcel_ww1'
   ) {
     let periods = [];
     if (currentUnitId === 'migrants_britain') {
@@ -1609,6 +1615,54 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
           bgPos: 'center 35%',
           enquiry: 'How did Hungary, the Berlin Wall, Prague, Solidarity, and Gorbachev reshape Eastern Europe by 1989?',
         },
+      ];
+    } else if (currentUnitId === 'igcse_edexcel_germany') {
+      periods = [
+        { id: 'KT1', title: 'KT1: Establishment of the Weimar Republic (1918–1923)', prefix: 'KT 1', gradient: 'linear-gradient(135deg, #1e3a8a, #1d4ed8)', border: '#60a5fa', image: '/images/aqa_germany/l02_banner_berlin_revolution_1918.jpg', bgPos: 'center 25%', enquiry: 'Revolution, Armistice, Constitution, Versailles, uprisings, Ruhr crisis, and hyperinflation.' },
+        { id: 'KT2', title: 'KT2: The Recovery of Germany (1924–1929)', prefix: 'KT 2', gradient: 'linear-gradient(135deg, #0f766e, #0d9488)', border: '#14b8a6', image: '/images/aqa_germany/l04_banner_locarno_treaties_1925.jpg', bgPos: 'center 30%', enquiry: 'Dawes Plan, Young Plan, Locarno Pact, League entry, and Weimar culture.' },
+        { id: 'KT3', title: 'KT3: Rise of Hitler & the Nazis to January 1933', prefix: 'KT 3', gradient: 'linear-gradient(135deg, #92400e, #b45309)', border: '#f59e0b', image: '/images/aqa_germany/l05_banner_berlin_bank_run_1931.jpg', bgPos: 'center 30%', enquiry: 'Early NSDAP, 25-Point Programme, Munich Putsch, Great Depression, and Chancellor 1933.' },
+        { id: 'KT4', title: 'KT4: Nazi Germany (1933–1939)', prefix: 'KT 4', gradient: 'linear-gradient(135deg, #7f1d1d, #991b1b)', border: '#ef4444', image: '/images/aqa_germany/l08_banner_reichstag_fire_chamber_1933.jpg', bgPos: 'center 35%', enquiry: 'Dictatorship, police state, propaganda, churches, society, Nuremberg Laws, and Kristallnacht.' },
+        { id: 'KT5', title: 'KT5: Germany & Occupied Territories in WWII (1939–1945)', prefix: 'KT 5', gradient: 'linear-gradient(135deg, #0f172a, #334155)', border: '#94a3b8', image: '/images/aqa_germany/l09_b5_allied_bombing_dresden_1945.jpg', bgPos: 'center 40%', enquiry: 'Rationing, bombing, Total War, White Rose, Edelweiss Pirates, July Plot, forced labour, and Final Solution.' },
+      ];
+    } else if (currentUnitId === 'igcse_edexcel_cold_war') {
+      periods = [
+        { id: 'KT1', title: 'KT1: Reasons for the Cold War (1943–1945)', prefix: 'KT 1', gradient: 'linear-gradient(135deg, #1e3a8a, #1d4ed8)', border: '#60a5fa', image: '/images/upgraded/ks3-modern/cw_l1_banner_elbe_day_torgau_1945.jpg', bgPos: 'center 25%', enquiry: 'Ideology, Tehran, Yalta, Potsdam, and rival aims of Truman and Stalin.' },
+        { id: 'KT2', title: 'KT2: Early Developments in the Cold War (1945–1949)', prefix: 'KT 2', gradient: 'linear-gradient(135deg, #0f766e, #0d9488)', border: '#14b8a6', image: '/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg', bgPos: 'center 30%', enquiry: 'Soviet satellite states, Iron Curtain, Truman Doctrine, Marshall Plan, Berlin Airlift, and NATO.' },
+        { id: 'KT3', title: 'KT3: The Cold War in the 1950s (1949–1958)', prefix: 'KT 3', gradient: 'linear-gradient(135deg, #92400e, #b45309)', border: '#f59e0b', image: '/images/upgraded/gcse-cw-cme/cw_l4_budapest_kossuth_square_1956.jpg', bgPos: 'center 30%', enquiry: 'Nuclear arms race, Khrushchev’s peaceful coexistence, Warsaw Pact, and Hungarian Uprising.' },
+        { id: 'KT4', title: 'KT4: Three Crises: Berlin, Cuba & Czechoslovakia (1958–1968)', prefix: 'KT 4', gradient: 'linear-gradient(135deg, #7f1d1d, #991b1b)', border: '#ef4444', image: '/images/upgraded/gcse-cw-cme/cw_l6_excomm_cabinet_room_oct_1962.jpg', bgPos: 'center 35%', enquiry: 'Berlin Wall (1961), Cuban Missile Crisis (1962), Prague Spring (1968), and Brezhnev Doctrine.' },
+        { id: 'KT5', title: 'KT5: The Thaw & Moves Towards Détente (1963–1972)', prefix: 'KT 5', gradient: 'linear-gradient(135deg, #0f172a, #334155)', border: '#94a3b8', image: '/images/aqa_cold_war/l12_banner_nixon_brezhnev_salt1_1972.jpg', bgPos: 'center 30%', enquiry: 'Hotline, Test Ban Treaty, Non-Proliferation Treaty, Nixon in China, and SALT 1 (1972).' },
+      ];
+    } else if (currentUnitId === 'igcse_edexcel_ussr') {
+      periods = [
+        { id: 'KT1', title: 'KT1: The leadership struggle, 1924–29', prefix: 'KT 1', gradient: 'linear-gradient(135deg, #1e3a8a, #1d4ed8)', border: '#60a5fa', image: '/images/russia_soviet_union/cover_kt3_stalin_dictatorship.jpg', bgPos: 'center 25%', enquiry: 'Lenin’s death, Trotsky, Kamenev, Zinoviev, Bukharin, and Stalin’s victory by 1929.' },
+        { id: 'KT2', title: 'KT2: Five-Year Plans and collectivisation', prefix: 'KT 2', gradient: 'linear-gradient(135deg, #92400e, #b45309)', border: '#f59e0b', image: '/images/russia_soviet_union/cover_kt4_economy_society.jpg', bgPos: 'center 30%', enquiry: 'Collectivisation, kulaks, Kolkhoz, Great Famine, Gosplan, and Stakhanovites.' },
+        { id: 'KT3', title: 'KT3: Purges, show trials, and cult of Stalin', prefix: 'KT 3', gradient: 'linear-gradient(135deg, #7f1d1d, #991b1b)', border: '#ef4444', image: '/images/interwar_ww2/l01_b3_cult_of_stalin_parade.jpg', bgPos: 'center 30%', enquiry: 'Kirov murder, Great Purges, Show Trials, NKVD, Gulags, and rewriting history.' },
+        { id: 'KT4', title: 'KT4: Life in the Soviet Union, 1924–41', prefix: 'KT 4', gradient: 'linear-gradient(135deg, #0f766e, #0d9488)', border: '#14b8a6', image: '/images/cold_war/soviet_consumer_goods_shortage_shoes.jpg', bgPos: 'center 30%', enquiry: 'Towns vs countryside, education, youth, women, religion, and ethnic minorities.' },
+        { id: 'KT5', title: 'KT5: The Second World War and after, 1941–53', prefix: 'KT 5', gradient: 'linear-gradient(135deg, #0f172a, #334155)', border: '#94a3b8', image: '/images/interwar_ww2/l04_banner_stalingrad_ruins_1942.jpg', bgPos: 'center 25%', enquiry: 'Barbarossa, Stalingrad, total war, reconstruction, 1949 A-bomb, and Stalin’s death.' },
+      ];
+    } else if (currentUnitId === 'igcse_edexcel_usa') {
+      periods = [
+        { id: 'KT1', title: 'KT1: The Roaring Twenties', prefix: 'KT 1', gradient: 'linear-gradient(135deg, #92400e, #b45309)', border: '#f59e0b', image: '/images/aqa_america_opportunity/l01_banner_ford_assembly_line.jpg', bgPos: 'center 30%', enquiry: 'Mass production, car industry, credit, consumer boom, women, flappers, and cinema.' },
+        { id: 'KT2', title: 'KT2: Increased social tensions in the 1920s', prefix: 'KT 2', gradient: 'linear-gradient(135deg, #7f1d1d, #991b1b)', border: '#ef4444', image: '/images/aqa_america_opportunity/l03_banner_pouring_liquor_prohibition.jpg', bgPos: 'center 30%', enquiry: 'Farmers, Black Americans, Red Scare, KKK, immigration quotas, Prohibition, and crime.' },
+        { id: 'KT3', title: 'KT3: The USA in Depression, 1929–33', prefix: 'KT 3', gradient: 'linear-gradient(135deg, #0f172a, #334155)', border: '#94a3b8', image: '/images/aqa_america_opportunity/l05_banner_wall_street_crash_1929.jpg', bgPos: 'center 25%', enquiry: 'Wall Street Crash, unemployment, Hoovervilles, Bonus Marchers, and 1932 election.' },
+        { id: 'KT4', title: 'KT4: Roosevelt and the New Deal, 1933–41', prefix: 'KT 4', gradient: 'linear-gradient(135deg, #0f766e, #0d9488)', border: '#14b8a6', image: '/images/aqa_america_opportunity/l06_banner_fdr_inauguration_1933.jpg', bgPos: 'center 25%', enquiry: 'Hundred Days, AAA, CCC, NRA, TVA, WPA, Social Security Act, and recovery.' },
+        { id: 'KT5', title: 'KT5: Opposition to the New Deal', prefix: 'KT 5', gradient: 'linear-gradient(135deg, #1e3a8a, #1d4ed8)', border: '#60a5fa', image: '/images/aqa_america_opportunity/l07_b5_supreme_court_1937.jpg', bgPos: 'center 35%', enquiry: 'Supreme Court, Liberty League, Huey Long, Father Coughlin, and Francis Townsend.' },
+      ];
+    } else if (currentUnitId === 'igcse_edexcel_medicine') {
+      periods = [
+        { id: 'KT1', title: 'KT1: Progress in the mid-nineteenth century', prefix: 'KT 1', gradient: 'linear-gradient(135deg, #1e3a8a, #1d4ed8)', border: '#60a5fa', image: '/images/edexcel_medicine/kt3/med_kt3_l3_banner_nightingale_scutari_arrival.jpg', bgPos: 'center 25%', enquiry: 'Miasma, chloroform (Simpson), Nightingale, Chadwick, 1848 Act, and John Snow.' },
+        { id: 'KT2', title: 'KT2: Discovery and development, 1860–75', prefix: 'KT 2', gradient: 'linear-gradient(135deg, #065f46, #047857)', border: '#34d399', image: '/images/edexcel_medicine/kt3/med_kt3_l1_banner_pasteur_lab.jpg', bgPos: 'center 25%', enquiry: 'Pasteur’s Germ Theory, Koch’s bacteriology, and Lister’s carbolic acid.' },
+        { id: 'KT3', title: 'KT3: Accelerating change, 1875–1905', prefix: 'KT 3', gradient: 'linear-gradient(135deg, #92400e, #b45309)', border: '#f59e0b', image: '/images/aqa_health_people/l12_banner_thames_embankment_sewer.jpg', bgPos: 'center 30%', enquiry: 'Vaccines, Paul Ehrlich, magic bullets, 1875 Public Health Act, and slum clearance.' },
+        { id: 'KT4', title: 'KT4: Government action and war, 1905–20', prefix: 'KT 4', gradient: 'linear-gradient(135deg, #7f1d1d, #991b1b)', border: '#ef4444', image: '/images/edexcel_medicine/kt5/med_kt5_l55_banner_ccs_operating_theatre_l0030464.jpg', bgPos: 'center 25%', enquiry: 'Liberal reforms (1906–14), X-rays, blood banks, Thomas splint, and plastic surgery.' },
+        { id: 'KT5', title: 'KT5: Advances in medicine, surgery, and public health, 1920–48', prefix: 'KT 5', gradient: 'linear-gradient(135deg, #0f172a, #334155)', border: '#94a3b8', image: '/images/med_banner_kt4_4_penicillin_mass_prod.jpg', bgPos: 'center 30%', enquiry: 'Penicillin (Fleming, Florey, Chain), WWII factories, immunisation, and the 1948 NHS.' },
+      ];
+    } else if (currentUnitId === 'igcse_edexcel_ww1') {
+      periods = [
+        { id: 'KT1', title: 'KT1: The alliance system and international rivalry, 1905–14', prefix: 'KT 1', gradient: 'linear-gradient(135deg, #1e3a8a, #1d4ed8)', border: '#60a5fa', image: '/images/aqa_conflict_ww1/l01_banner_triple_entente_1914.jpg', bgPos: 'center 25%', enquiry: 'Triple Alliance, Triple Entente, imperial rivalry, and Dreadnought naval race.' },
+        { id: 'KT2', title: 'KT2: The growth of tension in Europe, 1905–14', prefix: 'KT 2', gradient: 'linear-gradient(135deg, #92400e, #b45309)', border: '#f59e0b', image: '/images/aqa_conflict_ww1/l03_banner_algeciras_1906.jpg', bgPos: 'center 25%', enquiry: 'Moroccan crises, Bosnian crisis, Balkan Wars, and Sarajevo assassination.' },
+        { id: 'KT3', title: 'KT3: The Schlieffen Plan and outbreak of war', prefix: 'KT 3', gradient: 'linear-gradient(135deg, #7f1d1d, #991b1b)', border: '#ef4444', image: '/images/aqa_conflict_ww1/l05_banner_battle_marne_1914.jpg', bgPos: 'center 30%', enquiry: 'Schlieffen Plan, Belgian resistance, Battle of the Marne, and trench stalemate.' },
+        { id: 'KT4', title: 'KT4: The course of the war on land and sea', prefix: 'KT 4', gradient: 'linear-gradient(135deg, #0f766e, #0d9488)', border: '#14b8a6', image: '/images/aqa_conflict_ww1/l07_banner_somme_ginchy_1916.jpg', bgPos: 'center 25%', enquiry: 'Trenches, weapons, Verdun, Somme, Passchendaele, Jutland, U-boats, and convoys.' },
+        { id: 'KT5', title: 'KT5: The defeat of Germany', prefix: 'KT 5', gradient: 'linear-gradient(135deg, #0f172a, #334155)', border: '#94a3b8', image: '/images/aqa_conflict_ww1/l12_banner_kiel_mutiny_1918.jpg', bgPos: 'center 25%', enquiry: 'Home front, Russian exit, US entry, Spring Offensive, Hundred Days, and Armistice.' },
       ];
     } else if (currentUnitId === 'cie_germany') {
       periods = [

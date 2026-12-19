@@ -1,0 +1,310 @@
+{
+  "unit_id": "igcse_edexcel_ww1",
+  "unit_overview": {
+    "curriculum_focus": "Full Pearson Edexcel IGCSE History (4HI1/02 Opt A1) coverage across all five Key Topics (1905–1918) for 2027–2029.",
+    "disciplinary_threads": "Cause & consequence, narrative sequencing (Paper 1b/2B 8m), multi-facet evaluation (16m essay/interpretation evaluation), and critical primary source analysis.",
+    "non_specialist_summary": "Twelve structured 2-session lessons calibrated against Pearson Edexcel 4HI1 Papers 1 and 2 tariffs with strictly zero SPaG marks."
+  },
+  "lessons": {
+    "lesson_1": {
+      "curriculum_link": "KT1: Triple Alliance, Triple Entente, imperial rivalry, and Anglo-German naval race. (Pearson Edexcel IGCSE 4HI1/02 Opt A1 — Zero SPaG marks)",
+      "discussion_question": "How did rival European alliances turn regional quarrels into continental danger by 1914?",
+      "discussion_guidance": "Explain the formation and rival aims of the Triple Alliance and Triple Entente before 1914. Spec Anchor: KT1: Triple Alliance, Triple Entente, imperial rivalry, and Anglo-German naval race.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did rival European alliances turn regional quarrels into continental danger by 1914?",
+      "safeguarding_impartiality": "Teach trench warfare, chemical gas, and mass casualties with solemn historical dignity, zero glorification of violence, and balanced soldier, civilian, female, and colonial voices.",
+      "source_context": {
+        "Source A": "After losing Alsace-Lorraine to the new German Empire in 1871, French paintings and public culture kept hope alive for the eventual return of the lost eastern provinces. Class Discussion: How reliably does Source A reflect experiences of the pre-1914 European alliance system?",
+        "Source B": "Written eight months before the Anglo-Russian Agreement, Eyre Crowe’s memorandum shaped British Foreign Office thinking under Sir Edward Grey. Class Discussion: How reliably does Source B reflect experiences of the pre-1914 European alliance system?",
+        "Source C": "Signed secretly in 1894, this convention ended Germany’s long effort under Bismarck to keep France isolated from eastern allies. Class Discussion: How reliably does Source C reflect experiences of the pre-1914 European alliance system?",
+        "Source D": "Wilhelm II’s impulsive margin notes often exaggerated personal slights, yet German ministers and generals shared his anxiety over encirclement. Class Discussion: How reliably does Source D reflect experiences of the pre-1914 European alliance system?",
+        "Source E": "Grey’s 1912 naval arrangement left the Royal Navy guarding the English Channel while the French fleet moved to the Mediterranean. Class Discussion: How reliably does Source E reflect experiences of the pre-1914 European alliance system?"
+      }
+    },
+    "lesson_2": {
+      "curriculum_link": "KT1: Triple Alliance, Triple Entente, imperial rivalry, and Anglo-German naval race. (Pearson Edexcel IGCSE 4HI1/02 Opt A1 — Zero SPaG marks)",
+      "discussion_question": "Why did imperial rivalry and Dreadnought battleships poison Anglo-German relations by 1914?",
+      "discussion_guidance": "Evaluate Weltpolitik, imperial rivalry, HMS Dreadnought, and the Anglo-German naval race. Spec Anchor: KT1: Triple Alliance, Triple Entente, imperial rivalry, and Anglo-German naval race.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did imperial rivalry and Dreadnought battleships poison Anglo-German relations by 1914?",
+      "safeguarding_impartiality": "Teach trench warfare, chemical gas, and mass casualties with solemn historical dignity, zero glorification of violence, and balanced soldier, civilian, female, and colonial voices.",
+      "source_context": {
+        "Source A": "Delivered a year after the 1900 German Naval Law, speeches like this convinced British politicians that Germany wanted to rival Britain’s global empire. Class Discussion: How reliably does Source A reflect experiences of imperial rivalry and the naval race?",
+        "Source B": "Colonial disputes rarely caused war between European powers directly, yet they created recurring diplomatic friction between London, Paris, and Berlin. Class Discussion: How reliably does Source B reflect experiences of imperial rivalry and the naval race?",
+        "Source C": "In practice, Tirpitz’s fleet failed to intimidate Britain into friendship—instead driving London directly into the 1904 and 1907 Ententes. Class Discussion: How reliably does Source C reflect experiences of imperial rivalry and the naval race?",
+        "Source D": "Britain abandoned its costly Two-Power Standard in favour of maintaining at least a 60% dreadnought lead over Germany. Class Discussion: How reliably does Source D reflect experiences of imperial rivalry and the naval race?",
+        "Source E": "Published in New York during the 1909 British \"We want eight!\" dreadnought scare, American commentators watched Europe’s naval race escalate out of control. Class Discussion: How reliably does Source E reflect experiences of imperial rivalry and the naval race?"
+      }
+    },
+    "lesson_3": {
+      "curriculum_link": "KT2: Moroccan crises, Bosnian crisis, Balkan Wars, and Sarajevo assassination. (Pearson Edexcel IGCSE 4HI1/02 Opt A1 — Zero SPaG marks)",
+      "discussion_question": "How did the Moroccan crises, Bosnian annexation, and Balkan Wars raise war tension?",
+      "discussion_guidance": "Analyse how crises in Morocco (1905, 1911), Bosnia (1908), and the Balkans hardened European distrust. Spec Anchor: KT2: Moroccan crises, Bosnian crisis, Balkan Wars, and Sarajevo assassination.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did the Moroccan crises, Bosnian annexation, and Balkan Wars raise war tension?",
+      "safeguarding_impartiality": "Teach trench warfare, chemical gas, and mass casualties with solemn historical dignity, zero glorification of violence, and balanced soldier, civilian, female, and colonial voices.",
+      "source_context": {
+        "Source A": "Germany received only Austria-Hungary’s and Morocco’s support in key Algeciras votes, deepening Berlin’s fear of encirclement. Class Discussion: How reliably does Source A reflect experiences of the Moroccan, Bosnian, and Balkan crises?",
+        "Source B": "Lloyd George had previously been seen as a peaceful Liberal reformer, so his tough warning shocked Berlin and forced Germany to settle for small Congo land. Class Discussion: How reliably does Source B reflect experiences of the Moroccan, Bosnian, and Balkan crises?",
+        "Source C": "Austria-Hungary’s blocking of Serbia’s Adriatic port and annexation of Bosnia turned Serbian-Austrian relations into a bitter feud. Class Discussion: How reliably does Source C reflect experiences of the Moroccan, Bosnian, and Balkan crises?",
+        "Source D": "Published days before Serbia, Greece, Bulgaria, and Montenegro attacked the Ottoman Empire in October 1912, Britain feared Balkan wars would drag Russia and Austria into conflict. Class Discussion: How reliably does Source D reflect experiences of the Moroccan, Bosnian, and Balkan crises?",
+        "Source E": "By late 1913, hawks in Vienna—led by Chief of Staff Conrad von Hötzendorf—were actively looking for an excuse to crush Serbia once and for all. Class Discussion: How reliably does Source E reflect experiences of the Moroccan, Bosnian, and Balkan crises?"
+      }
+    },
+    "lesson_4": {
+      "curriculum_link": "KT2: Moroccan crises, Bosnian crisis, Balkan Wars, and Sarajevo assassination. (Pearson Edexcel IGCSE 4HI1/02 Opt A1 — Zero SPaG marks)",
+      "discussion_question": "How did the Sarajevo assassination spiral through the July Crisis into world war?",
+      "discussion_guidance": "Trace the chain from Princip’s shooting through Austria’s ultimatum and Germany’s blank cheque. Spec Anchor: KT2: Moroccan crises, Bosnian crisis, Balkan Wars, and Sarajevo assassination.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did the Sarajevo assassination spiral through the July Crisis into world war?",
+      "safeguarding_impartiality": "Teach trench warfare, chemical gas, and mass casualties with solemn historical dignity, zero glorification of violence, and balanced soldier, civilian, female, and colonial voices.",
+      "source_context": {
+        "Source A": "Headed by Serbian military intelligence chief Dragutin Dimitrijević (\"Apis\"), the Black Hand armed young Bosnian Serbs for the 28 June 1914 Sarajevo plot. Class Discussion: How reliably does Source A reflect experiences of the Sarajevo assassination and July Crisis?",
+        "Source B": "Even Kaiser Wilhelm II remarked on reading Serbia’s reply that \"every reason for war drops away\", yet Austria declared war three days later. Class Discussion: How reliably does Source B reflect experiences of the Sarajevo assassination and July Crisis?",
+        "Source C": "Published eight days after Britain declared war, Punch rallied public support behind the war effort by framing Germany as an oath-breaking aggressor. Class Discussion: How reliably does Source C reflect experiences of the Sarajevo assassination and July Crisis?",
+        "Source D": "Bethmann-Hollweg’s \"scrap of paper\" phrase became Britain’s most famous wartime recruiting slogan. Class Discussion: How reliably does Source D reflect experiences of the Sarajevo assassination and July Crisis?",
+        "Source E": "Similar cheering crowds gathered outside Buckingham Palace and in Paris—governments on every side convinced citizens they were fighting a defensive war. Class Discussion: How reliably does Source E reflect experiences of the Sarajevo assassination and July Crisis?"
+      }
+    },
+    "lesson_5": {
+      "curriculum_link": "KT3: Schlieffen Plan, Belgian resistance, Battle of the Marne, and trench stalemate. (Pearson Edexcel IGCSE 4HI1/02 Opt A1 — Zero SPaG marks)",
+      "discussion_question": "Why did Germany’s Schlieffen Plan fail and lock Europe inside trench stalemate?",
+      "discussion_guidance": "Explain the Schlieffen Plan, Belgian resistance, Battle of the Marne, and the Race to the Sea. Spec Anchor: KT3: Schlieffen Plan, Belgian resistance, Battle of the Marne, and trench stalemate.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did Germany’s Schlieffen Plan fail and lock Europe inside trench stalemate?",
+      "safeguarding_impartiality": "Teach trench warfare, chemical gas, and mass casualties with solemn historical dignity, zero glorification of violence, and balanced soldier, civilian, female, and colonial voices.",
+      "source_context": {
+        "Source A": "Over 230,000 ancient books and manuscripts were destroyed when German troops burned parts of Leuven in August 1914. Class Discussion: How did images like Source A help Britain recruit volunteers after August 1914?",
+        "Source B": "Hundreds of thousands rushed to volunteer believing the war would finish before Christmas 1914. Class Discussion: What hopes or pressures led ordinary young men to line up in flat caps so quickly?",
+        "Source C": "King Albert I rejected Germany’s ultimatum demanding free passage through neutral Belgium. Class Discussion: Why did Germany underestimate the determination of a small neutral nation?",
+        "Source D": "Moltke suffered a nervous collapse days after ordering the retreat to the Aisne and was replaced by Erich von Falkenhayn. Class Discussion: Compare Source D with Source C: how did early delays turn into strategic defeat?",
+        "Source E": "By November 1914, over 400 miles of zig-zag earthworks stretched across northern France and Belgium. Class Discussion: Why did soldiers expect trenches to be temporary at first?"
+      }
+    },
+    "lesson_6": {
+      "curriculum_link": "KT4: Trench life, weapons, Verdun, Somme, and Passchendaele. (Pearson Edexcel IGCSE 4HI1/02 Opt A1 — Zero SPaG marks)",
+      "discussion_question": "How did trench design and deadly new weapons shape daily survival on the Western Front?",
+      "discussion_guidance": "Evaluate trench construction, harsh living conditions, artillery, gas, machine guns, and tanks. Spec Anchor: KT4: Trench life, weapons, Verdun, Somme, and Passchendaele.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did trench design and deadly new weapons shape daily survival on the Western Front?",
+      "safeguarding_impartiality": "Teach trench warfare, chemical gas, and mass casualties with solemn historical dignity, zero glorification of violence, and balanced soldier, civilian, female, and colonial voices.",
+      "source_context": {
+        "Source A": "Officers inspected feet daily and issued whale-oil grease plus dry spare socks whenever supplies arrived. Class Discussion: Why did letters home sometimes hide the worst misery from families?",
+        "Source B": "Britain suffered tens of thousands of mustard-gas casualties after its introduction at Ypres in July 1917. Class Discussion: Why do historians treat nursing diaries alongside generals’ battle reports?",
+        "Source C": "Shrapnel shells often failed to snap heavy twisted wire before an assault. Class Discussion: Why could heavy artillery bombardment not reliably solve the wire problem?",
+        "Source D": "Only 18 of 49 Mark I tanks deployed on 15 September 1916 reached their planned starting line. Class Discussion: Would Haig be right to build hundreds more tanks despite Source D’s problems?",
+        "Source E": "Allied forces soon copied poison gas, turning it into a brutal weapon used by both sides. Class Discussion: Compare Source E with Source B: how did gas change the experience of war?"
+      }
+    },
+    "lesson_7": {
+      "curriculum_link": "KT4: Trench life, weapons, Verdun, Somme, and Passchendaele. (Pearson Edexcel IGCSE 4HI1/02 Opt A1 — Zero SPaG marks)",
+      "discussion_question": "Why did Verdun, the Somme, and Passchendaele cost hundreds of thousands for tiny gains?",
+      "discussion_guidance": "Compare the aims, execution, human cost, and debates around Verdun, Somme, and Passchendaele. Spec Anchor: KT4: Trench life, weapons, Verdun, Somme, and Passchendaele.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did Verdun, the Somme, and Passchendaele cost hundreds of thousands for tiny gains?",
+      "safeguarding_impartiality": "Teach trench warfare, chemical gas, and mass casualties with solemn historical dignity, zero glorification of violence, and balanced soldier, civilian, female, and colonial voices.",
+      "source_context": {
+        "Source A": "Over 75% of the entire French army fought at Verdun during 1916. Class Discussion: Why did Falkenhayn miscalculate France’s willingness to bleed for Verdun?",
+        "Source B": "Shellfire smashed Flanders drainage ditches before the heaviest rains in thirty years struck. Class Discussion: Should Haig have called off Passchendaele once heavy autumn rain began?",
+        "Source C": "Critics later accused Haig of stubbornly repeating deadly frontal assaults. Class Discussion: Is it fair to judge Haig only by the 57,470 casualties on 1 July 1916?",
+        "Source D": "Designed by Edwin Lutyens, the arch stands visible for miles across former farmland. Class Discussion: How do modern memorials shape how we remember 1916 differently from military maps?",
+        "Source E": "Whole hometown streets lost dozens of sons in the same Pals battalion within minutes. Class Discussion: Compare Source E with Source C: how does a soldier’s morning contrast with a general’s diary?"
+      }
+    },
+    "lesson_8": {
+      "curriculum_link": "KT4: Battle of Jutland, U-boat campaign, and convoy system. (Pearson Edexcel IGCSE 4HI1/02 Opt A1 — Zero SPaG marks)",
+      "discussion_question": "How did Jutland, U-boat warfare, and the convoy system decide control of the seas?",
+      "discussion_guidance": "Assess the strategic result of Jutland, unrestricted U-boats, the blockade, and convoys. Spec Anchor: KT4: Battle of Jutland, U-boat campaign, and convoy system.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did Jutland, U-boat warfare, and the convoy system decide control of the seas?",
+      "safeguarding_impartiality": "Teach trench warfare, chemical gas, and mass casualties with solemn historical dignity, zero glorification of violence, and balanced soldier, civilian, female, and colonial voices.",
+      "source_context": {
+        "Source A": "Weak magazine flash protection caused British battlecruisers Queen Mary, Indefatigable, and Invincible to blow up rapidly. Class Discussion: Why did British sailors feel angry at newspapers calling Jutland a defeat?",
+        "Source B": "A famous US journalist quipped that “the German fleet assaulted its jailer, then went back to jail.” Class Discussion: Which matters more in a long war of attrition: ship counts or controlling trade lanes?",
+        "Source C": "The ship also quietly carried rifle cartridges inside its cargo hold. Class Discussion: Did carrying ammunition justify torpedoing a passenger ship without warning?",
+        "Source D": "Lloyd George personally pressed reluctant admirals to try escorted convoys. Class Discussion: Why were some senior admirals slow to adopt convoys at first?",
+        "Source E": "Two months later, the United States declared war on Germany on 6 April 1917. Class Discussion: Why did Germany’s naval gamble prove one of the war’s biggest blunders?"
+      }
+    },
+    "lesson_9": {
+      "curriculum_link": "KT5: Home front, Russian withdrawal, US entry, Spring Offensive, Hundred Days, and Armistice. (Pearson Edexcel IGCSE 4HI1/02 Opt A1 — Zero SPaG marks)",
+      "discussion_question": "How severely did the Allied blockade and Turnip Winter weaken Germany’s home front?",
+      "discussion_guidance": "Explain rationing, Turnip Winter famine, strikes, and collapsing civilian morale inside Germany. Spec Anchor: KT5: Home front, Russian withdrawal, US entry, Spring Offensive, Hundred Days, and Armistice.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How severely did the Allied blockade and Turnip Winter weaken Germany’s home front?",
+      "safeguarding_impartiality": "Teach trench warfare, chemical gas, and mass casualties with solemn historical dignity, zero glorification of violence, and balanced soldier, civilian, female, and colonial voices.",
+      "source_context": {
+        "Source A": "Rations dropped to roughly 1,000 calories per day in urban centres—below starvation thresholds. Class Discussion: Why did German rationing fail far worse than British rationing in 1918?",
+        "Source B": "Severe malnutrition weakened German civilians across every year of the 1914–1918 war. Class Discussion: Should historians count blockade deaths as casualties of war?",
+        "Source C": "Police and troops crushed the strikes harshly, drafting ringleaders straight to front-line trenches. Class Discussion: Compare Source C with Source A: how did kitchen hunger turn into political protest?",
+        "Source D": "Hindenburg and Ludendorff blamed politicians later through the false “stab-in-the-back” myth. Class Discussion: Why did censoring bad news eventually backfire worse than telling honest truths?",
+        "Source E": "Wealthy citizens bypassed low rations through illegal rural black-market trading. Class Discussion: How did the sight of black-market wealth sharpen anger inside working-class towns?"
+      }
+    },
+    "lesson_10": {
+      "curriculum_link": "KT5: Home front, Russian withdrawal, US entry, Spring Offensive, Hundred Days, and Armistice. (Pearson Edexcel IGCSE 4HI1/02 Opt A1 — Zero SPaG marks)",
+      "discussion_question": "Why did US entry outweigh Russia’s withdrawal as a decisive turning point in 1917–18?",
+      "discussion_guidance": "Contrast the Treaty of Brest-Litovsk with American manpower, credit, and morale in 1917–18. Spec Anchor: KT5: Home front, Russian withdrawal, US entry, Spring Offensive, Hundred Days, and Armistice.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did US entry outweigh Russia’s withdrawal as a decisive turning point in 1917–18?",
+      "safeguarding_impartiality": "Teach trench warfare, chemical gas, and mass casualties with solemn historical dignity, zero glorification of violence, and balanced soldier, civilian, female, and colonial voices.",
+      "source_context": {
+        "Source A": "Exhausted Russian peasants and mutinous soldiers backed the Bolsheviks largely because Lenin promised an instant exit from a devastating war. Class Discussion: How reliably does Source A reflect experiences of Russian withdrawal and US entry?",
+        "Source B": "British and French war production depended heavily on American steel, explosives, oil, and grain bought on credit. Class Discussion: How reliably does Source B reflect experiences of Russian withdrawal and US entry?",
+        "Source C": "British naval intelligence (Room 40) passed the decoded telegram to President Wilson in February 1917, persuading hesitant Midwestern and Western Americans to back war. Class Discussion: How reliably does Source C reflect experiences of Russian withdrawal and US entry?",
+        "Source D": "In this speech Wilson framed US entry as a crusade for democracy—boosting weary British and French morale immediately. Class Discussion: How reliably does Source D reflect experiences of Russian withdrawal and US entry?",
+        "Source E": "Even before all US divisions were battle-hardened, their visible arrival—10,000 fresh men per day—proved Germany could never outlast the Allies. Class Discussion: How reliably does Source E reflect experiences of Russian withdrawal and US entry?"
+      }
+    },
+    "lesson_11": {
+      "curriculum_link": "KT5: Home front, Russian withdrawal, US entry, Spring Offensive, Hundred Days, and Armistice. (Pearson Edexcel IGCSE 4HI1/02 Opt A1 — Zero SPaG marks)",
+      "discussion_question": "How did Germany’s Spring Offensive stall before the Hundred Days smashed its lines?",
+      "discussion_guidance": "Evaluate Ludendorff’s stormtrooper gamble alongside Amiens and combined-arms victory. Spec Anchor: KT5: Home front, Russian withdrawal, US entry, Spring Offensive, Hundred Days, and Armistice.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: How did Germany’s Spring Offensive stall before the Hundred Days smashed its lines?",
+      "safeguarding_impartiality": "Teach trench warfare, chemical gas, and mass casualties with solemn historical dignity, zero glorification of violence, and balanced soldier, civilian, female, and colonial voices.",
+      "source_context": {
+        "Source A": "Over 15,000 German soldiers surrendered on the very first day of the Battle of Amiens. Class Discussion: Compare Amiens (1918) with the first day of the Somme (1916): what had the Allies learned?",
+        "Source B": "Stormtrooper units suffered massive casualties that Germany could no longer replace. Class Discussion: Why did German leaders underestimate how worn out their own troops were?",
+        "Source C": "Britain and France recruited workers largely from Shandong province; thousands died from shells, mines, and flu. Class Discussion: Why do textbooks often forget logistics workers when explaining 1918 victory?",
+        "Source D": "Unified command placed British, French, and US armies under one coordinated strategy in spring 1918. Class Discussion: Why was appointing a single Supreme Commander so important in 1918?",
+        "Source E": "Over 500 Allied tanks assaulted German lines together on 8 August 1918. Class Discussion: Compare Source E with early 1916 tank reports: how important was learning from failure?"
+      }
+    },
+    "lesson_12": {
+      "curriculum_link": "KT5: Home front, Russian withdrawal, US entry, Spring Offensive, Hundred Days, and Armistice. (Pearson Edexcel IGCSE 4HI1/02 Opt A1 — Zero SPaG marks)",
+      "discussion_question": "Why did Germany collapse politically and sign the Armistice on 11 November 1918?",
+      "discussion_guidance": "Synthesise military defeat, blockade, Kiel Mutiny, Kaiser abdication, and the 11 November Armistice. Spec Anchor: KT5: Home front, Russian withdrawal, US entry, Spring Offensive, Hundred Days, and Armistice.",
+      "misconceptions": [
+        {
+          "misconception": "Assuming Pearson Edexcel International GCSE History (4HI1) awards separate SPaG marks like some UK GCSE History exams.",
+          "correction": "Remind students there are 0 SPaG marks on Papers 1 and 2 — marks reward historical knowledge, sequencing, explanation, and balanced judgement."
+        },
+        {
+          "misconception": "Giving one-sided answers on 16m essay (4HI1/01 & 02B) or 16m interpretation (4HI1/02A) questions.",
+          "correction": "Top levels require explaining multiple facets/both sides with accurate evidence and a direct supported judgement."
+        }
+      ],
+      "send_adaptation": "Use the 6-card Quick Story Sheet alongside Studio audio and the stepped Workbook Verso spine before extended writing.",
+      "stretch_challenge": "Evaluate the strongest counter-argument against the central claim in: Why did Germany collapse politically and sign the Armistice on 11 November 1918?",
+      "safeguarding_impartiality": "Teach trench warfare, chemical gas, and mass casualties with solemn historical dignity, zero glorification of violence, and balanced soldier, civilian, female, and colonial voices.",
+      "source_context": {
+        "Source A": "Civilian Social Democrat Friedrich Ebert immediately took charge as temporary head of government. Class Discussion: Why did generals step aside quietly to let civilian politicians sign the Armistice?",
+        "Source B": "Red sailors’ councils spread nationwide by railway within seventy-two hours. Class Discussion: Compare Source B with Russian soldiers joining 1917 protests: what similarities appear?",
+        "Source C": "Sadly, soldiers continued dying right up until 10:59 a.m. on 11 November 1918. Class Discussion: Why does Source C remind us to honour silence on Remembrance Day?",
+        "Source D": "Notice Germany signed an armistice (ceasefire), though harsh terms practically ensured total defeat. Class Discussion: Did Allied generals act wisely forcing harsh immediate military surrender?",
+        "Source E": "Germany signed the Armistice on 11 November 1918 facing uncertainty over final Allied peace terms. Class Discussion: Compare Source E with Source C: how did peace feel different across victorious and defeated nations?"
+      }
+    }
+  }
+}

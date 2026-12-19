@@ -13,7 +13,7 @@ import { SCHOOLS_TEACHER_GUIDE_SAMPLES } from './data/schools_teacher_guide_samp
 import { resolvePdfUrl, resolveVideoUrl } from './engine/assets.js';
 
 const VERIFIED_STATS = {
-  lessons: 670,
+  lessons: 742,
 };
 
 function escapeHtml(str = '') {

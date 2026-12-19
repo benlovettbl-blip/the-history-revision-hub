@@ -1,0 +1,1657 @@
+{
+  "unitId": "igcse_edexcel_cold_war",
+  "version": 1,
+  "tours": {
+    "igcse_edexcel_cold_war_unit_cover": {
+      "mode": "unit_cover_intro",
+      "isOverture": true,
+      "voice": "Two-Voice Documentary Overture",
+      "ctaLabel": "Unit Trailer · The Big Story (1:54)",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_unit_cover"
+      ],
+      "title": "Superpower Relations, 1943–72 — The Big Story",
+      "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/01 • Option 6",
+      "image": "/images/aqa_cold_war/unit_cover_cold_war_potsdam_1945.jpg",
+      "audio": "/audio/source_tours/igcse_edexcel_cold_war_unit_cover_voice.mp3",
+      "audioHash": "257d3fb13007",
+      "scoreAudio": "/audio/source_tours/igcse_edexcel_cold_war_unit_cover_score.mp3",
+      "scoreHash": "df1fc13a7439",
+      "credit": "Verified commercial-cleared archival plates registered in the Master Rights Register (1943–1972).",
+      "durationSec": 114,
+      "openingTitle": {
+        "eyebrow": "PEARSON EDEXCEL IGCSE 4HI1/01 • Option 6 • 1943–1972",
+        "title": "Superpower Relations, 1943–72",
+        "subtitle": "From the wartime Grand Alliance to Berlin, Hungary, Cuba, Prague Spring, and SALT 1"
+      },
+      "closingTitle": {
+        "eyebrow": "4HI1/01 • Option 6 • 1943–1972",
+        "title": "How wartime allies slid into nuclear rivalry—and stepped back toward Détente",
+        "tagline": "Key Topics • 12 Lessons • Pearson Edexcel 4HI1/01"
+      },
+      "endDilemma": {
+        "eyebrow": "DAY 1 & REVISION DEBATE • 60-SECOND TURN & TALK",
+        "question": "Across 1943–1972, what drove Cold War crises more strongly: ideological mistrust between capitalism and communism, security fears over borders, or the nuclear arms race?",
+        "tip": "Choose one flashpoint—Potsdam 1945, Berlin 1948, Hungary 1956, Cuba 1962, or Prague 1968—and defend your 60-second judgement.",
+        "bookendNote": "Day 1: lock in your starting judgement. After Lesson 12: replay this trailer and test what changed.",
+        "keyTopics": [
+          {
+            "index": 0,
+            "num": "KT1–2",
+            "title": "Origins & Berlin (1943–49)"
+          },
+          {
+            "index": 5,
+            "num": "KT3",
+            "title": "Arms Race & Hungary (1949–58)"
+          },
+          {
+            "index": 7,
+            "num": "KT4–5",
+            "title": "Crises & Détente (1958–72)"
+          }
+        ]
+      },
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Ideology & the Tehran Conference",
+          "eraBadge": "1943–1972",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/ks3-modern/cw_l1_banner_elbe_day_torgau_1945.jpg",
+          "objectPosition": "50% 45%",
+          "startScale": 1.45,
+          "startSec": 0,
+          "speechStartSec": 2.2,
+          "speechEndSec": 20.42,
+          "durSec": 20.42,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "By summer 1941, German armies drove east across Europe, forcing bitter rivals into an uneasy wartime pact. When Allied leaders met to plan post-war peace, old fears threatened to break their fragile bond."
+        },
+        {
+          "id": "b2",
+          "label": "2. Soviet Satellite States, Iron Cu",
+          "eraBadge": "5 Mar 1946",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_cold_war/l02_banner_churchill_truman_fulton_1946.jpg",
+          "objectPosition": "50% 45%",
+          "startScale": 1.45,
+          "startSec": 20.72,
+          "speechStartSec": 21.27,
+          "speechEndSec": 38.17,
+          "durSec": 17.45,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "By early 1946, Soviet troops still held the ruined towns of Eastern Europe months after peace returned. As Stalin tightened control over those states, Western leaders faced a stark choice over how to answer Moscow."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Berlin Blockade, Airlift & F",
+          "eraBadge": "Jan–Jun 1948",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg",
+          "objectPosition": "50% 45%",
+          "startScale": 1.45,
+          "startSec": 38.47,
+          "speechStartSec": 39.02,
+          "speechEndSec": 55.74,
+          "durSec": 17.27,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "By spring 1948, West Berlin sat like a lonely island deep inside Soviet-held land. As Western leaders pushed ahead with money and trade reforms, Stalin weighed how hard he dared strike back."
+        },
+        {
+          "id": "b4",
+          "label": "4. The Warsaw Pact & Hungarian Upri",
+          "eraBadge": "1943–1972",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/upgraded/gcse-cw-cme/cw_l4_budapest_kossuth_square_1956.jpg",
+          "objectPosition": "50% 45%",
+          "startScale": 1.45,
+          "startSec": 56.04,
+          "speechStartSec": 56.59,
+          "speechEndSec": 72.87,
+          "durSec": 16.83,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Seven years after Soviet rule gripped Eastern Europe, living standards fell and anger simmered across Hungary. When sudden hope from Moscow lit bold calls for freedom, the Kremlin had to choose between reform and force."
+        },
+        {
+          "id": "b5",
+          "label": "5. Castro, Bay of Pigs & Cuban Miss",
+          "eraBadge": "1943–1972",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "male_historian",
+          "image": "/images/upgraded/gcse-cw-cme/cw_l6_excomm_cabinet_room_oct_1962.jpg",
+          "objectPosition": "50% 45%",
+          "startScale": 1.45,
+          "startSec": 73.17,
+          "speechStartSec": 73.72,
+          "speechEndSec": 91.7,
+          "durSec": 18.53,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "While Cold War foes stood locked in Europe, a 1959 island revolt brought Soviet power close to US shores. When White House anger drove the new state towards Moscow, one fierce clash pushed the world near atomic war."
+        },
+        {
+          "id": "b6",
+          "label": "6. Détente — Nixon’s Visit to China",
+          "eraBadge": "1969–1971",
+          "speaker": "Chronicle Lens",
+          "voiceKey": "female_historian",
+          "image": "/images/aqa_cold_war/l12_banner_nixon_brezhnev_salt1_1972.jpg",
+          "objectPosition": "50% 45%",
+          "startScale": 1.45,
+          "startSec": 92,
+          "speechStartSec": 92.55,
+          "speechEndSec": 110.46,
+          "durSec": 18.46,
+          "isPullBack": false,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "After years of costly arms races and bitter crises, both Cold War rivals entered a new decade needing calm. Yet as leaders finally met to limit deadly weapons, deep mistrust tested how far peace could really go."
+        }
+      ]
+    },
+    "ed4cw_l01_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:41)",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_lesson_1_banner"
+      ],
+      "title": "Ideology & the Tehran Conference (1943)",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.1 • 1943–1972",
+      "image": "/images/upgraded/ks3-modern/cw_l1_banner_elbe_day_torgau_1945.jpg",
+      "audio": "/audio/source_tours/ed4cw_l01_banner.mp3",
+      "credit": "Pfc. William E. Poulson, U.S. Army Signal Corps, 'East Meets West' at Torgau (April 1945) • U.S. National Archives, NARA 111-SC-205228 (Public Domain)",
+      "durationSec": 41,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Allies Across Ruined Germany",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 32,
+          "subtitle": "25 April 1945, at Torgau in shattered Germany. American Lieutenant William Robertson, in his netted steel helmet, grins nose-to-nose with Soviet Lieutenant Alexander Sylvashko."
+        },
+        {
+          "id": "b2",
+          "label": "2. 'East Meets West'",
+          "startSec": 13.2,
+          "scale": 2.15,
+          "originX": 84,
+          "originY": 46,
+          "subtitle": "Behind Sylvashko’s shoulder hangs a hand-painted sign reading 'East Meets West', framed between the American Stars and Stripes and the Soviet red flag."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Last Warm Embrace",
+          "startSec": 25.9,
+          "scale": 2,
+          "originX": 58,
+          "originY": 64,
+          "subtitle": "Look at Sylvashko’s bandaged finger and combat medal as their hands clasp. Once Hitler fell days later, rival capitalist and communist visions turned allies into enemies."
+        }
+      ]
+    },
+    "ed4cw_l01_src_a": {
+      "mode": "source_zoom",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour (0:57)",
+      "watchQuestion": "How reliably does Source A reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l1_src_a"
+      ],
+      "title": "Signed Secret Yalta Agreement on Soviet Entry Against Japan (11 February 1945)",
+      "eyebrow": "SOURCE A • KT 1.1",
+      "image": "/images/cold_war/yalta_agreement_document_1945.png",
+      "audio": "/audio/source_tours/ed4cw_l01_src_a.mp3",
+      "credit": "Signed Yalta Conference Agreement Facsimile (11 February 1945, NARA), paired with the Declaration on Liberated Europe extract (11 February 1945) • National Archives and Records Administration (NARA), College Park, MD",
+      "durationSec": 57.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "startSec": 0,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Top Secret Tripartite Agreement, Yalta Conference, 11 February 1945 (Franklin D. Roosevelt Presidential Library / NARA)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "startSec": 7.9,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Secret Yalta protocol signed on 11 February 1945 before the USA knew whether the Manhattan Project atomic bomb would work."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "startSec": 17.9,
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "The 'TOP SECRET' stamp and the promise to obtain Chiang Kai-shek's 'concurrence' only afterwards show that Roosevelt and Churchill prioritised securing Soviet entry against Japan within two to three months of Germany's surrender above Chinese sovereignty or open diplomacy. Because the United States had not yet tested the atomic bomb in February 1945, Allied leaders treated Red Army help in the Pacific as urgent enough to guarantee Soviet gains—including Port Arthur, southern Sakhalin, and the Kuril Islands—in advance."
+        }
+      ]
+    },
+    "ed4cw_l01_src_b": {
+      "mode": "source_zoom",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour (0:34)",
+      "watchQuestion": "How reliably does Source B reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l1_src_b"
+      ],
+      "title": "The Big Three at the Yalta Conference, Crimea (February 1945)",
+      "eyebrow": "SOURCE B • KT 1.1",
+      "image": "/images/cold_war/yalta_conference_1945.jpg",
+      "audio": "/audio/source_tours/ed4cw_l01_src_b.mp3",
+      "credit": "The Big Three Seated in the Courtyard of Livadia Palace, Yalta (February 1945) (February 1945) • Imperial War Museum, London, UK",
+      "durationSec": 34.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Dying Peacemaker",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 49,
+          "originY": 50,
+          "subtitle": "Crimea, February 1945. Seated at the centre in a heavy black cape, President Franklin Roosevelt smiles warmly, hiding fatal heart failure just two months before his death."
+        },
+        {
+          "id": "b2",
+          "label": "2. Cigar and Marshal’s Coat",
+          "startSec": 13.1,
+          "scale": 1.95,
+          "originX": 28,
+          "originY": 48,
+          "subtitle": "On the left, Winston Churchill clutches his trademark cigar, while Joseph Stalin sits opposite in a buttoned Soviet Marshal’s greatcoat."
+        },
+        {
+          "id": "b3",
+          "label": "3. Generals Behind the Smiles",
+          "startSec": 22.8,
+          "scale": 1.9,
+          "originX": 72,
+          "originY": 34,
+          "subtitle": "Behind Stalin’s shoulder stand Red Army officers whose troops already occupied Poland. Friendly Allied poses masked fierce bargaining over post-war Eastern Europe."
+        }
+      ]
+    },
+    "ed4cw_l02_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_lesson_2_banner"
+      ],
+      "title": "Yalta, Potsdam & Rival Aims of Truman and Stalin (1945)",
+      "eyebrow": "LESSON SCENE SETTER • KT 1.2 • 1943–1972",
+      "image": "/images/aqa_cold_war/l01_banner_yalta_conference_1945.jpg",
+      "audio": "/audio/source_tours/ed4cw_l02_banner.mp3",
+      "credit": "U.S. Army Signal Corps, Livadia Palace Conference Table, Yalta (February 1945) • NARA NAID 197001 (Public Domain)",
+      "durationSec": 38.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Stalin & His Generals",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 28,
+          "originY": 30,
+          "subtitle": "Livadia Palace, February 1945. Look across the round conference table at Joseph Stalin, dressed in his marshal’s tunic with Soviet generals flanking him inside liberated Crimea."
+        },
+        {
+          "id": "b2",
+          "label": "2. A Failing US President",
+          "startSec": 13.6,
+          "scale": 2.05,
+          "originX": 78,
+          "originY": 36,
+          "subtitle": "Directly opposite sits Franklin Roosevelt, visibly frail just weeks before his death. On the far left foreground, Winston Churchill reaches for his cigar."
+        },
+        {
+          "id": "b3",
+          "label": "3. Fragile Unity",
+          "startSec": 25.5,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Together they needed one last push to defeat Adolf Hitler. Yet once Nazi Germany surrendered, what could possibly keep these rival superpowers bound together?"
+        }
+      ]
+    },
+    "ed4cw_l02_src_a": {
+      "mode": "source_zoom",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour (0:46)",
+      "watchQuestion": "How reliably does Source A reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l2_src_a"
+      ],
+      "title": "Ruined Reichstag & Brandenburg Gate in Divided Berlin (July 1945)",
+      "eyebrow": "SOURCE A • KT 1.2",
+      "image": "/images/aqa_cold_war/l01_s4_berlin_ruins_1945.jpg",
+      "audio": "/audio/source_tours/ed4cw_l02_src_a.mp3",
+      "credit": "Ruins of the Brandenburg Gate and Pariser Platz in Allied-Occupied Berlin (Summer 1945) (July 1945) • Imperial War Museum, London / Russian State Film and Photo Archive",
+      "durationSec": 46.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "startSec": 0,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Archival press photograph of central Berlin following the May 1945 German surrender."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "startSec": 6.1,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Britain, France, and the USA had to ship food and fuel across Soviet-held eastern Germany just to keep their Berlin sectors alive."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "startSec": 17.3,
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "The gutted Reichstag and empty rubble-strewn streets show an economy in total collapse, meaning each occupying power faced millions of hungry civilians without working industry or food supplies. This devastation explains why Stalin urgently demanded massive industrial reparations from Germany to rebuild the USSR, while Truman feared stripping Germany bare would trigger starvation and spread communism."
+        }
+      ]
+    },
+    "ed4cw_l02_src_b": {
+      "mode": "source_zoom",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour (0:54)",
+      "watchQuestion": "How reliably does Source B reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l2_src_b"
+      ],
+      "title": "Top Secret Yalta Far East Agreement (11 February 1945)",
+      "eyebrow": "SOURCE B • KT 1.2",
+      "image": "/images/aqa_cold_war/l01_s1_yalta_document_1945.jpg",
+      "audio": "/audio/source_tours/ed4cw_l02_src_b.mp3",
+      "credit": "Facsimile Plate of the Declaration on Liberated Europe, Yalta Protocol of Proceedings (11 February 1945) (11 February 1945) • National Archives and Records Administration (NARA), College Park, MD",
+      "durationSec": 53.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "startSec": 0,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Official typed treaty signed by Joseph Stalin, Franklin D. Roosevelt, and Winston Churchill at Yalta, 11 February 1945."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "startSec": 9.7,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "At Yalta, Roosevelt prioritised bringing the Red Army into the Pacific War to save American lives, leading him to tolerate vague language over Eastern Europe."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "startSec": 23.2,
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Eager to bring the Red Army into the war against Japan after Germany’s defeat, Roosevelt and Churchill signed away Sakhalin, the Kuril islands, and Manchurian railway rights without even consulting China’s Chiang Kai-shek first. Keeping the agreement \"TOP SECRET\" underlines how transactional wartime cooperation had become, relying on private horse-trading rather than open Allied consensus."
+        }
+      ]
+    },
+    "ed4cw_l03_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_lesson_3_banner"
+      ],
+      "title": "Soviet Satellite States, Iron Curtain Speech & Cominform (1945–49)",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.1 • 1943–1972",
+      "image": "/images/aqa_cold_war/l02_banner_churchill_truman_fulton_1946.jpg",
+      "audio": "/audio/source_tours/ed4cw_l03_banner.mp3",
+      "credit": "Abbie Rowe, Harry S. Truman and Winston Churchill Aboard the B&O Special Train (4 March 1946) • NARA NAID 199350 (Public Domain)",
+      "durationSec": 37.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The V-Sign",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 42,
+          "originY": 44,
+          "subtitle": "March 1946, aboard the Baltimore and Ohio train to Fulton, Missouri. Britain’s wartime leader Winston Churchill flashes his famous victory sign, out of office yet far from silent."
+        },
+        {
+          "id": "b2",
+          "label": "2. Standing Beside Truman",
+          "startSec": 14,
+          "scale": 2,
+          "originX": 62,
+          "originY": 44,
+          "subtitle": "Beside him, President Harry Truman waves his fedora hat to waiting crowds, lending silent presidential weight to what Churchill is about to proclaim."
+        },
+        {
+          "id": "b3",
+          "label": "3. Dividing Europe",
+          "startSec": 25.6,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Next afternoon, Churchill warned that an Iron Curtain had fallen across Europe—and furious Soviet anger showed why Eastern Europe had reached boiling point."
+        }
+      ]
+    },
+    "ed4cw_l03_src_b": {
+      "mode": "source_zoom",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour (0:51)",
+      "watchQuestion": "How reliably does Source B reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l3_src_b"
+      ],
+      "title": "Soviet State Poster Glorifying Joseph Stalin (1946)",
+      "eyebrow": "SOURCE B • KT 2.1",
+      "image": "/images/aqa_cold_war/l02_s2_soviet_election_poster_1946.jpg",
+      "audio": "/audio/source_tours/ed4cw_l03_src_b.mp3",
+      "credit": "Official Soviet State Propaganda Poster for Supreme Soviet Elections (February 1946) (February 1946) • State Archives of the Russian Federation (GARF), Moscow",
+      "durationSec": 51.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "startSec": 0,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Official Soviet state propaganda poster (Iskusstvo, 1946) bearing the Russian slogan: \"Long live our teacher, our father, our leader Comrade Stalin!\""
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "startSec": 11.8,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Moscow applied this exact \"single-list\" model across Eastern Europe between 1946 and 1948, confusing Western statesmen who had expected multi-party Yalta elections."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "startSec": 24.1,
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Presenting Stalin in full Marshal’s uniform as a wise, protective \"father\" encouraged citizens to equate loyalty to the Soviet state with personal gratitude and unity. That personality cult left no legitimate space for rival political parties, reinforcing Moscow’s single-list control over Eastern Europe between 1946 and 1948."
+        }
+      ]
+    },
+    "ed4cw_l03_src_d": {
+      "mode": "source_zoom",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour (0:39)",
+      "watchQuestion": "How reliably does Source D reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l3_src_d"
+      ],
+      "title": "Inner-German Border Photograph: Mödlareuth Divided Village (July 1949)",
+      "eyebrow": "SOURCE D • KT 2.1",
+      "image": "/images/aqa_cold_war/l02_s1_moedlareuth_border_1949.jpg",
+      "audio": "/audio/source_tours/ed4cw_l03_src_d.mp3",
+      "credit": "Divided Village of Mödlareuth (“Little Berlin”) on the Soviet–US Occupation Zone Border (July 1949) • German Federal Archives / Bundesarchiv (via Wikimedia Commons)",
+      "durationSec": 38.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Warning in Two Languages",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 76,
+          "originY": 38,
+          "subtitle": "Plant your eyes on the rough wooden board in the foreground: Border US Zone, painted beneath four years of postwar tension in both English and German."
+        },
+        {
+          "id": "b2",
+          "label": "2. Children and a Guard",
+          "startSec": 12.6,
+          "scale": 2.15,
+          "originX": 33,
+          "originY": 50,
+          "subtitle": "Follow the narrow brook left. Alongside barefoot children in summer dresses stands a uniformed East German policeman, reminding villagers that crossing the water is now state business."
+        },
+        {
+          "id": "b3",
+          "label": "3. Little Berlin",
+          "startSec": 25.6,
+          "scale": 1.2,
+          "originX": 50,
+          "originY": 52,
+          "subtitle": "Pull back across this quiet valley. One lone figure stands on the western bank while families wait opposite—proving how swiftly rival superpowers split Germany in half."
+        }
+      ]
+    },
+    "ed4cw_l04_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_lesson_4_banner"
+      ],
+      "title": "The Truman Doctrine & Marshall Plan (1947–48)",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.2 • 1943–1972",
+      "image": "/images/aqa_cold_war/l03_banner_truman_congress_1947.jpg",
+      "audio": "/audio/source_tours/ed4cw_l04_banner.mp3",
+      "credit": "President Harry S. Truman Addressing a Joint Session of Congress (12 March 1947) • NARA (Public Domain)",
+      "durationSec": 37.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. White-Knuckle Grip",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 50,
+          "originY": 62,
+          "subtitle": "Washington, 12 March 1947. Gripping the oak lectern behind six radio microphones, Harry Truman addresses an anxious Congress on why America can no longer stay isolated."
+        },
+        {
+          "id": "b2",
+          "label": "2. Four Hundred Million Dollars",
+          "startSec": 13.6,
+          "scale": 2.05,
+          "originX": 51,
+          "originY": 32,
+          "subtitle": "Britain had just admitted it was broke and could no longer defend Greece or Turkey. Truman wanted four hundred million dollars to halt Communist advance."
+        },
+        {
+          "id": "b3",
+          "label": "3. Two Rival Camps",
+          "startSec": 26.7,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Months later followed billions in Marshall Aid—sparking furious Soviet charges of dollar imperialism and the birth of Cominform and Comecon."
+        }
+      ]
+    },
+    "ed4cw_l04_src_a": {
+      "mode": "source_zoom",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour (0:34)",
+      "watchQuestion": "How reliably does Source A reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l4_src_a"
+      ],
+      "title": "Clifford Berryman Cartoon on Aid to Greece & Turkey (April 1947)",
+      "eyebrow": "SOURCE A • KT 2.2",
+      "image": "/images/aqa_cold_war/l03_s1_berryman_greek_aid_cartoon_1947.jpg",
+      "audio": "/audio/source_tours/ed4cw_l04_src_a.mp3",
+      "credit": "Clifford Berryman Cartoon on Senate Passage of $400 Million Aid for Greece and Turkey under the Truman Doctrine (24 April 1947) • U.S. National Archives / Center for Legislative Archives (U.S. Senate Collection)",
+      "durationSec": 34.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bipartisan Backing",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 30,
+          "originY": 52,
+          "subtitle": "April 1947. Republican Senator Arthur Vandenberg and Democratic President Truman grip a bulging sack stamped four hundred million for Greece and Turkey, approved by the US Senate."
+        },
+        {
+          "id": "b2",
+          "label": "2. Mocking the Critics",
+          "startSec": 13.4,
+          "scale": 1.95,
+          "originX": 74,
+          "originY": 40,
+          "subtitle": "From the doorway bursts former Vice-President Henry Wallace, hat in hand, begging the pair to spare seventeen billion dollars for his Russian friends."
+        },
+        {
+          "id": "b3",
+          "label": "3. Cold War Consensus",
+          "startSec": 24.7,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Berryman ridicules soft US critics while showing how Republican and Democratic leaders united behind active containment in Europe."
+        }
+      ]
+    },
+    "ed4cw_l05_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_lesson_5_banner"
+      ],
+      "title": "The Berlin Blockade, Airlift & Formation of NATO (1948–49)",
+      "eyebrow": "LESSON SCENE SETTER • KT 2.3 • 1943–1972",
+      "image": "/images/aqa_cold_war/l04_banner_berlin_airlift_tempelhof_1948.jpg",
+      "audio": "/audio/source_tours/ed4cw_l05_banner.mp3",
+      "credit": "Berlin Children Watching a US Air Force C-54 Fly Into Tempelhof Airport (1948) • USAF / NARA (Public Domain)",
+      "durationSec": 36,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Standing on Rubble",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 50,
+          "originY": 72,
+          "subtitle": "West Berlin, 1948. Perched atop pale wartime rubble near Tempelhof Airport, barefoot and short-trousered children crane their necks skyward."
+        },
+        {
+          "id": "b2",
+          "label": "2. Lifelines Overhead",
+          "startSec": 10.3,
+          "scale": 2,
+          "originX": 52,
+          "originY": 32,
+          "subtitle": "Just overhead roars a four-engined American C-54 cargo aircraft lowering its wheels, carrying coal, flour, and milk into a city starved by Joseph Stalin’s blockade."
+        },
+        {
+          "id": "b3",
+          "label": "3. Airlift Versus Tanks",
+          "startSec": 23.9,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Instead of shooting down Soviet roadblocks, Western pilots flew through every hour of winter—splitting Germany and forging NATO before Berlin reopened."
+        }
+      ]
+    },
+    "ed4cw_l05_src_b": {
+      "mode": "source_zoom",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour (0:56)",
+      "watchQuestion": "How reliably does Source B reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l5_src_b"
+      ],
+      "title": "President Truman Signing the NATO Proclamation in the Oval Office (24 August 1949)",
+      "eyebrow": "SOURCE B • KT 2.3",
+      "image": "/images/aqa_cold_war/l04_s4_nato_signing_1949.jpg",
+      "audio": "/audio/source_tours/ed4cw_l05_src_b.mp3",
+      "credit": "President Harry S. Truman Signing Proclamation Bringing the North Atlantic Treaty Into Effect, Oval Office (24 August 1949) (24 August 1949) • Harry S. Truman Presidential Library & NARA",
+      "durationSec": 56.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "startSec": 0,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Official White House photograph by Abbie Rowe of President Harry S. Truman signing the Presidential Proclamation putting the North Atlantic Treaty into effect, Oval Office, Washington, D.C., 24 August 1949."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "startSec": 14.3,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Fear sparked by both the February 1948 Prague coup and the ongoing Berlin Blockade persuaded Canada, the USA, Britain, France, and eight European partners to sign."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "startSec": 26.7,
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Signing the proclamation bringing NATO into force at the Oval Office desk alongside Secretary of State Dean Acheson, US defence chief Louis Johnson, and Allied diplomats sealed America’s entry into a permanent peacetime European military alliance. Shocked by the 1948 Prague coup and the Berlin Blockade, Washington abandoned its historic isolationism and committed US military power to Western Europe’s defence."
+        }
+      ]
+    },
+    "ed4cw_l05_src_c": {
+      "mode": "source_zoom",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour (0:41)",
+      "watchQuestion": "How reliably does Source C reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l5_src_c"
+      ],
+      "title": "Lieutenant Gail Halvorsen, \"The Candy Bomber\" (1948)",
+      "eyebrow": "SOURCE C • KT 2.3",
+      "image": "/images/aqa_cold_war/l04_s2_candy_bomber_1948.jpg",
+      "audio": "/audio/source_tours/ed4cw_l05_src_c.mp3",
+      "credit": "US Air Force pilot Lieutenant Gail Halvorsen (\"Uncle Wiggly Wings\") tying miniature cloth parachutes to chocolate bars during \"Operation Little Vittles\" in 1948. (Cold War Era (1945–1972)) • US National Archives (NARA) / Wikimedia Commons Historical Archive",
+      "durationSec": 41,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Handkerchief Parachutes",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 62,
+          "originY": 68,
+          "subtitle": "Look closely at the pile of white cloth on that metal barracks bed. US pilot Gail Halvorsen is tying string onto miniature handkerchief parachutes weighted with chocolate bars and chewing gum."
+        },
+        {
+          "id": "b2",
+          "label": "2. Hanging Supplies",
+          "startSec": 16.2,
+          "scale": 1.95,
+          "originX": 22,
+          "originY": 25,
+          "subtitle": "Above his head hang dozens more bundles donated by ordinary families across Germany and America after children met him along Tempelhof’s barbed-wire fence."
+        },
+        {
+          "id": "b3",
+          "label": "3. Winning Hearts",
+          "startSec": 28.2,
+          "scale": 1.9,
+          "originX": 35,
+          "originY": 44,
+          "subtitle": "Beyond coal and flour, Operation Little Vittles turned former Second World War enemies into loyal Western friends—humiliating Soviet siege propaganda across the world."
+        }
+      ]
+    },
+    "ed4cw_l06_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:38)",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_lesson_6_banner"
+      ],
+      "title": "The Nuclear Arms Race, Khrushchev & Peaceful Coexistence",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.1 • 1943–1972",
+      "image": "/images/aqa_cold_war/l07_banner_apollo_11_launch_1969.jpg",
+      "audio": "/audio/source_tours/ed4cw_l06_banner.mp3",
+      "credit": "NASA Saturn V Apollo 11 Liftoff (16 July 1969) • NASA (Public Domain)",
+      "durationSec": 37.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Pillar of Flame",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 46,
+          "originY": 64,
+          "subtitle": "Sixteen July 1969. Thirty-six storeys of gleaming white aluminium and kerosene fire tear away from Launch Complex 39A in deafening orange exhaust."
+        },
+        {
+          "id": "b2",
+          "label": "2. Letters on the Hull",
+          "startSec": 11.3,
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 28,
+          "subtitle": "Look high up the fuselage painted with bold black letters: United States. Four days later, Neil Armstrong stepped onto lunar dust for a watching world."
+        },
+        {
+          "id": "b3",
+          "label": "3. Bombs Behind Rockets",
+          "startSec": 24.1,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Yet Apollo’s peaceful glory grew straight from Cold War terror: the very same rocket race built thermonuclear ICBMs able to cross continents in thirty minutes."
+        }
+      ]
+    },
+    "ed4cw_l06_src_a": {
+      "mode": "source_zoom",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour (0:42)",
+      "watchQuestion": "How reliably does Source A reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l6_src_a"
+      ],
+      "title": "Nuclear Test Photograph: Operation Upshot-Knothole, Shot Badger (18 April 1953)",
+      "eyebrow": "SOURCE A • KT 3.1",
+      "image": "/images/aqa_cold_war/l07_s1_upshot_knothole_1953.jpg",
+      "audio": "/audio/source_tours/ed4cw_l06_src_a.mp3",
+      "credit": "Operation Upshot-Knothole, Shot Badger (23-Kiloton Atomic Test Fireball), Nevada Proving Ground (18 April 1953) • U.S. Department of Energy / NNSA Nevada Site Office (via Wikimedia Commons)",
+      "durationSec": 42.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. The Blinding Core",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 49,
+          "originY": 40,
+          "subtitle": "Eighteenth of April 1953, dawn across Nevada. Shot Badger detonates with twenty-three kilotons of force—brighter than the rising sun, turning the desert sky blood red."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Steel Tower",
+          "startSec": 13,
+          "scale": 2.1,
+          "originX": 60,
+          "originY": 58,
+          "subtitle": "Look against the right side of the fireball. A three-hundred-foot steel test tower stands silhouetted against molten heat, built to measure shockwaves on surrounding troops and equipment."
+        },
+        {
+          "id": "b3",
+          "label": "3. Dawn Silhouettes",
+          "startSec": 27,
+          "scale": 1.18,
+          "originX": 45,
+          "originY": 75,
+          "subtitle": "At the bottom edge, ordinary desert Joshua trees frame the inferno. Releasing photographs like this advertised American atomic reach while Moscow raced to explode its own hydrogen bomb."
+        }
+      ]
+    },
+    "ed4cw_l06_src_c": {
+      "mode": "source_zoom",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour (0:36)",
+      "watchQuestion": "How reliably does Source C reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l6_src_c"
+      ],
+      "title": "US Titan II ICBM Inside Underground Launch Silo (1960s)",
+      "eyebrow": "SOURCE C • KT 3.1",
+      "image": "/images/aqa_cold_war/l07_s4_titan_icbm_silo.jpg",
+      "audio": "/audio/source_tours/ed4cw_l06_src_c.mp3",
+      "credit": "US Titan II Intercontinental Ballistic Missile (ICBM) Inside Underground Launch Silo (1960s) • Wikimedia Commons / Archival Holding",
+      "durationSec": 35.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Copper Nose Cone",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 44,
+          "originY": 36,
+          "subtitle": "Staring straight down a concrete shaft deep underground. That rounded nose cone carried a nine-megaton thermonuclear warhead—hundreds of times stronger than Hiroshima."
+        },
+        {
+          "id": "b2",
+          "label": "2. Concrete Shielding",
+          "startSec": 12.6,
+          "scale": 1.9,
+          "originX": 72,
+          "originY": 38,
+          "subtitle": "Massive acoustic baffles and steel catwalks ring the silo walls, engineered to survive a nearby Soviet strike before launching within fifty-eight seconds."
+        },
+        {
+          "id": "b3",
+          "label": "3. Mutual Deterrence",
+          "startSec": 25.3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Hidden inside countryside fields alongside Polaris submarines, missiles like Titan locked both superpowers inside Mutually Assured Destruction."
+        }
+      ]
+    },
+    "ed4cw_l07_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_lesson_7_banner"
+      ],
+      "title": "The Warsaw Pact & Hungarian Uprising (1955–56)",
+      "eyebrow": "LESSON SCENE SETTER • KT 3.2 • 1943–1972",
+      "image": "/images/upgraded/gcse-cw-cme/cw_l4_budapest_kossuth_square_1956.jpg",
+      "audio": "/audio/source_tours/ed4cw_l07_banner.mp3",
+      "credit": "Fortepan / Donor: Berkó Pál, Demonstrators on Kossuth Lajos Square, Budapest (October 1956) • Fortepan Archive ID 79426 (CC BY-SA 3.0)",
+      "durationSec": 38.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Crowds on Kossuth Square",
+          "startSec": 0,
+          "scale": 1.85,
+          "originX": 46,
+          "originY": 62,
+          "subtitle": "Budapest, late October 1956. Thousands of ordinary Hungarians in autumn coats pack Kossuth Lajos Square, openly defying years of Stalinist secret-police terror under Mátyás Rákosi."
+        },
+        {
+          "id": "b2",
+          "label": "2. Tricolours Before the Colonnade",
+          "startSec": 13.3,
+          "scale": 1.95,
+          "originX": 72,
+          "originY": 56,
+          "subtitle": "Beside the grand stone colonnade, demonstrators carry Hungarian red-white-and-green national flags, demanding free elections and the withdrawal of Soviet troops."
+        },
+        {
+          "id": "b3",
+          "label": "3. Testing Khrushchev’s Thaw",
+          "startSec": 24,
+          "scale": 2,
+          "originX": 74,
+          "originY": 24,
+          "subtitle": "Eight months earlier, Nikita Khrushchev’s Secret Speech had criticised Stalin’s tyranny. Now Budapest tested just how far Moscow would allow a Warsaw Pact ally to go."
+        }
+      ]
+    },
+    "ed4cw_l07_src_b": {
+      "mode": "source_zoom",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour (0:41)",
+      "watchQuestion": "How reliably does Source B reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l7_src_b"
+      ],
+      "title": "Sixteen Points of the Hungarian University Students of Budapest (22 October 1956)",
+      "eyebrow": "SOURCE B • KT 3.2",
+      "image": "/images/gcse_cold_war/kt1/cw_l4_src_b_fortepan_holed_flag_1956.jpg",
+      "audio": "/audio/source_tours/ed4cw_l07_src_b.mp3",
+      "credit": "Hungarian National Flags with the Stalinist Coat-of-Arms Cut Out Hanging Above a Budapest Street, October 1956 (October 1956) • Fortepan Hungarian Photographic Archive via Wikimedia Commons",
+      "durationSec": 40.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "startSec": 0,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Manifesto adopted by students of the Building Industry Technological University in Budapest on the eve of the uprising, 22 October 1956."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "startSec": 10.9,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Distributed across Budapest on 22 October 1956, inspiring over 200,000 demonstrators to march the next afternoon."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "startSec": 19.2,
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Unlike Polish reformers who kept Communist Party monopoly and stayed loyal to the Red Army, Budapest students demanded multi-party secret-ballot elections, complete press freedom, and the total withdrawal of all Soviet troops—threatening to remove Hungary from the Communist bloc entirely."
+        }
+      ]
+    },
+    "ed4cw_l07_src_d": {
+      "mode": "source_zoom",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour (0:38)",
+      "watchQuestion": "How reliably does Source D reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l7_src_d"
+      ],
+      "title": "Wrecked Soviet T-34-85 Tank Outside a Shell-Damaged Budapest Apartment Block (November 1956)",
+      "eyebrow": "SOURCE D • KT 3.2",
+      "image": "/images/gcse_cold_war/budapest_damaged_tank_1956.jpg",
+      "audio": "/audio/source_tours/ed4cw_l07_src_d.mp3",
+      "credit": "A knocked-out Soviet T-34-85 tank in front of a shell-shattered apartment building in Budapest during the November 1956 street fighting. (1956) • Wikimedia Commons / National Archives & Presidential Libraries",
+      "durationSec": 37.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Knocked-Out Soviet Armour",
+          "startSec": 0,
+          "scale": 1.9,
+          "originX": 48,
+          "originY": 76,
+          "subtitle": "November 1956. Outside a bullet-pocked Budapest building sits a disabled Soviet T-34-85 tank, its heavy gun silent and its steel caterpillar track blown apart."
+        },
+        {
+          "id": "b2",
+          "label": "2. Abandoned Crew Hatches",
+          "startSec": 12,
+          "scale": 2.25,
+          "originX": 60,
+          "originY": 66,
+          "subtitle": "Zoom in on the turret roof. Both round iron hatches stand flung wide open where the Soviet crew bailed out under fierce Hungarian street resistance."
+        },
+        {
+          "id": "b3",
+          "label": "3. Crushed Without Western Aid",
+          "startSec": 24.6,
+          "scale": 1.95,
+          "originX": 59,
+          "originY": 32,
+          "subtitle": "Above it, tank shells have ripped clean through two residential floors. Distracted by the Suez Crisis and fearing nuclear war, Eisenhower sent sympathy, not troops."
+        }
+      ]
+    },
+    "ed4cw_l08_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:39)",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_lesson_8_banner"
+      ],
+      "title": "Berlin Ultimatum, Vienna Summit & Berlin Wall (1958–61)",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.1 • 1943–1972",
+      "image": "/images/upgraded/gcse-cw-cme/cw_l5_kennedy_khrushchev_vienna_1961.jpg",
+      "audio": "/audio/source_tours/ed4cw_l08_banner.mp3",
+      "credit": "Stanley Tretick / US Department of State, Kennedy and Khrushchev at the Vienna Summit (4 June 1961) • US National Archives ARC 193203 (Public Domain)",
+      "durationSec": 38.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Youth Against Experience",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 32,
+          "originY": 44,
+          "subtitle": "Vienna Summit, June 1961. Newly inaugurated forty-four-year-old President John F. Kennedy leans forward intently, bruised just weeks earlier by the failed Bay of Pigs invasion."
+        },
+        {
+          "id": "b2",
+          "label": "2. Medals on Khrushchev’s Lapel",
+          "startSec": 13.4,
+          "scale": 2.15,
+          "originX": 76,
+          "originY": 56,
+          "subtitle": "Opposite him sits sixty-seven-year-old Nikita Khrushchev, wearing twin gold Hero of Socialist Labour stars and his Lenin Peace Prize medal on his dark suit."
+        },
+        {
+          "id": "b3",
+          "label": "3. Renewing the Six-Month Threat",
+          "startSec": 26.2,
+          "scale": 1.45,
+          "originX": 54,
+          "originY": 46,
+          "subtitle": "Sensing youthful weakness, Khrushchev reissued his six-month ultimatum over Berlin. Yet Kennedy refused to surrender Western rights, accelerating the August border closure."
+        }
+      ]
+    },
+    "ed4cw_l08_src_d": {
+      "mode": "source_zoom",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour (0:39)",
+      "watchQuestion": "How reliably does Source D reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l8_src_d"
+      ],
+      "title": "US and Soviet Tanks Facing Off at Checkpoint Charlie, Berlin (27 October 1961)",
+      "eyebrow": "SOURCE D • KT 4.1",
+      "image": "/images/checkpoint_charlie_tanks_1961.jpg",
+      "audio": "/audio/source_tours/ed4cw_l08_src_d.mp3",
+      "credit": "American M48 and Soviet T-54 tanks facing off across Friedrichstraße at Checkpoint Charlie in divided Berlin (October 1961). (October 1961) • National Archives and Records Administration (NARA) / U.S. Army Signal Corps",
+      "durationSec": 38.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. A Four-Language Border Line",
+          "startSec": 0,
+          "scale": 2.25,
+          "originX": 85,
+          "originY": 36,
+          "subtitle": "Friedrichstrasse, 27 October 1961. Look at the famous roadside sign warning travellers in English, Russian, French, and German that they are leaving the American Sector."
+        },
+        {
+          "id": "b2",
+          "label": "2. White-Star Patton Tanks",
+          "startSec": 13.5,
+          "scale": 2,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Beside the sandbagged US Army Checkpoint hut, heavy American M48 Patton tanks wait with engines idling and live shells loaded."
+        },
+        {
+          "id": "b3",
+          "label": "3. Gun Barrels Yards Apart",
+          "startSec": 24.2,
+          "scale": 2.3,
+          "originX": 44,
+          "originY": 31,
+          "subtitle": "Just down the misty street sit rival Soviet T-55 tanks. Only secret Kennedy and Khrushchev back-channel diplomacy pulled both columns back yard by yard without war."
+        }
+      ]
+    },
+    "ed4cw_l08_src_e": {
+      "mode": "source_zoom",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour (0:39)",
+      "watchQuestion": "How reliably does Source E reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l8_src_e"
+      ],
+      "title": "President Kennedy’s Motorcade Cheered Through West Berlin (26 June 1963)",
+      "eyebrow": "SOURCE E • KT 4.1",
+      "image": "/images/gcse_cold_war/kennedy_west_berlin_1963.jpg",
+      "audio": "/audio/source_tours/ed4cw_l08_src_e.mp3",
+      "credit": "West Berlin Crowds Welcoming President John F. Kennedy’s Motorcade (26 June 1963) (26 June 1963) • John F. Kennedy Presidential Library and Museum / NARA",
+      "durationSec": 39.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "startSec": 0,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "White House / German Federal Press Office photograph, West Berlin, 26 June 1963 (John F. Kennedy Presidential Library / Bundesarchiv)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "startSec": 9.8,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Photographed during Kennedy’s eight-hour visit to West Berlin on 26 June 1963, where over one million Berliners lined the streets."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "startSec": 19.6,
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Vast cheering West Berlin crowds welcoming Kennedy alongside his \"Ich bin ein Berliner\" speech contrasted free, thriving capitalist West Berlin against Communist East Germany, which had been forced to build a concrete wall to stop its own citizens escaping."
+        }
+      ]
+    },
+    "ed4cw_l09_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_lesson_9_banner"
+      ],
+      "title": "Castro, Bay of Pigs & Cuban Missile Crisis (1959–62)",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.2 • 1943–1972",
+      "image": "/images/upgraded/gcse-cw-cme/cw_l6_excomm_cabinet_room_oct_1962.jpg",
+      "audio": "/audio/source_tours/ed4cw_l09_banner.mp3",
+      "credit": "Cecil Stoughton / White House Photographs, ExComm Meeting During the Cuban Missile Crisis (29 October 1962) • JFK Library ST-A26-25-62 (Public Domain)",
+      "durationSec": 36.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Inside the Thirteen Days",
+          "startSec": 0,
+          "scale": 2.1,
+          "originX": 56,
+          "originY": 51,
+          "subtitle": "Inside the White House Cabinet Room, President Kennedy studies intelligence briefings beside Defence Secretary Robert McNamara as his Executive Committee debates how to stop Soviet missiles."
+        },
+        {
+          "id": "b2",
+          "label": "2. The Back-Channel Brother",
+          "startSec": 12.6,
+          "scale": 2.2,
+          "originX": 10,
+          "originY": 55,
+          "subtitle": "Look at the far-left armchair, where Attorney General Robert Kennedy watches closely. Secretly, he met Soviet Ambassador Dobrynin to trade Jupiter missiles in Turkey for peace."
+        },
+        {
+          "id": "b3",
+          "label": "3. Rejecting Instant Air Strikes",
+          "startSec": 25.2,
+          "scale": 1.75,
+          "originX": 48,
+          "originY": 62,
+          "subtitle": "Across the paper-strewn table, hawkish generals urged immediate bombing of Cuba, yet careful deliberation gave Khrushchev space to turn his ships around."
+        }
+      ]
+    },
+    "ed4cw_l09_src_a": {
+      "mode": "source_zoom",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour (0:41)",
+      "watchQuestion": "How reliably does Source A reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l9_src_a"
+      ],
+      "title": "Cuban Revolutionary Leader Fidel Castro Speaking in Washington, D.C. (April 1959)",
+      "eyebrow": "SOURCE A • KT 4.2",
+      "image": "/images/portraits/fidel_castro_1959.jpg",
+      "audio": "/audio/source_tours/ed4cw_l09_src_a.mp3",
+      "credit": "Cuban Prime Minister Fidel Castro speaking into microphones during his visit to Washington, D.C. (15 April 1959) • Library of Congress Prints and Photographs Division",
+      "durationSec": 41.5,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "startSec": 0,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Library of Congress / U.S. News & World Report Magazine Photograph Collection (Warren K. Leffler, April 1959, Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "startSec": 9.1,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Photographed in April 1959 when President Eisenhower snubbed Castro by playing golf rather than meeting him at the White House."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "startSec": 18.7,
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Three months after overthrowing Batista, Castro travelled to Washington seeking normal trade and economic independence rather than Soviet communism; it was Eisenhower’s refusal to meet him, followed by the 1960 US sugar ban, embargo, and 1961 Bay of Pigs invasion, that drove Castro into Khrushchev’s arms."
+        }
+      ]
+    },
+    "ed4cw_l09_src_b": {
+      "mode": "source_zoom",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour (0:43)",
+      "watchQuestion": "How reliably does Source B reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l9_src_b"
+      ],
+      "title": "US Navy P-2H Neptune Patrol Aircraft Intercepting a Soviet Freighter During the Quarantine (October 1962)",
+      "eyebrow": "SOURCE B • KT 4.2",
+      "image": "/images/cold_war/us_navy_p2_neptune_cuban_missile_1962.jpg",
+      "audio": "/audio/source_tours/ed4cw_l09_src_b.mp3",
+      "credit": "US Navy P-2H Neptune Maritime Patrol Aircraft Shadowing Soviet Freighter Carrying Missile Equipment toward Cuba (October 1962) (October 1962) • US Naval History and Heritage Command / US National Archives",
+      "durationSec": 43.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "startSec": 0,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Official United States Navy photograph, Atlantic Quarantine Zone, October 1962 (US Naval History and Heritage Command / National Archives, Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "startSec": 11.4,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Photographed in late October 1962 as US Navy warships and patrol aircraft monitored Soviet merchant vessels approaching Cuba."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "startSec": 21.2,
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Enforcing a 500-mile naval quarantine stopped further Soviet missiles reaching Cuba without killing Soviet soldiers on the island, giving Khrushchev breathing space to turn his ships back on 24 October and negotiate peacefully rather than retaliating with nuclear weapons."
+        }
+      ]
+    },
+    "ed4cw_l10_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:36)",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_lesson_10_banner"
+      ],
+      "title": "Prague Spring, Soviet Invasion & Brezhnev Doctrine (1968)",
+      "eyebrow": "LESSON SCENE SETTER • KT 4.3 • 1943–1972",
+      "image": "/images/aqa_cold_war/l11_banner_prague_invasion_1968.jpg",
+      "audio": "/audio/source_tours/ed4cw_l10_banner.mp3",
+      "credit": "Warsaw Pact Commander on Armoured Vehicle in Prague (August 1968) • CIA Archival Release (Public Domain)",
+      "durationSec": 36.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Barrel Across the Street",
+          "startSec": 0,
+          "scale": 1.95,
+          "originX": 35,
+          "originY": 44,
+          "subtitle": "Prague, August 1968. Beneath modern shop signs reading Kino, a heavy machine-gun barrel points directly down peaceful city tramlines."
+        },
+        {
+          "id": "b2",
+          "label": "2. Half a Million Troops",
+          "startSec": 10.6,
+          "scale": 1.95,
+          "originX": 62,
+          "originY": 40,
+          "subtitle": "Peering calmly over steel hatch plates, an occupation commander scans apartment windows after half a million Warsaw Pact soldiers poured into Czechoslovakia overnight."
+        },
+        {
+          "id": "b3",
+          "label": "3. Socialism With a Human Face",
+          "startSec": 23.4,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Czechoslovakia had never asked to quit the Warsaw Pact. What made Alexander Dubček’s press freedom so terrifying to Moscow and neighbouring hardliners?"
+        }
+      ]
+    },
+    "ed4cw_l10_src_c": {
+      "mode": "source_zoom",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour (0:36)",
+      "watchQuestion": "How reliably does Source C reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l10_src_c"
+      ],
+      "title": "Unarmed Czech Protesters With National Flag Beside Burning Soviet Vehicle (August 1968)",
+      "eyebrow": "SOURCE C • KT 4.3",
+      "image": "/images/aqa_cold_war/l11_s3_prague_street_protest_1968.jpg",
+      "audio": "/audio/source_tours/ed4cw_l10_src_c.mp3",
+      "credit": "Countdown to Suppression (17–20 Aug 1968) (1968) • Wikimedia Commons / National Archives & Presidential Libraries",
+      "durationSec": 36,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Unarmed Defiance",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 26,
+          "originY": 52,
+          "subtitle": "Twenty-first of August 1968. Two unarmed young citizens march deliberately up central tram tracks holding high the blue-triangle flag of Czechoslovakia."
+        },
+        {
+          "id": "b2",
+          "label": "2. Smoke and Flames",
+          "startSec": 11.2,
+          "scale": 1.95,
+          "originX": 68,
+          "originY": 54,
+          "subtitle": "Inches to their left, flames lick across the steel deck of an immobilised Warsaw Pact tank wrapped in choking grey smoke."
+        },
+        {
+          "id": "b3",
+          "label": "3. Moral Shock",
+          "startSec": 22.5,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Ordered by Dubček not to shoot, citizens resisted with graffiti, altered road signs, and street courage—forever dividing world communism even as Soviet force prevailed."
+        }
+      ]
+    },
+    "ed4cw_l10_src_e": {
+      "mode": "source_zoom",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour (0:45)",
+      "watchQuestion": "How reliably does Source E reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l10_src_e"
+      ],
+      "title": "Romanian Leader Nicolae Ceaușescu Condemning the Invasion in Bucharest (21 August 1968)",
+      "eyebrow": "SOURCE E • KT 4.3",
+      "image": "/images/aqa_cold_war/l11_s4_ceausescu_bucharest_1968.jpg",
+      "audio": "/audio/source_tours/ed4cw_l10_src_e.mp3",
+      "credit": "Nicolae Ceaușescu Addressing Over 100,000 Citizens in Bucharest’s Palace Square Denouncing the Warsaw Pact Invasion of Czechoslovakia (21 August 1968) • Arhivele Naționale ale României / IICCR (VRTS Verified Commons Release)",
+      "durationSec": 45,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "startSec": 0,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Official Romanian press photograph from Republic Square, Bucharest, 21 August 1968."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "startSec": 5.5,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Although Ceaușescu himself ran a harsh dictatorship at home, Romania’s refusal to join the 1968 invasion boosted his defiance of Moscow."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "startSec": 16.1,
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Addressing over 100,000 citizens on the very morning of the Prague invasion, communist Romania’s ruler publicly condemned Warsaw Pact intervention, proving that Moscow could no longer command automatic loyalty inside its own alliance. Yet historians must remember that Ceaușescu was himself a ruthless dictator who used anti-Soviet nationalism mainly to bolster his personal power at home."
+        }
+      ]
+    },
+    "ed4cw_l11_banner": {
+      "mode": "banner_intro",
+      "voice": "British Male Historian",
+      "ctaLabel": "Enter the Scene (0:25)",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_lesson_11_banner"
+      ],
+      "title": "The Thaw — Hotline, Test Ban Treaty & Non-Proliferation Treaty (1963–68)",
+      "eyebrow": "LESSON SCENE SETTER • KT 5.1 • 1943–1972",
+      "image": "/images/aqa_cold_war/l10_b5_test_ban_treaty_1963.jpg",
+      "audio": "/audio/source_tours/ed4cw_l11_banner.mp3",
+      "credit": "President John F. Kennedy Signing the Limited Nuclear Test Ban Treaty in the White House Treaty Room (7 October 1963) • US National Archives and Records Administration (NARA) / John F. Kennedy Presidential Library",
+      "durationSec": 25.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Setting the Scene",
+          "startSec": 0,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "As the 1960s closed, Washington and Moscow still stood locked in fear with vast weapons aimed at every city."
+        },
+        {
+          "id": "b2",
+          "label": "2. Inside the Frame",
+          "startSec": 8.8,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Tired of constant crises yet slow to trust, rival leaders wondered whether bitter foes could finally set safer limits."
+        },
+        {
+          "id": "b3",
+          "label": "3. The Big Enquiry",
+          "startSec": 17.6,
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "How did the Hotline, Test Ban Treaty, and Non-Proliferation Treaty lower nuclear risk after Cuba?"
+        }
+      ]
+    },
+    "ed4cw_l11_src_b": {
+      "mode": "source_zoom",
+      "voice": "British Male Historian",
+      "ctaLabel": "Guided Source Tour (0:49)",
+      "watchQuestion": "How reliably does Source B reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l11_src_b"
+      ],
+      "title": "Soviet Dissident Author Aleksandr Solzhenitsyn (1970 Nobel Prize Laureate)",
+      "eyebrow": "SOURCE B • KT 5.1",
+      "image": "/images/aqa_cold_war/l12_s2_solzhenitsyn_1970.jpg",
+      "audio": "/audio/source_tours/ed4cw_l11_src_b.mp3",
+      "credit": "Soviet Dissident Writer Aleksandr Solzhenitsyn (1974-02-14) • Wikimedia Commons / Archival Holding",
+      "durationSec": 49.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "startSec": 0,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Archival portrait of Soviet dissident writer Aleksandr Solzhenitsyn, banned in the USSR despite winning the 1970 Nobel Prize in Literature."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "startSec": 10.1,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Fearing arrest if he flew to Stockholm to collect his 1970 Nobel Prize, Solzhenitsyn stayed inside the USSR where KGB surveillance dogged every step."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "startSec": 22.3,
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Solzhenitsyn’s smuggled samizdat novels exposed the cruelty of Soviet prison camps to international readers, turning the outspoken writer into a global symbol of resistance to censorship. Arresting him outright risked sabotaging Moscow’s diplomatic thaw with the West, yet letting him travel to Stockholm or publish freely threatened Communist Party control at home."
+        }
+      ]
+    },
+    "ed4cw_l11_src_c": {
+      "mode": "source_zoom",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour (0:34)",
+      "watchQuestion": "How reliably does Source C reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l11_src_c"
+      ],
+      "title": "President Nixon and Adviser Henry Kissinger Planning Détente at Camp David (1972)",
+      "eyebrow": "SOURCE C • KT 5.1",
+      "image": "/images/aqa_cold_war/l12_s1_nixon_kissinger_camp_david_1972.jpg",
+      "audio": "/audio/source_tours/ed4cw_l11_src_c.mp3",
+      "credit": "President Richard Nixon Conferring with National Security Adviser Henry Kissinger at Camp David (1972) (1972) • U.S. National Archives (NARA) / Public Domain",
+      "durationSec": 33.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "startSec": 0,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Official White House photograph of President Richard Nixon and Henry Kissinger at Camp David, 1972."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "startSec": 8.4,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Kissinger used secret back-channel talks with Soviet Ambassador Dobrynin and Chinese Premier Zhou Enlai to break twenty-year deadlocks."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "startSec": 18.4,
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Source C reflects Nixon and Kissinger’s secret, centralised \"realist\" style—bypassing moral speeches to strike hard-headed balance-of-power bargains with both Mao in Beijing and Brezhnev in Moscow."
+        }
+      ]
+    },
+    "ed4cw_l12_banner": {
+      "mode": "banner_intro",
+      "voice": "British Female Historian",
+      "ctaLabel": "Enter the Scene (0:37)",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_lesson_12_banner"
+      ],
+      "title": "Détente — Nixon’s Visit to China & SALT 1 (1969–72)",
+      "eyebrow": "LESSON SCENE SETTER • KT 5.2 • 1943–1972",
+      "image": "/images/aqa_cold_war/l12_banner_nixon_brezhnev_salt1_1972.jpg",
+      "audio": "/audio/source_tours/ed4cw_l12_banner.mp3",
+      "credit": "White House Photo Office, Nixon and Brezhnev Signing SALT I and ABM Treaties in Moscow (26 May 1972) • NARA (Public Domain)",
+      "durationSec": 37.2,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. US Pen Over White Linen",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 34,
+          "originY": 62,
+          "subtitle": "Moscow’s Vladimir Hall, twenty-sixth of May 1972. Under gilt palace stairs, President Richard Nixon bends down to sign the first Strategic Arms Limitation agreements."
+        },
+        {
+          "id": "b2",
+          "label": "2. Soviet Signature Opposite",
+          "startSec": 12.7,
+          "scale": 2,
+          "originX": 78,
+          "originY": 62,
+          "subtitle": "To the right, General Secretary Leonid Brezhnev puts pen to red leather folders while Soviet Premier Alexei Kosygin and advisers look closely on."
+        },
+        {
+          "id": "b3",
+          "label": "3. After Twenty-Seven Years",
+          "startSec": 24.8,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "How did two rivals still clashing over Vietnam, nuclear missiles, and Soviet dissidents finally reach Détente and SALT I in May 1972?"
+        }
+      ]
+    },
+    "ed4cw_l12_src_a": {
+      "mode": "source_zoom",
+      "voice": "British Female Historian",
+      "ctaLabel": "Guided Source Tour (0:37)",
+      "watchQuestion": "How reliably does Source A reflect motives on both sides?",
+      "matchSourceIds": [
+        "igcse_edexcel_cold_war_l12_src_a"
+      ],
+      "title": "Official White House Portrait of US President Richard Nixon (c. 1971)",
+      "eyebrow": "SOURCE A • KT 5.2",
+      "image": "/units/usa/assets/sources/portraits/nixon.jpg",
+      "audio": "/audio/source_tours/ed4cw_l12_src_a.mp3",
+      "credit": "Source A: President Richard Nixon's Televised 'Silent Majority' Address to the Nation (3 November 1969) (3 November 1969) • National Archives and Records Administration (NARA) / Library of Congress",
+      "durationSec": 36.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Examine the Record",
+          "startSec": 0,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Official White House presidential portrait of Richard M. Nixon, c. 1971 (Richard Nixon Presidential Library / NARA, Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Historical Context",
+          "startSec": 9.3,
+          "scale": 1.25,
+          "originX": 50,
+          "originY": 42,
+          "subtitle": "Photographed during Nixon’s first term as he and Henry Kissinger prepared historic summits in Beijing and Moscow."
+        },
+        {
+          "id": "b3",
+          "label": "3. What Historians Infer",
+          "startSec": 17.6,
+          "scale": 1.05,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Because Nixon had impeccable anti-communist credentials, conservative critics could rarely accuse him of being \"soft\" on communism when he used triangular diplomacy with China and SALT 1 with Moscow to ease Vietnam War pressures and curb defence costs."
+        }
+      ]
+    }
+  }
+}
