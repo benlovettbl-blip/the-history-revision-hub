@@ -98,10 +98,21 @@ const PDF_META = {
   contentDisposition: 'inline',
 };
 
+const PPTX_META = {
+  contentType: 'application/vnd.openxmlformats-officedocument.presentationml.presentation',
+  cacheControl: 'public, max-age=0, must-revalidate',
+  contentDisposition: 'attachment',
+};
+
+function getAssetMeta(relPath) {
+  return String(relPath || '').toLowerCase().endsWith('.pptx') ? PPTX_META : PDF_META;
+}
+
 function isUploadablePdfFile(relPath) {
   const parts = relPath.split('/');
   if (parts.some((p) => p.startsWith('.'))) return false;
-  return relPath.toLowerCase().endsWith('.pdf');
+  const lower = relPath.toLowerCase();
+  return lower.endsWith('.pdf') || lower.endsWith('.pptx');
 }
 
 function walkPdfFiles(dir, keyPrefix, prefixFilter) {
@@ -350,7 +361,7 @@ async function main() {
   const totalBytes = files.reduce((acc, f) => acc + f.bytes, 0);
 
   console.log(
-    `[r2-pdf-sync] Scanned public/pdfs/${opts.prefix ? ` (${opts.prefix})` : ''}: ${files.length.toLocaleString()} uploadable PDFs (${(totalBytes / (1024 * 1024)).toFixed(1)} MB) -> bucket "${opts.bucket}"`,
+    `[r2-pdf-sync] Scanned public/pdfs/${opts.prefix ? ` (${opts.prefix})` : ''}: ${files.length.toLocaleString()} uploadable PDF/PPTX file(s) (${(totalBytes / (1024 * 1024)).toFixed(1)} MB) -> bucket "${opts.bucket}"`,
   );
 
   if (files.length === 0) {
@@ -487,7 +498,8 @@ function cleanSyncedLocalPdfs(items) {
     if (toUpload.length > 0) {
       console.log('[r2-pdf-sync] Dry-run sample (first 10 keys):');
       for (const item of toUpload.slice(0, 10)) {
-        console.log(`  PUT ${item.r2Key} (${(item.bytes / (1024 * 1024)).toFixed(2)} MB, ${PDF_META.contentType})`);
+        const meta = getAssetMeta(item.relPath);
+        console.log(`  PUT ${item.r2Key} (${(item.bytes / (1024 * 1024)).toFixed(2)} MB, ${meta.contentType})`);
       }
     }
     if (opts.cleanAfterSync) {
@@ -527,7 +539,7 @@ function cleanSyncedLocalPdfs(items) {
       const item = toUpload[idx];
       const buf = fs.readFileSync(item.fullPath);
       try {
-        await uploadOneObject(opts, authMode, item, buf, PDF_META);
+        await uploadOneObject(opts, authMode, item, buf, getAssetMeta(item.relPath));
         manifestFiles[item.r2Key] = {
           sha256: item.sha256,
           md5: item.md5,

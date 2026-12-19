@@ -138,12 +138,49 @@ async function main() {
     const dashStats = await checkSafeguard('Dashboard (initial) ?portal=ks1&locked=true');
     void dashStats;
 
-    // Screenshot dashboard or open lesson & Carpet Story Mode!
+    // Screenshot dedicated calm KS1 Lesson Launchpad Page BEFORE launching Carpet Story Mode!
     await page.goto(`${url}/?unit=${UNIT_ID}&view=lessons&lesson=3&portal=ks1&locked=true`, {
       waitUntil: 'domcontentloaded',
       timeout: 30000,
     });
     await new Promise((r) => setTimeout(r, 2400));
+
+    const lpCheck = await page.evaluate(() => {
+      const root = document.getElementById('ks1-lesson-root');
+      const text = root ? root.innerText : '';
+      const links = root ? [...root.querySelectorAll('.ks1-shelf-card')].map((a) => a.getAttribute('href') || '') : [];
+      const audioBtns = root ? root.querySelectorAll('[data-ks1-audio]').length : 0;
+      const quizCards = root ? root.querySelectorAll('.ks1-quiz-card').length : 0;
+      return {
+        hasRoot: Boolean(root),
+        resourceCount: links.length,
+        hasPptxLink: links.some((h) => h.toLowerCase().includes('.pptx')),
+        audioBtns,
+        quizCards,
+        hasProvenanceLabel: /Provenance:/i.test(text),
+        hasHistoricalContextLabel: /Historical Context:/i.test(text),
+        hasExamPracticeLabel: /Exam Practice/i.test(text),
+        hasSenLabel: /\bSEN\b/.test(text),
+        hasHingeLabel: /\bHinge\b/i.test(text),
+      };
+    });
+    console.log('KS1 Lesson Launchpad check:', lpCheck);
+    if (
+      !lpCheck.hasRoot ||
+      lpCheck.resourceCount < 8 ||
+      !lpCheck.hasPptxLink ||
+      lpCheck.audioBtns < 15 ||
+      lpCheck.quizCards < 6 ||
+      lpCheck.hasProvenanceLabel ||
+      lpCheck.hasHistoricalContextLabel ||
+      lpCheck.hasExamPracticeLabel ||
+      lpCheck.hasSenLabel ||
+      lpCheck.hasHingeLabel
+    ) {
+      throw new Error(`[Gate 5 HARD-FAIL] KS1 Lesson Launchpad check failed: ${JSON.stringify(lpCheck)}`);
+    }
+    await page.screenshot({ path: path.join(OUT_DIR, '05_ks1_lesson_launchpad.png'), fullPage: true });
+    console.log('✅ Saved 05_ks1_lesson_launchpad.png');
 
     // Trigger Carpet Story Mode directly via exposed global!
     const launched = await page.evaluate(() => {
@@ -157,11 +194,25 @@ async function main() {
     if (launched) {
       // Advance to Pepys Story Beat 2 (secret code diary!)
       await page.keyboard.press('ArrowRight');
-      await new Promise((r) => setTimeout(r, 350));
+      await new Promise((r) => setTimeout(r, 300));
       await page.keyboard.press('ArrowRight');
-      await new Promise((r) => setTimeout(r, 500));
+      await new Promise((r) => setTimeout(r, 400));
       await page.screenshot({ path: path.join(OUT_DIR, '01_carpet_story_mode_live.png'), fullPage: false });
       console.log('✅ Saved 01_carpet_story_mode_live.png');
+
+      // Advance to Slide 7 (task) & Slide 8 (plenary) and verify Read Aloud button exists on BOTH!
+      for (let step = 0; step < 4; step++) {
+        await page.keyboard.press('ArrowRight');
+        await new Promise((r) => setTimeout(r, 150));
+      }
+      const s7Audio = await page.evaluate(() => Boolean(document.getElementById('ks1-carpet-audio')));
+      await page.keyboard.press('ArrowRight');
+      await new Promise((r) => setTimeout(r, 150));
+      const s8Audio = await page.evaluate(() => Boolean(document.getElementById('ks1-carpet-audio')));
+      console.log('Carpet Slide 7 & 8 Read Aloud audio buttons:', { s7Audio, s8Audio });
+      if (!s7Audio || !s8Audio) {
+        throw new Error(`[Gate 5 HARD-FAIL] Missing Read Aloud button on Slide 7/8: s7=${s7Audio}, s8=${s8Audio}`);
+      }
     } else {
       await page.screenshot({ path: path.join(OUT_DIR, '01_carpet_story_mode_live.png'), fullPage: false });
       console.log('⚠️ Carpet overlay not found — saved fallback lesson screenshot');

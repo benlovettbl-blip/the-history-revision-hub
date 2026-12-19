@@ -265,6 +265,17 @@
             "a": "Hollar’s black-and-white drawing / Old London Bridge painting."
           }
         ],
+        "learning_outcome": "I can describe what London was like in 1666 and spot ways it differed from today.",
+        "key_learning_points": [
+          "1666 happened over 360 years ago — long before anyone alive today remembers.",
+          "Most houses had overhanging wooden (timber) frames along narrow crowded lanes.",
+          "The River Thames was London’s busy highway, with houses built right on Old London Bridge."
+        ],
+        "common_misconception": {
+          "myth": "London always looked like today, with tall glass towers, streetlights, and cars.",
+          "fix": "Compare Hollar’s 1647 view with modern London right away so children see timber lanes, candles, and river boats."
+        },
+        "teacher_tip": "Place a 1666 picture card at the far left of your washing-line timeline before reading Beat 1 so children grasp “beyond living memory”.",
         "carpet_slides": [
           {
             "kind": "hook",
@@ -343,6 +354,8 @@
             "text": "Circle 3 clues that show London in 1666 was long ago. Match each word: wood · narrow · river.",
             "drama": "PE-Hoop Sort: Lay 2 PE hoops labelled \"1666\" and \"Today\". Children sort big photo cards of wooden streets, boats, glass towers, and electric lights.",
             "image": "/units/ks1_great_fire_of_london/assets/modern_london_skyline_thames.jpg",
+            "audio": "/audio/lessons/ks1_great_fire_of_london/gf_l01_task.mp3",
+            "voice_label": "British Storyteller",
             "prompt": "Remember: Talk first, draw or sort carefully, and ask an adult to write your words (✎) if needed!"
           },
           {
@@ -363,6 +376,8 @@
                 "a": "Hollar’s black-and-white drawing / Old London Bridge painting."
               }
             ],
+            "audio": "/audio/lessons/ks1_great_fire_of_london/gf_l01_plenary.mp3",
+            "voice_label": "British Storyteller",
             "image": "/units/ks1_great_fire_of_london/assets/cover_great_fire_london.jpg",
             "prompt": "Add today’s card to our Working Wall!"
           }
@@ -428,7 +443,8 @@
           "correct": 1,
           "answer": "1666",
           "a": "1666",
-          "explanation": "Yes! The Great Fire happened over 360 years ago in September 1666."
+          "explanation": "Yes! The Great Fire happened over 360 years ago in September 1666.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l01_q1.mp3"
         },
         {
           "stage": 2,
@@ -443,7 +459,8 @@
           "correct": 2,
           "answer": "River Thames",
           "a": "River Thames",
-          "explanation": "Well done! Boats sailed up and down the River Thames every day."
+          "explanation": "Well done! Boats sailed up and down the River Thames every day.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l01_q2.mp3"
         },
         {
           "stage": 3,
@@ -458,7 +475,8 @@
           "correct": 3,
           "answer": "Wood (timber) and tarred roofs",
           "a": "Wood (timber) and tarred roofs",
-          "explanation": "Right! Wooden houses burned very easily once sparks landed."
+          "explanation": "Right! Wooden houses burned very easily once sparks landed.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l01_q3.mp3"
         },
         {
           "stage": 4,
@@ -473,7 +491,8 @@
           "correct": 0,
           "answer": "Hot and very dry",
           "a": "Hot and very dry",
-          "explanation": "Great spotting! The hot, dry summer made wooden roofs extra dry."
+          "explanation": "Great spotting! The hot, dry summer made wooden roofs extra dry.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l01_q4.mp3"
         },
         {
           "stage": 3,
@@ -486,7 +505,8 @@
           "correct": 1,
           "answer": "True",
           "a": "True",
-          "explanation": "Amazing fact! Shops and houses crowded right across Old London Bridge."
+          "explanation": "Amazing fact! Shops and houses crowded right across Old London Bridge.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l01_q5.mp3"
         },
         {
           "stage": 1,
@@ -499,7 +519,8 @@
           "correct": 0,
           "answer": "Trick",
           "a": "Trick",
-          "explanation": "Trick! People walked or travelled by horse, cart, or boat."
+          "explanation": "Trick! People walked or travelled by horse, cart, or boat.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l01_q6.mp3"
         }
       ],
       "enquiry": "What was London like before the fire?",
@@ -560,6 +581,17 @@
         "primer": "Focus on \"beyond living memory\": compare 1666 London’s narrow timber lanes, tarred roofs, and busy River Thames with modern glass and brick streets.",
         "delivery_plan": "40-minute KS1 Lesson (4m Look & Remember · 9m Carpet Story · 3m Transition · 19m Practical/Drama + Glue-In · 5m Oral Plenary)",
         "reassurance_script": "This fire happened over 360 years ago when streets were packed with dry wooden houses and nobody had smoke alarms. Today our homes are built with brick, safety rules, smoke alarms, and fast fire engines to keep everyone safe.",
+        "learning_outcome": "I can describe what London was like in 1666 and spot ways it differed from today.",
+        "key_learning_points": [
+          "1666 happened over 360 years ago — long before anyone alive today remembers.",
+          "Most houses had overhanging wooden (timber) frames along narrow crowded lanes.",
+          "The River Thames was London’s busy highway, with houses built right on Old London Bridge."
+        ],
+        "common_misconception": {
+          "myth": "London always looked like today, with tall glass towers, streetlights, and cars.",
+          "fix": "Compare Hollar’s 1647 view with modern London right away so children see timber lanes, candles, and river boats."
+        },
+        "teacher_tip": "Place a 1666 picture card at the far left of your washing-line timeline before reading Beat 1 so children grasp “beyond living memory”.",
         "objectives": [
           {
             "objective": "What was London like before the fire?",
@@ -759,6 +791,17 @@
             "a": "…houses were dry wood, close together, and it was windy."
           }
         ],
+        "learning_outcome": "I can explain why the fire in Thomas Farriner’s bakery spread so fast across London.",
+        "key_learning_points": [
+          "The fire began by accident after midnight on Sunday 2 September 1666 on Pudding Lane.",
+          "Three causes worked together: dry timber houses, crowded narrow lanes, and a strong east wind.",
+          "Lord Mayor Sir Thomas Bludworth waited too long instead of pulling houses down straight away."
+        ],
+        "common_misconception": {
+          "myth": "Most City of London roofs were covered in straw thatch in 1666.",
+          "fix": "Straw thatch had been banned in the City since 1212; explain that overhanging wooden frames, tarred roofs, and hay-filled sheds fuelled the flames."
+        },
+        "teacher_tip": "Read the Gentle Reassurance note before starting Beat 2, and demonstrate a gap between 6 cardboard boxes so children physically see sparks stopping.",
         "carpet_slides": [
           {
             "kind": "hook",
@@ -837,6 +880,8 @@
             "text": "Tick the 3 things that made the fire spread fast. Finish: \"The fire spread fast because ________.\"",
             "drama": "Cardboard-Box Street Demo: Stand 6 small boxes touching in a tight row and gently blow a paper \"spark\" across them. Then pull 2 boxes out to leave a gap!",
             "image": "/units/ks1_great_fire_of_london/assets/timber_street_tudor_england.jpg",
+            "audio": "/audio/lessons/ks1_great_fire_of_london/gf_l02_task.mp3",
+            "voice_label": "British Storyteller",
             "prompt": "Remember: Talk first, draw or sort carefully, and ask an adult to write your words (✎) if needed!"
           },
           {
@@ -857,6 +902,8 @@
                 "a": "…houses were dry wood, close together, and it was windy."
               }
             ],
+            "audio": "/audio/lessons/ks1_great_fire_of_london/gf_l02_plenary.mp3",
+            "voice_label": "British Storyteller",
             "image": "/units/ks1_great_fire_of_london/assets/hollar_old_st_pauls_detail.jpg",
             "prompt": "Add today’s card to our Working Wall!"
           }
@@ -922,7 +969,8 @@
           "correct": 2,
           "answer": "Pudding Lane",
           "a": "Pudding Lane",
-          "explanation": "Spot on! It began in Thomas Farriner’s bakery on Pudding Lane."
+          "explanation": "Spot on! It began in Thomas Farriner’s bakery on Pudding Lane.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l02_q1.mp3"
         },
         {
           "stage": 1,
@@ -935,7 +983,8 @@
           "correct": 1,
           "answer": "No, it was an accident",
           "a": "No, it was an accident",
-          "explanation": "Yes! A glowing spark escaped from his hot bread oven."
+          "explanation": "Yes! A glowing spark escaped from his hot bread oven.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l02_q2.mp3"
         },
         {
           "stage": 3,
@@ -950,7 +999,8 @@
           "correct": 0,
           "answer": "Dry wood, narrow streets, strong wind",
           "a": "Dry wood, narrow streets, strong wind",
-          "explanation": "Brilliant! Those three causes worked together."
+          "explanation": "Brilliant! Those three causes worked together.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l02_q3.mp3"
         },
         {
           "stage": 4,
@@ -965,7 +1015,8 @@
           "correct": 1,
           "answer": "He went back to bed",
           "a": "He went back to bed",
-          "explanation": "He thought the fire was tiny and waited too long to act."
+          "explanation": "He thought the fire was tiny and waited too long to act.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l02_q4.mp3"
         },
         {
           "stage": 2,
@@ -980,7 +1031,8 @@
           "correct": 2,
           "answer": "Out of a top window onto a roof",
           "a": "Out of a top window onto a roof",
-          "explanation": "Quick thinking saved them!"
+          "explanation": "Quick thinking saved them!",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l02_q5.mp3"
         },
         {
           "stage": 3,
@@ -995,7 +1047,8 @@
           "correct": 3,
           "answer": "From the east",
           "a": "From the east",
-          "explanation": "Yes — a strong east wind pushed sparks right across London."
+          "explanation": "Yes — a strong east wind pushed sparks right across London.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l02_q6.mp3"
         }
       ],
       "enquiry": "Why did the fire spread so fast?",
@@ -1056,6 +1109,17 @@
         "primer": "Explain that no single spark burned London alone: dry timber and hay, crowded lanes, and a strong east wind worked together while the Lord Mayor delayed.",
         "delivery_plan": "40-minute KS1 Lesson (4m Look & Remember · 9m Carpet Story · 3m Transition · 19m Practical/Drama + Glue-In · 5m Oral Plenary)",
         "reassurance_script": "This fire happened over 360 years ago when streets were packed with dry wooden houses and nobody had smoke alarms. Today our homes are built with brick, safety rules, smoke alarms, and fast fire engines to keep everyone safe.",
+        "learning_outcome": "I can explain why the fire in Thomas Farriner’s bakery spread so fast across London.",
+        "key_learning_points": [
+          "The fire began by accident after midnight on Sunday 2 September 1666 on Pudding Lane.",
+          "Three causes worked together: dry timber houses, crowded narrow lanes, and a strong east wind.",
+          "Lord Mayor Sir Thomas Bludworth waited too long instead of pulling houses down straight away."
+        ],
+        "common_misconception": {
+          "myth": "Most City of London roofs were covered in straw thatch in 1666.",
+          "fix": "Straw thatch had been banned in the City since 1212; explain that overhanging wooden frames, tarred roofs, and hay-filled sheds fuelled the flames."
+        },
+        "teacher_tip": "Read the Gentle Reassurance note before starting Beat 2, and demonstrate a gap between 6 cardboard boxes so children physically see sparks stopping.",
         "objectives": [
           {
             "objective": "Why did the fire spread so fast?",
@@ -1248,6 +1312,17 @@
             "a": "The squiggly shorthand page."
           }
         ],
+        "learning_outcome": "I can explain how diaries, drawings, and maps help historians know what happened in 1666.",
+        "key_learning_points": [
+          "Samuel Pepys watched the fire and wrote daily entries in secret shorthand code.",
+          "Families escaped safely onto River Thames boats, while Pepys buried wine and Parmesan cheese in his garden.",
+          "Historians cross-check Pepys’s diary with John Evelyn’s diary and Wenceslaus Hollar’s drawings."
+        ],
+        "common_misconception": {
+          "myth": "Samuel Pepys saw everything in London like a TV news camera.",
+          "fix": "Remind children that Pepys was one eyewitness with his own view, so historians always check a second clue alongside his diary."
+        },
+        "teacher_tip": "Hold a notebook and scarf in role as Samuel Pepys for a 3-minute hot-seat; let children ask “What woke you up?” and “What did you bury?”.",
         "carpet_slides": [
           {
             "kind": "hook",
@@ -1326,6 +1401,8 @@
             "text": "Draw one thing Samuel Pepys saw in 1666. Fill his speech bubble (✎ adult can write your words!).",
             "drama": "Pepys Eyewitness Hot-Seat: Teacher holds a notebook & scarf in-role as Samuel Pepys. Class reporters ask: \"What woke you up?\" \"What did you bury in the garden?\"",
             "image": "/units/ks1_great_fire_of_london/assets/hollar_burning_old_st_pauls_ycba.jpg",
+            "audio": "/audio/lessons/ks1_great_fire_of_london/gf_l03_task.mp3",
+            "voice_label": "British Storyteller",
             "prompt": "Remember: Talk first, draw or sort carefully, and ask an adult to write your words (✎) if needed!"
           },
           {
@@ -1346,6 +1423,8 @@
                 "a": "The squiggly shorthand page."
               }
             ],
+            "audio": "/audio/lessons/ks1_great_fire_of_london/gf_l03_plenary.mp3",
+            "voice_label": "British Storyteller",
             "image": "/units/ks1_great_fire_of_london/assets/hollar_old_st_pauls_detail.jpg",
             "prompt": "Add today’s card to our Working Wall!"
           }
@@ -1411,7 +1490,8 @@
           "correct": 3,
           "answer": "In secret shorthand code",
           "a": "In secret shorthand code",
-          "explanation": "Yes! Historians decoded his squiggly shorthand years later."
+          "explanation": "Yes! Historians decoded his squiggly shorthand years later.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l03_q1.mp3"
         },
         {
           "stage": 4,
@@ -1426,7 +1506,8 @@
           "correct": 0,
           "answer": "Parmesan cheese",
           "a": "Parmesan cheese",
-          "explanation": "Cheese was expensive in 1666 — and he dug it up safely later!"
+          "explanation": "Cheese was expensive in 1666 — and he dug it up safely later!",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l03_q2.mp3"
         },
         {
           "stage": 1,
@@ -1441,7 +1522,8 @@
           "correct": 1,
           "answer": "His maid, Jane",
           "a": "His maid, Jane",
-          "explanation": "Right! Jane spotted the orange glow from the window."
+          "explanation": "Right! Jane spotted the orange glow from the window.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l03_q3.mp3"
         },
         {
           "stage": 3,
@@ -1456,7 +1538,8 @@
           "correct": 2,
           "answer": "By boat on the River Thames",
           "a": "By boat on the River Thames",
-          "explanation": "Brilliant! Boats and open fields kept families safe."
+          "explanation": "Brilliant! Boats and open fields kept families safe.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l03_q4.mp3"
         },
         {
           "stage": 2,
@@ -1471,7 +1554,8 @@
           "correct": 3,
           "answer": "John Evelyn",
           "a": "John Evelyn",
-          "explanation": "Checking two clues together helps historians!"
+          "explanation": "Checking two clues together helps historians!",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l03_q5.mp3"
         },
         {
           "stage": 2,
@@ -1484,7 +1568,8 @@
           "correct": 0,
           "answer": "Trick",
           "a": "Trick",
-          "explanation": "He was one eyewitness, not a TV camera — so historians check other clues too."
+          "explanation": "He was one eyewitness, not a TV camera — so historians check other clues too.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l03_q6.mp3"
         }
       ],
       "enquiry": "How do we know what happened in 1666?",
@@ -1545,6 +1630,17 @@
         "primer": "Help children see Samuel Pepys and John Evelyn as real eyewitnesses (not TV cameras). Historians check diaries alongside maps, drawings, and objects.",
         "delivery_plan": "40-minute KS1 Lesson (4m Look & Remember · 9m Carpet Story · 3m Transition · 19m Practical/Drama + Glue-In · 5m Oral Plenary)",
         "reassurance_script": "This fire happened over 360 years ago when streets were packed with dry wooden houses and nobody had smoke alarms. Today our homes are built with brick, safety rules, smoke alarms, and fast fire engines to keep everyone safe.",
+        "learning_outcome": "I can explain how diaries, drawings, and maps help historians know what happened in 1666.",
+        "key_learning_points": [
+          "Samuel Pepys watched the fire and wrote daily entries in secret shorthand code.",
+          "Families escaped safely onto River Thames boats, while Pepys buried wine and Parmesan cheese in his garden.",
+          "Historians cross-check Pepys’s diary with John Evelyn’s diary and Wenceslaus Hollar’s drawings."
+        ],
+        "common_misconception": {
+          "myth": "Samuel Pepys saw everything in London like a TV news camera.",
+          "fix": "Remind children that Pepys was one eyewitness with his own view, so historians always check a second clue alongside his diary."
+        },
+        "teacher_tip": "Hold a notebook and scarf in role as Samuel Pepys for a 3-minute hot-seat; let children ask “What woke you up?” and “What did you bury?”.",
         "objectives": [
           {
             "objective": "How do we know what happened in 1666?",
@@ -1737,6 +1833,17 @@
             "a": "True!"
           }
         ],
+        "learning_outcome": "I can compare how people fought the fire in 1666 with modern firefighters today.",
+        "key_learning_points": [
+          "Londoners had no 999 phones or red fire engines — they used leather buckets, brass squirts, and iron fire hooks.",
+          "King Charles II ordered men to pull down houses with hooks and gunpowder to make wide empty firebreaks.",
+          "On Wednesday 5 September 1666, the wind dropped; most people escaped safely to boats and open fields."
+        ],
+        "common_misconception": {
+          "myth": "People called 999 for red fire engines, or nearly everyone died in the Great Fire.",
+          "fix": "Highlight hand-powered tools vs modern engines, and reassure children that although 13,200 homes burned, official recorded deaths were very low."
+        },
+        "teacher_tip": "Run a 2-minute beanbag bucket chain line across the carpet so children feel how slow passing buckets by hand was compared with creating a firebreak gap.",
         "carpet_slides": [
           {
             "kind": "hook",
@@ -1815,6 +1922,8 @@
             "text": "Cut out the 4 fire days (Sunday → Monday → Tuesday → Wednesday) and glue them in order!",
             "drama": "Pudding Lane Bucket Chain: Stand children in a line passing beanbags to a target box — time how slow it is, then cheer when they pull out 2 boxes to build a firebreak!",
             "image": "/units/ks1_great_fire_of_london/assets/modern_uk_fire_engine.jpg",
+            "audio": "/audio/lessons/ks1_great_fire_of_london/gf_l04_task.mp3",
+            "voice_label": "British Storyteller",
             "prompt": "Remember: Talk first, draw or sort carefully, and ask an adult to write your words (✎) if needed!"
           },
           {
@@ -1835,6 +1944,8 @@
                 "a": "True!"
               }
             ],
+            "audio": "/audio/lessons/ks1_great_fire_of_london/gf_l04_plenary.mp3",
+            "voice_label": "British Storyteller",
             "image": "/units/ks1_great_fire_of_london/assets/cover_great_fire_london.jpg",
             "prompt": "Add today’s card to our Working Wall!"
           }
@@ -1900,7 +2011,8 @@
           "correct": 0,
           "answer": "A wide gap where houses are pulled down",
           "a": "A wide gap where houses are pulled down",
-          "explanation": "Yes! With no wood to burn, flames cannot jump across."
+          "explanation": "Yes! With no wood to burn, flames cannot jump across.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l04_q1.mp3"
         },
         {
           "stage": 1,
@@ -1915,7 +2027,8 @@
           "correct": 1,
           "answer": "Leather buckets",
           "a": "Leather buckets",
-          "explanation": "Right! Passing buckets by hand was slow, hard work."
+          "explanation": "Right! Passing buckets by hand was slow, hard work.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l04_q2.mp3"
         },
         {
           "stage": 3,
@@ -1930,7 +2043,8 @@
           "correct": 2,
           "answer": "King Charles II",
           "a": "King Charles II",
-          "explanation": "Correct! King Charles II ordered firebreaks."
+          "explanation": "Correct! King Charles II ordered firebreaks.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l04_q3.mp3"
         },
         {
           "stage": 4,
@@ -1945,7 +2059,8 @@
           "correct": 3,
           "answer": "Wednesday 5 September",
           "a": "Wednesday 5 September",
-          "explanation": "Four days after it started, the wind finally calmed down!"
+          "explanation": "Four days after it started, the wind finally calmed down!",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l04_q4.mp3"
         },
         {
           "stage": 4,
@@ -1958,7 +2073,8 @@
           "correct": 0,
           "answer": "True",
           "a": "True",
-          "explanation": "True! Houses burned, yet official recorded deaths were very small."
+          "explanation": "True! Houses burned, yet official recorded deaths were very small.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l04_q5.mp3"
         },
         {
           "stage": 1,
@@ -1971,7 +2087,8 @@
           "correct": 1,
           "answer": "No",
           "a": "No",
-          "explanation": "Fire brigades and fast engines came much later!"
+          "explanation": "Fire brigades and fast engines came much later!",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l04_q6.mp3"
         }
       ],
       "enquiry": "How did people try to stop the Great Fire?",
@@ -2032,6 +2149,17 @@
         "primer": "Contrast slow manual firefighting in 1666 (leather buckets, brass squirts, iron fire hooks, and firebreaks) with modern engines, hoses, and 999 safety.",
         "delivery_plan": "40-minute KS1 Lesson (4m Look & Remember · 9m Carpet Story · 3m Transition · 19m Practical/Drama + Glue-In · 5m Oral Plenary)",
         "reassurance_script": "This fire happened over 360 years ago when streets were packed with dry wooden houses and nobody had smoke alarms. Today our homes are built with brick, safety rules, smoke alarms, and fast fire engines to keep everyone safe.",
+        "learning_outcome": "I can compare how people fought the fire in 1666 with modern firefighters today.",
+        "key_learning_points": [
+          "Londoners had no 999 phones or red fire engines — they used leather buckets, brass squirts, and iron fire hooks.",
+          "King Charles II ordered men to pull down houses with hooks and gunpowder to make wide empty firebreaks.",
+          "On Wednesday 5 September 1666, the wind dropped; most people escaped safely to boats and open fields."
+        ],
+        "common_misconception": {
+          "myth": "People called 999 for red fire engines, or nearly everyone died in the Great Fire.",
+          "fix": "Highlight hand-powered tools vs modern engines, and reassure children that although 13,200 homes burned, official recorded deaths were very low."
+        },
+        "teacher_tip": "Run a 2-minute beanbag bucket chain line across the carpet so children feel how slow passing buckets by hand was compared with creating a firebreak gap.",
         "objectives": [
           {
             "objective": "How did people try to stop the Great Fire?",
@@ -2224,6 +2352,17 @@
             "a": "The blank white space in the middle!"
           }
         ],
+        "learning_outcome": "I can explain how London was rebuilt to be stronger and safer after 1666.",
+        "key_learning_points": [
+          "Wenceslaus Hollar’s 1666 map uses blank white space to show the burned centre of London.",
+          "In 1667, King Charles II ordered wider streets and new buildings made of brick or stone.",
+          "Sir Christopher Wren designed the domed stone St Paul’s Cathedral, and the first fire brigades began."
+        ],
+        "common_misconception": {
+          "myth": "London was rebuilt in exactly the same wooden style straight away.",
+          "fix": "Pass around a dry wooden stick and a real clay brick (KS1 Science link) so children feel why brick and stone were chosen to keep streets safer."
+        },
+        "teacher_tip": "Put Hollar’s square-tower Old St Paul’s next to Wren’s round stone dome on the board and ask children to spot three differences with their partner.",
         "carpet_slides": [
           {
             "kind": "hook",
@@ -2302,6 +2441,8 @@
             "text": "Sort 6 cards into \"Before 1666\" and \"After 1666\". Write: \"London was safer after 1666 because ________.\"",
             "drama": "Materials Feel Test (Science link): Pass around a dry wooden stick and a real clay brick. Hold up \"1666\" or \"After 1666\" paddles as teacher reads clues!",
             "image": "/units/ks1_great_fire_of_london/assets/modern_london_skyline_thames.jpg",
+            "audio": "/audio/lessons/ks1_great_fire_of_london/gf_l05_task.mp3",
+            "voice_label": "British Storyteller",
             "prompt": "Remember: Talk first, draw or sort carefully, and ask an adult to write your words (✎) if needed!"
           },
           {
@@ -2322,6 +2463,8 @@
                 "a": "The blank white space in the middle!"
               }
             ],
+            "audio": "/audio/lessons/ks1_great_fire_of_london/gf_l05_plenary.mp3",
+            "voice_label": "British Storyteller",
             "image": "/units/ks1_great_fire_of_london/assets/hollar_old_st_pauls_detail.jpg",
             "prompt": "Add today’s card to our Working Wall!"
           }
@@ -2387,7 +2530,8 @@
           "correct": 1,
           "answer": "Brick or stone",
           "a": "Brick or stone",
-          "explanation": "Yes! Brick and stone do not catch fire easily like wood."
+          "explanation": "Yes! Brick and stone do not catch fire easily like wood.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l05_q1.mp3"
         },
         {
           "stage": 3,
@@ -2402,7 +2546,8 @@
           "correct": 2,
           "answer": "Sir Christopher Wren",
           "a": "Sir Christopher Wren",
-          "explanation": "Well done! He gave St Paul’s its famous giant dome."
+          "explanation": "Well done! He gave St Paul’s its famous giant dome.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l05_q2.mp3"
         },
         {
           "stage": 1,
@@ -2417,7 +2562,8 @@
           "correct": 3,
           "answer": "The burned area",
           "a": "The burned area",
-          "explanation": "Brilliant map detective work!"
+          "explanation": "Brilliant map detective work!",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l05_q3.mp3"
         },
         {
           "stage": 2,
@@ -2430,7 +2576,8 @@
           "correct": 0,
           "answer": "Wider",
           "a": "Wider",
-          "explanation": "Wider streets helped stop sparks jumping between roofs."
+          "explanation": "Wider streets helped stop sparks jumping between roofs.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l05_q4.mp3"
         },
         {
           "stage": 4,
@@ -2445,7 +2592,8 @@
           "correct": 1,
           "answer": "The first fire brigades",
           "a": "The first fire brigades",
-          "explanation": "Yes! People realised cities needed trained firefighters."
+          "explanation": "Yes! People realised cities needed trained firefighters.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l05_q5.mp3"
         },
         {
           "stage": 3,
@@ -2458,7 +2606,8 @@
           "correct": 0,
           "answer": "True",
           "a": "True",
-          "explanation": "It still rises proudly above London today!"
+          "explanation": "It still rises proudly above London today!",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l05_q6.mp3"
         }
       ],
       "enquiry": "How did London change after the fire?",
@@ -2519,6 +2668,17 @@
         "primer": "Connect the 1667 rebuilding rules (brick, stone, and wider streets) with KS1 Science materials and Sir Christopher Wren’s stone St Paul’s Cathedral.",
         "delivery_plan": "40-minute KS1 Lesson (4m Look & Remember · 9m Carpet Story · 3m Transition · 19m Practical/Drama + Glue-In · 5m Oral Plenary)",
         "reassurance_script": "This fire happened over 360 years ago when streets were packed with dry wooden houses and nobody had smoke alarms. Today our homes are built with brick, safety rules, smoke alarms, and fast fire engines to keep everyone safe.",
+        "learning_outcome": "I can explain how London was rebuilt to be stronger and safer after 1666.",
+        "key_learning_points": [
+          "Wenceslaus Hollar’s 1666 map uses blank white space to show the burned centre of London.",
+          "In 1667, King Charles II ordered wider streets and new buildings made of brick or stone.",
+          "Sir Christopher Wren designed the domed stone St Paul’s Cathedral, and the first fire brigades began."
+        ],
+        "common_misconception": {
+          "myth": "London was rebuilt in exactly the same wooden style straight away.",
+          "fix": "Pass around a dry wooden stick and a real clay brick (KS1 Science link) so children feel why brick and stone were chosen to keep streets safer."
+        },
+        "teacher_tip": "Put Hollar’s square-tower Old St Paul’s next to Wren’s round stone dome on the board and ask children to spot three differences with their partner.",
         "objectives": [
           {
             "objective": "How did London change after the fire?",
@@ -2711,6 +2871,17 @@
             "a": "The Monument, Pudding Lane plaque, Pepys’s diary, Hollar’s map, or St Paul’s!"
           }
         ],
+        "learning_outcome": "I can explain how we remember the Great Fire today and how modern homes stay safe.",
+        "key_learning_points": [
+          "The Monument stands 202 feet tall — the exact distance from Thomas Farriner’s bakery on Pudding Lane.",
+          "Today a metal plaque marks Pudding Lane, and Wren’s St Paul’s still overlooks the city.",
+          "Brick buildings, smoke alarms, and fast 999 firefighters keep our homes far safer than in 1666."
+        ],
+        "common_misconception": {
+          "myth": "Something like 1666 could easily wipe out our brick homes today.",
+          "fix": "Close calmly with the Gentle Reassurance script and point out the smoke-alarm reminder right on the side of the modern London fire engine."
+        },
+        "teacher_tip": "Turn the classroom into a quiet 5-minute museum walk using the laminated photo cards so pairs can celebrate their favourite 1666 fact orally.",
         "carpet_slides": [
           {
             "kind": "hook",
@@ -2789,6 +2960,8 @@
             "text": "Design your own small Monument plaque! Draw 1 picture and write your Star Fact from 1666.",
             "drama": "Class Museum Walk: Lay out all laminated photo cards around the room. Pairs stroll quietly, stop by their favourite card, and tell their partner 1 fact they remember!",
             "image": "/units/ks1_great_fire_of_london/assets/hollar_map_london_gutted_1666.jpg",
+            "audio": "/audio/lessons/ks1_great_fire_of_london/gf_l06_task.mp3",
+            "voice_label": "British Storyteller",
             "prompt": "Remember: Talk first, draw or sort carefully, and ask an adult to write your words (✎) if needed!"
           },
           {
@@ -2809,6 +2982,8 @@
                 "a": "The Monument, Pudding Lane plaque, Pepys’s diary, Hollar’s map, or St Paul’s!"
               }
             ],
+            "audio": "/audio/lessons/ks1_great_fire_of_london/gf_l06_plenary.mp3",
+            "voice_label": "British Storyteller",
             "image": "/units/ks1_great_fire_of_london/assets/cover_great_fire_london.jpg",
             "prompt": "Add today’s card to our Working Wall!"
           }
@@ -2874,7 +3049,8 @@
           "correct": 2,
           "answer": "The Great Fire of London",
           "a": "The Great Fire of London",
-          "explanation": "Yes! It stands 202 feet from where the bakery stood."
+          "explanation": "Yes! It stands 202 feet from where the bakery stood.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l06_q1.mp3"
         },
         {
           "stage": 1,
@@ -2889,7 +3065,8 @@
           "correct": 3,
           "answer": "311",
           "a": "311",
-          "explanation": "A big climb up the spiral staircase!"
+          "explanation": "A big climb up the spiral staircase!",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l06_q2.mp3"
         },
         {
           "stage": 3,
@@ -2904,7 +3081,8 @@
           "correct": 0,
           "answer": "999",
           "a": "999",
-          "explanation": "Important safety rule — 999 calls trained firefighters fast."
+          "explanation": "Important safety rule — 999 calls trained firefighters fast.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l06_q3.mp3"
         },
         {
           "stage": 3,
@@ -2919,7 +3097,8 @@
           "correct": 1,
           "answer": "Smoke alarm",
           "a": "Smoke alarm",
-          "explanation": "Yes — smoke alarms help keep everyone safe!"
+          "explanation": "Yes — smoke alarms help keep everyone safe!",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l06_q4.mp3"
         },
         {
           "stage": 2,
@@ -2934,7 +3113,8 @@
           "correct": 2,
           "answer": "A metal plaque",
           "a": "A metal plaque",
-          "explanation": "It tells walkers where Thomas Farriner’s bakery stood."
+          "explanation": "It tells walkers where Thomas Farriner’s bakery stood.",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l06_q5.mp3"
         },
         {
           "stage": 4,
@@ -2949,7 +3129,8 @@
           "correct": 3,
           "answer": "Diaries, maps, and monuments",
           "a": "Diaries, maps, and monuments",
-          "explanation": "Well done, Year 2 History Detectives!"
+          "explanation": "Well done, Year 2 History Detectives!",
+          "audio": "/audio/quiz/ks1_great_fire_of_london/gf_l06_q6.mp3"
         }
       ],
       "enquiry": "How do we remember the Great Fire today?",
@@ -3010,6 +3191,17 @@
         "primer": "Bring the enquiry home safely: link The Monument and Pudding Lane plaque with modern smoke alarms, brick buildings, and fast 999 firefighters.",
         "delivery_plan": "40-minute KS1 Lesson (4m Look & Remember · 9m Carpet Story · 3m Transition · 19m Practical/Drama + Glue-In · 5m Oral Plenary)",
         "reassurance_script": "This fire happened over 360 years ago when streets were packed with dry wooden houses and nobody had smoke alarms. Today our homes are built with brick, safety rules, smoke alarms, and fast fire engines to keep everyone safe.",
+        "learning_outcome": "I can explain how we remember the Great Fire today and how modern homes stay safe.",
+        "key_learning_points": [
+          "The Monument stands 202 feet tall — the exact distance from Thomas Farriner’s bakery on Pudding Lane.",
+          "Today a metal plaque marks Pudding Lane, and Wren’s St Paul’s still overlooks the city.",
+          "Brick buildings, smoke alarms, and fast 999 firefighters keep our homes far safer than in 1666."
+        ],
+        "common_misconception": {
+          "myth": "Something like 1666 could easily wipe out our brick homes today.",
+          "fix": "Close calmly with the Gentle Reassurance script and point out the smoke-alarm reminder right on the side of the modern London fire engine."
+        },
+        "teacher_tip": "Turn the classroom into a quiet 5-minute museum walk using the laminated photo cards so pairs can celebrate their favourite 1666 fact orally.",
         "objectives": [
           {
             "objective": "How do we remember the Great Fire today?",
@@ -3031,7 +3223,8 @@
       "famous_for": "His hot bread oven sparked the fire by accident.",
       "cool_clue": "His family climbed out of a top window to safety!",
       "image": "/units/ks1_great_fire_of_london/assets/london_fire_plaque_pudding_lane.jpg",
-      "initials": "TF"
+      "initials": "TF",
+      "studio_audio": "/audio/people/ks1_great_fire_of_london/person_thomas_farriner.mp3"
     },
     {
       "id": "thomas_bludworth",
@@ -3042,7 +3235,8 @@
       "famous_for": "Waiting too long before pulling down houses.",
       "cool_clue": "Later he felt sorry and wished he had acted faster.",
       "image": "/units/ks1_great_fire_of_london/assets/hollar_map_london_gutted_1666.jpg",
-      "initials": "TB"
+      "initials": "TB",
+      "studio_audio": "/audio/people/ks1_great_fire_of_london/person_thomas_bludworth.mp3"
     },
     {
       "id": "samuel_pepys",
@@ -3053,7 +3247,8 @@
       "famous_for": "His famous diary helps historians know what happened.",
       "cool_clue": "He buried his wine and Parmesan cheese in his garden!",
       "image": "/units/ks1_great_fire_of_london/assets/samuel_pepys_portrait_1666.jpg",
-      "initials": "SP"
+      "initials": "SP",
+      "studio_audio": "/audio/people/ks1_great_fire_of_london/person_samuel_pepys.mp3"
     },
     {
       "id": "john_evelyn",
@@ -3064,7 +3259,8 @@
       "famous_for": "Giving historians a second eyewitness account of 1666.",
       "cool_clue": "He drew plans to rebuild London with wider streets.",
       "image": "/units/ks1_great_fire_of_london/assets/hollar_burning_old_st_pauls_ycba.jpg",
-      "initials": "JE"
+      "initials": "JE",
+      "studio_audio": "/audio/people/ks1_great_fire_of_london/person_john_evelyn.mp3"
     },
     {
       "id": "king_charles_ii",
@@ -3075,7 +3271,8 @@
       "famous_for": "Making new rules for brick and stone houses.",
       "cool_clue": "He helped hand out food to families in the fields.",
       "image": "/units/ks1_great_fire_of_london/assets/king_charles_ii_portrait.jpg",
-      "initials": "CII"
+      "initials": "CII",
+      "studio_audio": "/audio/people/ks1_great_fire_of_london/person_king_charles_ii.mp3"
     },
     {
       "id": "christopher_wren",
@@ -3086,7 +3283,8 @@
       "famous_for": "Designing the new St Paul’s Cathedral and its giant dome.",
       "cool_clue": "He also helped design The Monument near Pudding Lane!",
       "image": "/units/ks1_great_fire_of_london/assets/christopher_wren_portrait.jpg",
-      "initials": "CW"
+      "initials": "CW",
+      "studio_audio": "/audio/people/ks1_great_fire_of_london/person_christopher_wren.mp3"
     }
   ],
   "guided_reading": [],
@@ -3097,7 +3295,8 @@
       "syllables": "bak · e · ry",
       "phonetic": "BAY-kuh-ree",
       "tier": "2",
-      "image": "/units/ks1_great_fire_of_london/assets/bakery_oven_historical.jpg"
+      "image": "/units/ks1_great_fire_of_london/assets/bakery_oven_historical.jpg",
+      "studio_audio": "/audio/vocab/ks1_great_fire_of_london/vocab_bakery.mp3"
     },
     {
       "term": "timber",
@@ -3105,7 +3304,8 @@
       "syllables": "tim · ber",
       "phonetic": "TIM-ber",
       "tier": "3",
-      "image": "/units/ks1_great_fire_of_london/assets/timber_street_tudor_england.jpg"
+      "image": "/units/ks1_great_fire_of_london/assets/timber_street_tudor_england.jpg",
+      "studio_audio": "/audio/vocab/ks1_great_fire_of_london/vocab_timber.mp3"
     },
     {
       "term": "spread",
@@ -3113,7 +3313,8 @@
       "syllables": "spread",
       "phonetic": "SPRED",
       "tier": "2",
-      "image": "/units/ks1_great_fire_of_london/assets/hollar_burning_old_st_pauls_ycba.jpg"
+      "image": "/units/ks1_great_fire_of_london/assets/hollar_burning_old_st_pauls_ycba.jpg",
+      "studio_audio": "/audio/vocab/ks1_great_fire_of_london/vocab_spread.mp3"
     },
     {
       "term": "diary",
@@ -3121,7 +3322,8 @@
       "syllables": "di · a · ry",
       "phonetic": "DY-uh-ree",
       "tier": "2",
-      "image": "/units/ks1_great_fire_of_london/assets/pepys_diary_book_archive.jpg"
+      "image": "/units/ks1_great_fire_of_london/assets/pepys_diary_book_archive.jpg",
+      "studio_audio": "/audio/vocab/ks1_great_fire_of_london/vocab_diary.mp3"
     },
     {
       "term": "firebreak",
@@ -3129,7 +3331,8 @@
       "syllables": "fire · break",
       "phonetic": "FY-er-brayk",
       "tier": "3",
-      "image": "/units/ks1_great_fire_of_london/assets/fire_hook_historic.jpg"
+      "image": "/units/ks1_great_fire_of_london/assets/fire_hook_historic.jpg",
+      "studio_audio": "/audio/vocab/ks1_great_fire_of_london/vocab_firebreak.mp3"
     },
     {
       "term": "brick",
@@ -3137,7 +3340,8 @@
       "syllables": "brick",
       "phonetic": "BRIK",
       "tier": "2",
-      "image": "/units/ks1_great_fire_of_london/assets/red_clay_bricks_london.jpg"
+      "image": "/units/ks1_great_fire_of_london/assets/red_clay_bricks_london.jpg",
+      "studio_audio": "/audio/vocab/ks1_great_fire_of_london/vocab_brick.mp3"
     },
     {
       "term": "monument",
@@ -3145,7 +3349,8 @@
       "syllables": "mon · u · ment",
       "phonetic": "MON-yoo-ment",
       "tier": "3",
-      "image": "/units/ks1_great_fire_of_london/assets/monument_great_fire_london.jpg"
+      "image": "/units/ks1_great_fire_of_london/assets/monument_great_fire_london.jpg",
+      "studio_audio": "/audio/vocab/ks1_great_fire_of_london/vocab_monument.mp3"
     }
   ]
 }

@@ -73,6 +73,7 @@ import {
 } from './share_utils.js';
 import { openUnifiedTeacherGuidance } from './teacher_guidance_modal.js';
 import { isOcrAncientUnit, renderAncientLesson } from './ancient_lesson_renderer.js';
+import { renderKs1Lesson } from './ks1_lesson_renderer.js';
 import { initLaptopModeForLesson } from './laptop_mode.js';
 import { translateKs2SourceBadge } from '../utils/ks2_mode.js';
 import { isKs1UnitId, translateKs1SourceBadge } from '../utils/ks1_mode.js';
@@ -461,6 +462,9 @@ export function renderLesson(lesson) {
     window.currentUnitId;
   if (isOcrAncientUnit(unitId, activeUnit)) {
     return renderAncientLesson(lesson, activeUnit, unitId);
+  }
+  if (isKs1UnitId(unitId, activeUnit)) {
+    return renderKs1Lesson(lesson, activeUnit, unitId);
   }
   const isCme =
     unitId === 'cme_new' ||

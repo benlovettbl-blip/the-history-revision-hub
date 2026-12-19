@@ -1,0 +1,16 @@
+{
+  "unit_id": "ks1_great_fire_of_london",
+  "engine": "edge-tts",
+  "voice": "en-GB-SoniaNeural",
+  "rate": "-10%",
+  "updated_at": "2026-12-19T09:46:05.852224+00:00",
+  "hashes": {
+    "vocab_bakery.mp3": "c2d5b6146652c70e",
+    "vocab_timber.mp3": "e82a331ffacfe7e6",
+    "vocab_spread.mp3": "c03fe8c435a3a1fe",
+    "vocab_diary.mp3": "de132588e980fe8b",
+    "vocab_firebreak.mp3": "164091ad72307280",
+    "vocab_brick.mp3": "4f16933c25a2b72b",
+    "vocab_monument.mp3": "2f1007474af9daf6"
+  }
+}

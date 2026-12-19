@@ -40,6 +40,7 @@ const CORE_VOCAB = [
     phonetic: 'BAY-kuh-ree',
     tier: '2',
     image: ASSET('bakery_oven_historical.jpg'),
+    studio_audio: `/audio/vocab/${UNIT_ID}/vocab_bakery.mp3`,
   },
   {
     term: 'timber',
@@ -48,6 +49,7 @@ const CORE_VOCAB = [
     phonetic: 'TIM-ber',
     tier: '3',
     image: ASSET('timber_street_tudor_england.jpg'),
+    studio_audio: `/audio/vocab/${UNIT_ID}/vocab_timber.mp3`,
   },
   {
     term: 'spread',
@@ -56,6 +58,7 @@ const CORE_VOCAB = [
     phonetic: 'SPRED',
     tier: '2',
     image: ASSET('hollar_burning_old_st_pauls_ycba.jpg'),
+    studio_audio: `/audio/vocab/${UNIT_ID}/vocab_spread.mp3`,
   },
   {
     term: 'diary',
@@ -64,6 +67,7 @@ const CORE_VOCAB = [
     phonetic: 'DY-uh-ree',
     tier: '2',
     image: ASSET('pepys_diary_book_archive.jpg'),
+    studio_audio: `/audio/vocab/${UNIT_ID}/vocab_diary.mp3`,
   },
   {
     term: 'firebreak',
@@ -72,6 +76,7 @@ const CORE_VOCAB = [
     phonetic: 'FY-er-brayk',
     tier: '3',
     image: ASSET('fire_hook_historic.jpg'),
+    studio_audio: `/audio/vocab/${UNIT_ID}/vocab_firebreak.mp3`,
   },
   {
     term: 'brick',
@@ -80,6 +85,7 @@ const CORE_VOCAB = [
     phonetic: 'BRIK',
     tier: '2',
     image: ASSET('red_clay_bricks_london.jpg'),
+    studio_audio: `/audio/vocab/${UNIT_ID}/vocab_brick.mp3`,
   },
   {
     term: 'monument',
@@ -88,6 +94,7 @@ const CORE_VOCAB = [
     phonetic: 'MON-yoo-ment',
     tier: '3',
     image: ASSET('monument_great_fire_london.jpg'),
+    studio_audio: `/audio/vocab/${UNIT_ID}/vocab_monument.mp3`,
   },
 ];
 
@@ -102,6 +109,7 @@ const KEY_INDIVIDUALS = [
     cool_clue: 'His family climbed out of a top window to safety!',
     image: ASSET('london_fire_plaque_pudding_lane.jpg'),
     initials: 'TF',
+    studio_audio: `/audio/people/${UNIT_ID}/person_thomas_farriner.mp3`,
   },
   {
     id: 'thomas_bludworth',
@@ -113,6 +121,7 @@ const KEY_INDIVIDUALS = [
     cool_clue: 'Later he felt sorry and wished he had acted faster.',
     image: ASSET('hollar_map_london_gutted_1666.jpg'),
     initials: 'TB',
+    studio_audio: `/audio/people/${UNIT_ID}/person_thomas_bludworth.mp3`,
   },
   {
     id: 'samuel_pepys',
@@ -124,6 +133,7 @@ const KEY_INDIVIDUALS = [
     cool_clue: 'He buried his wine and Parmesan cheese in his garden!',
     image: ASSET('samuel_pepys_portrait_1666.jpg'),
     initials: 'SP',
+    studio_audio: `/audio/people/${UNIT_ID}/person_samuel_pepys.mp3`,
   },
   {
     id: 'john_evelyn',
@@ -135,6 +145,7 @@ const KEY_INDIVIDUALS = [
     cool_clue: 'He drew plans to rebuild London with wider streets.',
     image: ASSET('hollar_burning_old_st_pauls_ycba.jpg'),
     initials: 'JE',
+    studio_audio: `/audio/people/${UNIT_ID}/person_john_evelyn.mp3`,
   },
   {
     id: 'king_charles_ii',
@@ -146,6 +157,7 @@ const KEY_INDIVIDUALS = [
     cool_clue: 'He helped hand out food to families in the fields.',
     image: ASSET('king_charles_ii_portrait.jpg'),
     initials: 'CII',
+    studio_audio: `/audio/people/${UNIT_ID}/person_king_charles_ii.mp3`,
   },
   {
     id: 'christopher_wren',
@@ -157,6 +169,7 @@ const KEY_INDIVIDUALS = [
     cool_clue: 'He also helped design The Monument near Pudding Lane!',
     image: ASSET('christopher_wren_portrait.jpg'),
     initials: 'CW',
+    studio_audio: `/audio/people/${UNIT_ID}/person_christopher_wren.mp3`,
   },
 ];
 
@@ -1041,6 +1054,87 @@ const LESSON_PRIMERS = {
   6: 'Bring the enquiry home safely: link The Monument and Pudding Lane plaque with modern smoke alarms, brick buildings, and fast 999 firefighters.',
 };
 
+const LESSON_OAK_META = {
+  1: {
+    learning_outcome: 'I can describe what London was like in 1666 and spot ways it differed from today.',
+    key_learning_points: [
+      '1666 happened over 360 years ago — long before anyone alive today remembers.',
+      'Most houses had overhanging wooden (timber) frames along narrow crowded lanes.',
+      'The River Thames was London’s busy highway, with houses built right on Old London Bridge.',
+    ],
+    common_misconception: {
+      myth: 'London always looked like today, with tall glass towers, streetlights, and cars.',
+      fix: 'Compare Hollar’s 1647 view with modern London right away so children see timber lanes, candles, and river boats.',
+    },
+    teacher_tip: 'Place a 1666 picture card at the far left of your washing-line timeline before reading Beat 1 so children grasp “beyond living memory”.',
+  },
+  2: {
+    learning_outcome: 'I can explain why the fire in Thomas Farriner’s bakery spread so fast across London.',
+    key_learning_points: [
+      'The fire began by accident after midnight on Sunday 2 September 1666 on Pudding Lane.',
+      'Three causes worked together: dry timber houses, crowded narrow lanes, and a strong east wind.',
+      'Lord Mayor Sir Thomas Bludworth waited too long instead of pulling houses down straight away.',
+    ],
+    common_misconception: {
+      myth: 'Most City of London roofs were covered in straw thatch in 1666.',
+      fix: 'Straw thatch had been banned in the City since 1212; explain that overhanging wooden frames, tarred roofs, and hay-filled sheds fuelled the flames.',
+    },
+    teacher_tip: 'Read the Gentle Reassurance note before starting Beat 2, and demonstrate a gap between 6 cardboard boxes so children physically see sparks stopping.',
+  },
+  3: {
+    learning_outcome: 'I can explain how diaries, drawings, and maps help historians know what happened in 1666.',
+    key_learning_points: [
+      'Samuel Pepys watched the fire and wrote daily entries in secret shorthand code.',
+      'Families escaped safely onto River Thames boats, while Pepys buried wine and Parmesan cheese in his garden.',
+      'Historians cross-check Pepys’s diary with John Evelyn’s diary and Wenceslaus Hollar’s drawings.',
+    ],
+    common_misconception: {
+      myth: 'Samuel Pepys saw everything in London like a TV news camera.',
+      fix: 'Remind children that Pepys was one eyewitness with his own view, so historians always check a second clue alongside his diary.',
+    },
+    teacher_tip: 'Hold a notebook and scarf in role as Samuel Pepys for a 3-minute hot-seat; let children ask “What woke you up?” and “What did you bury?”.',
+  },
+  4: {
+    learning_outcome: 'I can compare how people fought the fire in 1666 with modern firefighters today.',
+    key_learning_points: [
+      'Londoners had no 999 phones or red fire engines — they used leather buckets, brass squirts, and iron fire hooks.',
+      'King Charles II ordered men to pull down houses with hooks and gunpowder to make wide empty firebreaks.',
+      'On Wednesday 5 September 1666, the wind dropped; most people escaped safely to boats and open fields.',
+    ],
+    common_misconception: {
+      myth: 'People called 999 for red fire engines, or nearly everyone died in the Great Fire.',
+      fix: 'Highlight hand-powered tools vs modern engines, and reassure children that although 13,200 homes burned, official recorded deaths were very low.',
+    },
+    teacher_tip: 'Run a 2-minute beanbag bucket chain line across the carpet so children feel how slow passing buckets by hand was compared with creating a firebreak gap.',
+  },
+  5: {
+    learning_outcome: 'I can explain how London was rebuilt to be stronger and safer after 1666.',
+    key_learning_points: [
+      'Wenceslaus Hollar’s 1666 map uses blank white space to show the burned centre of London.',
+      'In 1667, King Charles II ordered wider streets and new buildings made of brick or stone.',
+      'Sir Christopher Wren designed the domed stone St Paul’s Cathedral, and the first fire brigades began.',
+    ],
+    common_misconception: {
+      myth: 'London was rebuilt in exactly the same wooden style straight away.',
+      fix: 'Pass around a dry wooden stick and a real clay brick (KS1 Science link) so children feel why brick and stone were chosen to keep streets safer.',
+    },
+    teacher_tip: 'Put Hollar’s square-tower Old St Paul’s next to Wren’s round stone dome on the board and ask children to spot three differences with their partner.',
+  },
+  6: {
+    learning_outcome: 'I can explain how we remember the Great Fire today and how modern homes stay safe.',
+    key_learning_points: [
+      'The Monument stands 202 feet tall — the exact distance from Thomas Farriner’s bakery on Pudding Lane.',
+      'Today a metal plaque marks Pudding Lane, and Wren’s St Paul’s still overlooks the city.',
+      'Brick buildings, smoke alarms, and fast 999 firefighters keep our homes far safer than in 1666.',
+    ],
+    common_misconception: {
+      myth: 'Something like 1666 could easily wipe out our brick homes today.',
+      fix: 'Close calmly with the Gentle Reassurance script and point out the smoke-alarm reminder right on the side of the modern London fire engine.',
+    },
+    teacher_tip: 'Turn the classroom into a quiet 5-minute museum walk using the laminated photo cards so pairs can celebrate their favourite 1666 fact orally.',
+  },
+};
+
 // Enrich each lesson with 1-to-1 workbook_stages, causal_domino_spine, teacher_notes & 8 carpet slides
 const enrichedLessons = LESSONS.map((l) => {
   // Layer 4 intra-lesson image deduplication check (banner + 4 beats + 2 sources)
@@ -1059,9 +1153,15 @@ const enrichedLessons = LESSONS.map((l) => {
     if (currentIdx !== -1 && currentIdx !== targetIdx) {
       [opts[currentIdx], opts[targetIdx]] = [opts[targetIdx], opts[currentIdx]];
     }
-    return { ...q, options: opts, correct: opts.indexOf(q.answer) };
+    return {
+      ...q,
+      options: opts,
+      correct: opts.indexOf(q.answer),
+      audio: `/audio/quiz/${UNIT_ID}/${l.id}_q${qi + 1}.mp3`,
+    };
   });
 
+  const oakMeta = LESSON_OAK_META[l.num] || {};
   const carpetSlides = [
     { kind: 'hook', title: l.title, heading: l.enquiryQuestion, text: l.prologue, image: l.card_image, audio: `/audio/lessons/${UNIT_ID}/${l.id}_prologue.mp3`, voice_label: 'British Storyteller', prompt: 'Look & Remember: Point to our Knowledge Organiser before we start!' },
     ...l.narrative_blocks.map((b, idx) => ({
@@ -1095,6 +1195,8 @@ const enrichedLessons = LESSONS.map((l) => {
       text: l.ks1_pack.glue_in_prompt,
       drama: l.ks1_pack.drama_activity,
       image: l.sources[1].image,
+      audio: `/audio/lessons/${UNIT_ID}/${l.id}_task.mp3`,
+      voice_label: 'British Storyteller',
       prompt: 'Remember: Talk first, draw or sort carefully, and ask an adult to write your words (✎) if needed!',
     },
     {
@@ -1102,6 +1204,8 @@ const enrichedLessons = LESSONS.map((l) => {
       title: 'Quick Picture Check',
       heading: 'What Do We Remember?',
       checks: l.ks1_pack.plenary_checks,
+      audio: `/audio/lessons/${UNIT_ID}/${l.id}_plenary.mp3`,
+      voice_label: 'British Storyteller',
       image:
         l.banner_image.includes('hollar_before_after') || l.banner_image.includes('hollar_long_view')
           ? ensureAsset('hollar_old_st_pauls_detail.jpg')
@@ -1149,6 +1253,10 @@ const enrichedLessons = LESSONS.map((l) => {
       primer: LESSON_PRIMERS[l.num],
       delivery_plan: '40-minute KS1 Lesson (4m Look & Remember · 9m Carpet Story · 3m Transition · 19m Practical/Drama + Glue-In · 5m Oral Plenary)',
       reassurance_script: TEACHER_QUICK_CARD.reassurance_script,
+      learning_outcome: oakMeta.learning_outcome,
+      key_learning_points: oakMeta.key_learning_points,
+      common_misconception: oakMeta.common_misconception,
+      teacher_tip: oakMeta.teacher_tip,
       objectives: [
         {
           objective: l.enquiryQuestion,
@@ -1160,6 +1268,10 @@ const enrichedLessons = LESSONS.map((l) => {
     tasks: [],
     ks1_pack: {
       ...l.ks1_pack,
+      learning_outcome: oakMeta.learning_outcome,
+      key_learning_points: oakMeta.key_learning_points,
+      common_misconception: oakMeta.common_misconception,
+      teacher_tip: oakMeta.teacher_tip,
       carpet_slides: carpetSlides,
       teacher_quick_card: TEACHER_QUICK_CARD,
     },

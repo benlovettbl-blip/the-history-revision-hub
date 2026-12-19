@@ -199,7 +199,22 @@ async function run() {
       seenPrimers.set(primer, label);
     }
 
-    // Exact 8 carpet slides per lesson + zero marketing copy
+    // Glossary & Key Individuals audio checks
+    // (checked once outside lesson loop below)
+
+    // Oak-benchmarked lesson metadata check
+    const tn = l.teacher_notes || {};
+    if (!tn.learning_outcome || String(tn.learning_outcome).trim().length < 10) {
+      fail(`[Gate 4] Missing teacher_notes.learning_outcome in ${label}`);
+    }
+    if (!Array.isArray(tn.key_learning_points) || tn.key_learning_points.length < 3) {
+      fail(`[Gate 4] Expected >= 3 key_learning_points in ${label}`);
+    }
+    if (!tn.common_misconception || !tn.common_misconception.myth || !tn.common_misconception.fix) {
+      fail(`[Gate 4] Missing common_misconception { myth, fix } in ${label}`);
+    }
+
+    // Exact 8 carpet slides per lesson + zero marketing copy + audio on ALL 8 slides
     const slides = l.ks1_pack?.carpet_slides || [];
     if (slides.length !== 8) {
       fail(`[Gate 4] Expected 8 carpet_slides in ${label}, got ${slides.length}`);
@@ -208,15 +223,41 @@ async function run() {
       if (/zero student logins|commercial|pricing/i.test(`${sl.prompt || ''} ${sl.text || ''}`)) {
         fail(`[Gate 4] Marketing copy inside pupil slide ${label} #${idx + 1}`);
       }
+      if (!sl.audio || !fs.existsSync(resolvePublicFile(sl.audio))) {
+        fail(`[Gate 4] Missing audio MP3 on Carpet Slide ${label} #${idx + 1} (${sl.kind}): ${sl.audio}`);
+      } else if (sl.kind === 'task' || sl.kind === 'plenary') {
+        totalAudioChecked++;
+      }
     }
 
     // Quiz checks
-    for (const q of l.quiz || []) {
+    for (const [qi, q] of (l.quiz || []).entries()) {
       totalQuiz++;
       if (q.correct === 0) zeroCorrectCount++;
       if (!Array.isArray(q.options) || q.options[q.correct] !== q.answer) {
         fail(`[Gate 4] Quiz answer mismatch in ${label}: "${q.question}" (correct=${q.correct}, answer="${q.answer}")`);
       }
+      if (!q.audio || !fs.existsSync(resolvePublicFile(q.audio))) {
+        fail(`[Gate 4] Missing quiz audio MP3 in ${label} Q${qi + 1}: ${q.audio}`);
+      } else {
+        totalAudioChecked++;
+      }
+    }
+  }
+
+  // Check glossary & key_individuals MP3s
+  for (const v of unit.glossary || []) {
+    if (!v.studio_audio || !fs.existsSync(resolvePublicFile(v.studio_audio))) {
+      fail(`[Gate 4] Missing glossary audio MP3 for "${v.term}": ${v.studio_audio}`);
+    } else {
+      totalAudioChecked++;
+    }
+  }
+  for (const p of unit.key_individuals || []) {
+    if (!p.studio_audio || !fs.existsSync(resolvePublicFile(p.studio_audio))) {
+      fail(`[Gate 4] Missing key_individuals audio MP3 for "${p.id}": ${p.studio_audio}`);
+    } else {
+      totalAudioChecked++;
     }
   }
 
@@ -235,7 +276,7 @@ async function run() {
     fail('[Policy] Forbidden visible "Hinge" label detected in unit JSON (use "Class Discussion" / "Talk Together")');
   }
 
-  // 5. Check compiled print artefacts if present (49 slides check)
+  // 5. Check compiled print artefacts if present (49 slides check + .pptx exists)
   const pdfDir = path.join(ROOT, 'public', 'pdfs', unitId);
   const carpetPdf = path.join(pdfDir, `${unitId}_carpet_slides.pdf`);
   if (fs.existsSync(carpetPdf)) {
@@ -245,6 +286,10 @@ async function run() {
     if (parsed.numpages !== expectedSlides) {
       warn(`[Gate 4] carpet_slides.pdf has ${parsed.numpages} pages; expected ${expectedSlides} (1 cover + ${unit.lessons.length}×8)`);
     }
+  }
+  const carpetPptx = path.join(pdfDir, `${unitId}_carpet_slides.pptx`);
+  if (!fs.existsSync(carpetPptx)) {
+    fail(`[Gate 4] Missing editable PowerPoint deck: ${carpetPptx}`);
   }
 
   console.log(`Checked ${(manifest.assets || []).length} assets, ${(unit.lessons || []).length} lessons, ${totalQuiz} quiz items, ${totalAudioChecked} MP3s.`);

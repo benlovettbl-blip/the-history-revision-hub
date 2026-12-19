@@ -194,9 +194,32 @@ async function buildCarpetSlides(browser) {
     image: coverImg,
     rawAsset: unit.cover_image,
     prompt: 'Ready for Year 2 History • Listen, Look & Talk Together!',
+    speakerNotes: [
+      'TEACHER OVERVIEW — The Great Fire of London (1666) | Year 2 (Ages 6–7)',
+      'Big Question: ' + unit.enquiry,
+      '6 × 40-Minute Lesson Rhythm ("Age + 2" Carpet Cap):',
+      '  • 4 mins: Look & Remember (point at Knowledge Organiser / Working Wall)',
+      '  • 8–10 mins MAX: Carpet Story Mode (4 audio beats + Turn & Tell partner pause)',
+      '  • 3 mins: Active transition to tables or PE hoops',
+      '  • 18–20 mins: Drama / practical sort + loose full-colour glue-in sheet (TA scribing ✎ welcome)',
+      '  • 4–5 mins: Oral Quick Picture Check + peg today’s card on the Working Wall',
+      '',
+      'SAFEGUARDING & GENTLE REASSURANCE (Say on L2 & L6):',
+      qc.reassurance_script,
+    ].join('\n'),
   });
 
   for (const l of unit.lessons) {
+    const tn = l.teacher_notes || {};
+    const kPoints = Array.isArray(tn.key_learning_points) ? tn.key_learning_points : [];
+    const mis = tn.common_misconception || null;
+    const tip = tn.teacher_tip || '';
+    const outcome = tn.learning_outcome || '';
+    const doNowLines = Array.isArray(l.do_now)
+      ? l.do_now.map((d, di) => `  ${di + 1}. ${d.q} → ${d.a}`).join('\n')
+      : '';
+    const wordList = (l.vocab || []).map((v) => `${v.term} (${v.syllables})`).join(', ');
+
     for (const cs of l.ks1_pack.carpet_slides || []) {
       const imgPath = cs.image || l.card_image;
       let bodyText = String(cs.text || '').replace(/\*\*/g, '');
@@ -204,6 +227,48 @@ async function buildCarpetSlides(browser) {
       if (cs.kind === 'plenary' && Array.isArray(cs.checks)) {
         bodyText = cs.checks.map((c, ci) => `${ci + 1}. ${c.q}`).join('\n');
       }
+
+      const noteLines = [`${l.title} — ${cs.kind.toUpperCase()} (${outcome || l.enquiryQuestion})`];
+      if (cs.kind === 'hook') {
+        noteLines.push('TIMING: ~4 mins | Look & Remember + Lesson Hook');
+        if (outcome) noteLines.push(`LEARNING OUTCOME: ${outcome}`);
+        if (doNowLines) noteLines.push(`ORAL WARM-UP (Prior Knowledge):\n${doNowLines}`);
+        if (wordList) noteLines.push(`STAR WORDS TO CLAP: ${wordList}`);
+        if (mis) noteLines.push(`COMMON MISCONCEPTION TO WATCH FOR:\n  Myth: ${mis.myth}\n  Fix: ${mis.fix}`);
+        if (l.num === 2 || l.num === 6) {
+          noteLines.push(`GENTLE REASSURANCE SCRIPT:\n  "${qc.reassurance_script}"`);
+        }
+      } else if (cs.kind === 'story') {
+        const kpIdx = Math.min(kPoints.length - 1, Math.max(0, (cs.step || 1) - 1));
+        noteLines.push(`TIMING: ~2 mins | Story Beat ${cs.step} of 4 (keep carpet chunk brisk!)`);
+        noteLines.push(`READ ALOUD: Play British Storyteller audio or read warmly, pointing at the museum picture.`);
+        if (cs.prompt) noteLines.push(`TURN & TELL PAUSE (30s): ${cs.prompt}`);
+        if (kPoints[kpIdx]) noteLines.push(`KEY LEARNING POINT: ${kPoints[kpIdx]}`);
+        if (wordList) noteLines.push(`SPOT & CLAP STAR WORDS: ${wordList}`);
+      } else if (cs.kind === 'clue') {
+        noteLines.push('TIMING: ~3 mins | Real Museum Clue Zoom');
+        noteLines.push(`CLUE PROVENANCE: ${l.sources[0]?.provenance || 'Verified open-access museum archive'}`);
+        noteLines.push(`QUESTION: ${l.sources[0]?.question || cs.text}`);
+        if (cs.answer) noteLines.push(`MODEL ANSWER: ${cs.answer}`);
+        if (tip) noteLines.push(`TEACHER TIP: ${tip}`);
+      } else if (cs.kind === 'task') {
+        noteLines.push('TIMING: ~20 mins total (3m move + 17m practical/drama & loose glue-in)');
+        if (extraDrama) noteLines.push(`PRACTICAL / DRAMA ROUTINE:\n  ${extraDrama}`);
+        noteLines.push(`GLUE-IN SHEET (${cs.heading}): ${cs.text}`);
+        noteLines.push('INCLUSION / TA SCRIBING (✎): Encourage oral talk first; adults may scribe exact spoken answers.');
+        noteLines.push(`ASSESSMENT LOOK-FORS:\n  WT: ${qc.observation_checks.WT}\n  EXS: ${qc.observation_checks.EXS}\n  GDS: ${qc.observation_checks.GDS}`);
+      } else if (cs.kind === 'plenary') {
+        noteLines.push('TIMING: ~4–5 mins | Oral Quick Picture Check (Zero written test!)');
+        if (Array.isArray(cs.checks)) {
+          noteLines.push('ANSWERS FOR TEACHER:');
+          cs.checks.forEach((c, ci) => noteLines.push(`  ${ci + 1}. ${c.q} → ${c.a}`));
+        }
+        noteLines.push('WORKING WALL: Peg today’s photo word/timeline card onto your class wall.');
+        if (l.num === 6) {
+          noteLines.push(`CLOSING REASSURANCE:\n  "${qc.reassurance_script}"`);
+        }
+      }
+
       slides.push({
         kind: cs.kind,
         tag: `${l.title} • ${cs.kind === 'hook' ? 'Start' : cs.kind === 'story' ? `Story ${cs.step} of 4` : cs.kind === 'clue' ? 'Real Clue' : cs.kind === 'task' ? 'Table Time' : 'Quick Check'}`,
@@ -215,6 +280,7 @@ async function buildCarpetSlides(browser) {
         image: await imgDataUri(imgPath, 960),
         rawAsset: imgPath,
         prompt: cs.prompt || 'Talk with your partner!',
+        speakerNotes: noteLines.join('\n\n'),
       });
     }
   }
@@ -341,6 +407,9 @@ async function buildCarpetSlides(browser) {
     s.addShape(pptx.ShapeType.roundRect, { x: 0.45, y: 4.7, w: 9.1, h: 0.6, fill: { color: 'FEF3C7' }, line: { color: 'D97706', width: 1.5 }, rectRadius: 0.08 });
     s.addText(sl.kind === 'cover' ? sl.prompt : `Talk Together: ${sl.prompt}`, { x: 0.65, y: 4.74, w: 8.7, h: 0.52, fontSize: 11.5, bold: true, color: '78350F', fontFace: PPT_FONT, valign: 'middle' });
     s.addText('HistoryStep • historystep.co.uk • Editable Teacher Copy', { x: 0.45, y: 5.34, w: 9.1, h: 0.22, fontSize: 8.5, color: '64748B', fontFace: PPT_FONT, align: 'center' });
+    if (sl.speakerNotes) {
+      s.addNotes(sl.speakerNotes);
+    }
   }
 
   const pptxPath = path.join(OUT_DIR, `${UNIT_ID}_carpet_slides.pptx`);
@@ -910,6 +979,10 @@ async function buildStorybook(browser) {
     const vocabImgs = await Promise.all(unit.glossary.map((v) => resolveAsset(v.image, mode, 420)));
 
     const lessonSpreads = [];
+    const webAudioBtn = (audioPath, label = 'Listen') =>
+      mode === 'web'
+        ? `<button type="button" class="sb-audio-btn" data-audio="${esc(audioPath)}" onclick="window.sbPlayClip(this)" aria-label="${esc(label)}">▶ ${esc(label)}</button>`
+        : '';
     for (const l of unit.lessons) {
       const imgs = await Promise.all(l.narrative_blocks.map((b) => resolveAsset(b.image, mode, 820)));
       const sImg = await resolveAsset(l.sources[0].image, mode, 620);
@@ -920,12 +993,12 @@ async function buildStorybook(browser) {
         <h2 class="ch-q">${esc(l.enquiryQuestion)}</h2>
         <div class="beat">
           <div class="beat-img"><img src="${imgs[0]}" alt="${esc(l.narrative_blocks[0].image_alt)}" /><div class="cap">${esc(l.narrative_blocks[0].caption)}</div></div>
-          <h3>${esc(l.narrative_blocks[0].title)}</h3>
+          <div class="beat-hdr"><h3>${esc(l.narrative_blocks[0].title)}</h3>${webAudioBtn(`/audio/lessons/${UNIT_ID}/${l.id}_b1.mp3`, 'Listen')}</div>
           <p class="story">${boldInline(l.narrative_blocks[0].text)}</p>
         </div>
         <div class="beat" style="margin-top:auto;">
           <div class="beat-img small"><img src="${imgs[1]}" alt="${esc(l.narrative_blocks[1].image_alt)}" /><div class="cap">${esc(l.narrative_blocks[1].caption)}</div></div>
-          <h3>${esc(l.narrative_blocks[1].title)}</h3>
+          <div class="beat-hdr"><h3>${esc(l.narrative_blocks[1].title)}</h3>${webAudioBtn(`/audio/lessons/${UNIT_ID}/${l.id}_b2.mp3`, 'Listen')}</div>
           <p class="story">${boldInline(l.narrative_blocks[1].text)}</p>
         </div>
         <div class="foot"><span>The Great Fire of London (1666)</span><span>Page ${l.num * 2 + 1}</span></div>
@@ -935,12 +1008,12 @@ async function buildStorybook(browser) {
         <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Look &amp; Talk</span><span class="run-title">${esc(l.skill)}</span></div>
         <div class="beat">
           <div class="beat-img small"><img src="${imgs[2]}" alt="${esc(l.narrative_blocks[2].image_alt)}" /><div class="cap">${esc(l.narrative_blocks[2].caption)}</div></div>
-          <h3>${esc(l.narrative_blocks[2].title)}</h3>
+          <div class="beat-hdr"><h3>${esc(l.narrative_blocks[2].title)}</h3>${webAudioBtn(`/audio/lessons/${UNIT_ID}/${l.id}_b3.mp3`, 'Listen')}</div>
           <p class="story">${boldInline(l.narrative_blocks[2].text)}</p>
         </div>
         <div class="beat">
           <div class="beat-img small"><img src="${imgs[3]}" alt="${esc(l.narrative_blocks[3].image_alt)}" /><div class="cap">${esc(l.narrative_blocks[3].caption)}</div></div>
-          <h3>${esc(l.narrative_blocks[3].title)}</h3>
+          <div class="beat-hdr"><h3>${esc(l.narrative_blocks[3].title)}</h3>${webAudioBtn(`/audio/lessons/${UNIT_ID}/${l.id}_b4.mp3`, 'Listen')}</div>
           <p class="story">${boldInline(l.narrative_blocks[3].text)}</p>
         </div>
         <div class="spot-box">
@@ -955,7 +1028,15 @@ async function buildStorybook(browser) {
     ${mode === 'inline' ? INLINE_FONT_CSS : WEB_FONT_CSS}
     ${BASE_RESET}
     @page { size: A4 portrait; margin: 0; }
-    ${mode === 'web' ? 'body { background: #e7e5e4; padding: 20px 0; } .page { margin: 0 auto 24px auto; box-shadow: 0 8px 28px rgba(15,23,42,0.12); }' : ''}
+    ${mode === 'web' ? `
+      body { background: #e7e5e4; padding: 0 0 28px 0; }
+      .page { margin: 0 auto 24px auto; box-shadow: 0 8px 28px rgba(15,23,42,0.12); }
+      .sb-topbar { position: sticky; top: 0; z-index: 50; background: #7c2d12; color: #fff; padding: 10px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; box-shadow: 0 3px 12px rgba(0,0,0,0.2); flex-wrap: wrap; }
+      .sb-topbar-btn { background: #fef3c7; color: #7c2d12; border: none; border-radius: 999px; padding: 7px 16px; font-family: 'Lexend', sans-serif; font-size: 13px; font-weight: 700; cursor: pointer; }
+      .sb-audio-btn { background: #0f766e; color: #fff; border: none; border-radius: 999px; padding: 4px 12px; font-family: 'Lexend', sans-serif; font-size: 9.5pt; font-weight: 700; cursor: pointer; flex-shrink: 0; white-space: nowrap; }
+      .sb-audio-btn[data-playing="true"] { background: #b91c1c; }
+      @media print { .sb-topbar, .sb-audio-btn { display: none !important; } body { background: #fff; padding: 0; } .page { margin: 0; box-shadow: none; } }
+    ` : ''}
     .page { width: 210mm; height: 297mm; padding: 11mm 14mm; background: #FDF8EE; page-break-after: always; overflow: hidden; display: flex; flex-direction: column; }
     .page:last-of-type { page-break-after: avoid !important; }
     .spread-top { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #fed7aa; padding-bottom: 2mm; margin-bottom: 3mm; }
@@ -963,7 +1044,8 @@ async function buildStorybook(browser) {
     .run-title { font-size: 10.5pt; font-weight: 700; color: #78350f; }
     .ch-q { margin: 0 0 3mm 0; font-size: 17.5pt; color: #7c2d12; line-height: 1.22; }
     .beat { margin-bottom: 3mm; }
-    .beat h3 { margin: 0 0 1.5mm 0; font-size: 13.5pt; color: #9a3412; }
+    .beat-hdr { display: flex; align-items: center; justify-content: space-between; gap: 3mm; margin: 0 0 1.5mm 0; }
+    .beat h3 { margin: 0; font-size: 13.5pt; color: #9a3412; }
     .beat-img { background: #fff; border: 2px solid #e2d6c3; border-radius: 10px; padding: 2mm; margin-bottom: 2.2mm; text-align: center; }
     .beat-img img { max-width: 100%; max-height: 50mm; margin: 0 auto; object-fit: contain; border-radius: 5px; }
     .beat-img.small img { max-height: 44mm; }
@@ -980,6 +1062,7 @@ async function buildStorybook(browser) {
     .wb-card { background: #fff; border: 2px solid #cbd5e1; border-radius: 14px; padding: 4mm; display: flex; flex-direction: row; gap: 3.5mm; align-items: center; text-align: left; }
     .wb-card img { width: 40mm; height: 34mm; object-fit: cover; background: #fdf8ee; border-radius: 8px; flex-shrink: 0; }
     </style></head><body>
+    ${mode === 'web' ? `<div class="sb-topbar"><span style="font-size:14px;font-weight:700;">Read-Aloud Class Storybook • Tap any green button to hear the story!</span><div style="display:flex;gap:8px;"><button type="button" class="sb-topbar-btn" onclick="window.print()">Print Book (16p)</button><button type="button" class="sb-topbar-btn" onclick="window.close()">Close</button></div></div>` : ''}
 
     <!-- Page 1: Cover -->
     <div class="page cover-wrap">
@@ -1024,7 +1107,7 @@ async function buildStorybook(browser) {
       <div class="wb-grid">
         ${unit.glossary
           .map(
-            (v, i) => `<div class="wb-card"><img src="${vocabImgs[i]}" alt="${esc(v.term)}" /><div><div style="font-size:15pt;font-weight:700;color:#7c2d12;">${esc(v.term)}</div><div style="font-size:10pt;color:#c2410c;font-weight:700;">${esc(v.syllables)}</div><div style="font-size:11pt;color:#334155;line-height:1.35;margin-top:1mm;">${esc(v.definition)}</div></div></div>`,
+            (v, i) => `<div class="wb-card"><img src="${vocabImgs[i]}" alt="${esc(v.term)}" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:15pt;font-weight:700;color:#7c2d12;">${esc(v.term)}</div>${webAudioBtn(v.studio_audio || `/audio/vocab/${UNIT_ID}/vocab_${v.term.toLowerCase()}.mp3`, 'Hear')}</div><div style="font-size:10pt;color:#c2410c;font-weight:700;">${esc(v.syllables)}</div><div style="font-size:11pt;color:#334155;line-height:1.35;margin-top:1mm;">${esc(v.definition)}</div></div></div>`,
           )
           .join('')}
         <div class="wb-card" style="background:#f0fdfa;border-color:#0f766e;"><div style="font-size:12pt;color:#134e4a;line-height:1.5;"><strong>Say them aloud!</strong><br/>Clap the beats inside each big word with your partner.</div></div>
@@ -1057,6 +1140,59 @@ async function buildStorybook(browser) {
         <span>Page 16 • Zero AI Art</span>
       </div>
     </div>
+    ${
+      mode === 'web'
+        ? `<script>
+        (function () {
+          var currentAudio = null;
+          var currentBtn = null;
+          var isLocal = /^(localhost|127\\.0\\.0\\.1)$/i.test(window.location.hostname);
+          var cdn = isLocal ? '' : 'https://media.historystep.co.uk';
+          function resetBtn(btn) {
+            if (!btn) return;
+            btn.setAttribute('data-playing', 'false');
+            var lbl = btn.getAttribute('aria-label') || 'Listen';
+            btn.textContent = '▶ ' + lbl;
+          }
+          window.sbPlayClip = function (btn) {
+            var path = btn.getAttribute('data-audio');
+            if (!path) return;
+            if (currentBtn === btn && currentAudio) {
+              try { currentAudio.pause(); currentAudio.currentTime = 0; } catch (e) {}
+              resetBtn(btn);
+              currentAudio = null;
+              currentBtn = null;
+              return;
+            }
+            if (currentAudio) {
+              try { currentAudio.pause(); currentAudio.currentTime = 0; } catch (e) {}
+              resetBtn(currentBtn);
+            }
+            var audio = new Audio(cdn + path);
+            currentAudio = audio;
+            currentBtn = btn;
+            btn.setAttribute('data-playing', 'true');
+            btn.textContent = '■ Stop';
+            audio.addEventListener('ended', function () { resetBtn(btn); if (currentAudio === audio) { currentAudio = null; currentBtn = null; } });
+            audio.addEventListener('error', function () {
+              if (!isLocal && audio.src.indexOf(cdn) === 0 && cdn) {
+                var fallback = new Audio(path);
+                currentAudio = fallback;
+                fallback.addEventListener('ended', function () { resetBtn(btn); currentAudio = null; currentBtn = null; });
+                fallback.addEventListener('error', function () { resetBtn(btn); currentAudio = null; currentBtn = null; });
+                fallback.play().catch(function () { resetBtn(btn); });
+                return;
+              }
+              resetBtn(btn);
+              currentAudio = null;
+              currentBtn = null;
+            });
+            audio.play().catch(function () { resetBtn(btn); });
+          };
+        })();
+      </script>`
+        : ''
+    }
     </body></html>`;
   }
 

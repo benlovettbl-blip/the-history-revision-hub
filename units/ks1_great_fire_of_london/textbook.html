@@ -14,7 +14,15 @@ em, i { font-style: normal; }
 img { display: block; }
 
     @page { size: A4 portrait; margin: 0; }
-    body { background: #e7e5e4; padding: 20px 0; } .page { margin: 0 auto 24px auto; box-shadow: 0 8px 28px rgba(15,23,42,0.12); }
+    
+      body { background: #e7e5e4; padding: 0 0 28px 0; }
+      .page { margin: 0 auto 24px auto; box-shadow: 0 8px 28px rgba(15,23,42,0.12); }
+      .sb-topbar { position: sticky; top: 0; z-index: 50; background: #7c2d12; color: #fff; padding: 10px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 18px; box-shadow: 0 3px 12px rgba(0,0,0,0.2); flex-wrap: wrap; }
+      .sb-topbar-btn { background: #fef3c7; color: #7c2d12; border: none; border-radius: 999px; padding: 7px 16px; font-family: 'Lexend', sans-serif; font-size: 13px; font-weight: 700; cursor: pointer; }
+      .sb-audio-btn { background: #0f766e; color: #fff; border: none; border-radius: 999px; padding: 4px 12px; font-family: 'Lexend', sans-serif; font-size: 9.5pt; font-weight: 700; cursor: pointer; flex-shrink: 0; white-space: nowrap; }
+      .sb-audio-btn[data-playing="true"] { background: #b91c1c; }
+      @media print { .sb-topbar, .sb-audio-btn { display: none !important; } body { background: #fff; padding: 0; } .page { margin: 0; box-shadow: none; } }
+    
     .page { width: 210mm; height: 297mm; padding: 11mm 14mm; background: #FDF8EE; page-break-after: always; overflow: hidden; display: flex; flex-direction: column; }
     .page:last-of-type { page-break-after: avoid !important; }
     .spread-top { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #fed7aa; padding-bottom: 2mm; margin-bottom: 3mm; }
@@ -22,7 +30,8 @@ img { display: block; }
     .run-title { font-size: 10.5pt; font-weight: 700; color: #78350f; }
     .ch-q { margin: 0 0 3mm 0; font-size: 17.5pt; color: #7c2d12; line-height: 1.22; }
     .beat { margin-bottom: 3mm; }
-    .beat h3 { margin: 0 0 1.5mm 0; font-size: 13.5pt; color: #9a3412; }
+    .beat-hdr { display: flex; align-items: center; justify-content: space-between; gap: 3mm; margin: 0 0 1.5mm 0; }
+    .beat h3 { margin: 0; font-size: 13.5pt; color: #9a3412; }
     .beat-img { background: #fff; border: 2px solid #e2d6c3; border-radius: 10px; padding: 2mm; margin-bottom: 2.2mm; text-align: center; }
     .beat-img img { max-width: 100%; max-height: 50mm; margin: 0 auto; object-fit: contain; border-radius: 5px; }
     .beat-img.small img { max-height: 44mm; }
@@ -39,6 +48,7 @@ img { display: block; }
     .wb-card { background: #fff; border: 2px solid #cbd5e1; border-radius: 14px; padding: 4mm; display: flex; flex-direction: row; gap: 3.5mm; align-items: center; text-align: left; }
     .wb-card img { width: 40mm; height: 34mm; object-fit: cover; background: #fdf8ee; border-radius: 8px; flex-shrink: 0; }
     </style></head><body>
+    <div class="sb-topbar"><span style="font-size:14px;font-weight:700;">Read-Aloud Class Storybook • Tap any green button to hear the story!</span><div style="display:flex;gap:8px;"><button type="button" class="sb-topbar-btn" onclick="window.print()">Print Book (16p)</button><button type="button" class="sb-topbar-btn" onclick="window.close()">Close</button></div></div>
 
     <!-- Page 1: Cover -->
     <div class="page cover-wrap">
@@ -77,12 +87,12 @@ img { display: block; }
         <h2 class="ch-q">What was London like before the fire?</h2>
         <div class="beat">
           <div class="beat-img"><img src="/units/ks1_great_fire_of_london/assets/hollar_old_st_pauls_detail.jpg" alt="Wenceslaus Hollar 1666 engraving detail showing Old St Paul’s Cathedral and crowded London houses before the fire" /><div class="cap">Wenceslaus Hollar drew London just before the fire. Spot the square tower of Old St Paul’s Cathedral!</div></div>
-          <h3>Jumping Back 360 Years</h3>
+          <div class="beat-hdr"><h3>Jumping Back 360 Years</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l01_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">Long ago, in the year <strong>1666</strong>, London looked very different from today. There were no cars, no buses, and no tall glass towers. People walked along bumpy lanes or rode wooden carts pulled by horses. No one alive today remembers 1666 because it happened long before living memory.</p>
         </div>
         <div class="beat" style="margin-top:auto;">
           <div class="beat-img small"><img src="/units/ks1_great_fire_of_london/assets/old_london_bridge_1600s.jpg" alt="Painting of Old London Bridge in the 1600s crowded with tall houses above the stone arches" /><div class="cap">Claude de Jongh painted Old London Bridge around 1650. Little rowing boats carried people safely across the river.</div></div>
-          <h3>A Busy River City</h3>
+          <div class="beat-hdr"><h3>A Busy River City</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l01_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">The wide <strong>River Thames</strong> ran right through the heart of London. Hundreds of little wooden boats carried fish, flour, and firewood to the docks. One huge stone bridge crossed the water. People even built tall shops and houses right on top of <strong>Old London Bridge</strong>!</p>
         </div>
         <div class="foot"><span>The Great Fire of London (1666)</span><span>Page 3</span></div>
@@ -92,12 +102,12 @@ img { display: block; }
         <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Look &amp; Talk</span><span class="run-title">Then &amp; Now</span></div>
         <div class="beat">
           <div class="beat-img small"><img src="/units/ks1_great_fire_of_london/assets/timber_street_tudor_england.jpg" alt="Narrow cobbled historic English street with overhanging timber-framed buildings" /><div class="cap">An old wooden street in York (The Shambles). London lanes in 1666 were narrow and built of wood just like this.</div></div>
-          <h3>Narrow Wooden Streets</h3>
+          <div class="beat-hdr"><h3>Narrow Wooden Streets</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l01_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">Most houses in 1666 London were built with <strong>timber</strong> frames and tarred wooden roofs. The streets were tiny and crowded. Top floors leaned out across the lane until neighbours could almost touch hands! People cooked over open fires and lit rooms with glowing candles.</p>
         </div>
         <div class="beat">
           <div class="beat-img small"><img src="/units/ks1_great_fire_of_london/assets/bakery_oven_historical.jpg" alt="Warm wood-fired brick bread oven glowing with logs and bright embers" /><div class="cap">Bakers heated big wood ovens every night to bake fresh morning loaves for hungry Londoners.</div></div>
-          <h3>A Very Hot, Dry Summer</h3>
+          <div class="beat-hdr"><h3>A Very Hot, Dry Summer</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l01_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">The summer of 1666 was long, hot, and dry. Very little rain fell for weeks. Every wooden wall and hayloft felt crisp and dry like twigs. The crowded city sat waiting for one tiny spark.</p>
         </div>
         <div class="spot-box">
@@ -112,12 +122,12 @@ img { display: block; }
         <h2 class="ch-q">Why did the fire spread so fast?</h2>
         <div class="beat">
           <div class="beat-img"><img src="/units/ks1_great_fire_of_london/assets/bakery_oven_historical.jpg" alt="Glowing logs inside an old brick bread oven" /><div class="cap">Thomas Farriner baked bread in a wood oven just like this. One tiny spark started the Great Fire by accident.</div></div>
-          <h3>Midnight on Pudding Lane</h3>
+          <div class="beat-hdr"><h3>Midnight on Pudding Lane</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l02_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">Just after midnight on <strong>Sunday 2 September 1666</strong>, the city lay asleep. On narrow <strong>Pudding Lane</strong>, baker <strong>Thomas Farriner</strong> went to bed above his shop. Hot logs still glowed inside his bread oven. Soon a tiny spark landed on dry firewood nearby.</p>
         </div>
         <div class="beat" style="margin-top:auto;">
           <div class="beat-img small"><img src="/units/ks1_great_fire_of_london/assets/cover_great_fire_london.jpg" alt="17th-century painting of the Great Fire glowing over the London skyline across the River Thames" /><div class="cap">Painted soon after 1666: flames lit up the night sky across London while families moved goods to the river.</div></div>
-          <h3>A Family Escapes</h3>
+          <div class="beat-hdr"><h3>A Family Escapes</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l02_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">Thick smoke filled the bakery downstairs. Thomas Farriner woke up fast. He led his family out of a top window onto a roof. They escaped to safety. The flames jumped straight into dry hay and wooden sheds next door.</p>
         </div>
         <div class="foot"><span>The Great Fire of London (1666)</span><span>Page 5</span></div>
@@ -127,12 +137,12 @@ img { display: block; }
         <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Look &amp; Talk</span><span class="run-title">Why It Happened</span></div>
         <div class="beat">
           <div class="beat-img small"><img src="/units/ks1_great_fire_of_london/assets/great_fire_three_causes_plate.png" alt="Three-card archival plate showing dry timber and fuel, crowded narrow lanes, and strong east wind working together" /><div class="cap">Three dangers working together: dry timber + crowded narrow lanes + strong east wind!</div></div>
-          <h3>Three Big Causes Together</h3>
+          <div class="beat-hdr"><h3>Three Big Causes Together</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l02_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">Why did one bakery fire <strong>spread</strong> so far? Three things worked together. First, houses were <strong>dry wood</strong>. Second, narrow lanes meant roofs almost touched. Third, a strong east wind blew sparks. Flames hopped from roof to roof.</p>
         </div>
         <div class="beat">
           <div class="beat-img small"><img src="/units/ks1_great_fire_of_london/assets/hollar_burning_old_st_pauls_ycba.jpg" alt="Wenceslaus Hollar 1666 etching of Old St Paul’s Cathedral on fire" /><div class="cap">Etching by Wenceslaus Hollar, 1666. Within days, even giant Old St Paul’s Cathedral caught fire.</div></div>
-          <h3>The Lord Mayor Waits</h3>
+          <div class="beat-hdr"><h3>The Lord Mayor Waits</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l02_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">Helpers woke <strong>Sir Thomas Bludworth</strong>, the Lord Mayor. They asked if men should pull down houses. Bludworth thought the fire looked tiny. He went back to bed! By sunrise, it was far too big to stop.</p>
         </div>
         <div class="spot-box">
@@ -147,12 +157,12 @@ img { display: block; }
         <h2 class="ch-q">How do we know what happened in 1666?</h2>
         <div class="beat">
           <div class="beat-img"><img src="/units/ks1_great_fire_of_london/assets/samuel_pepys_portrait_1666.jpg" alt="1666 oil portrait of Samuel Pepys by John Hayls holding a sheet of music" /><div class="cap">Samuel Pepys had this painting made in 1666 — the exact year of the Great Fire!</div></div>
-          <h3>Woken Up at Three in the Morning</h3>
+          <div class="beat-hdr"><h3>Woken Up at Three in the Morning</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l03_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">A man named <strong>Samuel Pepys</strong> lived near the fire. At three a.m., his maid Jane woke him up. She showed him an orange glow. Pepys looked out and went back to sleep! By morning, Jane told him homes had burned. Pepys ran out to see.</p>
         </div>
         <div class="beat" style="margin-top:auto;">
           <div class="beat-img small"><img src="/units/ks1_great_fire_of_london/assets/pepys_diary_shorthand_page.jpg" alt="Black-and-white example of Samuel Pepys secret shorthand diary script" /><div class="cap">Pepys wrote in squiggly shorthand symbols! Historians cracked the code over 150 years later.</div></div>
-          <h3>A Secret Code Diary</h3>
+          <div class="beat-hdr"><h3>A Secret Code Diary</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l03_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">Pepys loved keeping a <strong>diary</strong>. He wrote with a feather pen in a secret code called <strong>shorthand</strong>. No one could read his private words! He was not a TV camera. He wrote what he saw and heard. <strong>John Evelyn</strong> kept a diary too.</p>
         </div>
         <div class="foot"><span>The Great Fire of London (1666)</span><span>Page 7</span></div>
@@ -162,12 +172,12 @@ img { display: block; }
         <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Look &amp; Talk</span><span class="run-title">Diary Clue</span></div>
         <div class="beat">
           <div class="beat-img small"><img src="/units/ks1_great_fire_of_london/assets/anker_smith_1809_thames_escape.jpg" alt="1809 Anker Smith engraving under London Bridge arch showing families escaping into rowing boats" /><div class="cap">An 1809 engraving by Anker Smith looking back at families escaping safely by boat on the Thames.</div></div>
-          <h3>Boats on the River Thames</h3>
+          <div class="beat-hdr"><h3>Boats on the River Thames</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l03_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">Pepys walked up a high hill and saw smoke in the sky. On the <strong>River Thames</strong>, families loaded beds and pots into wooden boats. Pepys saw one boat carrying a small piano called a <strong>spinet</strong>!</p>
         </div>
         <div class="beat">
           <div class="beat-img small"><img src="/units/ks1_great_fire_of_london/assets/pepys_diary_book_archive.jpg" alt="Historic 1899 photograph of the oak bookcases inside the Pepys Library holding Samuel Pepys’s bound diaries" /><div class="cap">The real Pepys Library in Cambridge! His original diary books still live safely inside these wooden cases.</div></div>
-          <h3>Cheese in the Garden!</h3>
+          <div class="beat-hdr"><h3>Cheese in the Garden!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l03_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">The flames crept closer to Pepys’s home. He worried about his best things. He dug a deep hole in his garden. He buried his wine and a huge <strong>Parmesan cheese</strong>! The fire stopped in time. He dug them back up safely.</p>
         </div>
         <div class="spot-box">
@@ -182,12 +192,12 @@ img { display: block; }
         <h2 class="ch-q">How did people try to stop the Great Fire?</h2>
         <div class="beat">
           <div class="beat-img"><img src="/units/ks1_great_fire_of_london/assets/leather_fire_bucket_historic.jpg" alt="Museum watercolour drawing of an antique riveted leather fire bucket marked SMITH" /><div class="cap">A museum drawing (NGA CC0) of an old leather fire bucket, like the ones Londoners passed in chains.</div></div>
-          <h3>Leather Buckets in a Line</h3>
+          <div class="beat-hdr"><h3>Leather Buckets in a Line</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l04_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">Londoners had no red fire engines in 1666. People lined up by the River Thames. They passed heavy <strong>leather buckets</strong> of water hand to hand. Men also used brass <strong>water squirts</strong>. Sadly, the water jets were tiny.</p>
         </div>
         <div class="beat" style="margin-top:auto;">
           <div class="beat-img small"><img src="/units/ks1_great_fire_of_london/assets/fire_squirt_english_historic.jpg" alt="Jan van der Heyden c.1690 engraving showing leather buckets, iron fire hooks, ladders, and early hand-pumped fire engines" /><div class="cap">A real 1600s engraving by Jan van der Heyden showing leather buckets, ladders, fire hooks, and manual pumps.</div></div>
-          <h3>Early Pumps and Hoses</h3>
+          <div class="beat-hdr"><h3>Early Pumps and Hoses</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l04_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">Helpers dipped big brass <strong>squirts</strong> into buckets and squeezed water by hand. Each squirt held very little water! Hand-pumped water boxes helped, yet teams worked slowly with no motors. Still the flames roared higher.</p>
         </div>
         <div class="foot"><span>The Great Fire of London (1666)</span><span>Page 9</span></div>
@@ -197,12 +207,12 @@ img { display: block; }
         <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Look &amp; Talk</span><span class="run-title">Then &amp; Now</span></div>
         <div class="beat">
           <div class="beat-img small"><img src="/units/ks1_great_fire_of_london/assets/fire_hook_historic.jpg" alt="Two historic English iron fire hooks with heavy chains preserved in Bere Regis church porch, Dorset" /><div class="cap">Real historic English iron fire hooks! Men hooked them onto burning roofs to pull wood down into firebreaks.</div></div>
-          <h3>Pulling Down Houses</h3>
+          <div class="beat-hdr"><h3>Pulling Down Houses</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l04_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">On Monday and Tuesday, <strong>King Charles II</strong> rode out to help. He saw buckets were not enough. He told men to pull down houses with iron <strong>fire hooks</strong>. They also cleared gaps using gunpowder. Those wide empty gaps were called <strong>firebreaks</strong>.</p>
         </div>
         <div class="beat">
           <div class="beat-img small"><img src="/units/ks1_great_fire_of_london/assets/king_charles_ii_portrait.jpg" alt="17th-century royal portrait of King Charles II in coronation robes" /><div class="cap">King Charles II rode out through the streets and ordered wide firebreaks until the wind dropped on Wednesday.</div></div>
-          <h3>Wednesday: The Wind Drops!</h3>
+          <div class="beat-hdr"><h3>Wednesday: The Wind Drops!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l04_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">By <strong>Wednesday 5 September</strong>, the strong east wind stopped! The firebreaks worked. The flames slowed right down. About 13,200 homes were gone. Yet most people escaped safely by boat. Very few deaths were recorded.</p>
         </div>
         <div class="spot-box">
@@ -217,12 +227,12 @@ img { display: block; }
         <h2 class="ch-q">How did London change after the fire?</h2>
         <div class="beat">
           <div class="beat-img"><img src="/units/ks1_great_fire_of_london/assets/hollar_map_london_gutted_1666.jpg" alt="1666 Hollar map of London showing burnt areas as blank white space" /><div class="cap">Hollar’s real 1666 survey map! The blank white space in the centre marks where the fire swept through.</div></div>
-          <h3>Reading the Burn Map</h3>
+          <div class="beat-hdr"><h3>Reading the Burn Map</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l05_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">Soon after the fire, <strong>Wenceslaus Hollar</strong> drew a clever map. The dark shaded edges showed houses left standing. The big <strong>white blank space</strong> in the middle showed every lane burned down. Over 13,200 homes and 87 churches had turned to ash.</p>
         </div>
         <div class="beat" style="margin-top:auto;">
           <div class="beat-img small"><img src="/units/ks1_great_fire_of_london/assets/red_clay_bricks_london.jpg" alt="Close-up of weathered historic English red clay bricks and lime mortar" /><div class="cap">Real weathered English red clay bricks! After 1666, new London houses had to be built in brick or stone.</div></div>
-          <h3>New Rules: Brick and Stone!</h3>
+          <div class="beat-hdr"><h3>New Rules: Brick and Stone!</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l05_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story"><strong>King Charles II</strong> made strict new building rules in 1667. No more overhanging wooden streets! Every new London house had to be built with <strong>brick or stone</strong>. Streets were made wider and straighter so flames could never leap across easily again.</p>
         </div>
         <div class="foot"><span>The Great Fire of London (1666)</span><span>Page 11</span></div>
@@ -232,12 +242,12 @@ img { display: block; }
         <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Look &amp; Talk</span><span class="run-title">What Changed?</span></div>
         <div class="beat">
           <div class="beat-img small"><img src="/units/ks1_great_fire_of_london/assets/christopher_wren_portrait.jpg" alt="Portrait of Sir Christopher Wren by Godfrey Kneller holding dividers over a building plan" /><div class="cap">Sir Christopher Wren (painted by Kneller, 1711). Spot the metal dividers and building plans beside his hand!</div></div>
-          <h3>Meet Sir Christopher Wren</h3>
+          <div class="beat-hdr"><h3>Meet Sir Christopher Wren</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l05_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">A clever builder named <strong>Sir Christopher Wren</strong> helped plan the new city. He drew plans for 51 stone churches! His best work was the new <strong>St Paul’s Cathedral</strong>. It has a giant round dome you can see today.</p>
         </div>
         <div class="beat">
           <div class="beat-img small"><img src="/units/ks1_great_fire_of_london/assets/st_pauls_cathedral_modern.jpg" alt="Modern view of Christopher Wren’s domed St Paul’s Cathedral behind the Millennium Bridge" /><div class="cap">Wren’s stone St Paul’s Cathedral still stands proud over London today, over 300 years later!</div></div>
-          <h3>A Safer City Rises</h3>
+          <div class="beat-hdr"><h3>A Safer City Rises</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l05_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">Rebuilding took many years of hard work. Families moved back into stronger <strong>brick</strong> homes. After 1666, Londoners also started the first <strong>fire brigades</strong>. That way, no spark could burn the whole city again.</p>
         </div>
         <div class="spot-box">
@@ -252,12 +262,12 @@ img { display: block; }
         <h2 class="ch-q">How do we remember the Great Fire today?</h2>
         <div class="beat">
           <div class="beat-img"><img src="/units/ks1_great_fire_of_london/assets/monument_great_fire_london.jpg" alt="Stone base and column of The Monument to the Great Fire of London with Latin carvings" /><div class="cap">The base of The Monument today! Carved words and pictures tell the story of London burning and rebuilding.</div></div>
-          <h3>The Tall Stone Monument</h3>
+          <div class="beat-hdr"><h3>The Tall Stone Monument</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l06_b1.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">To remember 1666, <strong>Sir Christopher Wren</strong> helped build a tall stone tower. It is called <strong>The Monument</strong>. It stands 202 feet tall, the exact distance to Pudding Lane! Visitors can climb 311 steps right to the top.</p>
         </div>
         <div class="beat" style="margin-top:auto;">
           <div class="beat-img small"><img src="/units/ks1_great_fire_of_london/assets/london_fire_plaque_pudding_lane.jpg" alt="Bronze commemorative plaque on Pudding Lane marking Thomas Faryner’s bakery" /><div class="cap">A real wall plaque on Pudding Lane today keeping the 1666 story alive for visitors.</div></div>
-          <h3>Visiting Pudding Lane Today</h3>
+          <div class="beat-hdr"><h3>Visiting Pudding Lane Today</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l06_b2.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">Walk near The Monument today to find <strong>Pudding Lane</strong>. The wooden bakery is gone. Brick and glass offices stand there now. A metal <strong>plaque</strong> on the wall shows where the Great Fire began.</p>
         </div>
         <div class="foot"><span>The Great Fire of London (1666)</span><span>Page 13</span></div>
@@ -267,12 +277,12 @@ img { display: block; }
         <div class="spread-top"><span class="ch-pill" style="background:#0f766e;">Look &amp; Talk</span><span class="run-title">Why It Matters</span></div>
         <div class="beat">
           <div class="beat-img small"><img src="/units/ks1_great_fire_of_london/assets/modern_uk_fire_engine.jpg" alt="Modern London Fire Brigade engine showing blue lights and LIFESAVER smoke alarm sign" /><div class="cap">Look at the smoke alarm reminder right on the side of this modern London fire engine!</div></div>
-          <h3>How Homes Stay Safer Today</h3>
+          <div class="beat-hdr"><h3>How Homes Stay Safer Today</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l06_b3.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">Our world is far safer than 1666! Today we build with <strong>brick</strong>, concrete, and safe materials. We fit <strong>smoke alarms</strong> in our homes that beep loudly if there is smoke. Trained firefighters arrive in minutes in fast red fire engines whenever anyone dials <strong>999</strong>.</p>
         </div>
         <div class="beat">
           <div class="beat-img small"><img src="/units/ks1_great_fire_of_london/assets/great_fire_three_causes_plate.png" alt="Summary museum archival plate showing the three causes that spread the Great Fire of London" /><div class="cap">You are now a Great Fire detective! Use these three clues to retell why the fire spread so fast.</div></div>
-          <h3>Answering Our Big Question</h3>
+          <div class="beat-hdr"><h3>Answering Our Big Question</h3><button type="button" class="sb-audio-btn" data-audio="/audio/lessons/ks1_great_fire_of_london/gf_l06_b4.mp3" onclick="window.sbPlayClip(this)" aria-label="Listen">▶ Listen</button></div>
           <p class="story">Why did one bakery spark change London? Dry <strong>timber</strong> houses and strong winds let the fire spread fast. Slow buckets could not stop it for four days. After 1666, <strong>brick</strong> streets, Wren’s St Paul’s, and <strong>The Monument</strong> changed London for good!</p>
         </div>
         <div class="spot-box">
@@ -287,7 +297,7 @@ img { display: block; }
       <div class="spread-top"><span class="ch-pill" style="background:#7c2d12;">Word Bank</span><span class="run-title">7 Star Words to Spot</span></div>
       <h2 class="ch-q">Picture Word Bank</h2>
       <div class="wb-grid">
-        <div class="wb-card"><img src="/units/ks1_great_fire_of_london/assets/bakery_oven_historical.jpg" alt="bakery" /><div><div style="font-size:15pt;font-weight:700;color:#7c2d12;">bakery</div><div style="font-size:10pt;color:#c2410c;font-weight:700;">bak · e · ry</div><div style="font-size:11pt;color:#334155;line-height:1.35;margin-top:1mm;">A shop where bread and cakes are baked in a hot oven.</div></div></div><div class="wb-card"><img src="/units/ks1_great_fire_of_london/assets/timber_street_tudor_england.jpg" alt="timber" /><div><div style="font-size:15pt;font-weight:700;color:#7c2d12;">timber</div><div style="font-size:10pt;color:#c2410c;font-weight:700;">tim · ber</div><div style="font-size:11pt;color:#334155;line-height:1.35;margin-top:1mm;">Wood used to build houses, roofs, and walls.</div></div></div><div class="wb-card"><img src="/units/ks1_great_fire_of_london/assets/hollar_burning_old_st_pauls_ycba.jpg" alt="spread" /><div><div style="font-size:15pt;font-weight:700;color:#7c2d12;">spread</div><div style="font-size:10pt;color:#c2410c;font-weight:700;">spread</div><div style="font-size:11pt;color:#334155;line-height:1.35;margin-top:1mm;">To move quickly across a bigger and bigger space.</div></div></div><div class="wb-card"><img src="/units/ks1_great_fire_of_london/assets/pepys_diary_book_archive.jpg" alt="diary" /><div><div style="font-size:15pt;font-weight:700;color:#7c2d12;">diary</div><div style="font-size:10pt;color:#c2410c;font-weight:700;">di · a · ry</div><div style="font-size:11pt;color:#334155;line-height:1.35;margin-top:1mm;">A private book where someone writes what happened each day.</div></div></div><div class="wb-card"><img src="/units/ks1_great_fire_of_london/assets/fire_hook_historic.jpg" alt="firebreak" /><div><div style="font-size:15pt;font-weight:700;color:#7c2d12;">firebreak</div><div style="font-size:10pt;color:#c2410c;font-weight:700;">fire · break</div><div style="font-size:11pt;color:#334155;line-height:1.35;margin-top:1mm;">A wide gap made by pulling down houses to stop flames.</div></div></div><div class="wb-card"><img src="/units/ks1_great_fire_of_london/assets/red_clay_bricks_london.jpg" alt="brick" /><div><div style="font-size:15pt;font-weight:700;color:#7c2d12;">brick</div><div style="font-size:10pt;color:#c2410c;font-weight:700;">brick</div><div style="font-size:11pt;color:#334155;line-height:1.35;margin-top:1mm;">A hard block made of baked clay that does not burn easily.</div></div></div><div class="wb-card"><img src="/units/ks1_great_fire_of_london/assets/monument_great_fire_london.jpg" alt="monument" /><div><div style="font-size:15pt;font-weight:700;color:#7c2d12;">monument</div><div style="font-size:10pt;color:#c2410c;font-weight:700;">mon · u · ment</div><div style="font-size:11pt;color:#334155;line-height:1.35;margin-top:1mm;">A tall stone tower built to help people remember something big.</div></div></div>
+        <div class="wb-card"><img src="/units/ks1_great_fire_of_london/assets/bakery_oven_historical.jpg" alt="bakery" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:15pt;font-weight:700;color:#7c2d12;">bakery</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_great_fire_of_london/vocab_bakery.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:10pt;color:#c2410c;font-weight:700;">bak · e · ry</div><div style="font-size:11pt;color:#334155;line-height:1.35;margin-top:1mm;">A shop where bread and cakes are baked in a hot oven.</div></div></div><div class="wb-card"><img src="/units/ks1_great_fire_of_london/assets/timber_street_tudor_england.jpg" alt="timber" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:15pt;font-weight:700;color:#7c2d12;">timber</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_great_fire_of_london/vocab_timber.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:10pt;color:#c2410c;font-weight:700;">tim · ber</div><div style="font-size:11pt;color:#334155;line-height:1.35;margin-top:1mm;">Wood used to build houses, roofs, and walls.</div></div></div><div class="wb-card"><img src="/units/ks1_great_fire_of_london/assets/hollar_burning_old_st_pauls_ycba.jpg" alt="spread" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:15pt;font-weight:700;color:#7c2d12;">spread</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_great_fire_of_london/vocab_spread.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:10pt;color:#c2410c;font-weight:700;">spread</div><div style="font-size:11pt;color:#334155;line-height:1.35;margin-top:1mm;">To move quickly across a bigger and bigger space.</div></div></div><div class="wb-card"><img src="/units/ks1_great_fire_of_london/assets/pepys_diary_book_archive.jpg" alt="diary" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:15pt;font-weight:700;color:#7c2d12;">diary</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_great_fire_of_london/vocab_diary.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:10pt;color:#c2410c;font-weight:700;">di · a · ry</div><div style="font-size:11pt;color:#334155;line-height:1.35;margin-top:1mm;">A private book where someone writes what happened each day.</div></div></div><div class="wb-card"><img src="/units/ks1_great_fire_of_london/assets/fire_hook_historic.jpg" alt="firebreak" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:15pt;font-weight:700;color:#7c2d12;">firebreak</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_great_fire_of_london/vocab_firebreak.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:10pt;color:#c2410c;font-weight:700;">fire · break</div><div style="font-size:11pt;color:#334155;line-height:1.35;margin-top:1mm;">A wide gap made by pulling down houses to stop flames.</div></div></div><div class="wb-card"><img src="/units/ks1_great_fire_of_london/assets/red_clay_bricks_london.jpg" alt="brick" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:15pt;font-weight:700;color:#7c2d12;">brick</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_great_fire_of_london/vocab_brick.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:10pt;color:#c2410c;font-weight:700;">brick</div><div style="font-size:11pt;color:#334155;line-height:1.35;margin-top:1mm;">A hard block made of baked clay that does not burn easily.</div></div></div><div class="wb-card"><img src="/units/ks1_great_fire_of_london/assets/monument_great_fire_london.jpg" alt="monument" /><div><div style="display:flex;align-items:center;justify-content:space-between;gap:4px;"><div style="font-size:15pt;font-weight:700;color:#7c2d12;">monument</div><button type="button" class="sb-audio-btn" data-audio="/audio/vocab/ks1_great_fire_of_london/vocab_monument.mp3" onclick="window.sbPlayClip(this)" aria-label="Hear">▶ Hear</button></div><div style="font-size:10pt;color:#c2410c;font-weight:700;">mon · u · ment</div><div style="font-size:11pt;color:#334155;line-height:1.35;margin-top:1mm;">A tall stone tower built to help people remember something big.</div></div></div>
         <div class="wb-card" style="background:#f0fdfa;border-color:#0f766e;"><div style="font-size:12pt;color:#134e4a;line-height:1.5;"><strong>Say them aloud!</strong><br/>Clap the beats inside each big word with your partner.</div></div>
       </div>
       <div class="foot"><span>The Great Fire of London (1666)</span><span>Page 15</span></div>
@@ -318,4 +328,53 @@ img { display: block; }
         <span>Page 16 • Zero AI Art</span>
       </div>
     </div>
+    <script>
+        (function () {
+          var currentAudio = null;
+          var currentBtn = null;
+          var isLocal = /^(localhost|127\.0\.0\.1)$/i.test(window.location.hostname);
+          var cdn = isLocal ? '' : 'https://media.historystep.co.uk';
+          function resetBtn(btn) {
+            if (!btn) return;
+            btn.setAttribute('data-playing', 'false');
+            var lbl = btn.getAttribute('aria-label') || 'Listen';
+            btn.textContent = '▶ ' + lbl;
+          }
+          window.sbPlayClip = function (btn) {
+            var path = btn.getAttribute('data-audio');
+            if (!path) return;
+            if (currentBtn === btn && currentAudio) {
+              try { currentAudio.pause(); currentAudio.currentTime = 0; } catch (e) {}
+              resetBtn(btn);
+              currentAudio = null;
+              currentBtn = null;
+              return;
+            }
+            if (currentAudio) {
+              try { currentAudio.pause(); currentAudio.currentTime = 0; } catch (e) {}
+              resetBtn(currentBtn);
+            }
+            var audio = new Audio(cdn + path);
+            currentAudio = audio;
+            currentBtn = btn;
+            btn.setAttribute('data-playing', 'true');
+            btn.textContent = '■ Stop';
+            audio.addEventListener('ended', function () { resetBtn(btn); if (currentAudio === audio) { currentAudio = null; currentBtn = null; } });
+            audio.addEventListener('error', function () {
+              if (!isLocal && audio.src.indexOf(cdn) === 0 && cdn) {
+                var fallback = new Audio(path);
+                currentAudio = fallback;
+                fallback.addEventListener('ended', function () { resetBtn(btn); currentAudio = null; currentBtn = null; });
+                fallback.addEventListener('error', function () { resetBtn(btn); currentAudio = null; currentBtn = null; });
+                fallback.play().catch(function () { resetBtn(btn); });
+                return;
+              }
+              resetBtn(btn);
+              currentAudio = null;
+              currentBtn = null;
+            });
+            audio.play().catch(function () { resetBtn(btn); });
+          };
+        })();
+      </script>
     </body></html>

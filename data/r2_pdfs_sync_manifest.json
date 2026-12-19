@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-19T08:53:43.304Z",
+  "updatedAt": "2026-12-19T09:48:34.333Z",
   "files": {
     "pdfs/american_west_pupil_workbook_KT1_markscheme.pdf": {
       "sha256": "24c2412c51c79d446695807a34b5d652b67be8d059f95cd786cb1c302244e1f4",
@@ -14060,46 +14060,46 @@
       "uploadedAt": "2026-12-18T15:18:58.663Z"
     },
     "pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_floorbook_topic_pack.pdf": {
-      "sha256": "938cfb99eebd2c508fb4d96bad64cd63af7a41c34b8b5e242213d0c1650ac5cc",
-      "md5": "b7e026db9d9911c6f240df7d229d1a0c",
+      "sha256": "4c769db6119c6ce600a5a5e2e4451d5fb39b8187d696473a69c90063bb0985f7",
+      "md5": "dbbe962929832eb42af6afe543f67270",
       "bytes": 1387794,
-      "mtimeMs": 1797670248766,
-      "uploadedAt": "2026-12-19T08:53:43.226Z"
+      "mtimeMs": 1797673606354,
+      "uploadedAt": "2026-12-19T09:48:33.827Z"
     },
     "pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_ko_and_working_wall.pdf": {
-      "sha256": "935e091b40ff70a6b20009e20459601ec50719595a02e6ebc55e39c6a3449ffd",
-      "md5": "fffd8762d5de85d68952301312c8add5",
+      "sha256": "cad02cf813861c75f9f88bfe7d1fbd189a83e3138a08e5a1a324a7a6dd6ae7a3",
+      "md5": "f460db7e8e8483ee5d4f33cf12eb38b3",
       "bytes": 924063,
-      "mtimeMs": 1797670250633,
-      "uploadedAt": "2026-12-19T08:53:43.106Z"
+      "mtimeMs": 1797673607243,
+      "uploadedAt": "2026-12-19T09:48:33.820Z"
     },
     "pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_carpet_slides.pdf": {
-      "sha256": "23f4ad401cecc2c4bbc2b18a1dca4cdf3b82d7efc4ef6f5314e4af628cdefc5f",
-      "md5": "99ab1f2a6c0fa0f721a0296c89212d68",
+      "sha256": "56e0cfbff184a6d57d7e53bb680b137a1a4f5e0329ec6f3758bcfbb06cabac29",
+      "md5": "d33642287d821b82758234028a97fe5a",
       "bytes": 4537067,
-      "mtimeMs": 1797670243347,
-      "uploadedAt": "2026-12-19T08:53:43.288Z"
+      "mtimeMs": 1797673602786,
+      "uploadedAt": "2026-12-19T09:48:33.961Z"
     },
     "pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_table_cards.pdf": {
-      "sha256": "a935135770e4a2d153404eabaa7564a81581eef545e5c33c94a346820d16f146",
-      "md5": "7526de10c8bd90a6221490ae6261d6cf",
+      "sha256": "c2a560e92a9ff55a53cdf4a2c3f2773904bd8d73a7c94e5eb8297d7b8fd8d2b8",
+      "md5": "8a43ee86c7657cc5f780f092d2a6e2d1",
       "bytes": 1180275,
-      "mtimeMs": 1797670246909,
-      "uploadedAt": "2026-12-19T08:53:43.304Z"
+      "mtimeMs": 1797673605113,
+      "uploadedAt": "2026-12-19T09:48:33.820Z"
     },
     "pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_teacher_quick_card.pdf": {
-      "sha256": "aff26b5c02b9056528cdc3a547d1635beb860f68c8ce4381139fd26b0360a058",
-      "md5": "0e1a3f0ec09bd8c8ed990e6d3e488b06",
+      "sha256": "256971891deb699e7368340b955b3e4c8e4e164270902c5abd6a3a8678a92b2a",
+      "md5": "2e6796dc95f34c5575bb3bc906ecc370",
       "bytes": 338374,
-      "mtimeMs": 1797670252061,
-      "uploadedAt": "2026-12-19T08:53:43.062Z"
+      "mtimeMs": 1797673607766,
+      "uploadedAt": "2026-12-19T09:48:33.821Z"
     },
     "pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_storybook.pdf": {
-      "sha256": "44925e79945e7933058a8f18bb0546e0f8fc27866023bceb4fc79f22cb385b6f",
-      "md5": "d160c6495d0c18cb7aaf72cb05c33a28",
+      "sha256": "776411349edab39eb56d7073c599e3534745e0b829b9628668bcac68aa851cb6",
+      "md5": "2fc63798b8016b91fa5d3f144c2c7e4c",
       "bytes": 4170025,
-      "mtimeMs": 1797670253988,
-      "uploadedAt": "2026-12-19T08:53:43.107Z"
+      "mtimeMs": 1797673609665,
+      "uploadedAt": "2026-12-19T09:48:33.973Z"
     },
     "pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_source_bibliography.pdf": {
       "sha256": "bf138e8bb9512652aa3dc519db21ca6e2da85b05481d31d33f56506d061d4bf9",
@@ -14107,6 +14107,13 @@
       "bytes": 428068,
       "mtimeMs": 1797669657291,
       "uploadedAt": "2026-12-19T08:42:12.075Z"
+    },
+    "pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_carpet_slides.pptx": {
+      "sha256": "d9172deb0ad4932142726bb85b44715663253870358005a497a11b9cfce8bc12",
+      "md5": "d19a18730ce0a45f5eb8f6e739c78599",
+      "bytes": 12893275,
+      "mtimeMs": 1797673604370,
+      "uploadedAt": "2026-12-19T09:48:34.333Z"
     }
   }
 }
