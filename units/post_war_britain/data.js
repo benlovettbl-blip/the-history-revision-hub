@@ -558,7 +558,27 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Martial arts teacher <strong>Edith Garrud</strong> drilled Suffragettes behind shut doors in a London gym. She taught them to throw heavy policemen to the floor. As Cat and Mouse arrests rose, the WSPU built a thirty-woman team called <strong>The Bodyguard</strong>. Trained in Japanese <strong>jiu-jitsu</strong> self-defence, they kept police raids away from Emmeline Pankhurst.</p><p class=\"prose-p\">Hiding wooden clubs beneath long Edwardian skirts, bodyguards helped wanted speakers slip out of crowded halls. Militant protest reached a grim peak in June 1913 at the Epsom Derby. <strong>Emily Wilding Davison</strong> stepped before King George V’s horse and died four days later.</p>",
           "image": "/images/post_war_britain/pwb_l1_b3_emily_davison_funeral_1913_q81834.jpg",
           "image_alt": "Suffragettes dressed in white carrying laurel wreaths and a large banner reading FIGHT ON & GOD WILL GIVE THE VICTORY ahead of a horse-drawn carriage during Emily Wilding Davison’s funeral procession through London on 14 June 1913",
-          "caption": "Funeral Procession of Emily Wilding Davison Through Central London (14 June 1913, Imperial War Museums Q 81834): Ten days after Davison stepped onto the Epsom Derby course in front of King George V’s horse Anmer, 5,000 suffragettes marched in white behind the banner 'Fight On & God Will Give the Victory'."
+          "caption": "Funeral Procession of Emily Wilding Davison Through Central London (14 June 1913, Imperial War Museums Q 81834): Ten days after Davison stepped onto the Epsom Derby course in front of King George V’s horse Anmer, 5,000 suffragettes marched in white behind the banner 'Fight On & God Will Give the Victory'.",
+          "plate_tabs": [
+            {
+              "label": "1913 Funeral",
+              "image": "/images/post_war_britain/pwb_l1_b3_emily_davison_funeral_1913_q81834.jpg",
+              "image_alt": "Suffragettes dressed in white carrying laurel wreaths and a large banner reading FIGHT ON & GOD WILL GIVE THE VICTORY ahead of a horse-drawn carriage during Emily Wilding Davison’s funeral procession through London on 14 June 1913",
+              "caption": "Funeral Procession of Emily Wilding Davison Through Central London (14 June 1913, Imperial War Museums Q 81834): Ten days after Davison stepped onto the Epsom Derby course in front of King George V’s horse Anmer, 5,000 suffragettes marched in white behind the banner 'Fight On & God Will Give the Victory'."
+            },
+            {
+              "label": "Jiu-Jitsu",
+              "image": "/images/post_war_britain/suffragette_jiujitsu_punch_1910.jpg",
+              "image_alt": "July 1910 Punch magazine cartoon by A. Wallis Mills titled THE SUFFRAGETTE THAT KNEW JIU-JITSU showing wary policemen facing a lone woman beside a Votes for Women banner",
+              "caption": "Punch Cartoon: \"The Suffragette That Knew Jiu-Jitsu\" (6 July 1910, Punch Archive): Satirising police alarm after Edith Garrud trained WSPU Bodyguard volunteers in self-defence tactics to shield speakers from arrest."
+            },
+            {
+              "label": "WSPU Rosette",
+              "image": "/images/post_war_britain/museum/pwb_museum_01_wspu_rosette_1913.jpg",
+              "image_alt": "Original green, white, and purple silk Women’s Social and Political Union rosette with central button reading VOTES FOR WOMEN",
+              "caption": "WSPU Campaign Rosette (c. 1913, The Women’s Library at LSE): Worn in purple for dignity, white for purity, and green for hope, badges and sashes made Suffragette solidarity unmistakable on British streets."
+            }
+          ]
         },
         {
           "act": 5,
@@ -2235,7 +2255,27 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Londoners queued in winter fog outside the state bookshop on Kingsway in December 1942 to buy a thick white report. Economist <strong>Sir William Beveridge</strong> had written <em>Social Insurance and Allied Services</em>. Known as the <strong>Beveridge Report</strong>, it sold over 630,000 copies to hopeful families within weeks.</p><p class=\"prose-p\">Beveridge urged Britain to slay <strong>five giants</strong> blocking progress: Want or poverty, Disease, Ignorance, Squalor in slum homes, and Idleness from joblessness. Paid through weekly shared insurance, his plan promised <strong>cradle to grave</strong> care for all citizens. Illness, old age, or lost work would no longer ruin families.</p>",
           "image": "/images/aqa_health_people/l15_b5_beveridge_report_1942.jpg",
           "image_alt": "Original November 1942 HMSO title page of Social Insurance and Allied Services, Report by Sir William Beveridge (Cmd. 6404)",
-          "caption": "Original cover of the Beveridge Report (November 1942, Cmd. 6404): selling over 600,000 copies, Sir William Beveridge’s wartime bestseller urged Britain to slay the “Five Giants” of Want, Disease, Ignorance, Squalor, and Idleness."
+          "caption": "Original cover of the Beveridge Report (November 1942, Cmd. 6404): selling over 600,000 copies, Sir William Beveridge’s wartime bestseller urged Britain to slay the “Five Giants” of Want, Disease, Ignorance, Squalor, and Idleness.",
+          "plate_tabs": [
+            {
+              "label": "1942 Report",
+              "image": "/images/aqa_health_people/l15_b5_beveridge_report_1942.jpg",
+              "image_alt": "Original November 1942 HMSO title page of Social Insurance and Allied Services, Report by Sir William Beveridge (Cmd. 6404)",
+              "caption": "Original cover of the Beveridge Report (November 1942, Cmd. 6404): selling over 600,000 copies, Sir William Beveridge’s wartime bestseller urged Britain to slay the “Five Giants” of Want, Disease, Ignorance, Squalor, and Idleness."
+            },
+            {
+              "label": "W. Beveridge",
+              "image": "/images/post_war_britain/william_beveridge_portrait.jpg",
+              "image_alt": "1943 photograph of Sir William Beveridge standing in front of a framed David Low political cartoon about the Beveridge Plan entering the Inner Cabinet",
+              "caption": "Sir William Beveridge (1943, Imperial War Museum): Pictured beside a David Low cartoon of his blueprint reaching Cabinet, Beveridge argued that wartime planning proved Britain could defeat poverty after peace returned."
+            },
+            {
+              "label": "Ration Books",
+              "image": "/images/post_war_britain/museum/pwb_museum_02_ration_clothing_books_1942.jpg",
+              "image_alt": "Archival July 1942 photograph of a British Ministry of Food Ration Book and 1942–43 Clothing Book issued to Janet M. Smart of London",
+              "caption": "Wartime Ration and Clothing Books (July 1942, Imperial War Museum): Wartime \"fair shares\" rationing accustomed British citizens to state-organised welfare and strengthened public demand for a permanent Welfare State."
+            }
+          ]
         },
         {
           "act": 3,
@@ -4161,9 +4201,9 @@ export default {
           "title": "22 June 1948: HMT Empire Windrush Docks at Tilbury (1948)",
           "theme_heading": "22 June 1948: HMT Empire Windrush Docks at Tilbury (1948)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Returning RAF airman <strong>Sam King</strong> walked down the gangway at Tilbury in Essex on 22 June 1948 as <strong>HMT Empire Windrush</strong> docked. Beside him stepped 492 Caribbean newcomers from Jamaica, Trinidad, and Barbados in crisp suits and hats, including nurses, builders, and mechanics.</p><p class=\"prose-p\">Facing newsreel crews on the pier, Trinidad singer Aldwyn Roberts, known as <strong>Lord Kitchener</strong>, sang “London is the place for me”. These Windrush pioneers filled urgent job gaps and helped shape modern multicultural Britain. Yet cold racial prejudice in British streets soon tested their bright hopes.</p>",
-          "image": "/images/post_war_britain/maps/ks3_pwb_map_l3_empire_windrush_voyage_1948.svg",
-          "image_alt": "KS3 historical GIS transatlantic map of the May–June 1948 voyage of HMT Empire Windrush from Trinidad and Kingston (Jamaica) via Tampico and Bermuda to Tilbury Docks (Essex), with a Greater London GIS panel showing Clapham South, Brixton, Notting Hill, and St Pancras",
-          "caption": "Reference Map: The 8,000-mile voyage of HMT Empire Windrush (May–June 1948) from Trinidad and Jamaica via Tampico and Bermuda to Tilbury Docks, alongside key Windrush communities across London (1948–1959).",
+          "image": "/images/post_war_britain/museum/pwb_museum_03_british_passport_1945.jpg",
+          "image_alt": "Dark blue hardcover British Passport stamped 4 September 1945 with the gold Royal Coat of Arms embossed on the front cover",
+          "caption": "British Passport (4 September 1945, UK Government Archive): Arriving at Tilbury on 22 June 1948, Caribbean passengers aboard HMT Empire Windrush travelled legally as British subjects holding United Kingdom passports.",
           "isReversed": false,
           "sources": [
             {
@@ -6265,7 +6305,27 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Hundreds of <strong>University of Bristol students</strong> marched through town in early May 1963 holding protest signs. They picketed the central bus station beside Black church groups and Trinidadian test cricketer <strong>Learie Constantine</strong>.</p><p class=\"prose-p\">National leaders soon gave loud public backing to the boycott. Local MP <strong>Tony Benn</strong> joined the boycott and refused to speak beside segregated union leaders. Soon Labour leader <strong>Harold Wilson</strong> told a London crowd that Labour would pass new laws against race bias. After four months of united pressure, bus bosses stood alone.</p>",
           "image": "/images/post_war_britain/pwb_l4_b3_bristol_buses_wills_memorial.jpg",
           "image_alt": "Two vintage green-and-cream Bristol Omnibus double-decker buses descending Park Street in front of the Neo-Gothic stone tower of the University of Bristol Wills Memorial Building",
-          "caption": "Vintage Green-and-Cream Bristol Omnibus Double-Deckers Passing the University of Bristol Wills Memorial Tower on Park Street: In May 1963, hundreds of Bristol University students marched from Park Street to picket the bus station while Bristol South East MP Tony Benn and Labour leader Harold Wilson backed the boycott."
+          "caption": "Vintage Green-and-Cream Bristol Omnibus Double-Deckers Passing the University of Bristol Wills Memorial Tower on Park Street: In May 1963, hundreds of Bristol University students marched from Park Street to picket the bus station while Bristol South East MP Tony Benn and Labour leader Harold Wilson backed the boycott.",
+          "plate_tabs": [
+            {
+              "label": "Bristol Buses",
+              "image": "/images/post_war_britain/pwb_l4_b3_bristol_buses_wills_memorial.jpg",
+              "image_alt": "Two vintage green-and-cream Bristol Omnibus double-decker buses descending Park Street in front of the Neo-Gothic stone tower of the University of Bristol Wills Memorial Building",
+              "caption": "Vintage Green-and-Cream Bristol Omnibus Double-Deckers Passing the University of Bristol Wills Memorial Tower on Park Street: In May 1963, hundreds of Bristol University students marched from Park Street to picket the bus station while Bristol South East MP Tony Benn and Labour leader Harold Wilson backed the boycott."
+            },
+            {
+              "label": "1960 Ticket",
+              "image": "/images/post_war_britain/museum/pwb_museum_04_bristol_omnibus_ticket_1960.jpg",
+              "image_alt": "Original cream paper Bristol Omnibus Company Ltd single bus ticket printed with purple fare digits from July 1960",
+              "caption": "Bristol Omnibus Company Ticket (July 1960, Transport Ephemera Archive): By refusing to buy tickets for four months in 1963, boycotters hit the company’s revenue directly until its colour bar collapsed."
+            },
+            {
+              "label": "Tony Benn",
+              "image": "/images/post_war_britain/pwb_l4_s3_tony_benn_portrait.jpg",
+              "image_alt": "Portrait photograph of Bristol South East MP and Labour politician Tony Benn",
+              "caption": "Tony Benn, MP for Bristol South East (Wikimedia Commons): Backing the boycott alongside Harold Wilson and Learie Constantine, Benn pressed national politicians and union leaders to condemn the Bristol Omnibus colour bar."
+            }
+          ]
         },
         {
           "act": 5,
@@ -7950,9 +8010,9 @@ export default {
           "title": "The Peace Movement: Gerald Holtom, CND & The Aldermaston Marches (1958–1960)",
           "theme_heading": "The Peace Movement: Gerald Holtom, CND & The Aldermaston Marches (1958–1960)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Artist <strong>Gerald Holtom</strong> bent over his London drawing board in early 1958 to sketch a stark black-and-white circle for peace marchers. Inside the ring, straight bars merged the naval flag signs <strong>N for Nuclear</strong> and <strong>D for Disarmament</strong>. Holtom refused copyright so anyone on Earth could paint his badge on banners.</p><p class=\"prose-p\">That February, campaigners set up the <strong>Campaign for Nuclear Disarmament</strong>, known as <strong>CND</strong>, and chose Holtom’s sign. Led by thinker <strong>Bertrand Russell</strong> and Canon John Collins, CND warned against deadly fallout and urged one-sided arms cuts.</p>",
-          "image": "/images/post_war_britain/maps/ks3_pwb_map_l5_protest_rights_nuclear_britain_1958_83.svg",
-          "image_alt": "KS3 GIS historical atlas map of Great Britain (1958–1983) with a London–Berkshire inset showing the Easter 1958 London-to-Aldermaston CND March, the 1963 Bristol Bus Boycott, the 1961 York ROC Cold War Bunker, Whitehall and Protect and Survive (1980), and the 1981–83 RAF Greenham Common Women’s Peace Camp",
-          "caption": "Reference Map: Post-War Protest, Civil Rights & Nuclear Britain (1958–1983)—the 52-mile Aldermaston CND March, Bristol Bus Boycott, York Cold War ROC Bunker, Whitehall’s Protect and Survive, and RAF Greenham Common.",
+          "image": "/images/post_war_britain/pwb_l5_cameo_bertrand_russell_1950.jpg",
+          "image_alt": "Black-and-white archival portrait of philosopher Bertrand Russell smoking a pipe beside shelves of books in 1950",
+          "caption": "Bertrand Russell (1950, Rijksmuseum Amsterdam): Founding president of the Campaign for Nuclear Disarmament (CND) in 1958, Russell helped mobilise tens of thousands of citizens in Britain’s anti-nuclear peace movement.",
           "isReversed": true,
           "sources": [],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Artist <strong>Gerald Holtom</strong> bent over his London drawing board in early 1958 to sketch a stark black-and-white circle for peace marchers. Inside the ring, straight bars merged the naval flag signs <strong>N for Nuclear</strong> and <strong>D for Disarmament</strong>. Holtom refused copyright so anyone on Earth could paint his badge on banners.</p><p class=\"prose-p\">That February, campaigners set up the <strong>Campaign for Nuclear Disarmament</strong>, known as <strong>CND</strong>, and chose Holtom’s sign. Led by thinker <strong>Bertrand Russell</strong> and Canon John Collins, CND warned against deadly fallout and urged one-sided arms cuts.</p>",
@@ -9958,7 +10018,27 @@ export default {
           "caption": "1984 Miners’ Strike picket line and protest banner photographed during the year-long national coal dispute (West Midlands Police, CC BY-SA 2.0).",
           "audio": "/audio/lessons/post_war_britain/lesson_6_b4.mp3",
           "title": "The Miners’ Strike & LGSM Solidarity (1984–1985)",
-          "theme_heading": "The Miners’ Strike & LGSM Solidarity (1984–1985)"
+          "theme_heading": "The Miners’ Strike & LGSM Solidarity (1984–1985)",
+          "plate_tabs": [
+            {
+              "label": "1984 Picket",
+              "image": "/images/aqa_power_people/l15_b4_miners_strike_1984.jpg",
+              "image_alt": "1984 Miners Strike picket line and police cordon outside a British colliery.",
+              "caption": "1984 Miners’ Strike picket line and protest banner photographed during the year-long national coal dispute (West Midlands Police, CC BY-SA 2.0)."
+            },
+            {
+              "label": "Coal Not Dole",
+              "image": "/images/post_war_britain/museum/pwb_museum_06_coal_not_dole_badge_1984.jpg",
+              "image_alt": "Circular yellow National Union of Mineworkers lapel badge printed in bold black and red lettering reading NATIONAL UNION OF MINEWORKERS COAL NOT DOLE",
+              "caption": "NUM \"Coal Not Dole\" Campaign Badge (1984–1985, Social History Collection): Worn by striking miners and supporters nationwide to protest pit closures that threatened to devastate coalfield towns."
+            },
+            {
+              "label": "LGSM Plaque",
+              "image": "/images/post_war_britain/pwb_l6_mark_ashton_lgsm_plaque.jpg",
+              "image_alt": "Exterior of Gay’s the Word bookshop on Marchmont Street in London with a blue commemorative plaque honouring Mark Ashton and Lesbians and Gays Support the Miners",
+              "caption": "Mark Ashton & LGSM Plaque at Gay’s the Word Bookshop, London (Wikimedia Commons): Here in 1984, activists founded Lesbians and Gays Support the Miners, forging lasting solidarity between LGBTQ+ campaigners and trade unions."
+            }
+          ]
         },
         {
           "id": "b5",

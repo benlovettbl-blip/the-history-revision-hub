@@ -1536,7 +1536,27 @@
           "image": "/images/usa/kt1/usa_l02_b1_brown_ii_deliberate_speed_nara.jpg",
           "image_alt": "US Supreme Court Brown II decree of 31 May 1955 ordering integration with all deliberate speed",
           "caption": "Original US Supreme Court decree in Brown II (31 May 1955), signed \"E.W.\" by Chief Justice Earl Warren (NARA, Public Domain).",
-          "pair_bridge": "Supreme Court ruling vs NAACP campaign strategy"
+          "pair_bridge": "Supreme Court ruling vs NAACP campaign strategy",
+          "plate_tabs": [
+            {
+              "label": "Brown II Decree",
+              "image": "/images/usa/kt1/usa_l02_b1_brown_ii_deliberate_speed_nara.jpg",
+              "image_alt": "US Supreme Court Brown II decree of 31 May 1955 ordering integration with all deliberate speed",
+              "caption": "Original US Supreme Court decree in Brown II (31 May 1955), signed \"E.W.\" by Chief Justice Earl Warren (NARA, Public Domain)."
+            },
+            {
+              "label": "T. Marshall",
+              "image": "/units/usa/assets/sources/portraits/thurgood_marshall.jpg",
+              "image_alt": "July 1953 black-and-white portrait photograph of NAACP chief legal counsel Thurgood Marshall in a light suit and patterned tie",
+              "caption": "Thurgood Marshall (July 1953, Library of Congress / NARA): As lead NAACP counsel, Marshall argued Brown v. Board of Education before the US Supreme Court and later became America’s first Black Supreme Court Justice."
+            },
+            {
+              "label": "1954 Green Book",
+              "image": "/images/us_civil_rights/museum_01_green_book_1954.jpg",
+              "image_alt": "Front cover of the 1954 edition of The Negro Travelers’ Green Book priced at $1.25 with green streetcar illustration",
+              "caption": "The Negro Travelers’ Green Book (1954 Edition, NYPL / Smithsonian): Published annually by Victor Hugo Green, this vital guide listed safe hotels, restaurants, and petrol stations for Black motorists navigating Jim Crow America."
+            }
+          ]
         },
         {
           "act": 3,
@@ -2956,7 +2976,27 @@
           ],
           "image": "/images/usa/kt1/usa_l03_b3_mlk_coretta_montgomery_court_1956.jpg",
           "image_alt": "Coretta Scott King greeting Martin Luther King Jr. outside Montgomery court, March 1956",
-          "caption": "Coretta Scott King greets Dr Martin Luther King Jr. after his March 1956 boycott trial in Montgomery (Public Domain)."
+          "caption": "Coretta Scott King greets Dr Martin Luther King Jr. after his March 1956 boycott trial in Montgomery (Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "1956 Trial",
+              "image": "/images/usa/kt1/usa_l03_b3_mlk_coretta_montgomery_court_1956.jpg",
+              "image_alt": "Coretta Scott King greeting Martin Luther King Jr. outside Montgomery court, March 1956",
+              "caption": "Coretta Scott King greets Dr Martin Luther King Jr. after his March 1956 boycott trial in Montgomery (Public Domain)."
+            },
+            {
+              "label": "Bus Diagram",
+              "image": "/images/usa/kt1/usa_l03_rosa_parks_bus_diagram_nara_1955.jpg",
+              "image_alt": "Photostat court exhibit seating diagram of Montgomery Bus 2857 filed 22 February 1956 with handwritten label Rosa Parks marking her seat",
+              "caption": "Court Exhibit Seating Diagram of Bus 2857 (Filed 22 February 1956, NARA): Submitted during the boycott trials, this diagram pinpoints the exact middle-section seat Rosa Parks refused to surrender."
+            },
+            {
+              "label": "Bus 2857",
+              "image": "/images/us_civil_rights/museum_02_montgomery_bus_2857_henry_ford.jpg",
+              "image_alt": "Preserved yellow, green, and white Montgomery City Lines Cleveland Avenue Bus 2857 displayed inside the Henry Ford Museum",
+              "caption": "Preserved Montgomery Bus 2857 (Henry Ford Museum, Wikimedia Commons): Restored to its 1955 Cleveland Avenue livery, the bus became a national museum symbol of the 381-day Montgomery Bus Boycott."
+            }
+          ]
         },
         {
           "act": 3,
@@ -4417,7 +4457,27 @@
           ],
           "image": "/images/usa/kt2/usa_l2_1_b1_ella_baker_sncc.jpg",
           "image_alt": "Portrait of veteran civil rights organiser Ella Josephine Baker",
-          "caption": "Ella Josephine Baker (1903–1986), veteran organiser who guided students in founding SNCC at Shaw University in April 1960 (Public Domain)."
+          "caption": "Ella Josephine Baker (1903–1986), veteran organiser who guided students in founding SNCC at Shaw University in April 1960 (Public Domain).",
+          "plate_tabs": [
+            {
+              "label": "Ella Baker",
+              "image": "/images/usa/kt2/usa_l2_1_b1_ella_baker_sncc.jpg",
+              "image_alt": "Portrait of veteran civil rights organiser Ella Josephine Baker",
+              "caption": "Ella Josephine Baker (1903–1986), veteran organiser who guided students in founding SNCC at Shaw University in April 1960 (Public Domain)."
+            },
+            {
+              "label": "Lunch Counter",
+              "image": "/images/us_civil_rights/museum_03_woolworth_lunch_counter_nmah.jpg",
+              "image_alt": "Four preserved chrome-and-vinyl stools facing the wooden Woolworth’s lunch counter from Greensboro on display at the Smithsonian",
+              "caption": "Greensboro Woolworth’s Lunch Counter (Smithsonian NMAH): Preserved directly from the North Carolina store where four Black college freshmen sparked a nationwide sit-in movement in February 1960."
+            },
+            {
+              "label": "Diane Nash",
+              "image": "/images/us_civil_rights/ki_diane_nash_1960.jpg",
+              "image_alt": "April 1960 black-and-white photograph of student civil rights organiser Diane Nash reviewing a sheet of paper alongside a fellow Nashville activist",
+              "caption": "Diane Nash in Nashville (April 1960, Wikimedia Commons): A leading founder of SNCC, Nash helped coordinate the disciplined Nashville sit-ins and stepped in to keep the 1961 Freedom Rides moving after the Anniston firebombing."
+            }
+          ]
         },
         {
           "act": 3,
@@ -5827,9 +5887,9 @@
               }
             ]
           },
-          "image": "/images/us_civil_rights/maps/uscr_map_l4_birmingham_march_washington_1963.svg",
-          "image_alt": "KS3 historical map of the eastern USA (1963) marking Tuscaloosa, Birmingham, Atlanta, Washington D.C., and New York along the 1963 civil rights push.",
-          "caption": "Reference Map: Birmingham, Tuscaloosa & March on Washington (1963) — Letter from Birmingham Jail, the Children’s Crusade, Kennedy’s moral speech, 250,000 in Washington, and the 1964 Act."
+          "image": "/images/us_civil_rights/ki_fred_shuttlesworth.jpg",
+          "image_alt": "Close-up portrait photograph of Birmingham civil rights leader Reverend Fred Shuttlesworth wearing glasses and a dark bow tie",
+          "caption": "Reverend Fred Shuttlesworth (Wikimedia Commons): Co-founder of the Alabama Christian Movement for Human Rights, Shuttlesworth survived Klan bombings and invited Dr King and the SCLC to Birmingham in 1963 to confront Eugene \"Bull\" Connor."
         },
         {
           "act": 2,
@@ -7453,7 +7513,27 @@
             ],
             "discussion_prompt": "Why did the 1965 Voting Rights Act change Southern politics faster than the 1964 Civil Rights Act?",
             "prose_hash": "656f3ddb689a"
-          }
+          },
+          "plate_tabs": [
+            {
+              "label": "Signing Act",
+              "image": "/units/usa/assets/sources/lbj-signing-voting-rights-1965.jpg",
+              "image_alt": "President Lyndon B. Johnson signing the Voting Rights Act of 1965 beside Martin Luther King Jr. and civil rights leaders",
+              "caption": "President Lyndon B. Johnson signing the Voting Rights Act of 1965 at the US Capitol as civil rights leaders watch (6 August 1965, White House / Public Domain)."
+            },
+            {
+              "label": "Signing Pen",
+              "image": "/images/us_civil_rights/museum_05_lbj_voting_rights_pen_1965.jpg",
+              "image_alt": "Framed White House fountain pen inscribed THE PRESIDENT THE WHITE HOUSE with typed note confirming it was used to sign the Voting Rights Act on 6 August 1965",
+              "caption": "Voting Rights Act Signing Pen (6 August 1965, Smithsonian / NARA): One of the ceremonial pens used by President Johnson to sign S. 1564 into law, banning literacy tests and empowering federal voter registrars."
+            },
+            {
+              "label": "President LBJ",
+              "image": "/units/usa/assets/sources/portraits/johnson.jpg",
+              "image_alt": "1964 black-and-white official portrait photograph of United States President Lyndon B. Johnson",
+              "caption": "President Lyndon B. Johnson (1964, LBJ Presidential Library): Moved by the televised violence of Bloody Sunday at Selma, Johnson told Congress \"We shall overcome\" and drove the 1965 Voting Rights Act into law."
+            }
+          ]
         }
       ],
       "sources": [

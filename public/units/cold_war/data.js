@@ -4173,9 +4173,9 @@ export default {
           "act_title": "Stage 1: Churchill’s Fulton Iron Curtain Address — Why did Soviet satellite states prompt Churchill’s 1946 Fulton speech?",
           "date_badge": "March 1946",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Hungarian boss Mátyás Rákosi bragged of slicing up rival parties bit by bit with <strong>salami tactics</strong>. Using rigged votes and secret police arrests from 1945 to 1947, Stalin built loyal communist <strong>satellite states</strong> in Poland, Romania, Bulgaria, Hungary, and Albania.</p><p class=\"prose-p\">Speaking beside Truman in Fulton, Missouri, in March 1946, Winston Churchill warned that “an <strong>iron curtain</strong> has descended across the Continent”. Stalin called Churchill a warmonger like Hitler, yet the stark phrase spread fast.</p>",
-          "image": "/images/cold_war/maps/ks3_cw_map_l3_iron_curtain_berlin_airlift_1946_49.svg",
-          "image_alt": "KS3 historical GIS atlas map of Post-1945 Divided Europe (1946–1955) showing the Stettin-to-Trieste Iron Curtain, Western Marshall Plan states, Soviet Eastern Bloc satellite states, NATO vs Warsaw Pact, and a Berlin Airlift three-corridors inset",
-          "caption": "Reference Map: Divided Europe (1946–1955)—the Stettin-to-Trieste Iron Curtain, US Marshall Plan aid, Soviet satellite states, NATO vs the Warsaw Pact, and the three Allied air corridors of the 1948–49 Berlin Airlift.",
+          "image": "/images/cold_war/moedlareuth_iron_curtain_border_1949.jpg",
+          "image_alt": "Villagers standing on opposite sides of a stream beside a bilingual wooden sign reading BORDER US ZONE and GRENZE AMERIKANISCHE ZONE in divided Mödlareuth, Germany, July 1949",
+          "caption": "Divided Village of Mödlareuth, Germany (July 1949, Bundesarchiv): A bilingual sign marking the border between the American and Soviet occupation zones shows how Churchill’s \"Iron Curtain\" split ordinary European communities in two.",
           "stage_hook_map": {
             "id": "ks3-cw-l3-iron-curtain-berlin-airlift-map",
             "image": "/images/cold_war/maps/ks3_cw_map_l3_iron_curtain_berlin_airlift_1946_49.svg",
@@ -4394,6 +4394,26 @@ export default {
               "target_stage": 2,
               "evidential_move": "Announces Global US Containment Commitment",
               "story_bridge": "Stepping in after Britain could no longer fund Greece and Turkey, Truman’s address commits American money and resolve to containing communism worldwide."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Marshall Aid",
+              "image": "/images/ks3_cold_war/cw_l3_b1_marshall_plan_germany_nara_541691.jpg",
+              "image_alt": "U.S. National Archives photograph showing a smiling West Berlin reconstruction workman shovelling building mortar in front of a large wall sign featuring the Berlin Bear and Stars-and-Stripes shield reading BERLINER-NOT-PROGRAMM MIT MARSHALL-PLAN-HILFE",
+              "caption": "Economic Containment in Action — Rebuilding West Berlin Under the Marshall Plan (\"Berliner-Not-Programm mit Marshall-Plan-Hilfe\", U.S. National Archives 541691): Between 1948 and 1952, Washington pumped over $13 billion into Western Europe to revive industry and stop voters turning to communism."
+            },
+            {
+              "label": "Truman Speech",
+              "image": "/images/cold_war/truman_doctrine_speech_1947.jpg",
+              "image_alt": "President Harry S. Truman speaking at a lectern with radio microphones during his Truman Doctrine address to Congress, 12 March 1947",
+              "caption": "Truman Doctrine Address to Congress (12 March 1947, Harry S. Truman Library): Asking lawmakers for $400 million in aid for Greece and Turkey, Truman pledged US support for \"free peoples\" resisting communist pressure."
+            },
+            {
+              "label": "CARE Package",
+              "image": "/images/cold_war/museum/museum_01b_care_package.jpg",
+              "image_alt": "Original 30-pound cardboard CARE aid parcel stamped CARE UNITED STATES OF AMERICA exhibited at the Smithsonian National Museum of American History",
+              "caption": "Post-War CARE Food Parcel (1948–1962, Smithsonian NMAH): Alongside $13 billion in Marshall Plan economic grants, American relief parcels fed hungry families across Western Europe and deepened ties with the United States."
             }
           ]
         },
@@ -8043,9 +8063,9 @@ export default {
           "act_title": "Stage 1: Asian Cold War and NSC-68 — Why did Mao’s 1949 victory inspire NSC-68 and the US Domino Theory?",
           "date_badge": "1949–1950",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Two shocks late in 1949 broke America’s calm and spread Cold War strife to Asia. Soviet teams tested their first atomic bomb in August, ending the US nuclear lead. Weeks later in October, Mao Zedong defeated Chiang Kai-shek to found the communist <strong>People’s Republic of China</strong>.</p><p class=\"prose-p\">Early in 1950, top-secret report <strong>NSC-68</strong> urged four times higher US arms spending. Leaders followed the <strong>Domino Theory</strong>, warning that if one Asian nation fell red, neighbours would tip next like falling dominoes.</p>",
-          "image": "/images/cold_war/maps/ks3_cw_map_l5_asia_proxy_wars_korea_vietnam_1950_75.svg",
-          "image_alt": "KS3 historical GIS atlas map of East and Southeast Asia (1949–1975) showing Communist China and Domino Theory, the Korean War at the 38th Parallel, Divided Vietnam at the 17th Parallel DMZ, the Gulf of Tonkin and Ho Chi Minh Trail, and the April 1975 Fall of Saigon",
-          "caption": "Reference Map: Cold War Proxy Wars in Asia (1949–1975)—Communist China and the Domino Theory, Korea’s 38th Parallel, Vietnam’s 17th Parallel DMZ, the Ho Chi Minh Trail, and the Fall of Saigon.",
+          "image": "/units/usa/assets/sources/portraits/truman.jpg",
+          "image_alt": "Archival colour portrait photograph of United States President Harry S. Truman wearing rimless glasses and a dark suit, c. 1947",
+          "caption": "President Harry S. Truman (c. 1947, Truman Library / NARA): Following the 1949 Soviet atomic test and China’s communist revolution, Truman approved NSC-68 to triple US defence spending and extend containment across Asia.",
           "stage_hook_map": {
             "id": "ks3-cw-l5-asia-proxy-wars-korea-vietnam-map",
             "image": "/images/cold_war/maps/ks3_cw_map_l5_asia_proxy_wars_korea_vietnam_1950_75.svg",
@@ -8342,6 +8362,26 @@ export default {
               "target_stage": 4,
               "evidential_move": "Illustrates Underground Guerrilla Counter-Tactics",
               "story_bridge": "Captured at a narrow shaft entrance, this 1967 photograph shows why Vietcong tunnel networks neutralised overwhelming American artillery and air power."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Huey Landing",
+              "image": "/images/ks3_cold_war/cw_l5_b3_huey_combat_landing_vietnam.jpg",
+              "image_alt": "U.S. Army combat photograph showing American infantrymen carrying M16 rifles and field packs sprinting low across scrubland after leaping from a hovering Bell UH-1D Huey helicopter while three more Hueys approach behind them in South Vietnam",
+              "caption": "Air Mobility vs Guerrilla Tunnels — U.S. Infantrymen Disembarking Under Fire From UH-1D Huey Helicopters in South Vietnam (U.S. National Archives): Despite helicopter \"search-and-destroy\" raids, napalm, and Agent Orange, U.S. technology struggled to defeat Vietcong fighters supplied down the Ho Chi Minh Trail and hidden in 250 km of Cu Chi tunnels."
+            },
+            {
+              "label": "Tyre Sandals",
+              "image": "/images/cold_war/museum/museum_03_ho_chi_minh_sandals.jpg",
+              "image_alt": "Pair of Ho Chi Minh rubber sandals cut from recycled vehicle tyres displayed at the Vietnam Military History Museum in Hanoi",
+              "caption": "Recycled Rubber-Tyre Sandals (c. 1966, Vietnam Military History Museum): Simple, durable footwear worn along the Ho Chi Minh Trail symbolised how low-tech guerrilla logistics outlasted superpower firepower."
+            },
+            {
+              "label": "Agent Orange",
+              "image": "/images/usa/kt3/usa_l11_b3_ranch_hand_c123_agent_orange_run.jpg",
+              "image_alt": "Four United States Air Force C-123 Provider aircraft flying in formation spraying trails of Agent Orange defoliant over dense Vietnamese forest, c. 1966",
+              "caption": "Operation Ranch Hand Defoliation Run (c. 1966, USAF / NARA): US aircraft sprayed millions of gallons of toxic herbicide over Vietnamese forests and crops to strip away Vietcong jungle cover."
             }
           ]
         },
@@ -10132,7 +10172,27 @@ export default {
               "story_bridge": "Scrawled for live television on 9 November 1989, Schabowski’s briefing sheet triggered crowds swarming the checkpoints the moment he spoke too soon."
             }
           ],
-          "pair_bridge": "Leipzig peaceful leaflet vs Schabowski’s press blunder"
+          "pair_bridge": "Leipzig peaceful leaflet vs Schabowski’s press blunder",
+          "plate_tabs": [
+            {
+              "label": "Wall Breached",
+              "image": "/images/upgraded/gcse-cw-cme/cw_l12_berlin_wall_mauerfall_nov_1989.jpg",
+              "image_alt": "Photograph from 10 November 1989 showing joyful East and West Berliners helping a climber in a red jacket up onto the top of the graffiti-covered concrete Berlin Wall under a bright sky",
+              "caption": "The Fall of the Berlin Wall (9–10 November 1989, Raphaël Thiémard, CC0): Following Solidarity’s June 1989 Polish election triumph, Hungary opening its Austrian border, and Günter Schabowski’s live television slip on 9 November, Berliners climbed and dismantled the Wall peacefully."
+            },
+            {
+              "label": "Wall Concrete",
+              "image": "/images/cold_war/museum/museum_05_berlin_wall_segment.jpg",
+              "image_alt": "Two preserved reinforced concrete slabs of the Berlin Wall bearing faded graffiti standing outdoors at NATO Headquarters",
+              "caption": "Preserved Berlin Wall Concrete Slabs (Pre-November 1989, NATO Archives): For twenty-eight years, 3.6-metre reinforced concrete walls and watchtowers sealed West Berlin off from communist East Germany."
+            },
+            {
+              "label": "Polish Talks",
+              "image": "/images/gcse_cold_war/kt3/cw_l12_b0_polish_round_table_1989.jpg",
+              "image_alt": "Polish Solidarity and Round Table delegates surrounded by television cameras and reporters outside the talks in Warsaw, April 1989",
+              "caption": "Polish Round Table Agreement (April 1989, European Solidarity Centre): Legalising Lech Wałęsa’s Solidarity movement triggered Poland’s June 1989 elections and sparked peaceful revolutions across Eastern Europe."
+            }
+          ]
         },
         {
           "act": 5,
@@ -11870,6 +11930,26 @@ export default {
               "target_stage": 4,
               "evidential_move": "Decodes Space Triumph as Prestige Weapon",
               "story_bridge": "Watched across global television in July 1969, Apollo 11 turned rocket engineering into America’s most dazzling technological propaganda victory over Moscow."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Sputnik 1",
+              "image": "/images/cold_war/sputnik_1_satellite_1957.jpg",
+              "image_alt": "Polished spherical aluminium Sputnik 1 satellite replica with four long swept-back radio antennas suspended against a dark exhibition hall backdrop",
+              "caption": "Ideology in Orbit — Soviet Sputnik 1 Satellite (Launched 4 October 1957): Soviet space breakthroughs with Sputnik 1 and Yuri Gagarin (1961) spurred America’s Apollo 11 Moon landing (1969), mirroring the ICBM missile race beneath."
+            },
+            {
+              "label": "Yuri Gagarin",
+              "image": "/images/ks3_cold_war/cw_l7_cameo_yuri_gagarin_1961.jpg",
+              "image_alt": "Archival July 1961 portrait photograph of Soviet cosmonaut Yuri Gagarin smiling in Soviet Air Force dress uniform with Hero of the Soviet Union medals",
+              "caption": "Cosmonaut Yuri Gagarin (July 1961, Finnish Museum of Photography): On 12 April 1961, Gagarin became the first human to orbit Earth aboard Vostok 1, handing Moscow a huge propaganda triumph in the Space Race."
+            },
+            {
+              "label": "Moon Plaque",
+              "image": "/images/cold_war/museum/museum_06_apollo_11_lunar_plaque.jpg",
+              "image_alt": "Stainless steel Apollo 11 Lunar Module plaque inscribed WE CAME IN PEACE FOR ALL MANKIND with Earth hemispheres and signatures of Armstrong, Collins, Aldrin, and President Nixon",
+              "caption": "Apollo 11 Lunar Plaque (20 July 1969, NASA Archive): Bolted to the Eagle lander’s leg, the plaque proclaimed \"We came in peace for all mankind\" while marking America’s decisive Space Race victory."
             }
           ]
         },

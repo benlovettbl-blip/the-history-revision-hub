@@ -258,7 +258,27 @@
               }
             ],
             "prose_hash": "f1a0e9d03ec1"
-          }
+          },
+          "plate_tabs": [
+            {
+              "label": "White Kerbs",
+              "image": "/units/ks2_ww2/assets/blackout_kerb_precautions_london_1941.jpg",
+              "image_alt": "Workmen painting white blackout stripes along a London kerb",
+              "caption": "Workmen painting bright white stripes along street kerbs so pedestrians could find their way safely during the pitch-dark Blackout."
+            },
+            {
+              "label": "1939 ID Card",
+              "image": "/images/ks2_ww2/museum_01_national_registration_card_1939.jpg",
+              "image_alt": "Hand holding a 1939 British National Registration Identity Card printed with the Royal Coat of Arms",
+              "caption": "National Registration Identity Card (September 1939, Imperial War Museums): From autumn 1939, every adult and child in Britain had to carry their own identity card whenever they left home."
+            },
+            {
+              "label": "1939 Poster",
+              "image": "/units/ks2_ww2/assets/keep_calm_poster_1939.jpg",
+              "image_alt": "Bright red 1939 British government poster printed in white letters reading KEEP CALM AND CARRY ON beneath a royal crown",
+              "caption": "\"Keep Calm and Carry On\" Poster (September 1939, The National Archives): Printed in 1939 to steady public spirits during air raids, this poster stayed stored away for decades until an original copy was rediscovered."
+            }
+          ]
         }
       ],
       "tasks": [
@@ -4743,7 +4763,27 @@
           "image_alt": "Wartime colour photograph of St Paul's Cathedral standing unbroken above cleared brick rubble and bombed buildings in London",
           "caption": "St Paul's Cathedral standing unbroken above cleared Blitz rubble and bombed buildings in London, photographed in colour by a Ministry of Information photographer (1944; IWM TR 1693). Volunteer fire watchers guarded the cathedral roof throughout the 1940–41 fire raids.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[6.5]</span> In London, over 150,000 people slept deep underground each night on **Tube station platforms**. Curved platforms turned into huge sleeping halls packed with triple bunk beds, first-aid posts, and book shelves.<br><br><span class=\"para-ref\">[6.6]</span> Above ground, brave volunteers worked right through the raids. The **Auxiliary Fire Service** (AFS) fought dockland blazes, while rooftop crews put out firebombs with sandbags and hand stirrup pumps. At dawn, **Women's Voluntary Services** (WVS) vans brought hot sweet tea and helped bombed-out families find rooms."
+          "content": "<span class=\"para-ref\">[6.5]</span> In London, over 150,000 people slept deep underground each night on **Tube station platforms**. Curved platforms turned into huge sleeping halls packed with triple bunk beds, first-aid posts, and book shelves.<br><br><span class=\"para-ref\">[6.6]</span> Above ground, brave volunteers worked right through the raids. The **Auxiliary Fire Service** (AFS) fought dockland blazes, while rooftop crews put out firebombs with sandbags and hand stirrup pumps. At dawn, **Women's Voluntary Services** (WVS) vans brought hot sweet tea and helped bombed-out families find rooms.",
+          "plate_tabs": [
+            {
+              "label": "St Paul's",
+              "image": "/units/ks2_ww2/assets/st_pauls_blitz_damage_iwm_tr1693.jpg",
+              "image_alt": "Wartime colour photograph of St Paul's Cathedral standing unbroken above cleared brick rubble and bombed buildings in London",
+              "caption": "St Paul's Cathedral standing unbroken above cleared Blitz rubble and bombed buildings in London, photographed in colour by a Ministry of Information photographer (1944; IWM TR 1693). Volunteer fire watchers guarded the cathedral roof throughout the 1940–41 fire raids."
+            },
+            {
+              "label": "Tea Canteen",
+              "image": "/units/ks2_ww2/assets/wvs_mobile_canteen_blitz_1941.jpg",
+              "image_alt": "Smiling Women’s Voluntary Services volunteer lifting a large white tea urn out of a mobile canteen van during the Blitz",
+              "caption": "WVS Mobile Tea Canteen (1940–1941, Imperial War Museum): Kind Women’s Voluntary Services volunteers drove through London streets after air raids bringing hot mugs of tea and warm soup to families and firefighters."
+            },
+            {
+              "label": "Animal Medal",
+              "image": "/images/ks2_ww2/museum_06_pdsa_dickin_medal_ogl.jpg",
+              "image_alt": "Bronze PDSA Dickin Medal hanging from a green, brown, and blue ribbon inscribed For Gallantry WE ALSO SERVE",
+              "caption": "PDSA Dickin Medal (Instituted 1943, Museum of London): Known as the animals’ Victoria Cross, this bronze medal honoured brave wartime rescue dogs, messenger pigeons, and horses who helped save lives during the Blitz."
+            }
+          ]
         }
       ],
       "tasks": [
@@ -5687,7 +5727,27 @@
           "image_alt": "Families tending vegetable allotments in a London park during the Dig for Victory campaign in 1942",
           "caption": "London families tending rows of cabbages and potatoes in a public park turned into a \"Dig for Victory\" vegetable allotment (1942).",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[7.5]</span> Garden crops were never rationed, so Britain launched **\"Dig for Victory\"**. Families dug up lawns, parks, and even the Tower of London moat, planting 1.4 million food plots by 1943.<br><br><span class=\"para-ref\">[7.6]</span> Posters of **Potato Pete** and **Doctor Carrot** urged children to eat fresh veg instead of sweets. Families baked meat-free **Lord Woolton Pie** from root veg and oat pastry. With less sugar and more fresh greens, British children grew taller and healthier than before the war."
+          "content": "<span class=\"para-ref\">[7.5]</span> Garden crops were never rationed, so Britain launched **\"Dig for Victory\"**. Families dug up lawns, parks, and even the Tower of London moat, planting 1.4 million food plots by 1943.<br><br><span class=\"para-ref\">[7.6]</span> Posters of **Potato Pete** and **Doctor Carrot** urged children to eat fresh veg instead of sweets. Families baked meat-free **Lord Woolton Pie** from root veg and oat pastry. With less sugar and more fresh greens, British children grew taller and healthier than before the war.",
+          "plate_tabs": [
+            {
+              "label": "Park Garden",
+              "image": "/units/ks2_ww2/assets/dig_for_victory_allotment_london_1942.jpg",
+              "image_alt": "Families tending vegetable allotments in a London park during the Dig for Victory campaign in 1942",
+              "caption": "London families tending rows of cabbages and potatoes in a public park turned into a \"Dig for Victory\" vegetable allotment (1942)."
+            },
+            {
+              "label": "Potato Pete",
+              "image": "/units/ks2_ww2/assets/potato_pete_rationing_poster.jpg",
+              "image_alt": "Cheerful wartime Ministry of Food poster showing cartoon character Potato Pete holding an umbrella with the slogan I’m a protective food",
+              "caption": "Potato Pete Wartime Poster (c. 1941–1943, The National Archives): Because British farms could grow plenty of potatoes without ships, the Ministry of Food invented friendly cartoon mascots like Potato Pete to encourage children to eat them."
+            },
+            {
+              "label": "Wartime Toy",
+              "image": "/images/ks2_ww2/museum_04_makedo_christmas_dolls_1943.jpg",
+              "image_alt": "Handmade cloth elephant toy wearing a patterned cotton dress and holding a tiny baby elephant sitting on a chair, December 1943",
+              "caption": "\"Make Do and Mend\" Handmade Elephant Toy (December 1943, Imperial War Museums): Because factory toys and new cloth were scarce, creative parents stitched charming Christmas toys from spare fabric scraps."
+            }
+          ]
         }
       ],
       "tasks": [
@@ -6593,7 +6653,27 @@
           "image_alt": "Female munitions workers inspecting rows of brass artillery shells in a British ordnance factory in 1942",
           "caption": "Women munitions workers carefully inspecting artillery shells in a British factory (1942) before they were packed with explosives.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[8.5]</span> Nearly a million women packed shells in arms factories. Workers handling yellow powder were called **\"Canary Girls\"** because chemicals dyed their skin and hair bright yellow. Since a single metal spark could trigger an explosion, they wore wood-soled shoes and zero hairpins.<br><br><span class=\"para-ref\">[8.6]</span> High above, **168 women pilots** flew for the **Air Transport Auxiliary** (ATA). Using paper maps without radios, they flew brand-new Spitfires, Hurricanes, and Lancaster bombers to RAF bases. From 1943, they won the same pay as male pilots."
+          "content": "<span class=\"para-ref\">[8.5]</span> Nearly a million women packed shells in arms factories. Workers handling yellow powder were called **\"Canary Girls\"** because chemicals dyed their skin and hair bright yellow. Since a single metal spark could trigger an explosion, they wore wood-soled shoes and zero hairpins.<br><br><span class=\"para-ref\">[8.6]</span> High above, **168 women pilots** flew for the **Air Transport Auxiliary** (ATA). Using paper maps without radios, they flew brand-new Spitfires, Hurricanes, and Lancaster bombers to RAF bases. From 1943, they won the same pay as male pilots.",
+          "plate_tabs": [
+            {
+              "label": "Shell Works",
+              "image": "/units/ks2_ww2/assets/women_munitions_workers_inspecting_shells_1942.jpg",
+              "image_alt": "Female munitions workers inspecting rows of brass artillery shells in a British ordnance factory in 1942",
+              "caption": "Women munitions workers carefully inspecting artillery shells in a British factory (1942) before they were packed with explosives."
+            },
+            {
+              "label": "Ferry Pilots",
+              "image": "/images/upgraded/ks2-ww2/l08_src3_ata_women_ferry_pilots_ch8945.jpg",
+              "image_alt": "Four smiling female Air Transport Auxiliary ferry pilots walking arm-in-arm in front of a Royal Air Force fighter aircraft, March 1943",
+              "caption": "Air Transport Auxiliary Ferry Pilots (19 March 1943, Imperial War Museums): Known as the \"Attagirls\", skilled female pilots flew brand-new Spitfires, Hurricanes, and bombers safely from factories to RAF airfields."
+            },
+            {
+              "label": "ATS Mechanic",
+              "image": "/units/ks2_ww2/assets/princess_elizabeth_ats_1945.jpg",
+              "image_alt": "Colour April 1945 photograph of eighteen-year-old Princess Elizabeth wearing khaki ATS mechanic overalls in front of an army vehicle and toolbox",
+              "caption": "Princess Elizabeth in the ATS (April 1945, Imperial War Museum): Aged eighteen, the future Queen trained alongside other young women in the Auxiliary Territorial Service to drive lorries and repair engines."
+            }
+          ]
         }
       ],
       "tasks": [
@@ -7536,7 +7616,27 @@
           "image_alt": "Interior of a wartime codebreaking office in Hut 8 at Bletchley Park",
           "caption": "Inside Hut 8 at Bletchley Park, where men and women worked around the clock in total secrecy to decode German naval messages.",
           "isReversed": false,
-          "content": "<span class=\"para-ref\">[9.5]</span> By 1945, 10,000 people worked at Bletchley Park. Around 75%, or 7,500 staff, were women in the Wrens and everyday jobs. On eight-hour shifts, they wired **the Bombe**, logged radio beeps, and read German codes.<br><br><span class=\"para-ref\">[9.6]</span> Every worker signed the **Official Secrets Act** and kept silent until the 1970s. Bletchley's secret news, named **Ultra**, steered ships past U-boats and helped plan D-Day. Their quiet work cut World War II short by at least two years."
+          "content": "<span class=\"para-ref\">[9.5]</span> By 1945, 10,000 people worked at Bletchley Park. Around 75%, or 7,500 staff, were women in the Wrens and everyday jobs. On eight-hour shifts, they wired **the Bombe**, logged radio beeps, and read German codes.<br><br><span class=\"para-ref\">[9.6]</span> Every worker signed the **Official Secrets Act** and kept silent until the 1970s. Bletchley's secret news, named **Ultra**, steered ships past U-boats and helped plan D-Day. Their quiet work cut World War II short by at least two years.",
+          "plate_tabs": [
+            {
+              "label": "Hut 8 Desk",
+              "image": "/units/ks2_ww2/assets/bletchley_park_hut_8_office.jpg",
+              "image_alt": "Interior of a wartime codebreaking office in Hut 8 at Bletchley Park",
+              "caption": "Inside Hut 8 at Bletchley Park, where men and women worked around the clock in total secrecy to decode German naval messages."
+            },
+            {
+              "label": "Wrens Team",
+              "image": "/units/ks2_ww2/assets/bletchley_park_wrens.jpg",
+              "image_alt": "Wartime photograph inside a busy Bletchley Park workroom with women codebreakers sitting at long desks sorting cipher sheets",
+              "caption": "Women Codebreakers at Bletchley Park (c. 1943–1944, GCHQ Archive): Around three-quarters of Bletchley Park’s staff were women who sorted messages, ran giant decoding machines, and kept Britain’s biggest secret for thirty years."
+            },
+            {
+              "label": "Enigma Rotor",
+              "image": "/images/ks2_ww2/museum_05_enigma_wired_rotor_cc0.jpg",
+              "image_alt": "Exploded museum display of a German Enigma cipher rotor showing the numbered ring from 01 to 26, brass shell, and tangled green scrambling wires",
+              "caption": "Inside an Enigma Cipher Rotor (1940–1945, National Cryptologic Museum): Every time a German operator pressed a key, hidden green wires inside these turning brass wheels scrambled each letter into a different code."
+            }
+          ]
         }
       ],
       "tasks": [
