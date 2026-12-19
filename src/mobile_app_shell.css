@@ -4201,17 +4201,27 @@ body:not(.staff-mode-active) .hh-teacher-only-item {
   color: #0f766e;
 }
 
-.hh-teacher-mode-toggle.is-active {
-  background: #0f766e;
-  border-color: #0f766e;
-  color: #ffffff;
+.header-tool-btn.btn-header-staff.hh-teacher-mode-toggle.is-active {
+  background: #0f766e !important;
+  border-color: #0f766e !important;
+  color: #ffffff !important;
   box-shadow: 0 2px 8px rgba(15, 118, 110, 0.25);
 }
 
-.hh-teacher-mode-toggle.is-active:hover {
-  background: #115e59;
-  border-color: #115e59;
-  color: #ffffff;
+.header-tool-btn.btn-header-staff.hh-teacher-mode-toggle.is-active i,
+.header-tool-btn.btn-header-staff.hh-teacher-mode-toggle.is-active .btn-text {
+  color: #ffffff !important;
+}
+
+.header-tool-btn.btn-header-staff.hh-teacher-mode-toggle.is-active:hover {
+  background: #115e59 !important;
+  border-color: #115e59 !important;
+  color: #ffffff !important;
+}
+
+.header-tool-btn.btn-header-staff.hh-teacher-mode-toggle.is-active:hover i,
+.header-tool-btn.btn-header-staff.hh-teacher-mode-toggle.is-active:hover .btn-text {
+  color: #ffffff !important;
 }
 
 [data-theme='space'] .hh-teacher-mode-toggle {
@@ -4226,10 +4236,18 @@ body:not(.staff-mode-active) .hh-teacher-only-item {
   color: #99f6e4;
 }
 
-[data-theme='space'] .hh-teacher-mode-toggle.is-active {
-  background: #0f766e;
-  border-color: #2dd4bf;
-  color: #ffffff;
+[data-theme='space'] .header-tool-btn.btn-header-staff.hh-teacher-mode-toggle.is-active,
+body.dark-mode .header-tool-btn.btn-header-staff.hh-teacher-mode-toggle.is-active {
+  background: #0f766e !important;
+  border-color: #2dd4bf !important;
+  color: #ffffff !important;
+}
+
+[data-theme='space'] .header-tool-btn.btn-header-staff.hh-teacher-mode-toggle.is-active i,
+[data-theme='space'] .header-tool-btn.btn-header-staff.hh-teacher-mode-toggle.is-active .btn-text,
+body.dark-mode .header-tool-btn.btn-header-staff.hh-teacher-mode-toggle.is-active i,
+body.dark-mode .header-tool-btn.btn-header-staff.hh-teacher-mode-toggle.is-active .btn-text {
+  color: #ffffff !important;
 }
 
 @media (min-width: 740px) and (max-width: 932px) {

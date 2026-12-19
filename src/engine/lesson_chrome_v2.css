@@ -925,7 +925,22 @@ body.ks2-mode-active.hh-lesson-route-active .hh-mobile-stage-strip .hh-stage-lin
     margin-top: 0.22rem !important;
   }
 
-  body.hh-lesson-route-active .lesson-hero .classroom-desk-locator-strip.is-hero-inline {
+  body.hh-lesson-route-active:not(.staff-mode-active) .lesson-hero .classroom-desk-locator-strip.is-hero-inline {
+    display: none !important;
+  }
+}
+
+@media (min-width: 740px) and (max-width: 932.98px) {
+  body.staff-mode-active .sticky-lesson-header.hh-lesson-bar-v2 .hh-bar-btn-staff .hh-bar-lbl-desktop,
+  body.staff-mode-active .sticky-lesson-header.hh-lesson-bar-v2 .btn-fullwidth-toggle .hh-bar-lbl-desktop {
+    display: inline !important;
+  }
+
+  body.staff-mode-active .sticky-lesson-header.hh-lesson-bar-v2 .btn-fullwidth-toggle {
+    display: inline-flex !important;
+  }
+
+  body.lesson-full-width #hh-mobile-bottom-nav {
     display: none !important;
   }
 }
