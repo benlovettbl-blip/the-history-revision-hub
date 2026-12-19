@@ -1868,7 +1868,7 @@ function renderInspectorDrawerHTML(focusedCtx, data) {
 function rerenderStudio({ autoFit = false, pinNode = null, focusNodeId = null, focusMinZoom = null } = {}) {
   const mountEl = studioState.mountEl;
   const data = studioState.data;
-  if (!mountEl || !data?.root) return;
+  if (!mountEl || !mountEl.isConnected || !data?.root) return;
 
   // Preserve search input focus & caret across DOM rerender
   let restoreSearchCaret = null;
@@ -3740,6 +3740,9 @@ export async function mountTrueMindMapStudio(
             .catch(() => null)
         : Promise.resolve(null),
   ]);
+  if (!mountEl.isConnected || studioState.mountEl !== mountEl) {
+    return;
+  }
   studioState.data = loadedMap;
   if (loadedSpecTree) {
     studioState.fallbackSpecTree = loadedSpecTree;
@@ -3792,4 +3795,18 @@ export function exitMindMapFullscreenIfOpen() {
   if (typeof document !== 'undefined') {
     document.body.classList.remove('tmm-fullscreen-active');
   }
+}
+
+export function unmountTrueMindMapStudio() {
+  studioState.isFullscreen = false;
+  studioState.drawerOpen = false;
+  studioState.mountEl = null;
+  if (typeof document !== 'undefined') {
+    document.body?.classList.remove('tmm-fullscreen-active');
+    document.getElementById('tmm-print-modal-backdrop')?.remove();
+  }
+}
+
+if (typeof window !== 'undefined') {
+  window.__hhUnmountMindMapStudio = unmountTrueMindMapStudio;
 }

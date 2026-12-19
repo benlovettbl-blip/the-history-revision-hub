@@ -221,6 +221,7 @@ function renderBookletCard(unitId, bucketKey, bucket, accentColor, badgeClass, s
   const defaultItem = hasEditions ? bucket.editions[0] : bucket;
   const htmlUrl = defaultItem.htmlUrl || bucket.htmlUrl;
   const pdfUrl = defaultItem.pdfUrl || bucket.pdfUrl;
+  const isDirectPdfOnly = !htmlUrl || String(htmlUrl).toLowerCase().trim().endsWith('.pdf');
   const dlName = defaultItem.downloadName || bucket.downloadName || (pdfUrl ? pdfUrl.split('/').pop() : 'booklet.pdf');
   const pages = defaultItem.pages || bucket.pages || 'Booklet';
   const safeTitle = String(defaultItem.label || bucket.title || bucket.label).replace(/'/g, "\\'");
@@ -285,9 +286,15 @@ function renderBookletCard(unitId, bucketKey, bucket, accentColor, badgeClass, s
               </button>`
             : ''
         }
-        <button type="button" class="urb-btn-read" onclick="window.openCurricularPillar('${htmlUrl}', '${safeTitle}', '${pdfUrl || ''}', '${bucket.label.toUpperCase()}')" style="flex: 1.05; padding: 7px 10px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; background: #0f172a; color: #ffffff; border: none; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 5px;">
-          <i class="fa-solid fa-book-open-reader"></i> <span>Read</span>
-        </button>
+        ${
+          isDirectPdfOnly && hasPdf
+            ? `<a href="${resolvePdfUrl(pdfUrl)}" target="_blank" rel="noopener" class="urb-btn-open-pdf" style="flex: 1.15; padding: 7px 10px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; background: #0f172a; color: #ffffff; text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 5px;" title="Open PDF in new tab">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> <span>Open PDF</span>
+              </a>`
+            : `<button type="button" class="urb-btn-read" onclick="window.openCurricularPillar('${htmlUrl}', '${safeTitle}', '${pdfUrl || ''}', '${bucket.label.toUpperCase()}')" style="flex: 1.05; padding: 7px 10px; border-radius: 6px; font-size: 0.76rem; font-weight: 700; background: #0f172a; color: #ffffff; border: none; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 5px;">
+                <i class="fa-solid fa-book-open-reader"></i> <span>Read</span>
+              </button>`
+        }
         ${pdfActionHtml}
         ${answersActionHtml}
         ${msActionHtml}
@@ -384,6 +391,16 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
     renderBookletCard(unitId, 'textbook', cfg.textbook, '#2563eb', 'background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;', staffActive),
     renderBookletCard(unitId, 'workbook', cfg.workbook, '#d97706', 'background:#fffbeb;color:#b45309;border:1px solid #fde68a;', staffActive),
     renderBookletCard(unitId, 'retrieval', cfg.retrieval, '#7c3aed', 'background:#f5f3ff;color:#6d28d9;border:1px solid #ddd6fe;', staffActive),
+    cfg.quickStoryPack && cfg.quickStoryPack.pdfUrl && isVerifiedPdf(cfg.quickStoryPack.pdfUrl)
+      ? renderBookletCard(
+          unitId,
+          'quickStoryPack',
+          { ...cfg.quickStoryPack, optionalBadge: 'QUICK STORY PACK' },
+          '#0284c7',
+          'background:#e0f2fe;color:#0369a1;border:1px solid #bae6fd;',
+          staffActive,
+        )
+      : '',
     isKs2OrKs3
       ? renderBookletCard(
           unitId,
@@ -397,6 +414,22 @@ export function renderStickyUnitResourceBar(unitId, unitData) {
     renderBookletCard(unitId, 'revisionGuide', cfg.revisionGuide, '#0d9488', 'background:#f0fdfa;color:#0f766e;border:1px solid #99f6e4;', staffActive),
     renderWorksheetsCard(unitId, cfg.worksheets),
     renderBookletCard(unitId, 'schemeOfWork', cfg.schemeOfWork, '#be185d', 'background:#fdf2f8;color:#9d174d;border:1px solid #fbcfe8;', staffActive),
+    cfg.sourceBibliography && cfg.sourceBibliography.pdfUrl && isVerifiedPdf(cfg.sourceBibliography.pdfUrl)
+      ? renderBookletCard(
+          unitId,
+          'sourceBibliography',
+          {
+            ...cfg.sourceBibliography,
+            desc:
+              cfg.sourceBibliography.desc ||
+              'Verified archival image provenance, holding collections & commercial rights register.',
+            optionalBadge: 'PROVENANCE',
+          },
+          '#475569',
+          'background:#f1f5f9;color:#334155;border:1px solid #cbd5e1;',
+          staffActive,
+        )
+      : '',
   ].filter(Boolean);
 
   // 4. Build HistoryStep Playlist + Infographics Panel

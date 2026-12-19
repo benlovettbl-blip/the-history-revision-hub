@@ -1757,6 +1757,22 @@ export function renderInteractiveQuiz() {
           background: #e2e8f0;
           color: #0f172a;
         }
+        .self-quiz-mode-pill .mode-count-pill {
+          font-size: 0.74rem;
+          font-weight: 800;
+          padding: 2px 7px;
+          border-radius: 999px;
+          margin-left: 2px;
+          transition: background-color 0.2s ease, color 0.2s ease;
+        }
+        .self-quiz-mode-pill.active .mode-count-pill {
+          background: rgba(255, 255, 255, 0.25);
+          color: #ffffff;
+        }
+        .self-quiz-mode-pill:not(.active) .mode-count-pill {
+          background: #e2e8f0;
+          color: #1e293b;
+        }
         .whiteboard-mode .self-quiz-card-wrapper {
           max-width: 100%;
           min-height: 420px;
@@ -1818,7 +1834,7 @@ export function renderInteractiveQuiz() {
           <button id="btn-mode-flashcards" type="button" class="self-quiz-mode-pill active" onclick="window.selfQuizSetMode('flashcards')">
             <i class="fa-solid fa-layer-group" style="color: #6ee7b7;"></i>
             <span>Vocab Cards</span>
-            <span id="deck-card-count" style="background: rgba(255,255,255,0.25); color: #fff; font-size: 0.74rem; font-weight: 800; padding: 2px 7px; border-radius: 999px; margin-left: 2px;">
+            <span id="deck-card-count" class="mode-count-pill">
               ${allCards.length}
             </span>
           </button>
@@ -1826,7 +1842,7 @@ export function renderInteractiveQuiz() {
           <button id="btn-mode-quiz" type="button" class="self-quiz-mode-pill" onclick="window.selfQuizSetMode('quiz')">
             <i class="fa-solid fa-bullseye" style="color: #d97706;"></i>
             <span>10-Minute Knowledge Quiz</span>
-            <span id="quiz-deck-q-count" style="background: #e2e8f0; color: #334155; font-size: 0.74rem; font-weight: 800; padding: 2px 7px; border-radius: 999px; margin-left: 2px;">
+            <span id="quiz-deck-q-count" class="mode-count-pill">
               ${initialDiagCount} Qs
             </span>
           </button>
@@ -2505,6 +2521,7 @@ export async function renderMindMapView() {
     import('./engine/mobile_exam_adapter.js'),
   ]);
   const mountEl = document.getElementById('unit-standalone-mindmap-mount');
+  if (!mountEl || !mountEl.isConnected || state.currentView !== 'mindmap') return;
   const isGcse = isSupportedGcseUnit(unitId);
 
   await mountTrueMindMapStudio(mountEl, unitId, {

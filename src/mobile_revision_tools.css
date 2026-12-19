@@ -118,6 +118,17 @@
   display: flex !important;
 }
 
+body.donow-whiteboard-active .sticky-lesson-header,
+body.donow-whiteboard-active .app-sidebar {
+  visibility: hidden !important;
+  pointer-events: none !important;
+  z-index: 0 !important;
+}
+
+body.donow-whiteboard-active .donow-panel-content.donow-presentation-mode {
+  z-index: 2147483000 !important;
+}
+
 .hh-donow-view-toggle {
   display: inline-flex;
   align-items: center;

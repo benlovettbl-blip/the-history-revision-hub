@@ -13,7 +13,7 @@ import { SCHOOLS_TEACHER_GUIDE_SAMPLES } from './data/schools_teacher_guide_samp
 import { resolvePdfUrl, resolveVideoUrl } from './engine/assets.js';
 
 const VERIFIED_STATS = {
-  lessons: 604,
+  lessons: 670,
 };
 
 function escapeHtml(str = '') {
@@ -295,11 +295,19 @@ export function renderSchoolsShowcase() {
   const container = document.getElementById('main-content');
   if (!container) return;
 
-  const gcseRoutes = SEO_UNIT_ROUTES.filter((r) => r.keyStage.startsWith('GCSE'));
-  const edexcelRoutes = gcseRoutes.filter((r) => r.examBoard.includes('Edexcel'));
-  const aqaOcrRoutes = gcseRoutes.filter((r) => !r.examBoard.includes('Edexcel'));
-  const ks3Routes = SEO_UNIT_ROUTES.filter((r) => r.keyStage.startsWith('Key Stage 3'));
+  const ks1Routes = SEO_UNIT_ROUTES.filter((r) => r.keyStage.startsWith('Key Stage 1'));
   const ks2Routes = SEO_UNIT_ROUTES.filter((r) => r.keyStage.startsWith('Key Stage 2'));
+  const primaryRoutes = [...ks1Routes, ...ks2Routes];
+  const ks3Routes = SEO_UNIT_ROUTES.filter((r) => r.keyStage.startsWith('Key Stage 3'));
+  const gcseRoutes = SEO_UNIT_ROUTES.filter((r) => r.keyStage.startsWith('GCSE'));
+  const igcseRoutes = SEO_UNIT_ROUTES.filter((r) => r.keyStage.startsWith('IGCSE'));
+  const edexcelRoutes = gcseRoutes.filter((r) => r.examBoard.includes('Edexcel'));
+  const aqaRoutes = gcseRoutes.filter((r) => r.examBoard.includes('AQA'));
+  const ocrRoutes = gcseRoutes.filter((r) => r.examBoard.includes('OCR'));
+  const aqaOcrRoutes = gcseRoutes.filter((r) => !r.examBoard.includes('Edexcel'));
+  const hasEdexcelIgcse = igcseRoutes.some((r) => r.examBoard.includes('Edexcel'));
+  const igcseCieCount = igcseRoutes.filter((r) => !r.examBoard.includes('Edexcel')).length;
+  const igcseEdexcelCount = igcseRoutes.filter((r) => r.examBoard.includes('Edexcel')).length;
   const totalCourses = SEO_UNIT_ROUTES.length;
 
   const tourVideoUrl = resolveVideoUrl('/video/schools_showcase/historystep_schools_tour_55s.mp4');
@@ -314,7 +322,7 @@ export function renderSchoolsShowcase() {
   const wholeSchoolOverviewPdf = resolvePdfUrl('/pdfs/whole_school_curriculum_overview.pdf');
 
   const tourChapters = [
-    { seek: 0, title: 'Zero-Login Access', detail: '58 courses in one click' },
+    { seek: 0, title: 'Zero-Login Access', detail: `${totalCourses} courses in one click` },
     { seek: 13, title: 'Class & Print + Audio', detail: 'Booklets & live narration' },
     { seek: 32, title: 'ECT Guides & Marking', detail: 'Teacher Copies & Grade 9 models' },
     { seek: 49, title: 'Source Mastery Proof', detail: 'Two-Voice Armada Portrait' },
@@ -408,7 +416,7 @@ export function renderSchoolsShowcase() {
           Complete history lessons, booklets, and teacher guides ready for tomorrow
         </h1>
         <p class="schools-hero-lead">
-          Explore <strong>${totalCourses} courses</strong> (${VERIFIED_STATS.lessons.toLocaleString()} lessons) across <strong>KS2 (${ks2Routes.length})</strong>, <strong>KS3 (${ks3Routes.length})</strong>, and <strong>GCSE (${edexcelRoutes.length} Edexcel, ${gcseRoutes.filter((r) => r.examBoard.includes('AQA')).length} AQA &amp; ${gcseRoutes.filter((r) => r.examBoard.includes('OCR')).length} OCR)</strong>—complete with subject primers, model answers, and studio narration.
+          Explore <strong>${totalCourses} courses</strong> (${VERIFIED_STATS.lessons.toLocaleString()} lessons) across <strong>Primary KS1–KS2 (${primaryRoutes.length})</strong>, <strong>KS3 (${ks3Routes.length})</strong>, <strong>GCSE (${edexcelRoutes.length} Edexcel, ${aqaRoutes.length} AQA &amp; ${ocrRoutes.length} OCR)</strong>, and <strong>IGCSE (${igcseCieCount} Cambridge 0470/0977${hasEdexcelIgcse ? `, ${igcseEdexcelCount} Edexcel 4HI1` : ''})</strong>—complete with subject primers, model answers, and studio narration.
         </p>
         <div class="schools-hero-actions">
           <a href="#schools-tour" class="schools-btn schools-btn-primary">
@@ -604,7 +612,7 @@ export function renderSchoolsShowcase() {
             <span>Browse all ${totalCourses} courses</span>
           </span>
           <span class="schools-directory-summary-meta">
-            <span>${ks2Routes.length} KS2 &bull; ${ks3Routes.length} KS3 &bull; ${gcseRoutes.length} GCSE</span>
+            <span>${primaryRoutes.length} Primary &bull; ${ks3Routes.length} KS3 &bull; ${gcseRoutes.length} GCSE &bull; ${igcseRoutes.length} IGCSE</span>
             <i class="fa-solid fa-chevron-down schools-directory-chevron" aria-hidden="true"></i>
           </span>
         </summary>
@@ -618,10 +626,10 @@ export function renderSchoolsShowcase() {
           <div class="schools-directory-section" aria-label="Complete course directory">
             <div>
               <h2 class="schools-directory-heading">
-                Key Stage 2: Primary History (${ks2Routes.length} Courses)
+                Primary History: KS1 &amp; KS2 (${primaryRoutes.length} Courses)
               </h2>
               <div class="schools-courses-grid">
-                ${renderCoursePills(ks2Routes)}
+                ${renderCoursePills(primaryRoutes)}
               </div>
             </div>
 
@@ -640,6 +648,15 @@ export function renderSchoolsShowcase() {
               </h2>
               <div class="schools-courses-grid">
                 ${renderCoursePills(gcseRoutes)}
+              </div>
+            </div>
+
+            <div>
+              <h2 class="schools-directory-heading">
+                International GCSE (IGCSE) History &mdash; Cambridge (0470/0977)${hasEdexcelIgcse ? ' &amp; Edexcel (4HI1)' : ''} (${igcseRoutes.length} Courses)
+              </h2>
+              <div class="schools-courses-grid">
+                ${renderCoursePills(igcseRoutes)}
               </div>
             </div>
           </div>

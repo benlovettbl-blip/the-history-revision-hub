@@ -9,11 +9,11 @@ export const SITE_ORIGIN = 'https://historystep.co.uk';
 export const SCHOOLS_SEO_PAGE = {
   slug: 'schools',
   aliases: ['for-schools', 'departments', 'for-departments'],
-  heading: 'For UK Primary (KS2), KS3 & GCSE History Teachers',
+  heading: 'For UK Primary (KS1–KS2), KS3, GCSE & IGCSE History Teachers',
   seoTitle:
-    'For UK Primary, KS3 & GCSE History Teachers | 58 Courses | HistoryStep',
+    'For UK Primary, KS3, GCSE & IGCSE History Teachers | 64 Courses | HistoryStep',
   metaDescription:
-    'Built by a practising UK History teacher across 58 courses (604 lessons) for Key Stage 2, Key Stage 3, and GCSE (Edexcel 1HI0, AQA 8145 & OCR J198): studio audio, illustrated KS2 textbooks, photocopy-ready workbooks, and zero student logins.',
+    'Built by a practising UK History teacher across 64 courses (670 lessons) for Key Stage 1, Key Stage 2, Key Stage 3, GCSE (Edexcel 1HI0, AQA 8145 & OCR J198), and Cambridge IGCSE (0470/0977): studio audio, illustrated primary textbooks, photocopy-ready workbooks, and zero student logins.',
   priority: '0.9',
 };
 

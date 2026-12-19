@@ -1839,9 +1839,14 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     document.getElementById('app-sidebar')?.classList.remove('mobile-open');
     if (document.body) {
       document.body.style.overflow = '';
-      document.body.classList.remove('mobile-fullscreen-quiz-active', 'search-modal-open');
+      document.body.classList.remove('mobile-fullscreen-quiz-active', 'search-modal-open', 'donow-whiteboard-active');
       if (viewName !== 'mindmap') {
         document.body.classList.remove('tmm-fullscreen-active');
+        if (typeof window !== 'undefined' && typeof window.__hhUnmountMindMapStudio === 'function') {
+          window.__hhUnmountMindMapStudio();
+        }
+        document.getElementById('tmm-print-modal-backdrop')?.remove();
+        document.getElementById('unit-standalone-mindmap-mount')?.remove();
       }
       if (viewName !== 'arcade') {
         document.body.classList.remove('hh-arcade-playing', 'cc-fullscreen-body-lock');
