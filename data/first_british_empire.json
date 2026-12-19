@@ -629,7 +629,27 @@
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> The wealthy Mughal Empire ruled most of India and produced a quarter of the world’s goods when Sir Thomas Roe arrived in 1615. Sent by King James I, the English envoy bowed before Emperor Jahangir and politely asked to trade. England held little power there, so traders relied on Mughal favour.</p>\n<p class=\"prose-p\">Jahangir granted permission to build walled coastal warehouses called <strong>factories</strong>, starting at Surat. Over the next century, the Company raised stronger armed forts at Surat, Madras, Bombay, and Calcutta. To guard those ports, Company bosses hired and drilled local Indian soldiers called <strong>sepoys</strong>.</p>",
           "image": "/images/upgraded/ks3-early/fbe_l1_b1_sir_thomas_roe_mierevelt.jpg",
           "caption": "Sir Thomas Roe (c. 1581–1644), English ambassador sent by King James I to the Mughal court of Emperor Jahangir (1615–1619) to secure imperial permission for East India Company coastal factories at Surat (National Portrait Gallery, NPG 1354).",
-          "image_alt": "Oval oil portrait of English royal ambassador Sir Thomas Roe wearing a dark fur-trimmed cloak and gold medallion (after Michiel Jansz. van Mierevelt, National Portrait Gallery)"
+          "image_alt": "Oval oil portrait of English royal ambassador Sir Thomas Roe wearing a dark fur-trimmed cloak and gold medallion (after Michiel Jansz. van Mierevelt, National Portrait Gallery)",
+          "plate_tabs": [
+            {
+              "label": "Sir Thomas Roe",
+              "image": "/images/upgraded/ks3-early/fbe_l1_b1_sir_thomas_roe_mierevelt.jpg",
+              "image_alt": "Oval oil portrait of English royal ambassador Sir Thomas Roe wearing a dark fur-trimmed cloak and gold medallion (after Michiel Jansz. van Mierevelt, National Portrait Gallery)",
+              "caption": "Sir Thomas Roe (c. 1581–1644), English ambassador sent by King James I to the Mughal court of Emperor Jahangir (1615–1619) to secure imperial permission for East India Company coastal factories at Surat (National Portrait Gallery, NPG 1354)."
+            },
+            {
+              "label": "Shah Jahangir",
+              "image": "/images/ks3_fbe/fbe_l1_cameo_emperor_jahangir_bichitr.jpg",
+              "image_alt": "Mughal miniature by Bichitr showing Emperor Jahangir enthroned on an hourglass above a small standing figure of King James I",
+              "caption": "Jahangir Preferring a Sufi Shaikh to Kings (Bichitr, c. 1615–1618, Smithsonian Freer Gallery): Mughal court art placed King James I as a junior supplicant beside the mighty Mughal Emperor — inverting later imperial myths."
+            },
+            {
+              "label": "Indian Chintz",
+              "image": "/images/first_british_empire/museum_01_indian_palampore_chintz_met.jpg",
+              "image_alt": "Eighteenth-century Indian hand-painted and resist-dyed Tree of Life cotton palampore textile hanging",
+              "caption": "Indian Hand-Painted Cotton Palampore (18th century, Metropolitan Museum of Art): Vivid Indian cottons and chintz drove early East India Company fortunes across Britain and Europe."
+            }
+          ]
         },
         {
           "act": 3,
@@ -705,9 +725,9 @@
           "heading": "Treachery at Plassey & Mir Jafar's Betrayal (June 1757)",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Warships and trained sepoy regiments sailed north under commander Robert Clive to retake Calcutta. After seizing the port, Clive marched to Plassey on 23 June 1757 against Siraj’s far larger host beside mango groves. Backed by wealthy Bengali Jagat Seth bankers, Clive secretly bribed Siraj’s chief general, Mir Jafar, with the Nawab’s throne.</p>\n<p class=\"prose-p\">Midday monsoon rain soon soaked the field. British gunners kept their gunpowder dry under tarpaulins while Siraj’s uncovered powder turned to mud. True to his secret deal, Mir Jafar held his troops still as dry British cannons shattered Siraj’s loyal men.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Warships and trained sepoy regiments sailed north under commander Robert Clive to retake Calcutta. After seizing the port, Clive marched to Plassey on 23 June 1757 against Siraj’s far larger host beside mango groves. Backed by wealthy Bengali Jagat Seth bankers, Clive secretly bribed Siraj’s chief general, Mir Jafar, with the Nawab’s throne.</p>\n<p class=\"prose-p\">Midday monsoon rain soon soaked the field. British gunners kept their gunpowder dry under tarpaulins while Siraj’s uncovered powder turned to mud. True to his secret deal, Mir Jafar held his troops still as dry British cannons shattered Siraj’s loyal men.</p>",
-          "image": "/images/first_british_empire/maps/fbe_map_l1_eic_mughal_india_bengal_1600_1765.svg",
-          "image_alt": "KS3 Year 8 historical GIS atlas map of the undivided Mughal Indian Subcontinent and zoomed Bengal and Ganges Delta inset (1600–1765), showing Delhi, Agra, EIC coastal factories at Surat, Madras, Bombay, and Calcutta (Fort William), Robert Clive and Mir Jafar at the Battle of Plassey (1757), Murshidabad, Buxar (1764), and the 1765 Treaty of Allahabad Diwani",
-          "caption": "Reference Map: East India Company (EIC) coastal factories across undivided Mughal India and the conquest of Bengal (1600–1765)—from Surat, Madras, and Bombay to Fort William (Calcutta), Robert Clive and Mir Jafar’s betrayal at the Battle of Plassey (1757), Buxar, and the 1765 Diwani Treaty of Allahabad.",
+          "image": "/images/ks3_fbe/fbe_l1_card_clive_mir_jafar_plassey_hayman.jpg",
+          "image_alt": "Francis Hayman oil painting depicting Robert Clive meeting Mir Jafar after the Battle of Plassey in June 1757 beneath the Union flag",
+          "caption": "Robert Clive and Mir Jafar after the Battle of Plassey (Francis Hayman, c. 1760, National Portrait Gallery): Mir Jafar’s secret pact kept his troops idle during the battle, handing Bengal’s throne and treasury to the East India Company.",
           "stage_hook_map": {
             "id": "fbe-l1-eic-mughal-india-bengal-map",
             "image": "/images/first_british_empire/maps/fbe_map_l1_eic_mughal_india_bengal_1600_1765.svg",
@@ -2608,9 +2628,9 @@
           "act": 1,
           "title": "The Triangular Engine & Commercial Capital (1619–1672)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Ships left Liverpool and Bristol docks packed with guns, brass pans, iron bars, and cloth bound for West Africa. That outward leg began the transatlantic <strong>triangular trade</strong>. Along the African coast, captains swapped those factory goods with local rulers and raiders for kidnapped men, women, and children.</p>\n<p class=\"prose-p\">Survivors of the ocean crossing were sold onto brutal <strong>plantations</strong> in the Americas to grow cash crops under the whip. Ships then sailed home laden with slave-grown sugar, rum, tobacco, and cotton. Those cargoes poured vast wealth into British banks, workshops, and ports.</p>",
-          "image": "/images/first_british_empire/maps/fbe_map_l2_triangular_trade_middle_passage_1619_1807.svg",
-          "image_alt": "KS3 Year 8 historical GIS atlas map of the Transatlantic Triangular Trade and the Middle Passage (1619–1807), showing British slave-trading ports (Liverpool, Bristol, London), West African forts and kingdoms (Elmina, Cape Coast Castle, Bight of Biafra), the 6-to-12-week Middle Passage (Brookes and 1781 Zong), Caribbean sugar islands (Jamaica and Barbados) and Thirteen Colonies (Virginia and Charleston), and return cargoes of sugar, tobacco, and cotton",
-          "caption": "Reference Map: The Transatlantic Triangular Trade and the Middle Passage (1619–1807)—connecting British slave-trading ports (Liverpool, Bristol, London), West African forts (Elmina, Cape Coast Castle), Caribbean sugar plantations and the Thirteen Colonies, and return commercial cargoes of sugar, tobacco, and cotton.",
+          "image": "/images/ks3_fbe/fbe_ki4_cape_coast_castle_cannons.jpg",
+          "image_alt": "Seaward iron cannon battery overlooking the Atlantic surf at Cape Coast Castle in Ghana",
+          "caption": "Seaward Cannon Battery, Cape Coast Castle, Ghana (17th-century Royal African Company HQ): British-occupied coastal fortresses linked West African trading ports directly into the Atlantic plantation economy.",
           "sources": [],
           "theme_heading": "The Triangular Engine & Commercial Capital (1619–1672)",
           "heading": "The Triangular Engine & Commercial Capital (1619–1672)",
@@ -2825,7 +2845,27 @@
           "theme_heading": "Capture, Barracoons & The Royal African Company (1672–1713)",
           "heading": "Capture, Barracoons & The Royal African Company (1672–1713)",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> King Charles II turned slave trading into a royal project in 1672. He granted a monopoly charter to the Royal African Company, led by his brother James, Duke of York, with Royal Navy backing. Along the West African coast, guards locked captives inside stone prison forts called <strong>barracoons</strong> and branded RAC onto their chests.</p>\n<p class=\"prose-p\">Britain’s slave trade grew even larger after winning a European war in 1713. Under the Spanish <strong>Asiento</strong> contract, Britain won the sole right to supply Spanish American colonies with enslaved Africans. Every year, British hulls forced thousands more captives to sea.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> King Charles II turned slave trading into a royal project in 1672. He granted a monopoly charter to the Royal African Company, led by his brother James, Duke of York, with Royal Navy backing. Along the West African coast, guards locked captives inside stone prison forts called <strong>barracoons</strong> and branded RAC onto their chests.</p>\n<p class=\"prose-p\">Britain’s slave trade grew even larger after winning a European war in 1713. Under the Spanish <strong>Asiento</strong> contract, Britain won the sole right to supply Spanish American colonies with enslaved Africans. Every year, British hulls forced thousands more captives to sea.</p>"
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> King Charles II turned slave trading into a royal project in 1672. He granted a monopoly charter to the Royal African Company, led by his brother James, Duke of York, with Royal Navy backing. Along the West African coast, guards locked captives inside stone prison forts called <strong>barracoons</strong> and branded RAC onto their chests.</p>\n<p class=\"prose-p\">Britain’s slave trade grew even larger after winning a European war in 1713. Under the Spanish <strong>Asiento</strong> contract, Britain won the sole right to supply Spanish American colonies with enslaved Africans. Every year, British hulls forced thousands more captives to sea.</p>",
+          "plate_tabs": [
+            {
+              "label": "Elmina Castle",
+              "image": "/images/ks3_fbe/fbe_l2_b1_elmina_castle_gold_coast.jpg",
+              "image_alt": "Whitewashed stone ramparts, high curtain walls, and coastal dungeon complex of Elmina Castle overlooking a sandy beach and Atlantic surf on the Gold Coast in modern Ghana",
+              "caption": "Elmina Castle on the Gold Coast (modern Ghana): One of dozens of heavily armed European coastal slave forts where kidnapped African men, women, and children—like those trafficked by Charles II’s Royal African Company—were locked in suffocating dungeons before embarkation."
+            },
+            {
+              "label": "Gold Guinea",
+              "image": "/images/ks3_fbe/fbe_l2_s2_rac_elephant_castle_guinea_1686.jpg",
+              "image_alt": "Obverse and reverse of a 1686 James II gold guinea coin bearing the Royal African Company elephant-and-castle mint mark",
+              "caption": "1686 Gold Guinea with Royal African Company Mark (Wikimedia Numismatic Archive): Struck from West African gold, the tiny elephant-and-castle emblem beneath King James II’s bust advertised the RAC’s royal monopoly."
+            },
+            {
+              "label": "Gold Coast 1747",
+              "image": "/images/ks3_fbe/fbe_l2_s3_gold_coast_loading_captives_barbot.jpg",
+              "image_alt": "1747 Dutch engraving after Jean Barbot showing canoes ferrying captives out to European slave ships anchored off Elmina and Mouree",
+              "caption": "View of the Gold Coast Between Elmina and Mouree (1747, after Jean Barbot, National Library of the Netherlands): Large ocean-going slavers anchored offshore while surf-canoes ferried captives through the breakers."
+            }
+          ]
         },
         {
           "act": 3,
@@ -6513,9 +6553,9 @@
           "act": 1,
           "title": "Victory & The Debt Trap: The 1763 Proclamation (1763)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Over two million British settlers lived across the Thirteen Colonies along North America’s east coast. Victory over France in the Seven Years’ War in 1763 saddled Britain with a huge £133m war debt. To stop costly new border wars with Native American nations, King George III drew the <strong>Proclamation Line</strong> of 1763.</p>\n<p class=\"prose-p\">This royal border barred white settlers from moving west across the Appalachian Mountains onto fertile land. Anger deepened when Parliament passed the Quartering Acts, forcing American towns to house and feed ten thousand British soldiers in peacetime.</p>",
-          "image": "/images/first_british_empire/maps/fbe_map_l4_thirteen_colonies_revolution_1763_1783.svg",
-          "image_alt": "KS3 Year 8 historical GIS atlas map of the Thirteen Colonies, the 1763 Royal Proclamation Line along the Appalachian Mountains, and the American Revolution crisis (1763–1783), showing Indigenous Reserve lands, British Canada and Nova Scotia, Boston Harbour and Lexington, Philadelphia (1776), Virginia and Yorktown (1781), and the 1783 Book of Negroes Black Loyalist evacuation to Birchtown, Nova Scotia",
-          "caption": "Reference Map: The Thirteen Colonies, King George III’s 1763 Royal Proclamation Line along the Appalachian Mountains, imperial war debt, and the American Revolution crisis (1763–1783)—from Boston Harbour and Philadelphia (1776) to Virginia, the Siege of Yorktown (1781), and the 1783 Book of Negroes evacuation to Birchtown, Nova Scotia.",
+          "image": "/images/king_george_iii.jpg",
+          "image_alt": "Allan Ramsay full-length portrait of King George III in gold-and-ermine coronation robes",
+          "caption": "King George III in Coronation Robes (Allan Ramsay, c. 1761–1762, National Portrait Gallery): Facing crippling Seven Years’ War debts, George III’s government issued the 1763 Proclamation Line and taxed the Thirteen Colonies.",
           "sources": [
             {
               "id": "fbe_l4_src_a",
@@ -6757,7 +6797,27 @@
           "theme_heading": "The Stamp Act & \"No Taxation Without Representation\" (1765–1766)",
           "heading": "The Stamp Act & \"No Taxation Without Representation\" (1765–1766)",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Even packs of playing cards had to carry a paid British tax stamp under the 1765 <strong>Stamp Act</strong>. Parliament taxed newspapers, pamphlets, and legal deeds to pay off Britain’s war debt. Because American colonists elected zero MPs to Westminster, they protested that <strong>taxation without representation</strong> broke their rights.</p>\n<p class=\"prose-p\">Across port towns, the <strong>Sons of Liberty</strong> burned stamps and hurt stamp sellers, attacking collectors until they quit. Worse for London, settlers joined boycotts refusing British imports. As lost sales hurt factory owners back in Britain, MPs repealed the tax in 1766.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Even packs of playing cards had to carry a paid British tax stamp under the 1765 <strong>Stamp Act</strong>. Parliament taxed newspapers, pamphlets, and legal deeds to pay off Britain’s war debt. Because American colonists elected zero MPs to Westminster, they protested that <strong>taxation without representation</strong> broke their rights.</p>\n<p class=\"prose-p\">Across port towns, the <strong>Sons of Liberty</strong> burned stamps and hurt stamp sellers, attacking collectors until they quit. Worse for London, settlers joined boycotts refusing British imports. As lost sales hurt factory owners back in Britain, MPs repealed the tax in 1766.</p>"
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Even packs of playing cards had to carry a paid British tax stamp under the 1765 <strong>Stamp Act</strong>. Parliament taxed newspapers, pamphlets, and legal deeds to pay off Britain’s war debt. Because American colonists elected zero MPs to Westminster, they protested that <strong>taxation without representation</strong> broke their rights.</p>\n<p class=\"prose-p\">Across port towns, the <strong>Sons of Liberty</strong> burned stamps and hurt stamp sellers, attacking collectors until they quit. Worse for London, settlers joined boycotts refusing British imports. As lost sales hurt factory owners back in Britain, MPs repealed the tax in 1766.</p>",
+          "plate_tabs": [
+            {
+              "label": "Stamp Skull",
+              "image": "/images/stamp_act_skull_1765.jpg",
+              "image_alt": "31 October 1765 Pennsylvania Journal newspaper woodcut printing a black skull and crossbones beneath the words This is the Place to affix the STAMP",
+              "caption": "Colonial newspaper woodcut from William Bradford’s Pennsylvania Journal (31 October 1765): Satirising Parliament’s hated 1765 Stamp Act with a skull and crossbones (\"This is the Place to affix the STAMP\") as Sons of Liberty boycotts spread across the Thirteen Colonies."
+            },
+            {
+              "label": "Repeal Teapot",
+              "image": "/images/first_british_empire/stamp_act_repeal_teapot_1766.jpg",
+              "image_alt": "Creamware pottery teapot painted in red with the slogan Stamp Act Repeal’d inside a floral wreath",
+              "caption": "“Stamp Act Repeal’d” Creamware Teapot (c. 1766, Peabody Essex Museum): English potters rushed out celebratory boycott wares after colonial non-importation forced Parliament to repeal the Stamp Act."
+            },
+            {
+              "label": "Samuel Adams",
+              "image": "/images/ks3_fbe/fbe_l4_card_samuel_adams_copley_1772.jpg",
+              "image_alt": "John Singleton Copley portrait of Boston patriot Samuel Adams pointing firmly at the Massachusetts Charter",
+              "caption": "Samuel Adams Pointing to the Massachusetts Charter (John Singleton Copley, c. 1772, Museum of Fine Arts, Boston): Sons of Liberty organisers argued that parliamentary taxes violated historic colonial charters."
+            }
+          ]
         },
         {
           "act": 3,
@@ -10443,7 +10503,27 @@
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Freed Black writers in the <strong>Sons of Africa</strong>, led by Olaudah Equiano and Ottobah Cugoano, gave the cause fierce moral power. Equiano’s 1789 eyewitness book told of his capture and the Middle Passage firsthand. Speaking on tour, he convinced thousands of families that slave trading was a crime.</p>\n<p class=\"prose-p\">After MPs rejected a ban in 1791, ordinary women led a vast protest despite having no vote. Roughly 300,000 British homes joined the mass <strong>Sugar Boycott</strong>. Josiah Wedgwood made famous badges, and 519 petitions reached Parliament in 1792.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[6.2]</span> Freed Black writers in the <strong>Sons of Africa</strong>, led by Olaudah Equiano and Ottobah Cugoano, gave the cause fierce moral power. Equiano’s 1789 eyewitness book told of his capture and the Middle Passage firsthand. Speaking on tour, he convinced thousands of families that slave trading was a crime.</p>\n<p class=\"prose-p\">After MPs rejected a ban in 1791, ordinary women led a vast protest despite having no vote. Roughly 300,000 British homes joined the mass <strong>Sugar Boycott</strong>. Josiah Wedgwood made famous badges, and 519 petitions reached Parliament in 1792.</p>",
-          "pair_bridge": "Equiano’s published narrative vs Wedgwood’s kneeling cameo"
+          "pair_bridge": "Equiano’s published narrative vs Wedgwood’s kneeling cameo",
+          "plate_tabs": [
+            {
+              "label": "1792 Cartoon",
+              "image": "/images/ks3_fbe/fbe_l6_b2_gillray_sugar_boycott_1792.jpg",
+              "image_alt": "Hand-coloured 1792 satirical etching by James Gillray titled Anti-Saccharrites showing King George III and Queen Charlotte urging their six pouting daughters to drink tea without slave-grown sugar",
+              "caption": "James Gillray, \"Anti-Saccharrites, —or— John Bull and His Family Leaving Off the Use of Sugar\" (March 1792, British Museum 1851,0901.592) — mocking yet proving the nationwide impact of the domestic sugar boycott."
+            },
+            {
+              "label": "Boycott Bowl",
+              "image": "/images/first_british_empire/museum_06_east_india_sugar_bowl_bm.jpg",
+              "image_alt": "Cobalt-blue glass sugar bowl inscribed in gold lettering East India Sugar not made by SLAVES",
+              "caption": "Abolitionist Glass Sugar Bowl (c. 1820–1830, British Museum): Inscribed \"EAST INDIA SUGAR not made by SLAVES\", enabling women-led households to turn the tea table into an arena of moral protest."
+            },
+            {
+              "label": "Sugar Tongs",
+              "image": "/images/first_british_empire/museum_03_georgian_sugar_tongs_lacma.jpg",
+              "image_alt": "Mid-eighteenth-century Georgian silver scissor-style sugar tongs used for serving refined loaf sugar",
+              "caption": "Georgian Silver Scissor Sugar Tongs (mid-18th century, LACMA): Everyday British tea-table luxuries depended directly on enslaved plantation labour until mass consumer boycotts challenged the trade."
+            }
+          ]
         },
         {
           "act": 3,

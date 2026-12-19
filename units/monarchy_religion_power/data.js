@@ -674,7 +674,27 @@ export default {
           "image": "/images/monarchy_religion_power/sir_thomas_more_holbein_1527.jpg",
           "image_alt": "Portrait of Sir Thomas More by Hans Holbein the Younger (1527)",
           "caption": "Sir Thomas More (Hans Holbein the Younger, 1527, Frick Collection, New York). Henry VIII’s devout Catholic former Lord Chancellor, beheaded in July 1535 for refusing the Oath of Supremacy.",
-          "pair_bridge": "Protestant torture testimony vs dissolved abbey ruins"
+          "pair_bridge": "Protestant torture testimony vs dissolved abbey ruins",
+          "plate_tabs": [
+            {
+              "label": "Thomas More",
+              "image": "/images/monarchy_religion_power/sir_thomas_more_holbein_1527.jpg",
+              "image_alt": "Portrait of Sir Thomas More by Hans Holbein the Younger (1527)",
+              "caption": "Sir Thomas More (Hans Holbein the Younger, 1527, Frick Collection, New York). Henry VIII’s devout Catholic former Lord Chancellor, beheaded in July 1535 for refusing the Oath of Supremacy."
+            },
+            {
+              "label": "Henry VIII",
+              "image": "/images/ks3_mrp/mrp_l1_cameo_henry_viii_thyssen_holbein.jpg",
+              "image_alt": "Hans Holbein the Younger oak-panel portrait of King Henry VIII wearing jewelled velvet cap and gold collar",
+              "caption": "King Henry VIII (Hans Holbein the Younger, c. 1537, Museo Thyssen-Bornemisza): Painted at the height of the Royal Supremacy, projecting absolute Tudor sovereignty over Church and Crown."
+            },
+            {
+              "label": "Tudor Dynasty",
+              "image": "/images/family_of_henry_viii_c1545.jpg",
+              "image_alt": "Large Tudor court painting showing Henry VIII enthroned with Jane Seymour, Prince Edward, Mary, and Elizabeth",
+              "caption": "The Family of Henry VIII (c. 1545, Royal Collection Trust, Hampton Court Palace): Tudor court propaganda celebrating the secured male heir, Prince Edward, alongside Mary and Elizabeth."
+            }
+          ]
         }
       ],
       "sources": [
@@ -2249,7 +2269,27 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Elizabeth I needed a lasting religious <strong>compromise</strong> to prevent civil war. In early 1559, Parliament passed the 1559 Act of Supremacy to restore royal authority over the English Church. Elizabeth chose the title <strong>Supreme Governor</strong> rather than Henry VIII’s Supreme Head. That calmer title helped soothe Catholics who believed only Christ or the Pope could lead the Church.</p><p class=\"prose-p\">Priests and royal officials had to swear a strict oath of loyalty to the queen. When all but one of Queen Mary I’s Catholic bishops refused the oath, Elizabeth acted firmly. She sacked the Catholic bishops and appointed moderate Protestants instead.</p>",
           "image": "/images/elizabeth_i_in_parliament_1559.jpg",
           "image_alt": "Contemporary engraving of Queen Elizabeth I enthroned in Parliament",
-          "caption": "Queen Elizabeth I enthroned in the House of Lords surrounded by peers, bishops, and Commons MPs (engraving from Robert Glover & Thomas Milles, Nobilitas Politica vel Civilis, 1608), illustrating royal supremacy through statute law."
+          "caption": "Queen Elizabeth I enthroned in the House of Lords surrounded by peers, bishops, and Commons MPs (engraving from Robert Glover & Thomas Milles, Nobilitas Politica vel Civilis, 1608), illustrating royal supremacy through statute law.",
+          "plate_tabs": [
+            {
+              "label": "In Parliament",
+              "image": "/images/elizabeth_i_in_parliament_1559.jpg",
+              "image_alt": "Contemporary engraving of Queen Elizabeth I enthroned in Parliament",
+              "caption": "Queen Elizabeth I enthroned in the House of Lords surrounded by peers, bishops, and Commons MPs (engraving from Robert Glover & Thomas Milles, Nobilitas Politica vel Civilis, 1608), illustrating royal supremacy through statute law."
+            },
+            {
+              "label": "Darnley Queen",
+              "image": "/images/ks3_mrp/mrp_l2_cameo_elizabeth_darnley_npg2082.jpg",
+              "image_alt": "The Darnley Portrait of Queen Elizabeth I holding a feathered fan beside her royal crown",
+              "caption": "Queen Elizabeth I, The Darnley Portrait (c. 1575, National Portrait Gallery): The official face-pattern approved by Elizabeth’s Privy Council to project calm authority across the realm."
+            },
+            {
+              "label": "1562 Sixpence",
+              "image": "/images/monarchy_religion_power/museum/museum_02_elizabeth_milled_sixpence_1562.jpg",
+              "image_alt": "Milled silver sixpence coin of Queen Elizabeth I struck in 1562 with Tudor rose behind the Queen’s crowned profile",
+              "caption": "Elizabeth I Milled Silver Sixpence (1562, Metropolitan Museum of Art): Early Elizabethan coinage restored pure silver currency and carried the Queen’s title into every parish market."
+            }
+          ]
         },
         {
           "act": 3,
@@ -4075,9 +4115,9 @@ export default {
           "act": 3,
           "title": "Channel Standoff & Gun Tactics (July 1588)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> On 29 July 1588, 130 ships of the Spanish Armada entered the English Channel under the Duke of Medina Sidonia. The tall Spanish warships sailed in a tight crescent formation to shield slow supply vessels. Spanish captains hoped to grapple English ships and board them with armed soldiers.</p><p class=\"prose-p\">Lord Howard and Sir Francis Drake fought back using faster, lower \"race-built\" galleons designed by Sir John Hawkins. Staying safely beyond boarding reach, nimble English ships fired rapid <strong>broadsides</strong>. Their long-range brass cannons, called <strong>culverins</strong>, battered the high Spanish hulls from afar.</p>",
-          "image": "/images/monarchy_religion_power/maps/mrp7_map_l3_spanish_armada_voyage_wrecks_1588.svg",
-          "image_alt": "KS3 Year 7 historical GIS map of the 1588 Spanish Armada voyage and wrecks showing Lisbon, Corunna, Plymouth, the English Channel crescent advance, a zoomed Straits of Dover inset of the Calais midnight fireships, Dunkirk, and Battle of Gravelines, and the northward Protestant Wind gale retreat and shipwrecks around Scotland and unpartitioned Ireland",
-          "caption": "Reference Map: Voyage & Wrecks of the 1588 Spanish Armada—tracking Philip II’s 130-ship fleet from Lisbon and Corunna up the English Channel past Plymouth, the midnight fireships at Calais and Battle of Gravelines (inset), and the devastating \"Protestant Wind\" shipwrecks off Scotland and Ireland.",
+          "image": "/images/ks3_mrp/mrp_l3_card_armada_gravelines_broadsides_1588.jpg",
+          "image_alt": "Late sixteenth-century oil painting showing nimble English warships exchanging broadsides with the towering galleons of the Spanish Armada",
+          "caption": "English Ships and the Spanish Armada, August 1588 (Late 16th century, National Maritime Museum, Greenwich): Fast, low-slung English warships fired repeated broadsides from range rather than letting Spanish soldiers board.",
           "sources": [
             {
               "id": "monarchy_religion_power_l3_src_c",
@@ -4300,7 +4340,27 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.5]</span> On 8 August 1588, English warships attacked the scattered Spaniards at the Battle of Gravelines, blasting wooden <strong>galleon</strong> hulls at close range. Strong winds blew the seasick Duke of Medina Sidonia northward into the North Sea. With the Channel blocked, Spanish captains had to circumnavigate Scotland and Ireland to reach home.</p><p class=\"prose-p\">Fierce Atlantic storms smashed dozens of leaking ships against rocky Irish and Scottish cliffs. Only sixty-seven damaged vessels limped back to Spain. Joyful Elizabeth struck a medal reading \"God blew and they were scattered\", celebrating Protestant England’s survival.</p>",
           "image": "/images/upgraded/ks3-early/mrp_l3_b4_armada_shipwreck_ireland_1588.jpg",
           "image_alt": "19th-century engraving of a storm-battered Spanish Armada warship smashing onto jagged Irish cliffs at Port-na-Spaniagh in 1588",
-          "caption": "Wreck of a Spanish Armada warship on the jagged basalt cliffs of Port-na-Spaniagh, County Antrim (October 1588), after North Sea gales forced the Duke of Medina Sidonia’s battered fleet northward around Scotland and Ireland."
+          "caption": "Wreck of a Spanish Armada warship on the jagged basalt cliffs of Port-na-Spaniagh, County Antrim (October 1588), after North Sea gales forced the Duke of Medina Sidonia’s battered fleet northward around Scotland and Ireland.",
+          "plate_tabs": [
+            {
+              "label": "Irish Wrecks",
+              "image": "/images/upgraded/ks3-early/mrp_l3_b4_armada_shipwreck_ireland_1588.jpg",
+              "image_alt": "19th-century engraving of a storm-battered Spanish Armada warship smashing onto jagged Irish cliffs at Port-na-Spaniagh in 1588",
+              "caption": "Wreck of a Spanish Armada warship on the jagged basalt cliffs of Port-na-Spaniagh, County Antrim (October 1588), after North Sea gales forced the Duke of Medina Sidonia’s battered fleet northward around Scotland and Ireland."
+            },
+            {
+              "label": "Wreck Cannon",
+              "image": "/images/monarchy_religion_power/museum/museum_03_armada_trinidad_siege_gun.jpg",
+              "image_alt": "Recovered 1588 bronze Spanish siege gun from the Armada wreck La Trinidad Valencera displayed at the Ulster Museum",
+              "caption": "Bronze Siege Gun from La Trinidad Valencera (cast 1556, wrecked off Donegal 1588, Ulster Museum): Heavy land-siege artillery salvaged from the wreck shows Spain planned to batter English towns after landing."
+            },
+            {
+              "label": "Armada Medal",
+              "image": "/images/monarchy_religion_power/armada_victory_medal_1588.jpg",
+              "image_alt": "1588 English Armada commemorative medal depicting Noah’s Ark riding stormy waves inscribed SAEVAS TRANQVILLA PER VNDAS",
+              "caption": "Elizabethan Armada Medal (1588, Metropolitan Museum of Art): Showing Noah’s Ark riding stormy seas beneath the motto \"SAEVAS TRANQVILLA PER VNDAS\" (\"Calm Amidst Savage Waves\")."
+            }
+          ]
         }
       ],
       "sources": [
@@ -5964,7 +6024,27 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> Early Civil War battles brought deadlock because local militias hated marching far from home. In 1645, Oliver Cromwell and MPs formed a professional national army called the <strong>New Model Army</strong>, led by Sir Thomas Fairfax and Cromwell. Its full-time soldiers and officers were promoted purely on merit rather than noble birth.</p><p class=\"prose-p\">That strict discipline proved decisive at the Battle of Naseby in June 1645. Cromwell’s cavalry wheeled round and smashed the king’s main Royalist army. Capturing Charles’s cannons and secret letters destroyed his remaining hopes of battlefield victory.</p>",
           "image": "/images/ks3_mrp/mrp_l4_b2_sir_thomas_fairfax_portrait.jpg",
           "image_alt": "Mid-17th-century oil portrait by Robert Walker and studio showing Parliamentary Commander-in-Chief General Sir Thomas Fairfax in polished black steel breastplate and plain white linen collar.",
-          "caption": "General Sir Thomas Fairfax (1612–1671) in steel armour (painted by Robert Walker and studio, National Portrait Gallery, London): Appointed Commander-in-Chief of Parliament's professional New Model Army in 1645 alongside Oliver Cromwell, routing King Charles I's forces at Naseby."
+          "caption": "General Sir Thomas Fairfax (1612–1671) in steel armour (painted by Robert Walker and studio, National Portrait Gallery, London): Appointed Commander-in-Chief of Parliament's professional New Model Army in 1645 alongside Oliver Cromwell, routing King Charles I's forces at Naseby.",
+          "plate_tabs": [
+            {
+              "label": "Lord Fairfax",
+              "image": "/images/ks3_mrp/mrp_l4_b2_sir_thomas_fairfax_portrait.jpg",
+              "image_alt": "Mid-17th-century oil portrait by Robert Walker and studio showing Parliamentary Commander-in-Chief General Sir Thomas Fairfax in polished black steel breastplate and plain white linen collar.",
+              "caption": "General Sir Thomas Fairfax (1612–1671) in steel armour (painted by Robert Walker and studio, National Portrait Gallery, London): Appointed Commander-in-Chief of Parliament's professional New Model Army in 1645 alongside Oliver Cromwell, routing King Charles I's forces at Naseby."
+            },
+            {
+              "label": "Cavalry Helmet",
+              "image": "/images/monarchy_religion_power/museum/museum_04_civil_war_lobster_pot_helmet.jpg",
+              "image_alt": "Seventeenth-century English Civil War steel lobster-pot harquebusier helmet with triple-bar face guard",
+              "caption": "Civil War \"Lobster-Pot\" Cavalry Helmet (c. 1630–1640, Metropolitan Museum of Art): Standard iron headgear worn by Parliamentary Ironsides and Royalist cavalry troopers."
+            },
+            {
+              "label": "Naseby 1645",
+              "image": "/images/monarchy_religion_power/battle_of_naseby_1645.jpg",
+              "image_alt": "Historical engraving depicting the decisive clash of cavalry and infantry at the Battle of Naseby on 14 June 1645",
+              "caption": "The Battle of Naseby, 14 June 1645 (George Cattermole engraving, Yale Center for British Art): The New Model Army’s disciplined charge shattered King Charles I’s main field army."
+            }
+          ]
         },
         {
           "act": 4,

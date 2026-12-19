@@ -16,12 +16,12 @@
   - `usa` (`c05872209`) — 6 `plate_tabs` + 5 Map-to-Photo toggles (`6/6 = 100%`)
   - `age_of_revolutions` (`b24591193`) — 4 museum `plate_tabs` + final Map-to-Photo toggle (`7/7 = 100%`)
   - *Also fixed platform-wide:* False single-word dossier pills (`Scotland`, `Poor`, etc.) in `src/engine/narrative_annotator.js` (`993421632`).
-- **Remaining Relay Scope:** **`27` units · `34` untapped `stage_hook_map` toggles → `0`** (`9 / 36` complete after Wave 1)
+- **Remaining Relay Scope:** **`23` units · `25` untapped `stage_hook_map` toggles → `0`** (`13 / 36` complete after Wave 2)
 
 | Wave | Status | Scope | Units | Untapped Maps | Target Cumulative | Commit / Chat |
 | :--- | :---: | :--- | :---: | :---: | :---: | :--- |
-| **Relay Wave 1** | ✅ DONE | Core GCSE Completion (`cme_new`: 4/4 maps + 6 `plate_tabs`; `american_west`: 4/4 maps + 5 `plate_tabs`) | `2` | `8 → 0` | **`9 / 36`** (`34` maps left) | [Wave 1](conversation://01d4af9c-8593-47e1-b828-9b2f6a349738) |
-| **Relay Wave 2** | ⏳ QUEUED | KS3 Medieval–First Empire (`medieval_england`, `medieval_world_connected`, `monarchy_religion_power`, `first_british_empire`) | `4` | `9` | `13 / 36` (`25` maps left) | — |
+| **Relay Wave 1** | ✅ DONE | Core GCSE Completion (`cme_new`: 4/4 maps + 6 `plate_tabs`; `american_west`: 4/4 maps + 5 `plate_tabs`) | `2` | `8 → 0` | **`9 / 36`** (`34` maps left) | `6d026505d` · [Wave 1](conversation://01d4af9c-8593-47e1-b828-9b2f6a349738) |
+| **Relay Wave 2** | ✅ DONE | KS3 Medieval–First Empire (`medieval_england`: 3/3 maps + 4 `plate_tabs`; `medieval_world_connected`: 2/2 maps + 4 `plate_tabs`; `monarchy_religion_power`: 1/1 map + 4 `plate_tabs`; `first_british_empire`: 3/3 maps + 4 `plate_tabs`) | `4` | `9 → 0` | **`13 / 36`** (`25` maps left) | [Wave 2](conversation://5f54ccd7-3cc4-4205-8b08-5d27ddc4ae89) |
 | **Relay Wave 3** | ⏳ QUEUED | KS3 Industrial, Empire & Australia (`water_and_sanitation`, `industrialisation_and_empire`, `second_british_empire`, `australia`) | `4` | `8` | `17 / 36` (`17` maps left) | — |
 | **Relay Wave 4** | ⏳ QUEUED | KS3 Modern Conflict & Shoah (`great_war`, `great_war_part2`, `interwar_ww2`, `the_shoah` — **SOLEMN**) | `4` | `12` | `21 / 36` (`5` maps left) | — |
 | **Relay Wave 5** | ⏳ QUEUED | KS3 Post-War + KS2 Flagship (`cold_war`, `post_war_britain`, `us_civil_rights`, `ks2_ww2` — **KS2 U-rated**) | `4` | `5` | `25 / 36` (**`0` maps left!**) | — |

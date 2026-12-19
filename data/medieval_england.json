@@ -809,7 +809,27 @@
               "story_bridge": "Supporting Duke William’s claim in Stage 2, Bayeux Tapestry Scene 23 portrays Harold swearing a sacred oath over holy relics to back William’s throne bid."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In spring 1066, **Halley’s Comet** blazed across the night sky like a fiery omen as two foreign rulers challenged King Harold II. Across the Channel, **Duke William of Normandy** claimed Edward had promised him England in 1051. William also insisted Harold had sworn an oath on **holy relics** in 1064.</p><p class=\"prose-p\">Backed by **Pope Alexander II**’s papal banner, William built a huge invasion fleet in Normandy. Meanwhile in Scandinavia, feared Viking warrior **Harald Hardrada** of Norway claimed the crown under an older royal pact. Facing two threats, Harold mobilised England’s armies at once.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In spring 1066, **Halley’s Comet** blazed across the night sky like a fiery omen as two foreign rulers challenged King Harold II. Across the Channel, **Duke William of Normandy** claimed Edward had promised him England in 1051. William also insisted Harold had sworn an oath on **holy relics** in 1064.</p><p class=\"prose-p\">Backed by **Pope Alexander II**’s papal banner, William built a huge invasion fleet in Normandy. Meanwhile in Scandinavia, feared Viking warrior **Harald Hardrada** of Norway claimed the crown under an older royal pact. Facing two threats, Harold mobilised England’s armies at once.</p>",
+          "plate_tabs": [
+            {
+              "label": "Edward Rex",
+              "image": "/images/medieval_england/plate_1_1_bayeux_edward_confessor.jpg",
+              "image_alt": "Opening scene of the Bayeux Tapestry inscribed EDVVARD REX showing crowned King Edward the Confessor enthroned inside Westminster palace conferring with Harold Godwinson",
+              "caption": "Bayeux Tapestry Scene 1 (EDVVARD REX, c. 1070s, Musée de la Tapisserie de Bayeux): King Edward the Confessor enthroned in royal council with Harold Godwinson before the 1066 succession crisis erupted."
+            },
+            {
+              "label": "Harold Crowned",
+              "image": "/images/ks3_med7/med7_l1_cameo_harold_coronation_bayeux.jpg",
+              "image_alt": "Bayeux Tapestry Scene 30 showing King Harold II enthroned with crown, orb, and sceptre beside Archbishop Stigand",
+              "caption": "Coronation of King Harold II (Bayeux Tapestry Scene 30, c. 1070s, Musée de la Tapisserie de Bayeux): Crowned the day after Edward’s burial, Harold II is inscribed \"HIC RESIDET HAROLD REX ANGLORUM\"."
+            },
+            {
+              "label": "Duke William",
+              "image": "/images/medieval_england/source_d_bayeux_william_unmasks.jpg",
+              "image_alt": "Bayeux Tapestry Scene 55 showing Duke William lifting his nasal helmet on horseback to prove he is alive and rally his knights",
+              "caption": "Duke William Unmasking His Face (Bayeux Tapestry Scene 55, c. 1070s, Musée de la Tapisserie de Bayeux): William lifted his helmet (\"HIC EST DUX WILELMUS\") to halt rumours of his death during the fighting."
+            }
+          ]
         },
         {
           "act": 3,
@@ -844,9 +864,9 @@
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> In September 1066, Viking king **Harald Hardrada** landed **300 longships** along the Yorkshire coast. Moving fast, King Harold marched his English army **190 miles** north from London in just four days. On 25 September, he caught the unarmoured Vikings resting in warm sunshine at **Stamford Bridge**.</p><p class=\"prose-p\">After fierce fighting, Hardrada fell with an arrow through the throat, and only 24 longships were needed to carry the survivors home. Yet heavy losses in Yorkshire weakened Harold’s best warriors. Worse still, southern shores lay unguarded when Duke William landed unopposed at **Pevensey Bay** days later.</p>",
-          "image": "/images/medieval_england/maps/med7_map_l1_1066_invasions_stamford_hastings.svg",
-          "image_alt": "KS3 Year 7 historical GIS map of the 1066 invasions, Stamford Bridge, and the Battle of Hastings showing unpartitioned Britain and Ireland, Harald Hardrada’s Viking fleet from Norway, King Harold’s forced marches, and Duke William’s crossing from Normandy to Pevensey Bay and Senlac Hill",
-          "caption": "Reference Map: Rival Invasions of 1066, Stamford Bridge & The Battle of Hastings (Sept–Oct 1066)—charting Hardrada’s 300-ship Norse invasion from Norway, Harold’s 190-mile march north and 250-mile forced march south, and Duke William’s landing at Pevensey Bay and triumph at Senlac Hill, Hastings.",
+          "image": "/images/ks3_med7/med7_ki2_harald_hardrada_stamford_bridge.jpg",
+          "image_alt": "Peter Nicolai Arbo oil painting depicting the clash at the Battle of Stamford Bridge on 25 September 1066, where King Harald Hardrada fell",
+          "caption": "The Battle of Stamford Bridge (Peter Nicolai Arbo, 1870, Nasjonalmuseet Norway): Harold Godwinson’s forced march caught Harald Hardrada’s Viking force off guard on 25 September 1066, days before William landed in Sussex.",
           "stage_hook_map": {
             "id": "med7-l1-1066-invasions-stamford-hastings-map",
             "image": "/images/medieval_england/maps/med7_map_l1_1066_invasions_stamford_hastings.svg",
@@ -2663,8 +2683,8 @@
           "decimal": "[2.2]",
           "title": "The Scorched-Earth Harrying of the North (1069–1070)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Timber castles alone could not stop northern defiance against Norman rule. In 1069, English rebels and Danish allies captured **York** and slaughtered its entire Norman garrison. Marching north in winter 1069–1070, King William ordered the brutal **Harrying of the North** across Yorkshire.</p><p class=\"prose-p\">Avoiding open battle, Norman troops burned barns and crops, killed farm animals, smashed ploughs, and salted the soil. Chronicler **Orderic Vitalis** wrote that over **100,000 civilians** starved to death in the deliberate winter famine. Hunger broke northern resistance for generations.</p>",
-          "image_alt": "KS3 Year 7 historical GIS map of the Norman Conquest, the Harrying of the North, and the Domesday Book (1066–1086) showing Norman castles at London, Berkhamsted, Portchester, Pevensey, and the Welsh Marches, the land-clipped Yorkshire scorched-earth zone, and Winchester",
-          "caption": "Reference Map: Norman Conquest, Castles, The Harrying of the North & The Domesday Book (1066–1086)—showing Berkhamsted and London’s White Tower, the scorched-earth devastation of Yorkshire (1069–70), Portchester, Pevensey and Welsh Marcher fortresses, and the 1086 Winchester Domesday audit.",
+          "image_alt": "Clifford’s Tower perched atop William the Conqueror’s steep Norman earth motte overlooking York",
+          "caption": "Clifford’s Tower on William the Conqueror’s York Motte (motte raised 1068; stone keep c. 1245): William built twin timber mottes at York to crush northern resistance before unleashing the Harrying of the North across Yorkshire.",
           "theme_heading": "The Scorched-Earth Harrying of the North (1069–1070)",
           "sources": [
             {
@@ -2723,7 +2743,7 @@
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Timber castles alone could not stop northern defiance against Norman rule. In 1069, English rebels and Danish allies captured **York** and slaughtered its entire Norman garrison. Marching north in winter 1069–1070, King William ordered the brutal **Harrying of the North** across Yorkshire.</p><p class=\"prose-p\">Avoiding open battle, Norman troops burned barns and crops, killed farm animals, smashed ploughs, and salted the soil. Chronicler **Orderic Vitalis** wrote that over **100,000 civilians** starved to death in the deliberate winter famine. Hunger broke northern resistance for generations.</p>",
-          "image": "/images/medieval_england/maps/med7_map_l2_norman_conquest_harrying_domesday_1066_86.svg",
+          "image": "/images/ks3_med7/med7_l2_card_cliffords_tower_york_motte.jpg",
           "stage_hook_map": {
             "id": "med7-l2-norman-conquest-harrying-domesday-map",
             "image": "/images/medieval_england/maps/med7_map_l2_norman_conquest_harrying_domesday_1066_86.svg",
@@ -2913,7 +2933,27 @@
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Alarmed by a threatened Viking invasion under **King Cnut IV** of Denmark, William met his council at **Gloucester** at **Christmas 1085**. Needing tax money for mercenaries, the king ordered royal inspectors to tour every shire and question local juries under oath.</p><p class=\"prose-p\">An angry monk writing in the <em>Anglo-Saxon Chronicle</em> complained that clerks missed \"not one ox, nor one cow, nor one pig\". Completed in **1086**, the **Domesday Book** took its nickname from God’s Judgement Day. Its pages stopped lords hiding wealth and helped the Crown tax every manor.</p>",
-          "image": "/images/ks3_med7/med7_l2_b3_domesday_chest_national_archives.jpg"
+          "image": "/images/ks3_med7/med7_l2_b3_domesday_chest_national_archives.jpg",
+          "plate_tabs": [
+            {
+              "label": "Domesday Chest",
+              "image": "/images/ks3_med7/med7_l2_b3_domesday_chest_national_archives.jpg",
+              "image_alt": "Historical engraving of the heavy iron-strapped, triple-locked medieval oak Domesday Chest with raised lid preserved at The National Archives",
+              "caption": "The iron-bound, triple-locked royal Domesday Chest (preserved at The National Archives, Kew): Built to guard the Crown treasury records and William the Conqueror’s 1086 Great Domesday Book tax and land survey."
+            },
+            {
+              "label": "William’s Seal",
+              "image": "/images/medieval_england/source_e_william_conqueror_seal.jpg",
+              "image_alt": "Wax impression of the Great Seal of William the Conqueror showing him enthroned as King of England and on horseback as Duke of Normandy",
+              "caption": "The Great Seal of William the Conqueror (c. 1070–1080, British Library / Archives Nationales): Dual-sided royal authority proclaiming William both King of the English and Duke of the Normans."
+            },
+            {
+              "label": "Tally Sticks",
+              "image": "/images/medieval_england/museum_02_exchequer_tally_sticks.jpg",
+              "image_alt": "Medieval split wooden Exchequer tally sticks notched with payment amounts and inscribed in ink",
+              "caption": "Medieval Exchequer Tally Sticks (Winchester City Council Museums): Royal tax collectors carved matching notches into split hazelwood sticks to prove shire sheriffs had paid the Crown’s assessments."
+            }
+          ]
         },
         {
           "id": "block_5",
@@ -4735,7 +4775,27 @@
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Returning from six years of exile in **France** in December 1170, Becket immediately **excommunicated** the bishops who had backed King Henry II. Told the news at his Christmas court in Normandy, Henry raged: \"What miserable drones and traitors have I nourished in my household?\"</p><p class=\"prose-p\">Treating that outburst as an order, four royal knights crossed the Channel and burst into **Canterbury Cathedral** at twilight on **29 December 1170**. Beside the **altar of St Benedict**, Becket refused to yield. Monk Edward Grim raised his arm in vain before the knights’ swords hacked Becket down.</p>",
           "image": "/images/ks3_med7/med7_l3_b3_becket_limoges_reliquary_chasse.jpg",
-          "pair_bridge": "Excommunication decrees vs knights’ cathedral swords"
+          "pair_bridge": "Excommunication decrees vs knights’ cathedral swords",
+          "plate_tabs": [
+            {
+              "label": "Relic Casket",
+              "image": "/images/ks3_med7/med7_l3_b3_becket_limoges_reliquary_chasse.jpg",
+              "image_alt": "Twelfth-century Limoges gilded copper and blue champlevé enamel reliquary casket (châsse) showing four sword-wielding knights striking Archbishop Thomas Becket beside the altar below and his entombment above",
+              "caption": "Limoges champlevé enamel and gilt-copper reliquary châsse of Saint Thomas Becket (c. 1190–1200, British Museum / V&A): The lower panel depicts the four Norman knights striking down Becket beside Canterbury’s altar on 29 December 1170, while angels receive the martyr above."
+            },
+            {
+              "label": "Pilgrim Badge",
+              "image": "/images/medieval_england/source_d_becket_pilgrim_badge.jpg",
+              "image_alt": "Medieval lead-alloy pilgrim ampulla and badge from the shrine of Saint Thomas Becket at Canterbury",
+              "caption": "Canterbury Pilgrim Badge & Ampulla (c. 1300–1350, Metropolitan Museum of Art): Mass-cast lead-alloy tokens worn by pilgrims returning from Becket’s shrine across England and Europe."
+            },
+            {
+              "label": "Stained Glass",
+              "image": "/images/ks3_med7/med7_l3_cameo_thomas_becket_stained_glass.jpg",
+              "image_alt": "Thirteenth-century stained-glass roundel in Canterbury Cathedral depicting Archbishop Thomas Becket in mitre and vestments",
+              "caption": "Thomas Becket Stained-Glass Roundel (13th century, Canterbury Cathedral): Becket’s martyrdom turned Canterbury into northern Europe’s greatest pilgrimage centre within years of his death."
+            }
+          ]
         },
         {
           "id": "block_5",
@@ -6509,7 +6569,27 @@
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> With the capital in rebel hands, King John met the armed barons on 15 June 1215 at **Runnymede** beside the **River Thames**. Cornered in the water-meadow, John sealed **Magna Carta**, the ‘Great Charter’ of 63 clauses. Several rules banned unfair fines and protected wealthy widows from forced remarriages.</p><p class=\"prose-p\">Crucially, **Clause 39** promised that no free man could be imprisoned without lawful judgement of his equals or the law of the land. Written for wealthy barons, that famous promise placed even the English king beneath the law.</p>",
-          "pair_bridge": "Free-man trial rights vs widows’ property protections"
+          "pair_bridge": "Free-man trial rights vs widows’ property protections",
+          "plate_tabs": [
+            {
+              "label": "Runnymede 1215",
+              "image": "/images/ks3_med7/med7_l4_b3_king_john_magna_carta_runnymede_1215.jpg",
+              "image_alt": "1864 colour wood-engraving by James William Edmund Doyle and Edmund Evans showing King John seated in crimson mantle at a cloth-draped table at Runnymede affixing his assent to Magna Carta before Archbishop Stephen Langton and mail-clad rebel barons",
+              "caption": "James William Edmund Doyle, John Signs the Great Charter (A Chronicle of England, 1864): Surrounded by armed rebel barons led by Robert Fitzwalter and Archbishop Stephen Langton at Runnymede on 15 June 1215, King John grants the 63 clauses of Magna Carta."
+            },
+            {
+              "label": "King John Tomb",
+              "image": "/images/medieval_england/source_a_king_john_effigy_worcester.jpg",
+              "image_alt": "Purbeck marble tomb effigy of King John set in the choir of Worcester Cathedral",
+              "caption": "Tomb Effigy of King John (c. 1225–1232, Worcester Cathedral): Carved in Purbeck marble just years after John’s death in October 1216 during the First Barons’ War."
+            },
+            {
+              "label": "Pope Innocent",
+              "image": "/images/ks3_med7/med7_l4_s1_pope_innocent_iii_subiaco_fresco.jpg",
+              "image_alt": "Contemporary thirteenth-century wall fresco portrait of Pope Innocent III at Sacro Speco, Subiaco",
+              "caption": "Pope Innocent III (c. 1219 fresco, Sacro Speco, Subiaco): As John’s feudal overlord after 1213, Innocent III declared the 1215 Magna Carta null and void within ten weeks of Runnymede."
+            }
+          ]
         },
         {
           "act": 5,
@@ -8099,9 +8179,9 @@
           "decimal": "[5.1]",
           "title": "Arrival of the Plague at Melcombe Regis (1348)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In June **1348**, a merchant ship sailing from Gascony docked at the Dorset port of **Melcombe Regis** carrying plague-infected rats and fleas ashore. Victims suffered high fever and agonising black swellings (**buboes**) in the groin and armpits. Most sufferers died within **three to five days**.</p><p class=\"prose-p\">Remembered as the **Black Death**, the terrible disease spread rapidly along trade roads into crowded ports and quiet manor villages alike. By 1350, plague had killed nearly half of England’s people, leaving cottages empty and filling churchyards with mass burial trenches.</p>",
-          "image": "/images/medieval_england/maps/med7_map_l5_black_death_peasants_revolt_1348_81.svg",
-          "image_alt": "KS3 Year 7 two-panel historical GIS map of the Black Death (1348) and the Peasants’ Revolt (1381) showing European merchant trade routes into Melcombe Regis in Dorset and a zoomed Thames Estuary and London inset of Brentwood, Maidstone, Blackheath, Mile End, and Smithfield",
-          "caption": "Reference Map: Arrival of the Black Death (1348) & The Peasants’ Revolt (1381)—charting merchant shipping lanes into Melcombe Regis, Dorset alongside a zoomed Thames Estuary and London inset of the Essex and Kent Poll Tax marches from Brentwood, Maidstone, and Blackheath to Smithfield.",
+          "image": "/images/plague_burial.jpg",
+          "image_alt": "Late medieval panel painting showing townspeople burying plague victims during an urban outbreak while others collapse in the street",
+          "caption": "St Sebastian Interceding for the Plague-Stricken (Josse Lieferinxe, c. 1497–1499, Walters Art Museum): European towns faced sudden mass mortality as plague arrived through trading ports like Melcombe Regis in 1348.",
           "theme_heading": "Arrival of the Plague at Melcombe Regis (1348)",
           "sources": [],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> In June **1348**, a merchant ship sailing from Gascony docked at the Dorset port of **Melcombe Regis** carrying plague-infected rats and fleas ashore. Victims suffered high fever and agonising black swellings (**buboes**) in the groin and armpits. Most sufferers died within **three to five days**.</p><p class=\"prose-p\">Remembered as the **Black Death**, the terrible disease spread rapidly along trade roads into crowded ports and quiet manor villages alike. By 1350, plague had killed nearly half of England’s people, leaving cottages empty and filling churchyards with mass burial trenches.</p>",

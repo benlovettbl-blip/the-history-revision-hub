@@ -258,7 +258,27 @@ export default {
           "image": "/images/medieval_world_connected/l01_b2_al_azhar_cairo.jpg",
           "image_alt": "Courtyard and arches of Al-Azhar Mosque in Cairo, originally founded by the Fatimid dynasty in 970",
           "caption": "Al-Azhar Mosque in Cairo, founded shortly after the Fatimid conquest of Egypt in 969 as a centre of worship and scholarship (CC BY-SA 4.0).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Spice ships bumped softly against busy Nile docks as night fell over a brand-new city in <strong>969</strong>. <strong>Fatimid</strong> conquerors from North Africa swept across Egypt and built walled <strong>Cairo</strong>, raising the grand <strong>Al-Azhar</strong> mosque and college.</p><p class=\"prose-p\">Cairo soon linked the Indian Ocean and Red Sea straight to Mediterranean harbours. Clever potters such as Muslim ibn al-Dahhan signed gold-shine <strong>lustreware</strong> bowls. Nearby, weavers stitched silk robes while Muslims, Christians, and Jewish traders worked side by side.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Spice ships bumped softly against busy Nile docks as night fell over a brand-new city in <strong>969</strong>. <strong>Fatimid</strong> conquerors from North Africa swept across Egypt and built walled <strong>Cairo</strong>, raising the grand <strong>Al-Azhar</strong> mosque and college.</p><p class=\"prose-p\">Cairo soon linked the Indian Ocean and Red Sea straight to Mediterranean harbours. Clever potters such as Muslim ibn al-Dahhan signed gold-shine <strong>lustreware</strong> bowls. Nearby, weavers stitched silk robes while Muslims, Christians, and Jewish traders worked side by side.</p>",
+          "plate_tabs": [
+            {
+              "label": "Al-Azhar Cairo",
+              "image": "/images/medieval_world_connected/l01_b2_al_azhar_cairo.jpg",
+              "image_alt": "Courtyard and arches of Al-Azhar Mosque in Cairo, originally founded by the Fatimid dynasty in 970",
+              "caption": "Al-Azhar Mosque in Cairo, founded shortly after the Fatimid conquest of Egypt in 969 as a centre of worship and scholarship (CC BY-SA 4.0)."
+            },
+            {
+              "label": "Blue Qur’an",
+              "image": "/images/medieval_world_connected/l01_b5_blue_quran_met.jpg",
+              "image_alt": "Folio from the Fatimid Blue Qur’an written in gold Kufic calligraphy on indigo-dyed parchment",
+              "caption": "Folio from the Blue Qur’an (9th–10th century, Fatimid North Africa, Metropolitan Museum of Art): Gold Kufic script on indigo-dyed vellum showcasing the luxury book arts of the rival Fatimid Caliphate."
+            },
+            {
+              "label": "Glass Weight",
+              "image": "/images/medieval_world_connected/museum_01_fatimid_glass_coin_weight_met.jpg",
+              "image_alt": "Tenth-to-eleventh-century Fatimid stamped green glass coin weight from Egypt",
+              "caption": "Fatimid Stamped Green Glass Coin Weight (10th–11th century, Egypt, Metropolitan Museum of Art): Official state-stamped glass discs used in Cairo markets to check the exact weight of gold dinars."
+            }
+          ]
         },
         {
           "act": 3,
@@ -3206,7 +3226,27 @@ export default {
           "image": "/images/medieval_world_connected/l03_b4_crusaders_embarking.jpg",
           "image_alt": "Medieval illuminated manuscript painting showing armoured Crusaders boarding ships bound for the eastern Mediterranean",
           "caption": "Medieval knights embarking for Outremer in a French chronicle miniature (Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Vast hosts of Western Franks, whom Arab writers called <strong>al-Ifranj</strong>, camped beneath Constantinople’s walls in <strong>1097</strong>. Byzantine princess <strong>Anna Komnene</strong> watched in shock as Europe moved east. Alexios made their lords swear to hand back captured cities.</p><p class=\"prose-p\">Starving armies survived famine and siege at <strong>Antioch</strong> in <strong>1098</strong>. Norman duke Bohemond then broke his sworn oath. He kept Antioch for his <strong>Frankish</strong> followers, breaking Byzantine trust forever.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.4]</span> Vast hosts of Western Franks, whom Arab writers called <strong>al-Ifranj</strong>, camped beneath Constantinople’s walls in <strong>1097</strong>. Byzantine princess <strong>Anna Komnene</strong> watched in shock as Europe moved east. Alexios made their lords swear to hand back captured cities.</p><p class=\"prose-p\">Starving armies survived famine and siege at <strong>Antioch</strong> in <strong>1098</strong>. Norman duke Bohemond then broke his sworn oath. He kept Antioch for his <strong>Frankish</strong> followers, breaking Byzantine trust forever.</p>",
+          "plate_tabs": [
+            {
+              "label": "Crusader Ships",
+              "image": "/images/medieval_world_connected/l03_b4_crusaders_embarking.jpg",
+              "image_alt": "Medieval illuminated manuscript painting showing armoured Crusaders boarding ships bound for the eastern Mediterranean",
+              "caption": "Medieval knights embarking for Outremer in a French chronicle miniature (Public Domain)."
+            },
+            {
+              "label": "Siege of 1099",
+              "image": "/images/medieval_world_connected/l03_src_f_siege_jerusalem_1099.jpg",
+              "image_alt": "Thirteenth-century illuminated initial depicting Crusaders assaulting Jerusalem’s walls from a wooden siege tower in July 1099",
+              "caption": "The Siege of Jerusalem, July 1099 (13th-century French manuscript, BnF Français 9081 f. 77): Crusaders storm the city walls from a timber siege tower during the brutal final assault."
+            },
+            {
+              "label": "Psalter World",
+              "image": "/images/medieval_world_connected/tour_london_psalter_map_1265.jpg",
+              "image_alt": "Thirteenth-century London Psalter World Map centring Jerusalem inside a circular medieval cosmos",
+              "caption": "The London Psalter World Map (c. 1265, British Library Add MS 28681): Medieval European mapmakers placed Jerusalem at the literal dead centre of the inhabited world."
+            }
+          ]
         },
         {
           "act": 5,
@@ -4657,7 +4697,27 @@ export default {
           "image_alt": "Medieval French illumination of Crusader forces assaulting the coastal city walls of Acre in 1191",
           "caption": "Fourteenth-century French illumination of the Siege of Acre (1191), where Richard I and Saladin fought ruthlessly while exchanging envoys (Public Domain).",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Later storybooks pictured England’s <strong>King Richard I</strong> charging straight at <strong>Saladin</strong> in shining armour. In truth, the two famous enemies <strong>never met face to face</strong>. Taking Acre in August 1191, Richard killed roughly 2,700 Muslim prisoners.</p><p class=\"prose-p\">Yet brutal war sat beside polite talks. When fever shook Richard’s tent, Saladin sent cool mountain snow and fresh fruit with messengers. Both signed the <strong>September 1192</strong> Jaffa <strong>hudna</strong> truce, opening Jerusalem to peaceful Christian pilgrims.</p>",
-          "pair_bridge": "1191 eyewitness letters vs 1330s storybook duel"
+          "pair_bridge": "1191 eyewitness letters vs 1330s storybook duel",
+          "plate_tabs": [
+            {
+              "label": "Siege of Acre",
+              "image": "/images/medieval_world_connected/l04_b4_siege_of_acre_ms.jpg",
+              "image_alt": "Medieval French illumination of Crusader forces assaulting the coastal city walls of Acre in 1191",
+              "caption": "Fourteenth-century French illumination of the Siege of Acre (1191), where Richard I and Saladin fought ruthlessly while exchanging envoys (Public Domain)."
+            },
+            {
+              "label": "Richard Effigy",
+              "image": "/images/medieval_world_connected/ki_richard_i.jpg",
+              "image_alt": "Painted limestone tomb effigy of King Richard I at Fontevraud Abbey wearing royal crown and mantle",
+              "caption": "Tomb Effigy of King Richard I (c. 1199–1204, Fontevraud Abbey): Leader of the Third Crusade who fought Saladin to a stalemate and sealed the 1192 Treaty of Jaffa."
+            },
+            {
+              "label": "Sultan Saladin",
+              "image": "/images/medieval_world_connected/ki_saladin.jpg",
+              "image_alt": "Fourteenth-century French illuminated miniature depicting Sultan Saladin crowned and overseeing Christian captives",
+              "caption": "Sultan Saladin (14th-century manuscript, BnF Français 22495): European chroniclers portrayed Saladin simultaneously as a formidable enemy and a ruler famed for diplomacy and chivalry."
+            }
+          ]
         },
         {
           "act": 5,
@@ -5927,9 +5987,9 @@ export default {
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Mali’s story began nearly a century before Mansa Musa rode north. Around <strong>1235</strong>, prince <strong>Sundiata Keita</strong> united farming clans in the <strong>Manden</strong> homeland beside the upper Niger River to overthrow rival Susu lords.</p><p class=\"prose-p\">Sundiata built a lasting partnership. Local village chiefs kept daily power while sending grain, horses, and tribute up to the supreme emperor, the <strong>Mansa</strong>. For eight centuries, trained storytellers called <strong>griots</strong> or <em>jeli</em> have sung Sundiata’s deeds aloud.</p>",
-          "image": "/images/medieval_world_connected/maps/mwc_map_l5_mali_timbuktu_sahara.svg",
-          "image_alt": "KS3 historical GIS map of West and North Africa showing Niani, Bure and Bambuk goldfields, Djenné, Timbuktu, Taghaza salt mines, Cairo, and Mecca along Mansa Musa’s 1324–25 Hajj route.",
-          "caption": "Reference Map: Mali, Timbuktu & Mansa Musa’s Trans-Saharan World (c. 1235–1450)—Upper Niger farming heartland, gold and salt trade corridors, and the 1324–25 Hajj to Cairo.",
+          "image": "/images/medieval_world_connected/museum_04_tellem_woven_garment_mali_met.jpg",
+          "image_alt": "Twelfth-century Tellem hand-woven fibre garment fragment preserved in caves of the Bandiagara Escarpment, Mali",
+          "caption": "Tellem Hand-Woven Fibre Garment Fragment (12th century, Bandiagara Escarpment, Mali; Metropolitan Museum of Art): Surviving West African textile craftsmanship from the century before Sundiata Keita united the Manden heartland.",
           "stage_hook_map": {
             "id": "mwc-l5-mali-timbuktu-sahara-map",
             "image": "/images/medieval_world_connected/maps/mwc_map_l5_mali_timbuktu_sahara.svg",
@@ -6147,7 +6207,27 @@ export default {
           "image_alt": "Sun-dried earthen mudbrick walls and timber poles of Djinguereber Mosque in Timbuktu, Mali",
           "caption": "Djinguereber Mosque in Timbuktu, founded under Mansa Musa (c. 1325–1327) using indigenous West African banco earthen architecture (CC BY-SA 4.0).",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Earthen walls lasted centuries under the desert sun when raised by skilled local hands. Modern digs prove West Africans built sturdy <strong>banco</strong> clay walls long before Spanish poet <strong>Abu Ishaq al-Saheli</strong> visited. Al-Saheli ran only one royal hall.</p><p class=\"prose-p\">Under Musa, Timbuktu masons raised the grand <strong>Djinguereber Mosque</strong> around 1325–27 from earth and timber. Town families kept rich libraries of <strong>books and scrolls</strong> on law and stars, dating from the <strong>11th century</strong>.</p>",
-          "pair_bridge": "Timbuktu manuscript leaf vs banco mosque architecture"
+          "pair_bridge": "Timbuktu manuscript leaf vs banco mosque architecture",
+          "plate_tabs": [
+            {
+              "label": "Djinguereber",
+              "image": "/images/medieval_world_connected/l05_b4_djinguereber_mosque.jpg",
+              "image_alt": "Sun-dried earthen mudbrick walls and timber poles of Djinguereber Mosque in Timbuktu, Mali",
+              "caption": "Djinguereber Mosque in Timbuktu, founded under Mansa Musa (c. 1325–1327) using indigenous West African banco earthen architecture (CC BY-SA 4.0)."
+            },
+            {
+              "label": "Star Tables",
+              "image": "/images/medieval_world_connected/l05_cameo_timbuktu_astronomy_math.jpg",
+              "image_alt": "Double-folio Timbuktu astronomy and mathematics manuscript with circular zodiac wheels and calculation tables in Maghrebi Arabic script",
+              "caption": "Timbuktu Astronomy & Mathematics Manuscript (Timbuktu Manuscript Libraries): Scholars in Timbuktu copied and debated complex astronomical wheels, lunar calendars, and arithmetic."
+            },
+            {
+              "label": "Timbuktu MS",
+              "image": "/images/medieval_world_connected/l06_b2_tarikh_al_fattash_ms.jpg",
+              "image_alt": "Folio of the Ta’rikh al-Fattash West African historical chronicle preserved in the Mamma Haidara Library, Timbuktu",
+              "caption": "Ta’rikh al-Fattash Chronicle Folio (Mamma Haidara Library, Timbuktu): Local West African scholars preserved centuries of Mali and Songhai political history in their own manuscripts."
+            }
+          ]
         },
         {
           "act": 5,
@@ -7465,7 +7545,10 @@ export default {
                 "hinge": "Why does Great Zimbabwe challenge outdated European assumptions about pre-1500 African states?"
               }
             ]
-          }
+          },
+          "image": "/images/medieval_world_connected/l02_b4_longquan_celadon_met.jpg",
+          "image_alt": "Song-dynasty Chinese Longquan celadon glazed ceramic urn representing high-status Indian Ocean porcelain imports",
+          "caption": "Chinese Longquan Celadon Vessel (10th–11th century, Metropolitan Museum of Art): High-status Chinese celadon ceramics travelled across the monsoon Indian Ocean to Swahili ports and inland to Great Zimbabwe’s royal enclosures."
         },
         {
           "act": 2,
