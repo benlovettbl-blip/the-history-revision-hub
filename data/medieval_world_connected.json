@@ -9450,7 +9450,9 @@
         "Preserved one of medieval Europe’s sharpest female eyewitness histories of the First Crusade."
       ],
       "significance": "Shows Western knights looked rough, greedy, and unpredictable through the eyes of Constantinople’s polished court.",
-      "key_distinction": "Byzantine Orthodox insider writing in Greek—offering a striking contrast to Latin crusader chronicles."
+      "key_distinction": "Byzantine Orthodox insider writing in Greek—offering a striking contrast to Latin crusader chronicles.",
+      "image": "/images/medieval_world_connected/ki_anna_komnene.jpg",
+      "image_position": "center 22%"
     },
     {
       "entity_type": "person",
@@ -9630,7 +9632,9 @@
         "Dictated the Rihla, our richest single fourteenth-century eyewitness account linking Mali, Kilwa, Cairo, Baghdad, and China."
       ],
       "significance": "Demonstrates that an educated scholar could travel using shared Islamic legal networks from West Africa to East Asia.",
-      "key_distinction": "Travelled roughly three times farther than Marco Polo—and visited both Kilwa and Mali personally."
+      "key_distinction": "Travelled roughly three times farther than Marco Polo—and visited both Kilwa and Mali personally.",
+      "image": "/images/callsigns/ibn-battuta.jpg",
+      "image_position": "center 20%"
     },
     {
       "entity_type": "person",

@@ -102,7 +102,9 @@
       "group": "Ghettoisation & Spiritual Resistance",
       "bio": "Led by Polish-Jewish historian Dr Emanuel Ringelblum inside the Warsaw Ghetto, the secret Oneg Shabbat (\"Joy of the Sabbath\") team collected 35,000 pages of diaries, children’s essays, ration cards, and Treblinka reports—sealing them inside tin boxes and aluminium milk cans buried by 19-year-old David Graber in August 1942.",
       "quote": "What we were unable to cry and shriek out to the world, we buried in the ground.",
-      "citation": "Last Testament of 19-year-old David Graber, sealed inside a Warsaw Ghetto milk can (3 August 1942, Jewish Historical Institute Warsaw)"
+      "citation": "Last Testament of 19-year-old David Graber, sealed inside a Warsaw Ghetto milk can (3 August 1942, Jewish Historical Institute Warsaw)",
+      "image": "/images/portraits/emanuel_ringelblum.jpg",
+      "image_position": "center 18%"
     },
     {
       "entity_type": "person",
@@ -128,10 +130,11 @@
       "lifespan": "1921 – 1945",
       "role": "Leader of the Auschwitz-Birkenau Women’s Underground Courier Network",
       "group": "Resistance, Rescue & Liberation",
-      "image_position": "center center",
+      "image_position": "center 18%",
       "bio": "Deported from Ciechanów, Poland, whose entire family was murdered on arrival at Birkenau. Working near the Weichsel-Union munitions factory, Roza organised young Jewish women to smuggle tiny pinches of gunpowder in hems and matchboxes to the Jewish Sonderkommando, blowing up Crematorium IV on 7 October 1944. Despite brutal SS torture, she betrayed not a single comrade before her execution on 6 January 1945—three weeks before liberation.",
       "quote": "Hazak ve-ematz — Be strong and have courage.",
-      "citation": "Roza Robota’s final smuggled note from Bunker Block 11, Auschwitz (January 1945, Yad Vashem)"
+      "citation": "Roza Robota’s final smuggled note from Bunker Block 11, Auschwitz (January 1945, Yad Vashem)",
+      "image": "/images/portraits/roza_robota.jpg"
     },
     {
       "entity_type": "person",

@@ -455,6 +455,34 @@
   font-weight: 700;
 }
 
+.ps2-monogram.is-compact {
+  font-size: 1.5rem;
+}
+
+.ps2-monogram.is-group {
+  background: radial-gradient(circle at 50% 42%, #134e4a 0%, #0f172a 100%);
+}
+
+.ps2-group-emblem {
+  width: 66px;
+  height: 66px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(204, 251, 241, 0.1);
+  border: 1.5px solid rgba(94, 234, 212, 0.45);
+  color: #99f6e4;
+  font-size: 1.75rem;
+  box-shadow: 0 8px 24px rgba(2, 6, 23, 0.35);
+}
+
+.ps2-monogram.is-group.is-compact .ps2-group-emblem {
+  width: 42px;
+  height: 42px;
+  font-size: 1.1rem;
+}
+
 .ps2-card-body {
   padding: 14px 16px 12px 16px;
   display: flex;

@@ -156,7 +156,9 @@ export default {
         "Built the Temple of Janus and kept its bronze doors shut across a forty-three-year reign of unbroken peace and diplomacy."
       ],
       "significance": "Represented pax deorum (peace with the gods) as the essential twin pillar alongside Romulus' warfare, giving Roman magistrates sacred authority for centuries.",
-      "exam_distinction": "Note Livy 1.18's own critical check refuting rumours that Greek philosopher Pythagoras taught Numa—proving Pythagoras lived more than a century later!"
+      "exam_distinction": "Note Livy 1.18's own critical check refuting rumours that Greek philosopher Pythagoras taught Numa—proving Pythagoras lived more than a century later!",
+      "image": "/images/ocr_ancient/ki_numa_pompilius_denarius.jpg",
+      "image_position": "center 50%"
     },
     {
       "id": "tarquinius_priscus_tanaquil",

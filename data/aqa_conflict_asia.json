@@ -341,14 +341,15 @@
       "role": "Vietnamese Field Surgeon & Diarist (1967–1970)",
       "lifespan": "1942–1970",
       "entity_type": "person",
-      "image": null,
+      "image": "/images/aqa_conflict_asia/ki_dang_thuy_tram.jpg",
       "achievements": [
         "Volunteered aged twenty-four as a Hanoi medical doctor running an underground clinic along trails in Quang Ngai.",
         "Treated wounded NLF soldiers and rural villagers under relentless B-52 raids and helicopter hunts until killed in 1970.",
         "Left intimate diaries preserved by a US intelligence officer that became an international record of Vietnamese resilience."
       ],
       "significance": "Humanises the immense moral conviction and civilian sacrifice that US bombs and body counts never broke.",
-      "exam_distinction": "Deploy Dr Trâm’s perspective in Q2/Q4 answers to prove why North Vietnamese morale endured Rolling Thunder."
+      "exam_distinction": "Deploy Dr Trâm’s perspective in Q2/Q4 answers to prove why North Vietnamese morale endured Rolling Thunder.",
+      "image_position": "center 22%"
     },
     {
       "id": "aqa_conflict_asia_ki_hugh_thompson",

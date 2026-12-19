@@ -732,11 +732,12 @@ export default {
       "dates": "1932 – Present",
       "title": "Hiroshima Hibakusha Survivor & Disarmament Campaigner",
       "role": "Civilian Witness & Peace Advocate",
-      "image": "",
+      "image": "/images/interwar_ww2/ki_setsuko_thurlow.jpg",
       "significance": "Survived the 6 August 1945 Hiroshima atomic bombing aged thirteen and bore lifelong witness to its human toll—accepting the 2017 Nobel Peace Prize on behalf of ICAN.",
       "actions": "Escaped collapsed school beams on 6 August 1945; helped care for dying radiation victims; spent seventy years testifying worldwide.",
       "lifespan": "1932 – Present",
-      "entity_type": "person"
+      "entity_type": "person",
+      "image_position": "center 22%"
     }
   ],
   "lessons": [
@@ -972,9 +973,9 @@ export default {
               }
             ]
           },
-          "image": "/images/interwar_ww2/maps/iww2_map_l1_interwar_dictatorships_1919_1933.svg",
-          "image_alt": "KS3 historical map of interwar Europe (1919–1933) comparing democracies in London and Paris with Fascist Rome, fragile Warsaw and Prague, Nazi Berlin, and Stalin’s Moscow.",
-          "caption": "Reference Map: Democracies vs Dictatorships in Interwar Europe (1919–1933) — Wall Street Crash shockwaves, Mussolini’s 1922 March on Rome, Stalin’s Five-Year Plans, and Hitler’s 1933 Enabling Act."
+          "image": "/images/interwar_ww2/ki_mussolini.jpg",
+          "image_alt": "Studio portrait photograph of Italian Fascist dictator Benito Mussolini standing with folded arms in black-shirted Fascist uniform",
+          "caption": "Benito Mussolini (Archival Portrait, Wikimedia Commons): Exploiting post-war economic distress and nationalist resentment in Italy, Mussolini seized power after the October 1922 March on Rome and dismantled parliamentary democracy by 1925."
         },
         {
           "act": 2,
@@ -1023,7 +1024,27 @@ export default {
           "image": "/images/interwar_ww2/l01_b3_cult_of_stalin_parade.jpg",
           "image_alt": "Soviet parade carrying giant banners and portraits of Joseph Stalin in Moscow during the 1930s",
           "caption": "State-staged Moscow parade carrying portraits of Joseph Stalin: Behind Five-Year Plan steelworks lay forced farm seizures, famine, and Gulag prison camps.",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> In the Soviet Union, <strong>Joseph Stalin</strong> replaced early hopes with strict one-man rule. From 1928, his <strong>Five-Year Plans</strong> built giant steelworks, dams, and tank plants fast. He also forced peasant families onto state-run farms, sparking deadly famine in Ukraine.</p><p class=\"prose-p\">Anyone judged disloyal faced arrest by secret police. During the 1930s Great Terror, rigged trials shot rival leaders, army officers, and workers. Millions endured freezing forced labour in Siberian <strong>Gulag camps</strong>, while state posters praised Stalin as a wise father.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.3]</span> In the Soviet Union, <strong>Joseph Stalin</strong> replaced early hopes with strict one-man rule. From 1928, his <strong>Five-Year Plans</strong> built giant steelworks, dams, and tank plants fast. He also forced peasant families onto state-run farms, sparking deadly famine in Ukraine.</p><p class=\"prose-p\">Anyone judged disloyal faced arrest by secret police. During the 1930s Great Terror, rigged trials shot rival leaders, army officers, and workers. Millions endured freezing forced labour in Siberian <strong>Gulag camps</strong>, while state posters praised Stalin as a wise father.</p>",
+          "plate_tabs": [
+            {
+              "label": "Moscow Parade",
+              "image": "/images/interwar_ww2/l01_b3_cult_of_stalin_parade.jpg",
+              "image_alt": "Soviet parade carrying giant banners and portraits of Joseph Stalin in Moscow during the 1930s",
+              "caption": "State-staged Moscow parade carrying portraits of Joseph Stalin: Behind Five-Year Plan steelworks lay forced farm seizures, famine, and Gulag prison camps."
+            },
+            {
+              "label": "Joseph Stalin",
+              "image": "/images/interwar_ww2/ki_stalin.jpg",
+              "image_alt": "Archival 1932 portrait photograph of Soviet dictator Joseph Stalin wearing a buttoned tunic",
+              "caption": "Joseph Stalin (13 April 1932, Wikimedia Commons): Replacing collective rule with a personal dictatorship, Stalin forced rapid industrialisation through Five-Year Plans while crushing opposition through show trials and the Gulag."
+            },
+            {
+              "label": "Soviet Plate",
+              "image": "/images/interwar_ww2/museum_01_soviet_agitprop_plate_1925.jpg",
+              "image_alt": "1925 Soviet agitprop porcelain plate featuring a red star emblem and Cyrillic revolutionary slogan in the British Museum collection",
+              "caption": "Soviet Agitprop Porcelain Plate (1925, British Museum): State-controlled art, youth leagues, and everyday domestic objects carried Communist Party slogans into homes to build ideological loyalty."
+            }
+          ]
         },
         {
           "act": 4,
@@ -3909,7 +3930,27 @@ export default {
           "image_alt": "RAF Flight Sergeant pilot climbing out of a Supermarine Spitfire cockpit assisted by ground crew in 1940",
           "caption": "RAF Fighter Command Spitfire pilot and ground crew (1940): Guided by radar and WAAF plotters, British, Polish, and Commonwealth pilots denied Germany mastery of the air.",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> To invade Britain, Hitler first needed control of the skies. Throughout summer 1940, German bombers hit airfields and ports. Britain’s secret edge was the <strong>Dowding System</strong>. Coastal <strong>Chain Home radar</strong> spotted raids far out at sea, while <strong>WAAF operators</strong> mapped enemy paths live.</p><p class=\"prose-p\">Instead of wasting fuel on blind patrols, <strong>Spitfire</strong> and <strong>Hurricane</strong> crews rose straight to meet raids. Pilots from Britain, Poland’s <strong>No. 303 Squadron</strong>, Canada, and the Caribbean flew side by side. When Hitler switched raids to London in September, RAF airfields healed and invasion failed.</p>",
-          "pair_bridge": "Radar control vs Allied pilots"
+          "pair_bridge": "Radar control vs Allied pilots",
+          "plate_tabs": [
+            {
+              "label": "RAF Spitfire",
+              "image": "/images/interwar_ww2/l03_b3_spitfire_raf.jpg",
+              "image_alt": "RAF Flight Sergeant pilot climbing out of a Supermarine Spitfire cockpit assisted by ground crew in 1940",
+              "caption": "RAF Fighter Command Spitfire pilot and ground crew (1940): Guided by radar and WAAF plotters, British, Polish, and Commonwealth pilots denied Germany mastery of the air."
+            },
+            {
+              "label": "Chain Home",
+              "image": "/images/interwar_ww2/l03_b2_chain_home_radar.jpg",
+              "image_alt": "Row of tall steel lattice transmitter and receiver masts at a British coastal Chain Home radar station during the Second World War",
+              "caption": "Chain Home Coastal Radar Masts (Imperial War Museums / The National Archives): Early-warning radar stations along Britain’s southern and eastern coasts detected incoming Luftwaffe formations over the Channel before they crossed the shoreline."
+            },
+            {
+              "label": "Magnetron",
+              "image": "/images/interwar_ww2/museum_03_cavity_magnetron_1940.jpg",
+              "image_alt": "Early British copper cavity magnetron valve resting on handwritten August 1941 University of Birmingham calculation sheets (Thinktank Birmingham)",
+              "caption": "University of Birmingham Cavity Magnetron (c. 1940–1941, Thinktank Birmingham): This compact British microwave radar breakthrough enabled small airborne and shipboard sets that later helped win both the night skies and the Battle of the Atlantic."
+            }
+          ]
         },
         {
           "act": 3,
@@ -5294,9 +5335,9 @@ export default {
               }
             ]
           },
-          "image": "/images/interwar_ww2/maps/iww2_map_l4_global_turning_points_1941_1944.svg",
-          "image_alt": "KS3 historical map of the European, Atlantic, North African, and Soviet theatres (1941–1944) marking Atlantic convoys, D-Day Normandy, El Alamein, Moscow, and Stalingrad.",
-          "caption": "Reference Map: Global Turning Points: Atlantic, Africa, USSR & D-Day (1941–1944) — Closing the mid-Atlantic air gap, Montgomery at El Alamein, Stalingrad’s encirclement, and Normandy’s two-front vice."
+          "image": "/images/interwar_ww2/ki_stalin.jpg",
+          "image_alt": "Archival 1932 portrait photograph of Soviet leader Joseph Stalin wearing a plain buttoned tunic",
+          "caption": "Joseph Stalin (13 April 1932, Wikimedia Commons): Caught off guard when Hitler broke the 1939 pact on 22 June 1941, Stalin mobilised Soviet industry and the Red Army in a brutal Eastern Front war of survival."
         },
         {
           "act": 2,
@@ -5491,7 +5532,27 @@ export default {
             ],
             "discussion_prompt": "Could the Normandy D-Day landings in 1944 have succeeded without the Red Army tying down most German divisions in the East?",
             "prose_hash": "0ef460cda20d"
-          }
+          },
+          "plate_tabs": [
+            {
+              "label": "Normandy 1944",
+              "image": "/images/interwar_ww2/l04_b4_dday_normandy_1944.jpg",
+              "image_alt": "Allied soldiers wading ashore from a landing craft onto Normandy beach on D-Day, 6 June 1944",
+              "caption": "Normandy beach, 6 June 1944: British, American, and Canadian troops landed under heavy fire, locking Nazi Germany inside an unstoppable two-front vice."
+            },
+            {
+              "label": "Juno Beach",
+              "image": "/images/interwar_ww2/l05_b4_canadian_juno_beach_1944.jpg",
+              "image_alt": "Royal Canadian Navy landing craft carrying Canadian infantrymen toward Juno Beach through rough Channel surf on D-Day, 6 June 1944",
+              "caption": "Canadian Forces Approaching Juno Beach (6 June 1944, Wikimedia Commons): D-Day was a combined Allied assault in which British, American, Canadian, Polish, and Free French forces broke open the Western Front."
+            },
+            {
+              "label": "D-Day Clicker",
+              "image": "/images/interwar_ww2/museum_04_dday_cricket_clicker_1944.jpg",
+              "image_alt": "Brass handheld D-Day airborne paratrooper cricket signalling clicker from June 1944",
+              "caption": "Airborne Paratrooper Brass \"Cricket\" Clicker (June 1944, Wikimedia Commons Archive): Dropped behind Normandy beaches in darkness before dawn, Allied paratroopers snapped one click—answered by two—to identify comrades without shouting."
+            }
+          ]
         }
       ],
       "sources": [
@@ -6739,9 +6800,9 @@ export default {
               }
             ]
           },
-          "image": "/images/interwar_ww2/maps/iww2_map_l5_empire_commonwealth_1939_1945.svg",
-          "image_alt": "KS3 historical world map showing Caribbean volunteers, Commonwealth aircrews in Britain, African divisions, North African and Italian fronts, and the 2.5-million Indian Army in Burma.",
-          "caption": "Reference Map: Empire & Commonwealth Forces in WWII (1939–1945) — 2.5 million Indian volunteers, 500,000+ African troops, Caribbean RAF aircrews, Dominion armies, and Bengal Famine’s toll."
+          "image": "/images/interwar_ww2/museum_05_airgraph_letter_1943.png",
+          "image_alt": "Handwritten 3 November 1943 wartime Airgraph microfilm letter sent from Shenton Park, Western Australia to Flying Officer W. M. Wilson serving with the RAAF in the Middle East",
+          "caption": "Commonwealth Airgraph Letter (3 November 1943, Wikimedia Commons Archive): Sent from Western Australia to an RAAF airman in the Middle East, microfilmed Airgraph mail linked millions of Indian, African, Caribbean, and Dominion troops with their families."
         },
         {
           "act": 2,
@@ -8153,9 +8214,9 @@ export default {
               }
             ]
           },
-          "image": "/images/interwar_ww2/maps/iww2_map_l6_pacific_atomic_1941_1945.svg",
-          "image_alt": "KS3 historical Pacific map (1941–1945) centred on the Pacific Ocean showing Pearl Harbor, Singapore, Midway, Okinawa, Hiroshima, and Tokyo Bay.",
-          "caption": "Reference Map: The Pacific War, Hiroshima & 1945 Aftermath (1941–1945) — From Pearl Harbor and Singapore’s fall to Midway, Okinawa, Soviet Manchuria, Hiroshima, and Potsdam."
+          "image": "/images/interwar_ww2/l05_banner_indian_army_burma_1944.jpg",
+          "image_alt": "Indian Army infantrymen wearing netted steel helmets with Bren gun and rifles resting in Burma in 1944 during the campaign against Imperial Japan",
+          "caption": "Indian Army Infantry in the Burma Campaign (1944, Imperial War Museums / Wikimedia Commons): Following Japan’s lightning 1941–1942 sweep across Pearl Harbor, Malaya, and Singapore, Commonwealth and Allied forces fought a gruelling three-year campaign across Asia and the Pacific."
         },
         {
           "act": 2,
@@ -8229,7 +8290,27 @@ export default {
           "image_alt": "Shattered ruins of Hiroshima city centre photographed in October 1945 two months after the atomic bombing",
           "caption": "Hiroshima ruins photographed in October 1945: Over two hundred thousand people died across Hiroshima and Nagasaki, leaving survivors scarred by radiation.",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Since 1942, British, Canadian, and US teams on the secret <strong>Manhattan Project</strong> had built the first atomic bombs. Turning down a harmless warning blast, President Truman ordered nuclear strikes to force rapid surrender.</p><p class=\"prose-p\">At 8:15 am on 6 August 1945, an atomic bomb flattened <strong>Hiroshima</strong>, killing eighty thousand people in blinding heat and blast waves. Three days later, a second bomb struck <strong>Nagasaki</strong>. Over two hundred thousand died by year’s end, while <strong>Hibakusha</strong> survivors bore lifelong sickness.</p>",
-          "pair_bridge": "Cold military memo vs survivor testimony"
+          "pair_bridge": "Cold military memo vs survivor testimony",
+          "plate_tabs": [
+            {
+              "label": "Hiroshima 1945",
+              "image": "/images/interwar_ww2/l06_b3_hiroshima_aftermath_1945.jpg",
+              "image_alt": "Shattered ruins of Hiroshima city centre photographed in October 1945 two months after the atomic bombing",
+              "caption": "Hiroshima ruins photographed in October 1945: Over two hundred thousand people died across Hiroshima and Nagasaki, leaving survivors scarred by radiation."
+            },
+            {
+              "label": "8:15 Watch",
+              "image": "/images/interwar_ww2/museum_06_hiroshima_stopped_watch_1945.jpg",
+              "image_alt": "Scorched wristwatch preserved at the Hiroshima Peace Memorial Museum with its hands permanently frozen at 8:15 a.m. on 6 August 1945",
+              "caption": "Wristwatch Frozen at 8:15 a.m. (6 August 1945, Hiroshima Peace Memorial Museum): Stopped at the exact moment the atomic bomb detonated above Hiroshima, bearing quiet witness to the human cost of the nuclear age."
+            },
+            {
+              "label": "S. Thurlow",
+              "image": "/images/interwar_ww2/ki_setsuko_thurlow.jpg",
+              "image_alt": "Portrait photograph of Hiroshima atomic bomb survivor and nuclear disarmament campaigner Setsuko Thurlow in 2017",
+              "caption": "Setsuko Thurlow (2017, Wikimedia Commons): Thirteen years old when she was pulled from collapsed rubble in Hiroshima on 6 August 1945, Thurlow dedicated her life to survivor testimony and accepted the 2017 Nobel Peace Prize for ICAN."
+            }
+          ]
         },
         {
           "act": 4,

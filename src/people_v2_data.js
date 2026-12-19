@@ -63,7 +63,7 @@ function normKey(raw) {
     .toLowerCase();
 }
 
-function firstSentence(text, maxWords = 26) {
+export function firstSentence(text, maxWords = 38) {
   const clean = String(text || '')
     .replace(/<[^>]+>/g, ' ')
     .replace(/\*\*([^*]+)\*\*/g, '$1')
@@ -73,19 +73,24 @@ function firstSentence(text, maxWords = 26) {
   if (!clean) return '';
   const protectedStr = clean
     .replace(/(\d)\.(\d)/g, '$1__DOT__$2')
-    .replace(/\b(c|ca|Dr|Prof|St|Mr|Mrs|Gen|Lt|Col|Capt|Sgt|No|Nr|Jr|Sr|vs|e\.g|i\.e)\.\s+/gi, '$1__DOT__ ')
+    .replace(/\b(c|ca|Dr|Prof|St|Mr|Mrs|Gen|Lt|Col|Capt|Sgt|No|Nr|Jr|Sr|vs|v|e\.g|i\.e)\.\s+/gi, '$1__DOT__ ')
     .replace(/\b([A-Z])\.\s+/g, '$1__DOT__ ');
   const m = protectedStr.match(/^(.+?[.!?])(?:\s|$)/);
   const sentence = (m ? m[1] : protectedStr).replace(/__DOT__/g, '.').trim();
   const words = sentence.split(/\s+/);
   if (words.length <= maxWords) return sentence;
-  // Prefer breaking neatly at a clause boundary (comma, semicolon, em-dash) in the back half
-  const slice = words.slice(0, maxWords).join(' ');
-  const clauseMatch = slice.match(/^(.{35,}[,;—–])(?:\s|$)/);
-  if (clauseMatch && clauseMatch[1].split(/\s+/).length >= Math.floor(maxWords * 0.55)) {
-    return clauseMatch[1].replace(/[,;—–]+$/, '') + '…';
+  // Prefer breaking neatly at a clause boundary (semicolon, em-dash, comma) in the back half
+  let trimmed = words.slice(0, maxWords).join(' ');
+  const clauseMatch = trimmed.match(/^(.{35,}[,;—–])(?:\s|$)/);
+  if (clauseMatch && clauseMatch[1].split(/\s+/).length >= Math.floor(maxWords * 0.5)) {
+    trimmed = clauseMatch[1].replace(/[,;—–]+$/, '');
   }
-  return slice.replace(/[,;:\-–—]+$/, '') + '…';
+  const stopRx = /\s+\b(of|to|in|for|with|by|from|at|on|into|onto|and|or|but|the|a|an|that|which|as|their|his|her|its|was|were|is|are|who|where|when|than|such)\b$/i;
+  trimmed = trimmed.replace(/[,;:\-–—]+$/, '').trim();
+  while (stopRx.test(trimmed) && trimmed.split(/\s+/).length > 6) {
+    trimmed = trimmed.replace(stopRx, '').replace(/[,;:\-–—]+$/, '').trim();
+  }
+  return trimmed + '…';
 }
 
 function shortLifespan(raw) {
@@ -126,9 +131,10 @@ function cleanDisplayName(rawName) {
 }
 
 function cleanLessonChipTitle(rawTitle) {
-  const clean = String(rawTitle || '')
-    .replace(/^Enquiry\s+\d+\s*:\s*/i, '')
-    .replace(/^Lesson\s+\d+\s*:\s*/i, '')
+  let clean = String(rawTitle || '')
+    .replace(/^(?:Enquiry|Lesson|Unit)\s+\d+\s*:\s*/i, '')
+    .replace(/^KT\s*\d+(?:\.\d+)?\s*:\s*/i, '')
+    .replace(/^(?:Synoptic Assessment|Summative Assessment(?: Masterclass)?|Case Study|Depth Study|Historic Environment)\s*:\s*/i, '')
     .replace(/\s*\([^)]*\)\s*/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
@@ -141,24 +147,67 @@ function cleanLessonChipTitle(rawTitle) {
     "The Black Death & The Peasants' Revolt": 'Black Death & Revolt',
   };
   if (shortMap[clean]) return shortMap[clean];
-  return clean.length > 22 ? clean.slice(0, 20).trim() + '…' : clean;
+  if (clean.length <= 36) return clean;
+
+  // Prefer a crisp headline before the first colon or dash
+  const splitMatch = clean.match(/^(.{8,36}?)\s*[:—–]\s+/);
+  if (splitMatch) return splitMatch[1].trim();
+
+  // Otherwise keep the longest natural comma / "&" clause prefix <= 36 chars
+  const clauses = clean.split(/\s*(?:,|&)\s*/).filter(Boolean);
+  if (clauses.length > 1) {
+    let built = clauses[0];
+    for (let i = 1; i < clauses.length; i++) {
+      const candidate = `${built} & ${clauses[i]}`;
+      if (candidate.length <= 36) built = candidate;
+      else break;
+    }
+    if (built.length <= 36 && built.length >= 8) {
+      return built.replace(/\s+(?:of|the|and|to|in|for|with|on|from)$/i, '').trim();
+    }
+  }
+
+  // Final word-boundary fallback (zero mid-word slice, zero dangling stopwords)
+  const words = clean.split(/\s+/);
+  let out = '';
+  for (const w of words) {
+    const next = out ? `${out} ${w}` : w;
+    if (next.length > 34) break;
+    out = next;
+  }
+  const stopRx = /\s+\b(of|to|in|for|with|by|from|at|on|and|or|the|a|an|vs)$/i;
+  while (stopRx.test(out) && out.split(/\s+/).length > 2) {
+    out = out.replace(stopRx, '').trim();
+  }
+  return out || clean.split(/\s+/)[0];
 }
 
 export function shortenGroupLabel(rawGroup) {
   let s = String(rawGroup || '').trim();
   if (!s) return 'General';
-  // Check explicit known labels first
-  if (/Jewish Life.*Persecution/i.test(s)) return 'Persecution';
+  if (/Jewish Life.*Persecution/i.test(s)) return 'Persecution & Defiance';
   if (/Ghettoisation.*Spiritual/i.test(s)) return 'Ghettos & Resistance';
-  if (/Perpetrators.*Bureaucracy/i.test(s)) return 'Perpetrators';
+  if (/Perpetrators.*Bureaucra/i.test(s)) return 'Perpetrators';
   if (/Resistance.*Rescue.*Liberation/i.test(s)) return 'Rescue & Resistance';
-  // Drop leading year/KT prefix like "c1250–c1500: Medieval Medicine" or "Key Topic 1: ..."
+  if (/Civil Rights Movement/i.test(s)) return 'Civil Rights';
+  if (/Vietnam War/i.test(s)) return 'Vietnam War';
+  if (/Whitechapel/i.test(s)) return 'Whitechapel';
+  if (/Western Front/i.test(s)) return 'Western Front';
+  if (/Tier 1.*Monarch/i.test(s)) return 'Monarchs';
+  if (/Tier 2.*Nobility/i.test(s)) return 'The Nobility';
+  if (/Tier 3.*Gentry/i.test(s)) return 'The Gentry';
+  if (/Tier 4.*(?:Professionals|Clergy)/i.test(s)) return 'Clergy & Scholars';
+  if (/Tier 5.*Middling/i.test(s)) return 'Middling Sort';
+  if (/Indigenous Leadership/i.test(s)) return 'Indigenous Leaders';
+
+  // Strip leading emoji/symbol prefixes and parentheticals
+  s = s.replace(/^[\p{Extended_Pictographic}\uFE0F\u200D\s]+/u, '');
   const colonIdx = s.indexOf(':');
   if (colonIdx > 0 && colonIdx < 28) {
     s = s.slice(colonIdx + 1).trim();
   }
   s = s
-    .replace(/\s*\(\s*\d{4}[–-]\d{4}\s*\)\s*/g, ' ')
+    .replace(/\s*\([^)]*\)\s*/g, ' ')
     .replace(/\bHistoric Environment\b/gi, '')
     .replace(/\s+/g, ' ')
     .trim();
@@ -170,7 +219,17 @@ export function shortenGroupLabel(rawGroup) {
     'Western Front': 'Western Front',
   };
   if (shortKnown[s]) return shortKnown[s];
-  return s.length > 24 ? s.slice(0, 22).trim() + '…' : s;
+  if (s.length <= 28) return s;
+  const splitHead = s.match(/^(.{6,28}?)\s*[:—–,&]\s+/);
+  if (splitHead) return splitHead[1].trim();
+  const words = s.split(/\s+/);
+  let out = '';
+  for (const w of words) {
+    const next = out ? `${out} ${w}` : w;
+    if (next.length > 26) break;
+    out = next;
+  }
+  return out.replace(/\s+(?:of|the|and|to|in|for|with|on)$/i, '').trim() || words[0];
 }
 
 const GROUP_TONES = ['blue', 'purple', 'amber', 'emerald', 'rose', 'teal'];
@@ -217,7 +276,7 @@ export function maskEntityNameInClue(rawClue, entity) {
   let text = String(rawClue || '').trim();
   if (!text) return '';
 
-  const isOrg = /^org/i.test(String(entity?.entity_type || entity?.entityType || entity?.type || '').trim());
+  const isOrg = /^(?:org|group)/i.test(String(entity?.entity_type || entity?.entityType || entity?.type || '').trim());
   const replacement = isOrg ? 'this group' : 'this figure';
 
   const rawPhrases = [
@@ -1239,9 +1298,9 @@ export function getQuickPeekData(entity, unitId, lessons = []) {
   const curated = findCuratedProfile(entity, unitId);
   const stage = getPeopleUnitStage(unitId);
   const isKs2 = stage === 'ks2';
-  const isOrg = /^org/i.test(
-    String(entity?.entity_type || entity?.entityType || entity?.type || '').trim(),
-  );
+  const rawType = String(entity?.entity_type || entity?.entityType || entity?.type || '').trim();
+  const isGroup = /^group/i.test(rawType);
+  const isOrg = /^(?:org|group)/i.test(rawType);
   const rawName = String(entity?.displayName || entity?.name || '').trim();
   const rawRole = humanizeRole(entity?.role || '');
   const rawDates = shortLifespan(entity?.lifespan || entity?.active_dates || '');
@@ -1279,7 +1338,9 @@ export function getQuickPeekData(entity, unitId, lessons = []) {
   const sideLabel = isOrg
     ? isKs2
       ? 'Key Group'
-      : 'Organisation'
+      : isGroup
+        ? 'Community Group'
+        : 'Organisation'
     : shortGroup
       ? shortGroup
       : isKs2
@@ -1288,17 +1349,17 @@ export function getQuickPeekData(entity, unitId, lessons = []) {
   const sideTone = isOrg ? 'teal' : shortGroup ? groupToneFor(shortGroup) : 'blue';
 
   const peekSource = entity?.origins || entity?.bio || entity?.significance || '';
-  const maxBulletWords = isKs2 ? 18 : 20;
+  const maxBulletWords = isKs2 ? 32 : 36;
   let bullets = rawActions
     .slice(0, 2)
     .map((a) => firstSentence(a, maxBulletWords))
     .filter(Boolean);
   if (bullets.length === 0 && entity?.significance) {
-    bullets = [firstSentence(entity.significance, 26)];
+    bullets = [firstSentence(entity.significance, 40)];
   }
 
   const rawClueSource = entity?.significance || rawActions[0] || entity?.origins || entity?.bio || '';
-  const clueCandidate = firstSentence(rawClueSource, isKs2 ? 20 : 24);
+  const clueCandidate = firstSentence(rawClueSource, isKs2 ? 32 : 36);
   const whoClue = maskEntityNameInClue(clueCandidate, entity);
 
   return {
@@ -1306,10 +1367,10 @@ export function getQuickPeekData(entity, unitId, lessons = []) {
     shortRole: rawRole || (entity?.group ? shortenGroupLabel(entity.group) : ''),
     lifespan: rawDates,
     side: { label: sideLabel, tone: sideTone },
-    peek: firstSentence(peekSource, isKs2 ? 20 : 24),
+    peek: firstSentence(peekSource, isKs2 ? 34 : 40),
     bullets,
-    wanted: firstSentence(entity?.origins || rawRole || entity?.bio || '', isKs2 ? 16 : 20),
-    keyMove: firstSentence(entity?.significance || rawActions[0] || entity?.bio || '', isKs2 ? 18 : 22),
+    wanted: firstSentence(entity?.origins || rawRole || entity?.bio || '', isKs2 ? 30 : 36),
+    keyMove: firstSentence(entity?.significance || rawActions[0] || entity?.bio || '', isKs2 ? 32 : 38),
     whoClue,
     lessonNums,
   };

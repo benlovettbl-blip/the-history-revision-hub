@@ -19,9 +19,9 @@ import {
   preloadExtensionIndex,
   renderInlineExtensionPillHTML,
 } from './extension_registry.js';
-import { extractKs2ShortHook } from './utils/ks2_mode.js';
 import {
   CURATED_COMPARE_PAIRS,
+  firstSentence,
   getPeopleUnitStage,
   getQuickPeekData,
   isSolemnPeopleUnit,
@@ -66,7 +66,28 @@ function isLogoImage(person, imgSrc) {
 }
 
 function isOrgEntity(person) {
-  return /^org/i.test(String(person?.entity_type || person?.entityType || person?.type || '').trim());
+  return /^(?:org|group)/i.test(String(person?.entity_type || person?.entityType || person?.type || '').trim());
+}
+
+function groupIconClass(item) {
+  const hay = `${item?.raw?.name || ''} ${item?.raw?.role || ''} ${item?.raw?.group || ''}`;
+  if (/police|division|army|military|defence|defense|panther|squadron|regiment|guard|force|crusader/i.test(hay)) {
+    return 'fa-shield-halved';
+  }
+  if (/parliament|government|authority|council|court|trust|committee|church|nhs|society|company|league|united nations|nato|warsaw|commission|ministry/i.test(hay)) {
+    return 'fa-landmark';
+  }
+  if (/union|suffrag|nuwss|wspu|rights|abolition|charter|vigilance|justice/i.test(hay)) {
+    return 'fa-scale-balanced';
+  }
+  return 'fa-users';
+}
+
+function renderFallbackTile(item, { compact = false } = {}) {
+  if (item?.org) {
+    return `<div class="ps2-monogram is-group${compact ? ' is-compact' : ''}" aria-hidden="true"><span class="ps2-group-emblem"><i class="fa-solid ${groupIconClass(item)}"></i></span></div>`;
+  }
+  return `<div class="ps2-monogram${compact ? ' is-compact' : ''}">${initialsOf(item?.peek?.shortName)}</div>`;
 }
 
 function initialsOf(name) {
@@ -533,7 +554,7 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
         ${
           item.imgSrc
             ? `<div class="ps2-dialog-thumb${item.logoFit ? ' is-logo' : ''}"><img src="${esc(item.imgSrc)}" alt="${esc(item.peek.shortName)}" style="object-position:${esc(item.objPos)};" /></div>`
-            : `<div class="ps2-dialog-thumb"><div class="ps2-monogram">${initialsOf(item.peek.shortName)}</div></div>`
+            : `<div class="ps2-dialog-thumb">${renderFallbackTile(item, { compact: true })}</div>`
         }
         <div class="ps2-dialog-heading-wrap">
           <div class="ps2-chip-cluster">
@@ -699,7 +720,7 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
             .filter((lf) => lf.count > 0)
             .map(
               (lf) => `
-            <button type="button" class="ps2-filter-pill${uiState.lessonFilter === lf.index ? ' active' : ''}" data-ps2-filter="${lf.index}">
+            <button type="button" class="ps2-filter-pill${uiState.lessonFilter === lf.index ? ' active' : ''}" data-ps2-filter="${lf.index}" title="${esc(lf.fullTitle || lf.shortLabel)}">
               <span>${esc(lf.shortLabel)}</span><span class="ps2-filter-count">${lf.count}</span>
             </button>`,
             )
@@ -746,7 +767,7 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
                      </div>
                    </div>`
                 : `<div class="ps2-portrait">
-                     <div class="ps2-monogram">${initialsOf(item.peek.shortName)}</div>
+                     ${renderFallbackTile(item)}
                      <div class="ps2-portrait-top">
                        <div class="ps2-chip-cluster">
                          ${lessonTag ? `<span class="ps2-lesson-tag">${esc(lessonTag)}</span>` : ''}
@@ -759,7 +780,7 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
               const ks2AudioBtn = renderKs2AudioBtn(item);
               const ks2ClueHtml =
                 isKs2 && item.raw.key_distinction
-                  ? `<div class="ps2-ks2-clue"><strong>Cool clue:</strong> ${fmtRich(extractKs2ShortHook(item.raw.key_distinction, 1, 18))}</div>`
+                  ? `<div class="ps2-ks2-clue"><strong>Cool clue:</strong> ${fmtRich(firstSentence(item.raw.key_distinction, 36))}</div>`
                   : '';
 
               const showDate =
@@ -967,7 +988,7 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
             ${
               target.imgSrc
                 ? `<img src="${esc(target.imgSrc)}" alt="${blurPortrait ? 'Mystery historical figure' : esc(target.peek.shortName)}" style="object-position:${esc(target.objPos)};${target.logoFit ? 'object-fit:contain;background:#fff;padding:14px;box-sizing:border-box;' : ''}" />`
-                : `<div class="ps2-monogram">${initialsOf(target.peek.shortName)}</div>`
+                : renderFallbackTile(target)
             }
             ${
               blurPortrait
@@ -1081,7 +1102,7 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
             ${
               item.imgSrc
                 ? `<div class="ps2-compare-thumb${item.logoFit ? ' is-logo' : ''}"><img src="${esc(item.imgSrc)}" alt="${esc(item.peek.shortName)}" style="object-position:${esc(item.objPos)};" /></div>`
-                : `<div class="ps2-compare-thumb"><div class="ps2-monogram" style="font-size:1.5rem;">${initialsOf(item.peek.shortName)}</div></div>`
+                : `<div class="ps2-compare-thumb">${renderFallbackTile(item, { compact: true })}</div>`
             }
             <div style="flex:1; min-width:0;">
               <div class="ps2-chip-cluster">

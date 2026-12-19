@@ -25490,7 +25490,7 @@
     {
       "name": "Anna Akhmatova & Everyday Cultural Witnesses",
       "role": "Poet, Mother & Witness to the Yezhov Terror (1930s)",
-      "image": null,
+      "image": "/images/russia_soviet_union/ki_anna_akhmatova.png",
       "monogram": "AA",
       "accent": "#7f1d1d",
       "bio": "Renowned Russian poet banned for years under socialist realism whose husband was executed and son Lev arrested repeatedly, standing seventeen winter months inside Leningrad prison queues alongside ordinary mothers.",
@@ -25499,7 +25499,8 @@
         "Memorised Requiem orally with trusted friends to survive NKVD flat searches.",
         "Recorded ordinary families’ resilience behind Stalin’s official propaganda facade.",
         "Represents silenced grassroots mothers, villagers and artists excluded from Kremlin power."
-      ]
+      ],
+      "image_position": "center 22%"
     }
   ],
   "mock_exams": [

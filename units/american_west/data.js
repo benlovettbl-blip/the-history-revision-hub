@@ -312,7 +312,9 @@ export default {
         "Shipped over 1.5 million cattle east to Chicago (1867–72) and served as Mayor of Abilene, hiring Marshal Thomas \"Bear River\" Smith in 1870."
       ],
       "significance": "Unlocked the post-Civil War \"Beef Bonanza\" by connecting $4 southern Texas Longhorns directly to $40 northern railroad meatpacking markets.",
-      "exam_distinction": "Keep the cattle trio distinct: McCoy = Abilene railhead & Chisholm Trail (1867); Goodnight = western army/reservation trail & chuckwagon (1866); Iliff = Colorado open-range ranching."
+      "exam_distinction": "Keep the cattle trio distinct: McCoy = Abilene railhead & Chisholm Trail (1867); Goodnight = western army/reservation trail & chuckwagon (1866); Iliff = Colorado open-range ranching.",
+      "image": "/images/american_west/ki_joseph_mccoy.jpg",
+      "image_position": "center 20%"
     },
     {
       "id": "charles_goodnight",

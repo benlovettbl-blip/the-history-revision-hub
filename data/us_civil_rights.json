@@ -397,7 +397,8 @@
       "name": "Mamie Till-Mobley (1921–2003)",
       "role": "Mother & Activist",
       "summary": "Insisted on an open-casket funeral for her fourteen-year-old son Emmett Till in September 1955, forcing America to confront racial terror.",
-      "image": null
+      "image": "/images/us_civil_rights/ki_mamie_till_mobley.jpg",
+      "image_position": "center 20%"
     },
     {
       "name": "Rosa Parks (1913–2005)",
@@ -424,13 +425,15 @@
       "name": "Diane Nash (b. 1938)",
       "role": "Nashville & SNCC Leader",
       "summary": "Led the 1960 Nashville sit-ins to victory and kept the 1961 Freedom Rides rolling after the Anniston firebombing.",
-      "image": null
+      "image": "/images/us_civil_rights/ki_diane_nash_1960.jpg",
+      "image_position": "center 22%"
     },
     {
       "name": "Fred Shuttlesworth (1922–2011)",
       "role": "Birmingham Pastor & ACMHR Leader",
       "summary": "Survived church and home bombings in Birmingham before inviting SCLC into the decisive 1963 Project C campaign.",
-      "image": null
+      "image": "/images/us_civil_rights/ki_fred_shuttlesworth.jpg",
+      "image_position": "center 20%"
     },
     {
       "name": "Lyndon B. Johnson (1908–1973)",

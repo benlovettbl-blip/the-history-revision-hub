@@ -180,14 +180,15 @@ const UNIT_DATA = {
       "role": "Archbishop of Canterbury & Architect of Magna Carta",
       "lifespan": "c1150–1228",
       "entity_type": "person",
-      "image": null,
+      "image": "/images/callsigns/stephen-langton.jpg",
       "achievements": [
         "Appointed Archbishop by Pope Innocent III in 1207, provoking King John’s six-year conflict with Rome.",
         "Recovered Henry I’s 1100 Coronation Charter to guide rebel barons away from pure revenge toward principled law.",
         "Brokered the 1215 Runnymede settlement enshrining Church freedom and lawful trial Clauses 39–40."
       ],
       "significance": "Turned a narrow baronial tax revolt into a lasting constitutional charter defending justice under law.",
-      "exam_distinction": "Shows Religion acting as a mediator and legal educator rather than merely opposing monarchs."
+      "exam_distinction": "Shows Religion acting as a mediator and legal educator rather than merely opposing monarchs.",
+      "image_position": "center 18%"
     },
     {
       "id": "aqa_pp_ki_montfort",

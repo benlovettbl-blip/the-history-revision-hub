@@ -1580,6 +1580,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:PDSA_Dickin_Medal_LOND-2012-214-014.jpg",
           "asset_path": "/images/ks2_ww2/museum_06_pdsa_dickin_medal_ogl.jpg"
+        },
+        {
+          "lesson_num": 10,
+          "lesson_title": "Key Individual: Sir Ben Helfgott & Arek Hersh MBE",
+          "source_id": "key_individual.ben_helfgott",
+          "artifact_title": "Portrait photograph of Sir Ben Helfgott (November 2021)",
+          "date": "2021-11-21",
+          "creator": "Kobi Gideon",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Ben Helfgott, November 2021 (KBG GPO682) (cropped).jpg",
+          "rights_status": "CC BY-SA 3.0 (Commercial Use Permitted with Attribution)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Ben_Helfgott,_November_2021_(KBG_GPO682)_(cropped).jpg",
+          "asset_path": "/units/ks2_ww2/assets/ki_ben_helfgott.jpg"
         }
       ]
     },
@@ -17817,6 +17831,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:An_incomplete_early_post_medieval_ceramic_tobacco_pipe_dating_AD1580-1610._(FindID_587393).jpg",
           "asset_path": "/images/eee/museum/museum_06_london_clay_tobacco_pipe_1580.jpg"
+        },
+        {
+          "lesson_num": 3,
+          "lesson_title": "Key Individual: James Pilkington",
+          "source_id": "key_individual.james_pilkington",
+          "artifact_title": "Historical portrait print of Bishop James Pilkington of Durham",
+          "date": "1912 print after 16th-century portrait",
+          "creator": "Unknown author",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:James Pilkington print.jpg",
+          "rights_status": "Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:James_Pilkington_print.jpg",
+          "asset_path": "/images/eee/ki_james_pilkington.jpg"
         }
       ],
       "total_registered": 82,
@@ -24257,6 +24285,34 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Apollo_11_plaque_closeup_on_Moon.jpg",
           "asset_path": "/images/cold_war/museum/museum_06_apollo_11_lunar_plaque.jpg"
+        },
+        {
+          "lesson_num": 5,
+          "lesson_title": "Key Individual: Patrice Lumumba",
+          "source_id": "key_individual.patrice_lumumba",
+          "artifact_title": "Portrait photograph of Patrice Lumumba (26 January 1960)",
+          "date": "1960-01-26",
+          "creator": "Harry Pot / Anefo",
+          "repository": "Nationaal Archief (Netherlands) / Wikimedia Commons",
+          "accession_id": "File:PatriceLumumba1960.jpg",
+          "rights_status": "CC BY 4.0 (Commercial Use Permitted with Attribution)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:PatriceLumumba1960.jpg",
+          "asset_path": "/images/ks3_cold_war/ki_patrice_lumumba_1960.jpg"
+        },
+        {
+          "lesson_num": 6,
+          "lesson_title": "Key Individual: Dr Đặng Thùy Trâm",
+          "source_id": "key_individual.dang_thuy_tram",
+          "artifact_title": "Memorial statue of Dr Đặng Thùy Trâm in Vietnam",
+          "date": "2010-08",
+          "creator": "Thái Nhi",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Dang Thuy Tram.jpg",
+          "rights_status": "CC BY 3.0 (Commercial Use Permitted with Attribution)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Dang_Thuy_Tram.jpg",
+          "asset_path": "/images/aqa_conflict_asia/ki_dang_thuy_tram.jpg"
         }
       ],
       "total_sources": 126
@@ -35401,6 +35457,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:8_Sept_1991_-_Inaccessible_buses_demo,_Wilmslow_Road,_Manchester_outside_Owens_Park.jpg",
           "asset_path": "/images/post_war_britain/pwb_l6_disabled_bus_blockade_1991.jpg"
+        },
+        {
+          "lesson_num": 6,
+          "lesson_title": "Key Individual: Mark Ashton",
+          "source_id": "key_individual.mark_ashton",
+          "artifact_title": "Portrait photograph of LGSM co-founder Mark Ashton (1986)",
+          "date": "1986",
+          "creator": "Johnny Orr",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Mark Ashton 1986.png",
+          "rights_status": "CC BY-SA 4.0 (Commercial Use Permitted with Attribution)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Mark_Ashton_1986.png",
+          "asset_path": "/images/post_war_britain/ki_mark_ashton_1986.png"
         }
       ]
     },
@@ -48792,6 +48862,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Carl_Theodor_von_Piloty_-_Tod_Alexanders_des_Gro%C3%9Fen_-_13049_-_Bavarian_State_Painting_Collections.jpg",
           "asset_path": "/images/ocr_alexander/cinema/c12_piloty_death_of_alexander.jpg"
+        },
+        {
+          "lesson_num": 1,
+          "lesson_title": "Key Individual: Queen Olympias of Epirus",
+          "source_id": "key_individual.olympias",
+          "artifact_title": "Third-century AD gold Aboukir medallion obverse depicting Queen Olympias (Walters Art Museum 59.2)",
+          "date": "c. AD 215–243",
+          "creator": "Roman Imperial Workshop",
+          "repository": "Walters Art Museum / Wikimedia Commons",
+          "accession_id": "Walters 59.2",
+          "rights_status": "Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Roman_-_Medallion_with_Olympias_-_Walters_592_-_Obverse.jpg",
+          "asset_path": "/images/ocr_ancient/q09_alex_olympias_gold_medallion.jpg"
         }
       ]
     },
@@ -49776,6 +49860,20 @@
           "source_url": "https://commons.wikimedia.org/wiki/File:The_Intervention_of_the_Sabine_Women_-_David_(Louvre_INV_3691).jpg",
           "asset_path": "/images/ocr_foundations_of_rome/cinema/c02_hersilia_shield_david.jpg",
           "visual_inspection_verified": "Eyes-First inspected via read_file (c02_hersilia_shield_david.jpg)"
+        },
+        {
+          "lesson_num": 3,
+          "lesson_title": "Key Individual: Numa Pompilius of Cures",
+          "source_id": "key_individual.numa_pompilius",
+          "artifact_title": "Roman Republican silver denarius depicting Numa Pompilius (obverse)",
+          "date": "49 BC (photo 2020)",
+          "creator": "Classical Numismatic Group",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Numapisocng6371obverse.jpg",
+          "rights_status": "CC BY-SA 2.5 (Commercial Use Permitted with Attribution)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Numapisocng6371obverse.jpg",
+          "asset_path": "/images/ocr_ancient/ki_numa_pompilius_denarius.jpg"
         }
       ]
     },
@@ -50805,6 +50903,20 @@
           "source_url": "https://commons.wikimedia.org/wiki/File%3ASpaccato_del_Mausoleo_di_Ottaviano_Augusto_1800-1850.jpg",
           "asset_path": "/images/ocr_cleopatra/cinema/c12_mausoleum_augustus_cross.jpg",
           "visual_inspection_verified": "Eyes-First inspected via read_file (c12_mausoleum_augustus_cross.jpg)"
+        },
+        {
+          "lesson_num": 8,
+          "lesson_title": "Key Individual: Octavia Minor",
+          "source_id": "key_individual.octavia_minor",
+          "artifact_title": "Early Imperial marble portrait bust of Octavia Minor (National Archaeological Museum of Athens)",
+          "date": "2018-03-27",
+          "creator": "George E. Koronaios",
+          "repository": "National Archaeological Museum of Athens / Wikimedia Commons",
+          "accession_id": "Portrait head of Octavia the Younger (?)",
+          "rights_status": "CC BY-SA 4.0 (Commercial Use Permitted with Attribution)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_head_of_Octavia_the_Younger_(%3F)_at_the_National_Archaeological_Museum_of_Athens_on_27_March_2018.jpg",
+          "asset_path": "/images/ocr_ancient/q09_cleo_octavia_minor_bust.jpg"
         }
       ]
     },
@@ -54639,6 +54751,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Map_Showing_the_Location_of_the_Indian_Reservations_1885_UTA.jpg",
           "asset_path": "/images/american_west/cinema/cinema_l12_reservations_map_1885.jpg"
+        },
+        {
+          "lesson_num": 6,
+          "lesson_title": "Key Individual: Joseph G. McCoy",
+          "source_id": "key_individual.joseph_mccoy",
+          "artifact_title": "Portrait photograph of cattle entrepreneur Joseph G. McCoy (c. 1880)",
+          "date": "1880",
+          "creator": "Unknown author",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Joseph McCoy.jpg",
+          "rights_status": "Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Joseph_McCoy.jpg",
+          "asset_path": "/images/american_west/ki_joseph_mccoy.jpg"
         }
       ]
     },
@@ -74423,6 +74549,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Stamford,_the_Welland_and_the_meadows,_upstream_of_the_town_-_geograph.org.uk_-_3376037.jpg",
           "asset_path": "/images/aqa_elizabethan_england/he_2029_burghley_river_meadow.jpg"
+        },
+        {
+          "lesson_num": 10,
+          "lesson_title": "Key Individual: Margaret Clitherow",
+          "source_id": "key_individual.margaret_clitherow",
+          "artifact_title": "Engraved portrait of Margaret Clitherow (c. 1750)",
+          "date": "c. 1750",
+          "creator": "Contemporary engraver after older portrait",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:St. Margaret Clitherow JS.jpg",
+          "rights_status": "Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:St._Margaret_Clitherow_JS.jpg",
+          "asset_path": "/images/aqa_elizabethan_england/ki_margaret_clitherow.jpg"
         }
       ]
     },
@@ -75333,11 +75473,11 @@
         {
           "id": "callsign_ibn-battuta",
           "title": "Ibn Battuta — Handmade oil painting reproduction of Ibn Battuta in Egypt, a painting by Hippolyte Leon Benett.",
-          "creator": "Historical Archive",
+          "creator": "Hippolyte Léon Benett",
           "date": "1878 date QS:P571,+1878-00-00T00:00:00Z/9",
           "archive": "Wikimedia Commons",
           "catalogue_id": "File:Handmade oil painting reproduction of Ibn Battuta in Egypt, a painting by Hippolyte Leon Benett..jpg",
-          "url": "https://commons.wikimedia.org/",
+          "url": "https://commons.wikimedia.org/wiki/File:Handmade_oil_painting_reproduction_of_Ibn_Battuta_in_Egypt,_a_painting_by_Hippolyte_Leon_Benett..jpg",
           "rights_tier": "Public Domain",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/ibn-battuta.jpg"
@@ -76221,12 +76361,12 @@
         {
           "id": "callsign_stephen-langton",
           "title": "Stephen Langton — Stephenlangtonstatuecanterburycathedraloutside",
-          "creator": "Historical Archive",
+          "creator": "Ealdgyth",
           "date": "2010-05-31",
           "archive": "Wikimedia Commons",
           "catalogue_id": "File:Stephenlangtonstatuecanterburycathedraloutside.jpg",
-          "url": "https://commons.wikimedia.org/",
-          "rights_tier": "Public Domain",
+          "url": "https://commons.wikimedia.org/wiki/File:Stephenlangtonstatuecanterburycathedraloutside.jpg",
+          "rights_tier": "CC BY-SA 3.0",
           "commercial_use_permitted": true,
           "local_file": "/images/callsigns/stephen-langton.jpg"
         },
@@ -79189,6 +79329,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Operation_Upshot-Knothole_-_Badger_001.jpg",
           "asset_path": "/images/aqa_cold_war/l07_s1_upshot_knothole_1953.jpg"
+        },
+        {
+          "lesson_num": 12,
+          "lesson_title": "Key Individual: Natalya Gorbanevskaya",
+          "source_id": "key_individual.natalya_gorbanevskaya",
+          "artifact_title": "Portrait photograph of dissident poet Natalya Gorbanevskaya in Moscow (2005)",
+          "date": "2005-09-19",
+          "creator": "Dmitry Kuzmin",
+          "repository": "Wikimedia Commons (Vavilon Gallery)",
+          "accession_id": "File:C22693-gorbanevskaya02.jpg",
+          "rights_status": "Attribution Only (Commercial Use Permitted with Attribution to Dmitry Kuzmin)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:C22693-gorbanevskaya02.jpg",
+          "asset_path": "/images/aqa_cold_war/ki_natalya_gorbanevskaya.jpg"
         }
       ]
     },
@@ -83942,6 +84096,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/about/terms-of-use/",
           "asset_path": "/images/russia_soviet_union/atlas/rsu_atlas_kt4_plans_collectivisation_deportations.svg"
+        },
+        {
+          "lesson_num": 10,
+          "lesson_title": "Key Individual: Anna Akhmatova",
+          "source_id": "key_individual.anna_akhmatova",
+          "artifact_title": "Portrait photograph of poet Anna Akhmatova (1926–1928)",
+          "date": "1926–1928",
+          "creator": "Pavel Luknitsky",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Анна Ахматова (cropped).png",
+          "rights_status": "Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BD%D0%BD%D0%B0_%D0%90%D1%85%D0%BC%D0%B0%D1%82%D0%BE%D0%B2%D0%B0_(cropped).png",
+          "asset_path": "/images/russia_soviet_union/ki_anna_akhmatova.png"
         }
       ]
     },
@@ -85759,6 +85927,34 @@
           "commercial_use_permitted": true,
           "source_url": "https://historicengland.org.uk/listing/the-list/list-entry/1389920",
           "asset_path": "/images/richard_and_john/ki_king_john_effigy.jpg"
+        },
+        {
+          "lesson_num": 12,
+          "lesson_title": "Key Individual: Prince Louis of France (Louis VIII)",
+          "source_id": "key_individual.louis_viii",
+          "artifact_title": "Medieval royal seal of King Louis VIII of France",
+          "date": "13th century (reproduced 19th century)",
+          "creator": "Natalis de Wailly",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Louis8.jpg",
+          "rights_status": "Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Louis8.jpg",
+          "asset_path": "/images/richard_and_john/ki_louis_viii_france.jpg"
+        },
+        {
+          "lesson_num": 9,
+          "lesson_title": "Key Individual: Archbishop Stephen Langton",
+          "source_id": "key_individual.stephen_langton",
+          "artifact_title": "Exterior statue of Archbishop Stephen Langton, Canterbury Cathedral",
+          "date": "2010-05-31",
+          "creator": "Ealdgyth",
+          "repository": "Canterbury Cathedral / Wikimedia Commons",
+          "accession_id": "File:Stephenlangtonstatuecanterburycathedraloutside.jpg",
+          "rights_status": "CC BY-SA 3.0 (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Stephenlangtonstatuecanterburycathedraloutside.jpg",
+          "asset_path": "/images/callsigns/stephen-langton.jpg"
         }
       ]
     },
@@ -93615,6 +93811,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
           "asset_path": "/images/aqa_power_people/atlas/aqa_power_people_era_4_equality.svg"
+        },
+        {
+          "lesson_num": 1,
+          "lesson_title": "Key Individual: Archbishop Stephen Langton",
+          "source_id": "key_individual.stephen_langton",
+          "artifact_title": "Exterior statue of Archbishop Stephen Langton, Canterbury Cathedral",
+          "date": "2010-05-31",
+          "creator": "Ealdgyth",
+          "repository": "Canterbury Cathedral / Wikimedia Commons",
+          "accession_id": "File:Stephenlangtonstatuecanterburycathedraloutside.jpg",
+          "rights_status": "CC BY-SA 3.0 (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Stephenlangtonstatuecanterburycathedraloutside.jpg",
+          "asset_path": "/images/callsigns/stephen-langton.jpg"
         }
       ]
     },
@@ -100200,6 +100410,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://www.naturalearthdata.com/",
           "asset_path": "/images/aqa_conflict_asia/atlas/era_3_indochina_endgame_1969_1975.svg"
+        },
+        {
+          "lesson_num": 10,
+          "lesson_title": "Key Individual: Dr Đặng Thùy Trâm",
+          "source_id": "key_individual.dang_thuy_tram",
+          "artifact_title": "Memorial statue of Dr Đặng Thùy Trâm in Vietnam",
+          "date": "2010-08",
+          "creator": "Thái Nhi",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Dang Thuy Tram.jpg",
+          "rights_status": "CC BY 3.0 (Commercial Use Permitted with Attribution)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Dang_Thuy_Tram.jpg",
+          "asset_path": "/images/aqa_conflict_asia/ki_dang_thuy_tram.jpg"
         }
       ]
     },
@@ -101316,6 +101540,20 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Watch_in_the_Hiroshima_Peace_Memorial_Museum_(15845457165).jpg",
           "asset_path": "/images/interwar_ww2/museum_06_hiroshima_stopped_watch_1945.jpg"
+        },
+        {
+          "lesson_num": 6,
+          "lesson_title": "Key Individual: Setsuko Thurlow",
+          "source_id": "key_individual.setsuko_thurlow",
+          "artifact_title": "Portrait photograph of Hiroshima survivor and ICAN campaigner Setsuko Thurlow (2017)",
+          "date": "2017-10-27",
+          "creator": "Michael Swan",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Setsuko Thurlow on 27 October 2017.jpg",
+          "rights_status": "CC0 1.0 (Public Domain Dedication — Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Setsuko_Thurlow_on_27_October_2017.jpg",
+          "asset_path": "/images/interwar_ww2/ki_setsuko_thurlow.jpg"
         }
       ]
     },
@@ -102209,6 +102447,34 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Psalter_world_map.jpg",
           "asset_path": "/images/medieval_world_connected/tour_london_psalter_map_1265.jpg"
+        },
+        {
+          "lesson_num": 4,
+          "lesson_title": "Key Individual: Anna Komnene",
+          "source_id": "key_individual.anna_komnene",
+          "artifact_title": "Engraved portrait of Byzantine historian Anna Komnene (1852)",
+          "date": "1852",
+          "creator": "Unknown author",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Anna Komnene (cropped).jpg",
+          "rights_status": "Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Anna_Komnene_(cropped).jpg",
+          "asset_path": "/images/medieval_world_connected/ki_anna_komnene.jpg"
+        },
+        {
+          "lesson_num": 7,
+          "lesson_title": "Key Individual: Ibn Battuta",
+          "source_id": "key_individual.ibn_battuta",
+          "artifact_title": "Ibn Battuta in Egypt, illustration by Hippolyte Léon Benett (1878)",
+          "date": "1878",
+          "creator": "Hippolyte Léon Benett",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Handmade oil painting reproduction of Ibn Battuta in Egypt, a painting by Hippolyte Leon Benett..jpg",
+          "rights_status": "Public domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Handmade_oil_painting_reproduction_of_Ibn_Battuta_in_Egypt,_a_painting_by_Hippolyte_Leon_Benett..jpg",
+          "asset_path": "/images/callsigns/ibn-battuta.jpg"
         }
       ]
     },
@@ -103101,6 +103367,48 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Suffragette-defaced_penny.jpg",
           "asset_path": "/images/age_of_revolutions/museum_06_votes_for_women_penny_bm.jpg"
+        },
+        {
+          "lesson_num": 2,
+          "lesson_title": "Key Individual: King Louis XVI",
+          "source_id": "key_individual.louis_xvi",
+          "artifact_title": "Louis XVI, roi de France et de Navarre, en grand costume royal (1779)",
+          "date": "1779",
+          "creator": "Antoine-François Callet",
+          "repository": "Palace of Versailles / Google Art Project / Wikimedia Commons",
+          "accession_id": "File:Antoine-François Callet - Louis XVI, roi de France et de Navarre (1754-1793)...jpg",
+          "rights_status": "Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Antoine-Fran%C3%A7ois_Callet_-_Louis_XVI,_roi_de_France_et_de_Navarre_(1754-1793),_rev%C3%AAtu_du_grand_costume_royal_en_1779_-_Google_Art_Project.jpg",
+          "asset_path": "/images/age_of_revolutions/ki_louis_xvi.jpg"
+        },
+        {
+          "lesson_num": 6,
+          "lesson_title": "Key Individual: Emily Wilding Davison",
+          "source_id": "key_individual.emily_wilding_davison",
+          "artifact_title": "Studio portrait of Emily Wilding Davison wearing Holloway brooch and hunger strike medal",
+          "date": "c. 1910–1912",
+          "creator": "Andrew William Dron (restored by Adam Cuerden)",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Emily Wilding Davison by Andrew William Dron.jpg",
+          "rights_status": "Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Emily_Wilding_Davison_by_Andrew_William_Dron.jpg",
+          "asset_path": "/images/age_of_revolutions/ki_emily_wilding_davison.jpg"
+        },
+        {
+          "lesson_num": 6,
+          "lesson_title": "Key Individual: Edith Garrud",
+          "source_id": "key_individual.edith_garrud",
+          "artifact_title": "Edith Garrud demonstrating suffragette jiu-jitsu against a police officer (1910)",
+          "date": "1910",
+          "creator": "British Press",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Edith Garrud and a Policeman.jpg",
+          "rights_status": "CC BY-SA 4.0 (Commercial Use Permitted with Attribution)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Edith_Garrud_and_a_Policeman.jpg",
+          "asset_path": "/images/age_of_revolutions/ki_edith_garrud.jpg"
         }
       ]
     },
@@ -104048,6 +104356,48 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:Setright_ticket_BOC_1960.jpg",
           "asset_path": "/images/us_civil_rights/museum_06_bristol_omnibus_setright_ticket_1960.jpg"
+        },
+        {
+          "lesson_num": 1,
+          "lesson_title": "Key Individual: Mamie Till-Mobley",
+          "source_id": "key_individual.mamie_till_mobley",
+          "artifact_title": "Photograph of Mamie Till-Mobley at Emmett Till funeral (1955)",
+          "date": "1955-09-06",
+          "creator": "David Jackson",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Emmett Till parents at funeral (cropped).jpg",
+          "rights_status": "Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Emmett_Till_parents_at_funeral_(cropped).jpg",
+          "asset_path": "/images/us_civil_rights/ki_mamie_till_mobley.jpg"
+        },
+        {
+          "lesson_num": 3,
+          "lesson_title": "Key Individual: Diane Nash",
+          "source_id": "key_individual.diane_nash",
+          "artifact_title": "Diane Nash and Kelly Miller Smith during Nashville sit-ins (9 April 1960)",
+          "date": "1960-04-09",
+          "creator": "Gerald Holly / The Tennessean",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Nash and Smith Nashville sit-ins 1960.jpg",
+          "rights_status": "Public Domain (Commercial Use Permitted)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Nash_and_Smith_Nashville_sit-ins_1960.jpg",
+          "asset_path": "/images/us_civil_rights/ki_diane_nash_1960.jpg"
+        },
+        {
+          "lesson_num": 4,
+          "lesson_title": "Key Individual: Fred Shuttlesworth",
+          "source_id": "key_individual.fred_shuttlesworth",
+          "artifact_title": "Portrait photograph of Rev. Fred Shuttlesworth",
+          "date": "2011-10-18",
+          "creator": "Kingkongphoto & celebrity-photos.com",
+          "repository": "Wikimedia Commons",
+          "accession_id": "File:Fred Shuttlesworth.jpg",
+          "rights_status": "CC BY-SA 2.0 (Commercial Use Permitted with Attribution)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Fred_Shuttlesworth.jpg",
+          "asset_path": "/images/us_civil_rights/ki_fred_shuttlesworth.jpg"
         }
       ]
     },

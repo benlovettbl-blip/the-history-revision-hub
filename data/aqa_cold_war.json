@@ -381,7 +381,7 @@
       "role": "Soviet Dissident Poet, Samizdat Editor & Red Square Protester (1968)",
       "lifespan": "1936–2013",
       "entity_type": "person",
-      "image": null,
+      "image": "/images/aqa_cold_war/ki_natalya_gorbanevskaya.jpg",
       "monogram": "NG",
       "achievements": [
         "Co-organised the brave seven-person Red Square demonstration on 25 August 1968 protesting the Warsaw Pact invasion of Czechoslovakia.",
@@ -389,7 +389,8 @@
         "Endured KGB arrest and forced psychiatric detention, inspiring dissidents across Moscow and Prague."
       ],
       "significance": "Represents courageous non-violent grassroots female and civic dissent exposing KGB repression behind official Détente headlines.",
-      "exam_distinction": "Use Gorbanevskaya’s 1968 Red Square protest and samizdat reporting to give concrete human substance to \"Soviet dissidents\"."
+      "exam_distinction": "Use Gorbanevskaya’s 1968 Red Square protest and samizdat reporting to give concrete human substance to \"Soviet dissidents\".",
+      "image_position": "center 22%"
     }
   ],
   "lessons": [
