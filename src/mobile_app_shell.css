@@ -4186,10 +4186,13 @@ body:not(.staff-mode-active) .hh-teacher-only-item {
   color: #334155;
   font-weight: 700;
   white-space: nowrap;
-  display: inline-flex;
   align-items: center;
   gap: 6px;
   transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.hh-teacher-mode-toggle.is-locked-hidden {
+  display: none !important;
 }
 
 .hh-teacher-mode-toggle:hover {
@@ -4235,6 +4238,10 @@ body:not(.staff-mode-active) .hh-teacher-only-item {
     font-size: 0.78rem !important;
     gap: 5px !important;
     flex-shrink: 0 !important;
+  }
+  .header-tool-btn.hh-teacher-mode-toggle .btn-text,
+  #btn-header-staff-toggle-label {
+    display: inline !important;
   }
 }
 

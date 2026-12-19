@@ -57,6 +57,10 @@ export const CANONICAL_COURSES = [
   { id: 'ocr_foundations_of_rome', title: 'Foundations of Rome (753–440 BC)', group: 'gcse', badge: 'OCR J198 P2' },
   { id: 'ocr_cleopatra', title: 'Cleopatra: Rome & Egypt (69–30 BC)', group: 'gcse', badge: 'OCR J198 P2' },
   { id: 'cie_20c_core', title: '20th Century International Relations (1919–1989)', group: 'gcse', badge: 'CIE IGCSE 0470' },
+  { id: 'cie_germany', title: 'Germany, 1918–45 (Depth Study B)', group: 'gcse', badge: 'CIE IGCSE 0470' },
+  { id: 'cie_russia', title: 'Russia, 1905–41 (Depth Study C)', group: 'gcse', badge: 'CIE IGCSE 0470' },
+  { id: 'cie_usa', title: 'The USA, 1919–41 (Depth Study D)', group: 'gcse', badge: 'CIE IGCSE 0470' },
+  { id: 'cie_ww1', title: 'First World War, 1914–18 (Depth Study A)', group: 'gcse', badge: 'CIE IGCSE 0470' },
 
   // Key Stage 3 (12 Units)
   { id: 'water_and_sanitation', title: 'Water & Sanitation (1250–Present)', group: 'ks3', badge: 'KS3 Thematic' },
@@ -2808,7 +2812,7 @@ function syncPupilMobileChromeClass() {
     window.innerWidth < 933 ||
     (isStandaloneDisplayMode() && window.innerWidth <= 1024);
   if (
-    window.innerWidth < 933 &&
+    window.innerWidth < 740 &&
     document.body.classList.contains('staff-mode-active') &&
     !document.body.classList.contains('hh-staff-verified')
   ) {

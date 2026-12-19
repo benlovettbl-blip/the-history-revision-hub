@@ -244,6 +244,10 @@ export function syncStaffUiState() {
     document.body.classList.remove('teacher-mode-active');
     document.body.classList.toggle('staff-mode-active', Boolean(active));
     document.body.classList.toggle('hh-staff-verified', Boolean(staffVerified));
+    if (typeof window !== 'undefined') {
+      const isNarrow = window.innerWidth < 933;
+      document.body.classList.toggle('hh-mobile-pupil-mode', Boolean(isNarrow && !active));
+    }
     document.querySelectorAll('.teacher-only-plenary-btn').forEach((btn) => {
       btn.style.display = active ? 'inline-flex' : 'none';
     });
@@ -286,6 +290,7 @@ export function syncStaffUiState() {
   const headerStaffLabel = document.getElementById('btn-header-staff-toggle-label');
   if (toggleBtn) toggleBtn.style.display = 'none';
   if (headerStaffBtn) {
+    headerStaffBtn.classList.toggle('is-locked-hidden', Boolean(isLockedPupilSession));
     headerStaffBtn.style.display = isLockedPupilSession ? 'none' : 'inline-flex';
     headerStaffBtn.classList.toggle('is-active', Boolean(active));
     headerStaffBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
