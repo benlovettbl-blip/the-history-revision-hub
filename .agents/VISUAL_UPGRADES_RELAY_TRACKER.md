@@ -1,0 +1,147 @@
+# Visual Upgrades (`plate_tabs` + Map-to-Photo) — 8-Wave Hands-Free Automatic Relay Tracker
+
+> **Goal:** Complete zero-bloat visual evidence upgrades (**three-tab `plate_tabs` boxes** + **100% of remaining untapped `Interactive map | Archival photo` toggles**) across **`36 / 36` core units** (`7` baseline complete + `29` relay units across **8 hands-free waves**), bringing HistoryStep's remaining untapped hook maps from **`42`** down to **`0`**.
+> **Architecture:** Mirrors `.agents/MUSEUM_V2_192_RELAY_TRACKER.md` — each wave runs autonomously in a fresh conversation, passes every visual/provenance/security/Chromium gate, commits ONLY its pure unit data files + this tracker via `git commit --only`, pushes to `origin main`, and automatically starts Wave `N + 1` via `ConversationService/CreateConversation`.
+
+---
+
+## Progress Summary
+
+- **Baseline (Waves 0–6, pushed to `origin main`):** **`7 / 36` units complete**
+  - `edexcel_medicine` (`2f9b9c7aa`, `a3dd8e297`) — DNA + Surgery + Penicillin + Gas Protection `plate_tabs`
+  - `gcse_cold_war` (`4d1e2239f`) — 4 `plate_tabs` + 6 Map-to-Photo toggles
+  - `weimar_nazi_germany` (`938468ea3`) — 5 `plate_tabs` + 6 Map-to-Photo toggles
+  - `eee` (`05ff41377`) — 5 `plate_tabs` + 6 Map-to-Photo toggles
+  - `crime_punishment` (`31ac6c739`) — 9 `plate_tabs` (incl. Whitechapel Atlas → Leman St HQ / Bull's-Eye Beat)
+  - `usa` (`c05872209`) — 6 `plate_tabs` + 5 Map-to-Photo toggles (`6/6 = 100%`)
+  - `age_of_revolutions` (`b24591193`) — 4 museum `plate_tabs` + final Map-to-Photo toggle (`7/7 = 100%`)
+  - *Also fixed platform-wide:* False single-word dossier pills (`Scotland`, `Poor`, etc.) in `src/engine/narrative_annotator.js` (`993421632`).
+- **Remaining Relay Scope:** **`29` units · `42` untapped `stage_hook_map` toggles → `0`**
+
+| Wave | Status | Scope | Units | Untapped Maps | Target Cumulative | Commit / Chat |
+| :--- | :---: | :--- | :---: | :---: | :---: | :--- |
+| **Relay Wave 1** | ⏳ QUEUED | Core GCSE Completion (`cme_new`, `american_west`) | `2` | `8` | `9 / 36` (`34` maps left) | — |
+| **Relay Wave 2** | ⏳ QUEUED | KS3 Medieval–First Empire (`medieval_england`, `medieval_world_connected`, `monarchy_religion_power`, `first_british_empire`) | `4` | `9` | `13 / 36` (`25` maps left) | — |
+| **Relay Wave 3** | ⏳ QUEUED | KS3 Industrial, Empire & Australia (`water_and_sanitation`, `industrialisation_and_empire`, `second_british_empire`, `australia`) | `4` | `8` | `17 / 36` (`17` maps left) | — |
+| **Relay Wave 4** | ⏳ QUEUED | KS3 Modern Conflict & Shoah (`great_war`, `great_war_part2`, `interwar_ww2`, `the_shoah` — **SOLEMN**) | `4` | `12` | `21 / 36` (`5` maps left) | — |
+| **Relay Wave 5** | ⏳ QUEUED | KS3 Post-War + KS2 Flagship (`cold_war`, `post_war_britain`, `us_civil_rights`, `ks2_ww2` — **KS2 U-rated**) | `4` | `5` | `25 / 36` (**`0` maps left!**) | — |
+| **Relay Wave 6** | ⏳ QUEUED | KS2 Ancient & Early Britain (`ks2_stone_to_iron_age`, `ks2_ancient_egypt`, `ks2_ancient_greece`, `ks2_romans`) | `4` | `0` | `29 / 36` | — |
+| **Relay Wave 7** | ⏳ QUEUED | KS2 World & Medieval (`ks2_anglo_saxons_vikings`, `ks2_early_islamic_baghdad`, `ks2_maya_civilisation`, `ks2_kingdom_of_benin`) | `4` | `0` | `33 / 36` | — |
+| **Relay Wave 8** | ⏳ QUEUED | KS2 Modern & Local — **FINAL** (`ks2_crime_and_punishment`, `ks2_victorian_britain`, `ks2_local_history_detective`) | `3` | `0` | **`36 / 36 (100%)`** | — |
+
+---
+
+## Exact Wave Manifests
+
+- **Relay Wave 1 (Core GCSE, `2` units, `8` untapped maps):**
+  - `cme_new` (GCSE, 13 lessons, **4** untapped maps, ~118 free registered assets) — target: 4/4 maps + 5–6 `plate_tabs`
+  - `american_west` (GCSE, 12 lessons, **4** untapped maps, ~33 free registered assets) — target: 4/4 maps + 4–5 `plate_tabs`
+- **Relay Wave 2 (KS3, `4` units, `9` untapped maps):**
+  - `medieval_england` (**3** maps) · `medieval_world_connected` (**2** maps) · `monarchy_religion_power` (**1** map) · `first_british_empire` (**3** maps) — target: all 9 maps + 3–4 `plate_tabs` per unit
+- **Relay Wave 3 (KS3, `4` units, `8` untapped maps):**
+  - `water_and_sanitation` (**2** maps) · `industrialisation_and_empire` (**2** maps) · `second_british_empire` (**2** maps) · `australia` (**2** maps) — target: all 8 maps + 3–4 `plate_tabs` per unit
+- **Relay Wave 4 (KS3, `4` units, `12` untapped maps):**
+  - `great_war` (**3** maps) · `great_war_part2` (**2** maps) · `interwar_ww2` (**4** maps) · `the_shoah` (**3** maps — **STRICT SOLEMN UCL/IHRA/Yad Vashem tone!**) — target: all 12 maps + 3–4 `plate_tabs` per unit
+- **Relay Wave 5 (KS3 + KS2 Flagship, `4` units, `5` untapped maps → `0` remaining):**
+  - `cold_war` (**2** maps) · `post_war_britain` (**2** maps) · `us_civil_rights` (**1** map) · `ks2_ww2` (**0** maps, ~35 free registered museum artefacts — **STRICT KS2 U-rated safeguarding!**) — target: all 5 maps + 3–5 `plate_tabs` per unit
+- **Relay Wave 6 (KS2 Ancient & Early Britain, `4` units — STRICT KS2 U-rated safeguarding):**
+  - `ks2_stone_to_iron_age` · `ks2_ancient_egypt` · `ks2_ancient_greece` · `ks2_romans` — target: 3–4 `plate_tabs` per unit
+- **Relay Wave 7 (KS2 World & Medieval, `4` units — STRICT KS2 U-rated safeguarding):**
+  - `ks2_anglo_saxons_vikings` · `ks2_early_islamic_baghdad` · `ks2_maya_civilisation` · `ks2_kingdom_of_benin` — target: 3–4 `plate_tabs` per unit
+- **Relay Wave 8 (KS2 Modern & Local — FINAL, `3` units — STRICT KS2 U-rated safeguarding):**
+  - `ks2_crime_and_punishment` · `ks2_victorian_britain` · `ks2_local_history_detective` — target: 3–4 `plate_tabs` per unit
+
+---
+
+## Mandatory Per-Wave Execution Standard (Zero Bloat, Zero Breakage)
+
+1. **Strict Write Lane:**
+   - ONLY modify `data/<unit>.json` (strictly visual fields: `plate_tabs`, plus `image`/`image_alt`/`caption` on untapped `stage_hook_map` blocks) and `.agents/VISUAL_UPGRADES_RELAY_TRACKER.md` (plus the unit outputs written by `sync_unit.cjs <unit>`).
+   - NEVER edit `narrative_blocks` prose (`text`/`content`/`paragraphs`/`title`), `stage_hook_map`, `scripts/master_rights_database.json`, `database.json` manually, or any unrelated concurrent-chat files (`cie_*`, `step_into`, `museum_v2`, `public/audio/`).
+2. **`$0.00` TTS Prose Lock:**
+   - Back up every `data/<unit>.json` to `temp_backups/<unit>_before_relay.json` BEFORE editing.
+   - Compute SHA-256 of all `narrative_blocks` prose (`title`, `text`, `content`, `paragraphs`) before & after editing and **assert byte-identical**.
+3. **100% Unit-Registered Commercial-Cleared Reuse + Mandatory Eyes-First Inspection:**
+   - ONLY pick images already on disk AND registered with `commercial_use_permitted === true` **under that EXACT `unitId`** inside `scripts/master_rights_database.json` (`0` downloads, `0` Rights-DB edits, `0` `UNTRACKED PROVENANCE` errors).
+   - Visually inspect **EVERY** candidate image via `read_file` BEFORE assigning/captioning. Reject any watermarked, touristy, blurry, anachronistic, or mismatched image, and reject any duplicate already used in that lesson's `banner_image`, `cameo`, other blocks, `plate_tabs`, `stage_hook_map`, or `sources`.
+   - Use **PowerShell single-quoted here-strings** (`@' ... '@ | node`) for inline Node scripts on Windows PowerShell 5.1.
+4. **Target Density & Pill Rules:**
+   - Activate **100%** of untapped `stage_hook_map` toggles in each unit (`block.image` distinct from `stage_hook_map.image`; **NEVER** put `plate_tabs` on a `stage_hook_map` block).
+   - Add **3–5 flagship three-tab `plate_tabs` boxes** per unit (4–6 for 12+ lesson GCSE units; 3–4 for 5–7 lesson KS3/KS2 units).
+   - Keep pill labels concise (**`<= 15` chars**; **`<= 14` chars** on KS2) so all 3 fit on **ONE horizontal line** at `1280px` desktop (`uniqueRows === 1`).
+   - Preserve each block's existing `image`, `image_alt`, and `caption` as **Tab 1** (and keep top-level `image`/`image_alt`/`caption` matching Tab 1 for print/PDF fallback).
+5. **Safeguarding & Tone Locks:**
+   - **`the_shoah` (Wave 4):** Strictly solemn UCL / IHRA / Yad Vashem dignity — archival documents, maps, objects, and pre-war community life ONLY; zero graphic atrocity photographs, zero sensationalised labels.
+   - **All `ks2_*` units (Waves 5–8):** Strictly child-friendly U-rated museum artefacts, everyday life scenes, and accessible warm labels (`<= 14` chars).
+   - **School Anonymity:** Never mention the user's school name anywhere; use **"HistoryStep"**.
+6. **Mandatory Verification Gates:**
+   - Per unit: `node scripts/verify_images.cjs --unit=<unit>` (`0` errors / duplicates) and `node scripts/sync_unit.cjs <unit>` (`100%` success).
+   - Per wave (once all wave units are synced):
+     1. `npm run audit:provenance` (`0` violations)
+     2. `npm run audit:security` (includes `audit:privacy`, `100% PASS`)
+     3. `node scripts/verify_sanitization.cjs` (`0` issues)
+     4. `npm run sync:pdfs:r2` (`0` failed)
+     5. `npm run build` (exit `0`)
+     6. **Live Chromium Verification:** Serve `dist/` read-only on spare port `4199` (cleanly closed in `finally`), launch `puppeteer` with `executablePath: 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe'`. Use a tall no-scroll viewport (`1280×6500`) to capture 2–4 clean proof screenshots (no scroll/clip race), then check `1280×800` and `390×844` overflow. Assert across EVERY upgraded lesson: `0px` desktop/mobile overflow, `uniqueRows === 1` on every `.hh-plate-tabs-bar`, `100%` of tab images load (`complete && naturalWidth > 0`), `100%` of Map-to-Photo toggles switch cleanly, `0` broken images, `0` console/page errors. Visually inspect every captured proof screenshot via `read_file`.
+7. **Safe Isolated Git Commit & Push (Zero Index Collision!):**
+   - Update this tracker's Progress Summary table (`✅ DONE`, commit SHA, exact counts, chat link).
+   - **NEVER** run `git add -A` or pre-stage files in the shared index (another chat may be committing in the same repo).
+   - Collect ONLY tracked files via `git ls-files` for this wave's units (`data/<u >.json`, `public/data/<u>.json`, `units/<u>/data.js`, `public/units/<u>/data.js`, `public/units/<u>/data.json`) plus `.agents/VISUAL_UPGRADES_RELAY_TRACKER.md`.
+   - Commit directly with: `git commit --only -m "feat(visual-relay): Wave <N> — <short summary>" -- <tracked files>`
+   - Verify `git show --stat HEAD` lists ONLY those files.
+   - Run `git push origin main` (if rejected as non-fast-forward, run `git pull --rebase --autostash origin main`, re-verify `git show --stat HEAD`, then `git push origin main`).
+8. **Automatic Baton-Pass Protocol (Waves 1 → 8):**
+   - Immediately after pushing Wave `N` (for `N = 1..7`), run the snippet below via Node.js (`@' ... '@ | node`) to launch Wave `N + 1` automatically in a fresh conversation:
+     ```js
+     const http = require('http');
+     const addr = process.env.ANTIGRAVITY_LS_ADDRESS;
+     const csrf = process.env.ANTIGRAVITY_CSRF_TOKEN;
+     const projectId = process.env.ANTIGRAVITY_PROJECT_ID;
+     const [host, port] = addr.split(':');
+
+     function tryCreate(modelList, idx = 0) {
+       if (idx >= modelList.length) {
+         console.error('All model IDs failed!');
+         process.exit(1);
+       }
+       const body = JSON.stringify({
+         projectId,
+         title: NEXT_TITLE,
+         tags: ['visual-upgrades-relay'],
+         model: modelList[idx],
+         prompt: [{ text: NEXT_PROMPT }],
+       });
+       const req = http.request({
+         hostname: host,
+         port: Number(port),
+         path: '/product.v1.ConversationService/CreateConversation',
+         method: 'POST',
+         headers: {
+           'Content-Type': 'application/json',
+           'Connect-Protocol-Version': '1',
+           'x-antigravity-csrf-token': csrf,
+           'Content-Length': Buffer.byteLength(body),
+         },
+       }, (res) => {
+         let data = '';
+         res.on('data', (c) => (data += c));
+         res.on('end', () => {
+           if (res.statusCode >= 200 && res.statusCode < 300) {
+             const parsed = JSON.parse(data);
+             console.log('LAUNCHED:', parsed.conversation?.id, 'model:', modelList[idx]);
+           } else {
+             console.warn(`Model ${modelList[idx]} failed (${res.statusCode}):`, data.slice(0, 200));
+             tryCreate(modelList, idx + 1);
+           }
+         });
+       });
+       req.on('error', (e) => {
+         console.error(e.message);
+         process.exit(1);
+       });
+       req.write(body);
+       req.end();
+     }
+     tryCreate(['gemini-4-neon-high', 'pro', 'flash']);
+     ```
+   - Stop cleanly ONLY after **Relay Wave 8** completes **`36 / 36 (100%)`**, with a concise celebratory summary and **zero** further spawns!
