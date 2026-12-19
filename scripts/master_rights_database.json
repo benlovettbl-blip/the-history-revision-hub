@@ -9090,7 +9090,7 @@
       "key_stage": "GCSE (Edexcel Paper 1)",
       "unit_title": "Medicine in Britain, c.1250–present & The Western Front",
       "total_lessons": 26,
-      "total_sources": 415,
+      "total_sources": 418,
       "sources": [
         {
           "lesson_num": 19,
@@ -14622,10 +14622,52 @@
           "commercial_use_permitted": true,
           "source_url": "https://commons.wikimedia.org/wiki/File:DNA_scale_model.png",
           "asset_path": "/images/edexcel_medicine/kt4/med_kt4_1_b5_dna_3d_helix_model.jpg"
+        },
+        {
+          "lesson_num": 14,
+          "lesson_title": "KT3.4: The Surgical Revolution: Ether (1846), Chloroform & Antisepsis (1846–1890s)",
+          "source_id": "Lesson 14 Narrative Plate 5 (Tab 2)",
+          "artifact_title": "Koch’s Steam Steriliser for Microbiological and Surgical Sterilisation (1880s)",
+          "date": "c.1880s–1890s",
+          "creator": "Robert Koch / Medical Engraving",
+          "repository": "Wellcome Collection, London (via Wikimedia Commons)",
+          "accession_id": "Wellcome Collection L0003761",
+          "rights_status": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:Koch%27s_steam_sterilizer,_for_use_in_micro-biological_research_Wellcome_L0003761.jpg",
+          "asset_path": "/images/edexcel_medicine/kt3/med_kt3_l4_b5_koch_steam_steriliser_wellcome.jpg"
+        },
+        {
+          "lesson_num": 14,
+          "lesson_title": "KT3.4: The Surgical Revolution: Ether (1846), Chloroform & Antisepsis (1846–1890s)",
+          "source_id": "Lesson 14 Narrative Plate 5 (Tab 3)",
+          "artifact_title": "St Bartholomew’s Hospital, London: Nurse in Aseptic Operating Theatre (c.1890s)",
+          "date": "c.1890s",
+          "creator": "Unknown hospital photographer",
+          "repository": "Wellcome Collection, London (via Wikimedia Commons)",
+          "accession_id": "Wellcome Collection V0028934",
+          "rights_status": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/File:St_Bartholomew%27s_Hospital,_London;_nurse_in_operating_theatr_Wellcome_V0028934.jpg",
+          "asset_path": "/images/edexcel_medicine/kt3/med_kt3_l4_b5_st_barts_aseptic_nurse_wellcome.jpg"
+        },
+        {
+          "lesson_num": 23,
+          "lesson_title": "KT5.3: Battlefield Trauma: High Explosive Shrapnel, Gas Attacks & Infection (1914–1918)",
+          "source_id": "Lesson 23 Narrative Plate 3 (Tab 2)",
+          "artifact_title": "Allied Trench Machine-Gun Crew Wearing Improvised Cotton-Pad Gas Masks (Spring 1915)",
+          "date": "1915",
+          "creator": "Anonymous First World War Press Photographer",
+          "repository": "First World War Archival Press Collection",
+          "accession_id": "WW1-1915-Cotton-Pad-Respirator",
+          "rights_status": "Public Domain (Pre-1919 First World War Photograph)",
+          "commercial_use_permitted": true,
+          "source_url": "https://commons.wikimedia.org/wiki/Category:World_War_I_gas_masks",
+          "asset_path": "/images/edexcel_medicine/kt5/med_kt5_l53_b3_cotton_pad_mask_1915.jpg"
         }
       ],
       "exam_board": "Pearson Edexcel GCSE (9–1) Option 11",
-      "total_registered_sources": 415
+      "total_registered_sources": 418
     },
     "eee": {
       "unit_title": "Paper 2: Early Elizabethan England, 1558-88",
@@ -104892,9 +104934,9 @@
     }
   },
   "total_units": 63,
-  "total_sources": 7500,
+  "total_sources": 7503,
   "total_lessons": 571,
-  "total_registered_sources": 7500,
+  "total_registered_sources": 7503,
   "last_audit": "2026-12-19",
   "/units/ks2_ww2/assets/evacuation_map_ks2_pupil.svg": {
     "title": "Operation Pied Piper: British Evacuation GIS Cartographic Map (1–3 September 1939)",

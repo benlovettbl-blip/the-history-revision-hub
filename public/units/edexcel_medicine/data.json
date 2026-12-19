@@ -25233,7 +25233,27 @@
           "image": "/images/aqa_health_people/l09_b5_aseptic_theatre_1890s.jpg",
           "caption": "Nurses inside Theatre D at St Bartholomew's Hospital, London (1890s) — washable glazed tiles, metal operating table, clean starched aprons, and steam steriliser (Wellcome Collection).",
           "image_caption": "Nurses inside Theatre D at St Bartholomew's Hospital, London (1890s) — washable glazed tiles, metal operating table, clean starched aprons, and steam steriliser (Wellcome Collection).",
-          "image_alt": "Late-19th-century archival photograph of three nurses in crisp white aprons beside a metal operating table inside a spotless white-tiled aseptic operating theatre at St Bartholomew's Hospital, London."
+          "image_alt": "Late-19th-century archival photograph of three nurses in crisp white aprons beside a metal operating table inside a spotless white-tiled aseptic operating theatre at St Bartholomew's Hospital, London.",
+          "plate_tabs": [
+            {
+              "label": "1890s Theatre",
+              "image": "/images/aqa_health_people/l09_b5_aseptic_theatre_1890s.jpg",
+              "caption": "Nurses in Aseptic Operating Theatre D at St Bartholomew’s Hospital, London (c.1899), showing washable tiles, bright light, and clean white gowns. (Wellcome Collection, CC BY 4.0)",
+              "image_alt": "Photograph of nurses inside Aseptic Operating Theatre D at St Bartholomew’s Hospital, London, around 1899."
+            },
+            {
+              "label": "Steam Steriliser",
+              "image": "/images/edexcel_medicine/kt3/med_kt3_l4_b5_koch_steam_steriliser_wellcome.jpg",
+              "caption": "Koch’s steam steriliser heated metal surgical instruments and dressings with boiling steam to kill bacteria before operations began. (Wellcome Collection L0003761, CC BY 4.0)",
+              "image_alt": "Engraved diagram of Koch’s steam steriliser showing thermometer, lid, water-gauge, and ring of gas flames."
+            },
+            {
+              "label": "Sterile Setup",
+              "image": "/images/edexcel_medicine/kt3/med_kt3_l4_b5_st_barts_aseptic_nurse_wellcome.jpg",
+              "caption": "A nurse prepares St Bartholomew’s aseptic theatre amid wipe-clean tiled walls, sealed glass instrument jars, and bare metal operating tables. (Wellcome Collection V0028934, CC BY 4.0)",
+              "image_alt": "Archival photograph of a nurse standing beside metal operating tables, glass jars, and washable tiled walls inside St Bartholomew’s Hospital, London."
+            }
+          ]
         }
       ],
       "vocab": [
@@ -34364,6 +34384,26 @@
           "paragraphs": [
             "<p><span class=\"para-ref\">[2.1]</span> In 1938, Australian scientist **Howard Florey** and German-Jewish chemist **Ernst Chain** took up **Fleming's** forgotten discovery at Oxford University. Together their Oxford team had the chemistry skills Fleming lacked to turn **penicillin** into a real drug. Grants from British and US funds paid for trials to make pure penicillin.</p>",
             "<p><span class=\"para-ref\">[2.2]</span> Working in wartime Oxford basements, scientist **Norman Heatley** rigged milk churns, hospital bedpans, and glass jars to brew mould juice in bulk. Heatley then **freeze-dried** the weak liquid into a lasting brown powder, packing tiny vials ready for safe tests in humans.</p>"
+          ],
+          "plate_tabs": [
+            {
+              "label": "Oxford Vessel",
+              "image": "/images/edexcel_medicine/kt4/med_kt4_4_b1_oxford_fermentation_vessel_wellcome.jpg",
+              "caption": "Improvised Surface-Culture Penicillin Vessel (England, c. 1940–1943): A shallow glass culture vessel plugged with sterile cotton wool holds a wrinkled mat of Penicillium mould growing on nutrient broth—illustrating the labour-intensive Oxford surface-fermentation method pioneered by Howard Florey, Ernst Chain, and Norman Heatley before US deep-tank production (Science Museum / Wellcome Collection L0059171).",
+              "image_alt": "Museum photograph of an early wartime British glass surface-fermentation vessel with an angled cotton-wool-plugged spout containing a wrinkled brown Penicillium mould mat floating atop dark liquid nutrient broth"
+            },
+            {
+              "label": "1944 Purification",
+              "image": "/images/aqa_health_people/l13_banner_penicillin_production.jpg",
+              "caption": "Wartime British laboratory biochemist purifying penicillin broth through glass separating funnels in 1944. (Public Domain)",
+              "image_alt": "Black-and-white 1944 photograph of a British scientist purifying penicillin in a laboratory filled with glass flasks and separating funnels."
+            },
+            {
+              "label": "Standard Phial",
+              "image": "/images/edexcel_medicine/museum/museum_05_british_standard_penicillin_phial.jpg",
+              "caption": "Medical Research Council British Standard Penicillin glass phial and mailing tube showing exact measured international units. (CC BY 4.0)",
+              "image_alt": "Studio photograph of a glass British Standard Penicillin phial beside its cardboard mailing tube."
+            }
           ]
         },
         {
@@ -42177,7 +42217,27 @@
           "image": "/images/edexcel_medicine/kt5/med_kt5_l53_b4_british_gas_hood_1915.jpg",
           "image_alt": "Original First World War British flannel anti-gas hood (1915) fitted with circular glass eyepieces and a rubber exhalation valve tube",
           "caption": "Early British Anti-Gas Hood (1915, Museum Archive): Chemically soaked flannel hoods with glass eyepieces and a rubber mouth-tube rapidly replaced makeshift urine-soaked cotton pads after the April 1915 chlorine attack at Second Ypres—protecting lungs against chlorine and phosgene.",
-          "default_visual_mode": "plate"
+          "default_visual_mode": "plate",
+          "plate_tabs": [
+            {
+              "label": "1915 Hypo Hood",
+              "image": "/images/edexcel_medicine/kt5/med_kt5_l53_b4_british_gas_hood_1915.jpg",
+              "caption": "Original 1915 British chemically soaked flannel anti-gas hood with twin eyepieces and a rubber breathing valve. (CC BY-SA 4.0)",
+              "image_alt": "Museum photograph of an original 1915 British flannel anti-gas hood with eyepieces and rubber expiratory valve."
+            },
+            {
+              "label": "1915 Cotton Pad",
+              "image": "/images/edexcel_medicine/kt5/med_kt5_l53_b3_cotton_pad_mask_1915.jpg",
+              "caption": "Allied trench machine-gun crew wearing emergency tied cotton-pad gas masks in spring 1915 before full hoods arrived. (Public Domain)",
+              "image_alt": "Black-and-white 1915 photograph of three Allied soldiers manning a trench machine gun wearing white tied cotton-pad gas masks."
+            },
+            {
+              "label": "1917 Box Respirator",
+              "image": "/images/edexcel_medicine/kt5/med_kt5_l53_b6_small_box_respirators_ypres_1917.jpg",
+              "caption": "Australian 4th Division troops near Ypres (September 1917) wearing Small Box Respirators with chest filter satchels and breathing tubes. (Public Domain)",
+              "image_alt": "Black-and-white 1917 photograph of Allied soldiers standing in a trench near Ypres wearing Small Box Respirators."
+            }
+          ]
         },
         {
           "act": 4,
