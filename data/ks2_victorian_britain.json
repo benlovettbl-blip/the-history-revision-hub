@@ -334,7 +334,27 @@
               "story_bridge": "Launched by Rowland Hill in May 1840, these black one-penny stamps made sending letters affordable for poorer families."
             }
           ],
-          "pair_bridge": "Red V.R. pillar postbox vs 1840 Penny Black stamp"
+          "pair_bridge": "Red V.R. pillar postbox vs 1840 Penny Black stamp",
+          "plate_tabs": [
+            {
+              "label": "Clifton Bridge",
+              "image": "/units/ks2_victorian_britain/assets/brunel_clifton_suspension_bridge_bristol.jpg",
+              "image_alt": "Brunel’s suspension bridge with twin stone towers and iron chains spanning high above the steep Avon Gorge at Bristol",
+              "caption": "Clifton Suspension Bridge spanning the dramatic Avon Gorge at Bristol — designed by bold Victorian engineer Isambard Kingdom Brunel."
+            },
+            {
+              "label": "Pocket Watch",
+              "image": "/images/ks2_victorian_britain/museum/museum_01_silver_pocket_watch_chain.jpg",
+              "image_alt": "Hallmarked 1872 Birmingham silver open-faced pocket watch with Roman numerals, link chain, and brass winding key",
+              "caption": "Victorian Silver Pocket Watch & Key (Birmingham, 1872, Auckland War Memorial Museum): Once fast steam trains connected Britain, towns matched their clocks to Greenwich \"Railway Time\" so passengers did not miss departures."
+            },
+            {
+              "label": "Paddington",
+              "image": "/units/ks2_victorian_britain/assets/banner_unit_hero.jpg",
+              "image_alt": "William Powell Frith’s 1862 painting The Railway Station showing Victorian families and porters beside a steam train under Paddington’s arched glass roof",
+              "caption": "William Powell Frith, The Railway Station (1862): Bustling families, luggage porters, and a waiting steam locomotive gather beneath the soaring iron-and-glass arches of Brunel’s Paddington Station in London."
+            }
+          ]
         }
       ],
       "sources": [
@@ -1290,6 +1310,26 @@
               "target_stage": 2,
               "evidential_move": "Spots Unseen Mill Dangers",
               "story_bridge": "Inside noisy Lancashire cotton sheds where piecers and scavengers worked, rows of power looms spun beneath leather belts."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Spinning Mule",
+              "image": "/units/ks2_victorian_britain/assets/quarry_bank_cotton_mill_spinning_mule.jpg",
+              "image_alt": "1835 Thomas Allom engraving of a Lancashire cotton spinning room showing a barefoot child crawling beneath the moving mule frame",
+              "caption": "Lancashire mule-spinning room (1835) — look closely under the right-hand machine to spot a barefoot child scavenger sweeping beneath moving wheels!"
+            },
+            {
+              "label": "Flying Shuttle",
+              "image": "/images/ks2_victorian_britain/museum/museum_02_lancashire_flying_shuttle.jpg",
+              "image_alt": "Polished hardwood Lancashire flying shuttle with pointed steel tips resting on blue-striped woven cotton cloth on a mill loom",
+              "caption": "Lancashire Flying Shuttle (Queen Street Mill, Burnley): Fired back and forth across wide looms at lightning speed, hardwood shuttles like this wove miles of Victorian cotton cloth every week."
+            },
+            {
+              "label": "Rocket Engine",
+              "image": "/units/ks2_victorian_britain/assets/src_l1_a_stephenson_rocket_locomotive.jpg",
+              "image_alt": "Original 1829 Stephenson’s Rocket steam locomotive with tall black chimney and wooden spoked wheels displayed at the Science Museum",
+              "caption": "Stephenson’s Rocket (1829, Science Museum, London): Built for the Liverpool and Manchester Railway, early steam engines hauled raw cotton bales from the docks straight to Lancashire’s busy mills."
             }
           ]
         },
@@ -3409,7 +3449,27 @@
               "story_bridge": "To help sixty pupils see tens and ones during morning arithmetic, Victorian infant teachers slid beads across frames like this."
             }
           ],
-          "pair_bridge": "Child's ruled writing slate vs whole-class bead frame"
+          "pair_bridge": "Child's ruled writing slate vs whole-class bead frame",
+          "plate_tabs": [
+            {
+              "label": "Gallery Desks",
+              "image": "/units/ks2_victorian_britain/assets/victorian_wooden_school_desks_inkwells.jpg",
+              "image_alt": "Tiered wooden gallery benches and desks inside the preserved nineteenth-century classroom at the British Schools Museum in Hitchin",
+              "caption": "Tiered wooden gallery desks at the British Schools Museum, Hitchin — steep rows let one stern schoolmaster watch sixty or more children at once."
+            },
+            {
+              "label": "1838 Sampler",
+              "image": "/images/ks2_victorian_britain/museum/museum_04_eliza_griffiths_sampler_1838.jpg",
+              "image_alt": "Framed 1838 linen needlework sampler stitched by ten-year-old Eliza Ann Griffiths displaying alphabets, numbers 1 to 25, verse, and tiny deer",
+              "caption": "Eliza Ann Griffiths’s Needlework Sampler (1838, Auckland War Memorial Museum): Stitched by a ten-year-old girl, samplers practised capital letters, numbers 1–25, neat spelling, and careful sewing all at once."
+            },
+            {
+              "label": "Ragged School",
+              "image": "/units/ks2_victorian_britain/assets/src_l3_c_ragged_school_engraving_london.jpg",
+              "image_alt": "Victorian engraving of George Yard Ragged School in Whitechapel showing rows of children holding writing slates and reciting multiplication tables",
+              "caption": "George Yard Ragged School, Whitechapel: Before the 1870 School Act built new Board Schools, volunteer teachers taught crowded halls of children using wooden slates, wall maps, and times-table boards."
+            }
+          ]
         },
         {
           "act": 3,
@@ -4368,6 +4428,26 @@
               "target_stage": 1,
               "evidential_move": "Explains 1851 World Showcase",
               "story_bridge": "Opening in Hyde Park in May 1851, Joseph Paxton's sparkling glass Crystal Palace sheltered living trees and world trade banners."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Opening Day",
+              "image": "/units/ks2_victorian_britain/assets/opening_great_exhibition_1851_selous.jpg",
+              "image_alt": "Henry Courtney Selous’s oil painting of Queen Victoria, Prince Albert, and global ambassadors beneath the tall elm tree inside the Crystal Palace on 1 May 1851",
+              "caption": "Queen Victoria and Prince Albert opening the Great Exhibition inside the Crystal Palace on 1 May 1851 — painted from life by Henry Courtney Selous."
+            },
+            {
+              "label": "3D Stereoscope",
+              "image": "/images/ks2_victorian_britain/museum/museum_05_victorian_stereoscope_cards.jpg",
+              "image_alt": "Two Victorian wooden and metal stereoscope viewers beside five twin-image photographic stereo cards",
+              "caption": "Victorian 3D Stereoscope Viewers & Cards (School Historical Museum, Bremerhaven): Looking through twin lenses blended two flat photographs into a popping 3D scene — an optical marvel popularized at the 1851 Great Exhibition!"
+            },
+            {
+              "label": "Steam & Speed",
+              "image": "/units/ks2_victorian_britain/assets/banner_l1_paddington_railway_station.jpg",
+              "image_alt": "J.M.W. Turner’s 1844 oil painting Rain, Steam and Speed showing a dark steam locomotive racing across a bridge through golden mist",
+              "caption": "J.M.W. Turner, Rain, Steam and Speed (1844, National Gallery): Turner’s swirling brushstrokes captured the thrill of Victorian steam locomotives — the same engineering spirit celebrated at Hyde Park’s Crystal Palace."
             }
           ]
         },

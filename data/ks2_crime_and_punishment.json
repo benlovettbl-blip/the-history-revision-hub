@@ -1400,6 +1400,26 @@
               "evidential_move": "Questions Later Ordeal Picture",
               "story_bridge": "When village witnesses could not agree, priests used Trial by Ordeal in water like this later woodcut shows."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Escomb Church",
+              "image": "/units/ks2_crime_and_punishment/assets/anglo_saxon_escomb_stone_church.jpg",
+              "image_alt": "Seventh-century Anglo-Saxon stone parish church at Escomb in County Durham with small high windows and sundial",
+              "caption": "Seventh-century Anglo-Saxon stone church at Escomb, County Durham — priests fasted suspects and blessed iron and water inside churches for Trial by Ordeal."
+            },
+            {
+              "label": "Wessex Ring",
+              "image": "/images/ks2_crime_and_punishment/museum/museum_02_aethelwulf_gold_ring.jpg",
+              "image_alt": "Hammered gold and black niello finger ring of King Aethelwulf of Wessex showing peacocks beside a Tree of Life cross",
+              "caption": "King Æthelwulf’s Gold Finger Ring (c. AD 839–858, The British Museum): Worn by the father of King Alfred the Great, royal rings like this represented the King’s Peace behind Anglo-Saxon law codes."
+            },
+            {
+              "label": "Sanctuary Ring",
+              "image": "/units/ks2_crime_and_punishment/assets/durham_cathedral_sanctuary_knocker.jpg",
+              "image_alt": "Bronze lion-head Sanctuary Knocker ring mounted on the weathered oak door of Durham Cathedral",
+              "caption": "Durham Cathedral Sanctuary Knocker (12th century): Just as Anglo-Saxon priests oversaw sacred oaths in stone churches, medieval suspects could grasp this bronze ring to claim church protection."
+            }
           ]
         }
       ],
@@ -2339,6 +2359,26 @@
               "target_stage": 2,
               "evidential_move": "Preserves 1215 Fair-Trial Promise",
               "story_bridge": "Sealed at Runnymede in 1215 as Henry II's juries grew, this parchment wrote down fair trial promises for free people."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "King's Bench",
+              "image": "/units/ks2_crime_and_punishment/assets/whaddon_folio_kings_bench_court.jpg",
+              "image_alt": "Medieval colour illumination from the Whaddon Folio showing five scarlet-robed royal justices of the King’s Bench above clerks and chained prisoners",
+              "caption": "Whaddon Folio illumination (c. 1460) of the medieval Court of King’s Bench — five scarlet-robed royal judges hear lawyers and clerks above fettered prisoners."
+            },
+            {
+              "label": "White Tower",
+              "image": "/units/ks2_crime_and_punishment/assets/banner_l4_tower_of_london_thames.jpg",
+              "image_alt": "Aerial view of the medieval White Tower and fortress walls of the Tower of London beside the River Thames",
+              "caption": "The Tower of London beside the River Thames: Begun by William the Conqueror in 1078, this stone royal fortress stood as the Crown’s stronghold while medieval kings built national royal courts."
+            },
+            {
+              "label": "Lady Justice",
+              "image": "/units/ks2_crime_and_punishment/assets/banner_unit_hero.jpg",
+              "image_alt": "Gilded bronze statue of Lady Justice holding balance scales and a sword atop the copper dome of the Old Bailey in London",
+              "caption": "Lady Justice atop London’s Central Criminal Court: Holding the scales of fairness, this famous civic emblem reflects the lasting legacy of Henry II’s royal juries and the 1215 Magna Carta."
             }
           ]
         },
@@ -4414,7 +4454,27 @@
           "caption": "Fast armed Royal Mail coach — guarded coaches, banknotes, and horse patrols defeated highwaymen far more effectively than Bloody Code gallows.",
           "image_caption": "Fast armed Royal Mail coach — guarded coaches, banknotes, and horse patrols defeated highwaymen far more effectively than Bloody Code gallows.",
           "isReversed": true,
-          "sources": []
+          "sources": [],
+          "plate_tabs": [
+            {
+              "label": "Royal Mail",
+              "image": "/units/ks2_crime_and_punishment/assets/eighteenth_century_mail_stagecoach.jpg",
+              "image_alt": "Painting by Charles Cooper Henderson of the armed red-and-black Louth–London Royal Mail coach at speed",
+              "caption": "Fast armed Royal Mail coach — guarded coaches, banknotes, and horse patrols defeated highwaymen far more effectively than Bloody Code gallows."
+            },
+            {
+              "label": "Tipstaves",
+              "image": "/images/ks2_crime_and_punishment/museum/museum_05_georgian_tipstaves_bedford.jpg",
+              "image_alt": "Four Georgian and early nineteenth-century painted wooden and brass-crowned constables’ tipstaves displayed at Bedford Museum",
+              "caption": "Georgian Constables’ Tipstaves (c. 1760–1837, The Higgins Bedford): Before Britain had a full-time police force, parish constables carried painted wooden and brass-crowned staffs as proof of their authority."
+            },
+            {
+              "label": "Police Batons",
+              "image": "/units/ks2_crime_and_punishment/assets/victorian_police_rattle_truncheon.jpg",
+              "image_alt": "Museum display of painted Victorian police truncheons bearing V.R. royal emblems alongside a wooden alarm rattle",
+              "caption": "Victorian Police Truncheons & Wooden Rattle: Soon after the 1820s, trained constables with numbered badges and alarm rattles proved far better at preventing crime than harsh Georgian punishments."
+            }
+          ]
         },
         {
           "act": 3,
@@ -5514,7 +5574,27 @@
             "eyebrow": "Policing and Forensics (1829–Present)",
             "title": "From Wooden Rattles to 1984 DNA Detectives",
             "prose_hash": "8ca6301c5352"
-          }
+          },
+          "plate_tabs": [
+            {
+              "label": "Fingerprint",
+              "image": "/units/ks2_crime_and_punishment/assets/fingerprint_whorl_forensic_card.jpg",
+              "image_alt": "Macro close-up photograph of raised friction-ridge whorls on a human fingertip",
+              "caption": "Unique raised friction-ridge whorls on a human fingertip — adopted by Scotland Yard’s Fingerprint Bureau in 1901 before 1984 DNA profiling."
+            },
+            {
+              "label": "1894 ID Card",
+              "image": "/images/ks2_crime_and_punishment/museum/museum_06_bertillon_measurement_card_1894.jpg",
+              "image_alt": "Alphonse Bertillon’s 1894 anthropometric police identification card showing side and front portraits above neat measurement boxes",
+              "caption": "Alphonse Bertillon’s Identification Card (1894, Paris Police Archives): Before Scotland Yard opened its Fingerprint Bureau in 1901, detectives carefully measured head width, ear length, and height to identify people."
+            },
+            {
+              "label": "Magna Carta",
+              "image": "/units/ks2_crime_and_punishment/assets/magna_carta_1215_british_library.jpg",
+              "image_alt": "Original 1215 parchment manuscript of Magna Carta written in neat medieval Latin script at the British Library",
+              "caption": "Magna Carta (1215, The British Library): Even in an age of fingerprints and 1984 DNA science, modern British policing still relies on this 800-year-old guarantee of lawful evidence and fair trial."
+            }
+          ]
         }
       ],
       "sources": [

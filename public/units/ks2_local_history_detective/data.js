@@ -1406,7 +1406,27 @@ window.UNIT_DATA = {
               "story_bridge": "High on weathered brick gables, faded Victorian ghost signs still show where old grocers painted adverts for tea and cocoa."
             }
           ],
-          "pair_bridge": "Pavement V.R. pillar box vs high brick ghost sign"
+          "pair_bridge": "Pavement V.R. pillar box vs high brick ghost sign",
+          "plate_tabs": [
+            {
+              "label": "Red-Brick Hall",
+              "image": "/units/ks2_local_history_detective/assets/l2_p3_victorian_red_brick_town_hall.jpg",
+              "image_alt": "Ornate Victorian red-brick and terracotta clock tower of the 1892 Victoria Building in Liverpool",
+              "caption": "Liverpool’s 1892 Victoria Building — its bright machine-made red brick and terracotta inspired the famous phrase \"red-brick\"!"
+            },
+            {
+              "label": "Fire Mark",
+              "image": "/images/ks2_local_history_detective/museum/museum_02_sun_fire_office_mark.jpg",
+              "image_alt": "Cast-lead eighteenth-century Sun Fire Office insurance mark with sunburst face and policy number 184544 fixed to an old red-brick wall",
+              "caption": "Sun Fire Office Insurance Mark (18th century, Hexham, Northumberland): High on historic brick walls, moulded lead badges like this showed which insurance company’s fire brigade protected the building."
+            },
+            {
+              "label": "Stone Cottages",
+              "image": "/units/ks2_local_history_detective/assets/banner_unit_hero.jpg",
+              "image_alt": "Arched medieval stone river bridge, honey-coloured Cotswold stone weavers’ cottages, and parish church tower at Castle Combe in Wiltshire",
+              "caption": "Weavers’ Cottages & Stone Bridge, Castle Combe, Wiltshire: Before railways carried red brick nationwide, local builders quarried nearby stone — turning every British village’s walls into a geology clue."
+            }
+          ]
         }
       ],
       "sources": [
@@ -3409,6 +3429,26 @@ window.UNIT_DATA = {
               "evidential_move": "Explains Narrow Canal Lock Design",
               "story_bridge": "Replacing muddy cart tracks for fragile goods, smooth narrow canals lifted heavy narrowboats uphill through tight wooden lock gates."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Waterwheel",
+              "image": "/units/ks2_local_history_detective/assets/l4_p2_textile_watermill_wheel_britain.jpg",
+              "image_alt": "Tall cast-iron waterwheel beside brick mill walling at Daniels Mill in Shropshire",
+              "caption": "Cast-iron waterwheel at Daniels Mill, Shropshire — fast-flowing streams powered corn, wool, and cotton mills across Britain."
+            },
+            {
+              "label": "Trade Token",
+              "image": "/images/ks2_local_history_detective/museum/museum_04_john_wilkinson_conder_token.jpg",
+              "image_alt": "Front and back of a 1790 John Wilkinson Ironmaster copper halfpenny trade token showing a forge worker beneath a powered tilt-hammer",
+              "caption": "John Wilkinson Copper Trade Token (1790, Warwickshire): When fast-growing towns ran short of Royal Mint coins, local ironmasters struck their own halfpenny tokens picturing powered forge hammers at work."
+            },
+            {
+              "label": "1880s OS Map",
+              "image": "/units/ks2_local_history_detective/assets/l1_src_a_ordnance_survey_19th_century_map.jpg",
+              "image_alt": "Detailed 1880s Ordnance Survey town plan showing tightly packed streets, banks, Corn Exchange, Post Office, and historic church sites",
+              "caption": "1880s Ordnance Survey Town Plan: Comparing old street maps reveals where mills, Corn Exchanges, water pumps, and coaching lanes stood when Victorian towns earned their living."
+            }
           ]
         },
         {
@@ -4400,6 +4440,26 @@ window.UNIT_DATA = {
               "target_stage": 1,
               "evidential_move": "Spots Repeated Family Surnames",
               "story_bridge": "Because fallen soldiers were buried overseas, villagers built church plaques like Henham's marble roll of honour to mourn local brothers."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Roll of Honour",
+              "image": "/units/ks2_local_history_detective/assets/l5_p1_poppy_wreaths_cenotaph_remembrance.jpg",
+              "image_alt": "Carved 1914–1918 and 1939–1945 stone Rolls of Honour lined with red poppy wreaths at Garstang War Memorial in Lancashire",
+              "caption": "Garstang War Memorial in Lancashire — carved panels honour local residents from both 1914–1918 and 1939–1945 above Remembrance poppy wreaths."
+            },
+            {
+              "label": "Wooden Cross",
+              "image": "/images/ks2_local_history_detective/museum/museum_05_durham_battlefield_wooden_cross.jpg",
+              "image_alt": "Returned First World War wooden battlefield cross for the Durham Light Infantry displayed inside Durham Cathedral with red poppy wreaths",
+              "caption": "Durham Light Infantry Battlefield Cross (1916–1920s, Durham Cathedral): Brought home from France once permanent white headstones were erected, wooden crosses like this gave local families a quiet place to remember."
+            },
+            {
+              "label": "1881 Census",
+              "image": "/units/ks2_local_history_detective/assets/l3_src_a_uk_census_household_schedule_page.jpg",
+              "image_alt": "Handwritten 1881 UK Census household schedule listing street addresses, family names, ages, jobs, and birthplaces",
+              "caption": "1881 UK Census Schedule: By matching a surname carved on a village War Memorial to historic Census books, young detectives can discover a soldier’s childhood street, family, and everyday job."
             }
           ]
         },
@@ -5434,7 +5494,27 @@ window.UNIT_DATA = {
               "story_bridge": "After asking older neighbours for clear consent, oral historians used portable tape recorders like this to save real voices and accents."
             }
           ],
-          "pair_bridge": "Dated 1900 Calne photo vs recorded oral history tape"
+          "pair_bridge": "Dated 1900 Calne photo vs recorded oral history tape",
+          "plate_tabs": [
+            {
+              "label": "1938 Shillings",
+              "image": "/units/ks2_local_history_detective/assets/l6_p1_british_pre_decimal_coins_shilling.jpg",
+              "image_alt": "Front and back of a 1938 British King George VI silver Two-Shillings coin",
+              "caption": "British 1938 Two-Shillings coin — older residents vividly remember learning new 5p and 10p coins on Decimal Day (15 February 1971)!"
+            },
+            {
+              "label": "Box Brownie",
+              "image": "/images/ks2_local_history_detective/museum/museum_06_kodak_box_brownie_camera.jpg",
+              "image_alt": "Early twentieth-century Kodak Box Brownie snapshot camera in black pebbled leatherette with leather carry strap and glass viewfinder",
+              "caption": "Kodak Box Brownie Snapshot Camera (c. 1920s–1930s): Affordable box cameras let everyday families photograph high streets, playgrounds, and street parties — creating treasure troves for local oral history!"
+            },
+            {
+              "label": "Steam Station",
+              "image": "/units/ks2_local_history_detective/assets/l4_p3_preserved_british_steam_station.jpg",
+              "image_alt": "Preserved steam locomotive puffing white steam beside goods wagons and semaphore signals at Goathland Station in North Yorkshire",
+              "caption": "Goathland Steam Station, North Yorkshire: Older neighbours often share vivid oral-history memories of local branch-line steam trains, milk churns on the platform, and holiday trips before the 1960s."
+            }
+          ]
         },
         {
           "act": 2,
