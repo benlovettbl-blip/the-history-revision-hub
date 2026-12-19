@@ -1,0 +1,47 @@
+{
+  "unit_id": "ks1_great_fire_of_london",
+  "unit_title": "The Great Fire of London (1666)",
+  "year_group": "Year 2 (Ages 6–7) — Autumn Term",
+  "nc_strand": "Events beyond living memory that are significant nationally + Lives of significant individuals",
+  "big_question": "Why did a tiny bakery fire burn down so much of London — and how did London change after?",
+  "lesson_count": 6,
+  "lesson_length": "40 minutes (8–10m carpet max + practical/drama + low-write glue-in)",
+  "core_3_facts": [
+    "The fire started by accident in Thomas Farriner’s wooden bakery on Pudding Lane early on Sunday 2 September 1666.",
+    "It spread for four days because streets were narrow, houses were dry wood, a strong east wind blew, and there were no fire engines.",
+    "Afterwards, King Charles II made new rules to rebuild in brick and stone, and Sir Christopher Wren built the new St Paul’s Cathedral and The Monument."
+  ],
+  "myths_busted": [
+    "Myth: \"They called 999 and red fire engines came.\" → Reality: Ordinary people used leather buckets, brass water squirts, iron fire hooks, and gunpowder firebreaks.",
+    "Myth: \"Most City of London roofs were straw thatch.\" → Reality: Straw thatch was banned in 1212; houses had overhanging timber frames, tarred roofs, and sheds packed with dry hay.",
+    "Myth: \"London always looked like today.\" → Reality: 1666 streets were packed with overhanging timber houses.",
+    "Myth: \"Samuel Pepys was like a TV news camera.\" → Reality: Pepys was one eyewitness writing in secret shorthand — historians also check John Evelyn, maps, and objects.",
+    "Myth: \"Everyone died in the fire.\" → Reality: About 13,200 homes burned, yet official recorded deaths were remarkably low because families fled by boat and into open fields.",
+    "Myth: \"1666 was just the olden days with dinosaurs.\" → Reality: Place 1666 on your washing-line timeline far before grandparents and Victorians."
+  ],
+  "reassurance_script": "This fire happened over 360 years ago when streets were packed with dry wooden houses and nobody had smoke alarms. Today our homes are built with brick, safety rules, smoke alarms, and fast fire engines to keep everyone safe.",
+  "object_box_checklist": [
+    "1 piece of dry wood & 1 real clay brick (Science feel test)",
+    "1 cardboard box set (6 small boxes to push together vs space out as a firebreak)",
+    "1 leather or plastic bucket + beanbags/sponges (Pudding Lane bucket chain)",
+    "1 notebook & toy feather pen (Samuel Pepys hot-seating prop)",
+    "Optional: small block of wrapped cheese (story hook for Pepys’s garden!)"
+  ],
+  "continuous_provision": [
+    "Tuff Tray (\"Pepys’s Garden Dig\"): safe sand tray hiding a toy key, plastic cheese wedge, coin, and mini diary card.",
+    "Construction Area: \"Can you build a safe brick street with wide gaps so sparks cannot jump?\"",
+    "Role-Play / Hot-Seat Corner: Samuel Pepys desk with parchment, quill, and reporter microphone.",
+    "Art / Writing Table: Draw a \"Spot the Hazard\" sign for Thomas Farriner’s bakery."
+  ],
+  "pairs_well_with": [
+    "Vlad and the Great Fire of London by Kate Cunningham (flea eyewitness story)",
+    "Toby and the Great Fire of London by Margaret Nash (picture book)",
+    "KS1 Science: Uses of Everyday Materials (wood & straw vs brick & stone)",
+    "KS1 D&T: Simple bread-roll baking or cardboard street model"
+  ],
+  "observation_checks": {
+    "WT": "With adult help, spots old vs new London photos, names Pudding Lane or Samuel Pepys, and sequences 2–3 fire pictures.",
+    "EXS": "Explains at least 2 reasons the fire spread fast, uses words like timber, diary, firebreak, and brick, and orders the 4-day timeline.",
+    "GDS": "Compares 1666 firefighting with today, notes why diaries like Pepys’s help historians, and explains how the new brick rules kept London safer."
+  }
+}

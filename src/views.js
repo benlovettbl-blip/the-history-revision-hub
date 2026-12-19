@@ -78,13 +78,19 @@ export function renderDashboard() {
     (dashParams.get('locked') === 'true' ||
       dashParams.get('mode') === 'pupil' ||
       dashParams.get('safeguard') === 'true');
+  const isLockedKs1Dash =
+    (dashParams.get('portal') || '').toLowerCase() === 'ks1' &&
+    (dashParams.get('locked') === 'true' ||
+      dashParams.get('mode') === 'pupil' ||
+      dashParams.get('safeguard') === 'true');
+  const isLockedPrimaryDash = isLockedKs1Dash || isLockedKs2Dash;
   const pinnedList = getPinnedUnits();
   const pinnedSet = new Set(pinnedList);
   const pinnedFocusClass =
-    !isLockedKs2Dash && pinnedList.length > 0 && !isShowAllCoursesEnabled()
+    !isLockedPrimaryDash && pinnedList.length > 0 && !isShowAllCoursesEnabled()
       ? 'hh-pinned-only-mode'
       : '';
-  const parts = buildDashboardChromeParts(units, { isLockedKs2: isLockedKs2Dash });
+  const parts = buildDashboardChromeParts(units, { isLockedKs2: isLockedPrimaryDash });
 
   const activeSchoolCfg = getActiveSchoolConfig();
   const activeSchoolSlug = getActiveSchoolSlug();
@@ -92,7 +98,7 @@ export function renderDashboard() {
   const staffShowingAll = isStaffShowAllOverride();
   const schoolBannerHtml =
     isStaffModeActive() &&
-    !isLockedKs2Dash &&
+    !isLockedPrimaryDash &&
     (Array.isArray(activeSchoolCfg?.enabledUnits) || activeSchoolSlug !== 'default')
       ? `
       <div class="hh-school-portal-banner no-print" style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:11px;padding:8px 14px;margin-bottom:12px;font-size:0.8rem;color:#065f46;">
@@ -112,6 +118,16 @@ export function renderDashboard() {
       </div>
     `
       : '';
+
+  // Key Stage 1 Grouping (Infant Primary — Ages 5–7)
+  const ks1Order = ['ks1_great_fire_of_london'];
+  const ks1Units = units
+    .filter((u) => ks1Order.includes(u.id) || String(u.id || '').startsWith('ks1_'))
+    .sort((a, b) => {
+      const ia = ks1Order.indexOf(a.id);
+      const ib = ks1Order.indexOf(b.id);
+      return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib);
+    });
 
   // Key Stage 2 Grouping (7 British Chronological/Thematic/Local Units + 5 World/Ancient Civilisation Units = 12-Unit Symmetrical Grid)
   const ks2Order = [
@@ -295,7 +311,7 @@ export function renderDashboard() {
   const ks3Count = ks3Units.length;
   const gcseTotalCount = gcseUnits.length + aqaGcseUnits.length + ocrAncientUnits.length;
   const allCount = units.length;
-  const initialKs2Calm = isLockedKs2Dash || parts.isKs2OnlyPinned;
+  const initialKs2Calm = isLockedPrimaryDash || parts.isKs2OnlyPinned;
 
   const filterBarHtml = `
     <div class="homepage-nav-toolbar hh-filter-bar no-print">
@@ -343,9 +359,9 @@ export function renderDashboard() {
         <div class="hh-dash-main">
           <h1 class="visually-hidden">HistoryStep — UK KS2, KS3 &amp; GCSE History Courses</h1>
           <h2 class="visually-hidden">Browse History Courses by Key Stage and Exam Board</h2>
-          ${!isLockedKs2Dash ? parts.utilityStripHtml : ''}
-          ${!isLockedKs2Dash ? parts.resumeStripHtml : ''}
-          ${!isLockedKs2Dash ? parts.pinnedShelfHtml : ''}
+          ${!isLockedPrimaryDash ? parts.utilityStripHtml : ''}
+          ${!isLockedPrimaryDash ? parts.resumeStripHtml : ''}
+          ${!isLockedPrimaryDash ? parts.pinnedShelfHtml : ''}
           ${filterBarHtml}
   `;
 
@@ -408,6 +424,7 @@ export function renderDashboard() {
     const isAqaGcse = meta.stage === 'aqa-gcse';
     const isOcrAncient = meta.stage === 'ocr-ancient';
     const isKs2 = meta.stage === 'ks2';
+    const isKs1 = meta.stage === 'ks1' || String(unit.id || '').startsWith('ks1_');
     const badgeText = isOcrAncient
       ? (meta.paperBadge || 'OCR J198')
       : isAqaGcse
@@ -446,8 +463,8 @@ export function renderDashboard() {
             ? '#4f46e5'
             : '#2563eb';
 
-    const isAboveFoldCard = (isLockedKs2Dash ? isKs2 : isGcse) && index < 3;
-    const isLcpHeroCard = (isLockedKs2Dash ? isKs2 : isGcse) && index < 2;
+    const isAboveFoldCard = (isLockedKs1Dash ? isKs1 : (isLockedKs2Dash ? isKs2 : isGcse)) && index < 3;
+    const isLcpHeroCard = (isLockedKs1Dash ? isKs1 : (isLockedKs2Dash ? isKs2 : isGcse)) && index < 2;
     const imgLoadingAttr = isLcpHeroCard
       ? ' fetchpriority="high" decoding="async"'
       : isAboveFoldCard
@@ -478,7 +495,7 @@ export function renderDashboard() {
       : `<div class="module-card-img" style="background: var(--primary);"></div>`;
 
     const isPinned = pinnedSet.has(unit.id);
-    const pinBtnHtml = !isLockedKs2Dash
+    const pinBtnHtml = !isLockedPrimaryDash
       ? `<button
           type="button"
           class="hh-card-pin-btn ${isPinned ? 'is-pinned' : ''}"
@@ -524,7 +541,7 @@ export function renderDashboard() {
   };
 
   // Edexcel GCSE History (1HI0) — Standardized GCSE Exam Board Section (First for Core Secondary/GCSE TAM)
-  if (gcseUnits.length > 0) {
+  if (gcseUnits.length > 0 && !isLockedKs1Dash && !isLockedKs2Dash) {
     html += `
       <div class="dashboard-curriculum-block stage-block-gcse" id="block-gcse" style="margin-bottom: 24px;">
         <div id="gcse-section" style="position: relative; top: -14px;"></div>
@@ -611,7 +628,7 @@ export function renderDashboard() {
   }
 
   // Key Stage 3 Section (Continuous 12-Unit Grid with Instant Era Filters)
-  if (ks3Units.length > 0) {
+  if (ks3Units.length > 0 && !isLockedKs1Dash && !isLockedKs2Dash) {
     html += `
       <div class="dashboard-curriculum-block stage-block-ks3" id="block-ks3" style="margin-bottom: 24px;">
         <div id="ks3-section" style="position: relative; top: -14px;"></div>
@@ -675,8 +692,38 @@ export function renderDashboard() {
     html += `</div></div>`;
   }
 
+  // Key Stage 1 Section (Infant Primary — Ages 5–7 • Year 2 Pilot)
+  if (ks1Units.length > 0 && !isLockedKs2Dash) {
+    const ks1Meta = {
+      ks1_great_fire_of_london: { stage: 'ks1', eraBadge: 'KS1 • Year 2 Pilot', badgeBg: 'rgba(194, 65, 12, 0.95)' },
+    };
+    html += `
+      <div class="dashboard-curriculum-block stage-block-ks1" id="block-ks1" style="margin-bottom: 24px;">
+        <div id="ks1-section" style="position: relative; top: -14px;"></div>
+        <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 2px solid #fed7aa;">
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <span style="background: #ffedd5; color: #9a3412; border: 1px solid #fdba74; padding: 3px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">Key Stage 1</span>
+            <h3 style="margin: 0; font-family: 'Lexend', sans-serif; font-size: 1.2rem; font-weight: 700; color: #7c2d12;">
+              Infant Primary History (Ages 5–7)
+            </h3>
+          </div>
+          <span style="font-size: 0.76rem; font-weight: 600; color: #9a3412;">Carpet Story Mode &bull; Zero Student Logins</span>
+        </div>
+
+        <div class="modules-grid ks1-modules-grid" style="margin-bottom: 1.5rem;">
+          ${ks1Units
+            .map((ks1Unit, idx) => {
+              const meta = ks1Meta[ks1Unit.id] || { stage: 'ks1', eraBadge: 'Key Stage 1' };
+              return renderUnitCard(ks1Unit, idx, meta);
+            })
+            .join('')}
+        </div>
+      </div>
+    `;
+  }
+
   // Key Stage 2 Section (Unified Compact Card Grid — Primary Enquiries)
-  if (ks2Units.length > 0) {
+  if (ks2Units.length > 0 && !isLockedKs1Dash) {
     const ks2Meta = {
       ks2_stone_to_iron_age: { stage: 'ks2', eraBadge: 'KS2 • Prehistory', badgeBg: 'rgba(146, 64, 14, 0.95)' },
       ks2_romans: { stage: 'ks2', eraBadge: 'KS2 • Roman Britain', badgeBg: 'rgba(146, 64, 14, 0.95)' },
@@ -720,10 +767,10 @@ export function renderDashboard() {
   html += `
         </div>
         <aside class="hh-dash-rail no-print" aria-label="Study Tools &amp; Daily Spotlight">
-          ${!isLockedKs2Dash ? parts.progressRailCardHtml : ''}
-          ${!isLockedKs2Dash ? '<div id="homepage-gallery-spotlight-root" class="hh-rail-slot-gallery"></div>' : ''}
-          ${!isLockedKs2Dash ? parts.quickWarmupsRailCardHtml : ''}
-          ${!isLockedKs2Dash ? parts.installScreenful2CardHtml : ''}
+          ${!isLockedKs2Dash && !isLockedKs1Dash ? parts.progressRailCardHtml : ''}
+          ${!isLockedKs2Dash && !isLockedKs1Dash ? '<div id="homepage-gallery-spotlight-root" class="hh-rail-slot-gallery"></div>' : ''}
+          ${!isLockedKs2Dash && !isLockedKs1Dash ? parts.quickWarmupsRailCardHtml : ''}
+          ${!isLockedKs2Dash && !isLockedKs1Dash ? parts.installScreenful2CardHtml : ''}
         </aside>
       </div>
     </div>

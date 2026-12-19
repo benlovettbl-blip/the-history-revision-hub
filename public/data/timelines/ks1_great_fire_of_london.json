@@ -1,0 +1,62 @@
+{
+  "unit_id": "ks1_great_fire_of_london",
+  "title": "The Great Fire of London (1666) Story Timeline",
+  "milestones": [
+    {
+      "date": "1666 (Before)",
+      "label": "Wooden London",
+      "detail": "Narrow timber lanes & houses built on Old London Bridge.",
+      "lesson": 1,
+      "image": "/units/ks1_great_fire_of_london/assets/hollar_old_st_pauls_detail.jpg"
+    },
+    {
+      "date": "Sun 2 Sept 1666",
+      "label": "Pudding Lane Spark",
+      "detail": "Fire starts after midnight in Thomas Farriner’s bakery.",
+      "lesson": 2,
+      "image": "/units/ks1_great_fire_of_london/assets/bakery_oven_historical.jpg"
+    },
+    {
+      "date": "Sun 2 Sept (3am)",
+      "label": "Pepys Writes",
+      "detail": "Samuel Pepys wakes up and writes in his secret shorthand diary.",
+      "lesson": 3,
+      "image": "/units/ks1_great_fire_of_london/assets/samuel_pepys_portrait_1666.jpg"
+    },
+    {
+      "date": "Mon 3 Sept 1666",
+      "label": "Boats on the Thames",
+      "detail": "Strong wind spreads flames; families escape safely by boat.",
+      "lesson": 3,
+      "image": "/units/ks1_great_fire_of_london/assets/cover_great_fire_london.jpg"
+    },
+    {
+      "date": "Tue 4 Sept 1666",
+      "label": "Old St Paul’s & Firebreaks",
+      "detail": "Old St Paul’s burns; King Charles II orders wide firebreaks.",
+      "lesson": 4,
+      "image": "/units/ks1_great_fire_of_london/assets/hollar_burning_old_st_pauls_ycba.jpg"
+    },
+    {
+      "date": "Wed 5 Sept 1666",
+      "label": "Wind Drops!",
+      "detail": "The east wind stops and the big flames are nearly out.",
+      "lesson": 4,
+      "image": "/units/ks1_great_fire_of_london/assets/hollar_map_london_gutted_1666.jpg"
+    },
+    {
+      "date": "1667–1710",
+      "label": "Brick City & New St Paul’s",
+      "detail": "Brick and stone rules begin; Wren builds new St Paul’s Cathedral.",
+      "lesson": 5,
+      "image": "/units/ks1_great_fire_of_london/assets/st_pauls_cathedral_modern.jpg"
+    },
+    {
+      "date": "Today",
+      "label": "Monument & 999 Safety",
+      "detail": "The Monument, Pudding Lane plaque, smoke alarms & red fire engines!",
+      "lesson": 6,
+      "image": "/units/ks1_great_fire_of_london/assets/monument_great_fire_london.jpg"
+    }
+  ]
+}

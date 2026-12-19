@@ -1911,6 +1911,7 @@ async function renderRegister() {
 
   // Render standalone KS2 Phase 3B, GCSE American West, Crime & Punishment & OCR J198 Ancient History Unit Source Bibliographies
   for (const extraUnitId of [
+    'ks1_great_fire_of_london',
     'ks2_kingdom_of_benin',
     'ks2_victorian_britain',
     'ks2_local_history_detective',

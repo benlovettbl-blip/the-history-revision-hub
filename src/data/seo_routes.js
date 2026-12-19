@@ -637,6 +637,21 @@ export const SEO_UNIT_ROUTES = [
     priority: '0.85',
   },
 
+  // Key Stage 1: Infant Primary History (Ages 5–7)
+  {
+    unitId: 'ks1_great_fire_of_london',
+    slug: 'ks1-great-fire-of-london',
+    aliases: ['great-fire-of-london-ks1', 'year-2-great-fire-of-london'],
+    keyStage: 'Key Stage 1',
+    examBoard: 'UK National Curriculum Key Stage 1 Primary History',
+    heading: 'The Great Fire of London (1666) — Year 2 Pilot Unit',
+    seoTitle:
+      'KS1 Great Fire of London (1666) | Carpet Story Mode, Audio & Print Packs | HistoryStep',
+    metaDescription:
+      'Year 2 (ages 6–7) UK National Curriculum Primary History unit on the Great Fire of London (1666): British audio Carpet Story Mode, editable PowerPoint/PDF slides, Floorbook & glue-in sheets, Knowledge Organiser, and verified museum archives.',
+    priority: '0.85',
+  },
+
   // Key Stage 2: Primary History
   {
     unitId: 'ks2_stone_to_iron_age',

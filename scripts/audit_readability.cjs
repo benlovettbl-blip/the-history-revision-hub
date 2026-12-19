@@ -47,6 +47,26 @@ const SPOTLIGHT_ABSTRACT_BADGE_RE =
   /\b(DOCTRINE|SUPREMACY|MECHANISM|SIGNIFICANCE|PRAGMATISM|POLYGAMOUS|EPIROTE|DILEMMA|ENFORCEMENT|CONTINUITY|SOVEREIGNTY|HEGEMONY|LEGITIMACY|SUBVERSION|EXPROPRIATION|PROLIFERATION|BUREAUCRACY|INTERVENTION|RETRIBUTION|CAPITULATION|ANNEXATION|INSURRECTION|STRATIFICATION|RADICALISATION|POLARISATION|MOBILISATION|AUTONOMY|IDEOLOGICAL)\b/g;
 
 const THRESHOLDS = {
+  KS1_Y1: {
+    label: 'KS1 Year 1 (Ages 5–6)',
+    maxAvgWps: 10.5,
+    hardMaxSent: 13,
+    minParas: 1,
+    maxFkAge: 8.2,
+    maxProseFk: 7.8,
+    maxComplexPct: 8.5,
+    maxBlockWords: 55,
+  },
+  KS1_Y2: {
+    label: 'KS1 Year 2 (Ages 6–7)',
+    maxAvgWps: 12.0,
+    hardMaxSent: 15,
+    minParas: 1,
+    maxFkAge: 9.2,
+    maxProseFk: 8.8,
+    maxComplexPct: 10.0,
+    maxBlockWords: 75,
+  },
   KS2_LOWER: {
     label: 'KS2 Lower (Years 3–4, Ages 7–9)',
     maxAvgWps: 15.5,
@@ -254,6 +274,11 @@ function isKs2Cohort(cohort) {
 }
 
 function getCohort(unitId) {
+  if (unitId.startsWith('ks1_')) {
+    return unitId === 'ks1_toys_homes_seaside' || unitId === 'ks1_castles_and_monarchs' || unitId === 'ks1_local_history_doorstep'
+      ? 'KS1_Y1'
+      : 'KS1_Y2';
+  }
   if (unitId.startsWith('ks2_')) return KS2_LOWER_IDS.has(unitId) ? 'KS2_LOWER' : 'KS2_UPPER';
   if (unitId.startsWith('ocr_') || unitId.startsWith('aqa_') || GCSE_IDS.has(unitId)) return 'GCSE';
   return 'KS3';

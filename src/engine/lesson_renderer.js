@@ -75,6 +75,8 @@ import { openUnifiedTeacherGuidance } from './teacher_guidance_modal.js';
 import { isOcrAncientUnit, renderAncientLesson } from './ancient_lesson_renderer.js';
 import { initLaptopModeForLesson } from './laptop_mode.js';
 import { translateKs2SourceBadge } from '../utils/ks2_mode.js';
+import { isKs1UnitId, translateKs1SourceBadge } from '../utils/ks1_mode.js';
+import { openKs1CarpetPresenter } from '../ks1_carpet_presenter.js';
 import { openCpBritainAtlasModal } from '../cp_britain_whitechapel_atlas.js';
 import {
   isLocalHistoryPackEnabledForSchool,
@@ -463,7 +465,8 @@ export function renderLesson(lesson) {
   const isCme =
     unitId === 'cme_new' ||
     (typeof window !== 'undefined' && window.currentUnitId === 'cme_new');
-  const isKs2 = checkIsKs2(unitId, activeUnit);
+  const isKs1 = isKs1UnitId(unitId, activeUnit);
+  const isKs2 = !isKs1 && checkIsKs2(unitId, activeUnit);
   const isKs3 = checkIsKs3(unitId, activeUnit);
   const isGCSE = checkIsGCSE(unitId, activeUnit);
   if (typeof window !== 'undefined') {
@@ -549,7 +552,11 @@ export function renderLesson(lesson) {
     if (!promptText || !String(promptText).trim()) return '';
     const enqIdx = sourceEnquiryCounter++;
     const rawBadge = resolveSourceEnquiryBadge(srcObj, promptText);
-    const dynamicBadge = isKs2 ? translateKs2SourceBadge(rawBadge) : rawBadge;
+    const dynamicBadge = isKs1
+      ? translateKs1SourceBadge(rawBadge)
+      : isKs2
+        ? translateKs2SourceBadge(rawBadge)
+        : rawBadge;
     const modeCfg = resolveSourceEnquiryMode(srcObj, promptText);
     const fmt = (txt) =>
       typeof window !== 'undefined' && window.formatBold ? window.formatBold(txt) : txt;
@@ -899,9 +906,13 @@ export function renderLesson(lesson) {
 
   const contextualLabBtnHtml = '';
 
+  const ks1CarpetBtnHtml =
+    isKs1 && !isTrip && Array.isArray(lesson.ks1_pack?.carpet_slides) && lesson.ks1_pack.carpet_slides.length > 0
+      ? `<button type="button" class="hh-bar-btn no-print" onclick="window.openKs1CarpetPresenter && window.openKs1CarpetPresenter('${unitId}', ${currentIndex})" style="background:#c2410c;color:#ffffff;border:none;border-radius:10px;min-height:44px;padding:0 14px;font-family:'Lexend',sans-serif;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:7px;" title="Launch fullscreen Interactive Whiteboard Carpet Story Mode"><i class="fa-solid fa-chalkboard"></i> <span>Carpet Story Mode</span></button>`
+      : '';
   const ks2CalmBtnHtml =
-    isKs2 && !isTrip
-      ? `<button type="button" class="hh-bar-btn hh-bar-btn-calm no-print${calmActive ? ' is-active' : ''}" onclick="const on = document.body.classList.toggle('hh-calm-reading-mode'); document.querySelectorAll('.hh-bar-btn-calm, .launchpad-calm-btn').forEach((b) => { b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });" aria-pressed="${calmActive ? 'true' : 'false'}" title="Calm Read: hide inline name chips and dotted underlines for distraction-free reading"><i class="fa-solid fa-feather-pointed"></i> <span class="hh-bar-lbl-desktop">Calm Read</span><span class="hh-bar-lbl-mobile">Calm</span></button>`
+    (isKs2 || isKs1) && !isTrip
+      ? `${ks1CarpetBtnHtml}<button type="button" class="hh-bar-btn hh-bar-btn-calm no-print${calmActive ? ' is-active' : ''}" onclick="const on = document.body.classList.toggle('hh-calm-reading-mode'); document.querySelectorAll('.hh-bar-btn-calm, .launchpad-calm-btn').forEach((b) => { b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });" aria-pressed="${calmActive ? 'true' : 'false'}" title="Calm Read: hide inline name chips and dotted underlines for distraction-free reading"><i class="fa-solid fa-feather-pointed"></i> <span class="hh-bar-lbl-desktop">${isKs1 ? 'Soft Page' : 'Calm Read'}</span><span class="hh-bar-lbl-mobile">Calm</span></button>`
       : '';
 
   const resolvedHeroImage = getAssetUrl(heroImage);
@@ -945,6 +956,25 @@ export function renderLesson(lesson) {
             `<button type="button" class="hh-menu-item btn-lesson-workbook-pdf" onclick="window.openSlicedLessonPdf && window.openSlicedLessonPdf('${unitId}', '${safeLessonIdJs}', ${currentIndex}, this)" title="Download printable ${pgCount}-page Lesson Worksheet (${sliceInfo.spread}) — auto-stamped with your School Name"><i class="fa-solid fa-file-pdf" style="color: #dc2626;"></i> <span>Lesson PDF (${pgCount}p)</span></button>`,
           );
         }
+        if (isKs1) {
+          const ks1Wb = activeUnit?.workbooks || {};
+          const ks1Links = [
+            [ks1Wb.carpet_slides_pdf, 'fa-chalkboard', '#c2410c', 'Carpet Slides (Offline PDF)'],
+            [ks1Wb.carpet_slides_pptx, 'fa-file-powerpoint', '#ea580c', 'Carpet Slides (Editable .pptx)'],
+            [ks1Wb.table_cards_pdf, 'fa-scissors', '#0f766e', 'Laminated Table Cards'],
+            [ks1Wb.floorbook_topic_pack_pdf, 'fa-note-sticky', '#2563eb', 'Floorbook & Topic-Book Pack'],
+            [ks1Wb.ko_working_wall_pdf, 'fa-thumbtack', '#7c3aed', 'Knowledge Organiser & Wall'],
+            [ks1Wb.teacher_quick_card_pdf, 'fa-chalkboard-user', '#be185d', 'Teacher Quick-Card (2p)'],
+            [ks1Wb.storybook_pdf, 'fa-book-open', '#92400e', 'Class Storybook (16p)'],
+          ];
+          ks1Links.forEach(([href, icon, colour, label]) => {
+            if (href) {
+              printItems.push(
+                `<a href="${href}" target="_blank" rel="noopener" class="hh-menu-item"><i class="fa-solid ${icon}" style="color: ${colour};"></i> <span>${label}</span></a>`,
+              );
+            }
+          });
+        }
         if (isKs2) {
           printItems.push(
             `<button type="button" class="hh-menu-item btn-ks2-worksheet-launcher" onclick="window.openKs2WorksheetModal && window.openKs2WorksheetModal('${lesson.id}', ${currentIndex}, '${unitId}')" title="Open Lesson Worksheet &amp; Full Illustrated Workbook (PDF &amp; Print)"><i class="fa-solid fa-file-lines" style="color: #2563eb;"></i> <span>Worksheet &amp; Workbook</span></button>`,
@@ -982,6 +1012,11 @@ export function renderLesson(lesson) {
         if (lesson.note_scaffold) {
           studyItems.push(
             `<button type="button" class="hh-menu-item btn-note-scaffold-jump" onclick="const sc = document.getElementById('lesson-note-scaffold'); if(sc) { sc.open = true; sc.scrollIntoView({ behavior: 'smooth' }); }"><i class="fa-solid fa-pen-to-square" style="color: #16a34a;"></i> <span>Core Lesson Task</span></button>`,
+          );
+        }
+        if (isKs1) {
+          studyItems.push(
+            `<button type="button" class="hh-menu-item btn-ks1-quiz-jump" onclick="if(window.consolidateStations && window.consolidateStations['${lesson.id}'] && !window.consolidateStations['${lesson.id}'].isOpen){ window.switchConsolidateTab('${lesson.id}', 'quiz'); } else if(window.consolidateStations && window.consolidateStations['${lesson.id}'] && window.consolidateStations['${lesson.id}'].mode !== 'quiz'){ window.switchConsolidateTab('${lesson.id}', 'quiz'); } const qb = document.getElementById('tab-btn-quiz-${lesson.id}'); if(qb) qb.scrollIntoView({ behavior: 'smooth', block: 'start' });"><i class="fa-solid fa-circle-question" style="color: #d97706;"></i> <span>Quick Picture Check</span></button>`,
           );
         }
         if (isKs2) {

@@ -141,6 +141,15 @@ export const ICONIC_LESSON_VISUALS = {
     },
   },
 
+  ks1_great_fire_of_london: {
+    gf_l01: { cardImage: '/units/ks1_great_fire_of_london/assets/old_london_bridge_1600s.jpg' },
+    gf_l02: { cardImage: '/units/ks1_great_fire_of_london/assets/bakery_oven_historical.jpg' },
+    gf_l03: { cardImage: '/units/ks1_great_fire_of_london/assets/samuel_pepys_portrait_1666.jpg', cardPosition: 'center 20%' },
+    gf_l04: { cardImage: '/units/ks1_great_fire_of_london/assets/leather_fire_bucket_historic.jpg' },
+    gf_l05: { cardImage: '/units/ks1_great_fire_of_london/assets/hollar_map_london_gutted_1666.jpg' },
+    gf_l06: { cardImage: '/units/ks1_great_fire_of_london/assets/monument_great_fire_london.jpg', cardPosition: 'center 35%' },
+  },
+
   ks2_stone_to_iron_age: {
     lesson_1: {
       cardImage: '/units/ks2_stone_to_iron_age/assets/woolly_mammoth_reconstruction.jpg',

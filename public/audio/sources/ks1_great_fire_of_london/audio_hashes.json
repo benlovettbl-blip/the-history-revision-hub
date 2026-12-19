@@ -1,0 +1,23 @@
+{
+  "unit_id": "ks1_great_fire_of_london",
+  "engine": "edge-tts",
+  "voices": [
+    "en-GB-RyanNeural",
+    "en-GB-SoniaNeural"
+  ],
+  "updated_at": "2026-12-19T08:35:28.970177+00:00",
+  "hashes": {
+    "gf_l01_sA.mp3": "204d1015e813b891",
+    "gf_l01_sB.mp3": "aadf284cae2d617a",
+    "gf_l02_sA.mp3": "3f00f59145086774",
+    "gf_l02_sB.mp3": "f3f8652f760587aa",
+    "gf_l03_sA.mp3": "65057d83fe8d7d84",
+    "gf_l03_sB.mp3": "bc9c89d39ea9f415",
+    "gf_l04_sA.mp3": "9e755ff4d9809ba8",
+    "gf_l04_sB.mp3": "9e99d790f7481d9e",
+    "gf_l05_sA.mp3": "95096295bcef8ff6",
+    "gf_l05_sB.mp3": "9b3c329206735694",
+    "gf_l06_sA.mp3": "e4777aa22c4c6048",
+    "gf_l06_sB.mp3": "42a09265ab4fe7c1"
+  }
+}

@@ -31,6 +31,7 @@ import {
   isChessClubEnabledForSchool,
 } from './engine/school_config.js';
 import { isKs2ActiveContext } from './utils/ks2_mode.js';
+import { isKs1ActiveContext, isKs1UnitId } from './utils/ks1_mode.js';
 import { stopAllEscapeCinemaVoices } from './interactive_labs/escape_room_brand.js';
 import {
   ARCADE_COURSE_DIRECTORY,
@@ -576,9 +577,11 @@ export async function renderArcadeView(options = {}) {
 
   const urlParams =
     typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
+  const isKs1Context = isKs1UnitId(unitId, unitData);
   const isKs2Context =
-    String(unitId).toLowerCase().startsWith('ks2_') ||
-    Boolean(unitData?.is_ks2 || unitData?.keyStage === 'KS2');
+    !isKs1Context &&
+    (String(unitId).toLowerCase().startsWith('ks2_') ||
+      Boolean(unitData?.is_ks2 || unitData?.keyStage === 'KS2'));
 
   let currentScope =
     options.lessonScope !== undefined
@@ -631,11 +634,14 @@ export async function renderArcadeView(options = {}) {
   }
 
   function buildCourseOptionsHtml() {
-    const enforceKs2Fence = Boolean(isKs2Context || isKs2ActiveContext(unitId, unitData));
+    const enforceKs1Fence = Boolean(isKs1Context || isKs1ActiveContext(unitId, unitData));
+    const enforceKs2Fence = !enforceKs1Fence && Boolean(isKs2Context || isKs2ActiveContext(unitId, unitData));
     const rawPinnedIds = readPinnedCourseIds().filter((id) => isUnitAllowedForSchool(id));
-    const pinnedIds = enforceKs2Fence
-      ? rawPinnedIds.filter((id) => String(id).toLowerCase().startsWith('ks2_'))
-      : rawPinnedIds;
+    const pinnedIds = enforceKs1Fence
+      ? rawPinnedIds.filter((id) => String(id).toLowerCase().startsWith('ks1_'))
+      : enforceKs2Fence
+        ? rawPinnedIds.filter((id) => String(id).toLowerCase().startsWith('ks2_'))
+        : rawPinnedIds;
     const pinnedSet = new Set(pinnedIds);
 
     let optionsMarkup = '';
@@ -648,7 +654,7 @@ export async function renderArcadeView(options = {}) {
       optionsMarkup += `</optgroup>`;
     }
 
-    const visibleGroups = enforceKs2Fence ? ['KS2'] : ['GCSE', 'KS3', 'KS2'];
+    const visibleGroups = enforceKs1Fence ? ['KS1'] : enforceKs2Fence ? ['KS2'] : ['GCSE', 'KS3', 'KS2'];
     visibleGroups.forEach((grp) => {
       const items = ARCADE_COURSE_DIRECTORY.filter(
         (c) =>

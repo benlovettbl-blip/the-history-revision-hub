@@ -58,6 +58,9 @@ export const MASTER_DISCIPLINARY_STRANDS = [
 ];
 
 export const CANONICAL_ALL_THROUGH_UNITS = [
+  // Key Stage 1 (Infant Primary — Pilot)
+  { unitId: 'ks1_great_fire_of_london', phase: 'KS1', cohort: 'Year 2 (Ages 6–7)', displayTitle: 'The Great Fire of London (1666)' },
+
   // Key Stage 2 (12 Courses)
   { unitId: 'ks2_stone_to_iron_age', phase: 'KS2', cohort: 'Lower KS2 (Y3–4)', displayTitle: 'Stone Age to Iron Age Britain (c. 800,000 BC–AD 43)' },
   { unitId: 'ks2_ancient_egypt', phase: 'KS2', cohort: 'Lower KS2 (Y3–4)', displayTitle: 'Ancient Egypt & River Cradles (c. 3100–30 BC)' },

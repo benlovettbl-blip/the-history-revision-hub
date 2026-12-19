@@ -1,6 +1,30 @@
 {
   "yearGroups": [
     {
+      "year": "Key Stage 1",
+      "ks": "Key Stage 1 Infant Primary (Ages 5–7)",
+      "units": [
+        {
+          "uid": "ks1_great_fire_of_london",
+          "terms": [
+            "Autumn 1"
+          ],
+          "shortTitle": "The Great Fire of London (1666) — Year 2 Pilot",
+          "summary": "A 6-lesson Year 2 pilot unit exploring London in 1666, Thomas Farriner’s bakery on Pudding Lane, Samuel Pepys’s secret shorthand diary, leather buckets and firebreaks, rebuilding in brick under Charles II and Christopher Wren, and The Monument today.",
+          "vocab": "bakery, timber, spread, diary, firebreak, brick, monument",
+          "skills": [
+            "Within vs Beyond Living Memory",
+            "4-Day Sequence & Chronology",
+            "Eyewitness Diary & Map Clues",
+            "Simple Cause & Change (because / so)"
+          ],
+          "assessment": "Oral Picture Checks (True or Trick?), Floorbook pupil voice, loose glue-in Topic-Book tasks, and 1-page WT / EXS / GDS Teacher Observation Tick-Sheet.",
+          "smsc": "<strong>Social & Safety:</strong> Fire safety today (smoke alarms, 999 firefighters, brick homes). <strong>Cultural:</strong> Remembering 1666 through St Paul’s Cathedral, The Monument, and Pudding Lane.",
+          "careers": "Firefighter, Architect, Museum Guide, Historian, Baker"
+        }
+      ]
+    },
+    {
       "year": "Key Stage 2",
       "ks": "Key Stage 2 Primary",
       "units": [

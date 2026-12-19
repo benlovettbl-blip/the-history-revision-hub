@@ -8,6 +8,7 @@ import { UNIT_RESOURCES_CATALOG, isStaffModeActive } from './data/unit_resources
 import { isUnitAllowedForSchool } from './engine/school_config.js';
 import { isVerifiedPdf } from './verified_pdf_manifest.js';
 import { isKs2ActiveContext, isKs2UnitId } from './utils/ks2_mode.js';
+import { isKs1ActiveContext, isKs1UnitId } from './utils/ks1_mode.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
 import { getNormalizedExamQuestions, hasLessonExamPractice } from './engine/exam_practice_adapter.js';
 
@@ -197,6 +198,7 @@ function getCleanUnitTitle(unitId, unitData) {
  */
 function getYearStageBadge(unitId) {
   const id = String(unitId || '');
+  if (id.startsWith('ks1_')) return 'Key Stage 1';
   if (id === 'ks2_ww2' || id.startsWith('ks2')) return 'Key Stage 2';
   if (
     [
@@ -1007,7 +1009,11 @@ function searchCurriculumWithCounts(
     document.body.classList.contains('hh-mobile-pupil-mode') &&
     !staffActive;
 
+  const enforceKs1SafeguardFence =
+    isKs1ActiveContext(activeUnit) &&
+    !(typeof window !== 'undefined' && window.__hhSearchUnlockAllStages === true);
   const enforceKs2SafeguardFence =
+    !enforceKs1SafeguardFence &&
     isKs2ActiveContext(activeUnit) &&
     !(typeof window !== 'undefined' && window.__hhSearchUnlockAllStages === true);
 
@@ -1019,13 +1025,20 @@ function searchCurriculumWithCounts(
         urlParams.get('mode') === 'pupil' ||
         urlParams.get('safeguard') === 'true'),
   );
+  let hasKs1SessionPortal = false;
   let hasKs2SessionPortal = false;
   try {
+    hasKs1SessionPortal =
+      typeof sessionStorage !== 'undefined' && sessionStorage.getItem('hh_portal') === 'ks1';
     hasKs2SessionPortal =
       typeof sessionStorage !== 'undefined' && sessionStorage.getItem('hh_portal') === 'ks2';
   } catch (_) {}
+  const isKs1PortalActive =
+    isLocked && (hasKs1SessionPortal || Boolean(urlParams && urlParams.get('portal') === 'ks1'));
   const isKs2PortalActive =
-    isLocked && (hasKs2SessionPortal || Boolean(urlParams && urlParams.get('portal') === 'ks2'));
+    !isKs1PortalActive &&
+    isLocked &&
+    (hasKs2SessionPortal || Boolean(urlParams && urlParams.get('portal') === 'ks2'));
 
   const directScored = [];
   const fuzzyScored = [];
@@ -1034,12 +1047,19 @@ function searchCurriculumWithCounts(
     const item = index[i];
     if (item.staffOnly && !staffActive) continue;
     if (item.unitId && !isUnitAllowedForSchool(item.unitId)) continue;
+    // Infant Primary (KS1) Safeguarding Fence: strictly ONLY ks1_* items
+    if (enforceKs1SafeguardFence) {
+      if (item.type === 'exam' || !isKs1UnitId(item.unitId)) continue;
+    }
     // Primary School Safeguarding Fence: never surface KS3/GCSE hits to KS2 pupils
     if (enforceKs2SafeguardFence) {
       if (item.type === 'exam' || !isKs2UnitId(item.unitId)) continue;
     }
     // Hide printable PDF booklet downloads from mobile pupil search
     if (isMobilePupilSearch && item.type === 'resource' && item.resourceKind === 'booklet') {
+      continue;
+    }
+    if (isKs1PortalActive && item.stageBadge !== 'Key Stage 1') {
       continue;
     }
     if (isKs2PortalActive && item.stageBadge !== 'Key Stage 2') {

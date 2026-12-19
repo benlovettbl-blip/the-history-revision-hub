@@ -1900,6 +1900,25 @@ export const SCHEMES_OF_WORK_DATA = {
       }
     ]
   },
+  "ks1_great_fire_of_london": {
+    "unitId": "ks1_great_fire_of_london",
+    "yearGroup": "Year 2 (Ages 6–7)",
+    "keyStage": "KS1",
+    "title": "The Great Fire of London (1666)",
+    "subtitle": "London Long Ago, Pudding Lane, Samuel Pepys’s Secret Diary, Buckets & Firebreaks, Rebuilding in Brick, and The Monument Today",
+    "overarchingEnquiry": "Why did a tiny bakery fire burn down so much of London — and how did London change after?",
+    "textbookPdf": "/pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_storybook.pdf",
+    "sowPdf": "/pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_teacher_quick_card.pdf",
+    "workbookPdf": "/pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_floorbook_topic_pack.pdf",
+    "enquiries": [
+      { "num": 1, "title": "London Long Ago (1666)", "enquiryQuestion": "What was London like before the fire?", "disciplinaryFocus": "Then & Now", "vocabulary": ["timber", "spread", "bakery"] },
+      { "num": 2, "title": "A Spark in Pudding Lane", "enquiryQuestion": "Why did the fire spread so fast?", "disciplinaryFocus": "Why It Happened", "vocabulary": ["bakery", "spread", "timber"] },
+      { "num": 3, "title": "Samuel Pepys’s Secret Diary", "enquiryQuestion": "How do we know what happened in 1666?", "disciplinaryFocus": "Diary Clue", "vocabulary": ["diary", "spread"] },
+      { "num": 4, "title": "Buckets, Hooks & Firebreaks!", "enquiryQuestion": "How did people try to stop the Great Fire?", "disciplinaryFocus": "Then & Now", "vocabulary": ["firebreak", "spread"] },
+      { "num": 5, "title": "Rebuilding a Brick City", "enquiryQuestion": "How did London change after the fire?", "disciplinaryFocus": "What Changed?", "vocabulary": ["brick", "timber"] },
+      { "num": 6, "title": "Remembering 1666", "enquiryQuestion": "How do we remember the Great Fire today?", "disciplinaryFocus": "Why It Matters", "vocabulary": ["monument", "brick"] }
+    ]
+  },
   "ks2_stone_to_iron_age": {
     "unitId": "ks2_stone_to_iron_age",
     "yearGroup": "Key Stage 2",

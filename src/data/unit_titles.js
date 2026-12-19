@@ -15,6 +15,15 @@
 
 export const UNIT_TITLE_REGISTRY = {
   // =========================================================================
+  // KEY STAGE 1 (INFANT PRIMARY — PILOT)
+  // =========================================================================
+  ks1_great_fire_of_london: {
+    title: 'The Great Fire of London (1666)',
+    shortTitle: 'Great Fire of London',
+    stage: 'ks1',
+  },
+
+  // =========================================================================
   // KEY STAGE 2 (PRIMARY — 12 UNITS)
   // =========================================================================
   ks2_stone_to_iron_age: {

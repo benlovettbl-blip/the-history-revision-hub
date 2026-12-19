@@ -5,6 +5,7 @@
  */
 
 import { isKs2UnitId, extractKs2ShortHook } from './utils/ks2_mode.js';
+import { isKs1UnitId, extractKs1ShortHook } from './utils/ks1_mode.js';
 import { resolveAudioUrl } from './engine/assets.js';
 
 const HOME_HOOK_AUDIO_UNITS = new Set([
@@ -781,6 +782,18 @@ export const unitSynopses = {
       'Portuguese Manillas, 1897 & Restitution Today',
     ],
   },
+  ks1_great_fire_of_london: {
+    period: 'September 1666',
+    synopsis:
+      'Travel back over 360 years to narrow wooden London in September 1666! Step inside Thomas Farriner’s bakery on Pudding Lane, crack Samuel Pepys’s secret shorthand diary, try leather buckets and wide firebreaks, and see how King Charles II and Sir Christopher Wren rebuilt a stronger brick city with St Paul’s Cathedral and The Monument.',
+    tags: [
+      'London Long Ago & Wooden Streets (1666)',
+      'Pudding Lane & Why the Fire Spread',
+      'Samuel Pepys’s Secret Shorthand Diary',
+      'Leather Buckets, Squirts & Firebreaks',
+      'Brick City, St Paul’s & The Monument',
+    ],
+  },
   ks2_victorian_britain: {
     period: '1837 – 1901',
     synopsis:
@@ -997,6 +1010,19 @@ export function renderUnitSynopsis(data, unitId) {
   const periodBadge = period
     ? `<span class="archival-shelfmark-stamp" style="font-size: 0.74rem; color: #475569; border-color: #cbd5e1; background: #ffffff;">${period}</span>`
     : '';
+
+  if (isKs1UnitId(effectiveUnitId, data)) {
+    const shortHook = extractKs1ShortHook(explicitHook || fullSynopsisText, 30);
+    return `
+      <div class="unit-synopsis-card ks1-synopsis-card" style="background:#FDF8EE;border:2px solid #fdba74;border-left:6px solid #c2410c;border-radius:16px;padding:18px 22px;margin-bottom:20px;font-family:'Lexend',sans-serif;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;flex-wrap:wrap;gap:8px;">
+          <span style="background:#ffedd5;color:#9a3412;font-size:0.8rem;font-weight:700;padding:4px 12px;border-radius:999px;">Year 2 History Adventure • Ages 6–7</span>
+          ${periodBadge}
+        </div>
+        <p style="margin:0;font-size:1.08rem;line-height:1.65;color:#1e293b;">${shortHook}</p>
+      </div>
+    `;
+  }
 
   if (isKs2UnitId(effectiveUnitId, data)) {
     const shortHook = explicitHook || extractKs2ShortHook(fullSynopsisText, 2, 44);

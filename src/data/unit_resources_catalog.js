@@ -40,6 +40,43 @@ export function isStaffModeActive() {
 
 export const UNIT_RESOURCES_CATALOG = {
   // ============================================================================
+  // KEY STAGE 1 (INFANT PRIMARY — PILOT)
+  // ============================================================================
+  ks1_great_fire_of_london: {
+    unitTitle: 'The Great Fire of London (1666) — Year 2 Pilot',
+    specSubtitle: 'Key Stage 1 History • Year 2 (Ages 6–7) • 6 Lessons',
+    stage: 'ks1',
+    textbook: {
+      title: 'Great Fire of London Shared Reading-Corner Storybook',
+      label: 'Class Storybook (16p)',
+      pages: '16 Pages',
+      desc: 'One or two durable shared copies for the carpet & book corner — self-hosted Lexend, real museum plates, zero AI art.',
+      htmlUrl: '/units/ks1_great_fire_of_london/textbook.html',
+      pdfUrl: '/pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_storybook.pdf',
+      downloadName: 'KS1_Great_Fire_of_London_Storybook.pdf',
+      printSpec: PRINT_SPEC_A4,
+    },
+    workbook: {
+      title: 'Floorbook & Loose Glue-In Topic-Book Pack',
+      label: 'Floorbook & Topic Pack',
+      pages: '8 Pages',
+      desc: '6 single-page tactile Year 2 Topic-Book sheets (13–14mm lines, ✎ TA-scribe icon) plus Floorbook enquiry headers & speech bubbles.',
+      pdfUrl: '/pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_floorbook_topic_pack.pdf',
+      downloadName: 'KS1_Great_Fire_of_London_Floorbook_Topic_Pack.pdf',
+      printSpec: PRINT_SPEC_A4,
+    },
+    schemeOfWork: {
+      title: 'Teacher Quick-Card & Medium-Term Plan (2p)',
+      label: 'Teacher Quick-Card',
+      pages: '2 Pages',
+      desc: '3 Core Facts, 5 Myths Busted, 2-line fire reassurance script, Continuous Provision/Drama/Tuff Tray ideas, and WT/EXS/GDS tick-sheet.',
+      pdfUrl: '/pdfs/ks1_great_fire_of_london/ks1_great_fire_of_london_teacher_quick_card.pdf',
+      downloadName: 'KS1_Great_Fire_of_London_Teacher_Quick_Card.pdf',
+      printSpec: PRINT_SPEC_A4,
+    },
+  },
+
+  // ============================================================================
   // KEY STAGE 2
   // ============================================================================
   ks2_stone_to_iron_age: {

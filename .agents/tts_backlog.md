@@ -9,7 +9,7 @@
 
 | ID | Status | Scope / Asset | Why Pending / Deferred | Exact Command(s) to Run | Estimated Scope |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| — | `✅ NONE` | **Zero Pending Authored TTS Jobs** | All authored Gemini TTS jobs complete (`TTS-019` completed `12 Dec 2026`; only optional future expansion `TTS-F01` below) | — | `0` pending |
+| **TTS-KS1-01** | `⬜ OPTIONAL · EDGE NEURAL LIVE` | **`ks1_great_fire_of_london`** (KS1 Year 2 Pilot — `42` MP3s) | Live today on warm British Edge Neural TTS (`en-GB-SoniaNeural` `-8%` + `en-GB-RyanNeural` `-6%`, `$0.00`). Optional future upgrade to Gemini Studio TTS if desired. | `scripts/generate_ks1_great_fire_edge_audio.py` (or Studio wrapper) | `30` lesson + `12` source clips |
 
 ---
 

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "bucket": "hrh-media",
-  "updatedAt": "2026-12-19T00:16:31.133Z",
+  "updatedAt": "2026-12-19T08:42:18.068Z",
   "files": {
     "audio/arcade/cme/bark_avi_1.mp3": {
       "sha256": "2eec351f4866ea23235d190626ab3b81d2c0d274bb2b04c427fbc3fbe4dd86bf",
@@ -54947,11 +54947,11 @@
       "uploadedAt": "2026-12-02T01:18:23.097Z"
     },
     "audio/sources/aqa_elizabethan_england/lesson_13_sE.mp3": {
-      "sha256": "e7893b8c98167bdf1ce8ae0a982db195b608b09977def3f71b0828212b965396",
-      "md5": "f4e5eb1b9211d86f6ef95c0401f4a387",
-      "bytes": 67820,
-      "mtimeMs": 1797554332777,
-      "uploadedAt": "2026-12-02T01:18:23.108Z"
+      "sha256": "73c1415531c3bb2cdd6689eac0f08adfb54f0b985726eedfe5b491da572f6987",
+      "md5": "a103076daec881a5794df4bf7d82035c",
+      "bytes": 150188,
+      "mtimeMs": 1797669719934,
+      "uploadedAt": "2026-12-19T08:42:18.068Z"
     },
     "audio/sources/aqa_elizabethan_england/lesson_2_sA.mp3": {
       "sha256": "506e2f69a6d436531d328f743374b78825b71e643925147d107a08aeba6e10b1",
@@ -55143,11 +55143,11 @@
       "uploadedAt": "2026-12-02T01:18:23.369Z"
     },
     "audio/sources/aqa_elizabethan_england/timings.json": {
-      "sha256": "5f9ed0101370512e7d9fd4dd01653a21cb358e0758fa053bfefa8f4dbca88c55",
-      "md5": "6c0bf36a399e34e0c324f318044f67c5",
-      "bytes": 5867,
-      "mtimeMs": 1797554332794,
-      "uploadedAt": "2026-12-18T00:40:55.918Z"
+      "sha256": "845ad3b89e96c50baf154b2afe84c93b209c3737ea508198d0c7b7c27fafb436",
+      "md5": "7ade255aa1a1d9137c401e8d5e33fdeb",
+      "bytes": 5818,
+      "mtimeMs": 1797669720520,
+      "uploadedAt": "2026-12-19T08:42:18.065Z"
     },
     "audio/visual_sheets/aqa_elizabethan_england/l01_s1.mp3": {
       "sha256": "5be2ca287d8f7287de09fc3ded15ac910f27cc0220cd020c6d70c9384dc6b09b",
@@ -195745,11 +195745,11 @@
       "uploadedAt": "2026-12-15T13:41:39.415Z"
     },
     "audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_castle_priory_link.mp3": {
-      "sha256": "28ae7018347e7ff6fc6a1a50ab0777cf8c63501707163ec0ad9bedc4ab2690fa",
-      "md5": "d0868f0d5bfebd888e6a6337020b9714",
-      "bytes": 109292,
-      "mtimeMs": 1797342083823,
-      "uploadedAt": "2026-12-15T13:41:39.417Z"
+      "sha256": "4b1486e13fa951971b012dbd8545485f23c4bed1be273a5ea56b39999dfbaf16",
+      "md5": "2309537b58422c2a3028e9616b0fd95c",
+      "bytes": 101516,
+      "mtimeMs": 1797669673614,
+      "uploadedAt": "2026-12-19T08:42:02.830Z"
     },
     "audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_priors_lodging.mp3": {
       "sha256": "87976bc60170e22c9357e979de23663a03391760b24ea9c17bba3d0e7c60ea94",
@@ -241285,6 +241285,307 @@
       "bytes": 325676,
       "mtimeMs": 1797639204117,
       "uploadedAt": "2026-12-19T00:16:31.132Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l02_b4.mp3": {
+      "sha256": "c15372852efae6b2358a430a158347e0ade10cf33bbc274e873393ba0fb36f5e",
+      "md5": "9b207a48fc5d9b1a46709c181ce1a799",
+      "bytes": 104976,
+      "mtimeMs": 1797669316089,
+      "uploadedAt": "2026-12-19T08:42:02.975Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l01_b4.mp3": {
+      "sha256": "3036f2d1dc3e24680be02724d6380b7f5324f99b6736f610891e062ef2131672",
+      "md5": "3893f0250e43a0d7d0063d0caccf898f",
+      "bytes": 105840,
+      "mtimeMs": 1797669313692,
+      "uploadedAt": "2026-12-19T08:42:02.870Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l01_b1.mp3": {
+      "sha256": "409d404e8dc60b98d7394b33fbd852118317e9a9f3d77843b0bdc793fc17589d",
+      "md5": "2a63800525cada584771c09164c6ba96",
+      "bytes": 143856,
+      "mtimeMs": 1797669309449,
+      "uploadedAt": "2026-12-19T08:42:03.110Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l01_prologue.mp3": {
+      "sha256": "317d3d68f9c3af5d894e3eae9a471aec228ef8cd4e381dad9cd629ddc126de24",
+      "md5": "115cd6a4389af75e0f45b102d6f3eefa",
+      "bytes": 100368,
+      "mtimeMs": 1797669307875,
+      "uploadedAt": "2026-12-19T08:42:02.811Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l02_b1.mp3": {
+      "sha256": "65e3445be7aad3880d60d604b916750a76169708c3fe3a66ab6a221fddba1e80",
+      "md5": "bf70d7c1afd8b78f067c67450d6d6954",
+      "bytes": 127440,
+      "mtimeMs": 1797669314691,
+      "uploadedAt": "2026-12-19T08:42:02.848Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l03_b2.mp3": {
+      "sha256": "c4bd20fac8eaf341f034f099904b5057834d7c3ade9e425841306421d37c1fed",
+      "md5": "dd25e744b7244c6b7e9b245442f69c09",
+      "bytes": 119088,
+      "mtimeMs": 1797669318110,
+      "uploadedAt": "2026-12-19T08:42:03.049Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l03_prologue.mp3": {
+      "sha256": "56ea0e0978b9890b2991757133838ed5c1fb6bfb2a1955f49f415fac20cf1565",
+      "md5": "9b2de386c3549048b6b2a78881d74e3e",
+      "bytes": 96624,
+      "mtimeMs": 1797669317304,
+      "uploadedAt": "2026-12-19T08:42:03.076Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l01_b3.mp3": {
+      "sha256": "a23a39e8ee66ef5dc3c5cbd081bc44a4665e539ec94f74b502ff7fc5aa32d736",
+      "md5": "e2fc000b5785e813400d06329cd6ad03",
+      "bytes": 124272,
+      "mtimeMs": 1797669315183,
+      "uploadedAt": "2026-12-19T08:42:02.859Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l02_b3.mp3": {
+      "sha256": "fe7183a60e13745336270b6650f8bfa689e4ce3b1afa725effb2dd1aaab83a31",
+      "md5": "51b7531705c0a95697ab94cae9619424",
+      "bytes": 125568,
+      "mtimeMs": 1797669315898,
+      "uploadedAt": "2026-12-19T08:42:02.800Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l01_b2.mp3": {
+      "sha256": "a59b6ef54de3ef74f0d07c37110aec84c5039dd886c5fd364e3d7ab9f8ad3b5d",
+      "md5": "654c5eb675e4324e75f837df39070277",
+      "bytes": 117648,
+      "mtimeMs": 1797669309597,
+      "uploadedAt": "2026-12-19T08:42:03.063Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l03_b3.mp3": {
+      "sha256": "f2d383716fa75cb4b5bb60d0bed070a6bb41a16f449ca9c10c792d12d99bd552",
+      "md5": "f24639e3c2f5467021df397933a398b2",
+      "bytes": 91440,
+      "mtimeMs": 1797669318494,
+      "uploadedAt": "2026-12-19T08:42:02.984Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l03_b1.mp3": {
+      "sha256": "2a23a328001f4d2d99aef4fbf4b0cdf0766dd967fd82ef4e893c505098d62135",
+      "md5": "36760e0c68bf82e3647c6d8792d2c852",
+      "bytes": 125280,
+      "mtimeMs": 1797669317708,
+      "uploadedAt": "2026-12-19T08:42:03.035Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l02_b2.mp3": {
+      "sha256": "812e74a70c54adeaff00b98800e2ac1aa14d0567892106196c6a4fb2edf62186",
+      "md5": "3cbd984816d90aa5f5bf94e12cae9454",
+      "bytes": 109872,
+      "mtimeMs": 1797669314953,
+      "uploadedAt": "2026-12-19T08:42:03.104Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l02_prologue.mp3": {
+      "sha256": "ee9a50588bd51ed6c8dc87e13b00ceaebf9d52eaa0516e8c54fe54977e9fabd2",
+      "md5": "a2d3a6fdf071cdb96886b9d78ce49ad1",
+      "bytes": 110160,
+      "mtimeMs": 1797669313320,
+      "uploadedAt": "2026-12-19T08:42:03.092Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l03_b4.mp3": {
+      "sha256": "b36b2a0b86cfca01b1b0c168c43e9f505dc77c4a5af1250716cceb16fa8d9c9c",
+      "md5": "4890a3f93e4ec0060511e16c3c148ca0",
+      "bytes": 115920,
+      "mtimeMs": 1797669318852,
+      "uploadedAt": "2026-12-19T08:42:02.820Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l04_b1.mp3": {
+      "sha256": "aadc02877e73f8281c2c449ace03684f91279fd74f18ea1dc4e22b3c307e4635",
+      "md5": "87919a664228ff1d00c4b273e2fa1f35",
+      "bytes": 117504,
+      "mtimeMs": 1797669320388,
+      "uploadedAt": "2026-12-19T08:42:03.505Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l04_b3.mp3": {
+      "sha256": "8843893948ffbe44445a08c6ed681c9581d7852997b53a1abb1faeda6408fa04",
+      "md5": "b8da6fe7574496dde7b097314b22ba99",
+      "bytes": 118944,
+      "mtimeMs": 1797669321349,
+      "uploadedAt": "2026-12-19T08:42:03.476Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l05_b1.mp3": {
+      "sha256": "28468560675b92dc681d259bd6b8c3440a14130a3878eb6b81635990c4059eb5",
+      "md5": "45a69bd9f49575fb190f070094a72f70",
+      "bytes": 121392,
+      "mtimeMs": 1797669323722,
+      "uploadedAt": "2026-12-19T08:42:03.508Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l05_b2.mp3": {
+      "sha256": "961a78d9649664d8bcacf8d2ede333058e7eb428563b589fe5e71adcec3bdd43",
+      "md5": "07ae4b96266a1d4c951edec43abfc360",
+      "bytes": 120672,
+      "mtimeMs": 1797669324173,
+      "uploadedAt": "2026-12-19T08:42:03.508Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l04_b4.mp3": {
+      "sha256": "4651e1dbb332bf2210ed137ea711ac986e006d72de75174db5b96637c142f647",
+      "md5": "aaabbc8c8c7f72cee5528fc28da32537",
+      "bytes": 127872,
+      "mtimeMs": 1797669321596,
+      "uploadedAt": "2026-12-19T08:42:03.499Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l04_b2.mp3": {
+      "sha256": "11ba669c4c164b752b04cdb0a183d6c66e1bd3be80164516c2cd03a76716dbb1",
+      "md5": "fe5b7397e32eab52347d5ed9f49d4f0c",
+      "bytes": 107136,
+      "mtimeMs": 1797669322073,
+      "uploadedAt": "2026-12-19T08:42:03.465Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l05_b4.mp3": {
+      "sha256": "a39755377fc6c94843eba9babf049096ce1420625eb7d642230abf9880a19496",
+      "md5": "bf92633d6b879367cbc316ffae2cf4da",
+      "bytes": 112464,
+      "mtimeMs": 1797669325041,
+      "uploadedAt": "2026-12-19T08:42:03.207Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l05_b3.mp3": {
+      "sha256": "aecd1d6663b39556f109b4f57fb53fce8d23e57e20c8dc22d56b1b90cdc59ab7",
+      "md5": "d76d04e508d49317045db15667a94ec8",
+      "bytes": 101808,
+      "mtimeMs": 1797669324552,
+      "uploadedAt": "2026-12-19T08:42:03.204Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l05_prologue.mp3": {
+      "sha256": "128b6636e9f2d49415ae297532339bb6326884e6c4130d73aa39e750a24b7ea0",
+      "md5": "cc431b388c8819c95ceea4408800a5a5",
+      "bytes": 70128,
+      "mtimeMs": 1797669323178,
+      "uploadedAt": "2026-12-19T08:42:03.251Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l04_prologue.mp3": {
+      "sha256": "24ea681737efc96355151498975399329a963408df0c23162987c0e16ca0f91d",
+      "md5": "50eb2cf9391c01e09b8eb629eafbb7b0",
+      "bytes": 111456,
+      "mtimeMs": 1797669320094,
+      "uploadedAt": "2026-12-19T08:42:03.443Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/timings.json": {
+      "sha256": "04bf6514f3d12ad3303dfe9481b697d307a54cb4633cd38f2a67edec75ea4577",
+      "md5": "e03f0bc307e03ab73190b9d0ab25c111",
+      "bytes": 8442,
+      "mtimeMs": 1797669328974,
+      "uploadedAt": "2026-12-19T08:42:03.439Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l06_b4.mp3": {
+      "sha256": "a5b33229b211b11430d186be13b730851464a1448ba064c273bbefc71827701a",
+      "md5": "6c24b8cab880d1a42c84b496515e05cb",
+      "bytes": 126432,
+      "mtimeMs": 1797669328149,
+      "uploadedAt": "2026-12-19T08:42:03.489Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l06_b2.mp3": {
+      "sha256": "35370f7ebb904fae8b7df20d7541c955929cea0aab3e67b72263d2c81f484dc4",
+      "md5": "187dcccbab65123e132ae55b663a8323",
+      "bytes": 87984,
+      "mtimeMs": 1797669327098,
+      "uploadedAt": "2026-12-19T08:42:03.459Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l06_b1.mp3": {
+      "sha256": "d7588888357e44079812adcb9cb42c30f71892388ac14b4d2b5f63117ac33a36",
+      "md5": "410e9a77571c98280a1d4d8e4eebb897",
+      "bytes": 121248,
+      "mtimeMs": 1797669326898,
+      "uploadedAt": "2026-12-19T08:42:03.508Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l06_prologue.mp3": {
+      "sha256": "2ddea9e21372de3950e3318177374d8137d621a8ddea280382fa49341f0816f0",
+      "md5": "d6aa9072e82b28bb7410398a5cea08ff",
+      "bytes": 95472,
+      "mtimeMs": 1797669326413,
+      "uploadedAt": "2026-12-19T08:42:03.482Z"
+    },
+    "audio/sources/ks1_great_fire_of_london/gf_l01_sA.mp3": {
+      "sha256": "fd180257edc6c9709fc8e0272505898bd4fd0488812f9cc7b0c9296a3db20c23",
+      "md5": "e1eb7ea559d8991452686c6843ef3bf7",
+      "bytes": 67680,
+      "mtimeMs": 1797669310750,
+      "uploadedAt": "2026-12-19T08:42:03.508Z"
+    },
+    "audio/sources/ks1_great_fire_of_london/gf_l02_sB.mp3": {
+      "sha256": "8b60eac2261761534138de1820c7d6429c25c364a4eff257b0a05702a04cab56",
+      "md5": "fdd7aa91e17a51ec9baccf3a1a7997cd",
+      "bytes": 56160,
+      "mtimeMs": 1797669316925,
+      "uploadedAt": "2026-12-19T08:42:03.682Z"
+    },
+    "audio/sources/ks1_great_fire_of_london/gf_l01_sB.mp3": {
+      "sha256": "8edc7bf2b21ba6cd0364a680666d34825ed69a2e98cc75fdfc5d2e07f5cf899f",
+      "md5": "6967d33bf31127e898b663c78b089704",
+      "bytes": 50544,
+      "mtimeMs": 1797669311859,
+      "uploadedAt": "2026-12-19T08:42:03.495Z"
+    },
+    "audio/sources/ks1_great_fire_of_london/gf_l02_sA.mp3": {
+      "sha256": "418fb3e0ea44475e20cabd6f0e4625e6afc167a7369d927c5e3cad93d8264223",
+      "md5": "2dec27a5b5851d75fc269f7eb1b6782c",
+      "bytes": 55296,
+      "mtimeMs": 1797669316217,
+      "uploadedAt": "2026-12-19T08:42:03.509Z"
+    },
+    "audio/sources/ks1_great_fire_of_london/gf_l04_sB.mp3": {
+      "sha256": "502addf21b8dfa9a42b95a2dae05d20e640369688b057f59024495ac1091c850",
+      "md5": "2c853196fc59f06f648b622f4a658061",
+      "bytes": 57888,
+      "mtimeMs": 1797669322678,
+      "uploadedAt": "2026-12-19T08:42:03.683Z"
+    },
+    "audio/sources/ks1_great_fire_of_london/gf_l03_sB.mp3": {
+      "sha256": "6159f0c109a35fc62458733fa8a3cf17151270e9c6896c5545d49ace56986d66",
+      "md5": "0a242e65537d4106c269c5ab6ae4f4c3",
+      "bytes": 54288,
+      "mtimeMs": 1797669319513,
+      "uploadedAt": "2026-12-19T08:42:03.679Z"
+    },
+    "audio/sources/ks1_great_fire_of_london/gf_l05_sA.mp3": {
+      "sha256": "685910345d7580a1c821bb7bca51f8dd10c6bcf9ed8a1a3df3ccc9f3920a99c9",
+      "md5": "0c428c9fae1b9725508e604152bc8302",
+      "bytes": 61920,
+      "mtimeMs": 1797669325855,
+      "uploadedAt": "2026-12-19T08:42:03.682Z"
+    },
+    "audio/sources/ks1_great_fire_of_london/gf_l03_sA.mp3": {
+      "sha256": "ec101d9b3d175c2534cd641d312e5434c1796f880d7a18b8821f20b4d383a1dc",
+      "md5": "41ab5ad6d92ec39889b890907b22e17c",
+      "bytes": 55872,
+      "mtimeMs": 1797669319199,
+      "uploadedAt": "2026-12-19T08:42:03.686Z"
+    },
+    "audio/sources/ks1_great_fire_of_london/gf_l05_sB.mp3": {
+      "sha256": "8691bbdc91a07b3f1a63e99688632e8238886f58722a42530f65bd5178a00039",
+      "md5": "a8a73eabc41a1cecbbf2b79202e1b23b",
+      "bytes": 47952,
+      "mtimeMs": 1797669325656,
+      "uploadedAt": "2026-12-19T08:42:03.682Z"
+    },
+    "audio/sources/ks1_great_fire_of_london/gf_l04_sA.mp3": {
+      "sha256": "97d697b26be12b3d783ec46a9addd194b852e9190c7370e189008a4ba6420015",
+      "md5": "6cb6b2327026b5c40fec3bc18675fae8",
+      "bytes": 75312,
+      "mtimeMs": 1797669322485,
+      "uploadedAt": "2026-12-19T08:42:03.679Z"
+    },
+    "audio/sources/ks1_great_fire_of_london/gf_l06_sB.mp3": {
+      "sha256": "54fc32ae4e40c50dd13e0df2688b720ce712cd73ccb91c177189d813f5e770a3",
+      "md5": "97b10e570cba993a0e0b11b52d98d705",
+      "bytes": 57312,
+      "mtimeMs": 1797669328888,
+      "uploadedAt": "2026-12-19T08:42:03.916Z"
+    },
+    "audio/lessons/ks1_great_fire_of_london/gf_l06_b3.mp3": {
+      "sha256": "b5db397b9aa9e7b798ec159692b99b6b3ac4cbcae4a7ef814e9de7049f5309c3",
+      "md5": "443dcf5f6c4a7bbe18649c995370f472",
+      "bytes": 134208,
+      "mtimeMs": 1797669327875,
+      "uploadedAt": "2026-12-19T08:42:03.508Z"
+    },
+    "audio/sources/ks1_great_fire_of_london/gf_l06_sA.mp3": {
+      "sha256": "63db6db4dfa244f118c31a9a188ed714696ec18b8f0aa4354fe991af6897d5a5",
+      "md5": "83dddcd662339d21fc042f3294fbcb3c",
+      "bytes": 49536,
+      "mtimeMs": 1797669328240,
+      "uploadedAt": "2026-12-19T08:42:03.679Z"
     }
   }
 }
