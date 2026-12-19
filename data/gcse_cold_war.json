@@ -590,7 +590,11 @@
             "placement": "stage",
             "prose_hash": "dabae7f69d70"
           },
-          "pair_bridge": "Secret Yalta concessions vs staged summit portrait"
+          "pair_bridge": "Secret Yalta concessions vs staged summit portrait",
+          "image": "/images/cold_war/reichstag_ruins_june_1945_iwm.jpg",
+          "caption": "Ruins of the Reichstag in defeated Berlin (June 1945), showing the devastated capital divided into four Allied occupation zones after Yalta and Potsdam.",
+          "image_caption": "Ruins of the Reichstag in defeated Berlin (June 1945), showing the devastated capital divided into four Allied occupation zones after Yalta and Potsdam.",
+          "image_alt": "Photograph of the bomb-damaged ruins of the German Reichstag building in Berlin, June 1945."
         },
         {
           "act": 4,
@@ -2138,7 +2142,11 @@
             "title": "How Stalin Built the Eastern Bloc (1947–49)",
             "placement": "stage",
             "prose_hash": "8dc2314eee9d"
-          }
+          },
+          "image": "/images/cold_war/soviet_election_poster_1946.jpg",
+          "caption": "Official 1946 Soviet state poster hailing Stalin as 'our teacher, our father, our leader', reflecting Moscow’s drive for strict ideological loyalty across its Eastern Bloc.",
+          "image_caption": "Official 1946 Soviet state poster hailing Stalin as 'our teacher, our father, our leader', reflecting Moscow’s drive for strict ideological loyalty across its Eastern Bloc.",
+          "image_alt": "1946 Soviet state propaganda poster featuring a portrait of Joseph Stalin above a red banner."
         }
       ],
       "workbook_stages": [
@@ -3666,7 +3674,11 @@
             ],
             "prose_hash": "016eff09a5fa"
           },
-          "pair_bridge": "Thermonuclear H-bomb test vs Warsaw Pact treaty"
+          "pair_bridge": "Thermonuclear H-bomb test vs Warsaw Pact treaty",
+          "image": "/images/cold_war/museum/museum_02_fallout_shelter_sign.jpg",
+          "caption": "Original US Civil Defense 'Fallout Shelter' metal plaque, showing how the 1950s nuclear arms race brought atomic dread into everyday civilian life.",
+          "image_caption": "Original US Civil Defense 'Fallout Shelter' metal plaque, showing how the 1950s nuclear arms race brought atomic dread into everyday civilian life.",
+          "image_alt": "Yellow and black US Civil Defense Fallout Shelter metal wall sign with radiation symbol."
         }
       ],
       "workbook_stages": [
@@ -5059,7 +5071,27 @@
           ],
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Khrushchev could stomach mild home reforms, yet letting Hungary leave the **Warsaw Pact** would split Moscow’s defensive shield across Poland, East Germany, and Czechoslovakia. Pressed hard by Kremlin hawks and Chinese leader **Mao Zedong** to hold the bloc together, Khrushchev chose iron force.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Before dawn on 4 November 1956, Operation Whirlwind began the **Soviet invasion of Hungary** as over 1,000 tanks thundered into Budapest. Using rifles and petrol bombs thrown from rooftops, workers and students held out for two bloody weeks. Around 2,500 Hungarians and 700 Soviet troops died, while 200,000 refugees fled across snow toward Austria.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Khrushchev could stomach mild home reforms, yet letting Hungary leave the **Warsaw Pact** would split Moscow’s defensive shield across Poland, East Germany, and Czechoslovakia. Pressed hard by Kremlin hawks and Chinese leader **Mao Zedong** to hold the bloc together, Khrushchev chose iron force.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Before dawn on 4 November 1956, Operation Whirlwind began the **Soviet invasion of Hungary** as over 1,000 tanks thundered into Budapest. Using rifles and petrol bombs thrown from rooftops, workers and students held out for two bloody weeks. Around 2,500 Hungarians and 700 Soviet troops died, while 200,000 refugees fled across snow toward Austria.</p>",
-          "pair_bridge": "Nagy's dawn radio plea vs Budapest street combat"
+          "pair_bridge": "Nagy's dawn radio plea vs Budapest street combat",
+          "plate_tabs": [
+            {
+              "label": "Soviet Tank",
+              "image": "/images/gcse_cold_war/soviet_tank_budapest_1956.jpg",
+              "caption": "A Soviet tank deployed in a smoke-shrouded Budapest square during November 1956 after Khrushchev ordered the Red Army to crush Imre Nagy’s government.",
+              "image_alt": "A Soviet main battle tank positioned across a smoke-filled cobbled square in Budapest during the November 1956 suppression of the Hungarian Uprising"
+            },
+            {
+              "label": "Hungarian Insurgent",
+              "image": "/images/gcse_cold_war/kt1/cw_parallel_budapest_insurgent_1956.jpg",
+              "caption": "Armed Hungarian civilian fighter taking cover beside a Soviet IS-3 heavy tank amid shattered Budapest streets, November 1956.",
+              "image_alt": "Armed Hungarian civilian insurgent taking cover beside a Soviet IS-3 heavy tank on a ruined Budapest street in November 1956."
+            },
+            {
+              "label": "Corvin Aftermath",
+              "image": "/images/gcse_cold_war/kt1/cw_parallel_budapest_corvin_aftermath_1956.jpg",
+              "caption": "Disabled Soviet ISU-152 assault guns and T-34 tank along József körút after fierce street fighting near the Corvin Cinema, November 1956.",
+              "image_alt": "Disabled Soviet ISU-152 assault guns and a T-34 tank lining a damaged Budapest avenue in November 1956."
+            }
+          ]
         },
         {
           "act": 4,
@@ -6734,7 +6766,11 @@
             "title": "From Refugee ‘Brain Drain’ to the Berlin Ultimatum",
             "placement": "stage",
             "prose_hash": "5b42301f0d35"
-          }
+          },
+          "image": "/images/gcse_cold_war/kt2/cw_parallel_west_berliners_wall_1961.jpg",
+          "caption": "Crowds of West Berliners and vehicles gathered before the Brandenburg Gate in August 1961 as the open border between East and West Berlin closed.",
+          "image_caption": "Crowds of West Berliners and vehicles gathered before the Brandenburg Gate in August 1961 as the open border between East and West Berlin closed.",
+          "image_alt": "West Berlin civilians and cars gathered on the western approach to the Brandenburg Gate in August 1961."
         },
         {
           "act": 2,
@@ -6781,7 +6817,27 @@
           ],
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> After 40,000 fled in twelve days of August 1961, Ulbricht begged Khrushchev to act. Both gambled that sealing East Berlin, sparing West Berlin itself, would stop the flight without war. Past midnight on 13 August 1961, searchlights flickered on. East German troops began the **construction of the Berlin Wall**, raising wire, concrete slabs, towers, and a mined \"Death Strip\".</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 27 October 1961 at Checkpoint Charlie, US and Soviet tanks glared 100 metres apart until quiet talks pulled them back. Yet borders turned deadly: guards shot 18-year-old bricklayer Peter Fechter in August 1962, leaving him bleeding beside the wire.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> After 40,000 fled in twelve days of August 1961, Ulbricht begged Khrushchev to act. Both gambled that sealing East Berlin, sparing West Berlin itself, would stop the flight without war. Past midnight on 13 August 1961, searchlights flickered on. East German troops began the **construction of the Berlin Wall**, raising wire, concrete slabs, towers, and a mined \"Death Strip\".</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> On 27 October 1961 at Checkpoint Charlie, US and Soviet tanks glared 100 metres apart until quiet talks pulled them back. Yet borders turned deadly: guards shot 18-year-old bricklayer Peter Fechter in August 1962, leaving him bleeding beside the wire.</p>",
-          "pair_bridge": "Brandt's urgent letter vs Checkpoint Charlie tanks"
+          "pair_bridge": "Brandt's urgent letter vs Checkpoint Charlie tanks",
+          "plate_tabs": [
+            {
+              "label": "Concrete & Wire",
+              "image": "/images/cold_war/berlin_wall_barbed_wire_1961.jpg",
+              "caption": "East German construction crews guarded by an armed border soldier lowering precast concrete blocks behind barbed wire to fortify the Berlin Wall in late 1961.",
+              "image_alt": "East German construction workers lowering heavy precast concrete blocks into place behind barbed wire with a crane while an armed East German border soldier stands guard, 1961"
+            },
+            {
+              "label": "East German Guards",
+              "image": "/images/gcse_cold_war/kt2/cw_parallel_kampfgruppen_wall_1961.jpg",
+              "caption": "Armed East German Kampfgruppen militia and armoured cars sealing the sector boundary at the Brandenburg Gate, August 1961.",
+              "image_alt": "Line of armed East German Kampfgruppen militia and armoured cars blocking the sector border near the Brandenburg Gate in August 1961."
+            },
+            {
+              "label": "Wall Concrete Slabs",
+              "image": "/images/cold_war/museum/museum_05_berlin_wall_segment.jpg",
+              "caption": "Preserved reinforced-concrete Berlin Wall slabs showing the graffiti-covered Western face that divided the city for 28 years.",
+              "image_alt": "Two preserved reinforced-concrete slabs from the Berlin Wall showing painted graffiti on the Western face."
+            }
+          ]
         },
         {
           "act": 5,
@@ -8345,23 +8401,48 @@
             "placement": "stage",
             "prose_hash": "4f9f6d5ecf6a"
           },
-          "pair_bridge": "Naval quarantine patrol vs U-2 missile discovery"
+          "pair_bridge": "Naval quarantine patrol vs U-2 missile discovery",
+          "image": "/images/cold_war/cuba_uss_barry_anosov_1962.jpg",
+          "caption": "US Navy destroyer USS Barry and a P-3A Orion patrol aircraft shadowing the Soviet freighter Anosov carrying missiles during Kennedy’s naval quarantine, October 1962.",
+          "image_caption": "US Navy destroyer USS Barry and a P-3A Orion patrol aircraft shadowing the Soviet freighter Anosov carrying missiles during Kennedy’s naval quarantine, October 1962.",
+          "image_alt": "US Navy P-3A Orion aircraft flying above the Soviet freighter Anosov and destroyer USS Barry during the October 1962 Cuban blockade."
         },
         {
           "act": 4,
           "title": "The Thirteen Days Climax & Secret Turkey Deal",
           "theme_heading": "The Thirteen Days Climax & Secret Turkey Deal",
           "act_title": "Stage 4: The Thirteen Days Climax & Secret Turkey Deal — What caused Kennedy and Khrushchev to compromise on 28 October 1962?",
-          "image": "/units/usa/assets/sources/portraits/kennedy.jpg",
-          "image_alt": "Official White House oil portrait of President John F. Kennedy by Aaron Shikler standing with arms folded and head bowed in intense reflection",
-          "caption": "Aaron Shikler’s official White House portrait of President John F. Kennedy, capturing the solitary burden of restraint and back-channel diplomacy during the Thirteen Days of October 1962.",
+          "image": "/images/cold_war/jfk_cuba_address_oval_office_1962.jpg",
+          "image_alt": "President John F. Kennedy speaking from a podium during his televised Cuban Missile Crisis address on 22 October 1962.",
+          "caption": "President John F. Kennedy addressing Americans on live television on 22 October 1962 to reveal Soviet missiles in Cuba.",
           "isReversed": true,
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Relief lasted hours because Soviet crews already on Cuba worked frantically to arm their pads. On 26 October, Khrushchev sent a worried note offering to pull missiles home if America vowed never to invade Cuba. Next morning came a stiffer letter demanding removal of US Jupiter **missiles** from Turkey—just as Soviet fire shot down U-2 pilot Major Rudolf Anderson.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Ignoring generals demanding immediate airstrikes, Kennedy backed brother Robert **Kennedy**’s back-channel rescue. Washington publicly took the first offer while Robert Kennedy secretly promised Soviet envoy Anatoly Dobrynin those Turkish missiles would go within months. On 28 October 1962, Khrushchev stood down for a public **non-invasion pledge** and that hidden deal.</p>"
           ],
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Relief lasted hours because Soviet crews already on Cuba worked frantically to arm their pads. On 26 October, Khrushchev sent a worried note offering to pull missiles home if America vowed never to invade Cuba. Next morning came a stiffer letter demanding removal of US Jupiter **missiles** from Turkey—just as Soviet fire shot down U-2 pilot Major Rudolf Anderson.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Ignoring generals demanding immediate airstrikes, Kennedy backed brother Robert **Kennedy**’s back-channel rescue. Washington publicly took the first offer while Robert Kennedy secretly promised Soviet envoy Anatoly Dobrynin those Turkish missiles would go within months. On 28 October 1962, Khrushchev stood down for a public **non-invasion pledge** and that hidden deal.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Relief lasted hours because Soviet crews already on Cuba worked frantically to arm their pads. On 26 October, Khrushchev sent a worried note offering to pull missiles home if America vowed never to invade Cuba. Next morning came a stiffer letter demanding removal of US Jupiter **missiles** from Turkey—just as Soviet fire shot down U-2 pilot Major Rudolf Anderson.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Ignoring generals demanding immediate airstrikes, Kennedy backed brother Robert **Kennedy**’s back-channel rescue. Washington publicly took the first offer while Robert Kennedy secretly promised Soviet envoy Anatoly Dobrynin those Turkish missiles would go within months. On 28 October 1962, Khrushchev stood down for a public **non-invasion pledge** and that hidden deal.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Relief lasted hours because Soviet crews already on Cuba worked frantically to arm their pads. On 26 October, Khrushchev sent a worried note offering to pull missiles home if America vowed never to invade Cuba. Next morning came a stiffer letter demanding removal of US Jupiter **missiles** from Turkey—just as Soviet fire shot down U-2 pilot Major Rudolf Anderson.</p><p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Ignoring generals demanding immediate airstrikes, Kennedy backed brother Robert **Kennedy**’s back-channel rescue. Washington publicly took the first offer while Robert Kennedy secretly promised Soviet envoy Anatoly Dobrynin those Turkish missiles would go within months. On 28 October 1962, Khrushchev stood down for a public **non-invasion pledge** and that hidden deal.</p>",
+          "image_caption": "President John F. Kennedy addressing Americans on live television on 22 October 1962 to reveal Soviet missiles in Cuba.",
+          "plate_tabs": [
+            {
+              "label": "Oval Office Address",
+              "image": "/images/cold_war/jfk_cuba_address_oval_office_1962.jpg",
+              "caption": "President John F. Kennedy addressing Americans on live television on 22 October 1962 to reveal Soviet missiles in Cuba.",
+              "image_alt": "President John F. Kennedy speaking from a podium during his televised Cuban Missile Crisis address on 22 October 1962."
+            },
+            {
+              "label": "UN Confrontation",
+              "image": "/images/cold_war/adlai_stevenson_un_cuba_1962.jpg",
+              "caption": "US Ambassador Adlai Stevenson unveiling U-2 reconnaissance photographs at an emergency UN Security Council session, 25 October 1962.",
+              "image_alt": "US Ambassador Adlai Stevenson presenting blown-up U-2 aerial photographs of Cuban missile sites to the UN Security Council on 25 October 1962."
+            },
+            {
+              "label": "Soviet Sub B-59",
+              "image": "/images/cold_war/soviet_b59_submarine_1962.jpg",
+              "caption": "Nuclear-armed Soviet submarine B-59 surfaced under a US Navy helicopter during the quarantine, where officer Vasili Arkhipov refused to fire a nuclear torpedo.",
+              "image_alt": "Soviet Foxtrot-class submarine B-59 surfaced at sea beneath a US Navy helicopter during the October 1962 Cuban Missile Crisis."
+            }
+          ]
         },
         {
           "act": 5,
@@ -17856,7 +17937,21 @@
             "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Hoping neat exit permits would cool protests, Krenz drafted travel rules on 9 November 1989. At an evening press brief, muddled spokesman Günter Schabowski fumbled his notes and read that crossings began \"<em>immediately, without delay</em>\". Crowds flooded checkpoints, gates swung wide, and jubilant Berliners began the **fall of the Berlin Wall**.</p>"
           ],
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Soon thousands of East Germans jammed roads west through Hungary’s open Austrian gap. Hardline GDR boss Erich Honecker wanted soldiers to shoot, yet in October 1989 Gorbachev warned Soviet troops inside East Germany would stay in their camps. Monday candlelight marches by over 70,000 people in Leipzig forced the Party to swap Honecker for Egon Krenz.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Hoping neat exit permits would cool protests, Krenz drafted travel rules on 9 November 1989. At an evening press brief, muddled spokesman Günter Schabowski fumbled his notes and read that crossings began \"<em>immediately, without delay</em>\". Crowds flooded checkpoints, gates swung wide, and jubilant Berliners began the **fall of the Berlin Wall**.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Soon thousands of East Germans jammed roads west through Hungary’s open Austrian gap. Hardline GDR boss Erich Honecker wanted soldiers to shoot, yet in October 1989 Gorbachev warned Soviet troops inside East Germany would stay in their camps. Monday candlelight marches by over 70,000 people in Leipzig forced the Party to swap Honecker for Egon Krenz.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Hoping neat exit permits would cool protests, Krenz drafted travel rules on 9 November 1989. At an evening press brief, muddled spokesman Günter Schabowski fumbled his notes and read that crossings began \"<em>immediately, without delay</em>\". Crowds flooded checkpoints, gates swung wide, and jubilant Berliners began the **fall of the Berlin Wall**.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Soon thousands of East Germans jammed roads west through Hungary’s open Austrian gap. Hardline GDR boss Erich Honecker wanted soldiers to shoot, yet in October 1989 Gorbachev warned Soviet troops inside East Germany would stay in their camps. Monday candlelight marches by over 70,000 people in Leipzig forced the Party to swap Honecker for Egon Krenz.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Hoping neat exit permits would cool protests, Krenz drafted travel rules on 9 November 1989. At an evening press brief, muddled spokesman Günter Schabowski fumbled his notes and read that crossings began \"<em>immediately, without delay</em>\". Crowds flooded checkpoints, gates swung wide, and jubilant Berliners began the **fall of the Berlin Wall**.</p>",
+          "plate_tabs": [
+            {
+              "label": "Schabowski Broadcast",
+              "image": "/images/cold_war/schabowski_press_conference_1989.jpg",
+              "caption": "East German Politburo spokesman Günter Schabowski facing international camera crews in East Berlin on the evening of 9 November 1989, moments before inadvertently triggering the opening of the Berlin Wall.",
+              "image_alt": "International television camera crews filming East German Politburo spokesman Günter Schabowski seated at a wooden panel table in East Berlin on the evening of 9 November 1989"
+            },
+            {
+              "label": "Bornholmer Crossing",
+              "image": "/images/gcse_cold_war/kt3/cw_parallel_bornholmer_crossing_1989.jpg",
+              "caption": "East Berliners streaming through Bornholmer Straße in Trabant cars beneath a 'Test the West!' banner after the Wall opened, November 1989.",
+              "image_alt": "Crowds and Trabant cars crossing the Bornholmer Straße border in Berlin beneath a banner reading Test the West in November 1989."
+            }
+          ]
         },
         {
           "act": 3,
@@ -17974,7 +18069,11 @@
               }
             ],
             "prose_hash": "4bde9813249b"
-          }
+          },
+          "image": "/images/gcse_cold_war/kt3/cw_parallel_checkpoint_charlie_1989.jpg",
+          "caption": "Berliners walking freely past the Allied guardhouse at Checkpoint Charlie on the night the border opened, November 1989.",
+          "image_caption": "Berliners walking freely past the Allied guardhouse at Checkpoint Charlie on the night the border opened, November 1989.",
+          "image_alt": "Berliners walking freely past the Allied Checkpoint Charlie sign and guardhouse at night in November 1989."
         },
         {
           "act": 4,
