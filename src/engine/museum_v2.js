@@ -111,8 +111,10 @@ function isKs2Scope(explicitUnitId = '') {
 function getActiveItems() {
   const ks2Only = isKs2Scope(state.unitScope === 'ALL' ? '' : state.unitScope);
   const pool = getMuseumV2Exhibits({ unitId: state.unitScope, ks2Only });
+  // Single-unit mode hides the Full-Museum filter bar, so never hide a unit's 6 exhibits behind stale filters.
+  if (state.unitScope !== 'ALL') return pool;
   return pool.filter((ex) => {
-    if (state.unitScope === 'ALL' && state.pilotOnly && !ex.isCuratedV2) return false;
+    if (state.pilotOnly && !ex.isCuratedV2) return false;
     if (state.wing !== 'all' && ex.wing !== state.wing) return false;
     if (state.era !== 'all' && ex.era !== state.era) return false;
     if (!ks2Only && state.keyStage !== 'all' && ex.keyStage !== state.keyStage) return false;
@@ -894,6 +896,11 @@ export function renderMuseumV2View(unitId = 'ALL', options = {}) {
   const unitMeta = cleanUnit !== 'ALL' ? getMuseumV2UnitMeta(cleanUnit) : null;
   state.unitScope = cleanUnit !== 'ALL' && unitMeta ? cleanUnit : 'ALL';
   state.pilotOnly = false;
+  if (state.unitScope !== 'ALL') {
+    state.wing = 'all';
+    state.era = 'all';
+    state.keyStage = 'all';
+  }
 
   const unitCol = state.unitScope !== 'ALL' ? getMuseumV2UnitMeta(state.unitScope) : null;
   const scopedUnits = getAllMuseumV2UnitIds({ ks2Only });
