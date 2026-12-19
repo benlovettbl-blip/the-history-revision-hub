@@ -1174,6 +1174,7 @@
       "voice": "British Female Historian",
       "ctaLabel": "Explore the Plate (0:18)",
       "matchSourceIds": [
+        "igcse_edexcel_usa_lesson_1_plate_1",
         "igcse_edexcel_usa_l1_b1"
       ],
       "title": "War Boost & Rich Raw Materials",
@@ -1201,6 +1202,103 @@
           "originY": 50,
           "subtitle": "America emerged from the First World War without bombed towns or wrecked factories."
         }
+      ]
+    },
+    "ed4us_l11_plate_1": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "tone": "solemn",
+      "matchSourceIds": [
+        "igcse_edexcel_usa_lesson_11_plate_1"
+      ],
+      "matchImageSubstrings": [
+        "l07_src_b_sharecroppers_1936.jpg"
+      ],
+      "title": "Sharecropper Family in Arkansas Cabin Doorway (1936)",
+      "eyebrow": "GUIDED DOCUMENTARY SOURCE TOUR • CRITTENDEN COUNTY, ARKANSAS, 1936",
+      "image": "/images/aqa_america_opportunity/l07_src_b_sharecroppers_1936.jpg",
+      "audio": "/audio/source_tours/aqa_ao_l07_src_b.mp3",
+      "credit": "Sharecropper mother and children in Arkansas (1936) • Farm Security Administration / Library of Congress (Public Domain)",
+      "durationSec": 42.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Gripping the Cabin Frame",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 36,
+          "originY": 28,
+          "subtitle": "Look at the young sharecropper mother standing inside her unpainted pine cabin in Crittenden County, Arkansas. Her right hand grips her cotton dress while her left braces against the doorframe."
+        },
+        {
+          "id": "b2",
+          "label": "2. Barefoot on Split Timber",
+          "startSec": 14,
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 58,
+          "subtitle": "Look down at the three young girls peering around her skirts, standing barefoot on rough floorboards beside a metal pail and frayed straw broom."
+        },
+        {
+          "id": "b3",
+          "label": "3. Shut Out of Relief",
+          "startSec": 25.2,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Federal photographers captured poverty that Alphabet Agencies failed to reach. Because farm labourers and domestic workers were excluded from Social Security, thousands of southern tenants faced eviction when the AAA paid landowners to cut crops."
+        }
+      ],
+      "watchQuestion": {
+        "watchCue": "Note the mother’s braced posture in the rough doorway beside her barefoot children.",
+        "question": "Why would a government photography agency publish harsh images of poverty alongside New Deal success posters?"
+      },
+      "audioHash": "57c4a8f35acf"
+    },
+    "ed4us_l12_plate_1": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:44)",
+      "matchSourceIds": [
+        "igcse_edexcel_usa_lesson_12_plate_1"
+      ],
+      "title": "WPA Jobs, Wagner Act & Social Security",
+      "eyebrow": "ARCHIVAL PLATE • KT 4.2",
+      "image": "/images/aqa_america_opportunity/l06_src_e_social_security_poster.jpg",
+      "audio": "/audio/source_tours/cieu_l11_plate_1.mp3",
+      "credit": "FDR signing the 1935 Social Security Act, flanked by US Labour Secretary Frances Perkins—birth of US federal pensions (Public Domain).",
+      "durationSec": 43.8,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this archival record from KT 4.2. FDR signing the 1935 Social Security Act, flanked by US Labour Secretary Frances Perkins—birth of US federal pensions (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 15.4,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what this moment tells us about the United States between 1919 and 1941. Why did the Second New Deal trigger fierce opposition from business, demagogues, and the Supreme Court?"
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 31.9,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Set this image beside written sources in the lesson. Ask whose voice it captures—and whose experience sits quietly outside the frame."
+        }
+      ],
+      "matchImageSubstrings": [
+        "l06_src_e_social_security_poster.jpg"
       ]
     }
   }

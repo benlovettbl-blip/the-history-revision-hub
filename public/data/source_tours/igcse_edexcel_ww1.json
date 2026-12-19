@@ -1202,6 +1202,183 @@
           "subtitle": "By the 1890s, Europe’s great powers were bound together by the Alliance System ."
         }
       ]
+    },
+    "ed4ww_l06_plate_3": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "tone": "solemn",
+      "matchSourceIds": [
+        "igcse_edexcel_ww1_lesson_6_plate_3"
+      ],
+      "matchImageSubstrings": [
+        "l06_src_c_vickers_machine_gun_1916.jpg"
+      ],
+      "title": "British Vickers Machine-Gun Crew Wearing PH Gas Hoods (July 1916)",
+      "eyebrow": "ARCHIVAL CONTEXT • OVILLERS, JULY 1916",
+      "image": "/images/aqa_conflict_ww1/l06_src_c_vickers_machine_gun_1916.jpg",
+      "audio": "/audio/source_tours/aqaww1_l06_src_c.mp3",
+      "credit": "Vickers Machine-Gun Crew in PH Gas Helmets, Somme (July 1916) • IWM (Public Domain)",
+      "durationSec": 38.3,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Water-Cooled Fluted Barrel",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 26,
+          "originY": 62,
+          "subtitle": "Notice the thick fluted water jacket cooling the Vickers barrel and the vertical brass-studded canvas ammunition belt feeding five hundred rounds every minute."
+        },
+        {
+          "id": "b2",
+          "label": "2. Chemical Cloth Hoods",
+          "startSec": 12.5,
+          "scale": 2.05,
+          "originX": 56,
+          "originY": 44,
+          "subtitle": "Both crouched gunners stare blankly through foggy eyepieces in soaked grey PH cloth flannel hoods—breathing out through rubber valves against choking phosgene clouds."
+        },
+        {
+          "id": "b3",
+          "label": "3. Defence Beats Speed",
+          "startSec": 25.1,
+          "scale": 1.12,
+          "originX": 50,
+          "originY": 50,
+          "subtitle": "Captured near Ovillers on the Somme, this eerie frame unites trench defence’s two deadliest realities: rapid defensive firepower paired with industrial chemical warfare."
+        }
+      ],
+      "audioHash": "ec5b5f4e22da"
+    },
+    "ed4ww_l08_plate_2": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Portrait Clue (0:26)",
+      "matchSourceIds": [
+        "igcse_edexcel_ww1_lesson_8_plate_2"
+      ],
+      "title": "Grand Admiral Alfred von Tirpitz (German Navy Chief)",
+      "eyebrow": "KEY INDIVIDUAL • IMPERIAL NAVAL OFFICE",
+      "image": "/images/aqa_conflict_ww1/ki_alfred_von_tirpitz.jpg",
+      "audio": "/audio/source_tours/aqaww1_l03_cameo.mp3",
+      "credit": "Formal Portrait Photograph of Grand Admiral Alfred von Tirpitz (c1910) • Public Domain",
+      "durationSec": 25.7,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Forked Beard & Star Medals",
+          "startSec": 0,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 38,
+          "subtitle": "Notice Tirpitz’s famous twin-forked silver beard, crisp dark navy sash, and glittering imperial stars pinned high on his uniform."
+        },
+        {
+          "id": "b2",
+          "label": "2. Risk Fleet Gamble",
+          "startSec": 11,
+          "scale": 1.9,
+          "originX": 50,
+          "originY": 68,
+          "subtitle": "Author of Germany’s 1898 and 1900 Naval Laws, Tirpitz gambled Britain dared not oppose Berlin—never foreseeing his ships would forge the Triple Entente instead."
+        }
+      ],
+      "audioHash": "18ca1a6518c9",
+      "matchImageSubstrings": [
+        "ki_alfred_von_tirpitz.jpg"
+      ]
+    },
+    "ed4ww_l09_plate_1": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Explore This Source (0:40)",
+      "matchSourceIds": [
+        "igcse_edexcel_ww1_lesson_9_plate_1"
+      ],
+      "title": "Allied Naval Blockade & Severe Civilian Hunger",
+      "eyebrow": "ARCHIVAL PLATE • KT 3.2",
+      "image": "/images/aqa_conflict_ww1/ki_kaiser_wilhelm_ii.jpg",
+      "audio": "/audio/source_tours/ciew_l08_plate_1.mp3",
+      "credit": "Kaiser Wilhelm II—whose wartime promises of quick triumph rang hollow as hunger gripped German cities (Public Domain).",
+      "durationSec": 39.9,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this visual record from KT 3.2. Kaiser Wilhelm II—whose wartime promises of quick triumph rang hollow as hunger gripped German cities (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 13.6,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what Allied Naval Blockade & Severe Civilian Hunger reveals about the First World War. The Allied naval blockade cut imports of food and fertiliser, causing severe civilian hunger and thriving black markets."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 31.3,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Consider why historians compare visual evidence alongside diaries, orders, and statistical records to judge reliability."
+        }
+      ],
+      "matchImageSubstrings": [
+        "ki_kaiser_wilhelm_ii.jpg"
+      ]
+    },
+    "ed4ww_l11_plate_1": {
+      "mode": "source_tour",
+      "voice": "British Female Historian",
+      "ctaLabel": "Explore This Source (0:39)",
+      "matchSourceIds": [
+        "igcse_edexcel_ww1_lesson_11_plate_1"
+      ],
+      "title": "Germany’s Gamble Using Eastern Troops",
+      "eyebrow": "ARCHIVAL PLATE • KT 4.2",
+      "image": "/images/aqa_conflict_ww1/l10_banner_german_stormtroopers_1918.jpg",
+      "audio": "/audio/source_tours/ciew_l11_plate_1.mp3",
+      "credit": "German stormtrooper equipped for fast infiltration raids during the March 1918 Spring Offensive (Public Domain).",
+      "durationSec": 39.4,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Look Closely",
+          "startSec": 0,
+          "scale": 1.45,
+          "originX": 46,
+          "originY": 42,
+          "subtitle": "Look closely at this visual record from KT 4.2. German stormtrooper equipped for fast infiltration raids during the March 1918 Spring Offensive (Public Domain)."
+        },
+        {
+          "id": "b2",
+          "label": "2. Notice the Detail",
+          "startSec": 13.9,
+          "scale": 1.65,
+          "originX": 56,
+          "originY": 50,
+          "subtitle": "Pause on what Germany’s Gamble Using Eastern Troops reveals about the First World War. Using freed eastern troops after Brest-Litovsk, Ludendorff’s March 1918 gamble struck rapidly with stormtroopers."
+        },
+        {
+          "id": "b3",
+          "label": "3. Big Picture",
+          "startSec": 30,
+          "scale": 1.15,
+          "originX": 50,
+          "originY": 45,
+          "subtitle": "Consider why historians compare visual evidence alongside diaries, orders, and statistical records to judge reliability."
+        }
+      ],
+      "matchImageSubstrings": [
+        "l10_banner_german_stormtroopers_1918.jpg"
+      ]
     }
   }
 }
