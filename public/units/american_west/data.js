@@ -3204,7 +3204,10 @@ export default {
               }
             ]
           },
-          "pair_bridge": "El Dorado creek photograph vs Chinese protest letter"
+          "pair_bridge": "El Dorado creek photograph vs Chinese protest letter",
+          "image": "/images/american_west/cinema/cinema_l03_san_francisco_1851.jpg",
+          "image_alt": "Hand-tinted 1851 daguerreotype of Portsmouth Square in San Francisco showing timber storefronts and hillside shanties built during the California Gold Rush",
+          "caption": "Portsmouth Square, San Francisco During the Gold Rush (1851 Daguerreotype, Library of Congress): Overnight Gold Rush migration transformed quiet ports and mining camps into sprawling wooden boomtowns far ahead of effective federal policing."
         },
         {
           "act": 2,
@@ -3267,7 +3270,27 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Outside the camps, armed highwaymen known as **road agents** ambushed lonely mountain trails to rob Wells Fargo Concord stagecoaches carrying wooden boxes of **gold dust** and mail. Private express companies hired shotgun messengers riding beside the driver and posted cash rewards, yet isolated trails remained perilous throughout the 1850s.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Inside remote diggings with no federal court nearby, prospectors organised improvised **miners’ courts** as early **attempts to tackle lawlessness**. Camp assemblies elected a recorder to register claim boundaries and held rapid open-air trials. With no prisons to house convicts, miners’ courts imposed swift **banishment**, ear-cropping, whipping, or hanging. Even so, verdicts routinely discriminated against Chinese, Mexican, and Indigenous defendants.</p>",
           "image": "/images/american_west/l03_p3_stagecoach_wells_fargo.jpg",
           "image_alt": "Original red and gold Concord stagecoach No. 251 operated by Wells Fargo & Company on western mail and gold routes",
-          "caption": "Original Wells Fargo Concord stagecoach No. 251; armed express guards rode shotgun to defend gold shipments from frontier road agents."
+          "caption": "Original Wells Fargo Concord stagecoach No. 251; armed express guards rode shotgun to defend gold shipments from frontier road agents.",
+          "plate_tabs": [
+            {
+              "label": "Concord Coach",
+              "image": "/images/american_west/l03_p3_stagecoach_wells_fargo.jpg",
+              "image_alt": "Original red and gold Concord stagecoach No. 251 operated by Wells Fargo & Company on western mail and gold routes",
+              "caption": "Original Wells Fargo Concord stagecoach No. 251; armed express guards rode shotgun to defend gold shipments from frontier road agents."
+            },
+            {
+              "label": "Denver Express",
+              "image": "/images/american_west/cinema/cinema_l03_overland_stagecoach.jpg",
+              "image_alt": "Archival photograph of a horse-drawn Concord stagecoach parked outside the brick Holladay Overland Mail & Express Co. office in Denver c. 1869",
+              "caption": "Holladay Overland Mail & Express Co. Stagecoach, Denver (c. 1869, Denver Public Library): Armed express stagecoaches carried gold bullion, payrolls, and passengers across isolated mountain roads targeted by road agents."
+            },
+            {
+              "label": "1858 Schedule",
+              "image": "/images/american_west/cinema/cinema_l03_butterfield_schedule_1858.jpg",
+              "image_alt": "Printed 16 September 1858 timetable for John Butterfield’s Overland Mail Company showing stage stops between St. Louis, Memphis, and San Francisco",
+              "caption": "Butterfield Overland Mail Schedule No. 1 (16 September 1858, California State Parks): Tight round-the-clock timetables forced stage drivers to haul mail and treasure across 2,800 miles of sparsely policed frontier terrain."
+            }
+          ]
         },
         {
           "act": 4,
@@ -7660,7 +7683,27 @@ export default {
           "image": "/images/american_west/l06_p2_chuckwagon_historic_camp.jpg",
           "image_alt": "Erwin E. Smith archival photograph of Texas cowboys eating a meal beside the open back of a wooden chuckwagon on the range",
           "caption": "Texas cowboys eating beside a range chuckwagon (photographed by Erwin E. Smith, Library of Congress, LCCN 2005676953); Goodnight’s 1866 chuckwagon served as kitchen and camp hub.",
-          "pair_bridge": "Trail cowboy studio portrait vs midnight stampede memoir"
+          "pair_bridge": "Trail cowboy studio portrait vs midnight stampede memoir",
+          "plate_tabs": [
+            {
+              "label": "Chuckwagon",
+              "image": "/images/american_west/l06_p2_chuckwagon_historic_camp.jpg",
+              "image_alt": "Erwin E. Smith archival photograph of Texas cowboys eating a meal beside the open back of a wooden chuckwagon on the range",
+              "caption": "Texas cowboys eating beside a range chuckwagon (photographed by Erwin E. Smith, Library of Congress, LCCN 2005676953); Goodnight’s 1866 chuckwagon served as kitchen and camp hub."
+            },
+            {
+              "label": "1887 Roundup",
+              "image": "/images/american_west/cinema/cinema_l06_cowboys_roundup_1887.jpg",
+              "image_alt": "1887 archival photograph by J. C. H. Grabill showing mounted cowboys herding hundreds of cattle across the open Dakota Territory prairie near Belle Fourche",
+              "caption": "Open-Range Roundup on the Belle Fourche, Dakota Territory (1887, J. C. H. Grabill / Library of Congress): Cowboys worked long seasonal roundups to brand calves and sort mixed herds across vast unfenced grasslands."
+            },
+            {
+              "label": "Roping Steer",
+              "image": "/images/american_west/cinema/cinema_l09_russell_cattle_1902.jpg",
+              "image_alt": "1902 watercolour by Charles M. Russell depicting two mounted cowboys swinging lariats to rope a longhorn steer across rugged Northern Plains hills",
+              "caption": "Charles M. Russell, “Buccaroos” — Cowboys Roping a Longhorn Steer (1902, Library of Congress): Skilled horsemanship and roping remained vital on northern ranches even as barbed wire ended the open-range long drives."
+            }
+          ]
         },
         {
           "act": 5,
@@ -9086,7 +9129,10 @@ export default {
                 "hinge": "Why was increasing federal government influence essential to close outlaw sanctuaries across territorial borders?"
               }
             ]
-          }
+          },
+          "image": "/images/american_west/cinema/cinema_l07_union_pacific_camp_1868.jpg",
+          "image_alt": "1868 archival photograph of Union Pacific Railroad steam locomotives, boxcars, covered supply wagons, and construction workers at an end-of-track camp",
+          "caption": "Union Pacific Railroad End-of-Track Camp (1868, Wyoming State Archives): Temporary “Hell on Wheels” settlements packed with rail crews, wagons, and saloons leapfrogged westward along the tracks before formal town government existed."
         },
         {
           "act": 2,
@@ -10591,7 +10637,10 @@ export default {
                 "hinge": "What exploded just six years later in 1874 when Custer led wagons into Pahá Sápa?"
               }
             ]
-          }
+          },
+          "image": "/images/american_west/cinema/cinema_l08_camp_weld_council_1864.jpg",
+          "image_alt": "September 1864 photograph of Cheyenne and Arapaho peace delegation leaders including Chief Black Kettle seated with US Army officers at Camp Weld, Denver",
+          "caption": "The Camp Weld Peace Council, Denver (28 September 1864, Colorado Historical Society): Cheyenne Chief Black Kettle and Arapaho leaders met US officials seeking peace two months before Colonel Chivington’s militia attacked their camp at Sand Creek."
         },
         {
           "act": 2,
@@ -10667,7 +10716,27 @@ export default {
           "image": "/images/american_west/l08_p3_spotted_tail_lakota.jpg",
           "image_alt": "1877 Smithsonian portrait photograph of Brulé Lakota chief Spotted Tail seated in dark coat and eagle feather",
           "caption": "Brulé Lakota chief Sintégaleska (Spotted Tail, photographed by Henry Ulke, 1877, Library of Congress), a key signatory of the 1868 Second Fort Laramie Treaty.",
-          "pair_bridge": "Red Cloud's 1870 speech vs 1868 treaty borders map"
+          "pair_bridge": "Red Cloud's 1870 speech vs 1868 treaty borders map",
+          "plate_tabs": [
+            {
+              "label": "Spotted Tail",
+              "image": "/images/american_west/l08_p3_spotted_tail_lakota.jpg",
+              "image_alt": "1877 Smithsonian portrait photograph of Brulé Lakota chief Spotted Tail seated in dark coat and eagle feather",
+              "caption": "Brulé Lakota chief Sintégaleska (Spotted Tail, photographed by Henry Ulke, 1877, Library of Congress), a key signatory of the 1868 Second Fort Laramie Treaty."
+            },
+            {
+              "label": "Red Cloud",
+              "image": "/images/american_west/portrait_red_cloud.jpg",
+              "image_alt": "Archival group photograph of Oglala Lakota leader Red Cloud seated with a delegation of Lakota chiefs holding ceremonial pipes",
+              "caption": "Oglala Lakota Leader Maȟpíya Lúta (Red Cloud) and Lakota Delegation (Library of Congress): Red Cloud united Lakota, Cheyenne, and Arapaho warriors to shut down the Bozeman Trail and force the 1868 Second Fort Laramie Treaty."
+            },
+            {
+              "label": "Bozeman Fort",
+              "image": "/images/american_west/cinema/cinema_l08_fort_c_f_smith_1867.png",
+              "image_alt": "1867 architectural drawing of Fort C. F. Smith in Montana Territory showing timber stockade walls, barracks, and parade ground along the Bozeman Trail",
+              "caption": "Fort C. F. Smith on the Bozeman Trail (1867 sketch by Anton Schonborn, NARA): Built across Lakota hunting grounds in Montana Territory, Fort C. F. Smith was abandoned and burned under the 1868 Second Fort Laramie Treaty."
+            }
+          ]
         },
         {
           "act": 5,
@@ -13617,7 +13686,27 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> The most brazen breakdown of frontier law occurred during range wars (incl. the Johnson County War of 1892). Hurt badly by the 1886–87 Great Die-Up, wealthy cattle barons dominated the **Wyoming Stock Growers Association (WSGA)** with support from Wyoming’s governor and senators. They blamed smallholders in **Johnson County** for **cattle rustling** while local juries refused to convict.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> In July 1889, cattlemen targeted independent homesteader Ella \"Cattle Kate\" Watson and partner Jim Averell because their claims blocked prime Sweetwater grazing. Falsely accusing them of trading stolen calves, ranchers hanged both without trial while witnesses vanished. Outraged small ranchers in Buffalo organised a rival association and planned their own early spring **1892 roundup**. This prompted WSGA barons to plot a secret armed invasion.</p>",
           "image": "/images/american_west/l10_p3_ella_watson_wyoming_homesteader.jpg",
           "image_alt": "1880s archival photograph of Wyoming homesteader Ella Watson seated astride a saddled horse",
-          "caption": "Wyoming homesteader Ella Watson (1880s / Public Domain), lynched alongside Jim Averell in July 1889 when their Sweetwater claims obstructed cattle barons."
+          "caption": "Wyoming homesteader Ella Watson (1880s / Public Domain), lynched alongside Jim Averell in July 1889 when their Sweetwater claims obstructed cattle barons.",
+          "plate_tabs": [
+            {
+              "label": "Ella Watson",
+              "image": "/images/american_west/l10_p3_ella_watson_wyoming_homesteader.jpg",
+              "image_alt": "1880s archival photograph of Wyoming homesteader Ella Watson seated astride a saddled horse",
+              "caption": "Wyoming homesteader Ella Watson (1880s / Public Domain), lynched alongside Jim Averell in July 1889 when their Sweetwater claims obstructed cattle barons."
+            },
+            {
+              "label": "TA Ranch 1904",
+              "image": "/images/american_west/cinema/cinema_l10_ta_ranch_stable_1904.jpg",
+              "image_alt": "1904 archival photograph of the weathered timber barn and split-rail corral at the TA Ranch in Johnson County, Wyoming",
+              "caption": "Barn and Corral at the TA Ranch, Johnson County, Wyoming (1904, Wyoming Historical Archive): In April 1892, hundreds of outraged small ranchers besieged the WSGA’s hired “Invaders” inside this ranch until US cavalry intervened."
+            },
+            {
+              "label": "Cheyenne 1890",
+              "image": "/images/american_west/cinema/cinema_l10_cheyenne_16th_street_1890.png",
+              "image_alt": "1890 archival street photograph looking east along 16th Street in Cheyenne, Wyoming, lined with brick commercial buildings and telegraph poles",
+              "caption": "16th Street, Cheyenne, Wyoming (1890, Wyoming State Archives): Politically influential cattle barons moved the Invaders’ murder trial to Cheyenne, where high legal costs bankrupted Johnson County and secured the gunmen’s release."
+            }
+          ]
         },
         {
           "act": 4,
@@ -15010,7 +15099,10 @@ export default {
                 "hinge": "Why did Wounded Knee mark the tragic end of armed Indigenous resistance on the Plains?"
               }
             ]
-          }
+          },
+          "image": "/images/american_west/portrait_sitting_bull.jpg",
+          "image_alt": "1885 cabinet card portrait by D. F. Barry of Hunkpapa Lakota spiritual and political leader Sitting Bull seated holding a ceremonial pipe",
+          "caption": "Hunkpapa Lakota Leader Tȟatȟáŋka Íyotake — Sitting Bull (1885 cabinet card by D. F. Barry): Sitting Bull refused to surrender Pahá Sápa (the Black Hills) in 1876, uniting thousands of Lakota and Northern Cheyenne families before the Rosebud and Little Bighorn battles."
         },
         {
           "act": 2,
@@ -16368,7 +16460,27 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> With the buffalo gone, Indigenous people’s lives on the reservations came under systematic political and economic control designed to erase tribal identity. Government Indian agents bypassed traditional **chiefs** and consensus councils altogether. Instead, they began distributing poor beef and maggot-ridden flour rations directly to individual heads of families. That way, chiefs could no longer care for widows or reward warriors.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> To enforce obedience without relying solely on white soldiers. Agents recruited uniformed **Indian Agency Police**—such as the officers ordered to arrest Sitting Bull—and established **Courts of Indian Offences** in 1883 where agency-picked judges punished traditional practices. On arid, infertile reservation soil, crop failures, measles, and tuberculosis caused severe malnutrition and population decline.</p>",
           "image": "/images/american_west/l12_p3_remington_agency_policeman.png",
           "image_alt": "19th-century illustration by Frederic Remington showing a uniformed Cheyenne Indian agency policeman wearing a metal badge and revolver",
-          "caption": "Frederic Remington’s 19th-century illustration of a uniformed Cheyenne Indian agency policeman (Public Domain); agency police and Courts of Indian Offences replaced council authority."
+          "caption": "Frederic Remington’s 19th-century illustration of a uniformed Cheyenne Indian agency policeman (Public Domain); agency police and Courts of Indian Offences replaced council authority.",
+          "plate_tabs": [
+            {
+              "label": "Agency Police",
+              "image": "/images/american_west/l12_p3_remington_agency_policeman.png",
+              "image_alt": "19th-century illustration by Frederic Remington showing a uniformed Cheyenne Indian agency policeman wearing a metal badge and revolver",
+              "caption": "Frederic Remington’s 19th-century illustration of a uniformed Cheyenne Indian agency policeman (Public Domain); agency police and Courts of Indian Offences replaced council authority."
+            },
+            {
+              "label": "1885 Map",
+              "image": "/images/american_west/cinema/cinema_l12_reservations_map_1885.jpg",
+              "image_alt": "Official 1885 US Office of Indian Affairs map showing orange-shaded Indian reservations scattered across the western United States and territories",
+              "caption": "US Office of Indian Affairs Map of Indian Reservations (1885): By 1885, federal treaties and military campaigns had confined Plains nations to shrinking, isolated reservations policed by government agents."
+            },
+            {
+              "label": "Land For Sale",
+              "image": "/images/american_west/cinema/cinema_l12_indian_land_for_sale_1911.jpg",
+              "image_alt": "1911 US Department of the Interior poster advertising 350,000 acres of allotted Indian Land for Sale in the West with prices per acre by state",
+              "caption": "US Department of the Interior Poster: “Indian Land for Sale” (1911, NARA): Following the 1887 Dawes Act, the federal government broke up communal reservation territories and sold millions of “surplus” acres to white settlers."
+            }
+          ]
         },
         {
           "act": 3,

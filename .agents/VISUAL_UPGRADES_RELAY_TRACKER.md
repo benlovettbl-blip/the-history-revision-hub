@@ -16,11 +16,11 @@
   - `usa` (`c05872209`) — 6 `plate_tabs` + 5 Map-to-Photo toggles (`6/6 = 100%`)
   - `age_of_revolutions` (`b24591193`) — 4 museum `plate_tabs` + final Map-to-Photo toggle (`7/7 = 100%`)
   - *Also fixed platform-wide:* False single-word dossier pills (`Scotland`, `Poor`, etc.) in `src/engine/narrative_annotator.js` (`993421632`).
-- **Remaining Relay Scope:** **`29` units · `42` untapped `stage_hook_map` toggles → `0`**
+- **Remaining Relay Scope:** **`27` units · `34` untapped `stage_hook_map` toggles → `0`** (`9 / 36` complete after Wave 1)
 
 | Wave | Status | Scope | Units | Untapped Maps | Target Cumulative | Commit / Chat |
 | :--- | :---: | :--- | :---: | :---: | :---: | :--- |
-| **Relay Wave 1** | ⏳ QUEUED | Core GCSE Completion (`cme_new`, `american_west`) | `2` | `8` | `9 / 36` (`34` maps left) | — |
+| **Relay Wave 1** | ✅ DONE | Core GCSE Completion (`cme_new`: 4/4 maps + 6 `plate_tabs`; `american_west`: 4/4 maps + 5 `plate_tabs`) | `2` | `8 → 0` | **`9 / 36`** (`34` maps left) | [Wave 1](conversation://01d4af9c-8593-47e1-b828-9b2f6a349738) |
 | **Relay Wave 2** | ⏳ QUEUED | KS3 Medieval–First Empire (`medieval_england`, `medieval_world_connected`, `monarchy_religion_power`, `first_british_empire`) | `4` | `9` | `13 / 36` (`25` maps left) | — |
 | **Relay Wave 3** | ⏳ QUEUED | KS3 Industrial, Empire & Australia (`water_and_sanitation`, `industrialisation_and_empire`, `second_british_empire`, `australia`) | `4` | `8` | `17 / 36` (`17` maps left) | — |
 | **Relay Wave 4** | ⏳ QUEUED | KS3 Modern Conflict & Shoah (`great_war`, `great_war_part2`, `interwar_ww2`, `the_shoah` — **SOLEMN**) | `4` | `12` | `21 / 36` (`5` maps left) | — |

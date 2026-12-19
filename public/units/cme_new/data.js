@@ -965,7 +965,27 @@ export default {
           "image_alt": "British War Office 'Sketch Map of Arabia' annotated to compare the Hussein–McMahon boundary, the Sykes-Picot line and the Palestine Mandate area",
           "caption": "Conflicting promises on one map: a British War Office 'Sketch Map of Arabia', annotated after the war to compare the Arab state boundary from the Hussein–McMahon letters (red), the Anglo-French Sykes-Picot line (blue dashes, zones A and B) and the later Mandate area of Palestine (yellow).",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Even while McMahon wrote to Mecca, Britain and France quietly planned to divide the Arab Middle East between themselves. In May 1916, British diplomat Sir Mark Sykes and French envoy François Georges-Picot signed the secret **Sykes-Picot Agreement**. Drawing straight lines across maps from Syria past the **River Jordan** and **Negev Desert**, they carved Ottoman lands into colonial spheres for oil and trade.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Under their deal, France claimed Syria and Lebanon, while Britain took Iraq and Transjordan. Because Palestine held holy sites sacred to Muslims, Christians, and Jews, the diplomats placed it under **joint Allied administration**. Russian revolutionaries published the secret treaties in late 1917. Arab leaders reacted with fury at what they saw as an outright betrayal of Britain’s wartime word.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Even while McMahon wrote to Mecca, Britain and France quietly planned to divide the Arab Middle East between themselves. In May 1916, British diplomat Sir Mark Sykes and French envoy François Georges-Picot signed the secret **Sykes-Picot Agreement**. Drawing straight lines across maps from Syria past the **River Jordan** and **Negev Desert**, they carved Ottoman lands into colonial spheres for oil and trade.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> Under their deal, France claimed Syria and Lebanon, while Britain took Iraq and Transjordan. Because Palestine held holy sites sacred to Muslims, Christians, and Jews, the diplomats placed it under **joint Allied administration**. Russian revolutionaries published the secret treaties in late 1917. Arab leaders reacted with fury at what they saw as an outright betrayal of Britain’s wartime word.</p>",
+          "plate_tabs": [
+            {
+              "label": "1921 Mandates",
+              "image": "/images/cme_middle_east_mandates_1921_map.jpg",
+              "image_alt": "British War Office 'Sketch Map of Arabia' annotated to compare the Hussein–McMahon boundary, the Sykes-Picot line and the Palestine Mandate area",
+              "caption": "Conflicting promises on one map: a British War Office 'Sketch Map of Arabia', annotated after the war to compare the Arab state boundary from the Hussein–McMahon letters (red), the Anglo-French Sykes-Picot line (blue dashes, zones A and B) and the later Mandate area of Palestine (yellow)."
+            },
+            {
+              "label": "Cairo 1921",
+              "image": "/images/upgraded/gcse-cw-cme/cme_l0_cairo_conference_1921.jpg",
+              "image_alt": "Winston Churchill, Gertrude Bell, T. E. Lawrence, and British officials riding camels before the Great Sphinx and Pyramids during the March 1921 Cairo Conference",
+              "caption": "The 1921 Cairo Conference (20 March 1921, Gertrude Bell Archive): Colonial Secretary Winston Churchill, Gertrude Bell, and T. E. Lawrence met in Egypt to finalise Britain’s post-war Mandate administration across Iraq, Transjordan, and Palestine."
+            },
+            {
+              "label": "Mandate Coin",
+              "image": "/images/cme_new/museum/cme_museum_01_mandate_100_mils_1935.png",
+              "image_alt": "Obverse and reverse of a 1935 British Mandate Palestine 100 Mils coin inscribed in English, Arabic, and Hebrew",
+              "caption": "British Mandate Palestine 100 Mils Coin (1935, Palestine Currency Board): Minted in English, Arabic, and Hebrew, reflecting Britain’s attempt to govern two competing national communities within a single Mandate territory."
+            }
+          ]
         },
         {
           "title": "The Balfour Declaration",
@@ -4198,7 +4218,27 @@ export default {
               "story_bridge": "Trace the five invading columns on this 1948 map while comparing how Israeli and Arab accounts explained the outbreak of regional war."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On **14 May 1948**, hours before British rule ended at midnight, Zionist leader **David Ben-Gurion** proclaimed the independent State of Israel in Tel Aviv. US President **Harry S. Truman** and the Soviet Union both recognised the new state within hours. For Jewish citizens, independence fulfilled decades of Zionist struggle in the shadow of the Holocaust.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Statehood immediately sparked the full-scale **Arab-Israeli war** of 1948–49. At dawn on 15 May 1948, regular armies from five **Arab League** states—Egypt, Transjordan, Syria, Lebanon, and Iraq—invaded without a unified military command. Short of heavy artillery, tanks, and combat aircraft, outnumbered Israelis held desperate lines. Meanwhile, Transjordan’s British-trained **Arab Legion** captured East Jerusalem’s Old City.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> On **14 May 1948**, hours before British rule ended at midnight, Zionist leader **David Ben-Gurion** proclaimed the independent State of Israel in Tel Aviv. US President **Harry S. Truman** and the Soviet Union both recognised the new state within hours. For Jewish citizens, independence fulfilled decades of Zionist struggle in the shadow of the Holocaust.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Statehood immediately sparked the full-scale **Arab-Israeli war** of 1948–49. At dawn on 15 May 1948, regular armies from five **Arab League** states—Egypt, Transjordan, Syria, Lebanon, and Iraq—invaded without a unified military command. Short of heavy artillery, tanks, and combat aircraft, outnumbered Israelis held desperate lines. Meanwhile, Transjordan’s British-trained **Arab Legion** captured East Jerusalem’s Old City.</p>",
+          "plate_tabs": [
+            {
+              "label": "1948 Speech",
+              "image": "/images/cme_bengurion_declaration_1948.jpg",
+              "image_alt": "David Ben-Gurion standing beneath a portrait of Theodor Herzl to read the Declaration of the Establishment of the State of Israel at the Tel Aviv Museum, 14 May 1948",
+              "caption": "David Ben-Gurion reading the Declaration of the Establishment of the State of Israel beneath a portrait of Theodor Herzl at the Tel Aviv Museum on 14 May 1948, hours before the British Mandate expired."
+            },
+            {
+              "label": "Burma Road",
+              "image": "/images/upgraded/gcse-cw-cme/cme_l2_jerusalem_burma_road_convoy_1948.jpg",
+              "image_alt": "Tracked tractor towing an improvised Israeli armoured supply truck up the rocky emergency Burma Road toward besieged Jerusalem in June 1948",
+              "caption": "Emergency Convoy on the Jerusalem Burma Road (June 1948, Palmach Archive): Tracked tractors hauled armoured supply trucks across rocky hillsides to bypass Arab Legion positions and break the siege of West Jerusalem."
+            },
+            {
+              "label": "500 Mils Note",
+              "image": "/images/cme_new/museum/cme_museum_02_anglo_palestine_500_mils_1948.jpg",
+              "image_alt": "Provisional 500 Mils banknote issued in Tel Aviv by the Anglo-Palestine Bank Limited in August 1948",
+              "caption": "Anglo-Palestine Bank 500 Mils Provisional Banknote (August 1948): Issued in Tel Aviv during the 1948–49 war to establish an independent currency immediately after Britain ended the Mandate."
+            }
+          ]
         },
         {
           "title": "The First UN Truce & The Czech Arms Supply",
@@ -6775,7 +6815,10 @@ export default {
                 "hinge": "Why could Israel claim a major trade and security gain at the Straits of Tiran even as Nasser emerged as the political hero of the Arab world?"
               }
             ]
-          }
+          },
+          "image": "/images/cme_new/kt1/cme_l3_s4_port_said_armour_iwm_1956.jpg",
+          "image_alt": "British troops and armoured vehicles deployed along a damaged boulevard in Port Said during Operation Musketeer in November 1956",
+          "caption": "British Troops and Armour in Port Said (November 1956, Imperial War Museums): Following the secret Sèvres agreement and Israel’s Sinai advance, British and French forces landed at Port Said to seize the Suez Canal."
         },
         {
           "title": "US Ultimatum & British Retreat",
@@ -8476,7 +8519,10 @@ export default {
             "title": "Four Pressures Driving Border Escalation Before 1967",
             "placement": "stage",
             "prose_hash": "95f655301125"
-          }
+          },
+          "image": "/images/cme_plate_tel_katzir_golan_border.jpg",
+          "image_alt": "Farmer ploughing a border field with oxen directly beneath the towering escarpment of the Syrian-held Golan Heights in the 1950s–1960s",
+          "caption": "Farming Beneath the Golan Heights Escarpment (1950s–1960s, PikiWiki Israel): Low-lying border fields near Kibbutz Tel Katzir sat directly below Syrian artillery positions atop the Golan ridge during escalating 1965–67 border clashes."
         },
         {
           "title": "The Israeli Raid on Samu",
@@ -12123,7 +12169,27 @@ export default {
           "image_alt": "Three Israeli paratroopers in helmets look up at the stones of the Western Wall in Jerusalem's Old City.",
           "caption": "Israeli paratroopers at the Western Wall shortly after capturing Jerusalem's Old City, 7 June 1967 (photo: David Rubinger, Israel Government Press Office). For many Israelis it became the defining image of the war.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Victory in June 1967 left Israel governing vast **occupied territories**: Sinai, the Gaza Strip, the West Bank, the Golan Heights, and **East Jerusalem**. Amid the six-day fighting, **between 300,000 and 350,000** Palestinian refugees fled across the River Jordan or into Syria. Many displaced families lost their homes and livelihoods for the second time since 1948.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In East Jerusalem, where paratroopers had seized the Old City and Western Wall on 7 June, Prime Minister Levi Eshkol’s government acted immediately. Within weeks, Israel’s parliament, the **Knesset**, formally annexed East Jerusalem and declared the city unified under Israeli law. The United Nations General Assembly swiftly condemned the unilateral annexation as invalid under international law.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Victory in June 1967 left Israel governing vast **occupied territories**: Sinai, the Gaza Strip, the West Bank, the Golan Heights, and **East Jerusalem**. Amid the six-day fighting, **between 300,000 and 350,000** Palestinian refugees fled across the River Jordan or into Syria. Many displaced families lost their homes and livelihoods for the second time since 1948.</p><p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> In East Jerusalem, where paratroopers had seized the Old City and Western Wall on 7 June, Prime Minister Levi Eshkol’s government acted immediately. Within weeks, Israel’s parliament, the **Knesset**, formally annexed East Jerusalem and declared the city unified under Israeli law. The United Nations General Assembly swiftly condemned the unilateral annexation as invalid under international law.</p>",
+          "plate_tabs": [
+            {
+              "label": "Western Wall",
+              "image": "/images/cme_paratroopers_western_wall_1967.jpg",
+              "image_alt": "Three Israeli paratroopers in helmets look up at the stones of the Western Wall in Jerusalem's Old City.",
+              "caption": "Israeli paratroopers at the Western Wall shortly after capturing Jerusalem's Old City, 7 June 1967 (photo: David Rubinger, Israel Government Press Office). For many Israelis it became the defining image of the war."
+            },
+            {
+              "label": "Mount Scopus",
+              "image": "/images/upgraded/gcse-cw-cme/cme_l6_rabin_mount_scopus_june_1967.jpg",
+              "image_alt": "IDF Chief of Staff Yitzhak Rabin delivering a post-war address from a podium at Mount Scopus Amphitheatre in East Jerusalem on 28 June 1967",
+              "caption": "IDF Chief of Staff Yitzhak Rabin at Mount Scopus (28 June 1967, Israel GPO): Rabin addressed crowds in East Jerusalem days after Israel extended Israeli law and administration over the eastern half of the city."
+            },
+            {
+              "label": "Allenby Bridge",
+              "image": "/images/cme_new/kt2/cme_parallel_allenby_bridge_1967.jpg",
+              "image_alt": "Displaced Palestinian families wading and crossing over the shattered girders and wooden planks of the destroyed Allenby Bridge across the River Jordan in June 1967",
+              "caption": "Palestinian Refugees Crossing the Destroyed Allenby Bridge (June 1967, UNRWA Collection): Hundreds of thousands of Palestinians fled the West Bank into Jordan during and after the Six-Day War—the second major displacement (al-Naksa)."
+            }
+          ]
         },
         {
           "title": "The Khartoum Summit & The \"Three No’s\"",
@@ -13982,7 +14048,10 @@ export default {
             "title": "Why King Hussein Crushed Armed Palestinian Militias",
             "placement": "post_stage_5",
             "prose_hash": "2cf94ea23dd1"
-          }
+          },
+          "image": "/images/cme_new/kt2/cme_l7_cameo_king_hussein_amman.jpg",
+          "image_alt": "King Hussein of Jordan in military uniform speaking behind microphones at a press conference in Amman",
+          "caption": "King Hussein bin Talal of Jordan Addressing the Press in Amman (Wikimedia Commons): After PFLP hijackers blew up three airliners at Dawson’s Field in September 1970, King Hussein moved to reassert Jordanian sovereignty in Black September."
         },
         {
           "title": "Black September (Civil War in Jordan)",
@@ -15909,7 +15978,27 @@ export default {
           "image_alt": "Egyptian and Israeli military delegations negotiating inside a UN tent at Kilometre 101 on the Cairo–Suez road in November 1973",
           "caption": "Egyptian Major General Mohamed Abdel Ghani el-Gamasy and Israeli Major General Aharon Yariv negotiating face-to-face inside a UN peacekeeping tent at Kilometre 101 on the Cairo–Suez highway following the UN Resolution 338 ceasefire.",
           "isReversed": false,
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Meanwhile, on 17 October 1973, Arab oil ministers inside **OAPEC** unleashed a punitive oil embargo and production cuts against Western nations supporting Israel, quadrupling world oil prices. Severe fuel shortages, long petrol queues, and sharp inflation hit Western economies across America and Europe. Overnight, the oil weapon gave Arab capitals unprecedented diplomatic leverage in Washington.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 22 October, **UN Resolution 338** demanded an immediate ceasefire in the **Yom Kippur War** and direct peace talks built on Resolution 242. Israeli tanks finished just 100 kilometres from Cairo, yet heavy Israeli casualties shattered the myth of Israeli invulnerability and restored the pride Sadat needed to negotiate as an equal.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Meanwhile, on 17 October 1973, Arab oil ministers inside **OAPEC** unleashed a punitive oil embargo and production cuts against Western nations supporting Israel, quadrupling world oil prices. Severe fuel shortages, long petrol queues, and sharp inflation hit Western economies across America and Europe. Overnight, the oil weapon gave Arab capitals unprecedented diplomatic leverage in Washington.</p><p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> On 22 October, **UN Resolution 338** demanded an immediate ceasefire in the **Yom Kippur War** and direct peace talks built on Resolution 242. Israeli tanks finished just 100 kilometres from Cairo, yet heavy Israeli casualties shattered the myth of Israeli invulnerability and restored the pride Sadat needed to negotiate as an equal.</p>",
+          "plate_tabs": [
+            {
+              "label": "Kilometre 101",
+              "image": "/images/cme_plate_kilometre_101_talks_1973.jpg",
+              "image_alt": "Egyptian and Israeli military delegations negotiating inside a UN tent at Kilometre 101 on the Cairo–Suez road in November 1973",
+              "caption": "Egyptian Major General Mohamed Abdel Ghani el-Gamasy and Israeli Major General Aharon Yariv negotiating face-to-face inside a UN peacekeeping tent at Kilometre 101 on the Cairo–Suez highway following the UN Resolution 338 ceasefire."
+            },
+            {
+              "label": "Suez Crossing",
+              "image": "/images/cme_israeli_crossing_suez_1973.jpg",
+              "image_alt": "An Israeli soldier guiding a Patton tank across a steel pontoon bridge over the Suez Canal into Egypt in October 1973",
+              "caption": "Israeli Armour Crossing the Suez Canal (16 October 1973, Israel GPO): General Ariel Sharon’s counter-attack bridged the canal onto the west bank, encircling Egypt’s Third Army and triggering urgent superpower ceasefire intervention."
+            },
+            {
+              "label": "Gas Stamps",
+              "image": "/images/cme_new/museum/cme_museum_04_us_gas_rationing_stamps_1974.jpg",
+              "image_alt": "Magnifying glass inspecting newly printed sheets of United States One Unit Gasoline rationing stamps at the Bureau of Engraving and Printing in January 1974",
+              "caption": "US Emergency Gasoline Rationing Stamps (31 January 1974, Library of Congress): Printed in response to the Arab OPEC oil embargo, which quadrupled global oil prices and forced Washington to push hard for Middle East diplomacy."
+            }
+          ]
         }
       ],
       "sources": [
@@ -18075,7 +18164,27 @@ export default {
               "story_bridge": "Look past the smiles at this 1978 signing ceremony to examine why the Camp David Accords solved Sinai yet left Palestinian statehood vague."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> To rescue the stalled negotiations in September 1978, US **President Jimmy Carter** invited Sadat and Begin to the secluded presidential retreat at **Camp David**, Maryland. Sequestering both national delegations behind guarded fences for **thirteen days**, Carter saved the summit whenever stubborn Begin and impatient Sadat clashed. He carried fresh compromise drafts from cabin to cabin himself.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 17 September 1978, the three leaders signed the landmark **Camp David Accords** built around two frameworks. The first agreed clear terms for full Egyptian-Israeli peace and phased Sinai withdrawal. By contrast, the second offered Palestinians in the West Bank and Gaza only five-year self-governing autonomy, leaving sovereign Palestinian statehood and the status of East Jerusalem unresolved.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> To rescue the stalled negotiations in September 1978, US **President Jimmy Carter** invited Sadat and Begin to the secluded presidential retreat at **Camp David**, Maryland. Sequestering both national delegations behind guarded fences for **thirteen days**, Carter saved the summit whenever stubborn Begin and impatient Sadat clashed. He carried fresh compromise drafts from cabin to cabin himself.</p><p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> On 17 September 1978, the three leaders signed the landmark **Camp David Accords** built around two frameworks. The first agreed clear terms for full Egyptian-Israeli peace and phased Sinai withdrawal. By contrast, the second offered Palestinians in the West Bank and Gaza only five-year self-governing autonomy, leaving sovereign Palestinian statehood and the status of East Jerusalem unresolved.</p>",
+          "plate_tabs": [
+            {
+              "label": "Camp David",
+              "image": "/images/cme_camp_david_1978.jpg",
+              "image_alt": "US President Jimmy Carter sitting between Egyptian President Anwar Sadat and Israeli Prime Minister Menachem Begin at Camp David, September 1978",
+              "caption": "The Camp David Summit (September 1978): Thirteen days of intensive, secluded diplomacy produced the historic framework for the first Arab-Israeli peace accord."
+            },
+            {
+              "label": "Gettysburg",
+              "image": "/images/upgraded/gcse-cw-cme/cme_l9_camp_david_gettysburg_1978.jpg",
+              "image_alt": "Anwar Sadat, Jimmy Carter, Menachem Begin, Moshe Dayan, and Rosalynn Carter listening to a National Park ranger at Gettysburg Battlefield on 10 September 1978",
+              "caption": "Summit Excursion to Gettysburg Battlefield (10 September 1978, Jimmy Carter Library): When talks stalled midway through the thirteen-day summit, Carter took Sadat and Begin to Gettysburg to ease personal tension and remind them of the cost of war."
+            },
+            {
+              "label": "US Congress",
+              "image": "/units/cme_new/assets/carter_congress_camp_david_1978.jpg",
+              "image_alt": "President Jimmy Carter smiling at the podium addressing a joint session of the US Congress on the Camp David Accords on 18 September 1978",
+              "caption": "President Carter Addressing Congress (18 September 1978, Library of Congress): Carter presented the two Camp David Frameworks to a cheering joint session of Congress the day after Begin and Sadat signed them at the White House."
+            }
+          ]
         },
         {
           "title": "The Egypt-Israel Peace Treaty",
@@ -18277,7 +18386,10 @@ export default {
             "title": "Sinai Peace Versus Arab and Islamist Backlash",
             "placement": "stage",
             "prose_hash": "e31b50ad9173"
-          }
+          },
+          "image": "/images/cme_new/museum/cme_museum_05_mfo_sinai_medal_1982.jpg",
+          "image_alt": "Obverse and reverse of the Multinational Force and Observers (MFO) bronze peacekeeping medal inscribed United in Service for Peace (1982)",
+          "caption": "Multinational Force and Observers (MFO) Sinai Medal (1982, MFO Issue): Deployed after the 1979 Egypt–Israel Peace Treaty to monitor Israel’s staged withdrawal from Sinai despite the Arab League boycott and Sadat’s 1981 assassination."
         }
       ],
       "draw_tasks": [],
@@ -21058,7 +21170,27 @@ export default {
           "image": "/images/cme_new/kt3/cme_l10_b3_gaza_first_intifada_dec_1987.jpg",
           "image_alt": "Helmeted Israeli soldiers carrying wooden batons facing a crowd of Palestinian protesters waving a Palestinian flag behind barbed wire in Gaza in December 1987.",
           "caption": "Israeli soldiers carrying batons face Palestinian demonstrators waving the Palestinian flag across concertina wire in Gaza at the outbreak of the First Intifada, December 1987 (CC BY 4.0).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Anger erupted in **December 1987** after an Israeli trader was stabbed in Gaza. The very next day, an **Israeli army lorry** crashed into vans carrying Palestinian workers, killing four men. Rumours swept the camps that the crash was deliberate revenge. Mass funeral protests spread within days from Gaza across the West Bank into the **First Palestinian Intifada**—Arabic for \"shaking off\" Israeli control.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> What began as spontaneous street rioting with burning barricades, stones, and petrol bombs took the exiled PLO in Tunis completely by surprise. Inside the territories, local community leaders quickly formed the underground **UNLU** (Unified National Leadership of the Uprising). Printed leaflets organised disciplined **boycotts of Israeli goods**, shop strikes, and refusals to pay Israeli taxes or carry identity cards.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Anger erupted in **December 1987** after an Israeli trader was stabbed in Gaza. The very next day, an **Israeli army lorry** crashed into vans carrying Palestinian workers, killing four men. Rumours swept the camps that the crash was deliberate revenge. Mass funeral protests spread within days from Gaza across the West Bank into the **First Palestinian Intifada**—Arabic for \"shaking off\" Israeli control.</p><p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> What began as spontaneous street rioting with burning barricades, stones, and petrol bombs took the exiled PLO in Tunis completely by surprise. Inside the territories, local community leaders quickly formed the underground **UNLU** (Unified National Leadership of the Uprising). Printed leaflets organised disciplined **boycotts of Israeli goods**, shop strikes, and refusals to pay Israeli taxes or carry identity cards.</p>",
+          "plate_tabs": [
+            {
+              "label": "Gaza Dec 1987",
+              "image": "/images/cme_new/kt3/cme_l10_b3_gaza_first_intifada_dec_1987.jpg",
+              "image_alt": "Helmeted Israeli soldiers carrying wooden batons facing a crowd of Palestinian protesters waving a Palestinian flag behind barbed wire in Gaza in December 1987.",
+              "caption": "Israeli soldiers carrying batons face Palestinian demonstrators waving the Palestinian flag across concertina wire in Gaza at the outbreak of the First Intifada, December 1987 (CC BY 4.0)."
+            },
+            {
+              "label": "IDF Patrol",
+              "image": "/images/cme_new/cinema/cme_l11_idf_intifada_patrol_1988.jpg",
+              "image_alt": "Israeli soldier inside a military patrol vehicle questioning a seated Palestinian man wearing a keffiyeh during the First Intifada in May 1988",
+              "caption": "IDF Security Patrol During the First Intifada (May 1988, IDF Archive): Widespread strikes, stone-throwing, and civil disobedience across Gaza and the West Bank met curfews, mass arrests, and military patrols."
+            },
+            {
+              "label": "Intifada Thobe",
+              "image": "/images/cme_new/museum/cme_museum_06_palestinian_intifada_thobe_1980s.jpg",
+              "image_alt": "Traditional Palestinian embroidered dress (thobe) from the late 1980s stitched with the Dome of the Rock and banned Palestinian flag colours",
+              "caption": "Palestinian “Intifada Dress” (Thobe, late 1980s): Because Israel banned public display of the Palestinian flag, women stitched red, black, white, and green flag motifs and the Dome of the Rock into traditional embroidered dresses as cultural resistance."
+            }
+          ]
         },
         {
           "title": "Israel’s Response & Consequences of the Intifada",
