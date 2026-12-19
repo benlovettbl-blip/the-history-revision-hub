@@ -397,9 +397,9 @@ const unitData = {
               "story_bridge": "Inspect this November 1918 photograph of workers and mutinous soldiers behind newsprint barricades to see how imperial control collapsed into street unrest."
             }
           ],
-          "image": "/images/weimar_nazi_germany/maps/wng_map_l1_german_revolution_weimar_1918_19.svg",
-          "image_alt": "Historical GIS atlas map of Weimar Germany and Western/Central Europe (1918–19) showing the Allied North Sea naval blockade, the Wilhelmshaven and Kiel naval mutinies, revolutionary workers’ and soldiers’ councils in Hamburg and Munich, Kaiser Wilhelm II’s abdication at Spa HQ and exile to Amerongen, the 11 November 1918 Compiègne Armistice, the Berlin revolution and January 1919 Spartacist Uprising, and the relocation of the Constituent Assembly 250 km south-west to Weimar",
-          "caption": "Reference Map: The German Revolution (October–November 1918), the Allied naval blockade, the Compiègne Armistice (11 November 1918), and the National Assembly’s flight from violent Berlin to Weimar (February 1919).",
+          "image": "/images/aqa_germany/l02_b2_kiel_mutiny_1918.jpg",
+          "image_alt": "Group of mutinous German sailors in November 1918 posing with a chalkboard sign for their Soldiers Council.",
+          "caption": "Mutinous Imperial German sailors in November 1918 holding a chalkboard reading 'Soldaten-Rat — Es lebe die sozialistische Republik' (Soldiers’ Council — Long live the socialist republic).",
           "isReversed": false,
           "act_title": "Stage 1: How did naval mutiny and civilian starvation force military leaders to surrender?",
           "paragraphs": [
@@ -485,7 +485,8 @@ const unitData = {
                 "hinge": "Why did meeting in Weimar protect the new democracy physically while Proportional Representation and Article 48 left it constitutionally vulnerable?"
               }
             ]
-          }
+          },
+          "image_caption": "Mutinous Imperial German sailors in November 1918 holding a chalkboard reading 'Soldaten-Rat — Es lebe die sozialistische Republik' (Soldiers’ Council — Long live the socialist republic)."
         },
         {
           "title": "Flight to the Border: The Abdication of Kaiser Wilhelm II and the Birth of the Republic (9 Nov 1918)",
@@ -2316,9 +2317,9 @@ const unitData = {
               "story_bridge": "Examine this right-wing Stab-in-the-Back poster to see how nationalist propaganda twisted Germany's 1918 defeat into a betrayal by republican November Criminals."
             }
           ],
-          "image": "/images/weimar_nazi_germany/maps/wng_map_l2_versailles_losses_ruhr_1919_23.svg",
-          "image_alt": "Historical GIS atlas map comparing 1914 Imperial Germany with post-Versailles Weimar Germany, showing the 13% lost European territories (Alsace-Lorraine, Eupen-Malmedy, North Schleswig, Posen and the Polish Corridor splitting East Prussia from mainland Germany, Free City of Danzig, Memel, and Eastern Upper Silesia), the 15-year League-controlled Saar Coalfield, the 50 km Demilitarised Rhineland, and the January 1923 Franco-Belgian Occupation of the Ruhr",
-          "caption": "Reference Map: Territorial losses under the Treaty of Versailles (June 1919 — 13% of European land), the 50 km Demilitarised Rhineland, League-administered Danzig and Saar, and the January 1923 Franco-Belgian Occupation of the Ruhr.",
+          "image": "/images/aqa_germany/l03_src_a_reichstag_versailles_protest_1919.jpg",
+          "image_alt": "Dense crowd of demonstrators standing in front of the Reichstag building in Berlin protesting the Treaty of Versailles on 15 May 1919.",
+          "caption": "Mass crowd gathered outside Berlin’s Reichstag on 15 May 1919 protesting the dictated terms of the Treaty of Versailles ('Gewaltfrieden').",
           "isReversed": false,
           "act_title": "Stage 2: How did the Versailles Treaty foster deep nationalist hatred of the Republic?",
           "paragraphs": [
@@ -2405,7 +2406,8 @@ const unitData = {
                 "hinge": "How did losing Upper Silesian and Saar coal mines alongside Alsace-Lorraine iron ore cripple Weimar Germany’s post-war industrial recovery?"
               }
             ]
-          }
+          },
+          "image_caption": "Mass crowd gathered outside Berlin’s Reichstag on 15 May 1919 protesting the dictated terms of the Treaty of Versailles ('Gewaltfrieden')."
         },
         {
           "title": "The Ehrhardt Brigade Marches: The Kapp Putsch and the General Strike (Mar 1920)",
@@ -2564,6 +2566,26 @@ const unitData = {
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Germany’s worst 1923 crisis erupted in January when Germany missed coal and timber payments toward its **£6.6 billion** bill. Sixty thousand French and Belgian troops launched the **French occupation of the Ruhr**, seizing mines and steelworks across Germany’s industrial heartland. Chancellor Wilhelm Cuno backed **Passive Resistance**, paying Ruhr strikers by printing extra paper notes.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> With Ruhr taxes gone and presses running nonstop, Germany plunged into ruinous **hyperinflation**. By November 1923, one loaf of bread cost **201 billion marks** and workers hauled wages home in wheelbarrows twice a day. Worst hit were the **middle classes**, whose life savings and fixed pensions turned worthless overnight.</p>"
+          ],
+          "plate_tabs": [
+            {
+              "label": "Bread Queue",
+              "image": "/images/upgraded/gcse-p3/weimar_l02_b4_hyperinflation_berlin_bread_1923.jpg",
+              "caption": "The Hyperinflation Catastrophe (October 1923): Berlin shoppers thrusting fistfuls of rapidly depreciating million-mark banknotes toward a baker’s wagon to secure loaves of bread before prices doubled again, while middle-class life savings were wiped out.",
+              "image_alt": "Crowds of Berliners holding bundles of paper Reichsmarks besieging a bread delivery wagon during the peak of the October 1923 hyperinflation crisis"
+            },
+            {
+              "label": "Ruhr Troops",
+              "image": "/images/aqa_germany/l03_banner_ruhr_occupation_dortmund_1923.jpg",
+              "caption": "French troops and an armoured car patrolling Dortmund during the 1923 occupation of the Ruhr after Germany defaulted on reparations.",
+              "image_alt": "French soldiers and an armoured car patrolling a Dortmund street during the 1923 Ruhr occupation."
+            },
+            {
+              "label": "Banknote Bricks",
+              "image": "/images/aqa_germany/l03_b4_hyperinflation_children_1923.jpg",
+              "caption": "German children stacking bundles of worthless Reichsmark banknotes like building blocks during the 1923 hyperinflation crisis.",
+              "image_alt": "Children stacking piles of worthless banknotes like toy bricks during the 1923 German hyperinflation."
+            }
           ]
         }
       ],
@@ -4610,9 +4632,9 @@ const unitData = {
             "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Stresemann paired money reform with calm talks to win international acceptance for Germany abroad. In October 1925, he met British, French, Belgian, and Italian leaders in Switzerland to sign the **Locarno Pact**. Germany freely accepted its western borders as final, giving up **Alsace-Lorraine** while pledging to adjust eastern borders only by peaceful talks.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> Under the Locarno treaties, all powers backed a troop-free Rhineland. This calmed French fears of attack while barring another French raid into the Ruhr. Praised as the warm ‘Spirit of Locarno’, the treaties ended Germany’s post-war isolation, and Allied troops left Cologne in early 1926.</p>"
           ],
-          "image": "/images/weimar_nazi_germany/maps/wng_map_l3_stresemann_locarno_recovery_1924_29.svg",
-          "image_alt": "Historical GIS atlas map of Gustav Stresemann’s diplomatic recovery (1924–29), contrasting the Guaranteed Western Frontier under the October 1925 Locarno Pact (guaranteed by Britain and Italy) with the Unfixed Eastern Frontier along Poland and Czechoslovakia (arbitration treaties only), alongside Geneva (1926 League of Nations Council seat), Paris (1928 Kellogg–Briand Pact), Berlin (1924 Dawes Plan, 1926 Treaty of Berlin with USSR, and 1929 Young Plan), and staged Allied Rhineland evacuations (1926–30)",
-          "caption": "Reference Map: Stresemann’s foreign policy recovery (1924–29)—contrasting the Guaranteed Western Frontier (Locarno, October 1925) against the Unfixed Eastern Frontier, League of Nations Council entry at Geneva (1926), the Kellogg–Briand Pact (1928), and staged Allied Rhineland evacuations.",
+          "image": "/images/aqa_germany/l04_banner_locarno_treaties_1925.jpg",
+          "image_alt": "European statesmen including Gustav Stresemann standing outdoors together during the 1925 Locarno Conference.",
+          "caption": "German Chancellor Hans Luther and Foreign Minister Gustav Stresemann with European delegates during the October 1925 Locarno Conference.",
           "stage_hook_map": {
             "id": "wng-l3-stresemann-locarno-recovery-map",
             "title": "Stresemann’s Foreign Policy Recovery: Locarno, Geneva & Rhineland (1924–29)",
@@ -4693,7 +4715,8 @@ const unitData = {
                 "hinge": "Why did Stresemann’s peaceful fulfilment policy succeed in removing Allied troops from the Rhineland five years early where 1923 confrontation had failed?"
               }
             ]
-          }
+          },
+          "image_caption": "German Chancellor Hans Luther and Foreign Minister Gustav Stresemann with European delegates during the October 1925 Locarno Conference."
         },
         {
           "title": "Return to the World Stage: Germany Joins the League of Nations (Sep 1926)",
@@ -10837,9 +10860,9 @@ const unitData = {
             "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Freed in December 1924, Hitler got Bavaria to lift the NSDAP ban in February **1925** and began nationwide party reorganisation. From Munich’s ‘Brown House’ base, he set up special groups for women, students, teachers, farmers, and youth. That year he also formed a black-shirted bodyguard, the **SS** (<em>Schutzstaffel</em>), sworn to him alone.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Meanwhile, northern Nazis under Gregor Strasser pushed anti-capitalist plans attacking big firms, risking a party split. Calling the **Bamberg Conference** in February 1926, Hitler spoke nearly five hours to crush Strasser’s socialist wing and restore the **<em>Führerprinzip</em>**. Winning young **Joseph Goebbels** over as Berlin chief, Hitler locked every branch behind legal vote-winning.</p>"
           ],
-          "image": "/images/weimar_nazi_germany/maps/wng_map_l6_munich_putsch_nsdap_gau_network_1923_28.svg",
-          "image_alt": "Historical GIS atlas map of Weimar Germany (1923–1928) paired with a street-scale Munich inset charting the 8–9 November 1923 Beer Hall Putsch march from the Bürgerbräukeller to Odeonsplatz, Landsberg Fortress, the February 1926 Bamberg Conference, July 1926 Weimar Rally, Goebbels in Berlin, and the 35-Gau party network",
-          "caption": "Reference Map: From the failed Munich Beer Hall Putsch (8–9 November 1923) and Landsberg Fortress detention to the 1926 Bamberg Conference, Berlin Gau expansion, and Hitler’s 35-Gau nationwide party network (1924–1928).",
+          "image": "/images/aqa_germany/l06_b1_25_point_programme_1920.jpg",
+          "image_alt": "Printed German leaflet displaying the 25-Point Programme of the NSDAP.",
+          "caption": "Printed leaflet of the NSDAP’s 25-Point Programme, which Hitler declared unalterable at the February 1926 Bamberg Conference to crush Gregor Strasser’s socialist faction.",
           "stage_hook_map": {
             "id": "wng-l6-munich-putsch-gau-network-map",
             "title": "From Beer Hall Putsch (Nov 1923) to Nationwide NSDAP Reorganisation (1924–28)",
@@ -10920,7 +10943,8 @@ const unitData = {
                 "hinge": "Why do historians argue that the Nazi Party of May 1928 was far more dangerous than its tiny 2.6% Reichstag vote suggested?"
               }
             ]
-          }
+          },
+          "image_caption": "Printed leaflet of the NSDAP’s 25-Point Programme, which Hitler declared unalterable at the February 1926 Bamberg Conference to crush Gregor Strasser’s socialist faction."
         },
         {
           "title": "The Electoral Wilderness: 2.6% of the Reichstag Vote in the Golden Twenties (May 1928)",
@@ -17426,7 +17450,27 @@ const unitData = {
           ],
           "image": "/images/weimar_nazi_germany/kt3/wng_l9_b0_reichstag_fire_27feb1933.jpg",
           "image_alt": "Flames and smoke billowing through the shattered glass cupola of the Reichstag building above the inscription Dem Deutschen Volke on the night of 27 February 1933",
-          "caption": "The Reichstag in Flames (27 February 1933): Smoke and fire burst through the glass dome above the inscription Dem Deutschen Volke (\"To the German People\"). Hitler and Göring immediately blamed a Communist uprising to demand emergency powers."
+          "caption": "The Reichstag in Flames (27 February 1933): Smoke and fire burst through the glass dome above the inscription Dem Deutschen Volke (\"To the German People\"). Hitler and Göring immediately blamed a Communist uprising to demand emergency powers.",
+          "plate_tabs": [
+            {
+              "label": "Burning Dome",
+              "image": "/images/weimar_nazi_germany/kt3/wng_l9_b0_reichstag_fire_27feb1933.jpg",
+              "caption": "The Reichstag in Flames (27 February 1933): Smoke and fire burst through the glass dome above the inscription Dem Deutschen Volke (\"To the German People\"). Hitler and Göring immediately blamed a Communist uprising to demand emergency powers.",
+              "image_alt": "Flames and smoke billowing through the shattered glass cupola of the Reichstag building above the inscription Dem Deutschen Volke on the night of 27 February 1933"
+            },
+            {
+              "label": "Gutted Chamber",
+              "image": "/images/aqa_germany/l08_banner_reichstag_fire_chamber_1933.jpg",
+              "caption": "Police officers inspecting the scorched, waterlogged Reichstag plenary chamber after the fire of 27 February 1933.",
+              "image_alt": "Police inspecting the burnt-out, waterlogged interior chamber of the Reichstag in February 1933."
+            },
+            {
+              "label": "Emergency Decree",
+              "image": "/images/aqa_germany/l08_src_a_reichstag_fire_decree_1933.jpg",
+              "caption": "Front page of the Reichsgesetzblatt (28 February 1933) signed by Hindenburg and Hitler, suspending Weimar civil liberties under Article 48.",
+              "image_alt": "Printed front page of the 28 February 1933 Reichstag Fire Decree suspending civil rights under Article 48."
+            }
+          ]
         },
         {
           "title": "The Emergency Decree: Suspending Civil Liberties and Mass Arrests (Feb 1933)",
@@ -18945,9 +18989,9 @@ const unitData = {
               "story_bridge": "Read Heinrich Himmler's 20 March 1933 press statement to understand why the SS openly advertised Dachau's opening to intimidate opponents across Bavaria."
             }
           ],
-          "image": "/images/weimar_nazi_germany/maps/wng_map_l10_nazi_police_state_camps_1933_39.svg",
-          "image_alt": "Historical GIS atlas map of the Nazi Police State inside 1933–1939 pre-war Reich borders with a Greater Berlin–Sachsenhausen inset, showing Himmler’s SS, Heydrich’s SD and Gestapo HQ, the People’s Court, pre-war SS concentration camps (Dachau, Sachsenhausen, Buchenwald, Flossenbürg, Ravensbrück, Esterwegen, Lichtenburg), and Church opposition at Barmen, Berlin-Dahlem, and Münster",
-          "caption": "Reference Map: Architecture of the Nazi Police State (1933–1939), charting SS, SD, Gestapo, and People’s Court headquarters in Berlin, the pre-war SS concentration camp network from Dachau (1933) to Ravensbrück (1939), and Confessing and Catholic Church opposition.",
+          "image": "/images/aqa_germany/l12_b1_himmler_heydrich_1938.jpg",
+          "image_alt": "Heinrich Himmler and Reinhard Heydrich walking outdoors in SS uniforms in 1938.",
+          "caption": "Reichsführer-SS Heinrich Himmler (left) walking with SD and Gestapo chief Reinhard Heydrich in 1938 as the SS controlled Germany’s entire police state.",
           "isReversed": false,
           "act_title": "Stage 1: The SS & Heinrich Himmler’s Terror Empire",
           "paragraphs": [
@@ -19034,7 +19078,8 @@ const unitData = {
                 "hinge": "Why did Hitler sign the July 1933 Concordat with the Vatican only to violate its guarantees almost immediately once his dictatorship was secure?"
               }
             ]
-          }
+          },
+          "image_caption": "Reichsführer-SS Heinrich Himmler (left) walking with SD and Gestapo chief Reinhard Heydrich in 1938 as the SS controlled Germany’s entire police state."
         },
         {
           "title": "Terror from the Shadows: The Gestapo, Dachau and Protective Custody (1933–1939)",
@@ -20927,6 +20972,26 @@ const unitData = {
           "paragraphs": [
             "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Deep loyalty was stoked at grand **rallies**, peaking each September at the week-long Nazi Rally in **Nuremberg**. Hitler’s young architect **Albert Speer** built vast stone parade grounds. Hundreds of thousands of uniformed SA, SS, RAD, and Hitler Youth members marched with torches beneath huge eagles and swastika flags.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[3.2]</span> After dark, Speer staged his ‘Cathedral of Light’ by ringing Zeppelin Field with 152 searchlights shining blue beams miles into the sky. Film-maker **Leni Riefenstahl** shot the 1934 rally in <em>Triumph of the Will</em>. Screened in German cinemas, her film cast Hitler as Germany’s heroic saviour.</p>"
+          ],
+          "plate_tabs": [
+            {
+              "label": "Nuremberg Rally",
+              "image": "/images/weimar_nazi_germany/kt3/wng_l11_b2_speer_cathedral_of_light_1937.jpg",
+              "caption": "Albert Speer’s \"Cathedral of Light\" (Nuremberg, September 1937): Surrounding Zeppelin Field with 152 anti-aircraft searchlights aimed straight into the night sky, chief architect Albert Speer staged awe-inspiring nocturnal rallies magnifying the cult of the Führer.",
+              "image_alt": "Albert Speer’s Cathedral of Light created by 152 anti-aircraft searchlights projecting vertical columns into the night sky behind massed ranks on Zeppelin Field at the September 1937 Nuremberg Rally"
+            },
+            {
+              "label": "Book Burning",
+              "image": "/images/aqa_germany/cinema/l12_berlin_book_burning_1933.jpg",
+              "caption": "Books hurled into flames on Berlin’s Opernplatz on 10 May 1933 as Goebbels purged 'un-German' authors.",
+              "image_alt": "Books thrown onto a roaring bonfire on Berlin's Opernplatz on 10 May 1933."
+            },
+            {
+              "label": "1936 Torch",
+              "image": "/images/weimar_nazi_germany/museum/museum_04_olympic_torch_1936.jpg",
+              "caption": "Stainless-steel 1936 Berlin Olympic relay torch engraved for the XI Olympiad, used to stage international Nazi propaganda.",
+              "image_alt": "Engraved metal top plate of the 1936 Berlin Summer Olympics relay torch."
+            }
           ]
         },
         {
@@ -28970,7 +29035,27 @@ const unitData = {
           ],
           "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l15_b3_alt_kdf_wagen_1938.jpg",
           "image_alt": "1938 KdF-Wagen ('People's Car') prototype steel body shell presented on a pedestal before Nazi officials",
-          "caption": "The KdF-Wagen ('People’s Car') Prototype Presentation (1938): Promoted by Strength Through Joy (Kraft durch Freude) for 990 Reichsmarks via weekly 5-mark savings stamps, not a single civilian worker received a car before factories converted to wartime Kübelwagen military production in 1939."
+          "caption": "The KdF-Wagen ('People’s Car') Prototype Presentation (1938): Promoted by Strength Through Joy (Kraft durch Freude) for 990 Reichsmarks via weekly 5-mark savings stamps, not a single civilian worker received a car before factories converted to wartime Kübelwagen military production in 1939.",
+          "plate_tabs": [
+            {
+              "label": "KdF Car",
+              "image": "/images/weimar_nazi_germany/kt4/wng_kt4_l15_b3_alt_kdf_wagen_1938.jpg",
+              "caption": "The KdF-Wagen ('People’s Car') Prototype Presentation (1938): Promoted by Strength Through Joy (Kraft durch Freude) for 990 Reichsmarks via weekly 5-mark savings stamps, not a single civilian worker received a car before factories converted to wartime Kübelwagen military production in 1939.",
+              "image_alt": "1938 KdF-Wagen ('People's Car') prototype steel body shell presented on a pedestal before Nazi officials"
+            },
+            {
+              "label": "KdF Cruise",
+              "image": "/images/aqa_germany/l09_banner_kdf_ship_passengers_1934.jpg",
+              "caption": "German workers listening to a shipboard brass band on a subsidised Strength Through Joy (KdF) cruise, 1934.",
+              "image_alt": "Crowds of German holidaymakers gathered around a brass band on the deck of a KdF cruise ship in 1934."
+            },
+            {
+              "label": "Autobahn",
+              "image": "/images/aqa_germany/l09_b2_autobahn_construction_1939.jpg",
+              "caption": "Heavy excavation machinery carving a Reichsautobahn motorway cutting, promoted by the regime to showcase job creation.",
+              "image_alt": "Large mechanical bucket excavator digging a wide Reichsautobahn motorway cutting."
+            }
+          ]
         },
         {
           "title": "Guns vs Butter: The Four-Year Plan and Falling Living Standards (1936–1939)",
@@ -31219,15 +31304,35 @@ const unitData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> After a brief pause for the 1936 Berlin Olympics, state violence erupted nationwide on 9–10 November 1938 in <em>‘Kristallnacht’</em> (Night of Broken Glass). After desperate Polish-Jewish teen Herschel Grynszpan shot a German envoy in Paris, **Joseph Goebbels** turned plainclothes SA and SS mobs loose across Germany.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Told by Heydrich’s police not to stop rioters, stormtroopers smashed 7,500 Jewish shops while **over 1,000 synagogues burned** and 91 Jews died. Over the next days, Gestapo agents seized **30,000** Jewish men. Prisoners marched into Dachau, Buchenwald, and Sachsenhausen to scare families into leaving Germany.</p>",
           "act": 4,
           "act_title": "Stage 4: Kristallnacht (The Night of Broken Glass)",
-          "pair_bridge": "Heydrich's 1:20 AM telex vs British Consul eyewitness cable"
+          "pair_bridge": "Heydrich's 1:20 AM telex vs British Consul eyewitness cable",
+          "plate_tabs": [
+            {
+              "label": "Berlin Shop",
+              "image": "/images/kristallnacht_berlin_aftermath_1938.jpg",
+              "caption": "A burning synagogue in 1938 surrounded by bystanders and firefighters instructed not to extinguish the flames.",
+              "image_alt": "Synagogue Burning on Kristallnacht"
+            },
+            {
+              "label": "Aachen Ruins",
+              "image": "/images/aqa_germany/l11_banner_aachen_synagogue_1938.jpg",
+              "caption": "Charred interior ruins of Aachen’s Old Synagogue photographed on 10 November 1938 after SA and SS arson attacks.",
+              "image_alt": "Burned timber and stone ruins inside Aachen's Old Synagogue on 10 November 1938."
+            },
+            {
+              "label": "Kindertransport",
+              "image": "/images/aqa_germany/cinema/l11_kindertransport_harwich_1938.jpg",
+              "caption": "Jewish refugee children wearing travel tags arriving at Harwich on the Kindertransport in December 1938 following Kristallnacht.",
+              "image_alt": "Jewish refugee girls carrying luggage and identity tags arriving at Harwich port on the Kindertransport in December 1938."
+            }
+          ]
         },
         {
           "id": "block_5",
           "decimal": "[4.4.5]",
           "title": "Economic Destruction: Aryanisation, Collective Fines and Forced Flight (1938–1939)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Adding insult to terror, Hermann Göring blamed the **Jewish community** itself for the November wreckage. He seized their insurance payouts and slapped a 1 billion mark fine on German Jews. New decrees banned Jewish pupils from state schools and shut Jews out of parks, cinemas, theatres, and cars.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Under forced ‘Aryanisation’, Jewish shops and homes were seized by Aryans for tiny fractions of their real worth, ruining families. Pressed by Heydrich’s **Reich Office for Jewish Emigration** in 1939, half of Germany’s 500,000 Jews fled abroad penniless, leaving 250,000 trapped when war began.</p>",
-          "image_alt": "Historical GIS atlas map of the November 1938 Greater German Reich (including Austria and the Sudetenland), charting the Zbąszyń border expulsion, the 7 November 1938 Paris shooting pretext, Goebbels’ Munich incitement, nationwide Kristallnacht synagogue burnings, mass internment of 30,000 Jewish men in Dachau, Buchenwald, and Sachsenhausen, the July 1938 Évian Conference, and the 1938–1939 Kindertransport route to London",
-          "caption": "Reference Map: Kristallnacht (9–10 November 1938), the mass internment of 30,000 Jewish men in Dachau, Buchenwald, and Sachsenhausen, Göring’s 1 billion mark fine, and forced Jewish emigration including the 1938–1939 Kindertransport rescue lifeline to Britain.",
+          "image_alt": "Open German passport from 1939 stamped with a large 'J' and marked with official Nazi restrictions.",
+          "caption": "German passport of Siegfried Jacobsberg stamped with the mandatory red 'J' (3 April 1939) and forced middle name 'Israel', documenting Nazi pressure for Jewish emigration.",
           "theme_heading": "Economic Ruin & Desperate Flight",
           "sources": [],
           "paragraphs": [
@@ -31237,7 +31342,7 @@ const unitData = {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Adding insult to terror, Hermann Göring blamed the **Jewish community** itself for the November wreckage. He seized their insurance payouts and slapped a 1 billion mark fine on German Jews. New decrees banned Jewish pupils from state schools and shut Jews out of parks, cinemas, theatres, and cars.</p>\n\n<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Under forced ‘Aryanisation’, Jewish shops and homes were seized by Aryans for tiny fractions of their real worth, ruining families. Pressed by Heydrich’s **Reich Office for Jewish Emigration** in 1939, half of Germany’s 500,000 Jews fled abroad penniless, leaving 250,000 trapped when war began.</p>",
           "act": 5,
           "act_title": "Stage 5: Economic Expropriation & Forced Emigration",
-          "image": "/images/weimar_nazi_germany/maps/wng_map_l16_kristallnacht_persecution_emigration_1938_39.svg",
+          "image": "/images/weimar_nazi_germany/museum/museum_06_passport_j_stamp_1939.jpg",
           "stage_hook_map": {
             "id": "wng-l16-kristallnacht-emigration-map",
             "title": "Kristallnacht (9–10 Nov 1938), Mass Internment & Forced Jewish Emigration (1938–39)",
@@ -31317,7 +31422,8 @@ const unitData = {
                 "hinge": "Why did foreign immigration quotas after the July 1938 Évian Conference trap tens of thousands of adult German Jews even when the Nazis demanded they leave?"
               }
             ]
-          }
+          },
+          "image_caption": "German passport of Siegfried Jacobsberg stamped with the mandatory red 'J' (3 April 1939) and forced middle name 'Israel', documenting Nazi pressure for Jewish emigration."
         }
       ],
       "quiz": [
