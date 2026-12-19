@@ -6149,6 +6149,2229 @@
           "text": "Stealing the government’s own prison mark turned punishment into a badge worn openly on coat lapels."
         }
       ]
+    },
+    {
+      "id": "gw1_01",
+      "unitId": "great_war",
+      "title": "Gottfried Drentwett Victory & Unity Medal",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/great_war/museum/gw1_museum_1871_unity_medal.jpg",
+      "styleSuffix": "speaking with measured, incisive British curator clarity for 11 to 14 year olds, revealing how domestic pocket propaganda magnified European rivalry after 1871",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Slate Blue & Outstretched Warning",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 42,
+          "text": "Feel the cool weight of this pocket-sized disc: its slate-blue field makes the bright warrior figure leap outward, one hand raised in sharp warning. Why strike triumph onto metal small enough to slip into a waistcoat?"
+        },
+        {
+          "id": "b2",
+          "label": "Crushed Finial Underfoot",
+          "scale": 2.5,
+          "originX": 54,
+          "originY": 69,
+          "spotlight": {
+            "xPct": 60,
+            "yPct": 67,
+            "rxPct": 12,
+            "ryPct": 7,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Beneath her raised foot lies a crumpled standard tipped with France’s imperial finial alongside a snapped bayonet and blade. Engraved by Augsburg craftsmen Drentwett and Sebald, it turned battlefield collapse into an everyday household souvenir.",
+          "spokenText": "Beneath her raised foot lies a crumpled standard tipped with France’s imperial finial alongside a snapped bayonet and blade. Engraved by Owgs-berg craftsmen Drent-vet and Zay-balt, it turned battlefield collapse into an everyday household souvenir."
+        },
+        {
+          "id": "b3",
+          "label": "The Rim’s Warning Verse",
+          "scale": 2.25,
+          "originX": 50,
+          "originY": 25,
+          "text": "Curving above her laurel crown, twin German lines warn citizens to stand firm like an oak if danger returns. Yet Chancellor Bismarck privately feared that stripping border provinces in 1871 would drive France straight toward rival alliances.",
+          "spokenText": "Curving above her laurel crown, twin German lines warn citizens to stand firm like an oak if danger returns. Yet Chancellor Bismarck privately feared that stripping border provinces in eighteen seventy-one would drive France straight toward rival alliances."
+        },
+        {
+          "id": "b4",
+          "label": "Kept in Paris’s Own Archive",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Preserved inside Paris’s civic museum, this boastful coin reveals how victory in Berlin planted decades of bitterness across the Rhine."
+        }
+      ]
+    },
+    {
+      "id": "gw1_02",
+      "unitId": "great_war",
+      "title": "German East Africa Silver Rupie Coin (Wilhelm II)",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/great_war/museum/gw1_museum_german_east_africa_coin.jpg",
+      "styleSuffix": "speaking with crisp, engaging British historian clarity for 11 to 14 year olds, connecting colonial silver currency to imperial ambition and African resistance",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Crowned Bird Above Steel",
+          "scale": 2.35,
+          "originX": 52,
+          "originY": 24,
+          "spotlight": {
+            "xPct": 53,
+            "yPct": 19,
+            "rxPct": 16,
+            "ryPct": 14,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Perched right atop a heavy cavalry helmet sits a tiny crowned bird with wings thrown back, staring left across scratched silver. Why would a brand-new African trading coin dress a European monarch for battle?"
+        },
+        {
+          "id": "b2",
+          "label": "Roman Titles on Pocket Change",
+          "scale": 2.1,
+          "originX": 38,
+          "originY": 46,
+          "text": "Instead of everyday German, the rim borrows ancient Roman lettering to name the thirty-one-year-old ruler as emperor. Just months earlier in 1890, he had sacked veteran statesman Bismarck to chase overseas prestige and a rival world role.",
+          "spokenText": "Instead of everyday German, the rim borrows ancient Roman lettering to name the thirty-one-year-old ruler as emperor. Just months earlier in eighteen ninety, he had sacked veteran statesman Bismarck to chase overseas prestige and a rival world role."
+        },
+        {
+          "id": "b3",
+          "label": "Scratches of Coastal Trade",
+          "scale": 2.2,
+          "originX": 52,
+          "originY": 70,
+          "text": "Fine nicks across the shoulder and chest show this coin actually clinked through Swahili harbour stalls and plantation payrolls. What stamped metal conceals is fierce East African defiance, from coastal fighters to the Maji Maji rising.",
+          "spokenText": "Fine nicks across the shoulder and chest show this coin actually clinked through Swahili harbour stalls and plantation payrolls. What stamped metal conceals is fierce East African defiance, from coastal fighters to the Mah-jee Mah-jee rising."
+        },
+        {
+          "id": "b4",
+          "label": "Empire Carried in Every Purse",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Every silver piece stamped in Berlin tried to turn contested African territory into an unquestioned imperial possession."
+        }
+      ]
+    },
+    {
+      "id": "gw1_03",
+      "unitId": "great_war",
+      "title": "Edwardian Painted Wooden “Dreadnaught” Toy Battleship",
+      "keyStage": "KS3",
+      "voiceKey": "rev_male_northern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/great_war/museum/gw1_museum_dreadnought_toy.jpg",
+      "styleSuffix": "speaking with warm, perceptive Northern English clarity for 11 to 14 year olds, revealing how pre-1914 naval fever reached nursery floors on both sides of the Atlantic",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Clacking Blocks on a Carpet",
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 60,
+          "text": "Imagine the wooden clatter as painted blocks slid apart under a spring-loaded toy shell on a Sunday parlour rug. How did a secret Portsmouth warship design end up in family toy cupboards?"
+        },
+        {
+          "id": "b2",
+          "label": "A Flag That Surprises",
+          "scale": 2.35,
+          "originX": 66,
+          "originY": 32,
+          "spotlight": {
+            "xPct": 71,
+            "yPct": 34,
+            "rxPct": 6,
+            "ryPct": 8,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Behind the tall lookout pole, the cardboard lid spells the famous warship with an A and flies an American Stars and Stripes at its stern. Britain’s 1906 super-battleship triggered such global fascination that transatlantic toymakers cashed in immediately.",
+          "spokenText": "Behind the tall lookout pole, the cardboard lid spells the famous warship with an A and flies an American Stars and Stripes at its stern. Britain’s nineteen oh-six super-battleship triggered such global fascination that transatlantic toymakers cashed in immediately."
+        },
+        {
+          "id": "b3",
+          "label": "Toy Cannons & Real Budgets",
+          "scale": 2.15,
+          "originX": 25,
+          "originY": 40,
+          "text": "While children lined up tiny wooden pegs and kneeling boys fired across illustrated carpets, Admiral Fisher and Germany’s Admiral Tirpitz poured millions of taxpayers’ pounds and marks into real steel fleets racing across the North Sea.",
+          "spokenText": "While children lined up tiny wooden pegs and kneeling boys fired across illustrated carpets, Admiral Fisher and Germany’s Admiral Teer-pits poured millions of taxpayers’ pounds and marks into real steel fleets racing across the North Sea."
+        },
+        {
+          "id": "b4",
+          "label": "Playroom Fever Before 1914",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Even before a single diplomatic telegram flew, naval rivalry had already become an exciting game on bedroom floors."
+        }
+      ]
+    },
+    {
+      "id": "gw1_04",
+      "unitId": "great_war",
+      "title": "Austro-Hungarian “Bosnien-Herzegowina” 30-Heller Stamp",
+      "keyStage": "KS3",
+      "voiceKey": "rev_female_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/great_war/museum/gw1_museum_bosnia_1906_stamp.jpg",
+      "styleSuffix": "speaking with sharp, conversational modern British curator clarity for 11 to 14 year olds, unpacking how quiet imperial bureaucracy stoked Balkan nationalism",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Art Nouveau & Mountain Dust",
+          "scale": 2.25,
+          "originX": 48,
+          "originY": 54,
+          "text": "No wider than a thumbnail, this forest-green rectangle frames a quiet rocky track where a moustached traveller guides a loaded pony beneath steep cliffs. Why would such an ordinary postal sticker spark political fury?"
+        },
+        {
+          "id": "b2",
+          "label": "Whose Spelling Tops the Mail?",
+          "scale": 2.35,
+          "originX": 50,
+          "originY": 16,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 16.5,
+            "rxPct": 43,
+            "ryPct": 6,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Across the top banner, sleek Viennese designers printed the territory’s name strictly in German alongside Austrian currency figures. Legally, the province still answered to the Ottoman Sultan until autumn 1908, yet Habsburg clerks already ran every postbag.",
+          "spokenText": "Across the top banner, sleek Viennese designers printed the territory’s name strictly in German alongside Austrian currency figures. Legally, the province still answered to the Ottoman Sultan until autumn nineteen oh-eight, yet Habs-berg clerks already ran every postbag."
+        },
+        {
+          "id": "b3",
+          "label": "The Clipped Postmark Arc",
+          "scale": 2.4,
+          "originX": 84,
+          "originY": 28,
+          "text": "Only a curved ink corner of the town cancellation survives at upper right, erasing both the local sender and the envelope’s message. Every licked and stamped letter quietly reminded Serbian nationalists next door who claimed control."
+        },
+        {
+          "id": "b4",
+          "label": "Routine Ink on a Powder Keg",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Long before shots rang out near Sarajevo’s bridges, everyday envelopes had already drawn rival empires into the Balkans."
+        }
+      ]
+    },
+    {
+      "id": "gw1_06",
+      "unitId": "great_war",
+      "title": "“Ordre de Mobilisation Générale” Public Street Placard",
+      "keyStage": "KS3",
+      "voiceKey": "rev_male_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/great_war/museum/gw1_museum_mobilisation_order_1914.jpg",
+      "styleSuffix": "speaking with taut, incisive modern British documentary energy for 11 to 14 year olds, revealing the chilling decade-long machinery hidden in plain sight on a French poster",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "One Handwritten Line",
+          "scale": 2.4,
+          "originX": 68,
+          "originY": 57,
+          "spotlight": {
+            "xPct": 73,
+            "yPct": 57.5,
+            "rxPct": 21,
+            "ryPct": 4.5,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Right across this stark printed notice runs a single line of delicate slanted ink: Sunday, second of August, 1914. Why was only the date missing from an emergency government order?",
+          "spokenText": "Right across this stark printed notice runs a single line of delicate slanted ink: Sunday, second of August, nineteen fourteen. Why was only the date missing from an emergency government order?"
+        },
+        {
+          "id": "b2",
+          "label": "Printed Ten Years Earlier",
+          "scale": 2.5,
+          "originX": 50,
+          "originY": 93,
+          "text": "Tiny type between the two ministry seals at the very foot gives the secret away: National Press, 1904. Folded sheets had waited inside French town halls for ten solid years, ready the instant war plans clicked into gear.",
+          "spokenText": "Tiny type between the two ministry seals at the very foot gives the secret away: National Press, nineteen oh-four. Folded sheets had waited inside French town halls for ten solid years, ready the instant war plans clicked into gear."
+        },
+        {
+          "id": "b3",
+          "label": "Farm Carts & Distant Colonies",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 74,
+          "text": "Read the dense clauses below the flags and the sheer reach hits home: not only must every man open his colour-coded army booklet, but farm horses and wagons are seized, and colonial regiments across Africa are summoned overnight."
+        },
+        {
+          "id": "b4",
+          "label": "Paper Creases & Silent Dread",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Crisp paste and ink turned a village noticeboard into an unstoppable timetable, yet leaves silent how stunned families actually felt reading it."
+        }
+      ]
+    },
+    {
+      "id": "gw2_01",
+      "unitId": "great_war_part2",
+      "title": "Princess Mary’s 1914 Christmas Brass Gift Tin",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/great_war_part2/museum/gw2_museum_01_princess_mary_tin_1914.jpg",
+      "styleSuffix": "speaking with warm, thoughtful British curator authority for 11 to 14 year olds, linking a pocket brass box to global imperial morale in the freezing winter of 1914",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Thumb-Worn Brass Lid",
+          "scale": 2.25,
+          "originX": 66,
+          "originY": 56,
+          "spotlight": {
+            "xPct": 63,
+            "yPct": 60,
+            "rxPct": 16,
+            "ryPct": 10,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Darkened patches of thumb tarnish and tiny hairline scuffs mark the bright edge beside the winter date. What turned a pocket cigarette box into a treasured possession kept for decades after the armistice?"
+        },
+        {
+          "id": "b2",
+          "label": "A Global Coalition in the Corners",
+          "scale": 2.25,
+          "originX": 74,
+          "originY": 22,
+          "text": "Check the stamped corner ovals around the royal portrait: beside France and Belgium stand Serbia, Montenegro, Russia, and even Japan at top right. Barely four months in, volunteers knew this was already a worldwide struggle."
+        },
+        {
+          "id": "b3",
+          "label": "Tailored Contents for Muddy Dugouts",
+          "scale": 2.15,
+          "originX": 46,
+          "originY": 44,
+          "text": "When autumn promises of a quick homecoming froze into flooded trenches, public donations packed different treats inside: pipes or chocolate for British ranks, writing kits for nurses, and spices or sweets chosen specifically for Indian soldiers."
+        },
+        {
+          "id": "b4",
+          "label": "Kept by a New Zealand Sapper",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Carried home by sapper Sydney Webb, this gleaming case captures imperial loyalty while staying silent on the freezing trenches shared across No Man’s Land."
+        }
+      ]
+    },
+    {
+      "id": "gw2_03",
+      "unitId": "great_war_part2",
+      "title": "1918 “Honor to the A.I.F.” Anzac Day Medallion",
+      "keyStage": "KS3",
+      "voiceKey": "rev_female_scottish_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/great_war_part2/museum/gw2_museum_03_anzac_aif_medal_1918.jpg",
+      "styleSuffix": "speaking with crisp, empathetic Scottish historian clarity for 11 to 14 year olds, probing how wartime charity keepsakes shaped national memory and left others out",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Cheap Metal, Proud Loop",
+          "scale": 2.3,
+          "originX": 50,
+          "originY": 36,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 36,
+            "rxPct": 14,
+            "ryPct": 8,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Brownish spots blotch this light, coin-sized disc, showing it was pressed cheaply rather than struck in solid bullion. Why did thousands of Australian pupils queue up to clip it onto ribbons in April 1918?",
+          "spokenText": "Brownish spots blotch this light, coin-sized disc, showing it was pressed cheaply rather than struck in solid bullion. Why did thousands of Australian pupils queue up to clip it onto ribbons in April nineteen eighteen?"
+        },
+        {
+          "id": "b2",
+          "label": "Pinned to the Upturned Brim",
+          "scale": 2.35,
+          "originX": 46,
+          "originY": 44,
+          "text": "Right on the turned-up brim gleams a miniature sunrise crest, the unmistakable badge of Australia’s volunteer force. On the hidden reverse, three distant battlefronts — Gallipoli, France, and Palestine — tie Pacific families to Europe and the Middle East.",
+          "spokenText": "Right on the turned-up brim gleams a miniature sunrise crest, the unmistakable badge of Australia’s volunteer force. On the hidden reverse, three distant battlefronts — Gah-lip-oh-lee, France, and Palestine — tie Pacific families to Europe and the Middle East."
+        },
+        {
+          "id": "b3",
+          "label": "Tiny Initials & Unminted Voices",
+          "scale": 2.4,
+          "originX": 38,
+          "originY": 78,
+          "text": "Barely visible letters at lower left credit a Melbourne workshop raising cash for injured men. Yet celebrating volunteer courage in metal rarely made room for over two million Indian, African, Caribbean, and Chinese labourers serving the same empire."
+        },
+        {
+          "id": "b4",
+          "label": "How Defeat Became Legend",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Stamped just three years after a bitter military retreat, this modest pendant helped forge an enduring national story."
+        }
+      ]
+    },
+    {
+      "id": "gw2_04",
+      "unitId": "great_war_part2",
+      "title": "Ministry of Munitions “On War Service 1915” Brass Badge",
+      "keyStage": "KS3",
+      "voiceKey": "rev_male_northern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/great_war_part2/museum/gw2_museum_04_on_war_service_badge_1915.jpg",
+      "styleSuffix": "speaking with grounded, vivid Northern English warmth for 11 to 14 year olds, bringing Sheffield factory floors and high-street wartime pressures to life",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Catch Hidden Behind Cut-Outs",
+          "scale": 2.35,
+          "originX": 52,
+          "originY": 64,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 60,
+            "rxPct": 19,
+            "ryPct": 19,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Peeking through the open cut-out gaps sits a curved metal hook built to lock straight into a civilian jacket buttonhole. Why would a skilled factory worker dread walking home without this pinned on his chest?"
+        },
+        {
+          "id": "b2",
+          "label": "Artillery Crisis on a Shield",
+          "scale": 2.4,
+          "originX": 50,
+          "originY": 58,
+          "text": "Those three miniature wheeled field guns stamped inside the centre represent Britain’s emergency drive for artillery rounds. When frontline batteries ran dangerously short in spring 1915, ministers realised losing master metalworkers to the trenches could cost the war.",
+          "spokenText": "Those three miniature wheeled field guns stamped inside the centre represent Britain’s emergency drive for artillery rounds. When frontline batteries ran dangerously short in spring nineteen fifteen, ministers realised losing master metalworkers to the trenches could cost the war."
+        },
+        {
+          "id": "b3",
+          "label": "Alfred’s Coat & Suspicious Glances",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 36,
+          "text": "Kept by a Yorkshire steelworker’s relatives, brass shields like this guarded vital men from strangers thrusting white feathers of cowardice on trams. Meanwhile, nearly a million women stepped into explosive filling sheds alongside them."
+        },
+        {
+          "id": "b4",
+          "label": "Total War on Ordinary Pavements",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Scratched from daily wear, this small brass emblem shows how modern warfare blurred the boundary between furnace and frontline."
+        }
+      ]
+    },
+    {
+      "id": "gw2_05",
+      "unitId": "great_war_part2",
+      "title": "Kreis Wittlich 50-Pfennig “Notgeld” Emergency Note",
+      "keyStage": "KS3",
+      "voiceKey": "rev_female_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/great_war_part2/museum/gw2_museum_05_wittlich_notgeld_1919.jpg",
+      "styleSuffix": "speaking with crisp, witty modern British curator precision for 11 to 14 year olds, unpacking the gallows humour and post-Versailles economic crunch inside emergency town cash",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Grapes, Stags & Emergency Cash",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 72,
+          "text": "Antlered stags, wine grapes, and twin hilltop ruins look far more like a holiday postcard than official currency. Why did a small western German town rush paper small-change onto its own printing presses in September 1919?",
+          "spokenText": "Antlered stags, wine grapes, and twin hilltop ruins look far more like a holiday postcard than official currency. Why did a small western German town rush paper small-change onto its own printing presses in September nineteen nineteen?"
+        },
+        {
+          "id": "b2",
+          "label": "A Clever German Pun on Poverty",
+          "scale": 2.35,
+          "originX": 50,
+          "originY": 92,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 92,
+            "rxPct": 33,
+            "ryPct": 4,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Along the foot of the castle view runs a dry local pun: the castles of Manderscheid gaze proudly as “stone-rich” — German slang for filthy rich — down into a “money-poor” age. Years of naval blockade and metal hoarding had emptied shop tills of copper and silver.",
+          "spokenText": "Along the foot of the castle view runs a dry local pun: the castles of Man-der-shyde gaze proudly as “stone-rich” — German slang for filthy rich — down into a “money-poor” age. Years of naval blockade and metal hoarding had emptied shop tills of copper and silver."
+        },
+        {
+          "id": "b3",
+          "label": "Eleven Weeks After Versailles",
+          "scale": 2.25,
+          "originX": 54,
+          "originY": 25,
+          "text": "Flip to the front: over an orange anti-forgery weave, local councillors promise to exchange these fifty-pfennig slips once real coins return. Issued weeks after peace terms were signed, paper like this echoed economist Keynes’s fear of deep instability.",
+          "spokenText": "Flip to the front: over an orange anti-forgery weave, local councillors promise to exchange these fifty-fen-ig slips once real coins return. Issued weeks after peace terms were signed, paper like this echoed economist Canes’s fear of deep instability."
+        },
+        {
+          "id": "b4",
+          "label": "Warning Signs in Everyday Pockets",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Long before wheelbarrows of worthless banknotes hit Berlin, crumpled village vouchers already betrayed how fragile Europe’s peace truly was."
+        }
+      ]
+    },
+    {
+      "id": "gw2_06",
+      "unitId": "great_war_part2",
+      "title": "1914–1918 Silver War Badge (“Services Rendered”)",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/great_war_part2/museum/gw2_museum_06_silver_war_badge.jpg",
+      "styleSuffix": "speaking with quiet, authoritative British historian clarity for 11 to 14 year olds, illuminating invisible wounds, civilian suspicion, and unequal imperial recognition",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Pin Bar Banned From Uniforms",
+          "scale": 2.3,
+          "originX": 50,
+          "originY": 52,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 49,
+            "rxPct": 26,
+            "ryPct": 5,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Through the cut-out loops of this sterling brooch glints a slender horizontal pin bar. Stranger still, War Office orders strictly forbade soldiers from wearing it on army khaki. Who was allowed to fasten it?"
+        },
+        {
+          "id": "b2",
+          "label": "Proof of Invisible Wounds",
+          "scale": 2.25,
+          "originX": 50,
+          "originY": 78,
+          "text": "Issued from autumn 1916 with a signed official card, it went strictly onto everyday tweed coats. Men and nurses invalided home by poison gas, lung damage, or severe shell-shock often bore no obvious limp, leaving them exposed to cruel street accusations.",
+          "spokenText": "Issued from autumn nineteen sixteen with a signed official card, it went strictly onto everyday tweed coats. Men and nurses invalided home by poison gas, lung damage, or severe shell-shock often bore no obvious limp, leaving them exposed to cruel street accusations."
+        },
+        {
+          "id": "b3",
+          "label": "One Number & Millions Uncounted",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 31,
+          "text": "Engraved behind this crown sits a unique Kiwi register code tracking one returning veteran’s claim. Yet that careful paperwork highlights a stark imperial divide: African carriers and Chinese labourers who endured deadly disease rarely received equal medals or pensions."
+        },
+        {
+          "id": "b4",
+          "label": "Tarnished Metal & Quiet Aftermath",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Small enough to hide beneath a thumb, this silver circle testifies to injuries that lasted long after guns fell silent."
+        }
+      ]
+    },
+    {
+      "id": "cw_01",
+      "unitId": "cold_war",
+      "title": "30lb U.S. CARE Relief Parcel",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/cold_war/museum/museum_01b_care_package.jpg",
+      "styleSuffix": "speaking with crisp, engaging British historian authority for 11 to 14 year olds, revealing how thirty-pound cardboard cartons bridged kitchen generosity and superpower containment",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Weight & Volume Stencils",
+          "scale": 2.25,
+          "originX": 38,
+          "originY": 48,
+          "spotlight": {
+            "xPct": 21,
+            "yPct": 43,
+            "rxPct": 12,
+            "ryPct": 5,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Picture lifting nearly fourteen kilograms of dry cardboard, scarred by dark vertical stripes of gummed sealing tape. Why stencil exact weight and cubic-foot figures across a charity parcel?"
+        },
+        {
+          "id": "b2",
+          "label": "Packed for Cargo Planes",
+          "scale": 2.3,
+          "originX": 52,
+          "originY": 60,
+          "text": "Those numbers let airlift loadmasters pack transport aircraft flying over Stalin’s checkpoints into West Berlin. Donors paid ten dollars for surplus army packs holding coffee, chocolate, powdered milk, and soap."
+        },
+        {
+          "id": "b3",
+          "label": "Groceries as Diplomacy",
+          "scale": 2.2,
+          "originX": 40,
+          "originY": 71,
+          "text": "Before Marshall Plan loans arrived, groceries carried President Truman’s containment strategy onto ruined kitchen tables. Yet this carton reflects Western outreach, not why Soviet-aligned governments turned American aid down."
+        },
+        {
+          "id": "b4",
+          "label": "Soft Power in Corrugated Card",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Battered by transatlantic travel, plain brown packaging proved household food could double as Cold War strategy."
+        }
+      ]
+    },
+    {
+      "id": "cw_02",
+      "unitId": "cold_war",
+      "title": "U.S. Civil Defense Fallout Shelter Sign",
+      "keyStage": "KS3",
+      "voiceKey": "rev_male_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/cold_war/museum/museum_02_fallout_shelter_sign.jpg",
+      "styleSuffix": "speaking with sharp, grounded modern British documentary clarity for 11 to 14 year olds, capturing how superpower nuclear crises reached ordinary small-town streets",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Weeping Rivets on Brick",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 78,
+          "text": "Grey rainwater streaks bleed downward from the lower metal bolts into ordinary brown brickwork in rural Minnesota. How did distant nuclear brinkmanship end up bolted beside a small-town doorway?"
+        },
+        {
+          "id": "b2",
+          "label": "The Blank Capacity Ring",
+          "scale": 2.45,
+          "originX": 51,
+          "originY": 46,
+          "spotlight": {
+            "xPct": 51,
+            "yPct": 46.5,
+            "rxPct": 10,
+            "ryPct": 8,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Centred beneath those three stark yellow triangles sits an empty round space for town clerks to paint a local headcount. During Berlin and October 1962 tensions, officials fixed over a million signs to sturdy basements.",
+          "spokenText": "Centred beneath those three stark yellow triangles sits an empty round space for town clerks to paint a local headcount. During Berlin and October nineteen sixty-two tensions, officials fixed over a million signs to sturdy basements."
+        },
+        {
+          "id": "b3",
+          "label": "Federal Warning & Cold Reality",
+          "scale": 2.35,
+          "originX": 50,
+          "originY": 90,
+          "text": "Tiny Defence Department print along the bottom rim forbade unauthorised copies. Stocked cellars with crackers and water drums projected calm readiness, yet brick walls offered slender protection against hydrogen-bomb blasts."
+        },
+        {
+          "id": "b4",
+          "label": "Living Beneath Three Triangles",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Weathered outside in wind and rain, painted aluminium turned distant superpower deterrence into an everyday walk-past fact."
+        }
+      ]
+    },
+    {
+      "id": "cw_04",
+      "unitId": "cold_war",
+      "title": "East German Trabant 601 S “Delux”",
+      "keyStage": "KS3",
+      "voiceKey": "rev_male_northern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/cold_war/museum/museum_04_trabant_601_nmusaf.jpg",
+      "styleSuffix": "speaking with witty, perceptive Northern English storytelling energy for 11 to 14 year olds, revealing both command-economy shortages and how museums frame Cold War memory",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Standing Straight on the Roof",
+          "scale": 2.25,
+          "originX": 40,
+          "originY": 45,
+          "spotlight": {
+            "xPct": 37,
+            "yPct": 49,
+            "rxPct": 12,
+            "ryPct": 7,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "A display figure stands squarely atop this little saloon waving a German flag, yet the roof never dented like thin steel. What strange material did East German factories mould into bodywork?"
+        },
+        {
+          "id": "b2",
+          "label": "Cotton Scraps & Dipstick Tank",
+          "scale": 2.2,
+          "originX": 40,
+          "originY": 66,
+          "text": "With sheet steel rationed for heavy industry, Zwickau’s plant pressed Soviet cotton waste and resin into hard Duroplast shells. Drivers measured petrol with a dipstick under the bonnet while trailing blue two-stroke smoke.",
+          "spokenText": "With sheet steel rationed for heavy industry, Tsvick-ow’s plant pressed Soviet cotton waste and resin into hard Doo-ro-plast shells. Drivers measured petrol with a dipstick under the bonnet while trailing blue two-stroke smoke."
+        },
+        {
+          "id": "b3",
+          "label": "Waiting Lists & Ohio Staging",
+          "scale": 2.1,
+          "originX": 58,
+          "originY": 32,
+          "text": "Teenagers joined waiting lists at eighteen and often waited past thirty before driving west past concrete borders in autumn 1989. Remember too this Ohio air-force hangar highlights Western triumph while leaving Leipzig’s peaceful street marches off-stage.",
+          "spokenText": "Teenagers joined waiting lists at eighteen and often waited past thirty before driving west past concrete borders in autumn nineteen eighty-nine. Remember too this Ohio air-force hangar highlights Western triumph while leaving Lipe-zig’s peaceful street marches off-stage."
+        },
+        {
+          "id": "b4",
+          "label": "Icon of Everyday Strain",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Noisy, compact, and famously slow, this modest family car carried ordinary East Germans into a new Europe."
+        }
+      ]
+    },
+    {
+      "id": "cw_05",
+      "unitId": "cold_war",
+      "title": "Graffiti-Painted Berlin Wall Concrete Slabs",
+      "keyStage": "KS3",
+      "voiceKey": "rev_female_scottish_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/cold_war/museum/museum_05_berlin_wall_segment.jpg",
+      "styleSuffix": "speaking with crisp, incisive Scottish curator clarity for 11 to 14 year olds, reading physical hammer scars and paint layers on two relocated Cold War wall slabs",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Ragged Chisel Seam",
+          "scale": 2.4,
+          "originX": 36,
+          "originY": 46,
+          "spotlight": {
+            "xPct": 36,
+            "yPct": 45,
+            "rxPct": 6,
+            "ryPct": 14,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Down the join between these pale slabs runs a jagged, hammered-out gash exposing dark steel rods inside. Why did jubilant crowds swing chisels straight into solid masonry on 9 November 1989?",
+          "spokenText": "Down the join between these pale slabs runs a jagged, hammered-out gash exposing dark steel rods inside. Why did jubilant crowds swing chisels straight into solid masonry on the ninth of November, nineteen eighty-nine?"
+        },
+        {
+          "id": "b2",
+          "label": "Crane Holes & Armed Borders",
+          "scale": 2.35,
+          "originX": 35,
+          "originY": 41,
+          "text": "Those twin round holes near the top let cranes slot interlocking blocks tightly around West Berlin. While westerners walked right up with spray cans, the unseen eastern side fronted floodlights and armed patrols."
+        },
+        {
+          "id": "b3",
+          "label": "Paint Layers & Unfinished Endings",
+          "scale": 2.2,
+          "originX": 42,
+          "originY": 58,
+          "text": "Splashes of crimson and green paint survive outside NATO’s glass headquarters in Brussels, recalling the night border guards stood aside after at least 140 escapees died. Yet Berlin’s breach came two years before Moscow’s own collapse.",
+          "spokenText": "Splashes of crimson and green paint survive outside Nay-toe’s glass headquarters in Brussels, recalling the night border guards stood aside after at least one hundred and forty escapees died. Yet Berlin’s breach came two years before Moscow’s own collapse."
+        },
+        {
+          "id": "b4",
+          "label": "Monument on a Quiet Lawn",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Weathered in Belgian sunlight, two scarred concrete blocks still hold the contrast between open protest and sealed control."
+        }
+      ]
+    },
+    {
+      "id": "cw_06",
+      "unitId": "cold_war",
+      "title": "Apollo 11 Stainless Steel Lunar Plaque",
+      "keyStage": "KS3",
+      "voiceKey": "rev_female_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/cold_war/museum/museum_06_apollo_11_lunar_plaque.jpg",
+      "styleSuffix": "speaking with sharp, thoughtful modern British documentary clarity for 11 to 14 year olds, unpacking the paradox of peaceful words bolted onto superpower missile technology",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Camera Crosshairs on the Moon",
+          "scale": 2.25,
+          "originX": 48,
+          "originY": 44,
+          "spotlight": {
+            "xPct": 63,
+            "yPct": 44,
+            "rxPct": 8,
+            "ryPct": 10,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Floating across this brushed metal sheet are razor-thin black crosshairs from a Hasselblad space camera. No curator has ever placed this plate behind glass, because it still sits on the Moon."
+        },
+        {
+          "id": "b2",
+          "label": "Two Globes Without Borders",
+          "scale": 2.35,
+          "originX": 55,
+          "originY": 31,
+          "text": "Strapped between crinkled foil and silver ladder rails, the etched twin globes erase every national frontier on Earth. Yet right beneath three astronauts’ names sits the signature of United States President Richard Nixon."
+        },
+        {
+          "id": "b3",
+          "label": "Peace Words & Missile Engines",
+          "scale": 2.25,
+          "originX": 55,
+          "originY": 64,
+          "text": "Ever since Moscow launched Sputnik in 1957, everyone grasped space flight’s double edge: rockets lifting orbiters could also launch nuclear warheads across oceans. Even in July 1969, fierce proxy wars still raged across Asia and Africa.",
+          "spokenText": "Ever since Moscow launched Spoot-nik in nineteen fifty-seven, everyone grasped space flight’s double edge: rockets lifting orbiters could also launch nuclear warheads across oceans. Even in July nineteen sixty-nine, fierce proxy wars still raged across Asia and Africa."
+        },
+        {
+          "id": "b4",
+          "label": "A Paradox Left in Lunar Dust",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Carved in stainless steel, these noble words link human wonder permanently to the fiercest technological race of the century."
+        }
+      ]
+    },
+    {
+      "id": "shoah_01",
+      "unitId": "the_shoah",
+      "title": "Vilna Yiddish Children’s Monthly “Grininke beymelekh” (October 1926)",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "backdropStyle": "solemn_dark",
+      "image": "/images/the_shoah/shoah_gr0_vilna_yiddish_youth_journal_1926.jpg",
+      "styleSuffix": "speaking quietly, steadily, and with solemn archival dignity, zero theatrics, grounding pre-war Jewish life in specific names, places, and dates",
+      "defaultPauseAfterSec": 0.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Peaked Caps in Meadow Grass · 1926",
+          "scale": 2.15,
+          "originX": 72,
+          "originY": 54,
+          "pauseAfterSec": 1.8,
+          "text": "Vilna, autumn 1926. Beneath a leafy vine masthead, youngsters in peaked caps talk in tall grass beside white trunks.",
+          "spokenText": "Vil-nah, autumn nineteen twenty-six. Beneath a leafy vine masthead, youngsters in peaked caps talk in tall grass beside white trunks."
+        },
+        {
+          "id": "b2",
+          "label": "Bialik’s Lines & Giordano Bruno",
+          "scale": 2.25,
+          "originX": 24,
+          "originY": 46,
+          "pauseAfterSec": 1.8,
+          "text": "Down the left margin sit lines by Chaim Nachman Bialik above music, folk tales, club news, and an essay on astronomer Giordano Bruno.",
+          "spokenText": "Down the left margin sit lines by Khah-yeem Nakh-man Bee-ah-lik above music, folk tales, club news, and an essay on astronomer Jor-dah-noh Broo-noh."
+        },
+        {
+          "id": "b3",
+          "label": "Jerusalem of Lithuania · 1941–1944",
+          "scale": 2.2,
+          "originX": 52,
+          "originY": 86,
+          "pauseAfterSec": 2,
+          "text": "Even listing overseas subscriptions in cents, this secular monthly served a scholarly capital of over sixty thousand residents. Between 1941 and 1944, more than ninety percent were murdered.",
+          "spokenText": "Even listing overseas subscriptions in cents, this secular monthly served a scholarly capital of over sixty thousand residents. Between nineteen forty-one and nineteen forty-four, more than ninety percent were murdered."
+        },
+        {
+          "id": "b4",
+          "label": "Ordinary Young Readers",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 1.5,
+          "text": "Newsprint and ink preserve everyday childhood curiosity before persecution began."
+        }
+      ]
+    },
+    {
+      "id": "shoah_02",
+      "unitId": "the_shoah",
+      "title": "Official Nuremberg Laws Racial Classification Chart (“Die Nürnberger Gesetze”)",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "backdropStyle": "solemn_dark",
+      "image": "/images/nuremberg_laws_chart_1935.jpg",
+      "styleSuffix": "speaking quietly, steadily, and with solemn archival restraint, zero theatrics, letting legal dates and visual structure show how bureaucracy enforced persecution",
+      "defaultPauseAfterSec": 0.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Creased Paper & Shaded Circles",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 26,
+          "pauseAfterSec": 1.8,
+          "text": "Folded buff poster paper, issued for German offices and classrooms. Five ruled columns reduce families to black and white circles."
+        },
+        {
+          "id": "b2",
+          "label": "Grandparents Counted by Decree",
+          "scale": 2.25,
+          "originX": 74,
+          "originY": 32,
+          "pauseAfterSec": 1.9,
+          "text": "Drawn by Willi Hackenberger after 15 September 1935, it sorted citizens solely by grandparents’ synagogue membership, stamping marriages allowed or forbidden.",
+          "spokenText": "Drawn by Vil-lee Hack-en-bair-ger after the fifteenth of September, nineteen thirty-five, it sorted citizens solely by grandparents’ synagogue membership, stamping marriages allowed or forbidden."
+        },
+        {
+          "id": "b3",
+          "label": "Statute Numbers at Lower Right",
+          "scale": 2.3,
+          "originX": 84,
+          "originY": 82,
+          "pauseAfterSec": 2,
+          "text": "At bottom right, dry law-gazette citations dressed pseudoscience in courtroom authority — enabling clerks to strip citizenship, work, and passports step by step."
+        },
+        {
+          "id": "b4",
+          "label": "Exclusion in Official Ink",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 1.5,
+          "text": "Worn fold creases mark how widely state paperwork organised exclusion years before deportations began."
+        }
+      ]
+    },
+    {
+      "id": "shoah_03",
+      "unitId": "the_shoah",
+      "title": "Star of David Armband Mandated in Occupied Poland",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "backdropStyle": "solemn_dark",
+      "image": "/images/yellow_badge_armband_poland_1939.jpg",
+      "styleSuffix": "speaking quietly, gently, and with solemn archival dignity, zero theatrics, letting fabric, blue ink, and documented history carry the weight",
+      "defaultPauseAfterSec": 0.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Coarse Cotton & Broken Blue Ink",
+          "scale": 2.15,
+          "originX": 44,
+          "originY": 48,
+          "pauseAfterSec": 1.8,
+          "text": "Ten centimetres of coarse white cotton, stamped in faded blue ink with a six-pointed star where the stencil broke slightly across the weave."
+        },
+        {
+          "id": "b2",
+          "label": "23 November 1939 · Occupied Poland",
+          "scale": 2.25,
+          "originX": 54,
+          "originY": 36,
+          "pauseAfterSec": 1.9,
+          "text": "Under Hans Frank’s order of 23 November 1939, every Jewish resident aged ten and older across occupied Poland wore a band like this on their right sleeve.",
+          "spokenText": "Under Hans Frank’s order of the twenty-third of November, nineteen thirty-nine, every Jewish resident aged ten and older across occupied Poland wore a band like this on their right sleeve."
+        },
+        {
+          "id": "b3",
+          "label": "Isolation on Everyday Streets",
+          "scale": 2.05,
+          "originX": 38,
+          "originY": 56,
+          "pauseAfterSec": 2,
+          "text": "Hemmed along its top edge, cloth moved persecution out of offices onto trams, pavements, and bakery queues months before walls sealed the Warsaw Ghetto."
+        },
+        {
+          "id": "b4",
+          "label": "An Unrecorded Wearer",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 1.5,
+          "text": "The archive does not record who wore this sleeve band; only the stitched fabric remains to bear witness."
+        }
+      ]
+    },
+    {
+      "id": "shoah_04",
+      "unitId": "the_shoah",
+      "title": "Aluminium Milk Cans & Tin Boxes of the Oneg Shabbat Archive (Warsaw Ghetto)",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "solemn",
+      "backdropStyle": "solemn_dark",
+      "image": "/images/oneg_shabbat_milk_can_1942.jpg",
+      "styleSuffix": "speaking quietly, steadily, and with deep solemn archival dignity, zero theatrics, honouring documented archival resistance in the Warsaw Ghetto",
+      "defaultPauseAfterSec": 0.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Open Lid & Warped Cases",
+          "scale": 2.15,
+          "originX": 56,
+          "originY": 42,
+          "pauseAfterSec": 1.8,
+          "text": "An unlatched circular lid rests atop corroded metal beside three dented cases pulled from ruined Warsaw brickwork."
+        },
+        {
+          "id": "b2",
+          "label": "Writers & Teachers Under Siege",
+          "scale": 2.2,
+          "originX": 26,
+          "originY": 58,
+          "pauseAfterSec": 1.9,
+          "text": "Facing hunger and transports to Treblinka, rabbis, teachers, and youth leaders gathered poems, soup-kitchen menus, secret newspapers, and early warnings from Chełmno.",
+          "spokenText": "Facing hunger and transports to Treh-blink-ah, rabbis, teachers, and youth leaders gathered poems, soup-kitchen menus, secret newspapers, and early warnings from Khelm-noh."
+        },
+        {
+          "id": "b3",
+          "label": "Three Survivors · 1946 & 1950",
+          "scale": 2.15,
+          "originX": 78,
+          "originY": 52,
+          "pauseAfterSec": 2,
+          "text": "Only Hersz Wasser, Bluma Wasser, and Rachel Auerbach survived. In September 1946, Wasser guided diggers to ten metal cases; builders uncovered both vessels in December 1950.",
+          "spokenText": "Only Hairsh Vah-ser, Bloo-mah Vah-ser, and Rah-khel Ow-er-bahkh survived. In September nineteen forty-six, Vah-ser guided diggers to ten metal cases; builders uncovered both vessels in December nineteen fifty."
+        },
+        {
+          "id": "b4",
+          "label": "Testimony Outliving Ruins",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 1.5,
+          "text": "Buried vessels ensured the historical record would not be written solely by perpetrators."
+        }
+      ]
+    },
+    {
+      "id": "shoah_05",
+      "unitId": "the_shoah",
+      "title": "The Höfle Telegram Decrypted British Radio Intercept (11 January 1943)",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "solemn",
+      "backdropStyle": "solemn_dark",
+      "image": "/images/hofle_telegram_intercept_1943.jpg",
+      "styleSuffix": "speaking quietly, evenly, and with solemn archival gravity, zero theatrics, letting the exact decoded dates, initials, and verified count carry the weight",
+      "defaultPauseAfterSec": 0.6,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Two Police Messages · 11 January 1943",
+          "scale": 2.2,
+          "originX": 52,
+          "originY": 26,
+          "pauseAfterSec": 1.8,
+          "text": "Two terse police transmissions typed onto wartime filing slips: the upper line addressed to Adolf Eichmann in Berlin, the lower to Kraków.",
+          "spokenText": "Two terse police transmissions typed onto wartime filing slips: the upper line addressed to Ah-dolf Eyekh-man in Berlin, the lower to Krah-koof."
+        },
+        {
+          "id": "b2",
+          "label": "Fortnightly Tally · 31 December 1942",
+          "scale": 2.35,
+          "originX": 46,
+          "originY": 82,
+          "pauseAfterSec": 2,
+          "text": "Marked Top Secret State Matter, this fortnightly count logs over one and a quarter million Jewish men, women, and children killed across four death centres by 31 December 1942.",
+          "spokenText": "Marked Top Secret State Matter, this fortnightly count logs over one and a quarter million Jewish men, women, and children killed across four death centres by the thirty-first of December, nineteen forty-two."
+        },
+        {
+          "id": "b3",
+          "label": "Filed Unrecognised Until 2000",
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 56,
+          "pauseAfterSec": 1.8,
+          "text": "Allied codebreakers cracked the German police ciphers within days without grasping those four single-letter codes, leaving the sheet filed until Kew declassified it in 2000.",
+          "spokenText": "Allied codebreakers cracked the German police ciphers within days without grasping those four single-letter codes, leaving the sheet filed until Kew declassified it in the year two thousand."
+        },
+        {
+          "id": "b4",
+          "label": "Perpetrators’ Own Figures",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 1.5,
+          "text": "Seven typed lines preserve the regime’s cold internal arithmetic."
+        }
+      ]
+    },
+    {
+      "id": "ks2_s2i_01",
+      "unitId": "ks2_stone_to_iron_age",
+      "title": "Creswell Crags Engraved Horse Bone (“The Ochre Horse”)",
+      "keyStage": "KS2",
+      "voiceKey": "ks2_storyteller_female",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_stone_to_iron_age/museum/museum_01_creswell_horse_rib.jpg",
+      "styleSuffix": "speaking warmly and wonder-filled for 7 to 11 year olds as a friendly museum storyteller beside an Ice Age cave fire",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Scratches by Firelight",
+          "scale": 2.25,
+          "originX": 56,
+          "originY": 48,
+          "spotlight": {
+            "xPct": 58,
+            "yPct": 48,
+            "rxPct": 16,
+            "ryPct": 15,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Imagine crouching beside a flickering Derbyshire fire, gripping a razor-thin stone flake. What creature peeks out from those hairline grooves?"
+        },
+        {
+          "id": "b2",
+          "label": "Bristly Crest & Eye",
+          "scale": 2.4,
+          "originX": 60,
+          "originY": 42,
+          "text": "Tiny upright strokes along the top ridge form a bristly crest leading down to an eye and nose facing right."
+        },
+        {
+          "id": "b3",
+          "label": "Red Dust on the Floor",
+          "scale": 2.05,
+          "originX": 28,
+          "originY": 50,
+          "text": "Diggers in 1876 spotted reddish ochre powder nearby, giving the carving its famous nickname.",
+          "spokenText": "Diggers in eighteen seventy-six spotted reddish oh-ker powder nearby, giving the carving its famous nickname."
+        },
+        {
+          "id": "b4",
+          "label": "More Than Survival",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Ice Age groups shared art and tales in chilly valleys, though nobody knows if this brought luck or fun."
+        }
+      ]
+    },
+    {
+      "id": "ks2_s2i_02",
+      "unitId": "ks2_stone_to_iron_age",
+      "title": "Neolithic Multi-Knobbed Carved Stone Ball",
+      "keyStage": "KS2",
+      "voiceKey": "rev_female_scottish_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_stone_to_iron_age/museum/museum_02_neolithic_carved_stone_ball.jpg",
+      "styleSuffix": "speaking warmly and curiously with gentle Scottish enthusiasm for 7 to 11 year olds uncovering a prehistoric craft mystery",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Heavier Than a Tennis Ball",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 44,
+          "text": "Curl your fingers around this cool, bumpy sphere — heavier than a tennis ball and glinting with flecks. How could people carve granite before bronze existed?"
+        },
+        {
+          "id": "b2",
+          "label": "Weeks of Careful Grinding",
+          "scale": 2.35,
+          "originX": 58,
+          "originY": 42,
+          "spotlight": {
+            "xPct": 54,
+            "yPct": 43,
+            "rxPct": 16,
+            "ryPct": 14,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Five thousand years ago, craftworkers tapped each knob slowly with harder cobbles, then rubbed every groove sleek with gritty water."
+        },
+        {
+          "id": "b3",
+          "label": "Clues From Skara Brae",
+          "scale": 2.1,
+          "originX": 46,
+          "originY": 64,
+          "text": "Over five hundred examples turned up across northern Britain, including inside Orkney cottages, with hardly a single scratch."
+        },
+        {
+          "id": "b4",
+          "label": "A Puzzle Without Written Rules",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "With no writing from that age, experts still debate whether leaders carried them as badges or special treasures."
+        }
+      ]
+    },
+    {
+      "id": "ks2_s2i_03",
+      "unitId": "ks2_stone_to_iron_age",
+      "title": "The Folkton Drums (Carved Chalk Cylinders)",
+      "keyStage": "KS2",
+      "voiceKey": "rev_male_northern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_stone_to_iron_age/museum/museum_03_folkton_chalk_drums.jpg",
+      "styleSuffix": "speaking warmly with playful Northern English wonder for 7 to 11 year olds exploring ancient Yorkshire chalk carvings",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Heavy as Stacked Mugs",
+          "scale": 2.15,
+          "originX": 74,
+          "originY": 54,
+          "spotlight": {
+            "xPct": 83,
+            "yPct": 59,
+            "rxPct": 10,
+            "ryPct": 9,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Tap these creamy northern blocks and you only hear a dull thud — heavy as mugs, zero hollow skin! Spot the watching face carved onto the widest side."
+        },
+        {
+          "id": "b2",
+          "label": "Orkney & Irish Echoes",
+          "scale": 2.4,
+          "originX": 18,
+          "originY": 70,
+          "text": "Across the smallest flat lid twist neat twin coils matching sacred passage tombs hundreds of miles away in Orkney and Ireland."
+        },
+        {
+          "id": "b3",
+          "label": "A Secret Length Cord",
+          "scale": 2.15,
+          "originX": 22,
+          "originY": 22,
+          "text": "Scientists recently wrapped string around each rim and gasped: their widths divide neatly into the building step used far south in Wiltshire."
+        },
+        {
+          "id": "b4",
+          "label": "Found in 1889",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Unearthed in 1889 beside a youngster’s mound, their quiet faces keep ancient prayers hidden forever.",
+          "spokenText": "Unearthed in eighteen eighty-nine beside a youngster’s mound, their quiet faces keep ancient prayers hidden forever."
+        }
+      ]
+    },
+    {
+      "id": "ks2_s2i_05",
+      "unitId": "ks2_stone_to_iron_age",
+      "title": "The Shropshire Sun Pendant (Late Bronze Age Bulla)",
+      "keyStage": "KS2",
+      "voiceKey": "ks2_storyteller_male",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_stone_to_iron_age/museum/museum_05_shropshire_sun_pendant.jpg",
+      "styleSuffix": "speaking warmly and excitedly for 7 to 11 year olds marvelling at microscopic Bronze Age goldwork",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Smaller Than a Biscuit",
+          "scale": 2.25,
+          "originX": 50,
+          "originY": 56,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 57,
+            "rxPct": 24,
+            "ryPct": 17,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Barely five centimetres wide, this gleaming bulla fits right on your palm! How did a Bronze Age smith etch hair-thin lines purely by sharp eyesight?"
+        },
+        {
+          "id": "b2",
+          "label": "Flashing Light & Shadow",
+          "scale": 2.45,
+          "originX": 50,
+          "originY": 46,
+          "text": "Each little wedge flips its parallel scratches a fresh direction so sunlight sparkles brightly beside warm shadow whenever its wearer moved."
+        },
+        {
+          "id": "b3",
+          "label": "Watery Bog Offerings",
+          "scale": 2.3,
+          "originX": 16,
+          "originY": 20,
+          "text": "Both rolled corner loops once threaded string during the stilt-house age, before someone offered this treasure to soggy peatland."
+        },
+        {
+          "id": "b4",
+          "label": "Dark Clay Hidden Inside",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Modern X-rays spotted dark clay inside, leaving scientists guessing whether makers packed it or bog mud crept in later."
+        }
+      ]
+    },
+    {
+      "id": "ks2_s2i_06",
+      "unitId": "ks2_stone_to_iron_age",
+      "title": "The Desborough Engraved Celtic Bronze Mirror",
+      "keyStage": "KS2",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_stone_to_iron_age/museum/museum_06_desborough_bronze_mirror.jpg",
+      "styleSuffix": "speaking warmly and clearly for 7 to 11 year olds busting myths about Iron Age craftworkers",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Twisted Loops to Grip",
+          "scale": 2.25,
+          "originX": 51,
+          "originY": 79,
+          "text": "Slide your fingers into that twisting figure-of-eight grip and flip the metal over: its smooth front once gleamed golden enough to check your hair!"
+        },
+        {
+          "id": "b2",
+          "label": "Compass Curves & Basket Grids",
+          "scale": 2.4,
+          "originX": 50,
+          "originY": 36,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 37,
+            "rxPct": 24,
+            "ryPct": 18,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Back workshops planned balanced trumpet curves using compasses, filling hundreds of pockets with neat basket-weave shading."
+        },
+        {
+          "id": "b3",
+          "label": "Busting a Roman Nickname",
+          "scale": 2.15,
+          "originX": 28,
+          "originY": 26,
+          "text": "Even crusty soil scars from two millennia underground cannot hide skill that disproves Roman claims about clumsy wild tribes."
+        },
+        {
+          "id": "b4",
+          "label": "Found in 1908",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Ironstone diggers lifted it in 1908 without saving notes, so its owner’s name remains a mystery.",
+          "spokenText": "Ironstone diggers lifted it in nineteen oh-eight without saving notes, so its owner’s name remains a mystery."
+        }
+      ]
+    },
+    {
+      "id": "ks2egypt_01",
+      "unitId": "ks2_ancient_egypt",
+      "title": "Predynastic Decorated Pottery Jar with Nile Boat",
+      "keyStage": "KS2",
+      "voiceKey": "ks2_storyteller_female",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_ancient_egypt/museum/museum_01_predynastic_boat_jar_met_cc0.jpg",
+      "styleSuffix": "speaking warmly and imaginatively for 7 to 11 year olds bringing an ancient Nile river scene to life",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Dozens of Dipping Oars",
+          "scale": 2.25,
+          "originX": 48,
+          "originY": 50,
+          "spotlight": {
+            "xPct": 47,
+            "yPct": 50,
+            "rxPct": 24,
+            "ryPct": 12,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Picture sunlight warming marl pottery as a village artist dipped a reed brush in iron slip over five thousand years ago. Can you count those dipping oars?"
+        },
+        {
+          "id": "b2",
+          "label": "Shady Frond & Deck Banner",
+          "scale": 2.35,
+          "originX": 42,
+          "originY": 43,
+          "text": "At the curved bow arches a shady frond, while tall figures stand beside neat reed shelters and a village emblem."
+        },
+        {
+          "id": "b3",
+          "label": "Ibexes & Valley Hills",
+          "scale": 2.2,
+          "originX": 32,
+          "originY": 64,
+          "text": "Wild horned ibexes climb the far flank while long-necked waterbirds stride underneath pointed desert hills."
+        },
+        {
+          "id": "b4",
+          "label": "Stories Before Writing",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Made long before King Narmer or hieroglyphs, this lively pot lets early farming communities speak without words."
+        }
+      ]
+    },
+    {
+      "id": "ks2egypt_02",
+      "unitId": "ks2_ancient_egypt",
+      "title": "Old Kingdom Builder’s Wooden Mallet",
+      "keyStage": "KS2",
+      "voiceKey": "rev_male_northern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_ancient_egypt/museum/museum_02_old_kingdom_mallet_met_cc0.jpg",
+      "styleSuffix": "speaking with hearty, hands-on Northern English warmth for 7 to 11 year olds bringing ancient stonemasons to life",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Chewed Timber & Sleek Grip",
+          "scale": 2.3,
+          "originX": 49,
+          "originY": 36,
+          "spotlight": {
+            "xPct": 48,
+            "yPct": 36,
+            "rxPct": 14,
+            "ryPct": 16,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Compare the worn handle below with the deeply gouged, frayed timber up top. What tough daily graft chewed so fiercely into solid hardwood?"
+        },
+        {
+          "id": "b2",
+          "label": "Quarry Craft Without Iron",
+          "scale": 2.2,
+          "originX": 49,
+          "originY": 50,
+          "text": "Four and a half millennia ago, quarry gangs owned zero steel saws or cranes. Workers whacked soft metal blades purely by arm strength."
+        },
+        {
+          "id": "b3",
+          "label": "Swelling Timber & Damp Sand",
+          "scale": 2.25,
+          "originX": 50,
+          "originY": 73,
+          "text": "Teams also poured water onto tight timber plugs so swelling grain cracked cliff rock cleanly before sledges slid stones across wet sand."
+        },
+        {
+          "id": "b4",
+          "label": "Aching Arms Remembered",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Dry desert air saved every thudding bruise, though the hardworking craftsman who gripped it stays unnamed."
+        }
+      ]
+    },
+    {
+      "id": "ks2egypt_04",
+      "unitId": "ks2_ancient_egypt",
+      "title": "Faience Eye of Horus (Wedjat) Protective Amulet",
+      "keyStage": "KS2",
+      "voiceKey": "rev_female_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_ancient_egypt/museum/museum_04_wedjat_eye_amulet_met_cc0.jpg",
+      "styleSuffix": "speaking with bright, friendly modern British warmth for 7 to 11 year olds spotting hidden mythical creatures in glossy blue glaze",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Brighter Than a Robin’s Egg",
+          "scale": 2.25,
+          "originX": 56,
+          "originY": 39,
+          "text": "Glossy as painted glass yet barely palm-wide, this bright faience jewel stares out cleanly. What two surprise guardians crouch underneath?"
+        },
+        {
+          "id": "b2",
+          "label": "Fierce Cut-Out Guardians",
+          "scale": 2.4,
+          "originX": 58,
+          "originY": 64,
+          "spotlight": {
+            "xPct": 58,
+            "yPct": 65,
+            "rxPct": 21,
+            "ryPct": 16,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Carved in yellow and blue below the pupil, a fierce feathered cat stretches one paw toward a raised snake ready to defend."
+        },
+        {
+          "id": "b3",
+          "label": "Seventy Days of Care",
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 46,
+          "text": "In ancient myth, a falcon deity lost and regrew his sight. Over seventy days of embalming, priests slipped pieces like this between soft cloth layers."
+        },
+        {
+          "id": "b4",
+          "label": "Bright Magic, Missing Name",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Because its exact burial went unrecorded, we admire its vivid sheen yet never learn whose spirit it guarded."
+        }
+      ]
+    },
+    {
+      "id": "ks2egypt_05",
+      "unitId": "ks2_ancient_egypt",
+      "title": "Ceremonial Adze from Hatshepsut’s Hidden Temple Pit",
+      "keyStage": "KS2",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_ancient_egypt/museum/museum_05_hatshepsut_foundation_adze_met_cc0.jpg",
+      "styleSuffix": "speaking warmly and clearly for 7 to 11 year olds sharing the clever detective twist of a spotless buried tool",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Spotless Timber & Tight Knot",
+          "scale": 2.3,
+          "originX": 54,
+          "originY": 84,
+          "spotlight": {
+            "xPct": 52,
+            "yPct": 84,
+            "rxPct": 26,
+            "ryPct": 12,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Check that flat metal edge and tidy russet knot: not one splinter or dent scars it. Why keep a brand-new woodworking tool untouched?"
+        },
+        {
+          "id": "b2",
+          "label": "An Underground Blessing",
+          "scale": 2.15,
+          "originX": 42,
+          "originY": 52,
+          "text": "Before raising three limestone terraces at Deir el-Bahari, masons hid model gear and food offerings underground to ask the gods for lasting strength.",
+          "spokenText": "Before raising three limestone terraces at Dare el Bah-hah-ree, masons hid model gear and food offerings underground to ask the gods for lasting strength."
+        },
+        {
+          "id": "b3",
+          "label": "Outlasting Erased Statues",
+          "scale": 2.2,
+          "originX": 66,
+          "originY": 82,
+          "text": "Decades later, enemies smashed the female pharaoh’s statues and scraped royal cartouches off sunlit stone, never spotting the hidden caches underfoot."
+        },
+        {
+          "id": "b4",
+          "label": "Unearthed in the 1890s",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "When diggers opened Deposit One in the 1890s, untouched binding restored undeniable evidence of her reign.",
+          "spokenText": "When diggers opened Deposit One in the eighteen nineties, untouched binding restored undeniable evidence of her reign."
+        }
+      ]
+    },
+    {
+      "id": "ks2egypt_06",
+      "unitId": "ks2_ancient_egypt",
+      "title": "Dried Flower & Olive-Leaf Collar from Tutankhamun’s Funeral",
+      "keyStage": "KS2",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_ancient_egypt/museum/museum_06_tutankhamun_floral_collar_met_cc0.jpg",
+      "styleSuffix": "speaking gently and warmly for 7 to 11 year olds uncovering human farewell clues inside fragile ancient petals",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Zero Gold, Pure Fragility",
+          "scale": 2.25,
+          "originX": 50,
+          "originY": 22,
+          "text": "Forget glittering masks for a moment: woven string cords frame stitched papyrus layered with brittle plant stems and bright blue dashes. Who wore this?"
+        },
+        {
+          "id": "b2",
+          "label": "Fifteen Years Before Carter",
+          "scale": 2.35,
+          "originX": 64,
+          "originY": 56,
+          "spotlight": {
+            "xPct": 60,
+            "yPct": 50,
+            "rxPct": 16,
+            "ryPct": 24,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Long before Howard Carter opened the famous royal burial in 1922, diggers cleared a small nearby cache holding leftovers from the boy-pharaoh’s farewell feast.",
+          "spokenText": "Long before Howard Carter opened the famous royal burial in nineteen twenty-two, diggers cleared a small nearby cache holding leftovers from the boy-pharaoh’s farewell feast."
+        },
+        {
+          "id": "b3",
+          "label": "A Calendar of March Blooms",
+          "scale": 2.2,
+          "originX": 36,
+          "originY": 56,
+          "text": "Botanists identified blue lotus blossoms and cornflowers that open strictly in March or April, pinning down the exact time of year."
+        },
+        {
+          "id": "b4",
+          "label": "Mourners’ Quiet Farewell",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Though delicate plants cannot explain how the teenage ruler died, they bring human sorrow close across three millennia."
+        }
+      ]
+    },
+    {
+      "id": "ks2ag_01",
+      "unitId": "ks2_ancient_greece",
+      "title": "Mycenaean Terracotta Octopus Stirrup Jar",
+      "keyStage": "KS2",
+      "voiceKey": "ks2_storyteller_male",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_ancient_greece/museum/greece_museum_01_octopus_stirrup_jar_met.jpg",
+      "styleSuffix": "speaking with playful, vivid British storytelling curiosity for 7 to 11 year olds exploring Bronze Age sea trade",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Giant Bullseye Eyes",
+          "scale": 2.3,
+          "originX": 52,
+          "originY": 36,
+          "spotlight": {
+            "xPct": 53,
+            "yPct": 32,
+            "rxPct": 14,
+            "ryPct": 9,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Two giant bullseye circles stare straight out from this round terracotta bottle while painted arms hug its belly! What sneaky trick hides up near the top?"
+        },
+        {
+          "id": "b2",
+          "label": "Twin Riding-Stirrup Loops",
+          "scale": 2.35,
+          "originX": 52,
+          "originY": 12,
+          "text": "Between those twin stirrup handles sits a closed neck. Mycenaean workshops left only a slim side hole so scented oil poured cleanly aboard rolling ships.",
+          "spokenText": "Between those twin stirrup handles sits a closed neck. My-seh-nee-an workshops left only a slim side hole so scented oil poured cleanly aboard rolling ships."
+        },
+        {
+          "id": "b3",
+          "label": "Striped Swimmers Below",
+          "scale": 2.2,
+          "originX": 28,
+          "originY": 74,
+          "text": "Underneath the dotted suckers swim striped sea creatures, celebrating busy trade lanes linking mainland palaces and island ports three thousand years ago."
+        },
+        {
+          "id": "b4",
+          "label": "An Unknown Home Harbour",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Without dig records showing where sailors unpacked it, its starting harbour remains a mystery."
+        }
+      ]
+    },
+    {
+      "id": "ks2ag_02",
+      "unitId": "ks2_ancient_greece",
+      "title": "Corinthian Jointed Terracotta Doll",
+      "keyStage": "KS2",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_ancient_greece/museum/greece_museum_02_corinthian_jointed_doll_met.jpg",
+      "styleSuffix": "speaking warmly and gently for 7 to 11 year olds bringing an ancient Greek child’s moving toy to life",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Toy With Moving Joints",
+          "scale": 2.35,
+          "originX": 50,
+          "originY": 34,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 32,
+            "rxPct": 18,
+            "ryPct": 8,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "No bigger than a small juice carton, this delicate terracotta figure hides neat holes at both upper joints. How did young hands make her move?"
+        },
+        {
+          "id": "b2",
+          "label": "Corded Limbs & Zigzag Dress",
+          "scale": 2.3,
+          "originX": 50,
+          "originY": 52,
+          "text": "Potters fired limbs separately so string made them swing beneath her zigzag tunic and flared hat."
+        },
+        {
+          "id": "b3",
+          "label": "Playtime Beyond Speeches",
+          "scale": 2.2,
+          "originX": 48,
+          "originY": 18,
+          "text": "Written scrolls focused on adult citizens debating or drilling, rarely noticing girls at home."
+        },
+        {
+          "id": "b4",
+          "label": "An Unnamed Young Owner",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Though we never know whether she grew up free or enslaved, this fragile toy brings childhood back into view."
+        }
+      ]
+    },
+    {
+      "id": "ks2ag_03",
+      "unitId": "ks2_ancient_greece",
+      "title": "Pair of Ancient Greek Lead Jumping Weights (Halteres)",
+      "keyStage": "KS2",
+      "voiceKey": "rev_male_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_ancient_greece/museum/greece_museum_03_lead_jumping_weights_bm.jpg",
+      "styleSuffix": "speaking with lively, curious modern British energy for 7 to 11 year olds uncovering surprising Olympic physics",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Two Bags of Sugar in Metal",
+          "scale": 2.2,
+          "originX": 26,
+          "originY": 50,
+          "text": "Imagine gripping one dense dark chunk per palm — each weighing over a kilogram, like clutching two bags of sugar! Why carry extra weight during an Olympic leap?"
+        },
+        {
+          "id": "b2",
+          "label": "Smart Physics in Mid-Air",
+          "scale": 2.25,
+          "originX": 74,
+          "originY": 56,
+          "text": "Sports scientists proved the trick really works: thrusting both fists sharply ahead on launch and whipping them back mid-flight pulls your body extra centimetres."
+        },
+        {
+          "id": "b3",
+          "label": "Mended After Tough Training",
+          "scale": 2.45,
+          "originX": 79,
+          "originY": 31,
+          "spotlight": {
+            "xPct": 79,
+            "yPct": 31,
+            "rxPct": 11,
+            "ryPct": 9,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Spot the smooth flat patch bridging a deep crack on the right piece — evidence of hard daily practice."
+        },
+        {
+          "id": "b4",
+          "label": "Lost Ancient Rulebooks",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Because ancient rulebooks vanished, experts still argue whether competitors took one standing bound or several hops."
+        }
+      ]
+    },
+    {
+      "id": "ks2ag_04",
+      "unitId": "ks2_ancient_greece",
+      "title": "Inscribed Greek Bronze Spear-Butt (Sauroter)",
+      "keyStage": "KS2",
+      "voiceKey": "rev_female_scottish_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_ancient_greece/museum/greece_museum_04_bronze_spear_butt_met.jpg",
+      "styleSuffix": "speaking with crisp, engaging Scottish clarity for 7 to 11 year olds decoding a clever two-ended ancient Greek soldier’s tool",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Gleaming Vines on a Collar",
+          "scale": 2.5,
+          "originX": 16,
+          "originY": 48,
+          "spotlight": {
+            "xPct": 14,
+            "yPct": 47,
+            "rxPct": 7,
+            "ryPct": 8,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Gleaming inlaid vines wrap the left collar of this sleek tapering metal end-piece. Why fit a second sharp blade onto the tail of an ash-wood pole?"
+        },
+        {
+          "id": "b2",
+          "label": "The “Lizard-Killer” Trick",
+          "scale": 2.2,
+          "originX": 46,
+          "originY": 49,
+          "text": "Nicknamed a sauroter — lizard-killer — it steadied the front iron head inside a phalanx wall, stuck cleanly into dirt, and gave a backup tip if timber shattered.",
+          "spokenText": "Nicknamed a saw-roh-tair — lizard-killer — it steadied the front iron head inside a fah-lanks wall, stuck cleanly into dirt, and gave a backup tip if timber shattered."
+        },
+        {
+          "id": "b3",
+          "label": "Spoils Dedicated to Twin Heroes",
+          "scale": 2.45,
+          "originX": 53,
+          "originY": 53,
+          "text": "Tiny capitals along the edge tell us rivals captured it around 500 BC and offered it to Castor and Pollux.",
+          "spokenText": "Tiny capitals along the edge tell us rivals captured it around five hundred B C and offered it to Castor and Pollux."
+        },
+        {
+          "id": "b4",
+          "label": "Craft Without a Fighter’s Name",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Even with fine craftsmanship and dedication words, the individual warrior stays unknown."
+        }
+      ]
+    },
+    {
+      "id": "ks2ag_05",
+      "unitId": "ks2_ancient_greece",
+      "title": "Ancient Greek Bronze Medical Cupping Vessel",
+      "keyStage": "KS2",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_ancient_greece/museum/greece_museum_05_bronze_cupping_vessel_wellcome.jpg",
+      "styleSuffix": "speaking warmly and clearly for 7 to 11 year olds exploring how ancient Greek healers stepped away from blaming angry gods",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Grapefruit-Sized Bronze Bell",
+          "scale": 2.25,
+          "originX": 56,
+          "originY": 54,
+          "spotlight": {
+            "xPct": 62,
+            "yPct": 53,
+            "rxPct": 18,
+            "ryPct": 12,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Mottled patina and a wide split scar this grapefruit-sized vessel unearthed in Greek Sicily. Why would a healer pack warm metal bells inside a clinic bag?"
+        },
+        {
+          "id": "b2",
+          "label": "Heat Inside a Wide Rim",
+          "scale": 2.3,
+          "originX": 70,
+          "originY": 42,
+          "text": "Heating air inside before pressing that curved lip onto someone’s back drew blood upward to balance four humours."
+        },
+        {
+          "id": "b3",
+          "label": "Following Hippocrates’ Ideas",
+          "scale": 2.15,
+          "originX": 38,
+          "originY": 62,
+          "text": "Inspired by Hippocrates over two thousand years ago, thinkers hunted natural reasons behind fever instead of blaming angry gods."
+        },
+        {
+          "id": "b4",
+          "label": "Hands-On Testing Begins",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Although modern medicine knows humours cannot cure infections, careful observation helped launch real science."
+        }
+      ]
+    },
+    {
+      "id": "ks2rom_01",
+      "unitId": "ks2_romans",
+      "title": "Celtic Enamelled Bronze Chariot Terret Ring",
+      "keyStage": "KS2",
+      "voiceKey": "ks2_storyteller_female",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_romans/museum/museum_01_norfolk_celtic_terret_ring.jpg",
+      "styleSuffix": "speaking warmly and vibrantly for 7 to 11 year olds bringing fast Iron Age chariots and melted red glass craft to life",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Coral Flashes on Chunky Metal",
+          "scale": 2.35,
+          "originX": 35,
+          "originY": 36,
+          "spotlight": {
+            "xPct": 35,
+            "yPct": 34,
+            "rxPct": 12,
+            "ryPct": 12,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Far too thick for any bracelet, this green metal loop flashes with coral-red curves! What swift vehicle carried it across Norfolk fields?"
+        },
+        {
+          "id": "b2",
+          "label": "Lashed Between Two Ponies",
+          "scale": 2.25,
+          "originX": 52,
+          "originY": 77,
+          "text": "That straight curved bar underneath fastened onto a wooden yoke between paired ponies, stopping leather straps tangling at full gallop."
+        },
+        {
+          "id": "b3",
+          "label": "Powdered Colour Fired Hot",
+          "scale": 2.3,
+          "originX": 65,
+          "originY": 34,
+          "text": "Two thousand years ago, East Anglian smiths carved neat grooves and melted scarlet enamel inside so light caught every flared collar."
+        },
+        {
+          "id": "b4",
+          "label": "A Chance Field Discovery",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Turned up alone without its wooden frame, we cannot tell if it steered a battle vehicle or a family cart."
+        }
+      ]
+    },
+    {
+      "id": "ks2rom_02",
+      "unitId": "ks2_romans",
+      "title": "Roman Iron Legionary Dolabra (Pickaxe-Axe)",
+      "keyStage": "KS2",
+      "voiceKey": "rev_male_northern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_romans/museum/museum_02_roman_legionary_dolabra.jpg",
+      "styleSuffix": "speaking with practical, energetic Northern English warmth for 7 to 11 year olds explaining how Roman soldiers built camps every single night",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Two Ends, One Stout Socket",
+          "scale": 2.25,
+          "originX": 50,
+          "originY": 59,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 58,
+            "rxPct": 12,
+            "ryPct": 11,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Picture slotting a sturdy timber shaft into that middle socket: sharp woodcutter one side, sweeping earth-breaker the other! Why lug heavy metalwork on twenty-mile marches?"
+        },
+        {
+          "id": "b2",
+          "label": "Instant Forts by Dusk",
+          "scale": 2.25,
+          "originX": 82,
+          "originY": 68,
+          "text": "During the AD 43 invasion of Britain, legions won territory with spades alongside swords — clearing timber and hacking deep protective walls before sunset.",
+          "spokenText": "During the A D forty-three invasion of Britain, legions won territory with spades alongside swords — clearing timber and hacking deep protective walls before sunset."
+        },
+        {
+          "id": "b3",
+          "label": "Found Far Away in Spain",
+          "scale": 2.2,
+          "originX": 18,
+          "originY": 58,
+          "text": "Its wooden shaft rotted centuries ago, and this survivor actually came from Valencia rather than Kent, showing uniform gear carried empire-wide."
+        },
+        {
+          "id": "b4",
+          "label": "Builders in Heavy Sandals",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Rough and rust-scarred, this clever double-head explains how marching troops slept safely behind fresh ditches nightly."
+        }
+      ]
+    },
+    {
+      "id": "ks2rom_03",
+      "unitId": "ks2_romans",
+      "title": "Severed Bronze Head of Emperor Claudius",
+      "keyStage": "KS2",
+      "voiceKey": "ks2_storyteller_male",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_romans/museum/museum_03_claudius_bronze_head_suffolk.jpg",
+      "styleSuffix": "speaking with gripping, age-appropriate detective energy for 7 to 11 year olds uncovering a dramatic Suffolk river mystery",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Torn Metal Rim",
+          "scale": 2.35,
+          "originX": 48,
+          "originY": 84,
+          "spotlight": {
+            "xPct": 48,
+            "yPct": 86,
+            "rxPct": 26,
+            "ryPct": 10,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Beneath the chin runs a torn rim where this life-size portrait was wrenched off its body. How did royal bronze land in an East Anglian river?"
+        },
+        {
+          "id": "b2",
+          "label": "A Boy’s 1907 Discovery",
+          "scale": 2.3,
+          "originX": 64,
+          "originY": 39,
+          "text": "Someone prized out the inlaid eyes before hiding the heavy head in mud, where a boy spotted it in 1907.",
+          "spokenText": "Someone prized out the inlaid eyes before hiding the heavy head in mud, where a boy spotted it in nineteen oh-seven."
+        },
+        {
+          "id": "b3",
+          "label": "Echoes of AD 60",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 22,
+          "text": "Most experts link the raid to Queen Boudicca’s warriors storming Roman Colchester in AD 60, where a grand temple honoured the invading emperor.",
+          "spokenText": "Most experts link the raid to Queen Boo-dik-ah’s warriors storming Roman Colchester in A D sixty, where a grand temple honoured the invading emperor."
+        },
+        {
+          "id": "b4",
+          "label": "A Missing Nameplate",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Without any label left in the riverbank, scholars still debate whether this face shows Claudius or young Nero."
+        }
+      ]
+    },
+    {
+      "id": "ks2rom_04",
+      "unitId": "ks2_romans",
+      "title": "The Staffordshire Moorlands Enamelled Wall Cup",
+      "keyStage": "KS2",
+      "voiceKey": "rev_female_scottish_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_romans/museum/museum_04_hadrians_wall_enamelled_cup.jpg",
+      "styleSuffix": "speaking with warm, lively Scottish wonder for 7 to 11 year olds showing how colourful Roman frontier life really was",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Colourful Swirls Below the Lip",
+          "scale": 2.25,
+          "originX": 50,
+          "originY": 50,
+          "text": "Grey ruins make Britain’s northern wall look dull today, yet this palm-sized pan blazes with sea-green, violet, and crimson curves! What words ring its upper lip?"
+        },
+        {
+          "id": "b2",
+          "label": "Four Western Outposts",
+          "scale": 2.45,
+          "originX": 52,
+          "originY": 24,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 24,
+            "rxPct": 38,
+            "ryPct": 8,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Engraved capitals spell four western garrisons — Bowness, Drumburgh, Stanwix, and Castlesteads — blending bold British curves with crisp Roman script."
+        },
+        {
+          "id": "b3",
+          "label": "Over a Hundred Miles South",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 60,
+          "text": "Once fitted with a flat grip, detectorists uncovered the vessel near Ilam over a hundred miles south of the border.",
+          "spokenText": "Once fitted with a flat grip, detectorists uncovered the vessel near Eye-lam over a hundred miles south of the border."
+        },
+        {
+          "id": "b4",
+          "label": "A Travelling Souvenir",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "We still wonder whether its named owner retired south with his prized keepsake or passed it on as a gift."
+        }
+      ]
+    },
+    {
+      "id": "ks2rom_06",
+      "unitId": "ks2_romans",
+      "title": "The Rhiwiau-uchaf Farm Romano-British Milestone",
+      "keyStage": "KS2",
+      "voiceKey": "rev_female_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/ks2_romans/museum/museum_06_rhiwiau_roman_milestone.jpg",
+      "styleSuffix": "speaking with bright, friendly modern British clarity for 7 to 11 year olds decoding giant stone road signs from Roman Wales",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Taller Than a Teacher",
+          "scale": 2.1,
+          "originX": 52,
+          "originY": 42,
+          "text": "Spot the gallery visitor peeking behind this huge rough cylinder: solid brown stone towers taller than an adult! Why plant heavy posts beside Welsh coast highways?"
+        },
+        {
+          "id": "b2",
+          "label": "Eight Thousand Paces Ahead",
+          "scale": 2.45,
+          "originX": 50,
+          "originY": 26,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 31,
+            "rxPct": 16,
+            "ryPct": 7,
+            "delaySec": 1,
+            "holdSec": 3.4
+          },
+          "text": "Chiseled Latin near the summit names Britain’s travelling ruler and ends with M P V I I I — eight thousand paces from Caerhun garrison.",
+          "spokenText": "Chiseled Latin near the summit names Britain’s travelling ruler and ends with M P eight — eight thousand paces from Kire-heen garrison."
+        },
+        {
+          "id": "b3",
+          "label": "Uncovered on a Coastal Farm",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 17,
+          "text": "Such roadside markers guided couriers and troops until farmers found this fallen stone near Llanfairfechan in 1883.",
+          "spokenText": "Such roadside markers guided couriers and troops until farmers found this fallen stone near Klan-vire-vekh-an in eighteen eighty-three."
+        },
+        {
+          "id": "b4",
+          "label": "Clues Left After AD 410",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Long after imperial soldiers sailed away in AD 410, straight routes, lettering, and counting marks stayed woven into Britain.",
+          "spokenText": "Long after imperial soldiers sailed away in A D four hundred and ten, straight routes, lettering, and counting marks stayed woven into Britain."
+        }
+      ]
     }
   ]
 }

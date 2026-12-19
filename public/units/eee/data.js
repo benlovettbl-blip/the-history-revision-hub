@@ -939,7 +939,10 @@ export default {
             "title": "Why France and Scotland Threatened Elizabeth in 1558",
             "placement": "stage",
             "prose_hash": "a7d94baf4d14"
-          }
+          },
+          "image": "/images/aqa_elizabethan_england/cinema/c09_valois_court_tournament.jpg",
+          "image_alt": "Detail of the sixteenth-century Valois Tapestries showing armed French knights jousting before the royal court",
+          "caption": "Tournament of the French Valois Court (Valois Tapestries, 16th century): Wealthier and more populous than England, Catholic France — allied with Scotland and holding Calais after January 1558 — posed Elizabeth’s sharpest foreign threat."
         }
       ],
       "quiz": [
@@ -2764,7 +2767,27 @@ export default {
           "act_title": "Stage 5: Enforcing the Settlement & Church Role — How did visitations and the Church of England enforce daily order?",
           "image": "/images/aqa_elizabethan_england/cinema/c23_lambeth_palace_hollar.jpg",
           "image_alt": "17th-century etching by Wenceslaus Hollar showing Whitehall Palace in the foreground and Lambeth Palace across the River Thames.",
-          "caption": "Lambeth Palace and Whitehall across the River Thames (engraving by Wenceslaus Hollar, c. 1647): From Lambeth Palace, Archbishop Matthew Parker directed the 1559 Royal Visitations and enforced parish conformity."
+          "caption": "Lambeth Palace and Whitehall across the River Thames (engraving by Wenceslaus Hollar, c. 1647): From Lambeth Palace, Archbishop Matthew Parker directed the 1559 Royal Visitations and enforced parish conformity.",
+          "plate_tabs": [
+            {
+              "label": "Lambeth Palace",
+              "image": "/images/aqa_elizabethan_england/cinema/c23_lambeth_palace_hollar.jpg",
+              "image_alt": "17th-century etching by Wenceslaus Hollar showing Whitehall Palace in the foreground and Lambeth Palace across the River Thames.",
+              "caption": "Lambeth Palace and Whitehall across the River Thames (engraving by Wenceslaus Hollar, c. 1647): From Lambeth Palace, Archbishop Matthew Parker directed the 1559 Royal Visitations and enforced parish conformity."
+            },
+            {
+              "label": "Communion Cup",
+              "image": "/images/eee/museum/museum_01_elizabethan_communion_cup_1584.jpg",
+              "image_alt": "1584 Elizabethan silver parish communion cup engraved 'SOUTH MORTON' with London hallmarks",
+              "caption": "Elizabethan Silver Parish Communion Cup (1584, engraved 'SOUTH MORTON', Metropolitan Museum): Under the 1559 Royal Injunctions, parishes melted down ornate Catholic chalices and replaced them with plain Protestant communion cups."
+            },
+            {
+              "label": "St Paul's Cross",
+              "image": "/images/aqa_elizabethan_england/cinema/c24_st_pauls_cross_1616.jpg",
+              "image_alt": "Diptych painting of an outdoor sermon delivered from the pulpit at Old St Paul's Cross, London",
+              "caption": "Outdoor Sermon at Old St Paul’s Cross, London (John Gipkyn diptych panel, 1616): Licensed Protestant preachers delivered official sermons before London crowds, aldermen, and bishops to enforce the Religious Settlement."
+            }
+          ]
         }
       ],
       "quiz": [
@@ -6861,7 +6884,10 @@ export default {
             "placement": "stage",
             "prose_hash": "37687bf99fa0"
           },
-          "pair_bridge": "Carlisle demand for aid vs forced Scottish abdication"
+          "pair_bridge": "Carlisle demand for aid vs forced Scottish abdication",
+          "image": "/images/upgraded/gcse-med-eee/eee_mary_queen_of_scots_hilliard.jpg",
+          "image_alt": "Portrait of Mary, Queen of Scots in black mourning dress wearing a crucifix during her English captivity",
+          "caption": "Mary, Queen of Scots (after Nicholas Hilliard, Sheffield Captivity type): After escaping Lochleven Castle and losing at Langside in May 1568, Mary fled across the Solway Firth into England — leaving Elizabeth with an explosive Catholic rival on English soil."
         },
         {
           "stage": 4,
@@ -8670,7 +8696,10 @@ export default {
             "title": "Why the Northern Earls’ Revolt Failed",
             "placement": "stage",
             "prose_hash": "f2366e83ae08"
-          }
+          },
+          "image": "/images/upgraded/gcse-med-eee/eee_thomas_percy_northumberland_1566.jpg",
+          "image_alt": "1566 oil portrait of Thomas Percy, 7th Earl of Northumberland kneeling beside an open prayer book",
+          "caption": "Thomas Percy, 7th Earl of Northumberland (1566 portrait): Sidelined by Elizabeth’s Protestant officials, Northumberland and the Earl of Westmorland led the November 1569 Catholic rising, celebrating Mass in Durham Cathedral before royal forces crushed them."
         },
         {
           "stage": 2,
@@ -8721,7 +8750,27 @@ export default {
           "act_title": "Stage 2: Papal Bull & The Ridolfi Plot — How did the 1570 Papal Bull and Ridolfi Plot endanger the Queen?",
           "image": "/images/aqa_elizabethan_england/cinema/c03_westminster_hall_hollar.jpg",
           "image_alt": "17th-century etching by Wenceslaus Hollar showing Westminster Hall and coaches in New Palace Yard.",
-          "caption": "Westminster Hall (engraving by Wenceslaus Hollar, 1647): Seat of Parliament and England’s high treason courts, where MPs passed the 1571 Treasons Act after the Papal Bull and Ridolfi Plot."
+          "caption": "Westminster Hall (engraving by Wenceslaus Hollar, 1647): Seat of Parliament and England’s high treason courts, where MPs passed the 1571 Treasons Act after the Papal Bull and Ridolfi Plot.",
+          "plate_tabs": [
+            {
+              "label": "Westminster Hall",
+              "image": "/images/aqa_elizabethan_england/cinema/c03_westminster_hall_hollar.jpg",
+              "image_alt": "17th-century etching by Wenceslaus Hollar showing Westminster Hall and coaches in New Palace Yard.",
+              "caption": "Westminster Hall (engraving by Wenceslaus Hollar, 1647): Seat of Parliament and England’s high treason courts, where MPs passed the 1571 Treasons Act after the Papal Bull and Ridolfi Plot."
+            },
+            {
+              "label": "Pope Pius V",
+              "image": "/images/eee/kt2/pope_pius_v_passarotti_walters.jpg",
+              "image_alt": "Sixteenth-century oil portrait of Pope Pius V seated in crimson mozzetta",
+              "caption": "Portrait of Pope Pius V (Bartolomeo Passarotti, Walters Art Museum): In February 1570, Pius V issued the papal bull Regnans in Excelsis, excommunicating Elizabeth I and releasing English Catholics from obedience."
+            },
+            {
+              "label": "Duke of Norfolk",
+              "image": "/images/upgraded/gcse-med-eee/eee_thomas_howard_norfolk_eworth.jpg",
+              "image_alt": "Portrait of Thomas Howard, 4th Duke of Norfolk with the Howard arms and Order of the Garter jewel",
+              "caption": "Thomas Howard, 4th Duke of Norfolk (Hans Eworth, 1563): England’s premier nobleman was implicated in the 1571 Ridolfi Plot to marry Mary, Queen of Scots and depose Elizabeth, leading to his execution for treason in 1572."
+            }
+          ]
         },
         {
           "stage": 3,
@@ -14950,7 +14999,10 @@ export default {
             ],
             "prose_hash": "ff4365dc2cad"
           },
-          "pair_bridge": "Medina Sidonia's dispatch vs modern Atlantic wreck map"
+          "pair_bridge": "Medina Sidonia's dispatch vs modern Atlantic wreck map",
+          "image": "/images/aqa_elizabethan_england/cinema/c25_armada_medal_1588.jpg",
+          "image_alt": "Obverse and reverse of the 1588 copper Armada medal showing praying Protestants and a sinking Spanish galleon",
+          "caption": "1588 Copper Armada Medal ('Homo Proponit, Deus Disponit' / 'Hispani Fugiunt et Pereunt Nemine Sequente', Rijksmuseum): Struck to celebrate the 'Protestant Wind' that drove Spain’s battered galleons to wreck along the rocky coasts of Scotland and Ireland."
         },
         {
           "stage": 5,
@@ -15022,7 +15074,27 @@ export default {
           "image": "/images/monarchy_religion_power/armada_victory_medal_1588.jpg",
           "image_alt": "Cast bronze 1588 Elizabethan Armada Naval Reward Medal ('Saevas Tranquilla Per Undas') depicting the Ark riding safely on storm-tossed waves beneath divine rays breaking through storm clouds",
           "caption": "Elizabeth I’s Armada Victory & Naval Reward Medal (1588, Nicholas Hilliard, Met Museum 65.256): Royal commemorative medal depicting the Reformed Ark riding safely through storm-lashed seas beneath divine providence, struck alongside the famous 'Flavit Jehovah' medals.",
-          "pair_bridge": "Contemporary royal portrait vs later thanksgiving engraving"
+          "pair_bridge": "Contemporary royal portrait vs later thanksgiving engraving",
+          "plate_tabs": [
+            {
+              "label": "Ark Medal",
+              "image": "/images/monarchy_religion_power/armada_victory_medal_1588.jpg",
+              "image_alt": "Cast bronze 1588 Elizabethan Armada Naval Reward Medal ('Saevas Tranquilla Per Undas') depicting the Ark riding safely on storm-tossed waves beneath divine rays breaking through storm clouds",
+              "caption": "Elizabeth I’s Armada Victory & Naval Reward Medal (1588, Nicholas Hilliard, Met Museum 65.256): Royal commemorative medal depicting the Reformed Ark riding safely through storm-lashed seas beneath divine providence, struck alongside the famous 'Flavit Jehovah' medals."
+            },
+            {
+              "label": "Tilbury Speech",
+              "image": "/images/aqa_elizabethan_england/l12_elizabeth_tilbury_speech.jpg",
+              "image_alt": "Hand-coloured historical print of Queen Elizabeth I in armour on a white horse addressing troops at Tilbury",
+              "caption": "Queen Elizabeth I Addressing Her Troops at Tilbury, August 1588 (19th-century historical print): Riding in steel breastplate before 4,000 militiamen, Elizabeth forged a lasting propaganda symbol of Protestant unity."
+            },
+            {
+              "label": "Flavit Medal",
+              "image": "/images/eee/museum/museum_04_armada_flavit_silver_medal_1588.jpg",
+              "image_alt": "Obverse and reverse of the 1588 Dutch silver Flavit Jehovah Armada medal showing scattered ships and a church on a rock",
+              "caption": "Dutch Silver 'Flavit Jehovah' Armada Medal (1588, Rijksmuseum): Inscribed 'God blew and they were scattered' over storm-tossed Spanish ships and 'Allidor non Laedor' ('I am struck but not damaged') around a steadfast church."
+            }
+          ]
         }
       ],
       "quiz": [
@@ -16845,7 +16917,27 @@ export default {
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> The **theatre** grew from touring troupes into Elizabethan England’s liveliest pastime after 1572 laws required actors to hold a nobleman’s licence. In 1576, actor **James Burbage** built England’s first permanent playhouse, **The Theatre**, in Shoreditch outside City of London rule. Rival open-air theatres like the Curtain (1577) and the Rose (1587) soon opened nearby.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Performances drew up to 2,000 spectators across every class: wealthy gentry sat in covered galleries while poor **groundlings** paid one penny to stand in the open yard. **Puritans** and cautious London aldermen fiercely opposed playhouses, warning that packed crowds spread deadly **plague**, drew pickpockets, and encouraged idleness. Protected by Elizabeth’s own love of drama, however, London’s playhouses flourished.</p>"
           ],
-          "act_title": "Stage 5: Development of the Theatre — Why did purpose-built London playhouses thrive despite Puritan anger?"
+          "act_title": "Stage 5: Development of the Theatre — Why did purpose-built London playhouses thrive despite Puritan anger?",
+          "plate_tabs": [
+            {
+              "label": "Bankside Stage",
+              "image": "/images/aqa_elizabethan_england/l06_globe_theatre_hollar_1647.jpg",
+              "image_alt": "17th-century ink sketch by Wenceslaus Hollar showing an octagonal thatched Elizabethan playhouse in Southwark.",
+              "caption": "The Bankside Amphitheatre in Southwark (detail from Wenceslaus Hollar, c. 1647): Showing the timber-framed, open-air polygonal playhouse design pioneered by Burbage’s 1576 Theatre and the Rose."
+            },
+            {
+              "label": "1600 Quarto",
+              "image": "/images/aqa_elizabethan_england/cinema/c16_shakespeare_midsummer_1600.jpg",
+              "image_alt": "First Quarto printed title page of William Shakespeare's A Midsummer Night's Dream, London 1600",
+              "caption": "First Quarto Title Page of A Midsummer Night’s Dream (London, 1600): Crediting 'the Lord Chamberlaine his seruants' and William Shakespeare, showing how licensed noble companies turned London theatre into a commercial boom."
+            },
+            {
+              "label": "Shakespeare",
+              "image": "/images/eee/kt3/eee_l9_b4_shakespeare_chandos_npg1.jpg",
+              "image_alt": "The Chandos oil portrait of playwright William Shakespeare wearing a white collar and gold earring",
+              "caption": "The Chandos Portrait of William Shakespeare (c. 1600–1610, National Portrait Gallery NPG 1): Actor, playwright, and shareholder in the Lord Chamberlain’s Men whose plays drew groundlings and gentry alike to London’s playhouses."
+            }
+          ]
         }
       ],
       "quiz": [
@@ -18686,7 +18778,27 @@ export default {
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Four years later, changing attitudes and policies towards the poor reached a milestone when cloth slumps threw willing weavers out of work. Passing the **1576 Poor Relief Act**, Parliament recognised genuine unemployment by requiring parishes to supply work materials alongside Bridewells. Local officials bought raw wool, hemp, flax, and iron so the able-bodied poor could spin for wages.</p>",
             "<p class=\"prose-p\"><span class=\"para-ref\">[5.2]</span> Stubborn vagrants who still refused parish work were sent to a county **House of Correction** (**Bridewell**) for hard labour rather than the gallows. Although rural poverty persisted in 1588, the 1563, 1572, and 1576 statutes established a national framework of parish poor relief across England.</p>"
           ],
-          "act_title": "Stage 5: The 1576 Act for Relief of the Poor — How did the 1576 Poor Relief Act pioneer raw wool work and Bridewells?"
+          "act_title": "Stage 5: The 1576 Act for Relief of the Poor — How did the 1576 Poor Relief Act pioneer raw wool work and Bridewells?",
+          "plate_tabs": [
+            {
+              "label": "Bridewell 1553",
+              "image": "/images/edward_vi_bridewell_hospital_charter.jpg",
+              "image_alt": "George Vertue engraving showing King Edward VI granting the charter of Bridewell Palace to the City of London",
+              "caption": "George Vertue after Hans Holbein, The Charter of Bridewell Hospital (1750). The institutional prototype adopted nationwide under the 1576 Poor Act to put the able-bodied poor to work in county Houses of Correction."
+            },
+            {
+              "label": "Courtyard View",
+              "image": "/images/aqa_elizabethan_england/cinema/c17_bridewell_hospital_wellcome.jpg",
+              "image_alt": "Engraved aerial courtyard view of Bridewell Hospital and House of Correction in London",
+              "caption": "Bridewell House of Correction, London (historical engraving, Wellcome Collection): Enclosed workhouse courtyards provided the national template under the 1576 Poor Relief Act to detain and put able-bodied vagrants to work."
+            },
+            {
+              "label": "Almshouses",
+              "image": "/images/eee/kt3/eee_l10_s4_burghley_almshouses_1597.jpg",
+              "image_alt": "Limestone facade and tall Tudor chimneys of Lord Burghley's 1597 Almshouses in Stamford",
+              "caption": "Lord Burghley’s Hospital (Burghley Almshouses), Stamford (founded 1597): Alongside parish poor rates and Houses of Correction, wealthy Elizabethan patrons endowed stone almshouses to shelter the elderly 'impotent' poor."
+            }
+          ]
         }
       ],
       "quiz": [
@@ -20544,7 +20656,10 @@ export default {
             "title": "Drake’s Global Circumnavigation",
             "placement": "stage",
             "prose_hash": "b57927307a33"
-          }
+          },
+          "image": "/images/eee/kt2/drake_golden_hind_cacafuego_1579.jpg",
+          "image_alt": "1599 engraving of Francis Drake's Golden Hind firing broadsides at the Spanish treasure galleon Cacafuego",
+          "caption": "The Golden Hind Capturing the Spanish Treasure Galleon Cacafuego, 1579 (Theodor de Bry / Levinus Hulsius engraving, 1599): Seizing twenty-six tons of Peruvian silver off South America turned Drake’s global voyage into a financial and political triumph."
         },
         {
           "stage": 5,
@@ -22975,7 +23090,10 @@ export default {
               }
             ],
             "prose_hash": "212a6c1dacef"
-          }
+          },
+          "image": "/images/eee/kt3/l12_s2_fort_raleigh_roanoke_1585.jpg",
+          "image_alt": "Archaeological reconstruction drawing of Ralph Lane's 1585 star-shaped earthwork fort at Roanoke Island",
+          "caption": "Archaeological Reconstruction of Ralph Lane’s 1585 Fort at Roanoke Island (National Park Service): After The Tiger grounded on a sandbar and ruined their seed corn, Lane’s 108 male colonists sheltered behind earthen ramparts, relying on Algonquian food supplies."
         },
         {
           "stage": 4,
