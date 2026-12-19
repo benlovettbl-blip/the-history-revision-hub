@@ -215,6 +215,7 @@ export class StepIntoEngine {
     this._resizeObserver = null;
     this._lastEraKey = '';
     this._photoReqId = 0;
+    this._photoCleanupTimer = null;
 
     this.mountDom();
     this.bindEvents();
@@ -238,6 +239,10 @@ export class StepIntoEngine {
   _clearTimers() {
     for (const id of this._timers) clearTimeout(id);
     this._timers.clear();
+    if (this._photoCleanupTimer) {
+      clearTimeout(this._photoCleanupTimer);
+      this._photoCleanupTimer = null;
+    }
   }
 
   getStandPhotos(stand) {
@@ -607,7 +612,19 @@ export class StepIntoEngine {
         const photoId = btn.dataset.photoId;
         if (photoId) {
           this.state.userBrowsingMap = false;
-          this.showPhoto(this.stands[this.state.standIdx], photoId, { camera: null });
+          const stand = this.stands[this.state.standIdx];
+          const targetPhoto = this.getStandPhotos(stand).find((p) => p.id === photoId);
+          const fadeDurSec = targetPhoto?.alignedFadeSec || null;
+          if (fadeDurSec) {
+            const curBuf = this._els[`slot${this.state.activeSlot.toUpperCase()}`];
+            const curFg = curBuf?.querySelector('.si-photo-img');
+            if (curFg && curFg.style.transform && curFg.style.transform !== 'scale(1) translate3d(0%, 0%, 0)') {
+              curFg.style.transition = 'none';
+              curFg.style.transform = 'scale(1) translate3d(0%, 0%, 0)';
+              void curFg.offsetWidth;
+            }
+          }
+          this.showPhoto(stand, photoId, { camera: null, fadeDurSec });
           this.updateEraButtons();
         }
       } else if (act === 'replay') {
@@ -813,7 +830,7 @@ export class StepIntoEngine {
     this.updateEraButtons();
   }
 
-  showPhoto(stand, photoId, { camera = null, durSec = 8 } = {}) {
+  showPhoto(stand, photoId, { camera = null, durSec = 8, fadeDurSec = null } = {}) {
     const photos = this.getStandPhotos(stand);
     const photo = photos.find((p) => p.id === photoId) || photos[0];
     if (!photo) {
@@ -823,16 +840,25 @@ export class StepIntoEngine {
 
     this.state.activePhotoId = photo.id;
     const activeBuf = this._els[`slot${this.state.activeSlot.toUpperCase()}`];
-    const isSame = this.state.activeView === 'photo' && activeBuf?.dataset.photoSrc === photo.src;
+    const isSame = activeBuf?.dataset.photoSrc === photo.src && activeBuf.classList.contains('is-active');
 
-    // 1. Same photo across consecutive beats: glide continuously from live transform (never snap back!)
+    const hasCamMove =
+      camera &&
+      Array.isArray(camera.from) &&
+      Array.isArray(camera.to) &&
+      (camera.from[0] !== camera.to[0] || camera.from[1] !== camera.to[1] || camera.from[2] !== camera.to[2]);
+
+    // 1. Same photo across consecutive beats (or returning from map to same photo): glide continuously or stay locked
     if (isSame && activeBuf) {
       const fgImg = activeBuf.querySelector('.si-photo-img');
       if (fgImg && camera && Array.isArray(camera.to)) {
         const [tx, ty, ts] = camera.to;
-        fgImg.style.transformOrigin = '50% 50%';
-        fgImg.style.transition = `transform ${Math.max(2, Number(camera.durSec) || durSec)}s ease-in-out`;
-        fgImg.style.transform = this.computePhotoTransform(tx, ty, ts);
+        const targetTransform = this.computePhotoTransform(tx, ty, ts);
+        if (hasCamMove || fgImg.style.transform !== targetTransform) {
+          fgImg.style.transformOrigin = '50% 50%';
+          fgImg.style.transition = `transform ${Math.max(2, Number(camera.durSec) || durSec)}s ease-in-out`;
+          fgImg.style.transform = targetTransform;
+        }
       }
       if (this._els.credit) {
         this._els.credit.textContent = photo.credit || '';
@@ -842,12 +868,22 @@ export class StepIntoEngine {
       return;
     }
 
-    // 2. Different photo: decode off-screen in inactive buffer before crossfading
+    // 2. Different photo: decode off-screen in strictly hidden inactive buffer before showing
     const reqId = ++this._photoReqId;
+    if (this._photoCleanupTimer) {
+      clearTimeout(this._photoCleanupTimer);
+      this._photoCleanupTimer = null;
+    }
     const nextSlotKey = this.state.activeSlot === 'a' ? 'b' : 'a';
     const nextBuf = nextSlotKey === 'a' ? this._els.slotA : this._els.slotB;
     const prevBuf = nextSlotKey === 'a' ? this._els.slotB : this._els.slotA;
     if (!nextBuf) return;
+
+    // Ensure target buffer is strictly hidden before mutating src (prevents flash on rapid clicks)
+    nextBuf.classList.add('is-instant');
+    nextBuf.classList.remove('is-active', 'is-underlay');
+    nextBuf.style.removeProperty('--si-photo-fade-dur');
+    void nextBuf.offsetWidth;
 
     const bgImg = nextBuf.querySelector('.si-photo-backdrop');
     const fgImg = nextBuf.querySelector('.si-photo-img');
@@ -858,40 +894,78 @@ export class StepIntoEngine {
       fgImg.alt = photo.alt || photo.label || stand.title || '';
       fgImg.style.transition = 'none';
       fgImg.style.transformOrigin = '50% 50%';
-      const hasCam = camera && Array.isArray(camera.from) && Array.isArray(camera.to);
-      fgImg.style.transform = hasCam
+      const hasCamFrom = camera && Array.isArray(camera.from);
+      fgImg.style.transform = hasCamFrom
         ? this.computePhotoTransform(camera.from[0], camera.from[1], camera.from[2])
         : 'scale(1) translate3d(0%, 0%, 0)';
       fgImg.src = photo.src;
     }
 
-    const readyPromise = fgImg
-      ? fgImg.complete && fgImg.naturalWidth > 0
-        ? Promise.resolve()
-        : typeof fgImg.decode === 'function'
-          ? fgImg.decode().catch(() => {})
-          : new Promise((res) => {
-              fgImg.addEventListener('load', res, { once: true });
-              fgImg.addEventListener('error', res, { once: true });
-            })
-      : Promise.resolve();
+    const waitImg = (img) => {
+      if (!img) return Promise.resolve();
+      if (img.complete && img.naturalWidth > 0) return Promise.resolve();
+      if (typeof img.decode === 'function') return img.decode().catch(() => {});
+      return new Promise((res) => {
+        img.addEventListener('load', res, { once: true });
+        img.addEventListener('error', res, { once: true });
+      });
+    };
+
+    const readyPromise = Promise.all([waitImg(fgImg), waitImg(bgImg)]);
 
     readyPromise.then(() => {
       if (reqId !== this._photoReqId) return;
-      if (fgImg) {
+      if (fgImg && hasCamMove) {
         void fgImg.offsetWidth;
-        const hasCam = camera && Array.isArray(camera.from) && Array.isArray(camera.to);
-        if (hasCam) {
-          const [tx, ty, ts] = camera.to;
-          requestAnimationFrame(() => {
-            if (reqId !== this._photoReqId) return;
-            fgImg.style.transition = `transform ${Math.max(2, Number(camera.durSec) || durSec)}s ease-in-out`;
-            fgImg.style.transform = this.computePhotoTransform(tx, ty, ts);
-          });
-        }
+        const [tx, ty, ts] = camera.to;
+        requestAnimationFrame(() => {
+          if (reqId !== this._photoReqId) return;
+          fgImg.style.transition = `transform ${Math.max(2, Number(camera.durSec) || durSec)}s ease-in-out`;
+          fgImg.style.transform = this.computePhotoTransform(tx, ty, ts);
+        });
       }
-      nextBuf.classList.add('is-active');
-      if (prevBuf) prevBuf.classList.remove('is-active');
+
+      const photoLayerEl = this._els.photoLayer;
+      const photoLayerOp = photoLayerEl ? parseFloat(getComputedStyle(photoLayerEl).opacity || '0') : 0;
+      const photoLayerHidden = this.state.activeView !== 'photo' && photoLayerOp < 0.05;
+
+      if (photoLayerHidden) {
+        // Case A: Coming from Map/Region/Elevation while photo layer is fully hidden — swap buffers instantly off-screen
+        if (prevBuf) {
+          prevBuf.classList.add('is-instant');
+          prevBuf.classList.remove('is-active', 'is-underlay');
+        }
+        nextBuf.classList.add('is-instant', 'is-active');
+        void nextBuf.offsetWidth;
+        nextBuf.classList.remove('is-instant');
+        if (prevBuf) prevBuf.classList.remove('is-instant');
+      } else {
+        // Case B: Photo -> Photo cross-dissolve (hold outgoing solid underneath so there is zero dark dip)
+        const fadeSec = Number(fadeDurSec) > 0 ? Number(fadeDurSec) : 0.75;
+        if (prevBuf && prevBuf.classList.contains('is-active')) {
+          prevBuf.classList.add('is-underlay');
+          prevBuf.classList.remove('is-active', 'is-instant');
+        } else if (prevBuf) {
+          prevBuf.classList.add('is-instant');
+          prevBuf.classList.remove('is-active', 'is-underlay');
+          void prevBuf.offsetWidth;
+          prevBuf.classList.remove('is-instant');
+        }
+        nextBuf.style.setProperty('--si-photo-fade-dur', `${fadeSec}s`);
+        nextBuf.classList.remove('is-instant');
+        void nextBuf.offsetWidth;
+        nextBuf.classList.add('is-active');
+
+        this._photoCleanupTimer = setTimeout(() => {
+          this._photoCleanupTimer = null;
+          if (reqId !== this._photoReqId || !prevBuf) return;
+          prevBuf.classList.add('is-instant');
+          prevBuf.classList.remove('is-underlay');
+          void prevBuf.offsetWidth;
+          prevBuf.classList.remove('is-instant');
+        }, Math.round(fadeSec * 1000) + 140);
+      }
+
       this.state.activeSlot = nextSlotKey;
       if (this._els.credit) {
         this._els.credit.textContent = photo.credit || '';
@@ -1026,6 +1100,7 @@ export class StepIntoEngine {
       this.showPhoto(stand, cue.photoId, {
         camera: isInitialJump && !cue.camera ? null : cue.camera || null,
         durSec: cue.durSec || Math.max(4, beatDurSec * 0.8),
+        fadeDurSec: cue.fadeDurSec || null,
       });
     }
   }

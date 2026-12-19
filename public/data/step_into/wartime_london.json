@@ -796,6 +796,7 @@
           "label": "Victory Plot (1942)",
           "eraLabel": "1942",
           "inEraSwitch": true,
+          "alignedFadeSec": 2.4,
           "src": "/images/step_into/wartime_london/kensington_allotment_1942_clean.jpg",
           "alt": "Woman pouring compost beside a serviceman digging cabbage beds behind chicken wire beneath the Albert Memorial in 1942",
           "credit": "Ministry of Information / Imperial War Museum"
@@ -805,7 +806,8 @@
           "label": "Kensington Today",
           "eraLabel": "Today",
           "inEraSwitch": true,
-          "src": "/images/step_into/wartime_london/albert_memorial_kensington_today.jpg",
+          "alignedFadeSec": 2.4,
+          "src": "/images/step_into/wartime_london/albert_memorial_kensington_today_aligned.jpg",
           "alt": "Modern view looking south along the same tree-lined Kensington Gardens path toward the gilded Albert Memorial spire",
           "credit": "Txllxt TxllxT · Wikimedia Commons (CC BY-SA 4.0)"
         }
@@ -862,14 +864,14 @@
                 "photoId": "1942",
                 "camera": {
                   "from": [
-                    36,
-                    62,
+                    48,
+                    56,
                     1.08
                   ],
                   "to": [
-                    64,
-                    62,
-                    1.12
+                    50,
+                    50,
+                    1
                   ]
                 }
               }
@@ -885,17 +887,35 @@
               {
                 "atPct": 0,
                 "view": "photo",
-                "photoId": "today",
+                "photoId": "1942",
                 "camera": {
                   "from": [
                     50,
-                    56,
+                    50,
                     1
                   ],
                   "to": [
-                    51,
-                    44,
-                    1.1
+                    50,
+                    50,
+                    1
+                  ]
+                }
+              },
+              {
+                "atPct": 10,
+                "view": "photo",
+                "photoId": "today",
+                "fadeDurSec": 4.2,
+                "camera": {
+                  "from": [
+                    50,
+                    50,
+                    1
+                  ],
+                  "to": [
+                    50,
+                    50,
+                    1
                   ]
                 }
               }

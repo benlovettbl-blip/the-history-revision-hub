@@ -349,8 +349,9 @@
   width: 100%;
   height: 100%;
   opacity: 0;
+  z-index: 0;
   pointer-events: none;
-  transition: opacity 0.75s ease-in-out;
+  transition: opacity var(--si-photo-fade-dur, 0.75s) ease-in-out;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -358,9 +359,19 @@
   background: var(--si-bg);
 }
 
+.si-photo-buf.is-underlay {
+  opacity: 1;
+  z-index: 1;
+  transition: none;
+}
+
 .si-photo-buf.is-active {
   opacity: 1;
   z-index: 2;
+}
+
+.si-photo-buf.is-instant {
+  transition: none !important;
 }
 
 .si-photo-backdrop {
