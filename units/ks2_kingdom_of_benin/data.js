@@ -1355,7 +1355,27 @@ window.UNIT_DATA = {
               "story_bridge": "Blowing a side-blown ivory horn with beaded collar and leopard skirt, this cast brass musician served grand processions around the palace."
             }
           ],
-          "pair_bridge": "Multi-figure court plaque vs solo horn-blower figure"
+          "pair_bridge": "Multi-figure court plaque vs solo horn-blower figure",
+          "plate_tabs": [
+            {
+              "label": "Coral Collar",
+              "image": "/units/ks2_kingdom_of_benin/assets/benin_coral_bead_crown_collar.jpg",
+              "image_alt": "Benin cast brass waist pendant showing the Oba in a high coral-bead collar and crown flanked by two royal attendants",
+              "caption": "Royal Benin cast brass waist pendant (Brooklyn Museum) — showing the woven coral crown and high collar worn at court ceremonies."
+            },
+            {
+              "label": "Palace Roof",
+              "image": "/images/ks2_kingdom_of_benin/museum/museum_02_palace_entrance_plaque_bm.jpg",
+              "image_alt": "16th-century Benin cast brass relief plaque showing the Oba’s shingled palace roof, central turret with brass python, and guarded entrance",
+              "caption": "Benin Palace Entrance Plaque (16th–17th century, The British Museum): This cast brass scene shows the Oba’s tall wooden shingles, the giant brass python gliding down the turret, and palace attendants below."
+            },
+            {
+              "label": "Court Chiefs",
+              "image": "/units/ks2_kingdom_of_benin/assets/banner_unit_hero.jpg",
+              "image_alt": "16th-century Benin cast brass plaque showing two Edo court chiefs wearing stacked coral-bead collars, tall headdresses, and ceremonial regalia",
+              "caption": "Edo Court Chiefs in Coral Regalia (16th century, The British Museum): Every bead, patterned tunic, and leaf motif on the background was shaped in soft beeswax before molten brass was poured."
+            }
+          ]
         }
       ],
       "sources": [
@@ -2336,7 +2356,27 @@ window.UNIT_DATA = {
               }
             ],
             "prose_hash": "7608faf2c45d"
-          }
+          },
+          "plate_tabs": [
+            {
+              "label": "Oba Brass Head",
+              "image": "/units/ks2_kingdom_of_benin/assets/benin_brass_commemorative_oba_head.jpg",
+              "image_alt": "Early Benin cast brass commemorative head of an Oba wearing a woven coral cap and wide beaded collar",
+              "caption": "Cast brass commemorative head of an Oba (Metropolitan Museum) — hollow-cast in one piece using lost-wax moulds on Igun Street."
+            },
+            {
+              "label": "Brass Leopard",
+              "image": "/images/ks2_kingdom_of_benin/museum/museum_03_leopard_aquamanile_berlin.jpg",
+              "image_alt": "17th-century Benin hollow-cast brass royal leopard vessel decorated all over with neatly punched ring spots",
+              "caption": "Hollow-Cast Brass Leopard Vessel (17th century, Ethnological Museum, Berlin): Igun Street casters poured molten brass into a single clay mould to form this ceremonial leopard water-pourer."
+            },
+            {
+              "label": "Mudfish Cuff",
+              "image": "/images/ks2_kingdom_of_benin/museum/museum_05_portuguese_mudfish_bracelet_met.jpg",
+              "image_alt": "Royal Benin cast brass and copper-inlaid arm cuff decorated with alternating bearded Portuguese heads and coiled mudfish",
+              "caption": "Copper-Inlaid Royal Cuff Bracelet (18th–19th century, The Metropolitan Museum of Art): Tiny alternating mudfish and bearded visitor motifs highlight the extraordinary precision of Edo metalworkers."
+            }
+          ]
         },
         {
           "act": 3,
@@ -3386,6 +3426,26 @@ window.UNIT_DATA = {
               "target_stage": 2,
               "evidential_move": "Spots Trade Clues On Crown",
               "story_bridge": "Honouring Queen Mother Idia after victory, Oba Esigie wore this pale ivory hip mask crowned with mudfish and tiny bearded Portuguese heads."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Royal Altar",
+              "image": "/units/ks2_kingdom_of_benin/assets/benin_ancestral_altar_shrine_1891.jpg",
+              "image_alt": "May 1891 photograph of a royal ancestral altar inside the Oba’s palace in Benin City with brass heads, carved tusks, and bells",
+              "caption": "Rare May 1891 photograph inside the Oba’s Palace — showing a real ancestral altar with brass heads supporting carved tusks beside square bells."
+            },
+            {
+              "label": "Iyoba Tableau",
+              "image": "/images/ks2_kingdom_of_benin/museum/museum_04_iyoba_altar_tableau_met.jpg",
+              "image_alt": "18th-century Benin cast brass altar sculpture showing a Queen Mother in a tall pointed coral crown supported by female court attendants",
+              "caption": "Queen Mother (Iyoba) Altar Tableau (18th century, The Metropolitan Museum of Art): Standing proudly in her pointed coral crown, the Iyoba is surrounded by loyal court attendants holding fans and emblems."
+            },
+            {
+              "label": "Rattle Staff",
+              "image": "/images/ks2_kingdom_of_benin/museum/museum_06_wooden_rattle_staff_ukhure_cma.jpg",
+              "image_alt": "Carved hardwood Edo ancestral rattle staff decorated with segmented royal figures and a ring of white cowrie shells",
+              "caption": "Carved Ancestral Rattle Staff — Ukhurhe (Cleveland Museum of Art): Placed on royal altars beside cast brass heads, hollow wooden staffs were tapped gently on the ground during prayers to honour ancestors."
             }
           ]
         },

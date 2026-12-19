@@ -1249,6 +1249,26 @@
               "evidential_move": "Proves Skilled Royal Tomb Craft",
               "story_bridge": "Dug from Mound 1 at Sutton Hoo, this iron-and-bronze helmet shines with garnets like King Raedwald's ship burial."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Burial Mounds",
+              "image": "/images/upgraded/ks2-ancient/asv_l2_blk0_sutton_hoo_mounds.jpg",
+              "image_alt": "Grassy Anglo-Saxon royal burial mounds overlooking the River Deben valley at Sutton Hoo in Suffolk",
+              "caption": "The grassy royal burial mounds at Sutton Hoo in Suffolk, where Edith Pretty and Basil Brown uncovered the 27-metre ship burial in 1939."
+            },
+            {
+              "label": "Gold Clasps",
+              "image": "/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_shoulder_clasps.jpg",
+              "image_alt": "Pair of gold-and-garnet cloisonné shoulder clasps inlaid with blue and red glass from Sutton Hoo Mound 1",
+              "caption": "Sutton Hoo Gold Shoulder Clasps (c. AD 625, The British Museum): Hinged with a tiny chained gold pin, these sparkling clasps fastened a royal leather cloak and show tiny interlocking boars."
+            },
+            {
+              "label": "Purse Lid",
+              "image": "/units/ks2_anglo_saxons_vikings/assets/sutton_hoo_purse_lid.jpg",
+              "image_alt": "Gold, red garnet, and millefiori glass purse lid from Sutton Hoo showing symmetrical birds of prey and figures",
+              "caption": "Sutton Hoo Purse Lid (c. AD 625, The British Museum): Decorated with red garnets from South Asia and mosaic glass, this royal purse once held thirty-seven Merovingian gold coins."
+            }
           ]
         },
         {
@@ -3348,6 +3368,26 @@
               "evidential_move": "Proves Alfred Invested In Learning",
               "story_bridge": "Matching his court schools and Old English books, Alfred sent crystal-and-gold reading pointers like this jewel to his bishops."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Burh Ramparts",
+              "image": "/units/ks2_anglo_saxons_vikings/assets/wareham_saxon_burh_walls.jpg",
+              "image_alt": "Massive grass-covered Anglo-Saxon earthen rampart walls still ringing the fortified burh town of Wareham in Dorset",
+              "caption": "Surviving Anglo-Saxon earth ramparts of the fortified burh at Wareham in Dorset — one of 33 walled towns guarding Wessex."
+            },
+            {
+              "label": "Edington Ridge",
+              "image": "/images/upgraded/ks2-ancient/asv_l4_src3_bratton_camp_edington.jpg",
+              "image_alt": "Green chalk ridge and grassy defensive earthwork ramparts at Bratton Camp overlooking Edington in Wiltshire",
+              "caption": "Bratton Camp near Edington, Wiltshire: High on this steep chalk escarpment, King Alfred’s Wessex fyrd won the decisive Battle of Edington in May AD 878 before building his network of burhs."
+            },
+            {
+              "label": "Fuller Brooch",
+              "image": "/images/ks2_anglo_saxons_vikings/museum/museum_04_fuller_brooch_five_senses.jpg",
+              "image_alt": "Late 9th-century hammered silver and black niello circular brooch showing the Five Senses with wide-eyed Sight at the centre",
+              "caption": "The Fuller Brooch (late 9th century AD, The British Museum): Crafted during King Alfred’s reign, this hammered silver brooch celebrates learning and discovery with wide-eyed Sight at the centre of the Five Senses."
+            }
           ]
         }
       ],
@@ -4303,7 +4343,27 @@
               "story_bridge": "Carved in busy Jorvik workshops, these smooth bone counters prove families played hnefatafl even though wooden boards rotted away."
             }
           ],
-          "pair_bridge": "Preserved iron helmet vs bone game counters"
+          "pair_bridge": "Preserved iron helmet vs bone game counters",
+          "plate_tabs": [
+            {
+              "label": "Craft Workshop",
+              "image": "/units/ks2_anglo_saxons_vikings/assets/ribe_viking_woodshop.jpg",
+              "image_alt": "Busy street scene along Coppergate in central York, site of the famous 1976–1981 Viking Jorvik archaeological excavation",
+              "caption": "Reconstructed Viking-Age timber workshop and plank street — showing how craftworkers lived along bustling Coppergate in Jorvik."
+            },
+            {
+              "label": "Bone Skates",
+              "image": "/images/ks2_anglo_saxons_vikings/museum/museum_05_viking_bone_ice_skates.jpg",
+              "image_alt": "Four polished Viking-Age bone ice skates carved from smooth horse and cattle leg bones with holes for leather straps",
+              "caption": "Viking-Age Bone Ice Skates (9th–10th century AD, Swedish History Museum): Smooth animal leg bones drilled for leather straps let Viking children and adults glide quickly across frozen winter rivers."
+            },
+            {
+              "label": "Silver Hoard",
+              "image": "/units/ks2_anglo_saxons_vikings/assets/cuerdale_viking_silver_hoard.jpg",
+              "image_alt": "Collection of gleaming Viking silver arm-rings, brooches, twisted neck-rings, and cut hacksilver pieces on dark cloth",
+              "caption": "Viking Silver Arm-Rings & Hacksilver (Cuerdale Hoard, c. AD 905): Silver jewellery and cut bars were weighed on folding pocket scales so Jorvik merchants could trade fairly without paper money."
+            }
+          ]
         },
         {
           "act": 2,
@@ -5378,6 +5438,26 @@
               "target_stage": 3,
               "evidential_move": "Questions Norman Bias In Stitchwork",
               "story_bridge": "Stitched for William's half-brother after Hastings, this linen tapestry shows Harold's 1066 crowning beneath blazing Halley's Comet as a warning."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "River Crossing",
+              "image": "/images/upgraded/ks2-ancient/asv_l6_blk2_stamford_bridge.jpg",
+              "image_alt": "Stone bridge crossing the tree-lined River Derwent at Stamford Bridge in East Yorkshire, site of the 25 September 1066 battle",
+              "caption": "The River Derwent crossing at Stamford Bridge near York, where King Harold defeated Viking King Harald Hardrada on 25 September 1066."
+            },
+            {
+              "label": "Longship Sail",
+              "image": "/units/ks2_anglo_saxons_vikings/assets/banner_unit_hero.jpg",
+              "image_alt": "Full-scale reconstructed Viking oak longship gliding across calm fjord waters under a bright red square woollen sail",
+              "caption": "Full-Scale Clinker-Built Viking Longship: Fast oak warships like this carried King Harald Hardrada’s Norwegian fleet up the River Ouse towards York in September 1066."
+            },
+            {
+              "label": "Halley's Comet",
+              "image": "/images/ks2_anglo_saxons_vikings/museum/museum_06_bayeux_halleys_comet_1066.jpg",
+              "image_alt": "Embroidered linen scene from the Bayeux Tapestry showing English people pointing upwards at Halley’s Comet in April 1066",
+              "caption": "Bayeux Tapestry — Halley’s Comet (c. AD 1070s, Bayeux Museum): Embroidered stitches reading \"ISTI MIRANT STELLA\" (\"These marvel at the star\") capture the blazing comet seen over England in April 1066."
             }
           ]
         }

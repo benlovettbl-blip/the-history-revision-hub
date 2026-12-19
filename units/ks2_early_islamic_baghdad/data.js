@@ -1308,6 +1308,26 @@ window.UNIT_DATA = {
               "evidential_move": "Shows Smooth Rag-Paper Craftsmanship",
               "story_bridge": "Beaten from cotton and linen rags via Samarkand, smooth paper held ink cleanly and fuelled over a hundred Baghdad bookshops."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Baghdad Books",
+              "image": "/units/ks2_early_islamic_baghdad/assets/yahya_al_wasiti_baghdad_library.jpg",
+              "image_alt": "1237 Baghdad manuscript painting by Yahya al-Wasiti showing scholars discussing books beneath stacked library shelves",
+              "caption": "A 1237 Baghdad painting by artist Yahya al-Wasiti showing eager scholars reading and debating beneath rows of stacked paper books."
+            },
+            {
+              "label": "Bronze Inkwell",
+              "image": "/images/ks2_early_islamic_baghdad/museum/museum_02_inlaid_bronze_inkwell_walters.jpg",
+              "image_alt": "Domed medieval Islamic bronze inkwell inlaid with silver and copper Arabic calligraphy and scrolling vine patterns",
+              "caption": "Inlaid Bronze Scholar’s Inkwell (c. AD 1200, Walters Art Museum): Carrying loops let scribes hang inkwells from their belts as they copied translations, poems, and science books onto smooth rag paper."
+            },
+            {
+              "label": "Baghdad School",
+              "image": "/units/ks2_early_islamic_baghdad/assets/mustansiriya_madrasa_brick_portal.jpg",
+              "image_alt": "Tall carved brick entrance archway of the medieval Mustansiriya Madrasa in Baghdad covered in geometric stars and Arabic script",
+              "caption": "Mustansiriya Madrasa Portal in Baghdad: Built beside the River Tigris, this grand carved-brick college carried forward Baghdad’s proud tradition of libraries, free classrooms, and scholarship."
+            }
           ]
         },
         {
@@ -2356,7 +2376,27 @@ window.UNIT_DATA = {
               }
             ],
             "prose_hash": "1ad3f7348fd2"
-          }
+          },
+          "plate_tabs": [
+            {
+              "label": "Elephant Clock",
+              "image": "/units/ks2_early_islamic_baghdad/assets/al_jazari_elephant_water_clock.jpg",
+              "image_alt": "Colourful medieval manuscript painting of al-Jazari’s mechanical Elephant Water Clock with figures and dragon levers",
+              "caption": "Engineer al-Jazari’s mechanical Elephant Water Clock, combining Indian, Greek, Chinese, and Islamic ideas to strike every half hour."
+            },
+            {
+              "label": "Star Globe",
+              "image": "/images/ks2_early_islamic_baghdad/museum/museum_06_celestial_globe_khalili.jpg",
+              "image_alt": "Engraved medieval Islamic brass celestial globe inlaid with tiny silver star dots and Arabic constellation labels",
+              "caption": "Silver-Inlaid Brass Celestial Globe (AD 1285–86, Khalili Collection): Astronomers used globes dotted with tiny silver stars to teach constellations and check the positions of the night sky."
+            },
+            {
+              "label": "Glass Alembic",
+              "image": "/images/ks2_early_islamic_baghdad/museum/museum_03_islamic_glass_alembic_met_cc0.jpg",
+              "image_alt": "Green hand-blown medieval Islamic glass alembic flask with a long slender pouring spout for distilling liquids",
+              "caption": "Blown-Glass Alembic (9th–11th century AD, The Metropolitan Museum of Art): Golden Age scientists and doctors heated herbs and rose petals inside glass alembics to distil clean medicines and rosewater."
+            }
+          ]
         },
         {
           "act": 2,
@@ -3379,6 +3419,26 @@ window.UNIT_DATA = {
               "target_stage": 1,
               "evidential_move": "Judges Damaged Glass Craft Clues",
               "story_bridge": "Sold in Baghdad's shaded souks and packed on Silk Road camels, fine blown and cut glass flasks travelled far abroad."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Camel Caravan",
+              "image": "/units/ks2_early_islamic_baghdad/assets/wasiti_camel_caravan_silk_road.jpg",
+              "image_alt": "Medieval Baghdad manuscript painting by Yahya al-Wasiti showing travellers and pack camels on a Silk Road caravan",
+              "caption": "A Silk Road camel caravan painted in Baghdad by Yahya al-Wasiti in AD 1237, showing pack camels hauling goods between desert stops."
+            },
+            {
+              "label": "Travel Flask",
+              "image": "/images/ks2_early_islamic_baghdad/museum/museum_04_silk_road_canteen_flask_met_cc0.jpg",
+              "image_alt": "Round unglazed earthenware Silk Road traveller’s water flask with two side handles and stamped geometric patterns",
+              "caption": "Silk Road Pilgrim Water Flask (12th–13th century AD, The Metropolitan Museum of Art): Twin handles tied securely to a camel saddle, while porous baked clay kept drinking water refreshingly cool in desert heat."
+            },
+            {
+              "label": "Eastern Spices",
+              "image": "/images/upgraded/ks2-world/baghdad_l4_srcc_spices_star_anise_cardamom.jpg",
+              "image_alt": "Whole dried star anise pods, rolled brown cinnamon quills, and dark cloves arranged cleanly on a bright background",
+              "caption": "Star Anise, Cinnamon Quills & Cloves: Fragrant eastern spices travelled thousands of miles by camel caravan and Indian Ocean dhow into Baghdad’s bustling shaded bazaars."
             }
           ]
         },
@@ -4483,6 +4543,26 @@ window.UNIT_DATA = {
               "target_stage": 3,
               "evidential_move": "Spots Missing Board In Chess",
               "story_bridge": "When cool evening breezes arrived, families played shatranj with smooth non-human clay pieces like these until someone cried checkmate."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Mosque Lamp",
+              "image": "/units/ks2_early_islamic_baghdad/assets/gilded_enameled_mosque_lamp_met.jpg",
+              "image_alt": "Gilded and enamelled Islamic glass mosque lamp inscribed with flowing Arabic calligraphy",
+              "caption": "A gilded and enamelled Islamic glass mosque lamp inscribed with sacred Arabic calligraphy that glowed softly when lit with oil."
+            },
+            {
+              "label": "Lustre Bowl",
+              "image": "/images/ks2_early_islamic_baghdad/museum/museum_05_abbasid_lustre_bowl_baghdad_cma_cc0.jpg",
+              "image_alt": "10th-century Abbasid golden-olive painted ceramic lustre bowl from Baghdad showing a figure and patterned peacocks",
+              "caption": "Abbasid Lustreware Bowl from Baghdad (10th century AD, Cleveland Museum of Art): Baghdad potters invented shimmering metallic lustre glazes so everyday clay bowls sparkled like solid gold."
+            },
+            {
+              "label": "Silk Brocade",
+              "image": "/units/ks2_early_islamic_baghdad/assets/woven_islamic_silk_brocade.jpg",
+              "image_alt": "Richly woven medieval Islamic silk textile with red, gold, and ivory geometric stars and bands of Arabic lettering",
+              "caption": "Woven Islamic Silk Brocade (The Metropolitan Museum of Art): Skilled weavers created glowing star patterns and calligraphy borders on complex looms for royal robes and courtyard hangings."
             }
           ]
         }

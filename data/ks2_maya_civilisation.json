@@ -1389,6 +1389,26 @@
               "evidential_move": "Spots Rare Court Music Clues",
               "story_bridge": "Preserved on plastered walls at Bonampak, rare turquoise murals show court musicians shaking red rattles during lively royal palace ceremonies."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Calakmul Stela",
+              "image": "/units/ks2_maya_civilisation/assets/calakmul_stela_and_jungle_pyramid.jpg",
+              "image_alt": "Carved limestone stela standing before the giant jungle-fringed Structure II pyramid at Calakmul",
+              "caption": "A carved royal limestone stela at the foot of Structure II in Calakmul — Tikal’s fiercest Classic Maya rival superpower."
+            },
+            {
+              "label": "Mirror-Bearer",
+              "image": "/images/ks2_maya_civilisation/museum/museum_02_wooden_mirror_bearer_met_cc0.jpg",
+              "image_alt": "Rare Classic Maya carved wooden sculpture of a kneeling court attendant holding his arms out to support a royal mirror",
+              "caption": "Carved Wooden Court Mirror-Bearer (AD 410–650, The Metropolitan Museum of Art): Surviving rainforest dampness for over 1,400 years, this rare hardwood figure once held a shiny iron-pyrite mirror for a Maya ruler."
+            },
+            {
+              "label": "Quetzal Bird",
+              "image": "/units/ks2_maya_civilisation/assets/resplendent_quetzal_emerald_bird.jpg",
+              "image_alt": "Bright emerald-green and crimson male Resplendent Quetzal bird perched on a mossy cloud-forest branch",
+              "caption": "Resplendent Quetzal of the Cloud Forests: Maya kings and queens prized the bird’s shimmering emerald tail feathers above gold, weaving them into towering royal headdresses."
+            }
           ]
         }
       ],
@@ -2323,6 +2343,26 @@
               "target_stage": 1,
               "evidential_move": "Shows Word And Sound Glyphs",
               "story_bridge": "Carved in neat pairs at Palenque, these limestone glyph blocks combine picture words and syllable sounds to spell exact Mayan sentences."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Copán Stela",
+              "image": "/units/ks2_maya_civilisation/assets/copan_hieroglyphic_stairway_stela.jpg",
+              "image_alt": "Carved stone Stela M standing before the sixty-three-step Hieroglyphic Stairway at Copán in Honduras",
+              "caption": "Royal Stela M and the 63-step Hieroglyphic Stairway at Copán — carved with over 2,200 Maya glyphs, the longest stone text in ancient America."
+            },
+            {
+              "label": "Glyph Panel",
+              "image": "/images/ks2_maya_civilisation/museum/museum_03_la_corona_glyph_panel_pd.jpg",
+              "image_alt": "Carved limestone Maya panel from La Corona showing royal figures standing inside palace doorways surrounded by neat columns of glyphs",
+              "caption": "La Corona Carved Glyph Panel (AD 731, Dallas Museum of Art): Neat rows of chiselled stone glyphs record royal visits, alliances, and calendar dates with extraordinary precision."
+            },
+            {
+              "label": "Glyph Vessel",
+              "image": "/units/ks2_maya_civilisation/assets/maya_codex_jaguar_scribe_vessel.jpg",
+              "image_alt": "Classic Maya tripod pottery vessel painted with a spotted jaguar and a crisp rim band of Maya hieroglyphs",
+              "caption": "Painted Glyph & Jaguar Vessel (The Metropolitan Museum of Art): Master scribes painted bold hieroglyphs around the rims of fine palace cups to name the owner and the cacao drink inside."
             }
           ]
         },
@@ -3419,6 +3459,26 @@
               "evidential_move": "Shows High Ring Scoring Difficulty",
               "story_bridge": "Set high up a sheer ballcourt wall, this narrow serpent-carved hoop shows how hard scoring without hands or feet really was."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Macaw Marker",
+              "image": "/units/ks2_maya_civilisation/assets/copan_ballcourt_macaw_marker.jpg",
+              "image_alt": "Carved stone scarlet macaw head marker beside the sloping walls of the Classic Maya ballcourt at Copán",
+              "caption": "Carved stone scarlet macaw marker beside the sloping limestone ballcourt at Copán, where Maya crowds watched Pok-ta-Pok."
+            },
+            {
+              "label": "Ballplayer",
+              "image": "/units/ks2_maya_civilisation/assets/jaina_maya_ballplayer_hip_belt.jpg",
+              "image_alt": "Classic Maya terracotta figurine of a Pok-ta-Pok ballplayer wearing a wide padded waist belt and ornate feathered headdress",
+              "caption": "Jaina Island Ballplayer Figurine (c. AD 600–900): Notice the thick protective waist yoke wrapped around the player’s hips to deflect the heavy solid-rubber Pok-ta-Pok ball."
+            },
+            {
+              "label": "Jaguar Marker",
+              "image": "/images/ks2_maya_civilisation/museum/museum_04_feline_ballgame_hacha_met_cc0.jpg",
+              "image_alt": "Flat carved stone Maya ballgame marker shaped like a stylised jaguar head with circular eye and open jaws",
+              "caption": "Carved Stone Jaguar Ballgame Marker (AD 800–1100, The Metropolitan Museum of Art): Thin stone sculptures called hachas honoured swift, powerful players and marked court boundaries."
+            }
           ]
         }
       ],
@@ -4397,7 +4457,27 @@
               "story_bridge": "Just as priests burned fragrant copal resin for rain god Chaac, this painted clay censer sent sweet smoke rising upward."
             }
           ],
-          "pair_bridge": "Ceremonial Maize God yoke vs copal incense stand"
+          "pair_bridge": "Ceremonial Maize God yoke vs copal incense stand",
+          "plate_tabs": [
+            {
+              "label": "Chaac Masks",
+              "image": "/units/ks2_maya_civilisation/assets/kabah_codz_poop_chaac_rain_masks.jpg",
+              "image_alt": "Wall of repeating carved stone masks with hooked noses representing the Maya rain god Chaac at Kabah in Yucatán",
+              "caption": "Carved stone masks of long-nosed rain god Chaac covering the palace wall at Kabah in dry northern Yucatán."
+            },
+            {
+              "label": "Chahk Plate",
+              "image": "/images/ks2_maya_civilisation/museum/museum_05_chahk_rain_plate_met_cc0.jpg",
+              "image_alt": "Cream-and-terracotta painted Maya ceramic dish showing rain god Chahk rising above water scrolls with glyph bands",
+              "caption": "Painted Plate of Rain God Chahk (AD 600–800, The Metropolitan Museum of Art): Graceful dark-line brushwork shows the rain deity emerging from swirling waters to bring harvests to life."
+            },
+            {
+              "label": "Maya Blue Art",
+              "image": "/units/ks2_maya_civilisation/assets/maya_blue_painted_ceremonial_figure.jpg",
+              "image_alt": "Tall Classic Maya ceramic ceremonial figurine painted in bright turquoise Maya Blue pigment with flared headdress",
+              "caption": "Ceremonial Figure in \"Maya Blue\" (c. AD 600–900, The Metropolitan Museum of Art): Maya chemists blended indigo plant dye with white palygorskite clay to invent a brilliant turquoise paint that never faded."
+            }
+          ]
         },
         {
           "act": 2,
