@@ -229,8 +229,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
     <link rel="icon" type="image/svg+xml" href="/icon-192.svg" />
-    <!-- Self-Hosted Fonts (Zero External Google Fonts Requests) & FontAwesome Icons -->
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+    <!-- Self-Hosted Fonts & Font Awesome 6.5.2 Free Icons (Zero External CDN Requests) -->
     <link rel="stylesheet" href="/fonts/app-fonts.css" />
     <script>
       // Early non-blocking Course Index & direct-URL Unit JSON prefetch (eliminates 20.7 MB cold boot stall)
@@ -259,20 +258,7 @@
         } catch (e) {}
       })();
     </script>
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-      crossorigin="anonymous"
-      media="print"
-      onload="this.media='all'"
-    />
-    <noscript>
-      <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-        crossorigin="anonymous"
-      />
-    </noscript>
+    <link rel="stylesheet" href="/fonts/fontawesome/css/all.min.css" />
     <script>
       // Emergency Stylesheet Recovery: If a cached/stale Vite CSS chunk fails (404),
       // dynamically inject root /style.css fallback so pupils never see an unstyled page.

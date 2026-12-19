@@ -395,7 +395,7 @@
       "ctaLabel": "Audio Tour: Bus 2857 Court Diagram (0:49)",
       "watchQuestion": "Follow the arrow pointing to Rosa Parks’s seat behind the front white rows: why does this court plan shatter myths about her December 1955 arrest?",
       "matchSourceIds": [
-        "l2_montgomery_little_rock_source_a"
+        "us_civil_rights_l2_montgomery_little_rock_plate_2_tab_2"
       ],
       "matchImageSubstrings": [
         "usa_l03_rosa_parks_bus_diagram_nara_1955"
@@ -433,6 +433,53 @@
           "originX": 82,
           "originY": 52,
           "subtitle": "Notice the rear door on the right. Bus drivers forced Black passengers to pay at the front, step back into the rain, and re-board from behind. Federal lawyers used this exact diagram in Browder v. Gayle to win integrated buses in 1956."
+        }
+      ]
+    },
+    "uscr_l2_mia_flyer_1956": {
+      "mode": "source_tour",
+      "voice": "British Male Historian",
+      "ctaLabel": "Audio Tour: MIA Desegregation Handbill (0:40)",
+      "watchQuestion": "Notice the formal legal extracts printed alongside bold instructions for passenger behaviour below: why did boycott leaders urge calm dignity in print even after winning full legal victory in court?",
+      "matchSourceIds": [
+        "l2_montgomery_little_rock_source_b"
+      ],
+      "matchImageSubstrings": [
+        "usa_l03_s1_mia_boycott_flyer_1956"
+      ],
+      "title": "Montgomery Handbill Announcing Bus Desegregation After Federal Ruling (1956)",
+      "eyebrow": "Enquiry 2 · Primary Broadside Tour · Montgomery, December 1956",
+      "image": "/images/upgraded/gcse-p3/usa_l03_s1_mia_boycott_flyer_1956.jpg",
+      "audio": "/audio/source_tours/usa_l03_src.mp3",
+      "credit": "Original Montgomery Bus Desegregation Handbill ('Negroes Can Now Sit Anywhere on Buses!', 1956) • Schomburg Center for Research in Black Culture, NYPL / Wikimedia Commons (Public Domain)",
+      "durationSec": 40.1,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "1. Bold Victory Headline",
+          "startSec": 0,
+          "scale": 2,
+          "originX": 50,
+          "originY": 18,
+          "subtitle": "Read the bold ink across cheap brown card: 'Negroes Can Now Sit Anywhere on Buses!'—printed in December 1956 after the boycott won in court."
+        },
+        {
+          "id": "b2",
+          "label": "2. Quoting Federal Law",
+          "startSec": 12.8,
+          "scale": 2.05,
+          "originX": 50,
+          "originY": 48,
+          "subtitle": "Look under 'Proof' in the centre. Organisers reprinted exact sentences from the Browder v. Gayle ruling so passengers knew police had lost legal authority to move them."
+        },
+        {
+          "id": "b3",
+          "label": "3. Non-Violent Discipline",
+          "startSec": 27.1,
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 86,
+          "subtitle": "Down at the foot comes Dr King’s discipline: 'Be calm, be quiet, be friendly, be prayerful—but be FREE!' preventing segregationists from provoking riots."
         }
       ]
     },

@@ -82,6 +82,10 @@ async function main() {
   let totalFemale = 0;
 
   for (const u of targetUnits) {
+    if (u.startsWith('ks1_')) {
+      console.log(`⏭️ [${u.padEnd(28)}] Skipped KS1 pilot unit (uses Carpet Slides & Story Audio)`);
+      continue;
+    }
     const jsonPath = path.join(ROOT, 'public', 'data', 'source_tours', `${u}.json`);
     if (!fs.existsSync(jsonPath)) {
       console.error(`❌ [${u}] Missing ${jsonPath}`);
