@@ -11493,7 +11493,10 @@ export default {
             "title": "20–21 August 1968: Warsaw Pact Invasion of Prague",
             "placement": "stage",
             "prose_hash": "8e0956bc91b1"
-          }
+          },
+          "image": "/images/upgraded/gcse-cw-cme/cw_l8_prague_warsaw_pact_invasion_aug_1968.jpg",
+          "image_alt": "Black-and-white photograph of a Soviet soldier manning a turret machine gun atop a BRDM-1 armoured scout car in central Prague on 21 August 1968",
+          "caption": "Warsaw Pact Invasion of Prague (21 August 1968): A Soviet soldier mans a machine gun aboard an armoured scout car in central Prague as 500,000 Warsaw Pact troops crushed Alexander Dubček’s Prague Spring."
         },
         {
           "act": 2,
@@ -13338,7 +13341,10 @@ export default {
             "title": "Why Both Superpowers Sought Détente (1970–72)",
             "placement": "stage",
             "prose_hash": "1233cefb63b6"
-          }
+          },
+          "image": "/units/usa/assets/sources/nixon_kissinger_oval_office_1972.jpg",
+          "image_alt": "Archival black-and-white photograph of US President Richard Nixon seated on the edge of his desk speaking with National Security Adviser Henry Kissinger in the Oval Office, 1972",
+          "caption": "President Richard Nixon & National Security Adviser Henry Kissinger in the Oval Office (1972, NARA): Facing the staggering costs of the Vietnam War and nuclear MAD, Nixon and Kissinger pursued Détente with Moscow."
         },
         {
           "act": 2,
@@ -14920,7 +14926,10 @@ export default {
             "title": "April 1978 – December 1979: Why Brezhnev Invaded Afghanistan",
             "placement": "stage",
             "prose_hash": "9060370c9cf2"
-          }
+          },
+          "image": "/images/upgraded/gcse-cw-cme/cw_l10_reagan_afghan_delegation_1983.jpg",
+          "image_alt": "Colour archival photograph of US President Ronald Reagan meeting representatives of the Afghan Mujahideen resistance inside the White House Oval Office on 2 February 1983",
+          "caption": "President Ronald Reagan Meeting Afghan Resistance Representatives in the Oval Office (2 February 1983, Ronald Reagan Presidential Library): Following the December 1979 Soviet invasion of Kabul, Washington funded and armed Afghan Mujahideen fighters to bleed Soviet forces."
         },
         {
           "act": 2,

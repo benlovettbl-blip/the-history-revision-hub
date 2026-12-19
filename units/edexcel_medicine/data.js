@@ -8104,9 +8104,9 @@ export default {
           "decimal": "[1.5.1]",
           "title": "The Pestilence Arrives: Maritime Trade and Melcombe Regis (1348)",
           "text": "<p><span class=\"para-ref\">[1.1]</span> In June 1348, the **Black Death** reached Melcombe Regis in Dorset aboard a trading ship sailing from Gascony, France across the English Channel. Deep inside the ship's dark hold, black rats and fleas carrying *Yersinia pestis* bacteria hid among crates of wool and grain. Neither sailors nor dockworkers guessed that tiny flea bites carried a deadly killer.</p><p><span class=\"para-ref\">[1.2]</span> As cargo came ashore onto crowded Dorset docks, infected rats slipped into wooden houses and narrow alleys. Open rubbish piles, filthy drains, and river boats spread rats swiftly along busy trade routes. Within weeks, the plague tore inland through Bristol and Gloucester before hitting **London** by autumn 1348.</p>",
-          "image": "/images/edexcel_medicine/maps/med_map_kt1_black_death_spread_britain_1347_50.svg",
-          "image_alt": "Two-panel historical GIS atlas map charting the maritime and overland spread of the Black Death (1347–1350) from Genoese galleys at Messina, Genoa, and Marseille via Bordeaux and Calais to Melcombe Regis in Dorset (June 1348), Bristol, London (East Smithfield mass pits), East Anglia, Wales, unpartitioned Ireland, York, and the Kingdom of Scotland",
-          "caption": "Reference Map: Arrival and spread of the Black Death from Mediterranean galley ports (1347) and Gascon trade cogs into Melcombe Regis (June 1348), Bristol, London, unpartitioned Ireland, Wales, York, and Scotland (1348–1350).",
+          "image": "/images/medieval_trading_cog_ship.jpg",
+          "image_alt": "Illuminated medieval manuscript miniature depicting high-sided fourteenth-century European merchant cogs sailing across coastal waters",
+          "caption": "Fourteenth-Century Merchant Cogs (Medieval Illuminated Manuscript, c. 1350): High-sided trading vessels carrying Gascon wine, grain, and wool unknowingly brought plague-infected black rats and fleas across the English Channel to Melcombe Regis in June 1348.",
           "theme_heading": "The Pestilence Arrives: Maritime Trade and Melcombe Regis (1348)",
           "sources": [],
           "paragraphs": [
@@ -17495,9 +17495,9 @@ export default {
             "<p><span class=\"para-ref\">[1.1]</span> In spring **1665**, bubonic plague struck England's capital again in the **Great Plague in London**. Starting in crowded wooden slums in **St Giles** outside the city walls, open sewage and street rubbish bred black rats carrying plague fleas. Warm summer weather soon turned the local outbreak into a city-wide crisis.</p>",
             "<p><span class=\"para-ref\">[1.2]</span> As weekly death tolls soared, **King Charles II** and his court fled with rich merchants to country towns like Oxford and Salisbury. Over thirty doctors and parish priests abandoned London too. Trapped inside guarded gates, four hundred thousand poor Londoners faced the **plague** without medical help.</p>"
           ],
-          "image": "/images/edexcel_medicine/maps/med_map_kt2_great_plague_london_1665.svg",
-          "caption": "Reference Map: The Great Plague of London (1665), contrasting the Walled City of London against impoverished suburban Out-Parishes (St Giles, Whitechapel, Stepney), suburban Pest Houses, mass plague pits, and the Royal Court’s flight along the Thames.",
-          "image_alt": "Historical GIS atlas map of the 1665 Great Plague of London contrasting the Walled City of London (97 parishes and Roman-Medieval wall) against overcrowded suburban Out-Parishes (St Giles-in-the-Fields, Clerkenwell, Whitechapel, Stepney, Southwark), Tothill Fields and Finsbury Pest Houses, Aldgate and Holywell Mount Mass Plague Pits, and King Charles II’s court flight along the River Thames",
+          "image": "/images/edexcel_medicine/kt12/med_l2_5_orders_plague_1665_p3.jpg",
+          "caption": "Orders Conceived and Published by the Lord Mayor and Aldermen of the City of London (1665, Wellcome Collection): Printed civic bylaws demanding daily street sweeping, rakers blowing horns, and animal culls as the Great Plague swept out of St Giles.",
+          "image_alt": "Open seventeenth-century printed pamphlet showing the 1665 Lord Mayor of London Orders for Health requiring daily street cleansing and rakers",
           "stage_hook_map": {
             "id": "med-kt2-great-plague-london-1665-map",
             "title": "The Great Plague of London (1665): Out-Parishes, Walled City & Quarantine",
@@ -27045,9 +27045,9 @@ export default {
               }
             ]
           },
-          "image": "/images/edexcel_medicine/maps/med_map_kt3_snow_soho_cholera_bazalgette_1854_75.svg",
-          "image_alt": "Two-panel historical GIS atlas map of Victorian London public health (1854–75): Panel A plots Dr John Snow’s September 1854 Soho investigation on real WGS84 streets (Broad Street pump, No. 40 cesspit, Lion Brewery, Poland Street Workhouse, and Hampstead widow outlier); Panel B maps the Metropolitan River Thames contrasting dirty Battersea vs clean Thames Ditton water intakes alongside Sir Joseph Bazalgette’s intercepting sewer network to Abbey Mills and Crossness",
-          "caption": "Reference Map: Dr John Snow’s Soho Broad Street pump investigation (September 1854), the South London water-company \"Grand Experiment\" (Battersea vs Thames Ditton), and Sir Joseph Bazalgette’s Metropolitan intercepting sewers (1858–1875)."
+          "image": "/images/snow_treatise_page_42_brewery.jpg",
+          "image_alt": "Printed page 42 of Dr John Snow’s 1855 treatise On the Mode of Communication of Cholera discussing the Poland Street Workhouse and Broad Street Brewery",
+          "caption": "Dr John Snow, On the Mode of Communication of Cholera (2nd ed., 1855, p. 42): Snow’s own field record explaining why Poland Street Workhouse inmates and Broad Street brewery workers — who used private wells and never drew Broad Street pump water — escaped the 1854 outbreak."
         },
         {
           "act": 3,
@@ -34484,10 +34484,10 @@ export default {
             "<p><span class=\"para-ref\">[4.1]</span> Because British factories were busy making bombs under air raids, Florey and Heatley flew to America in July **1941** with mould spores hidden in their coats. In Illinois, corn-steep liquid and a mouldy melon boosted yields two hundred times. After December 1941, huge **US government money** funded giant drug plants.</p>",
             "<p><span class=\"para-ref\">[4.2]</span> American firms built vast **deep fermentation tanks** pumped with clean air to brew pure **penicillin** day and night. By D-Day in **June 1944**, US factories supplied **2.3 million doses** for Allied troops, stopping wound gangrene and saving thousands of injured soldiers from losing limbs.</p>"
           ],
-          "image": "/images/edexcel_medicine/maps/med_map_kt4_penicillin_oxford_peoria_normandy_1928_44.svg",
-          "caption": "Reference Map: The Transatlantic Penicillin Pipeline (1928–1944)—from Fleming’s St Mary’s dish (1928) and Florey, Chain, and Heatley’s Oxford trials (1938–41) across the Atlantic to Peoria agricultural fermentation, $80m US deep-tank plants, North Africa (1943), and 2.3 million D-Day doses in Normandy (June 1944).",
+          "image": "/images/florey_chain_apparatus.jpg",
+          "caption": "Wartime Penicillin Culture Racks (1940s Archival Photograph): Scaling up from fragile racks of individual glass surface-culture vessels to industrial deep-tank fermentation in Peoria, Illinois enabled 2.3 million Allied doses in time for D-Day (June 1944).",
           "image_caption": "Industrial schematic showing how US deep-tank fermentation, corn-steep liquor, and high-yield Penicillium chrysogenum scaled penicillin from Oxford bedpans (1941) to 2.3 million D-Day doses (1944).",
-          "image_alt": "Historical GIS atlas map of North America, the Great Lakes, the Atlantic Ocean, Great Britain, Western Europe, and North Africa charting Alexander Fleming’s September 1928 discovery of Penicillium notatum at St Mary’s Hospital, Paddington, Florey, Chain and Heatley’s 1938–41 purification and trials at the Dunn School in Oxford, their June–July 1941 wartime mission to Peoria, Illinois (corn-steep liquor and cantaloupe Penicillium chrysogenum), $80m US government-backed deep-tank mass production in New York and New Jersey, and Allied battlefield deployment in North Africa (1943) and D-Day Normandy (June 1944, 2.3 million doses)",
+          "image_alt": "Wartime laboratory technician inspecting stacked wooden racks holding hundreds of glass penicillin mould culture vessels",
           "stage_hook_map": {
             "id": "med-kt4-penicillin-transatlantic-pipeline-map",
             "title": "From Laboratory Mould to Allied Wonder Drug: The Transatlantic Penicillin Pipeline (1928–44)",
@@ -38037,7 +38037,7 @@ export default {
           "title": "Flanders Terrain & The Ypres Salient (1914–1915)",
           "theme_heading": "Flanders Terrain & The Ypres Salient (1914–1915)",
           "text": "<p><span class=\"para-ref\">[1.1]</span> From autumn 1914, troops in the British sector of the **Western Front** held the **Ypres salient** in Flanders, Belgium. Bulging outward into German lines, the salient exposed British soldiers to shellfire from three sides. German forces looked down from higher ground on **Passchendaele Ridge**, directing artillery straight into British trenches.</p><p><span class=\"para-ref\">[1.2]</span> Heavy shelling smashed farmland drains across the low-lying Flanders terrain. When autumn rains fell, clay soil turned into thick **liquid mud** that flooded shell craters and drowned wounded men. Stretcher bearers sank waist-deep in mire while rescuing casualties, turning every carry into an exhausting struggle.</p>",
-          "image": "/images/edexcel_medicine/maps/med_map_kt5_british_sector_western_front_1914_18.svg",
+          "image": "/images/edexcel_medicine/kt5/med_kt5_l51_cameo_ypres_cloth_hall.jpg",
           "sources": [],
           "content": "<p><span class=\"para-ref\">[1.1]</span> From autumn 1914, troops in the British sector of the **Western Front** held the **Ypres salient** in Flanders, Belgium. Bulging outward into German lines, the salient exposed British soldiers to shellfire from three sides. German forces looked down from higher ground on **Passchendaele Ridge**, directing artillery straight into British trenches.</p><p><span class=\"para-ref\">[1.2]</span> Heavy shelling smashed farmland drains across the low-lying Flanders terrain. When autumn rains fell, clay soil turned into thick **liquid mud** that flooded shell craters and drowned wounded men. Stretcher bearers sank waist-deep in mire while rescuing casualties, turning every carry into an exhausting struggle.</p>",
           "theme": "Flanders Terrain & The Ypres Salient (1914–1915)",
@@ -38045,8 +38045,8 @@ export default {
             "<p><span class=\"para-ref\">[1.1]</span> From autumn 1914, troops in the British sector of the **Western Front** held the **Ypres salient** in Flanders, Belgium. Bulging outward into German lines, the salient exposed British soldiers to shellfire from three sides. German forces looked down from higher ground on **Passchendaele Ridge**, directing artillery straight into British trenches.</p>",
             "<p><span class=\"para-ref\">[1.2]</span> Heavy shelling smashed farmland drains across the low-lying Flanders terrain. When autumn rains fell, clay soil turned into thick **liquid mud** that flooded shell craters and drowned wounded men. Stretcher bearers sank waist-deep in mire while rescuing casualties, turning every carry into an exhausting struggle.</p>"
           ],
-          "image_alt": "True 1:10m GIS historical atlas map of Flanders, Artois, Picardy, the Strait of Dover, and Kent showing the 1914–18 British Sector of the Western Front from Nieuwpoort past the Ypres Salient and Passchendaele, Loos, Vimy Ridge, Arras (700-bed underground Thompson’s Cave hospital), the Somme (57,470 Day-1 casualties), and the 1917 Hindenburg Line at Cambrai (476 massed tanks and Captain Oswald Robertson’s stored blood bank), alongside coastal Base Hospitals at Calais, Boulogne, and Étaples and the Dover/Folkestone hospital-ship lifeline",
-          "caption": "Reference Map: The British Sector of the Western Front (1914–1918), contrasting waterlogged Flanders clay in the Ypres Salient against Arras chalk caverns and Somme/Cambrai downland, linked to Calais, Boulogne, Étaples, Dover, and Folkestone.",
+          "image_alt": "Sepia archival photograph of the shell-shattered medieval stone tower and ruined arcade of the Cloth Hall at Ypres in Belgium, c. 1915",
+          "caption": "Ruins of the Medieval Cloth Hall at Ypres, Belgium (c. 1915): Surrounded on three sides by German artillery on higher ground, the waterlogged Ypres Salient became one of the deadliest sectors for RAMC casualty extraction.",
           "stage_hook_map": {
             "id": "med-kt5-british-sector-western-front-map",
             "title": "The British Sector of the Western Front: Terrain, Key Battles & Medical Context (1914–18)",
@@ -44138,7 +44138,7 @@ export default {
             "<p><span class=\"para-ref\">[1.1]</span> Saving lives on the Western Front depended on the **RAMC** and trained **nurses** running a rapid **chain of evacuation**. Frontline rescue began with battalion **stretcher bearers**, just sixteen men per battalion working in four-man squads, joined during muddy Somme and Passchendaele battles by extra RAMC bearers.</p>",
             "<p><span class=\"para-ref\">[1.2]</span> Climbing into No Man's Land, unarmed bearers braved machine-gun and artillery fire across shell craters and wire. Hauling heavy stretchers through flooded ditches turned every carry into exhausting work. On the spot, bearers gave **morphine** for pain and basic bandages before carrying casualties 200 yards back to the **aid post**.</p>"
           ],
-          "image": "/images/med_plate_chain_of_evacuation_photos.jpg",
+          "image": "/images/edexcel_medicine/kt5/med_kt5_l54_b2_stretcher_bearers_ginchy_q1303.jpg",
           "stage_hook_map": {
             "map_image": "/images/med_plate_chain_of_evacuation_photos.jpg",
             "kicker": "RAMC & QAIMNS and VAD Logistics • Paper 1 Section A",
@@ -44223,8 +44223,9 @@ export default {
             ],
             "image": "/images/med_plate_chain_of_evacuation_photos.jpg"
           },
-          "caption": "Wartime Imperial War Museum photographic sequence of the RAMC Five-Stage Chain of Evacuation: Stretcher Bearers (Passchendaele, 1917) → Regimental Aid Post Cellar → Field Ambulance Motor Convoy (Somme, 1916) → Casualty Clearing Station Operating Hut → Hospital Canal Barge & Coastal Base.",
-          "image_caption": "Wartime Imperial War Museum photographic sequence of the RAMC Five-Stage Chain of Evacuation: Stretcher Bearers (Passchendaele, 1917) → Regimental Aid Post Cellar → Field Ambulance Motor Convoy (Somme, 1916) → Casualty Clearing Station Operating Hut → Hospital Canal Barge & Coastal Base."
+          "caption": "RAMC Stretcher Bearers Under Shellfire at Ginchy, Battle of the Somme (9 September 1916, IWM Q 1303): Four-man battalion squads risked direct artillery fire to haul wounded soldiers across churned craters to the Regimental Aid Post.",
+          "image_caption": "Wartime Imperial War Museum photographic sequence of the RAMC Five-Stage Chain of Evacuation: Stretcher Bearers (Passchendaele, 1917) → Regimental Aid Post Cellar → Field Ambulance Motor Convoy (Somme, 1916) → Casualty Clearing Station Operating Hut → Hospital Canal Barge & Coastal Base.",
+          "image_alt": "British RAMC stretcher bearers carrying a wounded soldier across cratered mud under an exploding artillery shell at Ginchy on 9 September 1916"
         },
         {
           "act": 2,
@@ -44356,7 +44357,7 @@ export default {
           "title": "Base Hospitals, Ambulance Trains & Coastal Evacuation (1914–1918)",
           "theme_heading": "Base Hospitals, Ambulance Trains & Coastal Evacuation (1914–1918)",
           "text": "<p><span class=\"para-ref\">[5.1]</span> Once steady enough to travel, badly wounded soldiers rode onward to giant **Base Hospitals** on the French coast at Boulogne, Le Havre, and Rouen. Here RAMC specialists and skilled **nurses** performed major operations, fought stubborn infections, and ran separate wards for broken bones, head wounds, and gas burns.</p><p><span class=\"para-ref\">[5.2]</span> Alongside heated ambulance trains, smooth **canal barges** glided quietly along waterways so severe head and chest wounds were spared painful road bumps. Men too badly hurt to fight again sailed home to Britain aboard **hospital ships** for long-term recovery.</p>",
-          "image": "/images/edexcel_medicine/maps/med_map_kt5_evacuation_logistics_rail_canal_1914_18.svg",
+          "image": "/images/edexcel_medicine/kt5/med_kt5_l54_b6_vad_ambulance_train_etaples_iwm3089.jpg",
           "sources": [
             {
               "id": "med_l24_source_e_nurses",
@@ -44392,8 +44393,8 @@ export default {
             "<p><span class=\"para-ref\">[5.1]</span> Once steady enough to travel, badly wounded soldiers rode onward to giant **Base Hospitals** on the French coast at Boulogne, Le Havre, and Rouen. Here RAMC specialists and skilled **nurses** performed major operations, fought stubborn infections, and ran separate wards for broken bones, head wounds, and gas burns.</p>",
             "<p><span class=\"para-ref\">[5.2]</span> Alongside heated ambulance trains, smooth **canal barges** glided quietly along waterways so severe head and chest wounds were spared painful road bumps. Men too badly hurt to fight again sailed home to Britain aboard **hospital ships** for long-term recovery.</p>"
           ],
-          "image_alt": "True 1:10m GIS medical logistics atlas of the British Sector of the Western Front, English Channel, and South-East England (1914–18), mapping frontline Regimental Aid Post and Field Ambulance relays (Menin Road/Ypres and Albert) to forward railhead Casualty Clearing Stations (Lijssenthoek/Remy Siding, Brandhoek, Agny, and Gezaincourt), Red Cross Ambulance Train trunk lines via Hazebrouck, St-Omer, Amiens, and Abbeville, smooth-gliding hospital canal barges on the Yser, Aa, and Somme canals, coastal Base Hospitals at Calais, Wimereux, Boulogne, and Étaples, and cross-Channel hospital ships to Dover, Southampton, and Queen’s Hospital, Sidcup",
-          "caption": "Reference Map: Spatial logistics of the RAMC Evacuation Chain (1914–1918), tracing casualty movement from frontline RAP/ADS relays through railhead Casualty Clearing Stations, Red Cross Ambulance Trains, smooth-gliding canal barges, and 20,000-bed Channel Base Hospitals to Dover, Southampton, and Harold Gillies’s Queen’s Hospital at Sidcup.",
+          "image_alt": "Wartime pastel artwork of Voluntary Aid Detachment motor ambulances unloading stretcher cases onto a Red Cross hospital train at night at Etaples siding, 1918",
+          "caption": "Étaples Hospital Siding (1918, Imperial War Museum Art.IWM ART 3089): VAD motor ambulance drivers transferring wounded soldiers by lamp-light onto a Red Cross ambulance train bound for coastal Base Hospitals.",
           "stage_hook_map": {
             "id": "med-kt5-evacuation-logistics-rail-canal-map",
             "title": "Spatial Logistics of the RAMC Evacuation Chain: CCS Railheads, Canal Barges & Base Hospitals (1914–18)",
