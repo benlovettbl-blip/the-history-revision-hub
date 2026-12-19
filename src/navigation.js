@@ -44,6 +44,8 @@ import {
   resolveUnitIdFromPathname,
   resolveUnlistedPathname,
   isSchoolsPathname,
+  isLibraryPathname,
+  LIBRARY_HUB_SEO,
   SCHOOLS_SEO_PAGE,
   ESCAPE_ROOMS_GALLERY_SEO,
   resolveEscapeRoomPathname,
@@ -115,6 +117,7 @@ const DEFAULT_META_DESCRIPTION =
 function syncDynamicSeoMetadata(viewName, unitId, options = {}) {
   if (typeof document === 'undefined') return;
   const isSchools = viewName === 'schools';
+  const isLibrary = viewName === 'library';
   const isEscapeGallery = viewName === 'escape-rooms';
   const isResearchLabs = viewName === 'research-labs';
   const activeEscape =
@@ -162,7 +165,9 @@ function syncDynamicSeoMetadata(viewName, unitId, options = {}) {
     ? `${SITE_ORIGIN}/schools/`
     : isEscapeGallery
       ? `${SITE_ORIGIN}/escape-rooms/`
-      : isResearchLabs
+      : isLibrary
+        ? `${SITE_ORIGIN}/library/`
+        : isResearchLabs
         ? `${SITE_ORIGIN}${activeResearchLab ? getResearchLabCleanPath(activeResearchLab) : '/research-labs/'}`
         : activeEscape
           ? `${SITE_ORIGIN}${getEscapeRoomCleanPath(activeEscape)}`
@@ -884,6 +889,7 @@ export function initNavigationUI() {
             ? popRoute.unitId
             : resolveUnitIdFromPathname(window.location.pathname);
       const pathIsSchools = isSchoolsPathname(window.location.pathname);
+      const pathIsLibrary = !popReading && isLibraryPathname(window.location.pathname);
       const pathUnlisted = resolveUnlistedPathname(window.location.pathname);
       const urlView =
         currentUrlParams.get('view') ||
@@ -895,9 +901,11 @@ export function initNavigationUI() {
             ? 'research-labs'
             : popReading
               ? 'reading'
-              : pathIsSchools
-                ? 'schools'
-                : pathUnlisted || null);
+              : pathIsLibrary
+                ? 'library'
+                : pathIsSchools
+                  ? 'schools'
+                  : pathUnlisted || null);
       const urlUnit = currentUrlParams.get('unit') || pathUnit;
       const urlLesson = currentUrlParams.get('lesson') ?? (popRoute ? popRoute.lessonSlug : null);
       const targetScrollY = typeof poppedState.scrollY === 'number' ? poppedState.scrollY : 0;
@@ -1263,6 +1271,9 @@ export function updateBreadcrumbs(customTrail = null) {
           : unitId
             ? 'Museum Gallery'
             : 'The Material Archive';
+    else if (viewName === 'library')
+      currentSectionLabel =
+        isKs2PortalSession() || hasOnlyKs2PinnedUnits() ? 'Reading Room' : 'The Library';
     else if (viewName === 'step-into') currentSectionLabel = 'Step Into';
     else if (viewName === 'reader' || viewName === 'textbook-reader')
       currentSectionLabel = 'Dual-Spread Digital Reader';
@@ -1511,6 +1522,15 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     viewName = 'research-labs';
     param = null;
   } else if (
+    rawView === 'library' ||
+    rawView === 'reading-room' ||
+    rawView === 'reading_room' ||
+    rawView === 'bookshelf' ||
+    rawView === 'stories'
+  ) {
+    viewName = 'library';
+    param = null;
+  } else if (
     rawView === 'museum' ||
     rawView === 'artifacts' ||
     rawView === 'artefacts' ||
@@ -1685,6 +1705,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
       'masterpiece',
       'gallery',
       'step-into',
+      'library',
     ];
     if (restrictedViews.includes(viewName)) {
       console.warn(
@@ -1998,6 +2019,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     const cleanUnitPath = getCleanPathForUnit(effectiveTargetUnit);
     const isPureDashboard = viewName === 'dashboard' && !effectiveTargetUnit && !isLockedSession;
     const isPureSchools = viewName === 'schools' && !isLockedSession;
+    const isPureLibrary = viewName === 'library' && !isLockedSession;
     const isPureEscapeRooms = viewName === 'escape-rooms' && !isLockedSession;
     const isPureResearchLabs = viewName === 'research-labs' && !isLockedSession;
     const activeEscapeRoomMeta =
@@ -2016,6 +2038,13 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     } else if (isPureSchools) {
       url.pathname = '/schools/';
       url.search = '';
+    } else if (isPureLibrary) {
+      const keepPortal = url.searchParams.get('portal') || url.searchParams.get('stage') || '';
+      url.pathname = '/library/';
+      url.search = '';
+      if (keepPortal.toLowerCase() === 'ks2') {
+        url.searchParams.set('portal', 'ks2');
+      }
     } else if (isPureEscapeRooms) {
       url.pathname = '/escape-rooms/';
       url.search = '';
@@ -2221,6 +2250,7 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     viewName === 'chess' ||
     viewName === 'masterpiece' ||
     viewName === 'gallery' ||
+    viewName === 'library' ||
     viewName === 'step-into' ||
     (viewName === 'museum' && (!param || param === 'ALL')) ||
     (viewName === 'booklet' && (!param || param === 'all'));
@@ -2307,6 +2337,10 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     if (globalChallengesLabel) {
       globalChallengesLabel.textContent = isKs2NavMode ? 'History Challenges' : 'Practice Challenges';
     }
+    const globalLibraryLabel = document.querySelector('#nav-global-library span');
+    if (globalLibraryLabel) {
+      globalLibraryLabel.textContent = isKs2NavMode ? 'Reading Room' : 'The Library';
+    }
 
     document
       .querySelectorAll('#sidebar-global-nav .nav-item, #sidebar-staff-section .nav-item')
@@ -2315,7 +2349,9 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     const activeGlobalId =
       viewName === 'schools'
         ? 'nav-schools'
-        : viewName === 'escape-rooms' || viewName === 'research-labs'
+        : viewName === 'library'
+          ? 'nav-global-library'
+          : viewName === 'escape-rooms' || viewName === 'research-labs'
           ? 'nav-global-research-labs'
           : viewName === 'department-portal' || viewName === 'curriculum'
             ? 'nav-department-portal'
@@ -2575,6 +2611,9 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
     }
   } else if (viewName === 'masterpiece' || viewName === 'gallery') {
     await renderMasterpieceView();
+  } else if (viewName === 'library') {
+    const { renderLibraryView } = await import('./library_hub.js');
+    await renderLibraryView(options || {});
   } else if (viewName === 'step-into') {
     const { renderStepIntoView } = await import('./step_into_gallery.js');
     await renderStepIntoView(options || {});
@@ -2671,6 +2710,11 @@ async function executeSwitchView(viewName, param = null, skipHistory = false, op
         document.title = 'HistoryStep';
       } else if (viewName === 'schools') {
         document.title = SCHOOLS_SEO_PAGE.seoTitle;
+      } else if (viewName === 'library') {
+        document.title =
+          isKs2PortalSession() || hasOnlyKs2PinnedUnits()
+            ? 'Reading Room — KS2 History Stories | HistoryStep'
+            : LIBRARY_HUB_SEO.seoTitle;
       } else if (viewName === 'escape-rooms') {
         document.title = ESCAPE_ROOMS_GALLERY_SEO.seoTitle;
       } else if (viewName === 'research-labs') {

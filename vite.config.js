@@ -4,6 +4,7 @@ import path from 'node:path';
 import {
   SEO_UNIT_ROUTES,
   SCHOOLS_SEO_PAGE,
+  LIBRARY_HUB_SEO,
   ESCAPE_ROOMS_GALLERY_SEO,
   ESCAPE_ROOMS_CATALOG,
   RESEARCH_LABS_HUB_SEO,
@@ -672,6 +673,7 @@ function seoCoursePagesPlugin() {
             <nav aria-label="Reading Navigation" style="font-size: 0.88rem; line-height: 1.8; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
               ${pairedLessonSlug ? `<a href="/${escapeHtml(route.slug)}/${escapeHtml(pairedLessonSlug)}/" style="font-weight: 700; margin-right: 14px;">&larr; Paired Enquiry Lesson</a>` : ''}
               <a href="/${escapeHtml(route.slug)}/" style="margin-right: 14px;">Course Overview</a>
+              <a href="/library/" style="font-weight: 700; margin-right: 14px;">The Library (All Stories)</a>
               <a href="/" style="margin-right: 14px;">All Courses</a>
               <a href="/about" style="margin-right: 14px;">About &amp; Standards</a>
               <a href="/privacy">Privacy &amp; Cookies</a>
@@ -1194,11 +1196,110 @@ function seoCoursePagesPlugin() {
         researchLabSitemapUrls.push(labCanonical);
       }
 
-      // 4. Auto-generate dist/sitemap.xml directly from SEO_UNIT_ROUTES + /research-labs/ + /escape-rooms/ (Zero Drift)
+      // 3d. Generate dedicated static SEO hub (/library/) linking all 28 Anthology units & 173 /reading/<slug>/ stories
+      const libraryHubCanonical = `${SITE_ORIGIN}/${LIBRARY_HUB_SEO.slug}/`;
+      const libraryIndexPath = path.resolve(process.cwd(), 'public', 'data', 'library_index.json');
+      const libraryIndexData = fs.existsSync(libraryIndexPath)
+        ? JSON.parse(fs.readFileSync(libraryIndexPath, 'utf8'))
+        : { units: [], stories: [] };
+      const libraryHubSchema = {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'HistoryStep', item: `${SITE_ORIGIN}/` },
+              { '@type': 'ListItem', position: 2, name: LIBRARY_HUB_SEO.heading, item: libraryHubCanonical },
+            ],
+          },
+          {
+            '@type': 'CollectionPage',
+            name: LIBRARY_HUB_SEO.seoTitle,
+            description: LIBRARY_HUB_SEO.metaDescription,
+            url: libraryHubCanonical,
+            inLanguage: 'en-GB',
+            mainEntity: {
+              '@type': 'ItemList',
+              itemListElement: (libraryIndexData.stories || []).map((st, idx) => ({
+                '@type': 'ListItem',
+                position: idx + 1,
+                name: st.t,
+                url: `${SITE_ORIGIN}${st.cp}`,
+              })),
+            },
+          },
+        ],
+      };
+      const libraryHubBodyHtml = `
+          <article class="seo-library-prerender" style="max-width: 980px; margin: 24px auto; padding: 20px;">
+            <h1 style="font-size: 1.85rem; margin-bottom: 10px;">${escapeHtml(LIBRARY_HUB_SEO.heading)}</h1>
+            <p style="line-height: 1.65; margin-bottom: 18px;">${escapeHtml(LIBRARY_HUB_SEO.metaDescription)}</p>
+            <h2 style="font-size: 1.2rem; margin-bottom: 10px;">All ${(libraryIndexData.units || []).length} KS2 &amp; KS3 Story Anthologies</h2>
+            <ul style="line-height: 1.8; padding-left: 22px; margin-bottom: 20px;">
+              ${(libraryIndexData.units || [])
+                .map(
+                  (u) =>
+                    `<li><strong>${escapeHtml(u.st)}</strong> (${escapeHtml(u.yr)}, ${escapeHtml(u.dates)}) — ${u.n} voiced stories &amp; printable Anthology PDF.</li>`,
+                )
+                .join('\n              ')}
+            </ul>
+            <h2 style="font-size: 1.2rem; margin-bottom: 10px;">All ${(libraryIndexData.stories || []).length} Read-Aloud Stories</h2>
+            <ul style="line-height: 1.75; padding-left: 22px; margin-bottom: 20px;">
+              ${(libraryIndexData.stories || [])
+                .map(
+                  (st) =>
+                    `<li><a href="${escapeHtml(st.cp)}"><strong>${escapeHtml(st.t)}</strong></a> (${escapeHtml(st.dl)}, ${escapeHtml(st.yr)}) — ${escapeHtml(st.ut)}.</li>`,
+                )
+                .join('\n              ')}
+            </ul>
+            <nav aria-label="Related Navigation" style="font-size: 0.88rem; border-top: 1px solid rgba(148,163,184,0.25); padding-top: 14px;">
+              <a href="/" style="font-weight: 700; margin-right: 14px;">&larr; All Courses Home</a>
+              <a href="/research-labs/" style="font-weight: 700; margin-right: 14px;">History Research Labs</a>
+              <a href="/escape-rooms/" style="font-weight: 700; margin-right: 14px;">History Escape Rooms</a>
+              <a href="/schools/" style="font-weight: 700; margin-right: 14px;">For UK Schools &amp; HoDs</a>
+              <a href="/privacy">Privacy &amp; Cookies</a>
+            </nav>
+          </article>`;
+      const libraryHubHtml = baseHtml
+        .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(LIBRARY_HUB_SEO.seoTitle)}</title>`)
+        .replace(
+          /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/,
+          `<meta name="description" content="${escapeHtml(LIBRARY_HUB_SEO.metaDescription)}" />`,
+        )
+        .replace(
+          /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/,
+          `<link rel="canonical" href="${escapeHtml(libraryHubCanonical)}" />`,
+        )
+        .replace(
+          /<meta\s+property="og:title"\s+content="[^"]*"\s*\/?>/,
+          `<meta property="og:title" content="${escapeHtml(LIBRARY_HUB_SEO.seoTitle)}" />`,
+        )
+        .replace(
+          /<meta\s+property="og:description"\s+content="[^"]*"\s*\/?>/,
+          `<meta property="og:description" content="${escapeHtml(LIBRARY_HUB_SEO.metaDescription)}" />`,
+        )
+        .replace(
+          /<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/,
+          `<meta property="og:url" content="${escapeHtml(libraryHubCanonical)}" />`,
+        )
+        .replace(
+          '</head>',
+          `    <script type="application/ld+json">${JSON.stringify(libraryHubSchema)}</script>\n  </head>`,
+        )
+        .replace(
+          /(<div class="content-container" id="main-content" tabindex="-1">)[\s\S]*?(<\/div>\s*<!-- Global Independent Publisher)/,
+          `$1\n${libraryHubBodyHtml}\n        $2`,
+        );
+      const libraryOutDir = path.join(distDir, LIBRARY_HUB_SEO.slug);
+      fs.mkdirSync(libraryOutDir, { recursive: true });
+      fs.writeFileSync(path.join(libraryOutDir, 'index.html'), libraryHubHtml, 'utf8');
+
+      // 4. Auto-generate dist/sitemap.xml directly from SEO_UNIT_ROUTES + /library/ + /research-labs/ + /escape-rooms/ (Zero Drift)
       const buildDateIso = new Date().toISOString().slice(0, 10);
       const sitemapEntries = [
         `  <url>\n    <loc>${SITE_ORIGIN}/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>`,
         `  <url>\n    <loc>${schoolsCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>${escapeHtml(SCHOOLS_SEO_PAGE.priority)}</priority>\n  </url>`,
+        `  <url>\n    <loc>${libraryHubCanonical}</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>${escapeHtml(LIBRARY_HUB_SEO.priority)}</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/home-ed/</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.88</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/about</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.65</priority>\n  </url>`,
         `  <url>\n    <loc>${SITE_ORIGIN}/privacy</loc>\n    <lastmod>${buildDateIso}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.5</priority>\n  </url>`,
@@ -1234,7 +1335,7 @@ function seoCoursePagesPlugin() {
       }
 
       console.log(
-        `[seo-course-pages-generator] Generated ${generatedCount} course pages + ${generatedLessonCount} lesson pages + ${generatedReadingCount} literary companion pages (${totalIndexedQuestions} indexed exam/practice Q&As, ${totalIndexedSources} indexed primary sources) + /schools/ + ${researchLabSitemapUrls.length} research-labs SEO pages + ${escapeSitemapUrls.length} escape-room SEO pages + sitemap.xml (${SEO_UNIT_ROUTES.length + generatedLessonCount + generatedReadingCount + researchLabSitemapUrls.length + escapeSitemapUrls.length + 6} URLs) in dist/.`,
+        `[seo-course-pages-generator] Generated ${generatedCount} course pages + ${generatedLessonCount} lesson pages + ${generatedReadingCount} literary companion pages (${totalIndexedQuestions} indexed exam/practice Q&As, ${totalIndexedSources} indexed primary sources) + /schools/ + /library/ + ${researchLabSitemapUrls.length} research-labs SEO pages + ${escapeSitemapUrls.length} escape-room SEO pages + sitemap.xml (${SEO_UNIT_ROUTES.length + generatedLessonCount + generatedReadingCount + researchLabSitemapUrls.length + escapeSitemapUrls.length + 7} URLs) in dist/.`,
       );
     },
   };

@@ -1312,6 +1312,21 @@ export function resolveReadingPathname(pathname, dbMap = null) {
   return null;
 }
 
+export const LIBRARY_HUB_SEO = {
+  slug: 'library',
+  priority: '0.90',
+  seoTitle: 'The Library — KS2 & KS3 History Read-Aloud Stories & Audio Companions | HistoryStep',
+  heading: 'The Library — Stories & Voices Through Time',
+  metaDescription:
+    'Browse 173 British-voiced KS2 & KS3 history read-aloud stories and 28 printable Anthology PDFs from Prehistory to the 20th Century — zero login required.',
+};
+
+export function isLibraryPathname(pathname) {
+  if (!pathname || typeof pathname !== 'string') return false;
+  const cleaned = pathname.replace(/^\/+|\/+$/g, '').toLowerCase();
+  return cleaned === 'library' || cleaned === 'reading';
+}
+
 export {
   ESCAPE_ROOMS_GALLERY_SEO,
   ESCAPE_ROOMS_CATALOG,

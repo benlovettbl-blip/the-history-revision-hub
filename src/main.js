@@ -38,6 +38,7 @@ import {
   resolveResearchLabPathname,
   resolveUnlistedPathname,
   isSchoolsPathname,
+  isLibraryPathname,
   getLessonSeoSlugList,
 } from './data/seo_routes.js';
 import { initShareUtilsGlobals, shareCurrentPage } from './engine/share_utils.js';
@@ -611,7 +612,10 @@ const bootHistoryHubApp = async () => {
     urlParams.get('locked') === 'true' ||
     urlParams.get('mode') === 'pupil' ||
     urlParams.get('safeguard') === 'true';
-  if (!isLockedBoot && urlParams.has('portal')) {
+  const isLibraryKs2Boot =
+    isLibraryPathname(window.location.pathname) &&
+    String(urlParams.get('portal') || urlParams.get('stage') || '').toLowerCase() === 'ks2';
+  if (!isLockedBoot && !isLibraryKs2Boot && urlParams.has('portal')) {
     urlParams.delete('portal');
     try {
       const cleanedBootUrl = new URL(window.location.href);
@@ -648,6 +652,7 @@ const bootHistoryHubApp = async () => {
       ? pathRoute.lessonSlug
       : null;
   const pathIsSchools = isSchoolsPathname(window.location.pathname);
+  const pathIsLibrary = !pathReadingRoute && isLibraryPathname(window.location.pathname);
   const pathUnlistedView = resolveUnlistedPathname(window.location.pathname);
   let view =
     urlParams.get('view') ||
@@ -659,9 +664,11 @@ const bootHistoryHubApp = async () => {
         ? 'research-labs'
         : pathReadingRoute
           ? 'reading'
-          : pathIsSchools
-            ? 'schools'
-            : pathUnlistedView || null);
+          : pathIsLibrary
+            ? 'library'
+            : pathIsSchools
+              ? 'schools'
+              : pathUnlistedView || null);
   let unit = urlParams.get('unit') || pathUnit;
   const initialArcadeGame = urlParams.get('game') || (pathEscapeRoute?.item ? pathEscapeRoute.item.id : null);
   const initialLesson = urlParams.get('lesson') ?? pathLessonSlug;
@@ -703,6 +710,15 @@ const bootHistoryHubApp = async () => {
       normView === 'cross-archive-explorer'
     ) {
       normView = 'research-labs';
+      normUnit = null;
+    } else if (
+      normView === 'library' ||
+      normView === 'reading-room' ||
+      normView === 'reading_room' ||
+      normView === 'bookshelf' ||
+      normView === 'stories'
+    ) {
+      normView = 'library';
       normUnit = null;
     } else if (
       normView === 'museum' ||
@@ -1023,6 +1039,18 @@ const bootHistoryHubApp = async () => {
       lab: rawLab,
       caseId: rawCase,
       fromUrlBoot: Boolean(rawCase),
+    });
+  } else if (view === 'library') {
+    const rawPortal = String(urlParams.get('portal') || urlParams.get('stage') || '').toLowerCase();
+    if (rawPortal === 'ks2') {
+      try {
+        sessionStorage.setItem('hh_portal', 'ks2');
+      } catch (_) {}
+    }
+    await switchView('library', null, true, {
+      mode: urlParams.get('tab') || '',
+      ks: rawPortal === 'ks2' ? 'KS2' : urlParams.get('ks') || '',
+      era: urlParams.get('era') || '',
     });
   } else if (view === 'step-into') {
     const rawPlace = (urlParams.get('place') || '').trim();
@@ -1420,6 +1448,7 @@ const bootHistoryHubApp = async () => {
         ? popRoute.unitId
         : resolveUnitIdFromPathname(window.location.pathname);
     const pathIsSchools = isSchoolsPathname(window.location.pathname);
+    const pathIsLibrary = isLibraryPathname(window.location.pathname);
     const pathUnlisted = resolveUnlistedPathname(window.location.pathname);
     const urlView =
       currentUrlParams.get('view') ||
@@ -1429,9 +1458,11 @@ const bootHistoryHubApp = async () => {
           : 'arcade'
         : popResearchLab
           ? 'research-labs'
-          : pathIsSchools
-            ? 'schools'
-            : pathUnlisted || null);
+          : pathIsLibrary
+            ? 'library'
+            : pathIsSchools
+              ? 'schools'
+              : pathUnlisted || null);
     const urlUnit = currentUrlParams.get('unit') || pathUnit;
     const urlLesson = currentUrlParams.get('lesson') ?? (popRoute ? popRoute.lessonSlug : null);
     const targetScrollY = e.state && typeof e.state.scrollY === 'number' ? e.state.scrollY : 0;
