@@ -1,10 +1,11 @@
 /**
- * Curated ECT & Non-Specialist Teacher Guide Excerpts for `/schools/`
+ * Curated ECT, Non-Specialist, International & Home-Ed Guide Excerpts for `/schools/`
  *
  * Adapted directly from the unit `teacher_notes` across KS2, KS3, GCSE Edexcel,
- * and GCSE AQA so visiting Heads of Department, Primary Leads, and ECTs can
- * inspect a real subject-knowledge primer, 50-minute lesson sequence, common
- * pupil misconceptions, Class Discussion check, and page-matched Teacher Copy.
+ * GCSE AQA, Cambridge IGCSE (0470/0977), and UK Home Education journeys so visiting
+ * Heads of Department, Primary Leads, International Leads, ECTs, and families can
+ * inspect a real subject-knowledge primer, 50-minute teaching sequence, common
+ * pupil misconceptions, Class Discussion check, and linked printable booklet.
  */
 
 export const SCHOOLS_TEACHER_GUIDE_SAMPLES = {
@@ -191,5 +192,97 @@ export const SCHOOLS_TEACHER_GUIDE_SAMPLES = {
     },
     teacherCopyPath: '/pdfs/aqa_elizabethan_england/aqa_he_elizabeth_2027_spanish_armada_pack.pdf',
     teacherCopyLabel: 'Open 2027 Armada Pack & Page 8 Mark Scheme (PDF)',
+  },
+  international: {
+    stageBadge: 'Cambridge IGCSE 0470/0977 • Option B Core Sample',
+    unitTitle: 'The Twentieth Century: International Relations since 1919',
+    lessonTitle: 'KT 1.1: The Paris Peace Conference & Terms of Versailles (1919)',
+    subjectPrimer:
+      'Explains the aims and motives of the Big Three (Wilson, Clemenceau, and Lloyd George), why thirty-two nations met at Paris in January 1919, why compromise proved unavoidable, and the main terms of the Treaty of Versailles—with clear British narration and glossary scaffolds tailored for EAL learners.',
+    lessonPlan: [
+      {
+        time: '00–08m',
+        title: 'Post-War Recall Warm-Up',
+        detail: 'Check prior knowledge of November 1918 armistice expectations and wartime losses across France, Britain, and the United States.',
+      },
+      {
+        time: '08–25m',
+        title: 'Guided Narrative & British Audio',
+        detail: 'Follow the five narrative stages with optional sentence-tracked studio narration and click-to-open key terms for EAL cohorts.',
+      },
+      {
+        time: '25–42m',
+        title: 'Paper 1 Structured Response Practice',
+        detail: 'Contrast Wilson and Clemenceau’s aims and practise a balanced Paper 1 (c) 10-mark judgement paragraph.',
+      },
+      {
+        time: '42–50m',
+        title: 'Mark Scheme & Balance Check',
+        detail: 'Review how top-level responses weigh both sides before giving a supported judgement—zero SPaG marks lost on formatting.',
+      },
+    ],
+    misconceptions: [
+      {
+        myth: 'Assuming Cambridge IGCSE History (0470/0977) awards separate SPaG marks like AQA or Edexcel.',
+        reality: 'There are 0 SPaG marks on Papers 1, 2, and 4—marks come strictly from historical knowledge, causal explanation, evaluation, and source analysis.',
+      },
+      {
+        myth: 'Giving one-sided answers on Paper 1 (c) 10-mark questions.',
+        reality: 'One-sided explanations are capped below the top level; students must explain both sides and add a supported judgement.',
+      },
+    ],
+    discussionPrompt: {
+      question: 'Why did Woodrow Wilson and Georges Clemenceau clash so sharply in Paris in January 1919?',
+      modelAnswer:
+        'France had suffered invasion and massive casualties on its own soil so Clemenceau demanded harsh security and reparations, whereas Wilson wanted lasting peace through the League of Nations and fair treatment.',
+    },
+    teacherCopyPath: '/pdfs/cie_20c_core_pupil_workbook_markscheme.pdf',
+    teacherCopyLabel: 'Open Cambridge 0470 Teacher Copy (PDF)',
+  },
+  'home-ed': {
+    stageBadge: 'UK Home Education • Ages 5–16 Snapshot',
+    unitTitle: 'Calm, Structured Progression from Years 1–11',
+    lessonTitle: 'How Families Use One Lesson Across Primary, KS3 & Private-Candidate Exams',
+    subjectPrimer:
+      'Designed so parents can sit beside a child without building lesson plans or setting up accounts. Every unit pairs calm, printable booklets with real British studio narration, gentle page tints, and verified museum archives—covering Primary curiosities right up to Edexcel, AQA, OCR, and Cambridge IGCSE.',
+    lessonPlan: [
+      {
+        time: 'Step 1',
+        title: 'Read or Listen Calmly (10–15 mins)',
+        detail: 'Switch on Calm Read, choose a gentle page tint, or listen aloud together with British studio narration—zero ads or pop-ups.',
+      },
+      {
+        time: 'Step 2',
+        title: 'Talk Through Real Evidence (10 mins)',
+        detail: 'Explore two or three authentic museum images or a short read-aloud story from The Library with plain-English discussion prompts.',
+      },
+      {
+        time: 'Step 3',
+        title: 'Write On Paper or Laptop (10–15 mins)',
+        detail: 'Complete one double-page booklet spread on paper, or use Laptop Mode and gentle Coach Lens prompts to draft and download a document.',
+      },
+      {
+        time: 'Step 4',
+        title: 'Keep a Simple Record',
+        detail: 'Save completed booklets, printed quiz scores, or reading logs to show calm, coherent progress whenever helpful.',
+      },
+    ],
+    misconceptions: [
+      {
+        myth: 'Home-educated learners need complex logins or constant screen time.',
+        reality: 'Every lesson opens in one click with zero accounts, and printable Textbooks and Workbooks let families work completely away from screens.',
+      },
+      {
+        myth: 'Private exam candidates cannot match school exam-board precision at home.',
+        reality: 'All 41 GCSE and IGCSE courses match official Edexcel (1HI0 & 4HI1), AQA (8145), OCR (J198), and Cambridge (0470/0977) specifications word-for-word, complete with unseen mocks and mark schemes.',
+      },
+    ],
+    discussionPrompt: {
+      question: 'Which approach works best for your child this week—paper booklets, read-aloud listening, or exploring a narrated Step Into place?',
+      modelAnswer:
+        'You can mix all three freely: listen to one chapter together, print the matching spread for quiet desk work, and explore a Library story or Museum object when curiosity sparks.',
+    },
+    teacherCopyPath: '/pdfs/ks2_ancient_egypt_textbook.pdf',
+    teacherCopyLabel: 'Open Illustrated Sample Book (PDF)',
   },
 };
