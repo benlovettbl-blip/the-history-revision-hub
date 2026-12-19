@@ -103,12 +103,21 @@ export const AQA_GCSE_CANONICAL_UNITS = [
   'aqa_elizabethan_england',
   'aqa_norman_england',
 ];
+export const CIE_IGCSE_CANONICAL_UNITS = [
+  'cie_20c_core',
+  'cie_germany',
+];
+export const EDEXCEL_IGCSE_CANONICAL_UNITS = [];
 
 export const isGCSEInteractiveUnit = (uId) =>
   GCSE_CANONICAL_UNITS.includes(uId) ||
   OCR_GCSE_CANONICAL_UNITS.includes(uId) ||
   AQA_GCSE_CANONICAL_UNITS.includes(uId) ||
-  String(uId || '').startsWith('aqa_');
+  CIE_IGCSE_CANONICAL_UNITS.includes(uId) ||
+  EDEXCEL_IGCSE_CANONICAL_UNITS.includes(uId) ||
+  String(uId || '').startsWith('aqa_') ||
+  String(uId || '').startsWith('cie_') ||
+  String(uId || '').startsWith('igcse_edexcel_');
 
 export function getWbThinStripStylesHTML() {
   return `
@@ -4689,30 +4698,9 @@ export function renderLessonLaunchpad({
     });
   }
 
-  // 5. Mind Map (opens unit Mind Map Studio auto-focused on this lesson's branch, with 1-click return)
+  // Note: Mind Map & Timeline live in the left sidebar and Resources menu to keep the lesson bar calm.
   if (effectiveUnitId) {
-    tabs.push({
-      key: 'mindmap',
-      label: 'Mind Map',
-      mobileLabel: 'Mind Map',
-      icon: 'fa-solid fa-diagram-project',
-      iconStyle: 'color: #d97706;',
-      externalAction: `window._tmmFocusLessonIdx = ${resolvedLessonIndex}; if(typeof window.saveUnitReturnOrigin === 'function') window.saveUnitReturnOrigin(); if(typeof window.switchView === 'function') window.switchView('mindmap', '${effectiveUnitId}');`,
-      tooltip: 'Open interactive Mind Map focused on this lesson (with 1-click return)',
-    });
-
-    // 6. Timeline (opens unit Living Timeline at this lesson's milestone, with 1-click return)
-    tabs.push({
-      key: 'timeline',
-      label: 'Timeline',
-      mobileLabel: 'Timeline',
-      icon: 'fa-solid fa-clock-rotate-left',
-      iconStyle: 'color: #059669;',
-      externalAction: `window._ultFocusLessonIdx = ${resolvedLessonIndex}; if(typeof window.saveUnitReturnOrigin === 'function') window.saveUnitReturnOrigin(); if(typeof window.switchView === 'function') window.switchView('timeline', '${effectiveUnitId}');`,
-      tooltip: 'Open interactive Living Timeline at this lesson (with 1-click return)',
-    });
-
-    // 7. Unit Era Atlas (opens bespoke or shared multi-era historical atlas synced to this lesson)
+    // 5. Unit Era Atlas (opens bespoke or shared multi-era historical atlas synced to this lesson)
     const isCpWhitechapel =
       effectiveUnitId === 'crime_punishment' &&
       (resolvedLessonIndex >= 16 || /KT\s*5|Whitechapel/i.test(lesson.title || ''));

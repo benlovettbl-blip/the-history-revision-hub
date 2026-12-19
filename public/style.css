@@ -19976,6 +19976,7 @@ body.hh-mobile-dark .header-native-popover[popover] .swatch-none {
 #sidebar-unit-workspace.is-gcse-workspace #nav-arcade { order: 33; }
 #sidebar-unit-workspace.is-gcse-workspace #nav-unit-research-labs { order: 34; }
 #sidebar-unit-workspace.is-gcse-workspace #nav-unit-museum { order: 35; }
+#sidebar-unit-workspace.is-gcse-workspace #nav-unit-step-into { order: 36; }
 #sidebar-unit-workspace.is-gcse-workspace #sidebar-unit-group-explore { display: none !important; }
 #sidebar-unit-workspace.is-gcse-workspace .sidebar-section-divider { order: 40; }
 

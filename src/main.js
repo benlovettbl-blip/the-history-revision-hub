@@ -219,9 +219,20 @@ function purgeGDPRHistoricalCache() {
 
 export function syncStaffUiState() {
   const active = isStaffModeActive();
+  window.isTeacherMode = active;
   const staffVerified =
     typeof staffAuthModule.hasVerifiedStaffSession === 'function' &&
     staffAuthModule.hasVerifiedStaffSession();
+  const paramsNow =
+    typeof window !== 'undefined' ? new URLSearchParams(window.location.search || '') : null;
+  const isLockedPupilSession =
+    (typeof window !== 'undefined' && window.innerWidth < 933) ||
+    Boolean(
+      paramsNow &&
+        (paramsNow.get('locked') === 'true' ||
+          (paramsNow.get('mode') || '').toLowerCase() === 'pupil' ||
+          paramsNow.get('safeguard') === 'true'),
+    );
   let isPreviewPupil = false;
   try {
     isPreviewPupil =
@@ -271,8 +282,29 @@ export function syncStaffUiState() {
 
   const toggleBtn = document.getElementById('btn-sidebar-staff-toggle');
   const headerStaffBtn = document.getElementById('btn-header-staff-toggle');
+  const headerStaffIcon = document.getElementById('btn-header-staff-toggle-icon');
+  const headerStaffLabel = document.getElementById('btn-header-staff-toggle-label');
   if (toggleBtn) toggleBtn.style.display = 'none';
-  if (headerStaffBtn) headerStaffBtn.style.display = 'none';
+  if (headerStaffBtn) {
+    headerStaffBtn.style.display = isLockedPupilSession ? 'none' : 'inline-flex';
+    headerStaffBtn.classList.toggle('is-active', Boolean(active));
+    headerStaffBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    headerStaffBtn.title = active
+      ? 'Teacher Mode is ON — click to return to Student View'
+      : 'Switch to Teacher Mode — unlock Presenter, Teacher Guides & Class QR (no login required)';
+    if (headerStaffIcon) {
+      headerStaffIcon.className = active ? 'fa-solid fa-check' : 'fa-solid fa-chalkboard-user';
+    }
+    if (headerStaffLabel) {
+      headerStaffLabel.textContent = 'Teacher Mode';
+    }
+  }
+  if (typeof document !== 'undefined') {
+    const isFullWidthNow = document.body?.classList?.contains('lesson-full-width');
+    document.querySelectorAll('.btn-fullwidth-toggle .fw-btn-label').forEach((lbl) => {
+      lbl.textContent = isFullWidthNow ? 'Exit Focus' : active ? 'Present' : 'Focus';
+    });
+  }
 
   const hwStudioHeaderBtn = document.getElementById('btn-header-homework-studio');
   if (hwStudioHeaderBtn) {
@@ -403,23 +435,36 @@ export function toggleGlobalStaffMode() {
   };
 
   if (isStaffModeActive()) {
-    const isLocal =
-      window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
-    if (isLocal) {
-      if (typeof sessionStorage !== 'undefined') {
-        sessionStorage.setItem('hh_preview_as_pupil', 'true');
-      }
-    } else {
+    try {
+      localStorage.removeItem('hh_teacher_view_v1');
+    } catch (e) {}
+    const hasAdminSession =
+      typeof staffAuthModule.hasVerifiedStaffSession === 'function' &&
+      staffAuthModule.hasVerifiedStaffSession();
+    if (hasAdminSession && typeof sessionStorage !== 'undefined') {
       try {
-        localStorage.removeItem('history_hub_teacher_mode');
-        localStorage.removeItem('history_chess_teacher_auth');
+        sessionStorage.setItem('hh_preview_as_pupil', 'true');
       } catch (e) {}
     }
     window.isTeacherMode = false;
     syncStaffUiState();
     refreshCurrent();
-  } else if (promptStaffUnlock()) {
+    if (typeof window !== 'undefined' && typeof window.showMobileShellToast === 'function') {
+      window.showMobileShellToast('Student View — clean distraction-free layout');
+    }
+  } else {
+    try {
+      if (typeof sessionStorage !== 'undefined') {
+        sessionStorage.removeItem('hh_preview_as_pupil');
+      }
+      localStorage.setItem('hh_teacher_view_v1', 'true');
+    } catch (e) {}
+    window.isTeacherMode = true;
+    syncStaffUiState();
     refreshCurrent();
+    if (typeof window !== 'undefined' && typeof window.showMobileShellToast === 'function') {
+      window.showMobileShellToast('Teacher Mode ON — guides, presenter & class QR unlocked');
+    }
   }
 }
 
@@ -450,34 +495,7 @@ function stripLegacyPupilSeedParams() {
 
 export function initTeacherMode() {
   try {
-    const { verifyStaffPasskeySync } = window.__staffAuthModule || {};
-    const isLocal =
-      window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
-    const params = new URLSearchParams(window.location.search);
-    const passkey = (params.get('passkey') || params.get('staff') || params.get('teacher') || '')
-      .toLowerCase()
-      .trim();
-
-    const hasStoredAuth =
-      localStorage.getItem('history_hub_teacher_mode') === 'true' ||
-      localStorage.getItem('history_chess_teacher_auth') === 'true';
-
-    const passkeyValid = Boolean(
-      passkey && typeof verifyStaffPasskeySync === 'function' && verifyStaffPasskeySync(passkey),
-    );
-
-    const isPreviewPupil =
-      typeof sessionStorage !== 'undefined' &&
-      sessionStorage.getItem('hh_preview_as_pupil') === 'true';
-
-    const isAuthorized = !isPreviewPupil && (isLocal || hasStoredAuth || passkeyValid);
-
-    if (isAuthorized) {
-      localStorage.setItem('history_hub_teacher_mode', 'true');
-      window.isTeacherMode = true;
-    } else {
-      window.isTeacherMode = false;
-    }
+    window.isTeacherMode = isStaffModeActive();
 
     if (document.readyState === 'loading') {
       document.addEventListener('DOMContentLoaded', syncStaffUiState);

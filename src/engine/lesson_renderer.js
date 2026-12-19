@@ -986,12 +986,20 @@ export function renderLesson(lesson) {
           const unitCatalogEntry = UNIT_RESOURCES_CATALOG[unitId];
           if (unitCatalogEntry?.schemeOfWork?.htmlUrl) {
             printItems.push(
-              `<a href="${unitCatalogEntry.schemeOfWork.htmlUrl}" target="_blank" rel="noopener" class="hh-menu-item hh-hide-mobile-pupil" title="Open Walk-In Teacher Guide &amp; Scheme of Work"><i class="fa-solid fa-table-list" style="color: #0369a1;"></i> <span>Teacher Guide &amp; SOW</span></a>`,
+              `<a href="${unitCatalogEntry.schemeOfWork.htmlUrl}" target="_blank" rel="noopener" class="hh-menu-item hh-hide-mobile-pupil hh-teacher-only-item" title="Open Walk-In Teacher Guide &amp; Scheme of Work"><i class="fa-solid fa-table-list" style="color: #0369a1;"></i> <span>Teacher Guide &amp; SOW</span></a>`,
             );
           }
         }
 
         const studyItems = [];
+        if (!isTrip && !isKs1 && unitId) {
+          studyItems.push(
+            `<button type="button" class="hh-menu-item" onclick="window._tmmFocusLessonIdx = ${currentIndex}; if(typeof window.saveUnitReturnOrigin === 'function') window.saveUnitReturnOrigin(); if(typeof window.switchView === 'function') window.switchView('mindmap', '${unitId}');" title="Open interactive Mind Map focused on this lesson"><i class="fa-solid fa-diagram-project" style="color: #d97706;"></i> <span>Mind Map</span></button>`,
+          );
+          studyItems.push(
+            `<button type="button" class="hh-menu-item" onclick="window._ultFocusLessonIdx = ${currentIndex}; if(typeof window.saveUnitReturnOrigin === 'function') window.saveUnitReturnOrigin(); if(typeof window.switchView === 'function') window.switchView('timeline', '${unitId}');" title="Open interactive Living Timeline at this lesson"><i class="fa-solid fa-clock-rotate-left" style="color: #059669;"></i> <span>Timeline</span></button>`,
+          );
+        }
         if (grEntry) {
           studyItems.push(
             `<button type="button" class="hh-menu-item btn-guided-reading-launcher" onclick="if(window.saveUnitReturnOrigin){window.saveUnitReturnOrigin();} if(window.switchView){ window.switchView('reading', '${unitId}', false, { rawLesson: '${grEntry.lesson_key || grEntry.lesson_id || (currentIndex + 1)}', lessonIndex: ${currentIndex} }); } else { window.location.href = '/?view=reading&unit=${unitId}&lesson=${grEntry.lesson_key || grEntry.lesson_id || (currentIndex + 1)}'; }" title="Open Literary Companion &amp; Audio Read-Aloud"><i class="fa-solid fa-book-open-reader" style="color: #be185d;"></i> <span>Literary Companion</span></button>`,
@@ -1028,7 +1036,7 @@ export function renderLesson(lesson) {
             `<button type="button" class="hh-menu-item btn-ks2-quiz-jump" onclick="if(window.consolidateStations && window.consolidateStations['${lesson.id}'] && !window.consolidateStations['${lesson.id}'].isOpen){ window.switchConsolidateTab('${lesson.id}', 'quiz'); } else if(window.consolidateStations && window.consolidateStations['${lesson.id}'] && window.consolidateStations['${lesson.id}'].mode !== 'quiz'){ window.switchConsolidateTab('${lesson.id}', 'quiz'); } const qb = document.getElementById('tab-btn-quiz-${lesson.id}'); if(qb) qb.scrollIntoView({ behavior: 'smooth', block: 'start' });"><i class="fa-solid fa-circle-question" style="color: #d97706;"></i> <span>Lesson Quiz</span></button>`,
           );
           studyItems.push(
-            `<button type="button" class="hh-menu-item btn-teacher-guidance-launcher hh-hide-mobile-pupil" onclick="window.openUnifiedTeacherGuidance && window.openUnifiedTeacherGuidance('${lesson.id}', ${currentIndex}, '${unitId}')" title="Open Teacher Guidance, Subject Knowledge &amp; Answer Keys"><i class="fa-solid fa-chalkboard-user" style="color: #be185d;"></i> <span>Teacher Guidance</span></button>`,
+            `<button type="button" class="hh-menu-item btn-teacher-guidance-launcher hh-hide-mobile-pupil hh-teacher-only-item" onclick="window.openUnifiedTeacherGuidance && window.openUnifiedTeacherGuidance('${lesson.id}', ${currentIndex}, '${unitId}')" title="Open Teacher Guidance, Subject Knowledge &amp; Answer Keys"><i class="fa-solid fa-chalkboard-user" style="color: #be185d;"></i> <span>Teacher Guidance</span></button>`,
           );
         }
 

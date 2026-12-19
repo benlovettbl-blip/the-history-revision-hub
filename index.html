@@ -886,14 +886,19 @@
               <span class="btn-text" id="btn-header-staff-auth-label" style="display: none">Staff</span>
             </button>
 
-            <!-- Staff Mode toggle retired: open by default on desktop (>= 933px) -->
+            <!-- 1-Click Teacher Mode Toggle (Zero password; remembered on this device; hidden on mobile & locked pupil links) -->
             <button
               type="button"
               id="btn-header-staff-toggle"
-              class="header-tool-btn btn-header-staff"
-              style="display: none !important"
-              aria-hidden="true"
-            ></button>
+              class="header-tool-btn btn-header-staff hh-teacher-mode-toggle"
+              onclick="window.toggleGlobalStaffMode && window.toggleGlobalStaffMode()"
+              aria-pressed="false"
+              title="Switch to Teacher Mode — unlock Classroom Presenter, Teacher Guides, Desk Copies, Mark Schemes &amp; Class QR links (no login needed)"
+              aria-label="Toggle Teacher Mode"
+            >
+              <i class="fa-solid fa-chalkboard-user" id="btn-header-staff-toggle-icon" aria-hidden="true"></i>
+              <span class="btn-text" id="btn-header-staff-toggle-label">Teacher Mode</span>
+            </button>
 
             <!-- Mobile 1-Tap Dark / Light Mode Button (Shown in Mobile Pupil Mode) -->
             <button

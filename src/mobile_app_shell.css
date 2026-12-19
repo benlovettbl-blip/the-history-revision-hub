@@ -4171,3 +4171,92 @@ dialog.hh-pin-dialog.hh-pin-dialog--fullpage::backdrop {
 [data-theme='space'] .hh-qcp-pin-check {
   color: #cbd5e1;
 }
+
+/* ==========================================================================
+   Student View Default + 1-Click Teacher Mode Toggle + Calm Lesson Top Fold
+   ========================================================================== */
+body:not(.staff-mode-active) .classroom-desk-locator-strip.is-hero-inline,
+body:not(.staff-mode-active) .hh-teacher-only-item {
+  display: none !important;
+}
+
+.hh-teacher-mode-toggle {
+  border-color: #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-weight: 700;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.hh-teacher-mode-toggle:hover {
+  border-color: #0f766e;
+  background: #f0fdfa;
+  color: #0f766e;
+}
+
+.hh-teacher-mode-toggle.is-active {
+  background: #0f766e;
+  border-color: #0f766e;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(15, 118, 110, 0.25);
+}
+
+.hh-teacher-mode-toggle.is-active:hover {
+  background: #115e59;
+  border-color: #115e59;
+  color: #ffffff;
+}
+
+[data-theme='space'] .hh-teacher-mode-toggle {
+  background: #1e293b;
+  border-color: #475569;
+  color: #e2e8f0;
+}
+
+[data-theme='space'] .hh-teacher-mode-toggle:hover {
+  background: rgba(20, 184, 166, 0.18);
+  border-color: #2dd4bf;
+  color: #99f6e4;
+}
+
+[data-theme='space'] .hh-teacher-mode-toggle.is-active {
+  background: #0f766e;
+  border-color: #2dd4bf;
+  color: #ffffff;
+}
+
+@media (max-width: 932px) {
+  .hh-teacher-mode-toggle,
+  #btn-header-staff-toggle {
+    display: none !important;
+  }
+}
+
+/* Tighten Mobile Lesson Top Fold so Stage 1 Starts Much Earlier */
+@media (max-width: 768px) {
+  .lesson-hero.lesson-hero-split .lesson-hero-media {
+    height: 124px !important;
+    min-height: 124px !important;
+  }
+  .lesson-hero.lesson-hero-split .lesson-hero-content {
+    padding: 0.65rem 0.9rem 0.75rem 0.9rem !important;
+  }
+  .lesson-hero.lesson-hero-split h2 {
+    font-size: 1.24rem !important;
+    line-height: 1.2 !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .lesson-launchpad-container .launchpad-bar {
+    padding: 5px 6px !important;
+  }
+  .lesson-launchpad-container .launchpad-tab-btn {
+    padding: 5px 9px !important;
+    font-size: 0.75rem !important;
+  }
+}

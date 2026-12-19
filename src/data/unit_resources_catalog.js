@@ -13,6 +13,8 @@
 const PRINT_SPEC_A3 = 'Print Room: A3 Landscape • 2-Up Booklet • Flip Short Edge • Saddle-Stitch';
 const PRINT_SPEC_A4 = 'Print Room: A4 Portrait • Double-Sided (Flip Long Edge) • Corner Staple';
 
+export const STORAGE_TEACHER_VIEW = 'hh_teacher_view_v1';
+
 export function isStaffModeActive() {
   if (typeof window === 'undefined') return false;
   try {
@@ -24,17 +26,30 @@ export function isStaffModeActive() {
       if (sessionStorage.getItem('hh_preview_as_pupil') === 'true') return false;
     } catch (e) {}
     const params = new URLSearchParams(window.location.search);
+    const modeParam = (params.get('mode') || '').toLowerCase().trim();
     if (
       params.get('locked') === 'true' ||
-      params.get('mode') === 'pupil' ||
+      modeParam === 'pupil' ||
       params.get('safeguard') === 'true'
     ) {
       return false;
     }
-    // Open by default on all desktop, laptop & classroom smartboard screens (>= 933px) — zero PIN friction!
-    return true;
+    if (modeParam === 'teacher') {
+      try {
+        localStorage.setItem(STORAGE_TEACHER_VIEW, 'true');
+      } catch (e) {}
+      return true;
+    }
+    try {
+      if (localStorage.getItem(STORAGE_TEACHER_VIEW) === 'true') return true;
+    } catch (e) {}
+    try {
+      if (sessionStorage.getItem('hh_staff_session_passkey')) return true;
+    } catch (e) {}
+    // Clean Student View by default for all pupils & public visitors; teachers click "Teacher Mode" once (zero password).
+    return false;
   } catch (e) {
-    return typeof window !== 'undefined' && window.innerWidth >= 933;
+    return false;
   }
 }
 
@@ -3473,6 +3488,191 @@ export const UNIT_RESOURCES_CATALOG = {
         label: 'Era Atlas 3: Hitler’s Expansion & Road to War (1935–1939)',
         desc: 'Saar, Rhineland, Spain (Guernica), Austria (Anschluss), Sudetenland & Prague, Moscow, and Poland (1 Sept 1939).',
         svgUrl: '/images/aqa_conflict_interwar/atlas/aqa_conflict_interwar_era_3_road_to_war_1935_1939.svg',
+      },
+    ],
+  },
+
+  cie_germany: {
+    unitTitle: 'Germany, 1918–45',
+    specSubtitle: 'Cambridge IGCSE History (0470/0977) • Depth Study B (2027–2029)',
+    stage: 'gcse',
+    keyTopics: [
+      { id: 'KT1', shortLabel: 'Booklet 1', label: 'Weimar Republic (1918–1929)' },
+      { id: 'KT2', shortLabel: 'Booklet 2', label: 'Hitler’s Rise & Police State (1919–1939)' },
+      { id: 'KT3', shortLabel: 'Booklet 3', label: 'Daily Life, Persecution & WWII (1933–1945)' },
+    ],
+    textbook: {
+      title: 'Cambridge IGCSE Germany 1918–45 Classroom Textbook (28p Master + 3 × 12p Booklets)',
+      label: 'Classroom Textbook',
+      pages: '28 Pages Master / 12p Booklet',
+      desc: 'Pure unbroken historical narrative anthology across all 12 Depth Study B enquiries (1918–1945). Zero writing lines.',
+      htmlUrl: '/units/cie_germany/textbook.html',
+      pdfUrl: '/pdfs/cie_germany_textbook.pdf',
+      downloadName: 'CIE_0470_Germany_1918_1945_Master_Textbook.pdf',
+      printSpec: PRINT_SPEC_A3,
+      editions: [
+        { id: 'MASTER', label: 'Complete 28-Page Master Classroom Textbook (28p)', pages: '28 Pages', htmlUrl: '/units/cie_germany/textbook.html', pdfUrl: '/pdfs/cie_germany_textbook.pdf', downloadName: 'CIE_0470_Germany_1918_1945_Master_Textbook.pdf' },
+        { id: 'KT1', label: 'Booklet 1: Weimar Republic (12p)', pages: '12 Pages', htmlUrl: '/units/cie_germany/textbook_KT1.html', pdfUrl: '/pdfs/cie_germany_textbook_KT1.pdf', downloadName: 'CIE_0470_Germany_Booklet_1_Weimar.pdf' },
+        { id: 'KT2', label: 'Booklet 2: Hitler’s Rise & Control (12p)', pages: '12 Pages', htmlUrl: '/units/cie_germany/textbook_KT2.html', pdfUrl: '/pdfs/cie_germany_textbook_KT2.pdf', downloadName: 'CIE_0470_Germany_Booklet_2_Rise_Control.pdf' },
+        { id: 'KT3', label: 'Booklet 3: Daily Life, Persecution & WWII (12p)', pages: '12 Pages', htmlUrl: '/units/cie_germany/textbook_KT3.html', pdfUrl: '/pdfs/cie_germany_textbook_KT3.pdf', downloadName: 'CIE_0470_Germany_Booklet_3_Life_WWII.pdf' },
+      ],
+    },
+    workbook: {
+      title: 'Cambridge IGCSE Germany 1918–45 Pupil Workbook (32p + Mark Scheme)',
+      label: 'Pupil Workbook',
+      pages: '32 Pages',
+      desc: 'Photocopier-ready #000000 monochrome double-page enquiry workbook across Focuses 1–4 with 8.5mm ruled lines, zero SPaG marks, Paper 1 & Paper 4 tariffs, and paired Teacher Mark Scheme.',
+      htmlUrl: '/units/cie_germany/pupil_workbook.html',
+      pdfUrl: '/pdfs/cie_germany_pupil_workbook.pdf',
+      downloadName: 'CIE_0470_Germany_1918_1945_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/cie_germany/pupil_workbook_markscheme.html',
+      markSchemePdfUrl: '/pdfs/cie_germany_pupil_workbook_markscheme.pdf',
+      printSpec: PRINT_SPEC_A3,
+    },
+    retrieval: {
+      title: 'Cambridge IGCSE Germany 1918–45 Retrieval Companion (16p • 120 Questions)',
+      label: 'Retrieval Companion',
+      pages: '16 Pages',
+      questionsCount: 120,
+      desc: '1 page per lesson: 10 tiered retrieval questions + spaced throwbacks, per-lesson QR Web Answer Key, and separate printable Answer Key PDF (8pt+).',
+      htmlUrl: '/units/cie_germany/quiz_pack.html',
+      pdfUrl: '/pdfs/cie_germany_retrieval_companion.pdf',
+      downloadName: 'CIE_0470_Germany_1918_1945_Retrieval_Companion.pdf',
+      printSpec: PRINT_SPEC_A3,
+      markSchemeHtmlUrl: '/units/cie_germany/retrieval_answers.html',
+      markSchemePdfUrl: '/pdfs/cie_germany_retrieval_answer_key.pdf',
+    },
+    quickStoryPack: {
+      title: 'Cambridge IGCSE Germany 1918–45 Guided Quick Story Pack (16p)',
+      label: 'Guided Quick Story Pack',
+      pages: '16 Pages',
+      desc: 'Saddle-stitch Listen & Fill-In revision pack across all 12 enquiries with uncropped archival plates, blanks, and Answer Key.',
+      htmlUrl: '/pdfs/cie_germany/cie_germany_Guided_Quick_Story_Pack.pdf',
+      pdfUrl: '/pdfs/cie_germany/cie_germany_Guided_Quick_Story_Pack.pdf',
+      downloadName: 'CIE_0470_Germany_1918_1945_Guided_Quick_Story_Pack.pdf',
+      printSpec: PRINT_SPEC_A3,
+    },
+    schemeOfWork: {
+      title: 'Walk-In IGCSE Teacher Guide & 12-Lesson Scheme of Work',
+      label: 'Teacher Guide & SOW',
+      pages: '13 Pages',
+      desc: 'Complete Cambridge 0470/0977 Depth Study B staff scheme of work with 1-page walk-in cribs, zero-SPaG guidance, and Paper 1/4 keys.',
+      htmlUrl: '/units/cie_germany/cie_germany_scheme_of_work.html',
+      pdfUrl: '/pdfs/cie_germany_scheme_of_work.pdf',
+      downloadName: 'CIE_0470_Germany_1918_1945_Teacher_Guide_and_SOW.pdf',
+      printSpec: PRINT_SPEC_A4,
+      staffOnly: true,
+    },
+    sourceBibliography: {
+      title: 'Visual & Archival Source Provenance Register (152 Records)',
+      label: 'Source Bibliography',
+      pages: '12 Pages',
+      pdfUrl: '/pdfs/cie_germany/cie_germany_source_bibliography.pdf',
+      downloadName: 'CIE_0470_Germany_1918_1945_Source_Bibliography.pdf',
+    },
+    eraAtlases: [
+      { id: 'era_1', label: 'Era Atlas 1: Weimar Germany (1918–1929)', desc: 'Versailles territorial losses, Ruhr occupation, Locarno & Weimar diplomacy.', svgUrl: '/images/cie_germany/atlas/cie_germany_era_1_weimar_1918_1929.svg' },
+      { id: 'era_2', label: 'Era Atlas 2: Depression & Rise of Dictatorship (1929–1934)', desc: 'Economic crisis hotspots, Munich Putsch, NSDAP Gaue & 1933–34 consolidation.', svgUrl: '/images/cie_germany/atlas/cie_germany_era_2_rise_dictatorship_1929_1934.svg' },
+      { id: 'era_3', label: 'Era Atlas 3: Nazi Police State, Persecution & WWII (1933–1945)', desc: 'Camps, persecution, resistance sites, Allied bombing & May 1945 collapse.', svgUrl: '/images/cie_germany/atlas/cie_germany_era_3_nazi_germany_war_1933_1945.svg' },
+    ],
+  },
+
+  cie_20c_core: {
+    unitTitle: 'The Twentieth Century: International Relations since 1919',
+    specSubtitle: 'Cambridge IGCSE History (0470/0977) • Option B Core (2027–2029)',
+    stage: 'gcse',
+    keyTopics: [
+      { id: 'KT1', shortLabel: 'KT1–2', label: 'Treaty of Versailles & League of Nations (1919–1936)' },
+      { id: 'KT2', shortLabel: 'KT3–4', label: 'Collapse of Peace & Cold War Origins (1933–1949)' },
+      { id: 'KT3', shortLabel: 'KT5–6', label: 'Containment & Eastern Europe (1948–1989)' },
+    ],
+    textbook: {
+      title: 'Cambridge IGCSE 20th Century Core Classroom Textbook (28p Master + 3 × 12p Booklets)',
+      label: 'Classroom Textbook',
+      pages: '28 Pages Master / 12p Booklet',
+      desc: 'Pure unbroken historical narrative anthology across all 12 Option B Core enquiries (KT1–KT6, 1919–c.1989). Zero writing lines.',
+      htmlUrl: '/units/cie_20c_core/textbook.html',
+      pdfUrl: '/pdfs/cie_20c_core_textbook.pdf',
+      downloadName: 'CIE_0470_20th_Century_Core_1919_1989_Master_Textbook.pdf',
+      printSpec: PRINT_SPEC_A3,
+      editions: [
+        { id: 'MASTER', label: 'Complete 28-Page Master Classroom Textbook (28p)', pages: '28 Pages', htmlUrl: '/units/cie_20c_core/textbook.html', pdfUrl: '/pdfs/cie_20c_core_textbook.pdf', downloadName: 'CIE_0470_20th_Century_Core_1919_1989_Master_Textbook.pdf' },
+        { id: 'KT1', label: 'Key Topics 1–2: Versailles & League (12p)', pages: '12 Pages', htmlUrl: '/units/cie_20c_core/textbook_KT1.html', pdfUrl: '/pdfs/cie_20c_core_textbook_KT1.pdf', downloadName: 'CIE_0470_KT1_KT2_Classroom_Textbook.pdf' },
+        { id: 'KT2', label: 'Key Topics 3–4: Road to War & Cold War (12p)', pages: '12 Pages', htmlUrl: '/units/cie_20c_core/textbook_KT2.html', pdfUrl: '/pdfs/cie_20c_core_textbook_KT2.pdf', downloadName: 'CIE_0470_KT3_KT4_Classroom_Textbook.pdf' },
+        { id: 'KT3', label: 'Key Topics 5–6: Containment & Eastern Europe (12p)', pages: '12 Pages', htmlUrl: '/units/cie_20c_core/textbook_KT3.html', pdfUrl: '/pdfs/cie_20c_core_textbook_KT3.pdf', downloadName: 'CIE_0470_KT5_KT6_Classroom_Textbook.pdf' },
+      ],
+    },
+    workbook: {
+      title: 'Cambridge IGCSE 20th Century Core Pupil Workbook (32p + Mark Scheme)',
+      label: 'Pupil Workbook',
+      pages: '32 Pages',
+      desc: 'Photocopier-ready #000000 monochrome double-page enquiry workbook across KT1–KT6 with 8.5mm ruled lines, zero SPaG marks, and paired Teacher Mark Scheme.',
+      htmlUrl: '/units/cie_20c_core/pupil_workbook.html',
+      pdfUrl: '/pdfs/cie_20c_core_pupil_workbook.pdf',
+      downloadName: 'CIE_0470_20th_Century_Core_Pupil_Workbook.pdf',
+      markSchemeHtmlUrl: '/units/cie_20c_core/pupil_workbook_markscheme.html',
+      markSchemePdfUrl: '/pdfs/cie_20c_core_pupil_workbook_markscheme.pdf',
+      printSpec: PRINT_SPEC_A3,
+    },
+    retrieval: {
+      title: 'Cambridge IGCSE 20th Century Core Retrieval Companion (16p • 120 Questions)',
+      label: 'Retrieval Companion',
+      pages: '16 Pages',
+      questionsCount: 120,
+      desc: '1 page per lesson: 10 tiered retrieval questions + spaced throwbacks, per-lesson QR Web Answer Key, and separate printable Answer Key PDF (8pt+).',
+      htmlUrl: '/units/cie_20c_core/quiz_pack.html',
+      pdfUrl: '/pdfs/cie_20c_core_retrieval_companion.pdf',
+      downloadName: 'CIE_0470_20th_Century_Core_Retrieval_Companion.pdf',
+      printSpec: PRINT_SPEC_A3,
+      markSchemeHtmlUrl: '/units/cie_20c_core/retrieval_answers.html',
+      markSchemePdfUrl: '/pdfs/cie_20c_core_retrieval_answer_key.pdf',
+    },
+    quickStoryPack: {
+      title: 'Cambridge IGCSE 20th Century Core Guided Quick Story Pack (16p)',
+      label: 'Guided Quick Story Pack',
+      pages: '16 Pages',
+      desc: 'Saddle-stitch Listen & Fill-In revision pack across all 12 enquiries with uncropped archival plates, blanks, and Answer Key.',
+      htmlUrl: '/pdfs/cie_20c_core/cie_20c_core_Guided_Quick_Story_Pack.pdf',
+      pdfUrl: '/pdfs/cie_20c_core/cie_20c_core_Guided_Quick_Story_Pack.pdf',
+      downloadName: 'CIE_0470_20th_Century_Core_Guided_Quick_Story_Pack.pdf',
+      printSpec: PRINT_SPEC_A3,
+    },
+    schemeOfWork: {
+      title: 'Walk-In IGCSE Teacher Guide & 12-Lesson Scheme of Work',
+      label: 'Teacher Guide & SOW',
+      pages: '13 Pages',
+      desc: 'Complete Cambridge 0470/0977 staff scheme of work across KT1–KT6 with 1-page walk-in cribs, zero-SPaG guidance, and exam keys.',
+      htmlUrl: '/units/cie_20c_core/cie_20c_core_scheme_of_work.html',
+      pdfUrl: '/pdfs/cie_20c_core_scheme_of_work.pdf',
+      downloadName: 'CIE_0470_20th_Century_Core_Teacher_Guide_and_SOW.pdf',
+      printSpec: PRINT_SPEC_A4,
+      staffOnly: true,
+    },
+    sourceBibliography: {
+      title: 'Visual & Archival Source Provenance Register (152 Records)',
+      label: 'Source Bibliography',
+      pages: '12 Pages',
+      pdfUrl: '/pdfs/cie_20c_core/cie_20c_core_source_bibliography.pdf',
+      downloadName: 'CIE_0470_20th_Century_Core_Source_Bibliography.pdf',
+    },
+    eraAtlases: [
+      {
+        id: 'era_1',
+        label: 'Era Atlas 1: Versailles & League Diplomacy (1919–1936)',
+        desc: 'Versailles, Ruhr, Geneva HQ, Aaland Islands, Vilna, Corfu & Bulgaria-Greece border.',
+        svgUrl: '/images/cie_20c_core/atlas/cie_20c_core_era_1_versailles_league_1919_1936.svg',
+      },
+      {
+        id: 'era_2',
+        label: 'Era Atlas 2: Hitler’s Foreign Policy & Road to War (1935–1939)',
+        desc: 'Saar, Rhineland, Guernica, Anschluss, Munich, Prague, Nazi–Soviet Pact & Poland.',
+        svgUrl: '/images/cie_20c_core/atlas/cie_20c_core_era_2_hitler_war_1935_1939.svg',
+      },
+      {
+        id: 'era_3',
+        label: 'Era Atlas 3: Divided Europe & Collapse of Soviet Control (1945–1989)',
+        desc: 'Yalta, Potsdam, Berlin, Gdańsk/Solidarity, Prague 1968, Hungary & Moscow doctrines.',
+        svgUrl: '/images/cie_20c_core/atlas/cie_20c_core_era_3_cold_war_europe_1945_1989.svg',
       },
     ],
   },
