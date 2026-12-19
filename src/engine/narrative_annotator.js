@@ -921,7 +921,7 @@ export function initDossierPopover() {
           ${ks2DossierExtHtml}
           <button type="button" class="dossier-pop-jump-btn" style="color: ${accentBg}; border-color: ${isOrg ? '#99f6e4' : '#bfdbfe'}; background: ${isOrg ? '#f0fdfa' : '#eff6ff'};" onclick="window.hideDossierPopover && window.hideDossierPopover(); if(window.jumpToKeyIndividual){window.jumpToKeyIndividual('${safeJsJump}');}">
             <i class="fa-solid fa-users"></i>
-            <span>See All People in This Topic &rarr;</span>
+            <span>Key People in This Topic &rarr;</span>
           </button>
         </div>
       `;
@@ -984,7 +984,7 @@ export function initDossierPopover() {
             ${v2ExtHtml}
           </div>
           <button type="button" class="cast-peek-link-btn" onclick="window.hideDossierPopover && window.hideDossierPopover(); if(window.jumpToKeyIndividual){window.jumpToKeyIndividual('${safeJsJump}');}">
-            <span>All Key People &rarr;</span>
+            <span>Key People &rarr;</span>
           </button>
         </div>
       `;

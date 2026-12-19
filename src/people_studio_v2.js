@@ -418,8 +418,8 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
   const subtitleText = isSolemn
     ? 'Real testimonies, resisters, rescuers, and historical figures from this study. Select any record to read full notes or listen to archival context.'
     : isKs2
-      ? `Explore the ${enriched.length} real people and groups from this topic, tap Read Aloud to listen, or try Who Am I?`
-      : `Explore the ${enriched.length} key ${hasOrgs ? 'figures and groups' : 'figures'}, test yourself with Who Am I?, or compare rivals side-by-side so you never mix them up.`;
+      ? `Explore ${enriched.length} key ${hasOrgs ? 'people and groups' : 'people'} from this topic, tap Read Aloud to listen, or try Who Am I?`
+      : `Explore ${enriched.length} key ${hasOrgs ? 'figures and groups' : 'figures'} from this topic, test yourself with Who Am I?, or compare rivals side-by-side so you never mix them up.`;
 
   const tabsHtml = isSolemn
     ? ''
@@ -427,7 +427,7 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
       <div class="ps2-mode-tabs" role="tablist" aria-label="Key People modes">
         <button type="button" class="ps2-mode-tab active" role="tab" aria-selected="true" data-ps2-mode="cast">
           <i class="fa-solid fa-users" aria-hidden="true"></i>
-          <span>${hasOrgs ? 'People &amp; Groups' : 'All People'}</span>
+          <span>${isKs2 ? 'Key People' : 'Profiles'}</span>
         </button>
         <button type="button" class="ps2-mode-tab" role="tab" aria-selected="false" data-ps2-mode="quiz">
           <i class="fa-solid fa-circle-question" aria-hidden="true"></i>
@@ -942,7 +942,7 @@ export function renderPeopleStudioV2(container, unitData, unitId) {
                 <i class="fa-solid fa-rotate-right" aria-hidden="true"></i> Play Again
               </button>
               <button type="button" class="ps2-btn-secondary" id="ps2-quiz-to-cast" style="padding:10px 18px; font-size:0.88rem;">
-                ${hasOrgs ? 'Back to People &amp; Groups' : 'Back to All People'}
+                ${isKs2 ? 'Back to Key People' : 'Back to Profiles'}
               </button>
             </div>
           </div>
