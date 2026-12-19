@@ -764,7 +764,7 @@ function renderWorkbookAndExamKeyHTML(lesson, isGcse, unitId = '') {
 
   return `
     <div style="background: #f0fdf4; border: 1.5px solid #bbf7d0; border-left: 5px solid #16a34a; border-radius: 6px; padding: 13px 18px; margin-bottom: 18px; font-size: 0.85rem; color: #14532d;">
-      <strong>Pupil Workbook &amp; Written Assessment Crib:</strong> Marks both the <strong>Verso ${spineHeadingLabel}</strong> (left-hand page) and the <strong>Recto ${isGcse ? (String(canonicalId || '').startsWith('cie_') ? 'Cambridge IGCSE (0470/0977) Exam Practice' : String(canonicalId || '').startsWith('aqa_') ? 'AQA 8145 GCSE Exam Practice' : String(canonicalId || '').startsWith('ocr_') ? 'OCR J198 Exam Practice' : 'Edexcel GCSE Exam Practice') : 'Extended Historical Writing'}</strong> tasks (right-hand page).
+      <strong>Pupil Workbook &amp; Written Assessment Crib:</strong> Marks both the <strong>Verso ${spineHeadingLabel}</strong> (left-hand page) and the <strong>Recto ${isGcse ? (String(unitId || '').startsWith('cie_') ? 'Cambridge IGCSE (0470/0977) Exam Practice' : String(unitId || '').startsWith('aqa_') ? 'AQA 8145 GCSE Exam Practice' : String(unitId || '').startsWith('ocr_') ? 'OCR J198 Exam Practice' : 'Edexcel GCSE Exam Practice') : 'Extended Historical Writing'}</strong> tasks (right-hand page).
     </div>
 
     <h3 style="font-size: 0.96rem; font-weight: 800; color: #0f172a; margin: 0 0 10px 0; display: flex; align-items: center; gap: 8px;">
