@@ -635,9 +635,9 @@ export default {
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Woodsmoke drifted over small <strong>Celtic roundhouses</strong> set far apart across green pastures. Few people shared one village, so families dug shallow field <strong>cesspits</strong>. Human waste soaked safely into soil far from clear streams.</p><p class=\"prose-p\">Then AD 43 arrived. <strong>Emperor Claudius</strong> invaded Britain with <strong>four Roman legions</strong> and built packed walled cities like <strong>Londinium</strong> and <strong>Eboracum</strong>. Cramming thousands behind stone walls without drains risked swift, deadly outbreaks.</p>",
           "sources": [],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Woodsmoke drifted over small <strong>Celtic roundhouses</strong> set far apart across green pastures. Few people shared one village, so families dug shallow field <strong>cesspits</strong>. Human waste soaked safely into soil far from clear streams.</p><p class=\"prose-p\">Then AD 43 arrived. <strong>Emperor Claudius</strong> invaded Britain with <strong>four Roman legions</strong> and built packed walled cities like <strong>Londinium</strong> and <strong>Eboracum</strong>. Cramming thousands behind stone walls without drains risked swift, deadly outbreaks.</p>",
-          "image": "/images/water_and_sanitation/maps/was7_map_l1_roman_britain_aqueducts_baths_ad43_410.svg",
-          "image_alt": "KS3 Year 7 historical GIS map of Roman Britain (AD 43–410) showing Roman Britannia south of Hadrian’s Wall, unconquered Caledonia in the north, Watling Street, Fosse Way, Ermine Street, Londinium, Aquae Sulis (Bath), Lindum and Durnovaria aqueducts, and Eboracum and Housesteads stone sewers and latrines",
-          "caption": "Reference Map: Roman Britain (Britannia, AD 43–410)—showing Roman towns, aqueducts, baths, and stone sewers south of Hadrian’s Wall (Londinium, Aquae Sulis, Lindum, Durnovaria, Eboracum, and Housesteads) alongside Watling Street, the Fosse Way, and Ermine Street.",
+          "image": "/images/ks3_was/was_l1_cameo_emperor_claudius_bust.jpg",
+          "image_alt": "First-century Roman marble bust of Emperor Claudius (Antikensammlung Berlin)",
+          "caption": "Marble bust of Emperor Claudius (c. AD 41–54, Antikensammlung Berlin): Claudius ordered the AD 43 invasion of Britain, launching the urban expansion that brought gravity-fed aqueducts, public bathhouses, and stone sewers to Britannia.",
           "stage_hook_map": {
             "id": "was7-l1-roman-britain-aqueducts-baths-map",
             "image": "/images/water_and_sanitation/maps/was7_map_l1_roman_britain_aqueducts_baths_ad43_410.svg",
@@ -2665,7 +2665,27 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Step through the high stone gate of <strong>Christchurch Priory</strong> in Canterbury around 1165, and the air smelled far cleaner. Pure hillside spring water travelled underground through monastic lead pipes. Five stone <strong>settling tanks</strong> slowed the flow so grit sank before water reached the kitchens.</p><p class=\"prose-p\">Monks also set stone toilets above diverted streams so rushing water carried waste straight out. Wealthy houses like <strong>Fountains Abbey</strong> in Yorkshire kept clean fishponds too. Medieval builders knew high hygiene, whenever Church wealth paid the bill.</p>",
           "image": "/images/ks3_was/was_l2_b2_canterbury_priory_water_tower.jpg",
           "image_alt": "Twelfth-century two-storey Norman stone and flint Water Tower and lavatorium washhouse standing beside the cloister walls of Christ Church Priory at Canterbury Cathedral",
-          "caption": "Prior Wibert’s Norman Water Tower (Lavatorium) at Christ Church Priory, Canterbury Cathedral (c. 1160): Clean hilltop spring water passed through five settling tanks before feeding monastic washbasins, kitchens, and running-water latrines."
+          "caption": "Prior Wibert’s Norman Water Tower (Lavatorium) at Christ Church Priory, Canterbury Cathedral (c. 1160): Clean hilltop spring water passed through five settling tanks before feeding monastic washbasins, kitchens, and running-water latrines.",
+          "plate_tabs": [
+            {
+              "label": "Water Tower",
+              "image": "/images/ks3_was/was_l2_b2_canterbury_priory_water_tower.jpg",
+              "image_alt": "Twelfth-century two-storey Norman stone and flint Water Tower and lavatorium washhouse standing beside the cloister walls of Christ Church Priory at Canterbury Cathedral",
+              "caption": "Prior Wibert’s Norman Water Tower (Lavatorium) at Christ Church Priory, Canterbury Cathedral (c. 1160): Clean hilltop spring water passed through five settling tanks before feeding monastic washbasins, kitchens, and running-water latrines."
+            },
+            {
+              "label": "Lion Vessel",
+              "image": "/images/water_and_sanitation/museum_02_medieval_lion_aquamanile_met.jpg",
+              "image_alt": "Thirteenth-century Northern European cast bronze aquamanile hand-washing vessel shaped like a lion (Metropolitan Museum of Art)",
+              "caption": "Bronze Lion Aquamanile (c. 1250–1300, Metropolitan Museum of Art): Used to pour clean water over hands before meals and liturgy, reflecting monastic and elite medieval hygiene rituals."
+            },
+            {
+              "label": "Titchfield",
+              "image": "/images/ks3_was/was_l2_s2_titchfield_abbey_monastic_ruins.jpg",
+              "image_alt": "Surviving medieval monastic stone ruins and Tudor gatehouse at Titchfield Abbey in Hampshire",
+              "caption": "Titchfield Abbey, Hampshire (founded 1232, English Heritage): Like Christchurch Priory, Premonstratensian abbeys engineered piped hillside water supplies and stone drain channels far cleaner than nearby market boroughs."
+            }
+          ]
         },
         {
           "act": 4,
@@ -4461,7 +4481,27 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Shallow city wells tasted foul by 1609, so goldsmith <strong>Sir Hugh Myddelton</strong> launched a bold rescue plan. Backed by King James I, workers dug the <strong>New River</strong> by hand for thirty-eight miles. Opened in 1613, the canal carried fresh spring water from Hertfordshire straight into Islington.</p><p class=\"prose-p\">Hollowed elm pipes then fed clean water under busy London streets. Yet only wealthy households paying yearly fees received a piped tap. Poorer streets still paid water carriers by the bucket or dipped from muddy rivers.</p>",
           "image": "/images/ks3_was/was_l3_b2_wooden_water_pipe_trunk.jpg",
           "image_alt": "Excavated hollowed-out English elm tree-trunk wooden water pipe dug up from a London street, laid around 1600 with tapered joint end",
-          "caption": "Excavated Hollowed-Out Elm Wooden Water Pipe from London (c. 1600, Auckland Museum AM 68284): After Sir Hugh Myddelton opened the 38-mile New River to Islington in 1613, private companies piped spring water under streets through bored elm trunks only to wealthy paying homes."
+          "caption": "Excavated Hollowed-Out Elm Wooden Water Pipe from London (c. 1600, Auckland Museum AM 68284): After Sir Hugh Myddelton opened the 38-mile New River to Islington in 1613, private companies piped spring water under streets through bored elm trunks only to wealthy paying homes.",
+          "plate_tabs": [
+            {
+              "label": "Elm Pipe",
+              "image": "/images/ks3_was/was_l3_b2_wooden_water_pipe_trunk.jpg",
+              "image_alt": "Excavated hollowed-out English elm tree-trunk wooden water pipe dug up from a London street, laid around 1600 with tapered joint end",
+              "caption": "Excavated Hollowed-Out Elm Wooden Water Pipe from London (c. 1600, Auckland Museum AM 68284): After Sir Hugh Myddelton opened the 38-mile New River to Islington in 1613, private companies piped spring water under streets through bored elm trunks only to wealthy paying homes."
+            },
+            {
+              "label": "H. Myddelton",
+              "image": "/images/ks3_was/was_ki1_sir_hugh_myddelton_portrait.jpg",
+              "image_alt": "Early seventeenth-century oil portrait of goldsmith and hydraulic entrepreneur Sir Hugh Myddelton resting his hand on a shell beside the motto Fontes Fodinae",
+              "caption": "Sir Hugh Myddelton (1628, after Cornelius Johnson, National Portrait Gallery / Goldsmiths’ Company): Backed by King James I, Myddelton financed the 38-mile New River canal bringing fresh Hertfordshire spring water into London in 1613."
+            },
+            {
+              "label": "New River",
+              "image": "/images/new_river_head_hollar_1665.jpg",
+              "image_alt": "1665 copperplate etching by Wenceslaus Hollar titled Waterhouse by Islington showing the New River Head reservoir above London",
+              "caption": "Wenceslaus Hollar, The Waterhouse by Islington (1665, British Museum): The New River Head reservoir collected clean Hertfordshire spring water before wooden elm pipes delivered it to fee-paying Stuart households."
+            }
+          ]
         },
         {
           "act": 4,
@@ -6043,7 +6083,27 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> By 1855, over 200,000 London flushing toilets dumped raw sewage straight into the tidal River Thames. Scientist <strong>Michael Faraday</strong> dropped white cards into the river and watched them vanish within one inch. That same brown water still fed city drinking pipes.</p><p class=\"prose-p\">In June 1858, a brutal 35°C heatwave baked the river mud into the <strong>Great Stink</strong> right outside Parliament. Lime-soaked curtains failed to block the stench. Choking MPs dropped laissez-faire delay and voted a <strong>£3 million</strong> loan for new sewers in eighteen days.</p>",
           "image": "/images/ks3_was/was_l4_b3_faraday_card_father_thames_1855.jpg",
           "image_alt": "Punch cartoon published 21 July 1855 titled FARADAY GIVING HIS CARD TO FATHER THAMES showing scientist Michael Faraday holding his nose on a Thames steamboat as he hands his visiting card to a filthy, weed-draped Father Thames surrounded by dead dogs",
-          "caption": "\"Faraday Giving His Card to Father Thames\" (Punch, 21 July 1855, Wellcome Collection M0012507): Satirising Professor Michael Faraday’s famous warning after white cards dropped into the sewage-choked River Thames vanished within an inch—three years before the 1858 Great Stink."
+          "caption": "\"Faraday Giving His Card to Father Thames\" (Punch, 21 July 1855, Wellcome Collection M0012507): Satirising Professor Michael Faraday’s famous warning after white cards dropped into the sewage-choked River Thames vanished within an inch—three years before the 1858 Great Stink.",
+          "plate_tabs": [
+            {
+              "label": "Faraday Card",
+              "image": "/images/ks3_was/was_l4_b3_faraday_card_father_thames_1855.jpg",
+              "image_alt": "Punch cartoon published 21 July 1855 titled FARADAY GIVING HIS CARD TO FATHER THAMES showing scientist Michael Faraday holding his nose on a Thames steamboat as he hands his visiting card to a filthy, weed-draped Father Thames surrounded by dead dogs",
+              "caption": "\"Faraday Giving His Card to Father Thames\" (Punch, 21 July 1855, Wellcome Collection M0012507): Satirising Professor Michael Faraday’s famous warning after white cards dropped into the sewage-choked River Thames vanished within an inch—three years before the 1858 Great Stink."
+            },
+            {
+              "label": "Father Thames",
+              "image": "/images/ks3_was/was_l4_s3_father_thames_punch_1858.jpg",
+              "image_alt": "John Leech Punch cartoon of 3 July 1858 titled Father Thames Introducing His Offspring to the Fair City of London depicting Diphtheria, Scrofula, and Cholera",
+              "caption": "John Leech, \"Father Thames Introducing His Offspring to the Fair City of London\" (Punch, 3 July 1858, British Library): Published at the height of the Great Stink, depicting the sewage-choked river presenting Cholera, Diphtheria, and Scrofula to London."
+            },
+            {
+              "label": "M. Faraday",
+              "image": "/images/ks3_was/was_l4_cameo_michael_faraday_portrait.jpg",
+              "image_alt": "Archival c. 1857 studio photograph of British scientist Michael Faraday holding a heavy glass optical bar (Maull & Polyblank, Wellcome Collection)",
+              "caption": "Michael Faraday (c. 1857, photographed by Maull & Polyblank, Wellcome Collection): His 1855 letter to The Times describing white cards vanishing inches beneath the opaque, sewage-filled Thames shocked Victorian London."
+            }
+          ]
         },
         {
           "ref": "[4.5]",
@@ -7635,9 +7695,9 @@ export default {
           "title": "Panic in Soho and the Miasma Blind Spot (August 1854)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Ten days. Five hundred dead. In late August 1854, sudden <strong>cholera</strong> swept through crowded Soho within 250 yards of Broad Street. Terrified families loaded handcarts and fled through the alleys.</p><p class=\"prose-p\">Those who stayed behind kept pumping cold, clear water from the busy corner pump. Senior doctors on the health board ignored the wells completely. They insisted victims had breathed poisonous <strong>miasma</strong> gases rising from rotting basement cesspools.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Ten days. Five hundred dead. In late August 1854, sudden <strong>cholera</strong> swept through crowded Soho within 250 yards of Broad Street. Terrified families loaded handcarts and fled through the alleys.</p><p class=\"prose-p\">Those who stayed behind kept pumping cold, clear water from the busy corner pump. Senior doctors on the health board ignored the wells completely. They insisted victims had breathed poisonous <strong>miasma</strong> gases rising from rotting basement cesspools.</p>",
-          "image": "/images/water_and_sanitation/maps/was7_map_l5_victorian_london_soho_cholera_bazalgette_1854_75.svg",
-          "image_alt": "KS3 Year 7 two-panel GIS map of Victorian London and Soho (1854–1875) showing the River Thames, Westminster during the 1858 Great Stink, Sir Joseph Bazalgette’s Northern and Southern intercepting sewers to Abbey Mills and Crossness, and Dr John Snow’s Soho cholera spot map around the Broad Street pump, 40 Broad Street cesspool, Lion Brewery, and Poland Street Workhouse",
-          "caption": "Reference Map: Victorian London, Dr John Snow’s Soho Cholera Investigation & Sir Joseph Bazalgette’s Sewers (1854–1875)—pairing London’s 1858 \"Great Stink\" and 82-mile intercepting sewers with Snow’s Soho spot map around the Broad Street pump, 40 Broad Street cesspool, and Lion Brewery.",
+          "image": "/images/ks3_was/was_l5_card_board_of_health_cholera_1832.jpg",
+          "image_alt": "Satirical 1832 print titled A London Board of Health Hunting After Cases Like Cholera showing inspectors sniffing foul smells",
+          "caption": "A London Board of Health Hunting After Cases Like Cholera (attributed to Robert Seymour, March 1832, Wellcome Collection): Victorian officials clung to miasma theory — hunting bad smells rather than contaminated water pumps.",
           "stage_hook_map": {
             "id": "was7-l5-victorian-london-soho-cholera-bazalgette-map",
             "image": "/images/water_and_sanitation/maps/was7_map_l5_victorian_london_soho_cholera_bazalgette_1854_75.svg",
@@ -7796,7 +7856,27 @@ export default {
           "image_alt": "Paul Nadar’s studio portrait photograph of French chemist and microbiologist Louis Pasteur seated in a dark double-breasted coat with pince-nez spectacles",
           "caption": "Louis Pasteur (1822–1895, photographed by Paul Nadar): French chemist whose 1861 swan-neck flask experiments proved Germ Theory and overthrown spontaneous generation, paving the way for Robert Koch to isolate the cholera bacterium in 1884.",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Stubborn health officials still brushed Snow aside because no one had yet seen a cholera germ. Then in 1861, French chemist <strong>Louis Pasteur</strong> unveiled his <strong>Germ Theory</strong>. Boiling broth inside curved glass <strong>swan-neck flasks</strong> proved living microbes from the air caused rot, not magic spontaneous life.</p><p class=\"prose-p\">Twenty-three years later, in 1884, German scientist <strong>Robert Koch</strong> spotted the comma-shaped <strong>cholera microbe</strong> under his microscope. Clear visual proof vindicated John Snow and shattered miasma theory for good.</p>",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Stubborn health officials still brushed Snow aside because no one had yet seen a cholera germ. Then in 1861, French chemist <strong>Louis Pasteur</strong> unveiled his <strong>Germ Theory</strong>. Boiling broth inside curved glass <strong>swan-neck flasks</strong> proved living microbes from the air caused rot, not magic spontaneous life.</p><p class=\"prose-p\">Twenty-three years later, in 1884, German scientist <strong>Robert Koch</strong> spotted the comma-shaped <strong>cholera microbe</strong> under his microscope. Clear visual proof vindicated John Snow and shattered miasma theory for good.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.4]</span> Stubborn health officials still brushed Snow aside because no one had yet seen a cholera germ. Then in 1861, French chemist <strong>Louis Pasteur</strong> unveiled his <strong>Germ Theory</strong>. Boiling broth inside curved glass <strong>swan-neck flasks</strong> proved living microbes from the air caused rot, not magic spontaneous life.</p><p class=\"prose-p\">Twenty-three years later, in 1884, German scientist <strong>Robert Koch</strong> spotted the comma-shaped <strong>cholera microbe</strong> under his microscope. Clear visual proof vindicated John Snow and shattered miasma theory for good.</p>",
+          "plate_tabs": [
+            {
+              "label": "Louis Pasteur",
+              "image": "/images/ks3_was/was_l5_b3_louis_pasteur_portrait.jpg",
+              "image_alt": "Paul Nadar’s studio portrait photograph of French chemist and microbiologist Louis Pasteur seated in a dark double-breasted coat with pince-nez spectacles",
+              "caption": "Louis Pasteur (1822–1895, photographed by Paul Nadar): French chemist whose 1861 swan-neck flask experiments proved Germ Theory and overthrown spontaneous generation, paving the way for Robert Koch to isolate the cholera bacterium in 1884."
+            },
+            {
+              "label": "Robert Koch",
+              "image": "/images/ks3_was/was_l5_cameo_robert_koch_portrait.jpg",
+              "image_alt": "Late nineteenth-century wood-engraved portrait of German bacteriologist Robert Koch",
+              "caption": "Robert Koch (1843–1910, late 19th-century engraving): Building on Pasteur’s Germ Theory, Koch developed staining techniques and isolated the comma-shaped cholera bacterium in 1884, proving John Snow right."
+            },
+            {
+              "label": "Cholera Lens",
+              "image": "/images/water_and_sanitation/museum_05_sutton_cholera_microscope_wellcome.jpg",
+              "image_alt": "Mid-Victorian brass binocular compound microscope made by Smith, Beck & Beck of London in 1863–1866 (Wellcome Collection)",
+              "caption": "Smith, Beck & Beck Brass Compound Microscope (1863–1866, Wellcome Collection / Science Museum Group): High-powered Victorian lenses enabled laboratory scientists to hunt the microscopic pathogens invisible to earlier doctors."
+            }
+          ]
         },
         {
           "ref": "[5.5]",

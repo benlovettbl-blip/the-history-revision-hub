@@ -586,9 +586,9 @@ export default {
           "heading": "The Charcoal Bottleneck & Pig Iron Crisis (1750–1770)",
           "content": "<p><span class=\"para-ref\">[1.1]</span> Blackened stumps scarred English river valleys in 1750 where ancient oak woods had once stood. Ironworks burned vast heaps of <strong>oak charcoal</strong> to melt ore, stripping woods just when <strong>Royal Navy</strong> shipyards needed hull timber most.</p><p>Burning cheap <strong>pit coal</strong> looked like a simple fix. Yet coal smoke filled the melt with carbon and sulphur, leaving brittle <strong>pig iron</strong> that snapped like glass under a smith’s hammer. Britain therefore bought <strong>50,000 tons</strong> of costly <strong>Swedish iron</strong> each year for warship anchors and guns.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Across English river valleys in 1750, blackened tree stumps marked where ancient oak woods had once stood. Ironmakers burned huge heaps of timber charcoal—roasted oak wood—to melt iron ore in hot furnaces. That hunger caused severe deforestation of English oak woodlands just when Royal Navy shipbuilders needed timber most.</p>\n<p class=\"prose-p\">Burning cheap pit coal seemed an obvious fix, yet coal-fired furnaces poured out brittle impure pig iron. Poisoned by carbon and sulphur from coal smoke, those crude bars shattered under a blacksmith’s hammer. Britain therefore relied on 50,000 tons of costly Swedish imports each year for warship anchors and cannons.</p>",
-          "image": "/images/industrialisation_and_empire/maps/ind_map_l1_britain_coalfields_steam_iron_1750_1830.svg",
-          "image_alt": "KS3 Year 8 historical GIS map of Britain’s Industrial Revolution (1750–1830) showing British coalfields, Coalbrookdale coke iron, Birmingham steam engines, Manchester cotton mills, and a zoomed Hampshire inset of Funtley Ironworks and Portsmouth Royal Dockyard",
-          "caption": "Reference Map: Britain’s Industrial Revolution (1750–1830)—major coalfields, Boulton & Watt’s rotary steam engines, Lancashire cotton mills, Coalbrookdale coke iron, and a zoomed Hampshire inset of Henry Cort’s Funtley Ironworks and Portsmouth Royal Dockyard.",
+          "image": "/images/ks3_ind/ind_l1_card_wright_iron_forge_1772.jpg",
+          "image_alt": "Joseph Wright of Derby 1772 oil painting An Iron Forge showing ironworkers shaping a glowing white-hot ingot beneath a water-powered tilt-hammer",
+          "caption": "Joseph Wright of Derby, \"An Iron Forge\" (1772, Tate Britain): Before Henry Cort’s 1784 puddling furnace and grooved rollers, ironworks depended on slow water-powered trip-hammers and dwindling oak charcoal.",
           "stage_hook_map": {
             "id": "ind-l1-britain-coalfields-steam-iron-map",
             "image": "/images/industrialisation_and_empire/maps/ind_map_l1_britain_coalfields_steam_iron_1750_1830.svg",
@@ -2287,7 +2287,27 @@ export default {
           ],
           "heading": "The Tyranny of the Factory Clock & Draconian Fines (1800–1830)",
           "content": "<p><span class=\"para-ref\">[2.2]</span> At five every morning, the mill bell rang through cold streets to call tired hands to work. Every minute obeyed the <strong>factory clock</strong> across gruelling <strong>fourteen-hour shifts</strong>.</p><p>Spinning rooms stayed heated past <strong>80 degrees Fahrenheit</strong> so damp cotton threads would not snap. Tough bosses called <strong>overlookers</strong> protected profits with harsh wage fines, docking pence for talking, sitting down, or opening a window. Behind locked doors, workers breathed thick cotton fluff all day, leaving thousands with chronic bronchitis and a fatal lung illness called <strong>byssinosis</strong>.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> At five each morning, the mill bell rang across dark streets to summon tired textile operatives. Every worker’s day was ruled by the factory clock across rigid fourteen-hour shifts. Spinning rooms were heated past eighty degrees Fahrenheit so damp cotton threads would not snap on the frames.</p>\n<p class=\"prose-p\">Strict supervisors called overlookers guarded profits with harsh lateness fines, deducting pence from wages for talking, sitting down, or opening a window. Behind locked workroom doors, workers inhaled thick clouds of choking dust all day. Thousands suffered chronic bronchitis and a deadly cotton-dust lung illness called byssinosis.</p>"
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> At five each morning, the mill bell rang across dark streets to summon tired textile operatives. Every worker’s day was ruled by the factory clock across rigid fourteen-hour shifts. Spinning rooms were heated past eighty degrees Fahrenheit so damp cotton threads would not snap on the frames.</p>\n<p class=\"prose-p\">Strict supervisors called overlookers guarded profits with harsh lateness fines, deducting pence from wages for talking, sitting down, or opening a window. Behind locked workroom doors, workers inhaled thick clouds of choking dust all day. Thousands suffered chronic bronchitis and a deadly cotton-dust lung illness called byssinosis.</p>",
+          "plate_tabs": [
+            {
+              "label": "Spinning Mule",
+              "image": "/images/ks3_ind/ind_l2_b1_crompton_spinning_mule_mill.jpg",
+              "image_alt": "Thomas Allom 1834 steel engraving titled MULE SPINNING showing long belt-driven rows of Samuel Crompton spinning mules under iron roof trusses inside a Lancashire cotton mill while a young child scavenger crawls on hands and knees with a brush beneath the moving frame",
+              "caption": "Thomas Allom, Mule Spinning (engraved by J. W. Lowry, 1834, Wellcome Collection V0024077): Overhead belt line-shafting drove hundreds of whirling spinning-mule spindles in sweltering, dust-filled rooms governed by the factory clock—note the barefoot child scavenger sweeping beneath the moving frame at lower right."
+            },
+            {
+              "label": "Shuttles",
+              "image": "/images/industrialisation_and_empire/museum_02_bradford_flying_shuttles.jpg",
+              "image_alt": "Nineteenth-century wooden and metal-tipped textile mill flying shuttles displayed at Bradford Industrial Museum",
+              "caption": "Nineteenth-Century Wooden Flying Shuttles (Bradford Industrial Museum): Fired back and forth across steam-driven looms at high speed, flying shuttles multiplied cloth output while exposing child workers to frequent injuries."
+            },
+            {
+              "label": "R. Arkwright",
+              "image": "/images/ks3_ind/ind_l2_cameo_sir_richard_arkwright.jpg",
+              "image_alt": "Joseph Wright of Derby c. 1790 oil portrait of cotton mill pioneer Sir Richard Arkwright seated beside a model of his spinning rollers (National Portrait Gallery)",
+              "caption": "Sir Richard Arkwright (c. 1790, by Joseph Wright of Derby, National Portrait Gallery): Arkwright’s water-powered cotton mills pioneered round-the-clock shift discipline, strict factory bells, and fines for late or idle hands."
+            }
+          ]
         },
         {
           "act": 3,
@@ -3853,7 +3873,27 @@ export default {
           "sources": [],
           "heading": "The Blue Terror: Cholera & The Collapse of Laissez-Faire (1831–1848)",
           "content": "<p><span class=\"para-ref\">[3.3]</span> A ship docking at <strong>Sunderland</strong> harbour in October 1831 carried a lethal waterborne germ to Britain: <strong>Asiatic cholera</strong>. Doctors blamed foul smells called <strong>miasma</strong> while germs spread unseen through tainted pumps. Fierce vomiting drained victims so fast that healthy adults turned blue-skinned and died within twelve hours.</p><p>Until then, rich ratepayers trusted <strong>laissez-faire</strong>—the hands-off belief that councils should not tax wealth to clean poor slums. Yet cholera ignored class walls and struck rich streets too, scaring wealthy elites into demanding action.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> In October 1831, a ship docking at Sunderland harbour brought a deadly waterborne bacterial disease to Britain: Asiatic cholera. Baffled doctors blamed foul air called miasma while bacteria spread invisibly through contaminated water pumps. Violent vomiting and dehydration drained victims so fast that healthy adults turned blue-skinned and suffered fatal collapse within twelve hours.</p>\n<p class=\"prose-p\">Previously, rich ratepayers had trusted laissez-faire—the hands-off doctrine that government should not tax citizens to clean poor slums. Yet cholera crossed class lines, as the infection struck affluent districts as well as slums. Terrified wealthy elites finally recognised that slum squalor threatened rich suburbs too, and demanded government sanitary reform.</p>"
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> In October 1831, a ship docking at Sunderland harbour brought a deadly waterborne bacterial disease to Britain: Asiatic cholera. Baffled doctors blamed foul air called miasma while bacteria spread invisibly through contaminated water pumps. Violent vomiting and dehydration drained victims so fast that healthy adults turned blue-skinned and suffered fatal collapse within twelve hours.</p>\n<p class=\"prose-p\">Previously, rich ratepayers had trusted laissez-faire—the hands-off doctrine that government should not tax citizens to clean poor slums. Yet cholera crossed class lines, as the infection struck affluent districts as well as slums. Terrified wealthy elites finally recognised that slum squalor threatened rich suburbs too, and demanded government sanitary reform.</p>",
+          "plate_tabs": [
+            {
+              "label": "Soho Spot Map",
+              "image": "/images/snow_cholera_map.jpg",
+              "image_alt": "Dr John Snow’s 1854 epidemiological street map of Soho, London marking stacked black mortality bars clustered tightly around the Broad Street water pump",
+              "caption": "Dr John Snow’s Epidemiological Dot-Map of Soho, London (1854, Wellcome Collection L0063431): Pinpointing fatal cholera cases clustered around the sewage-contaminated Broad Street water pump proved cholera was waterborne and shattered laissez-faire complacency."
+            },
+            {
+              "label": "1831 Handbill",
+              "image": "/images/industrialisation_and_empire/museum_03_cholera_warning_handbill_1831.jpg",
+              "image_alt": "Printed Clerkenwell parish public warning handbill dated 1 November 1831 titled Indian Cholera urging residents to remove filth and stagnant pools",
+              "caption": "Clerkenwell Parish \"Indian Cholera\" Warning Handbill (1 November 1831, Wellcome Collection): Issued weeks after cholera reached Sunderland, showing early parish panic and reliance on lime-washing and removing foul smells."
+            },
+            {
+              "label": "Dr John Snow",
+              "image": "/images/ks3_ind/ind_l3_cameo_john_snow_1856.jpg",
+              "image_alt": "1856 studio photograph of London physician Dr John Snow (Wellcome Collection)",
+              "caption": "Dr John Snow (1856 studio portrait, Wellcome Collection): By tracing the 1854 Soho outbreak to the sewage-tainted Broad Street pump, Snow proved cholera spread through polluted drinking water rather than miasma air."
+            }
+          ]
         },
         {
           "act": 4,
@@ -5351,7 +5391,27 @@ export default {
           "image": "/images/ks3_ind/ind_l4_b1_peterloo_dreadful_scene_1819.jpg",
           "image_alt": "Hand-coloured broadside engraving published 27 August 1819 by J. Evans & Sons titled A MEETING OF THE RADICAL REFORMERS on St Peter’s Place Manchester showing Henry Hunt arrested on the hustings beneath banners reading Vote by Ballot, Universal Suffrage, Annual Parliaments, and Female Union of Royton while cavalry sabre the crowd",
           "caption": "A Meeting of the Radical Reformers on St Peter’s Place, Manchester (published by J. Evans & Sons, London, 27 August 1819): Published eleven days after the Peterloo Massacre, showing unarmed families carrying \"Universal Suffrage\" and \"Female Union of Royton\" banners cut down by Yeomanry sabres.",
-          "pair_bridge": "Women’s pre-Peterloo manifesto vs Cruikshank’s massacre satire"
+          "pair_bridge": "Women’s pre-Peterloo manifesto vs Cruikshank’s massacre satire",
+          "plate_tabs": [
+            {
+              "label": "St Peter's",
+              "image": "/images/ks3_ind/ind_l4_b1_peterloo_dreadful_scene_1819.jpg",
+              "image_alt": "Hand-coloured broadside engraving published 27 August 1819 by J. Evans & Sons titled A MEETING OF THE RADICAL REFORMERS on St Peter’s Place Manchester showing Henry Hunt arrested on the hustings beneath banners reading Vote by Ballot, Universal Suffrage, Annual Parliaments, and Female Union of Royton while cavalry sabre the crowd",
+              "caption": "A Meeting of the Radical Reformers on St Peter’s Place, Manchester (published by J. Evans & Sons, London, 27 August 1819): Published eleven days after the Peterloo Massacre, showing unarmed families carrying \"Universal Suffrage\" and \"Female Union of Royton\" banners cut down by Yeomanry sabres."
+            },
+            {
+              "label": "1819 Plaque",
+              "image": "/images/industrialisation_and_empire/museum_04_peterloo_earthenware_plaque_1819.jpg",
+              "image_alt": "1819 transfer-printed earthenware commemorative plaque reading Manchester Massacre showing mounted yeomanry charging unarmed protesters over a fallen Justice banner",
+              "caption": "Commemorative \"Manchester Massacre\" Earthenware Plaque (1819): Radical potters rapidly circulated household souvenirs condemning the yeomanry charge at St Peter’s Field despite government censorship."
+            },
+            {
+              "label": "Hunt Mug",
+              "image": "/images/ks3_ind/ind_l4_cameo_henry_hunt_cup_1819.jpg",
+              "image_alt": "1819 Staffordshire ceramic mug transfer-printed with a portrait of radical speaker Henry Hunt and the slogan Hunt and Liberty (British Museum)",
+              "caption": "Staffordshire \"Hunt and Liberty\" Ceramic Cup (c. 1819, British Museum): Working-class supporters bought radical pottery honouring Henry Hunt, the keynote speaker arrested when cavalry charged St Peter’s Field."
+            }
+          ]
         },
         {
           "act": 3,
@@ -6823,9 +6883,9 @@ export default {
           "heading": "The Rotten Oligarchy: Old Sarum & The Unrepresented Cities (1800–1830)",
           "content": "<p><span class=\"para-ref\">[5.1]</span> Quiet sheep pastures held more power at Westminster in 1830 than Britain’s greatest factory cities. Elections still followed a medieval map that left under <strong>five percent</strong> of adults able to vote.</p><p>Wealthy lords controlled Parliament through empty <strong>rotten boroughs</strong> that still returned two MPs each. Deserted <strong>Old Sarum</strong> in Wiltshire and <strong>Newtown</strong> on the Isle of Wight sent two MPs apiece with almost no voters. Meanwhile, booming mill cities like <strong>Manchester, Birmingham, and Leeds</strong> had zero MPs, shutting out both mill owners and workers alike.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Across Britain in 1830, elections followed an outdated medieval map, leaving under five percent of adults able to vote. Wealthy landed aristocrats monopolised Westminster through deserted medieval mounds called rotten boroughs that still returned two MPs each. Empty Old Sarum in Wiltshire and Newtown on the Isle of Wight sent two MPs apiece with virtually zero voters.</p>\n<p class=\"prose-p\">Meanwhile, booming industrial giants Manchester, Birmingham, and Leeds had zero MPs in the House of Commons. Millions of urban residents—both mill owners and manual workers—were denied parliamentary representation. Quiet sheep pastures carried louder political weight at Westminster than Britain’s greatest manufacturing cities.</p>",
-          "image": "/images/industrialisation_and_empire/maps/ind_map_l5_rotten_boroughs_protest_reform_1819_1872.svg",
-          "image_alt": "KS3 Year 8 historical GIS map of Great Britain (1819–1872) showing rotten boroughs at Old Sarum and Dunwich, unrepresented industrial cities, the Peterloo Massacre, Hampshire Captain Swing and Tolpuddle protest, the 1831 Bristol Reform Riots, London Chartism, and the 1872 Secret Ballot Act",
-          "caption": "Reference Map: Protest, Rotten Boroughs & Parliamentary Reform in Great Britain (1819–1872)—contrasting unrepresented northern industrial cities (0 MPs pre-1832) and Peterloo with Old Sarum, Tolpuddle, the 1831 Bristol Reform Riots, Chartism, and the 1872 Secret Ballot Act.",
+          "image": "/images/ks3_ind/ind_l5_card_old_sarum_constable.jpg",
+          "image_alt": "David Lucas mezzotint after John Constable depicting the deserted grassy hilltop and earthworks of Old Sarum beneath dramatic storm clouds",
+          "caption": "David Lucas after John Constable, \"Old Sarum\" (1830–1834, Victoria and Albert Museum): This uninhabited Wiltshire hillside still returned two MPs to Westminster before 1832 while booming factory cities like Manchester had none.",
           "stage_hook_map": {
             "id": "ind-l5-rotten-boroughs-protest-reform-map",
             "image": "/images/industrialisation_and_empire/maps/ind_map_l5_rotten_boroughs_protest_reform_1819_1872.svg",
@@ -7027,7 +7087,27 @@ export default {
           ],
           "heading": "The 1832 Great Reform Act: Triumph or \"Great Betrayal\"? (1832)",
           "content": "<p><span class=\"para-ref\">[5.3]</span> Church bells rang out for the <strong>1832 Great Reform Act</strong> until working men read its fine print. Parliament scrapped <strong>fifty-six rotten boroughs</strong> and finally gave MPs to big industrial towns including Manchester, Birmingham, and Leeds.</p><p>Yet town voting stayed locked behind a strict <strong>£10 property rule</strong> that shut out low-paid workers. Middle-class factory masters won the vote while manual labourers remained barred from Parliament. Angry radicals named this broken alliance the <strong>“Great Betrayal”</strong>, since the men who built the mills still had no say.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Crowds rang church bells for the 1832 Great Reform Act until manual workers read its strict voting rules. Parliament abolished fifty-six corrupt rotten boroughs and granted long-overdue MPs to industrial cities including Manchester, Birmingham, and Leeds. Britain’s medieval parliamentary map had finally shifted toward the industrial north.</p>\n<p class=\"prose-p\">Yet borough voting stayed locked behind a strict ten-pound property qualification—a householder property rule barring low-paid workers. Middle-class factory masters gained the vote, while manual labourers suffered deliberate working-class exclusion. Radicals bitterly denounced this broken class alliance as the \"Great Betrayal\", since the men who built the mills still could not vote.</p>"
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> Crowds rang church bells for the 1832 Great Reform Act until manual workers read its strict voting rules. Parliament abolished fifty-six corrupt rotten boroughs and granted long-overdue MPs to industrial cities including Manchester, Birmingham, and Leeds. Britain’s medieval parliamentary map had finally shifted toward the industrial north.</p>\n<p class=\"prose-p\">Yet borough voting stayed locked behind a strict ten-pound property qualification—a householder property rule barring low-paid workers. Middle-class factory masters gained the vote, while manual labourers suffered deliberate working-class exclusion. Radicals bitterly denounced this broken class alliance as the \"Great Betrayal\", since the men who built the mills still could not vote.</p>",
+          "plate_tabs": [
+            {
+              "label": "Earl Grey",
+              "image": "/images/ks3_ind/ind_l5_b2_earl_grey_lawrence_npg.jpg",
+              "image_alt": "Portrait of Whig Prime Minister Charles Grey, 2nd Earl Grey in dark double-breasted coat and high white cravat against a crimson background, after Sir Thomas Lawrence",
+              "caption": "Charles Grey, 2nd Earl Grey (1764–1845), after Sir Thomas Lawrence (National Portrait Gallery NPG 51): Whig Prime Minister whose 1832 Great Reform Act abolished fifty-six rotten boroughs and enfranchised industrial cities like Manchester, Birmingham, and Leeds—while excluding working-class men below the £10 property threshold."
+            },
+            {
+              "label": "1832 Medal",
+              "image": "/images/industrialisation_and_empire/museum_05_reform_bill_medal_1832_met.jpg",
+              "image_alt": "1832 bronze commemorative medal by Benjamin Wyon showing Britannia receiving a Reform scroll beside Magna Charta and Bill of Rights with names Grey, Brougham, Althorp, and Russell",
+              "caption": "Benjamin Wyon, 1832 Reform Bill Bronze Medal (Metropolitan Museum of Art): Celebrated Earl Grey’s Great Reform Act alongside Magna Carta and the Bill of Rights — though working-class men remained excluded from the vote."
+            },
+            {
+              "label": "Reform Satire",
+              "image": "/images/school_of_reform.jpg",
+              "image_alt": "May 1831 satirical print The School of Reform showing Earl Grey teaching politicians to conjugate the verb to reform while the Duke of Wellington wears a dunce cap saying I cant Reform",
+              "caption": "\"The School of Reform\" (published by S. Gans, May 1831, British Museum): Satirised Whig reformers lecturing reluctant Tory peers, including the Duke of Wellington wearing a dunce cap marked \"I can’t Reform\"."
+            }
+          ]
         },
         {
           "act": 4,

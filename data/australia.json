@@ -887,7 +887,27 @@
               "story_bridge": "Sealed inside Cook’s sea-chest in 1768, these Admiralty instructions ordered him to seek native consent while slipping in a loophole for uninhabited land."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Red wax sealed the Admiralty’s secret orders inside <strong>James Cook’s</strong> oak sea-chest. Outwardly, London’s Royal Society sent Joseph Banks aboard <strong>HMS <em>Endeavour</em></strong> to Tahiti in August 1768. There, crews watched the rare transit of Venus across the Sun.</p>\n<p class=\"prose-p\">Once sky readings ended, the hidden pages ordered Cook south to find the rumoured southern continent, <strong><em>Terra Australis</em></strong>. London told him to claim new lands for <strong>King George III</strong> before rival French ships reached the Pacific.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Red wax sealed the Admiralty’s secret orders inside <strong>James Cook’s</strong> oak sea-chest. Outwardly, London’s Royal Society sent Joseph Banks aboard <strong>HMS <em>Endeavour</em></strong> to Tahiti in August 1768. There, crews watched the rare transit of Venus across the Sun.</p>\n<p class=\"prose-p\">Once sky readings ended, the hidden pages ordered Cook south to find the rumoured southern continent, <strong><em>Terra Australis</em></strong>. London told him to claim new lands for <strong>King George III</strong> before rival French ships reached the Pacific.</p>",
+          "plate_tabs": [
+            {
+              "label": "Captain Cook",
+              "image": "/images/ks3_aus/aus_l1_b0_captain_james_cook_dance_1776.jpg",
+              "image_alt": "1776 oil portrait by Nathaniel Dance-Holland of Captain James Cook RN in dark blue and white gold-laced Royal Navy uniform, seated beside his Southern Ocean chart.",
+              "caption": "The 1776 portrait of Captain James Cook RN pointing to his Southern Ocean chart (oil by Nathaniel Dance-Holland, National Maritime Museum, Greenwich, BHC2628): Dispatched publicly by the Royal Society to Tahiti in 1768, Cook also carried locked secret Admiralty orders to claim Terra Australis."
+            },
+            {
+              "label": "HMS Endeavour",
+              "image": "/images/ks3_aus/aus_l1_card_endeavour_bark_new_holland.jpg",
+              "image_alt": "Samuel Atkins c. 1794 watercolour depicting the three-masted bark HMS Endeavour under sail off New Holland with two ship boats ahead",
+              "caption": "Samuel Atkins, \"The Endeavour Bark off New Holland\" (c. 1794, Australian National Maritime Museum): Converted from a Whitby collier, HMS Endeavour carried Captain Cook, Joseph Banks, and Raʻiātean navigator Tupaia across the Pacific."
+            },
+            {
+              "label": "Joseph Banks",
+              "image": "/images/ks3_aus/aus_l1_cameo_sir_joseph_banks_portrait.jpg",
+              "image_alt": "1812 engraving by Niccolò Schiavonetti after Thomas Phillips depicting Sir Joseph Banks seated as President of the Royal Society",
+              "caption": "Sir Joseph Banks, President of the Royal Society (1812 engraving after Thomas Phillips, National Library of Australia): Banks funded the Endeavour’s scientific team and later championed Botany Bay to Parliament as a convict settlement."
+            }
+          ]
         },
         {
           "act": 2,
@@ -2791,9 +2811,9 @@
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.3]</span> Shallow surf pounded sandy shoals when Phillip’s fleet entered <strong>Kamay</strong>, Botany Bay, in January 1788. London reports proved dangerously wrong: swampy marshes surrounded dry sand with no river to slake a thousand thirsty people.</p>\n<p class=\"prose-p\">Phillip rowed eight miles north into deep <strong>Port Jackson</strong> to scout a safer shore. Inside <strong>Warrane</strong>, renamed <strong>Sydney Cove</strong>, spring water met deep shelter on Gadigal Country. On <strong>26 January 1788</strong>, marines felled timber and raised the Union Jack.</p>",
-          "image": "/images/australia/maps/aus_map_l2_cook_first_fleet_sydney_cove_1770_1792.svg",
-          "image_alt": "KS3 Year 8 historical GIS two-panel map showing Captain Cook’s 1770 East Coast claim and the 15,000-mile First Fleet voyage from Portsmouth via Tenerife, Rio de Janeiro, and Cape Town to Botany Bay and Sydney Cove, paired with a zoomed Sydney Basin GIS panel of Eora Country, Kamay, Warrane, Parramatta, and the Hawkesbury River",
-          "caption": "Reference Map: Captain Cook’s 1770 East Coast Claim, the 15,000-Mile First Fleet Voyage (1787–1788), and the Founding of Sydney Cove on Gadigal Country alongside Parramatta and the Hawkesbury Frontier (1770–1792).",
+          "image": "/images/ks3_aus/aus_l2_cameo_arthur_phillip_wheatley_1786.jpg",
+          "image_alt": "1786–1787 oval oil portrait by Francis Wheatley RA of Captain Arthur Phillip in Royal Navy uniform holding rolled plans inscribed New South Wales 1787",
+          "caption": "Francis Wheatley RA, \"Captain Arthur Phillip, Royal Navy\" (1786–1787, Mitchell Library, State Library of New South Wales, ML 124): Holding the 1787 plans for New South Wales, Governor Phillip rejected shallow Botany Bay in January 1788 and founded the colony at Sydney Cove.",
           "stage_hook_map": {
             "id": "ks3-aus-l2-cook-first-fleet-sydney-cove-map",
             "image": "/images/australia/maps/aus_map_l2_cook_first_fleet_sydney_cove_1770_1792.svg",
@@ -3025,7 +3045,27 @@
               "story_bridge": "Writing to his Scottish aunt after winning conditional freedom, pardoned convict Thomas Watling highlights both his relief and the harsh forced labour around him."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> No stone prison wall ringed Sydney Cove, so raw force kept order out in the open. Convicts hewed sandstone and cleared scrub from dawn till dusk while guards used the <strong>cat-o’-nine-tails lash</strong> to whip theft, drink, or insolence.</p>\n<p class=\"prose-p\">Yet Phillip balanced the lash with rewards for <strong>emancipists</strong>, the freed prisoners who served out their time. Hard-working ex-convicts earned <strong>thirty-acre land grants</strong>, tools, and seed corn. At <strong>Rose Hill</strong> in 1791, pardoned convict James Ruse harvested wheat, nudging Sydney toward full food supplies while fences crept onto Dharug land.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.5]</span> No stone prison wall ringed Sydney Cove, so raw force kept order out in the open. Convicts hewed sandstone and cleared scrub from dawn till dusk while guards used the <strong>cat-o’-nine-tails lash</strong> to whip theft, drink, or insolence.</p>\n<p class=\"prose-p\">Yet Phillip balanced the lash with rewards for <strong>emancipists</strong>, the freed prisoners who served out their time. Hard-working ex-convicts earned <strong>thirty-acre land grants</strong>, tools, and seed corn. At <strong>Rose Hill</strong> in 1791, pardoned convict James Ruse harvested wheat, nudging Sydney toward full food supplies while fences crept onto Dharug land.</p>",
+          "plate_tabs": [
+            {
+              "label": "Convict Gang",
+              "image": "/images/ks3_aus/aus_l2_b4_convict_gang_sydney_earle.jpg",
+              "image_alt": "1830 hand-coloured lithograph by Augustus Earle titled A Government Jail Gang, Sydney, N.S.W., showing convicts in leg-irons and broad-arrow Prisoners' Barracks trousers inspected by a redcoat officer and gaoler.",
+              "caption": "The 1830 lithograph A Government Jail Gang, Sydney, N.S.W. by colonial artist Augustus Earle (National Library of Australia): Convict labour gangs cleared bush and quarried Sydney sandstone under harsh discipline, though Governor Phillip also granted 30-acre farms to industrious emancipists like James Ruse."
+            },
+            {
+              "label": "Love Token",
+              "image": "/images/australia/museum/aus_museum_convict_love_token.jpg",
+              "image_alt": "Smoothed copper coin stipple-engraved by a transported convict reading When This You See Remember Me When I Am Far From The (National Museum of Australia)",
+              "caption": "Convict Love Token (c. 1787–1840, National Museum of Australia): Smoothed from a copper penny and hand-stippled \"When this you see remember me when I am far from the[e]\" — left behind by a transported prisoner facing exile."
+            },
+            {
+              "label": "Holey Dollar",
+              "image": "/images/australia/museum/aus_museum_holey_dollar_1813.jpg",
+              "image_alt": "1813 New South Wales Holey Dollar punched from a 1796 Spanish silver dollar and counterstamped New South Wales 1813 (National Museum of Australia)",
+              "caption": "New South Wales \"Holey Dollar\" (1813, National Museum of Australia): Struck by emancipated convict silversmith William Henshall from imported Spanish silver coins to give the early colony its first official currency."
+            }
+          ]
         }
       ],
       "quick_quiz": [
@@ -6475,9 +6515,9 @@
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Muskets and naval grapeshot ripped through mist at <strong>Risdon Cove</strong> on 3 May 1804. Britain had founded a second penal camp on <strong>Lutruwita</strong>, called <strong>Van Diemen’s Land</strong>, where six thousand <strong>Palawa</strong> people lived. Soldiers shot 300 peaceful hunters driving kangaroos down a hillside.</p>\n<p class=\"prose-p\">Soon governors handed out the island’s central grasslands to <strong>sheep farmers</strong>. Settlers and sealers also kidnapped Palawa women, forcing broken Indigenous clans into fierce <strong>guerrilla war</strong> to defend their families.</p>",
-          "image": "/images/australia/maps/aus_map_l4_frontier_wars_tasmania_gold_rush_1803_1854.svg",
-          "image_alt": "KS3 Year 8 historical GIS atlas map of Eastern and South-Eastern Australia (1803–1854) with a zoomed Van Diemen’s Land (Tasmania) and Flinders Island inset showing Crossing the Blue Mountains and Bathurst, the Black War and 1830 Black Line, Wybalenna exile on Flinders Island, the 1838 Myall Creek Massacre, and Ballarat’s 1854 Eureka Stockade during the Victorian Gold Rush",
-          "caption": "Reference Map: The Australian Frontier Wars, the Black War in Van Diemen’s Land (Tasmania) & Flinders Island Exile, Merino Squatters at Bathurst, Myall Creek (1838), and the Victorian Gold Rush at Ballarat’s Eureka Stockade (1803–1854).",
+          "image": "/images/ks3_aus/aus_l4_card_ouse_river_tasmania_glover_1838.jpg",
+          "image_alt": "John Glover 1838 oil painting Natives on the Ouse River, Van Diemens Land depicting Palawa families camping and swimming along a eucalyptus-lined Tasmanian river",
+          "caption": "John Glover, \"Natives on the Ouse River, Van Diemen’s Land\" (1838, Art Gallery of New South Wales): Painted shortly after the Black War, Glover’s canvas depicts Palawa families beside the Ouse River in Lutruwita (Tasmania) before colonial dispossession.",
           "stage_hook_map": {
             "id": "ks3-aus-l4-frontier-wars-tasmania-gold-rush-map",
             "image": "/images/australia/maps/aus_map_l4_frontier_wars_tasmania_gold_rush_1803_1854.svg",
@@ -6705,7 +6745,27 @@
               "story_bridge": "Sent from bleak Flinders Island, eight Palawa elders used formal British petitioning to remind Queen Victoria they were free negotiators betrayed after laying down spears."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> <strong>Truganini</strong>, a Nuenonne Palawa woman whose mother, uncle, and partner had been murdered, walked hundreds of miles beside English missionary <strong>George Augustus Robinson</strong> after 1830. Trusting British pledges of safety and later return home, around <strong>200 surviving Palawa</strong> laid down their spears.</p>\n<p class=\"prose-p\">Officials broke that truce at once, locking all two hundred exiles onto windy <strong>Flinders Island</strong> inside bleak <strong>Wybalenna</strong> camp. Harsh rules banned Palawa songs and language. Freezing sea gales, salt pork, and chest sickness killed over 150 captives within ten years, yet a living community endured.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.3]</span> <strong>Truganini</strong>, a Nuenonne Palawa woman whose mother, uncle, and partner had been murdered, walked hundreds of miles beside English missionary <strong>George Augustus Robinson</strong> after 1830. Trusting British pledges of safety and later return home, around <strong>200 surviving Palawa</strong> laid down their spears.</p>\n<p class=\"prose-p\">Officials broke that truce at once, locking all two hundred exiles onto windy <strong>Flinders Island</strong> inside bleak <strong>Wybalenna</strong> camp. Harsh rules banned Palawa songs and language. Freezing sea gales, salt pork, and chest sickness killed over 150 captives within ten years, yet a living community endured.</p>",
+          "plate_tabs": [
+            {
+              "label": "Truganini",
+              "image": "/images/truganini_portrait_1835.jpg",
+              "image_alt": "1866 Hobart studio photograph by Charles Woolley of Nuennonne (Palawa) diplomat and survivor Truganini wearing a traditional maireener shell necklace and woven garment.",
+              "caption": "The 1866 Hobart studio portrait of Nuennonne envoy Truganini wearing a traditional shell necklace (photographed by Charles Woolley, National Library of Australia): Betrayed after negotiating an end to fighting, Truganini and 200 Palawa survivors were exiled to windswept Wybalenna on Flinders Island."
+            },
+            {
+              "label": "Woureddy",
+              "image": "/images/ks3_aus/aus_l4_cameo_woureddy_duterrau_1834.jpg",
+              "image_alt": "Benjamin Duterrau 1834 oil portrait of Nuennonne elder Woureddy holding a wooden spear and wearing ochre-dressed hair and traditional shell necklaces (British Museum)",
+              "caption": "Benjamin Duterrau, \"Woureddy, Native of Brune Island\" (1834, British Museum, Oc2006,Ptg.22): Nuennonne elder and husband of Truganini, who accompanied George Augustus Robinson’s missions before being exiled to Wybalenna."
+            },
+            {
+              "label": "Fanny Smith",
+              "image": "/images/australia/museum/aus_museum_fanny_cochrane_smith_shells.jpg",
+              "image_alt": "c. 1890s archival studio portrait of Palawa elder Fanny Cochrane Smith wearing multiple strands of traditional Tasmanian maireener shell necklaces (Tasmanian Archives)",
+              "caption": "Fanny Cochrane Smith (c. 1890s, Tasmanian Archives): Born at Wybalenna in 1834, she preserved Palawa songs on 1899–1903 wax cylinders and refuted the colonial myth that Tasmanian Aboriginal people had vanished."
+            }
+          ]
         },
         {
           "act": 4,
@@ -8460,7 +8520,27 @@
               "story_bridge": "Visiting Bendigo diggings with her brother, Ellen Clacy replaces glamorous gold-rush legends with the dusty labour of cooking mutton and damper inside canvas tents."
             }
           ],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Bright gold specks glittered inside <strong>Edward Hargraves’s</strong> tin pan near <strong>Bathurst</strong> in February 1851. Far richer reefs soon opened at <strong>Ballarat</strong> and <strong>Bendigo</strong> on Wadawurrung and Dja Dja Wurrung Country. London refused prisoners free sea passage to rich colonial goldfields, ending eastern convict ships.</p>\n<p class=\"prose-p\">Over <strong>500,000 free migrants</strong> sailed from Europe, America, and China, tripling Australia’s numbers from <strong>400,000 to 1.2 million</strong> inside ten years. Gold paid for banks, railways, and stone avenues that turned <strong>Melbourne</strong> into a wealthy imperial city.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Bright gold specks glittered inside <strong>Edward Hargraves’s</strong> tin pan near <strong>Bathurst</strong> in February 1851. Far richer reefs soon opened at <strong>Ballarat</strong> and <strong>Bendigo</strong> on Wadawurrung and Dja Dja Wurrung Country. London refused prisoners free sea passage to rich colonial goldfields, ending eastern convict ships.</p>\n<p class=\"prose-p\">Over <strong>500,000 free migrants</strong> sailed from Europe, America, and China, tripling Australia’s numbers from <strong>400,000 to 1.2 million</strong> inside ten years. Gold paid for banks, railways, and stone avenues that turned <strong>Melbourne</strong> into a wealthy imperial city.</p>",
+          "plate_tabs": [
+            {
+              "label": "Gold Diggings",
+              "image": "/images/aus_gold_rush.jpg",
+              "image_alt": "c. 1855 oil painting Australian Gold Diggings by Edwin Stocqueler showing prospectors panning and rocking timber cradles along a creek beside canvas stores while displaced Aboriginal people look on.",
+              "caption": "The c. 1855 oil painting Australian Gold Diggings by Edwin Stocqueler (National Library of Australia): Following 1851 discoveries near Bathurst, Ballarat, and Bendigo, gold rush migration tripled Australia's colonial population to 1.2 million within a decade and transformed Melbourne."
+            },
+            {
+              "label": "Gold Nugget",
+              "image": "/images/australia/museum/aus_museum_gold_nugget_victoria.jpg",
+              "image_alt": "Large textured nineteenth-century alluvial gold nugget specimen from Victoria on museum display",
+              "caption": "Nineteenth-Century Victorian Alluvial Gold Nugget Specimen: Surface finds across Ballarat and Bendigo after 1851 triggered a global rush that tripled Australia’s non-Indigenous population within a decade."
+            },
+            {
+              "label": "Forest Creek",
+              "image": "/images/ks3_aus/aus_l5_card_forest_creek_diggings_gill_1852.jpg",
+              "image_alt": "Samuel Thomas Gill 1852 tinted lithograph of Forest Creek gold diggings showing miners tents, newspaper office, gold-buying booth, and a mounted trooper",
+              "caption": "S. T. Gill, \"Forest Creek, Mount Alexander\" (1852, State Library Victoria): Eyewitness view of Victoria’s sprawling canvas diggings, complete with gold-buying booths, newspaper tents, and patrolling mounted troopers."
+            }
+          ]
         },
         {
           "act": 2,

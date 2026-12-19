@@ -707,7 +707,27 @@
           "image": "/images/portsmouth_map.jpg",
           "caption": "Admiralty Survey Plan: 'A Plan of His Majesty’s Dock Yard at Portsmouth, 1774' (British Library Maps K.Top.14.42): Mapping the Great Basin, dry docks, Double Rope House, and slipways of the vast naval base where Marc Brunel installed steam-powered block mills in 1803.",
           "image_alt": "Hand-coloured 1774 Admiralty survey map titled A Plan of His Majesty’s Dock Yard at Portsmouth, 1774 showing the Great Basin, dry docks, building slips, Double Rope House, and timber yards",
-          "sources": []
+          "sources": [],
+          "plate_tabs": [
+            {
+              "label": "Dockyard Plan",
+              "image": "/images/portsmouth_map.jpg",
+              "image_alt": "Hand-coloured 1774 Admiralty survey map titled A Plan of His Majesty’s Dock Yard at Portsmouth, 1774 showing the Great Basin, dry docks, building slips, Double Rope House, and timber yards",
+              "caption": "Admiralty Survey Plan: 'A Plan of His Majesty’s Dock Yard at Portsmouth, 1774' (British Library Maps K.Top.14.42): Mapping the Great Basin, dry docks, Double Rope House, and slipways of the vast naval base where Marc Brunel installed steam-powered block mills in 1803."
+            },
+            {
+              "label": "Pulley Blocks",
+              "image": "/images/second_british_empire/museum_01_portsmouth_pulley_blocks.jpg",
+              "image_alt": "Wooden naval pulley blocks and sheaves mass-produced at the Portsmouth Royal Dockyard Block Mills (Science Museum, London)",
+              "caption": "Portsmouth Block Mills Wooden Pulley Blocks (1803–1808, Science Museum, London): Marc Brunel and Henry Maudslay’s steam-powered machines mass-produced over 100,000 rigging blocks a year to keep Royal Navy fleets at sea."
+            },
+            {
+              "label": "HMS Victory",
+              "image": "/images/ks3_sbe/sbe_l1_card_hms_victory_portsmouth.jpg",
+              "image_alt": "Late nineteenth-century watercolour of Portsmouth Harbour showing HMS Victory and Royal Navy warships anchored alongside dockyard craft",
+              "caption": "Portsmouth Harbour and HMS Victory (late 19th-century watercolour, attributed to Eduardo de Martino): Naval shipyards, dry docks, and workshops on the Solent formed the industrial backbone of nineteenth-century British sea power."
+            }
+          ]
         },
         {
           "theme_heading": "HMS Warrior & The Ironclad Revolution (1860–1861)",
@@ -2274,7 +2294,27 @@
               "story_bridge": "Submitted ten years after the 1765 Diwani, Bengali weavers refute West’s peaceful painting by detailing armed Company guards forcing them into underpaid cloth contracts."
             }
           ],
-          "pair_bridge": "London palace painting vs Bengali weavers’ coercion petition"
+          "pair_bridge": "London palace painting vs Bengali weavers’ coercion petition",
+          "plate_tabs": [
+            {
+              "label": "East's Riches",
+              "image": "/images/ks3_sbe/sbe_l2_b2_east_offering_riches_britannia_1778.jpg",
+              "image_alt": "Spiridione Roma’s 1778 oval ceiling painting The East Offering its Riches to Britannia showing dark-skinned female personifications of India and China kneeling before enthroned white-robed Britannia with trays of pearls, jewels, and porcelain while an East Indiaman ship waits offshore",
+              "caption": "Spiridione Roma, The East Offering its Riches to Britannia (1778, British Library Foster 245): Commissioned for the Revenue Committee Room at East India House in London shortly after the 1765 Bengal Diwani inverted trade into colonial wealth extraction."
+            },
+            {
+              "label": "EIC Coin 1803",
+              "image": "/images/second_british_empire/museum_02_eic_20_cash_coin_1803.jpg",
+              "image_alt": "Obverse and reverse of an 1803 copper East India Company XX Cash coin minted at Matthew Boulton Soho Mint featuring Persian calligraphy and the EIC coat of arms",
+              "caption": "East India Company Copper 20 Cash Coin (1803, minted at Soho Mint, Birmingham): Combining Persian script with the Company coat of arms, EIC coinage reflected how a commercial corporation exercised sovereign tax power across India."
+            },
+            {
+              "label": "London HQ",
+              "image": "/images/east_india_house.jpg",
+              "image_alt": "1802 hand-coloured architectural print A View of the East-India House, Leadenhall Street, London showing its classical portico and busy street scene",
+              "caption": "A View of East India House, Leadenhall Street, London (Bowles & Carver after Richard Jupp, 1802, British Library): From this grand neoclassical headquarters in the City of London, Company directors governed millions of Indian taxpayers."
+            }
+          ]
         },
         {
           "theme_heading": "Lancashire Steam Mills & Unequal Tariffs (1800–1835)",
@@ -3748,9 +3788,9 @@
           "heading": "The Meerut Mutiny & The March on Delhi (May–July 1857)",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Eighty-five sepoys at <strong>Meerut</strong> refused to touch the greased cartridges in May 1857. British officers stripped their uniforms on parade and locked heavy leg-irons on them for hard labour. On 10 May 1857, angry comrades rose up, smashed open the jail, and shot their British officers.</p>\n<p class=\"prose-p\">Meerut regiments then rode forty miles overnight to the old Mughal capital of <strong>Delhi</strong>. Inside the Red Fort, rebels hailed aged Emperor Bahadur Shah II, also called Bahadur Shah Zafar, as India’s rightful ruler. Hindu and Muslim fighters united against Company rule.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Eighty-five sepoys at <strong>Meerut</strong> refused to touch the greased cartridges in May 1857. British officers stripped their uniforms on parade and locked heavy leg-irons on them for hard labour. On 10 May 1857, angry comrades rose up, smashed open the jail, and shot their British officers.</p>\n<p class=\"prose-p\">Meerut regiments then rode forty miles overnight to the old Mughal capital of <strong>Delhi</strong>. Inside the Red Fort, rebels hailed aged Emperor Bahadur Shah II, also called Bahadur Shah Zafar, as India’s rightful ruler. Hindu and Muslim fighters united against Company rule.</p>",
-          "image": "/images/second_british_empire/maps/sbe_map_l3_india_deindustrialisation_rebellion_1857.svg",
-          "image_alt": "KS3 Year 8 historical GIS map of undivided India (1765–1858) showing Bengal textile deindustrialisation, East India Company annexations of Awadh and Jhansi, and the 1857 Indian Rebellion from Meerut and Mughal Delhi to Lucknow and Gwalior",
-          "caption": "Reference Map: East India Company Rule, Textile Deindustrialisation, Annexation & The 1857 Indian Rebellion across undivided India (1765–1858)—tracking Bengal, Dalhousie’s annexations of Jhansi and Awadh, and the 1857 uprising from Meerut and Delhi to Lucknow and Gwalior.",
+          "image": "/images/ks3_sbe/sbe_l3_card_cashmere_gate_delhi_1858.jpg",
+          "image_alt": "Felice Beato 1858 sepia photograph of the cannon-battered brick masonry and wooden bridge at the Cashmere Gate in Delhi",
+          "caption": "Felice Beato, \"The Cashmere Gate, Delhi\" (1858, J. Paul Getty Museum / British Library): Cannon-shattered fortifications recorded months after British forces stormed Delhi in September 1857 to crush the Indian Rebellion.",
           "stage_hook_map": {
             "id": "sbe-l3-india-deindustrialisation-rebellion-1857-map",
             "image": "/images/second_british_empire/maps/sbe_map_l3_india_deindustrialisation_rebellion_1857.svg",
@@ -3995,6 +4035,26 @@
               "target_stage": 4,
               "evidential_move": "Celebrates Sovereign Defiance at Jhansi",
               "story_bridge": "Painted by an Indian artist with sword and shield raised, this portrait celebrates Rani Lakshmibai’s refusal to surrender annexed Jhansi without armed resistance."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Jhansi Siege",
+              "image": "/images/ks3_sbe/sbe_l3_b3_rani_of_jhansi_siege_1858.jpg",
+              "image_alt": "Nineteenth-century Indian gouache battle painting showing Rani Lakshmibai of Jhansi mounted on a brown warhorse with her young adopted son seated in front of her, raising a curved talwar sword against white-helmeted British cavalrymen and redcoat infantry",
+              "caption": "Rani Lakshmibai Leading Her Troops Against British Forces (19th-Century Indian Gouache, Wellcome Collection): Depicting the warrior queen of Jhansi riding into battle with her young adopted son strapped before her and wielding a curved talwar sword."
+            },
+            {
+              "label": "Rani Portrait",
+              "image": "/images/ks3_sbe/sbe_l3_cameo_rani_lakshmibai_equestrian.jpg",
+              "image_alt": "c. 1860 Central Indian court gouache depicting Rani Lakshmibai of Jhansi mounted on a white warhorse holding a sword and lance",
+              "caption": "Equestrian Portrait of Rani Lakshmibai of Jhansi (c. 1860, Central Indian Court School, Sarmaya Arts Foundation): Celebrated across northern India as an enduring symbol of royal resistance against Dalhousie’s Doctrine of Lapse."
+            },
+            {
+              "label": "Enfield Paper",
+              "image": "/images/second_british_empire/museum_03_enfield_cartridge_1857.jpg",
+              "image_alt": "1859 Woolwich technical diagram showing the exterior and cross-section of the 1857 greased paper Pattern 1853 Enfield rifle cartridge containing gunpowder and Minié bullet",
+              "caption": "Pattern 1853 Enfield Paper Cartridge Cross-Section (Arthur Briscoe Hawes, 1859): The greased paper tube — rumoured to use beef and pork fat — sparked outrage among Hindu and Muslim sepoys in spring 1857."
             }
           ]
         },
@@ -5386,9 +5446,9 @@
           "heading": "The Principle of Effective Occupation (1885–1914)",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Paper claims alone no longer counted once the Berlin treaty was signed in 1885. Before then, European traders hugged African coasts while strong inland kingdoms stayed free. The new rule of <strong>Effective Occupation</strong> forced empires to prove real control on the ground.</p>\n<p class=\"prose-p\">Building minor coastal forts or tiny trading posts was no longer enough. Rival powers had to plant flags, march troops inland, and build armed forts and tax posts. From 1885 to 1914, that rule drove a ruthless race to seize Africa’s interior.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.2]</span> Paper claims alone no longer counted once the Berlin treaty was signed in 1885. Before then, European traders hugged African coasts while strong inland kingdoms stayed free. The new rule of <strong>Effective Occupation</strong> forced empires to prove real control on the ground.</p>\n<p class=\"prose-p\">Building minor coastal forts or tiny trading posts was no longer enough. Rival powers had to plant flags, march troops inland, and build armed forts and tax posts. From 1885 to 1914, that rule drove a ruthless race to seize Africa’s interior.</p>",
-          "image": "/images/second_british_empire/maps/sbe_map_l4_scramble_for_africa_resistance_1879_1914.svg",
-          "caption": "Reference Map: The Scramble for Africa, Imperial Partition & African Resistance (1879–1914)—showing the 1884–85 Berlin Conference, Britain’s Suez-to-Cape axis, Leopold II’s Congo Free State, independent Ethiopia and Liberia, and armed resistance in Zululand and Matabeleland.",
-          "image_alt": "KS3 Year 8 historical GIS map of the Scramble for Africa and African resistance (1879–1914) showing the 1884–85 Berlin Conference, Britain’s Suez-to-Cape axis, French colonies, Leopold II’s Congo Free State, independent Ethiopia and Liberia, Zululand, and Matabeleland",
+          "image": "/images/ks3_sbe/sbe_l4_card_battle_of_isandlwana_fripp.jpg",
+          "caption": "Charles Edwin Fripp, \"The Battle of Isandlwana\" (1885, National Army Museum): On 22 January 1879, King Cetshwayo’s Zulu regiments outmanoeuvred and defeated an invading British column — proving African kingdoms mounted fierce armed resistance to conquest.",
+          "image_alt": "Charles Edwin Fripp 1885 oil painting of the Battle of Isandlwana showing Zulu regiments overwhelming a British infantry line beneath the distinctive rock crag",
           "stage_hook_map": {
             "id": "sbe-l4-scramble-for-africa-resistance-map",
             "image": "/images/second_british_empire/maps/sbe_map_l4_scramble_for_africa_resistance_1879_1914.svg",
@@ -5711,6 +5771,26 @@
               "target_stage": 5,
               "evidential_move": "Refutes Civilising Myth With Survivor Proof",
               "story_bridge": "Recorded by British Consul Roger Casement in 1904, fifteen-year-old Epondo’s account of rubber-quota mutilation exposes the human terror behind Europe’s talk of civilising Africa."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "King Cetshwayo",
+              "image": "/images/cetshwayo_king_of_zulus.jpg",
+              "image_alt": "Alexander Bassano’s 1882 studio portrait photograph of King Cetshwayo kaMpande of the Zulu Kingdom wearing the traditional Zulu headring (isicoco) above a dark European double-breasted suit",
+              "caption": "King Cetshwayo kaMpande of the Zulu Kingdom (photographed by Alexander Bassano, 1882): Cetshwayo’s disciplined regiments defeated invading British troops at Isandlwana in January 1879 before colonial artillery and rapid-fire rifles overwhelmed Zululand."
+            },
+            {
+              "label": "E. D. Morel",
+              "image": "/images/ks3_sbe/sbe_ki8_ed_morel_portrait.jpg",
+              "image_alt": "Hand-tinted c. 1904 lantern slide photograph of campaigner E. D. Morel seated at a desk piled with Congo Reform Association papers in front of Philips New Map of Africa",
+              "caption": "Edmund Dene Morel at His Desk (c. 1904–1910, Congo Reform Association lantern slide, USC Libraries): By comparing Belgian rubber import manifests against weapons exports, Morel exposed King Leopold II’s regime of forced labour in the Congo."
+            },
+            {
+              "label": "Rhodes 1892",
+              "image": "/images/ks3_sbe/sbe_l5_card_rhodes_colossus_1892.jpg",
+              "image_alt": "Edward Linley Sambourne Punch cartoon of 10 December 1892 titled The Rhodes Colossus Striding from Cape Town to Cairo holding a telegraph wire across Africa",
+              "caption": "Edward Linley Sambourne, \"The Rhodes Colossus\" (Punch, 10 December 1892, Cornell University Library): Captured the raw territorial ambition of European financiers and charter companies carving up Africa’s land and resources."
             }
           ]
         }
