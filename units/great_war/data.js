@@ -434,7 +434,27 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.2]</span> Slumped beside Bismarck outside a weaver’s cottage near Sedan in September 1870 sat France’s defeated ruler, Napoleon III. Lured into the Franco-Prussian War that July, France lost an entire army of 80,000 men trapped at the Battle of Sedan.</p><p class=\"prose-p\">Shared victory persuaded proud southern German kings to join Prussia while besieged Paris starved through winter. On 18 January 1871, German princes packed the gilded <strong>Hall of Mirrors</strong> inside France’s royal <strong>Palace of Versailles</strong>. Beneath crystal lamps, they crowned Prussia’s King Wilhelm I as the first German <strong>Kaiser</strong>.</p>",
           "image": "/images/great_war/gw1_l1_b1_bismarck_napoleon_iii_sedan_1870.jpg",
           "image_alt": "Historical painting by Wilhelm Camphausen (1878) showing captured French Emperor Napoleon III in blue greatcoat and red trousers seated gloomily outside a weaver’s cottage at Donchery beside Prussian Chancellor Otto von Bismarck in spiked helmet and riding boots on 2 September 1870",
-          "caption": "Napoleon III Captured After Sedan (2 September 1870, painting by Wilhelm Camphausen, 1878, Deutsches Historisches Museum): Following Prussian encirclement at Sedan, Bismarck met the defeated French Emperor before crowning Wilhelm I as German Kaiser at Versailles."
+          "caption": "Napoleon III Captured After Sedan (2 September 1870, painting by Wilhelm Camphausen, 1878, Deutsches Historisches Museum): Following Prussian encirclement at Sedan, Bismarck met the defeated French Emperor before crowning Wilhelm I as German Kaiser at Versailles.",
+          "plate_tabs": [
+            {
+              "label": "Sedan 1870",
+              "image": "/images/great_war/gw1_l1_b1_bismarck_napoleon_iii_sedan_1870.jpg",
+              "image_alt": "Historical painting by Wilhelm Camphausen (1878) showing captured French Emperor Napoleon III in blue greatcoat and red trousers seated gloomily outside a weaver’s cottage at Donchery beside Prussian Chancellor Otto von Bismarck in spiked helmet and riding boots on 2 September 1870",
+              "caption": "Napoleon III Captured After Sedan (2 September 1870, painting by Wilhelm Camphausen, 1878, Deutsches Historisches Museum): Following Prussian encirclement at Sedan, Bismarck met the defeated French Emperor before crowning Wilhelm I as German Kaiser at Versailles."
+            },
+            {
+              "label": "Versailles",
+              "image": "/units/great_war/assets/werner_versailles_1871_highres.jpg",
+              "image_alt": "Anton von Werner painting The Proclamation of the German Empire (1885) depicting Prussian officers cheering Kaiser Wilhelm I and Bismarck in white uniform in the Hall of Mirrors at Versailles",
+              "caption": "Anton von Werner, The Proclamation of the German Empire (1885, Bismarck Museum, Friedrichsruh): On 18 January 1871, Prussian princes crowned Kaiser Wilhelm I inside France’s royal Palace of Versailles, cementing German unification and French humiliation."
+            },
+            {
+              "label": "Unity Medal",
+              "image": "/images/great_war/museum/gw1_museum_1871_unity_medal.jpg",
+              "image_alt": "Commemorative 1871 silver medal marking the victory of Sedan and German unification held at the Musée Carnavalet in Paris",
+              "caption": "1871 German Unification Commemorative Medal (Musée Carnavalet, Paris Musées): Struck to celebrate Prussian triumph over France and the birth of the Kaiserreich, symbolising the sudden shift in Europe’s balance of power."
+            }
+          ]
         },
         {
           "act": 3,
@@ -500,9 +520,9 @@ export default {
           "act": 4,
           "title": "French Revanche & The Cult of the Lost Provinces (1871–1889)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.4]</span> Across France’s new Third Republic, school children began each morning gazing at classroom wall maps. Heavy black cloth draped the lost eastern provinces of Alsace-Lorraine like a fresh family grave. Teachers urged pupils to remember <strong><em>revanche</em></strong>, meaning French national payback against Germany.</p><p class=\"prose-p\">In dusty village yards, schoolboys drilled in neat lines with wooden rifles and dreamed of winning their borderland back. Backing grief with steel, Paris passed <strong>mass army conscription</strong> for young men turning twenty. Trained citizen reserves meant France would never stand unready again.</p>",
-          "image": "/images/great_war/maps/gw1_map_l1_german_unification_alsace_lorraine_1871.svg",
-          "image_alt": "KS3 historical GIS atlas map of Western and Central Europe (1871–1890) showing the Unified German Empire, Prussia and the industrial Ruhr, the Battle of Sedan (September 1870), the Palace of Versailles coronation (18 January 1871), annexed Alsace-Lorraine (May 1871), and Bismarck’s alliances isolating France to prevent a two-front war with Russia",
-          "caption": "Reference Map: German Unification (1871), the seizure of Alsace-Lorraine under the Treaty of Frankfurt, French Revanche, and Chancellor Bismarck’s diplomatic web to prevent a two-front war (1871–1890).",
+          "image": "/images/great_war/gw1_l6_b1_alsace_elle_attend_henner_1871.jpg",
+          "image_alt": "Jean-Jacques Henner oil painting L’Alsace. Elle attend (1871) showing a woman in black Alsatian mourning dress with a French tricolour cockade",
+          "caption": "Jean-Jacques Henner, L’Alsace. Elle attend (\"She Waits\", 1871, Musée National Jean-Jacques Henner): Wearing black mourning ribbon and a French tricolour cockade, this iconic painting expressed French Revanche and grief over the lost provinces of Alsace-Lorraine.",
           "sources": [
             {
               "letter": "D",
@@ -2005,9 +2025,9 @@ export default {
           "act": 1,
           "title": "The Scramble for Africa & The Berlin Conference (1884–1885)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Crowding beneath a giant map of Africa in November 1884, European envoys drew borders without asking a single African ruler. Industrial powers wanted African <strong>rubber</strong>, copper, palm oil, and cotton for booming mills at home. Clashing claims along rivers and coasts threatened to spark war inside Europe itself.</p><p class=\"prose-p\">Bismarck hosted the <strong>1884 Berlin Conference</strong> to set shared rules for seizing African land. Envoys agreed on <strong>\"effective occupation\"</strong>, forcing any power claiming territory to station real soldiers and officials there. Foreign troops soon pushed inland while Britain and France took the richest zones.</p>",
-          "image": "/images/great_war/maps/gw1_map_l2_scramble_africa_morocco_crises_1884_1911.svg",
-          "image_alt": "KS3 historical GIS atlas map of Colonial Africa and Europe (1884–1914) with a zoomed Morocco, Gibraltar, and Spain inset showing the 1884–85 Berlin Conference, Kaiser Wilhelm II’s March 1905 Tangier landing, the 1906 Algeciras Conference, the July 1911 Agadir SMS Panther gunboat crisis, German colonies (Kamerun, Togoland, German East and South-West Africa), British and French territories, Belgian Congo, and independent Abyssinia and Liberia",
-          "caption": "Reference Map: Imperial partition of Africa after the Berlin Conference (1884–85), German Weltpolitik colonies, and the First and Second Moroccan Crises at Tangier (1905), Algeciras (1906), and Agadir (1911).",
+          "image": "/images/great_war/gw1_l6_b2_berlin_conference_1884.jpg",
+          "image_alt": "1884 engraving by Adalbert von Roessler showing European diplomats gathered around a table beneath a giant wall map of Africa at the Berlin Conference",
+          "caption": "The Berlin Conference (1884–1885, engraving by Adalbert von Roessler, Allgemeine Illustrierte Zeitung): European envoys seated beneath a giant map of Africa drew imperial borders across the continent without a single African ruler present.",
           "sources": [
             {
               "letter": "A",
@@ -3738,7 +3758,27 @@ export default {
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.3]</span> Night shift sparks flew beneath floodlights at Portsmouth Dockyard for 366 straight days until Admiral Sir John Fisher launched <strong><em>HMS Dreadnought</em></strong> in February 1906. Driven by fast steam turbines and ten massive twelve-inch guns, she could outrun and smash any rival ship afloat.</p><p class=\"prose-p\">Yet Fisher’s dazzling triumph brought a harsh sting for London. Because this all-big-gun warship made older battleships look weak overnight, Britain’s vast lead in older fleets lost its punch. Both nations now raced almost from zero, as German yards widened the Kiel Canal to build dreadnoughts too.</p>",
           "image": "/images/hms_dreadnought_1906.jpg",
           "image_alt": "Official 1906 photograph inscribed H.M.S. DREADNOUGHT showing the revolutionary all-big-gun British battleship steaming at sea with steam-turbine funnels and 12-inch gun turrets",
-          "caption": "The Dreadnought Revolution — HMS Dreadnought at Sea (1906): Armed with ten 12-inch guns and fast steam turbines, First Sea Lord Jackie Fisher’s masterpiece made every older battleship obsolete overnight—allowing Germany to race Britain almost from scratch."
+          "caption": "The Dreadnought Revolution — HMS Dreadnought at Sea (1906): Armed with ten 12-inch guns and fast steam turbines, First Sea Lord Jackie Fisher’s masterpiece made every older battleship obsolete overnight—allowing Germany to race Britain almost from scratch.",
+          "plate_tabs": [
+            {
+              "label": "Dreadnought",
+              "image": "/images/hms_dreadnought_1906.jpg",
+              "image_alt": "Official 1906 photograph inscribed H.M.S. DREADNOUGHT showing the revolutionary all-big-gun British battleship steaming at sea with steam-turbine funnels and 12-inch gun turrets",
+              "caption": "The Dreadnought Revolution — HMS Dreadnought at Sea (1906): Armed with ten 12-inch guns and fast steam turbines, First Sea Lord Jackie Fisher’s masterpiece made every older battleship obsolete overnight—allowing Germany to race Britain almost from scratch."
+            },
+            {
+              "label": "Jackie Fisher",
+              "image": "/images/great_war/gw1_l3_cameo_jackie_fisher.jpg",
+              "image_alt": "Archival portrait photograph of Royal Navy First Sea Lord Admiral Sir John \"Jackie\" Fisher in uniform (George Grantham Bain Collection, Library of Congress)",
+              "caption": "Admiral Sir John \"Jackie\" Fisher (c. 1914–1915, Library of Congress): As First Sea Lord, Fisher drove the 366-day construction of HMS Dreadnought at Portsmouth, rendering every older battleship obsolete overnight."
+            },
+            {
+              "label": "Adm. Tirpitz",
+              "image": "/images/great_war/gw1_ki2_alfred_von_tirpitz.jpg",
+              "image_alt": "Studio portrait of German Grand Admiral Alfred von Tirpitz in Imperial German Navy uniform with his distinctive forked white beard",
+              "caption": "Grand Admiral Alfred von Tirpitz (c. 1905–1914, Naval Portrait Archive): State Secretary of the Imperial German Navy whose Naval Laws and \"Risk Theory\" triggered the costly Anglo-German Dreadnought arms race."
+            }
+          ]
         },
         {
           "act": 4,
@@ -5153,9 +5193,9 @@ export default {
         {
           "act": 1,
           "title": "The Central European Bloc: Dual Alliance & Triple Alliance (1879–1882)",
-          "image": "/images/great_war/maps/gw1_map_l4_alliances_balkan_powder_keg_1914.svg",
-          "image_alt": "KS3 historical GIS atlas map of 1914 Europe showing the Triple Alliance (Germany, Austria-Hungary, and Italy), the Triple Entente (France, Russia, and Great Britain), Bosnia-Herzegovina annexed by Austria-Hungary in October 1908, expanded Serbia and the 28 June 1914 Sarajevo assassination, Neutral Belgium, and the August 1914 Schlieffen invasion sweep",
-          "caption": "Reference Map: Europe’s rival alliance blocs (Triple Alliance vs Triple Entente), the 1908 Bosnian Annexation Crisis, expanded Serbia, Sarajevo (28 June 1914), and the Schlieffen sweep through Neutral Belgium (August 1914).",
+          "image": "/images/great_war/gw1_l1_cameo_bismarck_lenbach.jpg",
+          "image_alt": "1890 oil portrait of German Chancellor Otto von Bismarck in white Cuirassier uniform and spiked Pickelhaube helmet by Franz von Lenbach",
+          "caption": "Otto von Bismarck (Franz von Lenbach, 1890, Städtische Galerie im Lenbachhaus, Munich): Architect of the 1879 Dual Alliance with Austria-Hungary and the 1882 Triple Alliance, designed to isolate France and prevent a two-front war.",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Secret pens scratched in Vienna during October 1879 as Bismarck bound Germany to Austria-Hungary in the <strong>Dual Alliance</strong>. Both empires pledged full military aid if Russia ever struck either partner. Three years later, in May 1882, ambitious Italy joined Berlin and Vienna to create the <strong>Triple Alliance</strong>.</p><p class=\"prose-p\">Italy still coveted Austrian-held borderlands and stayed the pact’s weak link, even switching sides in 1915. Even so, this central armed bloc deeply rattled rival capitals. Fearing attack, lonely neighbours soon searched for strong partners of their own.</p>",
           "sources": [
             {
@@ -5444,7 +5484,27 @@ export default {
           "image_alt": "Colour front cover of Le Petit Journal (18 October 1908) titled LE REVEIL DE LA QUESTION D’ORIENT showing Austro-Hungarian Emperor Franz Joseph ripping Bosnia and Herzegovina from a floor map of European Turkey while Bulgaria’s Ferdinand crowns himself and Ottoman Sultan Abdul Hamid II watches with folded arms",
           "caption": "The October 1908 Bosnian Annexation Crisis (Le Petit Journal, 18 October 1908): Emperor Franz Joseph seizing Bosnia-Herzegovina outraged Serbia and humiliated Russia, which vowed never to back down to Austro-German threats again.",
           "sources": [],
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Furious crowds torched Austrian flags in Belgrade streets during October 1908. Without asking Europe’s powers, Austria-Hungary suddenly seized and <strong>annexed Bosnia and Herzegovina</strong> into its empire. Serbia roared in outrage because Serbs hoped to unite Bosnia’s Slavs into one nation reaching the Adriatic Sea.</p><p class=\"prose-p\">Tsar Nicholas II protested loudly for Serbia, yet Berlin stepped squarely behind Vienna with blunt threats of war. Still bruised from defeat by Japan, unready Russia backed down in bitter shame. Humiliated leaders in Moscow swore never to cave to German threats again.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Furious crowds torched Austrian flags in Belgrade streets during October 1908. Without asking Europe’s powers, Austria-Hungary suddenly seized and <strong>annexed Bosnia and Herzegovina</strong> into its empire. Serbia roared in outrage because Serbs hoped to unite Bosnia’s Slavs into one nation reaching the Adriatic Sea.</p><p class=\"prose-p\">Tsar Nicholas II protested loudly for Serbia, yet Berlin stepped squarely behind Vienna with blunt threats of war. Still bruised from defeat by Japan, unready Russia backed down in bitter shame. Humiliated leaders in Moscow swore never to cave to German threats again.</p>",
+          "plate_tabs": [
+            {
+              "label": "1908 Press",
+              "image": "/images/great_war/gw1_l4_b3_bosnian_crisis_1908_petit_journal.jpg",
+              "image_alt": "Colour front cover of Le Petit Journal (18 October 1908) titled LE REVEIL DE LA QUESTION D’ORIENT showing Austro-Hungarian Emperor Franz Joseph ripping Bosnia and Herzegovina from a floor map of European Turkey while Bulgaria’s Ferdinand crowns himself and Ottoman Sultan Abdul Hamid II watches with folded arms",
+              "caption": "The October 1908 Bosnian Annexation Crisis (Le Petit Journal, 18 October 1908): Emperor Franz Joseph seizing Bosnia-Herzegovina outraged Serbia and humiliated Russia, which vowed never to back down to Austro-German threats again."
+            },
+            {
+              "label": "Bosnia Stamp",
+              "image": "/images/great_war/museum/gw1_museum_bosnia_1906_stamp.jpg",
+              "image_alt": "1906 Austro-Hungarian 30-heller postage stamp inscribed BOSNIEN-HERZEGOWINA depicting a Habsburg postal convoy travelling through mountainous terrain",
+              "caption": "Austro-Hungarian Postage Stamp for Bosnia-Herzegovina (1906, Philatelic Archive): Even before the October 1908 annexation, Vienna stamped Habsburg authority onto Bosnia-Herzegovina, fuelling Serbian nationalist outrage."
+            },
+            {
+              "label": "Tsar Nicholas",
+              "image": "/images/great_war/gw1_l6_cameo_tsar_nicholas_ii.jpg",
+              "image_alt": "1900 oil portrait of Tsar Nicholas II of Russia in military tunic painted by Valentin Serov (State Tretyakov Gallery, Moscow)",
+              "caption": "Tsar Nicholas II of Russia (Valentin Serov, 1900, State Tretyakov Gallery, Moscow): Forced to back down in 1908 after Germany threatened war, the Tsar vowed Russia would never suffer a second humiliation over Serbia."
+            }
+          ]
         },
         {
           "act": 5,
@@ -6799,7 +6859,27 @@ export default {
             }
           ],
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Crowds lined sunlit quays in Sarajevo on 28 June 1914 as Archduke <strong>Franz Ferdinand</strong>, heir to Austria-Hungary’s throne, rode past beside his wife Sophie. Young Bosnian Serbs from the secret nationalist <strong>Black Hand</strong> waited along the road with bombs and pistols. The royal open-top car narrowly dodged a morning bomb blast.</p><p class=\"prose-p\">Minutes later, the driver took a wrong turn onto Franz Josef Street and stalled beside Schiller’s café. Nineteen-year-old <strong>Gavrilo Princip</strong> stood paces away on the kerb. Stepping forward, Princip fired two shots, killing both the Archduke and Sophie.</p>",
-          "pair_bridge": "Police motorcade map vs Princip’s arrest mugshot"
+          "pair_bridge": "Police motorcade map vs Princip’s arrest mugshot",
+          "plate_tabs": [
+            {
+              "label": "Sarajevo 1914",
+              "image": "/images/great_war/gw1_l5_b0_franz_ferdinand_sarajevo_car_1914.jpg",
+              "image_alt": "Authentic photograph signed W. TAUSCH, SARAJEVO. 1914 showing Archduke Franz Ferdinand in plumed helmet and Duchess Sophie seated in their open-top Gräf & Stift motorcar outside Sarajevo Town Hall on 28 June 1914 minutes before their assassination",
+              "caption": "Final Minutes Before the Shots — Franz Ferdinand & Sophie Leaving Sarajevo Town Hall (28 June 1914, photographed by Walter Tausch): Minutes later, a wrong turn into Franz Josef Street brought their open-top car directly in front of Gavrilo Princip."
+            },
+            {
+              "label": "Museum Car",
+              "image": "/images/great_war/museum/gw1_museum_sarajevo_car_hgm.jpg",
+              "image_alt": "Preserved dark-green 1910 Gräf & Stift Double Phaeton open touring car in which Archduke Franz Ferdinand and Sophie were assassinated, displayed at the Museum of Military History in Vienna",
+              "caption": "The 1910 Gräf & Stift Touring Car (Heeresgeschichtliches Museum, Vienna): The actual open-topped vehicle in which Archduke Franz Ferdinand and Duchess Sophie were shot after their chauffeur took a wrong turn onto Franz Joseph Street."
+            },
+            {
+              "label": "Press Cover",
+              "image": "/units/great_war/assets/sarajevo_assassination_beltrame_1914.jpg",
+              "image_alt": "Colour cover illustration by Achille Beltrame for La Domenica del Corriere (5–12 July 1914) showing Gavrilo Princip firing into the Archduke’s open car in Sarajevo",
+              "caption": "Achille Beltrame, La Domenica del Corriere (5–12 July 1914, Biblioteca Nazionale Braidense, Milan): Illustrated press reports spread news of the Sarajevo assassination across Europe within days, igniting the July Crisis."
+            }
+          ]
         },
         {
           "act": 2,

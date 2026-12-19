@@ -694,7 +694,27 @@ export default {
           "caption": "Alfred Leete’s iconic September 1914 design \"Britons: [Kitchener] Wants YOU — Join Your Country’s Army!\" (Imperial War Museums Art.IWM PST 2734): Lacking peacetime conscription, War Secretary Lord Kitchener appealed directly for hundreds of thousands of volunteers.",
           "heading": "Kitchener’s Warning & The Urgent Call for Volunteers",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Inside Whitehall’s crowded War Office in August 1914, staff officers confronted an alarming arithmetic crisis. Unlike continental empires that mobilised millions of conscripts overnight, Britain maintained no peacetime conscription laws and relied heavily on naval supremacy. Its small regular British Expeditionary Force (BEF) fielded barely 120,000 professional soldiers.</p><p class=\"prose-p\">Newly appointed War Secretary Lord Kitchener rejected Cabinet illusions of a brief campaign. Warning that modern industrial warfare would devour men for at least three years, Kitchener issued an urgent national appeal for 500,000 volunteers. Recruiting halls soon echoed with footsteps as patriotic British citizens rushed to enlist immediately.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Inside Whitehall’s crowded War Office in August 1914, staff officers confronted an alarming arithmetic crisis. Unlike continental empires that mobilised millions of conscripts overnight, Britain maintained no peacetime conscription laws and relied heavily on naval supremacy. Its small regular British Expeditionary Force (BEF) fielded barely 120,000 professional soldiers.</p><p class=\"prose-p\">Newly appointed War Secretary Lord Kitchener rejected Cabinet illusions of a brief campaign. Warning that modern industrial warfare would devour men for at least three years, Kitchener issued an urgent national appeal for 500,000 volunteers. Recruiting halls soon echoed with footsteps as patriotic British citizens rushed to enlist immediately.</p>"
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Inside Whitehall’s crowded War Office in August 1914, staff officers confronted an alarming arithmetic crisis. Unlike continental empires that mobilised millions of conscripts overnight, Britain maintained no peacetime conscription laws and relied heavily on naval supremacy. Its small regular British Expeditionary Force (BEF) fielded barely 120,000 professional soldiers.</p><p class=\"prose-p\">Newly appointed War Secretary Lord Kitchener rejected Cabinet illusions of a brief campaign. Warning that modern industrial warfare would devour men for at least three years, Kitchener issued an urgent national appeal for 500,000 volunteers. Recruiting halls soon echoed with footsteps as patriotic British citizens rushed to enlist immediately.</p>",
+          "plate_tabs": [
+            {
+              "label": "1914 Poster",
+              "image": "/images/great_war_part2/gw2_l1_b0_kitchener_wants_you_leete_1914.jpg",
+              "image_alt": "Alfred Leete’s iconic September 1914 recruitment poster reading BRITONS: KITCHENER WANTS YOU — JOIN YOUR COUNTRY’S ARMY! GOD SAVE THE KING with Field Marshal Lord Kitchener pointing directly at the viewer",
+              "caption": "Alfred Leete’s iconic September 1914 design \"Britons: [Kitchener] Wants YOU — Join Your Country’s Army!\" (Imperial War Museums Art.IWM PST 2734): Lacking peacetime conscription, War Secretary Lord Kitchener appealed directly for hundreds of thousands of volunteers."
+            },
+            {
+              "label": "Kitchener",
+              "image": "/images/great_war_part2/gw2_l1_cameo_lord_kitchener_portrait.jpg",
+              "image_alt": "Formal portrait photograph of Field Marshal Horatio Herbert Kitchener in full military uniform with medals and aiguillettes",
+              "caption": "Field Marshal Lord Kitchener (c. 1900–1914, National Portrait Gallery Archive): Appointed Secretary of State for War in August 1914, Kitchener warned the Cabinet the conflict would last at least three years and require millions of volunteers."
+            },
+            {
+              "label": "1914 Gift Tin",
+              "image": "/images/great_war_part2/museum/gw2_museum_01_princess_mary_tin_1914.jpg",
+              "image_alt": "Embossed brass Princess Mary Christmas 1914 gift box bearing her profile portrait, monogram M, and the names of Allied nations (Auckland War Memorial Museum)",
+              "caption": "Princess Mary’s Christmas 1914 Brass Gift Tin (December 1914, Auckland War Memorial Museum, Acc. 1989.79): Sent to every British and Empire soldier and sailor on active service that first winter, symbolising national backing for the volunteers."
+            }
+          ]
         },
         {
           "ref": "1.2",
@@ -2170,9 +2190,9 @@ export default {
             "Against rapid-firing machine guns and bursting artillery shrapnel sweeping open fields, surface movement became suicidal. Desperate infantrymen immediately dug protective earthen ditches to survive. Soon soldiers carved an unbroken 400-mile fortified front line stretching from the North Sea coast to the Swiss border."
           ],
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Autumn rain turned Flanders turnip fields to mud as Maxim bullets pinned British cavalry flat in October 1914. Fluid mobile warfare ended during the Race to the Sea, when rival armies tried repeatedly to outflank each other until reaching the English Channel coast.</p><p class=\"prose-p\">Against rapid-firing machine guns and bursting artillery shrapnel sweeping open fields, surface movement became suicidal. Desperate infantrymen immediately dug protective earthen ditches to survive. Soon soldiers carved an unbroken 400-mile fortified front line stretching from the North Sea coast to the Swiss border.</p>",
-          "image": "/images/great_war_part2/maps/gw2_map_l2_western_front_stalemate_somme_1914_18.svg",
-          "image_alt": "KS3 Year 9 1:10m historical GIS atlas map of the entire 440-mile Western Front from Nieuwpoort on the Belgian North Sea coast through Ypres, the Somme, Compiègne, the Marne, and Fortress Verdun to the Neutral Swiss border (1914–1918), showing Allied France, SE England, German-occupied Belgium and north-eastern France, the 1914 German Empire including Alsace-Lorraine, Neutral Netherlands, Luxembourg, and Neutral Switzerland",
-          "caption": "Reference Map: The unbroken 440-mile Western Front trench stalemate from the Belgian North Sea coast (Nieuwpoort) to the Neutral Swiss border (1914–1918), highlighting the Race to the Sea, the Ypres Salient, Fortress Verdun, the Somme (1 July 1916), and the 1918 Allied Hundred Days breakthrough.",
+          "image": "/images/great_war_part2/gw2_gr1_german_trench_western_front.jpg",
+          "image_alt": "Winter 1914–1915 photograph of German infantry wearing Pickelhaube helmets keeping watch and resting inside a snow-covered frontline trench on the Western Front",
+          "caption": "Frontline Trench in Winter on the Western Front (c. 1914–1915, Wikimedia Commons): Machine guns and rapid-fire artillery ended mobile warfare during the 1914 Race to the Sea, forcing both armies underground into 440 miles of trenches.",
           "heading": "Firepower Superiority & The Western Front Stalemate",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Autumn rain turned Flanders turnip fields to mud as Maxim bullets pinned British cavalry flat in October 1914. Fluid mobile warfare ended during the Race to the Sea, when rival armies tried repeatedly to outflank each other until reaching the English Channel coast.</p><p class=\"prose-p\">Against rapid-firing machine guns and bursting artillery shrapnel sweeping open fields, surface movement became suicidal. Desperate infantrymen immediately dug protective earthen ditches to survive. Soon soldiers carved an unbroken 400-mile fortified front line stretching from the North Sea coast to the Swiss border.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.1]</span> Autumn rain turned Flanders turnip fields to mud as Maxim bullets pinned British cavalry flat in October 1914. Fluid mobile warfare ended during the Race to the Sea, when rival armies tried repeatedly to outflank each other until reaching the English Channel coast.</p><p class=\"prose-p\">Against rapid-firing machine guns and bursting artillery shrapnel sweeping open fields, surface movement became suicidal. Desperate infantrymen immediately dug protective earthen ditches to survive. Soon soldiers carved an unbroken 400-mile fortified front line stretching from the North Sea coast to the Swiss border.</p>",
@@ -2364,7 +2384,27 @@ export default {
           "heading": "1 July 1916: The Catastrophe of the Somme",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> At 7:30 a.m. on 1 July 1916, brass whistles echoed across Picardy ridges as heavily laden battalions climbed into sunshine. General Sir Douglas Haig launched the Somme offensive to relieve French forces at Verdun. A seven-day bombardment fired 1.5 million shells at German lines.</p><p class=\"prose-p\">However, shrapnel failed to cut thick barbed wire, while defenders waited safely inside deep reinforced underground shelters. Emerging with Maxim machine guns as British lines crossed No Man’s Land, German gunners inflicted 57,470 casualties, including 19,240 dead, in a single day.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> At 7:30 a.m. on 1 July 1916, brass whistles echoed across Picardy ridges as heavily laden battalions climbed into sunshine. General Sir Douglas Haig launched the Somme offensive to relieve French forces at Verdun. A seven-day bombardment fired 1.5 million shells at German lines.</p><p class=\"prose-p\">However, shrapnel failed to cut thick barbed wire, while defenders waited safely inside deep reinforced underground shelters. Emerging with Maxim machine guns as British lines crossed No Man’s Land, German gunners inflicted 57,470 casualties, including 19,240 dead, in a single day.</p>",
-          "pair_bridge": "Frontline gunner’s 1 July account vs Haig’s pre-battle plan"
+          "pair_bridge": "Frontline gunner’s 1 July account vs Haig’s pre-battle plan",
+          "plate_tabs": [
+            {
+              "label": "Thiepval",
+              "image": "/images/great_war_part2/gw2_l2_b3_thiepval_memorial_somme.jpg",
+              "image_alt": "Sir Edwin Lutyens’s towering red-brick and Portland-stone arched Thiepval Memorial to the Missing of the Somme rising above wooded Somme ridges beside a Commonwealth War Graves cemetery Cross of Sacrifice",
+              "caption": "Sir Edwin Lutyens’s Thiepval Memorial to the Missing of the Somme, Picardy: Inscribed with the names of over 72,000 British and South African servicemen with no known grave—symbolising the human cost of the Somme offensive that began with 57,470 British casualties on 1 July 1916."
+            },
+            {
+              "label": "Trench Whistle",
+              "image": "/images/great_war_part2/museum/gw2_museum_02_acme_trench_whistle.jpg",
+              "image_alt": "Weathered First World War brass trench whistle with verdigris patina and lanyard ring (Auckland War Memorial Museum)",
+              "caption": "First World War Brass Trench Whistle (c. 1914–1918, Auckland War Memorial Museum, Acc. 1997.15.19): At 7:30 a.m. on 1 July 1916, officers blew whistles like this along the Somme line to order heavily laden battalions over the parapet."
+            },
+            {
+              "label": "Gen. Haig",
+              "image": "/images/great_war_part2/gw2_l2_cameo_douglas_haig_portrait.jpg",
+              "image_alt": "Profile archival portrait photograph of Field Marshal Sir Douglas Haig wearing British Army uniform and campaign medals (Library of Congress)",
+              "caption": "General Sir Douglas Haig (c. 1915–1917, Library of Congress): Commander of the British Expeditionary Force during the 1916 Somme offensive, whose reputation remains fiercely debated between critics of attrition and historians of the 1918 victory."
+            }
+          ]
         },
         {
           "ref": "2.5",
@@ -3660,9 +3700,9 @@ export default {
           "heading": "Mobilising the Empire: A Truly Global Lifeline",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Steam winches groaned across bustling wartime docks in Calcutta, Sydney, and Halifax as grain crates and khaki regiments boarded troopships. The Great War was a truly global imperial conflict. Britain mobilised over four million colonial and dominion personnel across five populated continents.</p><p class=\"prose-p\">Merchant fleets braved lethal German submarine warfare to haul vital wheat, oil, and raw materials from distant overseas colonies to British ports. That vast imperial supply lifeline fed anxious British cities, fuelled Royal Navy warships, and provided labour that prevented Allied economic collapse.</p>",
           "body": "<p class=\"prose-p\"><span class=\"para-ref\">[3.1]</span> Steam winches groaned across bustling wartime docks in Calcutta, Sydney, and Halifax as grain crates and khaki regiments boarded troopships. The Great War was a truly global imperial conflict. Britain mobilised over four million colonial and dominion personnel across five populated continents.</p><p class=\"prose-p\">Merchant fleets braved lethal German submarine warfare to haul vital wheat, oil, and raw materials from distant overseas colonies to British ports. That vast imperial supply lifeline fed anxious British cities, fuelled Royal Navy warships, and provided labour that prevented Allied economic collapse.</p>",
-          "image": "/images/great_war_part2/maps/gw2_map_l3_global_empire_forgotten_fronts_1914_18.svg",
-          "image_alt": "KS3 Year 9 1:50m global GIS historical atlas map of the British Empire in the First World War (1914–1918), charting troop and supply sea-lanes connecting undivided British India (~1.4 million volunteers and Sepoy Khudadad Khan VC), Gallipoli and the Middle East (ANZAC, British, Irish, and Indian troops), the Caribbean and British West Indies Regiment (~15,600 men), East and West Africa (>1 million Carrier Corps porters), Shandong in China (~140,000 Chinese Labour Corps workers), Canada, Australia, and New Zealand to Britain and the Western Front",
-          "caption": "Reference Map: Global mobilisation of the British Empire and Allied logistics lifelines across five continents (1914–1918)—uniting ~1.4 million Indian volunteers, ANZAC forces at Gallipoli, 15,600 Caribbean BWIR soldiers, over 1 million African Carrier Corps porters, and ~140,000 Chinese Labour Corps workers.",
+          "image": "/images/gw_empire_needs_men.jpg",
+          "image_alt": "March 1915 British recruitment poster by Arthur Wardle titled THE EMPIRE NEEDS MEN! depicting a British lion standing on a crag watched by younger lions representing the Overseas States",
+          "caption": "Arthur Wardle, \"The Empire Needs Men!\" (Parliamentary Recruiting Committee Poster No. 58, March 1915, Imperial War Museums): Britain relied on millions of soldiers, labourers, and supplies mobilised from India, Africa, the Caribbean, and the Dominions.",
           "stage_hook_map": {
             "id": "gw2-l3-global-empire-forgotten-fronts-map",
             "title": "A Truly Global War: Mobilising the British Empire & Forgotten Fronts (1914–18)",
@@ -3823,7 +3863,27 @@ export default {
           "image": "/images/great_war_part2/gw2_l3_b1_indian_mg_crew_flanders_1914.jpg",
           "image_alt": "Three turbaned Indian Army infantrymen crouching behind a mud-and-sandbag parapet in Flanders during winter 1914–1915 firing a belt-fed Maxim machine gun mounted on a tripod across flat fields",
           "caption": "Indian Expeditionary Force Machine-Gun Crew in Action in Flanders (Winter 1914–1915, Imperial War Museums): Rushed to France in thin khaki cotton uniforms, 130,000 Indian Corps soldiers helped halt the German drive toward the Channel ports at First Ypres.",
-          "pair_bridge": "Wounded sepoy’s censored letter vs 129th Baluchis photo"
+          "pair_bridge": "Wounded sepoy’s censored letter vs 129th Baluchis photo",
+          "plate_tabs": [
+            {
+              "label": "Flanders Crew",
+              "image": "/images/great_war_part2/gw2_l3_b1_indian_mg_crew_flanders_1914.jpg",
+              "image_alt": "Three turbaned Indian Army infantrymen crouching behind a mud-and-sandbag parapet in Flanders during winter 1914–1915 firing a belt-fed Maxim machine gun mounted on a tripod across flat fields",
+              "caption": "Indian Expeditionary Force Machine-Gun Crew in Action in Flanders (Winter 1914–1915, Imperial War Museums): Rushed to France in thin khaki cotton uniforms, 130,000 Indian Corps soldiers helped halt the German drive toward the Channel ports at First Ypres."
+            },
+            {
+              "label": "Khudadad VC",
+              "image": "/images/great_war_part2/gw2_ki3_khudadad_khan_vc_1915.jpg",
+              "image_alt": "Daily Mirror newspaper feature dated 26 January 1915 headlined THE FIRST INDIAN TO WIN THE VICTORIA CROSS showing a portrait of Sepoy Khudadad Khan of the 129th Baluchis",
+              "caption": "The Daily Mirror (26 January 1915, British Newspaper Archive): Celebrating Sepoy Khudadad Khan of the 129th Duke of Connaught’s Own Baluchis, who held his machine-gun post alone while wounded at Hollebeke to become the first Indian Victoria Cross recipient."
+            },
+            {
+              "label": "Garhwal Rifles",
+              "image": "/images/great_war_part2/gw2_gr2_garhwal_riflemen_france_1915.jpg",
+              "image_alt": "Four soldiers of the Royal Garhwal Rifles kneeling with Lee-Enfield rifles and slouch hats beside a brick wall in France during summer 1915 (British Library India Office Records)",
+              "caption": "Soldiers of the Royal Garhwal Rifles in France (Summer 1915, British Library India Office Records): Indian Army infantry held crucial sectors of the Western Front at Ypres, Neuve Chapelle, and Loos during the opening year of trench warfare."
+            }
+          ]
         },
         {
           "ref": "3.3",
@@ -5336,7 +5396,27 @@ export default {
           "caption": "Stanhope Alexander Forbes, The Munition Girls (1918, oil on canvas): Nearly one million \"munitionettes\" worked twelve-hour shifts forging shells and packing toxic TNT—turning their skin bright yellow (\"Canary Girls\") while producing 80% of Britain’s ammunition.",
           "heading": "Canary Girls & Female Industrial Mobilisation",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Yellow explosive dust coated aprons and scarred hands inside roaring filling sheds where rows of young women packed brass shell casings. With millions of men overseas, nearly one million British women entered heavy munitions factories. Their industrial labour proved indispensable to keeping artillery supplied.</p><p class=\"prose-p\">Dubbed Canary Girls, workers handling poisonous TNT and cordite suffered bright yellow skin, green hair, and painful toxic jaundice. They also risked catastrophic blasts such as the 1917 Silvertown explosion, which killed seventy-three people, yet female labourers produced 80% of all British shells.</p>",
-          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Yellow explosive dust coated aprons and scarred hands inside roaring filling sheds where rows of young women packed brass shell casings. With millions of men overseas, nearly one million British women entered heavy munitions factories. Their industrial labour proved indispensable to keeping artillery supplied.</p><p class=\"prose-p\">Dubbed Canary Girls, workers handling poisonous TNT and cordite suffered bright yellow skin, green hair, and painful toxic jaundice. They also risked catastrophic blasts such as the 1917 Silvertown explosion, which killed seventy-three people, yet female labourers produced 80% of all British shells.</p>"
+          "body": "<p class=\"prose-p\"><span class=\"para-ref\">[4.4]</span> Yellow explosive dust coated aprons and scarred hands inside roaring filling sheds where rows of young women packed brass shell casings. With millions of men overseas, nearly one million British women entered heavy munitions factories. Their industrial labour proved indispensable to keeping artillery supplied.</p><p class=\"prose-p\">Dubbed Canary Girls, workers handling poisonous TNT and cordite suffered bright yellow skin, green hair, and painful toxic jaundice. They also risked catastrophic blasts such as the 1917 Silvertown explosion, which killed seventy-three people, yet female labourers produced 80% of all British shells.</p>",
+          "plate_tabs": [
+            {
+              "label": "Munition Girls",
+              "image": "/images/great_war_part2/gw2_l4_b3_forbes_the_munition_girls_1918.jpg",
+              "image_alt": "Stanhope Alexander Forbes’s 1918 oil painting The Munition Girls depicting female factory workers in headscarves and overalls rolling red-hot steel artillery shell casings beneath a towering hydraulic forge press",
+              "caption": "Stanhope Alexander Forbes, The Munition Girls (1918, oil on canvas): Nearly one million \"munitionettes\" worked twelve-hour shifts forging shells and packing toxic TNT—turning their skin bright yellow (\"Canary Girls\") while producing 80% of Britain’s ammunition."
+            },
+            {
+              "label": "War Badge",
+              "image": "/images/great_war_part2/museum/gw2_museum_04_on_war_service_badge_1915.jpg",
+              "image_alt": "Brass 1915 ON WAR SERVICE lapel badge topped with a crown and bearing three ordnance field guns on a central shield (Sheffield 1914 / Europeana)",
+              "caption": "Ministry of Munitions \"On War Service\" Lapel Badge (1915, Europeana 1914–1918 / Sheffield 1914 Collection): Issued to vital munitions workers on the Home Front to recognise their essential wartime industrial labour."
+            },
+            {
+              "label": "War Nurses",
+              "image": "/images/great_war_part2/gw2_gr3_british_nurses_ward_france_nls.jpg",
+              "image_alt": "British military nurses tending wounded soldiers lying in stacked stretchers inside a wartime ambulance train carriage in France (National Library of Scotland)",
+              "caption": "British Nurses Aboard an Ambulance Train in France (c. 1915–1918, National Library of Scotland): Alongside nearly one million female munitions workers, tens of thousands of women served as VAD and military nurses close to the front lines."
+            }
+          ]
         },
         {
           "ref": "4.5",

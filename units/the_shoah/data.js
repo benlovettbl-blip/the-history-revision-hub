@@ -530,9 +530,9 @@ export default {
         {
           "act": 1,
           "title": "The European Mosaic: 9.5 Million Lives (c. 1930s)",
-          "image": "/images/the_shoah/maps/shoah_map_l1_prewar_jewish_life_europe_1933.svg",
-          "image_alt": "KS3 Year 9 historical GIS choropleth atlas map of interwar Europe (c. 1933) showing pre-war Jewish population distribution across Poland (~3.3 million), the Western Soviet Union (~2.5 million), Romania (~756,000), Germany (~525,000), Hungary (~445,000), Czechoslovakia (~357,000), Western Europe, and Sephardic Salonica, Greece (~55,000)",
-          "caption": "Reference Map: Pre-war European Jewish population distribution across interwar borders (c. 1933)—contrasting the Yiddish-speaking heartlands of Poland (~3.3 million) and the Western USSR (~2.5 million) with integrated Central/Western citizens and Sephardic Salonica.",
+          "image": "/images/shoah_cover.jpg",
+          "image_alt": "Pre-war outdoor portrait of the Kracowski family — nine relatives across three generations seated and standing together in a garden on 1 September 1935",
+          "caption": "The Kracowski Family Portrait (1 September 1935, Kracowski Family Collection / Wikimedia Commons): Before the Shoah, around 9.5 million Jewish men, women, and children lived rich, varied everyday lives across Europe as families, pupils, and citizens.",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Around 9.5 million Jewish people lived across Europe in the early 1930s, under two percent of the continent’s total. Some kept strict religious faith, while others lived modern city lives. Their languages, dress, and daily work varied sharply from country to country.</p><p class=\"prose-p\">Over sixty percent lived in Central and Eastern Europe, above all in Poland, Hungary, Romania, and the Soviet Union. Millions spoke Yiddish at home as their daily tongue. Smaller groups in Germany, Britain, and France shaped science, literature, and public life.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[1.1]</span> Around 9.5 million Jewish people lived across Europe in the early 1930s, under two percent of the continent’s total. Some kept strict religious faith, while others lived modern city lives. Their languages, dress, and daily work varied sharply from country to country.</p><p class=\"prose-p\">Over sixty percent lived in Central and Eastern Europe, above all in Poland, Hungary, Romania, and the Soviet Union. Millions spoke Yiddish at home as their daily tongue. Smaller groups in Germany, Britain, and France shaped science, literature, and public life.</p>",
           "stage_hook_map": {
@@ -743,6 +743,26 @@ export default {
               "target_stage": 2,
               "evidential_move": "Evidences Dynamic Urban Culture In Warsaw",
               "story_bridge": "This Nalewki Street bookstore photograph and report reveal the bustling Yiddish papers and theatres that powered Warsaw's Jewish heartland."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Tarbut School",
+              "image": "/images/upgraded/ks3-modern/shoah_l1_block1_tarbut_school_poland_1933.jpg",
+              "image_alt": "Pre-war group photograph of Jewish pupils and teachers of the second graduating class of the Tarbut Hebrew-Jewish school in Kostopol, interwar Poland, 1933",
+              "caption": "Jewish pupils and teachers of the 'Tarbut' school in Kostopol, Poland (1933), exemplifying the vibrant educational, literary, and communal traditions of interwar Eastern European Jewry."
+            },
+            {
+              "label": "Vilna Journal",
+              "image": "/images/the_shoah/shoah_gr0_vilna_yiddish_youth_journal_1926.jpg",
+              "image_alt": "Illustrated cover of the October 1926 Yiddish children’s monthly magazine Grininke Beymelekh published in Vilna showing three children beneath birch trees",
+              "caption": "Grininke Beymelekh (\"Little Green Trees\", October 1926, YIVO / National Library of Israel): Published in Vilna by the Naye Yidishe Folksshul press, this illustrated Yiddish children’s magazine reflects the flourishing literary and educational culture of pre-war Eastern Europe."
+            },
+            {
+              "label": "A. Einstein",
+              "image": "/images/the_shoah/shoah_l1_cameo_albert_einstein_1921.jpg",
+              "image_alt": "1921 studio portrait of physicist Albert Einstein holding chalk beside a lecture blackboard in Vienna, photographed by Ferdinand Schmutzer",
+              "caption": "Albert Einstein (Ferdinand Schmutzer, 1921, Austrian National Library): Nobel laureate physicist whose scholarship exemplifies the deep contributions of European Jewish scientists, writers, and citizens to interwar civic life."
             }
           ]
         },
@@ -4226,6 +4246,26 @@ export default {
               "evidential_move": "Maps Spatial Confinement Inside Warsaw Ghetto",
               "story_bridge": "This October 1940 German street plan marks the brick boundary wall built to pack over 400,000 Warsaw Jews into 1.3 square miles."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Ghetto Wall",
+              "image": "/images/the_shoah/shoah_l3_b2_warsaw_ghetto_wall_zelaznej_bramy.jpg",
+              "image_alt": "High brick perimeter wall sealing off the Warsaw Ghetto along the edge of Plac Żelaznej Bramy while pedestrians and street traffic pass outside the enclosure",
+              "caption": "The three-metre brick perimeter wall sealing off the Warsaw Ghetto at Plac Żelaznej Bramy (1940–1941): Imprisoning over 450,000 Jewish men, women, and children inside just 1.3 square miles at an average density of seven to nine people per room."
+            },
+            {
+              "label": "Dr J. Korczak",
+              "image": "/images/the_shoah/shoah_l3_cameo_janusz_korczak.jpg",
+              "image_alt": "Dignified c. 1933–1938 studio portrait of Polish-Jewish paediatrician, author, and orphanage director Dr Janusz Korczak wearing round spectacles",
+              "caption": "Dr Janusz Korczak (c. 1933–1938, Biblioteka Narodowa): Renowned children’s doctor and educator who maintained his Warsaw Ghetto orphanage with dignity, refusing personal rescue to remain with the children in August 1942."
+            },
+            {
+              "label": "Secret Archive",
+              "image": "/images/the_shoah/shoah_gr2_ringelblum_chronicle_manuscript.jpg",
+              "image_alt": "Two handwritten Yiddish manuscript pages from historian Emanuel Ringelblum’s clandestine Oneg Shabbat archive written inside the Warsaw Ghetto (1940–1942)",
+              "caption": "Emanuel Ringelblum’s Oneg Shabbat Manuscript (1940–1942, Jewish Historical Institute, Warsaw): Buried underground in metal boxes and milk cans, thousands of handwritten diaries, essays, and reports preserved Jewish voices in their own words."
+            }
           ]
         },
         {
@@ -5861,9 +5901,9 @@ export default {
           "title": "Operation Barbarossa: A War of Annihilation (June 1941)",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Over three million German and allied troops crossed the Soviet border at dawn on 22 June 1941. Unlike campaigns in the west, Adolf Hitler planned Operation Barbarossa as a racial war of extermination, which Nazi leaders called <em>Vernichtungskrieg</em>. From day one, orders marked both Jews and Soviet officers for death.</p><p class=\"prose-p\">Nazi propaganda soaked soldiers in the Judeo-Bolshevism myth, a lie claiming Jews secretly ran Soviet communism. Before marching east, leaders of Germany’s regular army, the <em>Wehrmacht</em>, issued the criminal Commissar Order. Troops were told to shoot captured Soviet political officers on the spot without trial.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[4.1]</span> Over three million German and allied troops crossed the Soviet border at dawn on 22 June 1941. Unlike campaigns in the west, Adolf Hitler planned Operation Barbarossa as a racial war of extermination, which Nazi leaders called <em>Vernichtungskrieg</em>. From day one, orders marked both Jews and Soviet officers for death.</p><p class=\"prose-p\">Nazi propaganda soaked soldiers in the Judeo-Bolshevism myth, a lie claiming Jews secretly ran Soviet communism. Before marching east, leaders of Germany’s regular army, the <em>Wehrmacht</em>, issued the criminal Commissar Order. Troops were told to shoot captured Soviet political officers on the spot without trial.</p>",
-          "image": "/images/the_shoah/maps/shoah_map_l4_ghettos_barbarossa_bullets_1939_42.svg",
-          "image_alt": "KS3 Year 9 historical GIS atlas map of Eastern Central Europe (1939–1942) showing sealed ghettos in Occupied Poland (Warsaw, Łódź, Kraków, Lublin), the 22 June 1941 Operation Barbarossa start line, Einsatzgruppen A, B, C, and D advances into the Baltic States, Belarus, and Ukraine, mass-shooting sites at Kaunas, Ponary Forest (Vilna), and Babi Yar (Kyiv), and the first stationary gas-van camp at Chełmno (December 1941)",
-          "caption": "Reference Map: Sealed ghettos in Occupied Poland (1939–40), the 22 June 1941 Operation Barbarossa launch line, Einsatzgruppen A–D “Holocaust by Bullets” mass-shooting sites (Ponary, Babi Yar), and Chełmno (December 1941).",
+          "image": "/images/the_shoah/shoah_l4_cameo_benjamin_ferencz_nuremberg.jpg",
+          "image_alt": "Archival 1947 courtroom photograph of 27-year-old US Chief Prosecutor Benjamin Ferencz seated beside a microphone and case documents at the Nuremberg Einsatzgruppen Trial",
+          "caption": "Chief Prosecutor Benjamin Ferencz at the Nuremberg Einsatzgruppen Trial (1947, US Army Signal Corps / NARA): Using captured SS operational reports from Operation Barbarossa as documentary proof, Ferencz prosecuted the mobile killing-squad commanders for crimes against humanity.",
           "stage_hook_map": {
             "id": "shoah-l4-ghettos-barbarossa-bullets-map",
             "image": "/images/the_shoah/maps/shoah_map_l4_ghettos_barbarossa_bullets_1939_42.svg",
@@ -7740,9 +7780,9 @@ export default {
         {
           "act": 1,
           "title": "The Wannsee Conference: Coordinating Murder (20 January 1942)",
-          "image": "/images/the_shoah/maps/shoah_map_l5_final_solution_resistance_1942_44.svg",
-          "image_alt": "KS3 Year 9 historical GIS atlas map of Axis-dominated Europe (1942–1944) showing the Wannsee Villa in Berlin (20 January 1942), railway deportation routes from France, the Netherlands, Italy, Greece, and Hungary to Occupied Poland, Operation Reinhard death camps (Bełżec, Sobibór, Treblinka), Auschwitz-Birkenau, the Warsaw Ghetto Uprising (April–May 1943), and the October 1943 Danish sea rescue to Neutral Sweden",
-          "caption": "Reference Map: The Nazi Final Solution (1942-44) - continental railway deportations after the Wannsee Conference, Operation Reinhard extermination camps, Auschwitz-Birkenau, armed Jewish resistance revolts, and the October 1943 Danish sea rescue.",
+          "image": "/images/auschwitz_crematorium_ii_blueprint_1942.jpg",
+          "image_alt": "1942 architectural elevation drawing prepared by the SS Central Construction Office at Auschwitz showing the exterior facade and tall chimney of Crematorium II",
+          "caption": "Architectural Elevation Drawing, SS Central Construction Office, Auschwitz (1942, USHMM / Auschwitz-Birkenau State Museum): Bureaucratic construction blueprints preserve documentary proof of how the Nazi state planned and built industrial killing centres after the Wannsee Conference.",
           "text": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Fifteen senior Nazi leaders sat round a Berlin lakeside table on 20 January 1942. Over half the SS officers and civil servants at the ninety-minute Wannsee Conference held doctorates. Chaired by Reinhard Heydrich, they met to align state offices and railways behind the \"Final Solution\".</p><p class=\"prose-p\">Since mass murder had already started in the east, nobody debated whether to kill. Instead, SS officer Adolf Eichmann kept the minutes and drew up death lists across Europe. His table marked eleven million Jews, even in Britain and neutral states, for total murder.</p>",
           "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.1]</span> Fifteen senior Nazi leaders sat round a Berlin lakeside table on 20 January 1942. Over half the SS officers and civil servants at the ninety-minute Wannsee Conference held doctorates. Chaired by Reinhard Heydrich, they met to align state offices and railways behind the \"Final Solution\".</p><p class=\"prose-p\">Since mass murder had already started in the east, nobody debated whether to kill. Instead, SS officer Adolf Eichmann kept the minutes and drew up death lists across Europe. His table marked eleven million Jews, even in Britain and neutral states, for total murder.</p>",
           "stage_hook_map": {
@@ -9877,7 +9917,27 @@ export default {
               "story_bridge": "Japanese diplomat Chiune Sugihara's handwritten Kaunas visas show an individual rescuer defying orders to save thousands alongside Europe's Righteous communities."
             }
           ],
-          "pair_bridge": "Danish collective boatlift vs individual diplomatic visa rescue"
+          "pair_bridge": "Danish collective boatlift vs individual diplomatic visa rescue",
+          "plate_tabs": [
+            {
+              "label": "Le Chambon",
+              "image": "/images/the_shoah/shoah_l6_b3_andre_trocme_le_chambon_1943.jpg",
+              "image_alt": "March 1943 photograph of Protestant Pastor André Trocmé (centre) standing hand-in-hand in a doorway with headmaster Roger Darcissac (left) and Pastor Édouard Theis (right) in Le Chambon-sur-Lignon, France",
+              "caption": "The Righteous rescuers of Le Chambon-sur-Lignon (March 1943): Protestant Pastor André Trocmé (centre) with headmaster Roger Darcissac (left) and Pastor Édouard Theis (right), whose French mountain village defied Vichy and Nazi police to shelter roughly 3,500 Jewish refugees."
+            },
+            {
+              "label": "R. Wallenberg",
+              "image": "/images/the_shoah/shoah_l6_cameo_raoul_wallenberg.jpg",
+              "image_alt": "1944 archival photograph of Swedish diplomat Raoul Wallenberg seated at his desk in Budapest issuing protective passports",
+              "caption": "Raoul Wallenberg in Budapest (1944, photographed by Thomas Veres): Issuing Swedish Schutz-Pass protective documents and establishing safe houses, Wallenberg and his colleagues helped save tens of thousands of Hungarian Jews."
+            },
+            {
+              "label": "Danish Rescue",
+              "image": "/images/danish_rescue_boat_1943.jpg",
+              "image_alt": "October 1943 archival photograph of four people sitting in a wooden coastal boat used in the Danish rescue operation across the Øresund to Sweden",
+              "caption": "Danish Coastal Rescue Boat (October 1943, National Museum of Denmark / Frihedsmuseet / USHMM): Ordinary Danish citizens, fishermen, and resistance networks organised an emergency sea evacuation that brought over 7,200 Danish Jews to safety in neutral Sweden."
+            }
+          ]
         },
         {
           "act": 5,
@@ -11619,6 +11679,26 @@ export default {
               "target_stage": 5,
               "evidential_move": "Articulates Survivors' Moral Duty Of Warning",
               "story_bridge": "Chemist and survivor Primo Levi's words explain why bearing truthful witness remains vital so modern societies never repeat this atrocity."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Berlin Stelae",
+              "image": "/images/the_shoah/shoah_l7_b4_berlin_stelae_corridor_clean.jpg",
+              "image_alt": "Rows of dark grey rectangular concrete stelae rising at varying heights above undulating cobbled paving at the Memorial to the Murdered Jews of Europe in central Berlin",
+              "caption": "The field of 2,711 concrete stelae at Berlin’s Memorial to the Murdered Jews of Europe (designed by Peter Eisenman, opened 2005): Honouring the six million Jewish men, women, and children murdered in the Shoah and upholding the pledge of \"Never Again\"."
+            },
+            {
+              "label": "Nuremberg",
+              "image": "/images/the_shoah/shoah_l7_cameo_robert_jackson_nuremberg.jpg",
+              "image_alt": "November 1945 archival courtroom photograph of Chief US Prosecutor Robert H. Jackson addressing the International Military Tribunal at Nuremberg",
+              "caption": "Chief Prosecutor Robert H. Jackson at Nuremberg (November 1945, US Army Signal Corps / NARA RG 238): Opening the International Military Tribunal, Jackson anchored international law in documented evidence so that the crimes of the Nazi regime could never be denied."
+            },
+            {
+              "label": "Memorial Site",
+              "image": "/images/the_shoah/shoah_gr6_holocaust_memorial_reichstag_2005.jpg",
+              "image_alt": "Aerial photograph of the Memorial to the Murdered Jews of Europe in central Berlin showing the grid of 2,711 concrete stelae near the Tiergarten and Reichstag (2005)",
+              "caption": "Aerial View of the Memorial to the Murdered Jews of Europe, Berlin (2005, Wikimedia Commons): Placed at the heart of the German capital beside the Reichstag, the site and its underground Information Centre honour the six million murdered European Jews."
             }
           ]
         }
