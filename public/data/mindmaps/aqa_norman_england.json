@@ -1492,7 +1492,7 @@
                       {
                         "id": "kt2_4_urban_trade_c3_t1",
                         "tier": 5,
-                        "label": "Townsmen paid cash burgage rent without corvée",
+                        "label": "Townsmen paid cash burgage rent without unpaid labour service",
                         "lessonIndex": 7,
                         "stageIndex": 2,
                         "searchTerm": "burgage tenure",

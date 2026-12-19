@@ -45,11 +45,11 @@
       "updatedAt": "2026-12-15T13:41:23.414Z"
     },
     "stop_castle_priory_link": {
-      "hash": "78274a89313c3089",
-      "bytes": 109292,
+      "hash": "9134a5eff5be4495",
+      "bytes": 101516,
       "voiceKey": "male_historian",
       "engine": "gemini_studio",
-      "updatedAt": "2026-12-15T13:41:23.842Z"
+      "updatedAt": "2026-12-19T08:41:13.652Z"
     }
   }
 }

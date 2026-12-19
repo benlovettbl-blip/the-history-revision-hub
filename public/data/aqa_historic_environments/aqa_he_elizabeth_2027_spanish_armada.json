@@ -123,7 +123,7 @@
           "audioUrl": "/audio/aqa_historic_environments/aqa_he_elizabeth_2027_spanish_armada/stop_tilbury_militia.mp3",
           "guideScript": "Across the Thames estuary at Tilbury, the Earl of Leicester assembled sixteen thousand militia behind earthworks and a river chain boom. When Elizabeth rode among her troops on the ninth of August, she transformed coastal defence into unforgettable Protestant royal propaganda, projecting courage and national unity across Europe.",
           "closeupImage": "/images/aqa_elizabethan_england/l12_elizabeth_tilbury_speech.jpg",
-          "closeupCaption": "Queen Elizabeth I addressing assembled militia troops at Tilbury Fort on the Thames estuary, 9 August 1588 (Public Domain)."
+          "closeupCaption": "Nineteenth-century historical illustration depicting Queen Elizabeth I addressing assembled militia troops at Tilbury Fort on the Thames estuary, 9 August 1588 (Public Domain)."
         },
         {
           "id": "irish_storm_wrecks",
@@ -219,7 +219,7 @@
     {
       "id": "seal_2",
       "targetHotspotId": "calais_fireships",
-      "clue": "Find the northern French anchorage where eight blazing English hulks sent downwind at midnight forced Spanish captains to cut their anchors.",
+      "clue": "Switch to Phase 2 and find the northern French anchorage where eight blazing English hulks sent downwind at midnight forced Spanish captains to cut their anchors.",
       "contextPrompt": "How did the midnight fireships at Calais change the strategic balance of 1588?",
       "contextOptions": [
         {
@@ -241,7 +241,7 @@
     {
       "id": "seal_3",
       "targetHotspotId": "dutch_blockade",
-      "clue": "Switch to Phase 2 and locate the shallow Flemish sandbanks where flat-bottomed rebel warships penned Parma's 17,000 troops inside port.",
+      "clue": "On Phase 2, locate the shallow Flemish sandbanks where flat-bottomed rebel warships penned Parma's 17,000 troops inside port.",
       "contextPrompt": "What wider foreign-policy link does the blockade off Dunkirk prove?",
       "contextOptions": [
         {

@@ -141,7 +141,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     selectedYear: resolveInitialYear(unitId, sites),
     siteData: null,
     loadError: null,
-    mode: 'tour', // 'tour' | 'quiz' | 'exam'
+    mode: 'tour', // 'tour' | 'quiz' | 'context' | 'exam'
     phaseIdx: 0,
     activePinId: null,
     showOverviewMap: false,
@@ -149,19 +149,20 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     isSpeaking: false,
     autoTourRunning: false,
     stopAudioNotice: '',
-    // Master Museum Audio Guide state
+    // Master Museum Audio Guide state (on-demand sticky bar)
+    masterOpen: false,
     masterPlaying: false,
     masterCurrentTime: 0,
     masterDuration: 0,
     masterRate: 1,
     masterNotice: '',
+    showMasterTranscript: false,
     // Challenge state
     unlockedSeals: [],
     challengeIdx: 0,
     challengeStep: 'locate', // 'locate' | 'link' | 'complete'
     challengeFeedback: null,
-    // Workbench tabs
-    activeTab: 'lenses', // 'lenses' | 'linker' | 'sandbox'
+    // Context (5 Lenses & Linker) state
     activeLensIdx: 0,
     showAllLenses: false,
     // Linker state
@@ -223,10 +224,12 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     studioState.isSpeaking = false;
     studioState.autoTourRunning = false;
     studioState.stopAudioNotice = '';
+    studioState.masterOpen = false;
     studioState.masterPlaying = false;
     studioState.masterCurrentTime = 0;
     studioState.masterDuration = 0;
     studioState.masterNotice = '';
+    studioState.showMasterTranscript = false;
     studioState.loadError = null;
     studioState.siteData = null;
     render();
@@ -407,6 +410,90 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     }
   }
 
+  function syncStickyOffset() {
+    if (typeof document === 'undefined') return;
+    const studioEl = container.querySelector('.aqa-he-studio');
+    if (!studioEl) return;
+    if (container.closest('.aqa-he-modal-shell')) {
+      studioEl.style.setProperty('--aqa-he-sticky-top', '0px');
+      return;
+    }
+    const hdr = document.querySelector('.sticky-lesson-header');
+    if (!hdr) {
+      studioEl.style.setProperty('--aqa-he-sticky-top', '0px');
+      return;
+    }
+    const st = window.getComputedStyle(hdr);
+    const rect = hdr.getBoundingClientRect();
+    const isTopBar =
+      (st.position === 'sticky' || st.position === 'fixed') &&
+      rect.height > 0 &&
+      st.display !== 'none' &&
+      st.visibility !== 'hidden';
+    studioEl.style.setProperty('--aqa-he-sticky-top', isTopBar ? `${Math.ceil(rect.height)}px` : '0px');
+  }
+
+  function renderMasterAudioStickyBar(data) {
+    const guide = data?.masterAudioGuide;
+    if (!guide?.audioUrl) return '';
+    if (!studioState.masterOpen && !studioState.masterPlaying) return '';
+    return `
+      <div class="aqa-he-master-sticky-wrap">
+        <div class="aqa-he-master-guide" aria-label="Full Site Audio Guide">
+          <div class="aqa-he-master-row">
+            <button
+              type="button"
+              class="aqa-he-master-play-btn ${studioState.masterPlaying ? 'is-playing' : ''}"
+              data-he-action="toggle-master-guide"
+              aria-label="${studioState.masterPlaying ? 'Pause Full Audio Guide' : 'Play Full Audio Guide'}"
+            >
+              <i class="fa-solid ${studioState.masterPlaying ? 'fa-pause' : 'fa-play'}" aria-hidden="true"></i>
+              <span>${studioState.masterPlaying ? 'Pause Audio Guide' : 'Play Full Audio Guide'}</span>
+            </button>
+            <div class="aqa-he-master-scrubber-row">
+              <span class="aqa-he-master-inline-label" title="${esc(guide.title || `${data.siteName} — Full Audio Guide`)}">
+                7 AQA Criteria &middot; ${esc(guide.voiceLabel || 'British Historian')}
+              </span>
+              <input
+                id="aqa-he-master-progress"
+                class="aqa-he-master-range"
+                type="range"
+                min="0"
+                max="${studioState.masterDuration > 0 ? Math.ceil(studioState.masterDuration) : 100}"
+                value="${studioState.masterDuration > 0 ? Math.floor(studioState.masterCurrentTime) : 0}"
+                data-he-action="seek-master-guide"
+                aria-label="Full Audio Guide timeline"
+              />
+              <span id="aqa-he-master-time" class="aqa-he-master-time">
+                ${formatAudioTime(studioState.masterCurrentTime)} / ${studioState.masterDuration > 0 ? formatAudioTime(studioState.masterDuration) : esc(guide.durationHint || '3–4m')}
+              </span>
+              <button type="button" class="aqa-he-speed-btn" data-he-action="cycle-master-rate" title="Cycle playback speed" aria-label="Playback speed ${studioState.masterRate}x">
+                ${studioState.masterRate}×
+              </button>
+              ${
+                guide.script
+                  ? `<button type="button" class="aqa-he-transcript-btn ${studioState.showMasterTranscript ? 'is-active' : ''}" data-he-action="toggle-master-transcript" aria-expanded="${studioState.showMasterTranscript ? 'true' : 'false'}" aria-label="Toggle Full Transcript" title="Toggle Full Transcript">
+                      <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+                      <span>Transcript</span>
+                    </button>`
+                  : ''
+              }
+              <button type="button" class="aqa-he-master-close-btn" data-he-action="close-master-guide" aria-label="Close Full Audio Guide" title="Close Audio Guide">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+          ${studioState.masterNotice ? `<div class="aqa-he-audio-notice">${esc(studioState.masterNotice)}</div>` : ''}
+          ${
+            guide.script && studioState.showMasterTranscript
+              ? `<p class="aqa-he-transcript-text">${esc(guide.script)}</p>`
+              : ''
+          }
+        </div>
+      </div>
+    `;
+  }
+
   function renderCinemaTourSection(phase, imageUrl, imageAlt, hotspots) {
     const data = studioState.siteData;
     const seq = getFlattenedTourSequence();
@@ -469,59 +556,6 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
         `;
       })
       .join('');
-
-    const overviewDrawerHtml = data.masterAudioGuide?.audioUrl
-      ? `
-        <details class="aqa-he-audio-overview-drawer" ${studioState.masterPlaying ? 'open' : ''}>
-          <summary>
-            <i class="fa-solid fa-podcast"></i>
-            <span>Listen without slides: 3-Min Exam Overview Audio &amp; Transcript</span>
-          </summary>
-          <div class="aqa-he-master-guide" aria-label="3-Minute Exam Revision Overview">
-            <div class="aqa-he-master-row">
-              <button type="button" class="aqa-he-master-play-btn ${studioState.masterPlaying ? 'is-playing' : ''}" data-he-action="toggle-master-guide" aria-label="${studioState.masterPlaying ? 'Pause Overview Audio' : 'Play Overview Audio'}">
-                <i class="fa-solid ${studioState.masterPlaying ? 'fa-pause' : 'fa-play'}"></i>
-              </button>
-              <div class="aqa-he-master-meta">
-                <div class="aqa-he-master-badges">
-                  <span class="aqa-he-master-spec-tag">All 7 AQA Spec Lenses &middot; ${esc(data.masterAudioGuide.voiceLabel || 'British Historian')} &middot; ${esc(data.masterAudioGuide.durationHint || '3–4 mins')}</span>
-                </div>
-                <div class="aqa-he-master-title">${esc(data.masterAudioGuide.title || `${data.siteName} — Exam Overview`)}</div>
-                <div class="aqa-he-master-scrubber-row">
-                  <input
-                    id="aqa-he-master-progress"
-                    class="aqa-he-master-range"
-                    type="range"
-                    min="0"
-                    max="${studioState.masterDuration > 0 ? Math.ceil(studioState.masterDuration) : 100}"
-                    value="${studioState.masterDuration > 0 ? Math.floor(studioState.masterCurrentTime) : 0}"
-                    data-he-action="seek-master-guide"
-                    aria-label="Audio guide timeline"
-                  />
-                  <span id="aqa-he-master-time" class="aqa-he-master-time">
-                    ${formatAudioTime(studioState.masterCurrentTime)} / ${studioState.masterDuration > 0 ? formatAudioTime(studioState.masterDuration) : esc(data.masterAudioGuide.durationHint || '3–4m')}
-                  </span>
-                  <button type="button" class="aqa-he-speed-btn" data-he-action="cycle-master-rate" title="Cycle playback speed">
-                    ${studioState.masterRate}×
-                  </button>
-                </div>
-              </div>
-            </div>
-            ${studioState.masterNotice ? `<div class="aqa-he-audio-notice" style="margin-top:8px;">${esc(studioState.masterNotice)}</div>` : ''}
-            ${
-              data.masterAudioGuide.script
-                ? `
-                  <details class="aqa-he-transcript-details">
-                    <summary><i class="fa-solid fa-file-lines"></i> Read Full Transcript</summary>
-                    <p class="aqa-he-transcript-text">${esc(data.masterAudioGuide.script)}</p>
-                  </details>
-                `
-                : ''
-            }
-          </div>
-        </details>
-      `
-      : '';
 
     return `
       <div class="aqa-he-cinema-shell">
@@ -605,8 +639,6 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
             ${chaptersHtml}
           </div>
         </div>
-
-        ${overviewDrawerHtml}
       </div>
     `;
   }
@@ -695,18 +727,21 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     `;
   }
 
-  function renderWorkbench() {
+  function renderContextView() {
     const data = studioState.siteData;
     if (!data) return '';
+    const lenses = Array.isArray(data.five_lenses) ? data.five_lenses : [];
+    const activeLens = lenses[studioState.activeLensIdx] || lenses[0];
+    const pairs = Array.isArray(data.feature_linker) ? data.feature_linker : [];
+    // Deterministic permutation for right column so pairs never line up identically
+    const rightOrder = pairs.map((_, i) => i).sort((a, b) => ((a * 7 + 3) % pairs.length) - ((b * 7 + 3) % pairs.length));
+    const allDone = pairs.length > 0 && studioState.matchedIndices.length >= pairs.length;
 
-    let bodyHtml = '';
-    if (studioState.activeTab === 'lenses') {
-      const lenses = Array.isArray(data.five_lenses) ? data.five_lenses : [];
-      const activeLens = lenses[studioState.activeLensIdx] || lenses[0];
-      bodyHtml = `
+    return `
+      <div class="aqa-he-workbench">
         <div class="aqa-he-lens-stepper">
           <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
-            <strong style="font-size:0.88rem;color:#2e1065;">AQA 5 Core Criteria for Historic Environment Essays</strong>
+            <strong style="font-size:0.9rem;color:#2e1065;">1. AQA 5 Core Criteria for Historic Environment Essays</strong>
             <button type="button" class="aqa-he-btn-secondary" style="padding:5px 10px;font-size:0.78rem;" data-he-action="toggle-all-lenses">
               ${studioState.showAllLenses ? 'Single-Card View' : 'Show All 5 Lenses'}
             </button>
@@ -748,16 +783,18 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
               `
           }
         </div>
-      `;
-    } else if (studioState.activeTab === 'linker') {
-      const pairs = Array.isArray(data.feature_linker) ? data.feature_linker : [];
-      // Deterministic permutation for right column so pairs never line up identically
-      const rightOrder = pairs.map((_, i) => i).sort((a, b) => ((a * 7 + 3) % pairs.length) - ((b * 7 + 3) % pairs.length));
-      const allDone = pairs.length > 0 && studioState.matchedIndices.length >= pairs.length;
-      bodyHtml = `
-        <div>
-          <p style="margin:0 0 10px 0;font-size:0.88rem;color:#334155;">
-            <strong>Avoid the Tour-Guide Trap:</strong> Tap a physical feature on the left, then tap the wider historical argument it proves on the right (${studioState.matchedIndices.length}/${pairs.length} matched).
+
+        <div class="aqa-he-linker-section">
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+            <strong style="font-size:0.9rem;color:#2e1065;">2. Feature &rarr; Big Picture Drill (${studioState.matchedIndices.length}/${pairs.length} matched)</strong>
+            ${
+              studioState.matchedIndices.length > 0
+                ? `<button type="button" class="aqa-he-btn-secondary" style="padding:5px 10px;font-size:0.78rem;" data-he-action="reset-linker"><i class="fa-solid fa-rotate-left"></i> Reset Drill</button>`
+                : ''
+            }
+          </div>
+          <p style="margin:0 0 10px 0;font-size:0.86rem;color:#334155;">
+            <strong>Avoid the Tour-Guide Trap:</strong> Tap a physical feature on the left, then tap the wider historical argument it proves on the right.
           </p>
           ${
             studioState.linkerFeedback
@@ -796,141 +833,132 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
           </div>
           ${
             allDone
-              ? `<div style="margin-top:12px;"><button type="button" class="aqa-he-btn-secondary" data-he-action="reset-linker"><i class="fa-solid fa-rotate-left"></i> Reset Linker Drill</button></div>`
+              ? `<div class="aqa-he-feedback-banner is-ok" style="margin:12px 0 0 0;">All ${pairs.length} pairs matched! Ready for the 16-Mark Q4 Lab.</div>`
               : ''
           }
         </div>
-      `;
-    } else if (studioState.activeTab === 'sandbox') {
-      const statements = Array.isArray(data.essay_sandbox?.statements) ? data.essay_sandbox.statements : [];
-      const stmt = statements[studioState.selectedStatementIdx] || statements[0];
-      if (!stmt) {
-        bodyHtml = `<p style="color:#64748b;">Essay statements are being prepared for this site.</p>`;
-      } else {
-        const cards = Array.isArray(stmt.cards) ? stmt.cards : [];
-        let correctCount = 0;
-        cards.forEach((c, idx) => {
-          if (studioState.sortPicks[idx] === c.bucket) correctCount += 1;
-        });
-        bodyHtml = `
-          <div>
-            <label style="display:block;font-size:0.76rem;font-weight:800;text-transform:uppercase;color:#5b21b6;margin-bottom:5px;">
-              Choose Likely AQA 16-Mark Q4 Statement
-            </label>
-            <select class="aqa-he-statement-select" data-he-action="change-statement">
-              ${statements
-                .map(
-                  (s, i) => `
-                <option value="${i}" ${i === studioState.selectedStatementIdx ? 'selected' : ''}>
-                  ${esc(s.statement)}
-                </option>
-              `
-                )
-                .join('')}
-            </select>
+      </div>
+    `;
+  }
 
-            <div class="aqa-he-sort-list">
-              ${cards
-                .map((c, idx) => {
-                  const pick = studioState.sortPicks[idx];
-                  const isRight = studioState.sandboxChecked && pick === c.bucket;
-                  const isWrong = studioState.sandboxChecked && pick && pick !== c.bucket;
-                  return `
-                    <div class="aqa-he-sort-row" style="${isRight ? 'border-color:#10b981;background:#f0fdf4;' : isWrong ? 'border-color:#ef4444;background:#fef2f2;' : ''}">
-                      <div style="font-size:0.9rem;line-height:1.45;color:#0f172a;">${esc(c.text)}</div>
-                      <div class="aqa-he-sort-actions">
-                        <button type="button" class="aqa-he-sort-pill ${pick === 'supports' ? 'is-picked' : ''}" data-he-action="sort-card" data-card-idx="${idx}" data-bucket="supports">
-                          Supports Statement
-                        </button>
-                        <button type="button" class="aqa-he-sort-pill ${pick === 'other' ? 'is-picked' : ''}" data-he-action="sort-card" data-card-idx="${idx}" data-bucket="other">
-                          Other Factor Shown by Site
-                        </button>
-                      </div>
-                      ${
-                        studioState.sandboxChecked
-                          ? `<div style="font-size:0.8rem;color:#334155;"><strong>Examiner Note:</strong> ${esc(c.explanation || (c.bucket === 'supports' ? 'Directly supports the named factor in the statement.' : 'Provides a vital counter-factor shown by the site for Level 4 balance.'))}</div>`
-                          : ''
-                      }
-                    </div>
-                  `;
-                })
-                .join('')}
-            </div>
-
-            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;">
-              <button type="button" class="aqa-he-btn-primary" data-he-action="check-sandbox">
-                <i class="fa-solid fa-check-double"></i> Check My Essay Plan
-              </button>
-              <button type="button" class="aqa-he-btn-secondary" data-he-action="toggle-wagoll">
-                <i class="fa-solid fa-book-open"></i> ${studioState.showWagoll ? 'Hide Level 4 Verdict' : 'Reveal Level 4 Model Judgement'}
-              </button>
-            </div>
-
-            ${
-              studioState.sandboxChecked
-                ? `<div class="aqa-he-feedback-banner ${correctCount === cards.length ? 'is-ok' : 'is-err'}" style="margin-top:12px;">
-                    Plan Score: ${correctCount} / ${cards.length} evidence cards sorted accurately into balanced paragraphs.
-                  </div>`
-                : ''
-            }
-
-            ${
-              studioState.showWagoll
-                ? `
-                  <div class="aqa-he-wagoll-box">
-                    <h4><i class="fa-solid fa-star"></i> Level 4 (16-Mark) Sustained Model Judgement</h4>
-                    <p>${esc(stmt.modelJudgement)}</p>
-                  </div>
-                `
-                : ''
-            }
-
-            ${
-              data.trap_vs_upgrade
-                ? `
-                  <details class="aqa-he-trap-upgrade" open>
-                    <summary>
-                      <i class="fa-solid fa-scale-balanced"></i>
-                      <span>Beat the Tour-Guide Trap: Level 2 vs Level 4 Paragraph Upgrade</span>
-                    </summary>
-                    <div class="aqa-he-trap-body">
-                      <div class="aqa-he-trap-focus"><strong>Exam Focus:</strong> ${esc(data.trap_vs_upgrade.questionFocus)}</div>
-                      <div class="aqa-he-trap-grid">
-                        <div class="aqa-he-trap-card is-trap">
-                          <h5><i class="fa-solid fa-triangle-exclamation"></i> ${esc(data.trap_vs_upgrade.level2Title || 'The Tour-Guide Trap (Level 2)')}</h5>
-                          <p>${esc(data.trap_vs_upgrade.level2Paragraph)}</p>
-                          <div class="aqa-he-trap-note"><strong>Why AQA caps this:</strong> ${esc(data.trap_vs_upgrade.level2WhyCapped)}</div>
-                        </div>
-                        <div class="aqa-he-trap-card is-upgrade">
-                          <h5><i class="fa-solid fa-circle-check"></i> ${esc(data.trap_vs_upgrade.level4Title || 'Level 4 Analytical Upgrade (15–16/16)')}</h5>
-                          <p>${esc(data.trap_vs_upgrade.level4Paragraph)}</p>
-                          <div class="aqa-he-trap-note"><strong>Why this hits Level 4:</strong> ${esc(data.trap_vs_upgrade.level4WhyTopBand)}</div>
-                        </div>
-                      </div>
-                    </div>
-                  </details>
-                `
-                : ''
-            }
-          </div>
-        `;
-      }
+  function renderExamView() {
+    const data = studioState.siteData;
+    if (!data) return '';
+    const statements = Array.isArray(data.essay_sandbox?.statements) ? data.essay_sandbox.statements : [];
+    const stmt = statements[studioState.selectedStatementIdx] || statements[0];
+    if (!stmt) {
+      return `<div class="aqa-he-workbench"><p style="color:#64748b;">Essay statements are being prepared for this site.</p></div>`;
     }
+    const cards = Array.isArray(stmt.cards) ? stmt.cards : [];
+    let correctCount = 0;
+    cards.forEach((c, idx) => {
+      if (studioState.sortPicks[idx] === c.bucket) correctCount += 1;
+    });
 
     return `
       <div class="aqa-he-workbench">
-        <div class="aqa-he-tabs">
-          <button type="button" class="aqa-he-tab-btn ${studioState.activeTab === 'lenses' ? 'is-active' : ''}" data-he-action="set-tab" data-tab="lenses">
-            <i class="fa-solid fa-layer-group"></i> 5-Lens AQA Spec
+        <div class="aqa-he-statement-head">
+          <span class="aqa-he-statement-label">16-Mark Q4 Statement</span>
+          <div class="aqa-he-statement-pills" role="tablist" aria-label="Choose Q4 Statement">
+            ${statements
+              .map(
+                (s, i) => `
+              <button
+                type="button"
+                class="aqa-he-stmt-pill ${i === studioState.selectedStatementIdx ? 'is-active' : ''}"
+                data-he-action="change-statement"
+                data-stmt-idx="${i}"
+              >Angle ${i + 1}</button>
+            `
+              )
+              .join('')}
+          </div>
+        </div>
+        <div class="aqa-he-statement-prompt">${esc(stmt.statement)}</div>
+
+        <div class="aqa-he-sort-list">
+          ${cards
+            .map((c, idx) => {
+              const pick = studioState.sortPicks[idx];
+              const isRight = studioState.sandboxChecked && pick === c.bucket;
+              const isWrong = studioState.sandboxChecked && pick && pick !== c.bucket;
+              return `
+                <div class="aqa-he-sort-row" style="${isRight ? 'border-color:#10b981;background:#f0fdf4;' : isWrong ? 'border-color:#ef4444;background:#fef2f2;' : ''}">
+                  <div style="font-size:0.9rem;line-height:1.45;color:#0f172a;">${esc(c.text)}</div>
+                  <div class="aqa-he-sort-actions">
+                    <button type="button" class="aqa-he-sort-pill ${pick === 'supports' ? 'is-picked' : ''}" data-he-action="sort-card" data-card-idx="${idx}" data-bucket="supports">
+                      Supports Statement
+                    </button>
+                    <button type="button" class="aqa-he-sort-pill ${pick === 'other' ? 'is-picked' : ''}" data-he-action="sort-card" data-card-idx="${idx}" data-bucket="other">
+                      Other Factor Shown by Site
+                    </button>
+                  </div>
+                  ${
+                    studioState.sandboxChecked
+                      ? `<div style="font-size:0.8rem;color:#334155;"><strong>Examiner Note:</strong> ${esc(c.explanation || (c.bucket === 'supports' ? 'Directly supports the named factor in the statement.' : 'Provides a vital counter-factor shown by the site for Level 4 balance.'))}</div>`
+                      : ''
+                  }
+                </div>
+              `;
+            })
+            .join('')}
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;">
+          <button type="button" class="aqa-he-btn-primary" data-he-action="check-sandbox">
+            <i class="fa-solid fa-check-double"></i> Check My Essay Plan
           </button>
-          <button type="button" class="aqa-he-tab-btn ${studioState.activeTab === 'linker' ? 'is-active' : ''}" data-he-action="set-tab" data-tab="linker">
-            <i class="fa-solid fa-link"></i> Feature &rarr; Big Picture Drill
-          </button>
-          <button type="button" class="aqa-he-tab-btn ${studioState.activeTab === 'sandbox' ? 'is-active' : ''}" data-he-action="set-tab" data-tab="sandbox">
-            <i class="fa-solid fa-pen-nib"></i> 16-Mark Q4 Sandbox
+          <button type="button" class="aqa-he-btn-secondary" data-he-action="toggle-wagoll">
+            <i class="fa-solid fa-book-open"></i> ${studioState.showWagoll ? 'Hide Level 4 Verdict' : 'Reveal Level 4 Model Judgement'}
           </button>
         </div>
-        ${bodyHtml}
+
+        ${
+          studioState.sandboxChecked
+            ? `<div class="aqa-he-feedback-banner ${correctCount === cards.length ? 'is-ok' : 'is-err'}" style="margin-top:12px;">
+                Plan Score: ${correctCount} / ${cards.length} evidence cards sorted accurately into balanced paragraphs.
+              </div>`
+            : ''
+        }
+
+        ${
+          studioState.showWagoll
+            ? `
+              <div class="aqa-he-wagoll-box">
+                <h4><i class="fa-solid fa-star"></i> Level 4 (16-Mark) Sustained Model Judgement</h4>
+                <p>${esc(stmt.modelJudgement)}</p>
+              </div>
+            `
+            : ''
+        }
+
+        ${
+          data.trap_vs_upgrade
+            ? `
+              <details class="aqa-he-trap-upgrade" open>
+                <summary>
+                  <i class="fa-solid fa-scale-balanced"></i>
+                  <span>Beat the Tour-Guide Trap: Level 2 vs Level 4 Paragraph Upgrade</span>
+                </summary>
+                <div class="aqa-he-trap-body">
+                  <div class="aqa-he-trap-focus"><strong>Exam Focus:</strong> ${esc(data.trap_vs_upgrade.questionFocus)}</div>
+                  <div class="aqa-he-trap-grid">
+                    <div class="aqa-he-trap-card is-trap">
+                      <h5><i class="fa-solid fa-triangle-exclamation"></i> ${esc(data.trap_vs_upgrade.level2Title || 'The Tour-Guide Trap (Level 2)')}</h5>
+                      <p>${esc(data.trap_vs_upgrade.level2Paragraph)}</p>
+                      <div class="aqa-he-trap-note"><strong>Why AQA caps this:</strong> ${esc(data.trap_vs_upgrade.level2WhyCapped)}</div>
+                    </div>
+                    <div class="aqa-he-trap-card is-upgrade">
+                      <h5><i class="fa-solid fa-circle-check"></i> ${esc(data.trap_vs_upgrade.level4Title || 'Level 4 Analytical Upgrade (15–16/16)')}</h5>
+                      <p>${esc(data.trap_vs_upgrade.level4Paragraph)}</p>
+                      <div class="aqa-he-trap-note"><strong>Why this hits Level 4:</strong> ${esc(data.trap_vs_upgrade.level4WhyTopBand)}</div>
+                    </div>
+                  </div>
+                </div>
+              </details>
+            `
+            : ''
+        }
       </div>
     `;
   }
@@ -946,8 +974,8 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
       .map(
         (s) => `
       <button type="button" class="aqa-he-year-btn ${String(s.year) === String(studioState.selectedYear) ? 'is-active' : ''}" data-he-action="select-year" data-year="${esc(s.year)}">
-        <span>${esc(s.year)}</span>
-        <span style="opacity:0.82;font-weight:600;">${esc(s.shortLabel || s.label)}</span>
+        <span class="aqa-he-year-num">${esc(s.year)}</span>
+        <span class="aqa-he-year-name">${esc(s.shortLabel || s.label)}</span>
       </button>
     `
       )
@@ -970,26 +998,46 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
         </div>
       `;
     } else {
+      const hasMasterAudio = Boolean(data.masterAudioGuide?.audioUrl);
       const modeBarHtml = `
         <div class="aqa-he-mode-bar">
           <div class="aqa-he-mode-switch" role="tablist" aria-label="Studio Mode">
             <button type="button" class="aqa-he-mode-btn ${studioState.mode === 'tour' ? 'is-active' : ''}" data-he-action="set-mode" data-mode="tour">
-              <i class="fa-solid fa-film"></i> Guided Photo Tour
+              <i class="fa-solid fa-film" aria-hidden="true"></i> <span>Site Tour</span>
             </button>
             <button type="button" class="aqa-he-mode-btn ${studioState.mode === 'quiz' ? 'is-active' : ''}" data-he-action="set-mode" data-mode="quiz">
-              <i class="fa-solid fa-shield-halved"></i> Quick Quiz (${studioState.unlockedSeals.length}/${(data.inspector_missions || []).length})
+              <i class="fa-solid fa-shield-halved" aria-hidden="true"></i> <span>Site Quiz (${studioState.unlockedSeals.length}/${(data.inspector_missions || []).length})</span>
+            </button>
+            <button type="button" class="aqa-he-mode-btn ${studioState.mode === 'context' ? 'is-active' : ''}" data-he-action="set-mode" data-mode="context">
+              <i class="fa-solid fa-layer-group" aria-hidden="true"></i> <span>5 Lenses &amp; Linker</span>
             </button>
             <button type="button" class="aqa-he-mode-btn ${studioState.mode === 'exam' ? 'is-active' : ''}" data-he-action="set-mode" data-mode="exam">
-              <i class="fa-solid fa-pen-nib"></i> 16-Mark Exam Lab
+              <i class="fa-solid fa-pen-nib" aria-hidden="true"></i> <span>16-Mark Q4 Lab</span>
             </button>
           </div>
-          ${
-            packPdfUrl
-              ? `<a class="aqa-he-pack-link" href="${esc(packPdfUrl)}" target="_blank" rel="noopener">
-                  <i class="fa-solid fa-file-pdf"></i> 8-Page Site Booklet (PDF)
-                </a>`
-              : ''
-          }
+          <div class="aqa-he-utility-pair">
+            ${
+              hasMasterAudio
+                ? `<button
+                    type="button"
+                    class="aqa-he-utility-btn ${studioState.masterPlaying ? 'is-playing' : studioState.masterOpen ? 'is-open' : ''}"
+                    data-he-action="toggle-master-guide"
+                    aria-pressed="${studioState.masterPlaying ? 'true' : 'false'}"
+                    title="Stream the full 3–4 minute British Historian Audio Guide"
+                  >
+                    <i class="fa-solid ${studioState.masterPlaying ? 'fa-pause' : 'fa-headphones'}" aria-hidden="true"></i>
+                    <span>${studioState.masterPlaying ? 'Pause Audio' : 'Full Audio Guide'}</span>
+                  </button>`
+                : ''
+            }
+            ${
+              packPdfUrl
+                ? `<a class="aqa-he-pack-link" href="${esc(packPdfUrl)}" target="_blank" rel="noopener" title="Open printable 8-page PDF Study & Exam Booklet">
+                    <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> <span>8-Page PDF</span>
+                  </a>`
+                : ''
+            }
+          </div>
         </div>
       `;
 
@@ -1002,13 +1050,17 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
             ? `
               <div class="aqa-he-phase-bar">
                 ${data.phases
-                  .map(
-                    (p, i) => `
-                  <button type="button" class="aqa-he-phase-btn ${i === studioState.phaseIdx ? 'is-active' : ''}" data-he-action="select-phase" data-phase-idx="${i}">
-                    ${esc(p.label)}
+                  .map((p, i) => {
+                    const shortPhaseLabel = String(p.label || '')
+                      .replace(/\s*\([^)]*\)\s*$/, '')
+                      .replace(/^Phase\s+(\d+)\s*:\s*/i, '$1. ')
+                      .trim();
+                    return `
+                  <button type="button" class="aqa-he-phase-btn ${i === studioState.phaseIdx ? 'is-active' : ''}" data-he-action="select-phase" data-phase-idx="${i}" title="${esc(p.label)}">
+                    ${esc(shortPhaseLabel || p.label)}
                   </button>
-                `
-                  )
+                `;
+                  })
                   .join('')}
               </div>
             `
@@ -1056,12 +1108,15 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
             </div>
           </div>
         `;
+      } else if (studioState.mode === 'context') {
+        viewHtml = renderContextView();
       } else {
-        viewHtml = renderWorkbench();
+        viewHtml = renderExamView();
       }
 
       mainBodyHtml = `
         ${modeBarHtml}
+        ${renderMasterAudioStickyBar(data)}
         ${viewHtml}
         <div class="aqa-he-scope-strip">
           <span>
@@ -1099,8 +1154,12 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     `;
 
     bindEvents();
+    syncStickyOffset();
     if (typeof requestAnimationFrame === 'function') {
-      requestAnimationFrame(() => syncLessonExamYearScope());
+      requestAnimationFrame(() => {
+        syncStickyOffset();
+        syncLessonExamYearScope();
+      });
     } else {
       syncLessonExamYearScope();
     }
@@ -1139,6 +1198,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     // Resume if paused on same master audio instance
     if (!studioState.masterPlaying && activeAudioEl && activeAudioEl.dataset?.heRole === 'master') {
       activeAudioEl.playbackRate = studioState.masterRate || 1;
+      studioState.masterOpen = true;
       studioState.masterPlaying = true;
       studioState.masterNotice = '';
       render();
@@ -1156,6 +1216,7 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
     studioState.autoTourRunning = false;
     studioState.stopAudioNotice = '';
     studioState.masterNotice = '';
+    studioState.masterOpen = true;
 
     const audio = new Audio(resolveAudioUrl(guide.audioUrl));
     audio.dataset.heRole = 'master';
@@ -1271,6 +1332,21 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
           toggleMasterGuideAudio();
           return;
         }
+        if (action === 'close-master-guide') {
+          stopGuideAudio();
+          studioState.masterOpen = false;
+          studioState.masterPlaying = false;
+          studioState.masterCurrentTime = 0;
+          studioState.masterNotice = '';
+          studioState.showMasterTranscript = false;
+          render();
+          return;
+        }
+        if (action === 'toggle-master-transcript') {
+          studioState.showMasterTranscript = !studioState.showMasterTranscript;
+          render();
+          return;
+        }
         if (action === 'seek-master-guide') {
           const nextSec = Number(el.value || 0);
           studioState.masterCurrentTime = nextSec;
@@ -1304,10 +1380,11 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
         }
 
         if (action === 'set-mode') {
-          stopGuideAudio();
-          studioState.isSpeaking = false;
-          studioState.autoTourRunning = false;
-          studioState.masterPlaying = false;
+          if (studioState.isSpeaking || studioState.autoTourRunning) {
+            stopGuideAudio();
+            studioState.isSpeaking = false;
+            studioState.autoTourRunning = false;
+          }
           studioState.stopAudioNotice = '';
           studioState.mode = el.getAttribute('data-mode') || 'tour';
           render();
@@ -1315,10 +1392,11 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
         }
 
         if (action === 'select-phase') {
-          stopGuideAudio();
-          studioState.isSpeaking = false;
-          studioState.autoTourRunning = false;
-          studioState.masterPlaying = false;
+          if (studioState.isSpeaking || studioState.autoTourRunning) {
+            stopGuideAudio();
+            studioState.isSpeaking = false;
+            studioState.autoTourRunning = false;
+          }
           studioState.stopAudioNotice = '';
           studioState.phaseIdx = Number(el.getAttribute('data-phase-idx') || 0);
           const next = getActivePhaseAndHotspots();
@@ -1479,11 +1557,6 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
           return;
         }
 
-        if (action === 'set-tab') {
-          studioState.activeTab = el.getAttribute('data-tab') || 'lenses';
-          render();
-          return;
-        }
         if (action === 'pick-lens') {
           studioState.activeLensIdx = Number(el.getAttribute('data-lens-idx') || 0);
           render();
@@ -1533,7 +1606,10 @@ export async function renderAqaHistoricEnvironmentStudio(container, config = {})
         }
 
         if (action === 'change-statement') {
-          studioState.selectedStatementIdx = Number(el.value || 0);
+          const nextIdx = el.hasAttribute('data-stmt-idx')
+            ? Number(el.getAttribute('data-stmt-idx') || 0)
+            : Number(el.value || 0);
+          studioState.selectedStatementIdx = nextIdx;
           studioState.sortPicks = {};
           studioState.sandboxChecked = false;
           studioState.showWagoll = false;

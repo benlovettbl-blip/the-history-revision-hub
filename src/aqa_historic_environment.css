@@ -18,7 +18,8 @@
   background: var(--he-surface);
   border: 1.5px solid #ddd6fe;
   border-radius: 16px;
-  overflow: hidden;
+  overflow: clip;
+  overflow-anchor: none;
   box-shadow: 0 8px 28px rgba(46, 16, 101, 0.08);
   margin: 22px 0;
 }
@@ -27,6 +28,7 @@
   background: linear-gradient(135deg, #2e1065 0%, #4c1d95 58%, #5b21b6 100%);
   color: #ffffff;
   padding: 18px 22px;
+  border-radius: 15px 15px 0 0;
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -114,15 +116,15 @@
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px;
   background: #f5f3ff;
   border-bottom: 1.5px solid #ddd6fe;
-  padding: 10px 18px;
+  padding: 8px 14px;
 }
 
 .aqa-he-mode-switch {
   display: inline-flex;
-  gap: 6px;
+  gap: 5px;
   flex-wrap: wrap;
 }
 
@@ -132,14 +134,16 @@
   background: #ffffff;
   color: #3b0764;
   font-family: inherit;
-  font-size: 0.86rem;
+  font-size: 0.77rem;
   font-weight: 700;
-  padding: 8px 14px;
-  border-radius: 9px;
+  padding: 6px 10px;
+  border-radius: 8px;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  justify-content: center;
+  gap: 5px;
+  white-space: nowrap;
   transition: all 0.15s ease;
 }
 
@@ -147,25 +151,80 @@
   background: #5b21b6;
   border-color: #4c1d95;
   color: #ffffff;
-  box-shadow: 0 3px 10px rgba(91, 33, 182, 0.25);
+  box-shadow: 0 3px 10px rgba(91, 33, 182, 0.22);
+}
+
+.aqa-he-utility-pair {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: nowrap;
+}
+
+.aqa-he-utility-btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #4c1d95;
+  background: #ede9fe;
+  border: 1.5px solid #a78bfa;
+  border-radius: 8px;
+  padding: 6px 9px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.aqa-he-utility-btn:hover {
+  background: #ddd6fe;
+}
+
+.aqa-he-utility-btn.is-open {
+  background: #5b21b6;
+  border-color: #4c1d95;
+  color: #ffffff;
+}
+
+.aqa-he-utility-btn.is-playing {
+  background: #047857;
+  border-color: #065f46;
+  color: #ffffff;
 }
 
 .aqa-he-pack-link {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  font-size: 0.8rem;
+  justify-content: center;
+  gap: 5px;
+  font-size: 0.75rem;
   font-weight: 700;
   color: #4c1d95;
   background: #ffffff;
   border: 1.5px solid #c4b5fd;
   border-radius: 8px;
-  padding: 7px 12px;
+  padding: 6px 9px;
   text-decoration: none;
+  white-space: nowrap;
 }
 
 .aqa-he-pack-link:hover {
   background: #ede9fe;
+}
+
+.aqa-he-year-name {
+  opacity: 0.82;
+  font-weight: 600;
+}
+
+.aqa-he-linker-section {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1.5px solid #e2e8f0;
 }
 
 /* Main Split Workspace (Viewport + Detail / Challenge) */
@@ -185,10 +244,10 @@
 }
 
 .aqa-he-phase-bar {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 6px;
-  padding: 10px 14px;
+  padding: 8px 10px;
   background: #1e293b;
   border-bottom: 1px solid #334155;
 }
@@ -199,11 +258,16 @@
   background: #0f172a;
   color: #cbd5e1;
   font-family: inherit;
-  font-size: 0.78rem;
+  font-size: 0.74rem;
   font-weight: 700;
-  padding: 6px 11px;
+  line-height: 1.25;
+  padding: 6px 8px;
   border-radius: 7px;
   cursor: pointer;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .aqa-he-phase-btn.is-active {
@@ -726,6 +790,62 @@
 }
 
 /* 16-Mark Q4 Statement Sandbox */
+.aqa-he-statement-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.aqa-he-statement-label {
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #5b21b6;
+}
+
+.aqa-he-statement-pills {
+  display: inline-flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.aqa-he-stmt-pill {
+  appearance: none;
+  border: 1.5px solid #c4b5fd;
+  background: #ffffff;
+  color: #4c1d95;
+  font-family: inherit;
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 5px 11px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.aqa-he-stmt-pill.is-active {
+  background: #5b21b6;
+  border-color: #4c1d95;
+  color: #ffffff;
+}
+
+.aqa-he-statement-prompt {
+  font-family: 'Lora', Georgia, serif;
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.45;
+  color: #1e1b4b;
+  background: #ffffff;
+  border: 1.5px solid #c4b5fd;
+  border-left: 4px solid #5b21b6;
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+}
+
 .aqa-he-statement-select {
   width: 100%;
   font-family: inherit;
@@ -877,158 +997,168 @@
 }
 
 /* Master Museum Audio Guide Sticky Bar */
+.aqa-he-master-sticky-wrap {
+  position: sticky;
+  top: var(--aqa-he-sticky-top, 0px);
+  z-index: 30;
+  container-type: scroll-state;
+  container-name: aqa-he-audio-bar;
+}
+
 .aqa-he-master-guide {
   background: linear-gradient(135deg, #faf5ff 0%, #f5f3ff 65%, #eef2ff 100%);
   border-bottom: 1.5px solid #ddd6fe;
-  padding: 13px 20px;
+  padding: 8px 16px;
+  transition: box-shadow 0.2s ease, background 0.2s ease;
+}
+
+@container aqa-he-audio-bar scroll-state(stuck: top) {
+  .aqa-he-master-guide {
+    background: #ffffff;
+    border-bottom-color: #c4b5fd;
+    box-shadow: 0 6px 18px rgba(46, 16, 101, 0.14);
+  }
 }
 
 .aqa-he-master-row {
   display: flex;
   align-items: center;
-  gap: 14px;
+  flex-wrap: wrap;
+  gap: 8px 11px;
 }
 
 .aqa-he-master-play-btn {
-  flex: 0 0 46px;
-  width: 46px;
-  height: 46px;
-  border-radius: 50%;
-  border: none;
+  flex: 0 0 auto;
+  border-radius: 999px;
+  border: 1.5px solid #3b0764;
   background: #4c1d95;
   color: #ffffff;
-  font-size: 1rem;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 800;
+  padding: 6px 13px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 6px;
+  white-space: nowrap;
   cursor: pointer;
-  box-shadow: 0 4px 12px rgba(76, 29, 149, 0.28);
+  box-shadow: 0 3px 10px rgba(76, 29, 149, 0.22);
   transition: transform 0.14s ease, background 0.14s ease;
 }
 
 .aqa-he-master-play-btn:hover {
   background: #5b21b6;
-  transform: scale(1.04);
+  transform: translateY(-1px);
+}
+
+.aqa-he-master-play-btn:focus-visible,
+.aqa-he-transcript-btn:focus-visible {
+  outline: 3px solid #a78bfa;
+  outline-offset: 2px;
 }
 
 .aqa-he-master-play-btn.is-playing {
   background: #047857;
+  border-color: #065f46;
 }
 
-.aqa-he-master-meta {
-  flex: 1 1 auto;
-  min-width: 0;
-}
-
-.aqa-he-master-badges {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px 10px;
-  margin-bottom: 3px;
-}
-
-.aqa-he-master-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  font-size: 0.72rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
+.aqa-he-master-inline-label {
+  font-size: 0.74rem;
+  font-weight: 700;
   color: #4c1d95;
-  background: #ede9fe;
-  padding: 2px 8px;
-  border-radius: 999px;
-}
-
-.aqa-he-master-spec-tag {
-  font-size: 0.76rem;
-  font-weight: 600;
-  color: #475569;
-}
-
-.aqa-he-master-title {
-  font-size: 0.96rem;
-  font-weight: 800;
-  color: #1e1b4b;
-  margin-bottom: 5px;
-  line-height: 1.25;
+  white-space: nowrap;
 }
 
 .aqa-he-master-scrubber-row {
+  flex: 1 1 260px;
+  min-width: 0;
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
 }
 
 .aqa-he-master-range {
-  flex: 1 1 auto;
-  min-width: 80px;
+  flex: 1 1 90px;
+  min-width: 60px;
   accent-color: #5b21b6;
   cursor: pointer;
   height: 6px;
 }
 
 .aqa-he-master-time {
-  font-size: 0.78rem;
+  font-size: 0.74rem;
   font-weight: 700;
   color: #334155;
   font-variant-numeric: tabular-nums;
   white-space: nowrap;
 }
 
-.aqa-he-speed-btn {
+.aqa-he-speed-btn,
+.aqa-he-transcript-btn,
+.aqa-he-master-close-btn {
   appearance: none;
   border: 1.5px solid #c4b5fd;
   background: #ffffff;
   color: #4c1d95;
   font-family: inherit;
-  font-size: 0.76rem;
+  font-size: 0.74rem;
   font-weight: 800;
   padding: 4px 8px;
   border-radius: 7px;
-  min-height: 30px;
+  min-height: 28px;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
   cursor: pointer;
 }
 
+.aqa-he-master-close-btn {
+  padding: 4px 7px;
+  color: #64748b;
+  border-color: #cbd5e1;
+}
+
+.aqa-he-master-close-btn:hover {
+  color: #0f172a;
+  background: #f1f5f9;
+}
+
+.aqa-he-master-close-btn:focus-visible {
+  outline: 3px solid #a78bfa;
+  outline-offset: 2px;
+}
+
+.aqa-he-transcript-btn.is-active {
+  background: #4c1d95;
+  border-color: #3b0764;
+  color: #ffffff;
+}
+
 .aqa-he-audio-notice {
-  margin-top: 8px;
-  font-size: 0.8rem;
+  margin-top: 6px;
+  font-size: 0.78rem;
   font-weight: 600;
   color: #92400e;
   background: #fffbeb;
   border: 1px solid #fcd34d;
   border-radius: 8px;
-  padding: 7px 10px;
-}
-
-.aqa-he-transcript-details {
-  margin-top: 9px;
-  border-top: 1px solid #e9d5ff;
-  padding-top: 7px;
-}
-
-.aqa-he-transcript-details summary {
-  font-size: 0.82rem;
-  font-weight: 700;
-  color: #4c1d95;
-  cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 3px 0;
+  padding: 6px 10px;
 }
 
 .aqa-he-transcript-text {
   margin: 8px 0 2px 0;
-  font-size: 0.88rem;
-  line-height: 1.62;
+  max-height: 170px;
+  overflow-y: auto;
+  font-size: 0.84rem;
+  line-height: 1.58;
   color: #1e293b;
   background: #ffffff;
   border: 1px solid #e2e8f0;
   border-radius: 9px;
-  padding: 12px 14px;
+  padding: 10px 12px;
 }
 
 /* Beat the Tour-Guide Trap: Level 2 vs Level 4 Upgrade */
@@ -1122,11 +1252,90 @@
 }
 
 @media (max-width: 720px) {
-  .aqa-he-master-guide {
+  .aqa-he-header {
     padding: 12px 12px;
+    gap: 8px;
+  }
+  .aqa-he-subtitle {
+    display: none;
+  }
+  .aqa-he-year-pills {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+    padding: 3px;
+  }
+  .aqa-he-year-btn {
+    flex-direction: column;
+    justify-content: center;
+    gap: 1px;
+    padding: 5px 4px;
+    font-size: 0.74rem;
+    text-align: center;
+    line-height: 1.15;
+  }
+  .aqa-he-year-name {
+    font-size: 0.66rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+  }
+  .aqa-he-mode-bar {
+    padding: 7px 10px;
+    gap: 6px;
+  }
+  .aqa-he-mode-switch {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 5px;
+  }
+  .aqa-he-mode-btn {
+    padding: 6px 8px;
+    font-size: 0.75rem;
+  }
+  .aqa-he-utility-pair {
+    width: 100%;
+    display: flex;
+    gap: 5px;
+  }
+  .aqa-he-utility-pair > * {
+    flex: 1 1 0;
+  }
+  .aqa-he-utility-btn,
+  .aqa-he-pack-link {
+    padding: 6px 6px;
+    font-size: 0.73rem;
+  }
+  .aqa-he-phase-bar {
+    grid-template-columns: 1fr;
+  }
+  .aqa-he-phase-btn {
+    white-space: normal;
+    text-align: left;
+  }
+  .aqa-he-master-guide {
+    padding: 7px 10px;
   }
   .aqa-he-master-row {
-    align-items: flex-start;
+    gap: 6px;
+  }
+  .aqa-he-master-play-btn {
+    width: 100%;
+    padding: 6px 11px;
+    font-size: 0.8rem;
+  }
+  .aqa-he-master-inline-label {
+    display: none;
+  }
+  .aqa-he-master-scrubber-row {
+    flex-basis: 100%;
+    gap: 6px;
+  }
+  .aqa-he-transcript-btn span {
+    display: none;
   }
   .aqa-he-trap-grid {
     grid-template-columns: 1fr;
@@ -1495,29 +1704,6 @@
 .aqa-he-chapter-pill.is-active .aqa-he-chapter-num {
   background: #f59e0b;
   color: #0f172a;
-}
-
-/* Quiet Collapsible Audio Overview Footer */
-.aqa-he-audio-overview-drawer {
-  border-top: 1px solid #e2e8f0;
-  background: #faf5ff;
-}
-
-.aqa-he-audio-overview-drawer > summary {
-  padding: 10px 18px;
-  font-size: 0.82rem;
-  font-weight: 700;
-  color: #4c1d95;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  list-style: none;
-}
-
-.aqa-he-audio-overview-drawer .aqa-he-master-guide {
-  border-top: 1px solid #ddd6fe;
-  border-bottom: none;
 }
 
 /* Exam-Year Scoping Status Strip */

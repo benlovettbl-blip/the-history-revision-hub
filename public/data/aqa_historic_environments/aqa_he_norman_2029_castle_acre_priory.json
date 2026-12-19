@@ -75,15 +75,15 @@
     },
     {
       "id": "castle_priory_link",
-      "label": "Proximity to Warenne's Castle Acre Fortress (West)",
+      "label": "Proximity to Warenne's Castle Acre Fortress (East)",
       "xPct": 11,
       "yPct": 62,
       "physicalFeature": "Located just half a mile west of the Warenne family's massive earth-and-stone ringwork castle overlooking the Peddars Way Roman road.",
       "widerContextLink": "Captures the classic Norman partnership between sword and prayer: the baronial castle enforced feudal lordship while the daughter priory prayed for Warenne souls.",
       "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2029_castle_acre_priory/stop_castle_priory_link.mp3",
-      "guideScript": "Finally, look half a mile west up the slope toward the Warenne family’s massive earth-and-stone Castle Acre fortress overlooking Peddars Way. Pairing castle and priory side by side captures the essence of Norman rule: the castle enforced feudal military control over conquered villagers, while the priory’s monks prayed nonstop for the conquerors’ souls.",
+      "guideScript": "Finally, look half a mile east up the slope toward the Warenne family’s massive earth-and-stone Castle Acre fortress overlooking Peddars Way. Pairing castle and priory side by side captures the essence of Norman rule: the castle enforced feudal military control over conquered villagers, while the priory’s monks prayed nonstop for the conquerors’ souls.",
       "closeupImage": "/images/aqa_norman_england/he_2029_castle_acre_castle.jpg",
-      "closeupCaption": "Aerial view of Warenne’s earth-and-stone Castle Acre fortress on the ridge half a mile west of the priory (CC BY 2.0)."
+      "closeupCaption": "Aerial view of Warenne’s earth-and-stone Castle Acre fortress on the ridge half a mile east of the priory (CC BY 2.0)."
     }
   ],
   "five_lenses": [
@@ -143,7 +143,7 @@
     {
       "id": "seal_1",
       "targetHotspotId": "romanesque_west_front",
-      "clue": "Tap the towering stone facade with stacked rounded arches (Pin 1) imported from Barnack quarries.",
+      "clue": "Tap the towering stone facade with stacked rounded arches on the left, built from imported Barnack limestone.",
       "contextPrompt": "Beat the Tour-Guide Trap: Why did Cluniac monks and the Warenne family spend fortunes on Castle Acre's ornate Romanesque West Front?",
       "contextOptions": [
         {
@@ -163,7 +163,7 @@
     {
       "id": "seal_2",
       "targetHotspotId": "castle_priory_link",
-      "clue": "Locate the western edge (Pin 6) pointing half a mile up the valley to the Warenne family's Castle Acre fortress.",
+      "clue": "Locate the outer left edge of the priory grounds, representing the short half-mile link across the village to the Warenne family's Castle Acre fortress to the east.",
       "contextPrompt": "What does pairing a mighty Norman castle and a Cluniac priory in one Norfolk village reveal about Norman society?",
       "contextOptions": [
         {
@@ -183,7 +183,7 @@
     {
       "id": "seal_3",
       "targetHotspotId": "cloister_chapter_house",
-      "clue": "Inspect the central green square of the Cloister Garth and Chapter House (Pin 3) south of the priory church.",
+      "clue": "Inspect the central green square of the Cloister Garth and Chapter House south of the priory church.",
       "contextPrompt": "How did the cloister and chapter house reflect Archbishop Lanfranc's and Cluny's monastic reforms?",
       "contextOptions": [
         {
@@ -203,7 +203,7 @@
     {
       "id": "seal_4",
       "targetHotspotId": "priors_lodging",
-      "clue": "Tap the roofed two-storey building adjoining the west front (Pin 2) — the Prior's Lodging.",
+      "clue": "Tap the roofed two-storey building right beside the west front — the Prior's Lodging.",
       "contextPrompt": "What does the scale of the Prior's Lodging prove about the role of monasteries in feudal Norman England?",
       "contextOptions": [
         {
@@ -223,7 +223,7 @@
     {
       "id": "seal_5",
       "targetHotspotId": "river_nar_drainage",
-      "clue": "Locate the valley water channel on the southern side (Pin 4) feeding fishponds and the stone reredorter drain.",
+      "clue": "Locate the valley water channel on the lower-right southern side feeding fishponds and the stone reredorter drain.",
       "contextPrompt": "Why was Castle Acre's River Nar valley location ideal for establishing a permanent Cluniac community?",
       "contextOptions": [
         {
@@ -404,7 +404,7 @@
       "upgrade": "Providing private heated apartments in the Prior’s Lodging proves wealthy Cluniac priors acted as powerful feudal landlords hosting barons alongside monastic prayer."
     },
     {
-      "weak": "Warenne’s castle was built on a hill just half a mile west of the priory.",
+      "weak": "Warenne’s castle was built on a ridge just half a mile east of the priory.",
       "upgrade": "Pairing fortress and priory side by side captured twin pillars of Norman rule: military domination over conquered Norfolk villagers backed by perpetual Cluniac prayers for Warenne souls."
     }
   ]

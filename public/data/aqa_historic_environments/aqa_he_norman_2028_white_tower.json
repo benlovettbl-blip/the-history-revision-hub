@@ -71,7 +71,7 @@
       "audioUrl": "/audio/aqa_historic_environments/aqa_he_norman_2028_white_tower/stop_spiral_staircases.mp3",
       "guideScript": "Inspect the corner turret clockwise spiral staircases and the original entrance perched high on the first floor above removable wooden steps. Why go to such lengths inside London? Because after the rebellions of 1067 to 1075 and Bishop Odo’s 1088 revolt, a small Norman ruling elite still feared sudden urban uprisings and baronial treachery.",
       "closeupImage": "/images/aqa_norman_england/he_2028_white_tower_exterior.jpg",
-      "closeupCaption": "Exterior corner stair turret and Caen stone buttresses of the White Tower keep (CC BY 2.0)."
+      "closeupCaption": "The curved south-eastern apse (housing St John’s Chapel) and corner stair turret rising above, banded with pale imported Caen stone quoins and buttresses (CC BY 2.0)."
     },
     {
       "id": "well_basement",
@@ -143,7 +143,7 @@
     {
       "id": "seal_1",
       "targetHotspotId": "thick_caen_walls",
-      "clue": "Tap the massive outer stone perimeter (Pin 4) built 4.6 metres thick and trimmed with pale French limestone.",
+      "clue": "Tap the massive outer stone perimeter along the lower edge, built 4.6 metres thick and trimmed with pale French limestone.",
       "contextPrompt": "Beat the Tour-Guide Trap: What did shipping Caen stone from Normandy for the White Tower signify to Londoners?",
       "contextOptions": [
         {
@@ -163,7 +163,7 @@
     {
       "id": "seal_2",
       "targetHotspotId": "st_johns_chapel",
-      "clue": "Locate the rounded Romanesque apse projecting out of the east side (Pin 2) where monarchs attended royal Mass.",
+      "clue": "Locate the rounded Romanesque apse projecting out of the upper-right east side where monarchs attended royal Mass.",
       "contextPrompt": "How does St John's Chapel inside the White Tower connect architecture to Part 3 Norman Church themes?",
       "contextOptions": [
         {
@@ -183,7 +183,7 @@
     {
       "id": "seal_3",
       "targetHotspotId": "council_chamber",
-      "clue": "Inspect the spacious upper Council Chamber (Pin 1) equipped with stone fireplaces and royal apartments.",
+      "clue": "Inspect the spacious upper Council Chamber in the lower centre equipped with stone fireplaces and royal apartments.",
       "contextPrompt": "Why do historians argue the White Tower was designed for royal prestige and governance as well as warfare?",
       "contextOptions": [
         {
@@ -203,7 +203,7 @@
     {
       "id": "seal_4",
       "targetHotspotId": "spiral_staircases",
-      "clue": "Find the corner spiral turret (Pin 5) guarding access up through the keep from the elevated entrance.",
+      "clue": "Find the north-west corner spiral turret guarding access up through the keep from the elevated entrance.",
       "contextPrompt": "What wider political anxiety explains defensive features like first-floor doors and narrow spiral stairs?",
       "contextOptions": [
         {
@@ -223,7 +223,7 @@
     {
       "id": "seal_5",
       "targetHotspotId": "well_basement",
-      "clue": "Locate the vaulted lower storage basement and internal freshwater well (Pin 6) deep inside the keep.",
+      "clue": "Locate the vaulted lower-left corner leading down to the storage basement and internal freshwater well.",
       "contextPrompt": "How did this internal supply system strengthen Norman control over London and the Crown?",
       "contextOptions": [
         {

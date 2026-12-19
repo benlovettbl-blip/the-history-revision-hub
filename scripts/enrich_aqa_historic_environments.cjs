@@ -269,7 +269,7 @@ const ENRICHMENTS = {
       monastic_gatehouse:
         'Examine the flint-and-ashlar outer Gatehouse guarding the northern boundary beside the village street. This controlled portal captured the monastery’s dual social role: monks remained strictly enclosed away from secular temptation, yet daily distributed leftover bread and alms to poor Norfolk villagers and passing pilgrims.',
       castle_priory_link:
-        'Finally, look half a mile west up the slope toward the Warenne family’s massive earth-and-stone Castle Acre fortress overlooking Peddars Way. Pairing castle and priory side by side captures the essence of Norman rule: the castle enforced feudal military control over conquered villagers, while the priory’s monks prayed nonstop for the conquerors’ souls.',
+        'Finally, look half a mile east up the slope toward the Warenne family’s massive earth-and-stone Castle Acre fortress overlooking Peddars Way. Pairing castle and priory side by side captures the essence of Norman rule: the castle enforced feudal military control over conquered villagers, while the priory’s monks prayed nonstop for the conquerors’ souls.',
     },
     trap_vs_upgrade: {
       questionFocus: '‘The main reason for founding and building Castle Acre Priory was to show the wealth and feudal status of the Norman aristocracy.’ How far does a study of Castle Acre Priory support this statement?',
@@ -505,7 +505,7 @@ const CLOSEUP_OVERRIDES = {
     },
     castle_priory_link: {
       closeupImage: '/images/aqa_norman_england/he_2029_castle_acre_castle.jpg',
-      closeupCaption: 'Aerial view of Warenne’s earth-and-stone Castle Acre fortress on the ridge half a mile west of the priory (CC BY 2.0).',
+      closeupCaption: 'Aerial view of Warenne’s earth-and-stone Castle Acre fortress on the ridge half a mile east of the priory (CC BY 2.0).',
     },
   },
 };
@@ -710,7 +710,7 @@ const PRINT_PEDAGOGY = {
         upgrade: 'Providing private heated apartments in the Prior’s Lodging proves wealthy Cluniac priors acted as powerful feudal landlords hosting barons alongside monastic prayer.',
       },
       {
-        weak: 'Warenne’s castle was built on a hill just half a mile west of the priory.',
+        weak: 'Warenne’s castle was built on a ridge just half a mile east of the priory.',
         upgrade: 'Pairing fortress and priory side by side captured twin pillars of Norman rule: military domination over conquered Norfolk villagers backed by perpetual Cluniac prayers for Warenne souls.',
       },
     ],

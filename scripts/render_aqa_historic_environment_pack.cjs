@@ -13,7 +13,7 @@
  *
  * Enforces:
  *   - Strict 8 physical pages via pdf-parse (0 Skia spillover)
- *   - Colour Page 1 cover + pure #000000 monochrome Pages 2–8 interior
+ *   - Colour Page 1 cover + full-colour Page 2 site photos + pure #000000 monochrome typography/tables across Pages 2–8
  *   - Uniform 8.5mm ruled writing lines on Pages 5–6
  *   - 100% institutional neutrality ("HistoryStep" + dynamic ?school= target)
  *   - Cloudflare Pages < 25 MiB asset cap
@@ -634,7 +634,7 @@ async function generateBookletHtml(site) {
     font-weight: 600;
   }
 
-  /* Page 2: Monochrome Labelled Photo Strip */
+  /* Page 2: Full-Colour Labelled Photo Strip (copier-safe monochrome borders/type) */
   .mono-photo-grid {
     display: grid;
     grid-template-columns: repeat(${galleryCols}, minmax(0, 1fr));
@@ -660,7 +660,7 @@ async function generateBookletHtml(site) {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    filter: grayscale(100%) contrast(1.12);
+    filter: contrast(1.04) saturate(1.04);
     display: block;
   }
   .mono-photo-frame img.is-contain {
@@ -670,7 +670,7 @@ async function generateBookletHtml(site) {
   }
   .mono-photo-frame img.is-pine-crop {
     transform: scale(1.28);
-    filter: grayscale(100%) contrast(1.28) brightness(0.96);
+    filter: contrast(1.16) brightness(0.98);
   }
   .mono-photo-badge {
     position: absolute;

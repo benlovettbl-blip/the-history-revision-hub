@@ -306,20 +306,20 @@ const KT4_LESSONS = [
       },
       {
         letter: 'E',
-        title: 'Anonymous Petition of a Stamford Townsman Seeking Admission (1598)',
+        title: 'The Poor Relief Act 1601 (43 Elizabeth I, c. 2) — Relief and Habitation for the Impotent Poor',
         type: 'text',
         quote:
-          'Having laboured forty-two winters as town mason until failing sight and stiff knees took my chisel, I humbly beg a warm hearth among His Lordship’s twelve bedesmen rather than depend on shivering parish alms.',
+          'The Churchwardens and Overseers of the Poor shall raise competent sums of money for and towards the necessary relief of the lame, impotent, old, blind, and such other among them being poor and not able to work... and to the intent that necessary places of habitation may more conveniently be provided for such poor impotent people, it shall be lawful for the Overseers, by the leave of the Lord of the Manor, to erect convenient houses of dwelling.',
         provenance:
-          'Adapted from surviving 1590s parish charity petitions and bedesman admission contexts around Stamford.',
-        question_badge: 'History from Below',
-        question: 'How does Source E illustrate why private charities like Burghley’s Almshouses mattered so much in the 1590s?',
+          'Extract from the Poor Relief Act 1601 (43 Elizabeth I, c. 2), Sections I & V (building on the 1597 Act for the Relief of the Poor), Parliamentary Archives.',
+        question_badge: 'Context & Legislation',
+        question: 'How does Source E connect Lord Burghley’s 1597 Stamford Almshouses to national Elizabethan poor relief?',
         model_answer:
-          'Source E shows that even hardworking lifelong craftsmen faced desperate cold and poverty once injury or old age struck during 1590s inflation, making secure almshouse shelter with guaranteed coins far superior to fragile begging.',
+          'Source E shows that Parliament’s 1597 and 1601 Poor Laws codified the exact distinction already built into Burghley’s 1597 Almshouses: providing compulsory relief and dwelling houses for the \'old\' and \'impotent\' unable to work, alongside private noble charity.',
         context:
-          'Unlike cramped workhouses centuries later, Burghley’s Almshouses gave elderly residents private bedrooms, garden access, and community respect.',
+          'Lord Burghley helped steer Parliament’s landmark 1597 poor-relief bills just months before his death in 1598; his Stamford hospital served as a high-profile local model of ordered relief for the deserving elderly poor.',
         discussion_prompt:
-          'How far could tiny twelve-man almshouses like Stamford’s solve national 1590s poverty without the 1601 Poor Law?',
+          'Class Discussion: How far did private charities like Burghley’s 13-man almshouses need the 1597 and 1601 Poor Laws to tackle national 1590s poverty?',
       },
     ],
     vocab: [
