@@ -1666,9 +1666,9 @@ export default {
               }
             ]
           },
-          "image": "/images/age_of_revolutions/maps/aor_map_l2_terror_and_haiti_1791_1794.svg",
-          "image_alt": "KS3 historical map linking revolutionary Paris, Varennes, the Vendée civil war, and France’s eastern war borders with Saint-Domingue in the Caribbean.",
-          "caption": "Reference Map: The Terror & Saint-Domingue Abolition (1791–1794) — Royal flight at Varennes, foreign invasion, the guillotine in Paris, and slavery abolished across French lands."
+          "image": "/images/age_of_revolutions/ki_olympe_de_gouges.jpg",
+          "image_alt": "Eighteenth-century watercolour portrait drawing inscribed Olympe de Gouges showing her seated holding a pamphlet",
+          "caption": "Olympe de Gouges (18th-century watercolour drawing): Author of the 1791 Declaration of the Rights of Woman and of the Female Citizen, who demanded full legal equality for women and the abolition of slavery before her execution in 1793."
         },
         {
           "act": 2,
@@ -1680,7 +1680,27 @@ export default {
           "image": "/images/age_of_revolutions/l02_b2_sans_culottes_lesueur.jpg",
           "image_alt": "1793-94 gouache painting of Parisian sans-culottes wearing long striped trousers, short jackets, and red liberty caps",
           "caption": "Jean-Baptiste Lesueur, Sans-culottes en armes, c. 1793–94 — Parisian workers in striped trousers, short jackets, and Phrygian red caps (Musée Carnavalet, Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> War bells rang across Paris in August 1792 as armed crowds called <strong>sans-culottes</strong> stormed the Tuileries Palace under thick smoke. Their nickname mocked silky noble knee-breeches, because poor workers and shoemakers wore long wool trousers.</p><p class=\"prose-p\">Soon a newly chosen <strong>National Convention</strong> ended royal rule and set up a French <strong>Republic</strong>. Letters found inside an iron wall safe proved the king’s foreign plots. Former King Louis XVI went to the <strong>guillotine</strong> on <strong>21 January 1793</strong>.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.2]</span> War bells rang across Paris in August 1792 as armed crowds called <strong>sans-culottes</strong> stormed the Tuileries Palace under thick smoke. Their nickname mocked silky noble knee-breeches, because poor workers and shoemakers wore long wool trousers.</p><p class=\"prose-p\">Soon a newly chosen <strong>National Convention</strong> ended royal rule and set up a French <strong>Republic</strong>. Letters found inside an iron wall safe proved the king’s foreign plots. Former King Louis XVI went to the <strong>guillotine</strong> on <strong>21 January 1793</strong>.</p>",
+          "plate_tabs": [
+            {
+              "label": "Sans-Culottes",
+              "image": "/images/age_of_revolutions/l02_b2_sans_culottes_lesueur.jpg",
+              "image_alt": "1793-94 gouache painting of Parisian sans-culottes wearing long striped trousers, short jackets, and red liberty caps",
+              "caption": "Jean-Baptiste Lesueur, Sans-culottes en armes, c. 1793–94 — Parisian workers in striped trousers, short jackets, and Phrygian red caps (Musée Carnavalet, Public Domain)."
+            },
+            {
+              "label": "Tricolour Plate",
+              "image": "/images/age_of_revolutions/museum_01_tricolour_plate_carnavalet.jpg",
+              "image_alt": "Tin-glazed earthenware plate painted with a French revolutionary cockade from 1789 to 1792",
+              "caption": "Revolutionary Cockade Earthenware Plate (1789–1792, Musée Carnavalet, Paris): Ordinary French families displayed revolutionary symbols on everyday tableware as political loyalty reshaped daily life."
+            },
+            {
+              "label": "1792 Assignat",
+              "image": "/images/age_of_revolutions/museum_02_assignat_10_livres_1792.jpg",
+              "image_alt": "Ten-livre French Revolutionary paper assignat banknote dated 24 October 1792, Year 1 of the Republic",
+              "caption": "Ten-Livre Assignat Banknote (24 October 1792, Year I of the Republic, Rijksmuseum): Backed by confiscated Church land, runaway assignat printing sparked inflation and bread shortages that radicalised Paris’s sans-culottes."
+            }
+          ]
         },
         {
           "act": 3,
@@ -1776,7 +1796,27 @@ export default {
           "image": "/images/age_of_revolutions/l02_b4_death_of_marat_1793.jpg",
           "image_alt": "Jacques-Louis David 1793 oil painting The Death of Marat showing Marat slumped in his draped wooden bath",
           "caption": "Jacques-Louis David, The Death of Marat (1793, oil on canvas, Royal Museums of Fine Arts of Belgium, Brussels, Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Charlotte Corday slipped beside fiery writer <strong>Jean-Paul Marat</strong> in his bath on 13 July 1793, stabbing him to stop the bloodshed. Artist Jacques-Louis David quickly painted Marat like a calm saint, sparking wild fury across Paris.</p><p class=\"prose-p\">Over twelve dark months, Paris courts sent around seventeen thousand people to the blade. Queen Marie Antoinette, feminist <strong>Olympe de Gouges</strong>, and rival Jacobins all died. Fearful MPs finally turned and executed <strong>Robespierre</strong> himself in <strong>July 1794</strong>.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[2.4]</span> Charlotte Corday slipped beside fiery writer <strong>Jean-Paul Marat</strong> in his bath on 13 July 1793, stabbing him to stop the bloodshed. Artist Jacques-Louis David quickly painted Marat like a calm saint, sparking wild fury across Paris.</p><p class=\"prose-p\">Over twelve dark months, Paris courts sent around seventeen thousand people to the blade. Queen Marie Antoinette, feminist <strong>Olympe de Gouges</strong>, and rival Jacobins all died. Fearful MPs finally turned and executed <strong>Robespierre</strong> himself in <strong>July 1794</strong>.</p>",
+          "plate_tabs": [
+            {
+              "label": "Death of Marat",
+              "image": "/images/age_of_revolutions/l02_b4_death_of_marat_1793.jpg",
+              "image_alt": "Jacques-Louis David 1793 oil painting The Death of Marat showing Marat slumped in his draped wooden bath",
+              "caption": "Jacques-Louis David, The Death of Marat (1793, oil on canvas, Royal Museums of Fine Arts of Belgium, Brussels, Public Domain)."
+            },
+            {
+              "label": "Robespierre",
+              "image": "/images/age_of_revolutions/ki_maximilien_robespierre.jpg",
+              "image_alt": "Eighteenth-century oil portrait of Maximilien Robespierre wearing a striped coat and white cravat",
+              "caption": "Maximilien Robespierre (Musée Carnavalet, Paris): Leading voice of the Committee of Public Safety who argued that 'virtue without terror is fatal', presiding over the Law of Suspects before his own fall in July 1794."
+            },
+            {
+              "label": "Decimal Watch",
+              "image": "/images/age_of_revolutions/museum_03_decimal_watch_cnam.jpg",
+              "image_alt": "French Revolutionary pocket watch showing both 12-hour Roman numerals and the 10-hour decimal clock and three 10-day decades",
+              "caption": "French Revolutionary Decimal Pocket Watch (c. 1793, Musée des Arts et Métiers, Paris): During the Terror, radicals even tried to replace the Christian week and 12-hour clock with 10-day 'décades' and 10-hour days."
+            }
+          ]
         },
         {
           "act": 5,
@@ -5971,7 +6011,27 @@ export default {
           "image": "/images/age_of_revolutions/l05_b3_kenney_pankhurst_1906.jpg",
           "image_alt": "1906 portrait of cotton-mill worker Annie Kenney alongside Christabel Pankhurst holding a WSPU Votes for Women banner",
           "caption": "Annie Kenney and Christabel Pankhurst holding a “Votes for Women” banner, c. 1906 (LSE Women’s Library / Wikimedia Commons, Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> In a Manchester parlour on 10 October 1903, widow <strong>Emmeline Pankhurst</strong> launched the women-only <strong>WSPU</strong>. Sick of forty quiet years with zero laws passed, her group cried: <strong>“Deeds, not words.”</strong> Words alone had failed.</p><p class=\"prose-p\">Her bold <strong>Suffragettes</strong> soon shattered Westminster’s silence. In October 1905, cotton worker <strong>Annie Kenney</strong> and Christabel Pankhurst disrupted a Liberal talk in Manchester, welcoming arrest. Both chose cold prison cells over fines, winning national front-page shock overnight.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[5.3]</span> In a Manchester parlour on 10 October 1903, widow <strong>Emmeline Pankhurst</strong> launched the women-only <strong>WSPU</strong>. Sick of forty quiet years with zero laws passed, her group cried: <strong>“Deeds, not words.”</strong> Words alone had failed.</p><p class=\"prose-p\">Her bold <strong>Suffragettes</strong> soon shattered Westminster’s silence. In October 1905, cotton worker <strong>Annie Kenney</strong> and Christabel Pankhurst disrupted a Liberal talk in Manchester, welcoming arrest. Both chose cold prison cells over fines, winning national front-page shock overnight.</p>",
+          "plate_tabs": [
+            {
+              "label": "1906 Banner",
+              "image": "/images/age_of_revolutions/l05_b3_kenney_pankhurst_1906.jpg",
+              "image_alt": "1906 portrait of cotton-mill worker Annie Kenney alongside Christabel Pankhurst holding a WSPU Votes for Women banner",
+              "caption": "Annie Kenney and Christabel Pankhurst holding a “Votes for Women” banner, c. 1906 (LSE Women’s Library / Wikimedia Commons, Public Domain)."
+            },
+            {
+              "label": "E. Pankhurst",
+              "image": "/images/age_of_revolutions/ki_emmeline_pankhurst.jpg",
+              "image_alt": "Formal seated studio portrait of WSPU founder Emmeline Pankhurst",
+              "caption": "Emmeline Pankhurst (1858–1928): Frustrated by decades of stalled parliamentary petitions, Pankhurst founded the Women’s Social and Political Union (WSPU) in Manchester in 1903 under the motto 'Deeds, Not Words'."
+            },
+            {
+              "label": "Pank-a-Squith",
+              "image": "/images/age_of_revolutions/museum_04_pank_a_squith_game_phm.jpg",
+              "image_alt": "Display of the 1909 Pank-a-Squith Suffragette board game with wooden figures of Selina Cooper, Millicent Fawcett, Christabel and Emmeline Pankhurst, Hannah Mitchell, and Sophia Duleep Singh",
+              "caption": "The 'Pank-a-Squith' Suffragette Board Game (1909, People’s History Museum display): Sold to raise WSPU funds, the game satirised Prime Minister Asquith while spreading the 'Votes for Women' message into Edwardian parlours."
+            }
+          ]
         },
         {
           "act": 4,
@@ -7388,7 +7448,27 @@ export default {
           "image": "/images/age_of_revolutions/l06_b3_cat_and_mouse_poster_1914.jpg",
           "image_alt": "1914 WSPU poster showing an enraged black Liberal cat holding a bruised suffragette in its jaws",
           "caption": "WSPU poster, The Cat and Mouse Act Passed by the Liberal Government (1914, Museum of London / Wikimedia Commons, Public Domain).",
-          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Fearing deaths in jail would make martyrs, MPs passed the April 1913 <strong>Cat and Mouse Act</strong>. Weakened prisoners went home temporarily on licence just long enough to eat, wash, and walk again.</p><p class=\"prose-p\">Once strong enough, waiting police seized them again to finish jail terms. Clever WSPU posters showed a fierce black cat gripping a limp woman in bloody jaws. Public pity swung sharply against Liberal ministers.</p>"
+          "content": "<p class=\"prose-p\"><span class=\"para-ref\">[6.3]</span> Fearing deaths in jail would make martyrs, MPs passed the April 1913 <strong>Cat and Mouse Act</strong>. Weakened prisoners went home temporarily on licence just long enough to eat, wash, and walk again.</p><p class=\"prose-p\">Once strong enough, waiting police seized them again to finish jail terms. Clever WSPU posters showed a fierce black cat gripping a limp woman in bloody jaws. Public pity swung sharply against Liberal ministers.</p>",
+          "plate_tabs": [
+            {
+              "label": "1914 Poster",
+              "image": "/images/age_of_revolutions/l06_b3_cat_and_mouse_poster_1914.jpg",
+              "image_alt": "1914 WSPU poster showing an enraged black Liberal cat holding a bruised suffragette in its jaws",
+              "caption": "WSPU poster, The Cat and Mouse Act Passed by the Liberal Government (1914, Museum of London / Wikimedia Commons, Public Domain)."
+            },
+            {
+              "label": "Holloway Brooch",
+              "image": "/images/age_of_revolutions/museum_05_holloway_brooch_1912.jpg",
+              "image_alt": "1912 WSPU Holloway Prison silver portcullis brooch with purple, white, and green enamelled convict arrow mounted on ribbon",
+              "caption": "WSPU Holloway Prison Brooch (1912): Designed by Sylvia Pankhurst, this silver portcullis with a purple, white, and green convict broad arrow was awarded to Suffragettes who endured imprisonment and hunger strikes."
+            },
+            {
+              "label": "Defaced Penny",
+              "image": "/images/age_of_revolutions/museum_06_votes_for_women_penny_bm.jpg",
+              "image_alt": "1903 King Edward VII bronze penny stamped across the monarch's portrait with the words VOTES FOR WOMEN",
+              "caption": "Suffragette Defaced Penny (1903 King Edward VII penny stamped 'VOTES FOR WOMEN', British Museum): Circulated through everyday shop tills, stamped coins carried a quiet, un-censorable protest across Britain."
+            }
+          ]
         },
         {
           "act": 4,
