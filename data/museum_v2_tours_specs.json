@@ -3949,6 +3949,2206 @@
           "text": "Mass-produced badges never record individual wearers, yet they echo wider rights campaigns stretching from Dagenham machinists to disability activists."
         }
       ]
+    },
+    {
+      "id": "med_eng_01",
+      "unitId": "medieval_england",
+      "title": "Cut Silver Halfpenny of Edward the Confessor",
+      "keyStage": "KS3",
+      "voiceKey": "rev_female_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/medieval_england/museum_01_cut_silver_halfpenny.jpg",
+      "styleSuffix": "speaking with crisp, lively modern British detective curiosity for 11 to 14 year olds, turning a tiny sliced Anglo-Saxon coin into vivid everyday market history",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Crown Sliced Clean in Two",
+          "scale": 2.35,
+          "originX": 23,
+          "originY": 36,
+          "spotlight": {
+            "xPct": 24.5,
+            "yPct": 33,
+            "rxPct": 12,
+            "ryPct": 22,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Try snapping a modern coin cleanly through a monarch’s face and you would bend your shears. Yet twenty years before 1066, somebody sliced straight across King Edward’s brow and cloak pin on purpose.",
+          "spokenText": "Try snapping a modern coin cleanly through a monarch’s face and you would bend your shears. Yet twenty years before ten-sixty-six, somebody sliced straight across King Edward’s brow and cloak pin on purpose."
+        },
+        {
+          "id": "b2",
+          "label": "Godwine’s Norwich Guarantee",
+          "scale": 2.35,
+          "originX": 73,
+          "originY": 38,
+          "text": "Flip to the back and thin hammered metal shows how royal workshops planned for blades. Mint-master Godwine struck a sharp central guide at Norwich, stamping his name round the border to guarantee honest weight."
+        },
+        {
+          "id": "b3",
+          "label": "Village Cash Before Norman Rule",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 84,
+          "text": "Unearthed centuries later in Suffolk ploughsoil, this sliver weighed barely half a gram. Far from a crude barter world, Anglo-Saxon villages traded with tightly policed currency every week."
+        },
+        {
+          "id": "b4",
+          "label": "Wealth Worth Invading For",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "One clipped scrap of silver explains why foreign dukes eyed England’s tax system long before Hastings."
+        }
+      ]
+    },
+    {
+      "id": "med_eng_03",
+      "unitId": "medieval_england",
+      "title": "Crushed Lead Pilgrim Ampulla",
+      "keyStage": "KS3",
+      "voiceKey": "rev_male_northern_gb",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/medieval_england/museum_03_pilgrim_ampulla.jpg",
+      "styleSuffix": "speaking with warm, grounded Northern English curiosity for 11 to 14 year olds, bringing ordinary medieval village belief vividly to life through a battered pocket flask",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Soil Clinging to Torn Lead",
+          "scale": 2.4,
+          "originX": 29,
+          "originY": 16,
+          "spotlight": {
+            "xPct": 29,
+            "yPct": 14,
+            "rxPct": 12,
+            "ryPct": 11,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Ragged grey rims flare open at the top, still packed with brown earth from centuries underground. Soft enough to dent with a fingernail, this weighty little pouch once swung against a traveller’s woollen tunic."
+        },
+        {
+          "id": "b2",
+          "label": "Cast Mould & Hidden Cord Loops",
+          "scale": 2.2,
+          "originX": 75,
+          "originY": 66,
+          "text": "Over thirty-six grams of cast metal cooled inside a cheap stone mould, leaving a subtle lattice pattern across the back. Side ears held a hemp string so a villager wore sacred droplets close to the chest."
+        },
+        {
+          "id": "b3",
+          "label": "No Saint’s Name Left Behind",
+          "scale": 2.15,
+          "originX": 29,
+          "originY": 72,
+          "text": "Notice the jagged diagonal split running down the lower curve. Because the design carries no abbey stamp or saint’s initials, archaeologists cannot name which cathedral sold it, nor whether a worried farmer broke the seal for dying cattle or failing wheat."
+        },
+        {
+          "id": "b4",
+          "label": "Faith Beyond Royal Quarrels",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "While kings and archbishops clashed over power, ordinary folk carried hope home in a sealed lead pouch."
+        }
+      ]
+    },
+    {
+      "id": "med_eng_04",
+      "unitId": "medieval_england",
+      "title": "Merchant’s Double-Ended Personal Seal Matrix",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/medieval_england/museum_04_personal_seal_matrix.jpg",
+      "styleSuffix": "speaking with warm, incisive British historian authority for 11 to 14 year olds, highlighting the clever tactile engineering inside a thimble-sized medieval seal",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Secret Star for Candlelight",
+          "scale": 2.55,
+          "originX": 36,
+          "originY": 55,
+          "spotlight": {
+            "xPct": 35.8,
+            "yPct": 57.6,
+            "rxPct": 4.5,
+            "ryPct": 4.2,
+            "delaySec": 1,
+            "holdSec": 3.8
+          },
+          "text": "Barely fifteen grams of cool bronze and smaller than a thimble, yet an engraver cut one pinpoint star onto its base. In a dim cellar, your thumb felt that notch instantly so hot beeswax stamped upright."
+        },
+        {
+          "id": "b2",
+          "label": "Backward Letters, Scarlet Proof",
+          "scale": 2.3,
+          "originX": 26,
+          "originY": 80,
+          "text": "Compare the carved metal disc with the scarlet impression beside it. Every Gothic letter was gouged backwards so Juriaen Sadelqwe’s name and double-M trader’s mark sprang clear once molten wax set.",
+          "spokenText": "Compare the carved metal disc with the scarlet impression beside it. Every Gothic letter was gouged backwards so Yoor-ee-ahn Sah-del-kweh’s name and double-M trader’s mark sprang clear once molten wax set."
+        },
+        {
+          "id": "b3",
+          "label": "A Migrant Trader’s Lost Signature",
+          "scale": 2.25,
+          "originX": 54,
+          "originY": 48,
+          "text": "A neat waist piercing hung his legal signature on a lace. Dug up near St Albans, no ledger records which Low Countries town he sailed from, or how the cord snapped.",
+          "spokenText": "A neat waist piercing hung his legal signature on a lace. Dug up near Saint Albans, no ledger records which Low Countries town he sailed from, or how the cord snapped."
+        },
+        {
+          "id": "b4",
+          "label": "Law Beyond Royal Castles",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Long after Magna Carta’s royal wax, legal identity rested on ordinary palms across busy market towns."
+        }
+      ]
+    },
+    {
+      "id": "med_eng_05",
+      "unitId": "medieval_england",
+      "title": "Long-Toed Leather Shoe (Poulaine)",
+      "keyStage": "KS3",
+      "voiceKey": "rev_female_scottish_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/medieval_england/museum_05_poulaine_shoe.jpg",
+      "styleSuffix": "speaking with crisp, witty Scottish documentary energy for 11 to 14 year olds, revealing the fierce class anxiety hidden inside an absurdly pointy medieval shoe",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Impossible on Cobblestones",
+          "scale": 2.25,
+          "originX": 84,
+          "originY": 58,
+          "text": "Imagine hurrying down narrow timber stairs or crossing rain-slick lanes in that needle-sharp prow. Half this shoe holds zero human foot, jutting straight out like an antler to broadcast sheer social rank."
+        },
+        {
+          "id": "b2",
+          "label": "Hand-Knotted Side Lacing",
+          "scale": 2.35,
+          "originX": 33,
+          "originY": 59,
+          "text": "Fine stitched calfskin grips the heel with tiny knotted ties beside the ankle. Shoemakers packed those hollow front horns with dry moss or wool scraps so the stiff leather stayed proudly upright."
+        },
+        {
+          "id": "b3",
+          "label": "When Fashion Sparked Parliamentary Panic",
+          "scale": 2.05,
+          "originX": 52,
+          "originY": 52,
+          "text": "After plague killed a third of Europe’s workers from 1348, surviving artisans earned spare silver and copied gentry style. Alarmed English lords backed the 1363 dress law restricting luxury dyes and towering toes. Surviving leather is rare; this fifteenth-century example comes from Frankfurt.",
+          "spokenText": "After plague killed a third of Europe’s workers from thirteen-forty-eight, surviving artisans earned spare silver and copied gentry style. Alarmed English lords backed the thirteen-sixty-three dress law restricting luxury dyes and towering toes. Surviving leather is rare; this fifteenth-century example comes from Frankfurt."
+        },
+        {
+          "id": "b4",
+          "label": "Status Measured in Inches",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Before rebels marched on London in 1381, class tension was already strutting down city streets.",
+          "spokenText": "Before rebels marched on London in thirteen-eighty-one, class tension was already strutting down city streets."
+        }
+      ]
+    },
+    {
+      "id": "med_eng_06",
+      "unitId": "medieval_england",
+      "title": "Lead Spindle Whorl from Haxey",
+      "keyStage": "KS3",
+      "voiceKey": "rev_male_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/medieval_england/museum_06_spindle_whorl.jpg",
+      "styleSuffix": "speaking with sharp, relatable modern British curiosity for 11 to 14 year olds, honouring the unseen village women who spun England’s medieval wool wealth",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Rough Bore in Weathered Lead",
+          "scale": 2.35,
+          "originX": 33,
+          "originY": 41,
+          "spotlight": {
+            "xPct": 33,
+            "yPct": 41,
+            "rxPct": 9.5,
+            "ryPct": 11.5,
+            "delaySec": 1,
+            "holdSec": 3.5
+          },
+          "text": "Lighter than two modern pound coins, dull grey rings like this turn up in English soil far more often than swords or daggers. Wedge a carved wooden stick straight through that jagged centre bore and gravity takes over."
+        },
+        {
+          "id": "b2",
+          "label": "The Cast Seam Around Its Waist",
+          "scale": 2.4,
+          "originX": 52,
+          "originY": 81,
+          "text": "Seen edge-on below, its plump twin-cone bulge still shows faint scars from a two-part metal mould. One brisk finger flick set the stick whirling, twisting sheep’s wool into tight yarn."
+        },
+        {
+          "id": "b3",
+          "label": "The Economy Monks Forgot to Name",
+          "scale": 2.1,
+          "originX": 74,
+          "originY": 42,
+          "text": "Abbey chroniclers filled parchment with barons while barely naming village women. Yet portable hand-spinning bankrolled grand parish towers and European cloth trades. Near Haxey in Lincolnshire, only cast metal outlasted the vanished wood, yarn, and spinner’s name."
+        },
+        {
+          "id": "b4",
+          "label": "Ten Grams Holding Up a Kingdom",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Everyday field finds recover millions of skilled working hands missing from medieval parchment."
+        }
+      ]
+    },
+    {
+      "id": "mwc_01",
+      "unitId": "medieval_world_connected",
+      "title": "Fatimid Stamped Green Glass Coin Weight",
+      "keyStage": "KS3",
+      "voiceKey": "rev_male_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/medieval_world_connected/museum_01_fatimid_glass_coin_weight_met.jpg",
+      "styleSuffix": "speaking with brisk, sharp modern British detective pace for 11 to 14 year olds, unpacking the clever anti-fraud physics behind medieval Cairo’s tiny emerald glass weights",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Why Choose Fragile Glass Over Iron?",
+          "scale": 2.25,
+          "originX": 52,
+          "originY": 48,
+          "text": "Weighing barely one point one grams on a fingertip, this iridescent emerald pebble looks far too delicate for a bustling bazaar. Yet Egyptian officials chose glass over solid iron for one clever reason."
+        },
+        {
+          "id": "b2",
+          "label": "Molten Seal of Honest Trade",
+          "scale": 2.4,
+          "originX": 50,
+          "originY": 52,
+          "text": "Dishonest moneychangers could secretly file specks off bronze standards and pocket stolen bullion. Press a caliph’s crisp seal into hot molten glass while it cools, and any cheat who scrapes a millimetre cracks the whole piece."
+        },
+        {
+          "id": "b3",
+          "label": "Three Faiths Sharing One Standard",
+          "scale": 2.15,
+          "originX": 74,
+          "originY": 70,
+          "text": "Wardens called muhtasibs patrolled alley stalls testing pocket balances against discs just like this. Thousands of Cairo synagogue letters show Jewish, Muslim, and Christian merchants shipping pepper, silk, and flax from Spain to India on shared standards.",
+          "spokenText": "Wardens called moo-tah-sibs patrolled alley stalls testing pocket balances against discs just like this. Thousands of Cairo synagogue letters show Jewish, Muslim, and Christian merchants shipping pepper, silk, and flax from Spain to India on shared standards."
+        },
+        {
+          "id": "b4",
+          "label": "Fragility Built for Trust",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Sometimes the easiest material to break builds the hardest trading system to cheat."
+        }
+      ]
+    },
+    {
+      "id": "mwc_02",
+      "unitId": "medieval_world_connected",
+      "title": "Samanid Silver Dirham Struck at Bukhara",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/medieval_world_connected/museum_02_samanid_dirham_bukhara_met.jpg",
+      "styleSuffix": "speaking with poised, resonant British historian authority for 11 to 14 year olds, tracing how crisp Central Asian calligraphy became Europe’s most trusted trade silver",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Calligraphy Instead of a King’s Portrait",
+          "scale": 2.25,
+          "originX": 50,
+          "originY": 48,
+          "text": "Broad as a modern two-pound piece yet thin as card, this hammered metal circle leaves zero room for a royal head. Bold geometric calligraphy packs the centre with religious testimony instead of vanity."
+        },
+        {
+          "id": "b2",
+          "label": "A Rim Split & Stamped Purity Bond",
+          "scale": 2.45,
+          "originX": 50,
+          "originY": 92,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 95,
+            "rxPct": 7,
+            "ryPct": 5.5,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Down at the rim, a sharp split shows how thin metal flexed inside leather purses. Circling that border, tiny letters state Islamic year 374 alongside the emir and Central Asian workshop — a public promise of honest bullion.",
+          "spokenText": "Down at the rim, a sharp split shows how thin metal flexed inside leather purses. Circling that border, tiny letters state Islamic year three-seventy-four alongside the emir and Central Asian workshop — a public promise of honest bullion."
+        },
+        {
+          "id": "b3",
+          "label": "From Iran’s Soil to Northern Hoards",
+          "scale": 2.1,
+          "originX": 74,
+          "originY": 36,
+          "text": "Excavators uncovered this piece at Nishapur in eastern Iran. Yet over four hundred thousand sister coins travelled by camel and riverboat up the Volga, turning up across Baltic islands and Yorkshire fields.",
+          "spokenText": "Excavators uncovered this piece at Nee-shah-poor in eastern Iran. Yet over four hundred thousand sister coins travelled by camel and riverboat up the Volga, turning up across Baltic islands and Yorkshire fields."
+        },
+        {
+          "id": "b4",
+          "label": "Silver That Ignored Borders",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Long before modern banks, pure bullion and trusted ink stitched Central Asia straight to northern Europe."
+        }
+      ]
+    },
+    {
+      "id": "mwc_03",
+      "unitId": "medieval_world_connected",
+      "title": "Port Saint Symeon Glazed Pottery Bowl with Rider",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/medieval_world_connected/museum_03_port_saint_symeon_bowl_met.jpg",
+      "styleSuffix": "speaking with warm, thoughtful British historian clarity for 11 to 14 year olds, using two broken kitchen shards to overturn simplistic myths about the Crusades",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Exposed Clay Along a Snapped Rim",
+          "scale": 2.25,
+          "originX": 83,
+          "originY": 44,
+          "text": "Cheap red-orange clay peeks along the jagged break — far from palace porcelain, this was an ordinary dinner dish from a Syrian harbour. Textbooks reduce Crusader lands to siege towers, yet rubbish pits show another life."
+        },
+        {
+          "id": "b2",
+          "label": "Wood-Scratched Art & Glossy Colour",
+          "scale": 2.3,
+          "originX": 63,
+          "originY": 54,
+          "text": "Over wet white wash, a local artisan etched this wide-eyed horseman using a pointed stick — a craft called sgraffito — before splashing shimmering mineral tints perfected across Middle Eastern kilns.",
+          "spokenText": "Over wet white wash, a local artisan etched this wide-eyed horseman using a pointed stick — a craft called sgrah-fee-toe — before splashing shimmering mineral tints perfected across Middle Eastern kilns."
+        },
+        {
+          "id": "b3",
+          "label": "Shared Kilns Along the Orontes",
+          "scale": 2.25,
+          "originX": 35,
+          "originY": 66,
+          "text": "Beside him, a bridled stallion prances past curled leaves. Latin knights, Armenian merchants, and Muslim neighbours all ate stew from dishes fired in these coastal ovens until Mamluk troops seized the harbour in 1268.",
+          "spokenText": "Beside him, a bridled stallion prances past curled leaves. Latin knights, Armenian merchants, and Muslim neighbours all ate stew from dishes fired in these coastal ovens until Mam-look troops seized the harbour in twelve-sixty-eight."
+        },
+        {
+          "id": "b4",
+          "label": "What Kitchen Rubbish Reveals",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Chroniclers preached holy war, while everyday craft workshops quietly mingled three cultures on a single plate."
+        }
+      ]
+    },
+    {
+      "id": "mwc_04",
+      "unitId": "medieval_world_connected",
+      "title": "Tellem Woven Fiber Garment Fragment",
+      "keyStage": "KS3",
+      "voiceKey": "rev_female_scottish_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/medieval_world_connected/museum_04_tellem_woven_garment_mali_met.jpg",
+      "styleSuffix": "speaking with warm, tactile Scottish wonder for 11 to 14 year olds, helping pupils feel the texture of an astonishingly rare 12th-century West African textile",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Springy Braids Nine Centuries Old",
+          "scale": 2.35,
+          "originX": 46,
+          "originY": 13,
+          "text": "Imagine brushing fingertips across that ridged waistband — coarse, springy plant fibre plaited tighter than hemp rope nearly nine hundred years ago. Almost every shirt and skirt from the 1100s anywhere on earth vanished into soil.",
+          "spokenText": "Imagine brushing fingertips across that ridged waistband — coarse, springy plant fibre plaited tighter than hemp rope nearly nine hundred years ago. Almost every shirt and skirt from the eleven-hundreds anywhere on earth vanished into soil."
+        },
+        {
+          "id": "b2",
+          "label": "Saved High in Dry Sandstone",
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 55,
+          "text": "Dozens of hand-spun tassels survive crisp and pale because Tellem communities honoured their dead inside sheer, rainless rock chambers high along Mali’s Bandiagara cliffs. Dry desert air froze time where wet ground destroys.",
+          "spokenText": "Dozens of hand-spun tassels survive crisp and pale because Tell-em communities honoured their dead inside sheer, rainless rock chambers high along Mah-lee’s Ban-dee-ah-gah-rah cliffs. Dry desert air froze time where wet ground destroys."
+        },
+        {
+          "id": "b3",
+          "label": "Cloth Before Mansa Musa’s Gold",
+          "scale": 2.15,
+          "originX": 56,
+          "originY": 82,
+          "text": "Foreign geographers obsessed over royal gold nuggets in medieval West Africa. Yet radiocarbon dates tie these strands to skilled village workshops where indigo dyers and narrow-loom weavers produced cloth strips prized as cash."
+        },
+        {
+          "id": "b4",
+          "label": "Why Survival Distorts History",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Stone palaces and metal hoards shout loudest in museums, yet fragile fibre proves skill thrived everywhere."
+        }
+      ]
+    },
+    {
+      "id": "mwc_06",
+      "unitId": "medieval_world_connected",
+      "title": "Money Cowrie Shells (Monetaria moneta)",
+      "keyStage": "KS3",
+      "voiceKey": "rev_male_northern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/medieval_world_connected/museum_06_money_cowrie_shells_cc0.jpg",
+      "styleSuffix": "speaking with lively, grounded Northern English storytelling warmth for 11 to 14 year olds, turning a tray of glossy shells into an unforgettable global trade detective story",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Clicking Like Glossy Pebbles",
+          "scale": 2.3,
+          "originX": 36,
+          "originY": 66,
+          "text": "Picture scooping up a cool fistful and hearing porcelain-hard shells clatter together. Gold coins bought horses or silk fine, yet proved useless when you only needed two onions at a market stall."
+        },
+        {
+          "id": "b2",
+          "label": "Ground Flat to Lace on Strings",
+          "scale": 2.4,
+          "originX": 68,
+          "originY": 75,
+          "spotlight": {
+            "xPct": 68,
+            "yPct": 75,
+            "rxPct": 12,
+            "ryPct": 9,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Notice how almost every shell on this side reveals a smooth oval window into its spiral chamber. Workers rubbed rounded backs flat against abrasive rock so traders could lace fixed strings of forty or a hundred fast."
+        },
+        {
+          "id": "b3",
+          "label": "Lagoon Harvests Crossing Oceans",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 74,
+          "text": "In the 1340s, traveller Ibn Battuta watched women in the Maldives hauling palm-frond mats heavy with sea life out of warm lagoons. No forger could mint a reef creature; monsoon dhows and Sahara caravans carried cargoes across three continents, reaching collections as far east as this Chinese display.",
+          "spokenText": "In the thirteen-forties, traveller Ib-in Bah-too-tah watched women in the Maldives hauling palm-frond mats heavy with sea life out of warm lagoons. No forger could mint a reef creature; monsoon dhows and Sahara caravans carried cargoes across three continents, reaching collections as far east as this Chinese display."
+        },
+        {
+          "id": "b4",
+          "label": "Small Change Built by Tide and Wind",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Long before global banks existed, tiny reef shells powered everyday shopping from Asian ports to Niger river towns."
+        }
+      ]
+    },
+    {
+      "id": "mrp_01",
+      "unitId": "monarchy_religion_power",
+      "title": "Lead Papal Bulla of Pope Clement VII",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/monarchy_religion_power/museum/museum_01_clement_vii_papal_bulla.jpg",
+      "styleSuffix": "speaking with poised, weighty British historian authority for 11 to 14 year olds, letting a fifty-gram lump of cast lead embody England’s dramatic split from Rome",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Fifty Grams of Roman Authority",
+          "scale": 2.2,
+          "originX": 24,
+          "originY": 42,
+          "text": "Heavier than four modern pound coins, this dull lead lump once dangled like an anchor beneath folded parchment. Raised letters spell out Pope Clement the Seventh — Giulio de’ Medici — whose stalling over Henry the Eighth’s marriage cracked Europe apart."
+        },
+        {
+          "id": "b2",
+          "label": "A Cord Channel Cut Loose",
+          "scale": 2.45,
+          "originX": 76,
+          "originY": 14,
+          "spotlight": {
+            "xPct": 76.5,
+            "yPct": 10.5,
+            "rxPct": 6.5,
+            "ryPct": 6,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Spot that deep pinch carved along the upper rim where waxed string once threaded clean through the core. Opposite, weathered apostolic portraits guard the Medici family emblem."
+        },
+        {
+          "id": "b3",
+          "label": "Lost in Little Munden Soil",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 90,
+          "text": "Recorded in Hertfordshire mud beside that millimetre bar, the seal outlived its vanished parchment. Yet cold metal never shows whether a priest snipped the cord in loyalty, panic, or defiance after 1534.",
+          "spokenText": "Recorded in Hertfordshire mud beside that millimetre bar, the seal outlived its vanished parchment. Yet cold metal never shows whether a priest snipped the cord in loyalty, panic, or defiance after fifteen-thirty-four."
+        },
+        {
+          "id": "b4",
+          "label": "When Distant Seals Lost Power",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "One discarded weight in country soil captures the exact decade Westminster severed England from papal law."
+        }
+      ]
+    },
+    {
+      "id": "mrp_02",
+      "unitId": "monarchy_religion_power",
+      "title": "Elizabeth I Milled Silver Sixpence",
+      "keyStage": "KS3",
+      "voiceKey": "rev_female_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/monarchy_religion_power/museum/museum_02_elizabeth_milled_sixpence_1562.jpg",
+      "styleSuffix": "speaking with sharp, lively modern British clarity for 11 to 14 year olds, revealing how machine-age silver engineering bolstered Queen Elizabeth’s fragile early reign",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Hairline Flaw & Tiny Star",
+          "scale": 2.45,
+          "originX": 28,
+          "originY": 53,
+          "spotlight": {
+            "xPct": 26,
+            "yPct": 54,
+            "rxPct": 11,
+            "ryPct": 4.5,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "A faint diagonal crack forks left from the monarch’s chin straight toward the outer ring — the tell-tale scar of enormous horse-powered iron dies hammering down inside London’s Mint."
+        },
+        {
+          "id": "b2",
+          "label": "Curing Her Father’s Copper Money",
+          "scale": 2.2,
+          "originX": 70,
+          "originY": 48,
+          "text": "When Elizabeth took power in 1558, everyday pockets jingled with thin, copper-tainted coins her father had cheapened. Hiring French engineer Eloye Mestrelle to mill pure sterling discs with notched edges proved her government could be trusted across European markets.",
+          "spokenText": "When Elizabeth took power in fifteen-fifty-eight, everyday pockets jingled with thin, copper-tainted coins her father had cheapened. Hiring French engineer El-wah Mes-trel to mill pure sterling discs with notched edges proved her government could be trusted across European markets."
+        },
+        {
+          "id": "b3",
+          "label": "Two Pieces for One Missed Sunday",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 16,
+          "text": "Below that neat six-point mintmark, crisp royal imagery worked as pocket propaganda. Under England’s 1559 religious laws, skipping Protestant parish prayers cost two coins like this — though surviving silver never reveals private belief.",
+          "spokenText": "Below that neat six-point mintmark, crisp royal imagery worked as pocket propaganda. Under England’s fifteen-fifty-nine religious laws, skipping Protestant parish prayers cost two coins like this — though surviving silver never reveals private belief."
+        },
+        {
+          "id": "b4",
+          "label": "Trust Pressed Into Sterling",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Clean coinage steadied both trade and royal authority across a deeply divided Tudor kingdom."
+        }
+      ]
+    },
+    {
+      "id": "mrp_03",
+      "unitId": "monarchy_religion_power",
+      "title": "Bronze Siege Gun from Armada Wreck La Trinidad Valencera",
+      "keyStage": "KS3",
+      "voiceKey": "rev_male_northern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/monarchy_religion_power/museum/museum_03_armada_trinidad_siege_gun.jpg",
+      "styleSuffix": "speaking with vivid, grounded Northern English storytelling energy for 11 to 14 year olds, unpacking the fatal design flaw hidden inside a three-metre Spanish cannon",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Tall Spoked Wheels Built for Mud, Not Decks",
+          "scale": 2.25,
+          "originX": 36,
+          "originY": 58,
+          "text": "Imagine dragging two tonnes of dark metal across pitching, rain-slick timber planks in the middle of a sea battle. Tall wooden spoked wheels — rebuilt here in bold red — were engineered for dry European roads, never cramped ship decks."
+        },
+        {
+          "id": "b2",
+          "label": "Cast in Brussels Thirty-Two Years Earlier",
+          "scale": 2.35,
+          "originX": 48,
+          "originY": 28,
+          "spotlight": {
+            "xPct": 47.5,
+            "yPct": 28.5,
+            "rxPct": 6.5,
+            "ryPct": 6.5,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Curved lifting loops perched on top let cranes hoist this three-metre monster cast by founder Remigy de Halut in Brussels back in 1556. Spain’s King intended it to smash English city walls once invasion troops landed.",
+          "spokenText": "Curved lifting loops perched on top let cranes hoist this three-metre monster cast by founder Rem-ee-zhee de Hah-loo in Brussels back in fifteen-fifty-six. Spain’s King intended it to smash English city walls once invasion troops landed."
+        },
+        {
+          "id": "b3",
+          "label": "Raised From Irish Waters in 1971",
+          "scale": 2.15,
+          "originX": 73,
+          "originY": 22,
+          "text": "On rolling ocean swells, nimble English gun crews fired faster while cumbersome siege weapons sat trapped below. After fireships broke Spanish ranks off Gravelines, autumn storms wrecked this transport off County Donegal until Derry divers raised the barrel in 1971.",
+          "spokenText": "On rolling ocean swells, nimble English gun crews fired faster while cumbersome siege weapons sat trapped below. After fireships broke Spanish ranks off Grah-veh-leen, autumn storms wrecked this transport off County Donegal until Derry divers raised the barrel in nineteen-seventy-one."
+        },
+        {
+          "id": "b4",
+          "label": "An Invasion Plan Frozen in Bronze",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Heavy land weaponry hauled back from the seabed exposes why naval speed outmatched imperial firepower."
+        }
+      ]
+    },
+    {
+      "id": "mrp_04",
+      "unitId": "monarchy_religion_power",
+      "title": "British Harquebusier’s “Lobster-Tail” Pot Helmet",
+      "keyStage": "KS3",
+      "voiceKey": "rev_male_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/monarchy_religion_power/museum/museum_04_civil_war_lobster_pot_helmet.jpg",
+      "styleSuffix": "speaking with brisk, sharp modern British energy for 11 to 14 year olds, helping pupils feel the weight, sightlines, and split-second combat of Civil War cavalry",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Two Iron Bars Instead of a Visor",
+          "scale": 2.3,
+          "originX": 21,
+          "originY": 72,
+          "spotlight": {
+            "xPct": 20,
+            "yPct": 74,
+            "rxPct": 8.5,
+            "ryPct": 16,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Slip two kilograms of cold hammered iron onto your skull and notice what is missing across your eyes. Older knights choked behind blind visors; Civil War horsemen needed open iron cages to breathe hard, aim pistols, and catch shouted trumpet calls."
+        },
+        {
+          "id": "b2",
+          "label": "Articulated Steel That Flexed at Gallop",
+          "scale": 2.25,
+          "originX": 68,
+          "originY": 70,
+          "text": "Behind the neck, riveted brass-edged strips overlap like crustacean armour, pivoting smoothly whenever a trooper twisted in his saddle to guard against sweeping broadswords."
+        },
+        {
+          "id": "b3",
+          "label": "Gilded Trim Without a Side",
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 24,
+          "text": "Traces of silvering and gold leaf along the raised crest mark expensive officer gear forged in London or Greenwich workshops. Because zero name survives inside the lining, nobody can prove whether its wearer rode for King Charles or Parliament’s New Model Army."
+        },
+        {
+          "id": "b4",
+          "label": "Same Steel, Divided Kingdom",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Identical cavalry kit on both flanks reminds us how fiercely English neighbours fought each other across the sixteen-forties."
+        }
+      ]
+    },
+    {
+      "id": "mrp_06",
+      "unitId": "monarchy_religion_power",
+      "title": "Delftware Double-Portrait Charger of William III & Mary II",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/monarchy_religion_power/museum/museum_06_william_mary_delftware_charger.jpg",
+      "styleSuffix": "speaking with warm, authoritative British historian poise for 11 to 14 year olds, decoding subtle political choreography hidden inside blue-and-white household pottery",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Two Tassels & Perfectly Level Crowns",
+          "scale": 2.25,
+          "originX": 50,
+          "originY": 42,
+          "text": "Wide as a serving tray, this glossy cobalt dish put bold politics straight onto a wooden dresser. Notice neither crown rises a millimetre above the other."
+        },
+        {
+          "id": "b2",
+          "label": "Dutch Letters Celebrating a New Bargain",
+          "scale": 2.35,
+          "originX": 50,
+          "originY": 70,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 70.5,
+            "rxPct": 16,
+            "ryPct": 4.5,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Underneath their curled wigs, crisp brushed letters abbreviate King William and Queen Mary in Dutch. When Protestant allies replaced Catholic James the Second, new rules barred rulers from raising taxes or cancelling laws without elected consent."
+        },
+        {
+          "id": "b3",
+          "label": "Whose Voices Stayed Off the Crockery?",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 22,
+          "text": "Fluttering birds and fruit borders speak for triumphant Protestant buyers. Yet parlour pottery hides bloody Jacobite wars across Scotland and Ireland, plus millions still denied a single vote."
+        },
+        {
+          "id": "b4",
+          "label": "Politics Displayed on a Shelf",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Everyday household ornament captures a revolutionary power shift while hiding who paid its steepest cost."
+        }
+      ]
+    },
+    {
+      "id": "was_01",
+      "unitId": "water_and_sanitation",
+      "title": "Curved Roman Bronze Bathhouse Strigil",
+      "keyStage": "KS3",
+      "voiceKey": "rev_female_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/water_and_sanitation/museum_01_roman_bronze_strigil_met.jpg",
+      "styleSuffix": "speaking with brisk, tactile modern British curiosity for 11 to 14 year olds, helping pupils imagine the steam, scent, and scraping routine of an ancient Roman bath",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Blunt Hook Built for Skin",
+          "scale": 2.35,
+          "originX": 44,
+          "originY": 16,
+          "text": "Roughly the length of a table knife, this arched bronze hook looks almost like a miniature sickle — until you feel its smooth, blunt rim. No edge here was ever sharpened to cut cloth or wood."
+        },
+        {
+          "id": "b2",
+          "label": "Steam, Olive Oil & Civic Noise",
+          "scale": 2.25,
+          "originX": 79,
+          "originY": 70,
+          "text": "Slip four fingers round that light double-slotted handle. Inside bustling imperial bathhouses across Cyprus and Britain alike, tradespeople paid tiny copper coins to wrestle, sweat in heated rooms, rub fragrant oil across arms, and draw this hollow scoop cleanly down slick skin."
+        },
+        {
+          "id": "b3",
+          "label": "Tiny Catalog Numbers & Grand Pipes",
+          "scale": 2.4,
+          "originX": 73,
+          "originY": 27,
+          "spotlight": {
+            "xPct": 72.5,
+            "yPct": 26,
+            "rxPct": 4.5,
+            "ryPct": 5,
+            "delaySec": 1,
+            "holdSec": 3.5
+          },
+          "text": "Modern museum ink marks the upper neck, yet the worn green metal predates modern soap by centuries. Giant stone arches hauled fresh mountain springs into cities so washing became a daily social habit, not an occasional luxury."
+        },
+        {
+          "id": "b4",
+          "label": "Personal Habit Behind Imperial Stone",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "One pocket tool links grand public engineering straight to the everyday feel of warm water on tired limbs."
+        }
+      ]
+    },
+    {
+      "id": "was_02",
+      "unitId": "water_and_sanitation",
+      "title": "Medieval Bronze Lion Hand-Washing Ewer (Aquamanile)",
+      "keyStage": "KS3",
+      "voiceKey": "rev_female_scottish_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/water_and_sanitation/museum_02_medieval_lion_aquamanile_met.jpg",
+      "styleSuffix": "speaking with lively, myth-busting Scottish curiosity for 11 to 14 year olds, dismantling Victorian stereotypes about medieval hygiene with one mischievous bronze lion",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Hollow Ear With a Practical Job",
+          "scale": 2.4,
+          "originX": 56,
+          "originY": 22,
+          "spotlight": {
+            "xPct": 56.5,
+            "yPct": 21.5,
+            "rxPct": 6,
+            "ryPct": 5.5,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Why bore a neat circular funnel straight into a bronze lion’s ear? Victorian storybooks loved painting medieval people as filthy, yet this weighty northern European sculpture proves dining manners told a sharply different story."
+        },
+        {
+          "id": "b2",
+          "label": "A Dragon Handle Built to Tilt",
+          "scale": 2.25,
+          "originX": 35,
+          "originY": 30,
+          "text": "Grip the little winged dragon arching down its spine and lift nearly a foot of solid metal. Servants poured warm scented water through the skull so a clean trickle streamed beneath its nose onto greasy hands."
+        },
+        {
+          "id": "b3",
+          "label": "Monastery Pipes Versus Crowded Lanes",
+          "scale": 2.15,
+          "originX": 55,
+          "originY": 66,
+          "text": "Tiny lizards brace between its front paws — dazzling metalwork made for wealthy abbeys or banquet halls. Benedictine monasteries engineered clever lead conduits and stone washing troughs, yet poorer alley households still hauled buckets right next to open butcher drains."
+        },
+        {
+          "id": "b4",
+          "label": "Cleanliness Divided by Wealth",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Medieval societies cared deeply about tidy hands, even when clean running water stayed fiercely unequal."
+        }
+      ]
+    },
+    {
+      "id": "was_03",
+      "unitId": "water_and_sanitation",
+      "title": "Early Modern Silver & Gold Plague Pomanders",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/water_and_sanitation/museum_03_early_modern_pomanders_wellcome.jpg",
+      "styleSuffix": "speaking with rich, atmospheric British historian poise for 11 to 14 year olds, evoking the sharp scent of cloves and mace carried through terrified Stuart streets",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Silver Flower Unfolding Spice",
+          "scale": 2.45,
+          "originX": 69,
+          "originY": 34,
+          "spotlight": {
+            "xPct": 68.5,
+            "yPct": 34.5,
+            "rxPct": 6,
+            "ryPct": 4.5,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Delicate engraved script reads Macis — the warm nutmeg spice called mace — tucked inside one tiny compartment of this unfolding silver lotus. Imagine breathing sharp, sweet cloves just inches from your face down a narrow Stuart lane.",
+          "spokenText": "Delicate engraved script reads Mah-kiss — the warm nutmeg spice called mace — tucked inside one tiny compartment of this unfolding silver lotus. Imagine breathing sharp, sweet cloves just inches from your face down a narrow Stuart lane."
+        },
+        {
+          "id": "b2",
+          "label": "Jewelled Armour Against Invisible Air",
+          "scale": 2.3,
+          "originX": 36,
+          "originY": 58,
+          "text": "Beside it, a jewelled gold orb and engraved pocket ball hung from waist chains. During the deadly summer of 1665, when burials soared past seven thousand weekly, ancient medical teaching blamed rotten air rather than flea-borne germs.",
+          "spokenText": "Beside it, a jewelled gold orb and engraved pocket ball hung from waist chains. During the deadly summer of sixteen-sixty-five, when burials soared past seven thousand weekly, ancient medical teaching blamed rotten air rather than flea-borne germs."
+        },
+        {
+          "id": "b3",
+          "label": "Why Good Intentions Backfired",
+          "scale": 2.15,
+          "originX": 15,
+          "originY": 42,
+          "text": "Wealthy citizens paid silver prices for perfumed protection while parishes burned tar barrels and slaughtered stray cats and dogs, accidentally removing predators that hunted plague-carrying black rats."
+        },
+        {
+          "id": "b4",
+          "label": "Scent Couldn’t Beat Microbes",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Exquisite craftsmanship turned bad medical science into wearable comfort for two more centuries."
+        }
+      ]
+    },
+    {
+      "id": "was_04",
+      "unitId": "water_and_sanitation",
+      "title": "Heavy Pewter Bedside Chamber Pot (“SUR 22”)",
+      "keyStage": "KS3",
+      "voiceKey": "rev_male_northern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/water_and_sanitation/museum_04_pewter_chamber_pot_wellcome.jpg",
+      "styleSuffix": "speaking with down-to-earth, vivid Northern English clarity for 11 to 14 year olds, exposing the harsh sanitary crisis of early Victorian cities through an unglamorous metal pot",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Cold Metal Built for Dark Floorboards",
+          "scale": 2.35,
+          "originX": 18,
+          "originY": 26,
+          "spotlight": {
+            "xPct": 19,
+            "yPct": 13,
+            "rxPct": 6,
+            "ryPct": 7.5,
+            "delaySec": 1,
+            "holdSec": 3.5
+          },
+          "text": "Hook a thumb against that sharp little top spur and brace for real weight. Families chose thick, scratched grey metal over fragile pottery for one practical reason: drop it half-asleep at midnight and clay shatters across floorboards."
+        },
+        {
+          "id": "b2",
+          "label": "Lathe Rings & Overcrowded Courtyards",
+          "scale": 2.15,
+          "originX": 56,
+          "originY": 52,
+          "text": "Fine spun lines circle its dented belly. Long after flush toilets reached wealthy townhouses, rapid factory growth packed dozens of working households onto one leaking courtyard pit that exhausted nightsoil men rarely cleared cleanly."
+        },
+        {
+          "id": "b3",
+          "label": "When Flushing Made the Thames Worse",
+          "scale": 2.1,
+          "originX": 53,
+          "originY": 20,
+          "text": "Early Victorian reformers briefly made matters grim by piping indoor toilets straight into rainwater drains emptying into the Thames — triggering London’s choking 1858 Great Stink until Joseph Bazalgette laid over a thousand miles of brick intercepting tunnels.",
+          "spokenText": "Early Victorian reformers briefly made matters grim by piping indoor toilets straight into rainwater drains emptying into the Thames — triggering London’s choking eighteen-fifty-eight Great Stink until Joseph Bah-zal-get laid over a thousand miles of brick intercepting tunnels."
+        },
+        {
+          "id": "b4",
+          "label": "Everyday Objects Behind Public Health Laws",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Humble bedroom pots show why clean cities demanded compulsory sewers, not mere goodwill."
+        }
+      ]
+    },
+    {
+      "id": "was_05",
+      "unitId": "water_and_sanitation",
+      "title": "Dr Henry Sutton’s Cholera-Ward Brass Binocular Microscope",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/water_and_sanitation/museum_05_sutton_cholera_microscope_wellcome.jpg",
+      "styleSuffix": "speaking with crisp, authoritative British historian precision for 11 to 14 year olds, revealing how Victorian optical craftsmanship finally broke the grip of miasma theory",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Two Eyepieces for Long Ward Nights",
+          "scale": 2.35,
+          "originX": 19,
+          "originY": 16,
+          "text": "Standing over forty centimetres tall, this gleaming twin-tube stand spared Victorian eyes from squinting through one glass. Gifted to Dr Henry Sutton after East End outbreaks in 1866, it marks a turning point in seeing disease.",
+          "spokenText": "Standing over forty centimetres tall, this gleaming twin-tube stand spared Victorian eyes from squinting through one glass. Gifted to Doctor Henry Sutton after East End outbreaks in eighteen-sixty-six, it marks a turning point in seeing disease."
+        },
+        {
+          "id": "b2",
+          "label": "Catching Daylight Beneath the Slide",
+          "scale": 2.3,
+          "originX": 80,
+          "originY": 75,
+          "spotlight": {
+            "xPct": 83,
+            "yPct": 78,
+            "rxPct": 11,
+            "ryPct": 7,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Down below right, a swivelling glass mirror bounced candle or window light upward through thin water drops, while knurled brass wheels sharpened tiny blurred specks into focus."
+        },
+        {
+          "id": "b3",
+          "label": "Closing the Thirty-Year Argument",
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 54,
+          "text": "Twelve years earlier, John Snow traced Soho deaths to a poisoned water handle, yet officials blamed foul winds because nobody could point to a living culprit. Steadier optics and bacterial stains let Pasteur and Koch end that argument."
+        },
+        {
+          "id": "b4",
+          "label": "Making Invisible Killers Undeniable",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Precision brass lenses turned brave guesswork into visible science that forced governments to clean Britain’s water."
+        }
+      ]
+    },
+    {
+      "id": "ind_01",
+      "unitId": "industrialisation_and_empire",
+      "title": "John Wilkinson “Iron Master” Copper Halfpenny Token",
+      "keyStage": "KS3",
+      "voiceKey": "rev_male_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/industrialisation_and_empire/museum_01_wilkinson_ironmaster_token_1793.jpg",
+      "styleSuffix": "speaking with sharp, brisk modern British curiosity for 11 to 14 year olds, exposing the bold factory power behind an industrial boss stamping his own face on cash",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Boss Posing Like a King",
+          "scale": 2.3,
+          "originX": 27,
+          "originY": 42,
+          "text": "Most eighteenth-century pocket change showed King George the Third. Yet on this weathered Shropshire disc, a wigged private factory boss placed his own proud profile centre stage like a local sovereign."
+        },
+        {
+          "id": "b2",
+          "label": "The Raised Hammer Over Glowing Iron",
+          "scale": 2.35,
+          "originX": 73,
+          "originY": 42,
+          "spotlight": {
+            "xPct": 75,
+            "yPct": 30,
+            "rxPct": 10,
+            "ryPct": 16,
+            "delaySec": 1,
+            "holdSec": 3.5
+          },
+          "text": "Flip to the opposite side and a seated figure swings a heavy sledge above a block anvil. Because royal mints rarely struck low-value copper, blast-furnace bosses minted millions of private tokens to settle Friday pay."
+        },
+        {
+          "id": "b3",
+          "label": "Unnamed Furnacemen Behind Naval Chains",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 85,
+          "text": "Found underground and logged beside that scale strip, the dark coin celebrated famous inventors while omitting Welsh copper miners and exhausted iron puddlers whose heavy metal forged Royal Navy anchor chains. Nor does worn bronze reveal if local grocers quietly discounted company change."
+        },
+        {
+          "id": "b4",
+          "label": "When Employers Controlled the Till",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Industrial wealth grew so bold in the seventeen-nineties that ironmasters literally coined their own authority."
+        }
+      ]
+    },
+    {
+      "id": "ind_02",
+      "unitId": "industrialisation_and_empire",
+      "title": "Pair of Metal-Tipped Wooden Weaving Shuttles",
+      "keyStage": "KS3",
+      "voiceKey": "rev_female_scottish_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/industrialisation_and_empire/museum_02_bradford_flying_shuttles.jpg",
+      "styleSuffix": "speaking with vivid, gripping Scottish storytelling pace for 11 to 14 year olds, letting pupils hear the deafening slam of Victorian weaving sheds behind smooth museum timber",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Steel Tips Built Like Darts",
+          "scale": 2.45,
+          "originX": 86,
+          "originY": 84,
+          "spotlight": {
+            "xPct": 86,
+            "yPct": 84.5,
+            "rxPct": 7.5,
+            "ryPct": 6.5,
+            "delaySec": 1,
+            "holdSec": 3.5
+          },
+          "text": "Resting peacefully on a pale green shelf, these smooth wooden boats look almost like carved canoe toys — until you spot their sharp dark metal noses. Fired across wide frames faster than a blink, a loose one could shatter teeth or blind a weaver."
+        },
+        {
+          "id": "b2",
+          "label": "Snapped Thread & Child Piecers",
+          "scale": 2.25,
+          "originX": 50,
+          "originY": 64,
+          "text": "That stray dark loop trailing from the wound bobbin tells another grim story. Whenever yarn snapped under factory clocks, young child apprentices crawled beneath rattling shafts to knot broken strands while overseers fined adults for late minutes."
+        },
+        {
+          "id": "b3",
+          "label": "Global Fibres on Northern Looms",
+          "scale": 2.15,
+          "originX": 35,
+          "originY": 32,
+          "text": "Bradford sheds spun Australian and Yorkshire fleeces, while neighbouring Lancashire frames wove raw American cotton picked by enslaved hands — before flooding India with cheap cloth that devastated traditional hand-weavers."
+        },
+        {
+          "id": "b4",
+          "label": "Silence After the Roar",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Polished timber never preserves choking lint dust or the bruising union battles needed to make mills safer."
+        }
+      ]
+    },
+    {
+      "id": "ind_03",
+      "unitId": "industrialisation_and_empire",
+      "title": "Clerkenwell Parish “Indian Cholera” Warning Broadsheet",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/images/industrialisation_and_empire/museum_03_cholera_warning_handbill_1831.jpg",
+      "styleSuffix": "speaking with incisive, measured British historian clarity for 11 to 14 year olds, contrasting urgent 1831 parish alarm against what the printed page dangerously omits",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Panic in Block Black Ink",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 22,
+          "text": "Pasted wet onto London brick walls in November 1831, giant black letters shouted alarm weeks after a terrifying sickness stepped off ships in Sunderland. Blaming distant Bengal hid the real danger festering in Britain’s own overcrowded slums.",
+          "spokenText": "Pasted wet onto London brick walls in November eighteen-thirty-one, giant black letters shouted alarm weeks after a terrifying sickness stepped off ships in Sunderland. Blaming distant Bengal hid the real danger festering in Britain’s own overcrowded slums."
+        },
+        {
+          "id": "b2",
+          "label": "Ornate Letters, Useless Cures",
+          "scale": 2.3,
+          "originX": 50,
+          "originY": 56,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 55.5,
+            "rxPct": 40,
+            "ryPct": 6,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Halfway down, fancy floral type promises help: camphor flannels, hot salt bags, spiced wine, and potent opium drops. Read every dense line and one life-saving rule never appears once: boil your drinking water."
+        },
+        {
+          "id": "b3",
+          "label": "Advice Impossible for Cellar Families",
+          "scale": 2.25,
+          "originX": 54,
+          "originY": 88,
+          "text": "Down at the bottom, churchwardens Thomas Key and George Tindall urge “Cleanliness and Ventilation” — simple counsel for rich squares, cruel irony for cellar tenants sharing one overflowing backyard pit."
+        },
+        {
+          "id": "b4",
+          "label": "Fear Before Medical Proof",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "One frantic broadsheet captures a city fighting an unseen waterborne killer completely blind."
+        }
+      ]
+    },
+    {
+      "id": "ind_05",
+      "unitId": "industrialisation_and_empire",
+      "title": "Bronze Commemorative Medal for the 1832 Reform Act",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/industrialisation_and_empire/museum_05_reform_bill_medal_1832_met.jpg",
+      "styleSuffix": "speaking with poised, sceptical British historian precision for 11 to 14 year olds, decoding how an aristocratic bronze medal rewrote a stormy political crisis into polite theatre",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Four Aristocrats Etched in Bronze",
+          "scale": 2.3,
+          "originX": 51,
+          "originY": 36,
+          "spotlight": {
+            "xPct": 51,
+            "yPct": 37,
+            "rxPct": 12,
+            "ryPct": 11,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Heavy chocolate-toned metal wider than a two-pound piece celebrates democracy — yet reads like a guest list for a grand country estate. Four noble ministers stand carved in neat capitals right beneath King William’s cameo."
+        },
+        {
+          "id": "b2",
+          "label": "A Freedman’s Cap & Polite Scrolls",
+          "scale": 2.25,
+          "originX": 43,
+          "originY": 56,
+          "text": "Kneeling on the left holding an ancient Roman liberty cap on a pole, Liberty hands fresh parchment to helmeted Britannia above medieval charters, staging 1832 as a calm constitutional blessing.",
+          "spokenText": "Kneeling on the left holding an ancient Roman liberty cap on a pole, Liberty hands fresh parchment to helmeted Britannia above medieval charters, staging eighteen-thirty-two as a calm constitutional blessing."
+        },
+        {
+          "id": "b3",
+          "label": "What Shiny Metal Scrubbed Out",
+          "scale": 2.15,
+          "originX": 52,
+          "originY": 74,
+          "text": "Zero smoke rises here from Bristol’s blazing streets or the bank run that broke Lords resistance. Nor does bronze admit property rules still barred workers, farmhands, and every woman, sparking Chartism six years later."
+        },
+        {
+          "id": "b4",
+          "label": "Who Gets to Cast the Memory",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Official souvenirs always polish who deserves the credit and quietly erase who forced the door open."
+        }
+      ]
+    },
+    {
+      "id": "ind_06",
+      "unitId": "industrialisation_and_empire",
+      "title": "Brass & Steel Coal Miner’s Safety Lamp",
+      "keyStage": "KS3",
+      "voiceKey": "rev_female_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/industrialisation_and_empire/museum_06_brass_miners_safety_lamp.jpg",
+      "styleSuffix": "speaking with sharp, thoughtful modern British curiosity for 11 to 14 year olds, revealing the deadly paradox hidden inside a famous Victorian safety invention",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Heavy Hook for Pitch-Black Props",
+          "scale": 2.3,
+          "originX": 54,
+          "originY": 16,
+          "text": "Lift this weighty iron-and-brass cage by its curved top hook and picture clipping it onto dripping underground timber. Bare candles once blew coal tunnels apart in seconds; enclosed mesh and thick glass changed everything."
+        },
+        {
+          "id": "b2",
+          "label": "When Safer Light Meant Deeper Danger",
+          "scale": 2.35,
+          "originX": 47,
+          "originY": 62,
+          "spotlight": {
+            "xPct": 47,
+            "yPct": 62,
+            "rxPct": 16,
+            "ryPct": 13,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Peer behind slender guard rods at that tiny wick cone inside glass. Ironically, safer flames emboldened pit owners to dig deeper, hotter, gassier tunnels — causing underground death tolls to climb even faster."
+        },
+        {
+          "id": "b3",
+          "label": "Child Trappers & Empire Coaling Stations",
+          "scale": 2.15,
+          "originX": 48,
+          "originY": 78,
+          "text": "Before 1842 bans, six-year-old children sat alone twelve hours pulling air doors in darkness while women dragged heavy sleds up steep shafts. Preserved as far away as Auckland Museum, designs like this lit coalfields fuelling steamships across the globe.",
+          "spokenText": "Before eighteen-forty-two bans, six-year-old children sat alone twelve hours pulling air doors in darkness while women dragged heavy sleds up steep shafts. Preserved as far away as Auckland Museum, designs like this lit coalfields fuelling steamships across the globe."
+        },
+        {
+          "id": "b4",
+          "label": "Bright Metal, Hidden Lung Dust",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "An empty oil base never shows the roof falls and black dust borne by families powering Britain’s rise."
+        }
+      ]
+    },
+    {
+      "id": "sbe_01",
+      "unitId": "second_british_empire",
+      "title": "Machined Elm & Lignum-Vitae Pulley Blocks (Three Stages of Production)",
+      "keyStage": "KS3",
+      "voiceKey": "rev_male_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/second_british_empire/museum_01_portsmouth_pulley_blocks.jpg",
+      "styleSuffix": "speaking with brisk, energetic modern British engineering fascination for 11 to 14 year olds, revealing how humble wooden wheels became the world’s first steam assembly line",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Zero Cannons, Pure Naval Power",
+          "scale": 2.25,
+          "originX": 29,
+          "originY": 45,
+          "text": "Not one scrap of bronze artillery sits on this shelf — just sawn blocks of timber. Yet a single seventy-four-gun British warship needed fourteen hundred wooden pulleys to haul canvas sails and recoil ropes at sea."
+        },
+        {
+          "id": "b2",
+          "label": "From Square Chunk to Self-Oiling Wheel",
+          "scale": 2.3,
+          "originX": 54,
+          "originY": 75,
+          "spotlight": {
+            "xPct": 53.5,
+            "yPct": 75,
+            "rxPct": 14,
+            "ryPct": 10,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Watch the assembly line unfold left to right across the front: dense tropical hardwood sliced raw, then cut into silky grooved wheels that oozed natural resin to stop axles seizing mid-storm."
+        },
+        {
+          "id": "b3",
+          "label": "Ten Workers Matching a Hundred Craftsmen",
+          "scale": 2.2,
+          "originX": 65,
+          "originY": 52,
+          "text": "Inside Portsmouth’s Block Mills, Marc Brunel and Henry Maudslay linked all-metal lathes to steam power, letting ten semi-skilled hands replace a hundred traditional craftsmen and slashing costs ninety per cent after Trafalgar. Smooth wood never records press-ganged sailors or enslaved Caribbean dockyard workers keeping overseas bases running."
+        },
+        {
+          "id": "b4",
+          "label": "The Assembly Line Behind Sea Control",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Before car factories ever existed, industrialised wooden wheels kept Royal Navy squadrons blockading continents."
+        }
+      ]
+    },
+    {
+      "id": "sbe_03",
+      "unitId": "second_british_empire",
+      "title": "Pattern 1853 Enfield Paper Cartridge & Hollow-Base Conical Bullet (Sectional View)",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/second_british_empire/museum_03_enfield_cartridge_1857.jpg",
+      "styleSuffix": "speaking with crisp, serious British historian clarity for 11 to 14 year olds, separating a famous physical trigger from the deeper political causes of 1857",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Paper Twist Torn by Teeth",
+          "scale": 2.35,
+          "originX": 22,
+          "originY": 16,
+          "text": "Seven centimetres long, this crisp 1859 manual drawing shows a small knotted paper tip. Rifle drill forced infantrymen to rip that twist open with their teeth under fire.",
+          "spokenText": "Seven centimetres long, this crisp eighteen-fifty-nine manual drawing shows a small knotted paper tip. Rifle drill forced infantrymen to rip that twist open with their teeth under fire."
+        },
+        {
+          "id": "b2",
+          "label": "The Shaded Lubricant & Hollow Slug",
+          "scale": 2.3,
+          "originX": 48,
+          "originY": 80,
+          "spotlight": {
+            "xPct": 19,
+            "yPct": 82,
+            "rxPct": 7,
+            "ryPct": 11,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Down left, darker shading marks heavy waterproofing around the lead slug, cut open opposite to show its expanding base. When Calcutta contractors mixed cow and pig fat, Hindu and Muslim troops feared deliberate defilement."
+        },
+        {
+          "id": "b3",
+          "label": "One Spark Inside a Powder Keg",
+          "scale": 2.15,
+          "originX": 75,
+          "originY": 46,
+          "text": "A neat Woolwich sketch isolates bullets from fury. Seized kingdoms like Awadh and Jhansi, cut wages, and preaching had primed northern India before Rani Lakshmibai and Nana Sahib led uprisings that ended Company rule in 1858.",
+          "spokenText": "A neat Woolwich sketch isolates bullets from fury. Seized kingdoms like Ah-wahd and Jahn-see, cut wages, and preaching had primed northern India before Rah-nee Lahk-shmee-bye and Nah-nah Sah-heeb led uprisings that ended Company rule in eighteen-fifty-eight."
+        },
+        {
+          "id": "b4",
+          "label": "Triggers Never Tell the Whole Story",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Greased paper lit the fuse, yet deep resentment over foreign rule fuelled the wildfire across India."
+        }
+      ]
+    },
+    {
+      "id": "sbe_04",
+      "unitId": "second_british_empire",
+      "title": "Glass Apothecary Bottle of Sulphate of Quinine (Howards & Sons, Stratford, London)",
+      "keyStage": "KS3",
+      "voiceKey": "rev_female_scottish_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/second_british_empire/museum_04_quinine_bottle_wellcome.jpg",
+      "styleSuffix": "speaking with sharp, inquisitive Scottish documentary clarity for 11 to 14 year olds, uncovering the surprising imperial geography hidden inside a bitter East London chemistry jar",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Bitter Dust Behind Cork & Glass",
+          "scale": 2.3,
+          "originX": 50,
+          "originY": 32,
+          "text": "Uncork this spice-jar-sized bottle and one pinch on your tongue would twist your face with harsh bitterness. No bullet or cannon sits inside, yet this pale dust helped redraw an entire continent."
+        },
+        {
+          "id": "b2",
+          "label": "Handwritten Ink Over a Stratford Label",
+          "scale": 2.35,
+          "originX": 50,
+          "originY": 64,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 62,
+            "rxPct": 22,
+            "ryPct": 14,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Layered right across East London printing run looping ink strokes in non-English script beside stock numbers thirty-seven and twenty-one. Though this bottle’s exact travels went unrecorded, chemists extracted its fever-fighting crystals from South American tree bark — soon transplanted onto vast plantations in southern India."
+        },
+        {
+          "id": "b3",
+          "label": "Medicine Was Never Destiny",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 78,
+          "text": "Regular bitter doses let European river expeditions push past fever-ridden coasts alongside steamboats and telegraphs. Still, chemistry never made partition easy: rulers like Samori Touré, King Lobengula, and Ethiopia’s Emperor Menelik fought fiercely against imperial takeover.",
+          "spokenText": "Regular bitter doses let European river expeditions push past fever-ridden coasts alongside steamboats and telegraphs. Still, chemistry never made partition easy: rulers like Sah-more-ee Too-ray, King Low-ben-goo-lah, and Ethiopia’s Emperor Men-eh-lik fought fiercely against imperial takeover."
+        },
+        {
+          "id": "b4",
+          "label": "Chemistry Wired Into Conquest",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "A dusty chemist’s jar links Andean forests, Indian hills, and London laboratories straight to African resistance."
+        }
+      ]
+    },
+    {
+      "id": "sbe_05",
+      "unitId": "second_british_empire",
+      "title": "Bryant & May Safety Matchboxes (“Special Safety Match — Is Not Poisonous”)",
+      "keyStage": "KS3",
+      "voiceKey": "rev_male_northern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/second_british_empire/museum_05_bryant_may_matchbox_wellcome.jpg",
+      "styleSuffix": "speaking with warm, trenchant Northern English clarity for 11 to 14 year olds, revealing the human courage that forced one tiny five-word boast onto Victorian matchboxes",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Three Tiny Words Between Prize Medals",
+          "scale": 2.45,
+          "originX": 35,
+          "originY": 34,
+          "spotlight": {
+            "xPct": 36,
+            "yPct": 35.5,
+            "rxPct": 12,
+            "ryPct": 3.5,
+            "delaySec": 1,
+            "holdSec": 3.8
+          },
+          "text": "Tucked neatly between gleaming exhibition medals on that cream pocket box sit three revealing words: IS NOT POISONOUS. Why on earth would a famous Victorian household firm need to reassure shoppers its matches would not kill?"
+        },
+        {
+          "id": "b2",
+          "label": "Pink Splints & Toxic Fumes in Bow",
+          "scale": 2.25,
+          "originX": 36,
+          "originY": 74,
+          "text": "Down below, neat rows of rose-pink tips peek from an open striped tray. Inside East London’s Fairfield works, teenage girls dipped wooden sticks in cheap white phosphorus for pennies, risking agonising jawbone rot while facing brutal fines."
+        },
+        {
+          "id": "b3",
+          "label": "Walkout in Empire’s Capital",
+          "scale": 2.15,
+          "originX": 64,
+          "originY": 48,
+          "text": "After journalist Annie Besant exposed their plight, fourteen hundred women walked out in July 1888, winning safer rules and sparking New Unionism. Canadian forests enriched company shareholders, yet critics like Dadabhai Naoroji warned imperial profit rested on low-paid hands at home and abroad.",
+          "spokenText": "After journalist Annie Bez-ant exposed their plight, fourteen hundred women walked out in July eighteen-eighty-eight, winning safer rules and sparking New Unionism. Canadian forests enriched company shareholders, yet critics like Dah-dah-bye Now-row-jee warned imperial profit rested on low-paid hands at home and abroad."
+        },
+        {
+          "id": "b4",
+          "label": "Reading the Small Print of Profit",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Everyday cardboard boxes hide the hard strikes workers fought just to keep factory air breathable."
+        }
+      ]
+    },
+    {
+      "id": "sbe_06",
+      "unitId": "second_british_empire",
+      "title": "“The Great Industrial Palace” Printed Turkey-Red Souvenir Handkerchief",
+      "keyStage": "KS3",
+      "voiceKey": "rev_female_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/second_british_empire/museum_06_great_exhibition_handkerchief_1851.jpg",
+      "styleSuffix": "speaking with crisp, incisive modern British flair for 11 to 14 year olds, unpacking the confident visual propaganda woven into a dazzling red Victorian day-trip souvenir",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Six Million Visitors Folded in a Pocket",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 52,
+          "text": "Bright crimson dye turns a large square cloth into a dazzling 1851 billboard. Across the middle stretches Joseph Paxton’s sparkling Hyde Park pavilion, flagged end to end while top-hatted sightseers stroll past.",
+          "spokenText": "Bright crimson dye turns a large square cloth into a dazzling eighteen-fifty-one billboard. Across the middle stretches Joseph Paxton’s sparkling Hyde Park pavilion, flagged end to end while top-hatted sightseers stroll past."
+        },
+        {
+          "id": "b2",
+          "label": "Four Continents Boxed Into Corners",
+          "scale": 2.35,
+          "originX": 16,
+          "originY": 72,
+          "spotlight": {
+            "xPct": 10,
+            "yPct": 68,
+            "rxPct": 6,
+            "ryPct": 8,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Peer into the lower-left border: neat ribbons box whole continents into tidy clichés — an elephant and palm beside heavy gears, echoed by feathered figures opposite — all framed beneath royal oval portraits."
+        },
+        {
+          "id": "b3",
+          "label": "The Cotton Fibre Itself Tells More",
+          "scale": 2.2,
+          "originX": 51,
+          "originY": 20,
+          "text": "Roller printers sold British leadership as peaceful global harmony. Yet the very fabric holding this red ink was likely spun from raw harvests picked by enslaved workers across the Americas while steep British tariffs crushed Bengal handlooms."
+        },
+        {
+          "id": "b4",
+          "label": "Two Stories Woven in One Cloth",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Even a cheerful Victorian keepsake shows pride on the printed surface and harsh coercion inside the weave."
+        }
+      ]
+    },
+    {
+      "id": "aus_01",
+      "unitId": "australia",
+      "title": "Carved Hardwood Aboriginal Message Stick",
+      "keyStage": "KS3",
+      "voiceKey": "rev_male_northern_gb",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/australia/museum/aus_museum_message_stick.jpg",
+      "styleSuffix": "speaking with warm, respectful Northern English clarity for 11 to 14 year olds, revealing how a hand-sized carved wooden passport disproved colonial myths of empty land",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Hand-Span Passport in Timber",
+          "scale": 2.3,
+          "originX": 46,
+          "originY": 50,
+          "text": "Roughly the span of an open palm, this polished hardwood strip carries bold geometric incisions — slashes, a sharp pointed wedge, and a three-pronged fork. Never silent letters read alone, carvings like these acted as official credentials across distinct language nations."
+        },
+        {
+          "id": "b2",
+          "label": "Spoken Law Guiding Safe Passage",
+          "scale": 2.2,
+          "originX": 22,
+          "originY": 50,
+          "text": "When appointed runners crossed neighbouring borders bearing timber carved by elders, those notches verified peaceful intent and prompted exact spoken invitations to trade fairs, ceremonies, funerals, or dispute talks."
+        },
+        {
+          "id": "b3",
+          "label": "What White Museum Ink Cannot Translate",
+          "scale": 2.45,
+          "originX": 84,
+          "originY": 58,
+          "spotlight": {
+            "xPct": 84.5,
+            "yPct": 60.5,
+            "rxPct": 6,
+            "ryPct": 4.5,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Near the right tip sits a tiny white catalogue number from 1985. Because collectors failed to record which Nation shaped this piece or what words its messenger spoke, outsiders can admire the craftsmanship without unlocking its lost message.",
+          "spokenText": "Near the right tip sits a tiny white catalogue number from nineteen-eighty-five. Because collectors failed to record which Nation shaped this piece or what words its messenger spoke, outsiders can admire the craftsmanship without unlocking its lost message."
+        },
+        {
+          "id": "b4",
+          "label": "Diplomacy Long Before 1770",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "British officials invented empty-land myths, yet wooden passports prove continental law thrived for millennia."
+        }
+      ]
+    },
+    {
+      "id": "aus_02",
+      "unitId": "australia",
+      "title": "Engraved Copper Convict Love Token",
+      "keyStage": "KS3",
+      "voiceKey": "rev_female_scottish_gb",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/australia/museum/aus_museum_convict_love_token.jpg",
+      "styleSuffix": "speaking with gentle, moving Scottish storytelling clarity for 11 to 14 year olds, letting hundreds of hand-tapped copper dots bring a transported prisoner’s farewell to life",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Hundreds of Patient Pin-Taps",
+          "scale": 2.3,
+          "originX": 50,
+          "originY": 36,
+          "text": "Rub a real British penny flat against stone until King George vanishes, score fine guiding grooves, then tap a sharp nail tip hundreds of times. Every letter here — even those delicate curly flourishes flanking the word SEE — took quiet hours."
+        },
+        {
+          "id": "b2",
+          "label": "Crafted Aboard Rolling Prison Hulks",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 58,
+          "text": "Between 1787 and 1868, courts exiled over a hundred and sixty thousand people across ocean waters, often for petty theft. Below cramped decks, prisoners tapped “leaden hearts” like this for parting hands.",
+          "spokenText": "Between seventeen-eighty-seven and eighteen-sixty-eight, courts exiled over a hundred and sixty thousand people across ocean waters, often for petty theft. Below cramped decks, prisoners tapped “leaden hearts” like this for parting hands."
+        },
+        {
+          "id": "b3",
+          "label": "Stopped Short at “from the”",
+          "scale": 2.45,
+          "originX": 50,
+          "originY": 82,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 82,
+            "rxPct": 24,
+            "ryPct": 6.5,
+            "delaySec": 1,
+            "holdSec": 3.8
+          },
+          "text": "Read down to the very bottom edge: the final phrase cuts off abruptly after “from the”. Did guards shout embarkation orders early, leaving this anonymous prisoner’s name and fate forever missing from Old Bailey ledgers?"
+        },
+        {
+          "id": "b4",
+          "label": "Grief Pressed Into Scrap Metal",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Court lists record crimes and ships, while one unfinished copper disc preserves love across fifteen thousand miles."
+        }
+      ]
+    },
+    {
+      "id": "aus_03",
+      "unitId": "australia",
+      "title": "1813 New South Wales Silver “Holey Dollar”",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/australia/museum/aus_museum_holey_dollar_1813.jpg",
+      "styleSuffix": "speaking with witty, poised British historian authority for 11 to 14 year olds, savouring the bold irony of early Sydney hiring a convicted forger to invent its currency",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Royal Face Punched Clean Out",
+          "scale": 2.25,
+          "originX": 50,
+          "originY": 50,
+          "text": "Deep purple velvet shines straight where a Spanish monarch’s face once sat. Only his laurel crown up top and coat collar below survive the iron punch that split one coin into two."
+        },
+        {
+          "id": "b2",
+          "label": "Two Dates Seventeen Years Apart",
+          "scale": 2.4,
+          "originX": 51,
+          "originY": 74,
+          "spotlight": {
+            "xPct": 52,
+            "yPct": 70,
+            "rxPct": 10,
+            "ryPct": 5,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Spot the older Spanish date near the outer edge beneath the colonial stamp on the cut rim. Because ships drained silver away, leaving settlers trading in rum, Governor Macquarie trapped cash inside Sydney by making ring and centre plug valid nowhere else."
+        },
+        {
+          "id": "b3",
+          "label": "Birmingham Forger Turned Mintmaster",
+          "scale": 2.2,
+          "originX": 50,
+          "originY": 32,
+          "text": "Best irony of all: the mintmaster striking Australia’s first official money was William Henshall — transported for counterfeiting. Yet frontier dispossession kept Gadigal people locked out of Sydney’s new cash economy."
+        },
+        {
+          "id": "b4",
+          "label": "Improvised Empire on Stolen Land",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "One hollowed Spanish disc reveals both settler ingenuity and the harsh colonial borders built around it."
+        }
+      ]
+    },
+    {
+      "id": "aus_05",
+      "unitId": "australia",
+      "title": "Victorian Alluvial Gold Nugget Specimen",
+      "keyStage": "KS3",
+      "voiceKey": "rev_male_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/australia/museum/aus_museum_gold_nugget_victoria.jpg",
+      "styleSuffix": "speaking with sharp, grounded modern British energy for 11 to 14 year olds, contrasting the dazzling promise of surface gold against the harsh conflicts it ignited across Victoria",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Heavy Lustre Straight From Creek Gravel",
+          "scale": 2.3,
+          "originX": 46,
+          "originY": 34,
+          "text": "Water-tumbled ridges and rust-red ironstone grit cling inside those dimpled yellow crevices. Unlike deep mines owned by rich companies, river lumps meant any newcomer with a tin pan could chase sudden freedom."
+        },
+        {
+          "id": "b2",
+          "label": "Half a Million Diggers & Licence Hunts",
+          "scale": 2.2,
+          "originX": 72,
+          "originY": 66,
+          "text": "From 1851, half a million hopefuls poured into Victoria from Britain, Ireland, Europe, China, and America — helping end eastern convict shipments. When mounted police hunted steep monthly fees whether diggers struck dirt or treasure, angry miners raised Ballarat’s timber stockade in 1854, fighting for secret ballots.",
+          "spokenText": "From eighteen-fifty-one, half a million hopefuls poured into Victoria from Britain, Ireland, Europe, China, and America — helping end eastern convict shipments. When mounted police hunted steep monthly fees whether diggers struck dirt or treasure, angry miners raised Ballarat’s timber stockade in eighteen-fifty-four, fighting for secret ballots."
+        },
+        {
+          "id": "b3",
+          "label": "What One Gleaming Lump Conceals",
+          "scale": 2.15,
+          "originX": 30,
+          "originY": 64,
+          "text": "A museum showcase displays the rarest prize while hiding flooded clay pits, debt, violent settler attacks against Chinese camps, and ruined waterways across Wadawurrung and Dja Dja Wurrung Country.",
+          "spokenText": "A museum showcase displays the rarest prize while hiding flooded clay pits, debt, violent settler attacks against Chinese camps, and ruined waterways across Wah-dah-wur-ung and Jah Jah Wur-ung Country."
+        },
+        {
+          "id": "b4",
+          "label": "Wealth That Reshaped a Continent",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Gold fever built booming cities and democratic pride while accelerating fierce dispossession across Indigenous land."
+        }
+      ]
+    },
+    {
+      "id": "aus_06",
+      "unitId": "australia",
+      "title": "“The Australian Abo Call” Newspaper (Issue No. 1)",
+      "keyStage": "KS3",
+      "voiceKey": "rev_female_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "parchment_paper",
+      "image": "/images/australia/museum/aus_museum_abo_call_1938.jpg",
+      "styleSuffix": "speaking with warm, resolute modern British clarity for 11 to 14 year olds, letting the real printed words of First Nations campaigners ring loud across 1938 Sydney",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Three Pence for an Unstoppable Voice",
+          "scale": 2.25,
+          "originX": 50,
+          "originY": 14,
+          "text": "Sold on city streets in April 1938 for three pence, this historic first issue nailed its goal inside twin banner boxes: speaking for eighty thousand First Nations people demanding fair schooling, opportunity, and equal status.",
+          "spokenText": "Sold on city streets in April nineteen-thirty-eight for three pence, this historic first issue nailed its goal inside twin banner boxes: speaking for eighty thousand First Nations people demanding fair schooling, opportunity, and equal status."
+        },
+        {
+          "id": "b2",
+          "label": "Delegates of the Day of Mourning",
+          "scale": 2.35,
+          "originX": 70,
+          "originY": 34,
+          "spotlight": {
+            "xPct": 71,
+            "yPct": 33,
+            "rxPct": 21,
+            "ryPct": 8.5,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "While settler headlines cheered a hundred and fifty years since the First Fleet, activists William Cooper, Jack Patten, William Ferguson, and Pearl Gibbs gathered in January to mourn and protest — seated round the table in this grainy press print."
+        },
+        {
+          "id": "b3",
+          "label": "“We Are NOT an Inferior Race”",
+          "scale": 2.3,
+          "originX": 27,
+          "originY": 36,
+          "text": "Opposite, bold editorial type rejects official condescension outright: “We are NOT an inferior race.” Below, ten numbered demands handed straight to Prime Minister Joseph Lyons call for cash wages instead of rations and equal housing."
+        },
+        {
+          "id": "b4",
+          "label": "Print Opening a Fifty-Year Fight",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Newsprint forged a national movement that carried all the way to nineteen-sixty-seven and Eddie Mabo’s landmark ruling."
+        }
+      ]
+    },
+    {
+      "id": "aor_01",
+      "unitId": "age_of_revolutions",
+      "title": "Nevers Scalloped Tricolour Faience Plate",
+      "keyStage": "KS3",
+      "voiceKey": "female_historian",
+      "tone": "standard",
+      "backdropStyle": "parchment_blend",
+      "image": "/images/age_of_revolutions/museum_01_tricolour_plate_carnavalet.jpg",
+      "styleSuffix": "speaking with crisp, observant British historian warmth for 11 to 14 year olds, revealing how French revolution reached straight onto ordinary kitchen tables",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Hat Badge Fired Onto Supper",
+          "scale": 2.3,
+          "originX": 50,
+          "originY": 50,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 50,
+            "rxPct": 12,
+            "ryPct": 16,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "No royal fleur-de-lis or crown appears anywhere across this scalloped rim. Dead centre sits a bold hand-brushed cockade — the cloth ribbon revolutionaries pinned to hats — ringed by fresh green sprigs.",
+          "spokenText": "No royal fler-de-lee or crown appears anywhere across this scalloped rim. Dead centre sits a bold hand-brushed cockade — the cloth ribbon revolutionaries pinned to hats — ringed by fresh green sprigs."
+        },
+        {
+          "id": "b2",
+          "label": "When Silver Went to the Mint",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 22,
+          "text": "Facing bankruptcy in 1789, wealthy nobles melted silver platters for state funds. Cheap tin-glazed pottery from Nevers workshops filled the gap, putting civic symbols beneath daily soup and bread.",
+          "spokenText": "Facing bankruptcy in seventeen-eighty-nine, wealthy nobles melted silver platters for state funds. Cheap tin-glazed pottery from Neh-vair workshops filled the gap, putting civic symbols beneath daily soup and bread."
+        },
+        {
+          "id": "b3",
+          "label": "Devotion or Smart Business?",
+          "scale": 2.15,
+          "originX": 74,
+          "originY": 70,
+          "text": "Look at those quick yellow rim dots — workshops turned out patriotic designs rapidly because buyers snapped them up. A single ceramic survivor never reveals whether a household ate off it with radical zeal or cautious prudence."
+        },
+        {
+          "id": "b4",
+          "label": "Politics Served Three Times a Day",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Even plain dinner crockery turned quiet family meals into public statements during revolutionary France."
+        }
+      ]
+    },
+    {
+      "id": "aor_02",
+      "unitId": "age_of_revolutions",
+      "title": "French Republic 10-Livres Paper Assignat",
+      "keyStage": "KS3",
+      "voiceKey": "rev_male_modern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/age_of_revolutions/museum_02_assignat_10_livres_1792.jpg",
+      "styleSuffix": "speaking with brisk, sharp modern British clarity for 11 to 14 year olds, connecting a crisp French paper note to soaring bread prices, the Terror, and Caribbean emancipation",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Year One Without a King",
+          "scale": 2.35,
+          "originX": 47,
+          "originY": 25,
+          "text": "Hand-sized and crisp with deckled paper edges, this note wipes the Bourbon monarchy straight off history. Right at the top border, neat capitals announce a brand-new calendar: Year One of the Republic."
+        },
+        {
+          "id": "b2",
+          "label": "Death for Forgers, Rewards for Informers",
+          "scale": 2.45,
+          "originX": 47,
+          "originY": 80,
+          "spotlight": {
+            "xPct": 47,
+            "yPct": 80,
+            "rxPct": 11,
+            "ryPct": 4.5,
+            "delaySec": 1,
+            "holdSec": 3.8
+          },
+          "text": "Drop down to that tiny boxed warning at the foot: the law punishes counterfeiters with death, and the nation rewards informers. Unable to borrow gold, ministers backed paper money with confiscated Catholic abbey estates."
+        },
+        {
+          "id": "b3",
+          "label": "From Printing Presses to Bread Queues",
+          "scale": 2.2,
+          "originX": 47,
+          "originY": 46,
+          "text": "War against Austria, Prussia, and Britain tempted deputies to run presses nonstop. By 1793 these notes lost two-thirds of their buying power, sparking fierce Paris protests for loaf-price caps while wartime pressure and enslaved fighters in Saint-Domingue drove France to abolish slavery in 1794.",
+          "spokenText": "War against Austria, Prussia, and Britain tempted deputies to run presses nonstop. By seventeen-ninety-three these notes lost two-thirds of their buying power, sparking fierce Paris protests for loaf-price caps while wartime pressure and enslaved fighters in San-Doh-mang drove France to abolish slavery in seventeen-ninety-four."
+        },
+        {
+          "id": "b4",
+          "label": "When Trust Runs Out Faster Than Ink",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "One fragile banknote links European war, empty bakery shelves, and revolution across the Atlantic."
+        }
+      ]
+    },
+    {
+      "id": "aor_03",
+      "unitId": "age_of_revolutions",
+      "title": "French Decimal Pocket Watch (10-Hour & Traditional Dial)",
+      "keyStage": "KS3",
+      "voiceKey": "male_historian",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/age_of_revolutions/museum_03_decimal_watch_cnam.jpg",
+      "styleSuffix": "speaking with wry, authoritative British historian wit for 11 to 14 year olds, revealing why revolutionaries could decimalise metres and grams yet failed to cancel Sunday",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Two Rival Clocks on One Enamel Face",
+          "scale": 2.25,
+          "originX": 50,
+          "originY": 60,
+          "text": "Tucked inside a waistcoat pocket, this gleaming silver watch looks baffling at first glance. Its Parisian maker crammed two competing systems onto one dial because nobody wanted to trust revolutionary time alone."
+        },
+        {
+          "id": "b2",
+          "label": "Ten Hours & Three Decades",
+          "scale": 2.4,
+          "originX": 54,
+          "originY": 52,
+          "spotlight": {
+            "xPct": 54.5,
+            "yPct": 49.5,
+            "rxPct": 9.5,
+            "ryPct": 4.5,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Inside twin Roman borders sit ten decimal hours — noon at five, midnight at ten — wrapping a month split into three ten-day blocks. Scientists who invented metres tried rebuilding clocks on pure tens."
+        },
+        {
+          "id": "b3",
+          "label": "Why Workers Missed Sunday",
+          "scale": 2.2,
+          "originX": 44,
+          "originY": 68,
+          "text": "Erasing Christian weeks sounded neat, yet gave farmhands just one rest day in ten instead of one in seven. Once Napoleon struck peace with Rome, he kept metric weights while restoring seven-day weeks in 1806.",
+          "spokenText": "Erasing Christian weeks sounded neat, yet gave farmhands just one rest day in ten instead of one in seven. Once Napoleon struck peace with Rome, he kept metric weights while restoring seven-day weeks in eighteen-oh-six."
+        },
+        {
+          "id": "b4",
+          "label": "Limits of Pure Reason",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Even the boldest revolution discovered people surrender old kings far more easily than their weekend rest."
+        }
+      ]
+    },
+    {
+      "id": "aor_04",
+      "unitId": "age_of_revolutions",
+      "title": "“Pank-A-Squith” Suffragette Board Game",
+      "keyStage": "KS3",
+      "voiceKey": "rev_male_northern_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/age_of_revolutions/museum_04_pank_a_squith_game_phm.jpg",
+      "styleSuffix": "speaking with lively, insightful Northern English warmth for 11 to 14 year olds, revealing how suffrage shops turned street clashes and satire into family parlour funding",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "Six Women Over Fanned Satire",
+          "scale": 2.15,
+          "originX": 50,
+          "originY": 28,
+          "text": "Standing above these fanned Edwardian game cards are modern museum wooden cutouts uniting working-class northern mill organisers Selina Cooper and Hannah Mitchell alongside Millicent Fawcett, the Pankhursts, and Princess Sophia Duleep Singh."
+        },
+        {
+          "id": "b2",
+          "label": "Downing Street’s Back Door & Holloway",
+          "scale": 2.35,
+          "originX": 60,
+          "originY": 82,
+          "spotlight": {
+            "xPct": 50,
+            "yPct": 83,
+            "rxPct": 11,
+            "ryPct": 12,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Roll the dice across original squares below and politics turns playful: one sneaks past a policeman warning “Suffragettes beware”, another sends players round Downing Street’s back entrance, while another cheers from jail."
+        },
+        {
+          "id": "b3",
+          "label": "Two Shillings and Sixpence for the Cause",
+          "scale": 2.2,
+          "originX": 74,
+          "originY": 78,
+          "text": "Priced at half a crown — steep for low-paid cotton workers — board games, china teacups, and ribbons sold in high-street campaign shops funded full-time organisers’ wages and sparked lively debates over Sunday tea."
+        },
+        {
+          "id": "b4",
+          "label": "More Than One Path to the Ballot",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Winning votes took northern factory pressure, careful petitions, and sharp public humour working side by side."
+        }
+      ]
+    },
+    {
+      "id": "aor_05",
+      "unitId": "age_of_revolutions",
+      "title": "Margaret Haly’s Holloway Prison Brooch",
+      "keyStage": "KS3",
+      "voiceKey": "rev_female_scottish_gb",
+      "tone": "standard",
+      "backdropStyle": "dark",
+      "image": "/images/age_of_revolutions/museum_05_holloway_brooch_1912.jpg",
+      "styleSuffix": "speaking with crisp, resonant Scottish clarity for 11 to 14 year olds, unpacking the fierce visual symbolism packed inside a tiny Cardiff schoolteacher’s silver badge",
+      "defaultPauseAfterSec": 0.75,
+      "beats": [
+        {
+          "id": "b1",
+          "label": "A Convict Mark Turned Into Pride",
+          "scale": 2.45,
+          "originX": 50,
+          "originY": 41,
+          "spotlight": {
+            "xPct": 51,
+            "yPct": 40.5,
+            "rxPct": 8.5,
+            "ryPct": 6,
+            "delaySec": 1,
+            "holdSec": 3.6
+          },
+          "text": "Barely the width of a ten-pence piece, this metal pin hides a startling reversal. Across Edwardian Britain, that blunt broad mark stamped onto jail uniforms meant public shame — yet here it gleams in coloured enamel."
+        },
+        {
+          "id": "b2",
+          "label": "Parliament’s Gate & Delicate Chains",
+          "scale": 2.3,
+          "originX": 50,
+          "originY": 42,
+          "text": "Spiked bars with dangling side links mimic Parliament’s famous emblem behind it. Christabel Pankhurst called medals like this the women’s “Victoria Cross”, honouring comrades who faced force-feeding behind locked bars."
+        },
+        {
+          "id": "b3",
+          "label": "Cardiff Teacher, Wider Movement",
+          "scale": 2.1,
+          "originX": 50,
+          "originY": 64,
+          "text": "Kept by Cardiff schoolteacher Margaret Haly after her jail sentence in 1912 and held at Wales’s national archive, it captures fierce solidarity ahead of the Cat and Mouse Act — while peaceful suffragists kept lobbying MPs.",
+          "spokenText": "Kept by Cardiff schoolteacher Margaret Hay-lee after her jail sentence in nineteen-twelve and held at Wales’s national archive, it captures fierce solidarity ahead of the Cat and Mouse Act — while peaceful suffragists kept lobbying MPs."
+        },
+        {
+          "id": "b4",
+          "label": "Symbols Reclaimed From the State",
+          "scale": 1,
+          "originX": 50,
+          "originY": 50,
+          "pauseAfterSec": 0.5,
+          "text": "Stealing the government’s own prison mark turned punishment into a badge worn openly on coat lapels."
+        }
+      ]
     }
   ]
 }
