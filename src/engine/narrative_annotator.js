@@ -480,7 +480,7 @@ function renderInlineDossierChipHtml(surfaceLabel, entity) {
       : `${entity.displayName}${entity.role ? ' — ' + entity.role : ''} (Click for Dossier Summary)`,
   );
   const hoverAttr = isKs2
-    ? `aria-label="Tap to meet ${safeJumpName}"`
+    ? `aria-label="Learn about ${safeJumpName}"`
     : `title="${safeTitle}"`;
 
   return `<a href="javascript:void(0)" class="${chipClass}" data-dossier-key="${safeRegKey}" data-jump-name="${safeJumpName}" ${hoverAttr}><i class="fa-solid ${chipIcon}" aria-hidden="true"></i><span>${surfaceLabel}</span></a><span class="print-only" style="display:none; font-weight:bold;">${surfaceLabel}</span>`;
@@ -921,7 +921,7 @@ export function initDossierPopover() {
           ${ks2DossierExtHtml}
           <button type="button" class="dossier-pop-jump-btn" style="color: ${accentBg}; border-color: ${isOrg ? '#99f6e4' : '#bfdbfe'}; background: ${isOrg ? '#f0fdfa' : '#eff6ff'};" onclick="window.hideDossierPopover && window.hideDossierPopover(); if(window.jumpToKeyIndividual){window.jumpToKeyIndividual('${safeJsJump}');}">
             <i class="fa-solid fa-users"></i>
-            <span>Meet Everyone in This Topic &rarr;</span>
+            <span>See All People in This Topic &rarr;</span>
           </button>
         </div>
       `;
