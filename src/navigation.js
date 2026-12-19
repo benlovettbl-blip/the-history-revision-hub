@@ -1458,14 +1458,18 @@ export async function switchView(viewName, param = null, skipHistory = false, op
     await executeSwitchView(viewName, param, skipHistory, options);
   });
 
+  transition.ready.catch(() => {});
+
   try {
     await transition.updateCallbackDone;
   } catch (_) {}
 
   if (!(options && options.skipFocusRoute)) {
-    transition.finished.finally(() => {
+    transition.finished.catch(() => {}).finally(() => {
       routeFocusToMainContent();
     });
+  } else {
+    transition.finished.catch(() => {});
   }
 }
 

@@ -16,6 +16,7 @@ import { getUnitCatalogEntry } from '../data/unit_resources_catalog.js';
 import { getCanonicalGcsePaperCode } from './lesson_exam_practice_panel.js';
 import { normalizeLessonExamPractice } from './exam_practice_adapter.js';
 import { openKs2TeacherGuidanceModal } from './ks2_guidance.js';
+import { resolvePdfUrl } from './assets.js';
 
 const GCSE_UNIT_IDS = new Set([
   'cme_new',
@@ -499,24 +500,27 @@ function renderDeliveryPlanCardsHTML(dp, isThematic = false) {
 function renderPrintableLinksBarHTML(unitId) {
   const canonicalId = unitId === 'gcse_middle_east_1945_1995' ? 'cme_new' : unitId;
   const cat = getUnitCatalogEntry(canonicalId) || {};
-  const wbPdf =
+  const wbPdf = resolvePdfUrl(
     cat.workbook?.pdfUrl ||
-    cat.workbook?.editions?.[0]?.pdfUrl ||
-    `/pdfs/${canonicalId}_pupil_workbook.pdf`;
+      cat.workbook?.editions?.[0]?.pdfUrl ||
+      `/pdfs/${canonicalId}_pupil_workbook.pdf`,
+  );
   const wbLabel = cat.workbook?.editions?.length
     ? `${cat.workbook.editions[0].label || 'Pupil Workbook'} (PDF)`
     : `${cat.workbook?.pages ? cat.workbook.pages + ' ' : ''}Pupil Workbook (PDF)`;
 
-  const msPdf =
+  const rawMsPdf =
     cat.workbook?.markSchemePdfUrl ||
     cat.workbook?.editions?.find((e) => e.msPdfUrl)?.msPdfUrl ||
     null;
+  const msPdf = rawMsPdf ? resolvePdfUrl(rawMsPdf) : null;
 
-  const retPdf = cat.retrieval?.pdfUrl || `/pdfs/${canonicalId}_retrieval_companion.pdf`;
+  const retPdf = resolvePdfUrl(cat.retrieval?.pdfUrl || `/pdfs/${canonicalId}_retrieval_companion.pdf`);
   const sowHtml =
     cat.schemeOfWork?.htmlUrl || `/units/${canonicalId}/${canonicalId}_scheme_of_work.html`;
-  const sowPdf =
-    cat.schemeOfWork?.pdfUrl || `/pdfs/${canonicalId}_scheme_of_work.pdf`;
+  const sowPdf = resolvePdfUrl(
+    cat.schemeOfWork?.pdfUrl || `/pdfs/${canonicalId}_scheme_of_work.pdf`,
+  );
 
   return `
     <div style="background: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 8px; padding: 14px 18px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">

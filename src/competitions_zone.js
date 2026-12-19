@@ -5,6 +5,7 @@
  */
 
 import { competitionsData } from './competitions_data.js';
+import { resolvePdfUrl } from './engine/assets.js';
 
 // Global handler to jump directly into a curriculum lesson from a competition research prompt
 if (typeof window !== 'undefined') {
@@ -583,7 +584,7 @@ export function renderCompetitionsView() {
               ${
                 comp.posterPdfUrl
                   ? `
-                <a href="${comp.posterPdfUrl}" download="Hampshire_Archives_History_Competition_Poster.pdf" target="_blank" class="prospectus-btn-primary">
+                <a href="${resolvePdfUrl(comp.posterPdfUrl)}" download="Hampshire_Archives_History_Competition_Poster.pdf" target="_blank" class="prospectus-btn-primary">
                   Download Official Notice (PDF)
                 </a>
               `
@@ -593,7 +594,7 @@ export function renderCompetitionsView() {
                 .filter((l) => !l.isDownload)
                 .map(
                   (link) => `
-                <a href="${link.url}" target="_blank" rel="noopener noreferrer" class="prospectus-btn-secondary">
+                <a href="${resolvePdfUrl(link.url)}" target="_blank" rel="noopener noreferrer" class="prospectus-btn-secondary">
                   ${link.label} &rarr;
                 </a>
               `,

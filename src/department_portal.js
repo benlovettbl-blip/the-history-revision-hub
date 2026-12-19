@@ -1235,12 +1235,13 @@ function renderActivePortalTab() {
 function renderTrackerTab(container) {
   const pillLink = (href, label, bg, color, border, title = '') => {
     if (!href) return '';
+    const resolvedHref = /^\/?pdfs\//i.test(String(href).trim()) ? resolvePdfUrl(href) : href;
     const cleanTitle = String(title || label)
       .replace(/<[^>]+>/g, ' ')
       .replace(/\s+/g, ' ')
       .replace(/"/g, '&quot;')
       .trim();
-    return `<a href="${href}" target="_blank" title="${cleanTitle}" style="display:inline-flex;align-items:center;gap:4px;font-size:0.74rem;font-weight:700;padding:3px 8px;border-radius:5px;text-decoration:none;background:${bg};color:${color};border:1px solid ${border};white-space:nowrap;">${label}</a>`;
+    return `<a href="${resolvedHref}" target="_blank" title="${cleanTitle}" style="display:inline-flex;align-items:center;gap:4px;font-size:0.74rem;font-weight:700;padding:3px 8px;border-radius:5px;text-decoration:none;background:${bg};color:${color};border:1px solid ${border};white-space:nowrap;">${label}</a>`;
   };
 
   container.innerHTML = `
@@ -1597,7 +1598,7 @@ function renderGovernanceTab(container) {
               <a href="${m.htmlUrl}" target="_blank" style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; font-weight: 700; color: #475569; text-decoration: none; padding: 6px 12px; border-radius: 6px; border: 1px solid #cbd5e1; background: #fff;">
                 <i class="fa-solid fa-desktop"></i> Read Web Version
               </a>
-              <a href="${m.pdfUrl}" target="_blank" style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; font-weight: 700; color: #ffffff; text-decoration: none; padding: 6px 14px; border-radius: 6px; background: #1e3a8a; box-shadow: 0 2px 6px rgba(30,58,138,0.2);">
+              <a href="${resolvePdfUrl(m.pdfUrl)}" target="_blank" style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; font-weight: 700; color: #ffffff; text-decoration: none; padding: 6px 14px; border-radius: 6px; background: #1e3a8a; box-shadow: 0 2px 6px rgba(30,58,138,0.2);">
                 <i class="fa-solid fa-file-pdf"></i> Download PDF
               </a>
             </div>
@@ -1654,7 +1655,7 @@ function renderGovernanceTab(container) {
             </div>
 
             <div style="padding: 14px 24px; background: #f8fafc; border-top: 1px solid #e2e8f0; display: flex; justify-content: flex-end; align-items: center;">
-              <a href="${p.pdfUrl}" target="_blank" style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; font-weight: 700; color: #ffffff; text-decoration: none; padding: 6px 14px; border-radius: 6px; background: #166534; box-shadow: 0 2px 6px rgba(22,101,52,0.2);">
+              <a href="${resolvePdfUrl(p.pdfUrl)}" target="_blank" style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; font-weight: 700; color: #ffffff; text-decoration: none; padding: 6px 14px; border-radius: 6px; background: #166534; box-shadow: 0 2px 6px rgba(22,101,52,0.2);">
                 <i class="fa-solid fa-file-pdf"></i> Download Policy PDF
               </a>
             </div>
@@ -1907,6 +1908,10 @@ function renderPedagogyTab(container) {
 function renderCurriculumTab(container) {
   const availableUnits = Object.values(SCHEMES_OF_WORK_DATA);
   const currentUnit = SCHEMES_OF_WORK_DATA[selectedSowUnit] || availableUnits[0];
+  const currentSlug = currentUnit.uid || currentUnit.unitId;
+  const currentTitle = currentUnit.title || currentUnit.unitTitle || currentSlug;
+  const currentSubtitle = currentUnit.subtitle || currentUnit.specCode || '';
+  const enquiries = Array.isArray(currentUnit.enquiries) ? currentUnit.enquiries : [];
 
   container.innerHTML = `
     <div style="display: flex; flex-direction: column; gap: 24px;">
@@ -1931,11 +1936,12 @@ function renderCurriculumTab(container) {
             ${availableUnits
               .map((u) => {
                 const isActive = u.unitId === currentUnit.unitId;
+                const rawUnitTitle = String(u.title || u.unitTitle || u.unitId || 'Unit');
                 return `
                 <button type="button" 
                   onclick="window.selectSowUnit('${u.unitId}')"
                   style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 8px; font-size: 0.84rem; font-weight: 700; cursor: pointer; transition: all 0.15s ease; border: 1.5px solid ${isActive ? '#1e3a8a' : '#cbd5e1'}; background: ${isActive ? '#1e3a8a' : '#ffffff'}; color: ${isActive ? '#ffffff' : '#334155'}; box-shadow: ${isActive ? '0 2px 6px rgba(30,58,138,0.25)' : 'none'};">
-                  <span>${u.keyStage ? u.keyStage + ': ' : ''}${u.title.split('&')[0].trim()}</span>
+                  <span>${u.keyStage ? u.keyStage + ': ' : ''}${rawUnitTitle.split('&')[0].trim()}</span>
                   ${isActive ? '<i class="fa-solid fa-circle-check" style="font-size: 0.75rem;"></i>' : ''}
                 </button>
               `;
@@ -1952,29 +1958,27 @@ function renderCurriculumTab(container) {
                 ${currentUnit.keyStage || 'Key Stage 3'} &bull; Core Syllabus
               </span>
               <span style="font-size: 0.75rem; font-weight: 700; color: #64748b;">
-                ${currentUnit.enquiries.length} Enquiries &bull; ${currentUnit.enquiries.length * 2} Hours Curriculum Time
+                ${enquiries.length} Enquiries &bull; ${enquiries.length * 2} Hours Curriculum Time
               </span>
             </div>
             <h4 style="margin: 0 0 6px 0; font-family: 'Playfair Display', Georgia, serif; font-size: 1.25rem; color: #0f172a; font-weight: 800;">
-              ${currentUnit.title}
+              ${currentTitle}
             </h4>
-            <div style="font-size: 0.88rem; color: #475569; font-style: italic; margin-bottom: 8px;">
-              ${currentUnit.subtitle}
-            </div>
+            ${currentSubtitle ? `<div style="font-size: 0.88rem; color: #475569; font-style: italic; margin-bottom: 8px;">${currentSubtitle}</div>` : ''}
             <div style="background: #ffffff; border-left: 3px solid #1e3a8a; padding: 8px 14px; border-radius: 0 6px 6px 0; font-size: 0.86rem; color: #1e3a8a; line-height: 1.45;">
               <strong>Overarching Historical Enquiry:</strong> &ldquo;${currentUnit.overarchingEnquiry}&rdquo;
             </div>
           </div>
 
           <div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-end;">
-            <a href="${isVerifiedPdf(currentUnit.textbookPdf) ? resolvePdfUrl(currentUnit.textbookPdf) : `/units/${currentUnit.uid}/textbook.html`}" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background: #ffffff; border: 1.5px solid #1e3a8a; color: #1e3a8a; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; transition: background 0.15s ease;">
+            <a href="${isVerifiedPdf(currentUnit.textbookPdf) ? resolvePdfUrl(currentUnit.textbookPdf) : `/units/${currentSlug}/textbook.html`}" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background: #ffffff; border: 1.5px solid #1e3a8a; color: #1e3a8a; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; transition: background 0.15s ease;">
               <i class="fa-solid fa-book-open"></i> ${isVerifiedPdf(currentUnit.textbookPdf) ? 'Master Textbook (PDF)' : 'Master Textbook'}
             </a>
-            <a href="${isVerifiedPdf(currentUnit.workbookPdf) ? resolvePdfUrl(currentUnit.workbookPdf) : `/units/${currentUnit.uid}/pupil_workbook.html`}" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background: #1e3a8a; color: #ffffff; border: 1.5px solid #1e3a8a; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgba(30,58,138,0.2);">
+            <a href="${isVerifiedPdf(currentUnit.workbookPdf) ? resolvePdfUrl(currentUnit.workbookPdf) : `/units/${currentSlug}/pupil_workbook.html`}" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background: #1e3a8a; color: #ffffff; border: 1.5px solid #1e3a8a; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgba(30,58,138,0.2);">
               <i class="fa-solid fa-file-pen"></i> ${isVerifiedPdf(currentUnit.workbookPdf) ? 'Pupil Workbook (PDF)' : 'Pupil Workbook'}
             </a>
             ${currentUnit.combinedPdf ? `
-            <a href="${isVerifiedPdf(currentUnit.combinedPdf) ? resolvePdfUrl(currentUnit.combinedPdf) : `/units/${currentUnit.uid}/pupil_workbook.html`}" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background: #4f46e5; color: #ffffff; border: 1.5px solid #4f46e5; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgba(79,70,229,0.25);" title="Download 24-Page Combined Master Scholar Workbook">
+            <a href="${isVerifiedPdf(currentUnit.combinedPdf) ? resolvePdfUrl(currentUnit.combinedPdf) : `/units/${currentSlug}/pupil_workbook.html`}" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background: #4f46e5; color: #ffffff; border: 1.5px solid #4f46e5; border-radius: 6px; font-size: 0.82rem; font-weight: 700; text-decoration: none; box-shadow: 0 2px 6px rgba(79,70,229,0.25);" title="Download 24-Page Combined Master Scholar Workbook">
               <i class="fa-solid fa-layer-group"></i> Combined Workbook (24p)
             </a>` : ''}
             <button type="button" onclick="window.switchPortalTab('sequence')" style="display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; background: #eff6ff; color: #1e40af; border: 1.5px solid #bfdbfe; border-radius: 6px; font-size: 0.78rem; font-weight: 700; cursor: pointer; transition: background 0.15s ease;">
@@ -2009,9 +2013,67 @@ function renderCurriculumTab(container) {
               </tr>
             </thead>
             <tbody>
-              ${currentUnit.enquiries
+              ${enquiries
                 .map((enq, idx) => {
                   const bg = idx % 2 === 0 ? '#ffffff' : '#f8fafc';
+                  const focusLabel = enq.disciplinaryFocus || enq.keyTopic || 'Disciplinary Enquiry';
+                  const sourcesHtml =
+                    typeof enq.sources === 'string' && enq.sources.trim()
+                      ? enq.sources
+                          .split(';')
+                          .filter((s) => s.trim())
+                          .map(
+                            (s) =>
+                              `<div style="margin-bottom: 4px;"><i class="fa-solid fa-scroll" style="color: #94a3b8; font-size: 0.72rem; margin-right: 6px;"></i>${s.trim()}</div>`,
+                          )
+                          .join('')
+                      : Array.isArray(enq.sources) && enq.sources.length > 0
+                        ? enq.sources
+                            .map(
+                              (s) =>
+                                `<div style="margin-bottom: 4px;"><i class="fa-solid fa-scroll" style="color: #94a3b8; font-size: 0.72rem; margin-right: 6px;"></i>${String(s).trim()}</div>`,
+                            )
+                            .join('')
+                        : Array.isArray(enq.stages) && enq.stages.length > 0
+                          ? enq.stages
+                              .map(
+                                (s) =>
+                                  `<div style="margin-bottom: 4px;"><i class="fa-solid fa-list-ol" style="color: #94a3b8; font-size: 0.7rem; margin-right: 6px;"></i>${String(s).trim()}</div>`,
+                              )
+                              .join('')
+                          : `<span style="color:#94a3b8;font-style:italic;">Integrated lesson sources</span>`;
+                  const figureHtml = enq.keyFigure
+                    ? `
+                      <div style="display: inline-flex; align-items: center; gap: 4px; background: #0f172a; color: #ffffff; padding: 1px 6px; border-radius: 3px; font-size: 0.65rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 4px;">
+                        KEY FIGURE
+                      </div>
+                      <div style="font-weight: 800; color: #0f172a; font-size: 0.88rem;">
+                        ${enq.keyFigure}
+                      </div>
+                      <div style="font-size: 0.75rem; color: #64748b; line-height: 1.35;">
+                        ${enq.figureRole || ''}
+                      </div>`
+                    : enq.examFocus
+                      ? `
+                        <div style="display: inline-flex; align-items: center; gap: 4px; background: #1e3a8a; color: #ffffff; padding: 1px 6px; border-radius: 3px; font-size: 0.65rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 4px;">
+                          EXAM FOCUS
+                        </div>
+                        <div style="font-size: 0.76rem; color: #334155; line-height: 1.35;">
+                          ${enq.examFocus}
+                        </div>`
+                      : `<span style="color:#94a3b8;font-style:italic;">Unit narrative figures</span>`;
+                  const vocabHtml =
+                    Array.isArray(enq.vocabulary) && enq.vocabulary.length > 0
+                      ? enq.vocabulary
+                          .map(
+                            (v) => `
+                          <span style="background: #f1f5f9; border: 1px solid #cbd5e1; color: #334155; font-size: 0.72rem; font-weight: 600; padding: 2px 7px; border-radius: 4px; white-space: nowrap;">
+                            ${v}
+                          </span>
+                        `,
+                          )
+                          .join('')
+                      : `<span style="color:#94a3b8;font-size:0.75rem;font-style:italic;">See unit glossary</span>`;
                   return `
                   <tr style="background: ${bg}; border-bottom: 1px solid #e2e8f0; vertical-align: top; transition: background 0.15s ease;" onmouseover="this.style.background='#f1f5f9'" onmouseout="this.style.background='${bg}'">
                     <td style="padding: 14px 16px; font-weight: 900; color: #1e3a8a; font-size: 1rem; text-align: center;">
@@ -2030,40 +2092,18 @@ function renderCurriculumTab(container) {
                     </td>
                     <td style="padding: 14px 16px;">
                       <span style="display: inline-block; background: #eff6ff; color: #1e40af; border: 1px solid #bfdbfe; font-size: 0.75rem; font-weight: 700; padding: 4px 8px; border-radius: 6px; line-height: 1.3;">
-                        ${enq.disciplinaryFocus}
+                        ${focusLabel}
                       </span>
                     </td>
                     <td style="padding: 14px 16px; color: #334155; line-height: 1.45; font-size: 0.82rem;">
-                      ${enq.sources
-                        .split(';')
-                        .map(
-                          (s) =>
-                            `<div style="margin-bottom: 4px;"><i class="fa-solid fa-scroll" style="color: #94a3b8; font-size: 0.72rem; margin-right: 6px;"></i>${s.trim()}</div>`,
-                        )
-                        .join('')}
+                      ${sourcesHtml}
                     </td>
                     <td style="padding: 14px 16px;">
-                      <div style="display: inline-flex; align-items: center; gap: 4px; background: #0f172a; color: #ffffff; padding: 1px 6px; border-radius: 3px; font-size: 0.65rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 4px;">
-                        KEY FIGURE
-                      </div>
-                      <div style="font-weight: 800; color: #0f172a; font-size: 0.88rem;">
-                        ${enq.keyFigure}
-                      </div>
-                      <div style="font-size: 0.75rem; color: #64748b; line-height: 1.35;">
-                        ${enq.figureRole}
-                      </div>
+                      ${figureHtml}
                     </td>
                     <td style="padding: 14px 16px;">
                       <div style="display: flex; flex-wrap: wrap; gap: 4px;">
-                        ${enq.vocabulary
-                          .map(
-                            (v) => `
-                          <span style="background: #f1f5f9; border: 1px solid #cbd5e1; color: #334155; font-size: 0.72rem; font-weight: 600; padding: 2px 7px; border-radius: 4px; white-space: nowrap;">
-                            ${v}
-                          </span>
-                        `,
-                          )
-                          .join('')}
+                        ${vocabHtml}
                       </div>
                     </td>
                   </tr>

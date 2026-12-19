@@ -11,6 +11,7 @@ import { isKs2ActiveContext, isKs2UnitId } from './utils/ks2_mode.js';
 import { isKs1ActiveContext, isKs1UnitId } from './utils/ks1_mode.js';
 import { getCanonicalUnitTitle } from './data/unit_titles.js';
 import { getNormalizedExamQuestions, hasLessonExamPractice } from './engine/exam_practice_adapter.js';
+import { resolvePdfUrl } from './engine/assets.js';
 
 let searchIndex = [];
 let isInitialized = false;
@@ -1833,7 +1834,7 @@ export function selectResult(item) {
       window.openCurricularPillar(item.htmlUrl, item.term, item.pdfUrl || '', item.pillarType || 'WORKBOOK');
       return;
     }
-    const targetUrl = item.pdfUrl || item.htmlUrl;
+    const targetUrl = item.pdfUrl ? resolvePdfUrl(item.pdfUrl) : item.htmlUrl;
     if (targetUrl) {
       window.open(targetUrl, '_blank');
     }

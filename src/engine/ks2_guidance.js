@@ -10,6 +10,7 @@
  * Strict School Anonymity & Institutional Neutrality under 'HistoryStep'.
  */
 
+import { resolvePdfUrl } from './assets.js';
 import {
   KS2_STONE_AGE_WORKSHEETS_MAP,
   KS2_STONE_AGE_TEACHER_GUIDANCE,
@@ -981,7 +982,7 @@ export function openKs2WorksheetModal(lessonId, lessonIndex, explicitUnitId) {
 
   const currentSheet = activeWsMap[targetId] || activeWsMap.lesson_1;
   const fullWorkbookUrl = cfg.fullWorkbookUrl;
-  const fullWorkbookPdf = cfg.fullWorkbookPdf;
+  const fullWorkbookPdf = resolvePdfUrl(cfg.fullWorkbookPdf);
 
   // Close teacher guidance modal if open to prevent stacked modal overlays
   const existingGuidance = document.getElementById('ks2TeacherGuidanceModalOverlay');
@@ -1043,7 +1044,7 @@ export function openKs2WorksheetModal(lessonId, lessonIndex, explicitUnitId) {
           </select>
 
           <!-- Direct Download PDF Button -->
-          <a id="downloadPdfLink" href="${currentSheet.pdf}" download style="background: #10b981; color: #ffffff; text-decoration: none; padding: 6px 12px; border-radius: 6px; font-size: 0.78rem; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 6px rgba(16, 185, 129, 0.3);">
+          <a id="downloadPdfLink" href="${resolvePdfUrl(currentSheet.pdf)}" download style="background: #10b981; color: #ffffff; text-decoration: none; padding: 6px 12px; border-radius: 6px; font-size: 0.78rem; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; box-shadow: 0 2px 6px rgba(16, 185, 129, 0.3);">
             <i class="fa-solid fa-download"></i>
             <span>Download PDF</span>
           </a>
@@ -1104,7 +1105,7 @@ export function openKs2WorksheetModal(lessonId, lessonIndex, explicitUnitId) {
     iframe.src = s.html;
     titleEl.textContent = s.title;
     modeLabel.textContent = `Lesson ${s.num} of ${Object.keys(activeWsMap).length}`;
-    downloadLink.href = s.pdf;
+    downloadLink.href = resolvePdfUrl(s.pdf);
     lessonSelect.value = s.id;
     lessonSelect.style.display = 'inline-block';
 
@@ -1340,10 +1341,10 @@ export function openKs2TeacherGuidanceModal(lessonId, lessonIndex) {
               <button id="openWorksheetFromGuidanceBtn" style="background: #2563eb; color: #ffffff; border: none; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 5px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px;">
                 <i class="fa-solid fa-file-pdf"></i> Open Lesson Worksheet
               </button>
-              <a href="${cfg.fullWorkbookPdf}" target="_blank" style="background: #ffffff; color: #1e3a8a; border: 1.5px solid #bfdbfe; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 5px; text-decoration: none; display: inline-flex; align-items: center; gap: 5px;">
+              <a href="${resolvePdfUrl(cfg.fullWorkbookPdf)}" target="_blank" style="background: #ffffff; color: #1e3a8a; border: 1.5px solid #bfdbfe; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 5px; text-decoration: none; display: inline-flex; align-items: center; gap: 5px;">
                 <i class="fa-solid fa-book-bookmark"></i> ${cfg.workbookPagesLabel} Illustrated Workbook (PDF)
               </a>
-              <a href="${cfg.sowUrl}" target="_blank" style="background: #ffffff; color: #0f766e; border: 1.5px solid #99f6e4; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 5px; text-decoration: none; display: inline-flex; align-items: center; gap: 5px;">
+              <a href="${resolvePdfUrl(cfg.sowUrl)}" target="_blank" style="background: #ffffff; color: #0f766e; border: 1.5px solid #99f6e4; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; border-radius: 5px; text-decoration: none; display: inline-flex; align-items: center; gap: 5px;">
                 <i class="fa-solid fa-table-list"></i> ${cfg.sowLabel}
               </a>
             </div>
