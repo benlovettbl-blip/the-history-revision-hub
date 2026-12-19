@@ -318,6 +318,26 @@
               "evidential_move": "Balances Roman Tales With Coins",
               "story_bridge": "Matching stories of Britain's rich trade, this gold stater coin supports Caesar's notes about British tin, cattle, and wealth."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Great Torc",
+              "image": "/units/ks2_romans/assets/snettisham_great_torc.jpg",
+              "image_alt": "The Snettisham Great Torc — an Iron Age twisted gold neck ring found in Norfolk",
+              "caption": "The Snettisham Great Torc (c. 150–50 BC), crafted in Norfolk from over a kilogram of twisted gold threads."
+            },
+            {
+              "label": "Celtic Shield",
+              "image": "/units/ks2_romans/assets/battersea_shield_bronze.jpg",
+              "image_alt": "Ornate Iron Age bronze Battersea Shield with raised swirling bosses and bright red glass enamel inlays",
+              "caption": "The Battersea Shield (c. 350–50 BC, The British Museum): Hammered from gleaming bronze and inlaid with red glass, this ceremonial shield shows the extraordinary skill of Celtic craftworkers before Rome arrived."
+            },
+            {
+              "label": "Chariot Ring",
+              "image": "/images/ks2_romans/museum/museum_01_norfolk_celtic_terret_ring.jpg",
+              "image_alt": "Cast bronze Celtic chariot rein ring (terret) from Norfolk decorated with red glass enamel patterns",
+              "caption": "Norfolk Celtic Terret Ring (1st century AD, The Metropolitan Museum of Art): Mounted along a wooden chariot yoke to guide the horses' leather reins, this bronze ring glows with colourful red enamel."
+            }
           ]
         }
       ],
@@ -1293,6 +1313,26 @@
               "target_stage": 2,
               "evidential_move": "Explains Flexible Strip Armour Design",
               "story_bridge": "Ready to form a testudo shield wall, legionaries wore hinged iron strip armour that bent easily on long marches."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Testudo Shell",
+              "image": "/units/ks2_romans/assets/roman_testudo_formation.jpg",
+              "image_alt": "Roman legionaries locking curved rectangular scutum shields overhead and in front in the testudo tortoise formation",
+              "caption": "Roman legionaries locking their curved scutum shields in front and overhead to form the famous testudo (\"tortoise\") shell."
+            },
+            {
+              "label": "Parade Helmet",
+              "image": "/units/ks2_romans/assets/ribchester_cavalry_helmet.jpg",
+              "image_alt": "Bronze Roman cavalry parade helmet from Ribchester featuring a detailed sculpted face-mask visor",
+              "caption": "The Ribchester Cavalry Helmet (Late 1st–Early 2nd Century AD, The British Museum): Worn by Roman cavalry riders during dazzling training displays in northern Britain, showing the polish and discipline of Rome's army."
+            },
+            {
+              "label": "Soldier's Axe",
+              "image": "/images/ks2_romans/museum/museum_02_roman_legionary_dolabra.jpg",
+              "image_alt": "Heavy dark iron Roman legionary dolabra pickaxe head with an axe blade on one side and curved pick on the other",
+              "caption": "Roman Legionary Dolabra Pickaxe (1st–2nd century AD, Museo de Prehistoria de Valencia): Every Roman legionary marched with engineering tools like this iron pickaxe to fell trees, dig fort ditches, and build roads at the end of each day."
             }
           ]
         },
@@ -3308,6 +3348,26 @@
               "evidential_move": "Shows Gaps In Stone Ruins",
               "story_bridge": "Standing along Hadrian's 73-mile frontier wall, these low stone outlines mark a milecastle gatehouse stripped of its wooden roof."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Hadrian's Wall",
+              "image": "/images/upgraded/ks2-ancient/romans_l4_blk0_housesteads_crags.jpg",
+              "image_alt": "Hadrian's Wall snaking along steep rocky crags near Housesteads in Northumberland",
+              "caption": "Hadrian's Wall climbing the steep rocky crags near Housesteads in Northumberland — part of the 73-mile stone frontier begun in AD 122."
+            },
+            {
+              "label": "Souvenir Cup",
+              "image": "/images/ks2_romans/museum/museum_04_hadrians_wall_enamelled_cup.jpg",
+              "image_alt": "Small bronze Roman bowl decorated with turquoise, blue, and red swirling enamel beneath Latin fort names around the rim",
+              "caption": "Hadrian's Wall Enamelled Souvenir Cup (2nd century AD, British Museum / Tullie House / Potteries Museum): Decorated with bright swirling enamel and inscribed with frontier fort names, this little bronze pan was likely a proud soldier's keepsake."
+            },
+            {
+              "label": "Fort Latrines",
+              "image": "/units/ks2_romans/assets/housesteads_roman_latrines.jpg",
+              "image_alt": "Stone communal Roman fort latrines at Housesteads on Hadrian's Wall with water troughs and drainage channels",
+              "caption": "Housesteads Fort Latrines (c. AD 124–200): Even on Britain's rainy northern frontier, Roman engineers built stone communal toilets flushed by rainwater channels to keep fort garrisons clean and healthy."
+            }
           ]
         },
         {
@@ -4266,6 +4326,26 @@
               "target_stage": 1,
               "evidential_move": "Reads Cart Wear On Highways",
               "story_bridge": "Laid straight across steep moorland with a sighting groma, these heavy gritstone slabs show deep ruts from Roman carts."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Roman Road",
+              "image": "/units/ks2_romans/assets/wheeldale_roman_road_yorkshire.jpg",
+              "image_alt": "Straight stone-paved Roman highway crossing moorland at Blackstone Edge",
+              "caption": "Excavated stretch of gently curved Roman stone roadway with kerbstones and side ditches built for army supplies and carts."
+            },
+            {
+              "label": "Milestone",
+              "image": "/images/ks2_romans/museum/museum_06_rhiwiau_roman_milestone.jpg",
+              "image_alt": "Tall cylindrical Roman stone milestone carved in Latin with Emperor Hadrian's name and the distance of eight Roman miles",
+              "caption": "The Rhiwiau Roman Milestone (AD 120–121, The British Museum): Standing beside a Roman road in North Wales, this carved sandstone pillar honours Emperor Hadrian and tells travellers it is eight Roman miles (M P VIII) to the fort at Canovium."
+            },
+            {
+              "label": "Wax Tablet",
+              "image": "/images/ks2_romans/museum/museum_05_londinium_wax_tablet_stylus.jpg",
+              "image_alt": "Rectangular wooden Roman wax writing tablet from Londinium displayed above a pointed iron writing stylus",
+              "caption": "Londinium Wax Writing Tablet and Stylus (8 January AD 57, London Mithraeum Bloomberg SPACE / MOLA): Britain's oldest dated handwritten document — scratched into beeswax with a pointed iron stylus (whose flat other end rubbed out mistakes!)."
             }
           ]
         },

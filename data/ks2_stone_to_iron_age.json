@@ -236,6 +236,26 @@
               "evidential_move": "Shows Early Toolmaking Skill",
               "story_bridge": "Beside Ice Age caves like Creswell Crags, hunters shaped flint rocks like this handaxe to chop mammoth meat."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Creswell Caves",
+              "image": "/units/ks2_stone_to_iron_age/assets/creswell_crags_ice_age_cave.jpg",
+              "image_alt": "Limestone gorge and Ice Age cave entrance at Creswell Crags in Derbyshire",
+              "caption": "Limestone caves at Creswell Crags on the Derbyshire–Nottinghamshire border, where Ice Age hunters sheltered from freezing winds."
+            },
+            {
+              "label": "Mammoth Tusks",
+              "image": "/units/ks2_stone_to_iron_age/assets/woolly_mammoth_skeleton_tusks.jpg",
+              "image_alt": "Mounted Ice Age woolly mammoth skull and huge curved tusks displayed in a museum",
+              "caption": "Woolly Mammoth Skull and Tusks: Giant Ice Age mammoths roamed cold grassy plains across prehistoric Britain, providing Palaeolithic families with meat, warm hides, and bone for tools."
+            },
+            {
+              "label": "Carved Horse",
+              "image": "/images/ks2_stone_to_iron_age/museum/museum_01_creswell_horse_rib.jpg",
+              "image_alt": "Ice Age animal rib bone delicately engraved with the head of a wild horse from Creswell Crags",
+              "caption": "Engraved Horse on Rib Bone (c. 10,500 BC, The British Museum): Found inside Robin Hood Cave at Creswell Crags, this delicate flint-carved drawing is one of the oldest artworks ever discovered in Britain."
+            }
           ]
         },
         {
@@ -1362,6 +1382,26 @@
               "target_stage": 3,
               "evidential_move": "Reveals Stone Age Island Homes",
               "story_bridge": "Uncovered by a winter storm on windy Orkney, Skara Brae's stacked stone beds and hearths still stand intact."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Skara Brae",
+              "image": "/units/ks2_stone_to_iron_age/assets/skara_brae_orkney_village.jpg",
+              "image_alt": "Sunken Neolithic flagstone houses and covered passages overlooking the bay at Skara Brae in Orkney, Scotland",
+              "caption": "The 5,000-year-old Neolithic village of Skara Brae on Orkney in Scotland, uncovered when a winter storm blew away sand dunes in 1850."
+            },
+            {
+              "label": "Stone Ball",
+              "image": "/images/ks2_stone_to_iron_age/museum/museum_02_neolithic_carved_stone_ball.jpg",
+              "image_alt": "Dark Neolithic carved stone ball covered in neat rounded knobs from Scotland",
+              "caption": "Neolithic Carved Stone Ball (c. 3200–2500 BC, The British Museum): Over 400 mysterious hand-sized stone balls have been found in northern Scotland, including at Skara Brae — prized as symbols of skill and status."
+            },
+            {
+              "label": "Chalk Drums",
+              "image": "/images/ks2_stone_to_iron_age/museum/museum_03_folkton_chalk_drums.jpg",
+              "image_alt": "Three cylindrical white Neolithic chalk drums decorated with carved spirals, lines, and stylised eyes",
+              "caption": "The Folkton Chalk Drums (c. 2600–2000 BC, The British Museum): Three finely carved Neolithic chalk cylinders from Yorkshire featuring spirals and eyebrow patterns matching art from Orkney to Stonehenge."
             }
           ]
         }
@@ -3307,7 +3347,27 @@
           "image_alt": "The ceremonial Bronze Age Mold Gold Cape beaten from a single ingot of Welsh gold",
           "caption": "The Mold Gold Cape (c. 1900–1600 BC), hammered from a single ingot of Welsh gold for a wealthy Bronze Age leader.",
           "isReversed": false,
-          "pair_bridge": "Gold moon collar vs chieftain's breastplate"
+          "pair_bridge": "Gold moon collar vs chieftain's breastplate",
+          "plate_tabs": [
+            {
+              "label": "Mold Gold Cape",
+              "image": "/units/ks2_stone_to_iron_age/assets/mold_bronze_age_gold_cape.jpg",
+              "image_alt": "The ceremonial Bronze Age Mold Gold Cape beaten from a single ingot of Welsh gold",
+              "caption": "The Mold Gold Cape (c. 1900–1600 BC), hammered from a single ingot of Welsh gold for a wealthy Bronze Age leader."
+            },
+            {
+              "label": "Ringlemere Cup",
+              "image": "/images/ks2_stone_to_iron_age/museum/museum_04_ringlemere_gold_cup.jpg",
+              "image_alt": "Gleaming ribbed Bronze Age gold drinking cup discovered at Ringlemere in Kent",
+              "caption": "The Ringlemere Gold Cup (c. 1700–1500 BC, The British Museum): Hammered from a single lump of gold and buried inside a Kent barrow, this rare Bronze Age treasure shows the wealth of early metal-trading leaders."
+            },
+            {
+              "label": "Sun Pendant",
+              "image": "/images/ks2_stone_to_iron_age/museum/museum_05_shropshire_sun_pendant.jpg",
+              "image_alt": "Crescent-shaped Late Bronze Age gold sun pendant decorated with fine geometric rays and arcs",
+              "caption": "The Shropshire Sun Pendant (c. 1000–750 BC, The British Museum): Crafted from gleaming sheet gold with tiny geometric sun-rays, this ceremonial pendant reveals how deeply Bronze Age communities honoured the sun."
+            }
+          ]
         }
       ],
       "sources": [
@@ -5329,7 +5389,27 @@
               "story_bridge": "Twisted from sixty-four fine gold threads, the Snettisham Great Torc proves Iron Age Britain thrived long before Rome."
             }
           ],
-          "pair_bridge": "Thames parade helmet vs royal gold torc"
+          "pair_bridge": "Thames parade helmet vs royal gold torc",
+          "plate_tabs": [
+            {
+              "label": "White Horse",
+              "image": "/units/ks2_stone_to_iron_age/assets/uffington_white_horse_hillfort.jpg",
+              "image_alt": "Aerial landscape view of the prehistoric chalk Uffington White Horse and Uffington Castle hillfort in Oxfordshire",
+              "caption": "The 110-metre prehistoric Uffington White Horse cut into gleaming white chalk beside Uffington Castle hillfort in Oxfordshire."
+            },
+            {
+              "label": "Celtic Shield",
+              "image": "/units/ks2_stone_to_iron_age/assets/battersea_bronze_celtic_shield.jpg",
+              "image_alt": "Ornate bronze Iron Age Battersea Shield decorated with swirling Celtic curves and red glass studs",
+              "caption": "The Battersea Shield (c. 350–50 BC, The British Museum): Too delicate for rough fighting, this shimmering bronze shield studded with red glass was placed as a special offering into the River Thames."
+            },
+            {
+              "label": "Bronze Mirror",
+              "image": "/images/ks2_stone_to_iron_age/museum/museum_06_desborough_bronze_mirror.jpg",
+              "image_alt": "Round Iron Age bronze hand mirror from Desborough engraved on the back with swirling Celtic patterns",
+              "caption": "The Desborough Mirror (c. 50 BC–AD 50, The British Museum): Polished gleaming smooth on the front and engraved with flowing compass-drawn Celtic swirls on the back, showcasing Iron Age metalworkers at their finest."
+            }
+          ]
         }
       ],
       "sources": [

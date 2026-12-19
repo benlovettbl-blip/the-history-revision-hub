@@ -334,6 +334,26 @@ window.UNIT_DATA = {
               "evidential_move": "Traces Shared 24-Letter Greek Alphabet",
               "story_bridge": "Adapting Phoenician letters with vowels let Greek city-states chisel clear stone laws using one shared 24-letter alphabet."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Athens Agora",
+              "image": "/units/ks2_ancient_greece/assets/athenian_agora_hephaestus_temple.jpg",
+              "image_alt": "Marble Temple of Hephaestus overlooking the green trees and ruins of the Ancient Agora marketplace in Athens",
+              "caption": "Overlooking the Ancient Agora in Athens — where merchants traded olive oil and painted pottery while citizens debated news."
+            },
+            {
+              "label": "Octopus Jar",
+              "image": "/images/ks2_ancient_greece/museum/greece_museum_01_octopus_stirrup_jar_met.jpg",
+              "image_alt": "Ancient Greek Mycenaean terracotta stirrup jar painted with a bold swirling octopus and sea fish",
+              "caption": "Mycenaean Octopus Stirrup Jar (c. 1200–1100 BC, The Metropolitan Museum of Art): Sea-loving Greek potters decorated fine oil jars with bold swirling octopuses and fish to trade across the Aegean."
+            },
+            {
+              "label": "Painted Cup",
+              "image": "/units/ks2_ancient_greece/assets/attic_red_figure_kylix_cup.jpg",
+              "image_alt": "Wide black-glazed Athenian terracotta kylix drinking cup decorated with red-figure painted scenes",
+              "caption": "Athenian Red-Figure Kylix Cup (c. 480 BC): Painted clay pottery was Athens's most famous export, carried by merchant ships from the busy Agora to harbours all around the Mediterranean Sea."
+            }
           ]
         }
       ],
@@ -1309,7 +1329,27 @@ window.UNIT_DATA = {
               "story_bridge": "Elected general by the Assembly, Pericles helped poorer citizens join juries, though later sculptors smoothed his marble face."
             }
           ],
-          "pair_bridge": "Ostrakon exile vote vs Pericles's democratic portrait"
+          "pair_bridge": "Ostrakon exile vote vs Pericles's democratic portrait",
+          "plate_tabs": [
+            {
+              "label": "Erechtheion",
+              "image": "/units/ks2_ancient_greece/assets/erechtheion_caryatid_porch.jpg",
+              "image_alt": "Carved marble maiden columns of the Erechtheion porch standing on the Acropolis of democratic Golden Age Athens",
+              "caption": "The Porch of the Maidens at the Erechtheion in Athens — built during Athens’s democratic Golden Age when citizens voted directly on city projects."
+            },
+            {
+              "label": "Jury Machine",
+              "image": "/units/ks2_ancient_greece/assets/kleroterion_stone_jury_machine.jpg",
+              "image_alt": "Carved marble Athenian kleroterion allotment slab covered in neat rows of narrow ticket slots",
+              "caption": "Athenian Kleroterion Jury Machine: Citizens slotted their bronze name tickets into this stone slab so black and white balls could pick courtroom juries fairly at random, preventing bribery."
+            },
+            {
+              "label": "Child's Doll",
+              "image": "/images/ks2_ancient_greece/museum/greece_museum_02_corinthian_jointed_doll_met.jpg",
+              "image_alt": "Painted 5th-century BC Ancient Greek terracotta doll from Corinth with movable jointed arms and legs",
+              "caption": "Corinthian Jointed Terracotta Doll (5th century BC, The Metropolitan Museum of Art): While adult male citizens voted on the Pnyx, Greek girls and young children played at home with painted clay dolls with movable arms and legs."
+            }
+          ]
         },
         {
           "act": 2,
@@ -2409,7 +2449,27 @@ window.UNIT_DATA = {
           "caption": "Giant fallen column drums at the Temple of Zeus in Olympia — where athletes from rival city-states competed every four years from 776 BC.",
           "image_caption": "Giant fallen column drums at the Temple of Zeus in Olympia — where athletes from rival city-states competed every four years from 776 BC.",
           "isReversed": false,
-          "sources": []
+          "sources": [],
+          "plate_tabs": [
+            {
+              "label": "Zeus Temple",
+              "image": "/units/ks2_ancient_greece/assets/olympia_temple_of_zeus_ruins.jpg",
+              "image_alt": "Fallen giant stone column drums among olive trees at the Temple of Zeus in Ancient Olympia",
+              "caption": "Giant fallen column drums at the Temple of Zeus in Olympia — where athletes from rival city-states competed every four years from 776 BC."
+            },
+            {
+              "label": "Jump Weights",
+              "image": "/images/ks2_ancient_greece/museum/greece_museum_03_lead_jumping_weights_bm.jpg",
+              "image_alt": "Pair of curved grey Ancient Greek lead jumping weights (halteres) shaped to fit an athlete's hands",
+              "caption": "Lead Olympic Jumping Weights (5th century BC, The British Museum): Ancient Greek long-jumpers swung heavy curved lead weights called halteres forward at take-off to launch themselves further across the sand."
+            },
+            {
+              "label": "Bronze Jockey",
+              "image": "/units/ks2_ancient_greece/assets/artemision_bronze_racehorse_jockey.jpg",
+              "image_alt": "Dynamic Ancient Greek bronze statue of a galloping racehorse with a young boy jockey leaning forward in full speed",
+              "caption": "The Jockey of Artemision (National Archaeological Museum, Athens): Rescued from an ancient shipwreck, this lively bronze sculpture captures the thrilling speed of Greek horse and chariot racing at great festivals."
+            }
+          ]
         }
       ],
       "sources": [
@@ -4468,6 +4528,26 @@ window.UNIT_DATA = {
               "target_stage": 3,
               "evidential_move": "Distinguishes Modern Tributes From Ancient",
               "story_bridge": "Doctors still honour Hippocrates with modern memorial statues for teaching students on Kos to study natural illness causes."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Kos Sanctuary",
+              "image": "/units/ks2_ancient_greece/assets/kos_asclepieion_healing_terraces.jpg",
+              "image_alt": "Stone steps and hillside terraces of the ancient healing sanctuary on the Greek island of Kos",
+              "caption": "Stone terraces of the ancient healing centre on the island of Kos, home of physician Hippocrates (c. 460–370 BC)."
+            },
+            {
+              "label": "Doctor's Cup",
+              "image": "/images/ks2_ancient_greece/museum/greece_museum_05_bronze_cupping_vessel_wellcome.jpg",
+              "image_alt": "Small bell-shaped Ancient Greek bronze medical cupping vessel with green patina",
+              "caption": "Ancient Greek Bronze Cupping Vessel (c. 400–100 BC, Wellcome Collection): Greek doctors trained in Hippocrates's methods used warmed bronze cupping vessels as everyday clinical tools — even stamping them onto coins as a badge of healing."
+            },
+            {
+              "label": "Star Gears",
+              "image": "/images/ks2_ancient_greece/museum/greece_museum_06_antikythera_mechanism_nama.jpg",
+              "image_alt": "Corroded green bronze gearwheel fragment of the Ancient Greek Antikythera Mechanism on a clear display mount",
+              "caption": "The Antikythera Mechanism (c. 150–100 BC, National Archaeological Museum, Athens): Built with dozens of interlocking bronze gearwheels in the tradition of Archimedes, this remarkable hand-cranked device tracked eclipses, stars, and even the four-year Olympic cycle."
             }
           ]
         }

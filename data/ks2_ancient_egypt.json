@@ -299,6 +299,26 @@
               "evidential_move": "Explains Wooden Lever Nile Irrigation",
               "story_bridge": "Matching the story of Nile ditches, this tomb painting shows a gardener swinging a heavy shaduf water lever."
             }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Nile Harvest",
+              "image": "/units/ks2_ancient_egypt/assets/sennedjem_tomb_mural_deir.jpg",
+              "image_alt": "Vibrant Ancient Egyptian tomb mural from Sennedjem’s tomb at Deir el-Medina showing harvesting golden wheat, pulling flax, and canals lined with trees",
+              "caption": "Painted tomb wall from Deir el-Medina showing golden wheat, green flax, and date palms growing beside blue water canals."
+            },
+            {
+              "label": "Model Boat",
+              "image": "/units/ks2_ancient_egypt/assets/egyptian_wooden_river_boat.jpg",
+              "image_alt": "Painted Ancient Egyptian wooden model river boat with seven seated rowers and a helmsman",
+              "caption": "Wooden Model Nile Boat: Ancient Egyptians built wooden river boats to carry grain, stones, and passengers smoothly up and down the Nile — Egypt's great natural highway."
+            },
+            {
+              "label": "Boat Jar",
+              "image": "/images/ks2_ancient_egypt/museum/museum_01_predynastic_boat_jar_met_cc0.jpg",
+              "image_alt": "Predynastic Egyptian pale clay jar painted in reddish-brown with a multi-oared Nile boat, desert hills, and wading birds",
+              "caption": "Predynastic Decorated Boat Jar (c. 3500–3300 BC, The Metropolitan Museum of Art): Painted over 5,000 years ago, this pottery jar depicts a long Nile boat with rows of oars gliding past river birds and desert hills."
+            }
           ]
         },
         {
@@ -1320,6 +1340,26 @@
               "target_stage": 2,
               "evidential_move": "Reveals Soft Copper Quarry Tools",
               "story_bridge": "With no iron tools yet, quarry masons hammered simple copper chisels like this one to shape every limestone block."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Great Pyramid",
+              "image": "/units/ks2_ancient_egypt/assets/khufu_great_pyramid_temple.jpg",
+              "image_alt": "Pharaoh Khufu’s towering Great Pyramid at Giza rising behind stone temple ruins under a bright blue Egyptian sky",
+              "caption": "Pharaoh Khufu’s Great Pyramid at Giza (c. 2560 BC), originally 146 metres tall and built from 2.3 million limestone blocks."
+            },
+            {
+              "label": "Wood Mallet",
+              "image": "/images/ks2_ancient_egypt/museum/museum_02_old_kingdom_mallet_met_cc0.jpg",
+              "image_alt": "Well-worn carved hardwood Old Kingdom Egyptian builder's mallet with a smooth grip handle",
+              "caption": "Old Kingdom Wooden Mallet (c. 2649–2100 BC, The Metropolitan Museum of Art): Real stonecutters gripped mallets just like this to strike copper chisels and shape millions of limestone pyramid blocks."
+            },
+            {
+              "label": "1839 Giza",
+              "image": "/units/ks2_ancient_egypt/assets/david_roberts_sphinx_giza.jpg",
+              "image_alt": "1839 watercolour painting by David Roberts showing the Great Sphinx half-buried in desert sand before the Pyramids of Giza",
+              "caption": "The Great Sphinx and Pyramids of Giza (David Roberts, 1839): This historic watercolour shows how desert sands drifted high around the Sphinx for centuries before archaeologists cleared the plateau."
             }
           ]
         },
@@ -2367,6 +2407,26 @@
               "target_stage": 2,
               "evidential_move": "Reveals Wealthy Family Board Games",
               "story_bridge": "After hot days in mud-brick towns, wealthy families played thirty-square Senet games on bright glazed boards like this."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Hieroglyphs",
+              "image": "/units/ks2_ancient_egypt/assets/karnak_carved_hieroglyphs.jpg",
+              "image_alt": "Crisply carved stone hieroglyphs on a temple wall at Karnak showing owls, reeds, water ripples, and oval royal cartouches",
+              "caption": "Sacred hieroglyphs carved into temple sandstone at Karnak — part of a writing system with over 700 picture and sound signs."
+            },
+            {
+              "label": "Seated Scribe",
+              "image": "/units/ks2_ancient_egypt/assets/seated_scribe_statue_louvre.jpg",
+              "image_alt": "Painted limestone statue of an Ancient Egyptian Seated Scribe sitting cross-legged with a papyrus roll across his lap",
+              "caption": "The Seated Scribe (Louvre Museum): Wearing a crisp white linen kilt with an unrolled papyrus scroll on his knees, this lifelike painted statue shows how highly skilled Egyptian scribes were respected."
+            },
+            {
+              "label": "Scribe Palette",
+              "image": "/images/ks2_ancient_egypt/museum/museum_03_scribe_palette_brushes_met_cc0.jpg",
+              "image_alt": "Long wooden Ancient Egyptian scribe's palette with black and red ink cakes and slender reed writing brushes",
+              "caption": "Wooden Scribe's Palette and Reed Brushes (c. 1002–1000 BC, The Metropolitan Museum of Art): Scribes dipped chewed reed brushes into black charcoal ink for main text and red ochre ink for important headings."
             }
           ]
         },
@@ -5517,6 +5577,26 @@
               "target_stage": 3,
               "evidential_move": "Highlights Teamwork Inside KV62 Dig",
               "story_bridge": "Once Hussein Abdel Rassoul found KV62's steps in 1922, Egyptian specialists and Howard Carter carefully braced every fragile treasure."
+            }
+          ],
+          "plate_tabs": [
+            {
+              "label": "Chariot Chest",
+              "image": "/units/ks2_ancient_egypt/assets/tutankhamun_painted_chariot_chest.jpg",
+              "image_alt": "Finely painted wooden chest from Tutankhamun’s tomb KV62 showing the young pharaoh riding a horse-drawn chariot",
+              "caption": "Painted wooden chest from tomb KV62 showing young Pharaoh Tutankhamun riding fast in his horse-drawn chariot."
+            },
+            {
+              "label": "Floral Collar",
+              "image": "/images/ks2_ancient_egypt/museum/museum_06_tutankhamun_floral_collar_met_cc0.jpg",
+              "image_alt": "Semicircular Ancient Egyptian ceremonial collar woven from olive leaves, blue cornflowers, and beads from Tutankhamun's burial",
+              "caption": "Tutankhamun's Floral Collar (c. 1328–1318 BC, The Metropolitan Museum of Art): Woven from real olive leaves, cornflower petals, and tiny blue faience beads for Tutankhamun's funeral meal, remarkably preserved by dry desert air."
+            },
+            {
+              "label": "Scarab Jewel",
+              "image": "/units/ks2_ancient_egypt/assets/golden_scarab_heart_amulet.jpg",
+              "image_alt": "Ornate royal Egyptian gold necklace inlaid with blue lapis lazuli scarab beetles and orange carnelian sun discs",
+              "caption": "Royal Gold and Lapis Scarab Necklace: Egyptian jewellers set deep-blue lapis lazuli scarabs and bright carnelian sun discs in gold to symbolise renewal and protect the pharaoh forever."
             }
           ]
         }

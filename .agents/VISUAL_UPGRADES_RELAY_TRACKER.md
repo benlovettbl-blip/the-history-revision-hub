@@ -16,7 +16,7 @@
   - `usa` (`c05872209`) — 6 `plate_tabs` + 5 Map-to-Photo toggles (`6/6 = 100%`)
   - `age_of_revolutions` (`b24591193`) — 4 museum `plate_tabs` + final Map-to-Photo toggle (`7/7 = 100%`)
   - *Also fixed platform-wide:* False single-word dossier pills (`Scotland`, `Poor`, etc.) in `src/engine/narrative_annotator.js` (`993421632`).
-- **Remaining Relay Scope:** **`11` units · `0` untapped `stage_hook_map` toggles remaining!** (`25 / 36` complete after Wave 5)
+- **Remaining Relay Scope:** **`7` units · `0` untapped `stage_hook_map` toggles remaining!** (`29 / 36` complete after Wave 6)
 
 | Wave | Status | Scope | Units | Untapped Maps | Target Cumulative | Commit / Chat |
 | :--- | :---: | :--- | :---: | :---: | :---: | :--- |
@@ -24,8 +24,8 @@
 | **Relay Wave 2** | ✅ DONE | KS3 Medieval–First Empire (`medieval_england`: 3/3 maps + 4 `plate_tabs`; `medieval_world_connected`: 2/2 maps + 4 `plate_tabs`; `monarchy_religion_power`: 1/1 map + 4 `plate_tabs`; `first_british_empire`: 3/3 maps + 4 `plate_tabs`) | `4` | `9 → 0` | **`13 / 36`** (`25` maps left) | `7e511bd27` · [Wave 2](conversation://5f54ccd7-3cc4-4205-8b08-5d27ddc4ae89) |
 | **Relay Wave 3** | ✅ DONE | KS3 Industrial, Empire & Australia (`water_and_sanitation`: 2/2 maps + 4 `plate_tabs`; `industrialisation_and_empire`: 2/2 maps + 4 `plate_tabs`; `second_british_empire`: 2/2 maps + 4 `plate_tabs`; `australia`: 2/2 maps + 4 `plate_tabs`) | `4` | `8 → 0` | **`17 / 36`** (`17` maps left) | `d96359aa1` · [Wave 3](conversation://d0fcddf8-ce04-4e04-9b94-b62b8f82ea35) |
 | **Relay Wave 4** | ✅ DONE | KS3 Modern Conflict & Shoah (`great_war`: 3/3 maps + 4 `plate_tabs`; `great_war_part2`: 2/2 maps + 4 `plate_tabs`; `interwar_ww2`: 4/4 maps + 4 `plate_tabs`; `the_shoah`: 3/3 maps + 4 `plate_tabs` — **SOLEMN**) | `4` | `12 → 0` | **`21 / 36`** (`5` maps left) | `2751e297a` · [Wave 4](conversation://c70a00bc-8ca5-4b07-bb27-0ed5a97f4710) |
-| **Relay Wave 5** | ✅ DONE | KS3 Post-War + KS2 Flagship (`cold_war`: 2/2 maps + 4 `plate_tabs`; `post_war_britain`: 2/2 maps + 4 `plate_tabs`; `us_civil_rights`: 1/1 map + 4 `plate_tabs`; `ks2_ww2`: 5 U-rated `plate_tabs`) | `4` | `5 → 0` | **`25 / 36`** (**`0` maps left!**) | [Wave 5](conversation://e73e9ceb-069c-4c68-9bf8-4a8b88bcf1c0) |
-| **Relay Wave 6** | ⏳ QUEUED | KS2 Ancient & Early Britain (`ks2_stone_to_iron_age`, `ks2_ancient_egypt`, `ks2_ancient_greece`, `ks2_romans`) | `4` | `0` | `29 / 36` | — |
+| **Relay Wave 5** | ✅ DONE | KS3 Post-War + KS2 Flagship (`cold_war`: 2/2 maps + 4 `plate_tabs`; `post_war_britain`: 2/2 maps + 4 `plate_tabs`; `us_civil_rights`: 1/1 map + 4 `plate_tabs`; `ks2_ww2`: 5 U-rated `plate_tabs`) | `4` | `5 → 0` | **`25 / 36`** (**`0` maps left!**) | `9b74c5301` · [Wave 5](conversation://e73e9ceb-069c-4c68-9bf8-4a8b88bcf1c0) |
+| **Relay Wave 6** | ✅ DONE | KS2 Ancient & Early Britain (`ks2_stone_to_iron_age`: 4 U-rated `plate_tabs`; `ks2_ancient_egypt`: 4 U-rated `plate_tabs`; `ks2_ancient_greece`: 4 U-rated `plate_tabs`; `ks2_romans`: 4 U-rated `plate_tabs`) | `4` | `0` | **`29 / 36`** (**`0` maps left!**) | [Wave 6](conversation://d64a9662-e9f8-4065-8b3a-23afc53188ed) |
 | **Relay Wave 7** | ⏳ QUEUED | KS2 World & Medieval (`ks2_anglo_saxons_vikings`, `ks2_early_islamic_baghdad`, `ks2_maya_civilisation`, `ks2_kingdom_of_benin`) | `4` | `0` | `33 / 36` | — |
 | **Relay Wave 8** | ⏳ QUEUED | KS2 Modern & Local — **FINAL** (`ks2_crime_and_punishment`, `ks2_victorian_britain`, `ks2_local_history_detective`) | `3` | `0` | **`36 / 36 (100%)`** | — |
 
