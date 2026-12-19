@@ -1761,8 +1761,9 @@ body.ks2-mode-active #footer-schools-link-wrap {
 }
 
 .hh-pin-stage-pill {
-  flex: 1 1 0;
-  padding: 6px 10px;
+  flex: 0 0 auto;
+  white-space: nowrap;
+  padding: 7px 14px;
   border-radius: 999px;
   border: 1.5px solid #cbd5e1;
   background: #ffffff;
@@ -3543,14 +3544,16 @@ html[data-theme='space'] body.sen-mode #btn-header-pupil-pill .hh-hp-pts {
   color: #ffffff;
 }
 
-/* Native <dialog> Styling for Course Picker & Quick Course Picker */
+/* Native <dialog> Styling for Course Picker (Full-Page) & Centered Quick Course Picker */
 dialog.hh-pin-dialog {
+  margin: auto;
+  inset: 0;
   padding: 0;
   border: none;
   background: transparent;
-  width: min(680px, calc(100vw - 24px));
-  max-width: 100%;
-  max-height: min(88dvh, 760px);
+  width: min(920px, calc(100vw - 32px));
+  max-width: calc(100vw - 32px);
+  max-height: min(86dvh, 760px);
   border-radius: 16px;
   box-shadow: 0 24px 48px rgba(15, 23, 42, 0.38);
   overflow: visible;
@@ -3578,6 +3581,23 @@ dialog.hh-pin-dialog::backdrop {
   }
 }
 
+dialog.hh-pin-dialog.hh-pin-dialog--fullpage {
+  width: 100vw;
+  max-width: 100vw;
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0;
+  inset: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: #f8fafc;
+}
+
+dialog.hh-pin-dialog.hh-pin-dialog--fullpage::backdrop {
+  background: #f8fafc;
+  backdrop-filter: none;
+}
+
 .hh-modal-dialog-inner {
   background: #ffffff;
   color: #0f172a;
@@ -3585,8 +3605,194 @@ dialog.hh-pin-dialog::backdrop {
   border-radius: 16px;
   display: flex;
   flex-direction: column;
-  max-height: min(88dvh, 760px);
+  width: 100%;
+  height: 100%;
+  max-height: min(86dvh, 760px);
   overflow: hidden;
+}
+
+.hh-fp-shell {
+  border: none;
+  border-radius: 0;
+  height: 100dvh;
+  max-height: 100dvh;
+  background: #f8fafc;
+}
+
+.hh-fp-inner {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.hh-fp-topbar {
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  flex-shrink: 0;
+  padding: 18px 24px 14px;
+}
+
+.hh-fp-header-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.hh-fp-h1 {
+  font-size: 1.45rem;
+  letter-spacing: -0.02em;
+}
+
+.hh-fp-back-btn {
+  appearance: none;
+  background: #f1f5f9;
+  border: 1.5px solid #cbd5e1;
+  color: #1e293b;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex-shrink: 0;
+  transition: background 0.14s ease, border-color 0.14s ease;
+}
+
+.hh-fp-back-btn:hover {
+  background: #e2e8f0;
+  border-color: #94a3b8;
+}
+
+.hh-fp-controls-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hh-fp-stage-bar {
+  padding: 0;
+  border-bottom: none;
+  background: transparent;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.hh-quick-picker-dialog .hh-pin-stage-bar {
+  flex-wrap: wrap;
+}
+
+.hh-fp-topbar .hh-pin-search-wrap.hh-fp-search-wrap {
+  padding: 0;
+  border-bottom: none;
+  background: transparent;
+  min-width: 240px;
+  flex: 0 1 320px;
+}
+
+.hh-fp-body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 22px 24px 36px;
+}
+
+.hh-fp-body .hh-modal-group-title {
+  font-size: 0.76rem;
+  margin: 22px 0 10px 0;
+}
+
+.hh-fp-body .hh-pin-stage-section:first-child .hh-modal-group-title {
+  margin-top: 0;
+}
+
+.hh-fp-body .hh-pin-options-grid {
+  grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+  gap: 10px;
+}
+
+.hh-fp-body .hh-pin-option {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px 14px;
+  align-items: flex-start;
+  font-size: 0.85rem;
+  line-height: 1.3;
+  transition: border-color 0.14s ease, background 0.14s ease, box-shadow 0.14s ease;
+}
+
+.hh-fp-body .hh-pin-option:hover {
+  border-color: #93c5fd;
+  background: #f8fbff;
+}
+
+.hh-fp-body .hh-pin-option.is-checked {
+  border-color: #2563eb;
+  background: #eff6ff;
+  color: #1e3a8a;
+  box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.2);
+}
+
+.hh-fp-body .hh-pin-option input[type='checkbox'] {
+  margin-top: 2px;
+}
+
+.hh-pin-option-badge {
+  display: block;
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #64748b;
+  font-weight: 800;
+  margin-bottom: 2px;
+}
+
+.hh-pin-option-title {
+  display: block;
+}
+
+.hh-fp-footer {
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  padding: 13px 24px;
+  flex-shrink: 0;
+  box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.05);
+}
+
+.hh-fp-footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.hh-pin-selected-count {
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: #1e293b;
+}
+
+.hh-pin-clear-btn {
+  background: none;
+  border: none;
+  color: #64748b;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 4px 6px;
+}
+
+.hh-pin-clear-btn:hover {
+  color: #0f172a;
 }
 
 .hh-dialog-eyebrow {
@@ -3765,18 +3971,55 @@ dialog.hh-pin-dialog::backdrop {
   accent-color: #2563eb;
 }
 
+@media (max-width: 720px) {
+  .hh-fp-topbar {
+    padding: 12px 14px 10px;
+  }
+  .hh-fp-h1 {
+    font-size: 1.18rem;
+  }
+  .hh-fp-header-row {
+    margin-bottom: 10px;
+    gap: 10px;
+  }
+  .hh-fp-search-wrap {
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+  .hh-fp-body {
+    padding: 14px 14px 28px;
+  }
+  .hh-fp-footer {
+    padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
 @media (max-width: 560px) {
-  dialog.hh-pin-dialog {
+  dialog.hh-pin-dialog:not(.hh-pin-dialog--fullpage) {
     width: 100vw;
     max-width: 100vw;
     margin: auto 0 0 0;
     border-radius: 18px 18px 0 0;
     max-height: 90dvh;
   }
-  .hh-modal-dialog-inner {
+  dialog.hh-pin-dialog:not(.hh-pin-dialog--fullpage) .hh-modal-dialog-inner {
     border-radius: 18px 18px 0 0;
     max-height: 90dvh;
   }
+  dialog.hh-pin-dialog.hh-pin-dialog--fullpage {
+    width: 100vw;
+    max-width: 100vw;
+    height: 100dvh;
+    max-height: 100dvh;
+    margin: 0;
+    border-radius: 0;
+  }
+  .hh-fp-shell {
+    border-radius: 0;
+    height: 100dvh;
+    max-height: 100dvh;
+  }
+  .hh-fp-body .hh-pin-options-grid,
   .hh-qcp-grid {
     grid-template-columns: 1fr;
   }
@@ -3840,13 +4083,76 @@ dialog.hh-pin-dialog::backdrop {
   color: #e2e8f0;
 }
 
+[data-theme='space'] dialog.hh-pin-dialog.hh-pin-dialog--fullpage,
+[data-theme='space'] dialog.hh-pin-dialog.hh-pin-dialog--fullpage::backdrop,
+[data-theme='space'] .hh-fp-shell {
+  background: #0b1220;
+  color: #f1f5f9;
+}
+
+[data-theme='space'] .hh-fp-topbar,
+[data-theme='space'] .hh-fp-footer {
+  background: #0f172a;
+  border-color: #334155;
+}
+
 [data-theme='space'] .hh-modal-dialog-inner,
+[data-theme='space'] .hh-modal-header,
+[data-theme='space'] .hh-modal-footer,
 [data-theme='space'] .hh-pin-search-wrap {
   background: #0f172a;
   color: #f1f5f9;
   border-color: #334155;
 }
 
+[data-theme='space'] .hh-fp-stage-bar,
+[data-theme='space'] .hh-fp-search-wrap {
+  background: transparent;
+  border-color: transparent;
+}
+
+[data-theme='space'] .hh-pin-stage-bar {
+  background: #0f172a;
+  border-color: #334155;
+}
+
+[data-theme='space'] .hh-pin-stage-pill,
+[data-theme='space'] .hh-fp-back-btn,
+[data-theme='space'] .hh-dialog-close-btn,
+[data-theme='space'] .hh-pin-qr-btn {
+  background: #1e293b;
+  border-color: #475569;
+  color: #f1f5f9;
+}
+
+[data-theme='space'] .hh-pin-stage-pill.active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #ffffff;
+}
+
+[data-theme='space'] .hh-fp-body .hh-pin-option,
+[data-theme='space'] .hh-pin-option {
+  background: #1e293b;
+  border-color: #334155;
+  color: #f1f5f9;
+}
+
+[data-theme='space'] .hh-fp-body .hh-pin-option.is-checked,
+[data-theme='space'] .hh-pin-option.is-checked {
+  background: rgba(37, 99, 235, 0.24);
+  border-color: #60a5fa;
+  color: #eff6ff;
+}
+
+[data-theme='space'] .hh-pin-option-badge,
+[data-theme='space'] .hh-dialog-sub,
+[data-theme='space'] .hh-pin-clear-btn,
+[data-theme='space'] .hh-modal-group-title {
+  color: #94a3b8;
+}
+
+[data-theme='space'] .hh-pin-selected-count,
 [data-theme='space'] .hh-dialog-h1,
 [data-theme='space'] .hh-qcp-name {
   color: #f8fafc;

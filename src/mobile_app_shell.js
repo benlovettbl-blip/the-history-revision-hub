@@ -369,9 +369,11 @@ function getStageLabelForFilter(mode) {
 
 function resolveModalStageFromDashFilter(rawMode) {
   const m = String(rawMode || '').toLowerCase().trim();
-  if (m === 'gcse-all' || m === 'gcse' || m === 'aqa-gcse' || m === 'ocr-ancient' || m === 'p1' || m === 'p2' || m === 'p3') {
-    return 'gcse';
-  }
+  if (m === 'aqa-gcse') return 'aqa';
+  if (m === 'ocr-ancient') return 'ocr';
+  if (m === 'cie-igcse') return 'cie';
+  if (m === 'gcse' || m === 'p1' || m === 'p2' || m === 'p3') return 'edexcel';
+  if (m === 'gcse-all') return 'gcse';
   if (m === 'ks3' || m.startsWith('ks3-') || m.startsWith('y')) return 'ks3';
   if (m === 'ks2') return 'ks2';
   if (m === 'ks1') return 'ks1';
@@ -1732,7 +1734,11 @@ export function openQuickCoursePickerDialog({
   }
 
   const savedStage = resolveModalStageFromDashFilter(getSavedDashFilterRaw());
-  let activeStage = gcseOnly ? 'all-gcse' : savedStage;
+  let activeStage = gcseOnly
+    ? 'all-gcse'
+    : ['edexcel', 'aqa', 'ocr', 'cie'].includes(savedStage)
+      ? 'gcse'
+      : savedStage;
   const allowedCourses = CANONICAL_COURSES.filter(
     (c) => isUnitAllowedForSchool(c.id) && isUnitPresentInCatalogue(c.id) && (!gcseOnly || c.group === 'gcse'),
   );
@@ -1974,13 +1980,13 @@ export function openPinUnitsModal(options = {}) {
     } catch (e) {}
   }
 
-  const renderGroup = (groupKey, groupTitle, filterFn = null) => {
+  const renderGroup = (groupKey, groupTitle, filterFn = null, boardKey = '') => {
     const list = CANONICAL_COURSES.filter(
       (c) => isUnitAllowedForSchool(c.id) && isUnitPresentInCatalogue(c.id) && (filterFn ? filterFn(c) : c.group === groupKey),
     );
     if (list.length === 0) return '';
     return `
-      <div class="hh-pin-stage-section" data-stage="${escapeHtml(groupKey)}">
+      <div class="hh-pin-stage-section" data-stage="${escapeHtml(groupKey)}" data-board="${escapeHtml(boardKey || groupKey)}">
         <div class="hh-modal-group-title">
           <span>${escapeHtml(groupTitle)}</span>
           <span>${list.length} ${list.length === 1 ? 'Course' : 'Courses'}</span>
@@ -1990,13 +1996,13 @@ export function openPinUnitsModal(options = {}) {
             .map((c) => {
               const checked = selectedSet.has(c.id);
               const cTitle = resolveCourseTitle(c.id, c.title);
-              const searchText = `${cTitle} ${c.badge} ${groupTitle} ${c.group}`.toLowerCase();
+              const searchText = `${cTitle} ${c.badge} ${groupTitle} ${c.group} ${boardKey}`.toLowerCase();
               return `
                 <label class="hh-pin-option ${checked ? 'is-checked' : ''}" data-unit-option="${escapeHtml(c.id)}" data-search="${escapeHtml(searchText)}">
                   <input type="checkbox" value="${escapeHtml(c.id)}" ${checked ? 'checked' : ''} />
-                  <span style="min-width:0;flex:1;line-height:1.25;">
-                    <span style="display:block;font-size:0.65rem;text-transform:uppercase;color:#64748b;font-weight:800;">${escapeHtml(c.badge)}</span>
-                    <span>${escapeHtml(cTitle)}</span>
+                  <span style="min-width:0;flex:1;line-height:1.28;">
+                    <span class="hh-pin-option-badge">${escapeHtml(c.badge)}</span>
+                    <span class="hh-pin-option-title">${escapeHtml(cTitle)}</span>
                   </span>
                 </label>
               `;
@@ -2006,83 +2012,103 @@ export function openPinUnitsModal(options = {}) {
       </div>
     `;
   };
+  const hasCieInCatalogue = CANONICAL_COURSES.some(
+    (c) =>
+      (c.id.startsWith('cie_') || c.id.startsWith('igcse_edexcel_')) &&
+      isUnitAllowedForSchool(c.id) &&
+      isUnitPresentInCatalogue(c.id),
+  );
   const renderAllGcseBoardGroups = () =>
     [
-      renderGroup('gcse', 'Pearson Edexcel GCSE (9–1) — 1HI0', (c) => c.group === 'gcse' && !c.id.startsWith('ocr_') && !c.id.startsWith('aqa_') && !c.id.startsWith('cie_') && !c.id.startsWith('igcse_edexcel_')),
-      renderGroup('gcse', 'AQA GCSE (9–1) — 8145', (c) => c.id.startsWith('aqa_')),
-      renderGroup('gcse', 'OCR GCSE Ancient History (9–1) — J198', (c) => c.id.startsWith('ocr_')),
-      renderGroup('gcse', 'Cambridge IGCSE — 0470/0977', (c) => c.id.startsWith('cie_') || c.id.startsWith('igcse_edexcel_')),
+      renderGroup('gcse', 'Pearson Edexcel GCSE (9–1) — 1HI0', (c) => c.group === 'gcse' && !c.id.startsWith('ocr_') && !c.id.startsWith('aqa_') && !c.id.startsWith('cie_') && !c.id.startsWith('igcse_edexcel_'), 'edexcel'),
+      renderGroup('gcse', 'AQA GCSE (9–1) — 8145', (c) => c.id.startsWith('aqa_'), 'aqa'),
+      renderGroup('gcse', 'OCR GCSE Ancient History (9–1) — J198', (c) => c.id.startsWith('ocr_'), 'ocr'),
+      renderGroup('gcse', 'Cambridge IGCSE — 0470/0977', (c) => c.id.startsWith('cie_') || c.id.startsWith('igcse_edexcel_'), 'cie'),
     ].join('');
 
   const dialog = document.createElement('dialog');
   dialog.id = 'hh-pin-units-modal';
-  dialog.className = 'hh-pin-dialog no-print';
+  dialog.className = 'hh-pin-dialog hh-pin-dialog--fullpage no-print';
   dialog.setAttribute('closedby', 'any');
   dialog.setAttribute('aria-labelledby', 'hh-pin-modal-title');
   dialog.innerHTML = `
-    <div class="hh-modal-dialog-inner">
-      <div class="hh-modal-header">
-        <div>
-          <div class="hh-dialog-eyebrow">
-            <i class="fa-solid fa-thumbtack" aria-hidden="true"></i> My Courses
+    <div class="hh-modal-dialog-inner hh-fp-shell">
+      <div class="hh-fp-topbar">
+        <div class="hh-fp-inner">
+          <div class="hh-fp-header-row">
+            <div>
+              <div class="hh-dialog-eyebrow">
+                <i class="fa-solid fa-thumbtack" aria-hidden="true"></i> My Courses
+              </div>
+              <h1 id="hh-pin-modal-title" class="hh-dialog-h1 hh-fp-h1">
+                ${onCompleteAction === 'arcade' ? 'Pick a Course to Play' : 'Choose Your History Courses'}
+              </h1>
+              <p class="hh-dialog-sub">
+                Tick the courses you study for 1-click access on this device. GCSE students usually pick 4 units from one exam board.
+              </p>
+            </div>
+            <button type="button" id="hh-pin-modal-close" class="hh-fp-back-btn" aria-label="Close course picker">
+              <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+              <span>Back</span>
+            </button>
           </div>
-          <h1 id="hh-pin-modal-title" class="hh-dialog-h1">
-            ${onCompleteAction === 'arcade' ? 'Pick a Course to Play' : 'Choose Your History Courses'}
-          </h1>
-          <p class="hh-dialog-sub">
-            Tick the courses you study for 1-click access on this device. GCSE students usually pick 4 units from one exam board.
-          </p>
+
+          <div class="hh-fp-controls-row">
+            <div class="hh-pin-stage-bar hh-fp-stage-bar" role="tablist" aria-label="Filter courses by exam board or Key Stage">
+              <button type="button" role="tab" aria-selected="true" class="hh-pin-stage-pill active" data-stage-filter="all">All</button>
+              <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="edexcel">Edexcel GCSE</button>
+              <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="aqa">AQA GCSE</button>
+              <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="ocr">OCR Ancient</button>
+              ${hasCieInCatalogue ? `<button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="cie">Cambridge IGCSE</button>` : ''}
+              <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="ks3">KS3</button>
+              <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="ks2">KS2</button>
+              <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="ks1">KS1</button>
+            </div>
+
+            <div class="hh-pin-search-wrap hh-fp-search-wrap">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              <input type="search" id="hh-pin-search-input" placeholder="Search courses or exam board..." aria-label="Search courses" autocomplete="off" />
+            </div>
+          </div>
         </div>
-        <button type="button" id="hh-pin-modal-close" class="hh-dialog-close-btn" aria-label="Close course picker">
-          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
-        </button>
       </div>
 
-      <div class="hh-pin-search-wrap">
-        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-        <input type="search" id="hh-pin-search-input" placeholder="Search courses or exam board (e.g. AQA, Elizabeth, Romans)..." aria-label="Search courses" autocomplete="off" />
-      </div>
-
-      <div class="hh-pin-stage-bar" role="tablist" aria-label="Filter courses by Key Stage">
-        <button type="button" role="tab" aria-selected="true" class="hh-pin-stage-pill active" data-stage-filter="all">All</button>
-        <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="gcse">GCSE</button>
-        <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="ks3">KS3</button>
-        <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="ks2">KS2</button>
-        <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="ks1">KS1</button>
-      </div>
-
-      <div class="hh-modal-body">
-        ${
-          isKs2ActiveContext()
-            ? `${renderGroup('ks2', 'Key Stage 2 — Primary History')}${renderGroup('ks1', 'Key Stage 1 — Infant Primary (Ages 5–7)')}${renderGroup('ks3', 'Key Stage 3 — Years 7 to 9')}${renderAllGcseBoardGroups()}`
-            : `${renderAllGcseBoardGroups()}${renderGroup('ks3', 'Key Stage 3 — Years 7 to 9')}${renderGroup('ks2', 'Key Stage 2 — Primary History')}${renderGroup('ks1', 'Key Stage 1 — Infant Primary (Ages 5–7)')}`
-        }
-        <div class="hh-pin-empty-search" id="hh-pin-empty-search" hidden>No matching courses found. Try another keyword.</div>
-        <div id="hh-modal-qr-slot"></div>
-      </div>
-
-      <div class="hh-modal-footer">
-        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-          <span id="hh-pin-selected-count" style="font-size:0.78rem;font-weight:800;color:#1e293b;">
-            ${selectedSet.size} selected
-          </span>
-          <button type="button" id="hh-pin-clear-btn" style="background:none;border:none;color:#64748b;font-size:0.76rem;font-weight:700;text-decoration:underline;cursor:pointer;padding:4px;">
-            Clear all
-          </button>
-        </div>
-        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+      <div class="hh-modal-body hh-fp-body">
+        <div class="hh-fp-inner">
           ${
-            staffQrAllowed
-              ? `<button type="button" id="hh-pin-qr-btn" class="hh-pin-qr-btn" title="Teacher tool: copy a setup link &amp; QR code for your class">
-                  <i class="fa-solid fa-qrcode" style="color:#2563eb;" aria-hidden="true"></i>
-                  <span>Share Class QR</span>
-                </button>`
-              : ''
+            isKs2ActiveContext()
+              ? `${renderGroup('ks2', 'Key Stage 2 — Primary History')}${renderGroup('ks1', 'Key Stage 1 — Infant Primary (Ages 5–7)')}${renderGroup('ks3', 'Key Stage 3 — Years 7 to 9')}${renderAllGcseBoardGroups()}`
+              : `${renderAllGcseBoardGroups()}${renderGroup('ks3', 'Key Stage 3 — Years 7 to 9')}${renderGroup('ks2', 'Key Stage 2 — Primary History')}${renderGroup('ks1', 'Key Stage 1 — Infant Primary (Ages 5–7)')}`
           }
-          <button type="button" id="hh-pin-save-btn" class="hh-pin-save-btn">
-            <i class="fa-solid fa-check" aria-hidden="true"></i>
-            <span>${onCompleteAction === 'arcade' ? 'Save & Play' : 'Save Courses'}</span>
-          </button>
+          <div class="hh-pin-empty-search" id="hh-pin-empty-search" hidden>No matching courses found. Try another keyword.</div>
+          <div id="hh-modal-qr-slot"></div>
+        </div>
+      </div>
+
+      <div class="hh-modal-footer hh-fp-footer">
+        <div class="hh-fp-inner hh-fp-footer-inner">
+          <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+            <span id="hh-pin-selected-count" class="hh-pin-selected-count">
+              ${selectedSet.size} selected
+            </span>
+            <button type="button" id="hh-pin-clear-btn" class="hh-pin-clear-btn">
+              Clear all
+            </button>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            ${
+              staffQrAllowed
+                ? `<button type="button" id="hh-pin-qr-btn" class="hh-pin-qr-btn" title="Teacher tool: copy a setup link &amp; QR code for your class">
+                    <i class="fa-solid fa-qrcode" style="color:#2563eb;" aria-hidden="true"></i>
+                    <span>Share Class QR</span>
+                  </button>`
+                : ''
+            }
+            <button type="button" id="hh-pin-save-btn" class="hh-pin-save-btn">
+              <i class="fa-solid fa-check" aria-hidden="true"></i>
+              <span>${onCompleteAction === 'arcade' ? 'Save & Play' : 'Save Courses'}</span>
+            </button>
+          </div>
         </div>
       </div>
     </div>
@@ -2136,7 +2162,12 @@ export function openPinUnitsModal(options = {}) {
 
     dialog.querySelectorAll('.hh-pin-stage-section').forEach((sec) => {
       const st = sec.getAttribute('data-stage');
-      const stageVisible = Boolean(q) || currentStageFilter === 'all' || st === currentStageFilter;
+      const brd = sec.getAttribute('data-board');
+      const stageVisible =
+        Boolean(q) ||
+        currentStageFilter === 'all' ||
+        st === currentStageFilter ||
+        brd === currentStageFilter;
       let secMatches = 0;
       sec.querySelectorAll('.hh-pin-option').forEach((lbl) => {
         const hay = lbl.getAttribute('data-search') || '';
