@@ -739,7 +739,11 @@ export function renderKeyTopicLessonsHTML(unitData, currentUnitId, currentUnitDa
       ];
     } else if (
       currentUnitId === 'usa' ||
-      (currentUnitData && currentUnitData.title && currentUnitData.title.includes('USA'))
+      (!String(currentUnitId || '').startsWith('igcse_') &&
+        !String(currentUnitId || '').startsWith('cie_') &&
+        currentUnitData &&
+        currentUnitData.title &&
+        currentUnitData.title.includes('USA'))
     ) {
       periods = [
         {
