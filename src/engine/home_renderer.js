@@ -15,6 +15,17 @@ import {
   preloadUnitSourceTours,
 } from './source_tour_engine.js';
 
+function isUnitPinnedLocal(unitId) {
+  try {
+    const raw = localStorage.getItem('hh_pinned_units');
+    if (!raw) return false;
+    const arr = JSON.parse(raw);
+    return Array.isArray(arr) && arr.includes(unitId);
+  } catch (_) {
+    return false;
+  }
+}
+
 /**
  * Single Canonical Hero Focal-Point Registry (shared across SPA desktop & legacy unit views).
  */
@@ -92,7 +103,7 @@ function resolveUnitHeroEyebrow(unitId, data) {
   const isGcse =
     Boolean(data?.exam_board) ||
     data?.level === 'GCSE' ||
-    /^(crime_punishment|edexcel_medicine|russia_soviet_union|maos_china|weimar_nazi_germany|eee|aqa_|migrants_britain|warfare_british_society|henry_viii_ministers|anglo_saxon_norman|richard_and_john|american_west|gcse_cold_war|cme_new|usa|ocr_)/.test(
+    /^(crime_punishment|edexcel_medicine|russia_soviet_union|maos_china|weimar_nazi_germany|eee|aqa_|cie_|igcse_edexcel_|migrants_britain|warfare_british_society|henry_viii_ministers|anglo_saxon_norman|richard_and_john|american_west|gcse_cold_war|cme_new|usa|ocr_)/.test(
       idStr,
     );
   const stageLabel = isKs2 ? 'KS2 UNIT' : isGcse ? 'GCSE UNIT' : 'KS3 UNIT';
@@ -330,10 +341,29 @@ export function renderUnitHomeTabHTML(unitData, unitId, options = {}) {
       `;
 
       const heroEnquiryText = String(data.enquiry_question || data.enquiry || 'Unit Enquiry').trim();
+      const urlParamsHero =
+        typeof window !== 'undefined' ? new URLSearchParams(window.location.search || '') : null;
+      const isLockedHero = Boolean(
+        urlParamsHero &&
+          (urlParamsHero.get('locked') === 'true' ||
+            urlParamsHero.get('mode') === 'pupil' ||
+            urlParamsHero.get('safeguard') === 'true'),
+      );
+      const isUnitPinned = !isLockedHero && activeUnitId ? isUnitPinnedLocal(activeUnitId) : false;
+      const heroSaveBtnHtml =
+        !isLockedHero && activeUnitId
+          ? `<button type="button" class="hh-unit-save-btn ${isUnitPinned ? 'is-pinned' : ''}" data-pin-unit="${activeUnitId}" aria-pressed="${isUnitPinned ? 'true' : 'false'}" title="${isUnitPinned ? 'In My Courses (click to remove)' : 'Save to My Courses'}" onclick="event.stopPropagation(); event.preventDefault(); window.hhToggleUnitPin && window.hhToggleUnitPin('${activeUnitId}');">
+              <i class="fa-solid ${isUnitPinned ? 'fa-check' : 'fa-thumbtack'}" aria-hidden="true"></i>
+              <span class="hh-unit-save-lbl">${isUnitPinned ? 'In My Courses' : 'Save to My Courses'}</span>
+            </button>`
+          : '';
       headerHtml = `
         <div class="unit-home-hero unit-home-hero-split${isKs2Hero ? ' is-ks2-unit-hero' : ''}" data-unit-id="${activeUnitId}" ${heroActionAttrs}>
           <div class="unit-home-hero-content">
-            <div class="unit-home-hero-eyebrow">${eyebrowText}</div>
+            <div class="unit-home-hero-eyebrow-row">
+              <div class="unit-home-hero-eyebrow">${eyebrowText}</div>
+              ${heroSaveBtnHtml}
+            </div>
             <h1 class="enquiry-title unit-home-hero-title${heroEnquiryText.length > 105 ? ' is-long-title' : ''}">
               ${heroEnquiryText}
             </h1>

@@ -7,6 +7,7 @@ import { state } from './state.js';
 import { switchView } from './navigation.js';
 import { renderSidebarVideoBadgeHTML } from './engine/video_utils.js';
 import { getSidebarUnitTitle } from './data/unit_titles.js';
+import { getPinnedUnits } from './mobile_app_shell.js';
 
 export function refreshSidebarUnits() {
   // Render Sidebar Units
@@ -152,6 +153,12 @@ export function refreshSidebarUnits() {
       'ocr_foundations_of_rome',
       'ocr_cleopatra',
     ]);
+    const cieIgcseUnits = getOrderedUnits([
+      'cie_20c_core',
+    ]);
+    const ks1Units = getOrderedUnits([
+      'ks1_great_fire_of_london',
+    ]);
     const ks2Units = getOrderedUnits([
       'ks2_stone_to_iron_age',
       'ks2_romans',
@@ -167,12 +174,44 @@ export function refreshSidebarUnits() {
       'ks2_maya_civilisation',
     ]);
 
-    if (ks2Units.length > 0) {
-      renderAccordionGroup('Key Stage 2 (Primary)', ks2Units, isInitialKs2Unit);
+    // Pinned "My Courses" group at the top of the sidebar (expanded by default)
+    const pinnedIds = getPinnedUnits();
+    const pinnedUnitObjs = pinnedIds
+      .map((id) => units.find((u) => u && u.id === id))
+      .filter(Boolean);
+    if (pinnedUnitObjs.length > 0) {
+      const myGroup = document.createElement('div');
+      myGroup.id = 'sidebar-my-courses-group';
+      myGroup.className = 'sidebar-my-courses-group';
+
+      const myHead = document.createElement('div');
+      myHead.className = 'sidebar-my-courses-head';
+      myHead.innerHTML = `
+        <span class="sidebar-my-courses-title"><i class="fa-solid fa-thumbtack" aria-hidden="true"></i> My Courses</span>
+        <button type="button" class="sidebar-my-courses-edit" aria-label="Edit My Courses">Edit</button>
+      `;
+      myHead.querySelector('.sidebar-my-courses-edit')?.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (typeof window.hhOpenPinUnitsModal === 'function') window.hhOpenPinUnitsModal();
+      });
+      myGroup.appendChild(myHead);
+
+      pinnedUnitObjs.forEach((unit) => {
+        const link = document.createElement('div');
+        link.className = 'nav-item sidebar-unit-link sidebar-pinned-link';
+        link.setAttribute('data-unit-id', unit.id);
+        const sidebarLabel = getSidebarUnitTitle(unit.id, unit.title);
+        link.innerHTML = `<i class="fa-solid fa-bookmark" style="color: #60a5fa; opacity: 0.9;"></i> <span style="font-size: 0.84rem; line-height: 1.25;">${sidebarLabel}</span>`;
+        link.addEventListener('click', () => {
+          if (window.launchSubApp) window.launchSubApp(unit.id);
+        });
+        myGroup.appendChild(link);
+      });
+
+      sidebarUnitsContainer.appendChild(myGroup);
     }
-    if (ks3Units.length > 0) {
-      renderAccordionGroup('Key Stage 3 (KS3)', ks3Units, false);
-    }
+
+    // Dashboard-matched stage & exam-board order
     if (gcseUnits.length > 0) {
       renderAccordionGroup('Edexcel GCSE (1HI0)', gcseUnits, false);
     }
@@ -181,6 +220,21 @@ export function refreshSidebarUnits() {
     }
     if (ocrAncientUnits.length > 0) {
       renderAccordionGroup('OCR Ancient History (J198)', ocrAncientUnits, false);
+    }
+    if (cieIgcseUnits.length > 0) {
+      renderAccordionGroup('Cambridge IGCSE (0470/0977)', cieIgcseUnits, false);
+    }
+    if (ks3Units.length > 0) {
+      renderAccordionGroup('Key Stage 3 (KS3)', ks3Units, false);
+    }
+    if (ks2Units.length > 0) {
+      renderAccordionGroup('Key Stage 2 (Primary)', ks2Units, isInitialKs2Unit);
+    }
+    if (ks1Units.length > 0) {
+      const isInitialKs1Unit = Boolean(
+        urlParams && urlParams.get('unit') && urlParams.get('unit').startsWith('ks1_'),
+      );
+      renderAccordionGroup('Key Stage 1 (Infant)', ks1Units, isInitialKs1Unit);
     }
   }
 }

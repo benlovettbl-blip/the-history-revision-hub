@@ -16,10 +16,13 @@ import { getGalleryCuratorStamps } from './engine/museum_archive.js';
 
 const STORAGE_PINNED_UNITS = 'hh_pinned_units';
 const STORAGE_LAST_LESSON = 'hh_last_lesson';
+const STORAGE_RECENT_UNITS = 'hh_recent_units_v1';
+const STORAGE_DASH_FILTER = 'hh_dash_filter_v1';
 const STORAGE_OFFLINE_UNITS = 'hh_offline_units';
 const STORAGE_INSTALL_DISMISSED = 'hh_install_banner_dismissed';
 const DYNAMIC_CACHE_FALLBACK = 'history-hub-dynamic-v25-mobile-stability';
 const LIVE_HUB_ORIGIN = 'https://historystep.co.uk';
+const MAX_PINNED_UNITS = 12;
 
 export const CANONICAL_COURSES = [
   // GCSE (Edexcel 1HI0, AQA 8145 & OCR J198)
@@ -53,6 +56,7 @@ export const CANONICAL_COURSES = [
   { id: 'ocr_alexander', title: 'Alexander the Great (356–323 BC)', group: 'gcse', badge: 'OCR J198 P1' },
   { id: 'ocr_foundations_of_rome', title: 'Foundations of Rome (753–440 BC)', group: 'gcse', badge: 'OCR J198 P2' },
   { id: 'ocr_cleopatra', title: 'Cleopatra: Rome & Egypt (69–30 BC)', group: 'gcse', badge: 'OCR J198 P2' },
+  { id: 'cie_20c_core', title: '20th Century International Relations (1919–1989)', group: 'gcse', badge: 'CIE IGCSE 0470' },
 
   // Key Stage 3 (12 Units)
   { id: 'water_and_sanitation', title: 'Water & Sanitation (1250–Present)', group: 'ks3', badge: 'KS3 Thematic' },
@@ -85,9 +89,20 @@ export const CANONICAL_COURSES = [
   { id: 'ks2_early_islamic_baghdad', title: 'Early Islamic Baghdad (c. AD 750–1258)', group: 'ks2', badge: 'KS2 World AD 900' },
   { id: 'ks2_kingdom_of_benin', title: 'The Kingdom of Benin (c. AD 900–1897)', group: 'ks2', badge: 'KS2 World AD 900' },
   { id: 'ks2_maya_civilisation', title: 'The Ancient Maya (c. 2000 BC–AD 1500)', group: 'ks2', badge: 'KS2 World AD 900' },
-].map((c) => ({ ...c, title: getCanonicalUnitTitle(c.id, c.title) }));
+
+  // Key Stage 1 (Infant Primary — Ages 5–7)
+  { id: 'ks1_great_fire_of_london', title: 'The Great Fire of London (1666)', group: 'ks1', badge: 'KS1 · Year 2 Pilot' },
+];
 
 const COURSE_MAP = new Map(CANONICAL_COURSES.map((c) => [c.id, c]));
+
+function resolveCourseTitle(unitId, fallbackTitle = '') {
+  try {
+    return getCanonicalUnitTitle(unitId, fallbackTitle || COURSE_MAP.get(unitId)?.title || '');
+  } catch (_) {
+    return fallbackTitle || COURSE_MAP.get(unitId)?.title || unitId;
+  }
+}
 
 const UNIT_ID_ALIASES = {
   gcse_middle_east_1945_1995_new: 'cme_new',
@@ -129,12 +144,18 @@ function normalizeUnitId(rawId) {
   return UNIT_ID_ALIASES[cleaned] || cleaned;
 }
 
+function isUnitPresentInCatalogue(unitId) {
+  const dbObj = (typeof window !== 'undefined' && window.db) || state.db;
+  if (dbObj && typeof dbObj === 'object' && Object.keys(dbObj).length > 0) {
+    return Boolean(dbObj[unitId]);
+  }
+  return COURSE_MAP.has(unitId);
+}
+
 function isValidUnitId(unitId) {
   if (!unitId || !/^[a-z0-9_]+$/.test(unitId)) return false;
   if (!isUnitAllowedForSchool(unitId)) return false;
-  if (COURSE_MAP.has(unitId)) return true;
-  const dbObj = (typeof window !== 'undefined' && window.db) || state.db;
-  return Boolean(dbObj && typeof dbObj === 'object' && dbObj[unitId]);
+  return isUnitPresentInCatalogue(unitId);
 }
 
 function isGcseCourseId(unitId) {
@@ -233,7 +254,276 @@ export function setPinnedUnits(unitIds) {
     }
   } catch (e) {}
   syncMobileBottomNavActiveState();
+  if (typeof window !== 'undefined' && typeof window.refreshSidebarUnits === 'function') {
+    window.refreshSidebarUnits();
+  }
   return clean;
+}
+
+function getSavedDashFilterRaw() {
+  try {
+    return String(localStorage.getItem(STORAGE_DASH_FILTER) || '').trim().toLowerCase();
+  } catch (e) {
+    return '';
+  }
+}
+
+export function recordRecentUnit(unitId, { lessonIndex = null } = {}) {
+  const normUnitId = normalizeUnitId(unitId);
+  if (!normUnitId || !isValidUnitId(normUnitId)) return [];
+  const now = Date.now();
+  let list = [];
+  try {
+    const raw = localStorage.getItem(STORAGE_RECENT_UNITS);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed)) list = parsed;
+    }
+  } catch (e) {}
+
+  const existing = list.find((e) => e && normalizeUnitId(e.unitId) === normUnitId);
+  const resolvedLessonIdx =
+    typeof lessonIndex === 'number' && lessonIndex >= 0
+      ? lessonIndex
+      : typeof existing?.lessonIndex === 'number' && existing.lessonIndex >= 0
+        ? existing.lessonIndex
+        : null;
+
+  const next = [
+    { unitId: normUnitId, lessonIndex: resolvedLessonIdx, ts: now },
+    ...list.filter((e) => e && normalizeUnitId(e.unitId) !== normUnitId && isValidUnitId(normalizeUnitId(e.unitId))),
+  ].slice(0, 6);
+
+  try {
+    localStorage.setItem(STORAGE_RECENT_UNITS, JSON.stringify(next));
+  } catch (e) {}
+  return next;
+}
+
+export function getRecentUnits(limit = 4) {
+  const seen = new Set();
+  const out = [];
+  const push = (rawId, lessonIndex = null, ts = 0) => {
+    const norm = normalizeUnitId(rawId);
+    if (!norm || seen.has(norm) || !isValidUnitId(norm)) return;
+    seen.add(norm);
+    out.push({
+      unitId: norm,
+      lessonIndex: typeof lessonIndex === 'number' && lessonIndex >= 0 ? lessonIndex : null,
+      ts: Number(ts) || 0,
+    });
+  };
+
+  try {
+    const raw = localStorage.getItem(STORAGE_RECENT_UNITS);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed)) {
+        parsed
+          .slice()
+          .sort((a, b) => (Number(b?.ts) || 0) - (Number(a?.ts) || 0))
+          .forEach((entry) => push(entry?.unitId, entry?.lessonIndex, entry?.ts));
+      }
+    }
+  } catch (e) {}
+
+  if (out.length === 0) {
+    const last = getLastVisitedLesson();
+    if (last && last.unitId) {
+      push(last.unitId, last.lessonIndex, last.ts || Date.now());
+    }
+    try {
+      for (let i = 0; i < localStorage.length; i++) {
+        const k = localStorage.key(i);
+        if (k && k.startsWith('hh_last_lesson_')) {
+          const u = k.slice('hh_last_lesson_'.length);
+          const idxNum = parseInt(localStorage.getItem(k) || '', 10);
+          push(u, !isNaN(idxNum) && idxNum >= 0 ? idxNum : null, 0);
+        }
+      }
+    } catch (e) {}
+  }
+
+  return out.slice(0, Math.max(1, limit));
+}
+
+function getStageLabelForFilter(mode) {
+  const map = {
+    'gcse-all': 'All GCSE Courses',
+    gcse: 'Edexcel GCSE (1HI0)',
+    'aqa-gcse': 'AQA GCSE (8145)',
+    'ocr-ancient': 'OCR Ancient History (J198)',
+    p1: 'Edexcel Paper 1',
+    p2: 'Edexcel Paper 2',
+    p3: 'Edexcel Paper 3',
+    ks3: 'Key Stage 3',
+    'ks3-early': 'KS3 · Medieval & Tudors',
+    'ks3-empire': 'KS3 · Empire & Industry',
+    'ks3-modern': 'KS3 · Modern World',
+    primary: 'Primary (KS1 & KS2)',
+    ks2: 'Key Stage 2',
+    ks1: 'Key Stage 1',
+  };
+  return map[mode] || 'All Courses';
+}
+
+function resolveModalStageFromDashFilter(rawMode) {
+  const m = String(rawMode || '').toLowerCase().trim();
+  if (m === 'gcse-all' || m === 'gcse' || m === 'aqa-gcse' || m === 'ocr-ancient' || m === 'p1' || m === 'p2' || m === 'p3') {
+    return 'gcse';
+  }
+  if (m === 'ks3' || m.startsWith('ks3-') || m.startsWith('y')) return 'ks3';
+  if (m === 'ks2') return 'ks2';
+  if (m === 'ks1') return 'ks1';
+  return 'all';
+}
+
+function attachDialogLightDismissFallback(dialogEl) {
+  if (!dialogEl || 'closedBy' in HTMLDialogElement.prototype) return;
+  let pressedOutside = false;
+  const isOutside = (e) => {
+    const r = dialogEl.getBoundingClientRect();
+    return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+  };
+  dialogEl.addEventListener('pointerdown', (e) => {
+    pressedOutside = isOutside(e);
+  });
+  dialogEl.addEventListener('pointerup', (e) => {
+    if (pressedOutside && isOutside(e)) {
+      dialogEl.close();
+    }
+    pressedOutside = false;
+  });
+}
+
+function getCourseThumbMeta(uId, liveUnit = {}) {
+  const rawThumb = liveUnit.homepage_background || liveUnit.cover_image || '';
+  const fullThumbUrl = rawThumb ? getAssetUrl(rawThumb, uId) : '';
+  const thumbUrl = fullThumbUrl ? getAssetUrl(`/images/thumbs/${uId}.webp`, uId) : '';
+  const posFallbacks = {
+    the_shoah: 'center 20%',
+    monarchy_religion_power: 'center 12%',
+    first_british_empire: 'center 52%',
+    medieval_england: 'center 38%',
+    eee: 'center 10%',
+    crime_punishment: 'center 32%',
+    edexcel_medicine: 'center 42%',
+    cme_new: 'center 18%',
+    great_war: 'center 52%',
+    great_war_part2: 'center 25%',
+    interwar_ww2: 'center 14%',
+    medieval_world_connected: 'center 35%',
+    age_of_revolutions: 'center 35%',
+    australia: 'center 50%',
+    weimar_nazi_germany: 'center 48%',
+    russia_soviet_union: 'center 25%',
+    maos_china: 'center 35%',
+    usa: 'center 22%',
+    cold_war: 'center 25%',
+    post_war_britain: 'center 48%',
+    us_civil_rights: 'center 45%',
+    ks2_crime_and_punishment: '24% 38%',
+    ks2_romans: 'center 50%',
+    ks1_great_fire_of_london: 'center 42%',
+    american_west: 'center 52%',
+    aqa_america_opportunity: 'center 52%',
+    aqa_conflict_asia: 'center 85%',
+    aqa_elizabethan_england: 'center 48%',
+    aqa_migration_empires: 'center 45%',
+    aqa_norman_england: 'center 45%',
+    ocr_cleopatra: 'center 45%',
+    ocr_foundations_of_rome: 'center 52%',
+    richard_and_john: 'center 38%',
+    water_and_sanitation: 'center 45%',
+  };
+  const thumbPos = String(liveUnit.cover_image_position || posFallbacks[uId] || 'center 22%').replace(/\bcentre\b/gi, 'center');
+  return { fullThumbUrl, thumbUrl, thumbPos };
+}
+
+function getAllUnitsListFromWindow() {
+  const dbObj = typeof window !== 'undefined' ? window.db : null;
+  if (!dbObj || typeof dbObj !== 'object') return [];
+  return Object.keys(dbObj)
+    .filter((k) => isUnitAllowedForSchool(k))
+    .map((k) => {
+      const raw = dbObj[k] || {};
+      const unitObj = raw.data || raw;
+      return { id: k, ...unitObj };
+    });
+}
+
+function syncPinButtonsInDom(unitId, isPinned, courseTitle) {
+  if (typeof document === 'undefined') return;
+  document.querySelectorAll(`[data-pin-unit="${unitId}"]`).forEach((btn) => {
+    btn.classList.toggle('is-pinned', isPinned);
+    btn.setAttribute('aria-pressed', isPinned ? 'true' : 'false');
+    const isHeroBtn = btn.classList.contains('hh-unit-save-btn');
+    const isSidebarBtn = btn.id === 'sidebar-unit-save-btn';
+    btn.setAttribute(
+      'title',
+      isPinned ? 'In My Courses (click to remove)' : 'Save to My Courses',
+    );
+    btn.setAttribute(
+      'aria-label',
+      isPinned ? `Remove ${courseTitle} from My Courses` : `Save ${courseTitle} to My Courses`,
+    );
+    const iconEl = btn.querySelector('i');
+    if (iconEl) {
+      iconEl.className = isPinned ? 'fa-solid fa-check' : 'fa-solid fa-thumbtack';
+    }
+    const lblEl = btn.querySelector('.hh-pin-lbl, .hh-unit-save-lbl, span');
+    if (lblEl) {
+      if (isHeroBtn) lblEl.textContent = isPinned ? 'In My Courses' : 'Save to My Courses';
+      else if (isSidebarBtn) lblEl.textContent = isPinned ? 'Saved' : 'Save';
+      else lblEl.textContent = isPinned ? 'Saved' : 'Save';
+    }
+  });
+}
+
+export function refreshDashboardPersonalShelves() {
+  if (typeof document === 'undefined') return;
+  const dash = document.querySelector('.homepage-dashboard-container');
+  if (!dash) return;
+  const params = new URLSearchParams(window.location.search || '');
+  const isLockedPrimaryDash =
+    ['ks1', 'ks2'].includes((params.get('portal') || '').toLowerCase()) &&
+    (params.get('locked') === 'true' ||
+      params.get('mode') === 'pupil' ||
+      params.get('safeguard') === 'true');
+  if (isLockedPrimaryDash) return;
+
+  const units = getAllUnitsListFromWindow();
+  const parts = buildDashboardChromeParts(units, { isLockedKs2: false });
+
+  dash.classList.toggle('hh-dash-returning', parts.isReturning);
+  dash.classList.toggle('hh-dash-cold', !parts.isReturning);
+  dash.classList.toggle('has-pinned-courses', parts.pinnedCount > 0);
+
+  const starterSlot = document.getElementById('hh-cold-starter-slot');
+  if (starterSlot) starterSlot.innerHTML = parts.coldStarterInnerHtml;
+
+  const utilSlot = document.getElementById('hh-utility-strip-slot');
+  if (utilSlot) utilSlot.innerHTML = parts.utilityStripHtml;
+
+  const pinnedSlot = document.getElementById('hh-pinned-shelf-slot');
+  if (pinnedSlot) pinnedSlot.innerHTML = parts.pinnedShelfInnerHtml;
+
+  const recentSlot = document.getElementById('hh-recent-shelf-slot');
+  if (recentSlot) recentSlot.innerHTML = parts.recentShelfInnerHtml;
+
+  const warmupsEl = document.getElementById('hh-rail-quick-warmups');
+  if (warmupsEl && parts.quickWarmupsRailCardHtml) {
+    warmupsEl.outerHTML = parts.quickWarmupsRailCardHtml;
+  }
+
+  const progEl = document.getElementById('hh-rail-progress');
+  if (progEl && parts.progressRailCardHtml) {
+    progEl.outerHTML = parts.progressRailCardHtml;
+  }
+
+  if (parts.pinnedCount === 0) {
+    dash.classList.remove('hh-pinned-only-mode');
+  }
 }
 
 export function pinSingleUnitQuick(unitId) {
@@ -260,7 +550,7 @@ function getAllowedCatalogueCount(units = []) {
     const dbCount = Object.keys(dbObj).filter((k) => isUnitAllowedForSchool(k)).length;
     if (dbCount > 0) return dbCount;
   }
-  return Math.max(1, CANONICAL_COURSES.filter((c) => isUnitAllowedForSchool(c.id)).length);
+  return Math.max(1, CANONICAL_COURSES.filter((c) => isUnitAllowedForSchool(c.id) && isUnitPresentInCatalogue(c.id)).length);
 }
 
 function countExploredTopicsLocal() {
@@ -289,8 +579,8 @@ export function toggleUnitPinInline(unitId) {
   if (isAlreadyPinned) {
     next = current.filter((id) => id !== cleanId);
   } else {
-    if (current.length >= 6) {
-      showMobileShellToast('You can pin up to 6 courses (click Edit to change).');
+    if (current.length >= MAX_PINNED_UNITS) {
+      showMobileShellToast(`You can save up to ${MAX_PINNED_UNITS} courses (click Manage to edit).`);
       return false;
     }
     next = [...current, cleanId];
@@ -298,8 +588,11 @@ export function toggleUnitPinInline(unitId) {
   try {
     if (next.length > 0) {
       localStorage.setItem(STORAGE_PINNED_UNITS, JSON.stringify(next));
+      // Keep the browse grid visible during inline saving so clicking Save never ambushes the user!
+      showAllCoursesExpanded = true;
     } else {
       localStorage.removeItem(STORAGE_PINNED_UNITS);
+      showAllCoursesExpanded = true;
     }
   } catch (e) {}
 
@@ -309,19 +602,9 @@ export function toggleUnitPinInline(unitId) {
     (typeof window !== 'undefined' && window.db?.[cleanId]?.title) ||
     'Course';
 
+  syncPinButtonsInDom(cleanId, nextPinned, courseTitle);
+
   if (typeof document !== 'undefined') {
-    document.querySelectorAll(`.hh-card-pin-btn[data-pin-unit="${cleanId}"]`).forEach((btn) => {
-      btn.classList.toggle('is-pinned', nextPinned);
-      btn.setAttribute('aria-pressed', nextPinned ? 'true' : 'false');
-      btn.setAttribute(
-        'title',
-        nextPinned ? 'Pinned to My Courses (click to remove)' : 'Pin to My Courses',
-      );
-      btn.setAttribute(
-        'aria-label',
-        nextPinned ? `Unpin ${courseTitle}` : `Pin ${courseTitle} to My Courses`,
-      );
-    });
     const utilCntEl = document.getElementById('hh-util-pin-count');
     if (utilCntEl) {
       utilCntEl.innerHTML =
@@ -329,12 +612,18 @@ export function toggleUnitPinInline(unitId) {
           ? `<span class="lbl-desk">Choose My Courses (${next.length})</span><span class="lbl-mob">Choose (${next.length})</span>`
           : `<span class="lbl-desk">Choose My Courses</span><span class="lbl-mob">Choose Courses</span>`;
     }
+    if (document.querySelector('.homepage-dashboard-container')) {
+      refreshDashboardPersonalShelves();
+    }
   }
 
+  if (typeof window !== 'undefined' && typeof window.refreshSidebarUnits === 'function') {
+    window.refreshSidebarUnits();
+  }
   syncMobileBottomNavActiveState();
   showMobileShellToast(
     nextPinned
-      ? `Pinned "${courseTitle}" to My Courses`
+      ? `Saved "${courseTitle}" to My Courses`
       : `Removed "${courseTitle}" from My Courses`,
   );
   return nextPinned;
@@ -421,6 +710,7 @@ export function recordLastVisitedLesson({
     localStorage.setItem(STORAGE_LAST_LESSON, JSON.stringify(payload));
     localStorage.setItem(`hh_last_lesson_${normUnitId}`, String(lessonIndex));
   } catch (e) {}
+  recordRecentUnit(normUnitId, { lessonIndex });
 
   syncMobileBottomNavActiveState();
   return payload;
@@ -486,20 +776,22 @@ export function getDueWeakSpotSummary() {
   };
 }
 
-function resolveBestTargetUnitId() {
+export function resolveBestTargetUnitId() {
   const current =
     state.selectedUnitId ||
     (typeof window !== 'undefined' && window.currentUnitId) ||
     '';
   if (current && isValidUnitId(current)) return current;
   const last = getLastVisitedLesson();
-  if (last && last.unitId) return last.unitId;
+  if (last && last.unitId && isValidUnitId(last.unitId)) return last.unitId;
   const pinned = getPinnedUnits();
   if (pinned.length > 0) return pinned[0];
+  const recent = getRecentUnits(1);
+  if (recent.length > 0) return recent[0].unitId;
   return '';
 }
 
-function resolveBestGcseTargetUnitId() {
+export function resolveBestGcseTargetUnitId({ allowFallback = false } = {}) {
   const current =
     state.selectedUnitId ||
     (typeof window !== 'undefined' && window.currentUnitId) ||
@@ -511,19 +803,23 @@ function resolveBestGcseTargetUnitId() {
   }
   const pinnedGcse = getPinnedUnits().find((id) => isGcseCourseId(id));
   if (pinnedGcse) return pinnedGcse;
-  const firstAllowedGcse = CANONICAL_COURSES.find((c) => c.group === 'gcse' && isUnitAllowedForSchool(c.id));
+  const recentGcse = getRecentUnits(6).find((r) => isGcseCourseId(r.unitId));
+  if (recentGcse) return recentGcse.unitId;
+  if (!allowFallback) return '';
+  const firstAllowedGcse = CANONICAL_COURSES.find((c) => c.group === 'gcse' && isUnitAllowedForSchool(c.id) && isUnitPresentInCatalogue(c.id));
   return firstAllowedGcse ? firstAllowedGcse.id : '';
 }
 
 function shouldShowMobileExamTab() {
   if (isKs2ActiveContext()) return false;
-  const hasAnyAllowedGcse = CANONICAL_COURSES.some((c) => c.group === 'gcse' && isUnitAllowedForSchool(c.id));
-  if (!hasAnyAllowedGcse) return false;
-  const current =
+  const curId =
     state.selectedUnitId ||
     (typeof window !== 'undefined' && window.currentUnitId) ||
     '';
-  if (current && isGcseCourseId(current)) return true;
+  if (String(curId).toLowerCase().startsWith('ks1_')) return false;
+  const hasAnyAllowedGcse = CANONICAL_COURSES.some((c) => c.group === 'gcse' && isUnitAllowedForSchool(c.id) && isUnitPresentInCatalogue(c.id));
+  if (!hasAnyAllowedGcse) return false;
+  if (curId && isGcseCourseId(curId)) return true;
   const pinned = getPinnedUnits();
   if (pinned.length === 0) return true; // Default 5-tab GCSE layout for cold / unpinned visitors
   return pinned.some((id) => isGcseCourseId(id));
@@ -816,22 +1112,26 @@ function syncMobileDarkToggleIcon() {
 /**
  * Wave 4: Composable Dual-State Home Dashboard Chrome Builder (Cold vs Returning + Right Rail + KS2 Safeguards)
  */
-export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = {}) {
+export function buildDashboardChromeParts(units = [], { isLockedKs2 = false, activeFilter = '' } = {}) {
   applyUrlDeepLinkPins();
 
   const pinnedIds = getPinnedUnits();
   const lastLesson = getLastVisitedLesson();
+  const recentUnits = getRecentUnits(4);
   const weakSummary = getDueWeakSpotSummary();
   const savedOfflineSet = getSavedOfflineUnitsSet();
   const gStats = readLocalGamificationSnapshot();
   const showExamQuickChip = !isLockedKs2 && shouldShowMobileExamTab();
-  const bestGcseUnit = resolveBestGcseTargetUnitId();
-  const bestQuizUnit = resolveBestTargetUnitId() || bestGcseUnit;
+  const bestGcseUnit = resolveBestGcseTargetUnitId({ allowFallback: false });
+  const bestQuizUnit = resolveBestTargetUnitId();
   const totalCourses = getAllowedCatalogueCount(units);
   const exploredCount = countExploredTopicsLocal();
-  const isReturning = pinnedIds.length > 0 || Boolean(lastLesson);
+  const effectiveFilter = String(activeFilter || getSavedDashFilterRaw() || 'all').toLowerCase();
+  const hasSavedStage = Boolean(effectiveFilter && effectiveFilter !== 'all');
+  const isReturning = pinnedIds.length > 0 || Boolean(lastLesson) || recentUnits.length > 0;
   const isKs2OnlyPinned =
-    pinnedIds.length > 0 && pinnedIds.every((id) => String(id).startsWith('ks2_'));
+    pinnedIds.length > 0 &&
+    pinnedIds.every((id) => String(id).startsWith('ks2_') || String(id).startsWith('ks1_'));
 
   const unitLookup = new Map();
   if (Array.isArray(units)) {
@@ -848,7 +1148,120 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
     Boolean(deferredInstallPrompt) &&
     !isStandaloneDisplayMode();
 
-  // Band 1: Slim Utility Strip (replaces bulky dark gami strip + Personalise Your Hub box)
+  const edexcelCount = units.filter((u) =>
+    ['crime_punishment', 'edexcel_medicine', 'migrants_britain', 'warfare_british_society', 'anglo_saxon_norman', 'richard_and_john', 'henry_viii_ministers', 'eee', 'american_west', 'gcse_cold_war', 'cme_new', 'weimar_nazi_germany', 'russia_soviet_union', 'maos_china', 'usa'].includes(u.id),
+  ).length;
+  const aqaCount = units.filter((u) => String(u.id || '').startsWith('aqa_')).length;
+  const ocrCount = units.filter((u) => String(u.id || '').startsWith('ocr_')).length;
+  const hasAnyGcse = edexcelCount + aqaCount + ocrCount > 0;
+  const hasKs3 = units.some((u) => !String(u.id || '').startsWith('ks1_') && !String(u.id || '').startsWith('ks2_') && COURSE_MAP.get(u.id)?.group === 'ks3');
+  const hasKs2 = units.some((u) => String(u.id || '').startsWith('ks2_'));
+  const hasKs1 = units.some((u) => String(u.id || '').startsWith('ks1_'));
+
+  // Band 0 (Cold Visitors Only): Friendly 2-click Stage → Exam Board starter card
+  let coldStarterInnerHtml = '';
+  if (!isLockedKs2 && pinnedIds.length === 0 && !lastLesson && recentUnits.length === 0) {
+    if (!hasSavedStage) {
+      const stageBtns = [
+        hasAnyGcse
+          ? `<button type="button" class="hh-starter-stage-btn" data-starter-stage="gcse" onclick="window.hhPickStarterStage && window.hhPickStarterStage('gcse', this)">
+              <span class="hh-starter-stage-title">GCSE</span>
+              <span class="hh-starter-stage-sub">Edexcel &middot; AQA &middot; OCR</span>
+            </button>`
+          : '',
+        hasKs3
+          ? `<button type="button" class="hh-starter-stage-btn" data-starter-stage="ks3" onclick="window.hhPickStarterStage && window.hhPickStarterStage('ks3', this)">
+              <span class="hh-starter-stage-title">Key Stage 3</span>
+              <span class="hh-starter-stage-sub">Years 7&ndash;9</span>
+            </button>`
+          : '',
+        hasKs2
+          ? `<button type="button" class="hh-starter-stage-btn" data-starter-stage="ks2" onclick="window.hhPickStarterStage && window.hhPickStarterStage('ks2', this)">
+              <span class="hh-starter-stage-title">Key Stage 2</span>
+              <span class="hh-starter-stage-sub">Ages 7&ndash;11</span>
+            </button>`
+          : '',
+        hasKs1
+          ? `<button type="button" class="hh-starter-stage-btn" data-starter-stage="ks1" onclick="window.hhPickStarterStage && window.hhPickStarterStage('ks1', this)">
+              <span class="hh-starter-stage-title">Key Stage 1</span>
+              <span class="hh-starter-stage-sub">Ages 5&ndash;7</span>
+            </button>`
+          : '',
+      ]
+        .filter(Boolean)
+        .join('');
+
+      const boardBtns = [
+        edexcelCount > 0
+          ? `<button type="button" class="hh-starter-board-btn is-edexcel" onclick="window.hhPickStarterStage && window.hhPickStarterStage('gcse-edexcel', this)">
+              <strong>Edexcel 1HI0</strong><span>${edexcelCount} units</span>
+            </button>`
+          : '',
+        aqaCount > 0
+          ? `<button type="button" class="hh-starter-board-btn is-aqa" onclick="window.hhPickStarterStage && window.hhPickStarterStage('aqa-gcse', this)">
+              <strong>AQA 8145</strong><span>${aqaCount} units</span>
+            </button>`
+          : '',
+        ocrCount > 0
+          ? `<button type="button" class="hh-starter-board-btn is-ocr" onclick="window.hhPickStarterStage && window.hhPickStarterStage('ocr-ancient', this)">
+              <strong>OCR J198 Ancient</strong><span>${ocrCount} units</span>
+            </button>`
+          : '',
+        `<button type="button" class="hh-starter-board-btn is-search" onclick="window.openKeywordSearch && window.openKeywordSearch()">
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          <span>Not sure? Search topic</span>
+        </button>`,
+      ]
+        .filter(Boolean)
+        .join('');
+
+      coldStarterInnerHtml = `
+        <section class="hh-cold-starter-card no-print" id="hh-cold-starter-card" aria-labelledby="hh-starter-heading">
+          <div class="hh-starter-head">
+            <div class="hh-starter-copy">
+              <h1 class="hh-starter-heading" id="hh-starter-heading">Find your History course</h1>
+              <p class="hh-starter-sub">Free interactive UK History lessons, audio stories &amp; GCSE revision &mdash; no login required.</p>
+            </div>
+            <button type="button" class="hh-util-btn primary hh-starter-choose-btn" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Pick exact courses to save on this device">
+              <i class="fa-solid fa-sliders" aria-hidden="true"></i>
+              <span id="hh-util-pin-count">Choose My Courses</span>
+            </button>
+          </div>
+          <div class="hh-starter-stage-grid" role="group" aria-label="Choose your Key Stage">
+            ${stageBtns}
+          </div>
+          <div class="hh-starter-boards-row" id="hh-starter-gcse-boards" hidden>
+            <span class="hh-starter-boards-label">Step 2 &mdash; Pick your exam board:</span>
+            <div class="hh-starter-boards-list">
+              ${boardBtns}
+            </div>
+          </div>
+        </section>
+      `;
+    } else {
+      const stageLabel = getStageLabelForFilter(effectiveFilter);
+      coldStarterInnerHtml = `
+        <div class="hh-cold-stage-banner no-print" id="hh-cold-stage-banner">
+          <div class="hh-csb-copy">
+            <i class="fa-solid fa-circle-check" style="color:#2563eb;" aria-hidden="true"></i>
+            <span>Showing <strong>${escapeHtml(stageLabel)}</strong> &mdash; save your exact courses for 1-click access.</span>
+          </div>
+          <div class="hh-csb-actions">
+            <button type="button" class="hh-util-btn primary" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()">
+              <i class="fa-solid fa-thumbtack" aria-hidden="true"></i>
+              <span id="hh-util-pin-count">Choose My Courses</span>
+            </button>
+            <button type="button" class="hh-util-btn" onclick="window.hhPickStarterStage && window.hhPickStarterStage('all', this)">
+              Change Stage
+            </button>
+          </div>
+        </div>
+      `;
+    }
+  }
+  const coldStarterHtml = !isLockedKs2 ? `<div id="hh-cold-starter-slot">${coldStarterInnerHtml}</div>` : '';
+
+  // Band 1: Slim Utility Strip (kept visible whenever pinnedIds.length === 0 on desktop too!)
   const museumUtilTarget = 'ALL';
   const museumUtilLabel = 'Museum';
   const utilityStripHtml = isReturning
@@ -859,7 +1272,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
             <span class="hh-util-streak-std"><i class="fa-solid fa-fire"></i> ${gStats.streak > 0 ? `${gStats.streak}d Streak` : 'Start Streak'}</span>
             <span class="hh-util-streak-ks2"><i class="fa-solid fa-star"></i> ${exploredCount} ${exploredCount === 1 ? 'Topic' : 'Topics'} Explored</span>
           </span>
-          <button type="button" class="hh-util-btn" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: '${museumUtilTarget}' })" title="Open The Museum — Material Archive">
+          <button type="button" class="hh-util-btn hh-mob-only-util" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: '${museumUtilTarget}' })" title="Open The Museum — Material Archive">
             <i class="fa-solid fa-landmark" style="color:#d97706;"></i>
             <span>${museumUtilLabel}</span>
           </button>
@@ -867,7 +1280,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
         <div class="hh-util-right">
           ${
             pinnedIds.length === 0
-              ? `<button type="button" class="hh-util-btn primary" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Choose the courses you're studying for 1-tap access">
+              ? `<button type="button" class="hh-util-btn primary" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Choose the courses you're studying for 1-click access">
                   <i class="fa-solid fa-sliders"></i>
                   <span id="hh-util-pin-count"><span class="lbl-desk">Choose My Courses</span><span class="lbl-mob">Choose Courses</span></span>
                 </button>`
@@ -880,25 +1293,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
         </div>
       </div>
     `
-    : `
-      <div class="hh-dash-utility-strip is-cold hh-cold-welcome-strip no-print">
-        <div class="hh-util-left hh-cw-copy">
-          <i class="fa-solid fa-compass hh-cw-icon" aria-hidden="true"></i>
-          <span class="lbl-desk"><strong>New here?</strong> Choose your courses to hide the rest and personalise your study tools.</span>
-          <span class="lbl-mob"><strong>New here?</strong> Choose your courses to hide the rest.</span>
-        </div>
-        <div class="hh-util-right">
-          <button type="button" class="hh-util-btn hh-mob-only-util" onclick="window.hhOpenMuseumCabinet && window.hhOpenMuseumCabinet({ unitId: '${museumUtilTarget}' })" title="Open The Museum — Material Archive">
-            <i class="fa-solid fa-landmark" style="color:#d97706;"></i>
-            <span>${museumUtilLabel}</span>
-          </button>
-          <button type="button" class="hh-util-btn hh-util-cta-primary" id="hh-util-pin-btn" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Choose the courses you study for 1-tap access">
-            <i class="fa-solid fa-sliders"></i>
-            <span id="hh-util-pin-count"><span class="lbl-desk">Choose My Courses</span><span class="lbl-mob">Choose Courses</span></span>
-          </button>
-        </div>
-      </div>
-    `;
+    : '';
 
   // Band 2 (Returning with lastLesson): Compact Resume Hero Strip
   const resumeStripHtml = lastLesson
@@ -919,7 +1314,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
                   <i class="fa-solid fa-bolt" style="color: #2563eb;"></i>
                   <span>10m Revise</span>
                 </button>`
-              : `<button type="button" class="hh-lp-btn hh-lp-btn-subtle" onclick="window.switchView && window.switchView('interactive', '${escapeHtml(bestQuizUnit)}', false, { mode: 'blitz' })" title="Quick practice questions">
+              : `<button type="button" class="hh-lp-btn hh-lp-btn-subtle" onclick="window.hhLaunchQuickPracticeTool && window.hhLaunchQuickPracticeTool('blitz')" title="Quick practice questions">
                   <i class="fa-solid fa-bolt" style="color: #d97706;"></i>
                   <span class="hh-blitz-lbl-std">60s Blitz</span>
                   <span class="hh-blitz-lbl-ks2">Quick Recap</span>
@@ -934,15 +1329,86 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
     `
     : '';
 
+  // Band 2b (Returning with 0 pinned courses): Automatic "Recently Studied" shelf
+  let recentShelfInnerHtml = '';
+  if (!isLockedKs2 && pinnedIds.length === 0 && recentUnits.length > 0) {
+    const recentCardsHtml = recentUnits
+      .map((entry) => {
+        const uId = entry.unitId;
+        const meta = COURSE_MAP.get(uId) || {
+          id: uId,
+          title: unitLookup.get(uId)?.title || uId,
+          group: String(uId).startsWith('ks1_') ? 'ks1' : String(uId).startsWith('ks2_') ? 'ks2' : 'ks3',
+          badge: 'History Course',
+        };
+        const liveUnit = unitLookup.get(uId) || {};
+        const { fullThumbUrl, thumbUrl, thumbPos } = getCourseThumbMeta(uId, liveUnit);
+        const lessonMeta =
+          typeof entry.lessonIndex === 'number' && entry.lessonIndex >= 0
+            ? `Resume L${entry.lessonIndex + 1}`
+            : 'Recently opened';
+        const thumbHtml = fullThumbUrl
+          ? `<div class="hh-recent-thumb" aria-hidden="true">
+               <img src="${escapeHtml(thumbUrl)}" width="120" height="72" alt="" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${escapeHtml(fullThumbUrl)}';" style="object-position: ${escapeHtml(thumbPos)};" />
+             </div>`
+          : '';
+        const displayName = resolveCourseTitle(uId, meta.title);
+        return `
+          <div class="hh-recent-card" data-group="${escapeHtml(meta.group)}" onclick="window.launchSubApp ? window.launchSubApp('${escapeHtml(uId)}') : window.switchView('lessons', '${escapeHtml(uId)}')">
+            ${thumbHtml}
+            <div class="hh-recent-body">
+              <div class="hh-recent-top">
+                <span class="hh-recent-badge">${escapeHtml(meta.badge)}</span>
+                <span class="hh-recent-meta">${escapeHtml(lessonMeta)}</span>
+              </div>
+              <div class="hh-recent-title" title="${escapeHtml(displayName)}">${escapeHtml(displayName)}</div>
+              <div class="hh-recent-actions">
+                <button type="button" class="hh-recent-save-btn" data-pin-unit="${escapeHtml(uId)}" aria-pressed="false" onclick="event.stopPropagation(); window.hhToggleUnitPin && window.hhToggleUnitPin('${escapeHtml(uId)}');">
+                  <i class="fa-solid fa-thumbtack" aria-hidden="true"></i>
+                  <span class="hh-pin-lbl">Save</span>
+                </button>
+                <span class="hh-recent-open-lbl">Open <i class="fa-solid fa-arrow-right" style="font-size:0.62rem;"></i></span>
+              </div>
+            </div>
+          </div>
+        `;
+      })
+      .join('');
+
+    recentShelfInnerHtml = `
+      <section class="hh-recent-shelf no-print" aria-label="Recently Studied Courses">
+        <div class="hh-pinned-header">
+          <div class="hh-pinned-heading-group">
+            <h3 class="hh-pinned-title">
+              <i class="fa-solid fa-clock-rotate-left hh-recent-title-icon" aria-hidden="true"></i>
+              <span>Recently Studied</span>
+              <span class="hh-pinned-count-pill">${recentUnits.length}</span>
+            </h3>
+          </div>
+          <div class="hh-pinned-controls">
+            <button type="button" class="hh-shelf-ctrl-btn primary-outline" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()">
+              <i class="fa-solid fa-sliders"></i>
+              <span>Choose My Courses</span>
+            </button>
+          </div>
+        </div>
+        <div class="hh-recent-grid">
+          ${recentCardsHtml}
+        </div>
+      </section>
+    `;
+  }
+  const recentShelfHtml = !isLockedKs2 ? `<div id="hh-recent-shelf-slot">${recentShelfInnerHtml}</div>` : '';
+
   // Band 3 (Returning with pinned courses): My Pinned Courses Shelf
-  let pinnedShelfHtml = '';
+  let pinnedShelfInnerHtml = '';
   if (pinnedIds.length > 0) {
     const cardsHtml = pinnedIds
       .map((uId) => {
         const meta = COURSE_MAP.get(uId) || {
           id: uId,
           title: unitLookup.get(uId)?.title || uId,
-          group: String(uId).startsWith('ks2_') ? 'ks2' : 'ks3',
+          group: String(uId).startsWith('ks1_') ? 'ks1' : String(uId).startsWith('ks2_') ? 'ks2' : 'ks3',
           badge: 'History Course',
         };
         const liveUnit = unitLookup.get(uId) || {};
@@ -959,46 +1425,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
         } catch (e) {}
 
         const isOfflineReady = savedOfflineSet.has(uId);
-        const rawThumb = liveUnit.homepage_background || liveUnit.cover_image || '';
-        const fullThumbUrl = rawThumb ? getAssetUrl(rawThumb, uId) : '';
-        const thumbUrl = fullThumbUrl ? getAssetUrl(`/images/thumbs/${uId}.webp`, uId) : '';
-        const pinnedPositionFallbacks = {
-          the_shoah: 'center 20%',
-          monarchy_religion_power: 'center 12%',
-          first_british_empire: 'center 52%',
-          medieval_england: 'center 38%',
-          eee: 'center 10%',
-          crime_punishment: 'center 32%',
-          edexcel_medicine: 'center 42%',
-          cme_new: 'center 18%',
-          great_war: 'center 52%',
-          great_war_part2: 'center 25%',
-          interwar_ww2: 'center 14%',
-          medieval_world_connected: 'center 35%',
-          age_of_revolutions: 'center 35%',
-          australia: 'center 50%',
-          weimar_nazi_germany: 'center 48%',
-          russia_soviet_union: 'center 25%',
-          maos_china: 'center 35%',
-          usa: 'center 22%',
-          cold_war: 'center 25%',
-          post_war_britain: 'center 48%',
-          us_civil_rights: 'center 45%',
-          ks2_crime_and_punishment: '24% 38%',
-          ks2_romans: 'center 50%',
-          american_west: 'center 52%',
-          aqa_america_opportunity: 'center 52%',
-          aqa_conflict_asia: 'center 85%',
-          aqa_elizabethan_england: 'center 48%',
-          aqa_migration_empires: 'center 45%',
-          aqa_norman_england: 'center 45%',
-          ocr_cleopatra: 'center 45%',
-          ocr_foundations_of_rome: 'center 52%',
-          richard_and_john: 'center 38%',
-          water_and_sanitation: 'center 45%',
-        };
-        const rawThumbPos = liveUnit.cover_image_position || pinnedPositionFallbacks[uId] || 'center 22%';
-        const thumbPos = String(rawThumbPos).replace(/\bcentre\b/gi, 'center');
+        const { fullThumbUrl, thumbUrl, thumbPos } = getCourseThumbMeta(uId, liveUnit);
         const isMobilePinViewport = typeof window !== 'undefined' && window.innerWidth < 933;
         const thumbHtml = fullThumbUrl
           ? isMobilePinViewport
@@ -1019,7 +1446,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
                   <span class="hh-pinned-stage-tag">${escapeHtml(meta.badge)}</span>
                   <span class="hh-pinned-resume-meta">${escapeHtml(savedLessonBadge)}</span>
                 </div>
-                <h4 class="hh-pinned-card-name">${escapeHtml(meta.title)}</h4>
+                <h4 class="hh-pinned-card-name">${escapeHtml(resolveCourseTitle(uId, meta.title))}</h4>
               </div>
               <div class="hh-pinned-card-footer">
                 <button
@@ -1051,7 +1478,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
             ? 'quad'
             : 'multi';
 
-    pinnedShelfHtml = `
+    pinnedShelfInnerHtml = `
       <section class="hh-pinned-shelf no-print" aria-label="My Pinned Courses">
         <div class="hh-pinned-header">
           <div class="hh-pinned-heading-group">
@@ -1069,7 +1496,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
             </button>
             <button type="button" class="hh-shelf-ctrl-btn" id="hh-btn-toggle-all-courses" onclick="window.hhToggleShowAllCourses && window.hhToggleShowAllCourses()">
               <i class="fa-solid ${showAllCoursesExpanded ? 'fa-chevron-up' : 'fa-layer-group'}"></i>
-              <span>${showAllCoursesExpanded ? 'Hide Others' : `All ${totalCourses}`}</span>
+              <span>${showAllCoursesExpanded ? 'My Courses Only' : `Show All ${totalCourses}`}</span>
             </button>
           </div>
         </div>
@@ -1079,8 +1506,9 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
       </section>
     `;
   }
+  const pinnedShelfHtml = !isLockedKs2 ? `<div id="hh-pinned-shelf-slot">${pinnedShelfInnerHtml}</div>` : '';
 
-  // Right Rail Card 1: The Museum & Calm Study Progress (shown to both returning and first-time visitors)
+  // Right Rail Card 1: The Museum & Calm Study Progress (no misplaced Choose Courses button!)
   const progressRailCardHtml = `
       <div class="hh-rail-card hh-rail-progress" id="hh-rail-progress">
         <div class="hh-rail-card-head">
@@ -1115,25 +1543,22 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
               ? `<button type="button" class="hh-rail-link-btn" onclick="window.hhOpenProgressBackupModal && window.hhOpenProgressBackupModal()" title="Copy or restore your progress backup code">
                   <i class="fa-solid fa-cloud-arrow-up"></i> Backup
                 </button>`
-              : `<button type="button" class="hh-rail-link-btn" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Choose the courses you're studying">
-                  <i class="fa-solid fa-sliders"></i> Choose Courses
-                </button>`
+              : ''
           }
         </div>
       </div>
     `;
 
-  // Right Rail / Screenful 2 Card: Quick Practice (zero mobile duplication above fold; swaps 1 Exam Q -> Flashcards cleanly in KS2)
+  // Right Rail / Screenful 2 Card: Quick Practice (never silently launches an unrelated course!)
   const hasMistakes = weakSummary.dueCount > 0;
+  const targetForBadge = bestQuizUnit || bestGcseUnit || '';
   const fullWarmupTargetTitle =
-    COURSE_MAP.get(bestQuizUnit)?.title || unitLookup.get(bestQuizUnit)?.title || '';
+    COURSE_MAP.get(targetForBadge)?.title || unitLookup.get(targetForBadge)?.title || '';
   const warmupsTargetTitle = fullWarmupTargetTitle.replace(/\s*\([^)]*\)\s*$/, '').trim();
   const quickPracticeHeaderBadge =
     isReturning && warmupsTargetTitle
       ? `<span class="hh-rail-target-pill" title="${escapeHtml(fullWarmupTargetTitle)}">${escapeHtml(warmupsTargetTitle)}</span>`
-      : !isReturning
-        ? `<button type="button" class="hh-rail-target-btn" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Choose your courses to tailor Quick Practice">Choose course <i class="fa-solid fa-chevron-right" style="font-size:0.56rem;"></i></button>`
-        : '';
+      : `<button type="button" class="hh-rail-target-btn" onclick="window.hhOpenPinUnitsModal && window.hhOpenPinUnitsModal()" title="Choose your courses to tailor Quick Practice">Choose course <i class="fa-solid fa-chevron-right" style="font-size:0.56rem;"></i></button>`;
   const quickWarmupsRailCardHtml = `
     <div class="hh-rail-card hh-rail-warmups" id="hh-rail-quick-warmups">
       <div class="hh-rail-card-head">
@@ -1147,26 +1572,26 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
       <div class="hh-rail-drill-list" role="group" aria-label="Quick Practice Tools">
         ${
           showExamQuickChip
-            ? `<button type="button" class="hh-rail-drill-btn" id="hh-rail-drill-revise" onclick="window.hhOpenGcseGuidedRevision && window.hhOpenGcseGuidedRevision('${escapeHtml(bestGcseUnit)}')">
+            ? `<button type="button" class="hh-rail-drill-btn" id="hh-rail-drill-revise" onclick="window.hhLaunchQuickPracticeTool && window.hhLaunchQuickPracticeTool('revise')">
                 <i class="fa-solid fa-stopwatch" style="color:#2563eb;"></i>
                 <span>10-Min Quiz &amp; Exam Q</span>
               </button>`
             : ''
         }
-        <button type="button" class="hh-rail-drill-btn" onclick="window.switchView && window.switchView('interactive', '${escapeHtml(bestQuizUnit)}', false, { mode: 'blitz' })">
+        <button type="button" class="hh-rail-drill-btn" onclick="window.hhLaunchQuickPracticeTool && window.hhLaunchQuickPracticeTool('blitz')">
           <i class="fa-solid fa-bolt" style="color:#f59e0b;"></i>
           <span class="hh-blitz-lbl-std">60s Blitz</span>
           <span class="hh-blitz-lbl-ks2">Quick Recap Quiz</span>
         </button>
         ${
           showExamQuickChip
-            ? `<button type="button" class="hh-rail-drill-btn" id="hh-rail-drill-exam" onclick="window.switchView && window.switchView('exam-trainer', '${escapeHtml(bestGcseUnit)}')">
+            ? `<button type="button" class="hh-rail-drill-btn" id="hh-rail-drill-exam" onclick="window.hhLaunchQuickPracticeTool && window.hhLaunchQuickPracticeTool('exam')">
                 <i class="fa-solid fa-bullseye" style="color:#6366f1;"></i>
                 <span>1 Exam Q</span>
               </button>`
             : ''
         }
-        <button type="button" class="hh-rail-drill-btn ${showExamQuickChip ? 'hh-rail-drill-fc-ks2only' : ''}" id="hh-rail-drill-flashcards" onclick="window.switchView && window.switchView('interactive', '${escapeHtml(bestQuizUnit)}', false, { mode: 'flashcards' })">
+        <button type="button" class="hh-rail-drill-btn ${showExamQuickChip ? 'hh-rail-drill-fc-ks2only' : ''}" id="hh-rail-drill-flashcards" onclick="window.hhLaunchQuickPracticeTool && window.hhLaunchQuickPracticeTool('flashcards')">
           <i class="fa-solid fa-clone" style="color:#7c3aed;"></i>
           <span>Flashcards</span>
         </button>
@@ -1176,7 +1601,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
                 <i class="fa-solid fa-rotate-left" style="color:#dc2626;"></i>
                 <span>Review Mistakes (${weakSummary.dueCount})</span>
               </button>`
-            : `<button type="button" class="hh-rail-drill-btn" onclick="window.switchView && window.switchView('interactive', '${escapeHtml(bestQuizUnit)}', false, { mode: 'cloze' })">
+            : `<button type="button" class="hh-rail-drill-btn" onclick="window.hhLaunchQuickPracticeTool && window.hhLaunchQuickPracticeTool('cloze')">
                 <i class="fa-solid fa-puzzle-piece" style="color:#0284c7;"></i>
                 <span>Gap Fill</span>
               </button>`
@@ -1189,7 +1614,7 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
   let installScreenful2CardHtml = '';
   if (isReturning && (showAndroidInstall || showIosInstall)) {
     const installDesc = showAndroidInstall
-      ? '<strong>Install History Hub</strong> &mdash; 1-tap launch &amp; offline study.'
+      ? '<strong>Install HistoryStep</strong> &mdash; 1-tap launch &amp; offline study.'
       : iosInstallState === 'non-safari'
         ? '<strong>Install App:</strong> Open in <strong>Safari</strong>, tap <strong>Share</strong> &rarr; <strong>Add to Home Screen</strong>.'
         : '<strong>Install App:</strong> Tap <strong>Share</strong> &rarr; <strong>Add to Home Screen</strong>.';
@@ -1215,11 +1640,18 @@ export function buildDashboardChromeParts(units = [], { isLockedKs2 = false } = 
     isReturning,
     isKs2OnlyPinned,
     pinnedCount: pinnedIds.length,
+    recentCount: recentUnits.length,
+    hasColdStarter: Boolean(coldStarterInnerHtml && !hasSavedStage),
     totalCourses,
     exploredCount,
-    utilityStripHtml,
+    coldStarterHtml,
+    coldStarterInnerHtml,
+    utilityStripHtml: !isLockedKs2 ? `<div id="hh-utility-strip-slot">${utilityStripHtml}</div>` : '',
     resumeStripHtml,
+    recentShelfHtml,
+    recentShelfInnerHtml,
     pinnedShelfHtml,
+    pinnedShelfInnerHtml,
     progressRailCardHtml,
     quickWarmupsRailCardHtml,
     installScreenful2CardHtml,
@@ -1252,20 +1684,281 @@ export function toggleShowAllCourses() {
     const total = getAllowedCatalogueCount();
     btn.innerHTML = `
       <i class="fa-solid ${showAllCoursesExpanded ? 'fa-chevron-up' : 'fa-layer-group'}"></i>
-      <span>${showAllCoursesExpanded ? 'Hide Others' : `All ${total}`}</span>
+      <span>${showAllCoursesExpanded ? 'My Courses Only' : `Show All ${total}`}</span>
     `;
   }
+}
+
+export function pickStarterStage(choice, btnEl = null) {
+  const boardsRow = document.getElementById('hh-starter-gcse-boards');
+  if (choice === 'gcse') {
+    if (boardsRow) {
+      const nextHidden = !boardsRow.hidden;
+      boardsRow.hidden = nextHidden;
+      document.querySelectorAll('.hh-starter-stage-btn').forEach((b) => {
+        b.classList.toggle('is-active', b === btnEl && !nextHidden);
+        b.setAttribute('aria-expanded', b === btnEl ? String(!nextHidden) : 'false');
+      });
+      return;
+    }
+  }
+  const targetMode = choice === 'gcse-edexcel' ? 'gcse' : choice;
+  try {
+    localStorage.setItem(STORAGE_DASH_FILTER, targetMode);
+  } catch (_) {}
+  if (typeof window !== 'undefined' && typeof window.__hhApplyDashboardStageFilter === 'function') {
+    window.__hhApplyDashboardStageFilter(targetMode);
+  }
+  refreshDashboardPersonalShelves();
+  const filterBar = document.querySelector('.hh-filter-bar');
+  if (filterBar && targetMode !== 'all') {
+    try {
+      filterBar.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    } catch (_) {}
+  }
+}
+
+export function openQuickCoursePickerDialog({
+  title = 'Pick a Course',
+  subtitle = 'Choose the course you are studying to jump straight in.',
+  gcseOnly = false,
+  onSelect = null,
+} = {}) {
+  if (typeof document === 'undefined') return;
+  const existing = document.getElementById('hh-quick-course-picker');
+  if (existing) {
+    if (typeof existing.close === 'function' && existing.open) existing.close();
+    existing.remove();
+  }
+
+  const savedStage = resolveModalStageFromDashFilter(getSavedDashFilterRaw());
+  let activeStage = gcseOnly ? 'all-gcse' : savedStage;
+  const allowedCourses = CANONICAL_COURSES.filter(
+    (c) => isUnitAllowedForSchool(c.id) && isUnitPresentInCatalogue(c.id) && (!gcseOnly || c.group === 'gcse'),
+  );
+  if (allowedCourses.length === 0) return;
+
+  const dialog = document.createElement('dialog');
+  dialog.id = 'hh-quick-course-picker';
+  dialog.className = 'hh-pin-dialog hh-quick-picker-dialog no-print';
+  dialog.setAttribute('closedby', 'any');
+  dialog.setAttribute('aria-labelledby', 'hh-qcp-title');
+
+  const tabsHtml = gcseOnly
+    ? [
+        { k: 'all-gcse', lbl: 'All GCSE' },
+        { k: 'edexcel', lbl: 'Edexcel' },
+        { k: 'aqa', lbl: 'AQA' },
+        { k: 'ocr', lbl: 'OCR' },
+      ]
+        .map(
+          (t) =>
+            `<button type="button" role="tab" class="hh-pin-stage-pill ${t.k === activeStage ? 'active' : ''}" aria-selected="${t.k === activeStage ? 'true' : 'false'}" data-qcp-stage="${t.k}">${t.lbl}</button>`,
+        )
+        .join('')
+    : [
+        { k: 'all', lbl: 'All' },
+        { k: 'gcse', lbl: 'GCSE' },
+        { k: 'ks3', lbl: 'KS3' },
+        { k: 'ks2', lbl: 'KS2' },
+        { k: 'ks1', lbl: 'KS1' },
+      ]
+        .map(
+          (t) =>
+            `<button type="button" role="tab" class="hh-pin-stage-pill ${t.k === activeStage ? 'active' : ''}" aria-selected="${t.k === activeStage ? 'true' : 'false'}" data-qcp-stage="${t.k}">${t.lbl}</button>`,
+        )
+        .join('');
+
+  const rowsHtml = allowedCourses
+    .map((c) => {
+      const boardKey = c.id.startsWith('aqa_')
+        ? 'aqa'
+        : c.id.startsWith('ocr_')
+          ? 'ocr'
+          : c.id.startsWith('cie_') || c.id.startsWith('igcse_edexcel_')
+            ? 'cie'
+            : c.group === 'gcse'
+              ? 'edexcel'
+              : c.group;
+      const cTitle = resolveCourseTitle(c.id, c.title);
+      const searchStr = `${cTitle} ${c.badge} ${c.group} ${boardKey}`.toLowerCase();
+      return `
+        <button type="button" class="hh-qcp-course-btn" data-qcp-unit="${escapeHtml(c.id)}" data-qcp-group="${escapeHtml(c.group)}" data-qcp-board="${escapeHtml(boardKey)}" data-qcp-search="${escapeHtml(searchStr)}">
+          <span class="hh-qcp-badge">${escapeHtml(c.badge)}</span>
+          <span class="hh-qcp-name">${escapeHtml(cTitle)}</span>
+          <i class="fa-solid fa-arrow-right hh-qcp-arrow" aria-hidden="true"></i>
+        </button>
+      `;
+    })
+    .join('');
+
+  dialog.innerHTML = `
+    <div class="hh-modal-dialog-inner">
+      <div class="hh-modal-header">
+        <div>
+          <h1 id="hh-qcp-title" class="hh-dialog-h1">${escapeHtml(title)}</h1>
+          <p class="hh-dialog-sub">${escapeHtml(subtitle)}</p>
+        </div>
+        <button type="button" class="hh-dialog-close-btn" id="hh-qcp-close" aria-label="Close course picker">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="hh-pin-search-wrap">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input type="search" id="hh-qcp-search" placeholder="Search course or exam board (e.g. AQA, Elizabeth, Romans)..." aria-label="Search courses" autocomplete="off" />
+      </div>
+      <div class="hh-pin-stage-bar" role="tablist" aria-label="Filter courses">
+        ${tabsHtml}
+      </div>
+      <div class="hh-modal-body hh-qcp-list-body">
+        <div class="hh-qcp-grid">${rowsHtml}</div>
+        <div class="hh-pin-empty-search" id="hh-qcp-empty" hidden>No matching courses found. Try another keyword.</div>
+      </div>
+      <div class="hh-modal-footer">
+        <label class="hh-qcp-pin-check">
+          <input type="checkbox" id="hh-qcp-also-save" checked />
+          <span>Also save to My Courses</span>
+        </label>
+        <button type="button" class="hh-util-btn" id="hh-qcp-cancel">Cancel</button>
+      </div>
+    </div>
+  `;
+
+  document.body.appendChild(dialog);
+  attachDialogLightDismissFallback(dialog);
+
+  const searchInput = dialog.querySelector('#hh-qcp-search');
+  const emptyMsg = dialog.querySelector('#hh-qcp-empty');
+  const courseBtns = Array.from(dialog.querySelectorAll('.hh-qcp-course-btn'));
+
+  const applyFilter = () => {
+    const q = String(searchInput?.value || '').trim().toLowerCase();
+    let visibleCount = 0;
+    courseBtns.forEach((btn) => {
+      const grp = btn.getAttribute('data-qcp-group');
+      const brd = btn.getAttribute('data-qcp-board');
+      const hay = btn.getAttribute('data-qcp-search') || '';
+      const stageMatch =
+        Boolean(q) ||
+        activeStage === 'all' ||
+        activeStage === 'all-gcse' ||
+        (gcseOnly ? brd === activeStage : grp === activeStage);
+      const queryMatch = !q || hay.includes(q);
+      const show = stageMatch && queryMatch;
+      btn.style.display = show ? '' : 'none';
+      if (show) visibleCount++;
+    });
+    if (emptyMsg) emptyMsg.hidden = visibleCount > 0;
+  };
+
+  dialog.querySelectorAll('[data-qcp-stage]').forEach((tab) => {
+    tab.addEventListener('click', () => {
+      activeStage = tab.getAttribute('data-qcp-stage') || 'all';
+      dialog.querySelectorAll('[data-qcp-stage]').forEach((b) => {
+        const isAct = b === tab;
+        b.classList.toggle('active', isAct);
+        b.setAttribute('aria-selected', isAct ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+
+  searchInput?.addEventListener('input', applyFilter);
+
+  dialog.querySelectorAll('.hh-qcp-course-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const unitId = btn.getAttribute('data-qcp-unit');
+      const alsoSave = Boolean(dialog.querySelector('#hh-qcp-also-save')?.checked);
+      if (unitId) {
+        recordRecentUnit(unitId);
+        if (alsoSave) {
+          const curPinned = getPinnedUnits();
+          if (!curPinned.includes(unitId)) {
+            setPinnedUnits([...curPinned, unitId]);
+          }
+        }
+      }
+      dialog.close();
+      if (unitId && typeof onSelect === 'function') {
+        onSelect(unitId);
+      }
+    });
+  });
+
+  dialog.querySelector('#hh-qcp-close')?.addEventListener('click', () => dialog.close());
+  dialog.querySelector('#hh-qcp-cancel')?.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('close', () => {
+    dialog.returnValue = '';
+    dialog.remove();
+  });
+
+  applyFilter();
+  if (typeof dialog.showModal === 'function') {
+    dialog.showModal();
+  } else {
+    dialog.setAttribute('open', '');
+  }
+}
+
+export function launchQuickPracticeTool(toolKey) {
+  const isGcseTool = toolKey === 'revise' || toolKey === 'exam';
+  const targetUnit = isGcseTool
+    ? resolveBestGcseTargetUnitId({ allowFallback: false })
+    : resolveBestTargetUnitId();
+
+  const runWithUnit = (unitId) => {
+    if (!unitId) return;
+    recordRecentUnit(unitId);
+    if (toolKey === 'revise') {
+      if (typeof window.hhOpenGcseGuidedRevision === 'function') {
+        window.hhOpenGcseGuidedRevision(unitId);
+      }
+    } else if (toolKey === 'exam') {
+      window.switchView && window.switchView('exam-trainer', unitId);
+    } else if (toolKey === 'flashcards') {
+      window.switchView && window.switchView('interactive', unitId, false, { mode: 'flashcards' });
+    } else if (toolKey === 'cloze') {
+      window.switchView && window.switchView('interactive', unitId, false, { mode: 'cloze' });
+    } else {
+      window.switchView && window.switchView('interactive', unitId, false, { mode: 'blitz' });
+    }
+  };
+
+  if (targetUnit) {
+    runWithUnit(targetUnit);
+    return;
+  }
+
+  const labelMap = {
+    revise: 'Pick a GCSE Course for 10-Min Revise',
+    exam: 'Pick a GCSE Course for 1 Exam Q',
+    flashcards: 'Pick a Course for Flashcards',
+    cloze: 'Pick a Course for Gap Fill',
+    blitz: 'Pick a Course for 60s Blitz',
+  };
+  openQuickCoursePickerDialog({
+    title: labelMap[toolKey] || 'Pick a Course',
+    subtitle: isGcseTool
+      ? 'Choose your GCSE exam board and topic to start practising.'
+      : 'Choose the course you are studying to jump straight into practice.',
+    gcseOnly: isGcseTool,
+    onSelect: runWithUnit,
+  });
 }
 
 export function openPinUnitsModal(options = {}) {
   if (typeof document === 'undefined') return;
   const existing = document.getElementById('hh-pin-units-modal');
-  if (existing) existing.remove();
+  if (existing) {
+    if (typeof existing.close === 'function' && existing.open) existing.close();
+    existing.remove();
+  }
 
   const selectedSet = new Set(getPinnedUnits());
   const onCompleteAction = options.onCompleteAction || null;
+  const staffQrAllowed = isStaffModeActive();
 
-  let initialStage = options.initialStage || 'all';
+  let initialStage = options.initialStage || resolveModalStageFromDashFilter(getSavedDashFilterRaw());
   if (initialStage === 'all' && selectedSet.size === 0 && isKs2ActiveContext()) {
     initialStage = 'ks2';
   }
@@ -1283,25 +1976,27 @@ export function openPinUnitsModal(options = {}) {
 
   const renderGroup = (groupKey, groupTitle, filterFn = null) => {
     const list = CANONICAL_COURSES.filter(
-      (c) => isUnitAllowedForSchool(c.id) && (filterFn ? filterFn(c) : c.group === groupKey),
+      (c) => isUnitAllowedForSchool(c.id) && isUnitPresentInCatalogue(c.id) && (filterFn ? filterFn(c) : c.group === groupKey),
     );
     if (list.length === 0) return '';
     return `
       <div class="hh-pin-stage-section" data-stage="${escapeHtml(groupKey)}">
         <div class="hh-modal-group-title">
           <span>${escapeHtml(groupTitle)}</span>
-          <span>${list.length} Courses</span>
+          <span>${list.length} ${list.length === 1 ? 'Course' : 'Courses'}</span>
         </div>
         <div class="hh-pin-options-grid">
           ${list
             .map((c) => {
               const checked = selectedSet.has(c.id);
+              const cTitle = resolveCourseTitle(c.id, c.title);
+              const searchText = `${cTitle} ${c.badge} ${groupTitle} ${c.group}`.toLowerCase();
               return `
-                <label class="hh-pin-option ${checked ? 'is-checked' : ''}" data-unit-option="${escapeHtml(c.id)}">
+                <label class="hh-pin-option ${checked ? 'is-checked' : ''}" data-unit-option="${escapeHtml(c.id)}" data-search="${escapeHtml(searchText)}">
                   <input type="checkbox" value="${escapeHtml(c.id)}" ${checked ? 'checked' : ''} />
                   <span style="min-width:0;flex:1;line-height:1.25;">
                     <span style="display:block;font-size:0.65rem;text-transform:uppercase;color:#64748b;font-weight:800;">${escapeHtml(c.badge)}</span>
-                    <span>${escapeHtml(c.title)}</span>
+                    <span>${escapeHtml(cTitle)}</span>
                   </span>
                 </label>
               `;
@@ -1313,31 +2008,39 @@ export function openPinUnitsModal(options = {}) {
   };
   const renderAllGcseBoardGroups = () =>
     [
-      renderGroup('gcse', 'Pearson Edexcel GCSE (9–1) — 1HI0', (c) => c.group === 'gcse' && !c.id.startsWith('ocr_') && !c.id.startsWith('aqa_')),
+      renderGroup('gcse', 'Pearson Edexcel GCSE (9–1) — 1HI0', (c) => c.group === 'gcse' && !c.id.startsWith('ocr_') && !c.id.startsWith('aqa_') && !c.id.startsWith('cie_') && !c.id.startsWith('igcse_edexcel_')),
       renderGroup('gcse', 'AQA GCSE (9–1) — 8145', (c) => c.id.startsWith('aqa_')),
       renderGroup('gcse', 'OCR GCSE Ancient History (9–1) — J198', (c) => c.id.startsWith('ocr_')),
+      renderGroup('gcse', 'Cambridge IGCSE — 0470/0977', (c) => c.id.startsWith('cie_') || c.id.startsWith('igcse_edexcel_')),
     ].join('');
 
-  const backdrop = document.createElement('div');
-  backdrop.id = 'hh-pin-units-modal';
-  backdrop.className = 'hh-modal-backdrop no-print';
-  backdrop.innerHTML = `
-    <div class="hh-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="hh-pin-modal-title">
+  const dialog = document.createElement('dialog');
+  dialog.id = 'hh-pin-units-modal';
+  dialog.className = 'hh-pin-dialog no-print';
+  dialog.setAttribute('closedby', 'any');
+  dialog.setAttribute('aria-labelledby', 'hh-pin-modal-title');
+  dialog.innerHTML = `
+    <div class="hh-modal-dialog-inner">
       <div class="hh-modal-header">
         <div>
-          <div style="font-size:0.68rem;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;color:#2563eb;margin-bottom:3px;">
-            <i class="fa-solid fa-thumbtack"></i> My Courses &amp; Class QR Setup
+          <div class="hh-dialog-eyebrow">
+            <i class="fa-solid fa-thumbtack" aria-hidden="true"></i> My Courses
           </div>
-          <h3 id="hh-pin-modal-title" style="margin:0;font-size:1.12rem;font-weight:800;color:#0f172a;">
-            ${onCompleteAction === 'arcade' ? 'Pick a Course to Launch Arcade' : 'Choose Your History Courses'}
-          </h3>
-          <p style="margin:3px 0 0 0;font-size:0.78rem;color:#64748b;">
-            Tick the topics you&rsquo;re studying to hide the rest and personalise your hub, or create a Teacher QR setup link.
+          <h1 id="hh-pin-modal-title" class="hh-dialog-h1">
+            ${onCompleteAction === 'arcade' ? 'Pick a Course to Play' : 'Choose Your History Courses'}
+          </h1>
+          <p class="hh-dialog-sub">
+            Tick the courses you study for 1-click access on this device. GCSE students usually pick 4 units from one exam board.
           </p>
         </div>
-        <button type="button" id="hh-pin-modal-close" aria-label="Close modal" style="background:#f1f5f9;border:1px solid #cbd5e1;border-radius:50%;width:36px;height:36px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;color:#334155;font-size:0.95rem;flex-shrink:0;">
-          <i class="fa-solid fa-xmark"></i>
+        <button type="button" id="hh-pin-modal-close" class="hh-dialog-close-btn" aria-label="Close course picker">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
         </button>
+      </div>
+
+      <div class="hh-pin-search-wrap">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input type="search" id="hh-pin-search-input" placeholder="Search courses or exam board (e.g. AQA, Elizabeth, Romans)..." aria-label="Search courses" autocomplete="off" />
       </div>
 
       <div class="hh-pin-stage-bar" role="tablist" aria-label="Filter courses by Key Stage">
@@ -1345,14 +2048,16 @@ export function openPinUnitsModal(options = {}) {
         <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="gcse">GCSE</button>
         <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="ks3">KS3</button>
         <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="ks2">KS2</button>
+        <button type="button" role="tab" aria-selected="false" class="hh-pin-stage-pill" data-stage-filter="ks1">KS1</button>
       </div>
 
       <div class="hh-modal-body">
         ${
           isKs2ActiveContext()
-            ? `${renderGroup('ks2', 'Key Stage 2 — Primary History')}${renderGroup('ks3', 'Key Stage 3 — Years 7 to 9')}${renderAllGcseBoardGroups()}`
-            : `${renderAllGcseBoardGroups()}${renderGroup('ks3', 'Key Stage 3 — Years 7 to 9')}${renderGroup('ks2', 'Key Stage 2 — Primary History')}`
+            ? `${renderGroup('ks2', 'Key Stage 2 — Primary History')}${renderGroup('ks1', 'Key Stage 1 — Infant Primary (Ages 5–7)')}${renderGroup('ks3', 'Key Stage 3 — Years 7 to 9')}${renderAllGcseBoardGroups()}`
+            : `${renderAllGcseBoardGroups()}${renderGroup('ks3', 'Key Stage 3 — Years 7 to 9')}${renderGroup('ks2', 'Key Stage 2 — Primary History')}${renderGroup('ks1', 'Key Stage 1 — Infant Primary (Ages 5–7)')}`
         }
+        <div class="hh-pin-empty-search" id="hh-pin-empty-search" hidden>No matching courses found. Try another keyword.</div>
         <div id="hh-modal-qr-slot"></div>
       </div>
 
@@ -1366,12 +2071,16 @@ export function openPinUnitsModal(options = {}) {
           </button>
         </div>
         <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-          <button type="button" id="hh-pin-qr-btn" style="background:#ffffff;color:#0f172a;border:1.5px solid #cbd5e1;border-radius:9px;padding:8px 12px;font-size:0.78rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px;">
-            <i class="fa-solid fa-qrcode" style="color:#2563eb;"></i>
-            <span>Class QR</span>
-          </button>
-          <button type="button" id="hh-pin-save-btn" style="background:#2563eb;color:#ffffff;border:none;border-radius:9px;padding:9px 16px;font-size:0.82rem;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;gap:6px;box-shadow:0 4px 12px rgba(37,99,235,0.28);">
-            <i class="fa-solid fa-check"></i>
+          ${
+            staffQrAllowed
+              ? `<button type="button" id="hh-pin-qr-btn" class="hh-pin-qr-btn" title="Teacher tool: copy a setup link &amp; QR code for your class">
+                  <i class="fa-solid fa-qrcode" style="color:#2563eb;" aria-hidden="true"></i>
+                  <span>Share Class QR</span>
+                </button>`
+              : ''
+          }
+          <button type="button" id="hh-pin-save-btn" class="hh-pin-save-btn">
+            <i class="fa-solid fa-check" aria-hidden="true"></i>
             <span>${onCompleteAction === 'arcade' ? 'Save & Play' : 'Save Courses'}</span>
           </button>
         </div>
@@ -1379,55 +2088,92 @@ export function openPinUnitsModal(options = {}) {
     </div>
   `;
 
-  document.body.appendChild(backdrop);
+  document.body.appendChild(dialog);
+  attachDialogLightDismissFallback(dialog);
 
-  const closeModal = (fromPopstate = false) => {
-    const el = document.getElementById('hh-pin-units-modal');
-    if (el) el.remove();
-    if (!fromPopstate && window.__hhPinModalPushedHistory) {
-      window.__hhPinModalPushedHistory = false;
+  let currentStageFilter = initialStage || 'all';
+  let closedViaScript = false;
+
+  const cleanupHistoryOnClose = () => {
+    const hadPush = Boolean(window.__hhPinModalPushedHistory);
+    window.__hhPinModalPushedHistory = false;
+    if (closedViaScript && hadPush) {
       try {
         if (window.history && window.history.state && window.history.state.hhModal === 'pin-units') {
           window.__hhSuppressPopstateOnce = true;
           window.history.back();
         }
       } catch (e) {}
-    } else {
-      window.__hhPinModalPushedHistory = false;
     }
   };
 
-  const countLabel = backdrop.querySelector('#hh-pin-selected-count');
+  const closeModal = () => {
+    closedViaScript = true;
+    if (dialog.open && typeof dialog.close === 'function') {
+      dialog.close();
+    } else {
+      dialog.remove();
+      cleanupHistoryOnClose();
+    }
+  };
+
+  dialog.addEventListener('close', () => {
+    dialog.returnValue = '';
+    dialog.remove();
+    cleanupHistoryOnClose();
+  });
+
+  const countLabel = dialog.querySelector('#hh-pin-selected-count');
+  const searchInput = dialog.querySelector('#hh-pin-search-input');
+  const emptySearchEl = dialog.querySelector('#hh-pin-empty-search');
   const updateCountUI = () => {
     if (countLabel) countLabel.textContent = `${selectedSet.size} selected`;
   };
 
+  const applyPinFilterAndSearch = () => {
+    const q = String(searchInput?.value || '').trim().toLowerCase();
+    let totalVisible = 0;
+
+    dialog.querySelectorAll('.hh-pin-stage-section').forEach((sec) => {
+      const st = sec.getAttribute('data-stage');
+      const stageVisible = Boolean(q) || currentStageFilter === 'all' || st === currentStageFilter;
+      let secMatches = 0;
+      sec.querySelectorAll('.hh-pin-option').forEach((lbl) => {
+        const hay = lbl.getAttribute('data-search') || '';
+        const match = stageVisible && (!q || hay.includes(q));
+        lbl.style.display = match ? '' : 'none';
+        if (match) secMatches++;
+      });
+      sec.style.display = secMatches > 0 ? '' : 'none';
+      totalVisible += secMatches;
+    });
+
+    if (emptySearchEl) emptySearchEl.hidden = totalVisible > 0;
+  };
+
   const applyPinStageFilter = (targetStage) => {
-    backdrop.querySelectorAll('.hh-pin-stage-pill').forEach((b) => {
-      const isAct = (b.getAttribute('data-stage-filter') || 'all') === targetStage;
+    currentStageFilter = targetStage || 'all';
+    dialog.querySelectorAll('.hh-pin-stage-pill').forEach((b) => {
+      const isAct = (b.getAttribute('data-stage-filter') || 'all') === currentStageFilter;
       b.classList.toggle('active', isAct);
       b.setAttribute('aria-selected', isAct ? 'true' : 'false');
     });
-    backdrop.querySelectorAll('.hh-pin-stage-section').forEach((sec) => {
-      const st = sec.getAttribute('data-stage');
-      sec.style.display = targetStage === 'all' || st === targetStage ? '' : 'none';
-    });
-    const bodyEl = backdrop.querySelector('.hh-modal-body');
+    applyPinFilterAndSearch();
+    const bodyEl = dialog.querySelector('.hh-modal-body');
     if (bodyEl) bodyEl.scrollTop = 0;
   };
 
-  backdrop.querySelectorAll('.hh-pin-stage-pill').forEach((pillBtn) => {
+  dialog.querySelectorAll('.hh-pin-stage-pill').forEach((pillBtn) => {
     pillBtn.addEventListener('click', () => {
-      const targetStage = pillBtn.getAttribute('data-stage-filter') || 'all';
-      applyPinStageFilter(targetStage);
+      applyPinStageFilter(pillBtn.getAttribute('data-stage-filter') || 'all');
     });
   });
 
-  if (initialStage && initialStage !== 'all') {
-    applyPinStageFilter(initialStage);
-  }
+  searchInput?.addEventListener('input', applyPinFilterAndSearch);
 
-  backdrop.querySelectorAll('.hh-pin-option input[type="checkbox"]').forEach((cb) => {
+  applyPinStageFilter(currentStageFilter);
+
+  dialog.querySelectorAll('.hh-pin-option input[type="checkbox"]').forEach((cb) => {
     cb.addEventListener('change', () => {
       const id = cb.value;
       const card = cb.closest('.hh-pin-option');
@@ -1442,9 +2188,9 @@ export function openPinUnitsModal(options = {}) {
     });
   });
 
-  backdrop.querySelector('#hh-pin-clear-btn')?.addEventListener('click', () => {
+  dialog.querySelector('#hh-pin-clear-btn')?.addEventListener('click', () => {
     selectedSet.clear();
-    backdrop.querySelectorAll('.hh-pin-option').forEach((lbl) => {
+    dialog.querySelectorAll('.hh-pin-option').forEach((lbl) => {
       lbl.classList.remove('is-checked');
       const cb = lbl.querySelector('input[type="checkbox"]');
       if (cb) cb.checked = false;
@@ -1452,7 +2198,7 @@ export function openPinUnitsModal(options = {}) {
     updateCountUI();
   });
 
-  backdrop.querySelector('#hh-pin-qr-btn')?.addEventListener('click', async () => {
+  dialog.querySelector('#hh-pin-qr-btn')?.addEventListener('click', async () => {
     const ids = [...selectedSet];
     if (ids.length === 0) {
       showMobileShellToast('Tick at least 1 course first to create a class setup link!');
@@ -1483,7 +2229,7 @@ export function openPinUnitsModal(options = {}) {
       qrImgHtml = '';
     }
 
-    const slot = backdrop.querySelector('#hh-modal-qr-slot');
+    const slot = dialog.querySelector('#hh-modal-qr-slot');
     if (slot) {
       slot.innerHTML = `
         <div class="hh-modal-qr-drawer">
@@ -1504,9 +2250,9 @@ export function openPinUnitsModal(options = {}) {
     showMobileShellToast('Setup link copied & Teacher QR ready!');
   });
 
-  backdrop.querySelector('#hh-pin-save-btn')?.addEventListener('click', () => {
+  dialog.querySelector('#hh-pin-save-btn')?.addEventListener('click', () => {
     const saved = setPinnedUnits([...selectedSet]);
-    closeModal(false);
+    closeModal();
     if (onCompleteAction === 'arcade' && saved.length > 0 && typeof window.switchView === 'function') {
       window.switchView('arcade', saved[0], false, { lessonScope: 'all', game: 'lobby' });
       return;
@@ -1521,15 +2267,18 @@ export function openPinUnitsModal(options = {}) {
     }
     showMobileShellToast(
       saved.length > 0
-        ? `Pinned ${saved.length} ${saved.length === 1 ? 'course' : 'courses'}!`
-        : `Showing all ${CANONICAL_COURSES.length} courses.`,
+        ? `Saved ${saved.length} ${saved.length === 1 ? 'course' : 'courses'} to My Courses!`
+        : `Showing all ${getAllowedCatalogueCount()} courses.`,
     );
   });
 
-  backdrop.querySelector('#hh-pin-modal-close')?.addEventListener('click', () => closeModal(false));
-  backdrop.addEventListener('click', (e) => {
-    if (e.target === backdrop) closeModal(false);
-  });
+  dialog.querySelector('#hh-pin-modal-close')?.addEventListener('click', closeModal);
+
+  if (typeof dialog.showModal === 'function') {
+    dialog.showModal();
+  } else {
+    dialog.setAttribute('open', '');
+  }
 }
 
 /**
@@ -1598,12 +2347,20 @@ export function closeAnyOpenMobileModalOrDrawer() {
     return { closed: true, hadHistoryEntry };
   }
 
-  // 1. Pin Units or Backup Modal
+  // 1. Quick Course Picker, Pin Units, or Backup Modal
+  const qcpModal = document.getElementById('hh-quick-course-picker');
+  if (qcpModal) {
+    if (typeof qcpModal.close === 'function' && qcpModal.open) qcpModal.close();
+    else qcpModal.remove();
+    return { closed: true, hadHistoryEntry: false };
+  }
+
   const pinModal = document.getElementById('hh-pin-units-modal');
   if (pinModal) {
     const hadHistoryEntry = Boolean(window.__hhPinModalPushedHistory);
     window.__hhPinModalPushedHistory = false;
-    pinModal.remove();
+    if (typeof pinModal.close === 'function' && pinModal.open) pinModal.close();
+    else pinModal.remove();
     return { closed: true, hadHistoryEntry };
   }
 
@@ -1892,7 +2649,19 @@ function getContextualLessonIndexForTool(targetUnit) {
 }
 
 function handleBottomNavQuickQuiz() {
-  const targetUnit = resolveBestTargetUnitId() || 'edexcel_medicine';
+  const targetUnit = resolveBestTargetUnitId();
+  if (!targetUnit) {
+    openQuickCoursePickerDialog({
+      title: 'Pick a Course to Quiz',
+      subtitle: 'Choose the course you are studying to start a quick quiz.',
+      onSelect: (unitId) => {
+        if (typeof window.switchView === 'function') {
+          window.switchView('interactive', unitId, false, { mode: 'mcq' });
+        }
+      },
+    });
+    return;
+  }
   const lessonIndex = getContextualLessonIndexForTool(targetUnit);
   if (typeof window.switchView === 'function') {
     window.switchView('interactive', targetUnit, false, {
@@ -1903,7 +2672,20 @@ function handleBottomNavQuickQuiz() {
 }
 
 function handleBottomNavExamTrainer() {
-  const targetUnit = resolveBestGcseTargetUnitId();
+  const targetUnit = resolveBestGcseTargetUnitId({ allowFallback: false });
+  if (!targetUnit) {
+    openQuickCoursePickerDialog({
+      title: 'Pick a GCSE Course for Exam Practice',
+      subtitle: 'Choose your GCSE exam board and topic to open exam questions.',
+      gcseOnly: true,
+      onSelect: (unitId) => {
+        if (typeof window.switchView === 'function') {
+          window.switchView('exam-trainer', unitId);
+        }
+      },
+    });
+    return;
+  }
   const lessonIndex = getContextualLessonIndexForTool(targetUnit);
   if (typeof window.switchView === 'function') {
     window.switchView('exam-trainer', targetUnit, false, {
@@ -1914,8 +2696,22 @@ function handleBottomNavExamTrainer() {
 
 function handleBottomNavArcade() {
   if (!isGamesHubEnabledForSchool()) return;
-  const fallbackCourse = CANONICAL_COURSES.find((c) => isUnitAllowedForSchool(c.id));
-  const targetUnit = resolveBestTargetUnitId() || (fallbackCourse ? fallbackCourse.id : 'cme_new');
+  const targetUnit = resolveBestTargetUnitId();
+  if (!targetUnit) {
+    openQuickCoursePickerDialog({
+      title: 'Pick a Course for Games',
+      subtitle: 'Choose your History course to load its games and practice challenges.',
+      onSelect: (unitId) => {
+        if (typeof window.switchView === 'function') {
+          window.switchView('arcade', unitId, false, {
+            lessonScope: 'all',
+            game: 'lobby',
+          });
+        }
+      },
+    });
+    return;
+  }
   const lessonIndex = getContextualLessonIndexForTool(targetUnit);
   if (typeof window.switchView === 'function') {
     window.switchView('arcade', targetUnit, false, {
@@ -2123,7 +2919,12 @@ export function initMobileAppShell() {
   window.__hhMobileShellInitialized = true;
 
   window.hhRecordLastLesson = recordLastVisitedLesson;
+  window.hhRecordRecentUnit = recordRecentUnit;
   window.hhOpenPinUnitsModal = openPinUnitsModal;
+  window.hhOpenQuickCoursePicker = openQuickCoursePickerDialog;
+  window.hhLaunchQuickPracticeTool = launchQuickPracticeTool;
+  window.hhRefreshPersonalShelves = refreshDashboardPersonalShelves;
+  window.hhPickStarterStage = pickStarterStage;
   window.hhPinSingleUnit = pinSingleUnitQuick;
   window.hhToggleUnitPin = toggleUnitPinInline;
   window.hhSaveUnitOffline = saveUnitOffline;
@@ -2193,16 +2994,17 @@ export function initMobileAppShell() {
     });
   }
 
-  window.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && document.getElementById('hh-pin-units-modal')) {
-      closeAnyOpenMobileModalOrDrawer();
-    }
-  });
+  // Native <dialog> handles Esc and back-gesture dismissal for pin & quick-picker dialogs automatically.
 }
 
 if (typeof window !== 'undefined') {
   window.hhRecordLastLesson = recordLastVisitedLesson;
+  window.hhRecordRecentUnit = recordRecentUnit;
   window.hhOpenPinUnitsModal = openPinUnitsModal;
+  window.hhOpenQuickCoursePicker = openQuickCoursePickerDialog;
+  window.hhLaunchQuickPracticeTool = launchQuickPracticeTool;
+  window.hhRefreshPersonalShelves = refreshDashboardPersonalShelves;
+  window.hhPickStarterStage = pickStarterStage;
   window.hhPinSingleUnit = pinSingleUnitQuick;
   window.hhToggleUnitPin = toggleUnitPinInline;
   window.hhSaveUnitOffline = saveUnitOffline;

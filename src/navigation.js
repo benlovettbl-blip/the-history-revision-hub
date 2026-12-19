@@ -59,6 +59,8 @@ import {
   initMobileAppShell,
   syncMobileBottomNavActiveState,
   closeAnyOpenMobileModalOrDrawer,
+  getPinnedUnits,
+  getRecentUnits,
 } from './mobile_app_shell.js';
 import { getWeeklySessionCount } from './gcse_revision_store.js';
 
@@ -2872,6 +2874,7 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   const isTrip = unitData && unitData.type === 'trip';
   const isOcrUnitNav = String(unitId || '').startsWith('ocr_');
   const isAqaUnitNav = String(unitId || '').startsWith('aqa_');
+  const isCieUnitNav = String(unitId || '').startsWith('cie_') || String(unitId || '').startsWith('igcse_edexcel_');
   const isGcseUnitNav =
     !isTrip &&
     !isKs2Active &&
@@ -2894,7 +2897,8 @@ function updateSidebarForUnit(unitId, unitData = {}) {
       'usa',
     ].includes(unitId) ||
       isOcrUnitNav ||
-      isAqaUnitNav);
+      isAqaUnitNav ||
+      isCieUnitNav);
 
   if (unitWorkspace) {
     unitWorkspace.classList.toggle('is-gcse-workspace', Boolean(isGcseUnitNav));
@@ -2988,7 +2992,11 @@ function updateSidebarForUnit(unitId, unitData = {}) {
 
   // Set KeyStage badge
   let ksLabel = 'KS3 HISTORY';
-  if (unitId.startsWith('ocr_')) {
+  if (unitId.startsWith('cie_')) {
+    ksLabel = 'CAMBRIDGE IGCSE (0470/0977)';
+  } else if (unitId.startsWith('igcse_edexcel_')) {
+    ksLabel = 'EDEXCEL IGCSE (4HI1)';
+  } else if (unitId.startsWith('ocr_')) {
     ksLabel = 'OCR ANCIENT HISTORY (J198)';
   } else if (unitId.startsWith('aqa_')) {
     ksLabel = 'AQA GCSE (8145)';
@@ -3011,6 +3019,12 @@ function updateSidebarForUnit(unitId, unitData = {}) {
   ) {
     ksLabel = 'EDEXCEL GCSE';
   } else if (
+    unitData.is_ks1 ||
+    unitId.startsWith('ks1_') ||
+    (unitData.keyStage && unitData.keyStage.toLowerCase().includes('stage 1'))
+  ) {
+    ksLabel = 'KEY STAGE 1';
+  } else if (
     unitData.is_ks2 ||
     unitId.startsWith('ks2_') ||
     (unitData.keyStage && unitData.keyStage.toLowerCase().includes('stage 2'))
@@ -3020,6 +3034,38 @@ function updateSidebarForUnit(unitId, unitData = {}) {
     ksLabel = 'BATTLEFIELD TOUR';
   }
   if (unitKeystage) unitKeystage.textContent = ksLabel;
+
+  // Populate inline Save to My Courses button on sidebar unit card
+  const sidebarSaveBtn = document.getElementById('sidebar-unit-save-btn');
+  if (sidebarSaveBtn) {
+    const navParams =
+      typeof window !== 'undefined' ? new URLSearchParams(window.location.search || '') : null;
+    const isLockedNav = Boolean(
+      navParams &&
+        (navParams.get('locked') === 'true' ||
+          navParams.get('mode') === 'pupil' ||
+          navParams.get('safeguard') === 'true'),
+    );
+    if (isTrip || isLockedNav || !unitId) {
+      sidebarSaveBtn.style.display = 'none';
+      sidebarSaveBtn.removeAttribute('data-pin-unit');
+    } else {
+      const isUnitSaved = getPinnedUnits().includes(unitId);
+      sidebarSaveBtn.style.display = 'inline-flex';
+      sidebarSaveBtn.setAttribute('data-pin-unit', unitId);
+      sidebarSaveBtn.classList.toggle('is-pinned', isUnitSaved);
+      sidebarSaveBtn.setAttribute('aria-pressed', isUnitSaved ? 'true' : 'false');
+      sidebarSaveBtn.title = isUnitSaved ? 'In My Courses (click to remove)' : 'Save to My Courses';
+      sidebarSaveBtn.innerHTML = `<i class="fa-solid ${isUnitSaved ? 'fa-check' : 'fa-thumbtack'}" aria-hidden="true"></i><span>${isUnitSaved ? 'Saved' : 'Save'}</span>`;
+      sidebarSaveBtn.onclick = (e) => {
+        e.stopPropagation();
+        e.preventDefault();
+        if (typeof window.hhToggleUnitPin === 'function') {
+          window.hhToggleUnitPin(unitId);
+        }
+      };
+    }
+  }
 
   // Set Unit Title
   if (unitTitleEl) {
@@ -3601,13 +3647,30 @@ if (typeof window !== 'undefined') {
     const ks2Fallback = dbKeys.find((id) => id.toLowerCase().startsWith('ks2_')) || 'ks2_romans';
     const curUnit = state.selectedUnitId || window.currentUnitId || '';
     const allowedCurUnit = curUnit && isUnitAllowedForSchool(curUnit) ? curUnit : '';
+    const recentUnits = getRecentUnits(1);
     const targetUnit = isKs2Portal
       ? (allowedCurUnit.toLowerCase().startsWith('ks2_') ? allowedCurUnit : ks2Pinned || ks2Fallback)
-      : allowedCurUnit || pinned[0] || dbKeys[0] || 'edexcel_medicine';
+      : allowedCurUnit || pinned[0] || recentUnits[0]?.unitId || '';
 
     const sidebar = document.getElementById('app-sidebar');
     if (sidebar) sidebar.classList.remove('open');
-    switchView('arcade', targetUnit, false, {
+
+    if (!targetUnit && typeof window.hhOpenQuickCoursePicker === 'function') {
+      window.hhOpenQuickCoursePicker({
+        title: 'Choose a Course for Practice Challenges',
+        subtitle: 'Pick your History course to load its games and practice challenges.',
+        onSelect: (chosenUnitId) => {
+          switchView('arcade', chosenUnitId, false, {
+            lessonScope: 'all',
+            game: 'lobby',
+            fromGlobal: true,
+          });
+        },
+      });
+      return;
+    }
+
+    switchView('arcade', targetUnit || dbKeys[0] || 'edexcel_medicine', false, {
       lessonScope: 'all',
       game: 'lobby',
       fromGlobal: true,

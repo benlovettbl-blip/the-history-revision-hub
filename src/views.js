@@ -178,21 +178,21 @@ export function renderDashboard() {
 
   // GCSE Grouping (In official Edexcel Paper Order: Paper 1, Paper 2, Paper 3)
   const gcseMeta = {
-    crime_punishment: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1 • Thematic Study', stageLabel: 'Edexcel Paper 1' },
-    edexcel_medicine: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1 • Thematic Study', stageLabel: 'Edexcel Paper 1' },
-    migrants_britain: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1 • Thematic Study', stageLabel: 'Edexcel Paper 1' },
-    warfare_british_society: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Paper 1 • Thematic Study', stageLabel: 'Edexcel Paper 1' },
-    anglo_saxon_norman: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • British Depth', stageLabel: 'Edexcel Paper 2' },
-    richard_and_john: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • British Depth', stageLabel: 'Edexcel Paper 2' },
-    henry_viii_ministers: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • British Depth', stageLabel: 'Edexcel Paper 2' },
-    eee: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • British Depth', stageLabel: 'Edexcel Paper 2' },
-    american_west: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • Period Study', stageLabel: 'Edexcel Paper 2' },
-    gcse_cold_war: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • Period Study', stageLabel: 'Edexcel Paper 2' },
-    cme_new: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Paper 2 • Period Study', stageLabel: 'Edexcel Paper 2' },
-    weimar_nazi_germany: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Paper 3 • Modern Depth', stageLabel: 'Edexcel Paper 3' },
-    russia_soviet_union: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Paper 3 • Modern Depth', stageLabel: 'Edexcel Paper 3' },
-    maos_china: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Paper 3 • Modern Depth', stageLabel: 'Edexcel Paper 3' },
-    usa: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Paper 3 • Modern Depth', stageLabel: 'Edexcel Paper 3' },
+    crime_punishment: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Edexcel • Paper 1', stageLabel: 'Edexcel Paper 1' },
+    edexcel_medicine: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Edexcel • Paper 1', stageLabel: 'Edexcel Paper 1' },
+    migrants_britain: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Edexcel • Paper 1', stageLabel: 'Edexcel Paper 1' },
+    warfare_british_society: { paper: '1', paperNumber: 1, stage: 'gcse', paperBadge: 'Edexcel • Paper 1', stageLabel: 'Edexcel Paper 1' },
+    anglo_saxon_norman: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Edexcel • Paper 2 Depth', stageLabel: 'Edexcel Paper 2' },
+    richard_and_john: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Edexcel • Paper 2 Depth', stageLabel: 'Edexcel Paper 2' },
+    henry_viii_ministers: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Edexcel • Paper 2 Depth', stageLabel: 'Edexcel Paper 2' },
+    eee: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Edexcel • Paper 2 Depth', stageLabel: 'Edexcel Paper 2' },
+    american_west: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Edexcel • Paper 2 Period', stageLabel: 'Edexcel Paper 2' },
+    gcse_cold_war: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Edexcel • Paper 2 Period', stageLabel: 'Edexcel Paper 2' },
+    cme_new: { paper: '2', paperNumber: 2, stage: 'gcse', paperBadge: 'Edexcel • Paper 2 Period', stageLabel: 'Edexcel Paper 2' },
+    weimar_nazi_germany: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Edexcel • Paper 3', stageLabel: 'Edexcel Paper 3' },
+    russia_soviet_union: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Edexcel • Paper 3', stageLabel: 'Edexcel Paper 3' },
+    maos_china: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Edexcel • Paper 3', stageLabel: 'Edexcel Paper 3' },
+    usa: { paper: '3', paperNumber: 3, stage: 'gcse', paperBadge: 'Edexcel • Paper 3', stageLabel: 'Edexcel Paper 3' },
   };
   const gcseOrder = Object.keys(gcseMeta);
   const gcseUnits = units
@@ -204,65 +204,67 @@ export function renderDashboard() {
     aqa_germany: {
       paper: '8145/1A/B',
       stage: 'aqa-gcse',
-      paperBadge: 'Paper 1A • Period Study',
+      paperBadge: 'AQA • Paper 1A',
       stageLabel: 'AQA Paper 1 (Sec A)',
     },
     aqa_america_opportunity: {
       paper: '8145/1A/D',
       stage: 'aqa-gcse',
-      paperBadge: 'Paper 1A • Period Study',
+      paperBadge: 'AQA • Paper 1A',
       stageLabel: 'AQA Paper 1 (Sec A)',
     },
     aqa_conflict_ww1: {
       paper: '8145/1B/A',
+      stage: 'aqa-gcse',
+      paperBadge: 'AQA • Paper 1B',
       stageLabel: 'AQA Paper 1 (Sec B)',
     },
     aqa_conflict_interwar: {
       paper: '8145/1B/B',
       stage: 'aqa-gcse',
-      paperBadge: 'Paper 1B • Wider World',
+      paperBadge: 'AQA • Paper 1B',
       stageLabel: 'AQA Paper 1 (Sec B)',
     },
     aqa_cold_war: {
       paper: '8145/1B/C',
       stage: 'aqa-gcse',
-      paperBadge: 'Paper 1B • East & West',
+      paperBadge: 'AQA • Paper 1B',
       stageLabel: 'AQA Paper 1 (Sec B)',
     },
     aqa_conflict_asia: {
       paper: '8145/1B/D',
       stage: 'aqa-gcse',
-      paperBadge: 'Paper 1B • Asia 1950–75',
+      paperBadge: 'AQA • Paper 1B',
       stageLabel: 'AQA Paper 1 (Sec B)',
     },
     aqa_health_people: {
       paper: '8145/2A/A',
       stage: 'aqa-gcse',
-      paperBadge: 'Paper 2A • Thematic',
+      paperBadge: 'AQA • Paper 2A',
       stageLabel: 'AQA Paper 2 (Sec A)',
     },
     aqa_power_people: {
       paper: '8145/2A/B',
       stage: 'aqa-gcse',
-      paperBadge: 'Paper 2A • Thematic',
+      paperBadge: 'AQA • Paper 2A',
       stageLabel: 'AQA Paper 2 (Sec A)',
     },
     aqa_migration_empires: {
       paper: '8145/2A/C',
       stage: 'aqa-gcse',
-      paperBadge: 'Paper 2A • Thematic',
+      paperBadge: 'AQA • Paper 2A',
       stageLabel: 'AQA Paper 2 (Sec A)',
     },
     aqa_elizabethan_england: {
       paper: '8145/2B/C',
       stage: 'aqa-gcse',
-      paperBadge: 'Paper 2B • British Depth + HE',
+      paperBadge: 'AQA • Paper 2B',
       stageLabel: 'AQA Paper 2 (Sec B)',
     },
     aqa_norman_england: {
       paper: '8145/2B/A',
       stage: 'aqa-gcse',
-      paperBadge: 'Paper 2B • British Depth + HE',
+      paperBadge: 'AQA • Paper 2B',
       stageLabel: 'AQA Paper 2 (Sec B)',
     },
   };
@@ -280,25 +282,25 @@ export function renderDashboard() {
     ocr_persian_empire: {
       paper: 'J198/01',
       stage: 'ocr-ancient',
-      paperBadge: 'J198/01 • Period Study',
+      paperBadge: 'OCR J198 • Comp 1',
       stageLabel: 'OCR Component 1',
     },
     ocr_alexander: {
       paper: 'J198/01',
       stage: 'ocr-ancient',
-      paperBadge: 'J198/01 • Greek Depth',
+      paperBadge: 'OCR J198 • Comp 1',
       stageLabel: 'OCR Component 1',
     },
     ocr_foundations_of_rome: {
       paper: 'J198/02',
       stage: 'ocr-ancient',
-      paperBadge: 'J198/02 • Longer Period',
+      paperBadge: 'OCR J198 • Comp 2',
       stageLabel: 'OCR Component 2',
     },
     ocr_cleopatra: {
       paper: 'J198/02',
       stage: 'ocr-ancient',
-      paperBadge: 'J198/02 • Roman Depth',
+      paperBadge: 'OCR J198 • Comp 2',
       stageLabel: 'OCR Component 2',
     },
   };
@@ -307,9 +309,24 @@ export function renderDashboard() {
     .filter((u) => ocrAncientOrder.includes(u.id))
     .sort((a, b) => ocrAncientOrder.indexOf(a.id) - ocrAncientOrder.indexOf(b.id));
 
+  const cieIgcseMeta = {
+    cie_20c_core: {
+      paper: '0470/0977',
+      stage: 'cie-igcse',
+      paperBadge: 'CIE 0470/0977 • Core B',
+      stageLabel: 'Cambridge IGCSE',
+    },
+  };
+  const cieIgcseOrder = Object.keys(cieIgcseMeta);
+  const cieIgcseUnits = units
+    .filter((u) => cieIgcseOrder.includes(u.id))
+    .sort((a, b) => cieIgcseOrder.indexOf(a.id) - cieIgcseOrder.indexOf(b.id));
+
+  const ks1Count = ks1Units.length;
   const ks2Count = ks2Units.length;
+  const primaryCount = ks1Count + ks2Count;
   const ks3Count = ks3Units.length;
-  const gcseTotalCount = gcseUnits.length + aqaGcseUnits.length + ocrAncientUnits.length;
+  const gcseTotalCount = gcseUnits.length + aqaGcseUnits.length + ocrAncientUnits.length + cieIgcseUnits.length;
   const allCount = units.length;
   const initialKs2Calm = isLockedPrimaryDash || parts.isKs2OnlyPinned;
 
@@ -325,8 +342,8 @@ export function renderDashboard() {
         <button type="button" role="tab" class="course-filter-pill hh-filter-tab" data-tier1="ks3" data-filter="ks3" aria-selected="false" tabindex="-1">
           <span class="lbl-desk">Secondary &middot; KS3</span><span class="lbl-mob">KS3</span> <span class="hh-tab-cnt">${ks3Count}</span>
         </button>
-        <button type="button" role="tab" class="course-filter-pill hh-filter-tab" data-tier1="ks2" data-filter="ks2" aria-selected="false" tabindex="-1">
-          <span class="lbl-desk">Primary &middot; KS2</span><span class="lbl-mob">KS2</span> <span class="hh-tab-cnt">${ks2Count}</span>
+        <button type="button" role="tab" class="course-filter-pill hh-filter-tab" data-tier1="primary" data-filter="primary" aria-selected="false" tabindex="-1">
+          <span class="lbl-desk">Primary &middot; KS1&ndash;2</span><span class="lbl-mob">Primary</span> <span class="hh-tab-cnt">${primaryCount}</span>
         </button>
       </div>
       <div class="hh-filter-tier2" id="hh-filter-tier2" hidden>
@@ -342,26 +359,34 @@ export function renderDashboard() {
             <button type="button" class="course-filter-pill hh-filter-subpill" data-filter="gcse">Edexcel 1HI0</button>
             <button type="button" class="course-filter-pill hh-filter-subpill" data-filter="aqa-gcse">AQA 8145</button>
             <button type="button" class="course-filter-pill hh-filter-subpill" data-filter="ocr-ancient">OCR J198 Ancient</button>
+            <button type="button" class="course-filter-pill hh-filter-subpill" data-filter="cie-igcse">Cambridge IGCSE</button>
           </div>
           <button type="button" class="hh-gcse-hub-link" onclick="window.switchView && window.switchView('mock-exams', null, false, { preservePupilTab: true })" title="Open Year 11 GCSE Paper Blueprint, Quick Questions, Grade 9 Answers &amp; Spec Mind Map">
             <span>Open GCSE Exam Hub</span>
             <i class="fa-solid fa-arrow-right"></i>
           </button>
         </div>
+        <div class="hh-tier2-group" id="hh-tier2-primary" role="group" aria-label="Filter Primary by Key Stage" hidden>
+          <button type="button" class="course-filter-pill hh-filter-subpill" data-filter="primary">All Primary</button>
+          <button type="button" class="course-filter-pill hh-filter-subpill" data-filter="ks2">KS2 (Ages 7&ndash;11)</button>
+          <button type="button" class="course-filter-pill hh-filter-subpill" data-filter="ks1">KS1 (Ages 5&ndash;7)</button>
+        </div>
       </div>
     </div>
   `;
 
   let html = `
-    <div class="homepage-dashboard-container ${pinnedFocusClass} ${parts.isReturning ? 'hh-dash-returning' : 'hh-dash-cold'} ${initialKs2Calm ? 'hh-dash-ks2-calm' : ''}">
+    <div class="homepage-dashboard-container ${pinnedFocusClass} ${pinnedList.length > 0 ? 'has-pinned-courses' : ''} ${parts.isReturning ? 'hh-dash-returning' : 'hh-dash-cold'} ${initialKs2Calm ? 'hh-dash-ks2-calm' : ''}">
       ${schoolBannerHtml}
       <div class="hh-dash-layout">
         <div class="hh-dash-main">
-          <h1 class="visually-hidden">HistoryStep — UK KS2, KS3 &amp; GCSE History Courses</h1>
+          ${parts.hasColdStarter && !isLockedPrimaryDash ? '' : '<h1 class="visually-hidden">HistoryStep — UK KS1, KS2, KS3 &amp; GCSE History Courses</h1>'}
           <h2 class="visually-hidden">Browse History Courses by Key Stage and Exam Board</h2>
+          ${!isLockedPrimaryDash ? parts.coldStarterHtml : ''}
           ${!isLockedPrimaryDash ? parts.utilityStripHtml : ''}
           ${!isLockedPrimaryDash ? parts.resumeStripHtml : ''}
           ${!isLockedPrimaryDash ? parts.pinnedShelfHtml : ''}
+          ${!isLockedPrimaryDash ? parts.recentShelfHtml : ''}
           ${filterBarHtml}
   `;
 
@@ -423,45 +448,54 @@ export function renderDashboard() {
     const isGcse = meta.stage === 'gcse';
     const isAqaGcse = meta.stage === 'aqa-gcse';
     const isOcrAncient = meta.stage === 'ocr-ancient';
+    const isCieIgcse = meta.stage === 'cie-igcse';
     const isKs2 = meta.stage === 'ks2';
     const isKs1 = meta.stage === 'ks1' || String(unit.id || '').startsWith('ks1_');
-    const badgeText = isOcrAncient
-      ? (meta.paperBadge || 'OCR J198')
-      : isAqaGcse
-        ? (meta.paperBadge || 'AQA 8145')
-        : isGcse
-          ? (meta.paperBadge || 'Edexcel Paper')
-          : isKs2
-            ? (meta.eraBadge || meta.stageLabel || 'Key Stage 2')
-            : (meta.eraBadge || meta.stageLabel || 'Key Stage 3');
+    const badgeText = isCieIgcse
+      ? (meta.paperBadge || 'CIE 0470/0977')
+      : isOcrAncient
+        ? (meta.paperBadge || 'OCR J198')
+        : isAqaGcse
+          ? (meta.paperBadge || 'AQA 8145')
+          : isGcse
+            ? (meta.paperBadge || 'Edexcel Paper')
+            : isKs2
+              ? (meta.eraBadge || meta.stageLabel || 'Key Stage 2')
+              : (meta.eraBadge || meta.stageLabel || 'Key Stage 3');
 
-    const cardTopBorder = isOcrAncient
-      ? 'border-top: 3.5px solid #c2410c;'
-      : isAqaGcse
-        ? 'border-top: 3.5px solid #7c3aed;'
-        : isGcse
-          ? 'border-top: 3.5px solid #d97706;'
-          : isKs2
-            ? 'border-top: 3.5px solid #4f46e5;'
-            : 'border-top: 3.5px solid #2563eb;';
-    const cardBadgeBg = isOcrAncient
-      ? 'rgba(154, 52, 18, 0.95)'
-      : isAqaGcse
-        ? 'rgba(107, 33, 168, 0.95)'
-        : isGcse
-          ? 'rgba(146, 64, 14, 0.95)'
-          : isKs2
-            ? (meta.badgeBg || 'rgba(67, 56, 202, 0.95)')
-            : 'rgba(30, 58, 138, 0.95)';
-    const launchColor = isOcrAncient
-      ? '#9a3412'
-      : isAqaGcse
-        ? '#6b21a8'
-        : isGcse
-          ? '#b45309'
-          : isKs2
-            ? '#4f46e5'
-            : '#2563eb';
+    const cardTopBorder = isCieIgcse
+      ? 'border-top: 3.5px solid #0f766e;'
+      : isOcrAncient
+        ? 'border-top: 3.5px solid #c2410c;'
+        : isAqaGcse
+          ? 'border-top: 3.5px solid #7c3aed;'
+          : isGcse
+            ? 'border-top: 3.5px solid #d97706;'
+            : isKs2
+              ? 'border-top: 3.5px solid #4f46e5;'
+              : 'border-top: 3.5px solid #2563eb;';
+    const cardBadgeBg = isCieIgcse
+      ? 'rgba(15, 118, 110, 0.95)'
+      : isOcrAncient
+        ? 'rgba(154, 52, 18, 0.95)'
+        : isAqaGcse
+          ? 'rgba(107, 33, 168, 0.95)'
+          : isGcse
+            ? 'rgba(146, 64, 14, 0.95)'
+            : isKs2
+              ? (meta.badgeBg || 'rgba(67, 56, 202, 0.95)')
+              : 'rgba(30, 58, 138, 0.95)';
+    const launchColor = isCieIgcse
+      ? '#0f766e'
+      : isOcrAncient
+        ? '#9a3412'
+        : isAqaGcse
+          ? '#6b21a8'
+          : isGcse
+            ? '#b45309'
+            : isKs2
+              ? '#4f46e5'
+              : '#2563eb';
 
     const isAboveFoldCard = (isLockedKs1Dash ? isKs1 : (isLockedKs2Dash ? isKs2 : isGcse)) && index < 3;
     const isLcpHeroCard = (isLockedKs1Dash ? isKs1 : (isLockedKs2Dash ? isKs2 : isGcse)) && index < 2;
@@ -502,11 +536,12 @@ export function renderDashboard() {
           data-action="toggle-unit-pin"
           data-pin-unit="${unit.id}"
           aria-pressed="${isPinned ? 'true' : 'false'}"
-          aria-label="${isPinned ? `Remove ${displayTitle} from My Courses` : `Add ${displayTitle} to My Courses`}"
-          title="${isPinned ? 'In My Courses (click to remove)' : 'Add to My Courses'}"
+          aria-label="${isPinned ? `Remove ${displayTitle} from My Courses` : `Save ${displayTitle} to My Courses`}"
+          title="${isPinned ? 'In My Courses (click to remove)' : 'Save to My Courses'}"
           onclick="event.stopPropagation(); event.preventDefault(); window.hhToggleUnitPin && window.hhToggleUnitPin('${unit.id}');"
         >
-          <i class="fa-solid fa-thumbtack"></i>
+          <i class="fa-solid ${isPinned ? 'fa-check' : 'fa-thumbtack'}" aria-hidden="true"></i>
+          <span class="hh-pin-lbl">${isPinned ? 'Saved' : 'Save'}</span>
         </button>`
       : '';
 
@@ -619,6 +654,33 @@ export function renderDashboard() {
           ${ocrAncientUnits
             .map((u, idx) => {
               const meta = ocrAncientMeta[u.id] || { stage: 'ocr-ancient', paperBadge: 'OCR J198' };
+              return renderUnitCard(u, idx, meta);
+            })
+            .join('')}
+        </div>
+      </div>
+    `;
+  }
+
+  // Cambridge IGCSE History (0470 / 0977) — International & UK Independent Board Section
+  if (cieIgcseUnits.length > 0) {
+    html += `
+      <div class="dashboard-curriculum-block stage-block-cie-igcse" id="block-cie-igcse" style="margin-bottom: 24px;">
+        <div id="cie-igcse-section" style="position: relative; top: -14px;"></div>
+        <div class="curriculum-stage-header" style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 1.5px solid var(--border-glass, #e2e8f0);">
+          <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+            <span style="background: #ccfbf1; color: #0f766e; border: 1px solid #5eead4; padding: 3px 10px; border-radius: 6px; font-size: 0.74rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em;">Cambridge IGCSE &bull; 0470 / 0977</span>
+            <h3 style="margin: 0; font-family: 'Playfair Display', serif; font-size: 1.22rem; font-weight: 700; color: var(--text-main, #0f172a);">
+              Cambridge IGCSE History (2027–2029 Syllabus)
+            </h3>
+          </div>
+          <span style="font-size: 0.76rem; font-weight: 600; color: #64748b;">Core Option B &bull; ${cieIgcseUnits.length} ${cieIgcseUnits.length === 1 ? 'Unit' : 'Units'}</span>
+        </div>
+
+        <div class="modules-grid cie-igcse-modules-grid" style="margin-bottom: 1.5rem;">
+          ${cieIgcseUnits
+            .map((u, idx) => {
+              const meta = cieIgcseMeta[u.id] || { stage: 'cie-igcse', paperBadge: 'CIE 0470/0977' };
               return renderUnitCard(u, idx, meta);
             })
             .join('')}
@@ -788,7 +850,9 @@ export function renderDashboard() {
   }
 
   // Dynamically hide empty filter pills & GCSE Exam Hub link when units are filtered out for this school
+  const hasKs1Any = ks1Units.length > 0;
   const hasKs2Any = ks2Units.length > 0;
+  const hasPrimaryAny = hasKs1Any || hasKs2Any;
   const hasKs3Any = ks3Units.length > 0;
   const hasKs3Early = ks3Units.some((u) => ks3Meta[u.id]?.eraGroup === 'ks3-early');
   const hasKs3Empire = ks3Units.some((u) => ks3Meta[u.id]?.eraGroup === 'ks3-empire');
@@ -796,8 +860,11 @@ export function renderDashboard() {
   const hasEdexcelGcse = gcseUnits.length > 0;
   const hasAqaGcse = aqaGcseUnits.length > 0;
   const hasOcrGcse = ocrAncientUnits.length > 0;
-  const hasAnyGcse = hasEdexcelGcse || hasAqaGcse || hasOcrGcse;
+  const hasCieIgcse = cieIgcseUnits.length > 0;
+  const hasAnyGcse = hasEdexcelGcse || hasAqaGcse || hasOcrGcse || hasCieIgcse;
   const pillAvailability = {
+    primary: hasPrimaryAny,
+    ks1: hasKs1Any,
     ks2: hasKs2Any,
     ks3: hasKs3Any,
     'ks3-early': hasKs3Early,
@@ -807,6 +874,7 @@ export function renderDashboard() {
     gcse: hasEdexcelGcse,
     'aqa-gcse': hasAqaGcse,
     'ocr-ancient': hasOcrGcse,
+    'cie-igcse': hasCieIgcse,
   };
   container.querySelectorAll('.course-filter-pill').forEach((pill) => {
     const key = pill.dataset.filter;
@@ -923,6 +991,7 @@ function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2M
   const tier2Wrap = container.querySelector('#hh-filter-tier2');
   const tier2Ks3 = container.querySelector('#hh-tier2-ks3');
   const tier2Gcse = container.querySelector('#hh-tier2-gcse');
+  const tier2Primary = container.querySelector('#hh-tier2-primary');
 
   const urlParams = new URLSearchParams(window.location.search);
   const portalParam = (urlParams.get('portal') || '').toLowerCase();
@@ -931,8 +1000,13 @@ function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2M
     (urlParams.get('locked') === 'true' ||
       urlParams.get('mode') === 'pupil' ||
       urlParams.get('safeguard') === 'true');
+  const isLockedKs1Portal =
+    portalParam === 'ks1' &&
+    (urlParams.get('locked') === 'true' ||
+      urlParams.get('mode') === 'pupil' ||
+      urlParams.get('safeguard') === 'true');
 
-  if (!isLockedKs2Portal) {
+  if (!isLockedKs2Portal && !isLockedKs1Portal) {
     try {
       sessionStorage.removeItem('hh_portal');
       if (urlParams.has('portal') || urlParams.has('stage')) {
@@ -946,22 +1020,25 @@ function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2M
 
   const isKs2Portal = isLockedKs2Portal;
 
+  const ks1Blocks = container.querySelectorAll('.stage-block-ks1');
   const ks2Blocks = container.querySelectorAll('.stage-block-ks2');
   const ks3Blocks = container.querySelectorAll('.stage-block-ks3');
   const gcseBlocks = container.querySelectorAll('.stage-block-gcse');
   const aqaBlocks = container.querySelectorAll('.stage-block-aqa-gcse');
   const ocrBlocks = container.querySelectorAll('.stage-block-ocr-ancient');
+  const cieBlocks = container.querySelectorAll('.stage-block-cie-igcse');
   const ks3Cards = container.querySelectorAll('.ks3-modules-grid .module-card');
   const gcseCards = container.querySelectorAll('.gcse-modules-grid .module-card');
 
   const resolveTier1ForMode = (mode) => {
-    if (mode === 'ks2') return 'ks2';
+    if (mode === 'primary' || mode === 'ks2' || mode === 'ks1') return 'primary';
     if (mode === 'ks3' || mode.startsWith('ks3-') || mode.startsWith('y')) return 'ks3';
     if (
       mode === 'gcse-all' ||
       mode === 'gcse' ||
       mode === 'aqa-gcse' ||
       mode === 'ocr-ancient' ||
+      mode === 'cie-igcse' ||
       mode === 'p1' ||
       mode === 'p2' ||
       mode === 'p3'
@@ -990,55 +1067,93 @@ function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2M
     if (tier2Wrap && tier2Ks3 && tier2Gcse) {
       const showKs3Sub = activeTier1 === 'ks3';
       const showGcseSub = activeTier1 === 'gcse-all';
+      const showPrimarySub = activeTier1 === 'primary';
       tier2Ks3.hidden = !showKs3Sub;
       tier2Gcse.hidden = !showGcseSub;
-      tier2Wrap.hidden = !(showKs3Sub || showGcseSub);
+      if (tier2Primary) tier2Primary.hidden = !showPrimarySub;
+      tier2Wrap.hidden = !(showKs3Sub || showGcseSub || showPrimarySub);
     }
 
     if (normalizedMode === 'all') {
+      ks1Blocks.forEach((el) => (el.style.display = ''));
       ks2Blocks.forEach((el) => (el.style.display = ''));
       ks3Blocks.forEach((el) => (el.style.display = ''));
       gcseBlocks.forEach((el) => (el.style.display = ''));
       aqaBlocks.forEach((el) => (el.style.display = ''));
       ocrBlocks.forEach((el) => (el.style.display = ''));
+      cieBlocks.forEach((el) => (el.style.display = ''));
       ks3Cards.forEach((c) => (c.style.display = ''));
       gcseCards.forEach((c) => (c.style.display = ''));
     } else if (normalizedMode === 'gcse-all') {
+      ks1Blocks.forEach((el) => (el.style.display = 'none'));
       ks2Blocks.forEach((el) => (el.style.display = 'none'));
       ks3Blocks.forEach((el) => (el.style.display = 'none'));
       gcseBlocks.forEach((el) => (el.style.display = ''));
       aqaBlocks.forEach((el) => (el.style.display = ''));
       ocrBlocks.forEach((el) => (el.style.display = ''));
+      cieBlocks.forEach((el) => (el.style.display = ''));
       gcseCards.forEach((c) => (c.style.display = ''));
     } else if (normalizedMode === 'aqa-gcse') {
+      ks1Blocks.forEach((el) => (el.style.display = 'none'));
       ks2Blocks.forEach((el) => (el.style.display = 'none'));
       ks3Blocks.forEach((el) => (el.style.display = 'none'));
       gcseBlocks.forEach((el) => (el.style.display = 'none'));
       aqaBlocks.forEach((el) => (el.style.display = ''));
       ocrBlocks.forEach((el) => (el.style.display = 'none'));
+      cieBlocks.forEach((el) => (el.style.display = 'none'));
     } else if (normalizedMode === 'ocr-ancient') {
+      ks1Blocks.forEach((el) => (el.style.display = 'none'));
       ks2Blocks.forEach((el) => (el.style.display = 'none'));
       ks3Blocks.forEach((el) => (el.style.display = 'none'));
       gcseBlocks.forEach((el) => (el.style.display = 'none'));
       aqaBlocks.forEach((el) => (el.style.display = 'none'));
       ocrBlocks.forEach((el) => (el.style.display = ''));
-    } else if (normalizedMode === 'ks2') {
+      cieBlocks.forEach((el) => (el.style.display = 'none'));
+    } else if (normalizedMode === 'cie-igcse') {
+      ks1Blocks.forEach((el) => (el.style.display = 'none'));
+      ks2Blocks.forEach((el) => (el.style.display = 'none'));
+      ks3Blocks.forEach((el) => (el.style.display = 'none'));
+      gcseBlocks.forEach((el) => (el.style.display = 'none'));
+      aqaBlocks.forEach((el) => (el.style.display = 'none'));
+      ocrBlocks.forEach((el) => (el.style.display = 'none'));
+      cieBlocks.forEach((el) => (el.style.display = ''));
+    } else if (normalizedMode === 'primary') {
+      ks1Blocks.forEach((el) => (el.style.display = ''));
       ks2Blocks.forEach((el) => (el.style.display = ''));
       ks3Blocks.forEach((el) => (el.style.display = 'none'));
       gcseBlocks.forEach((el) => (el.style.display = 'none'));
       aqaBlocks.forEach((el) => (el.style.display = 'none'));
       ocrBlocks.forEach((el) => (el.style.display = 'none'));
+      cieBlocks.forEach((el) => (el.style.display = 'none'));
+    } else if (normalizedMode === 'ks1') {
+      ks1Blocks.forEach((el) => (el.style.display = ''));
+      ks2Blocks.forEach((el) => (el.style.display = 'none'));
+      ks3Blocks.forEach((el) => (el.style.display = 'none'));
+      gcseBlocks.forEach((el) => (el.style.display = 'none'));
+      aqaBlocks.forEach((el) => (el.style.display = 'none'));
+      ocrBlocks.forEach((el) => (el.style.display = 'none'));
+      cieBlocks.forEach((el) => (el.style.display = 'none'));
+    } else if (normalizedMode === 'ks2') {
+      ks1Blocks.forEach((el) => (el.style.display = 'none'));
+      ks2Blocks.forEach((el) => (el.style.display = ''));
+      ks3Blocks.forEach((el) => (el.style.display = 'none'));
+      gcseBlocks.forEach((el) => (el.style.display = 'none'));
+      aqaBlocks.forEach((el) => (el.style.display = 'none'));
+      ocrBlocks.forEach((el) => (el.style.display = 'none'));
+      cieBlocks.forEach((el) => (el.style.display = 'none'));
     } else if (
       normalizedMode === 'ks3' ||
       normalizedMode === 'ks3-early' ||
       normalizedMode === 'ks3-empire' ||
       normalizedMode === 'ks3-modern'
     ) {
+      ks1Blocks.forEach((el) => (el.style.display = 'none'));
       ks2Blocks.forEach((el) => (el.style.display = 'none'));
       ks3Blocks.forEach((el) => (el.style.display = ''));
       gcseBlocks.forEach((el) => (el.style.display = 'none'));
       aqaBlocks.forEach((el) => (el.style.display = 'none'));
       ocrBlocks.forEach((el) => (el.style.display = 'none'));
+      cieBlocks.forEach((el) => (el.style.display = 'none'));
       ks3Cards.forEach((c) => {
         const show =
           normalizedMode === 'ks3' ||
@@ -1048,23 +1163,33 @@ function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2M
       });
     } else if (normalizedMode === 'p1' || normalizedMode === 'p2' || normalizedMode === 'p3' || normalizedMode === 'gcse') {
       const pNum = normalizedMode === 'gcse' ? 'all' : normalizedMode.slice(1);
+      ks1Blocks.forEach((el) => (el.style.display = 'none'));
       ks2Blocks.forEach((el) => (el.style.display = 'none'));
       ks3Blocks.forEach((el) => (el.style.display = 'none'));
       gcseBlocks.forEach((el) => (el.style.display = ''));
       aqaBlocks.forEach((el) => (el.style.display = 'none'));
       ocrBlocks.forEach((el) => (el.style.display = 'none'));
+      cieBlocks.forEach((el) => (el.style.display = 'none'));
       gcseCards.forEach((c) => (c.style.display = pNum === 'all' || c.dataset.paper === pNum ? '' : 'none'));
     }
 
-    if (persist && !isKs2Portal) {
+    if (persist && !isKs2Portal && !isLockedKs1Portal) {
       try {
         localStorage.setItem('hh_dash_filter_v1', normalizedMode);
       } catch (_) {}
+      if (typeof window !== 'undefined' && typeof window.hhRefreshPersonalShelves === 'function') {
+        window.hhRefreshPersonalShelves();
+      }
     }
 
     const dashRoot = container.querySelector('.homepage-dashboard-container');
     const isKs2CalmNow =
-      isKs2Portal || normalizedMode === 'ks2' || (normalizedMode === 'all' && isKs2OnlyPinned);
+      isKs2Portal ||
+      isLockedKs1Portal ||
+      normalizedMode === 'ks2' ||
+      normalizedMode === 'ks1' ||
+      normalizedMode === 'primary' ||
+      (normalizedMode === 'all' && isKs2OnlyPinned);
     if (dashRoot) {
       dashRoot.classList.toggle('hh-dash-ks2-calm', isKs2CalmNow);
     }
@@ -1072,6 +1197,10 @@ function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2M
       onKs2ModeChange(isKs2CalmNow);
     }
   };
+
+  if (typeof window !== 'undefined') {
+    window.__hhApplyDashboardStageFilter = (mode) => applyUnifiedFilter(mode, { persist: true });
+  }
 
   filterBtns.forEach((btn) => {
     btn.onclick = () => applyUnifiedFilter(btn.dataset.filter);
@@ -1104,13 +1233,16 @@ function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2M
     else if (stage === 'gcse') applyUnifiedFilter(year === 'all' ? 'gcse' : `p${year}`);
   };
 
-  if (isKs2Portal) {
-    if (document.body) document.body.classList.add('ks2-mode-active');
-    applyUnifiedFilter('ks2', { persist: false });
+  if (isKs2Portal || isLockedKs1Portal) {
+    if (document.body) {
+      document.body.classList.toggle('ks2-mode-active', isKs2Portal);
+      document.body.classList.toggle('ks1-mode-active', isLockedKs1Portal);
+    }
+    applyUnifiedFilter(isLockedKs1Portal ? 'ks1' : 'ks2', { persist: false });
     const toolbar = container.querySelector('.homepage-nav-toolbar');
     if (toolbar) toolbar.style.display = 'none';
 
-    // Hide Secondary/GCSE enrichment banners, sidebar items, non-KS2 unit links, and exam-board footer in KS2 portal mode
+    // Hide Secondary/GCSE enrichment banners, sidebar items, non-Primary unit links, and exam-board footer in locked Primary portal mode
     [
       'nav-competitions',
       'nav-chess',
@@ -1122,11 +1254,12 @@ function attachDashboardStageFilter(container, { isKs2OnlyPinned = false, onKs2M
       if (el) el.style.display = 'none';
     });
     const navDashboardLabel = document.querySelector('#nav-dashboard span');
-    if (navDashboardLabel) navDashboardLabel.textContent = 'KS2 Junior Hub';
+    if (navDashboardLabel) navDashboardLabel.textContent = isLockedKs1Portal ? 'KS1 Story Hub' : 'KS2 Junior Hub';
     const searchPlaceholder = document.querySelector('#header-search-bar .search-placeholder');
     if (searchPlaceholder) {
-      searchPlaceholder.textContent =
-        window.currentUnitId === 'ks2_romans'
+      searchPlaceholder.textContent = isLockedKs1Portal
+        ? 'Search Great Fire of London...'
+        : window.currentUnitId === 'ks2_romans'
           ? 'Search Romans, Celts, Boudicca...'
           : 'Search KS2 topics, lessons...';
     }
@@ -1253,6 +1386,10 @@ window.launchSubApp = function (subAppName) {
       if (subAppName === 'gcse_usa_1954_1975') mappedName = 'usa';
       if (subAppName === 'gcse_elizabethan_england') mappedName = 'eee';
       if (subAppName === 'great_war_v2') mappedName = 'great_war';
+
+      if (!isLocked && typeof window !== 'undefined' && typeof window.hhRecordRecentUnit === 'function') {
+        window.hhRecordRecentUnit(mappedName);
+      }
 
       if (window.switchView) {
         await window.switchView('lessons', mappedName);
