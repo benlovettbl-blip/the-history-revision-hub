@@ -718,12 +718,13 @@ async function renderStageBody() {
             <button type="button" class="mv2-card" data-open-id="${escapeHtml(ex.id)}">
               <div class="mv2-card-stage">
                 ${renderImgHtml(ex)}
-                <span class="mv2-card-badge-left">${escapeHtml(ex.date)}</span>
-                <span class="mv2-card-badge-right is-single">${escapeHtml(formatLocationBadge(ex))}</span>
               </div>
               <div class="mv2-card-body">
-                <div class="mv2-card-kicker">${escapeHtml(ex.wing)} &bull; ${escapeHtml(ex.keyStage)} &bull; ${escapeHtml(ex.unitTitle)}</div>
+                <div class="mv2-card-kicker">
+                  <span class="mv2-card-date-txt">${escapeHtml(ex.date)}</span> &middot; ${escapeHtml(ex.wing)} &middot; ${escapeHtml(ex.unitTitle)}
+                </div>
                 <h2 class="mv2-card-title">${escapeHtml(ex.title)}</h2>
+                ${formatLocationBadge(ex) ? `<div class="mv2-card-loc">${escapeHtml(formatLocationBadge(ex))}</div>` : ''}
                 <p class="mv2-card-hook">${escapeHtml(ex.hook)}</p>
                 <div class="mv2-card-meta">
                   <span>${escapeHtml(ex.archiveName)}</span>

@@ -7,7 +7,6 @@
  *  - View 2: Full-bleed <dialog> Cinema Stage (90% artwork, 10% floating frosted-glass pill bar):
  *            • 1-Tap "Visual Dare" before listening (VTS agency)
  *            • Two-Voice ("Glitch-First") synchronized GPU pan-and-zoom story
- *            • 2.8x optical Free Zoom Loupe
  *            • Discreet "••• Teacher" popover housing Pause & Predict, Spotter Pen,
  *              and 3-Minute Turn & Talk Westminster Chime Timer (hidden by default).
  */
@@ -1657,20 +1656,6 @@ function ensureGalleryStyles() {
       }
     }
 
-    /* Optical Loupe */
-    .hrh-cinema-loupe {
-      position: fixed;
-      width: 190px;
-      height: 190px;
-      border-radius: 50%;
-      border: 2px solid rgba(251, 191, 36, 0.85);
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.85), inset 0 0 18px rgba(0, 0, 0, 0.4);
-      pointer-events: none;
-      background-repeat: no-repeat;
-      z-index: 25;
-      display: none;
-    }
-
     /* Discreet Teacher Tools Popover */
     .hrh-teacher-drawer {
       position: absolute;
@@ -3149,13 +3134,11 @@ export async function openProjectorMode(targetItemOrId) {
           : dare
             ? `<div class="hrh-cinema-dare" data-cinema-dare>✨ ${dare.prompt}</div>`
             : isDynamicFallback
-              ? `<div class="hrh-cinema-dare" data-cinema-dare>Examine every detail closely — use Free Zoom to inspect, or click Show Caption for full archival context.</div>`
+              ? `<div class="hrh-cinema-dare" data-cinema-dare>Examine every detail closely, or click Show Caption for full archival context.</div>`
               : `<div class="hrh-cinema-dare" data-cinema-dare>${getGalleryMeta(item).hook}</div>`
       }
       <div class="hrh-cinema-caption" aria-live="polite" data-cinema-subtitle></div>
     </div>
-
-    <div class="hrh-cinema-loupe" data-cinema-loupe></div>
 
     <div class="hrh-teacher-drawer" data-teacher-drawer>
       <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;">
@@ -3278,10 +3261,6 @@ export async function openProjectorMode(targetItemOrId) {
           </button>
         `
         }
-        <button type="button" class="hrh-cbtn" data-cinema-loupe-btn title="2.8x Brushstroke Loupe">
-          <i class="fa-solid fa-magnifying-glass"></i>
-          <span>Free Zoom</span>
-        </button>
         ${
           comparePair
             ? `<button type="button" class="hrh-cbtn" data-open-compare="${comparePair.compareId}" style="border-color:rgba(251,191,36,0.42);background:rgba(251,191,36,0.12);color:#fde68a;" title="Compare side-by-side">
@@ -3331,8 +3310,6 @@ export async function openProjectorMode(targetItemOrId) {
   const lensPillEl = isDiptych ? dialog.querySelector('[data-diptych-lens-pill]') : null;
   const dareEl = dialog.querySelector('[data-cinema-dare]');
   const subEl = dialog.querySelector('[data-cinema-subtitle]');
-  const loupeEl = dialog.querySelector('[data-cinema-loupe]');
-  const loupeBtn = dialog.querySelector('[data-cinema-loupe-btn]');
   const teacherBtn = dialog.querySelector('[data-cinema-teacher-btn]');
   const teacherDrawer = dialog.querySelector('[data-teacher-drawer]');
   const playBtn = dialog.querySelector('[data-cinema-play]');
@@ -3419,7 +3396,6 @@ export async function openProjectorMode(targetItemOrId) {
   let currentBeatIdx = -1;
   let lastRenderedChunk = '';
   let pausedAtBeat = -1;
-  let loupeOn = false;
   let spotterOn = false;
   const pinEls = [];
 
@@ -4062,7 +4038,7 @@ export async function openProjectorMode(targetItemOrId) {
     // Step 0: 1-Tap Visual Dare on the painting canvas before playback starts
     if (dare) {
       stageEl.addEventListener('click', (e) => {
-        if (activeTrackMode !== 'main' || spotterOn || loupeOn || dialog.classList.contains('has-started')) return;
+        if (activeTrackMode !== 'main' || spotterOn || dialog.classList.contains('has-started')) return;
         const rect = imgEl.getBoundingClientRect();
         if (
           e.clientX < rect.left ||
@@ -4114,59 +4090,6 @@ export async function openProjectorMode(targetItemOrId) {
       }
     };
   }
-
-  // 2.8x Optical Free-Zoom Loupe
-  const updateLoupe = (clientX, clientY) => {
-    if (!loupeOn || !loupeEl) return;
-    let hitImg = null;
-    let hitRect = null;
-    let hitUrl = currentImgUrl;
-    if (isDiptych) {
-      const candidates = [
-        [imgAEl, imgAUrl],
-        [imgBEl, imgBUrl],
-      ];
-      for (const [candEl, candUrl] of candidates) {
-        if (!candEl) continue;
-        const r = candEl.getBoundingClientRect();
-        if (clientX >= r.left && clientX <= r.right && clientY >= r.top && clientY <= r.bottom) {
-          hitImg = candEl;
-          hitRect = r;
-          hitUrl = candUrl;
-          break;
-        }
-      }
-    } else if (imgEl) {
-      const r = imgEl.getBoundingClientRect();
-      if (clientX >= r.left && clientX <= r.right && clientY >= r.top && clientY <= r.bottom) {
-        hitImg = imgEl;
-        hitRect = r;
-      }
-    }
-    if (!hitImg || !hitRect) {
-      loupeEl.style.display = 'none';
-      return;
-    }
-    const zoom = 2.8;
-    loupeEl.style.display = 'block';
-    loupeEl.style.left = `${clientX - 95}px`;
-    loupeEl.style.top = `${clientY - 95}px`;
-    loupeEl.style.backgroundImage = `url("${hitUrl}")`;
-    loupeEl.style.backgroundSize = `${hitRect.width * zoom}px ${hitRect.height * zoom}px`;
-    const relX = clientX - hitRect.left;
-    const relY = clientY - hitRect.top;
-    loupeEl.style.backgroundPosition = `${-(relX * zoom - 95)}px ${-(relY * zoom - 95)}px`;
-  };
-
-  if (loupeBtn) {
-    loupeBtn.onclick = () => {
-      loupeOn = !loupeOn;
-      loupeBtn.classList.toggle('is-on', loupeOn);
-      if (!loupeOn && loupeEl) loupeEl.style.display = 'none';
-    };
-  }
-
-  stageEl.addEventListener('pointermove', (e) => updateLoupe(e.clientX, e.clientY));
 
   // Discreet Teacher Popover
   if (teacherBtn && teacherDrawer) {
@@ -4749,7 +4672,7 @@ function renderGalleryBodyHtml(visiblePool, filtered) {
         ? `
           <div class="hrh-gal-wing-head ${featured.length > 0 ? 'is-archive' : ''}">
             <h2 class="hrh-gal-wing-title">Visual Archive Plates (${rest.length})</h2>
-            <p class="hrh-gal-wing-note">Uncropped full-canvas inspection &middot; 2.8&times; optical loupe &amp; Turn &amp; Talk timer</p>
+            <p class="hrh-gal-wing-note">Uncropped full-canvas inspection &middot; High-resolution artwork &amp; Turn &amp; Talk timer</p>
           </div>
           <div class="hrh-gal-grid">${rest.map(renderGalleryPieceCard).join('')}</div>
         `

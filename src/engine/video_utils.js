@@ -445,6 +445,10 @@ export function renderUnitVideoLibraryHTML(unitData, unitId = '') {
   const summaryParts = [];
   if (unitVideos.length > 0) summaryParts.push(`${unitVideos.length} Whole-Unit`);
   if (lessonClipCount > 0) summaryParts.push(`${lessonClipCount} Lesson Clip${lessonClipCount === 1 ? '' : 's'}`);
+  const summaryLabel =
+    unitVideos.length > 0 && lessonClipCount > 0
+      ? `${totalClips} Clips &middot; ${summaryParts.join(' &bull; ')}`
+      : summaryParts.join(' &bull; ') || `${totalClips} Clip${totalClips === 1 ? '' : 's'}`;
 
   return `
     <details class="unit-video-library-drawer no-print" style="margin: 0 0 20px 0; border: 1px solid #cbd5e1; border-radius: 10px; background: #f8fafc; overflow: hidden;">
@@ -452,8 +456,7 @@ export function renderUnitVideoLibraryHTML(unitData, unitId = '') {
         <span style="display: inline-flex; align-items: center; gap: 8px;">
           <i class="fa-solid fa-film" style="color: #dc2626;"></i>
           <span>Unit Video Library</span>
-          <span style="background: #fee2e2; color: #b91c1c; font-size: 0.72rem; font-weight: 800; padding: 2px 8px; border-radius: 999px;">${totalClips} Clip${totalClips === 1 ? '' : 's'}</span>
-          <span style="font-size: 0.76rem; font-weight: 500; color: #64748b;">${summaryParts.join(' &bull; ')}</span>
+          <span style="font-size: 0.78rem; font-weight: 600; color: #64748b;">${summaryLabel}</span>
         </span>
         <span style="font-size: 0.76rem; font-weight: 600; color: #1d4ed8;">Browse all <i class="fa-solid fa-chevron-down" style="margin-left: 3px; font-size: 0.68rem;"></i></span>
       </summary>

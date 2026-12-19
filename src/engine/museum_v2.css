@@ -345,40 +345,15 @@
   border-radius: 3px;
 }
 
-.mv2-card-badge-left,
-.mv2-card-badge-right {
-  position: absolute;
-  top: 10px;
-  font-size: 0.66rem;
-  font-weight: 700;
-  padding: 3px 9px;
-  border-radius: 999px;
-  backdrop-filter: blur(8px);
-  max-width: calc(50% - 14px);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  z-index: 2;
-}
-
-.mv2-card-badge-left {
-  left: 10px;
-  background: rgba(6, 9, 17, 0.84);
-  border: 1px solid rgba(212, 175, 55, 0.42);
-  color: #fde68a;
+.mv2-card-date-txt {
   font-family: var(--mv2-mono);
+  color: #fde68a;
 }
 
-.mv2-card-badge-right {
-  right: 10px;
-  background: rgba(6, 9, 17, 0.84);
-  border: 1px solid rgba(56, 189, 248, 0.38);
-  color: #bae6fd;
-}
-
-.mv2-card-badge-right.is-single {
-  border-color: rgba(148, 163, 184, 0.32);
-  color: #cbd5e1;
+.mv2-card-loc {
+  font-size: 0.74rem;
+  color: var(--mv2-muted);
+  line-height: 1.35;
 }
 
 .mv2-card-body {

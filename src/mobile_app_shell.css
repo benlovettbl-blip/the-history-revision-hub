@@ -422,6 +422,7 @@
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #header-overlay-toggle,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-overlay-toggle,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-header-staff-toggle,
+  body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-header-staff-auth,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #header-theme-toggle,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) #btn-typing-mode-active-pill,
   body.hh-mobile-pupil-mode:not(.staff-mode-active) .btn-quiet-copy-link,

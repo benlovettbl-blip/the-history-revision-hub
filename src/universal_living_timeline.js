@@ -302,7 +302,7 @@ function detectIsGcseUnit(unitId, unitData, catalogEntry) {
       'ocr_cleopatra',
       'aqa_germany',
       'aqa_america_opportunity',
-    ].includes(unitId) || String(unitId || '').startsWith('aqa_')
+    ].includes(unitId) || String(unitId || '').startsWith('aqa_') || String(unitId || '').startsWith('cie_') || String(unitId || '').startsWith('igcse_edexcel_')
   ) {
     return true;
   }
@@ -1185,10 +1185,27 @@ export async function renderUniversalLivingTimeline(container, unitId, unitData 
       ? curatedSidecar.eras
       : fallbackEraInfo.eras;
   const lessonEraByIdx = fallbackEraInfo.lessonEraByIdx;
-  const streamFilters =
+  const rawStreamFilters =
     curatedSidecar && Array.isArray(curatedSidecar.streamFilters)
       ? curatedSidecar.streamFilters
       : [];
+  const rawCuratedMilestones = Array.isArray(curatedSidecar?.milestones)
+    ? curatedSidecar.milestones
+    : [];
+  const hasMultiEraStream = rawStreamFilters.some((sf) => {
+    const matching = rawCuratedMilestones.filter(
+      (m) => m.stream === sf.id || (Array.isArray(m.streams) && m.streams.includes(sf.id)),
+    );
+    const distinctEras = new Set(matching.map((m) => m.era).filter(Boolean));
+    return distinctEras.size >= 2;
+  });
+  // Suppress the Thematic Stream row when it duplicates the Era/Key Topic row 1-to-1
+  // (e.g. weimar_nazi_germany, eee, aqa_elizabethan_england, aqa_norman_england, aqa_conflict_asia),
+  // while keeping genuinely cross-era thematic streams (e.g. aqa_health_people, migrants_britain, usa, american_west).
+  const streamFilters =
+    rawStreamFilters.length > 0 && rawStreamFilters.length === eras.length && !hasMultiEraStream
+      ? []
+      : rawStreamFilters;
   const factorFilters =
     curatedSidecar && Array.isArray(curatedSidecar.factorFilters)
       ? curatedSidecar.factorFilters

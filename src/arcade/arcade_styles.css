@@ -197,6 +197,12 @@ html[data-theme='space'] body.sen-mode .arcade-shell {
   color: #34d399;
 }
 
+@media (min-width: 933px) {
+  body:has(.app-header.has-back-btn) .gh-masthead-actions .gh-util-btn.is-back {
+    display: none;
+  }
+}
+
 .gh-controls-row {
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
